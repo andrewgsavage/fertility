@@ -12,10 +12,11 @@ within each band for the by-year charts.
 
 Writes to eurostat/outputs/:
   education_curves_facet.html         every country but the US: a group of three education panels
-                                      per country, three countries per row, a thin line per year
+                                      per country, three countries per row, a thin line per year;
+                                      countries in GROUPS, each group under a heading
   education_curves_facet_change.html  the same, each rate over the country's mean in its first three
                                       years at that age, log axis; bases under 5 per 1,000 dropped
-  education_by_year_facet.html        every country, the US first: rate by year, a panel per age band
+  education_by_year_facet.html        every country, grouped the same way: rate by year, a panel per age band
                                       20-24 ... 35-39 per country, a line per education level
   education_curves_us.html            the US age curves, four education panels
 """
@@ -48,6 +49,21 @@ US_LEVELS = [("Less than high school", "No HS"), ("High school", "HS"),
 US_FULL = {short: full for full, short in US_LEVELS}  # full names where the US has a chart to itself
 NORDIC = ["FI", "SE", "DK", "NO"]
 EUROPE_ORDER = ["EE"]  # the one register series first, then alphabetical
+# Country groups, each starting a new row under its heading. Grouped on the change in the low-education
+# rate at 20-24 (mean of the first three years vs the last three) and the tertiary vs low ratio at
+# 30-34 in the last three years; within a group, by that change, largest fall (or rise) first.
+GROUPS = [
+    ("Births to low-educated women at 20–24 fell by a quarter or more",
+     ["Norway", "Finland", "Latvia", "Denmark", "United States", "Sweden", "Estonia", "Poland"]),
+    ("Births to low-educated women at 20–24 fell by less than a fifth, or rose",
+     ["Portugal", "North Macedonia", "Hungary", "Greece", "Slovakia", "Turkey", "Serbia", "Romania", "Czechia"]),
+    ("Too few low-educated women under 30 to measure",
+     ["Croatia", "Slovenia"]),
+    ("Graduates' rates after 30 fell too, to about other women's",
+     ["Mexico", "Taiwan", "Colombia", "Brazil"]),
+]
+HEAD_HEIGHT = 34  # px of a group-heading row
+ROW_GAP = 6  # px between grid rows
 
 BANDS = ["20-24", "25-29", "30-34", "35-39"]  # 40-44 left out: rates near zero everywhere
 BAND_SLOT = {**{b: i for i, b in enumerate(BANDS)}, "30-39": 2}  # Norway's population has a 30-39 band
@@ -113,14 +129,61 @@ def group_domains(k, per_row):
              for p in range(k)] for g in range(per_row)]
 
 
+def grouped(rows, per_row, groups=GROUPS):
+    """Lines of the grid: ("head", heading) or ("panels", [rows]); each group starts a new line."""
+    by_name = {r[0]: r for r in rows}
+    missing = set(by_name) - {c for _, cs in groups for c in cs}
+    if missing:
+        raise ValueError(f"countries in no group: {sorted(missing)}")
+    lines = []
+    for head, cs in groups:
+        rs = [by_name[c] for c in cs if c in by_name]
+        if rs:
+            lines.append(("head", head))
+            lines += [("panels", rs[i:i + per_row]) for i in range(0, len(rs), per_row)]
+    return lines
+
+
+def grid_figure(lines, per_row, row_height, tick_px=0):
+    """Subplots with a short row for each group heading; returns the figure and the grid's height in px.
+    Headings after the first sit tick_px lower, below the x tick labels of the group above."""
+    heights = [(HEAD_HEIGHT + (tick_px if r else 0)) if kind == "head" else row_height
+               for r, (kind, _) in enumerate(lines)]
+    total = sum(heights) + ROW_GAP * (len(lines) - 1)
+    fig = make_subplots(rows=len(lines), cols=per_row * SLOTS, horizontal_spacing=0.001,
+                        vertical_spacing=ROW_GAP / total if len(lines) > 1 else 0, row_heights=heights)
+    for r, (kind, head) in enumerate(lines, start=1):
+        if kind == "head":
+            for col in range(1, per_row * SLOTS + 1):
+                fig.update_xaxes(visible=False, row=r, col=col)
+                fig.update_yaxes(visible=False, row=r, col=col)
+            lo, hi = fig.get_subplot(r, 1).yaxis.domain
+            fig.add_annotation(text=f"<b>{head}</b>", x=0, y=hi if r == 1 else lo, xref="paper", yref="paper",
+                               xanchor="left", yanchor="top" if r == 1 else "bottom", showarrow=False,
+                               font=dict(LABEL_FONT, size=13))
+    return fig, total
+
+
+def last_in_group(lines, r, g):
+    """Whether group slot g on line r (1-based) shows x tick labels: the group's last line, or the
+    line above it where the last line is short."""
+    def panels(i):
+        return lines[i - 1][1] if 1 <= i <= len(lines) and lines[i - 1][0] == "panels" else None
+    nxt = panels(r + 1)
+    if nxt is None:
+        return True
+    return panels(r + 2) is None and g >= len(nxt)
+
+
 def facet(rows, change=False, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, title=None):
     years = [int(y) for _, _, _, d in rows for y in d.year]
     axis = period_axis(min(years), max(years))
-    grid = [rows[i:i + per_row] for i in range(0, len(rows), per_row)]
-    nrows = len(grid)
-    fig = make_subplots(rows=nrows, cols=per_row * SLOTS, horizontal_spacing=0.001,
-                        vertical_spacing=min(0.012, 1 / max(nrows - 1, 1)))
-    for r, line in enumerate(grid, start=1):
+    lines = grouped(rows, per_row) if per_row > 1 else [("panels", rows)]
+    fig, plot_px = grid_figure(lines, per_row, row_height, tick_px=18)
+    first = next(i for i, (k, _) in enumerate(lines, start=1) if k == "panels")
+    for r, (kind, line) in enumerate(lines, start=1):
+        if kind == "head":
+            continue
         for g, (country, _, levels, d) in enumerate(line):
             if change:
                 d, base_years = add_change(d)
@@ -144,10 +207,10 @@ def facet(rows, change=False, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, tit
                 if p == 0 and per_row > 1:
                     fig.add_annotation(text=f"<b>{country}</b>", x=0.05, y=0.97, xref="x domain", yref="y domain",
                                        xanchor="left", yanchor="top", showarrow=False, font=LABEL_FONT, row=r, col=col)
-                if r == 1:  # level names head the top row
+                if r == first:  # level names head the top row
                     fig.add_annotation(text=US_FULL.get(lv, lv) if per_row == 1 else lv, x=0.5, y=1.0, xref="x domain", yref="y domain", yanchor="bottom",
                                        showarrow=False, font=dict(LABEL_FONT, size=12), row=r, col=col)
-                last = r == nrows or (r == nrows - 1 and g >= len(grid[-1]))
+                last = last_in_group(lines, r, g)
                 fig.update_xaxes(range=[18, 44], tickvals=[25, 40] if per_row > 1 else [20, 30, 40], tickangle=0,
                                  showticklabels=last, title_text="Age" if per_row == 1 else None, row=r, col=col)
                 if change:
@@ -158,11 +221,11 @@ def facet(rows, change=False, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, tit
                     fig.update_yaxes(range=list(RATE_RANGE), dtick=100, showticklabels=col == 1, row=r, col=col)
     fig.add_trace(go.Scatter(x=[None], y=[None], mode="markers", showlegend=False,
                              marker=dict(colorscale=PERIOD_COLORSCALE, cmin=axis[0], cmax=axis[1], color=[axis[0]],
-                                         showscale=True, colorbar=dict(title="Year", len=min(1, 600 / (row_height * nrows)),
-                                                                       y=1, yanchor="top"))), row=1, col=1)
+                                         showscale=True, colorbar=dict(title="Year", len=min(1, 600 / plot_px),
+                                                                       y=1, yanchor="top"))), row=first, col=1)
     title = title or ("Change in birth rate by age and education since each country's first three years (log scale)"
                       if change else "Birth rate by age and education, births per 1,000 women")
-    fig.update_layout(template="plotly_white", title=title, height=row_height * nrows + 130, showlegend=False,
+    fig.update_layout(template="plotly_white", title=title, height=plot_px + 130, showlegend=False,
                       margin=dict(l=50, r=80, t=90, b=50 if per_row == 1 else 40))
     return fig
 
@@ -179,14 +242,15 @@ LEGEND = [("Low (US less than high school)", "Low"), ("US high school", "HS"),
 def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT):
     """Birth rate by year: a group of panels per country, one per age band, a line per education level."""
     years = [int(y) for _, _, _, d in rows for y in d.year]
-    grid = [rows[i:i + per_row] for i in range(0, len(rows), per_row)]
-    nrows = len(grid)
-    fig = make_subplots(rows=nrows, cols=per_row * SLOTS, horizontal_spacing=0.001,
-                        vertical_spacing=min(0.012, 1 / max(nrows - 1, 1)))
+    lines = grouped(rows, per_row)
+    fig, plot_px = grid_figure(lines, per_row, row_height, tick_px=36)
+    first = next(i for i, (k, _) in enumerate(lines, start=1) if k == "panels")
     for lab, lv in LEGEND:
         fig.add_trace(go.Scatter(x=[None], y=[None], mode="lines", name=lab,
-                                 line=dict(color=LEVEL_COLORS[lv], width=2)), row=1, col=1)
-    for r, line in enumerate(grid, start=1):
+                                 line=dict(color=LEVEL_COLORS[lv], width=2)), row=first, col=1)
+    for r, (kind, line) in enumerate(lines, start=1):
+        if kind == "head":
+            continue
         for g, (country, _, levels, d) in enumerate(line):
             b = by_band(d)
             doms = group_domains(len(BANDS), per_row)[g]
@@ -212,15 +276,15 @@ def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT):
                 if p == 0:
                     fig.add_annotation(text=f"<b>{country}</b>", x=0.05, y=0.97, xref="x domain", yref="y domain",
                                        xanchor="left", yanchor="top", showarrow=False, font=LABEL_FONT, row=r, col=col)
-                if r == 1:
+                if r == first:
                     fig.add_annotation(text=BANDS[p].replace("-", "–"), x=0.5, y=1.0, xref="x domain",
                                        yref="y domain", yanchor="bottom", showarrow=False,
                                        font=dict(LABEL_FONT, size=12), row=r, col=col)
-                last = r == nrows or (r == nrows - 1 and g >= len(grid[-1]))
+                last = last_in_group(lines, r, g)
                 fig.update_xaxes(range=[min(years) - 0.5, max(years) + 0.5], tickvals=[2010, 2015, 2020],
                                  tickangle=-90, showticklabels=last, row=r, col=col)
                 fig.update_yaxes(range=list(RATE_RANGE), dtick=100, showticklabels=col == 1, row=r, col=col)
-    height = row_height * nrows + 170
+    height = plot_px + 170
     fig.update_layout(template="plotly_white", height=height,
                       title=dict(text="Birth rate by year, age and education, births per 1,000 women",
                                  y=1 - 25 / height, yref="container"),

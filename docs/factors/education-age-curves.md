@@ -8,19 +8,19 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 :::{tab-item} By age
 ```{raw} html
-<iframe src="../_static/eurostat/education_curves_facet.html" style="width: 100%; height: 1350px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_curves_facet.html" style="width: 100%; height: 1762px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Change since first years
 ```{raw} html
-<iframe src="../_static/eurostat/education_curves_facet_change.html" style="width: 100%; height: 1350px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_curves_facet_change.html" style="width: 100%; height: 1762px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} By year
 ```{raw} html
-<iframe src="../_static/eurostat/education_by_year_facet.html" style="width: 100%; height: 1390px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_by_year_facet.html" style="width: 100%; height: 1856px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -84,7 +84,7 @@ Low, middle, high: Mexico primary or less, secondary or preparatoria, some unive
 
 :::{tab-item} Notes
 ```{note}
-Low, middle and high are lower secondary or less (ISCED 0–2), upper secondary (ISCED 3–4) and tertiary (ISCED 5–8) for the European countries; for Mexico, Brazil, Colombia and Taiwan they are defined below. The US has four groups; its age curves are charted separately, and its by-year rates average single years of age within each band. The by-year chart stops at 35–39; Norway's 30–39 band is drawn in the 30–34 panel. Change is relative to the same country's mean at that age in its first three years; ages where that mean is under 5 per 1,000 are left out.
+Low, middle and high are lower secondary or less (ISCED 0–2), upper secondary (ISCED 3–4) and tertiary (ISCED 5–8) for the European countries; for Mexico, Brazil, Colombia and Taiwan they are defined below. The US has four groups; its age curves are charted separately, and its by-year rates average single years of age within each band. The by-year chart stops at 35–39; Norway's 30–39 band is drawn in the 30–34 panel. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Change is relative to the same country's mean at that age in its first three years; ages where that mean is under 5 per 1,000 are left out.
 ```
 
 ```{note}
