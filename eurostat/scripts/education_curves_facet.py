@@ -61,12 +61,12 @@ EUROPE_ORDER = ["EE"]  # the one register series first, then alphabetical
 GROUPS = [
     ("Births to low-educated women at 20–24 fell by a quarter or more",
      ["Norway", "Finland", "Latvia", "Denmark", "United States", "Sweden", "Estonia", "Poland"]),
+    ("Graduates' rates after 30 fell too, to about other women's",
+     ["Mexico", "Taiwan", "Colombia", "Brazil"]),
     ("Too few low-educated women under 30 to measure",
      ["Croatia", "Slovenia"]),
     ("Births to low-educated women at 20–24 fell by less than a fifth, or rose",
      ["Portugal", "North Macedonia", "Hungary", "Greece", "Slovakia", "Turkey", "Serbia", "Romania", "Czechia"]),
-    ("Graduates' rates after 30 fell too, to about other women's",
-     ["Mexico", "Taiwan", "Colombia", "Brazil"]),
 ]
 HEAD_HEIGHT = 34  # px of a group-heading row
 ROW_GAP = 6  # px between grid rows
