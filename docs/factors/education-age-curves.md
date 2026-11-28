@@ -2,11 +2,12 @@
 
 
 The general trends in countries that have seen significant fertility declines since the 2010s are:
-- Birth rates at 20–29 fell across all education levels. The declines in percentage terms during the early 20s are generally as big as, or larger than those in the late 20s.
-- In percentage terms, graduates' rates usually fell the most at a given age; the least educated had the largest absolute falls because they started from much higher rates.
-- The least educated saw declines in their early 20s, declines in their late 20s, declines or little change in their early 30s, and stable rates in their late 30s. Their fertility rates in their early and late 20s started from much higher levels, so they saw large absolute falls.
-- Graduates had low birth rates in their early 20s, so reductions there have little effect on their overall birth rates. Their rates fell in their late 20s and early 30s, and fell or changed little in their late 30s.
-- Middle education trends are usually closer to the least educated trends.
+- Birth rates at 20–29 fell across almost all education levels. The exceptions are the least educated at 25–29 in Colombia and Brazil, and graduates at 20–24 in Denmark. The declines in percentage terms during the early 20s are generally as big as, or larger than those in the late 20s.
+- In percentage terms, graduates' rates usually fell the most at a given age. In the early 20s the least educated had the largest absolute falls because they started from much higher rates; in the late 20s graduates' absolute falls were as large or larger in Finland, Estonia, Denmark and Norway.
+- The least educated saw declines in their early 20s, declines in their late 20s, declines or little change in their early 30s, and stable rates in their late 30s.
+- Graduates had low birth rates in their early 20s, so reductions there have little effect on their overall birth rates, except in Finland, Latvia and Poland, where they started near 55 per 1,000 and the fall cost 0.14–0.19 births per woman. Their rates fell in their late 20s and early 30s, and fell or changed little in their late 30s.
+- In percentage changes, middle education tracks the least educated in about half the countries; in levels at 20–24 it is closer to graduates.
+- The least educated are a small group, 3–19% of women aged 25–34 outside Latin America, so their large falls per woman move the total less than those of middle-educated women and graduates, who make up over 80%.
 
 ::::{tab-set}
 
@@ -30,16 +31,17 @@ The general trends in countries that have seen significant fertility declines si
 
 :::{tab-item} Notes
 ```{note}
-Sources and education definitions are in the Notes tab below. The US has four groups; its by-year rates average single years of age within each band. The charts stop at 35–39; Norway's 30–39 band is drawn in the 30–34 panel. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three. Share of women: each education group's share of women in the age band, from the counts behind the rates, plus Labour Force Survey cells flagged as low reliability, which the rates leave out (US: women not enrolled in school, so the share with less than high school is of those who left school); years where a group's count is missing are left out.
+Sources and education definitions are in the Notes tab below. The US has four groups; its by-year rates average single years of age within each band. The charts stop at 35–39; Norway's 30–39 band is drawn in the 30–34 panel. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three. Share of women: each education group's share of women in the age band, from the counts behind the rates, plus Labour Force Survey cells flagged as low reliability, which the rates leave out (US: women not enrolled in school, so the share with less than high school is of those who left school); years where a group's count is missing are left out. Figures in the text above compare the mean of each country's first three years with its last three; rates are births per 1,000 women.
 ```
 :::
 
 ::::
 
 Several central, eastern and southern European countries saw different trends:
-- Birth rates among the least educated in their 20s stayed high or rose.
-- Graduates' birth rates in their 30s fell or stayed relatively stable.
-- Middle education trends are usually closer to the least educated trends.
+- Birth rates among the least educated in their 20s stayed high or rose, except in Serbia at 25–29 and in Romania and Czechia, where they fell by 15–35%.
+- In Portugal, Turkey, Greece and North Macedonia the least educated shrank to a much smaller share of young women (Portugal at 20–24 from 38% to 8%), so their high or rising rates partly reflect a more selected group. In Slovakia, Czechia, Hungary and Romania they stayed a steady 5–23%.
+- Graduates' birth rates at 30–34 fell or held, and at 35–39 rose in Greece, Croatia, Romania, Hungary and Czechia. The graduate share at 30–34 more than doubled in several countries (Czechia from 16% to 44%, Slovakia 18% to 44%, Turkey 11% to 45%, Croatia 21% to 55%).
+- Middle education is closer to graduates in level, and its rates fell where the least educated's held, as in Greece at 25–29 (104 to 64 per 1,000).
 
 ::::{tab-set}
 
@@ -63,7 +65,7 @@ Several central, eastern and southern European countries saw different trends:
 
 :::{tab-item} Notes
 ```{note}
-Sources and education definitions are in the Notes tab below. The charts stop at 35–39. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Share of women: each education group's share of women in the age band, from the Labour Force Survey counts, including cells flagged as low reliability, which the rates leave out. Figures in the text above are means of each country's first three and last three years, births per 1,000 women.
+Sources and education definitions are in the Notes tab below. The charts stop at 35–39. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Share of women: each education group's share of women in the age band, from the Labour Force Survey counts, including cells flagged as low reliability, which the rates leave out. Figures in the text above compare the mean of each country's first three years with its last three; rates are births per 1,000 women.
 ```
 :::
 
