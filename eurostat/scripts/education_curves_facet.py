@@ -43,7 +43,8 @@ ROW_HEIGHT = 150
 WITHIN_GAP = 0.004
 BETWEEN_GAP = 0.03
 RATE_RANGE = (0, 300)
-LOG_RATE_RANGE = (3, 320)
+LOG_RATE_RANGE = (5, 320)  # by-year log axis; Turkey graduates at 20-24 in 2014 (3.4) fall below
+ARROW_RANGE = (3, 320)  # start-to-end chart (x axis)
 LOG_RATE_TICKS = [5, 10, 20, 50, 100, 200]
 CHANGE_RANGE = (0.22, 3.3)
 CHANGE_TICKS = [0.25, 0.5, 0.75, 1, 1.5, 2, 3]
@@ -324,7 +325,7 @@ def arrow_facet(rows, per_country=ARROW_ROW_PX):
     for lab, lv in LEGEND:
         fig.add_trace(go.Scatter(x=[None], y=[None], mode="lines+markers", name=lab, marker=dict(size=6),
                                  line=dict(color=LEVEL_COLORS[lv], width=2)), row=2, col=1)
-    lo_log, hi_log = (math.log10(v) for v in LOG_RATE_RANGE)
+    lo_log, hi_log = (math.log10(v) for v in ARROW_RANGE)
     for gi, (head, rs) in enumerate(groups):
         hr, pr = 2 * gi + 1, 2 * gi + 2
         for col in range(1, len(BANDS) + 1):
