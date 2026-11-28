@@ -73,6 +73,9 @@ sys.path.insert(0, str(ROOT / "ONS" / "scripts"))
 
 BASE, END = 2010, 2019
 PRECEDING = (2005, 2010)  # same countries and order, for what moved before the fall
+SINCE_COVID = (2019, 2025)  # pre-COVID to the latest year each series has, up to 2025
+LATEST = False  # when set, END is a ceiling: each cell ends at its series' latest year after BASE
+LATEST_MIN_END = 2023  # cells ending earlier would show mostly COVID years: left blank
 
 # ISO3 -> (Eurostat code, name, HFD code)
 COUNTRIES = {
@@ -675,10 +678,10 @@ def synthetic(qs):
     }
 
 
-def estimated_by_age():
+def estimated_by_age(eurostat_isos=ESTIMATE_EUROSTAT, hfc_isos=ESTIMATE_HFC):
     """{age: {iso: {year: % with a child}}} from summed first-birth rates, for countries without HFD tables."""
     out = {age: {} for age in CHILD_AGES}
-    for iso in ESTIMATE_HFC:
+    for iso in hfc_isos:
         url = f"https://www.fertilitydata.org/File/GetFile/Country/{iso}%5C{iso}_ASFRstand_BO.txt"
         d = pd.read_csv(fetch(f"hfc_{iso}_ASFRstand_BO.txt", url), skipinitialspace=True, na_values=".")
         d.columns = d.columns.str.strip()
@@ -694,9 +697,9 @@ def estimated_by_age():
         return frame.assign(a=pd.to_numeric(frame.age.str.extract(r"^Y(\d+)$")[0])).query(f"15 <= a < {max(CHILD_AGES)}")
 
     births = single_age(eurostat("demo_fordagec"))
-    births = births[births.iso.isin(ESTIMATE_EUROSTAT)][["iso", "year", "a", "OBS_VALUE"]]
+    births = births[births.iso.isin(eurostat_isos)][["iso", "year", "a", "OBS_VALUE"]]
     women = single_age(eurostat("demo_pjan"))
-    women = women[women.iso.isin(ESTIMATE_EUROSTAT)][["iso", "year", "a", "OBS_VALUE"]]
+    women = women[women.iso.isin(eurostat_isos)][["iso", "year", "a", "OBS_VALUE"]]
     # Women exposed in a year: the mean of 1 January this year and next.
     women = pd.concat([women, women.assign(year=women.year - 1)]).groupby(["iso", "year", "a"], as_index=False).OBS_VALUE.mean()
     x = births.merge(women, on=["iso", "year", "a"], suffixes=("_b", "_w"))
@@ -875,8 +878,17 @@ def cumulated_rates():
 
 # ---------- change calculations ----------
 
+def latest_year(s):
+    """The series' latest year after BASE, up to END, if it is LATEST_MIN_END or later."""
+    ys = [y for y in s if max(BASE + 1, LATEST_MIN_END) <= y <= END]
+    return max(ys) if ys else None
+
+
 def value_near(s, year):
-    for y in (year, year - 1, year + 1):
+    if LATEST and year == END:
+        y = latest_year(s)
+        return None if y is None else s[y]
+    for y in (year, year - 1) if LATEST and year == BASE else (year, year - 1, year + 1):
         if y in s:
             return s[y]
     return None
@@ -892,8 +904,10 @@ def change(s, a=None, b=None):
 
 def near_year(s, year, tol=1):
     """The year used for a value: this year, else the closest within tol (earlier first)."""
+    if LATEST and year == END:
+        return latest_year(s)
     for gap in range(tol + 1):
-        for y in (year - gap, year + gap):
+        for y in (year - gap,) if LATEST and year == BASE else (year - gap, year + gap):
             if y in s:
                 return y
     return None
@@ -1283,11 +1297,34 @@ def summary_rows(rows, ts, parity, order):
     return couples, ratios
 
 
-def build(reference=None):
+def latest_from_eurostat(tfr, parity):
+    """For the latest window: where HFD stops before LATEST_MIN_END and Eurostat runs later, take TFR and
+    % with a child by age from Eurostat for the whole series (one source per country). Returns the
+    child-by-age sources for countries switched."""
+    eu = {iso for iso, v in COUNTRIES.items() if v[0]}
+    last = lambda s: max(s or {0: 0})
+    other = series(eurostat("demo_find").rename(columns={"OBS_VALUE": "value"}))
+    for c in eu:
+        if last(tfr.get(c)) < LATEST_MIN_END <= last(other.get(c)):
+            tfr[c] = other[c]
+    short = sorted(c for c in eu - set(M30_ESTIMATES) if last(parity["mothers_by_30"].get(c)) < LATEST_MIN_END)
+    est = estimated_by_age(short, ())
+    switched = {}
+    for c in short:
+        if last(est[30].get(c)) >= LATEST_MIN_END:
+            for age in CHILD_AGES:
+                parity[f"mothers_by_{age}"][c] = est[age][c]
+            switched[c] = "estimate, Eurostat first births per woman (HFD tables end earlier)"
+    return switched
+
+
+def build(reference=None, own_target=False):
     """reference: the main window's countries. When given, keep their order and falling set,
-    and fit each row against their later fall in % with a child by 30."""
+    and fit each row against their later fall in % with a child by 30. With own_target, keep
+    only their order: falling countries and fits use this window's own changes."""
     tfr = load_tfr()
     parity = load_parity()
+    m30_sources = {**M30_ESTIMATES, **(latest_from_eurostat(tfr, parity) if LATEST else {})}
     factors = load_factors()
     exposures = load_exposures()
     rates = load_rates(exposures)
@@ -1311,7 +1348,11 @@ def build(reference=None):
     m30 = parity["mothers_by_30"]
     d_tfr = {c: change(tfr.get(c)) for c in COUNTRIES}
     d_m30 = {c: change(m30.get(c)) for c in COUNTRIES}
-    if reference:
+    if reference and own_target:
+        order = [c["iso"] for c in reference]  # a country without a late enough TFR keeps its other rows
+        target = d_m30
+        falling_set = {c for c in order if d_tfr[c] is not None and d_tfr[c] < -0.1}
+    elif reference:
         order = [c["iso"] for c in reference]
         target = {c["iso"]: c["d_m30"] for c in reference}
         falling_set = {c["iso"] for c in reference if c["d_tfr"] < -0.1}
@@ -1329,7 +1370,7 @@ def build(reference=None):
         before = [-v for c in order if (v := change(parity[key].get(c), 2001, BASE)) is not None]
         rows.append(dict(key=key, label=f"With a child by {age}", group="Women with a child", kind="outcome", unit="%", direction=-1,
                          cells=cells, before=median(before), after=median([-v for v in cells.values() if v is not None]),
-                         sources={**M30_ESTIMATES, **CENSUS_SOURCES}))
+                         sources={**m30_sources, **CENSUS_SOURCES}))
     for key, label, group, *_ in RATE_ROWS:
         cells = {c: pct_change(rates[key].get(c)) for c in order}
         before = [-v for c in order if (v := pct_change(rates[key].get(c), 2001, BASE)) is not None]
@@ -1421,7 +1462,7 @@ def build(reference=None):
         r["toward_fewer_in_falling"] = sum(1 for c in falling if r["direction"] * r["cells"][c] > 0)
         r["n_falling"] = 0 if r.get("unsigned") else len(falling)
 
-    countries = [dict(iso=c, name=COUNTRIES[c][1], region=REGIONS[c], region_rank=list(REGION_MEMBERS).index(REGIONS[c]), m30_source=M30_ESTIMATES.get(c), d_tfr=d_tfr[c], d_m30=d_m30[c], tfr_base=value_near(tfr[c], BASE), tfr_end=value_near(tfr[c], END),
+    countries = [dict(iso=c, name=COUNTRIES[c][1], region=REGIONS[c], region_rank=list(REGION_MEMBERS).index(REGIONS[c]), m30_source=m30_sources.get(c), d_tfr=d_tfr[c], d_m30=d_m30[c], tfr_base=value_near(tfr[c], BASE), tfr_end=value_near(tfr[c], END),
                       m30_base=value_near(m30.get(c, {}), BASE), m30_end=value_near(m30.get(c, {}), END)) for c in order]
     extra = dict(profiles=profiles, ratio_dirs=ratio_directions(ratios, matched),
                  ratio_labels={k: label for k, _, _, label in RATIOS},
@@ -1470,33 +1511,53 @@ def scatters(countries, rows):
         fig.write_html(OUT / f"change_scatter_{r['key']}.html", include_plotlyjs="cdn", full_html=True)
 
 
-def render_preceding(reference):
-    """The same matrix for the years before the fall, written as its own page."""
-    global BASE, END
+def modal_end(rows):
+    """The end year most cells use, for the header and the different-year dots."""
+    ends = [y[1] for r in rows for y in r["years"].values() if y[1] is not None]
+    return max(set(ends), key=ends.count) if ends else END
+
+
+def render_window(reference, window, latest=False):
+    """The same matrix for another window, written as its own pages. With latest, each cell
+    ends at its series' latest year after the window's start, and countries sort and fit on
+    this window's own changes; otherwise they keep the main window's falling set and fit
+    against its fall."""
+    global BASE, END, LATEST
     main_window = BASE, END
-    BASE, END = PRECEDING
+    BASE, END = window
+    LATEST = latest
     try:
-        countries, rows, ts, _ = build(reference)
+        countries, rows, ts, _ = build(reference, own_target=latest)
+        end = modal_end(rows) if latest else END
+        tag = f"{BASE}_latest" if latest else f"{BASE}_{END}"
         keys = (["tfr"] + [f"mothers_by_{a}" for a in CHILD_AGES] + [k for k, *_ in RATE_ROWS] + [k for k, *_ in ASFR_ROWS] + [k for k, *_ in FACTORS]
                 + [k for k, *_ in RATIO_ROWS] + SUMMARY_KEYS)
-        slim = {k: {c: {y: round(v, 3) for y, v in s.items() if 2000 <= y <= 2023} for c, s in ts[k].items() if c in COUNTRIES}
+        last = END if latest else 2023
+        slim = {k: {c: {y: round(v, 3) for y, v in s.items() if 2000 <= y <= last} for c, s in ts[k].items() if c in COUNTRIES}
                 for k in keys}
-        note = (f"Fit: correlation across countries between the factor's {BASE}–{END} change and the later fall in % of women "
-                f"with a child by 30 ({main_window[0]}–{main_window[1]}); positive means it was already moving towards fewer "
-                "births where the later fall was largest. Shown for factors with 10 or more countries.")
-        falling = f"Countries where TFR fell by more than 0.1 in {main_window[0]}–{main_window[1]}, and this row moved towards fewer births"
-        for name, rs in ((f"change_matrix_{BASE}_{END}.html", rows), (f"change_matrix_no_second_{BASE}_{END}.html", without_second(rows))):
-            data = json.dumps(dict(base=BASE, end=END, countries=countries, rows=rs, series=slim, fit_note=note, falling_note=falling),
+        if latest:
+            note = (f"Fit: correlation across countries between the factor's change and the change in % of women "
+                    f"with a child by 30, both from {BASE} to the latest year. Shown for factors with 10 or more countries.")
+            falling = f"Countries where TFR fell by more than 0.1 from {BASE} to the latest year, and this row moved towards fewer births"
+        else:
+            note = (f"Fit: correlation across countries between the factor's {BASE}–{END} change and the later fall in % of women "
+                    f"with a child by 30 ({main_window[0]}–{main_window[1]}); positive means it was already moving towards fewer "
+                    "births where the later fall was largest. Shown for factors with 10 or more countries.")
+            falling = f"Countries where TFR fell by more than 0.1 in {main_window[0]}–{main_window[1]}, and this row moved towards fewer births"
+        for name, rs in ((f"change_matrix_{tag}.html", rows), (f"change_matrix_no_second_{tag}.html", without_second(rows))):
+            data = json.dumps(dict(base=BASE, end=end, countries=countries, rows=rs, series=slim, fit_note=note, falling_note=falling),
                               ensure_ascii=False, default=lambda o: None).replace("NaN", "null")
             tpl = pathlib.Path(__file__).resolve().parent / "templates"
             html = (tpl / "change_matrix.html").read_text(encoding="utf-8")
             html = html.replace("__DATA__", data).replace("__PAGES__", "../../factors/").replace(
                 "__PROFILE__", "../../factors/country-detail.html")
             (OUT / name).write_text(html, encoding="utf-8")
-        render_first_second(countries, rows, ts, BASE, END, f"change_matrix_first_second_{BASE}_{END}.html", main_window)
-        return rows
+        render_first_second(countries, rows, ts, BASE, end, f"change_matrix_first_second_{tag}.html",
+                            None if latest else main_window, last=last)
+        return countries, rows
     finally:
         BASE, END = main_window
+        LATEST = False
 
 
 # ---------- first vs second births only ----------
@@ -1534,10 +1595,10 @@ def first_second_rows(countries, rows):
     return keep, out
 
 
-def render_first_second(countries, rows, ts, base, end, name, window=None):
+def render_first_second(countries, rows, ts, base, end, name, window=None, last=2023):
     keep, out = first_second_rows(countries, rows)
     keys = ["tfr", "mothers_by_30"] + [k for _, *ks in PAIR_AGES for k in ks]
-    slim = {k: {c: {y: round(v, 3) for y, v in s.items() if 2000 <= y <= 2023} for c, s in ts[k].items() if c in COUNTRIES}
+    slim = {k: {c: {y: round(v, 3) for y, v in s.items() if 2000 <= y <= last} for c, s in ts[k].items() if c in COUNTRIES}
             for k in keys}
     w = window or (base, end)
     falling = f"Countries where TFR fell by more than 0.1 in {w[0]}–{w[1]}, and this row moved towards fewer births"
@@ -1590,7 +1651,15 @@ def main():
     render(countries, rows, ts, extra)
     render_first_second(countries, rows, ts, BASE, END, "change_matrix_first_second.html")
     scatters(countries, rows)
-    for r in render_preceding(countries):
+    since_countries, since = render_window(countries, SINCE_COVID, latest=True)
+    for c in since_countries:
+        m30 = "n/a" if c["d_m30"] is None else f"{c['d_m30']:+.1f}"
+        tfr = "n/a" if c["d_tfr"] is None else f"{c['d_tfr']:+.2f}"
+        print(f"SINCE {c['iso']} TFR {tfr} child by 30 {m30}")
+    for r in since:
+        fit = "  n/a" if r["fit"] is None else f"{r['fit']:+.2f}"
+        print(f"SINCE {r['key']:20s} n={r['n']:2d} fit {fit} toward-fewer {r['toward_fewer_in_falling']}/{r['n_falling']} median {r['after']}")
+    for r in render_window(countries, PRECEDING)[1]:
         fit = "  n/a" if r["fit"] is None else f"{r['fit']:+.2f}"
         print(f"PRE {r['key']:20s} n={r['n']:2d} fit {fit} toward-fewer {r['toward_fewer_in_falling']}/{r['n_falling']} median {r['after']}")
     for c in countries:
