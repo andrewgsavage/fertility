@@ -67,6 +67,18 @@ function build(resetAxes) {
   var traces = [], shown = {};
   fitted = [];
   labels = [];
+  // Each series' legend entry goes on the first panel where it has an arrow: Plotly leaves
+  // traces with no points out of the legend.
+  var legendPanel = P.series.map(function (s) {
+    for (var q = 0; q < panels.length; q++) {
+      var n = 0;
+      for (var i = 0; i < s.years.length; i++) {
+        if (s.x[panels[q].x][i] !== null && s.y[panels[q].y][i] !== null) n++;
+      }
+      if (n >= P.minPts) return q;
+    }
+    return 0;
+  });
   panels.forEach(function (p, pi) {
   var xk = p.x, yk = p.y, xl = P.xOpts[xk], yl = P.yOpts[yk], ax = {xaxis: p.xr, yaxis: p.yr};
   fitted.push([]);
@@ -97,22 +109,27 @@ function build(resetAxes) {
       marker: {size: 4, color: s.color, opacity: 0.35}}, ax));
     var perSeries = P.legend === 'series';
     var arrow = {type: 'scatter', mode: 'lines+markers', x: [], y: [], legendgroup: g, xaxis: p.xr, yaxis: p.yr,
-      name: perSeries ? s.name : g, showlegend: pi === 0 && (perSeries || !(g in shown)), visible: v,
+      name: perSeries ? s.name : g, showlegend: pi === legendPanel[si] && (perSeries || !(g in shown)), visible: v,
       meta: {si: si}, cliponaxis: false,
       line: {color: s.color, width: 2}};
     var li = labels.length;
     labels.push(null);
-    if (perSeries && s.group && pi === 0) arrow.legendgrouptitle = {text: s.group};
-    shown[g] = true;
+    if (perSeries && s.group && pi === legendPanel[si]) arrow.legendgrouptitle = {text: s.group};
+    if (pi === legendPanel[si]) shown[g] = true;
     if (pts.x.length >= P.minPts) {
       var y0 = pts.c[0], y1 = pts.c[pts.c.length - 1];
       var fx = line(pts.c, pts.x), fy = line(pts.c, pts.y);
+      if (P.ylog) {  // log y axis: fit log(y), so the arrow is straight on the axis
+        var gy = line(pts.c, pts.y.map(Math.log));
+        fy = function (yr) { return Math.exp(gy(yr)); };
+      }
       var x0 = fx(y0), x1 = fx(y1), ya = fy(y0), yb = fy(y1), n = 25, sizes = [];
       // Points along the arrow so hovering anywhere on it registers; only the last is
       // drawn, as the arrowhead.
       for (var k = 0; k < n; k++) {
         var t = k / (n - 1);
-        arrow.x.push(x0 + t * (x1 - x0)); arrow.y.push(ya + t * (yb - ya));
+        arrow.x.push(x0 + t * (x1 - x0));
+        arrow.y.push(P.ylog ? Math.exp(Math.log(ya) + t * (Math.log(yb) - Math.log(ya))) : ya + t * (yb - ya));
         sizes.push(k === n - 1 ? 11 : 0);
       }
       labels[li] = {x: x1, y: yb, text: s.label || s.name, color: s.color, trace: traces.length, p: p};
@@ -150,7 +167,7 @@ function ensureOverlay() {
 }
 function px(x, y, p) {
   var xa = gd._fullLayout[p.xa], ya = gd._fullLayout[p.ya];
-  return [xa._offset + xa.l2p(x), ya._offset + ya.l2p(y)];
+  return [xa._offset + xa.c2p(x), ya._offset + ya.c2p(y)];  // c2p: also right on log axes
 }
 function hits(b, boxes) {
   for (var i = 0; i < boxes.length; i++) {
@@ -274,7 +291,8 @@ def _clean(values):
 
 def trend_arrows_fig(series, x_opts, y_opts, x_default=None, y_default=None, *, title,
                      start_year=None, min_points=3, x_fmt=".1f", y_fmt=".1f", x_suffix="",
-                     y_suffix="", legend="group", layout=None, panels=None, cols=2, equal=False):
+                     y_suffix="", legend="group", layout=None, panels=None, cols=2, equal=False,
+                     y_log=False, spacing=(0.07, 0.28)):
     """(figure, post_script) for a trend-arrow chart; pass both to write_html, or use
     write_trend_arrows.
 
@@ -288,6 +306,9 @@ def trend_arrows_fig(series, x_opts, y_opts, x_default=None, y_default=None, *, 
       x_opts / y_opts then give each key's hover label; axis titles come from `layout`.
     equal: one percentage point (or unit) is the same length on x and y. With panels, all
       axes get one shared range instead; the panels are square only as the figure's size allows.
+    y_log: log y axis; the y trend is fitted to log(y), so arrows are straight on it.
+    spacing: (horizontal, vertical) gaps between panels, as fractions of the figure; the
+      vertical one is divided by the number of rows.
     """
     x_default = x_default or next(iter(x_opts))
     y_default = y_default or next(iter(y_opts))
@@ -301,10 +322,10 @@ def trend_arrows_fig(series, x_opts, y_opts, x_default=None, y_default=None, *, 
                         "flagNote": s.get("flag_note")} if s.get("flags") else {})} for s in series],
         "xOpts": x_opts, "yOpts": y_opts, "x0": x_default, "y0": y_default,
         "start": start_year, "minPts": min_points,
-        "legend": legend, "panels": None, "xfmt": x_fmt, "yfmt": y_fmt, "xsuf": x_suffix, "ysuf": y_suffix,
+        "legend": legend, "panels": None, "ylog": y_log, "xfmt": x_fmt, "yfmt": y_fmt, "xsuf": x_suffix, "ysuf": y_suffix,
     }
     if panels:
-        return _panels_fig(payload, panels, cols, title, x_suffix, y_suffix, equal, layout)
+        return _panels_fig(payload, panels, cols, title, x_suffix, y_suffix, equal, layout, y_log, spacing)
     menus = []
     for name, opts, default, x in (("x", x_opts, x_default, 0.0), ("y", y_opts, y_default, 0.45)):
         if len(opts) > 1:
@@ -336,11 +357,11 @@ def trend_arrows_fig(series, x_opts, y_opts, x_default=None, y_default=None, *, 
     return fig, TREND_ARROWS_JS.replace("__PAYLOAD__", json.dumps(payload))
 
 
-def _panels_fig(payload, panels, cols, title, x_suffix, y_suffix, equal, layout):
+def _panels_fig(payload, panels, cols, title, x_suffix, y_suffix, equal, layout, y_log=False, spacing=(0.07, 0.28)):
     rows = -(-len(panels) // cols)
     fig = make_subplots(rows=rows, cols=cols, shared_xaxes="all", shared_yaxes="all",
                         subplot_titles=[p.get("title", "") for p in panels],
-                        horizontal_spacing=0.07, vertical_spacing=0.28 / rows)
+                        horizontal_spacing=spacing[0], vertical_spacing=spacing[1] / rows)
     payload["panels"] = []
     for i, p in enumerate(panels):
         n = "" if i == 0 else str(i + 1)
@@ -350,6 +371,8 @@ def _panels_fig(payload, panels, cols, title, x_suffix, y_suffix, equal, layout)
                       hovermode="closest", margin=dict(t=70, r=20, l=60, b=50))
     fig.update_xaxes(ticksuffix=x_suffix, rangemode="tozero" if x_suffix == "%" else "normal")
     fig.update_yaxes(ticksuffix=y_suffix, rangemode="tozero" if y_suffix == "%" else "normal")
+    if y_log:
+        fig.update_yaxes(type="log")
     if equal:
         # scaleanchor conflicts with shared (matched) axes, so instead every axis gets one
         # range, from 0 (or the lowest value) to the highest value in any panel, rounded to 10.
