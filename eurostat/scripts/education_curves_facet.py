@@ -16,9 +16,9 @@ Writes to eurostat/outputs/:
                                       countries in GROUPS, each group under a heading
   education_curves_facet_change.html  the same, each rate over the country's mean in its first three
                                       years at that age, log axis; bases under 5 per 1,000 dropped
-  education_by_year_facet.html        every country, grouped the same way: rate by year, a panel per age band
+  education_by_year_facet.html        the first two GROUPS (..._other.html: the other two), grouped the same way: rate by year, a panel per age band
                                       20-24 ... 35-39 per country, a line per education level
-  education_by_year_facet_log.html    the same on a log axis
+  education_by_year_facet_log.html    the same on a log axis (and ..._other_log.html)
   education_arrows.html               every country, grouped the same way: an arrow per age band and
                                       education level, from the mean of the first three years to the
                                       mean of the last three, log axis
@@ -137,9 +137,10 @@ def group_domains(k, per_row):
 
 
 def grouped(rows, per_row, groups=GROUPS):
-    """Lines of the grid: ("head", heading) or ("panels", [rows]); each group starts a new line."""
+    """Lines of the grid: ("head", heading) or ("panels", [rows]); each group starts a new line.
+    groups may be a subset of GROUPS; every country must still be in one of GROUPS."""
     by_name = {r[0]: r for r in rows}
-    missing = set(by_name) - {c for _, cs in groups for c in cs}
+    missing = set(by_name) - {c for _, cs in GROUPS for c in cs}
     if missing:
         raise ValueError(f"countries in no group: {sorted(missing)}")
     lines = []
@@ -246,14 +247,16 @@ LEGEND = [("Low (US less than high school)", "Low"), ("US high school", "HS"),
           ("Middle (US some college)", "Middle"), ("High (US bachelor's or more)", "High")]
 
 
-def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, log=False):
+def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, log=False, groups=GROUPS):
     """Birth rate by year: a group of panels per country, one per age band, a line per education level;
     log=True puts the rate on a log axis."""
     years = [int(y) for _, _, _, d in rows for y in d.year]
-    lines = grouped(rows, per_row)
+    lines = grouped(rows, per_row, groups)
     fig, plot_px = grid_figure(lines, per_row, row_height, tick_px=36)
     first = next(i for i, (k, _) in enumerate(lines, start=1) if k == "panels")
-    for lab, lv in LEGEND:
+    has_us = any(c == "United States" for k, line in lines if k == "panels" for c, *_ in line)
+    legend = LEGEND if has_us else [(lv, lv) for lv in LEVELS3]
+    for lab, lv in legend:
         fig.add_trace(go.Scatter(x=[None], y=[None], mode="lines", name=lab,
                                  line=dict(color=LEVEL_COLORS[lv], width=2)), row=first, col=1)
     for r, (kind, line) in enumerate(lines, start=1):
@@ -394,8 +397,11 @@ def main():
     figs = {
         "education_curves_facet.html": facet(rest),
         "education_curves_facet_change.html": facet(rest, change=True),
-        "education_by_year_facet.html": year_facet(rows),
-        "education_by_year_facet_log.html": year_facet(rows, log=True),
+        # by year: the first two groups, then the other two in charts of their own
+        "education_by_year_facet.html": year_facet(rows, groups=GROUPS[:2]),
+        "education_by_year_facet_log.html": year_facet(rows, log=True, groups=GROUPS[:2]),
+        "education_by_year_facet_other.html": year_facet(rows, groups=GROUPS[2:]),
+        "education_by_year_facet_other_log.html": year_facet(rows, log=True, groups=GROUPS[2:]),
         "education_arrows.html": arrow_facet(rows),
         "education_curves_us.html": facet([us], per_row=1, row_height=300,
                                           title=f"Birth rate by age and education, {us_title}"),
