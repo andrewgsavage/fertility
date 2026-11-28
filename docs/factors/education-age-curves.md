@@ -1,12 +1,12 @@
 # Birth rates by age and education
 
 
-The major trends in countries that have seen significant fertility declines since the 2010s are:
+The general trends in countries that have seen significant fertility declines since the 2010s are:
 - Birth rates at 20–29 fell across all education levels. The declines in percentage terms during the early 20s are generally as big as, or larger than those in the late 20s.
-- The declines in a country are usually similar in percentage terms across all education levels at a given age group. The starting points differ, leading to different absolute changes.
-- The least educated saw sharp declines in their early 20s, declines in their late 20s, declines or little change in their early 30s, and stable rates in their late 30s. Their fertility rates in their early and late 20s started from much higher levels, so they saw large absolute falls.
-- Graduates had low birth rates in their early 20s, so reductions in birth rates there have little effect on their overall birth rates. In their late 20s and early 30s, their birth rates have fallen, and they are mostly stable or increasing in their late 30s.
-- Middle education trends are usually somewhere between the low and high educated trends.
+- In percentage terms, graduates' rates usually fell the most at a given age; the least educated had the largest absolute falls because they started from much higher rates.
+- The least educated saw declines in their early 20s, declines in their late 20s, declines or little change in their early 30s, and stable rates in their late 30s. Their fertility rates in their early and late 20s started from much higher levels, so they saw large absolute falls.
+- Graduates had low birth rates in their early 20s, so reductions there have little effect on their overall birth rates. Their rates fell in their late 20s and early 30s, and fell or changed little in their late 30s.
+- Middle education trends are usually closer to the least educated trends.
 
 ::::{tab-set}
 
@@ -22,20 +22,24 @@ The major trends in countries that have seen significant fertility declines sinc
 ```
 :::
 
+:::{tab-item} Share of women
+```{raw} html
+<iframe src="../_static/eurostat/education_share_facet.html" style="width: 100%; height: 1080px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} Notes
 ```{note}
-Sources and education definitions are in the Notes tab below. The US has four groups; its by-year rates average single years of age within each band. The charts stop at 35–39; Norway's 30–39 band is drawn in the 30–34 panel. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three.
+Sources and education definitions are in the Notes tab below. The US has four groups; its by-year rates average single years of age within each band. The charts stop at 35–39; Norway's 30–39 band is drawn in the 30–34 panel. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three. Share of women: each education group's share of women in the age band, from the counts behind the rates, plus Labour Force Survey cells flagged as low reliability, which the rates leave out (US: women not enrolled in school, so the share with less than high school is of those who left school); years where a group's count is missing are left out.
 ```
 :::
 
 ::::
 
 Several central, eastern and southern European countries saw different trends:
-- Birth rates among the least educated in their early 20s stayed high or rose. In the latest years they were 126–262 per 1,000, against 47–158 in the countries above. They rose in Portugal (79 → 126), North Macedonia (166 → 247) and Hungary (126 → 152), and barely moved in Greece and Slovakia.
-- The least educated in their late 20s also held steady or rose, except in Serbia (149 → 98) and Romania (104 → 88).
-- Graduates' birth rates in their early 30s fell by 8–24% in most of these countries, but held in Czechia (137 → 136), Croatia (131 → 130) and Turkey (98 → 96).
-- Birth rates in the late 30s rose for the middle educated in most of them, for example Hungary (26 → 47) and Romania (14 → 26).
-- Croatia and Slovenia have too few low-educated women under 30 to measure.
+- Birth rates among the least educated in their 20s stayed high or rose.
+- Graduates' birth rates in their 30s fell or stayed relatively stable.
+- Middle education trends are usually closer to the least educated trends.
 
 ::::{tab-set}
 
@@ -51,9 +55,15 @@ Several central, eastern and southern European countries saw different trends:
 ```
 :::
 
+:::{tab-item} Share of women
+```{raw} html
+<iframe src="../_static/eurostat/education_share_facet_other.html" style="width: 100%; height: 924px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} Notes
 ```{note}
-Sources and education definitions are in the Notes tab below. The charts stop at 35–39. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Figures in the text above are means of each country's first three and last three years, births per 1,000 women.
+Sources and education definitions are in the Notes tab below. The charts stop at 35–39. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Share of women: each education group's share of women in the age band, from the Labour Force Survey counts, including cells flagged as low reliability, which the rates leave out. Figures in the text above are means of each country's first three and last three years, births per 1,000 women.
 ```
 :::
 

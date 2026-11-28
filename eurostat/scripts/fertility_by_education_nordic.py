@@ -30,7 +30,8 @@ Also births per 1,000 women by education and 5-year age group (Norway: 20-24, 25
 the first and last year of each country's consistent span, charted as the % change at 25+.
 
 Writes eurostat/outputs/fertility_by_education_nordic.{csv,html},
-fertility_by_education_nordic_20_24.{csv,html} and fertility_by_education_nordic_by_age.csv (for education_curves_facet.py).
+fertility_by_education_nordic_20_24.{csv,html}, fertility_by_education_nordic_by_age.csv and
+fertility_by_education_nordic_women.csv (women by education and age; both for education_curves_facet.py).
 """
 
 import json
@@ -179,6 +180,7 @@ def rates(geo, pop, ages_col, lo_age=25):
     d = pd.concat([b, p], axis=1, join="inner").dropna().reset_index()
     y0, y1 = SPANS[geo]
     d = d[d.year.between(y0, y1)]
+    d0 = d.copy()
     by_age = (d.births / d.women * 1000).groupby([d.year, d.age, d.ed]).sum().unstack()
     g = d.groupby(["year", "age"])[["births", "women"]].sum()
     by_age["all"] = g.births / g.women * 1000
@@ -199,7 +201,8 @@ def rates(geo, pop, ages_col, lo_age=25):
     gw = pd.Series([int(a.split("-")[1]) - int(a.split("-")[0]) + 1 for a in g.index.get_level_values(1)], index=g.index)
     t["all"] = (g.births / g.women * gw).groupby("year").sum()
     t.insert(0, "geo", geo)
-    return t.reset_index(), young.reset_index(), by_age
+    women = d0[["year", "age", "ed", "women"]].assign(geo=geo)
+    return t.reset_index(), young.reset_index(), by_age, women
 
 
 def chart(t, title, ytitle, fmt, no_note):
@@ -235,6 +238,8 @@ def main():
     pd.set_option("display.width", 200)
     y.round(1).rename(columns={e: lab for e, lab, _ in EDU}).to_csv(OUTDIR / "fertility_by_education_nordic_20_24.csv", index=False)
     a.round(1).rename(columns={e: lab for e, lab, _ in EDU}).to_csv(OUTDIR / "fertility_by_education_nordic_by_age.csv", index=False)
+    w = pd.concat([p[3] for p in parts], ignore_index=True)[["geo", "year", "age", "ed", "women"]]
+    w.round(0).to_csv(OUTDIR / "fertility_by_education_nordic_women.csv", index=False)
     print(t.round(2).to_string())
     print(a.round(0).to_string())
     print(y.round(0).to_string())

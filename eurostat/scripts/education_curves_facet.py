@@ -22,6 +22,11 @@ Writes to eurostat/outputs/:
   education_arrows.html               every country, grouped the same way: an arrow per age band and
                                       education level, from the mean of the first three years to the
                                       mean of the last three, log axis
+  education_share_facet.html          % of women in each education group by year and age band, in the
+                                      by-year layout (..._other.html: the other two GROUPS); women from
+                                      eurostat/outputs/fertility_by_education_{nordic,europe}_women.csv,
+                                      the NSO outputs and ACS/outputs/acs_births_by_education.csv (US:
+                                      women not enrolled in school)
   education_curves_us.html            the US age curves, four education panels
 """
 
@@ -112,6 +117,37 @@ def load():
     u = u.assign(level=u.education.map(dict(US_LEVELS)), x=u.age, band=lo.astype(str) + "-" + (lo + 4).astype(str))
     out.insert(0, ("United States", "ACS, not in school", [s for _, s in US_LEVELS], u))
     return [(c, s, lv, d[["level", "year", "x", "band", "rate"]].dropna()) for c, s, lv, d in out]
+
+
+def load_shares():
+    """Rows as load(), with "rate" replaced by each education level's % of women in its age band
+    and year; only band-years where every level has a count."""
+    parts = []
+    n = pd.read_csv(outputs_dir("eurostat") / "fertility_by_education_nordic_women.csv")
+    e = pd.read_csv(outputs_dir("eurostat") / "fertility_by_education_europe_women.csv")
+    for t in (n, e):
+        parts.append(t.assign(country=t.geo.map(NAMES))[["country", "year", "age", "ed", "women"]])
+    for code, name in [("mexico", "Mexico"), ("brazil", "Brazil"), ("colombia", "Colombia"), ("taiwan", "Taiwan")]:
+        t = pd.read_csv(outputs_dir("NSO") / f"{code}_fertility_by_education.csv")
+        parts.append(t[t.ed != "all"].assign(country=name)[["country", "year", "age", "ed", "women"]])
+    w = pd.concat(parts, ignore_index=True)
+    w["level"] = w.ed.map(dict(zip(["low", "medium", "tertiary"], LEVELS3)))
+    u = pd.read_csv(outputs_dir("ACS") / "acs_births_by_education.csv")
+    u = u[~u.enrolled & u.age.between(20, 39)]
+    lo = (u.age // 5) * 5
+    u = u.assign(country="United States", level=u.education.map(dict(US_LEVELS)),
+                 age=lo.astype(str) + "-" + (lo + 4).astype(str))
+    w = pd.concat([w, u[["country", "year", "age", "level", "women"]]], ignore_index=True)
+    w = w.groupby(["country", "year", "age", "level"]).women.sum().reset_index()
+    nlev = w.groupby("country")["level"].transform("nunique")
+    full = w.groupby(["country", "year", "age"])["level"].transform("nunique") == nlev
+    w = w[full]
+    w["rate"] = w.women / w.groupby(["country", "year", "age"]).women.transform("sum") * 100
+    out = []
+    for c, sub, levels, _ in load():
+        d = w[w.country == c].rename(columns={"age": "band"})
+        out.append((c, sub, levels, d.assign(x=mid(d.band))[["level", "year", "x", "band", "rate"]]))
+    return out
 
 
 def add_change(d):
@@ -247,9 +283,9 @@ LEGEND = [("Low (US less than high school)", "Low"), ("US high school", "HS"),
           ("Middle (US some college)", "Middle"), ("High (US bachelor's or more)", "High")]
 
 
-def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, log=False, groups=GROUPS):
+def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, log=False, groups=GROUPS, share=False):
     """Birth rate by year: a group of panels per country, one per age band, a line per education level;
-    log=True puts the rate on a log axis."""
+    log=True puts the rate on a log axis; share=True plots rows from load_shares (% of women)."""
     years = [int(y) for _, _, _, d in rows for y in d.year]
     lines = grouped(rows, per_row, groups)
     fig, plot_px = grid_figure(lines, per_row, row_height, tick_px=36)
@@ -278,7 +314,8 @@ def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, log=False, g
                         x=s.year, y=s.rate, mode="lines", showlegend=False,
                         line=dict(width=1.5, color=LEVEL_COLORS[lv]),
                         hovertemplate=f"{country}, {US_FULL.get(lv, lv)}, age {band}"
-                                      "<br>%{x}: %{y:.0f} per 1,000<extra></extra>",
+                                      "<br>%{x}: %{y:.0f}" + ("% of women" if share else " per 1,000")
+                                      + "<extra></extra>",
                     ), row=r, col=col)
                 if p == 2 and (b.band == "30-39").any():
                     fig.add_annotation(text="30–39", x=0.95, y=0.97, xref="x domain", yref="y domain",
@@ -294,14 +331,18 @@ def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, log=False, g
                 last = last_in_group(lines, r, g)
                 fig.update_xaxes(range=[min(years) - 0.5, max(years) + 0.5], tickvals=[2010, 2015, 2020],
                                  tickangle=-90, showticklabels=last, row=r, col=col)
-                if log:
+                if share:
+                    fig.update_yaxes(range=[0, 100], tickvals=[0, 25, 50, 75, 100], ticksuffix="%",
+                                     showticklabels=col == 1, row=r, col=col)
+                elif log:
                     fig.update_yaxes(type="log", range=[math.log10(v) for v in LOG_RATE_RANGE],
                                      tickvals=LOG_RATE_TICKS, showticklabels=col == 1, row=r, col=col)
                 else:
                     fig.update_yaxes(range=list(RATE_RANGE), dtick=100, showticklabels=col == 1, row=r, col=col)
     height = plot_px + 170
     fig.update_layout(template="plotly_white", height=height,
-                      title=dict(text="Birth rate by year, age and education, births per 1,000 women" + (" (log scale)" if log else ""),
+                      title=dict(text="Share of women in each education group, by year and age" if share else
+                                 "Birth rate by year, age and education, births per 1,000 women" + (" (log scale)" if log else ""),
                                  y=1 - 25 / height, yref="container"),
                       legend=dict(orientation="h", x=0, xanchor="left", y=1 - 50 / height, yref="container",
                                   yanchor="top"),
@@ -392,6 +433,7 @@ def arrow_facet(rows, per_country=ARROW_ROW_PX):
 
 def main():
     rows = load()
+    shares = load_shares()
     us, rest = rows[0], rows[1:]
     us_title = "United States, births per 1,000 women not in school"
     figs = {
@@ -402,6 +444,8 @@ def main():
         "education_by_year_facet_log.html": year_facet(rows, log=True, groups=GROUPS[:2]),
         "education_by_year_facet_other.html": year_facet(rows, groups=GROUPS[2:]),
         "education_by_year_facet_other_log.html": year_facet(rows, log=True, groups=GROUPS[2:]),
+        "education_share_facet.html": year_facet(shares, groups=GROUPS[:2], share=True),
+        "education_share_facet_other.html": year_facet(shares, groups=GROUPS[2:], share=True),
         "education_arrows.html": arrow_facet(rows),
         "education_curves_us.html": facet([us], per_row=1, row_height=300,
                                           title=f"Birth rate by age and education, {us_title}"),
