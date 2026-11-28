@@ -1,0 +1,401 @@
+age,row,country,change_pct
+20–24,First-birth rate,NOR,-24.23
+20–24,First-birth rate,FIN,-20.7
+20–24,First-birth rate,KOR,-45.13
+20–24,First-birth rate,EST,-39.64
+20–24,First-birth rate,USA,-13.47
+20–24,First-birth rate,MUS,-13.97
+20–24,First-birth rate,GRC,-21.78
+20–24,First-birth rate,GBR,
+20–24,First-birth rate,NLD,-15.15
+20–24,First-birth rate,HRV,-23.5
+20–24,First-birth rate,ITA,
+20–24,First-birth rate,CAN,-23.4
+20–24,First-birth rate,SWE,-33.71
+20–24,First-birth rate,PRT,-9.16
+20–24,First-birth rate,ESP,-15.94
+20–24,First-birth rate,DNK,-40.29
+20–24,First-birth rate,CHE,-19.91
+20–24,First-birth rate,AUT,-15.34
+20–24,First-birth rate,JPN,-35.93
+20–24,First-birth rate,BRA,-13.2
+20–24,First-birth rate,TWN,-23.24
+20–24,First-birth rate,SVN,
+20–24,First-birth rate,SVK,
+20–24,First-birth rate,HUN,
+20–24,First-birth rate,CZE,
+25–29,First-birth rate,NOR,-18.15
+25–29,First-birth rate,FIN,-13.72
+25–29,First-birth rate,KOR,-43.18
+25–29,First-birth rate,EST,-32.72
+25–29,First-birth rate,USA,-12.15
+25–29,First-birth rate,MUS,-30.31
+25–29,First-birth rate,GRC,-15.73
+25–29,First-birth rate,GBR,-13.43
+25–29,First-birth rate,NLD,-16.36
+25–29,First-birth rate,HRV,-5.49
+25–29,First-birth rate,ITA,
+25–29,First-birth rate,CAN,-20.0
+25–29,First-birth rate,SWE,-19.47
+25–29,First-birth rate,PRT,-0.28
+25–29,First-birth rate,ESP,-16.06
+25–29,First-birth rate,DNK,-23.81
+25–29,First-birth rate,CHE,-20.3
+25–29,First-birth rate,AUT,-11.24
+25–29,First-birth rate,JPN,-21.18
+25–29,First-birth rate,BRA,-4.74
+25–29,First-birth rate,TWN,-23.8
+25–29,First-birth rate,SVN,
+25–29,First-birth rate,SVK,
+25–29,First-birth rate,HUN,
+25–29,First-birth rate,CZE,
+30–34,First-birth rate,NOR,-14.34
+30–34,First-birth rate,FIN,-12.37
+30–34,First-birth rate,KOR,-25.9
+30–34,First-birth rate,EST,-31.7
+30–34,First-birth rate,USA,-16.27
+30–34,First-birth rate,MUS,
+30–34,First-birth rate,GRC,-15.5
+30–34,First-birth rate,GBR,-14.75
+30–34,First-birth rate,NLD,-14.27
+30–34,First-birth rate,HRV,-7.79
+30–34,First-birth rate,ITA,
+30–34,First-birth rate,CAN,-11.53
+30–34,First-birth rate,SWE,-12.77
+30–34,First-birth rate,PRT,-11.08
+30–34,First-birth rate,ESP,-16.28
+30–34,First-birth rate,DNK,-12.37
+30–34,First-birth rate,CHE,-17.02
+30–34,First-birth rate,AUT,-10.66
+30–34,First-birth rate,JPN,-12.84
+30–34,First-birth rate,BRA,-9.06
+30–34,First-birth rate,TWN,-26.01
+30–34,First-birth rate,SVN,
+30–34,First-birth rate,SVK,
+30–34,First-birth rate,HUN,
+30–34,First-birth rate,CZE,
+35–39,First-birth rate,NOR,-13.25
+35–39,First-birth rate,FIN,-4.56
+35–39,First-birth rate,KOR,-7.3
+35–39,First-birth rate,EST,-27.65
+35–39,First-birth rate,USA,-5.53
+35–39,First-birth rate,MUS,
+35–39,First-birth rate,GRC,0.94
+35–39,First-birth rate,GBR,-11.19
+35–39,First-birth rate,NLD,-6.22
+35–39,First-birth rate,HRV,-6.62
+35–39,First-birth rate,ITA,
+35–39,First-birth rate,CAN,-4.9
+35–39,First-birth rate,SWE,-13.46
+35–39,First-birth rate,PRT,-6.24
+35–39,First-birth rate,ESP,-7.21
+35–39,First-birth rate,DNK,-7.04
+35–39,First-birth rate,CHE,-13.63
+35–39,First-birth rate,AUT,-6.3
+35–39,First-birth rate,JPN,-15.38
+35–39,First-birth rate,BRA,
+35–39,First-birth rate,TWN,-22.38
+35–39,First-birth rate,SVN,
+35–39,First-birth rate,SVK,
+35–39,First-birth rate,HUN,
+35–39,First-birth rate,CZE,
+20–24,Second-birth rate,NOR,7.34
+20–24,Second-birth rate,FIN,-2.42
+20–24,Second-birth rate,KOR,-4.09
+20–24,Second-birth rate,EST,-6.48
+20–24,Second-birth rate,USA,-2.67
+20–24,Second-birth rate,MUS,30.8
+20–24,Second-birth rate,GRC,-14.02
+20–24,Second-birth rate,GBR,
+20–24,Second-birth rate,NLD,-5.17
+20–24,Second-birth rate,HRV,6.7
+20–24,Second-birth rate,ITA,
+20–24,Second-birth rate,CAN,-11.04
+20–24,Second-birth rate,SWE,-17.07
+20–24,Second-birth rate,PRT,-1.07
+20–24,Second-birth rate,ESP,1.57
+20–24,Second-birth rate,DNK,-0.78
+20–24,Second-birth rate,CHE,-12.0
+20–24,Second-birth rate,AUT,-1.62
+20–24,Second-birth rate,JPN,-13.19
+20–24,Second-birth rate,BRA,-14.01
+20–24,Second-birth rate,TWN,-7.12
+20–24,Second-birth rate,SVN,
+20–24,Second-birth rate,SVK,
+20–24,Second-birth rate,HUN,
+20–24,Second-birth rate,CZE,
+25–29,Second-birth rate,NOR,7.33
+25–29,Second-birth rate,FIN,1.47
+25–29,Second-birth rate,KOR,-6.84
+25–29,Second-birth rate,EST,-27.92
+25–29,Second-birth rate,USA,7.33
+25–29,Second-birth rate,MUS,36.02
+25–29,Second-birth rate,GRC,2.43
+25–29,Second-birth rate,GBR,-17.7
+25–29,Second-birth rate,NLD,-0.6
+25–29,Second-birth rate,HRV,7.17
+25–29,Second-birth rate,ITA,
+25–29,Second-birth rate,CAN,-14.15
+25–29,Second-birth rate,SWE,-11.32
+25–29,Second-birth rate,PRT,0.59
+25–29,Second-birth rate,ESP,8.51
+25–29,Second-birth rate,DNK,3.86
+25–29,Second-birth rate,CHE,-3.74
+25–29,Second-birth rate,AUT,-4.6
+25–29,Second-birth rate,JPN,-8.04
+25–29,Second-birth rate,BRA,-16.24
+25–29,Second-birth rate,TWN,-9.65
+25–29,Second-birth rate,SVN,
+25–29,Second-birth rate,SVK,
+25–29,Second-birth rate,HUN,
+25–29,Second-birth rate,CZE,
+30–34,Second-birth rate,NOR,8.23
+30–34,Second-birth rate,FIN,3.59
+30–34,Second-birth rate,KOR,-11.6
+30–34,Second-birth rate,EST,-20.89
+30–34,Second-birth rate,USA,3.71
+30–34,Second-birth rate,MUS,
+30–34,Second-birth rate,GRC,3.01
+30–34,Second-birth rate,GBR,-10.34
+30–34,Second-birth rate,NLD,-3.58
+30–34,Second-birth rate,HRV,3.21
+30–34,Second-birth rate,ITA,
+30–34,Second-birth rate,CAN,-14.72
+30–34,Second-birth rate,SWE,-4.67
+30–34,Second-birth rate,PRT,-7.55
+30–34,Second-birth rate,ESP,-1.36
+30–34,Second-birth rate,DNK,3.73
+30–34,Second-birth rate,CHE,-4.14
+30–34,Second-birth rate,AUT,-7.25
+30–34,Second-birth rate,JPN,-8.08
+30–34,Second-birth rate,BRA,-26.21
+30–34,Second-birth rate,TWN,-9.86
+30–34,Second-birth rate,SVN,
+30–34,Second-birth rate,SVK,
+30–34,Second-birth rate,HUN,
+30–34,Second-birth rate,CZE,
+35–39,Second-birth rate,NOR,5.56
+35–39,Second-birth rate,FIN,1.82
+35–39,Second-birth rate,KOR,-14.59
+35–39,Second-birth rate,EST,-21.42
+35–39,Second-birth rate,USA,1.6
+35–39,Second-birth rate,MUS,
+35–39,Second-birth rate,GRC,-3.86
+35–39,Second-birth rate,GBR,-5.58
+35–39,Second-birth rate,NLD,-4.14
+35–39,Second-birth rate,HRV,5.05
+35–39,Second-birth rate,ITA,
+35–39,Second-birth rate,CAN,-9.09
+35–39,Second-birth rate,SWE,-3.52
+35–39,Second-birth rate,PRT,-7.03
+35–39,Second-birth rate,ESP,-6.86
+35–39,Second-birth rate,DNK,1.11
+35–39,Second-birth rate,CHE,-5.9
+35–39,Second-birth rate,AUT,-8.54
+35–39,Second-birth rate,JPN,-5.59
+35–39,Second-birth rate,BRA,
+35–39,Second-birth rate,TWN,-6.24
+35–39,Second-birth rate,SVN,
+35–39,Second-birth rate,SVK,
+35–39,Second-birth rate,HUN,
+35–39,Second-birth rate,CZE,
+20–24,First pregnancies aborted,NOR,
+20–24,First pregnancies aborted,FIN,10.7
+20–24,First pregnancies aborted,KOR,
+20–24,First pregnancies aborted,EST,6.1
+20–24,First pregnancies aborted,USA,
+20–24,First pregnancies aborted,MUS,
+20–24,First pregnancies aborted,GRC,
+20–24,First pregnancies aborted,GBR,
+20–24,First pregnancies aborted,NLD,
+20–24,First pregnancies aborted,HRV,
+20–24,First pregnancies aborted,ITA,8.7
+20–24,First pregnancies aborted,CAN,
+20–24,First pregnancies aborted,SWE,
+20–24,First pregnancies aborted,PRT,17.1
+20–24,First pregnancies aborted,ESP,29.6
+20–24,First pregnancies aborted,DNK,
+20–24,First pregnancies aborted,CHE,
+20–24,First pregnancies aborted,AUT,
+20–24,First pregnancies aborted,JPN,
+20–24,First pregnancies aborted,BRA,
+20–24,First pregnancies aborted,TWN,
+20–24,First pregnancies aborted,SVN,3.4
+20–24,First pregnancies aborted,SVK,1.2
+20–24,First pregnancies aborted,HUN,-2.4
+20–24,First pregnancies aborted,CZE,4.8
+25–29,First pregnancies aborted,NOR,
+25–29,First pregnancies aborted,FIN,2.0
+25–29,First pregnancies aborted,KOR,
+25–29,First pregnancies aborted,EST,3.6
+25–29,First pregnancies aborted,USA,
+25–29,First pregnancies aborted,MUS,
+25–29,First pregnancies aborted,GRC,
+25–29,First pregnancies aborted,GBR,
+25–29,First pregnancies aborted,NLD,
+25–29,First pregnancies aborted,HRV,
+25–29,First pregnancies aborted,ITA,2.0
+25–29,First pregnancies aborted,CAN,
+25–29,First pregnancies aborted,SWE,
+25–29,First pregnancies aborted,PRT,4.7
+25–29,First pregnancies aborted,ESP,11.3
+25–29,First pregnancies aborted,DNK,
+25–29,First pregnancies aborted,CHE,
+25–29,First pregnancies aborted,AUT,
+25–29,First pregnancies aborted,JPN,
+25–29,First pregnancies aborted,BRA,
+25–29,First pregnancies aborted,TWN,
+25–29,First pregnancies aborted,SVN,1.2
+25–29,First pregnancies aborted,SVK,0.1
+25–29,First pregnancies aborted,HUN,-1.7
+25–29,First pregnancies aborted,CZE,1.3
+30–34,First pregnancies aborted,NOR,
+30–34,First pregnancies aborted,FIN,1.2
+30–34,First pregnancies aborted,KOR,
+30–34,First pregnancies aborted,EST,5.6
+30–34,First pregnancies aborted,USA,
+30–34,First pregnancies aborted,MUS,
+30–34,First pregnancies aborted,GRC,
+30–34,First pregnancies aborted,GBR,
+30–34,First pregnancies aborted,NLD,
+30–34,First pregnancies aborted,HRV,
+30–34,First pregnancies aborted,ITA,0.1
+30–34,First pregnancies aborted,CAN,
+30–34,First pregnancies aborted,SWE,
+30–34,First pregnancies aborted,PRT,1.9
+30–34,First pregnancies aborted,ESP,3.0
+30–34,First pregnancies aborted,DNK,
+30–34,First pregnancies aborted,CHE,
+30–34,First pregnancies aborted,AUT,
+30–34,First pregnancies aborted,JPN,
+30–34,First pregnancies aborted,BRA,
+30–34,First pregnancies aborted,TWN,
+30–34,First pregnancies aborted,SVN,0.1
+30–34,First pregnancies aborted,SVK,-0.6
+30–34,First pregnancies aborted,HUN,-1.0
+30–34,First pregnancies aborted,CZE,0.9
+35+,First pregnancies aborted,NOR,
+35+,First pregnancies aborted,FIN,0.4
+35+,First pregnancies aborted,KOR,
+35+,First pregnancies aborted,EST,0.0
+35+,First pregnancies aborted,USA,
+35+,First pregnancies aborted,MUS,
+35+,First pregnancies aborted,GRC,
+35+,First pregnancies aborted,GBR,
+35+,First pregnancies aborted,NLD,
+35+,First pregnancies aborted,HRV,
+35+,First pregnancies aborted,ITA,-0.7
+35+,First pregnancies aborted,CAN,
+35+,First pregnancies aborted,SWE,
+35+,First pregnancies aborted,PRT,0.6
+35+,First pregnancies aborted,ESP,2.1
+35+,First pregnancies aborted,DNK,
+35+,First pregnancies aborted,CHE,
+35+,First pregnancies aborted,AUT,
+35+,First pregnancies aborted,JPN,
+35+,First pregnancies aborted,BRA,
+35+,First pregnancies aborted,TWN,
+35+,First pregnancies aborted,SVN,0.0
+35+,First pregnancies aborted,SVK,-2.1
+35+,First pregnancies aborted,HUN,-1.8
+35+,First pregnancies aborted,CZE,1.1
+20–24,Later pregnancies aborted,NOR,
+20–24,Later pregnancies aborted,FIN,2.4
+20–24,Later pregnancies aborted,KOR,
+20–24,Later pregnancies aborted,EST,1.0
+20–24,Later pregnancies aborted,USA,
+20–24,Later pregnancies aborted,MUS,
+20–24,Later pregnancies aborted,GRC,
+20–24,Later pregnancies aborted,GBR,
+20–24,Later pregnancies aborted,NLD,
+20–24,Later pregnancies aborted,HRV,
+20–24,Later pregnancies aborted,ITA,1.6
+20–24,Later pregnancies aborted,CAN,
+20–24,Later pregnancies aborted,SWE,
+20–24,Later pregnancies aborted,PRT,10.0
+20–24,Later pregnancies aborted,ESP,-3.8
+20–24,Later pregnancies aborted,DNK,
+20–24,Later pregnancies aborted,CHE,
+20–24,Later pregnancies aborted,AUT,
+20–24,Later pregnancies aborted,JPN,
+20–24,Later pregnancies aborted,BRA,
+20–24,Later pregnancies aborted,TWN,
+20–24,Later pregnancies aborted,SVN,2.7
+20–24,Later pregnancies aborted,SVK,-1.8
+20–24,Later pregnancies aborted,HUN,1.2
+20–24,Later pregnancies aborted,CZE,-2.9
+25–29,Later pregnancies aborted,NOR,
+25–29,Later pregnancies aborted,FIN,1.9
+25–29,Later pregnancies aborted,KOR,
+25–29,Later pregnancies aborted,EST,10.9
+25–29,Later pregnancies aborted,USA,
+25–29,Later pregnancies aborted,MUS,
+25–29,Later pregnancies aborted,GRC,
+25–29,Later pregnancies aborted,GBR,
+25–29,Later pregnancies aborted,NLD,
+25–29,Later pregnancies aborted,HRV,
+25–29,Later pregnancies aborted,ITA,1.8
+25–29,Later pregnancies aborted,CAN,
+25–29,Later pregnancies aborted,SWE,
+25–29,Later pregnancies aborted,PRT,5.8
+25–29,Later pregnancies aborted,ESP,0.4
+25–29,Later pregnancies aborted,DNK,
+25–29,Later pregnancies aborted,CHE,
+25–29,Later pregnancies aborted,AUT,
+25–29,Later pregnancies aborted,JPN,
+25–29,Later pregnancies aborted,BRA,
+25–29,Later pregnancies aborted,TWN,
+25–29,Later pregnancies aborted,SVN,-1.7
+25–29,Later pregnancies aborted,SVK,0.6
+25–29,Later pregnancies aborted,HUN,-4.1
+25–29,Later pregnancies aborted,CZE,0.7
+30–34,Later pregnancies aborted,NOR,
+30–34,Later pregnancies aborted,FIN,-0.6
+30–34,Later pregnancies aborted,KOR,
+30–34,Later pregnancies aborted,EST,7.1
+30–34,Later pregnancies aborted,USA,
+30–34,Later pregnancies aborted,MUS,
+30–34,Later pregnancies aborted,GRC,
+30–34,Later pregnancies aborted,GBR,
+30–34,Later pregnancies aborted,NLD,
+30–34,Later pregnancies aborted,HRV,
+30–34,Later pregnancies aborted,ITA,0.6
+30–34,Later pregnancies aborted,CAN,
+30–34,Later pregnancies aborted,SWE,
+30–34,Later pregnancies aborted,PRT,6.0
+30–34,Later pregnancies aborted,ESP,3.3
+30–34,Later pregnancies aborted,DNK,
+30–34,Later pregnancies aborted,CHE,
+30–34,Later pregnancies aborted,AUT,
+30–34,Later pregnancies aborted,JPN,
+30–34,Later pregnancies aborted,BRA,
+30–34,Later pregnancies aborted,TWN,
+30–34,Later pregnancies aborted,SVN,0.9
+30–34,Later pregnancies aborted,SVK,1.2
+30–34,Later pregnancies aborted,HUN,-2.8
+30–34,Later pregnancies aborted,CZE,2.8
+35+,Later pregnancies aborted,NOR,
+35+,Later pregnancies aborted,FIN,0.6
+35+,Later pregnancies aborted,KOR,
+35+,Later pregnancies aborted,EST,4.3
+35+,Later pregnancies aborted,USA,
+35+,Later pregnancies aborted,MUS,
+35+,Later pregnancies aborted,GRC,
+35+,Later pregnancies aborted,GBR,
+35+,Later pregnancies aborted,NLD,
+35+,Later pregnancies aborted,HRV,
+35+,Later pregnancies aborted,ITA,-0.3
+35+,Later pregnancies aborted,CAN,
+35+,Later pregnancies aborted,SWE,
+35+,Later pregnancies aborted,PRT,3.1
+35+,Later pregnancies aborted,ESP,3.1
+35+,Later pregnancies aborted,DNK,
+35+,Later pregnancies aborted,CHE,
+35+,Later pregnancies aborted,AUT,
+35+,Later pregnancies aborted,JPN,
+35+,Later pregnancies aborted,BRA,
+35+,Later pregnancies aborted,TWN,
+35+,Later pregnancies aborted,SVN,3.0
+35+,Later pregnancies aborted,SVK,0.0
+35+,Later pregnancies aborted,HUN,-7.5
+35+,Later pregnancies aborted,CZE,1.4

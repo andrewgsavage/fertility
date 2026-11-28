@@ -28,6 +28,15 @@ The same countries in the same order. Falling countries are still the 21 where T
 ```
 :::
 
+:::{tab-item} Since COVID: 2019–latest
+The same countries in the same order. Falling countries are those where TFR fell by more than 0.1 from 2019 to the latest year, and fits are against the change in women with a child by 30 over the same years.
+
+```{raw} html
+<p><a href="../_static/eurostat/change_matrix_2019_latest.html" target="_blank" rel="noopener">Open the matrix on its own page ↗</a></p>
+<iframe src="../_static/eurostat/change_matrix_2019_latest.html" style="width: 100%; height: 1300px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 ::::
 
 A factor that drives the shared fall would show orange on the left and neutral or aqua on the right. A factor that changed everywhere shows orange across the whole row. That fits the timing but not the differences between countries.
@@ -71,6 +80,7 @@ A factor that drives the shared fall would show orange on the left and neutral o
 - Brazil's women by number of children are estimated by summing each cohort's birth rates by order, since the records start in 2000. Its birth-rate cells are used only where years before 2000 hold at most 10% of the cohort's births, which leaves 20–24. Its TFR was flat (1.72 to 1.73) while the share with a child by 30 fell 4.2 points, so it is not a falling country.
 - Greece is not in HFD. Its first- and second-birth rates use women by number of children estimated, as for Brazil, by summing each cohort's birth rates by order, here from 1960, so every age is covered.
 - Mauritius is Human Fertility Collection rates by birth order, split from 5-year age groups, from 2005, when the order coding changes. It has no first- or second-birth rate cells. Its TFR was flat (1.44 to 1.40) while the share with a child by 30 fell 13.8 points, from 60% to 46%, so it is not a falling country.
+- The Since COVID tab compares each series' 2019 value (or the nearest earlier year within the tolerances above) with its latest year up to 2025. Cells whose series ends before 2023 are blank, since they would mostly show COVID years. Most cells end in 2024 or 2025, and dots mark those not ending in 2024. HFD tables end before 2023 for Belgium, Bulgaria, Czechia, Hungary, Ireland, Lithuania and Slovenia. In this tab their TFR comes from Eurostat demo_find, and their share with a child by age is estimated from Eurostat first births per woman (except Lithuania, whose Eurostat first births end in 2021). Their first- and second-birth rate cells stay on HFD and are blank. Eurostat's TFR for Hungary is higher than HFD's (1.58 against 1.49 in 2019), but each country uses one source for both years. The UK has no TFR change in this tab, because HFD's England and Wales series ends in 2022; its child-by-age rows use ONS cohort tables. Chile and Uruguay have no outcome cells in this tab: their series end in 2020 and 2021. Census, ESS, ideal and intended rows have no value within their tolerance at or before 2019, so they are empty in this tab. The mobile internet row is empty too: Eurostat's isoc_ci_im_i series ends in 2019.
 - Taiwan's TFR in 2010, 0.89, was a low in the Year of the Tiger, so part of its 2010–2019 rise is a rebound from that year. Its HFD birth-order tables start in 2006, so its Before-tab birth cells compare 2006 and 2010.
 - France's Eurostat birth-order series breaks: first births go from 58% to 42% of births between 2006 and 2013, with 2007–2012 missing. Its child-by-age rows use 2013 and 2019 only and are left out of the cross-country correlations.
 - Luxembourg is not included. Its birth-order series breaks in 2006.

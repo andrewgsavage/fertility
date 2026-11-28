@@ -56,7 +56,7 @@ const D = {"base": 2010, "end": 2019, "countries": [{"iso": "NOR", "name": "Norw
 const PAGES = "../../factors/", PROFILE = "../../factors/country-detail.html";
 const ORANGE = [235, 104, 52], AQUA = [27, 175, 122], NEUTRAL = [241, 241, 239], PURPLE = [124, 92, 214], GREY = [110, 110, 110];
 const mix = (a, b, t) => `rgb(${a.map((x, i) => Math.round(x + (b[i] - x) * t)).join(",")})`;
-const fmt = (v, d = 1) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(d);
+const fmt = (v, d = 1) => v === null || v === undefined ? "" : (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(d);
 const t = document.getElementById("m"), tip = document.getElementById("tip");
 const C0 = D.countries;
 let C = C0;
@@ -151,7 +151,8 @@ function render() {
 }
 render();
 // Fit the embedding iframe to the table, since expanding a group changes the height.
-const fitFrame = () => { try { if (window.frameElement) window.frameElement.style.height = Math.ceil(document.body.getBoundingClientRect().height) + 8 + "px"; } catch (e) {} };
+// In a hidden tab the body measures 0, so skip it and fit again when the tab opens and the frame resizes.
+const fitFrame = () => { try { const h = Math.ceil(document.body.getBoundingClientRect().height); if (window.frameElement && h) window.frameElement.style.height = h + 8 + "px"; } catch (e) {} };
 t.addEventListener("change", e => {
   const sel = e.target.closest("select.expand");
   if (!sel) return;
@@ -169,6 +170,7 @@ t.addEventListener("click", e => {
   render();
 });
 window.addEventListener("load", fitFrame);
+window.addEventListener("resize", fitFrame);
 
 const series = (key, iso) => (D.series[key] || {})[iso] || {};
 const near = (s, y) => s[y] ?? s[y - 1] ?? s[y + 1];
