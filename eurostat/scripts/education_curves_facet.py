@@ -19,6 +19,9 @@ Writes to eurostat/outputs/:
   education_by_year_facet.html        every country, grouped the same way: rate by year, a panel per age band
                                       20-24 ... 35-39 per country, a line per education level
   education_by_year_facet_log.html    the same on a log axis
+  education_arrows.html               every country, grouped the same way: an arrow per age band and
+                                      education level, from the mean of the first three years to the
+                                      mean of the last three, log axis
   education_curves_us.html            the US age curves, four education panels
 """
 
@@ -302,6 +305,87 @@ def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, log=False):
     return fig
 
 
+ARROW_ROW_PX = 32  # px per country in the arrow chart
+ENDS = 3  # years averaged at each end of a series
+
+
+def arrow_facet(rows, per_country=ARROW_ROW_PX):
+    """Start-to-end arrows: a column per age band, a row per country in GROUPS, an arrow per education
+    level from the mean of its first three years to the mean of its last three, log rate axis."""
+    by_name = {r[0]: r for r in rows}
+    groups = [(head, [by_name[c] for c in cs if c in by_name]) for head, cs in GROUPS]
+    groups = [(h, rs) for h, rs in groups if rs]
+    heights = []
+    for i, (_, rs) in enumerate(groups):
+        heights += [HEAD_HEIGHT if i == 0 else HEAD_HEIGHT + 10, per_country * len(rs)]
+    total = sum(heights) + ROW_GAP * (len(heights) - 1)
+    fig = make_subplots(rows=len(heights), cols=len(BANDS), row_heights=heights, horizontal_spacing=0.012,
+                        vertical_spacing=ROW_GAP / total)
+    for lab, lv in LEGEND:
+        fig.add_trace(go.Scatter(x=[None], y=[None], mode="lines+markers", name=lab, marker=dict(size=6),
+                                 line=dict(color=LEVEL_COLORS[lv], width=2)), row=2, col=1)
+    lo_log, hi_log = (math.log10(v) for v in LOG_RATE_RANGE)
+    for gi, (head, rs) in enumerate(groups):
+        hr, pr = 2 * gi + 1, 2 * gi + 2
+        for col in range(1, len(BANDS) + 1):
+            fig.update_xaxes(visible=False, row=hr, col=col)
+            fig.update_yaxes(visible=False, row=hr, col=col)
+        y0, y1 = fig.get_subplot(hr, 1).yaxis.domain
+        fig.add_annotation(text=f"<b>{head}</b>", x=0, y=y1 if gi == 0 else y0, xref="paper", yref="paper",
+                           xanchor="left", yanchor="top" if gi == 0 else "bottom", showarrow=False,
+                           font=dict(LABEL_FONT, size=13))
+        labels = []
+        for i, (country, _, levels, d) in enumerate(rs):
+            span = f"{int(d.year.min())}–{str(int(d.year.max()))[2:]}"
+            labels.append(f"{country} {span}")
+            b = by_band(d)
+            offs = [(k - (len(levels) - 1) / 2) * 0.22 for k in range(len(levels))]
+            for k, lv in enumerate(levels):
+                for band, s_ in b[b.level == lv].groupby("band"):
+                    s_ = s_.sort_values("year")
+                    if len(s_) < ENDS + 1:
+                        continue
+                    a, z = s_.rate.head(ENDS).mean(), s_.rate.tail(ENDS).mean()
+                    ya, ax = s_.year.head(ENDS), s_.year.tail(ENDS)
+                    col = BAND_SLOT[band] + 1
+                    y = i + offs[k]
+                    fig.add_trace(go.Scatter(
+                        x=[a], y=[y], mode="markers", showlegend=False,
+                        marker=dict(size=5, color=LEVEL_COLORS[lv]),
+                        hovertemplate=(f"{country}, {US_FULL.get(lv, lv)}, age {band.replace('-', '–')}<br>"
+                                       f"{int(ya.min())}–{int(ya.max())}: {a:.0f} → "
+                                       f"{int(ax.min())}–{int(ax.max())}: {z:.0f} per 1,000 ({z / a - 1:+.0%})"
+                                       "<extra></extra>")), row=pr, col=col)
+                    sp = fig.get_subplot(pr, col)
+                    xa, ya_ = sp.xaxis.plotly_name.replace("axis", ""), sp.yaxis.plotly_name.replace("axis", "")
+                    fig.add_annotation(x=math.log10(z), y=y, ax=math.log10(a), ay=y, xref=xa, yref=ya_,
+                                       axref=xa, ayref=ya_, showarrow=True, arrowhead=2,
+                                       arrowwidth=1.6, arrowcolor=LEVEL_COLORS[lv], arrowsize=0.8, text="")
+                    if band == "30-39":
+                        labels[-1] = f"{country} {span} (30–39)"
+        n = len(rs)
+        for col in range(1, len(BANDS) + 1):
+            fig.update_xaxes(type="log", range=[lo_log, hi_log], tickvals=[10, 30, 100], tickangle=0,
+                             showticklabels=True, tickfont=dict(size=10), row=pr, col=col)
+            fig.update_yaxes(range=[n - 0.5, -0.5], tickvals=list(range(n)), ticktext=labels,
+                             showticklabels=col == 1, showgrid=False, zeroline=False,
+                             minor=dict(tickvals=[i + 0.5 for i in range(n - 1)], showgrid=True,
+                                        gridcolor="#e5e5e5", ticklen=0),
+                             row=pr, col=col)
+            if gi == 0:
+                fig.add_annotation(text=BANDS[col - 1].replace("-", "–"), x=0.5, y=1.0, xref="x domain",
+                                   yref="y domain", yanchor="bottom", showarrow=False,
+                                   font=dict(LABEL_FONT, size=12), row=pr, col=col)
+    height = total + 170
+    fig.update_layout(template="plotly_white", height=height,
+                      title=dict(text="Birth rate, first three years → last three, per 1,000 women (log scale)",
+                                 y=1 - 25 / height, yref="container"),
+                      legend=dict(orientation="h", x=0, xanchor="left", y=1 - 50 / height, yref="container",
+                                  yanchor="top"),
+                      margin=dict(l=145, r=10, t=110, b=40))
+    return fig
+
+
 def main():
     rows = load()
     us, rest = rows[0], rows[1:]
@@ -311,6 +395,7 @@ def main():
         "education_curves_facet_change.html": facet(rest, change=True),
         "education_by_year_facet.html": year_facet(rows),
         "education_by_year_facet_log.html": year_facet(rows, log=True),
+        "education_arrows.html": arrow_facet(rows),
         "education_curves_us.html": facet([us], per_row=1, row_height=300,
                                           title=f"Birth rate by age and education, {us_title}"),
     }
