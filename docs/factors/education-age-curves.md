@@ -1,8 +1,32 @@
 # Birth rates by age and education
 
-```{warning}
-This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
+
+The major trends in countries that have seen significant fertility declines since the 2010s are:
+- Birth rates at 20–29 fell across all education levels.
+- The least educated saw sharp declines in their early 20s, declines in their late 20s, declines or little change in their early 30s, and stable rates in their late 30s. Their fertility rates in their early and late 20s started from much higher levels, so they saw large absolute falls.
+- Graduates had low birth rates in their early 20s, so reductions in birth rates there have little effect on their overall birth rates. In their late 20s and early 30s, their birth rates have fallen, and they are mostly stable or increasing in their late 30s.
+
+::::{tab-set}
+
+:::{tab-item} By year
+```{raw} html
+<iframe src="../_static/eurostat/education_by_year_facet.html" style="width: 100%; height: 1856px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
+
+:::{tab-item} By year, log
+```{raw} html
+<iframe src="../_static/eurostat/education_by_year_facet_log.html" style="width: 100%; height: 1856px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Notes
+```{note}
+Sources and education definitions are in the Notes tab below. The US has four groups; its by-year rates average single years of age within each band. The charts stop at 35–39; Norway's 30–39 band is drawn in the 30–34 panel. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate.
+```
+:::
+
+::::
 
 ::::{tab-set}
 
@@ -15,18 +39,6 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 :::{tab-item} Change since first years
 ```{raw} html
 <iframe src="../_static/eurostat/education_curves_facet_change.html" style="width: 100%; height: 1762px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} By year
-```{raw} html
-<iframe src="../_static/eurostat/education_by_year_facet.html" style="width: 100%; height: 1856px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} By year, log
-```{raw} html
-<iframe src="../_static/eurostat/education_by_year_facet_log.html" style="width: 100%; height: 1856px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -96,7 +108,7 @@ Low, middle, high: Mexico primary or less, secondary or preparatoria, some unive
 
 :::{tab-item} Notes
 ```{note}
-Low, middle and high are lower secondary or less (ISCED 0–2), upper secondary (ISCED 3–4) and tertiary (ISCED 5–8) for the European countries; for Mexico, Brazil, Colombia and Taiwan they are defined below. The US has four groups; its age curves are charted separately, and its by-year rates average single years of age within each band. The by-year chart stops at 35–39; Norway's 30–39 band is drawn in the 30–34 panel. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Start-to-end arrows run from the mean of each series' first three years to the mean of its last three, over each country's own span, so arrow lengths are not strictly comparable between countries. Change is relative to the same country's mean at that age in its first three years; ages where that mean is under 5 per 1,000 are left out.
+Low, middle and high are lower secondary or less (ISCED 0–2), upper secondary (ISCED 3–4) and tertiary (ISCED 5–8) for the European countries; for Mexico, Brazil, Colombia and Taiwan they are defined below. The US has four groups; its age curves are charted separately. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Start-to-end arrows run from the mean of each series' first three years to the mean of its last three, over each country's own span, so arrow lengths are not strictly comparable between countries. Change is relative to the same country's mean at that age in its first three years; ages where that mean is under 5 per 1,000 are left out.
 ```
 
 ```{note}
