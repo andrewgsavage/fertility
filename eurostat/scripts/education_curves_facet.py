@@ -18,6 +18,7 @@ Writes to eurostat/outputs/:
                                       years at that age, log axis; bases under 5 per 1,000 dropped
   education_by_year_facet.html        every country, grouped the same way: rate by year, a panel per age band
                                       20-24 ... 35-39 per country, a line per education level
+  education_by_year_facet_log.html    the same on a log axis
   education_curves_us.html            the US age curves, four education panels
 """
 
@@ -39,6 +40,8 @@ ROW_HEIGHT = 150
 WITHIN_GAP = 0.004
 BETWEEN_GAP = 0.03
 RATE_RANGE = (0, 300)
+LOG_RATE_RANGE = (3, 320)
+LOG_RATE_TICKS = [5, 10, 20, 50, 100, 200]
 CHANGE_RANGE = (0.22, 3.3)
 CHANGE_TICKS = [0.25, 0.5, 0.75, 1, 1.5, 2, 3]
 MIN_BASE = 5
@@ -239,8 +242,9 @@ LEGEND = [("Low (US less than high school)", "Low"), ("US high school", "HS"),
           ("Middle (US some college)", "Middle"), ("High (US bachelor's or more)", "High")]
 
 
-def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT):
-    """Birth rate by year: a group of panels per country, one per age band, a line per education level."""
+def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, log=False):
+    """Birth rate by year: a group of panels per country, one per age band, a line per education level;
+    log=True puts the rate on a log axis."""
     years = [int(y) for _, _, _, d in rows for y in d.year]
     lines = grouped(rows, per_row)
     fig, plot_px = grid_figure(lines, per_row, row_height, tick_px=36)
@@ -283,10 +287,14 @@ def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT):
                 last = last_in_group(lines, r, g)
                 fig.update_xaxes(range=[min(years) - 0.5, max(years) + 0.5], tickvals=[2010, 2015, 2020],
                                  tickangle=-90, showticklabels=last, row=r, col=col)
-                fig.update_yaxes(range=list(RATE_RANGE), dtick=100, showticklabels=col == 1, row=r, col=col)
+                if log:
+                    fig.update_yaxes(type="log", range=[math.log10(v) for v in LOG_RATE_RANGE],
+                                     tickvals=LOG_RATE_TICKS, showticklabels=col == 1, row=r, col=col)
+                else:
+                    fig.update_yaxes(range=list(RATE_RANGE), dtick=100, showticklabels=col == 1, row=r, col=col)
     height = plot_px + 170
     fig.update_layout(template="plotly_white", height=height,
-                      title=dict(text="Birth rate by year, age and education, births per 1,000 women",
+                      title=dict(text="Birth rate by year, age and education, births per 1,000 women" + (" (log scale)" if log else ""),
                                  y=1 - 25 / height, yref="container"),
                       legend=dict(orientation="h", x=0, xanchor="left", y=1 - 50 / height, yref="container",
                                   yanchor="top"),
@@ -302,6 +310,7 @@ def main():
         "education_curves_facet.html": facet(rest),
         "education_curves_facet_change.html": facet(rest, change=True),
         "education_by_year_facet.html": year_facet(rows),
+        "education_by_year_facet_log.html": year_facet(rows, log=True),
         "education_curves_us.html": facet([us], per_row=1, row_height=300,
                                           title=f"Birth rate by age and education, {us_title}"),
     }
