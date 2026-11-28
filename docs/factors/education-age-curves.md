@@ -24,6 +24,12 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 ```
 :::
 
+:::{tab-item} By year, log
+```{raw} html
+<iframe src="../_static/eurostat/education_by_year_facet_log.html" style="width: 100%; height: 1856px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} United States, by age
 ```{raw} html
 <iframe src="../_static/eurostat/education_curves_us.html" style="width: 100%; height: 450px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
