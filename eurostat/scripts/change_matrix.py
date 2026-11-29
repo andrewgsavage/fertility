@@ -157,6 +157,19 @@ ABORTION_ROWS = {f"abort_{kind}_{a}": (col, age) for kind, col in (("first", "fi
                  for a, age in ABORTION_AGES.items()}
 ABORTION_TOL = {"GBR": 3, "ESP": 3}
 ABORTION_NAMES = {"England & Wales": "GBR"}
+# Abortions per 1,000 women by age (abortions: abortion_by_age.py; women: abortion_change.py).
+ABORTION_RATE_CSV = OUT / "abortion_by_age.csv"
+ABORTION_RATE_ROWS = {"abortion_rate_under_20": "Under 20", "abortion_rate_20_24": "20–24", "abortion_rate_25_29": "25–29",
+                      "abortion_rate_30_34": "30–34", "abortion_rate_35": "35+"}
+ABORTION_RATE_NAMES = {**ABORTION_NAMES, "United States (43 areas)": "USA"}
+ABORTION_RATE_TOL = {"USA": 3}  # starts in 2013
+# Latvia 2019 has abortions in the wrong age groups: 135 at 20–24 (553 in 2018, 379 in 2020) and 1,886 at 35+ (1,091, 927).
+ABORTION_RATE_DROP = {("Latvia", 2019)}
+# Shown faded and left out of counts and fits.
+ABORTION_RATE_LOW = {
+    "USA": "Indicative: abortions cover 43 reporting areas but women the whole country, so levels and changes are understated by about a quarter.",
+    "POL": "Indicative: hospital-recorded legal abortions only, under 0.2 per 1,000 women.",
+}
 # Census women in a couple. Every country is shown; a change counts in summaries only if another series confirms it:
 # within 3 points of EU-LFS at 25-49, a national register, the FT or ILO, and not contradicted by another of them.
 CENSUS_COUPLE_PASSED = {
@@ -508,6 +521,18 @@ def load_abortion_order():
     return out
 
 
+def load_abortion_rates():
+    """{row key: {iso: {year: abortions per 1,000 women of that age}}}"""
+    from abortion_change import eurostat_women, hfd_women, ons_women
+    ons, hfd = ons_women(), hfd_women()
+    hfd = hfd[~((hfd.country == "England & Wales") & hfd.year.isin(ons.year))]
+    d = pd.read_csv(ABORTION_RATE_CSV)
+    d = d[[k not in ABORTION_RATE_DROP for k in zip(d.country, d.year)]].merge(pd.concat([eurostat_women(), hfd, ons]), on=["country", "year", "age"])
+    iso = {**{v[1]: k for k, v in COUNTRIES.items()}, **ABORTION_RATE_NAMES}
+    d = d[d.country.isin(iso)].assign(iso=lambda x: x.country.map(iso), value=lambda x: 1000 * x.abortions / x.women)
+    return {key: series(d[d.age == age]) for key, age in ABORTION_RATE_ROWS.items()}
+
+
 # (key, label, direction, factor page or None, group)
 # direction +1: a rise is proposed to lower fertility; -1: a fall is.
 COUPLE_GROUP = "Women in a couple"
@@ -516,9 +541,11 @@ PARENTS_GROUP = "Women living with their parents"
 ALONE_GROUP = "Women living alone"
 UNSIGNED = ("alone_18_24", "alone_25_34")  # no proposed direction: coloured by rise or fall, left out of counts
 ABORTION_GROUPS = {"first": "First pregnancies ended by abortion", "later": "Later pregnancies ended by abortion"}
+ABORTION_RATE_GROUP = "Abortion rate"
 IDEAL_GROUP = "Ideal number of children"
 INTENDED_GROUP = "Intended number of children"
 GROUP_NOTES = {COUPLE_GROUP: "% of women living with a partner, married or not",
+               ABORTION_RATE_GROUP: "abortions per 1,000 women of that age; under 20 per woman aged 15–19, 35+ per woman aged 35–44",
                ABORTION_GROUPS["first"]: "abortions to women with no children per 100 first births",
                ABORTION_GROUPS["later"]: "abortions to mothers per 100 second or later births",
                RATIO_GROUP: "% of women with a child by the given age ÷ % in a couple in the age band",
@@ -539,6 +566,7 @@ FACTORS = [
     ("couple_census_25_34", "25–34 · census", -1, "partnership-formation", COUPLE_GROUP),
     ("couple_census_35_39", "35–39 · census", -1, "partnership-formation", COUPLE_GROUP),
     ("couple_ess_25_34", "25–34 · ESS survey", -1, "partnership-formation", COUPLE_GROUP),
+    *[(k, age, +1, "abortion-by-age", ABORTION_RATE_GROUP) for k, age in ABORTION_RATE_ROWS.items()],
     *[(k, ABORTION_AGES[k.split("_", 2)[2]], +1, "abortion-by-age", ABORTION_GROUPS[k.split("_", 2)[1]])
       for k in ABORTION_ROWS],
     ("parents_20_24", "20–24 · EU-SILC", +1, "living-arrangements", PARENTS_GROUP),
@@ -562,7 +590,8 @@ FACTORS = [
     ("mobile_internet", "Mobile internet use, 16–24", +1, "smartphones", "Technology"),
 ]
 UNITS = {"leaving_home": " yrs", "price_to_income": " (index)", "youth_unemployment": "%"}
-UNITS.update({k: " children" for k in IDEAL_ROWS} | {k: " per 100 births" for k in ABORTION_ROWS})
+UNITS.update({k: " children" for k in IDEAL_ROWS} | {k: " per 100 births" for k in ABORTION_ROWS}
+             | {k: " per 1,000 women" for k in ABORTION_RATE_ROWS})
 DP = {k: 2 for k in IDEAL_ROWS}  # means of about 2 children: 1 dp hides the change
 
 
@@ -1322,7 +1351,7 @@ def ratio_row(key, label, s, order, sources):
 def row_tols(key):
     """{iso: years} a row's start and end values may sit from the window's ends."""
     return (CENSUS_TOL if key.startswith("mothers_by_") else COUPLING_TOL if key in COUPLING_TOL_ROWS
-            else ABORTION_TOL if key in ABORTION_ROWS else IDEAL_TOL if key in IDEAL_ROWS
+            else ABORTION_TOL if key in ABORTION_ROWS else ABORTION_RATE_TOL if key in ABORTION_RATE_ROWS else IDEAL_TOL if key in IDEAL_ROWS
             else CENSUS_COUPLE_TOL if key in CENSUS_COUPLE_ROWS else ESS_TOL if key == "couple_ess_25_34"
             else sparse_tols(key) if key in RATIO_OF_SPARSE else {})
 
@@ -1427,6 +1456,7 @@ def build(reference=None, own_target=False):
     census, census_sources = load_census_couples()
     factors.update(census)
     factors.update(load_abortion_order())
+    factors.update(load_abortion_rates())
     sources.update(census_sources)
     ideals, ideal_sources = load_ideals()
     factors.update(ideals)
@@ -1479,7 +1509,7 @@ def build(reference=None, own_target=False):
     for key, label, direction, page, group in FACTORS:
         s = factors[key]
         tols = (COUPLING_TOL if key in COUPLING_TOL_ROWS else ABORTION_TOL if key in ABORTION_ROWS
-                else IDEAL_TOL if key in IDEAL_ROWS else CENSUS_COUPLE_TOL if key in CENSUS_COUPLE_ROWS
+                else ABORTION_RATE_TOL if key in ABORTION_RATE_ROWS else IDEAL_TOL if key in IDEAL_ROWS else CENSUS_COUPLE_TOL if key in CENSUS_COUPLE_ROWS
                 else ESS_TOL if key == "couple_ess_25_34" else None)
         cells = {c: child_change(s.get(c), c, tols) if tols else change(s.get(c)) for c in order}
         before = [direction * change(s.get(c), 2001, BASE) for c in order if change(s.get(c), 2001, BASE) is not None]
@@ -1513,6 +1543,12 @@ def build(reference=None, own_target=False):
             r["low_confidence"] = {c: c in spread for c, v in r["cells"].items() if v is not None}
             r["low_note"] = {c: ABORTION_SPREAD_NOTE for c in spread}
             r["sources"] = {**(r.get("sources") or {}), **{c: "DHSC 20–34 value" for c in spread}}
+            r["after"] = median([r["direction"] * v for c, v in r["cells"].items() if v is not None and not r["low_confidence"][c]])
+
+    for r in rows:  # abortion rates for part of a country's abortions: faded, out of counts and fits
+        if r["key"] in ABORTION_RATE_ROWS:
+            r["low_confidence"] = {c: c in ABORTION_RATE_LOW for c, v in r["cells"].items() if v is not None}
+            r["low_note"] = ABORTION_RATE_LOW
             r["after"] = median([r["direction"] * v for c, v in r["cells"].items() if v is not None and not r["low_confidence"][c]])
 
     ts = {"tfr": tfr, **parity, **rates, **asfr, **factors, **ratios}
