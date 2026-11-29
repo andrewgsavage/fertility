@@ -477,11 +477,19 @@ attempts:
       Loads in a real browser. Tabulados list cuadro 1-10-3, births occurring by mother's age group 2001-2025
       (xlsx), and cuadro 1-10-4, births registered by year of registration and year of occurrence. Script
       downloads of the xlsx were refused, so files must be saved by hand.
+  - date: 2026-11-29
+    tried: ONE Republica Dominicana cuadros 1.10.3 and 1.10.4 (xlsx), saved by hand in a browser
+    url: https://www.one.gob.do/media/tqrl3tny/cuadro-1-10-3-nacimientos-por-grupo-edad-madre-al-nacimiento-hijo.xlsx
+    outcome: found
+    why: >-
+      1.10.3 gives births occurring by mother's 5-year age group (under 15 to 50+, not stated), 2001-2025, as
+      registered by 2025; no birth order. 1.10.4 gives births by year of registration and year of occurrence:
+      84% of 2010 births were registered within two years, 97% of 2019's. Over UN WPP women the TFR is 13-19%
+      below WPP's (2.08 in 2010, 2.06 in 2019). In the country comparison to 2023.
 next:
   - Chile INE and Costa Rica INEC vital-statistics microdata (previous live births per birth).
   - C&SD "Fertility Trend in Hong Kong" feature articles (TFR by birth order) and ICA Singapore birth reports.
   - Vietnam and Indonesia have no registration-based births by age; survey or census only.
-  - Dominican Republic ONE cuadro 1-10-3 (births by mother's age group, 2001-2025), saved by hand.
   - Jamaica previous live births by mother's age, 2015-2016 (STATIN Demographic Statistics 2016, tables 18-19).
   - Turkiye TurkStat birth-order tables by browser for 2009-2017.
   - Argentina DEIS yearbooks (Serie 5) for a births by mother's age group x birth order table.

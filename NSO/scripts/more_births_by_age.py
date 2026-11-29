@@ -1,11 +1,14 @@
 """Births per woman by mother's 5-year age group and TFR for more countries in the country comparison:
-the Philippines, Cuba and Puerto Rico (also by birth order), Tunisia and Algeria, and Human Fertility Collection
+the Philippines, Cuba and Puerto Rico (also by birth order), the Dominican Republic, Tunisia and Algeria, and Human Fertility Collection
 countries with both 2010 and 2019.
 
   Philippines  PSA registered births by age group and birth order over UN WPP 2024 women: UN Demographic
                Yearbook tables 58 (with order, to 2015) and 260 (2010, age only), PSA 2019 Table 7 (saved by
                hand: psa.gov.ph blocks scripts) and PSA OpenSTAT (2023-2024). Registration is incomplete:
                TFR is 30% below UN WPP in 2010 and 16% below in 2019.
+  Dominican    ONE cuadro 1.10.3, births occurring by mother's age group, 2001-2025, as registered by 2025
+  Republic     (saved by hand: one.gob.do blocks scripts), over UN WPP 2024 women, to 2023. TFR is 13-19%
+               below UN WPP; 84% of 2010 births were registered within two years, against 97% of 2019's.
   Cuba         Official rates: HFC CUB_01 (CEPDE/ONEI, submitted 2014) for 2005-2011; ONEI Anuario
                Demografico 2021 table 2.4 for 2012-2017 and MINSAP Anuario Estadistico de Salud 2025
                cuadro 9 for 2018-2025 (NSO/intermediate/asfr_published.csv, transcribed). 15-19 includes
@@ -62,6 +65,8 @@ DYB = ("https://data.un.org/legacy/Handlers/DownloadHandler.ashx?DataFilter=tabl
 OPENSTAT = "https://openstat.psa.gov.ph/PXWeb/api/v1/en/DB/1A/VS/BI/"
 OPENSTAT_TABLES = {2023: "0301A1ABIA8.px", 2024: "0081A1ABIC5.px"}  # births by age group of mother and birth order
 PSA_2019 = data_dir("NSO") / "phl" / "psa" / "psa_2019_tables_1-8.xlsx"  # Table 1-8 ... Philippines_2019.xlsx, saved by hand
+ONE_AGE = data_dir("NSO") / "dom" / "one_1-10-3_births_by_mother_age.xlsx"  # ONE cuadro 1.10.3, saved by hand
+DOM_LAST = 2023  # later years are still being registered (ONE cuadro 1.10.4)
 CENSUS = "https://www2.census.gov/programs-surveys/popest/datasets/"
 PR_WOMEN = {"prc-est00int-agesex.csv": CENSUS + "2000-2010/intercensal/puerto-rico/prc-est00int-agesex.csv",
             "PRM-EST2020-AGESEX.csv": CENSUS + "2010-2020/municipios/asrh/PRM-EST2020-AGESEX.csv",
@@ -226,6 +231,25 @@ def philippines():
                          "source": "PSA registered births ÷ UN WPP women"})
 
 
+def dominican_republic():
+    """ONE cuadro 1.10.3, births occurring by mother's age group and year of occurrence, registered by 2025
+    (saved by hand: one.gob.do blocks scripts), over UN WPP women. Years still being registered are left out."""
+    d = pd.read_excel(ONE_AGE, header=None)
+    head = d.index[(d == "15 - 19").any(axis=1)][0]  # the row of age-group labels
+    cols = [c for c in d.columns if pd.notna(d.loc[head, c])]
+    ycol = cols[0] - 2  # year of occurrence, then the total, then the age groups
+    ages = [str(d.loc[head, c]) for c in cols]
+    d = d[pd.to_numeric(d[ycol], errors="coerce").between(2000, DOM_LAST)]
+    rows = pd.DataFrame([(int(r[ycol]), a, "Total", float(r[c])) for _, r in d.iterrows() for a, c in zip(ages, cols)],
+                        columns=["year", "age", "order", "births"])
+    rows["age"] = rows.age.str.replace("Menos de 15.*", "Under 15", regex=True).str.replace("No declarada", "Not stated")
+    b = grouped_births(rows[rows.year >= 2005])
+    w = women("DOM")
+    b["women"] = [w.loc[y].reindex(range(int(g[:2]), int(g[:2]) + 5)).sum() for y, g in zip(b.year, b.group)]
+    return pd.DataFrame({"iso": "DOM", "year": b.year, "group": b.group, "order": b.order, "asfr": b.births / b.women,
+                         "source": "ONE births ÷ UN WPP women"})
+
+
 def cuba():
     tot = hfc("CUB", "CUB_01_TOT.txt")
     tot = tot[tot.Year1.between(2005, 2011)]
@@ -291,7 +315,7 @@ def puerto_rico():
 
 
 def main():
-    a = pd.concat([philippines(), cuba(), puerto_rico(), published().query("iso != 'CUB'"), *map(hfc_country, HFC_ISOS)], ignore_index=True)
+    a = pd.concat([philippines(), dominican_republic(), cuba(), puerto_rico(), published().query("iso != 'CUB'"), *map(hfc_country, HFC_ISOS)], ignore_index=True)
     tot = a[a.order == "total"]
     full = tot.groupby(["iso", "year"]).group.nunique() == len(GROUPS)
     t = (5 * tot.groupby(["iso", "year"]).asfr.sum())[full].rename("TFR").reset_index()
