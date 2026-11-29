@@ -10,7 +10,9 @@ Women by education and age:
               reliability) are dropped, so small groups can be missing.
 Levels: ISCED 0-2, 3-4, 5-8.
 
-Writes eurostat/outputs/fertility_by_education_europe_curves.csv.
+Writes eurostat/outputs/fertility_by_education_europe_curves.csv, and
+fertility_by_education_europe_women.csv: women by education and age (Estonia from the register, the
+others from lfsa_pgaed with low-reliability cells kept and flagged), for education shares.
 """
 
 import importlib.util
@@ -58,6 +60,18 @@ def estonia_rates():
     return d[["geo", "year", "age", "ed", "births", "women"]]
 
 
+def women():
+    """Women by country, year, age and education, every LFS cell kept (flag "u": low reliability)."""
+    codes = {c: e for e, c in EDU}
+    p = pd.read_csv(DATA / "lfsa_pgaed.csv")
+    p = p[(p.sex == "F") & p.geo.isin(LFS) & p.age.isin(["Y" + x for x in AGES]) & p.isced11.isin(list(codes))]
+    p = p.assign(age=p.age.str[1:], ed=p.isced11.map(codes), women=p.OBS_VALUE * 1000,
+                 low_reliability=p.OBS_FLAG.fillna("").str.contains("u"))
+    p = p.rename(columns={"TIME_PERIOD": "year"})[["geo", "year", "age", "ed", "women", "low_reliability"]]
+    ee = estonia_rates()[["geo", "year", "age", "ed", "women"]].assign(low_reliability=False)
+    return pd.concat([ee, p.dropna(subset=["women"])], ignore_index=True)
+
+
 def curves():
     d = pd.concat([estonia_rates(), lfs_rates()], ignore_index=True)
     d["rate"] = d.births / d.women * 1000
@@ -69,6 +83,7 @@ def main():
     t = curves()
     OUTDIR.mkdir(parents=True, exist_ok=True)
     t.round(1).to_csv(OUTDIR / "fertility_by_education_europe_curves.csv", index=False)
+    women().round(0).to_csv(OUTDIR / "fertility_by_education_europe_women.csv", index=False)
     pd.set_option("display.width", 200)
     print(t.groupby("geo").agg(y0=("year", "min"), y1=("year", "max"), n=("year", "size"),
                                low_max=("low", "max"), med_max=("medium", "max"), ter_max=("tertiary", "max"),

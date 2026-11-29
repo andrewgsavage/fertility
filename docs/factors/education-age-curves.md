@@ -1,20 +1,97 @@
 # Birth rates by age and education
 
-```{warning}
-This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
-```
+## Birth rates against year and education
+
+
+The general trends in countries that have seen significant fertility declines since the 2010s are:
+- Birth rates at 20–29 fell across all education levels. The declines in percentage terms during the early 20s are generally as big as, or larger than those in the late 20s.
+- In percentage terms, graduates' rates usually fell the most at a given age; the least educated had the largest absolute falls because they started from much higher rates.
+- The least educated saw declines in their early 20s, declines in their late 20s, declines or little change in their early 30s, and stable rates in their late 30s. Their rates in their early 20s started from much higher levels, so they saw large absolute falls.
+- Graduates' birth rates fell in their 20s and early 30s, and fell or changed little in their late 30s.
+- The least educated are a small group, 3–19% of women aged 25–34 outside Latin America, so their large falls per woman move the total less than those of middle-educated women and graduates, who make up over 80%.
 
 ::::{tab-set}
 
-:::{tab-item} Birth rate
+:::{tab-item} By year
 ```{raw} html
-<iframe src="../_static/eurostat/education_curves_facet.html" style="width: 100%; height: 1190px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_by_year_facet.html" style="width: 100%; height: 1080px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By year, log
+```{raw} html
+<iframe src="../_static/eurostat/education_by_year_facet_log.html" style="width: 100%; height: 1080px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share of women
+```{raw} html
+<iframe src="../_static/eurostat/education_share_facet.html" style="width: 100%; height: 1080px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Notes
+```{note}
+Sources and education definitions are in the Notes tab below. The US has four groups; its by-year rates average single years of age within each band. The charts stop at 35–39; Norway's 30–39 band is drawn in the 30–34 panel. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three. Share of women: each education group's share of women in the age band, from the counts behind the rates, plus Labour Force Survey cells flagged as low reliability, which the rates leave out (US: women not enrolled in school, so the share with less than high school is of those who left school); years where a group's count is missing are left out.
+```
+:::
+
+::::
+
+Several central, eastern and southern European countries saw different trends:
+- Birth rates among the least educated in their 20s stayed high, and mostly held or rose.
+- In Portugal, Turkey, Greece and North Macedonia the least educated shrank to a much smaller share of young women, so their high or rising rates partly reflect a more selected group. Elsewhere they stayed at steady levels.
+- Graduates' birth rates in their early 30s fell or held, and in their late 30s often rose.
+
+::::{tab-set}
+
+:::{tab-item} By year
+```{raw} html
+<iframe src="../_static/eurostat/education_by_year_facet_other.html" style="width: 100%; height: 924px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By year, log
+```{raw} html
+<iframe src="../_static/eurostat/education_by_year_facet_other_log.html" style="width: 100%; height: 924px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share of women
+```{raw} html
+<iframe src="../_static/eurostat/education_share_facet_other.html" style="width: 100%; height: 924px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Notes
+```{note}
+Sources and education definitions are in the Notes tab below. The charts stop at 35–39. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Share of women: each education group's share of women in the age band, from the Labour Force Survey counts, including cells flagged as low reliability, which the rates leave out.
+```
+:::
+
+::::
+
+## Birth rates against age and education
+
+Age specific fertility rates for each education group in the US are useful to understand the shape of the curves before they are bucketed into age groups. They show how at low education levels fertility rates are high in the late teens and early 20s, but have since fallen to peak in the mid 20s. They also show that the age at which the rate peaks has risen over time at every education level. Consequently the fertility rates before the peak have fallen significantly, while the fertility rates after the peak have risen by small amounts.
+
+::::{tab-set}
+
+:::{tab-item} United States, by age
+```{raw} html
+<iframe src="../_static/eurostat/education_curves_us.html" style="width: 100%; height: 450px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By age
+```{raw} html
+<iframe src="../_static/eurostat/education_curves_facet.html" style="width: 100%; height: 1762px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Change since first years
 ```{raw} html
-<iframe src="../_static/eurostat/education_curves_facet_change.html" style="width: 100%; height: 1190px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_curves_facet_change.html" style="width: 100%; height: 1762px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -42,7 +119,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 | | 25–29 | 126 → 84 | 136 → 110 | 126 → 79 | 129 → 86 |
 | | 30–39 | 69 → 53 | 68 → 66 | 117 → 94 | 94 → 82 |
 
-**Mexico and Brazil: births per 1,000 women by age, first and last year**
+**Mexico, Brazil, Colombia and Taiwan: births per 1,000 women by age, first and last year**
 
 | Country | Age | Low | Middle | High | All women |
 |---|---|--:|--:|--:|--:|
@@ -56,13 +133,23 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 | | 30–34 | 67 → 68 | 58 → 57 | 88 → 66 | 67 → 62 |
 | | 35–39 | 33 → 35 | 31 → 34 | 59 → 52 | 37 → 39 |
 | | 40–44 | 9 → 10 | 9 → 10 | 14 → 15 | 10 → 11 |
+| Colombia 2010–2024 | 20–24 | 175 → 134 | 104 → 74 | 46 → 27 | 105 → 62 |
+| | 25–29 | 108 → 102 | 75 → 55 | 67 → 50 | 83 → 59 |
+| | 30–34 | 64 → 53 | 51 → 32 | 67 → 50 | 60 → 43 |
+| | 35–39 | 31 → 24 | 27 → 16 | 41 → 27 | 32 → 22 |
+| | 40–44 | 10 → 8 | 8 → 5 | 10 → 8 | 9 → 7 |
+| Taiwan 2016–2025 | 20–24 | 83 → 55 | 22 → 13 | 12 → 6 | 22 → 13 |
+| | 25–29 | 98 → 64 | 86 → 50 | 54 → 26 | 64 → 32 |
+| | 30–34 | 63 → 50 | 73 → 46 | 102 → 52 | 90 → 51 |
+| | 35–39 | 27 → 27 | 34 → 26 | 58 → 38 | 47 → 35 |
+| | 40–44 | 6 → 7 | 6 → 6 | 11 → 9 | 8 → 8 |
 
-Low, middle, high: Mexico primary or less, secondary or preparatoria, some university; Brazil below secondary complete, secondary complete, tertiary complete.
+Low, middle, high: Mexico primary or less, secondary or preparatoria, some university; Brazil below secondary complete, secondary complete, tertiary complete; Colombia lower secondary or less, upper secondary, at least one year of tertiary; Taiwan junior high or less, senior high, junior college or more.
 :::
 
 :::{tab-item} Notes
 ```{note}
-Low, middle and high are lower secondary or less (ISCED 0–2), upper secondary (ISCED 3–4) and tertiary (ISCED 5–8) for the European countries; for Mexico and Brazil they are defined below. The US has four groups. Change is relative to the same country's mean at that age in its first three years; ages where that mean is under 5 per 1,000 are left out.
+Low, middle and high are lower secondary or less (ISCED 0–2), upper secondary (ISCED 3–4) and tertiary (ISCED 5–8) for the European countries; for Mexico, Brazil, Colombia and Taiwan they are defined below. The US has four groups; its age curves are charted separately. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Change is relative to the same country's mean at that age in its first three years; ages where that mean is under 5 per 1,000 are left out.
 ```
 
 ```{note}
@@ -79,6 +166,14 @@ Other European countries: Births: Eurostat [demo_faeduc](https://ec.europa.eu/eu
 
 ```{note}
 Mexico and Brazil: Mexico: births from INEGI [Estadística de Nacimientos Registrados](https://www.inegi.org.mx/programas/natalidad/) microdata, mother's age at the birth and schooling (ESCOL_MAD), births of each year registered in that year or the next (about 93% of all eventually registered); women from the [ENOE](https://www.inegi.org.mx/programas/enoe/15ymas/) third-quarter microdata, highest level with a grade passed. Primary or less = up to primary complete; secondary = secundaria, preparatoria, normal or carrera técnica; some university = at least one year of profesional. Brazil: births from DATASUS [SINASC](https://datasus.saude.gov.br/nascidos-vivos-desde-1994) by mother's residence, schooling ESCMAEAGR1 (first available in the 2014 file); women from IBGE [PNAD Contínua](https://www.ibge.gov.br/estatisticas/sociais/trabalho/17270-pnad-continua.html) third-quarter microdata, highest level attained (VD3004). Below secondary complete includes secondary incomplete; secondary complete includes tertiary incomplete. Births recorded as secondary with completion not stated (7–16%) are split between the two in proportion; other unknown schooling (1–2%) is spread in proportion within age. Both countries' rates mix registrations with a survey, so the education categories don't match exactly and levels across groups are less reliable than changes within a group. PNAD Contínua was run by telephone in 2020–21. At 20–24 education is unfinished for many.
+```
+
+```{note}
+Colombia: births from DANE [Estadísticas Vitales](https://microdatos.dane.gov.co/index.php/catalog/878) birth microdata by year of birth, mother's age group and last level of study passed (NIV_EDUM); not stated (3–4%) spread in proportion within age. Women from the DANE [Gran Encuesta Integrada de Hogares](https://microdatos.dane.gov.co/index.php/catalog/819) (GEIH), July–September, highest level reached with a grade passed: the 2010–2020 "empalme" files reweighted to the 2018-census frame, and the redesigned survey from 2022. 2021 is left out because its public file is weighted to the 2005-census frame. 2020 was interviewed by telephone. Lower secondary or less = none, preschool, primary, basic secondary; upper secondary = media and normalista; tertiary = técnica profesional, tecnológica, university and postgraduate, with at least one year passed. Births are registrations and women a survey, so the education categories don't match exactly; levels across groups are less reliable than changes within a group.
+```
+
+```{note}
+Taiwan: Ministry of the Interior household-register open data: births by mother's age and education, by registration year ([data.gov.tw 32945](https://data.gov.tw/dataset/32945)), over women in the register by age and education at the end of the year before and of the year itself ([32944](https://data.gov.tw/dataset/32944), [117988](https://data.gov.tw/dataset/117988)), 2016–2025. All births are counted, including those to mothers of foreign origin; mothers who are not yet citizens are not in the register, so rates are slightly overstated. Junior high or less = 國小畢業以下 and 國中畢業; senior high = 高中畢業, academic and vocational; junior college or more = 專科, university, master's and doctorate.
 ```
 :::
 
