@@ -73,7 +73,7 @@ Sources and education definitions are in the Notes tab below. The charts stop at
 
 ## Birth rates against age and education
 
-Age specific fertility rates for each education group in the US are useful to understand the shape of the curves before they are bucketed into age groups. They show how at low education levels fertility rates are high in the late teens and early 20s, but have since fallen to peak in the mid 20s. They also show that the age at which the rate peaks has risen over time at every education level. Consequently the fertility rates before the peak have fallen significantly, while the fertility rates after the peak have risen by small amounts.
+Age specific fertility rates for each education group in the US are useful to understand the shape of the curves before they are bucketed into age groups. They show how at low education levels fertility rates are high in the late teens and early 20s, but have since fallen to peak in the mid 20s. They also show that the age at which the rate peaks has risen over time at every education level. Consequently the fertility rates before the peak have fallen significantly, while the fertility rates after the peak have risen by small amounts. Age specific fertility rates for other countries are only available bucketed into groups.
 
 ::::{tab-set}
 
