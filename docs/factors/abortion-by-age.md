@@ -135,9 +135,15 @@ Abortions and live births by the woman's age, for 31 European countries (England
 ```
 :::
 
+:::{tab-item} Log scale
+```{raw} html
+<iframe src="../_static/eurostat/abortion_by_age_small_multiples_log.html" style="width: 100%; height: 1690px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} Notes
 ```{note}
-Sources are listed under Sources and coverage at the end of the page. Countries with fewer than three years of data in the period are left out.
+Sources are listed under Sources and coverage at the end of the page. Countries with fewer than three years of data in the period are left out. On the shared log y-axis Poland (under 1 per 100) is off the scale.
 ```
 :::
 

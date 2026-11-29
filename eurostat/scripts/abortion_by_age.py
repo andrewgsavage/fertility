@@ -21,6 +21,7 @@ Outputs:
   eurostat/outputs/abortion_by_age.html  chart with a country dropdown
 """
 
+import math
 import re
 
 import pandas as pd
@@ -174,7 +175,19 @@ def plot(d):
     return fig
 
 
-def plot_small_multiples(d, start=2005, end=2025, cols=4):
+def log_axis(values):
+    """Log range and 1-2-5 ticks around the positive values, always at least two ticks."""
+    v = values[values > 0]
+    steps = [m * 10.0 ** e for e in range(-3, 5) for m in (1, 2, 5)]
+    lo = max(s for s in steps if s <= v.min())
+    hi = min(s for s in steps if s > v.max())
+    ticks = [s for s in steps if lo <= s <= hi]
+    if len(ticks) > 7:  # several decades: label powers of ten only
+        ticks = [s for s in ticks if math.log10(s).is_integer()]
+    return [math.log10(lo), math.log10(hi)], ticks
+
+
+def plot_small_multiples(d, start=2005, end=2025, cols=4, log=False):
     """One small chart per country: abortions per 100 births by age, start-end."""
     d = d[d.year.between(start, end)]
     n = d.groupby("country").year.nunique()
@@ -185,12 +198,13 @@ def plot_small_multiples(d, start=2005, end=2025, cols=4):
     for i, c in enumerate(countries):
         r, k = i // cols + 1, i % cols + 1
         x = d[d.country == c]
+        fmt = ".2r" if log and x.abortions_per_100_births.max() < 1 else ".0f"
         for a in AGES:
             s = x[x.age == a].sort_values("year")
             fig.add_trace(go.Scatter(
                 x=s.year, y=s.abortions_per_100_births, mode="lines", name=a, legendgroup=a,
                 showlegend=(i == 0), line=dict(color=COLORS[a], width=1.8),
-                hovertemplate=f"{c} {a} %{{x}}: %{{y:.0f}}%<extra></extra>"), row=r, col=k)
+                hovertemplate=f"{c} {a} %{{x}}: %{{y:{fmt}}}%<extra></extra>"), row=r, col=k)
     fig.update_xaxes(range=[start, end], dtick=10, tickfont=dict(size=9))
     fig.update_yaxes(rangemode="tozero", ticksuffix="%", tickfont=dict(size=9))
     fig.update_annotations(font_size=12)
@@ -199,9 +213,20 @@ def plot_small_multiples(d, start=2005, end=2025, cols=4):
     top = 1.05 * d[d.country.isin(countries)].abortions_per_100_births.max()
     own = {f"{y}.autorange": True for y in ynames}
     shared = {f"{y}.range": [0, top] for y in ynames} | {f"{y}.autorange": False for y in ynames}
+    if log:
+        own, shared = {}, {}
+        for y, c in zip(ynames, countries):
+            rng, ticks = log_axis(d[d.country == c].abortions_per_100_births)
+            text = [f"{t:g}%" for t in ticks]
+            fig.layout[y].update(type="log", range=rng, autorange=False, rangemode=None, ticksuffix=None,
+                                 tickvals=ticks, ticktext=text)
+            own |= {f"{y}.range": rng, f"{y}.tickvals": ticks, f"{y}.ticktext": text}
+            # 1 to 1000; only Poland (under 1) falls outside.
+            shared |= {f"{y}.range": [0, 3], f"{y}.tickvals": [1, 10, 100, 1000],
+                       f"{y}.ticktext": ["1%", "10%", "100%", "1000%"]}
     fig.update_layout(
         template="plotly_white", height=170 * rows + 140,
-        title=dict(text=f"Abortions per 100 live births, by age, {start}–{end}", y=0.995, yanchor="top"),
+        title=dict(text=f"Abortions per 100 live births, by age, {start}–{end}{', log scale' if log else ''}", y=0.995, yanchor="top"),
         legend=dict(orientation="h", x=0, xanchor="left", y=1.0 + 60 / (170 * rows), yanchor="bottom"),
         updatemenus=[dict(type="buttons", direction="right", x=1.0, xanchor="right",
                           y=1.0 + 60 / (170 * rows), yanchor="bottom", showactive=True, active=0,
@@ -221,6 +246,7 @@ if __name__ == "__main__":
     out.to_csv(OUTDIR / "abortion_by_age.csv", index=False)
     write_html(plot(d), OUTDIR / "abortion_by_age.html")
     write_html(plot_small_multiples(d), OUTDIR / "abortion_by_age_small_multiples.html")
+    write_html(plot_small_multiples(d, log=True), OUTDIR / "abortion_by_age_small_multiples_log.html")
 
     latest = d[d.year == d.groupby("country").year.transform("max")]
     p = latest.pivot_table(index=["country", "year"], columns="age",
