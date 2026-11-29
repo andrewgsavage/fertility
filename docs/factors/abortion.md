@@ -78,7 +78,7 @@ Since 2010 the share has risen in England & Wales and Spain, and in France since
 
 The share rose at every age. By 2022, nearly half of pregnancies to women aged 20–24 ended in abortion. The share of abortions to women who already had a child rose from 53% in 2013 to 57% in 2021 (DHSC Table 3a), so the rise is not only among the childless. For how this enters the UK's post-2010 fall in births, see [Explaining the 2010s Drop](explaining-the-2010s-drop.md).
 
-For abortions and births by age in 31 European countries, the US and Japan, see [Abortions and Births by Age](abortion-by-age.md).
+For abortions and births by age in 31 European countries, the US and Japan, see [Abortions and Births by Age](abortion-by-age.md). For how much of the fall in births to young women comes from fewer pregnancies and how much from more abortions, see [Fewer Pregnancies or More Abortions](young-pregnancies.md).
 
 ## Causal evidence
 
@@ -115,4 +115,5 @@ Each row is one source's verdict on one cell of the [factor table](index.md), ag
 :hidden:
 
 abortion-by-age
+young-pregnancies
 ```
