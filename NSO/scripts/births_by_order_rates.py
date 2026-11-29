@@ -1,4 +1,4 @@
-"""Period TFR by birth order and mean age at first birth for Mexico and Brazil, from birth
+"""Period TFR by birth order and mean age at first birth for Mexico, Brazil and Colombia, from birth
 records (births_by_order_download.py) over UN WPP 2024 female population by single age.
 
 Births with mother's age or birth order not stated are spread pro rata: unknown order over the
@@ -6,17 +6,20 @@ order mix at the same age, then unknown age over the age pattern of the same ord
 10-11 count at 12 and 56+ at 55. Rates are order-specific (births of order i per woman, as
 HFD's asfrRRbo), not conditional on parity. Total TFR is compared with WPP's estimate.
 
+Colombia's records give mother's age only in 5-year groups: each group's births are split over its
+single ages in proportion to WPP women, so rates are flat within a group.
+
 Mexico's recent years miss births not yet registered. Each year's rates are raised by the share of
 births registered by the same lag among births of BASE_YEARS (registered over 10+ years): a year
 seen for 2 registration years after the birth year is about 96% complete. Years needing more
 than MAX_COMPLETION are dropped, and completed years are drawn dotted. Brazil's SINASC counts
-births by year of birth, so it needs no completion.
+births by year of birth, so it needs no completion; so does DANE (Colombia).
 
-Inputs: NSO/intermediate/births_by_order_{mex,bra}.csv, births_by_file_{mex,bra}.csv; UN/data/WPP2024_PopulationBySingleAgeSex
+Inputs: NSO/intermediate/births_by_order_{mex,bra,col}.csv, births_by_file_{mex,bra,col}.csv; UN/data/WPP2024_PopulationBySingleAgeSex
 _Medium_{1950-2023,2024-2100}.csv.gz and WPP2024_Demographic_Indicators_Medium.csv.gz
 (https://population.un.org/wpp/downloads, CSV files).
 Outputs (NSO/outputs/): tfr_by_order_mex_bra.csv, {mex,bra}_tfr_by_order.html,
-asfr_by_order_{mex,bra}.csv (rates by age and order) and cond_asfr_{mex,bra}.csv (first- and
+asfr_by_order_{mex,bra,col}.csv (rates by age and order) and cond_asfr_{mex,bra,col}.csv (first- and
 second-birth rates per woman at risk, see cond_asfr).
 """
 
@@ -27,7 +30,9 @@ import plotly.graph_objects as go
 from common.paths import data_dir, intermediate_dir, outputs_dir
 from common.plotting import write_html
 
-COUNTRIES = {"mex": ("MEX", "Mexico", 1990), "bra": ("BRA", "Brazil", 2000)}  # 1996-99: previous children blank for 15-47%
+COUNTRIES = {"mex": ("MEX", "Mexico", 1990), "bra": ("BRA", "Brazil", 2000),  # 1996-99: previous children blank for 15-47%
+             "col": ("COL", "Colombia", 1998)}
+GROUPED = {"col"}  # mother's age recorded as the first age of a 5-year group
 AGES = range(12, 56)
 ORDERS = {1: "TFR1", 2: "TFR2", 3: "TFR3", 4: "TFR4p"}
 SHOWN = {"TFR1": "First", "TFR2": "Second", "TFR3p": "Third+"}  # as the Korea and Uruguay charts
@@ -81,6 +86,17 @@ def spread(b):
     return known
 
 
+def ungroup(b, w):
+    """Births by 5-year age group (age = first age) -> single ages, in proportion to women w by age."""
+    known, rows = b[b.age < 0], []
+    for r in b[b.age >= 0].itertuples(index=False):
+        ages = list(range(r.age, r.age + 5))
+        share = w.reindex(ages).fillna(0)
+        share = share / share.sum()
+        rows += [{"year": r.year, "age": a, "order": r.order, "births": r.births * share[a]} for a in ages]
+    return pd.concat([known, pd.DataFrame(rows)], ignore_index=True)
+
+
 def rates(code):
     iso3, name, first_year = COUNTRIES[code]
     births = pd.read_csv(intermediate_dir("NSO") / f"births_by_order_{code}.csv")
@@ -88,6 +104,8 @@ def rates(code):
     factor = completion(code)
     rows, by_age = [], []
     for year, b in births[births.year >= first_year].groupby("year"):
+        if code in GROUPED:
+            b = ungroup(b, pop.loc[year])
         m = spread(b)
         w = pop.loc[year].reindex(list(AGES))
         asfr = m.div(w, axis=0) * factor.get(year, 1.0)
@@ -174,7 +192,7 @@ if __name__ == "__main__":
         asfr.round(6).to_csv(out / f"asfr_by_order_{code}.csv", index=False)
         cond_asfr(asfr).round(6).to_csv(out / f"cond_asfr_{code}.csv", index=False)
     df = pd.concat(parts)
-    df.round(4).to_csv(out / "tfr_by_order_mex_bra.csv", index=False)
+    df.round(4).to_csv(out / "tfr_by_order_mex_bra.csv", index=False)  # all countries, despite the name
     print(df[["country", "year", "TFR", "TFR_registered", "completion", "TFR_wpp", "TFR1", "TFR2", "TFR3p", "MAB1",
               "age_unknown", "order_unknown"]].round(3).to_string(index=False))
     for code in COUNTRIES:
