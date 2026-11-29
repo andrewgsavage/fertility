@@ -461,11 +461,27 @@ attempts:
     url: https://cso.gov.tt/?s=births
     outcome: nothing-found
     why: Births tables end in 2009.
+  - date: 2026-11-29
+    tried: PSA 2019 statistical tables (Table 1-8 ... Philippines_2019.xlsx), downloaded by hand in a browser
+    url: https://psa.gov.ph/statistics/vital-statistics/node/163858
+    outcome: found
+    why: >-
+      Table 7 gives 2019 registered live births by mother's 5-year age group and birth order (1,673,923 births,
+      242 order not stated, 3,195 age not stated). With UN DYB to 2015 and OpenSTAT 2023-2024, the Philippines is
+      in the country comparison; registered TFR is 30% below UN WPP in 2010 and 16% below in 2019.
+  - date: 2026-11-29
+    tried: ONE Republica Dominicana estadisticas vitales page, in the user's Chrome
+    url: https://www.one.gob.do/datos-y-estadisticas/temas/estadisticas-demograficas/estadisticas-vitales/
+    outcome: partial
+    why: >-
+      Loads in a real browser. Tabulados list cuadro 1-10-3, births occurring by mother's age group 2001-2025
+      (xlsx), and cuadro 1-10-4, births registered by year of registration and year of occurrence. Script
+      downloads of the xlsx were refused, so files must be saved by hand.
 next:
   - Chile INE and Costa Rica INEC vital-statistics microdata (previous live births per birth).
   - C&SD "Fertility Trend in Hong Kong" feature articles (TFR by birth order) and ICA Singapore birth reports.
   - Vietnam and Indonesia have no registration-based births by age; survey or census only.
-  - Philippines 2019 births by age (PSA release P.R. 2021-032) and Dominican Republic ONE births by age, by browser.
+  - Dominican Republic ONE cuadro 1-10-3 (births by mother's age group, 2001-2025), saved by hand.
   - Jamaica previous live births by mother's age, 2015-2016 (STATIN Demographic Statistics 2016, tables 18-19).
   - Turkiye TurkStat birth-order tables by browser for 2009-2017.
   - Argentina DEIS yearbooks (Serie 5) for a births by mother's age group x birth order table.

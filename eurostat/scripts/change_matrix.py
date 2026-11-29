@@ -24,8 +24,8 @@ Outcomes:
   women (group_outcomes; NSO/scripts/argentina_births_by_age.py). No birth order.
 - Thailand, Malaysia, Singapore and Hong Kong (no births by age and order): TFR and births per woman
   by 5-year group (group_outcomes; NSO/scripts/asia_births_by_age.py).
-- Cuba, Puerto Rico, Tunisia, Algeria and Human Fertility Collection countries: TFR and births per woman by
-  5-year group (group_outcomes; NSO/scripts/more_births_by_age.py). Cuba and Puerto Rico also have rates by
+- The Philippines, Cuba, Puerto Rico, Tunisia, Algeria and Human Fertility Collection countries: TFR and births per woman by
+  5-year group (group_outcomes; NSO/scripts/more_births_by_age.py). The Philippines, Cuba and Puerto Rico also have rates by
   birth order, so first births per woman summed over the groups before give % with a child by 25-40.
 - Türkiye: Eurostat TFR and births per woman only; its births by order start in 2018.
 - Mauritius (not in HFD): TFR, all-birth rates and with a child by age from Human Fertility
@@ -107,7 +107,7 @@ COUNTRIES = {
     "TUR": ("TR", "Türkiye"),  # Eurostat births by order only from 2018
     "MUS": (None, "Mauritius"),  # not in HFD: see mauritius_outcomes()
     # Births per woman by 5-year group only, or by order in groups (Cuba, Puerto Rico): see group_outcomes()
-    "CUB": (None, "Cuba"), "PRI": (None, "Puerto Rico"), "TUN": (None, "Tunisia"), "DZA": (None, "Algeria"),
+    "PHL": (None, "Philippines"), "CUB": (None, "Cuba"), "PRI": (None, "Puerto Rico"), "TUN": (None, "Tunisia"), "DZA": (None, "Algeria"),
     "ARM": (None, "Armenia"), "AZE": (None, "Azerbaijan"), "BGD": (None, "Bangladesh"), "BHR": (None, "Bahrain"),
     "GEO": (None, "Georgia"), "IND": (None, "India"), "ISR": (None, "Israel"), "KAZ": (None, "Kazakhstan"),
     "LUX": ("LU", "Luxembourg"), "MNE": (None, "Montenegro"), "MNG": (None, "Mongolia"), "SRB": (None, "Serbia"),
@@ -120,7 +120,7 @@ REGION_MEMBERS = {
     "Central & Eastern Europe": ("BGR", "CZE", "EST", "HRV", "HUN", "LTU", "LVA", "MNE", "POL", "ROU", "SRB", "SVK", "SVN"),
     "English-speaking": ("AUS", "CAN", "NZL", "USA"),
     "East Asia": ("HKG", "JPN", "KOR", "MNG", "TWN"),
-    "Southeast Asia": ("MYS", "SGP", "THA"),
+    "Southeast Asia": ("MYS", "PHL", "SGP", "THA"),
     "South & Central Asia": ("BGD", "IND", "KAZ"),
     "Latin America": ("ARG", "BRA", "CHL", "COL", "MEX", "URY"),
     "Caribbean": ("CUB", "PRI"),
@@ -230,7 +230,8 @@ M30_ESTIMATES = {**{c: "estimate, Human Fertility Collection first-birth rates" 
                  "COL": "estimate, DANE first births by 5-year age group over UN WPP women",
                  "MUS": "estimate, Human Fertility Collection first-birth rates",
                  "CUB": "estimate, first births per woman by 5-year group (HFC to 2013, then ONEI rates × UN DYB order shares)",
-                 "PRI": "estimate, NCHS first births by 5-year group over Census women"}
+                 "PRI": "estimate, NCHS first births by 5-year group over Census women",
+                 "PHL": "estimate, PSA registered first births by 5-year group over UN WPP women; 2009 for 2010"}
 EU2ISO = {v[0]: k for k, v in COUNTRIES.items() if v[0]}
 EUROSTAT_COUPLE_BREAKS = ("DNK", "SWE")  # jumps of 15-25 points between years
 MIN_FIT_N = 10  # below this a cross-country correlation isn't shown
@@ -682,12 +683,12 @@ def nso_outcomes(iso):
 # Countries with births per woman by 5-year age group only (no birth order): source label for the ASFR rows.
 GROUP_SOURCE = {"ARG": "DEIS births ÷ UN WPP women", "THA": "Ministry of Public Health births ÷ UN WPP women",
                 "MYS": "DOSM", "SGP": "SingStat (residents)", "HKG": "Human Fertility Collection",
-                "CUB": "ONEI / Human Fertility Collection", "PRI": "NCHS births ÷ Census women", "TUN": "INS",
+                "CUB": "ONEI / Human Fertility Collection", "PHL": "PSA registered births ÷ UN WPP women", "PRI": "NCHS births ÷ Census women", "TUN": "INS",
                 "DZA": "ONS (births split by age from labour force surveys)",
                 **{c: "Human Fertility Collection (official)" for c in
                    ("ARM", "AZE", "BGD", "BHR", "GEO", "IND", "ISR", "KAZ", "LUX", "MNE", "MNG", "SRB")}}
 # Of those, countries with rates by birth order in 5-year groups (NSO/outputs/asfr_more.csv).
-GROUP_ORDER = ("CUB", "PRI")
+GROUP_ORDER = ("CUB", "PRI", "PHL")
 _GROUP = {}
 
 
@@ -1040,7 +1041,7 @@ def median(v):
 
 NSO_ISO = {"Denmark": "DNK", "Finland": "FIN", "Netherlands": "NLD", "US": "USA"}
 ILO_ISO = ("CAN", "JPN", "KOR", "AUS", "CHL", "URY", "ARG", "COL", "MEX", "TUR", "THA", "HKG",
-           "ARM", "GEO", "IND", "ISR", "MNG", "TUN")
+           "ARM", "GEO", "IND", "ISR", "MNG", "TUN", "PHL")
 # Uruguay's ILO coupling jumps 7-9 points at every age between 2005 and 2006, when its household
 # survey (ECH) was extended from towns of 5,000 or more to the whole country.
 ILO_FROM = {"URY": 2006}

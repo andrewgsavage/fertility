@@ -4,6 +4,7 @@ mothers_by_25,MEX,-16.377
 mothers_by_25,NOR,-13.92
 mothers_by_25,FIN,-9.202
 mothers_by_25,KOR,-4.054
+mothers_by_25,PHL,-12.053
 mothers_by_25,IRL,-9.902
 mothers_by_25,EST,-11.698
 mothers_by_25,USA,-12.821
@@ -69,6 +70,7 @@ mothers_by_30,MEX,-20.368
 mothers_by_30,NOR,-18.289
 mothers_by_30,FIN,-17.015
 mothers_by_30,KOR,-16.929
+mothers_by_30,PHL,-16.447
 mothers_by_30,IRL,-15.987
 mothers_by_30,EST,-14.606
 mothers_by_30,USA,-14.385
@@ -134,6 +136,7 @@ mothers_by_35,MEX,-21.931
 mothers_by_35,NOR,-12.392
 mothers_by_35,FIN,-15.216
 mothers_by_35,KOR,-17.249
+mothers_by_35,PHL,-18.011
 mothers_by_35,IRL,-11.159
 mothers_by_35,EST,-8.049
 mothers_by_35,USA,-10.837
@@ -199,6 +202,7 @@ mothers_by_40,MEX,-22.528
 mothers_by_40,NOR,-8.073
 mothers_by_40,FIN,-12.439
 mothers_by_40,KOR,-11.665
+mothers_by_40,PHL,-18.706
 mothers_by_40,IRL,-5.359
 mothers_by_40,EST,-3.781
 mothers_by_40,USA,-8.195
@@ -264,6 +268,7 @@ first_20_24,MEX,-30.421
 first_20_24,NOR,-55.132
 first_20_24,FIN,-43.056
 first_20_24,KOR,-57.885
+first_20_24,PHL,
 first_20_24,IRL,-42.281
 first_20_24,EST,-37.865
 first_20_24,USA,-32.907
@@ -329,6 +334,7 @@ first_25_29,MEX,
 first_25_29,NOR,-33.429
 first_25_29,FIN,-40.45
 first_25_29,KOR,-57.43
+first_25_29,PHL,
 first_25_29,IRL,-38.438
 first_25_29,EST,-28.418
 first_25_29,USA,-26.811
@@ -394,6 +400,7 @@ first_30_34,MEX,
 first_30_34,NOR,-16.065
 first_30_34,FIN,-23.952
 first_30_34,KOR,-29.953
+first_30_34,PHL,
 first_30_34,IRL,-12.272
 first_30_34,EST,5.767
 first_30_34,USA,-15.097
@@ -459,6 +466,7 @@ first_35_39,MEX,
 first_35_39,NOR,0.801
 first_35_39,FIN,-8.917
 first_35_39,KOR,8.337
+first_35_39,PHL,
 first_35_39,IRL,14.384
 first_35_39,EST,50.856
 first_35_39,USA,-6.132
@@ -524,6 +532,7 @@ second_20_24,MEX,-14.115
 second_20_24,NOR,-0.394
 second_20_24,FIN,-7.724
 second_20_24,KOR,-19.256
+second_20_24,PHL,
 second_20_24,IRL,21.112
 second_20_24,EST,25.036
 second_20_24,USA,6.715
@@ -589,6 +598,7 @@ second_25_29,MEX,
 second_25_29,NOR,-0.789
 second_25_29,FIN,-21.272
 second_25_29,KOR,-29.476
+second_25_29,PHL,
 second_25_29,IRL,7.238
 second_25_29,EST,13.376
 second_25_29,USA,2.376
@@ -654,6 +664,7 @@ second_30_34,MEX,
 second_30_34,NOR,-9.397
 second_30_34,FIN,-23.52
 second_30_34,KOR,-30.049
+second_30_34,PHL,
 second_30_34,IRL,-11.32
 second_30_34,EST,4.988
 second_30_34,USA,1.115
@@ -719,6 +730,7 @@ second_35_39,MEX,
 second_35_39,NOR,-4.016
 second_35_39,FIN,-11.996
 second_35_39,KOR,14.653
+second_35_39,PHL,
 second_35_39,IRL,-14.288
 second_35_39,EST,32.495
 second_35_39,USA,15.965
@@ -784,6 +796,7 @@ asfr_15_19,MEX,-27.524
 asfr_15_19,NOR,-73.191
 asfr_15_19,FIN,-51.306
 asfr_15_19,KOR,-57.866
+asfr_15_19,PHL,-20.267
 asfr_15_19,IRL,-63.219
 asfr_15_19,EST,-51.314
 asfr_15_19,USA,-54.104
@@ -849,6 +862,7 @@ asfr_20_24,MEX,-24.32
 asfr_20_24,NOR,-51.178
 asfr_20_24,FIN,-40.736
 asfr_20_24,KOR,-57.365
+asfr_20_24,PHL,-24.156
 asfr_20_24,IRL,-36.514
 asfr_20_24,EST,-28.593
 asfr_20_24,USA,-27.424
@@ -914,6 +928,7 @@ asfr_25_29,MEX,-19.514
 asfr_25_29,NOR,-24.371
 asfr_25_29,FIN,-35.217
 asfr_25_29,KOR,-52.463
+asfr_25_29,PHL,-18.017
 asfr_25_29,IRL,-24.453
 asfr_25_29,EST,-8.821
 asfr_25_29,USA,-11.118
@@ -979,6 +994,7 @@ asfr_30_34,MEX,-18.85
 asfr_30_34,NOR,-11.681
 asfr_30_34,FIN,-23.736
 asfr_30_34,KOR,-22.923
+asfr_30_34,PHL,-20.208
 asfr_30_34,IRL,-13.524
 asfr_30_34,EST,10.08
 asfr_30_34,USA,2.059
@@ -1044,6 +1060,7 @@ asfr_35_39,MEX,-17.638
 asfr_35_39,NOR,-1.786
 asfr_35_39,FIN,-11.651
 asfr_35_39,KOR,37.434
+asfr_35_39,PHL,-17.876
 asfr_35_39,IRL,-6.392
 asfr_35_39,EST,25.578
 asfr_35_39,USA,12.1
@@ -1109,6 +1126,7 @@ sum_couple_20_24,MEX,-1.68
 sum_couple_20_24,NOR,-5.679
 sum_couple_20_24,FIN,-6.031
 sum_couple_20_24,KOR,-2.03
+sum_couple_20_24,PHL,-0.12
 sum_couple_20_24,IRL,-6.911
 sum_couple_20_24,EST,-19.193
 sum_couple_20_24,USA,-5.2
@@ -1174,6 +1192,7 @@ sum_couple_25_29,MEX,
 sum_couple_25_29,NOR,-5.995
 sum_couple_25_29,FIN,-6.634
 sum_couple_25_29,KOR,-12.735
+sum_couple_25_29,PHL,
 sum_couple_25_29,IRL,-11.561
 sum_couple_25_29,EST,-12.432
 sum_couple_25_29,USA,
@@ -1239,6 +1258,7 @@ sum_couple_30_34,MEX,
 sum_couple_30_34,NOR,-1.866
 sum_couple_30_34,FIN,-5.057
 sum_couple_30_34,KOR,-16.66
+sum_couple_30_34,PHL,
 sum_couple_30_34,IRL,-6.817
 sum_couple_30_34,EST,0.537
 sum_couple_30_34,USA,
@@ -1304,6 +1324,7 @@ sum_couple_35_39,MEX,
 sum_couple_35_39,NOR,-0.282
 sum_couple_35_39,FIN,-3.121
 sum_couple_35_39,KOR,-9.255
+sum_couple_35_39,PHL,
 sum_couple_35_39,IRL,-3.332
 sum_couple_35_39,EST,7.693
 sum_couple_35_39,USA,
@@ -1369,6 +1390,7 @@ couple_18_24,MEX,
 couple_18_24,NOR,
 couple_18_24,FIN,-5.358
 couple_18_24,KOR,
+couple_18_24,PHL,
 couple_18_24,IRL,-5.472
 couple_18_24,EST,-3.243
 couple_18_24,USA,
@@ -1434,6 +1456,7 @@ couple_under_25,MEX,-1.68
 couple_under_25,NOR,
 couple_under_25,FIN,-6.031
 couple_under_25,KOR,-1.39
+couple_under_25,PHL,-0.12
 couple_under_25,IRL,
 couple_under_25,EST,
 couple_under_25,USA,-5.2
@@ -1499,6 +1522,7 @@ couple_25_34,MEX,-3.46
 couple_25_34,NOR,
 couple_25_34,FIN,-5.846
 couple_25_34,KOR,-16.41
+couple_25_34,PHL,-1.17
 couple_25_34,IRL,
 couple_25_34,EST,
 couple_25_34,USA,-2.7
@@ -1564,6 +1588,7 @@ couple_25_29,MEX,
 couple_25_29,NOR,
 couple_25_29,FIN,-6.634
 couple_25_29,KOR,
+couple_25_29,PHL,
 couple_25_29,IRL,
 couple_25_29,EST,
 couple_25_29,USA,
@@ -1629,6 +1654,7 @@ couple_30_34,MEX,
 couple_30_34,NOR,
 couple_30_34,FIN,-5.057
 couple_30_34,KOR,
+couple_30_34,PHL,
 couple_30_34,IRL,
 couple_30_34,EST,
 couple_30_34,USA,
@@ -1694,6 +1720,7 @@ couple_35_39,MEX,
 couple_35_39,NOR,
 couple_35_39,FIN,-3.121
 couple_35_39,KOR,
+couple_35_39,PHL,
 couple_35_39,IRL,
 couple_35_39,EST,
 couple_35_39,USA,
@@ -1759,6 +1786,7 @@ couple_census_20_24,MEX,
 couple_census_20_24,NOR,-5.679
 couple_census_20_24,FIN,-7.851
 couple_census_20_24,KOR,-2.03
+couple_census_20_24,PHL,
 couple_census_20_24,IRL,-6.911
 couple_census_20_24,EST,-19.193
 couple_census_20_24,USA,
@@ -1824,6 +1852,7 @@ couple_census_25_29,MEX,
 couple_census_25_29,NOR,-5.995
 couple_census_25_29,FIN,-6.84
 couple_census_25_29,KOR,-12.735
+couple_census_25_29,PHL,
 couple_census_25_29,IRL,-11.561
 couple_census_25_29,EST,-12.432
 couple_census_25_29,USA,
@@ -1889,6 +1918,7 @@ couple_census_30_34,MEX,
 couple_census_30_34,NOR,-1.866
 couple_census_30_34,FIN,-5.402
 couple_census_30_34,KOR,-16.66
+couple_census_30_34,PHL,
 couple_census_30_34,IRL,-6.817
 couple_census_30_34,EST,0.537
 couple_census_30_34,USA,
@@ -1954,6 +1984,7 @@ couple_census_25_34,MEX,
 couple_census_25_34,NOR,-3.74
 couple_census_25_34,FIN,-6.065
 couple_census_25_34,KOR,-16.08
+couple_census_25_34,PHL,
 couple_census_25_34,IRL,-8.622
 couple_census_25_34,EST,-4.15
 couple_census_25_34,USA,
@@ -2019,6 +2050,7 @@ couple_census_35_39,MEX,
 couple_census_35_39,NOR,-0.282
 couple_census_35_39,FIN,-3.642
 couple_census_35_39,KOR,-9.255
+couple_census_35_39,PHL,
 couple_census_35_39,IRL,-3.332
 couple_census_35_39,EST,7.693
 couple_census_35_39,USA,
@@ -2084,6 +2116,7 @@ couple_ess_25_34,MEX,
 couple_ess_25_34,NOR,-10.034
 couple_ess_25_34,FIN,-4.87
 couple_ess_25_34,KOR,
+couple_ess_25_34,PHL,
 couple_ess_25_34,IRL,4.819
 couple_ess_25_34,EST,0.132
 couple_ess_25_34,USA,
@@ -2149,6 +2182,7 @@ sum_ratio_20_24,MEX,-0.503
 sum_ratio_20_24,NOR,-0.444
 sum_ratio_20_24,FIN,-0.193
 sum_ratio_20_24,KOR,-0.4
+sum_ratio_20_24,PHL,-0.672
 sum_ratio_20_24,IRL,-0.038
 sum_ratio_20_24,EST,0.443
 sum_ratio_20_24,USA,-0.254
@@ -2214,6 +2248,7 @@ sum_ratio_25_29,MEX,
 sum_ratio_25_29,NOR,-0.243
 sum_ratio_25_29,FIN,-0.21
 sum_ratio_25_29,KOR,-0.296
+sum_ratio_25_29,PHL,
 sum_ratio_25_29,IRL,-0.124
 sum_ratio_25_29,EST,-0.012
 sum_ratio_25_29,USA,
@@ -2279,6 +2314,7 @@ sum_ratio_30_34,MEX,
 sum_ratio_30_34,NOR,-0.133
 sum_ratio_30_34,FIN,-0.153
 sum_ratio_30_34,KOR,-0.112
+sum_ratio_30_34,PHL,
 sum_ratio_30_34,IRL,-0.046
 sum_ratio_30_34,EST,-0.118
 sum_ratio_30_34,USA,
@@ -2344,6 +2380,7 @@ sum_ratio_35_39,MEX,
 sum_ratio_35_39,NOR,-0.099
 sum_ratio_35_39,FIN,-0.13
 sum_ratio_35_39,KOR,-0.101
+sum_ratio_35_39,PHL,
 sum_ratio_35_39,IRL,-0.003
 sum_ratio_35_39,EST,-0.181
 sum_ratio_35_39,USA,
@@ -2409,6 +2446,7 @@ ratio_15_24,MEX,
 ratio_15_24,NOR,
 ratio_15_24,FIN,-0.085
 ratio_15_24,KOR,-0.005
+ratio_15_24,PHL,
 ratio_15_24,IRL,
 ratio_15_24,EST,
 ratio_15_24,USA,
@@ -2474,6 +2512,7 @@ ratio_25_29,MEX,
 ratio_25_29,NOR,
 ratio_25_29,FIN,-0.079
 ratio_25_29,KOR,
+ratio_25_29,PHL,
 ratio_25_29,IRL,
 ratio_25_29,EST,
 ratio_25_29,USA,
@@ -2539,6 +2578,7 @@ ratio_25_34,MEX,
 ratio_25_34,NOR,
 ratio_25_34,FIN,-0.037
 ratio_25_34,KOR,-0.079
+ratio_25_34,PHL,
 ratio_25_34,IRL,
 ratio_25_34,EST,
 ratio_25_34,USA,-0.084
@@ -2604,6 +2644,7 @@ ratio_30_34,MEX,
 ratio_30_34,NOR,
 ratio_30_34,FIN,-0.028
 ratio_30_34,KOR,
+ratio_30_34,PHL,
 ratio_30_34,IRL,
 ratio_30_34,EST,
 ratio_30_34,USA,
@@ -2669,6 +2710,7 @@ ratio_35_39,MEX,
 ratio_35_39,NOR,
 ratio_35_39,FIN,0.019
 ratio_35_39,KOR,
+ratio_35_39,PHL,
 ratio_35_39,IRL,
 ratio_35_39,EST,
 ratio_35_39,USA,
@@ -2734,6 +2776,7 @@ ratio_census_20_24,MEX,
 ratio_census_20_24,NOR,-0.444
 ratio_census_20_24,FIN,-0.147
 ratio_census_20_24,KOR,-0.4
+ratio_census_20_24,PHL,
 ratio_census_20_24,IRL,-0.038
 ratio_census_20_24,EST,0.443
 ratio_census_20_24,USA,
@@ -2799,6 +2842,7 @@ ratio_census_25_34,MEX,
 ratio_census_25_34,NOR,-0.247
 ratio_census_25_34,FIN,-0.164
 ratio_census_25_34,KOR,-0.252
+ratio_census_25_34,PHL,
 ratio_census_25_34,IRL,-0.19
 ratio_census_25_34,EST,-0.161
 ratio_census_25_34,USA,
@@ -2864,6 +2908,7 @@ ratio_census_35_39,MEX,
 ratio_census_35_39,NOR,-0.146
 ratio_census_35_39,FIN,-0.118
 ratio_census_35_39,KOR,-0.195
+ratio_census_35_39,PHL,
 ratio_census_35_39,IRL,-0.104
 ratio_census_35_39,EST,-0.214
 ratio_census_35_39,USA,
@@ -2929,6 +2974,7 @@ ratio_ess_25_34,MEX,
 ratio_ess_25_34,NOR,-0.059
 ratio_ess_25_34,FIN,-0.113
 ratio_ess_25_34,KOR,
+ratio_ess_25_34,PHL,
 ratio_ess_25_34,IRL,-0.239
 ratio_ess_25_34,EST,-0.092
 ratio_ess_25_34,USA,
@@ -2994,6 +3040,7 @@ abort_first_20_24,MEX,
 abort_first_20_24,NOR,
 abort_first_20_24,FIN,14.2
 abort_first_20_24,KOR,
+abort_first_20_24,PHL,
 abort_first_20_24,IRL,
 abort_first_20_24,EST,9.4
 abort_first_20_24,USA,
@@ -3059,6 +3106,7 @@ abort_first_25_29,MEX,
 abort_first_25_29,NOR,
 abort_first_25_29,FIN,4.7
 abort_first_25_29,KOR,
+abort_first_25_29,PHL,
 abort_first_25_29,IRL,
 abort_first_25_29,EST,2.2
 abort_first_25_29,USA,
@@ -3124,6 +3172,7 @@ abort_first_30_34,MEX,
 abort_first_30_34,NOR,
 abort_first_30_34,FIN,1.5
 abort_first_30_34,KOR,
+abort_first_30_34,PHL,
 abort_first_30_34,IRL,
 abort_first_30_34,EST,-1.9
 abort_first_30_34,USA,
@@ -3189,6 +3238,7 @@ abort_first_35,MEX,
 abort_first_35,NOR,
 abort_first_35,FIN,-1.3
 abort_first_35,KOR,
+abort_first_35,PHL,
 abort_first_35,IRL,
 abort_first_35,EST,-4.9
 abort_first_35,USA,
@@ -3254,6 +3304,7 @@ abort_later_20_24,MEX,
 abort_later_20_24,NOR,
 abort_later_20_24,FIN,3.3
 abort_later_20_24,KOR,
+abort_later_20_24,PHL,
 abort_later_20_24,IRL,
 abort_later_20_24,EST,-47.7
 abort_later_20_24,USA,
@@ -3319,6 +3370,7 @@ abort_later_25_29,MEX,
 abort_later_25_29,NOR,
 abort_later_25_29,FIN,4.7
 abort_later_25_29,KOR,
+abort_later_25_29,PHL,
 abort_later_25_29,IRL,
 abort_later_25_29,EST,-23.1
 abort_later_25_29,USA,
@@ -3384,6 +3436,7 @@ abort_later_30_34,MEX,
 abort_later_30_34,NOR,
 abort_later_30_34,FIN,4.9
 abort_later_30_34,KOR,
+abort_later_30_34,PHL,
 abort_later_30_34,IRL,
 abort_later_30_34,EST,-16.4
 abort_later_30_34,USA,
@@ -3449,6 +3502,7 @@ abort_later_35,MEX,
 abort_later_35,NOR,
 abort_later_35,FIN,1.3
 abort_later_35,KOR,
+abort_later_35,PHL,
 abort_later_35,IRL,
 abort_later_35,EST,-32.7
 abort_later_35,USA,
@@ -3514,6 +3568,7 @@ parents_20_24,MEX,
 parents_20_24,NOR,8.9
 parents_20_24,FIN,1.7
 parents_20_24,KOR,
+parents_20_24,PHL,
 parents_20_24,IRL,25.9
 parents_20_24,EST,-3.6
 parents_20_24,USA,
@@ -3579,6 +3634,7 @@ parents_25_29,MEX,
 parents_25_29,NOR,3.9
 parents_25_29,FIN,1.1
 parents_25_29,KOR,
+parents_25_29,PHL,
 parents_25_29,IRL,18.4
 parents_25_29,EST,-5.5
 parents_25_29,USA,
@@ -3644,6 +3700,7 @@ parents_25_34,MEX,
 parents_25_34,NOR,2.2
 parents_25_34,FIN,0.4
 parents_25_34,KOR,
+parents_25_34,PHL,
 parents_25_34,IRL,12.9
 parents_25_34,EST,-5.1
 parents_25_34,USA,
@@ -3709,6 +3766,7 @@ alone_18_24,MEX,
 alone_18_24,NOR,
 alone_18_24,FIN,5.297
 alone_18_24,KOR,
+alone_18_24,PHL,
 alone_18_24,IRL,
 alone_18_24,EST,15.005
 alone_18_24,USA,
@@ -3774,6 +3832,7 @@ alone_25_34,MEX,
 alone_25_34,NOR,
 alone_25_34,FIN,3.832
 alone_25_34,KOR,
+alone_25_34,PHL,
 alone_25_34,IRL,
 alone_25_34,EST,
 alone_25_34,USA,0.808
@@ -3839,6 +3898,7 @@ ideal_young,MEX,
 ideal_young,NOR,
 ideal_young,FIN,-0.37
 ideal_young,KOR,
+ideal_young,PHL,
 ideal_young,IRL,
 ideal_young,EST,-0.04
 ideal_young,USA,-0.14
@@ -3904,6 +3964,7 @@ ideal_30s,MEX,
 ideal_30s,NOR,
 ideal_30s,FIN,-0.37
 ideal_30s,KOR,
+ideal_30s,PHL,
 ideal_30s,IRL,
 ideal_30s,EST,-0.13
 ideal_30s,USA,0.03
@@ -3969,6 +4030,7 @@ intended_young,MEX,
 intended_young,NOR,
 intended_young,FIN,-0.77
 intended_young,KOR,
+intended_young,PHL,
 intended_young,IRL,
 intended_young,EST,-0.06
 intended_young,USA,
@@ -4034,6 +4096,7 @@ intended_30s,MEX,
 intended_30s,NOR,
 intended_30s,FIN,-0.59
 intended_30s,KOR,
+intended_30s,PHL,
 intended_30s,IRL,
 intended_30s,EST,-0.23
 intended_30s,USA,
@@ -4099,6 +4162,7 @@ leaving_home,MEX,
 leaving_home,NOR,
 leaving_home,FIN,0.1
 leaving_home,KOR,
+leaving_home,PHL,
 leaving_home,IRL,1.8
 leaving_home,EST,-1.3
 leaving_home,USA,
@@ -4164,6 +4228,7 @@ tertiary_women,MEX,
 tertiary_women,NOR,3.8
 tertiary_women,FIN,2.2
 tertiary_women,KOR,
+tertiary_women,PHL,
 tertiary_women,IRL,3.5
 tertiary_women,EST,5.5
 tertiary_women,USA,
@@ -4229,6 +4294,7 @@ youth_unemployment,MEX,-2.544
 youth_unemployment,NOR,0.585
 youth_unemployment,FIN,-4.16
 youth_unemployment,KOR,1.287
+youth_unemployment,PHL,-3.04
 youth_unemployment,IRL,-15.7
 youth_unemployment,EST,-21.315
 youth_unemployment,USA,-9.986
@@ -4294,6 +4360,7 @@ temp_contracts,MEX,
 temp_contracts,NOR,-1.7
 temp_contracts,FIN,-1.3
 temp_contracts,KOR,
+temp_contracts,PHL,
 temp_contracts,IRL,3.4
 temp_contracts,EST,0.0
 temp_contracts,USA,
@@ -4359,6 +4426,7 @@ neet_men,MEX,
 neet_men,NOR,-1.1
 neet_men,FIN,-0.9
 neet_men,KOR,
+neet_men,PHL,
 neet_men,IRL,-12.7
 neet_men,EST,-9.0
 neet_men,USA,
@@ -4424,6 +4492,7 @@ price_to_income,MEX,
 price_to_income,NOR,7.03
 price_to_income,FIN,-7.789
 price_to_income,KOR,-24.133
+price_to_income,PHL,
 price_to_income,IRL,2.515
 price_to_income,EST,4.204
 price_to_income,USA,7.627
@@ -4489,6 +4558,7 @@ overcrowded_25_29,MEX,
 overcrowded_25_29,NOR,0.8
 overcrowded_25_29,FIN,2.8
 overcrowded_25_29,KOR,
+overcrowded_25_29,PHL,
 overcrowded_25_29,IRL,3.6
 overcrowded_25_29,EST,-24.5
 overcrowded_25_29,USA,
@@ -4554,6 +4624,7 @@ overburden_25_29,MEX,
 overburden_25_29,NOR,2.2
 overburden_25_29,FIN,2.3
 overburden_25_29,KOR,
+overburden_25_29,PHL,
 overburden_25_29,IRL,4.3
 overburden_25_29,EST,-1.4
 overburden_25_29,USA,
@@ -4619,6 +4690,7 @@ childcare,MEX,
 childcare,NOR,17.3
 childcare,FIN,8.6
 childcare,KOR,
+childcare,PHL,
 childcare,IRL,12.5
 childcare,EST,11.2
 childcare,USA,
@@ -4684,6 +4756,7 @@ mobile_internet,MEX,
 mobile_internet,NOR,55.03
 mobile_internet,FIN,50.28
 mobile_internet,KOR,
+mobile_internet,PHL,
 mobile_internet,IRL,63.81
 mobile_internet,EST,77.08
 mobile_internet,USA,
