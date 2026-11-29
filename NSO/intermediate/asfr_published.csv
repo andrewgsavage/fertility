@@ -1,0 +1,372 @@
+iso,year,group,asfr,source
+CUB,2012,15-19,0.0536,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2012,20-24,0.1051,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2012,25-29,0.0942,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2012,30-34,0.0564,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2012,35-39,0.0232,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2012,40-44,0.0051,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2012,45-49,0.0003,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2013,15-19,0.0542,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2013,20-24,0.104,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2013,25-29,0.0952,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2013,30-34,0.06,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2013,35-39,0.0241,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2013,40-44,0.005,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2013,45-49,0.0002,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2014,15-19,0.0518,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2014,20-24,0.1006,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2014,25-29,0.0933,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2014,30-34,0.0601,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2014,35-39,0.0245,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2014,40-44,0.0049,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2014,45-49,0.0003,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2015,15-19,0.0525,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2015,20-24,0.104,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2015,25-29,0.0959,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2015,30-34,0.0613,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2015,35-39,0.0252,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2015,40-44,0.005,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2015,45-49,0.0004,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2016,15-19,0.05,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2016,20-24,0.0986,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2016,25-29,0.0896,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2016,30-34,0.0557,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2016,35-39,0.0258,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2016,40-44,0.005,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2016,45-49,0.0003,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2017,15-19,0.052,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2017,20-24,0.0958,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2017,25-29,0.0872,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2017,30-34,0.0566,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2017,35-39,0.0252,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2017,40-44,0.005,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2017,45-49,0.0003,"ONEI Anuario Demografico de Cuba 2021, table 2.4"
+CUB,2018,15-19,0.0546,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2018,20-24,0.0968,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2018,25-29,0.088,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2018,30-34,0.058,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2018,35-39,0.0267,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2018,40-44,0.0048,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2018,45-49,0.0003,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2019,15-19,0.0523,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2019,20-24,0.093,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2019,25-29,0.0814,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2019,30-34,0.0562,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2019,35-39,0.0256,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2019,40-44,0.0046,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2019,45-49,0.0005,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2020,15-19,0.0515,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2020,20-24,0.0887,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2020,25-29,0.0791,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2020,30-34,0.0537,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2020,35-39,0.0255,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2020,40-44,0.0046,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2020,45-49,0.0003,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2021,15-19,0.0497,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2021,20-24,0.0875,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2021,25-29,0.0763,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2021,30-34,0.0515,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2021,35-39,0.0246,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2021,40-44,0.0048,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2021,45-49,0.0003,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2022,15-19,0.0525,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2022,20-24,0.0895,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2022,25-29,0.0793,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2022,30-34,0.0513,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2022,35-39,0.025,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2022,40-44,0.0055,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2022,45-49,0.0004,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2023,15-19,0.0541,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2023,20-24,0.093,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2023,25-29,0.079,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2023,30-34,0.0512,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2023,35-39,0.0251,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2023,40-44,0.0057,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2023,45-49,0.0005,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2024,15-19,0.0471,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2024,20-24,0.0783,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2024,25-29,0.0662,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2024,30-34,0.0407,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2024,35-39,0.0205,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2024,40-44,0.0049,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2024,45-49,0.0002,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2025,15-19,0.0446,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2025,20-24,0.0802,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2025,25-29,0.0656,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2025,30-34,0.041,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2025,35-39,0.0205,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2025,40-44,0.0052,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+CUB,2025,45-49,0.0002,"MINSAP Anuario Estadistico de Salud 2025, cuadro 9 (from ONEI)"
+DZA,2002,15-19,0.0075,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2002,20-24,0.0645,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2002,25-29,0.1233,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2002,30-34,0.1372,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2002,35-39,0.1127,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2002,40-44,0.0451,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2002,45-49,0.0062,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2003,15-19,0.0077,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2003,20-24,0.0643,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2003,25-29,0.1241,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2003,30-34,0.1411,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2003,35-39,0.1133,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2003,40-44,0.0496,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2003,45-49,0.0064,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2005,15-19,0.0077,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2005,20-24,0.0631,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2005,25-29,0.1252,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2005,30-34,0.1421,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2005,35-39,0.1128,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2005,40-44,0.048,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2005,45-49,0.0048,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2008,15-19,0.0088,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2008,20-24,0.0761,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2008,25-29,0.1421,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2008,30-34,0.1526,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2008,35-39,0.1217,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2008,40-44,0.0521,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2008,45-49,0.0082,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2009,15-19,0.0096,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2009,20-24,0.0779,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2009,25-29,0.1443,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2009,30-34,0.1543,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2009,35-39,0.1221,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2009,40-44,0.0532,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2009,45-49,0.0083,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2010,15-19,0.0091,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2010,20-24,0.0815,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2010,25-29,0.1334,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2010,30-34,0.1663,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2010,35-39,0.1308,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2010,40-44,0.0604,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2010,45-49,0.006,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2011,15-19,0.0095,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2011,20-24,0.0732,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2011,25-29,0.1422,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2011,30-34,0.1562,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2011,35-39,0.1317,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2011,40-44,0.0634,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2011,45-49,0.0074,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2012,15-19,0.0091,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2012,20-24,0.0874,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2012,25-29,0.1453,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2012,30-34,0.1683,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2012,35-39,0.1436,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2012,40-44,0.0491,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2012,45-49,0.006,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2013,15-19,0.0098,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2013,20-24,0.0825,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2013,25-29,0.1563,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2013,30-34,0.1518,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2013,35-39,0.1184,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2013,40-44,0.0621,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2013,45-49,0.0063,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2014,15-19,0.0092,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2014,20-24,0.0838,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2014,25-29,0.151,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2014,30-34,0.1655,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2014,35-39,0.1432,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2014,40-44,0.0514,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2014,45-49,0.0057,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2015,15-19,0.0097,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2015,20-24,0.087,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2015,25-29,0.1568,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2015,30-34,0.1674,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2015,35-39,0.1263,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2015,40-44,0.062,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2015,45-49,0.0089,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2016,15-19,0.0103,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2016,20-24,0.0912,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2016,25-29,0.1622,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2016,30-34,0.168,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2016,35-39,0.1237,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2016,40-44,0.0621,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2016,45-49,0.0088,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2017,15-19,0.0098,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2017,20-24,0.088,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2017,25-29,0.1586,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2017,30-34,0.1694,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2017,35-39,0.1278,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2017,40-44,0.0627,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2017,45-49,0.009,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2018,15-19,0.0091,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2018,20-24,0.0844,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2018,25-29,0.1504,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2018,30-34,0.1609,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2018,35-39,0.1352,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2018,40-44,0.0485,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2018,45-49,0.0054,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2019,15-19,0.0111,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2019,20-24,0.0896,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2019,25-29,0.1605,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2019,30-34,0.1566,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2019,35-39,0.1266,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2019,40-44,0.0469,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+DZA,2019,45-49,0.0059,ONS Demographie algerienne 2019 No890bis Tableau 2 (revised 2010-2019)
+TUN,2000,15-19,0.0068,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2000,20-24,0.0653,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2000,25-29,0.1234,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2000,30-34,0.123,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2000,35-39,0.0726,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2000,40-44,0.0223,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2000,45-49,0.0029,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2001,15-19,0.0068,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2001,20-24,0.0624,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2001,25-29,0.1196,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2001,30-34,0.1219,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2001,35-39,0.0752,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2001,40-44,0.0211,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2001,45-49,0.0028,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2002,15-19,0.006,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2002,20-24,0.0586,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2002,25-29,0.1177,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2002,30-34,0.1181,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2002,35-39,0.074,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2002,40-44,0.0221,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2002,45-49,0.0025,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2003,15-19,0.0059,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2003,20-24,0.0554,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2003,25-29,0.1204,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2003,30-34,0.1263,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2003,35-39,0.0789,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2003,40-44,0.0225,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2003,45-49,0.0025,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2004,15-19,0.006,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2004,20-24,0.0546,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2004,25-29,0.118,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2004,30-34,0.125,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2004,35-39,0.0755,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2004,40-44,0.0231,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2004,45-49,0.0019,"INS Rapport annuel situation demographique 2005, tableau 17"
+TUN,2005,15-19,0.0058,INS Annuaire statistique 2005 (also Rapport 2005 tableau 16)
+TUN,2005,20-24,0.0528,INS Annuaire statistique 2005 (also Rapport 2005 tableau 16)
+TUN,2005,25-29,0.1183,INS Annuaire statistique 2005 (also Rapport 2005 tableau 16)
+TUN,2005,30-34,0.1271,INS Annuaire statistique 2005 (also Rapport 2005 tableau 16)
+TUN,2005,35-39,0.0796,INS Annuaire statistique 2005 (also Rapport 2005 tableau 16)
+TUN,2005,40-44,0.0224,INS Annuaire statistique 2005 (also Rapport 2005 tableau 16)
+TUN,2005,45-49,0.0018,INS Annuaire statistique 2005 (also Rapport 2005 tableau 16)
+TUN,2006,15-19,0.00569,INS Annuaire statistique 2006
+TUN,2006,20-24,0.05198,INS Annuaire statistique 2006
+TUN,2006,25-29,0.11729,INS Annuaire statistique 2006
+TUN,2006,30-34,0.12632,INS Annuaire statistique 2006
+TUN,2006,35-39,0.07981,INS Annuaire statistique 2006
+TUN,2006,40-44,0.02256,INS Annuaire statistique 2006
+TUN,2006,45-49,0.00192,INS Annuaire statistique 2006
+TUN,2007,15-19,0.00564,INS Annuaire statistique 2007
+TUN,2007,20-24,0.05126,INS Annuaire statistique 2007
+TUN,2007,25-29,0.11793,INS Annuaire statistique 2007
+TUN,2007,30-34,0.12689,INS Annuaire statistique 2007
+TUN,2007,35-39,0.08044,INS Annuaire statistique 2007
+TUN,2007,40-44,0.02295,INS Annuaire statistique 2007
+TUN,2007,45-49,0.00209,INS Annuaire statistique 2007
+TUN,2008,15-19,0.0056,INS Annuaire statistique 2008
+TUN,2008,20-24,0.0524,INS Annuaire statistique 2008
+TUN,2008,25-29,0.1187,INS Annuaire statistique 2008
+TUN,2008,30-34,0.1296,INS Annuaire statistique 2008
+TUN,2008,35-39,0.0817,INS Annuaire statistique 2008
+TUN,2008,40-44,0.0227,INS Annuaire statistique 2008
+TUN,2008,45-49,0.0022,INS Annuaire statistique 2008
+TUN,2009,15-19,0.0057,INS Annuaire statistique 2009
+TUN,2009,20-24,0.0526,INS Annuaire statistique 2009
+TUN,2009,25-29,0.1165,INS Annuaire statistique 2009
+TUN,2009,30-34,0.126,INS Annuaire statistique 2009
+TUN,2009,35-39,0.0834,INS Annuaire statistique 2009
+TUN,2009,40-44,0.0231,INS Annuaire statistique 2009
+TUN,2009,45-49,0.0018,INS Annuaire statistique 2009
+TUN,2010,15-19,0.0058,INS Annuaire statistique 2010
+TUN,2010,20-24,0.0551,INS Annuaire statistique 2010
+TUN,2010,25-29,0.1222,INS Annuaire statistique 2010
+TUN,2010,30-34,0.1315,INS Annuaire statistique 2010
+TUN,2010,35-39,0.0866,INS Annuaire statistique 2010
+TUN,2010,40-44,0.0233,INS Annuaire statistique 2010
+TUN,2010,45-49,0.0023,INS Annuaire statistique 2010
+TUN,2011,15-19,0.0069,INS Annuaire statistique 2011 (read from page image)
+TUN,2011,20-24,0.0561,INS Annuaire statistique 2011 (read from page image)
+TUN,2011,25-29,0.1237,INS Annuaire statistique 2011 (read from page image)
+TUN,2011,30-34,0.1315,INS Annuaire statistique 2011 (read from page image)
+TUN,2011,35-39,0.0867,INS Annuaire statistique 2011 (read from page image)
+TUN,2011,40-44,0.0238,INS Annuaire statistique 2011 (read from page image)
+TUN,2011,45-49,0.0021,INS Annuaire statistique 2011 (read from page image)
+TUN,2012,15-19,0.0073,INS Annuaire statistique 2012
+TUN,2012,20-24,0.0568,INS Annuaire statistique 2012
+TUN,2012,25-29,0.1269,INS Annuaire statistique 2012
+TUN,2012,30-34,0.1346,INS Annuaire statistique 2012
+TUN,2012,35-39,0.0875,INS Annuaire statistique 2012
+TUN,2012,40-44,0.0254,INS Annuaire statistique 2012
+TUN,2012,45-49,0.0021,INS Annuaire statistique 2012
+TUN,2014,15-19,0.0087,INS Annuaire statistique 2014
+TUN,2014,20-24,0.0641,INS Annuaire statistique 2014
+TUN,2014,25-29,0.1483,INS Annuaire statistique 2014
+TUN,2014,30-34,0.137,INS Annuaire statistique 2014
+TUN,2014,35-39,0.0951,INS Annuaire statistique 2014
+TUN,2014,40-44,0.0271,INS Annuaire statistique 2014
+TUN,2014,45-49,0.0023,INS Annuaire statistique 2014
+TUN,2015,15-19,0.0085,INS Annuaire statistique 2015
+TUN,2015,20-24,0.0623,INS Annuaire statistique 2015
+TUN,2015,25-29,0.1441,INS Annuaire statistique 2015
+TUN,2015,30-34,0.1331,INS Annuaire statistique 2015
+TUN,2015,35-39,0.0924,INS Annuaire statistique 2015
+TUN,2015,40-44,0.0263,INS Annuaire statistique 2015
+TUN,2015,45-49,0.0023,INS Annuaire statistique 2015
+TUN,2016,15-19,0.008,INS Annuaire statistique 2016
+TUN,2016,20-24,0.0667,INS Annuaire statistique 2016
+TUN,2016,25-29,0.1374,INS Annuaire statistique 2016
+TUN,2016,30-34,0.1369,INS Annuaire statistique 2016
+TUN,2016,35-39,0.0874,INS Annuaire statistique 2016
+TUN,2016,40-44,0.0276,INS Annuaire statistique 2016
+TUN,2016,45-49,0.0018,INS Annuaire statistique 2016
+TUN,2017,15-19,0.0075,INS Annuaire statistique 2017
+TUN,2017,20-24,0.0648,INS Annuaire statistique 2017
+TUN,2017,25-29,0.1317,INS Annuaire statistique 2017
+TUN,2017,30-34,0.1311,INS Annuaire statistique 2017
+TUN,2017,35-39,0.0797,INS Annuaire statistique 2017
+TUN,2017,40-44,0.0253,INS Annuaire statistique 2017
+TUN,2017,45-49,0.0026,INS Annuaire statistique 2017
+TUN,2018,15-19,0.0067,INS Annuaire statistique 2018
+TUN,2018,20-24,0.0607,INS Annuaire statistique 2018
+TUN,2018,25-29,0.1277,INS Annuaire statistique 2018
+TUN,2018,30-34,0.1343,INS Annuaire statistique 2018
+TUN,2018,35-39,0.0767,INS Annuaire statistique 2018
+TUN,2018,40-44,0.0251,INS Annuaire statistique 2018
+TUN,2018,45-49,0.0024,INS Annuaire statistique 2018
+TUN,2019,15-19,0.0062,INS Annuaire statistique 2019
+TUN,2019,20-24,0.0582,INS Annuaire statistique 2019
+TUN,2019,25-29,0.1252,INS Annuaire statistique 2019
+TUN,2019,30-34,0.13,INS Annuaire statistique 2019
+TUN,2019,35-39,0.0757,INS Annuaire statistique 2019
+TUN,2019,40-44,0.0245,INS Annuaire statistique 2019
+TUN,2019,45-49,0.0028,INS Annuaire statistique 2019
+TUN,2020,15-19,0.0051,INS Annuaire statistique 2020
+TUN,2020,20-24,0.0499,INS Annuaire statistique 2020
+TUN,2020,25-29,0.118,INS Annuaire statistique 2020
+TUN,2020,30-34,0.1222,INS Annuaire statistique 2020
+TUN,2020,35-39,0.0751,INS Annuaire statistique 2020
+TUN,2020,40-44,0.0217,INS Annuaire statistique 2020
+TUN,2020,45-49,0.0021,INS Annuaire statistique 2020
+TUN,2021,15-19,0.0042,INS Annuaire statistique 2021
+TUN,2021,20-24,0.0416,INS Annuaire statistique 2021
+TUN,2021,25-29,0.1075,INS Annuaire statistique 2021
+TUN,2021,30-34,0.1177,INS Annuaire statistique 2021
+TUN,2021,35-39,0.073,INS Annuaire statistique 2021
+TUN,2021,40-44,0.0216,INS Annuaire statistique 2021
+TUN,2021,45-49,0.0015,INS Annuaire statistique 2021
+TUN,2022,15-19,0.0036,INS Annuaire statistique 2022
+TUN,2022,20-24,0.037,INS Annuaire statistique 2022
+TUN,2022,25-29,0.1019,INS Annuaire statistique 2022
+TUN,2022,30-34,0.1087,INS Annuaire statistique 2022
+TUN,2022,35-39,0.0679,INS Annuaire statistique 2022
+TUN,2022,40-44,0.0199,INS Annuaire statistique 2022
+TUN,2022,45-49,0.0017,INS Annuaire statistique 2022
+TUN,2023,15-19,0.0036,INS Annuaire statistique 2023
+TUN,2023,20-24,0.0353,INS Annuaire statistique 2023
+TUN,2023,25-29,0.0934,INS Annuaire statistique 2023
+TUN,2023,30-34,0.1021,INS Annuaire statistique 2023
+TUN,2023,35-39,0.0619,INS Annuaire statistique 2023
+TUN,2023,40-44,0.0181,INS Annuaire statistique 2023
+TUN,2023,45-49,0.0015,INS Annuaire statistique 2023
+TUN,2024,15-19,0.003112,UN DYB 2025 table 10 rate column (unknown age prorated)
+TUN,2024,20-24,0.030725,UN DYB 2025 table 10 rate column (unknown age prorated)
+TUN,2024,25-29,0.09377,UN DYB 2025 table 10 rate column (unknown age prorated)
+TUN,2024,30-34,0.102355,UN DYB 2025 table 10 rate column (unknown age prorated)
+TUN,2024,35-39,0.060399,UN DYB 2025 table 10 rate column (unknown age prorated)
+TUN,2024,40-44,0.01712,UN DYB 2025 table 10 rate column (unknown age prorated)
+TUN,2024,45-49,0.001318,UN DYB 2025 table 10 rate column (unknown age prorated)

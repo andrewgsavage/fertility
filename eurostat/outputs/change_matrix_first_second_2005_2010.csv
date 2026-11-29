@@ -1,4 +1,5 @@
 age,row,country,change_pct
+20–24,First-birth rate,MEX,-5.85
 20–24,First-birth rate,NOR,2.22
 20–24,First-birth rate,FIN,-1.45
 20–24,First-birth rate,KOR,-11.17
@@ -27,6 +28,7 @@ age,row,country,change_pct
 20–24,First-birth rate,SVK,-15.14
 20–24,First-birth rate,HUN,-21.96
 20–24,First-birth rate,CZE,-6.84
+25–29,First-birth rate,MEX,
 25–29,First-birth rate,NOR,1.68
 25–29,First-birth rate,FIN,-0.27
 25–29,First-birth rate,KOR,-22.06
@@ -55,6 +57,7 @@ age,row,country,change_pct
 25–29,First-birth rate,SVK,-2.75
 25–29,First-birth rate,HUN,-22.95
 25–29,First-birth rate,CZE,-8.53
+30–34,First-birth rate,MEX,
 30–34,First-birth rate,NOR,7.61
 30–34,First-birth rate,FIN,5.67
 30–34,First-birth rate,KOR,1.9
@@ -83,6 +86,7 @@ age,row,country,change_pct
 30–34,First-birth rate,SVK,36.26
 30–34,First-birth rate,HUN,-6.57
 30–34,First-birth rate,CZE,10.51
+35–39,First-birth rate,MEX,
 35–39,First-birth rate,NOR,23.52
 35–39,First-birth rate,FIN,17.12
 35–39,First-birth rate,KOR,12.02
@@ -111,6 +115,7 @@ age,row,country,change_pct
 35–39,First-birth rate,SVK,73.7
 35–39,First-birth rate,HUN,3.9
 35–39,First-birth rate,CZE,49.75
+20–24,Second-birth rate,MEX,-8.23
 20–24,Second-birth rate,NOR,0.77
 20–24,Second-birth rate,FIN,2.64
 20–24,Second-birth rate,KOR,5.66
@@ -139,6 +144,7 @@ age,row,country,change_pct
 20–24,Second-birth rate,SVK,-2.99
 20–24,Second-birth rate,HUN,-8.97
 20–24,Second-birth rate,CZE,8.49
+25–29,Second-birth rate,MEX,
 25–29,Second-birth rate,NOR,-2.46
 25–29,Second-birth rate,FIN,2.07
 25–29,Second-birth rate,KOR,7.55
@@ -167,6 +173,7 @@ age,row,country,change_pct
 25–29,Second-birth rate,SVK,-1.34
 25–29,Second-birth rate,HUN,-8.04
 25–29,Second-birth rate,CZE,8.48
+30–34,Second-birth rate,MEX,
 30–34,Second-birth rate,NOR,3.44
 30–34,Second-birth rate,FIN,4.6
 30–34,Second-birth rate,KOR,22.27
@@ -195,6 +202,7 @@ age,row,country,change_pct
 30–34,Second-birth rate,SVK,23.91
 30–34,Second-birth rate,HUN,7.55
 30–34,Second-birth rate,CZE,38.85
+35–39,Second-birth rate,MEX,
 35–39,Second-birth rate,NOR,18.68
 35–39,Second-birth rate,FIN,15.18
 35–39,Second-birth rate,KOR,35.71
@@ -223,6 +231,7 @@ age,row,country,change_pct
 35–39,Second-birth rate,SVK,68.39
 35–39,Second-birth rate,HUN,38.31
 35–39,Second-birth rate,CZE,82.56
+20–24,First pregnancies aborted,MEX,
 20–24,First pregnancies aborted,NOR,
 20–24,First pregnancies aborted,FIN,
 20–24,First pregnancies aborted,KOR,
@@ -251,6 +260,7 @@ age,row,country,change_pct
 20–24,First pregnancies aborted,SVK,
 20–24,First pregnancies aborted,HUN,
 20–24,First pregnancies aborted,CZE,
+25–29,First pregnancies aborted,MEX,
 25–29,First pregnancies aborted,NOR,
 25–29,First pregnancies aborted,FIN,
 25–29,First pregnancies aborted,KOR,
@@ -279,6 +289,7 @@ age,row,country,change_pct
 25–29,First pregnancies aborted,SVK,
 25–29,First pregnancies aborted,HUN,
 25–29,First pregnancies aborted,CZE,
+30–34,First pregnancies aborted,MEX,
 30–34,First pregnancies aborted,NOR,
 30–34,First pregnancies aborted,FIN,
 30–34,First pregnancies aborted,KOR,
@@ -307,6 +318,7 @@ age,row,country,change_pct
 30–34,First pregnancies aborted,SVK,
 30–34,First pregnancies aborted,HUN,
 30–34,First pregnancies aborted,CZE,
+35+,First pregnancies aborted,MEX,
 35+,First pregnancies aborted,NOR,
 35+,First pregnancies aborted,FIN,
 35+,First pregnancies aborted,KOR,
@@ -335,6 +347,7 @@ age,row,country,change_pct
 35+,First pregnancies aborted,SVK,
 35+,First pregnancies aborted,HUN,
 35+,First pregnancies aborted,CZE,
+20–24,Later pregnancies aborted,MEX,
 20–24,Later pregnancies aborted,NOR,
 20–24,Later pregnancies aborted,FIN,
 20–24,Later pregnancies aborted,KOR,
@@ -363,6 +376,7 @@ age,row,country,change_pct
 20–24,Later pregnancies aborted,SVK,
 20–24,Later pregnancies aborted,HUN,
 20–24,Later pregnancies aborted,CZE,
+25–29,Later pregnancies aborted,MEX,
 25–29,Later pregnancies aborted,NOR,
 25–29,Later pregnancies aborted,FIN,
 25–29,Later pregnancies aborted,KOR,
@@ -391,6 +405,7 @@ age,row,country,change_pct
 25–29,Later pregnancies aborted,SVK,
 25–29,Later pregnancies aborted,HUN,
 25–29,Later pregnancies aborted,CZE,
+30–34,Later pregnancies aborted,MEX,
 30–34,Later pregnancies aborted,NOR,
 30–34,Later pregnancies aborted,FIN,
 30–34,Later pregnancies aborted,KOR,
@@ -419,6 +434,7 @@ age,row,country,change_pct
 30–34,Later pregnancies aborted,SVK,
 30–34,Later pregnancies aborted,HUN,
 30–34,Later pregnancies aborted,CZE,
+35+,Later pregnancies aborted,MEX,
 35+,Later pregnancies aborted,NOR,
 35+,Later pregnancies aborted,FIN,
 35+,Later pregnancies aborted,KOR,
