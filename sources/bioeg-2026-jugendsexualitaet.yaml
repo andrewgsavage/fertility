@@ -1,0 +1,18 @@
+id: bioeg-2026-jugendsexualitaet
+type: report
+title: "Jugendsexualität 10. Welle, Short Report"
+authors: ["BIÖG"]
+year: 2026
+publisher: "BIÖG"
+url: https://www.sexualaufklaerung.de/fileadmin/user_upload/08_Publikation_pdfs/Jugendsexualit%C3%A4t/2026_ShortReport_JuSe10_sexu-erfahrungen_1-0.pdf
+countries:
+- DEUTNP
+period:
+- 2019
+- 2025
+scripts:
+- SURVEYS/scripts/sexual_inactivity.py
+measurables:
+- sexual-inactivity
+notes: "Ever had heterosexual sex by single age 14-25, p. 8."
+accessed: 2026-11-29

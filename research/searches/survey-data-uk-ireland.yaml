@@ -1,0 +1,173 @@
+id: survey-data-uk-ireland
+question: >-
+  Figures by age, sex and survey year for the UK and Ireland: never had sex, no sex in the past year
+  or month, frequency of sex, partners in the past year, age at first sex, and single / living apart
+  together / cohabiting / married; trends across waves at ages 16-49.
+status: partial
+answer: >-
+  Natsal-4 (2022-24) first results came out in The Lancet on 24 November 2026. Natsal-4 by sex and
+  16-24/25-34/35-44/45-59 was read from the Open University's Sex Stats for Britain tool; never had
+  sex at 16-24 for all four waves from the Natsal infographics; Natsal-1 to 3 no sex in the past 4
+  weeks, Natsal-1 to 3 ever vaginal intercourse at 16-18/19-21/22-24, and Natsal-3 and Natsal-COVID-2
+  by age from open-access papers; HSE 2010, ISSHR 2004-05, ICCP-2003 and Growing Up in Ireland from
+  their reports. Extracts are research/data/survey_natsal*, survey_hse2010_*, survey_isshr_*,
+  survey_iccp2003_*, survey_gui98_* and survey_ukhls_*. No microdata kept: the open Natsal-3
+  teaching subsample (SN 8786) was tried and removed at the user's request.
+factors: [partnership-formation]
+measurables: [sexual-inactivity, share-in-couple]
+countries: [GBR, IRL]
+attempts:
+  - date: 2026-11-29
+    tried: Natsal website, Natsal-4 pages (press release, infographics, data collection overview, technical report)
+    url: https://www.natsal.ac.uk/researchers/natsal-4/
+    outcome: found
+    why: >-
+      Files in SURVEYS/data/natsal-4. Never had sex at 16-24 and median occasions in 4 weeks at 16-44 for
+      all four waves. The behaviour trend paper uses the probability samples only (n=6,719; 16-17s only in
+      the address-based sample), not the ~19,000 total, which includes a 12,268 non-probability panel.
+      The technical report was saved, not read.
+  - date: 2026-11-29
+    tried: Lancet behaviour paper, Prevalence and trends in sexual behaviour in Britain from 1990 to 2024 (10.1016/S0140-6736(26)01766-6), full text
+    url: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01766-6/fulltext
+    outcome: partial
+    why: >-
+      HTTP 403 to scripts; the user downloaded the PDF (SURVEYS/data/natsal-4/lancet). Tables 1 and 2 give
+      Natsal-4 by sex and age with CIs; figures 1-4 plot all four waves without value labels. The abstract's
+      36.2-43.1 interval for women 16-24 is 32.6-43.1 on p. 8. The four-wave values are in the appendix
+      (pp 14-15, 17-20), not downloaded. Tables 1 and 2 are in research/data/survey_natsal4_lancet_by_age.csv.
+    retry: Download the appendix from the same page in a browser.
+  - date: 2026-11-29
+    tried: Earlier Natsal trend papers, Johnson 1992 (10.1038/360410a0), Johnson 2001 (10.1016/S0140-6736(01)06883-0), Wellings 2001 (10.1016/S0140-6736(01)06885-4)
+    outcome: blocked
+    why: OpenAlex lists no open copy of any of the three. Titles confirmed on Crossref; texts not read.
+    retry: Library or journal access in a browser.
+  - date: 2026-11-29
+    tried: Sex Stats for Britain interactive tool (Natsal-4), filters gender x age group x relationship status
+    url: https://www.openlearn-natsal.co.uk/comparing-natsal-statistics/
+    outcome: found
+    why: >-
+      Weighted chart labels rounded to 1%, four age groups, cells under 30 people hidden. Read by using
+      the page filters. The page loads individual records in the browser; those were not downloaded,
+      because the tool suppresses small cells and the dataset is Secure Access. Relationship status
+      is a filter only, so it gives unweighted counts, not weighted shares. Medians were not read.
+  - date: 2026-11-29
+    tried: Natsal-4 microdata, UK Data Archive
+    url: https://www.natsal.ac.uk/researchers/access-the-data/
+    outcome: blocked
+    why: Not archived yet; due early 2027 under Secure Access.
+    retry: After early 2027, accredited-researcher application for UKDS SecureLab (not available outside the UK).
+  - date: 2026-11-29
+    tried: Natsal-1, 2, 3 and Natsal-COVID microdata (SN 9629, 9630, 9631, 9632)
+    url: https://www.natsal.ac.uk/researchers/access-the-data/
+    outcome: blocked
+    why: >-
+      The Natsal page lists all four as Secure Access. SN 8735 is a Natsal-3 teaching dataset at the UKDS;
+      its access terms and sexual behaviour variables were not checked.
+    retry: UKDS SecureLab application (not available outside the UK); SN 8735 through a UKDS account.
+  - date: 2026-11-29
+    tried: Natsal-3 Open Access Teaching Dataset (SN 8786)
+    url: https://datacatalogue.ukdataservice.ac.uk/studies/study/8786
+    outcome: partial
+    why: >-
+      CC BY 4.0, no registration; the TAB download button works in a browser (signed link, not scriptable).
+      25% random subsample (3,799), 6 age groups, relationship status including living apart (cohabiting
+      runs above the published Natsal-3 marital table, 32.8% against 26.1% for men 25-34); no
+      sexual behaviour variables (attitudes only).
+      Downloaded by browser, then removed with its extract at the user's request; don't fetch it again.
+  - date: 2026-11-29
+    tried: Wellings 2019 BMJ (PMC6503462), frequency of sex, Natsal-1 to 3
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/
+    outcome: found
+    why: XML from Europe PMC. 16-24, 25-34, 35-44. Denominators are in a supplement not downloaded.
+  - date: 2026-11-29
+    tried: Lewis 2017 (PMC5723633), practices at 16-24, Natsal-1 to 3
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/
+    outcome: found
+    why: Ever vaginal intercourse at 16-18, 19-21, 22-24; opposite-sex only.
+  - date: 2026-11-29
+    tried: Mercer 2013 Lancet (PMC3899021), Natsal-3 by age and Natsal-1 to 3 at 16-44
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/
+    outcome: partial
+    why: Natsal-3 by 10-year age; earlier waves at 16-44 only. Partner counts are opposite-sex only.
+  - date: 2026-11-29
+    tried: Natsal-COVID wave 2 (PMC10447381), wave 1 (PMC8687784) and longitudinal (PMC12291618) papers
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10447381/
+    outcome: partial
+    why: >-
+      Wave 2 Table 3 by age (18-24 to 45-59), sexually experienced only, web panel. No age-by-sex table
+      of these measures was seen in the other two.
+  - date: 2026-11-29
+    tried: Muschialli 2026, changes in bias between Natsal-3 and Natsal-4 (10.1136/sextrans-2026-056955)
+    url: https://eprints.gla.ac.uk/395184/
+    outcome: partial
+    why: >-
+      Abstract only (Europe PMC); the repository PDF returns HTTP 401. Says the largest change in bias is
+      more Gen-X respondents reporting never having had sex, which can't rise within a cohort.
+    retry: Open the journal page in a browser.
+  - date: 2026-11-29
+    tried: Health Survey for England 2010, chapter 6 (sexual health)
+    url: https://files.digital.nhs.uk/publicationimport/pub03xxx/pub03023/heal-surv-eng-2010-resp-heal-ch6-sex.pdf
+    outcome: found
+    why: Tables 6.1 and 6.2 by age; text layer is scrambled, so 6.1 was read from rendered pages. England, one year.
+  - date: 2026-11-29
+    tried: Understanding Society, living apart together by age (ONS ad hoc 12407; Coulter and Hu 2017 manuscript)
+    url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/marriagecohabitationandcivilpartnerships/adhocs/12407numberofadults16yearsandoverinanoncoresidentrelationshipandlivingaloneuk2018
+    outcome: partial
+    why: ONS gives 16+ only (9.81%, 2018). The manuscript on discovery-pp.ucl.ac.uk returns HTTP 403.
+    retry: UKDS account for the microdata; manuscript in a browser.
+  - date: 2026-11-29
+    tried: Millennium Cohort Study age 17 and Next Steps age 25/32, ever had sex and partners (web search, Europe PMC search)
+    outcome: nothing-found
+    why: No published prevalence found beyond age 14 in MCS. Microdata need a UKDS account (Next Steps 32 is Secure Access).
+    retry: UKDS account; CLS publications page by hand.
+  - date: 2026-11-29
+    tried: ISSHR 2004-05 main report (ESRI BKMNEXT084)
+    url: https://www.esri.ie/system/files/publications/BKMNEXT084_Main%20Report.pdf
+    outcome: found
+    why: Ever had sex, age at first sex, partners, frequency and relationship status by age, 18-64.
+  - date: 2026-11-29
+    tried: ICCP-2003 summary report (ESRI BKMNEXT066)
+    url: https://www.esri.ie/system/files/publications/BKMNEXT066_Summary%20Report_Irish%20Contraception.pdf
+    outcome: partial
+    why: Never had sex and age at first sex at 18-25/26-35/36-46, both sexes together, whole percentages.
+  - date: 2026-11-29
+    tried: ICCP-2010 and ICCP-2003 full reports (ucd.ie ISSDA), and the RCSI repository copy
+    url: https://www.ucd.ie/t4cms/ICCP-2010_REPORT.pdf
+    outcome: blocked
+    why: ucd.ie returns HTTP 403 to scripts; repository.rcsi.com returned an empty HTTP 202.
+    retry: Open either in a browser.
+  - date: 2026-11-29
+    tried: Healthy Ireland Survey 2015 and 2017 reports (ucd.ie ISSDA, gov.ie)
+    url: https://www.gov.ie/en/healthy-ireland/collections/healthy-ireland-survey-documents/
+    outcome: blocked
+    why: Both hosts return HTTP 403 to scripts. Not known whether partners or sexual activity are tabulated by age.
+    retry: Open in a browser.
+  - date: 2026-11-29
+    tried: Growing Up in Ireland 1998 cohort at 20 (Lives of 20-Year-Olds; ESRI RS201)
+    url: https://www.esri.ie/system/files/publications/RS201.pdf
+    outcome: found
+    why: Had sex by 17, by 20, not by 20, by sex; relationship status at 20. One cohort.
+  - date: 2026-11-29
+    tried: Burke 2013, ISSHR, ICCP-2010 and HBSC comparison (University of Galway)
+    url: https://www.universityofgalway.ie/media/healthpromotionresearchcentre/hbscdocs/nationalreports/2013---NR---Burke---Sexual-behaviour-and-contraceptive-use-ICCP,-ISSHR-&-HBSC.pdf
+    outcome: partial
+    why: Saved, not extracted. ICCP-2010 ever had sex at 18-24 is 85.2% men, 91.4% women, from 616 people.
+  - date: 2026-11-29
+    tried: TILDA sexual activity report
+    url: https://tilda.tcd.ie/publications/reports/pdf/Report_SexualActivity.pdf
+    outcome: lacks-it
+    why: Over-50s only, per its title and repository record. Saved, not read.
+  - date: 2026-11-29
+    tried: HSE (Ireland) young people's sexual health survey 2025, ages 18-30, summary PDF
+    url: https://www.sexualwellbeing.ie/for-professionals/research/research-summaries/hse-young-peoples-sexual-health-in-ireland-2025-survey.pdf
+    outcome: blocked
+    why: The URL returns an HTML page instead of the PDF to scripts. Web search describes STI testing and contraception items.
+    retry: Open in a browser.
+  - date: 2026-11-29
+    tried: Northern Ireland sexual behaviour by age (one web search, Young Life and Times and others)
+    outcome: nothing-found
+    why: Only HBSC Scotland and Ireland results came up. Natsal covers Britain, not Northern Ireland.
+    retry: ARK (ark.ac.uk) Young Life and Times tables directly.
+next: >-
+  Download the Lancet appendix in a browser (values for Natsal-1 to 4 by age); medians in
+  the Sex Stats tool; CSO Ireland census marital and cohabiting status by age; HBSC Ireland and UK at 15.

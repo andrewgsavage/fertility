@@ -62,3 +62,8 @@ browser, and a registration the user can do in a minute.
 Papers that couldn't be downloaded are listed in `$PAPERS_DIR/_missing.md` by
 `pixi run sources-fetch`. Don't copy them here. Log a paper here only when the search for it, or
 for what it would have shown, was the work.
+
+## Lists of places to search
+
+- [`research/sex-and-partnership-surveys.md`](../sex-and-partnership-surveys.md): surveys of sexual
+  activity and partnership by age, by country, with waves, ages and access.

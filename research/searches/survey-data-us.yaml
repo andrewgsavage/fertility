@@ -1,0 +1,132 @@
+id: survey-data-us
+question: >-
+  United States survey figures by age (narrowest band), sex and year for never had sex, no sex in the
+  past year or month, frequency of sex, partners in the past year, age at first sex, and single,
+  living apart, cohabiting or married, ages 16-49.
+status: partial
+answer: >-
+  NSFG 1982-2023, GSS 1988-2024, YRBSS 1991-2025 and NHANES 1999-2016 computed from public microdata,
+  and NSSHB 2009 and 2018 from a paper, in research/data/survey_{nsfg,gss,yrbss,nhanes,nsshb}_*.csv.
+  NSFG 2022-23 sits in a new mode (74% web) and its never-had-sex shares fail a cohort check.
+factors: [partnership-formation]
+measurables: [sexual-inactivity, share-in-couple, marriage]
+countries: [USA]
+pages: [research/sex-and-partnership-surveys.md]
+sources: [gss]
+attempts:
+  - date: 2026-11-29
+    tried: NSFG public-use files 2002, 2006-10, 2011-13, 2013-15, 2015-17, 2017-19 (fixed width, Stata dictionaries)
+    url: https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/
+    outcome: found
+    why: >-
+      Git Bash curl fails on ftp.cdc.gov; Windows curl.exe works. Recodes AGER, RMARITAL, HADSEX, PARTS1YR, VRY1STAG and times had sex in the
+      past 4 weeks (PST4WKSX women, SEXFREQ men) are in every file, so NSFG does have frequency. Ages
+      15-44 before Sept 2015, then 15-49. Vaginal intercourse with the opposite sex only.
+  - date: 2026-11-29
+    tried: NSFG public-use files 1982, 1988, 1995 (women only, SAS setup files)
+    url: https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/
+    outcome: found
+    why: >-
+      Never had sex and union status extracted. 1982 and 1988 count sex since first period. 1973 and
+      1976 files are at the same place and were not read.
+  - date: 2026-11-29
+    tried: NSFG 2022-2023 public-use files, codebooks, User's Guide and Topic-Specific Notes
+    url: https://www.cdc.gov/nchs/nsfg/documentation/2022-2023.html
+    outcome: found
+    why: >-
+      Comparability with earlier waves is doubtful. 74% of interviews by web, weighted response 26.8%, no mode experiment,
+      and NCHS says some women entered "never had sex" at the date question by mistake. 42 married or
+      cohabiting women are coded never had sex (0-1 per wave before), but no such men. Never-had-sex shares rise within
+      cohorts, e.g. women 35-39 in 2017-19 0.6%, women 39-43 in 2022-23 5.3%, so part of the rise is not real.
+  - date: 2026-11-29
+    tried: NSFG Key Statistics pages (letters c, m, n, p, s, t)
+    url: https://www.cdc.gov/nchs/nsfg/key-statistics/index.html
+    outcome: partial
+    why: Only 2015-17 and 2017-19, mostly all ages 15-49; no 2022-23 tables. Used to check the computed figures.
+    retry: A new Key Statistics release with 2022-23 data.
+  - date: 2026-11-29
+    tried: NCHS reports using NSFG 2022-23 (Data Briefs 539, 542, 560, Health E-Stats 108, 121)
+    url: https://www.cdc.gov/nchs/nsfg/products/2022-2023.html
+    outcome: lacks-it
+    why: >-
+      None is on sexual activity or unions. Data Brief 539 gives women never having had intercourse (as a
+      reason for not using contraception), used as a check.
+  - date: 2026-11-29
+    tried: NCHS Series 23 no. 31 (teens, 1988-2010)
+    url: https://www.cdc.gov/nchs/data/series/sr_23/sr23_031.pdf
+    outcome: found
+    why: Never-married 15-19, by 15-17 and 18-19; used to check 1988-2010.
+  - date: 2026-11-29
+    tried: GSS cumulative file 1972-2024 (already downloaded), sexfreq, partners, marital, marcohab, posslq, posslqy
+    url: https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip
+    outcome: partial
+    why: >-
+      Single years have 30-80 people per 5-year band and sex, so pooled windows are given too. In 2012 the 405
+      people with partners=0 were not asked sexfreq (coded inapplicable), so sexfreq=0 alone gives 2-3% for that
+      year. 1990 sexfreq is a half sample. 2021 was mostly web, 2022 and 2024 mixed mode. partners was
+      coarsened and up to 10% perturbed in 2024. posslqy (living apart) is a half sample from 2012.
+  - date: 2026-11-29
+    tried: Ueda et al. 2020, JAMA Network Open 3(6) e203833 (Europe PMC full text)
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7293001/fullTextXML
+    outcome: found
+    why: Published GSS sexual inactivity 2000-2018 by age and sex, used to check the GSS figures.
+  - date: 2026-11-29
+    tried: YRBSS combined national high-school file 1991-2025
+    url: https://www.cdc.gov/yrbs/files/sadc_2025/sadc_2025_national.dat
+    outcome: found
+    why: Grades 9-12 only, ages 14 to 18+. Covers only those in school. 2025 is in the file; the 2025 trends report was not found.
+  - date: 2026-11-29
+    tried: YRBS Data Summary and Trends Report 2013-2023
+    url: https://www.cdc.gov/yrbs/dstr/pdf/YRBS-2023-Data-Summary-Trend-Report.pdf
+    outcome: found
+    why: Used to check the computed YRBSS figures.
+  - date: 2026-11-29
+    tried: NHANES sexual behaviour files SXQ 1999-2000 to 2015-16, with DEMO
+    url: https://wwwn.cdc.gov/nchs/nhanes/search/datapage.aspx?Component=Questionnaire
+    outcome: partial
+    why: >-
+      Public ages 20-59 (18-69 from 2009). Question changes in 2005 from sexual intercourse to vaginal, anal or
+      oral sex. 9-16% of those aged 20-49 have no answer on ever had sex. No public file after 2015-16.
+  - date: 2026-11-29
+    tried: NHANES sexual behaviour 2017-18, 2017-March 2020 and 2021-23, and youth files for all cycles (SXQ_J_R, P_SXQ_R, SXQ_L_R, SXQY files)
+    url: https://wwwn.cdc.gov/nchs/nhanes/search/datapage.aspx?Component=LimitedAccess
+    outcome: blocked
+    why: Limited-access files, Research Data Center only.
+    retry: Proposal to the NCHS Research Data Center (fee).
+  - date: 2026-11-29
+    tried: NCHS Advance Data 384 (NHANES 1999-2002)
+    url: https://www.cdc.gov/nchs/data/ad/ad384.pdf
+    outcome: found
+    why: Used to check the NHANES figures.
+  - date: 2026-11-29
+    tried: Herbenick et al. 2022, Archives of Sexual Behavior 51 (NSSHB 2009 and 2018, Europe PMC full text)
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8604196/fullTextXML
+    outcome: partial
+    why: Year comparison only for 14-17 and 18-49, both sexes; narrower ages are pooled over both years. Intercourse only.
+  - date: 2026-11-29
+    tried: NSSHB site key findings and publications pages
+    url: https://nationalsexstudy.indiana.edu/publications/index.html
+    outcome: partial
+    why: Lists waves 2009, 2012, 2013, 2014, 2015, 2016, 2018 and publications from a 2022 wave; no tables or data download.
+    retry: Request microdata from the Indiana University team.
+  - date: 2026-11-29
+    tried: NSSHB 2009 main tables by age, Herbenick et al. 2010, Journal of Sexual Medicine 7 (suppl. 5)
+    url: https://academic.oup.com/jsm/article/7/Supplement_5/277/6956076
+    outcome: blocked
+    why: HTTP 403 to scripts; the address is from memory and was not confirmed to be this paper.
+    retry: Open in a browser with a subscription or library login.
+  - date: 2026-11-29
+    tried: ICPSR pages for NHSLS 1992 (study 6647) and NSHAP (study 20541)
+    url: https://www.icpsr.umich.edu/web/ICPSR/studies/6647
+    outcome: blocked
+    why: HTTP 403 to scripts; data need an ICPSR account and terms.
+    retry: Browser sign-in to ICPSR by the user.
+next: >-
+  Not tried: Add Health, NLSY97 (NLS Investigator), HCMST beyond the copy in the repo, CPS and ACS union status by
+  single year of age, NSFG 1973 and 1976, NSFG standard errors (strata and PSU variables are in the files).
+  Recode of NSFG 2022-23 women with VRY1STSX=9996.
+notes: >-
+  Raw files are in SURVEYS/data/{nsfg,yrbss,nhanes,nsshb,gss-papers} in the main checkout. Scripts are SURVEYS/scripts/*_measures.py,
+  nsfg_early_women.py and nsshb_extract.py. The published chart from GSS/scripts/young_adults_no_sex_us.py uses sexfreq==0 alone,
+  so its 2009-2012 point is too low (men 18-29 7.4%, 16.2% when the skipped 2012 cases are counted; women 7.2%, 12.7%).
+  Broader question: sex-and-partnership-surveys.

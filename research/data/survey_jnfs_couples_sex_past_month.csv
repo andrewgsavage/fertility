@@ -1,0 +1,7 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+JNFS,JPN,2021,female,20,24,no_sex_past_month,"wives, first marriage of both spouses (unknown answers included)",29.73,percent,37,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040095181&fileKind=1,Table 8-1-1
+JNFS,JPN,2021,female,25,29,no_sex_past_month,"wives, first marriage of both spouses (unknown answers included)",33.33,percent,321,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040095181&fileKind=1,Table 8-1-1
+JNFS,JPN,2021,female,30,34,no_sex_past_month,"wives, first marriage of both spouses (unknown answers included)",51.06,percent,660,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040095181&fileKind=1,Table 8-1-1
+JNFS,JPN,2021,female,35,39,no_sex_past_month,"wives, first marriage of both spouses (unknown answers included)",54.05,percent,925,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040095181&fileKind=1,Table 8-1-1
+JNFS,JPN,2021,female,40,44,no_sex_past_month,"wives, first marriage of both spouses (unknown answers included)",59.26,percent,1102,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040095181&fileKind=1,Table 8-1-1
+JNFS,JPN,2021,female,45,49,no_sex_past_month,"wives, first marriage of both spouses (unknown answers included)",71.95,percent,1305,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040095181&fileKind=1,Table 8-1-1

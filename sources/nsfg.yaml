@@ -1,0 +1,16 @@
+id: nsfg
+type: survey
+title: "National Survey of Family Growth"
+publisher: "National Center for Health Statistics (CDC)"
+url: https://www.cdc.gov/nchs/nsfg/
+countries:
+- USA
+period:
+- 2002
+- 2023
+scripts:
+- SURVEYS/scripts/sexual_inactivity.py
+measurables:
+- sexual-inactivity
+notes: "Public-use files; HADSEX and PARTS1YR by age. 2022-23 is multimode with lower response; compare with care."
+accessed: 2026-11-29

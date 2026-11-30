@@ -58,7 +58,9 @@ def plot(d):
             hovertemplate=s + " %{x}: %{y:.1f}% (n=%{customdata})<extra></extra>",
         ))
     fig.update_yaxes(title_text="% of couples", ticksuffix="%", rangemode="tozero")
-    fig.update_xaxes(title_text="Period couple first met")
+    # labels like "2000-04" parse as dates, which drops the others
+    fig.update_xaxes(title_text="Period couple first met", type="category", categoryorder="array",
+                     categoryarray=LABELS)
     fig.update_layout(
         template="plotly_white", title="How US couples met, by period first met (HCMST 2017)",
         legend=dict(x=1.02, y=1.0, xanchor="left", yanchor="top"), margin=dict(r=150, t=60),

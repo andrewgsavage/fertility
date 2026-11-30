@@ -1,0 +1,5 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+Health Interview Survey (Sciensano),BEL,2001,both,15,64,had_sex_past_12_months,population 15-64,83.3,%,,yes,https://www.sciensano.be/sites/default/files/rh_report_2018_fr_v3.pdf,"p. 25, Tableau 1"
+Health Interview Survey (Sciensano),BEL,2004,both,15,64,had_sex_past_12_months,population 15-64,80.2,%,,yes,https://www.sciensano.be/sites/default/files/rh_report_2018_fr_v3.pdf,"p. 25, Tableau 1"
+Health Interview Survey (Sciensano),BEL,2013,both,15,64,had_sex_past_12_months,population 15-64,82.1,%,,yes,https://www.sciensano.be/sites/default/files/rh_report_2018_fr_v3.pdf,"p. 25, Tableau 1"
+Health Interview Survey (Sciensano),BEL,2018,both,15,64,had_sex_past_12_months,population 15-64,77.1,%,,yes,https://www.sciensano.be/sites/default/files/rh_report_2018_fr_v3.pdf,"p. 25, Tableau 1"

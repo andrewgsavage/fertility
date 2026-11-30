@@ -1,0 +1,39 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+Natsal-1,GBR,1990-91,women,16,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),28.5,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-2,GBR,1999-2001,women,16,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),23.0,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-3,GBR,2010-12,women,16,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),29.3,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-1,GBR,1990-91,women,16,24,no_sex_past_4_weeks,all in age group (never had sex counted as none),42.3,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-2,GBR,1999-2001,women,16,24,no_sex_past_4_weeks,all in age group (never had sex counted as none),35.2,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-3,GBR,2010-12,women,16,24,no_sex_past_4_weeks,all in age group (never had sex counted as none),38.8,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-1,GBR,1990-91,women,25,34,no_sex_past_4_weeks,all in age group (never had sex counted as none),22.3,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-2,GBR,1999-2001,women,25,34,no_sex_past_4_weeks,all in age group (never had sex counted as none),16.9,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-3,GBR,2010-12,women,25,34,no_sex_past_4_weeks,all in age group (never had sex counted as none),23.2,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-1,GBR,1990-91,women,35,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),22.5,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-2,GBR,1999-2001,women,35,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),20.3,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-3,GBR,2010-12,women,35,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),27.2,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 1
+Natsal-1,GBR,1990-91,men,16,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),30.9,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-2,GBR,1999-2001,men,16,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),26.0,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-3,GBR,2010-12,men,16,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),29.2,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-1,GBR,1990-91,men,16,24,no_sex_past_4_weeks,all in age group (never had sex counted as none),50.3,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-2,GBR,1999-2001,men,16,24,no_sex_past_4_weeks,all in age group (never had sex counted as none),43.0,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-3,GBR,2010-12,men,16,24,no_sex_past_4_weeks,all in age group (never had sex counted as none),43.4,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-1,GBR,1990-91,men,25,34,no_sex_past_4_weeks,all in age group (never had sex counted as none),23.4,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-2,GBR,1999-2001,men,25,34,no_sex_past_4_weeks,all in age group (never had sex counted as none),19.5,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-3,GBR,2010-12,men,25,34,no_sex_past_4_weeks,all in age group (never had sex counted as none),23.1,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-1,GBR,1990-91,men,35,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),20.5,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-2,GBR,1999-2001,men,35,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),19.4,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-3,GBR,2010-12,men,35,44,no_sex_past_4_weeks,all in age group (never had sex counted as none),22.8,%,,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC6503462/,Table 2
+Natsal-3,GBR,2010-12,men,16,24,vaginal_sex_past_4_weeks,all in age group,52.7,%,1729,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,25,34,vaginal_sex_past_4_weeks,all in age group,74.6,%,1525,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,35,44,vaginal_sex_past_4_weeks,all in age group,75.1,%,806,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,45,54,vaginal_sex_past_4_weeks,all in age group,69.3,%,794,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,55,64,vaginal_sex_past_4_weeks,all in age group,55.2,%,772,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,65,74,vaginal_sex_past_4_weeks,all in age group,37.2,%,667,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,16,74,vaginal_sex_past_4_weeks,all in age group,62.9,%,6293,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,16,24,vaginal_sex_past_4_weeks,all in age group,59.6,%,2140,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,25,34,vaginal_sex_past_4_weeks,all in age group,75.7,%,2487,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,35,44,vaginal_sex_past_4_weeks,all in age group,72.3,%,1215,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,45,54,vaginal_sex_past_4_weeks,all in age group,64.4,%,1123,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,55,64,vaginal_sex_past_4_weeks,all in age group,41.4,%,1030,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,65,74,vaginal_sex_past_4_weeks,all in age group,21.3,%,874,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,16,74,vaginal_sex_past_4_weeks,all in age group,58.4,%,8869,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)

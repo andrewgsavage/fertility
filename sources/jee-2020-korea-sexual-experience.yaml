@@ -1,0 +1,16 @@
+id: jee-2020-korea-sexual-experience
+type: paper
+title: "Prevalence of sexual experience among Korean adolescent: age-period-cohort analysis"
+authors: ["Jee, Y.", "Lee, G."]
+year: 2020
+doi: 10.4178/epih.e2020008
+countries:
+- KOR
+period:
+- 2006
+- 2017
+scripts:
+- SURVEYS/scripts/paper_tables.py
+measurables:
+- sexual-inactivity
+notes: "Boys 12-13 in 2006-07 print n = 197,274, which looks wrong; left blank in the extract."

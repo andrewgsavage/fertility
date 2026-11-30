@@ -1,0 +1,165 @@
+id: survey-data-asia-pacific-canada
+question: >-
+  Never had sex, no sex in the past year or month, frequency, partners in the past year, age at first
+  sex, and single / living apart / cohabiting / married, by narrow age, sex and survey year, from
+  national surveys in Japan, South Korea, China, Hong Kong, Taiwan, Australia, New Zealand and Canada.
+status: partial
+answer: >-
+  Extracts in research/data/survey_{jnfs,jnfsghaznavi,jfpa,kihasa,taiwanyouth,yss,hkkap,nzhs,youth2000,ashr}_*.csv.
+  Japan is the only full trend: never had sex, partner, cohabitation and marriage intention among never-married
+  by 5-year age, 1982/1987-2021, plus the whole population 1987-2015 (marital status from censuses). Korea 2021
+  never had sex by 5-year age (published), 2024 derived from table bases. Hong Kong 18-27 ever had sex by 2-3
+  year age 2001-2016. New Zealand 2014/15 in 10-year bands. Nothing from Canada or mainland China; Australia
+  only three ASHR2 figures per sex quoted in another paper.
+factors: [partnership-formation]
+measurables: [sexual-inactivity, share-in-couple]
+countries: [JPN, KOR, CHN, HKG, TWN, AUS, NZL, CAN]
+attempts:
+  - date: 2026-11-29
+    tried: IPSS pages and PDFs for the National Fertility Survey (ipss.go.jp, rounds 13-17, including the round 17 summary JNFS17gaiyo.pdf)
+    url: https://www.ipss.go.jp/ps-doukou/j/doukou17/doukou17_gaiyo.html
+    outcome: blocked
+    why: HTTP 403 to scripts on the round 15 and 16 pages and the survey index; the round 17 pages and PDF on the same host were not requested. Round 17 (June 2025, published September 2026) was found nowhere else; e-Stat has rounds 11-16.
+    retry: Open JNFS17gaiyo.pdf and db_17/db_17GaiyoBaseData.html (chart data as csv) in a browser; or wait for round 17 on e-Stat (toukei=00450431).
+  - date: 2026-11-29
+    tried: e-Stat count tables for the National Fertility Survey, rounds 11-16 (sex, dating, wish to date, cohabitation, marriage intention; couples' sex in past month, round 16)
+    url: https://www.e-stat.go.jp/stat-search/files?toukei=00450431
+    outcome: found
+    why: >-
+      Open, no sign-in. Counts by sex and age 18-49 (rounds 14 and 15 stop at 34 for sex and cohabitation). The round 16
+      files are Shift-JIS csv. Table 2-3-1 (ever dated) of round 16 holds the same data as 2-1-1.
+  - date: 2026-11-29
+    tried: Round 15 and 16 full report PDFs on e-Stat (statInfId 000031962850, 000040094840)
+    url: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031962850&fileKind=2
+    outcome: found
+    why: Round 15 table I-2-3 gives partnership for everyone by 5-year age and sex 1987-2015. The round 16 report was searched for it and for a sexual-experience table and shows only tabulation titles for the latter.
+  - date: 2026-11-29
+    tried: Round 13, 14 and 15 summaries deposited with MHLW councils
+    url: https://www.mhlw.go.jp/content/12601000/001702620.pdf
+    outcome: found
+    why: Rounds 9-10 sexual experience percentages; used to check the e-Stat counts. Round 14's age table is an image.
+  - date: 2026-11-29
+    tried: nippon.com article on round 17 (2025)
+    url: https://www.nippon.com/ja/japan-data/h02910/
+    outcome: partial
+    why: >-
+      Secondary. States women's never-had-sex for 20-24, 25-29 and 30-34 and the share without a partner; men's only in an
+      unlabelled chart. Its 2025 figure for women 30-34 (39.7) equals the 2021 figure, so check it.
+    retry: Replace with IPSS round 17 figures.
+  - date: 2026-11-29
+    tried: Ghaznavi et al. 2019 (BMC Public Health) and 2020 (PLOS ONE) supplements
+    url: https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-019-6677-5
+    outcome: found
+    why: Whole-population never had sex and married / in a relationship / single by 5-year age, 1987-2015. In the 2019 docx the women's table sits above its own title and the men's under the women's title; identified by the paper's text.
+  - date: 2026-11-29
+    tried: NInJaS 2022 (Ghaznavi et al., Journal of Sex Research 2024; doi 10.1080/00224499.2023.2178614)
+    outcome: blocked
+    why: Not open access as far as found; abstract mirror (bvsalud) returned 403. The open PMC11347242 paper is on commercial sex only.
+    retry: Journal access; it has past-year partners by 10-year age and sex, 20-49.
+  - date: 2026-11-29
+    tried: JASE youth surveys (jase.faje.or.jp)
+    url: https://www.jase.faje.or.jp/jigyo/youth.html
+    outcome: blocked
+    why: Host name does not resolve. The Ministry of Justice copy of the round 8 table (moj.go.jp/content/001327167.pdf) returned 403. Round 9 (2023) report is a commercial book (Shogakukan, 2025, from a library catalogue search result).
+    retry: Open the two MOJ PDFs (001327167, 001144893) in a browser for the 1974-2017 table; the 2025 book for 2023.
+  - date: 2026-11-29
+    tried: JFPA Jex Japan Sex Survey 2020 summary and 2024 page
+    url: https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf
+    outcome: partial
+    why: Opt-in internet panel, 10-year bands, 2020; 2012/2013/2017/2023/2024 summary PDFs at the same path are 404. Holds the 2004-2016 married-and-no-sex-past-month series of the earlier JFPA survey, all ages only.
+  - date: 2026-11-29
+    tried: JFPA survey on life and attitudes 2002-2016, report by age
+    outcome: nothing-found
+    why: No report online; nippon.com h00161 gives a few 2016 figures (n=342 unmarried 18-34).
+  - date: 2026-11-29
+    tried: KIHASA Survey of Family and Fertility 2021 and 2024 reports
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=20672
+    outcome: partial
+    why: 2021 Table 6-4 has never had sex by age (both sexes together). 2024 publishes only the base of the sexually experienced, so the share was derived. Partner questions differ between years.
+  - date: 2026-11-29
+    tried: Korea Youth Risk Behavior Survey statistics (KDCA), rounds 7-21
+    url: https://www.kdca.go.kr/yhs/yhshmpg/result/yhsresult/statsBookList.do
+    outcome: blocked
+    why: The list page opens but the file links tried (is.kdca.go.kr, 7 zips and 1 PDF) returned an "invalid access" page to a script. The 2025 press release names the sex items without figures.
+    retry: Click the Excel links in a browser; the 15th-round zip holds 2005-2019 and each later round has its own.
+  - date: 2026-11-29
+    tried: KOSIS
+    outcome: blocked
+    why: Not tried again; see fertility-decline-by-education (API key needs a Korean phone).
+    retry: Browse kosis.kr in Korean (청소년건강행태조사 성관계 경험률).
+  - date: 2026-11-29
+    tried: Web search for national Korean adult surveys of sexual inactivity (Yeom 2021)
+    outcome: nothing-found
+    why: Search results were news reports of a Seoul-only online sample; not opened or extracted. PMC7994665 (2014-15 national survey) was listed and not opened.
+  - date: 2026-11-29
+    tried: Chinese Private Life Survey 2020 (Yu, Xie) and Pan Suiming surveys 2000-2015
+    url: https://yuxie.scholar.princeton.edu/document/511
+    outcome: blocked
+    why: The Princeton-hosted paper returned 403. Sixth Tone's summary gives only rounded past-year figures for partnered people by birth cohort. No open tables found for 2000-2015.
+    retry: Open the Princeton document in a browser; Parish, Laumann and Mojola 2007 (PDR) for 2000; publish.csiro.au/SH/SH24016.
+  - date: 2026-11-29
+    tried: FPAHK Youth Sexuality Study reports 2001-2021 and KAP Surveys 2017, 2022
+    url: https://www.famplan.org.hk/en/resources/research-and-studies
+    outcome: found
+    why: >-
+      2016 report Table 7.7.3 has ever had sex by age 18-27; its 2001-2011 columns sit on the never-married base and 2016 on
+      everyone. The 2021 slides found cover secondary students only. YSS06 has no text layer. Home page first returned 522, then opened.
+  - date: 2026-11-29
+    tried: Taiwan HPA youth health behaviour survey tables (crc.sfaa.gov.tw)
+    url: https://crc.sfaa.gov.tw/Uploadfile/Statiscs/80_20250915151529_4363724.pdf
+    outcome: partial
+    why: Ages 13-15 (2018, 2021, 2023) and senior high 2019. For 2018 two official figures differ (5.7 and 1.6); the 1.6 drops contradictory answers, so the fall to 2023 is not reliable. No adult survey found.
+  - date: 2026-11-29
+    tried: ASHR3 NSW report; ASHR publications page
+    url: https://vuir.vu.edu.au/49565/
+    outcome: lacks-it
+    why: ASHR3 NSW report covers STIs, testing, condoms and attitudes, not ever had sex, frequency or partners. No national results paper found beyond the design paper, whose page returned 403.
+    retry: A later ASHR3 results paper.
+  - date: 2026-11-29
+    tried: ASHR1 and ASHR2 papers (publish.csiro.au SH14105, SH14113, SH14114; ANZJPH 2003)
+    url: https://www.publish.csiro.au/SH/SH14105
+    outcome: blocked
+    why: publish.csiro.au timed out (SH14114), doaj.org returned 403. The ASHR page links Wayback copies; fetching them was denied by the session's permission check and not retried.
+    retry: Open SH14105 (never had vaginal intercourse and partners by age) and SH14114 (frequency) in a browser or with journal access.
+  - date: 2026-11-29
+    tried: National Survey of Australian Secondary Students and Sexual Health 2021
+    url: https://doi.org/10.26181/21761522.v2
+    outcome: blocked
+    why: The national report's DOI returned an empty 202 page. The Western Australia report was downloaded but is one state; not extracted.
+    retry: Open the DOI in a browser.
+  - date: 2026-11-29
+    tried: New Zealand Health Survey 2014/15 sexual health module reports
+    url: https://www.health.govt.nz/system/files/2019-10/heterosexual-sexual-behaviour-findings-from-the-2014-15-new-zealand-health-survey-jan20.docx
+    outcome: partial
+    why: 10-year bands from 16-24. health.govt.nz web pages return 403 but the two docx files opened directly. Data explorer is a Shiny app with no plain download seen. No later sexual health module found.
+    retry: The explorer in a browser (minhealthnz.shinyapps.io/nz-health-survey-2014-15-srh-data-explorer).
+  - date: 2026-11-29
+    tried: Youth2000 series reports (Youth'12, Youth19)
+    url: https://communityresearch.org.nz/wp-content/uploads/2021/12/Youth19SexualandReproductiveHealthReport.pdf
+    outcome: found
+  - date: 2026-11-29
+    tried: Statistics Canada Health Reports tables (82-003-x, 2003 to 2015/16 CCHS sexual behaviour, ages 15-24)
+    url: https://www150.statcan.gc.ca/n1/pub/82-003-x/2020009/article/00001-eng.htm
+    outcome: blocked
+    why: >-
+      HTTP 403 to scripts for all 16 pages and PDFs tried. The Web Data Service catalogue on the same host answered; by title it lists
+      no CCHS table of sexual behaviour beyond 13-10-0382 (contraception, 2015) and 13-10-0277/0278 (HBSC 2002). A bulk csv download
+      was denied by the session's permission check and not retried.
+    retry: Open 2020009/article/00001 tables 1-4, 2012001/article/11632 tables 1-4, 2008003/article/10664 and 2004003/article/7838-eng.pdf in a browser; CCHS PUMF.
+  - date: 2026-11-29
+    tried: Canadian Sexual and Reproductive Health Survey 2024 (women 18-49)
+    url: https://statcan.gc.ca/en/survey/household/5408
+    outcome: nothing-found
+    why: Survey page opens and promises results in fall 2025; no results release found by search. A contraception release (45-20-0002) is on the blocked host.
+    retry: www150.statcan.gc.ca/n1/pub/45-20-0002/452000022025001-eng.htm in a browser.
+  - date: 2026-11-29
+    tried: StatCan population by marital status, age and sex (17-10-0060, 1971-2022)
+    outcome: blocked
+    why: Found in the catalogue; download denied by the session's permission check (see above).
+    retry: Download 17100060-eng.zip in a browser.
+next:
+  - Australian census and HILDA partnership status, New Zealand GSS and census, Hong Kong and Taiwan census marital status were not searched.
+  - NHK 1999 survey, Taiwan Family and Fertility Survey unmarried module, Quebec EQSJS.
+  - FPAHK Youth Sexuality Study 2021 household survey of ages 18-27; YSS06 needs OCR.
+notes: >-
+  pdftotext 4.00 lacks the Japanese CMaps; pymupdf get_text(sort=True) read the Japanese, Korean and Chinese PDFs.

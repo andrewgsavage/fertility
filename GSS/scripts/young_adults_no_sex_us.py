@@ -4,6 +4,9 @@ General Social Survey cumulative file 1972-2024 (NORC), variables sexfreq (0 = n
 the last 12 months; asked from 1989), marital (5 = never married), age, sex, wtssps weight.
 Pooled into 4-year windows because the yearly samples of young adults are small.
 
+In 2012 everyone reporting no partner in the past year (partners = 0) has sexfreq missing, while in
+other years nearly all of them answer it, so for 2012 they are counted as "not at all".
+
 Input (download into GSS/data/ and unzip - not tracked in git):
   https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip
   -> GSS/data/GSS_stata/gss7224_r3a.dta
@@ -38,7 +41,8 @@ def share(g, cond):
 
 def load():
     d = pd.read_stata(DATA, convert_categoricals=False,
-                      columns=["year", "age", "sex", "sexfreq", "marital", "wtssps"])
+                      columns=["year", "age", "sex", "sexfreq", "partners", "marital", "wtssps"])
+    d.loc[(d.year == 2012) & (d.partners == 0) & d.sexfreq.isna(), "sexfreq"] = 0
     d = d[d.year > 1988].assign(window=lambda x: x.year.map(window))
     d["gender"] = d.sex.map({1: "Men", 2: "Women"})
     rows = []

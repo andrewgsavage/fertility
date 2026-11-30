@@ -1,0 +1,227 @@
+id: survey-data-nordic
+question: >-
+  Norway, Sweden, Finland, Denmark and Iceland: figures by age, sex and survey year for never had
+  sex, no sex in the past year or month, frequency, partners in the past year, age at first sex, and
+  single, living apart, cohabiting or married, from sexual-behaviour surveys and registers.
+status: partial
+answer: >-
+  Extracts in research/data/survey_{seksualvane,norcouples2006,ungdata,srhr,ungkab,skolbarn,finsex,
+  kouluterveyskysely,sexus,ssb,scb,hagstofa}_*.csv, built by SURVEYS/scripts/nordic_extract.py. No
+  open microdata found. Longest age-specific trends: FINSEX frequency 1971-2015 (read from charts),
+  Finnish school surveys 2000-2025, SSB cohabitation by 5-year age 1977-2022, and single-year
+  household registers for Sweden 2011-2025 and Iceland 1998-2026. Ever had sex at 16-29 in Sweden
+  (UngKAB) was 81% in 2015 and 73% in 2023.
+attempts:
+  - date: 2026-11-29
+    tried: FHI report on Seksualvaneundersøkelsen 1987, 1992, 1997, 2002 (Træen, Stigum, Magnus)
+    url: https://www.fhi.no/publ/eldre/rapport-fra-seksualvane-undersokels/
+    outcome: partial
+    why: >-
+      Never had sex, age at first sex and lifetime partners by sex and wave, all ages pooled (median
+      first-sex age is for 18-22). No frequency, past-year partners or sexlessness. Munin handle
+      10037/31436 is listed as the same report and was not opened.
+  - date: 2026-11-29
+    tried: UiO Seksualvaneundersøkelsen 2020 topic pages
+    url: https://www.sv.uio.no/psi/forskning/prosjekter/seksualvaneundersokelsen/index.html
+    outcome: partial
+    why: >-
+      Headline figures, no data access. The samleieaktivitet page gives 35% at 18-29 for 2-3 times a
+      week without saying the paper's table covers partnered people only.
+  - date: 2026-11-29
+    tried: Træen, Fischer and Kvalem 2021 (frequency of intercourse, 2020 survey), NVA open file
+    url: https://hdl.handle.net/10852/90088
+    outcome: partial
+    why: >-
+      By age (18-29, 30-44, 45-59, 60+) for partnered people, both sexes together; all respondents
+      and singles by sex but not by age. tandfonline.com returned 403 to scripts and was not retried;
+      the openly licensed copy (CC BY-NC-ND) came from the NVA repository's public file link, after
+      a guessed NVA download path also returned 403.
+  - date: 2026-11-29
+    tried: Fischer, Træen and Samuelsen 2022 (sexual debut, 2020 survey), Europe PMC full text
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9734895/
+    outcome: partial
+    why: Ever had vaginal sex and median age by 10-year age group, heterosexual respondents only; includes fingers and objects.
+  - date: 2026-11-29
+    tried: Web search for Seksualvaneundersøkelsen microdata at Sikt
+    outcome: nothing-found
+    why: No record in one search; the Sikt catalogue itself was not searched.
+    retry: Search surveybanken.sikt.no directly.
+  - date: 2026-11-29
+    tried: Stabell, Mortensen and Træen 2008 (Norwegian couples survey, spring 2006)
+    url: https://psykologtidsskriftet.no/asset/article/2008/06/Samleiefrekvens-prevalens-og-prediktorer-i-et-tilfeldig-utvalg-norske-gifte-og-samboende-heteroseksuelle-par/Samleiefrekvens-prevalens-og-prediktorer-i-et-tilfeldig-utvalg-norske-gifte-og-samboende-heteroseksuelle-par.pdf
+    outcome: partial
+    why: Frequency by sex at 20-35, 36-50 and 51-67; 399 cohabiting couples, about 20% overall response.
+  - date: 2026-11-29
+    tried: Munin thesis 10037/2378 (search hit on Norwegian coital frequency)
+    url: https://munin.uit.no/bitstream/handle/10037/2378/thesis.pdf
+    outcome: blocked
+    why: Host name did not resolve from the script.
+    retry: Open in a browser.
+  - date: 2026-11-29
+    tried: Ungdata national reports 2024 and 2025 (NOVA, via kudos.dfo.no)
+    url: https://kudos.dfo.no/documents/396463/files/48092.pdf
+    outcome: partial
+    why: Ever had sex by sex and upper-secondary year for the latest period; trend for all years together, from 2017-19.
+  - date: 2026-11-29
+    tried: Ungdata 2019 and 2022 national reports on oda.oslomet.no
+    url: https://hdl.handle.net/20.500.12199/2252
+    outcome: blocked
+    why: The bitstream links return a Handle.net proxy page, not the PDF.
+    retry: Search kudos.dfo.no or nva.sikt.no for the report title.
+  - date: 2026-11-29
+    tried: SSB StatBank 06831 (cohabiting, married, not in a union by 5-year age and sex, 1977-2022) and 06090 (register, 2005-2026)
+    url: https://www.ssb.no/statbank/table/06831
+    outcome: found
+    why: 06831 is whole percents, noisy and ends in 2022; 06090 has only 18-29, 30-44, 45-66.
+  - date: 2026-11-29
+    tried: Folkhälsomyndigheten SRHR 2017 report (Swedish and English HTML) and fact sheet 21108
+    url: https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/s/sexuell-och-reproduktiv-halsa-och-rattigheter-i-sverige-2017/?pub=60999
+    outcome: partial
+    why: >-
+      Frequency and no sex in the past year by sex in 4 bands (16-29, 30-44, 45-64, 65-84), apparently
+      among those passing the ever-had-sex filter. No never-had-sex share, partner counts or age at
+      first sex. Links the questionnaire as an appendix, no results tables; no open database seen.
+  - date: 2026-11-29
+    tried: Folkhälsomyndigheten SRHR 2024 report (article 26001, published 2026-06-03)
+    url: https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/s/sexuell-och-reproduktiv-halsa-och-rattigheter-srhr-i-sverige-2024/?pub=158186
+    outcome: partial
+    why: >-
+      Same four bands. Frequency charts have no printed values. The filter question was reworded and,
+      the report says, misread. Never-had-sex shares and relationship status are not tabulated.
+  - date: 2026-11-29
+    tried: SRHR 2024 appendices 1-4 and UngKAB23 appendix 4 (all questions, shares and confidence intervals)
+    outcome: blocked
+    why: Not published; supplied by email on request, possibly for a fee.
+    retry: The user emails info@folkhalsomyndigheten.se with article number 26001, or the UngKAB23 title.
+  - date: 2026-11-29
+    tried: UngKAB15 report (n 7,755) and UngKAB23 report (n 9,444), ages 16-29
+    url: https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/u/ungas-halsa-relationer-och-sexliv-resultat-fran-ungkab23/?pub=141028
+    outcome: partial
+    why: Ever had sex and age at first sex by sex, 16-29 as one band; past-year partners by age band in 2015 only.
+  - date: 2026-11-29
+    tried: UngKAB09 report (Tikkanen, Abelsson, Forsberg 2011)
+    outcome: nothing-found
+    why: No full text in one web search.
+    retry: Search gupea.ub.gu.se.
+  - date: 2026-11-29
+    tried: UngKAB23 slides, Umeå University
+    url: https://www.umu.se/contentassets/d598acfdc149457f88a3e8c235e2ed3d/251028-ungkab23-umea---kalle-rocklinger.pdf
+    outcome: blocked
+    why: HTTP 404.
+  - date: 2026-11-29
+    tried: Region Stockholm report 2022:8 (SRHR 2017, Stockholm county)
+    url: https://www.ces.regionstockholm.se/49c315/globalassets/verksamheter/forskning-och-utveckling/centrum-for-epidemiologi-och-samhallsmedicin/folkhalsoguiden/rapporter-och-faktablad/rapport-2022.8-sexuell-halsa-och-sexuell-utsatthet-i-stockholms-lan.pdf
+    outcome: lacks-it
+    why: Same measure and bands as the national report, Stockholm county only. Not extracted.
+  - date: 2026-11-29
+    tried: Sex i Sverige 1996 (Lewin et al., Folkhälsoinstitutet 1998:11), full text and SND record
+    outcome: nothing-found
+    why: >-
+      No full text or archive record in two searches. The SRHR 2017 report quotes satisfaction and
+      desire from it, and says past-year sex was similar, without the figures.
+    retry: A library copy; the SND catalogue (snd.se) was not searched directly.
+  - date: 2026-11-29
+    tried: Socialmedicinsk tidskrift article 57539 (search hit for Sex i Sverige)
+    url: https://publicera.kb.se/smt/article/download/57539/46115/141699
+    outcome: blocked
+    why: Bot-check page.
+    retry: Open in a browser.
+  - date: 2026-11-29
+    tried: Skolbarns hälsovanor 2021/22 national report (Swedish HBSC)
+    url: https://www.fohm.se/contentassets/48b881b57779498595394ca05525d5d8/skolbarns-halsovanor-sverige-2021-2022-nationella-resultat.pdf
+    outcome: partial
+    why: Ever had sex at 15 by sex; intermediate waves only in a chart, not read.
+  - date: 2026-11-29
+    tried: SCB HushallT07 and HushallT07CKM (household position by single year of age and sex, 2011-2025)
+    url: https://www.statistikdatabasen.scb.se/goto/sv/ssd/HushallT07
+    outcome: found
+    why: >-
+      Cohabitors without a common child are inferred (opposite sex, under 15 years apart, only one
+      possible pair in the household). 2025 has disclosure noise. In the CKM table choose Hushallstyp E90.
+  - date: 2026-11-29
+    tried: Kontula 2009, Between Sexual Desire and Reality (FINSEX 1971, 1992, 1999, 2007)
+    url: https://www.vaestoliitto.fi/uploads/2020/12/3fd15898-between-sexual-desire-and-reality.pdf
+    outcome: partial
+    why: >-
+      Age detail is in charts without printed values. Figure 34 (women) appears to have the 1999 and
+      2007 legends swapped, judged against the page 130 text.
+  - date: 2026-11-29
+    tried: Väestöliitto FINSEX article pages (include 2015)
+    url: https://www.vaestoliitto.fi/tutkimus/perheiden-hyvinvointi/finsex/
+    outcome: partial
+    why: Charts without printed values; past-year sexlessness for singles and the married only.
+  - date: 2026-11-29
+    tried: Perhebarometri 2016, Lemmen paula (FINSEX 2015 report)
+    outcome: nothing-found
+    why: No PDF in one search or on the publisher's Perhebarometri pages opened.
+    retry: https://www.vaestoliitto.fi/tutkimus/julkaisut/perhebarometrit/ (not opened).
+  - date: 2026-11-29
+    tried: FSD1242 (Finnish Sex Survey 1971) and FSD1243 (1992) at the Finnish Social Science Data Archive
+    url: https://services.fsd.tuni.fi/catalogue/FSD1243
+    outcome: blocked
+    why: Access class B (research, teaching and study), downloaded through an Aila login. 1999-2015 rounds not seen in search results; catalogue not searched.
+    retry: The user registers with Aila and downloads both.
+  - date: 2026-11-29
+    tried: Sotkanet indicators 3142, 3147, 3152 (school health survey, ever had intercourse)
+    url: https://sotkanet.fi/rest/1.1/indicators/3142
+    outcome: found
+    why: By school type and sex, whole country, 2000-2025 (vocational from 2008); whole percents.
+  - date: 2026-11-29
+    tried: Sex i Danmark, Nøgletal fra Projekt SEXUS 2017-2018 (full report)
+    url: https://files.projektsexus.dk/2019-10-26_SEXUS-rapport_2017-2018
+    outcome: partial
+    why: >-
+      Weighted tables by sex and 10-year age. Past-year figures are for sex with the other sex among
+      those who ever had it, and past-month figures among those active in the past year, so no
+      all-adult sexlessness. One wave so far.
+  - date: 2026-11-29
+    tried: www.projektsexus.dk publications and notat; en.ssi.dk English summary
+    url: https://www.projektsexus.dk/publikationer
+    outcome: blocked
+    why: The script could not verify the TLS certificate chain.
+    retry: Open in a browser.
+  - date: 2026-11-29
+    tried: Andresen et al. 2022, Sexual Inactivity and Dysfunction in Denmark
+    url: https://doi.org/10.1007/s10508-022-02348-x
+    outcome: blocked
+    why: Not open access; the Springer page returned a stub to the script.
+    retry: The user's library access.
+  - date: 2026-11-29
+    tried: Bahnsen et al. 2022 (SEXUS, health and sexual inactivity)
+    url: https://vbn.aau.dk/ws/files/489713772/PIIS1743609522015119.pdf
+    outcome: lacks-it
+    why: Results found are by health status, not by age; searched by keyword, not read in full.
+  - date: 2026-11-29
+    tried: SEXUS-2 (second wave)
+    url: https://www.aau.dk/researchers-once-again-take-the-temperature-of-sexual-health-and-wellbeing-in-denmark-n166333
+    outcome: lacks-it
+    why: Fieldwork 13 April to autumn 2026, over 250,000 invited, ages 15-89; no results yet.
+    retry: After the first SEXUS-2 report.
+  - date: 2026-11-29
+    tried: Statistics Iceland MAN07209 (marital status including consensual union, single ages, 1998-2026)
+    url: https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__fjolsk__Fjolskyldan/MAN07209.px
+    outcome: found
+    why: Unknown status reaches 21% of men aged 30 in 2026 (1% in 1998), and the series has a break between 2010 and 2011.
+  - date: 2026-11-29
+    tried: Web search for an Icelandic adult survey of sexual behaviour
+    outcome: nothing-found
+    why: Only adolescent attitudes, a 384-student survey and sexual-violence studies in one search.
+  - date: 2026-11-29
+    tried: Liaw et al. 2011, Nordic women 18-45 (Denmark, Iceland, Norway, Sweden, 2004-05)
+    url: https://doi.org/10.1111/j.1600-0412.2010.01066.x
+    outcome: blocked
+    why: Not open access in Europe PMC. Age at first intercourse and lifetime partners (search summary only); the only adult Icelandic source seen.
+    retry: The user's library access; also Hansen et al. 2014 and 2019 for the 2011-12 wave.
+next:
+  - Aila download of FSD1242 and FSD1243 (user registration).
+  - Order the SRHR 2024 and UngKAB23 result appendices (user email).
+  - SEXUS-2 results; Skolbarns hälsovanor 2025/26.
+  - GGS for living apart together in Norway, Sweden, Finland, Denmark and Iceland; not tried here.
+  - NorLAG, and Norwegian coital frequency by age 1987-2002 beyond two searches.
+notes: >-
+  Denmark FAM100N and Finland StatFin 12c6 are in coupling-by-narrow-age. SRHR 2017 and 2024 are not
+  cleanly comparable because the filter question changed. SURVEYS/data/ungdata holds four files named
+  .pdf that are HTML error pages (kudos48092, kudos40699, ungdata2019, ungdata2022); the good ones are
+  ungdata_nova_48092.pdf and ungdata_nova_40699.pdf. SURVEYS/data/scb/HushallT07CKM_2025.json is
+  superseded by HushallT07CKM_2025_allhouseholds.json. Not used: ung_i_agder_2025.pdf,
+  finsex/tornava_2026.pdf, srhr/norrland.pdf, srhr/sthlm_2022_8.pdf.

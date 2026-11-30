@@ -1,0 +1,7 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+Growing Up in Ireland '98 cohort,IRL,,men,20,20,first_sex_by_17,cohort at age 20 (wave 4),33.4,%,,yes,https://www.esri.ie/system/files/publications/RS201.pdf,Table 2.1
+Growing Up in Ireland '98 cohort,IRL,,men,20,20,first_sex_between_17_and_20,cohort at age 20 (wave 4),51.8,%,,yes,https://www.esri.ie/system/files/publications/RS201.pdf,Table 2.1
+Growing Up in Ireland '98 cohort,IRL,,men,20,20,never_had_sex,cohort at age 20 (wave 4),14.8,%,,yes,https://www.esri.ie/system/files/publications/RS201.pdf,Table 2.1
+Growing Up in Ireland '98 cohort,IRL,,women,20,20,first_sex_by_17,cohort at age 20 (wave 4),33.1,%,,yes,https://www.esri.ie/system/files/publications/RS201.pdf,Table 2.1
+Growing Up in Ireland '98 cohort,IRL,,women,20,20,first_sex_between_17_and_20,cohort at age 20 (wave 4),51.3,%,,yes,https://www.esri.ie/system/files/publications/RS201.pdf,Table 2.1
+Growing Up in Ireland '98 cohort,IRL,,women,20,20,never_had_sex,cohort at age 20 (wave 4),15.6,%,,yes,https://www.esri.ie/system/files/publications/RS201.pdf,Table 2.1
