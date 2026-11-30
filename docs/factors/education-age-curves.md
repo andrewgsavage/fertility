@@ -5,6 +5,8 @@ The data shown on this page uses different classifiers for education levels, for
 Some countries' data includes women in education in their counts, others do not. For these reasons data is often not comparable across countries.
 ```
 
+Births per woman by education, more countries and the research literature are on [Education: evidence by country](education.md). Childlessness is on [Childlessness by education](education-childlessness.md).
+
 ## Birth rates against year and education
 
 
@@ -215,3 +217,10 @@ Taiwan: Ministry of the Interior household-register open data: births by mother'
 :::
 
 ::::
+
+```{toctree}
+:hidden:
+
+education-childlessness
+education
+```

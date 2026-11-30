@@ -21,6 +21,9 @@ myst_enable_extensions = [
     "colon_fence",
 ]
 
+# Lets #heading-slug links resolve; they break without it.
+myst_heading_anchors = 3
+
 html_theme = "furo"
 html_title = "Fertility"
 html_static_path = ["_static"]
