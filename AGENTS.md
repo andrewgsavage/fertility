@@ -1,3 +1,5 @@
+This repo researches the general decline in fertility worldwide since 2010. Pay particular attention to ages 20–40. Include teenagers where their trends differ from those at 20–25, or where the topic is of interest in its own right.
+
 Before searching the web, a statistics portal or the literature for data or papers, check the search log: `pixi run searches-check <term>` (a factor tag, country code, dataset code or publisher). Don't repeat an attempt it records as `lacks-it` or `unreliable`; retry a `blocked` one only by the route in its `retry`. After searching, record every place tried, including failures, with the `log-search` skill.
 
 When an agent writes a new docs page (`docs/**/*.md`), put this warning directly under the page title:
