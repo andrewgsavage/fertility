@@ -6,12 +6,25 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 Related: [Partner matching by education](../factors/partner-matching.md) and the literature review on [educational assortative mating](assortative-mating-and-fertility.md).
 
-Are there fewer mixed-education couples than the changing education of men and women would imply? Mostly no, or only by a few percent, and the answer depends on where the line between levels is drawn.
+More people now have degrees, so more couples would both have degrees even if nobody changed who they pair with. This page asks whether people are *also* pairing with their own education level more than that explains.
 
-- **US since the 1970s:** 9% fewer mixed married couples than 1970s matching implies on four levels, because people with 12 or 13–15 years of school increasingly match within their level. Across the degree line there are, if anything, more mixed couples than expected.
-- **US since 2008:** no increase in sorting. Mixed couples are 0–3% *above* what 2008 matching implies.
-- **Europe since 2002–04:** mixed couples are 5% below expected on three levels and 2% above on the tertiary line (the second within sampling error).
-- **Including people who stay single (US, 2008–2024):** mixed couples are 6% below expected and so are same-level couples. The missing couples, of both kinds, are mostly those where neither partner has a degree; mixed couples have not been replaced by same-level ones.
+The measure is the number of mixed-education couples divided by the number there would be if people still paired the way they used to. 1.00 means no change in pairing; 0.91 means 9% fewer mixed couples than expected.
+
+| Couples | Education levels | Latest | Change |
+|---|---|--:|---|
+| US married, since 1972–78 | Four | 0.91 | Down about 2 points a decade, nearly all since the 1990s |
+| US married, since 1972–78 | Degree or not | 1.14 (range includes 1) | Up to 1.20 in the 1990s, no clear trend since |
+| US, since 2008 | Three | 1.01 | Up about 1 point a decade; up 3 points since 2015 |
+| 17 European countries, since 2002–04 | Three | 0.95 | Down about 3 points a decade, mostly since 2014–16 |
+| 17 European countries, since 2002–04 | Degree or not | 1.02 (range includes 1) | Flat |
+
+```{note}
+[General Social Survey](https://gss.norc.org/) to 2021–24, [American Community Survey PUMS](https://www.census.gov/programs-surveys/acs/microdata.html) to 2024 without imputed answers, [European Social Survey](https://ess.sikt.no/en/series/321b06ad-1b98-4b7d-93ad-ca8a24e8788a) to 2018–23. Ages and definitions differ; see each section's Notes.
+```
+
+- **Mostly no.** Any extra pairing within the same level is a few percent, and it depends on where the line between levels is drawn.
+- **It isn't graduates (US).** The rise in same-level married couples is among people with 12 or 13–15 years of school. Couples where both are graduates are 3% above expected.
+- **Counting people who stay single (US, 2008–2024):** there are about 6% fewer couples of both kinds than expected, mostly where neither partner has a degree. Same-level couples have not replaced mixed ones.
 
 ## Method
 
