@@ -14,9 +14,9 @@ Young men falling behind in education, work and earnings (including NEETs) leave
 
 Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to act, ? where the evidence is mixed or too thin to keep a tick.
 
-| Coupling | PPR 0→1 | First-birth cond. ASFR | Young first births | PPR 1→2+ | Second+ cond. ASFR |
+| Single → couple | Couple → first birth | PPR 0→1 | First-birth cond. ASFR (under 25, 35+) | PPR 1→2 | Second+ cond. ASFR |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| ✓ | ✓ | ✓ | ✓ |  |  |
+| ? | ? | ? | ? ✗ | ✗ | ✗ |
 
 ## Young men's education and NEET rates
 
