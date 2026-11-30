@@ -1,0 +1,80 @@
+*AI-generated, not reviewed.*
+
+# Reassessment of the factor table, November 2026
+
+Each mark was checked against the source registry findings (abstract or full text) and the pages added since the last review (2026-11-19). A cell becomes `?` when its findings conflict or none supports the mark, or when it follows from another column of the same factor. Other cells with no study keep their mark. Sexual inactivity is a new row: no survey on its page tests births. The Observed rows come from `eurostat/scripts/observed_rows.py`.
+
+| Factor | Column | Before | After | Why |
+|---|---|:-:|:-:|---|
+| Partnership stability | Couple → first birth | ✗ | ? | Thomson 2012 (France): dissolution before a first birth costs most; Lozano 2025 (Spain): more childlessness after unstable unions. Repartnering recovers later births (Thomson, Buber-Ennser) against Köppen 2006. The union stability page finds separation trends unrelated to second-birth trends. |
+| Partnership stability | PPR 0→1 | ✗ | ? | Thomson 2012 (France): dissolution before a first birth costs most; Lozano 2025 (Spain): more childlessness after unstable unions. Repartnering recovers later births (Thomson, Buber-Ennser) against Köppen 2006. The union stability page finds separation trends unrelated to second-birth trends. |
+| Partnership stability | First-birth cond. ASFR | ✗ ✗ | ? ? | Thomson 2012 (France): dissolution before a first birth costs most; Lozano 2025 (Spain): more childlessness after unstable unions. Repartnering recovers later births (Thomson, Buber-Ennser) against Köppen 2006. The union stability page finds separation trends unrelated to second-birth trends. |
+| Partnership stability | PPR 1→2 | ✓ | ? | Thomson 2012 (France): dissolution before a first birth costs most; Lozano 2025 (Spain): more childlessness after unstable unions. Repartnering recovers later births (Thomson, Buber-Ennser) against Köppen 2006. The union stability page finds separation trends unrelated to second-birth trends. |
+| Partnership stability | Second+ cond. ASFR | ✓ | ? | Thomson 2012 (France): dissolution before a first birth costs most; Lozano 2025 (Spain): more childlessness after unstable unions. Repartnering recovers later births (Thomson, Buber-Ennser) against Köppen 2006. The union stability page finds separation trends unrelated to second-birth trends. |
+| Age at first birth | Second+ cond. ASFR | ✓ | ? | Köppen 2006 supports (not monotonic); Skirbekk 2004 and Van Bavel 2010 mixed. PPR 1→2 was already ?. |
+| Falling sperm counts | Couple → first birth | ✓ | ? | No study found links counts to births. The same mechanism covers every cell. |
+| Falling sperm counts | PPR 0→1 | ✓ | ? | No study found links counts to births. The same mechanism covers every cell. |
+| Falling sperm counts | First-birth cond. ASFR | ✓ ✓ | ? ? | No study found links counts to births. The same mechanism covers every cell. |
+| Falling sperm counts | PPR 1→2 | ✓ | ? | No study found links counts to births. The same mechanism covers every cell. |
+| Falling sperm counts | Second+ cond. ASFR | ✓ | ? | No study found links counts to births. The same mechanism covers every cell. |
+| Education | PPR 0→1 | ✓ | ? | 12 findings on 0→1: 6 support, 4 contradict, 2 mixed. Nordic childlessness now rises most among the least educated (childlessness by education page). |
+| Female employment | Couple → first birth | ✓ | ? | The first-birth verdict was ? before the columns were merged (a3c8778). Matysiak 2013 split by country, Comolli 2017 contradicts; Lozano and Bhalotra mixed on childlessness; PPR 1→2 untested and Second+ already ?. |
+| Female employment | PPR 0→1 | ✓ | ? | The first-birth verdict was ? before the columns were merged (a3c8778). Matysiak 2013 split by country, Comolli 2017 contradicts; Lozano and Bhalotra mixed on childlessness; PPR 1→2 untested and Second+ already ?. |
+| Female employment | First-birth cond. ASFR | ✓ ✗ | ? ✗ | The first-birth verdict was ? before the columns were merged (a3c8778). Matysiak 2013 split by country, Comolli 2017 contradicts; Lozano and Bhalotra mixed on childlessness; PPR 1→2 untested and Second+ already ?. |
+| Female employment | PPR 1→2 | ✓ | ? | The first-birth verdict was ? before the columns were merged (a3c8778). Matysiak 2013 split by country, Comolli 2017 contradicts; Lozano and Bhalotra mixed on childlessness; PPR 1→2 untested and Second+ already ?. |
+| Long working hours | Couple → first birth | ✗ | ? | Lambert 2023 and Stone 2023 point to an effect on first births, against the ✗. Schedules and self-rated expectations, not hours and births. |
+| Long working hours | PPR 0→1 | ✗ | ? | Lambert 2023 and Stone 2023 point to an effect on first births, against the ✗. Schedules and self-rated expectations, not hours and births. |
+| Long working hours | First-birth cond. ASFR | ✗ ✗ | ? ? | Lambert 2023 and Stone 2023 point to an effect on first births, against the ✗. Schedules and self-rated expectations, not hours and births. |
+| Job insecurity | Single → couple | ✓ | ? | Engdahl 2022 (quasi-experiment): earlier partnering and first births, no change in ever having a child. Miettinen 2019: no effect for young low-educated. Where coupling fell it fell in every employment group, and the employment mix explains little (coupling by employment page). |
+| Job insecurity | PPR 0→1 | ✓ | ? | Engdahl 2022 (quasi-experiment): earlier partnering and first births, no change in ever having a child. Miettinen 2019: no effect for young low-educated. Where coupling fell it fell in every employment group, and the employment mix explains little (coupling by employment page). |
+| Job insecurity | First-birth cond. ASFR | ✓ ✗ | ? ✗ | Engdahl 2022 (quasi-experiment): earlier partnering and first births, no change in ever having a child. Miettinen 2019: no effect for young low-educated. Where coupling fell it fell in every employment group, and the employment mix explains little (coupling by employment page). |
+| Left-behind young men | Single → couple | ✓ | ? | Coupling fell across employment and earnings groups; US non-tertiary single men per tertiary single woman fell 1.88 to 1.35; men's NEET rates fell. Men's unemployment lowers first births after union controls (Miettinen 2019), against the Couple → first ✗. |
+| Left-behind young men | Couple → first birth | ✗ | ? | Coupling fell across employment and earnings groups; US non-tertiary single men per tertiary single woman fell 1.88 to 1.35; men's NEET rates fell. Men's unemployment lowers first births after union controls (Miettinen 2019), against the Couple → first ✗. |
+| Left-behind young men | PPR 0→1 | ✓ | ? | Coupling fell across employment and earnings groups; US non-tertiary single men per tertiary single woman fell 1.88 to 1.35; men's NEET rates fell. Men's unemployment lowers first births after union controls (Miettinen 2019), against the Couple → first ✗. |
+| Left-behind young men | First-birth cond. ASFR | ✓ ✗ | ? ✗ | Coupling fell across employment and earnings groups; US non-tertiary single men per tertiary single woman fell 1.88 to 1.35; men's NEET rates fell. Men's unemployment lowers first births after union controls (Miettinen 2019), against the Couple → first ✗. |
+| House prices and home ownership | PPR 1→2 | ✓ | ? | Washbrook: fades within two years. van Wijk & Feijten 2025: little effect on second births. Second+ was already ?. First-birth cells unchanged (earlier decision). |
+| Rents | Couple → first birth | ✓ | ? | The first-birth verdict was ? before the columns were merged (a3c8778). Three mixed findings, none supporting. |
+| Rents | PPR 0→1 | ✓ | ? | The first-birth verdict was ? before the columns were merged (a3c8778). Three mixed findings, none supporting. |
+| Rents | First-birth cond. ASFR | ✓ ✗ | ? ✗ | The first-birth verdict was ? before the columns were merged (a3c8778). Three mixed findings, none supporting. |
+| Economic uncertainty | Couple → first birth | ✓ | ? | 12 first-birth findings: 3 support, 5 mixed, 4 contradict. Under 25 keeps its ✓ (Comolli, Matysiak). Comolli finds effects up to 40, against the 35+ ✗. |
+| Economic uncertainty | PPR 0→1 | ✓ | ? | 12 first-birth findings: 3 support, 5 mixed, 4 contradict. Under 25 keeps its ✓ (Comolli, Matysiak). Comolli finds effects up to 40, against the 35+ ✗. |
+| Economic uncertainty | First-birth cond. ASFR | ✓ ✗ | ✓ ? | 12 first-birth findings: 3 support, 5 mixed, 4 contradict. Under 25 keeps its ✓ (Comolli, Matysiak). Comolli finds effects up to 40, against the 35+ ✗. |
+| Parental leave | Couple → first birth | ✓ | ? | Event study: 82 expansions, no change in young fertility. First-birth support is one self-rated survey. PPR 1→2: 2 support, 2 contradict. |
+| Parental leave | PPR 0→1 | ✓ | ? | Event study: 82 expansions, no change in young fertility. First-birth support is one self-rated survey. PPR 1→2: 2 support, 2 contradict. |
+| Parental leave | First-birth cond. ASFR | ✓ ✓ | ? ? | Event study: 82 expansions, no change in young fertility. First-birth support is one self-rated survey. PPR 1→2: 2 support, 2 contradict. |
+| Parental leave | PPR 1→2 | ✓ | ? | Event study: 82 expansions, no change in young fertility. First-birth support is one self-rated survey. PPR 1→2: 2 support, 2 contradict. |
+| Child benefits and tax credits | First-birth cond. ASFR | ✓ ✓ | ? ✓ | Bokun 2024: births up at 31–40, down at 21–30. Event study: small improvement, within noise without South Korea. |
+| Childcare provision | First-birth cond. ASFR | ✓ ✓ | ? ? | Event study: no change at 20–24, small and within noise for first births at 25–29. Studies find first-birth effects at 20–29; none tests 35+. |
+| Planning rules | PPR 1→2 | ✓ | ? | Acts through house prices and rents, whose later-birth cells are ? and ✗. |
+| Planning rules | Second+ cond. ASFR | ✓ | ? | Acts through house prices and rents, whose later-birth cells are ? and ✗. |
+| Abortion | PPR 0→1 | ✓ | ? | The column merge (a3c8778) swapped the two first-birth marks: the reviewed ? was on young first births. Since 2019 a rising abortion share explains most of the fall at 20–24 in parts of Western Europe, but falls since 2011 are mostly fewer pregnancies. PPR 0→1: 1 supports, 1 contradicts, 1 mixed. Later-pregnancy abortion ratios rose in England & Wales and fell in Central Europe, against the ✗. |
+| Abortion | First-birth cond. ASFR | ✓ ? | ? ✓ | The column merge (a3c8778) swapped the two first-birth marks: the reviewed ? was on young first births. Since 2019 a rising abortion share explains most of the fall at 20–24 in parts of Western Europe, but falls since 2011 are mostly fewer pregnancies. PPR 0→1: 1 supports, 1 contradicts, 1 mixed. Later-pregnancy abortion ratios rose in England & Wales and fell in Central Europe, against the ✗. |
+| Abortion | PPR 1→2 | ✗ | ? | The column merge (a3c8778) swapped the two first-birth marks: the reviewed ? was on young first births. Since 2019 a rising abortion share explains most of the fall at 20–24 in parts of Western Europe, but falls since 2011 are mostly fewer pregnancies. PPR 0→1: 1 supports, 1 contradicts, 1 mixed. Later-pregnancy abortion ratios rose in England & Wales and fell in Central Europe, against the ✗. |
+| Abortion | Second+ cond. ASFR | ✗ | ? | The column merge (a3c8778) swapped the two first-birth marks: the reviewed ? was on young first births. Since 2019 a rising abortion share explains most of the fall at 20–24 in parts of Western Europe, but falls since 2011 are mostly fewer pregnancies. PPR 0→1: 1 supports, 1 contradicts, 1 mixed. Later-pregnancy abortion ratios rose in England & Wales and fell in Central Europe, against the ✗. |
+| Low fertility awareness | First-birth cond. ASFR | ✓ ✓ | ? ? | The only study with a verdict (Daniluk 2014) has no birth outcome. |
+| Secularisation | First-birth cond. ASFR | ✓ ✗ | ? ✗ | Chvaja 2026 (US panel): no effect for women. Schubert 2026 supports, parity not read. |
+| Gender equality at home | Couple → first birth | ✗ | ? | The conditional rate was ?, so the columns it feeds cannot be ✗. |
+| Gender equality at home | PPR 0→1 | ✗ | ? | The conditional rate was ?, so the columns it feeds cannot be ✗. |
+| Intensive parenting norms | Couple → first birth | ✗ | ? | The conditional rate was ?, so the columns it feeds cannot be ✗. |
+| Intensive parenting norms | PPR 0→1 | ✗ | ? | The conditional rate was ?, so the columns it feeds cannot be ✗. |
+| Smartphones | Single → couple | ✓ | ? | Turning points at 20–24 come before or long after phones spread, or go the wrong way. Hudson 2026 (US broadband) supports for teen births only. Coupling untested. |
+| Smartphones | PPR 0→1 | ✓ | ? | Turning points at 20–24 come before or long after phones spread, or go the wrong way. Hudson 2026 (US broadband) supports for teen births only. Coupling untested. |
+| Smartphones | First-birth cond. ASFR | ✓ ✗ | ? ✗ | Turning points at 20–24 come before or long after phones spread, or go the wrong way. Hudson 2026 (US broadband) supports for teen births only. Coupling untested. |
+| Dating apps | Single → couple | ✓ | ? | Couples formed on apps move faster (Potarca 2020, Rosenfeld 2017); no general fall in couple households over 2012–2024. First-birth cells act only through coupling. |
+| Dating apps | PPR 0→1 | ✓ | ? | Couples formed on apps move faster (Potarca 2020, Rosenfeld 2017); no general fall in couple households over 2012–2024. First-birth cells act only through coupling. |
+| Dating apps | First-birth cond. ASFR | ✓ ✗ | ? ✗ | Couples formed on apps move faster (Potarca 2020, Rosenfeld 2017); no general fall in couple households over 2012–2024. First-birth cells act only through coupling. |
+| Social media | Single → couple | ✓ | ? | No study found; across 29 countries the relation with 20–29 fertility has the wrong sign (r = 0.27). |
+| Social media | PPR 0→1 | ✓ | ? | No study found; across 29 countries the relation with 20–29 fertility has the wrong sign (r = 0.27). |
+| Social media | First-birth cond. ASFR | ✓ ✗ | ? ✗ | No study found; across 29 countries the relation with 20–29 fertility has the wrong sign (r = 0.27). |
+| Low-fertility trap | PPR 1→2 | ✓ | ? | Chen 2025: being an only child lowers ideals. Births not measured. |
+| Low-fertility trap | Second+ cond. ASFR | ✓ | ? | Chen 2025: being an only child lowers ideals. Births not measured. |
+| Urbanisation | Couple → first birth | ✓ | ? | Ohlsson-Wijk & Andersson 2022: the 2010s fall in Sweden was uniform across municipality types, with no clear regional differences at parities 2–4. Support is from high-fertility countries. |
+| Urbanisation | PPR 0→1 | ✓ | ? | Ohlsson-Wijk & Andersson 2022: the 2010s fall in Sweden was uniform across municipality types, with no clear regional differences at parities 2–4. Support is from high-fertility countries. |
+| Urbanisation | First-birth cond. ASFR | ✓ ✓ | ? ? | Ohlsson-Wijk & Andersson 2022: the 2010s fall in Sweden was uniform across municipality types, with no clear regional differences at parities 2–4. Support is from high-fertility countries. |
+| Urbanisation | PPR 1→2 | ✓ | ? | Ohlsson-Wijk & Andersson 2022: the 2010s fall in Sweden was uniform across municipality types, with no clear regional differences at parities 2–4. Support is from high-fertility countries. |
+| Urbanisation | Second+ cond. ASFR | ✓ | ? | Ohlsson-Wijk & Andersson 2022: the 2010s fall in Sweden was uniform across municipality types, with no clear regional differences at parities 2–4. Support is from high-fertility countries. |
+| Population ageing and politics | Couple → first birth | ✓ | ? | Only the link from voters to policy has been studied. |
+| Population ageing and politics | PPR 0→1 | ✓ | ? | Only the link from voters to policy has been studied. |
+| Population ageing and politics | First-birth cond. ASFR | ✓ ✓ | ? ? | Only the link from voters to policy has been studied. |
+| Population ageing and politics | PPR 1→2 | ✓ | ? | Only the link from voters to policy has been studied. |
+| Population ageing and politics | Second+ cond. ASFR | ✓ | ? | Only the link from voters to policy has been studied. |

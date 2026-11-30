@@ -14,9 +14,9 @@ Online comparison and curated lives shift expectations of partners and of parent
 
 Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to act, ? where the evidence is mixed or too thin to keep a tick.
 
-| Coupling | PPR 0→1 | First-birth cond. ASFR | Young first births | PPR 1→2+ | Second+ cond. ASFR |
+| Single → couple | Couple → first birth | PPR 0→1 | First-birth cond. ASFR (under 25, 35+) | PPR 1→2 | Second+ cond. ASFR |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| ✓ | ✓ | ✓ | ✓ |  |  |
+| ? | ? | ? | ? ✗ | ✗ | ✗ |
 
 ## Social network use and young fertility
 
