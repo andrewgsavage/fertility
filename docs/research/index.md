@@ -8,5 +8,6 @@ Research notes not yet worked into a factor or country page, and charts taken of
 assortative-mating-and-fertility
 education-sorting
 ft-birth-rates-everywhere
+sexual-inactivity-and-births
 unused-plots
 ```
