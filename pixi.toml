@@ -10,8 +10,8 @@ version = "0.1.0"
 outputs = "python -m common.run_all"
 docs-build = "sphinx-build -b html docs docs/_build/html"
 # Ignore files that builds and editors write into docs/ (generated _static/<name>/
-# copies, __pycache__, editor temp files) so they don't trigger a rebuild + page reload.
-docs-serve = "sphinx-autobuild docs docs/_build/html --watch sources --watch research/searches --re-ignore '/docs/_static/[^/]+/' --re-ignore '__pycache__' --re-ignore '(~|\\.swp|\\.tmp)$'"
+# copies, docs-host's log, __pycache__, editor temp files) so they don't trigger a rebuild + page reload.
+docs-serve = "sphinx-autobuild docs docs/_build/html --watch sources --watch research/searches --re-ignore '/docs/_build/' --re-ignore '/docs/_static/[^/]+/' --re-ignore '__pycache__' --re-ignore '(~|\\.swp|\\.tmp)$'"
 # docs-serve in the background for 12 h, outliving the app/session that started it (`--stop` to end it).
 docs-host = "python common/docs_host.py"
 sources-check = "python sources/sources.py"
