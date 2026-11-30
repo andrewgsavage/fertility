@@ -8,26 +8,26 @@ Factors are proposed drivers of lower birth rates. Factors that have been invest
 
 ## Factor table
 
-Outcomes are changes that have occurred in most countries with large drops in fertility since the 2010s (see the [country comparison](country-comparison.md)):
+Outcomes are the stages and rates a factor can act on. In most countries with large drops in fertility since the 2010s (see the [country comparison](country-comparison.md)):
 
 - Coupling has fallen (marriage and cohabitation rates).
 - Fewer couples have had a first child (women with a child by an age, divided by women in a couple at that age).
 - First births have fallen ([PPR 0→1](../theory/mdf.md)).
-- First-birth [conditional ASFRs](../uk/cond-asfr.md) have fallen at young ages (under 25).
-- First-birth conditional ASFRs are fairly similar at older ages (over 35).
+- First-birth [conditional ASFRs](../uk/cond-asfr.md) have fallen at 20–34. At 35–39 they rose in 2010–2019.
 - Second births have fallen (PPR 1→2).
-- Second-birth conditional ASFRs are broadly constant at all ages.
+- Second-birth conditional ASFRs were broadly constant at 25–34 in 2010–2019, and rose at 20–24 and 35–39.
 
 Period measures like TFR aren't very useful because they aggregate all ages. Cohort measures aren't very useful because a cohort has to reach the end of childbearing before they are complete, which is too late. So this section concentrates on measures that can be taken by age: coupling rates and conditional ASFRs.
 
 In the table:
 
 - **✓**: the factor is expected to affect the outcome.
-- **?**: mixed evidence.
+- **?**: mixed evidence, or too little to keep a ✓ or ✗.
 - **✗**: the factor is not expected to affect the outcome.
-- **Blank**: no data.
 - **Two marks** (first-birth cond. ASFR): the factor's effect under 25, then at 35 and over.
 - **↓ ↑ →** (Observed rows): the median change across countries fell, rose, or showed no consistent change, one arrow per age from youngest to oldest.
+
+A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the proposed mechanism implies. Later coupling also lowers Couple → first birth at a given age, because couples have had less time together ([Fewer couples or fewer births per couple](couples-vs-births-per-couple.md)), so a factor marked only under Single → couple can still move it.
 
 ```{raw} html
 <style>
@@ -80,62 +80,63 @@ In the table:
 | Factor | Proposed mechanism | Single → couple | Couple → first birth | Childless → first birth (PPR 0→1) | First-birth cond. ASFR (under 25, 35+) | PPR 1→2 | Second+ cond. ASFR |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|
 | **Observed, median across countries** | | | | | | | |
-| 2005–2010 | Change by age: 20–24, 25–29, 30–34, 35–39 (PPRs: by 25, 30, 35, 40) | ↓↓↓↓ | →↑↑↑ | ↓→↑↑ | ↓→↑↑ | →→→↑ | →→↑↑ |
+| 2005–2010 | Change by age: 20–24, 25–29, 30–34, 35–39 (PPRs: by 25, 30, 35, 40) | →↓↓↓ | →↑↑↑ | ↓↓→↑ | ↓→↑↑ | →→→↑ | →→→↑ |
 | 2010–2019 | Change by age: 20–24, 25–29, 30–34, 35–39 (PPRs: by 25, 30, 35, 40) | ↓↓↓→ | ↓↓↓↓ | ↓↓↓↓ | ↓↓↓↑ | →↓↓↓ | ↑→→↑ |
 | **Life-course timing** | | | | | | | |
 | [Leaving home](leaving-home.md) | Later departure from the parental home delays partnership and first birth | ✓ | ✗ | ✓ | ✓ ✗ | ✗ | ✗ |
 | [Partnership formation](partnership-formation.md) | Fewer and later partnerships delay or prevent first births | ✓ | ✗ | ✓ | ✓ ✗ | ✗ | ✗ |
-| [Partnership stability](union-stability.md) | Separation and divorce end relationships before later births happen (PPR 1→2+: small net effect once repartnering is counted) | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
-| Age at first birth | Later first births leave less time for higher-order births | ✗ | ✗ | ✗ | ✗ ✗ | ? | ✓ |
+| [Partnership stability](union-stability.md) | Separation and divorce end relationships before later births happen | ✗ | ? | ? | ? ? | ? | ? |
+| [Sexual inactivity](sexual-inactivity.md) | More young adults have no sexual partner, so fewer form couples or become pregnant | ? | ? | ? | ? ✗ | ✗ | ✗ |
+| Age at first birth | Later first births leave less time for higher-order births | ✗ | ✗ | ✗ | ✗ ✗ | ? | ? |
 | Female age-related infertility | Fecundity falls with age; postponed births are more often not realised | ✗ | ✓ | ✓ | ✗ ✓ | ✓ | ✓ |
-| Falling sperm counts | Reported declines in semen quality may lower conception rates at all ages | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
+| Falling sperm counts | Reported declines in semen quality may lower conception rates at all ages | ✗ | ? | ? | ? ? | ? | ? |
 | **Education and work** | | | | | | | |
-| [Education](education-age-curves.md) | Longer schooling delays family formation; graduates have higher childlessness (coupling: delays marriage rather than preventing it) | ✓ | ✓ | ✓ | ✓ ✗ | ✗ | ✗ |
+| [Education](education-age-curves.md) | Longer schooling delays family formation; graduates have higher childlessness (coupling: delays marriage rather than preventing it) | ✓ | ✓ | ? | ✓ ✗ | ✗ | ✗ |
 | [Student debt](student-debt.md) | Repayments reduce disposable income during prime childbearing years | ✓ | ✓ | ✓ | ✓ ✗ | ✗ | ✗ |
-| Female employment | More women in paid work raises the cost of time out of work for children | ✗ | ✓ | ✓ | ✓ ✗ | ✓ | ? |
+| Female employment | More women in paid work raises the cost of time out of work for children | ✗ | ? | ? | ? ✗ | ? | ? |
 | Motherhood earnings penalty | Mothers' lasting loss of earnings after a birth raises the price of each child | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
-| Long working hours | Little time left for children, especially a second | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
-| [Job insecurity](job-insecurity.md) | Temporary contracts and unstable early careers delay partnership and first births (young first births: not for low-educated groups) | ✓ | ✓ | ✓ | ✓ ✗ | ✗ | ✗ |
-| [Left-behind young men](left-behind-young-men.md) | Young men falling behind in education, work and earnings (including NEETs) leave fewer partners seen as able to support a family (young first births: not for low-educated men) | ✓ | ✗ | ✓ | ✓ ✗ | ✗ | ✗ |
+| Long working hours | Little time left for children, especially a second | ✗ | ? | ? | ? ? | ✓ | ✓ |
+| [Job insecurity](job-insecurity.md) | Temporary contracts and unstable early careers delay partnership and first births | ? | ✓ | ? | ? ✗ | ✗ | ✗ |
+| [Left-behind young men](left-behind-young-men.md) | Young men falling behind in education, work and earnings (including NEETs) leave fewer partners seen as able to support a family | ? | ? | ? | ? ✗ | ✗ | ✗ |
 | **Costs and housing** | | | | | | | |
-| [House prices and home ownership](housing.md) | Delayed home ownership postpones partnership and family formation | ✓ | ✓ | ✓ | ✓ ✗ | ✓ | ? |
-| [Rents](housing.md) | High rents cut disposable income and keep young adults living with parents or sharing | ✓ | ✓ | ✓ | ✓ ✗ | ✗ | ✗ |
+| [House prices and home ownership](housing.md) | Delayed home ownership postpones partnership and family formation | ✓ | ✓ | ✓ | ✓ ✗ | ? | ? |
+| [Rents](housing.md) | High rents cut disposable income and keep young adults living with parents or sharing | ✓ | ? | ? | ? ✗ | ✗ | ✗ |
 | [Home size](housing.md) | Too few bedrooms for another child | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
 | Childcare costs | Expensive formal childcare raises the cost of combining work and children | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
 | Cost of raising children | Rising spending per child (education, activities, "intensive parenting") | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
 | Income level | Higher income makes children more affordable but also raises the cost of time spent on them | ✗ | ✓ | ✓ | ✓ ✓ | ? | ? |
-| Economic uncertainty | Recessions and insecure prospects lead couples to postpone births | ✗ | ✓ | ✓ | ✓ ✗ | ✓ | ✓ |
+| Economic uncertainty | Recessions and insecure prospects lead couples to postpone births | ✗ | ? | ? | ✓ ? | ✓ | ✓ |
 | **Policy and the state** | | | | | | | |
-| [Parental leave](parental-leave.md) | Length and pay of leave around a birth | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
-| [Child benefits and tax credits](child-benefits.md) | Cash support per child lowers the net cost of each child | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
-| [Childcare provision](childcare-provision.md) | Availability of childcare places, separate from their price | ✗ | ✓ | ✓ | ✓ ✓ | ? | ? |
+| [Parental leave](parental-leave.md) | Length and pay of leave around a birth | ✗ | ? | ? | ? ? | ? | ✓ |
+| [Child benefits and tax credits](child-benefits.md) | Cash support per child lowers the net cost of each child | ✗ | ✓ | ✓ | ? ✓ | ✓ | ✓ |
+| [Childcare provision](childcare-provision.md) | Availability of childcare places, separate from their price | ✗ | ✓ | ✓ | ? ? | ? | ? |
 | Tax system | Individual vs household taxation, marginal rates on second earners | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
 | Pensions and welfare state | State old-age support removes children's role as old-age security | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
 | Car-seat rules | Mandatory child seats mean a third child often needs a bigger car | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
 | Childcare staff ratios | Strict staff-to-child ratios raise the cost of formal childcare | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
-| Planning rules | Restricting housing supply raises house prices and rents | ✓ | ✓ | ✓ | ✓ ✗ | ✓ | ✓ |
+| Planning rules | Restricting housing supply raises house prices and rents | ✓ | ✓ | ✓ | ✓ ✗ | ? | ? |
 | **Social and cultural** | | | | | | | |
 | Contraception | Reliable contraception (the pill, then long-acting methods) prevents unintended births and lets couples delay | ✗ | ✓ | ✓ | ✓ ✗ | ✓ | ✓ |
-| [Abortion](abortion.md) | Legal access ends unintended pregnancies, most of them among young women | ✗ | ✓ | ✓ | ✓ ? | ✗ | ✗ |
+| [Abortion](abortion.md) | Legal access ends unintended pregnancies, most of them among young women | ✗ | ✓ | ? | ? ✓ | ? | ? |
 | Sex education and teen pregnancy campaigns | Teaching contraception and campaigns against teenage pregnancy cut unintended births among teenagers, mostly delaying rather than preventing motherhood | ✗ | ✗ | ✗ | ? ? | ✗ | ✗ |
-| Low fertility awareness | People overestimate how late they can conceive and how well IVF works, so they postpone past the point where births are realised | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
-| Secularisation | Decline in religious practice, which is associated with marriage and larger families | ✓ | ✓ | ✓ | ✓ ✗ | ✓ | ✓ |
-| Gender equality at home | Women carrying most housework and childcare after a first birth deters a second | ✗ | ✗ | ✗ | ? ? | ✓ | ✓ |
+| Low fertility awareness | People overestimate how late they can conceive and how well IVF works, so they postpone past the point where births are realised | ✗ | ✓ | ✓ | ? ? | ✓ | ✓ |
+| Secularisation | Decline in religious practice, which is associated with marriage and larger families | ✓ | ✓ | ✓ | ? ✗ | ✓ | ✓ |
+| Gender equality at home | Women carrying most housework and childcare after a first birth deters a second | ✗ | ? | ? | ? ? | ✓ | ✓ |
 | [Ideal family size](ideal-family-size.md) | Smaller desired family size; children as one life option among many | ✗ | ? | ? | ? ? | ? | ? |
-| Intensive parenting norms | Higher expected time and money per child raise the cost of each extra child | ✗ | ✗ | ✗ | ? ? | ✓ | ✓ |
-| [Smartphones](smartphones.md) | Screen time displaces in-person socialising, so young adults meet fewer potential partners | ✓ | ✗ | ✓ | ✓ ✗ | ✗ | ✗ |
-| [Dating apps](dating-apps.md) | Abundant choice and swipe markets delay commitment and concentrate attention on a minority of profiles | ✓ | ✗ | ✓ | ✓ ✗ | ✗ | ✗ |
-| [Social media](social-media.md) | Online comparison and curated lives shift expectations of partners and of parenthood | ✓ | ? | ✓ | ✓ ✗ | ✗ | ✗ |
+| Intensive parenting norms | Higher expected time and money per child raise the cost of each extra child | ✗ | ? | ? | ? ? | ✓ | ✓ |
+| [Smartphones](smartphones.md) | Screen time displaces in-person socialising, so young adults meet fewer potential partners | ? | ✗ | ? | ? ✗ | ✗ | ✗ |
+| [Dating apps](dating-apps.md) | Abundant choice and swipe markets delay commitment and concentrate attention on a minority of profiles | ? | ✗ | ? | ? ✗ | ✗ | ✗ |
+| [Social media](social-media.md) | Online comparison and curated lives shift expectations of partners and of parenthood | ? | ? | ? | ? ✗ | ✗ | ✗ |
 | [Political divide between young men and women](political-divide-between-young-men-and-women.md) | Young women and men diverging in politics and values makes partners harder to match | ✓ | ✗ | ✓ | ✓ ✗ | ✗ | ✗ |
-| [Low-fertility trap](../owid/the-low-fertility-trap.md) | Small families become the norm, lowering ideals in the next generation | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
+| [Low-fertility trap](../owid/the-low-fertility-trap.md) | Small families become the norm, lowering ideals in the next generation | ✗ | ✗ | ✗ | ✗ ✗ | ? | ? |
 | **Population structure** | | | | | | | |
-| Urbanisation | Cities have higher housing costs and lower fertility than rural areas | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
+| Urbanisation | Cities have higher housing costs and lower fertility than rural areas | ✗ | ? | ? | ? ? | ? | ? |
 | Child mortality decline | Fewer births are needed to reach a desired number of surviving children | ✗ | ? | ? | ? ? | ✓ | ✓ |
-| [Population ageing and politics](../democracy/index.md) | Older electorates favour spending on pensions over families | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
+| [Population ageing and politics](../democracy/index.md) | Older electorates favour spending on pensions over families | ✗ | ? | ? | ? ? | ? | ? |
 :::
 
 ```{note}
-Observed rows: medians of the [country comparison](country-comparison.md) cells for 2005–2010 and 2010–2019, up to 36 countries; sources and coverage are listed there. Couple → first birth is the share of women with a child by the end of each age band divided by the share in a couple in it. Census-based coupling cells compare 2001–2011 and 2011–2021, and coupling at 25–39 covers 9 to 13 countries. PPR 1→2 by age is the share of mothers by 25, 30, 35 and 40 with a second child by that age, run through each year's [HFD](https://www.humanfertility.org) period fertility table by birth order (pft), for HFD countries without the UK; it is not on the country comparison. An arrow is ↓ or ↑ when the median moved by at least 1 point, 0.02 in the ratio or 5% in a rate, and at least 60% of countries moved the same way; otherwise →.
+Observed rows: medians of the [country comparison](country-comparison.md) cells for 2005–2010 and 2010–2019, up to 46 countries; sources and coverage are listed there. Couple → first birth is the share of women with a child by the end of each age band divided by the share in a couple in it. Census-based coupling cells compare 2001–2011 and 2011–2021, and coupling at 25–39 covers 9 to 13 countries (8 to 13 for Couple → first birth). Cells the country comparison fades as low confidence are left out. PPR 1→2 by age is the share of mothers by 25, 30, 35 and 40 with a second child by that age, run through each year's [HFD](https://www.humanfertility.org) period fertility table by birth order (pft), for HFD countries without the UK; it is not on the country comparison. An arrow is ↓ or ↑ when the median moved by at least 1 point, 0.02 in the ratio or 5% in a rate, and at least 60% of countries moved the same way; otherwise →.
 ```
 
 ```{raw} html
@@ -205,6 +206,16 @@ Observed rows: medians of the [country comparison](country-comparison.md) cells 
 })();
 </script>
 ```
+
+## What moved with the fall in births
+
+- **Towards fewer births where fertility fell:** between 2010 and 2019 coupling fell, and women living with their parents at 20–24 rose a median 7.4 points in falling countries and changed little elsewhere ([country comparison](country-comparison.md)). Whether women stayed home because they had no partner, or the reverse, isn't known. Young women intended fewer children in all 4 falling countries with data.
+- **Towards more births:** youth unemployment fell in 23 of 34 falling countries and young men's NEET rates in 9 of 15, and childcare for under-3s expanded in 15 of 16.
+- **Everywhere:** mobile internet and women's degrees rose in every falling country, but more where fertility fell least.
+- **Weak relation across countries:** house prices and temporary contracts.
+- **Policy changes:** leave expansions were followed by no change in [young fertility](policy-and-the-state.md). Changes after cash benefits and childcare were small and mostly within the noise.
+- **Not one group:** where fertility fell significantly, births at 20–29 generally fell at every [education level](education-age-curves.md). Where men's coupling fell in Europe and the US, it fell in every [employment group](coupling-by-employment.md). A factor that acts on one group can't explain most of the fall.
+- **Fewer pregnancies, then more abortions:** since 2011, fewer pregnancies explain most of the fall at 20–24 in 19 of the 20 countries where births fell. Since 2019 a rising abortion share explains over half of it in England & Wales, Scotland, Spain and France ([young pregnancies](young-pregnancies.md)).
 
 ## How factors influence each other
 
