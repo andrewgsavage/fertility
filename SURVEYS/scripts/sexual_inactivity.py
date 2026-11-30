@@ -1,4 +1,5 @@
-"""Charts for docs/factors/sexual-inactivity.md: the fall in sexual activity since 2010, set against births.
+"""Charts for docs/factors/sexual-inactivity.md, the fall in sexual activity since 2010, and
+docs/research/sexual-inactivity-and-births.md, which sets it against births.
 
 Reads the extracts in research/data/survey_*.csv (tracked in git) and writes SURVEYS/outputs/*.html. Series run
 from about 2000 so that the years before 2010 show as a baseline. Bands starting at 30 or above are left out.
@@ -23,6 +24,7 @@ DATA = REPO / "research" / "data"
 OUT = outputs_dir("SURVEYS")
 COLORS = {"Women": "#d62728", "Men": "#1f77b4"}
 GREY = "#7f7f7f"
+XRANGE, TICKS = [1990, 2027], [1990, 2000, 2010, 2020]  # every chart over survey years
 SEX = {"women": "Women", "female": "Women", "men": "Men", "male": "Men"}
 
 
@@ -57,7 +59,7 @@ def panels(n, cols, titles):
                          horizontal_spacing=0.03, vertical_spacing=0.14 if rows < 3 else 0.105)
 
 
-def over_time(specs, cols, title, out, xrange, ticks, legend_y, unit="%", fmt=".0f"):
+def over_time(specs, cols, title, out, legend_y, unit="%", fmt=".0f"):
     """One panel per (title, data, broken): x over years, a line per sex. `broken` is the year from which a
     changed survey isn't comparable: the line to it is dotted and its marker open."""
     fig = panels(len(specs), cols, [s[0] for s in specs])
@@ -82,8 +84,9 @@ def over_time(specs, cols, title, out, xrange, ticks, legend_y, unit="%", fmt=".
         fig.add_trace(go.Scatter(x=[None], y=[None], name="Changed survey, not comparable", mode="lines+markers",
                                  line=dict(color=GREY, width=2, dash="dot"), marker=dict(size=8, symbol="circle-open")))
     finish(fig, title, legend_y)
+    fig.update_layout(title=dict(y=1, pad_t=10), margin_t=125)  # title pinned to the top edge, clear of the legend
     fig.add_vline(x=2010, line=dict(color="#bbbbbb", width=1, dash="dash"))
-    fig.update_xaxes(range=xrange, tickvals=ticks, showticklabels=True)
+    fig.update_xaxes(range=XRANGE, tickvals=TICKS, showticklabels=True)
     fig.update_yaxes(ticksuffix=unit)
     # linked axes autoscale to the last panel only
     fig.update_yaxes(range=[0, 1.08 * max(s[1].value.max() for s in specs)])
@@ -129,16 +132,13 @@ def never_series():
     return [{k: v.assign(x=v.year.map(midpoint)) for k, v in q.items()} for q in (school, older)]
 
 
-TICKS = [2000, 2010, 2020]
-
-
 def never_over_time():
     """One panel per survey and age group, youngest first. Germany at
     17-20 is in the by-age chart."""
     school, older = never_series()
     skip = "Germany, 17"
     specs = [(k, v, 2022 if k.startswith("US, 20") else None) for k, v in (school | older).items() if not k.startswith(skip)]
-    return over_time(specs, 4, "Never had sex", "never_sex.html", [1999, 2027], TICKS, 1.06)
+    return over_time(specs, 4, "Never had sex", "never_sex.html", 1.06)
 
 
 NSFG_NONE = "no opposite-sex partner in past 12 months (incl. never had sex)"
@@ -159,7 +159,7 @@ def past_year():
                                     ("US", u, 25, 29, 2022), ("Britain", n, 25, 34, None), ("Netherlands", d, 25, 34, None)):
         r = q[(q.age_low == lo) & (q.age_high == hi)]
         specs.append((f"{name}, {lo}–{hi}", r.assign(x=r.year.map(midpoint)), broken))
-    return over_time(specs, 4, "No sex or no partner in the past year", "no_sex_past_year.html", [1990, 2027], [2000, 2020], 1.1)
+    return over_time(specs, 4, "No sex or no partner in the past year", "no_sex_past_year.html", 1.1)
 
 
 def frequency():
@@ -167,13 +167,12 @@ def frequency():
     d = d[(d.measure == "intercourse at least twice a week") & (d.age_high <= 34) & (d.year >= "1992")]
     d = d.assign(x=d.year.astype(int), band=age(d))
     specs = [(f"Finland, {b}", d[d.band == b], None) for b in sorted(d.band.unique())]
-    out = over_time(specs, 2, "Intercourse at least twice a week", "frequency_over_time.html", [1990, 2027], [1990] + TICKS, 1.12)
+    out = over_time(specs, 2, "Intercourse at least twice a week", "frequency_over_time.html", 1.12)
     c = read("csf_bajos2026_by_age")
     c = c[(c.measure == "mean_times_sex_past_4_weeks") & (c.age_high == 29)]
     c = c.assign(x=c.year.astype(int), band=age(c))
     specs = [(f"France, partnered, {b}", c[c.band == b], None) for b in ("18–29",)]
-    return out | over_time(specs, 1, "Times had sex in the past four weeks", "frequency_france.html", [1990, 2027],
-                           [1990] + TICKS, 1.12, "", ".1f")
+    return out | over_time(specs, 1, "Times had sex in the past four weeks", "frequency_france.html", 1.12, "", ".1f")
 
 
 # Share sexually active against births at the same ages: label, birth-rate code, ages, birth years
