@@ -145,6 +145,14 @@ attempts:
     outcome: nothing-found
     why: Search found the citation and press coverage, no open web tables.
     retry: Lancet supplementary tables through a library login.
+  - date: 2026-11-30
+    tried: Teen birth rates for the 38 HBSC countries and regions, 2014 and 2022 (Eurostat demo_frate and demo_r_frate2, Nomis NM_207_1, HFD, HFC)
+    url: https://www.nomisweb.co.uk/datasets/lebirthrates
+    outcome: found
+    why: >-
+      37 of 38, in research/data/hbsc_vs_teen_births.csv. Nomis has under-20 and under-18 rates for England and Wales
+      separately, 2013-2025, with no key. HFC Israel ends in 2021. Moldova's official rates (Eurostat, HFC MDA_06, MDA_12,
+      MDA_16) change population base between 2014 and 2022 and weren't used.
 next: >-
   ESS and ISSP 2022 after a free account (partnership status by age); GGS after registration (LAT and
   cohabitation by age); MICS reports by browser; HBSC microdata for n and decimals; CDC RHS country

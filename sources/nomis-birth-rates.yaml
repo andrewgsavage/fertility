@@ -1,0 +1,16 @@
+id: nomis-birth-rates
+type: dataset
+title: "Live births in England and Wales: birth rates down to local authority areas (NM_207_1)"
+publisher: "ONS, Nomis"
+url: https://www.nomisweb.co.uk/datasets/lebirthrates
+countries:
+- GBRTENW
+period:
+- 2013
+- 2025
+scripts:
+- SURVEYS/scripts/hbsc_vs_teen_births.py
+measurables:
+- asfr
+notes: "Under-20 and under-18 rates, England and Wales separately."
+accessed: 2026-11-30
