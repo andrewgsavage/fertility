@@ -12,6 +12,7 @@ period:
 - 1972
 - 2024
 scripts:
+- GSS/scripts/education_sorting_us_gss.py
 - SURVEYS/scripts/sex_cohorts_us.py
 - GSS/scripts/political_gender_gap_us.py
 - GSS/scripts/young_adults_no_sex_us.py
@@ -19,6 +20,7 @@ measurables:
 - political-gender-gap
 - sexual-inactivity
 - marriage
+- educational-attainment
 notes: >-
   Variables polviews, sexfreq (from 1989), partners, marital; weight wtssps. In 2012 sexfreq is coded
   inapplicable (.i) for all 405 respondents with partners = 0; count them as no sex.

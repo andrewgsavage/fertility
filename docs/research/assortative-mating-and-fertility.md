@@ -233,7 +233,9 @@ Southern Europe. The negative gradient is linked to agreement with "men have mor
 
 ## Data in this repo
 
-[Partner matching by education](../factors/partner-matching.md) computes US couple shares (ACS microdata, 2008–2024; woman more educated in 25.7% of couples with the woman aged 25–39 in 2024, less educated in 13.8%) and single men per single woman by education for the US, 30 European countries and England & Wales (2021 census).
+[Partner matching by education](../factors/partner-matching.md) computes US couple shares (ACS microdata, 2008–2024; woman more educated in 25.3% of couples with the woman aged 25–39 in 2024, less educated in 12.3%) and single men per single woman by education for the US, 30 European countries and England & Wales (2021 census).
+
+[Educational sorting of couples](education-sorting.md) tests whether there are fewer mixed couples than education change implies, in the US (GSS 1972–2024, ACS 2008–2024) and 17 European countries including the UK (ESS 2002–2024).
 
 ## Gaps
 

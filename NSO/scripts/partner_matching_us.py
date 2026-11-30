@@ -4,7 +4,9 @@ education, ages 25-39, from American Community Survey microdata (2008, 2013, 201
 (a) Couples: householder plus spouse or unmarried partner of the opposite sex, woman aged
     25-39. Woman's education compared with the man's on three levels (high school or less;
     some college or associate degree; bachelor's or more): she has more (hypogamy), the
-    same (homogamy) or less (hypergamy). Plus the man's age minus the woman's.
+    same (homogamy) or less (hypergamy), leaving out couples where either partner's schooling
+    was imputed (FSCHLP): imputation makes partners look less alike, and its share rises over
+    time. Plus the man's age minus the woman's, all couples.
 (b) Singles: people aged 25-39 in households (group quarters excluded) who are not married
     and not the householder's cohabiting partner or a householder living with one.
     Men per woman by education: tertiary = associate degree or more (ISCED 5-8, to match
@@ -18,7 +20,7 @@ Inputs (not tracked in git), the 1-year PUMS person files from the Census Bureau
   https://www2.census.gov/programs-surveys/acs/data/pums/<year>/1-Year/csv_pus.zip
   saved as NSO/data/acs_pums/csv_pus_<year>.zip for year in YEARS.
 Variables: SERIALNO, SPORDER, REL (2008) / RELP (2013, 2018) / RELSHIPP (2024), SEX, AGEP, MAR, SCHL,
-PWGTP (person weight).
+FSCHLP (schooling imputed), PWGTP (person weight).
 
 Writes NSO/outputs/partner_matching_us_{pairing,age_gap,singles}.csv and
 partner_matching_us_{pairing,singles}.html.
@@ -37,7 +39,7 @@ from common.plotting import write_html
 YEARS = [2008, 2013, 2018, 2024]
 DATA = data_dir("NSO") / "acs_pums"
 OUTDIR = outputs_dir("NSO")
-COLS = ["SERIALNO", "SPORDER", "SEX", "AGEP", "MAR", "SCHL", "PWGTP"]
+COLS = ["SERIALNO", "SPORDER", "SEX", "AGEP", "MAR", "SCHL", "PWGTP", "FSCHLP"]
 
 
 def read_year(year):
@@ -78,7 +80,8 @@ def couples(d):
     other = lambda v: np.where(woman_is_head, c[f"{v}_p"], c[f"{v}_h"])
     out = pd.DataFrame({"w_age": pick("AGEP"), "w_schl": pick("SCHL"), "w_wt": pick("PWGTP"),
                         "m_age": other("AGEP"), "m_schl": other("SCHL"),
-                        "married": c.role_p.values == "spouse"})
+                        "married": c.role_p.values == "spouse",
+                        "imputed": ((c.FSCHLP_h == 1) | (c.FSCHLP_p == 1)).values})
     out = out[(out.w_age >= 25) & (out.w_age <= 39)].dropna(subset=["w_schl", "m_schl"])
     out["diff"] = np.sign(edu3(out.w_schl) - edu3(out.m_schl))
     out["gap"] = out.m_age - out.w_age
@@ -94,11 +97,13 @@ def wmedian(x, w):
 def summarise_couples(c, year):
     rows, gaps = [], []
     for group, g in [("All couples", c), ("Married", c[c.married]), ("Cohabiting", c[~c.married])]:
+        e = g[~g.imputed]
+        w = e.w_wt.sum()
+        rows.append(dict(year=year, couples=group, n=len(e),
+                         woman_more=e.w_wt[e["diff"] > 0].sum() / w,
+                         same=e.w_wt[e["diff"] == 0].sum() / w,
+                         woman_less=e.w_wt[e["diff"] < 0].sum() / w))
         w = g.w_wt.sum()
-        rows.append(dict(year=year, couples=group, n=len(g),
-                         woman_more=g.w_wt[g["diff"] > 0].sum() / w,
-                         same=g.w_wt[g["diff"] == 0].sum() / w,
-                         woman_less=g.w_wt[g["diff"] < 0].sum() / w))
         gaps.append(dict(year=year, couples=group, n=len(g),
                          mean_gap=np.average(g.gap, weights=g.w_wt), median_gap=wmedian(g.gap, g.w_wt),
                          man_5plus_older=g.w_wt[g.gap >= 5].sum() / w,
