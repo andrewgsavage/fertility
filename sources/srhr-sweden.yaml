@@ -1,0 +1,16 @@
+id: srhr-sweden
+type: survey
+title: "Sexual and reproductive health and rights in Sweden (SRHR) 2017 and 2024"
+publisher: "Folkhälsomyndigheten"
+url: https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/s/sexuell-och-reproduktiv-halsa-och-rattigheter-srhr-i-sverige-2024/?pub=158186
+countries:
+- SWE
+period:
+- 2017
+- 2024
+scripts:
+- SURVEYS/scripts/nordic_sex_charts.py
+measurables:
+- sexual-inactivity
+notes: "Filter question changed, so the two years are not comparable."
+accessed: 2026-11-30

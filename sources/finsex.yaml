@@ -1,0 +1,16 @@
+id: finsex
+type: survey
+title: "FINSEX, intercourse at least twice a week"
+publisher: "Väestöliitto"
+url: https://www.vaestoliitto.fi/artikkelit/ketka-haluavat-paljon-seksia/
+countries:
+- FIN
+period:
+- 1971
+- 2015
+scripts:
+- SURVEYS/scripts/nordic_sex_charts.py
+measurables:
+- sexual-inactivity
+notes: "Charts without printed values; read off the image to about 2 points."
+accessed: 2026-11-30
