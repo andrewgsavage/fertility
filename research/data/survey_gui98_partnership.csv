@@ -1,0 +1,6 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+Growing Up in Ireland '98 cohort,IRL,,both,20,20,single_not_dating,cohort at age 20,43,% (printed chart label),,,https://www.growingup.ie/pubs/The-Lives-of-20-Year-Olds.pdf,Figure 2.15
+Growing Up in Ireland '98 cohort,IRL,,both,20,20,dating_one_person,cohort at age 20,40,% (printed chart label),,,https://www.growingup.ie/pubs/The-Lives-of-20-Year-Olds.pdf,Figure 2.15
+Growing Up in Ireland '98 cohort,IRL,,both,20,20,casually_dating,cohort at age 20,14,% (printed chart label),,,https://www.growingup.ie/pubs/The-Lives-of-20-Year-Olds.pdf,Figure 2.15
+Growing Up in Ireland '98 cohort,IRL,,both,20,20,living_together,cohort at age 20,2,% (printed chart label),,,https://www.growingup.ie/pubs/The-Lives-of-20-Year-Olds.pdf,Figure 2.15
+Growing Up in Ireland '98 cohort,IRL,,both,20,20,other,cohort at age 20,1,% (printed chart label),,,https://www.growingup.ie/pubs/The-Lives-of-20-Year-Olds.pdf,Figure 2.15

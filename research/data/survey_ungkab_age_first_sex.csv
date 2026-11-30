@@ -1,0 +1,6 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+UngKAB,SWE,2015,female,16,29,mean age at first sex,ever had sex,16.1,years,,yes,https://www.fohm.se/contentassets/11272529714342b390d40fe3200f48cf/sexualitet-halsa-bland-unga-sverige-01186-2017-1-webb.pdf,p. 53
+UngKAB,SWE,2015,male,16,29,mean age at first sex,ever had sex,16.6,years,,yes,https://www.fohm.se/contentassets/11272529714342b390d40fe3200f48cf/sexualitet-halsa-bland-unga-sverige-01186-2017-1-webb.pdf,p. 53
+UngKAB,SWE,2023,both,16,29,mean age at first sex,ever had sex,16.7,years,,yes,https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/u/ungas-halsa-relationer-och-sexliv-resultat-fran-ungkab23/?pub=141028,'Andel som haft sex'
+UngKAB,SWE,2023,female,16,29,mean age at first sex,ever had sex,16.4,years,,yes,https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/u/ungas-halsa-relationer-och-sexliv-resultat-fran-ungkab23/?pub=141028,'Andel som haft sex'
+UngKAB,SWE,2023,male,16,29,mean age at first sex,ever had sex,17,years,,yes,https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/u/ungas-halsa-relationer-och-sexliv-resultat-fran-ungkab23/?pub=141028,'Andel som haft sex'

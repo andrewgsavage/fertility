@@ -1,0 +1,17 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+Jex Japan Sex Survey,JPN,2020,male,20,29,never_sex,all adults (opt-in internet panel),39.0,percent,397,yes,https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf,"p2, Q1 chart labels"
+Jex Japan Sex Survey,JPN,2020,male,30,39,never_sex,all adults (opt-in internet panel),20.1,percent,496,yes,https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf,"p2, Q1 chart labels"
+Jex Japan Sex Survey,JPN,2020,male,40,49,never_sex,all adults (opt-in internet panel),9.9,percent,583,yes,https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf,"p2, Q1 chart labels"
+Jex Japan Sex Survey,JPN,2020,male,50,59,never_sex,all adults (opt-in internet panel),6.0,percent,484,yes,https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf,"p2, Q1 chart labels"
+Jex Japan Sex Survey,JPN,2020,male,60,69,never_sex,all adults (opt-in internet panel),2.0,percent,554,yes,https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf,"p2, Q1 chart labels"
+Jex Japan Sex Survey,JPN,2020,female,20,29,never_sex,all adults (opt-in internet panel),25.7,percent,382,yes,https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf,"p2, Q1 chart labels"
+Jex Japan Sex Survey,JPN,2020,female,30,39,never_sex,all adults (opt-in internet panel),14.0,percent,486,yes,https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf,"p2, Q1 chart labels"
+Jex Japan Sex Survey,JPN,2020,female,40,49,never_sex,all adults (opt-in internet panel),6.6,percent,574,yes,https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf,"p2, Q1 chart labels"
+Jex Japan Sex Survey,JPN,2020,female,50,59,never_sex,all adults (opt-in internet panel),6.8,percent,493,yes,https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf,"p2, Q1 chart labels"
+Jex Japan Sex Survey,JPN,2020,female,60,69,never_sex,all adults (opt-in internet panel),5.1,percent,579,yes,https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf,"p2, Q1 chart labels"
+Jex Japan Sex Survey,JPN,2023,male,18,69,ever_sex,all adults (opt-in internet panel),80.8,percent,,yes,https://www.jfpa.or.jp/jfpa_ic/2024_5/,web summary
+Jex Japan Sex Survey,JPN,2023,female,18,69,ever_sex,all adults (opt-in internet panel),83.5,percent,,yes,https://www.jfpa.or.jp/jfpa_ic/2024_5/,web summary
+JFPA Survey on Life and Attitudes of Men and Women,JPN,2016,male,18,34,never_sex,never married,42.0,percent,181,,https://www.nippon.com/ja/features/h00161/,article text; secondary
+JFPA Survey on Life and Attitudes of Men and Women,JPN,2016,male,30,34,never_sex,never married,34.8,percent,,,https://www.nippon.com/ja/features/h00161/,article text; secondary
+JFPA Survey on Life and Attitudes of Men and Women,JPN,2016,female,18,34,never_sex,never married,46.0,percent,161,,https://www.nippon.com/ja/features/h00161/,article text; secondary
+JFPA Survey on Life and Attitudes of Men and Women,JPN,2016,female,30,34,never_sex,never married,47.2,percent,,,https://www.nippon.com/ja/features/h00161/,article text; secondary

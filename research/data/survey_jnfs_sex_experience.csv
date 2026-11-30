@@ -1,0 +1,203 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+JNFS,JPN,1997,female,18,19,ever_sex,never married (unknown answers included),28.22,percent,606,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,18,19,ever_sex,never married (unknown answers included),32.32,percent,591,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,18,19,ever_sex,never married (unknown answers included),31.79,percent,541,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,female,18,19,ever_sex,never married (unknown answers included),28.11,percent,530,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,female,18,19,ever_sex,never married (unknown answers included),20.47,percent,381,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,female,18,19,ever_sex,never married (unknown answers included),19.88,percent,322,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,female,18,34,ever_sex,never married (unknown answers included),50.47,percent,3612,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,18,34,ever_sex,never married (unknown answers included),55.38,percent,3494,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,18,34,ever_sex,never married (unknown answers included),52.06,percent,3064,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,female,18,34,ever_sex,never married (unknown answers included),55.34,percent,3406,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,female,18,34,ever_sex,never married (unknown answers included),50.31,percent,2570,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,female,18,34,ever_sex,never married (unknown answers included),47.54,percent,2053,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,female,20,24,ever_sex,never married (unknown answers included),52.0,percent,1754,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,20,24,ever_sex,never married (unknown answers included),55.67,percent,1394,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,20,24,ever_sex,never married (unknown answers included),54.17,percent,1187,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,female,20,24,ever_sex,never married (unknown answers included),54.92,percent,1371,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,female,20,24,ever_sex,never married (unknown answers included),49.27,percent,1023,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,female,20,24,ever_sex,never married (unknown answers included),45.43,percent,799,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,female,25,29,ever_sex,never married (unknown answers included),58.26,percent,908,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,25,29,ever_sex,never married (unknown answers included),64.82,percent,1012,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,25,29,ever_sex,never married (unknown answers included),60.43,percent,834,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,female,25,29,ever_sex,never married (unknown answers included),63.35,percent,895,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,female,25,29,ever_sex,never married (unknown answers included),61.27,percent,754,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,female,25,29,ever_sex,never married (unknown answers included),61.2,percent,549,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,female,30,34,ever_sex,never married (unknown answers included),61.34,percent,344,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,30,34,ever_sex,never married (unknown answers included),62.78,percent,497,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,30,34,ever_sex,never married (unknown answers included),54.98,percent,502,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,female,30,34,ever_sex,never married (unknown answers included),68.2,percent,610,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,female,30,34,ever_sex,never married (unknown answers included),60.44,percent,412,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,female,30,34,ever_sex,never married (unknown answers included),55.61,percent,383,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,female,35,39,ever_sex,never married (unknown answers included),57.05,percent,149,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,35,39,ever_sex,never married (unknown answers included),61.61,percent,211,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,35,39,ever_sex,never married (unknown answers included),56.86,percent,255,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2021,female,35,39,ever_sex,never married (unknown answers included),63.42,percent,298,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,female,40,44,ever_sex,never married (unknown answers included),56.19,percent,105,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,40,44,ever_sex,never married (unknown answers included),63.24,percent,136,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,40,44,ever_sex,never married (unknown answers included),55.28,percent,161,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2021,female,40,44,ever_sex,never married (unknown answers included),66.8,percent,259,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,female,45,49,ever_sex,never married (unknown answers included),55.68,percent,88,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,45,49,ever_sex,never married (unknown answers included),46.39,percent,97,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,45,49,ever_sex,never married (unknown answers included),56.31,percent,103,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2021,female,45,49,ever_sex,never married (unknown answers included),68.06,percent,263,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,male,18,19,ever_sex,never married (unknown answers included),31.88,percent,621,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,18,19,ever_sex,never married (unknown answers included),33.29,percent,706,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,18,19,ever_sex,never married (unknown answers included),31.52,percent,422,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,male,18,19,ever_sex,never married (unknown answers included),25.98,percent,435,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,male,18,19,ever_sex,never married (unknown answers included),23.39,percent,419,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,male,18,19,ever_sex,never married (unknown answers included),25.5,percent,302,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,male,18,34,ever_sex,never married (unknown answers included),60.15,percent,3982,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,18,34,ever_sex,never married (unknown answers included),59.76,percent,3897,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,18,34,ever_sex,never married (unknown answers included),58.2,percent,3139,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,male,18,34,ever_sex,never married (unknown answers included),60.16,percent,3667,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,male,18,34,ever_sex,never married (unknown answers included),54.16,percent,2705,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,male,18,34,ever_sex,never married (unknown answers included),52.98,percent,2033,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,male,20,24,ever_sex,never married (unknown answers included),59.95,percent,1683,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,20,24,ever_sex,never married (unknown answers included),60.14,percent,1405,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,20,24,ever_sex,never married (unknown answers included),57.46,percent,1025,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,male,20,24,ever_sex,never married (unknown answers included),56.29,percent,1359,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,male,20,24,ever_sex,never married (unknown answers included),48.86,percent,923,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,male,20,24,ever_sex,never married (unknown answers included),49.71,percent,700,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,male,25,29,ever_sex,never married (unknown answers included),70.58,percent,1149,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,25,29,ever_sex,never married (unknown answers included),69.31,percent,1124,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,25,29,ever_sex,never married (unknown answers included),65.95,percent,1025,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,male,25,29,ever_sex,never married (unknown answers included),71.65,percent,1076,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,male,25,29,ever_sex,never married (unknown answers included),65.1,percent,788,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,male,25,29,ever_sex,never married (unknown answers included),63.56,percent,579,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,male,30,34,ever_sex,never married (unknown answers included),71.27,percent,529,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,30,34,ever_sex,never married (unknown answers included),71.0,percent,662,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,30,34,ever_sex,never married (unknown answers included),64.32,percent,667,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,male,30,34,ever_sex,never married (unknown answers included),69.89,percent,797,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,male,30,34,ever_sex,never married (unknown answers included),70.09,percent,575,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,male,30,34,ever_sex,never married (unknown answers included),62.83,percent,452,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,male,35,39,ever_sex,never married (unknown answers included),70.38,percent,287,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,35,39,ever_sex,never married (unknown answers included),69.35,percent,323,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,35,39,ever_sex,never married (unknown answers included),64.81,percent,412,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2021,male,35,39,ever_sex,never married (unknown answers included),65.44,percent,379,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,male,40,44,ever_sex,never married (unknown answers included),70.93,percent,227,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,40,44,ever_sex,never married (unknown answers included),69.4,percent,232,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,40,44,ever_sex,never married (unknown answers included),66.3,percent,270,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2021,male,40,44,ever_sex,never married (unknown answers included),68.12,percent,320,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,male,45,49,ever_sex,never married (unknown answers included),69.14,percent,175,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,45,49,ever_sex,never married (unknown answers included),69.95,percent,213,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,45,49,ever_sex,never married (unknown answers included),60.22,percent,181,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2021,male,45,49,ever_sex,never married (unknown answers included),72.28,percent,386,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1987,female,18,19,never_sex,never married (unknown answers included),81.0,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1992,female,18,19,never_sex,never married (unknown answers included),77.3,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,female,18,19,never_sex,never married (unknown answers included),68.32,percent,606,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,18,19,never_sex,never married (unknown answers included),62.94,percent,591,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,18,19,never_sex,never married (unknown answers included),62.48,percent,541,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,female,18,19,never_sex,never married (unknown answers included),68.11,percent,530,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,female,18,19,never_sex,never married (unknown answers included),74.54,percent,381,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,female,18,19,never_sex,never married (unknown answers included),77.95,percent,322,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,2025,female,18,19,never_sex,never married,83,percent (read from chart),,no,https://www.nippon.com/ja/japan-data/h02910/,article chart; secondary report of round 17
+JNFS,JPN,1987,female,18,34,never_sex,never married (unknown answers included),65.3,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1992,female,18,34,never_sex,never married (unknown answers included),56.3,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,female,18,34,never_sex,never married (unknown answers included),43.47,percent,3612,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,18,34,never_sex,never married (unknown answers included),37.32,percent,3494,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,18,34,never_sex,never married (unknown answers included),36.29,percent,3064,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,female,18,34,never_sex,never married (unknown answers included),38.7,percent,3406,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,female,18,34,never_sex,never married (unknown answers included),44.16,percent,2570,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,female,18,34,never_sex,never married (unknown answers included),49.44,percent,2053,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1987,female,20,24,never_sex,never married (unknown answers included),64.4,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1992,female,20,24,never_sex,never married (unknown answers included),53.0,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,female,20,24,never_sex,never married (unknown answers included),42.59,percent,1754,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,20,24,never_sex,never married (unknown answers included),38.31,percent,1394,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,20,24,never_sex,never married (unknown answers included),36.31,percent,1187,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,female,20,24,never_sex,never married (unknown answers included),40.12,percent,1371,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,female,20,24,never_sex,never married (unknown answers included),46.53,percent,1023,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,female,20,24,never_sex,never married (unknown answers included),52.57,percent,799,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,2025,female,20,24,never_sex,never married,55.1,percent,,no,https://www.nippon.com/ja/japan-data/h02910/,article text; secondary report of round 17
+JNFS,JPN,1987,female,25,29,never_sex,never married (unknown answers included),53.5,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1992,female,25,29,never_sex,never married (unknown answers included),44.4,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,female,25,29,never_sex,never married (unknown answers included),34.14,percent,908,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,25,29,never_sex,never married (unknown answers included),26.28,percent,1012,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,25,29,never_sex,never married (unknown answers included),25.06,percent,834,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,female,25,29,never_sex,never married (unknown answers included),29.27,percent,895,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,female,25,29,never_sex,never married (unknown answers included),32.63,percent,754,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,female,25,29,never_sex,never married (unknown answers included),34.97,percent,549,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,2025,female,25,29,never_sex,never married,42.1,percent,,no,https://www.nippon.com/ja/japan-data/h02910/,article text; secondary report of round 17
+JNFS,JPN,1987,female,30,34,never_sex,never married (unknown answers included),44.4,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1992,female,30,34,never_sex,never married (unknown answers included),40.9,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,female,30,34,never_sex,never married (unknown answers included),28.78,percent,344,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,30,34,never_sex,never married (unknown answers included),26.56,percent,497,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,30,34,never_sex,never married (unknown answers included),26.69,percent,502,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,female,30,34,never_sex,never married (unknown answers included),23.77,percent,610,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,female,30,34,never_sex,never married (unknown answers included),31.31,percent,412,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,female,30,34,never_sex,never married (unknown answers included),39.69,percent,383,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,2025,female,30,34,never_sex,never married,39.7,percent,,no,https://www.nippon.com/ja/japan-data/h02910/,article text; secondary report of round 17
+JNFS,JPN,1992,female,35,39,never_sex,never married (unknown answers included),41.3,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,female,35,39,never_sex,never married (unknown answers included),30.87,percent,149,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,35,39,never_sex,never married (unknown answers included),28.44,percent,211,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,35,39,never_sex,never married (unknown answers included),21.57,percent,255,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,female,35,39,never_sex,never married (unknown answers included),25.5,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,2015,female,35,39,never_sex,never married (unknown answers included),33.4,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,2021,female,35,39,never_sex,never married (unknown answers included),31.88,percent,298,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,female,40,44,never_sex,never married (unknown answers included),32.38,percent,105,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,40,44,never_sex,never married (unknown answers included),21.32,percent,136,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,40,44,never_sex,never married (unknown answers included),29.81,percent,161,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2021,female,40,44,never_sex,never married (unknown answers included),25.87,percent,259,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,female,45,49,never_sex,never married (unknown answers included),34.09,percent,88,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,female,45,49,never_sex,never married (unknown answers included),42.27,percent,97,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,female,45,49,never_sex,never married (unknown answers included),27.18,percent,103,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2021,female,45,49,never_sex,never married (unknown answers included),21.67,percent,263,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1987,male,18,19,never_sex,never married (unknown answers included),71.9,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1992,male,18,19,never_sex,never married (unknown answers included),70.9,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,male,18,19,never_sex,never married (unknown answers included),64.9,percent,621,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,18,19,never_sex,never married (unknown answers included),64.16,percent,706,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,18,19,never_sex,never married (unknown answers included),60.66,percent,422,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,male,18,19,never_sex,never married (unknown answers included),68.51,percent,435,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,male,18,19,never_sex,never married (unknown answers included),72.79,percent,419,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,male,18,19,never_sex,never married (unknown answers included),72.19,percent,302,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,2025,male,18,19,never_sex,never married,81,percent (read from chart),,no,https://www.nippon.com/ja/japan-data/h02910/,article chart; secondary report of round 17
+JNFS,JPN,1987,male,18,34,never_sex,never married (unknown answers included),43.1,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1992,male,18,34,never_sex,never married (unknown answers included),41.5,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,male,18,34,never_sex,never married (unknown answers included),35.69,percent,3982,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,18,34,never_sex,never married (unknown answers included),35.33,percent,3897,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,18,34,never_sex,never married (unknown answers included),31.86,percent,3139,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,male,18,34,never_sex,never married (unknown answers included),36.16,percent,3667,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,male,18,34,never_sex,never married (unknown answers included),42.0,percent,2705,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,male,18,34,never_sex,never married (unknown answers included),44.17,percent,2033,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1987,male,20,24,never_sex,never married (unknown answers included),43.0,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1992,male,20,24,never_sex,never married (unknown answers included),42.5,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,male,20,24,never_sex,never married (unknown answers included),35.83,percent,1683,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,20,24,never_sex,never married (unknown answers included),34.23,percent,1405,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,20,24,never_sex,never married (unknown answers included),33.56,percent,1025,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,male,20,24,never_sex,never married (unknown answers included),40.47,percent,1359,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,male,20,24,never_sex,never married (unknown answers included),47.02,percent,923,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,male,20,24,never_sex,never married (unknown answers included),46.57,percent,700,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,2025,male,20,24,never_sex,never married,50,percent (read from chart),,no,https://www.nippon.com/ja/japan-data/h02910/,article chart; secondary report of round 17
+JNFS,JPN,1987,male,25,29,never_sex,never married (unknown answers included),30.0,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1992,male,25,29,never_sex,never married (unknown answers included),24.8,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,male,25,29,never_sex,never married (unknown answers included),25.33,percent,1149,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,25,29,never_sex,never married (unknown answers included),25.62,percent,1124,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,25,29,never_sex,never married (unknown answers included),23.22,percent,1025,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,male,25,29,never_sex,never married (unknown answers included),25.09,percent,1076,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,male,25,29,never_sex,never married (unknown answers included),31.73,percent,788,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,male,25,29,never_sex,never married (unknown answers included),34.89,percent,579,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,2025,male,25,29,never_sex,never married,42,percent (read from chart),,no,https://www.nippon.com/ja/japan-data/h02910/,article chart; secondary report of round 17
+JNFS,JPN,1987,male,30,34,never_sex,never married (unknown answers included),27.1,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1992,male,30,34,never_sex,never married (unknown answers included),22.7,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,male,30,34,never_sex,never married (unknown answers included),23.44,percent,529,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,30,34,never_sex,never married (unknown answers included),23.41,percent,662,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,30,34,never_sex,never married (unknown answers included),24.29,percent,667,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,male,30,34,never_sex,never married (unknown answers included),26.1,percent,797,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000014891039&fileKind=0,Table 3-11
+JNFS,JPN,2015,male,30,34,never_sex,never married (unknown answers included),25.57,percent,575,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611157&fileKind=0,Table 3-16
+JNFS,JPN,2021,male,30,34,never_sex,never married (unknown answers included),33.63,percent,452,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,2025,male,30,34,never_sex,never married,42,percent (read from chart),,no,https://www.nippon.com/ja/japan-data/h02910/,article chart; secondary report of round 17
+JNFS,JPN,1992,male,35,39,never_sex,never married (unknown answers included),26.4,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,1997,male,35,39,never_sex,never married (unknown answers included),26.13,percent,287,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,35,39,never_sex,never married (unknown answers included),24.77,percent,323,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,35,39,never_sex,never married (unknown answers included),26.46,percent,412,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2010,male,35,39,never_sex,never married (unknown answers included),27.7,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,2015,male,35,39,never_sex,never married (unknown answers included),26.0,percent,,no,https://www.mhlw.go.jp/content/12601000/001702620.pdf,"table I-2-3, PDF p14 (round 15 summary)"
+JNFS,JPN,2021,male,35,39,never_sex,never married (unknown answers included),31.66,percent,379,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,male,40,44,never_sex,never married (unknown answers included),24.67,percent,227,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,40,44,never_sex,never married (unknown answers included),25.43,percent,232,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,40,44,never_sex,never married (unknown answers included),23.7,percent,270,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2021,male,40,44,never_sex,never married (unknown answers included),27.5,percent,320,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1
+JNFS,JPN,1997,male,45,49,never_sex,never married (unknown answers included),25.14,percent,175,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739626&fileKind=0,Table 29
+JNFS,JPN,2002,male,45,49,never_sex,never married (unknown answers included),20.66,percent,213,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007739831&fileKind=0,Table 3-9
+JNFS,JPN,2005,male,45,49,never_sex,never married (unknown answers included),27.07,percent,181,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000007740056&fileKind=0,Table 3-9
+JNFS,JPN,2021,male,45,49,never_sex,never married (unknown answers included),23.83,percent,386,no,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040094917&fileKind=1,Table 2-4-1

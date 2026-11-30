@@ -1,0 +1,13 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+GeSiD,DEU,2018-19,men,18,25,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,44,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2
+GeSiD,DEU,2018-19,men,26,35,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,43,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2
+GeSiD,DEU,2018-19,men,36,45,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,41,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2
+GeSiD,DEU,2018-19,men,46,55,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,35,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2
+GeSiD,DEU,2018-19,men,56,65,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,35,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2
+GeSiD,DEU,2018-19,men,66,75,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,20,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2
+GeSiD,DEU,2018-19,women,18,25,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,42,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2
+GeSiD,DEU,2018-19,women,26,35,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,49,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2
+GeSiD,DEU,2018-19,women,36,45,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,42,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2
+GeSiD,DEU,2018-19,women,46,55,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,44,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2
+GeSiD,DEU,2018-19,women,56,65,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,39,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2
+GeSiD,DEU,2018-19,women,66,75,first_heterosexual_intercourse_before_17,heterosexual context; denominator not stated,21,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf,Infoblatt 2

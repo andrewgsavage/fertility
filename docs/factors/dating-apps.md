@@ -115,13 +115,19 @@ The EU share of 25–49 year-olds in couple households was flat (50.9% to 51.2%)
 | Pooled years | No sex, 18–29: men | women | Never married, 25–29: men | women |
 |---|--:|--:|--:|--:|
 | 1989–92 | 15.1% | 13.4% | 47.0% | 32.5% |
-| 2009–12 | 7.4% | 7.2% | 72.4% | 49.1% |
+| 2009–12 | 16.2% | 12.7% | 72.4% | 49.1% |
 | 2021–24 | 21.0% | 22.3% | 69.2% | 61.8% |
+:::
+
+:::{tab-item} Notes
+```{note}
+[General Social Survey](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip) 1972–2024 file, pooled in four-year windows, weighted. In 2012 the sex-frequency item is coded inapplicable for all 405 respondents (all ages) with no partner in the past year; they are counted here as having had no sex. Groups have 90–716 respondents. From 2021 many interviews are by web.
+```
 :::
 
 ::::
 
-From the [General Social Survey](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip) 1972–2024 file. No-sex shares were 7% in 2009–12 and 21–22% in 2021–24; each pooled group has 126–716 respondents, so changes of a few points aren't reliable. The series doesn't isolate apps.
+Men's no-sex share was 16.2% in 2009–12 and 21.0% in 2021–24, women's 12.7% and 22.3%. Groups are small, so changes of a few points aren't reliable. The series doesn't isolate apps.
 
 ## Causal evidence
 

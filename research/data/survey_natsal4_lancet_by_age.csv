@@ -1,0 +1,161 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator,ci_low,ci_high,interval
+Natsal-4,GBR,2022-24,women,16,24,ever_had_sex,respondents with a valid answer,62.3,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",56.9,67.4,95% CI
+Natsal-4,GBR,2022-24,women,25,34,ever_had_sex,respondents with a valid answer,93.6,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",91.3,95.3,95% CI
+Natsal-4,GBR,2022-24,women,35,44,ever_had_sex,respondents with a valid answer,94.7,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",92.4,96.4,95% CI
+Natsal-4,GBR,2022-24,women,45,59,ever_had_sex,respondents with a valid answer,95.3,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",93.4,96.7,95% CI
+Natsal-4,GBR,2022-24,women,16,59,ever_had_sex,respondents with a valid answer,88.9,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",87.4,90.2,95% CI
+Natsal-4,GBR,2022-24,women,16,24,had_sex_past_5_years,respondents with a valid answer,60.6,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",55.1,65.9,95% CI
+Natsal-4,GBR,2022-24,women,25,34,had_sex_past_5_years,respondents with a valid answer,92.5,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",90.1,94.3,95% CI
+Natsal-4,GBR,2022-24,women,35,44,had_sex_past_5_years,respondents with a valid answer,91.2,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",88.5,93.3,95% CI
+Natsal-4,GBR,2022-24,women,45,59,had_sex_past_5_years,respondents with a valid answer,82.9,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",80.0,85.4,95% CI
+Natsal-4,GBR,2022-24,women,16,59,had_sex_past_5_years,respondents with a valid answer,83.1,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",81.5,84.7,95% CI
+Natsal-4,GBR,2022-24,women,16,24,median_age_first_sex,respondents with a valid answer,18,years,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",16,23,IQR
+Natsal-4,GBR,2022-24,women,25,34,median_age_first_sex,respondents with a valid answer,16,years,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",15,18,IQR
+Natsal-4,GBR,2022-24,women,35,44,median_age_first_sex,respondents with a valid answer,17,years,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",16,19,IQR
+Natsal-4,GBR,2022-24,women,45,59,median_age_first_sex,respondents with a valid answer,17,years,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",16,19,IQR
+Natsal-4,GBR,2022-24,women,16,59,median_age_first_sex,respondents with a valid answer,17,years,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",16,19,IQR
+Natsal-4,GBR,2022-24,women,16,24,had_sex_before_16,respondents with a valid answer,19.9,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",16.0,24.5,95% CI
+Natsal-4,GBR,2022-24,women,25,34,had_sex_before_16,respondents with a valid answer,29.7,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",26.7,33.0,95% CI
+Natsal-4,GBR,2022-24,women,35,44,had_sex_before_16,respondents with a valid answer,24.6,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",21.8,27.7,95% CI
+Natsal-4,GBR,2022-24,women,45,59,had_sex_before_16,respondents with a valid answer,16.2,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",13.9,18.8,95% CI
+Natsal-4,GBR,2022-24,women,16,59,had_sex_before_16,respondents with a valid answer,22.1,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",20.6,23.7,95% CI
+Natsal-4,GBR,2022-24,women,16,24,lifetime_partners_0,respondents with a valid answer,38.4,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",33.3,43.8,95% CI
+Natsal-4,GBR,2022-24,women,25,34,lifetime_partners_0,respondents with a valid answer,6.6,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",4.8,9.0,95% CI
+Natsal-4,GBR,2022-24,women,35,44,lifetime_partners_0,respondents with a valid answer,5.4,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",3.7,7.8,95% CI
+Natsal-4,GBR,2022-24,women,45,59,lifetime_partners_0,respondents with a valid answer,4.8,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",3.4,6.9,95% CI
+Natsal-4,GBR,2022-24,women,16,59,lifetime_partners_0,respondents with a valid answer,11.4,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",10.1,12.9,95% CI
+Natsal-4,GBR,2022-24,women,16,24,lifetime_partners_1,respondents with a valid answer,16.0,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",12.4,20.5,95% CI
+Natsal-4,GBR,2022-24,women,25,34,lifetime_partners_1,respondents with a valid answer,14.4,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",11.9,17.5,95% CI
+Natsal-4,GBR,2022-24,women,35,44,lifetime_partners_1,respondents with a valid answer,12.5,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",10.3,15.1,95% CI
+Natsal-4,GBR,2022-24,women,45,59,lifetime_partners_1,respondents with a valid answer,10.6,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",8.5,13.2,95% CI
+Natsal-4,GBR,2022-24,women,16,59,lifetime_partners_1,respondents with a valid answer,13.0,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",11.6,14.4,95% CI
+Natsal-4,GBR,2022-24,women,16,24,lifetime_partners_2,respondents with a valid answer,7.9,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",5.5,11.4,95% CI
+Natsal-4,GBR,2022-24,women,25,34,lifetime_partners_2,respondents with a valid answer,7.1,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",5.5,9.1,95% CI
+Natsal-4,GBR,2022-24,women,35,44,lifetime_partners_2,respondents with a valid answer,7.6,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",6.0,9.6,95% CI
+Natsal-4,GBR,2022-24,women,45,59,lifetime_partners_2,respondents with a valid answer,7.0,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",5.3,9.0,95% CI
+Natsal-4,GBR,2022-24,women,16,59,lifetime_partners_2,respondents with a valid answer,7.3,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",6.4,8.4,95% CI
+Natsal-4,GBR,2022-24,women,16,24,lifetime_partners_3_9,respondents with a valid answer,26.6,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",22.0,31.7,95% CI
+Natsal-4,GBR,2022-24,women,25,34,lifetime_partners_3_9,respondents with a valid answer,40.2,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",36.7,43.9,95% CI
+Natsal-4,GBR,2022-24,women,35,44,lifetime_partners_3_9,respondents with a valid answer,35.5,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",32.4,38.7,95% CI
+Natsal-4,GBR,2022-24,women,45,59,lifetime_partners_3_9,respondents with a valid answer,45.7,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",42.1,49.3,95% CI
+Natsal-4,GBR,2022-24,women,16,59,lifetime_partners_3_9,respondents with a valid answer,38.5,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",36.7,40.4,95% CI
+Natsal-4,GBR,2022-24,women,16,24,lifetime_partners_10plus,respondents with a valid answer,11.1,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",8.0,15.2,95% CI
+Natsal-4,GBR,2022-24,women,25,34,lifetime_partners_10plus,respondents with a valid answer,31.6,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",28.3,35.2,95% CI
+Natsal-4,GBR,2022-24,women,35,44,lifetime_partners_10plus,respondents with a valid answer,39.0,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",35.8,42.4,95% CI
+Natsal-4,GBR,2022-24,women,45,59,lifetime_partners_10plus,respondents with a valid answer,31.9,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",28.7,35.3,95% CI
+Natsal-4,GBR,2022-24,women,16,59,lifetime_partners_10plus,respondents with a valid answer,29.8,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",28.0,31.6,95% CI
+Natsal-4,GBR,2022-24,women,16,24,median_lifetime_partners,respondents with a valid answer,1,partners,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",0,5,IQR
+Natsal-4,GBR,2022-24,women,25,34,median_lifetime_partners,respondents with a valid answer,5,partners,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",2,12,IQR
+Natsal-4,GBR,2022-24,women,35,44,median_lifetime_partners,respondents with a valid answer,7,partners,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",2,14,IQR
+Natsal-4,GBR,2022-24,women,45,59,median_lifetime_partners,respondents with a valid answer,6,partners,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",3,10,IQR
+Natsal-4,GBR,2022-24,women,16,59,median_lifetime_partners,respondents with a valid answer,5,partners,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",2,10,IQR
+Natsal-4,GBR,2022-24,women,16,24,partners_past_year_0,respondents with a valid answer,44.0,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",38.4,49.7,95% CI
+Natsal-4,GBR,2022-24,women,25,34,partners_past_year_0,respondents with a valid answer,13.5,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",11.1,16.5,95% CI
+Natsal-4,GBR,2022-24,women,35,44,partners_past_year_0,respondents with a valid answer,16.8,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",14.2,19.7,95% CI
+Natsal-4,GBR,2022-24,women,45,59,partners_past_year_0,respondents with a valid answer,30.0,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",26.8,33.4,95% CI
+Natsal-4,GBR,2022-24,women,16,59,partners_past_year_0,respondents with a valid answer,25.4,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",23.6,27.3,95% CI
+Natsal-4,GBR,2022-24,women,16,24,partners_past_year_1,respondents with a valid answer,39.6,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",34.2,45.2,95% CI
+Natsal-4,GBR,2022-24,women,25,34,partners_past_year_1,respondents with a valid answer,74.7,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",71.3,77.9,95% CI
+Natsal-4,GBR,2022-24,women,35,44,partners_past_year_1,respondents with a valid answer,77.6,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",74.5,80.4,95% CI
+Natsal-4,GBR,2022-24,women,45,59,partners_past_year_1,respondents with a valid answer,67.6,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",64.2,70.8,95% CI
+Natsal-4,GBR,2022-24,women,16,59,partners_past_year_1,respondents with a valid answer,66.6,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",64.6,68.6,95% CI
+Natsal-4,GBR,2022-24,women,16,24,partners_past_year_2_4,respondents with a valid answer,13.7,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",10.2,18.1,95% CI
+Natsal-4,GBR,2022-24,women,25,34,partners_past_year_2_4,respondents with a valid answer,8.6,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",6.8,10.7,95% CI
+Natsal-4,GBR,2022-24,women,35,44,partners_past_year_2_4,respondents with a valid answer,4.7,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",3.6,6.1,95% CI
+Natsal-4,GBR,2022-24,women,45,59,partners_past_year_2_4,respondents with a valid answer,2.2,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",1.5,3.1,95% CI
+Natsal-4,GBR,2022-24,women,16,59,partners_past_year_2_4,respondents with a valid answer,6.4,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",5.5,7.4,95% CI
+Natsal-4,GBR,2022-24,women,16,24,partners_past_year_5plus,respondents with a valid answer,2.8,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",1.4,5.5,95% CI
+Natsal-4,GBR,2022-24,women,25,34,partners_past_year_5plus,respondents with a valid answer,3.2,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",1.9,5.3,95% CI
+Natsal-4,GBR,2022-24,women,35,44,partners_past_year_5plus,respondents with a valid answer,1.0,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",0.5,1.8,95% CI
+Natsal-4,GBR,2022-24,women,45,59,partners_past_year_5plus,respondents with a valid answer,0.2,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",0.1,0.6,95% CI
+Natsal-4,GBR,2022-24,women,16,59,partners_past_year_5plus,respondents with a valid answer,1.6,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",1.1,2.2,95% CI
+Natsal-4,GBR,2022-24,women,16,24,new_partner_past_year,respondents with a valid answer,21.7,percent,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",17.3,26.8,95% CI
+Natsal-4,GBR,2022-24,women,25,34,new_partner_past_year,respondents with a valid answer,17.4,percent,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",14.6,20.7,95% CI
+Natsal-4,GBR,2022-24,women,35,44,new_partner_past_year,respondents with a valid answer,8.3,percent,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",6.6,10.4,95% CI
+Natsal-4,GBR,2022-24,women,45,59,new_partner_past_year,respondents with a valid answer,3.2,percent,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",2.4,4.4,95% CI
+Natsal-4,GBR,2022-24,women,16,59,new_partner_past_year,respondents with a valid answer,11.2,percent,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",9.9,12.5,95% CI
+Natsal-4,GBR,2022-24,women,16,24,median_times_past_4_weeks,respondents with a valid answer,0,times,451,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",0,5,IQR
+Natsal-4,GBR,2022-24,women,25,34,median_times_past_4_weeks,respondents with a valid answer,3,times,1111,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",0,6,IQR
+Natsal-4,GBR,2022-24,women,35,44,median_times_past_4_weeks,respondents with a valid answer,2,times,1290,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",0,5,IQR
+Natsal-4,GBR,2022-24,women,45,59,median_times_past_4_weeks,respondents with a valid answer,0,times,1240,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",0,3,IQR
+Natsal-4,GBR,2022-24,women,16,59,median_times_past_4_weeks,respondents with a valid answer,1,times,4092,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 1, pp. 4-5",0,4,IQR
+Natsal-4,GBR,2022-24,men,16,24,ever_had_sex,respondents with a valid answer,71.6,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",65.5,77.0,95% CI
+Natsal-4,GBR,2022-24,men,25,34,ever_had_sex,respondents with a valid answer,91.5,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",88.2,93.9,95% CI
+Natsal-4,GBR,2022-24,men,35,44,ever_had_sex,respondents with a valid answer,96.4,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",94.1,97.8,95% CI
+Natsal-4,GBR,2022-24,men,45,59,ever_had_sex,respondents with a valid answer,95.8,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",93.4,97.4,95% CI
+Natsal-4,GBR,2022-24,men,16,59,ever_had_sex,respondents with a valid answer,90.3,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",88.6,91.7,95% CI
+Natsal-4,GBR,2022-24,men,16,24,had_sex_past_5_years,respondents with a valid answer,70.9,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",64.7,76.4,95% CI
+Natsal-4,GBR,2022-24,men,25,34,had_sex_past_5_years,respondents with a valid answer,89.9,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",86.4,92.6,95% CI
+Natsal-4,GBR,2022-24,men,35,44,had_sex_past_5_years,respondents with a valid answer,91.8,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",88.6,94.1,95% CI
+Natsal-4,GBR,2022-24,men,45,59,had_sex_past_5_years,respondents with a valid answer,88.8,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",86.0,91.1,95% CI
+Natsal-4,GBR,2022-24,men,16,59,had_sex_past_5_years,respondents with a valid answer,86.2,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",84.4,87.9,95% CI
+Natsal-4,GBR,2022-24,men,16,24,median_age_first_sex,respondents with a valid answer,18,years,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",16,20,IQR
+Natsal-4,GBR,2022-24,men,25,34,median_age_first_sex,respondents with a valid answer,17,years,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",16,20,IQR
+Natsal-4,GBR,2022-24,men,35,44,median_age_first_sex,respondents with a valid answer,17,years,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",16,20,IQR
+Natsal-4,GBR,2022-24,men,45,59,median_age_first_sex,respondents with a valid answer,17,years,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",16,19,IQR
+Natsal-4,GBR,2022-24,men,16,59,median_age_first_sex,respondents with a valid answer,17,years,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",16,20,IQR
+Natsal-4,GBR,2022-24,men,16,24,had_sex_before_16,respondents with a valid answer,19.3,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",14.8,24.9,95% CI
+Natsal-4,GBR,2022-24,men,25,34,had_sex_before_16,respondents with a valid answer,23.6,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",19.9,27.9,95% CI
+Natsal-4,GBR,2022-24,men,35,44,had_sex_before_16,respondents with a valid answer,20.0,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",16.6,23.8,95% CI
+Natsal-4,GBR,2022-24,men,45,59,had_sex_before_16,respondents with a valid answer,19.2,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",16.1,22.6,95% CI
+Natsal-4,GBR,2022-24,men,16,59,had_sex_before_16,respondents with a valid answer,20.4,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",18.6,22.4,95% CI
+Natsal-4,GBR,2022-24,men,16,24,lifetime_partners_0,respondents with a valid answer,28.7,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",23.3,34.9,95% CI
+Natsal-4,GBR,2022-24,men,25,34,lifetime_partners_0,respondents with a valid answer,8.7,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",6.2,12.0,95% CI
+Natsal-4,GBR,2022-24,men,35,44,lifetime_partners_0,respondents with a valid answer,3.7,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",2.2,6.0,95% CI
+Natsal-4,GBR,2022-24,men,45,59,lifetime_partners_0,respondents with a valid answer,4.2,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",2.7,6.7,95% CI
+Natsal-4,GBR,2022-24,men,16,59,lifetime_partners_0,respondents with a valid answer,9.9,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",8.4,11.6,95% CI
+Natsal-4,GBR,2022-24,men,16,24,lifetime_partners_1,respondents with a valid answer,26.0,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",20.4,32.4,95% CI
+Natsal-4,GBR,2022-24,men,25,34,lifetime_partners_1,respondents with a valid answer,16.1,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",12.7,20.3,95% CI
+Natsal-4,GBR,2022-24,men,35,44,lifetime_partners_1,respondents with a valid answer,11.2,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",8.6,14.4,95% CI
+Natsal-4,GBR,2022-24,men,45,59,lifetime_partners_1,respondents with a valid answer,8.2,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",6.3,10.7,95% CI
+Natsal-4,GBR,2022-24,men,16,59,lifetime_partners_1,respondents with a valid answer,14.2,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",12.5,16.0,95% CI
+Natsal-4,GBR,2022-24,men,16,24,lifetime_partners_2,respondents with a valid answer,8.2,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",5.3,12.5,95% CI
+Natsal-4,GBR,2022-24,men,25,34,lifetime_partners_2,respondents with a valid answer,8.9,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",6.5,12.0,95% CI
+Natsal-4,GBR,2022-24,men,35,44,lifetime_partners_2,respondents with a valid answer,5.8,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",4.1,8.1,95% CI
+Natsal-4,GBR,2022-24,men,45,59,lifetime_partners_2,respondents with a valid answer,6.1,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",4.4,8.3,95% CI
+Natsal-4,GBR,2022-24,men,16,59,lifetime_partners_2,respondents with a valid answer,7.1,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",5.9,8.4,95% CI
+Natsal-4,GBR,2022-24,men,16,24,lifetime_partners_3_9,respondents with a valid answer,26.5,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",21.4,32.3,95% CI
+Natsal-4,GBR,2022-24,men,25,34,lifetime_partners_3_9,respondents with a valid answer,29.9,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",25.7,34.4,95% CI
+Natsal-4,GBR,2022-24,men,35,44,lifetime_partners_3_9,respondents with a valid answer,35.1,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",30.9,39.6,95% CI
+Natsal-4,GBR,2022-24,men,45,59,lifetime_partners_3_9,respondents with a valid answer,36.4,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",32.6,40.5,95% CI
+Natsal-4,GBR,2022-24,men,16,59,lifetime_partners_3_9,respondents with a valid answer,32.7,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",30.5,35.0,95% CI
+Natsal-4,GBR,2022-24,men,16,24,lifetime_partners_10plus,respondents with a valid answer,10.6,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",7.2,15.2,95% CI
+Natsal-4,GBR,2022-24,men,25,34,lifetime_partners_10plus,respondents with a valid answer,36.4,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",31.9,41.3,95% CI
+Natsal-4,GBR,2022-24,men,35,44,lifetime_partners_10plus,respondents with a valid answer,44.2,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",39.9,48.7,95% CI
+Natsal-4,GBR,2022-24,men,45,59,lifetime_partners_10plus,respondents with a valid answer,45.1,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",41.1,49.1,95% CI
+Natsal-4,GBR,2022-24,men,16,59,lifetime_partners_10plus,respondents with a valid answer,36.2,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",33.9,38.5,95% CI
+Natsal-4,GBR,2022-24,men,16,24,median_lifetime_partners,respondents with a valid answer,1,partners,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",0,4,IQR
+Natsal-4,GBR,2022-24,men,25,34,median_lifetime_partners,respondents with a valid answer,5,partners,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",2,17,IQR
+Natsal-4,GBR,2022-24,men,35,44,median_lifetime_partners,respondents with a valid answer,7,partners,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",3,20,IQR
+Natsal-4,GBR,2022-24,men,45,59,median_lifetime_partners,respondents with a valid answer,8,partners,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",4,20,IQR
+Natsal-4,GBR,2022-24,men,16,59,median_lifetime_partners,respondents with a valid answer,5,partners,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",2,15,IQR
+Natsal-4,GBR,2022-24,men,16,24,partners_past_year_0,respondents with a valid answer,34.0,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",28.1,40.4,95% CI
+Natsal-4,GBR,2022-24,men,25,34,partners_past_year_0,respondents with a valid answer,15.0,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",11.8,18.8,95% CI
+Natsal-4,GBR,2022-24,men,35,44,partners_past_year_0,respondents with a valid answer,13.7,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",10.8,17.1,95% CI
+Natsal-4,GBR,2022-24,men,45,59,partners_past_year_0,respondents with a valid answer,19.8,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",16.8,23.1,95% CI
+Natsal-4,GBR,2022-24,men,16,59,partners_past_year_0,respondents with a valid answer,20.0,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",18.1,22.1,95% CI
+Natsal-4,GBR,2022-24,men,16,24,partners_past_year_1,respondents with a valid answer,41.9,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",35.5,48.5,95% CI
+Natsal-4,GBR,2022-24,men,25,34,partners_past_year_1,respondents with a valid answer,66.4,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",61.6,71.0,95% CI
+Natsal-4,GBR,2022-24,men,35,44,partners_past_year_1,respondents with a valid answer,71.8,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",67.5,75.8,95% CI
+Natsal-4,GBR,2022-24,men,45,59,partners_past_year_1,respondents with a valid answer,71.7,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",68.0,75.1,95% CI
+Natsal-4,GBR,2022-24,men,16,59,partners_past_year_1,respondents with a valid answer,64.7,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",62.4,67.0,95% CI
+Natsal-4,GBR,2022-24,men,16,24,partners_past_year_2_4,respondents with a valid answer,16.5,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",12.4,21.5,95% CI
+Natsal-4,GBR,2022-24,men,25,34,partners_past_year_2_4,respondents with a valid answer,11.8,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",9.0,15.3,95% CI
+Natsal-4,GBR,2022-24,men,35,44,partners_past_year_2_4,respondents with a valid answer,8.0,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",6.1,10.4,95% CI
+Natsal-4,GBR,2022-24,men,45,59,partners_past_year_2_4,respondents with a valid answer,6.2,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",4.5,8.5,95% CI
+Natsal-4,GBR,2022-24,men,16,59,partners_past_year_2_4,respondents with a valid answer,9.9,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",8.5,11.5,95% CI
+Natsal-4,GBR,2022-24,men,16,24,partners_past_year_5plus,respondents with a valid answer,7.7,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",5.0,11.6,95% CI
+Natsal-4,GBR,2022-24,men,25,34,partners_past_year_5plus,respondents with a valid answer,6.8,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",4.4,10.5,95% CI
+Natsal-4,GBR,2022-24,men,35,44,partners_past_year_5plus,respondents with a valid answer,6.5,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",4.3,9.9,95% CI
+Natsal-4,GBR,2022-24,men,45,59,partners_past_year_5plus,respondents with a valid answer,2.3,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",1.5,3.6,95% CI
+Natsal-4,GBR,2022-24,men,16,59,partners_past_year_5plus,respondents with a valid answer,5.4,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",4.3,6.7,95% CI
+Natsal-4,GBR,2022-24,men,16,24,new_partner_past_year,respondents with a valid answer,30.1,percent,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",24.5,36.4,95% CI
+Natsal-4,GBR,2022-24,men,25,34,new_partner_past_year,respondents with a valid answer,21.9,percent,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",17.9,26.6,95% CI
+Natsal-4,GBR,2022-24,men,35,44,new_partner_past_year,respondents with a valid answer,15.3,percent,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",12.2,19.0,95% CI
+Natsal-4,GBR,2022-24,men,45,59,new_partner_past_year,respondents with a valid answer,8.6,percent,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",6.6,11.1,95% CI
+Natsal-4,GBR,2022-24,men,16,59,new_partner_past_year,respondents with a valid answer,17.4,percent,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",15.5,19.4,95% CI
+Natsal-4,GBR,2022-24,men,16,24,median_times_past_4_weeks,respondents with a valid answer,0,times,373,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",0,4,IQR
+Natsal-4,GBR,2022-24,men,25,34,median_times_past_4_weeks,respondents with a valid answer,3,times,605,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",0,6,IQR
+Natsal-4,GBR,2022-24,men,35,44,median_times_past_4_weeks,respondents with a valid answer,2,times,717,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",0,4,IQR
+Natsal-4,GBR,2022-24,men,45,59,median_times_past_4_weeks,respondents with a valid answer,2,times,885,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",0,4,IQR
+Natsal-4,GBR,2022-24,men,16,59,median_times_past_4_weeks,respondents with a valid answer,2,times,2580,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"Table 2, pp. 6-7",0,5,IQR

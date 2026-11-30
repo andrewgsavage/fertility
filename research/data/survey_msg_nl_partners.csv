@@ -1,0 +1,20 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+Monitor Seksuele Gezondheid,NLD,2023,men,18,80,no_partners_past_6_months,all adults,29,%,7021,yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.1
+Monitor Seksuele Gezondheid,NLD,2023,men,18,80,one_partners_past_6_months,all adults,62,%,7021,yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.1
+Monitor Seksuele Gezondheid,NLD,2023,men,18,80,two_plus_partners_past_6_months,all adults,9,%,7021,yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.1
+Monitor Seksuele Gezondheid,NLD,2023,women,18,80,no_partners_past_6_months,all adults,34,%,8465,yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.1
+Monitor Seksuele Gezondheid,NLD,2023,women,18,80,one_partners_past_6_months,all adults,61,%,8465,yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.1
+Monitor Seksuele Gezondheid,NLD,2023,women,18,80,two_plus_partners_past_6_months,all adults,5,%,8465,yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.1
+Monitor Seksuele Gezondheid,NLD,2023,both,18,80,no_partners_past_6_months,all adults,32,%,15486,yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.1
+Monitor Seksuele Gezondheid,NLD,2023,both,18,80,one_partners_past_6_months,all adults,61,%,15486,yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.1
+Monitor Seksuele Gezondheid,NLD,2023,both,18,80,two_plus_partners_past_6_months,all adults,7,%,15486,yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.1
+Monitor Seksuele Gezondheid,NLD,2023,men,18,24,two_plus_partners_past_6_months,all adults,15,%,6514 (both sexes),yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.2
+Monitor Seksuele Gezondheid,NLD,2023,women,18,24,two_plus_partners_past_6_months,all adults,14,%,6514 (both sexes),yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.2
+Monitor Seksuele Gezondheid,NLD,2023,men,25,39,two_plus_partners_past_6_months,all adults,11,%,2480 (both sexes),yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.2
+Monitor Seksuele Gezondheid,NLD,2023,women,25,39,two_plus_partners_past_6_months,all adults,8,%,2480 (both sexes),yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.2
+Monitor Seksuele Gezondheid,NLD,2023,men,40,54,two_plus_partners_past_6_months,all adults,7,%,2313 (both sexes),yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.2
+Monitor Seksuele Gezondheid,NLD,2023,women,40,54,two_plus_partners_past_6_months,all adults,5,%,2313 (both sexes),yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.2
+Monitor Seksuele Gezondheid,NLD,2023,men,55,69,two_plus_partners_past_6_months,all adults,8,%,2854 (both sexes),yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.2
+Monitor Seksuele Gezondheid,NLD,2023,women,55,69,two_plus_partners_past_6_months,all adults,1,%,2854 (both sexes),yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.2
+Monitor Seksuele Gezondheid,NLD,2023,men,70,80,two_plus_partners_past_6_months,all adults,3,%,1325 (both sexes),yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.2
+Monitor Seksuele Gezondheid,NLD,2023,women,70,80,two_plus_partners_past_6_months,all adults,<1,%,1325 (both sexes),yes,https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf,table 2.3.2

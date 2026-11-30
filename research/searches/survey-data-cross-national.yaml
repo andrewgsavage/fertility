@@ -1,0 +1,156 @@
+id: survey-data-cross-national
+question: >-
+  Figures by age, sex and survey year for never had sex, no sex in the past year or month, partners,
+  age at first sex, and single/LAT/cohabiting/married, from cross-national surveys (HBSC, DHS, MICS,
+  GGS, ESS, ISSP, Eurobarometer, GSSAB, GSHS, CDC RHS).
+status: partial
+answer: >-
+  HBSC share of 15-year-olds who have had sex, seven waves 1998-2022
+  (research/data/survey_hbsc_ever_had_sex.csv); DHS API recent sex, first sex, partners and union
+  status by 5-year age group, 1985-2025 (survey_dhs_*.csv, not in git; rebuild
+  with SURVEYS/scripts/dhs_extract.py); CDC Reproductive Health Surveys never had
+  sex 15-24, 1993-2001 (survey_rhs_never_had_sex.csv); MICS share of 15-19s in union
+  (survey_mics_in_union_15_19.csv); GGS wave 1 union status all ages 18-79
+  (survey_ggs_union_status.csv). ESS, ISSP, GGS, GSHS and MICS microdata need a sign-in or were refused.
+factors: [partnership-formation]
+measurables: [sexual-inactivity, share-in-couple]
+countries: [all]
+attempts:
+  - date: 2026-11-29
+    tried: HBSC data browser CSV (data.csv behind data-browser.hbsc.org, HBSC_id d_sex)
+    url: https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv
+    outcome: partial
+    why: Whole percentages for 2014, 2018, 2022 only, 15-year-olds, no n. metadata.csv and FAS.csv sit beside it.
+  - date: 2026-11-29
+    tried: HBSC international reports on WHO IRIS, 1997/98, 2001/02, 2005/06, 2009/10 (handles 108253, 107560, 326503, 326406)
+    url: https://iris.who.int/handle/10665/107560
+    outcome: found
+  - date: 2026-11-29
+    tried: HBSC international reports 2013/14, 2017/18, 2021/22 (handles 326320, 332104, 378547), to check the browser CSV
+    url: https://iris.who.int/handle/10665/378547
+    outcome: found
+  - date: 2026-11-29
+    tried: WHO Europe gateway indicator hbsc_33 and its data warehouse API (dw.euro.who.int)
+    url: https://gateway.euro.who.int/en/indicators/hbsc_33-sexual-intercourse
+    outcome: blocked
+    why: HTTP 403 to scripts. The IRIS search API (/server/api) also returns 403, while its item pages and PDF links work.
+    retry: Open the gateway page in a browser and use its export button.
+  - date: 2026-11-29
+    tried: HBSC international microdata (University of Bergen)
+    url: https://www.uib.no/en/hbscdata
+    outcome: blocked
+    why: The page says to contact the HBSC Data Management Centre for access.
+    retry: Request from the HBSC Data Management Centre, Bergen.
+  - date: 2026-11-29
+    tried: DHS Program API, 62 indicators (SX_LSEX, SX_SBAG, SX_SBAY, SX_SACY, SX_AAFS, HA_MSXP, HA_PSXY, MA_MSTA), all surveys, age breakdown
+    url: https://api.dhsprogram.com/rest/dhs/data
+    outcome: found
+  - date: 2026-11-29
+    tried: MICS site (surveys, reports, online tabulations)
+    url: https://mics.unicef.org/surveys
+    outcome: blocked
+    why: HTTP 403 to scripts.
+    retry: Browser download of survey findings reports (sexual behaviour tables). Microdata registration not checked.
+  - date: 2026-11-29
+    tried: UNICEF SDMX API codelist and data, PT_F_15-19_MRD and PT_M_15-19_MRD
+    url: https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/codelist/UNICEF/CL_UNICEF_INDICATOR/latest
+    outcome: partial
+    why: Share of 15-19s currently in union only, usually the latest survey per country. No sexual-activity indicator in the codelist except condom use.
+  - date: 2026-11-29
+    tried: data.unicef.org topic and dataset pages (adolescents, HIV prevention)
+    url: https://data.unicef.org/topic/adolescents/
+    outcome: blocked
+    why: HTTP 403 to scripts.
+    retry: Open in a browser.
+  - date: 2026-11-29
+    tried: GGS microdata and harmonized histories (ggp-i.org access policy page)
+    url: https://www.ggp-i.org/data/ggp-access-policy/
+    outcome: blocked
+    why: Registration and a signed confidentiality statement; FFS needs a separate application. The teaching dataset page names the Colectica portal and shows a log-in button; its files were not tried.
+    retry: Register at ggp-i.org/form (1-2 working days).
+  - date: 2026-11-29
+    tried: Liefbroer, Poortman and Seltzer 2015, Demographic Research 32(8), GGS wave 1 union status, 10 countries
+    url: https://www.demographic-research.org/volumes/vol32/8/32-8.pdf
+    outcome: partial
+    why: Table 2 is all ages 18-79, both sexes; no age breakdown.
+  - date: 2026-11-29
+    tried: ESS data portal (ess.sikt.no), microdata rounds 1-11
+    url: https://www.europeansocialsurvey.org/data-portal
+    outcome: blocked
+    why: Portal is a script-only app. Search summaries say data files need a free account and documentation does not; the sign-in page itself was not read.
+    retry: Free account at ess.sikt.no, download the rounds.
+  - date: 2026-11-29
+    tried: Van den Berg 2023, Demographic Research 48(6), young singlehood after leaving home, ESS 2006 and 2018-19
+    url: https://www.demographic-research.org/volumes/vol48/6/48-6.pdf
+    outcome: lacks-it
+    why: Models the probability of living single after leaving home by cohort and education; no table of partnership status by age and year (table list and Table 1 read).
+  - date: 2026-11-29
+    tried: Adamczyk and Trepanowski 2023, Singlehood in Europe (ESS rounds 1-9, 33 countries), open-access book
+    url: https://doi.org/10.14220/9783737015325
+    outcome: blocked
+    why: HTTP 403 to scripts at vr-elibrary.de.
+    retry: Open the book page in a browser and download the PDF.
+  - date: 2026-11-29
+    tried: ISSP Family and Changing Gender Roles (GESIS pages and search)
+    url: https://www.gesis.org/en/issp/data-and-documentation
+    outcome: blocked
+    why: HTTP 403 to scripts on gesis.org and search.gesis.org; dbk.gesis.org did not answer.
+    retry: GESIS account in a browser.
+  - date: 2026-11-29
+    tried: Eurobarometer sexual behaviour or HIV/AIDS surveys (web searches, ebs_240 at two legacy addresses, data.europa.eu search)
+    url: https://data.europa.eu/api/hub/search/search
+    outcome: nothing-found
+    why: Legacy report addresses return 404, the europa.eu/eurobarometer pages are script-only, data.europa.eu has no matching dataset. Whether any wave asked about sex by age is not established.
+    retry: Browse europa.eu/eurobarometer by hand for the AIDS surveys (one fielded in late 2005).
+  - date: 2026-11-29
+    tried: GSSAB (Nicolosi et al. 2004, Urology, PMID 15533492), web search
+    url: https://pubmed.ncbi.nlm.nih.gov/15533492/
+    outcome: lacks-it
+    why: Ages 40-80 only, one round (from the search summary; paper not opened), so nothing for 16-39 and no trend.
+  - date: 2026-11-29
+    tried: CDC/ORC Macro 2003, Reproductive, Maternal and Child Health in Eastern Europe and Eurasia, chapter 14
+    url: https://dhsprogram.com/pubs/pdf/OD28/14Chapter14.pdf
+    outcome: partial
+    why: Women 15-19 and 20-24 (men in Romania only), seven countries, 1993-2001. Recent sexual activity only for 15-24 by marital status.
+  - date: 2026-11-29
+    tried: GSHS (Global School-based Student Health Survey), WHO NCD Microdata Repository and cdc.gov/gshs
+    url: https://extranet.who.int/ncdsmicrodata/index.php/catalog/GSHS
+    outcome: blocked
+    why: The microdata page asks for agreement to terms and shows a login; cdc.gov/gshs returns 403. Ages 13-17.
+    retry: Accept the terms at extranet.who.int/ncdsmicrodata, or collect the country fact sheets from WHO.
+  - date: 2026-11-29
+    tried: WHO GHO API, indicators naming sexual activity or intercourse
+    url: https://ghoapi.azureedge.net/api/Indicator
+    outcome: lacks-it
+    why: Only sexual violence, decision-making and service indicators.
+  - date: 2026-11-29
+    tried: ECDC 2025, mapping of sexual behaviour surveys in the EU/EEA and UK 2019-2024
+    url: https://www.ecdc.europa.eu/sites/default/files/documents/Sexual%20behaviour%20survey%20mapping%20report%20FINAL%20NEW%202025.pdf
+    outcome: partial
+    why: A catalogue of 35 surveys with years and ages (Table 1), not figures. Names surveys missing from the list.
+  - date: 2026-11-29
+    tried: Bozon 2003, Population and Societies 391 (median age at first sex by country and cohort), ined.fr
+    url: https://www.ined.fr/en/publications/editions/population-and-societies/at-what-age-do-women-and-men-have-their-first-sexual-intercourse-have-their-first-sexual-intercourse-en/
+    outcome: blocked
+    why: ined.fr returned HTTP 503 on every page tried.
+    retry: Try again later or in a browser.
+  - date: 2026-11-29
+    tried: UNECE Family and Fertility Surveys standard tables (first sexual intercourse)
+    url: https://www.unece.org/fileadmin/DAM/pau/ffs/ffs_standtabframe.htm
+    outcome: blocked
+    why: HTTP 403 to scripts (address guessed, not linked from a page).
+    retry: Open unece.org in a browser and look for the FFS standard country tables.
+  - date: 2026-11-29
+    tried: Wellings et al. 2006, Lancet, 59-country sexual behaviour (web search)
+    outcome: nothing-found
+    why: Search found the citation and press coverage, no open web tables.
+    retry: Lancet supplementary tables through a library login.
+next: >-
+  ESS and ISSP 2022 after a free account (partnership status by age); GGS after registration (LAT and
+  cohabitation by age); MICS reports by browser; HBSC microdata for n and decimals; CDC RHS country
+  reports.
+notes: >-
+  HBSC reports print the numbers as labels on the bars, so they were read from the rendered page, not
+  estimated. PDF links on iris.who.int come from citation_pdf_url in the item page. Extraction scripts
+  are hbsc_extract.py, dhs_extract.py and cross_national_small.py in SURVEYS/scripts. See also
+  sex-and-partnership-surveys.

@@ -1,0 +1,13 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+GeSiD,DEU,2018-19,men,18,25,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,4.7,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,men,26,35,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,9.2,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,men,36,45,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,12.0,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,men,46,55,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,13.2,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,men,56,65,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,9.1,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,men,66,75,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,9.0,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,18,25,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,3.8,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,26,35,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,7.4,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,36,45,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,6.6,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,46,55,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,6.4,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,56,65,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,6.0,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,66,75,mean_lifetime_opposite_sex_partners,heterosexual context; denominator not stated,3.8,partners,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3

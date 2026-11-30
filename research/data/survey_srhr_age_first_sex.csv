@@ -1,0 +1,4 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+SRHR,SWE,2024,both,16,84,mean age at first sex,ever had sex,17.2,years,,yes,https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/s/sexuell-och-reproduktiv-halsa-och-rattigheter-srhr-i-sverige-2024/?pub=158186,'Sexuell debut'
+SRHR,SWE,2024,male,16,84,mean age at first sex,ever had sex,17.5,years,,yes,https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/s/sexuell-och-reproduktiv-halsa-och-rattigheter-srhr-i-sverige-2024/?pub=158186,'Sexuell debut'
+SRHR,SWE,2024,female,16,84,mean age at first sex,ever had sex,16.9,years,,yes,https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/s/sexuell-och-reproduktiv-halsa-och-rattigheter-srhr-i-sverige-2024/?pub=158186,'Sexuell debut'

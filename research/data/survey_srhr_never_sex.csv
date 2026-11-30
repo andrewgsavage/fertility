@@ -1,0 +1,2 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+SRHR,SWE,2024,female,65,84,answered no to 'Have you had physical sex with anyone?',all respondents,37.8,percent,,yes,https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/s/sexuell-och-reproduktiv-halsa-och-rattigheter-srhr-i-sverige-2024/?pub=158186,Discussion of filter question: the report says it was misread; 87.2% of these women have given birth

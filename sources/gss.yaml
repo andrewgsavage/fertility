@@ -18,4 +18,6 @@ measurables:
 - political-gender-gap
 - sexual-inactivity
 - marriage
-notes: Variables polviews, sexfreq (from 1989), marital; weight wtssps.
+notes: >-
+  Variables polviews, sexfreq (from 1989), partners, marital; weight wtssps. In 2012 sexfreq is coded
+  inapplicable (.i) for all 405 respondents with partners = 0; count them as no sex.

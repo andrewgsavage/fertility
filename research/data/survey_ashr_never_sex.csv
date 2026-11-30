@@ -1,0 +1,7 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+ASHR2,AUS,2012,female,16,19,never_vaginal_intercourse,all respondents,40.0,percent,,yes,https://bmcpublichealth.biomedcentral.com/track/pdf/10.1186/s12889-019-6677-5,"Ghaznavi 2019 p7 text, citing Rissel 2014 (ASHR2 2012-13); secondary"
+ASHR2,AUS,2012,female,20,29,never_vaginal_intercourse,all respondents,10.9,percent,,yes,https://bmcpublichealth.biomedcentral.com/track/pdf/10.1186/s12889-019-6677-5,"Ghaznavi 2019 p7 text, citing Rissel 2014 (ASHR2 2012-13); secondary"
+ASHR2,AUS,2012,female,30,39,never_vaginal_intercourse,all respondents,1.2,percent,,yes,https://bmcpublichealth.biomedcentral.com/track/pdf/10.1186/s12889-019-6677-5,"Ghaznavi 2019 p7 text, citing Rissel 2014 (ASHR2 2012-13); secondary"
+ASHR2,AUS,2012,male,16,19,never_vaginal_intercourse,all respondents,35.0,percent,,yes,https://bmcpublichealth.biomedcentral.com/track/pdf/10.1186/s12889-019-6677-5,"Ghaznavi 2019 p7 text, citing Rissel 2014 (ASHR2 2012-13); secondary"
+ASHR2,AUS,2012,male,20,29,never_vaginal_intercourse,all respondents,9.6,percent,,yes,https://bmcpublichealth.biomedcentral.com/track/pdf/10.1186/s12889-019-6677-5,"Ghaznavi 2019 p7 text, citing Rissel 2014 (ASHR2 2012-13); secondary"
+ASHR2,AUS,2012,male,30,39,never_vaginal_intercourse,all respondents,1.8,percent,,yes,https://bmcpublichealth.biomedcentral.com/track/pdf/10.1186/s12889-019-6677-5,"Ghaznavi 2019 p7 text, citing Rissel 2014 (ASHR2 2012-13); secondary"
