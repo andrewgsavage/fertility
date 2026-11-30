@@ -4,49 +4,273 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Part of [Partnership formation](partnership-formation.md). Surveys in Britain, Germany, Japan, Sweden and the US show a rising share of people around 20 who have never had sex. Age bands, populations and definitions differ, so compare changes within a country, not levels between countries. US cohorts born before 1985 nearly all started by 30, later ones are too young to tell, and across countries the change in sexual experience at 15 doesn't go with the change in teen births.
+Part of [Partnership formation](partnership-formation.md). Births have fallen since 2010, mostly at ages under 30. This page asks how far sexual activity fell over the same years and how much of the fall in births it could carry. Age bands, populations and definitions differ between surveys, so compare changes within a country, not levels between countries.
+
+- **Young people now start later, and this is new.** The share of US high-school students who had never had sex was flat from 2001 to 2013, then rose from 53% to 71% by 2025. The Netherlands, Britain, Germany and Sweden moved too. Finnish girls turned earliest and Norway has moved least.
+- **People in their 20s have less sex in a year too.** Having no partner or no sex in the past year became more common in Britain, the Netherlands, France and the US. Partnered French women aged 18–29 had sex 28% less often in 2023 than in 2006.
+- **In the US, the one country where the timing is clear, births fell first.** Births at 14–18 fell 42% between 2007 and 2013, and at 20–24 they fell 29% between 2008 and 2016, with no change in the share of women sexually active.
+- **At most a sixth to a half of the fall in births at these ages could be carried by fewer women being sexually active**, Germany apart. Over the whole fertility fall the ceiling is lower, because in Europe most of it is at 25 and over.
+- **Whether the delay turns into never isn't known yet.** The cohorts that fell behind have only been followed to their mid-20s in comparable surveys.
+
+## What there is to explain
+
+| Country | Births per woman, 2010 | Latest | Fall | Under 20 | 20–24 | 25–29 | 30+ |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| US | 1.92 | 1.59 (2024) | 0.33 | 32% | 54% | 30% | −16% |
+| UK | 1.92 | 1.48 (2022) | 0.44 | 16% | 37% | 28% | 19% |
+| Finland | 1.87 | 1.25 (2024) | 0.62 | 4% | 25% | 42% | 28% |
+| Sweden | 1.99 | 1.43 (2024) | 0.56 | 4% | 24% | 35% | 36% |
+| Norway | 1.95 | 1.44 (2024) | 0.51 | 7% | 38% | 43% | 11% |
+| France | 2.02 | 1.62 (2023) | 0.40 | 6% | 31% | 50% | 14% |
+| Netherlands | 1.80 | 1.43 (2023) | 0.37 | 4% | 24% | 47% | 25% |
+| Japan | 1.38 | 1.14 (2024) | 0.24 | 6% | 42% | 54% | −3% |
+
+```{note}
+Period total fertility, 2010 and the latest year: [Human Fertility Database](https://www.humanfertility.org), file asfrRR. The age columns are shares of the fall; negative shares are ages where births rose. The UK series ends in 2022.
+```
+
+Births fell at every age under 30 in all eight countries, and under 25 they make up 86% of the US fall and 53% of the UK's, but 28–45% elsewhere, or 48% in Japan. If less sex is the cause, it has to work at those ages. Germany isn't in the table because its total rose from 1.39 in 2010 to 1.60 in 2016 and was back at 1.36 in 2024, so its fall dates from 2016, not 2010.
 
 ## Never had sex
 
 ::::{tab-set}
 
-:::{tab-item} Britain
+:::{tab-item} Over time
 ```{raw} html
-<iframe src="../_static/surveys/never_sex_britain.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/surveys/never_sex.html" style="width: 100%; height: 960px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-The share was flat from 1990 to 2010, then rose 19 points for women and 10 for men. The 95% intervals for 2022–24 are 32.6–43.1% (women) and 23.1–34.5% (men).
 :::
 
-:::{tab-item} Germany
+:::{tab-item} Germany, by age
 ```{raw} html
-<iframe src="../_static/surveys/never_sex_germany.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/surveys/never_sex_by_age.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-The gap between 2019 and 2025 is widest at 17–20 (16–22 points) and 7–9 points at 23–25. Each age is a different birth cohort in each year, so this doesn't show whether people catch up.
 :::
 
-:::{tab-item} US
+:::{tab-item} 15-year-olds
 ```{raw} html
-<iframe src="../_static/surveys/never_sex_us.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/surveys/ever_sex_15_hbsc.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-Shares were 12–17% up to 2015–17 and reached 17.8% of women and 21.4% of men in 2017–19. The jump to 2022–23 (32.1% and 29.3%) coincides with a new survey design and shouldn't be read as a real change of that size.
 :::
 
-:::{tab-item} Japan
+:::{tab-item} US, by birth cohort
 ```{raw} html
-<iframe src="../_static/surveys/never_sex_japan.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/surveys/sex_cohorts_nsfg.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-Among never-married women aged 20–24 the share rose from 36.3% in 2005 to 52.6% in 2021. Men's rose from 33.6% to 47.0% in 2015 and was 46.6% in 2021. The never-married are a different group as marriage rates change.
+:::
+
+:::{tab-item} US, by survey
+```{raw} html
+<iframe src="../_static/surveys/sex_cohorts_nsfg_design.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
 :::
 
 :::{tab-item} Data
-**Britain, ages 16–24**
+**Women and girls**
 
-| Survey | Women | Men |
+| Never had sex, points a year | Before 2010 | 2010s | Latest |
+|---|--:|--:|--:|
+| US, grades 9–12 (about 14–18) | −0.3 (2001–11) | +1.0 (2011–19) | +1.7 (2019–25) |
+| Germany, 15–17 | −0.2 (2001–09) | +0.7 (2009–19) | +1.6 (2019–25) |
+| Netherlands, 13–17 | – | +1.4 (2012–17) | +0.7 (2017–23) |
+| New Zealand, secondary (about 13–18) | −0.7 (2001–07) | +1.4 (2007–19) | – |
+| Finland, general upper sec. (about 16–18) | +0.3 (2000–10) | +0.6 (2010–19) | +0.8 (2019–25) |
+| Finland, vocational (about 16–18+) | – | +0.8 (2010–19) | +1.2 (2019–25) |
+| Norway, upper sec. (about 16–19) | – | – | +0.3 (2018–24) |
+| Britain, 16–24 | +0.1 (2000–11) | +1.6 (2011–23) | – |
+| Netherlands, 21–24 (sexes together) | – | +1.4 (2012–17) | +1.3 (2017–23) |
+| Germany, 17–20 (sexes together) | – | – | +3.3 (2019–25) |
+| Sweden, 16–29 | – | +1.0 (2015–23) | – |
+| US, 20–24 | +0.1 (2002–08) | +0.4 (2008–18) | – |
+| Japan, never-married, 20–24 | +0.2 (2002–10) | +1.1 (2010–21) | – |
+
+**Men and boys**
+
+| Never had sex, points a year | Before 2010 | 2010s | Latest |
+|---|--:|--:|--:|
+| US, grades 9–12 (about 14–18) | −0.1 (2001–11) | +1.2 (2011–19) | +1.6 (2019–25) |
+| Germany, 15–17 | 0.0 (2001–09) | +0.2 (2009–19) | +2.0 (2019–25) |
+| Netherlands, 13–17 | – | +2.0 (2012–17) | +0.5 (2017–23) |
+| New Zealand, secondary (about 13–18) | −0.9 (2001–07) | +1.2 (2007–19) | – |
+| Finland, general upper sec. (about 16–18) | −0.2 (2000–10) | 0.0 (2010–19) | +0.7 (2019–25) |
+| Finland, vocational (about 16–18+) | – | +0.7 (2010–19) | +0.7 (2019–25) |
+| Norway, upper sec. (about 16–19) | – | – | +0.5 (2018–24) |
+| Britain, 16–24 | −0.1 (2000–11) | +0.8 (2011–23) | – |
+| Sweden, 16–29 | – | +0.9 (2015–23) | – |
+| US, 20–24 | +0.7 (2002–08) | +0.5 (2008–18) | – |
+| Japan, never-married, 20–24 | +0.8 (2002–10) | +0.6 (2010–21) | – |
+
+**US, grades 9–12 (about 14–18)**
+
+| Year | Women | Men |
 |---|--:|--:|
-| 1990–91 | 19.4% | 19.8% |
+| 2001 | 57.1% | 51.5% |
+| 2003 | 54.7% | 52.0% |
+| 2005 | 54.3% | 52.1% |
+| 2007 | 54.1% | 50.2% |
+| 2009 | 54.3% | 53.9% |
+| 2011 | 54.4% | 50.8% |
+| 2013 | 54.0% | 52.5% |
+| 2015 | 60.8% | 56.8% |
+| 2017 | 62.3% | 58.6% |
+| 2019 | 62.4% | 60.8% |
+| 2021 | 69.4% | 70.7% |
+| 2023 | 69.0% | 67.8% |
+| 2025 | 72.7% | 70.3% |
+
+**Germany, 15–17**
+
+| Year | Women | Men |
+|---|--:|--:|
+| 2001 | 56.3% | 61.3% |
+| 2005 | 52.3% | 59.7% |
+| 2009 | 54.3% | 61.3% |
+| 2014 | 56% | 63% |
+| 2019 | 61% | 63.7% |
+| 2025 | 70.7% | 75.7% |
+
+**Netherlands, 13–17**
+
+| Year | Women | Men |
+|---|--:|--:|
+| 2012 | 75% | 74% |
+| 2017 | 82% | 84% |
+| 2023 | 86% | 87% |
+
+**New Zealand, secondary (about 13–18)**
+
+| Year | Women | Men |
+|---|--:|--:|
+| 2001 | 69.6% | 67.7% |
+| 2007 | 65.2% | 62.4% |
+| 2012 | 76% | 75.1% |
+| 2019 | 82.1% | 76.4% |
+
+**Finland, general upper sec. (about 16–18)**
+
+| Year | Women | Men |
+|---|--:|--:|
+| 2000 | 53% | 65% |
+| 2001 | 50% | 66% |
+| 2002 | 52% | 64% |
+| 2003 | 51% | 66% |
+| 2004 | 54% | 67% |
+| 2005 | 54% | 68% |
+| 2006 | 56% | 68% |
+| 2007 | 55% | 67% |
+| 2008 | 57% | 66% |
+| 2009 | 56% | 67% |
+| 2010 | 56% | 63% |
+| 2011 | 56% | 65% |
+| 2013 | 57% | 64% |
+| 2015 | 60% | 65% |
+| 2017 | 61% | 64% |
+| 2019 | 61% | 63% |
+| 2021 | 61% | 66% |
+| 2023 | 64% | 69% |
+| 2025 | 66% | 67% |
+
+**Finland, vocational (about 16–18+)**
+
+| Year | Women | Men |
+|---|--:|--:|
+| 2008 | 28% | 44% |
+| 2009 | 31% | 46% |
+| 2010 | 30% | 44% |
+| 2011 | 31% | 44% |
+| 2013 | 30% | 44% |
+| 2015 | 32% | 46% |
+| 2017 | 37% | 49% |
+| 2019 | 37% | 50% |
+| 2021 | 37% | 52% |
+| 2023 | 42% | 54% |
+| 2025 | 44% | 54% |
+
+**Finland, grades 8–9 (about 14–16)**
+
+| Year | Women | Men |
+|---|--:|--:|
+| 2000 | 75% | 79% |
+| 2001 | 74% | 80% |
+| 2002 | 76% | 80% |
+| 2003 | 75% | 82% |
+| 2004 | 76% | 82% |
+| 2005 | 76% | 82% |
+| 2006 | 79% | 82% |
+| 2007 | 78% | 82% |
+| 2008 | 79% | 81% |
+| 2009 | 78% | 80% |
+| 2010 | 79% | 80% |
+| 2011 | 78% | 80% |
+| 2013 | 79% | 80% |
+| 2015 | 82% | 81% |
+| 2017 | 82% | 81% |
+| 2019 | 81% | 80% |
+| 2021 | 81% | 81% |
+| 2023 | 83% | 81% |
+| 2025 | 85% | 83% |
+
+**Norway, upper sec. (about 16–19)**
+
+| Year | Women | Men |
+|---|--:|--:|
+| 2017–2019 | 45% | 49% |
+| 2018–2020 | 44% | 48% |
+| 2021 | 44% | 50% |
+| 2022–2024 | 46% | 52% |
+| 2023–2025 | 47% | 52% |
+
+**Britain, 16–24**
+
+| Year | Women | Men |
+|---|--:|--:|
 | 1999–2001 | 18.2% | 19.5% |
 | 2010–12 | 18.9% | 18.2% |
 | 2022–24 | 37.7% | 28.4% |
+
+**Netherlands, 21–24**
+
+| Year | Women and men |
+|---|--:|
+| 2012 | 12% |
+| 2017 | 19% |
+| 2023 | 27% |
+
+**Germany, 17–20**
+
+| Year | Women and men |
+|---|--:|
+| 2019 | 30.2% |
+| 2025 | 50% |
+
+**Sweden, 16–29**
+
+| Year | Women | Men |
+|---|--:|--:|
+| 2015 | 14% | 24% |
+| 2023 | 22% | 31% |
+
+**US, 20–24**
+
+| Year | Women | Men |
+|---|--:|--:|
+| 2002 | 13.3% | 12.6% |
+| 2006–2010 | 13.8% | 16.7% |
+| 2011–2013 | 14.6% | 13.7% |
+| 2013–2015 | 12.2% | 14.8% |
+| 2015–2017 | 14.1% | 15.4% |
+| 2017–2019 | 17.8% | 21.4% |
+| 2022–2023 | 32.1% | 29.3% |
+
+**Japan, never-married, 20–24**
+
+| Year | Women | Men |
+|---|--:|--:|
+| 2002 | 38.3% | 34.2% |
+| 2005 | 36.3% | 33.6% |
+| 2010 | 40.1% | 40.5% |
+| 2015 | 46.5% | 47.0% |
+| 2021 | 52.6% | 46.6% |
 
 **Germany, by age**
 
@@ -65,272 +289,8 @@ Among never-married women aged 20–24 the share rose from 36.3% in 2005 to 52.6
 | 24 | 11% | 18% |
 | 25 | 11% | 18% |
 
-**US, ages 20–24**
+**15-year-olds: ever had sex**
 
-| Survey | Women | Men |
-|---|--:|--:|
-| 2002 | 13.3% | 12.6% |
-| 2006–10 | 13.8% | 16.7% |
-| 2011–13 | 14.6% | 13.7% |
-| 2013–15 | 12.2% | 14.8% |
-| 2015–17 | 14.1% | 15.4% |
-| 2017–19 | 17.8% | 21.4% |
-| 2022–23 | 32.1% | 29.3% |
-
-**Japan, never-married**
-
-| Year | Women 18–19 | Men 18–19 | Women 20–24 | Men 20–24 | Women 25–29 | Men 25–29 | Women 30–34 | Men 30–34 |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| 1997 | 68.3% | 64.9% | 42.6% | 35.8% | 34.1% | 25.3% | 28.8% | 23.4% |
-| 2002 | 62.9% | 64.2% | 38.3% | 34.2% | 26.3% | 25.6% | 26.6% | 23.4% |
-| 2005 | 62.5% | 60.7% | 36.3% | 33.6% | 25.1% | 23.2% | 26.7% | 24.3% |
-| 2010 | 68.1% | 68.5% | 40.1% | 40.5% | 29.3% | 25.1% | 23.8% | 26.1% |
-| 2015 | 74.5% | 72.8% | 46.5% | 47.0% | 32.6% | 31.7% | 31.3% | 25.6% |
-| 2021 | 78.0% | 72.2% | 52.6% | 46.6% | 35.0% | 34.9% | 39.7% | 33.6% |
-:::
-
-:::{tab-item} Notes
-```{note}
-Britain: Natsal-1 to 4, [infographic](https://www.natsal.ac.uk/researchers/natsal-4/infographics/) and [Clifton et al. 2026](https://doi.org/10.1016/S0140-6736(26)01766-6). Survey modes changed between waves. The authors say changed reporting bias probably explains small rises at older ages but is unlikely to explain the rise at 16–24.
-
-Germany: BIÖG [Jugendsexualität, 10th wave](https://www.sexualaufklaerung.de/fileadmin/user_upload/08_Publikation_pdfs/Jugendsexualit%C3%A4t/2026_ShortReport_JuSe10_sexu-erfahrungen_1-0.pdf), p. 8. 100% minus the published share with heterosexual sex; both sexes; n = 6,032 (2019) and 5,855 (2025).
-
-US: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files, weighted. Vaginal intercourse, all marital statuses, 454–2,098 respondents per point. 2022–23 is multimode with lower response; NCHS urges caution in comparing it with earlier rounds.
-
-Japan: National Fertility Survey rounds 11–16, [e-Stat](https://www.e-stat.go.jp/) tables. Never-married people, unweighted, "unknown" answers kept in the base (92 of 1,025 men aged 20–24 in 2005).
-```
-:::
-
-::::
-
-## Catching up
-
-::::{tab-set}
-
-:::{tab-item} NSFG cohorts
-```{raw} html
-<iframe src="../_static/surveys/sex_cohorts_nsfg.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} GSS cohorts
-```{raw} html
-<iframe src="../_static/surveys/sex_cohorts_gss.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} 2022–23 survey
-```{raw} html
-<iframe src="../_static/surveys/sex_cohorts_nsfg_design.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-The 2022–23 survey has 30% of women born 1975–79 not having had sex by 20; interviews in 2002–19 have 24% for the same cohort. For women born 1980–94 the gap is 11–12 points. These cohorts were past 20 before 2022, so the gap comes from the survey, not from behaviour. Part of it is known error: NCHS says some women answered "never had sex" by mistake, and 41 women coded so have had a birth.
-:::
-
-:::{tab-item} Childlessness
-```{raw} html
-<iframe src="../_static/surveys/sex_cohorts_childless.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-**NSFG 2002–2019, not yet had sex, women**
-
-| Born | by 18 | by 20 | by 22 | by 25 | by 27 | by 30 | by 33 |
-|---|--:|--:|--:|--:|--:|--:|--:|
-| 1960–64 | 49.8% | 25.1% | 14.5% | 7.8% | 5.8% | 3.2% | 2.0% |
-| 1965–69 | 44.6% | 23.4% | 13.2% | 6.9% | 4.5% | 2.6% | 2.2% |
-| 1970–74 | 42.7% | 23.8% | 14.2% | 7.4% | 4.8% | 3.0% | 1.9% |
-| 1975–79 | 41.2% | 23.8% | 14.7% | 6.7% | 4.0% | 2.0% | 1.5% |
-| 1980–84 | 42.2% | 21.6% | 13.0% | 6.8% | 4.4% | 2.5% | 1.8% |
-| 1985–89 | 43.3% | 23.8% | 14.8% | 7.9% | 6.1% | – | – |
-| 1990–94 | 43.3% | 23.4% | 15.7% | 10.5% | – | – | – |
-| 1995–99 | 46.7% | 23.7% | 15.9% | – | – | – | – |
-| 2000–04 | 45.7% | – | – | – | – | – | – |
-
-**NSFG 2002–2019, not yet had sex, men**
-
-| Born | by 18 | by 20 | by 22 | by 25 | by 27 | by 30 | by 33 |
-|---|--:|--:|--:|--:|--:|--:|--:|
-| 1960–64 | 39.5% | 20.3% | 13.7% | 7.7% | 5.8% | 4.4% | 3.5% |
-| 1965–69 | 40.7% | 23.0% | 14.7% | 8.7% | 6.7% | 4.9% | 3.7% |
-| 1970–74 | 38.0% | 22.6% | 15.3% | 9.0% | 6.6% | 4.2% | 3.1% |
-| 1975–79 | 39.2% | 20.9% | 13.5% | 7.8% | 6.2% | 3.7% | 2.4% |
-| 1980–84 | 41.8% | 23.5% | 16.1% | 9.4% | 7.2% | 4.7% | 3.0% |
-| 1985–89 | 44.3% | 23.2% | 16.1% | 9.5% | 7.0% | 4.2% | – |
-| 1990–94 | 43.6% | 24.2% | 15.6% | 10.8% | – | – | – |
-| 1995–99 | 49.4% | 31.2% | 20.8% | – | – | – | – |
-| 2000–04 | 51.4% | – | – | – | – | – | – |
-
-**GSS, no partner since 18 (respondents)**
-
-Women, interviewed to 2018
-
-| Born | 18–24 | 25–29 | 30–34 | 35–39 | 40–49 |
-|---|--:|--:|--:|--:|--:|
-| 1950s | – | – | 5.2% (213) | 1.4% (676) | 1.6% (1346) |
-| 1960s | 5.8% (159) | 4.5% (573) | 1.5% (826) | 0.6% (645) | 3.9% (937) |
-| 1970s | 13.0% (620) | 6.4% (630) | 2.0% (525) | 4.4% (510) | 1.6% (384) |
-| 1980s | 17.1% (543) | 5.9% (486) | 4.0% (367) | 1.5% (101) | – |
-| 1990s | 19.9% (302) | 4.5% (83) | – | – | – |
-
-Women, interviewed 2021–24
-
-| Born | 18–24 | 25–29 | 30–34 | 35–39 | 40–49 |
-|---|--:|--:|--:|--:|--:|
-| 1970s | – | – | – | – | 4.0% (212) |
-| 1980s | – | – | 5.5% (100) | 0.4% (174) | 6.6% (82) |
-| 1990s | 8.1% (63) | 12.7% (144) | 2.4% (91) | – | – |
-| 2000s | 35.2% (62) | – | – | – | – |
-
-Men, interviewed to 2018
-
-| Born | 18–24 | 25–29 | 30–34 | 35–39 | 40–49 |
-|---|--:|--:|--:|--:|--:|
-| 1950s | – | – | 3.0% (179) | 0.5% (520) | 1.7% (1103) |
-| 1960s | 7.4% (155) | 3.4% (448) | 2.0% (630) | 1.9% (523) | 1.3% (776) |
-| 1970s | 15.4% (530) | 4.4% (500) | 2.8% (416) | 1.4% (378) | 2.0% (289) |
-| 1980s | 12.7% (440) | 5.3% (383) | 4.2% (288) | 0.0% (67) | – |
-| 1990s | 23.0% (286) | 14.8% (79) | – | – | – |
-
-Men, interviewed 2021–24
-
-| Born | 18–24 | 25–29 | 30–34 | 35–39 | 40–49 |
-|---|--:|--:|--:|--:|--:|
-| 1970s | – | – | – | – | 0.0% (186) |
-| 1980s | – | – | 4.4% (83) | 3.5% (135) | 8.6% (67) |
-| 1990s | 7.5% (45) | 6.6% (115) | 4.0% (75) | – | – |
-| 2000s | 25.5% (49) | – | – | – | – |
-
-**NSFG, not had sex by 20, by survey (95% interval)**
-
-| Born | Women, 2002–19 | Women, 2022–23 | Men, 2002–19 | Men, 2022–23 |
-|---|--:|--:|--:|--:|
-| 1960–64 | 25.1% (±2.7) | – | 20.3% (±3.5) | – |
-| 1965–69 | 23.4% (±2.1) | – | 23.0% (±2.3) | – |
-| 1970–74 | 23.8% (±2.1) | 31.1% (±7.5) | 22.6% (±1.9) | 38.4% (±9.7) |
-| 1975–79 | 23.8% (±1.9) | 30.2% (±5.2) | 20.9% (±1.8) | 38.1% (±5.7) |
-| 1980–84 | 21.6% (±1.8) | 33.7% (±4.7) | 23.5% (±2.1) | 34.3% (±4.2) |
-| 1985–89 | 23.8% (±1.9) | 34.5% (±4.5) | 23.2% (±2.1) | 44.5% (±4.1) |
-| 1990–94 | 23.4% (±2.4) | 34.3% (±4.4) | 24.2% (±2.8) | 39.5% (±5.3) |
-| 1995–99 | 23.7% (±4.2) | 37.4% (±5.3) | 31.2% (±5.2) | 42.8% (±6.9) |
-| 2000–04 | – | 43.3% (±4.0) | – | 41.7% (±5.6) |
-
-**NSFG, women: never had sex and childless**
-
-| Age | Never had sex, 2006–10 | 2017–19 | Childless, 2006–10 | 2017–19 |
-|---|--:|--:|--:|--:|
-| 20–24 | 13.7% | 17.8% | 70.3% | 82.4% |
-| 25–29 | 4.2% | 7.2% | 45.1% | 56.7% |
-| 30–34 | 2.2% | 2.5% | 23.3% | 30.5% |
-| 35–39 | 1.3% | 0.6% | 17.1% | 18.4% |
-| 40–44 | 1.0% | 1.4% | 15.2% | 17.4% |
-
-**NSFG 2002–2019, women aged 35–44, childless by age at first sex**
-
-| Age at first sex | Share of women | Childless | n |
-|---|--:|--:|--:|
-| under 16 | 26.4% | 11.7% | 3,075 |
-| 16–17 | 30.4% | 12.7% | 3,562 |
-| 18–19 | 19.6% | 18.4% | 2,454 |
-| 20–21 | 9.5% | 21.3% | 1,182 |
-| 22–24 | 6.8% | 22.5% | 861 |
-| 25+ | 6.1% | 28.6% | 809 |
-| never | 1.1% | 98.4% | 187 |
-:::
-
-:::{tab-item} Notes
-```{note}
-[National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files, men and women, 2002 to 2022–23. Vaginal intercourse with an opposite-sex partner. Life table by five-year birth cohort from reported age at first intercourse and age at interview; each year of age uses only respondents who have completed it, with at least 40 of them. Weighted; 95% intervals from 200 bootstrap samples of the survey's sampling units. The 2002–2019 waves are pooled, and the oldest ages shown for the latest cohorts rest on one or two waves. 2022–23 is three-quarters web interviews with a 27% response rate and is kept apart.
-
-[General Social Survey](https://gss.norc.org/) 1972–2024 file, NUMWOMEN and NUMMEN both 0; weighted, cells with 40 or more respondents, intervals ignore the sample design. Partners since 18, so people whose only partners were before 18 count as none. Web and mixed-mode interviews from 2021 are shown separately.
-
-Childless is no live birth. Age at first sex goes with education, religion and union formation, so childlessness by age at first sex is not an effect of starting late.
-```
-:::
-
-::::
-
-In the US, nearly everyone who hadn't started by 20 had by 30, in every cohort old enough to check. Among women born 1960–84, 22–25% hadn't had sex by 20, 7–8% by 25 and 2–3% by 30. Men's figures are 20–24%, 8–9% and 4–5%. These cohorts' curves are nearly the same, so there was little delay to make up.
-
-The slowdown is recent and not finished. Women born 1990–94 were no later by 20 (23%), but 10.5% (±1.9) hadn't had sex by 25, against 6.8% (±1.1) of those born 1980–84. Men born 1995–99 were later by 20 (31% ±5, against 23.5% ±2 of those born 1980–84). No cohort that fell behind has been followed past its mid-20s in comparable interviews, so whether they catch up by 30 isn't known. The 2022–23 survey can't settle it, because it also reports more inactivity for cohorts that had already finished. Within that survey women born 2000–04 are 9 points above those born 1980–94 at 20 (43% against 34–35%), which fits a real delay; men are not (42% against 34–45%).
-
-The GSS samples are too small to add much. Of men born in the 1990s, 23% had no partner since 18 at ages 18–24 and 15% at 25–29 (79 men), against 5% at 25–29 for those born in the 1980s. Women born in the 1990s were at 4.5% at 25–29 up to 2018 (83 women) and 12.7% in 2021–24 (144 women).
-
-Never starting explains little of the rise in childlessness so far. Between 2006–10 and 2017–19 the share of women childless at 30–34 rose 7.2 points, of which women who had never had sex were 0.3. At 25–29 they were 3.0 of 11.6 points, and at 20–24 4.1 of 12.1. At 35–44 only 1.1% of women had never had sex. Starting late goes with childlessness more: 29% of those who started at 25 or later were childless, against 12–13% of those who started before 18.
-
-Japan can't be followed the same way. Its figures cover only never-married people, and leaving that group depends on the partnership being measured.
-
-## No sex in the past year
-
-::::{tab-set}
-
-:::{tab-item} France
-```{raw} html
-<iframe src="../_static/surveys/no_sex_past_year_france.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-| Age | Women 1992 | Women 2006 | Women 2023 | Men 1992 | Men 2006 | Men 2023 |
-|---|--:|--:|--:|--:|--:|--:|
-| 18–29 | 16.3% (15–18) | 14.5% (13–17) | 20.4% (18–23) | 14.1% (13–16) | 14.7% (13–17) | 25.8% (23–28) |
-| 30–39 | 3.4% (3–4) | 6.5% (5–8) | 8.9% (7–11) | 3.0% (2–4) | 8.6% (7–10) | 10.8% (9–13) |
-| 40–49 | 6.5% (6–8) | 10.5% (8–13) | 14.6% (13–17) | 2.7% (2–4) | 7.6% (6–10) | 10.9% (9–13) |
-| 50–59 | 17.0% (15–19) | 21.1% (18–24) | 26.0% (24–29) | 4.9% (4–6) | 8.8% (7–12) | 19.2% (17–22) |
-| 60–69 | 33.4% (31–36) | 41.0% (37–45) | 40.9% (38–44) | 14.9% (13–17) | 16.1% (13–20) | 21.8% (19–25) |
-| 18–69 | 13.6% (13–14) | 17.1% (16–18) | 22.3% (21–23) | 7.9% (7–9) | 10.9% (10–12) | 17.9% (17–19) |
-:::
-
-:::{tab-item} Notes
-```{note}
-[Bajos et al. 2026](https://doi.org/10.1111/psrh.70078), table 3: ACSF 1992, CSF 2006 and CSF 2023 (n = 20,055, 12,364 and 19,015). 100% minus the published share who had sexual intercourse in the past 12 months, with 95% intervals; all respondents, weighted. Interviewer-led surveys; 1992 sampled from the phone directory, 2006 and 2023 by random digit dialling. The authors say falling response rates, or changes in what people understand by intercourse, may explain part of the change. The [2024 report](https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf) gives slightly lower shares who had sex in 2023 (77.2% of women and 81.6% of men aged 18–69, against 77.7% and 82.1%).
-```
-:::
-
-::::
-
-Among French men aged 18–29 the share with no sex in the past year was flat between 1992 and 2006, at 14–15%, then rose to 25.8% in 2023. Women's rose from 14.5% in 2006 to 20.4%. It also rose between 2006 and 2023 for men aged 50–59, from 8.8% to 19.2%, and for women in their 40s and 50s by about 4–5 points. Women aged 60–69 were at 41% in both years, up from 33.4% in 1992. The paper says the fall in sexual activity was larger among single people than couples.
-
-## No partner in the past year
-
-::::{tab-set}
-
-:::{tab-item} Chart
-```{raw} html
-<iframe src="../_static/surveys/no_partner_past_year_britain.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-| Age | Women | Men |
-|---|--:|--:|
-| 16–24 | 44.0% (38.4–49.7) | 34.0% (28.1–40.4) |
-| 25–34 | 13.5% (11.1–16.5) | 15.0% (11.8–18.8) |
-| 35–44 | 16.8% (14.2–19.7) | 13.7% (10.8–17.1) |
-| 45–59 | 30.0% (26.8–33.4) | 19.8% (16.8–23.1) |
-:::
-
-:::{tab-item} Notes
-```{note}
-[Clifton et al. 2026](https://doi.org/10.1016/S0140-6736(26)01766-6), tables 1 and 2. Natsal-4, 2022–24, probability samples (n = 6,719), partners of any gender, weighted, 95% intervals.
-```
-:::
-
-::::
-
-In Britain 16–24s were at least twice as likely as 25–44s to have had no partner in the past year. The paper reports that the share with none rose from 10–13% in the three earlier surveys to over 20% in 2022–24, most at 16–24.
-
-## 15-year-olds
-
-::::{tab-set}
-
-:::{tab-item} Chart
-```{raw} html
-<iframe src="../_static/surveys/ever_sex_15_hbsc.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
 | Country | Girls 2014 | Girls 2022 | Boys 2014 | Boys 2022 |
 |---|--:|--:|--:|--:|
 | Albania | 2% | 4% | 39% | 34% |
@@ -371,19 +331,296 @@ In Britain 16–24s were at least twice as likely as 25–44s to have had no par
 | Sweden | 26% | 25% | 24% | 20% |
 | Switzerland | 13% | 13% | 17% | 17% |
 | Wales | 32% | 23% | 21% | 21% |
+
+**NSFG 2002–2019, not yet had sex, women**
+
+| Born | by 18 | by 20 | by 22 | by 25 | by 27 | by 30 |
+|---|--:|--:|--:|--:|--:|--:|
+| 1960–64 | 49.8% | 25.1% | 14.5% | 7.8% | 5.8% | 3.2% |
+| 1965–69 | 44.6% | 23.4% | 13.2% | 6.9% | 4.5% | 2.6% |
+| 1970–74 | 42.7% | 23.8% | 14.2% | 7.4% | 4.8% | 3.0% |
+| 1975–79 | 41.2% | 23.8% | 14.7% | 6.7% | 4.0% | 2.0% |
+| 1980–84 | 42.2% | 21.6% | 13.0% | 6.8% | 4.4% | 2.5% |
+| 1985–89 | 43.3% | 23.8% | 14.8% | 7.9% | 6.1% | – |
+| 1990–94 | 43.3% | 23.4% | 15.7% | 10.5% | – | – |
+| 1995–99 | 46.7% | 23.7% | 15.9% | – | – | – |
+| 2000–04 | 45.7% | – | – | – | – | – |
+
+**NSFG 2002–2019, not yet had sex, men**
+
+| Born | by 18 | by 20 | by 22 | by 25 | by 27 | by 30 |
+|---|--:|--:|--:|--:|--:|--:|
+| 1960–64 | 39.5% | 20.3% | 13.7% | 7.7% | 5.8% | 4.4% |
+| 1965–69 | 40.7% | 23.0% | 14.7% | 8.7% | 6.7% | 4.9% |
+| 1970–74 | 38.0% | 22.6% | 15.3% | 9.0% | 6.6% | 4.2% |
+| 1975–79 | 39.2% | 20.9% | 13.5% | 7.8% | 6.2% | 3.7% |
+| 1980–84 | 41.8% | 23.5% | 16.1% | 9.4% | 7.2% | 4.7% |
+| 1985–89 | 44.3% | 23.2% | 16.1% | 9.5% | 7.0% | 4.2% |
+| 1990–94 | 43.6% | 24.2% | 15.6% | 10.8% | – | – |
+| 1995–99 | 49.4% | 31.2% | 20.8% | – | – | – |
+| 2000–04 | 51.4% | – | – | – | – | – |
+
+**NSFG, not had sex by 20, by survey (95% interval)**
+
+| Born | Women, 2002–19 | Women, 2022–23 | Men, 2002–19 | Men, 2022–23 |
+|---|--:|--:|--:|--:|
+| 1960–64 | 25.1% (±2.7) | – | 20.3% (±3.5) | – |
+| 1965–69 | 23.4% (±2.1) | – | 23.0% (±2.3) | – |
+| 1970–74 | 23.8% (±2.1) | 31.1% (±7.5) | 22.6% (±1.9) | 38.4% (±9.7) |
+| 1975–79 | 23.8% (±1.9) | 30.2% (±5.2) | 20.9% (±1.8) | 38.1% (±5.7) |
+| 1980–84 | 21.6% (±1.8) | 33.7% (±4.7) | 23.5% (±2.1) | 34.3% (±4.2) |
+| 1985–89 | 23.8% (±1.9) | 34.5% (±4.5) | 23.2% (±2.1) | 44.5% (±4.1) |
+| 1990–94 | 23.4% (±2.4) | 34.3% (±4.4) | 24.2% (±2.8) | 39.5% (±5.3) |
+| 1995–99 | 23.7% (±4.2) | 37.4% (±5.3) | 31.2% (±5.2) | 42.8% (±6.9) |
+| 2000–04 | – | 43.3% (±4.0) | – | 41.7% (±5.6) |
 :::
 
 :::{tab-item} Notes
 ```{note}
-Health Behaviour in School-aged Children, [data browser](https://data-browser.hbsc.org/), 2014 and 2022; 38 countries and regions with both. Published as whole percentages without sample sizes. Belgium (French) asked only a subset in 2014. Earlier waves come from printed reports and are left out.
+Points a year: Years are survey years or midpoints (Natsal 1999–2001, 2010–12 and 2022–24, NSFG 2002, 2006–10 and 2017–19, Ungdata 2017–19 and 2023–25). "Latest" starts in 2017–19. New Zealand's "2010s" is 2007 to 2019 and spans its 2012 jump; Britain, Sweden, US 20–24 and Japan run past 2019 in one step. NSFG 2022–23 is left out.
+
+US, grades 9–12: [Youth Risk Behavior Survey](https://www.cdc.gov/yrbs/data/index.html) national file, weighted, every second year 2001–2025. Students in school, ages about 14–18; the 2021 survey was in autumn instead of spring, so its students are slightly younger for their grade.
+
+Germany, 15–17: [Scharmanski & Dinger 2026](https://doi.org/10.1007/s00103-026-04203-z), figure 2, unweighted mean of single ages 15, 16 and 17. Young people without a migration background (German nationality up to 2009). Interviewer-assisted quota samples in every wave, so the method is unchanged between 2019 and 2025.
+
+Netherlands: Seks onder je 25e 2012, 2017 and 2023, [Rutgers 2023 report](https://rutgers.nl/wp-content/uploads/2024/01/onderzoek-seks-onder-je-25e-2023.pdf) table 2.5.1 (13–17) and table 2.1.1 (21–24 in 2023). 21–24 in 2017 is table 2.1.1 of the [2017 report](https://rutgers.nl/wp-content/uploads/2021/09/Onderzoeksboek-Seks-onder-je-25e-2017.pdf), in 2012 [StatLine 20129NED](https://dataderden.cbs.nl/ODataApi/OData/20129NED/TypedDataSet). Vaginal sex, 100% minus the published share.
+
+New Zealand: [Youth19](https://communityresearch.org.nz/wp-content/uploads/2021/12/Youth19SexualandReproductiveHealthReport.pdf) table 1 and the [Youth'12 report](https://www.fmhs.auckland.ac.nz/assets/fmhs/faculty/ahrg/docs/Sexual%20Health%20Report%20Final%209%206%2016.pdf), secondary students, 2001, 2007, 2012 and 2019. 100% minus the published share.
+
+Britain: Natsal-2 to 4, [infographic](https://www.natsal.ac.uk/researchers/natsal-4/infographics/) and [Clifton et al. 2026](https://doi.org/10.1016/S0140-6736(26)01766-6). Survey modes changed between waves. The authors say changed reporting bias is unlikely to explain the rise at 16–24.
+
+Germany: BIÖG [Jugendsexualität, 10th wave](https://www.sexualaufklaerung.de/fileadmin/user_upload/08_Publikation_pdfs/Jugendsexualit%C3%A4t/2026_ShortReport_JuSe10_sexu-erfahrungen_1-0.pdf), p. 8. 100% minus the published share with heterosexual sex; both sexes; n = 6,032 (2019) and 5,855 (2025).
+
+US: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files, weighted. Vaginal intercourse, all marital statuses, 454–2,098 respondents per point. 2022–23 is multimode with lower response; NCHS urges caution in comparing it with earlier rounds.
+
+Japan: National Fertility Survey rounds 11–16, [e-Stat](https://www.e-stat.go.jp/) tables. Never-married people, unweighted, "unknown" answers kept in the base (92 of 1,025 men aged 20–24 in 2005).
+
+Sweden: [UngKAB15](https://www.fohm.se/contentassets/11272529714342b390d40fe3200f48cf/sexualitet-halsa-bland-unga-sverige-01186-2017-1-webb.pdf) and [UngKAB23](https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/u/ungas-halsa-relationer-och-sexliv-resultat-fran-ungkab23/?pub=141028), 100% minus the published share who ever had sex; ages 16–29 only as one band.
+
+Finland, schools: THL school health survey, [Sotkanet](https://sotkanet.fi) indicators 3142, 3147 and 3152, whole country, whole percentages, 2000–2025. Vocational institutions from 2008. Percentages are of pupils answering. The groups are grades 8–9, years 1–2 of general upper secondary and years 1–2 of vocational school; no ages are published, so those shown are inferred from school year, and vocational students can be older. The two tracks can't be added up, and a shift in who goes to which could move either line. Pupils are asked whether they have had intercourse so far. The charts show 100% minus the published share.
+
+Norway: [Ungdata 2025](https://kudos.dfo.no/documents/396463/files/48092.pdf), p. 40; periods overlap. All upper secondary years, ages inferred from school year; pupils are asked whether they have had intercourse so far. The charts show 100% minus the published share.
+
+Age 15: Health Behaviour in School-aged Children, [data browser](https://data-browser.hbsc.org/), 2014 and 2022; 38 countries and regions with both. Published as whole percentages without sample sizes. Belgium (French) asked only a subset in 2014. Earlier waves come from printed reports and are left out.
+
+US, by birth cohort: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files, men and women, 2002 to 2017–19. Vaginal intercourse with an opposite-sex partner. Life table by five-year birth cohort from reported age at first intercourse and age at interview; each year of age uses only respondents who have completed it, with at least 40 of them. Weighted; 95% intervals from 200 bootstrap samples of the survey's sampling units. The 2002–2019 waves are pooled, and the oldest ages shown for the latest cohorts rest on one or two waves.
+
+US, by survey: the same life table for 20, with 2022–23 (three-quarters web interviews, 27% response) kept apart from 2002–19.
 ```
 :::
 
 ::::
 
-Between 2014 and 2022 the share who had had sex fell for boys in 30 of 38 countries and regions (unweighted mean 24.6% to 20.3%), and for girls in 21 of 38 (16.8% to 14.9%).
+The rise is recent and the turn can be dated in the series with a baseline before 2010.
 
-## Teen births
+- **US.** Nothing changed in 2001–2013. The share of high-school girls who had never had sex then rose 1.4 points a year in 2013–2019 (54.0% to 62.4%) and 1.7 a year since (72.6% in 2025). For boys the figures are 1.4 and 1.6 (52.5% to 60.8% to 70.3%). Nearly half came before the pandemic for girls and boys alike: 2019 was 8 points up on 2013, and 10 more came by 2025. At 20–24 women were flat at 12–15% until 2015–17 and reached 17.8% in 2017–19; men reached 21.4%.
+- **Netherlands.** Both bands moved from 2012. At 13–17 the share rose 7 points for girls and 10 for boys by 2017, and 4 and 3 more by 2023. At 21–24 it was 12%, 19% and 27%, about 1.4 points a year throughout. The median age at first vaginal sex was 17.0, 18.0 and 18.7.
+- **Germany.** At 17 nothing changed before 2019 (31–35% of girls and 35–42% of boys had never had sex from 2009 to 2019), then both rose about 20 points by 2025. At 15 the turn came earlier: 78% of girls and 82% of boys in 2014, 87% and 90% in 2019. At 17–20, sexes together, the share went from 30% to 50% in six years, +3.3 a year, the fastest of any country.
+- **Britain.** The share at 16–24 was flat from 2000 to 2010–12 and then doubled for women, to 37.7% (95% interval 32.6–43.1), and rose by half for men, to 28.4% (23.1–34.5). Only two surveys bound this, so the rise can't be dated more closely.
+- **Finland.** Girls in general upper secondary schools moved steadily, 0.3 points a year before 2010, 0.6 in 2010–2019 and 0.8 since, so the rise was under way well before 2010. Boys showed none until 2019. In vocational schools girls rose 0.8 and then 1.2 a year, boys 0.7 throughout.
+- **New Zealand.** The share of secondary students who had never had sex was 65% of girls and 62% of boys in 2007, 76% and 75% in 2012, and 82% and 76% in 2019.
+- **Sweden and Norway.** Sweden rose 8 points for women and 7 for men at 16–29 between 2015 and 2023. Norway moved 2–3 points between 2017–19 and 2023–25 and has no earlier comparable national series; in [Oslo](https://cdforskning.no/cdf/catalog/view/142/771/5911) the share of first-year upper secondary pupils who had had sex fell from 44% in 1996 to 40%, 36% and 32% in 2006, 2012 and 2018.
+- **Japan.** Among never-married women aged 20–24 the share rose from 40% in 2010 to 53% in 2021, a point a year. Men rose 6 points to 2015 and not since. The never-married are a different group as marriage rates change.
+- **15-year-olds.** Between 2014 and 2022 the share who had had sex fell for boys in 30 of 38 countries and regions (unweighted mean 24.6% to 20.3%), and for girls in 21 of 38 (16.8% to 14.9%).
+
+Before 2010 the direction was flat or the other way. In the US, 22–25% of women born in each five years from 1960–64 to 1990–94 hadn't had sex by 20 ([Catching up](#catching-up)). In Norway teenagers started earlier: two school surveys have the share of 17-year-old girls who had had intercourse rising from 47% to 61% between 1992 and 2002, and of boys from 40% to 47% ([Pedersen & Samuelsen 2003](https://tidsskriftet.no/2003/11/originalartikkel/nye-monstre-av-seksualatferd-blant-ungdom)).
+
+(catching-up)=
+### Catching up
+
+In the US most people who hadn't started by 20 had by 30. Of women born 1960–84, 22–25% hadn't had sex by 20 and 2–3% by 30, so 87–92% of the late starters had started. Men's figures are 20–24% and 4–5%, so 78–82%. These cohorts' curves are nearly the same, so there was little delay to make up.
+
+Those who reached their 20s in the 2010s are the first to slow. Women born 1990–94 were no later by 20 (23%), but 10.5% (±1.9) hadn't had sex by 25, against 6.8% (±1.1) of those born 1980–84. Of those not started by 20, 55% had by 25, against 69%. Men born 1995–99 were already later by 20 (31% ±5, against 23.5% ±2 of those born 1980–84). No cohort that fell behind has been followed past its mid-20s in comparable interviews, so whether they catch up by 30 isn't known.
+
+Japan can't be followed the same way. Its figures cover only never-married people, and leaving that group depends on the partnership being measured.
+
+## Less sex in a year
+
+::::{tab-set}
+
+:::{tab-item} Past year
+```{raw} html
+<iframe src="../_static/surveys/no_sex_past_year.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Frequency in couples, France
+```{raw} html
+<iframe src="../_static/surveys/frequency_france.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Frequency, Finland
+```{raw} html
+<iframe src="../_static/surveys/frequency_over_time.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**US: no opposite-sex partner, women**
+
+| Age | 2002 | 2006–10 | 2011–13 | 2013–15 | 2015–17 | 2017–19 | 2022–23 |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| 20–24 | 19.1% | 19.8% | 20.2% | 20.3% | 19.3% | 26.9% | 43.2% |
+| 25–29 | 10.8% | 10.2% | 10.9% | 14.7% | 12.8% | 16.2% | 25.6% |
+
+**US: no opposite-sex partner, men**
+
+| Age | 2002 | 2006–10 | 2011–13 | 2013–15 | 2015–17 | 2017–19 | 2022–23 |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| 20–24 | 19.7% | 24.3% | 24.1% | 25.6% | 27.3% | 29.5% | 45.6% |
+| 25–29 | 12.7% | 12.6% | 14.4% | 11.5% | 18.6% | 16.6% | 31.1% |
+
+**Britain: no partner, women**
+
+| Age | 2010–12 | 2022–24 |
+|---|--:|--:|
+| 16–24 | 23.0% | 44.0% |
+| 25–34 | 8.2% | 13.5% |
+
+**Britain: no partner, men**
+
+| Age | 2010–12 | 2022–24 |
+|---|--:|--:|
+| 16–24 | 24.1% | 34.0% |
+| 25–34 | 9.9% | 15.0% |
+
+**Netherlands: no sex, sexes together**
+
+| Age | 2014 | 2022 |
+|---|--:|--:|
+| 16–24 | 36.9% | 44.5% |
+| 25–34 | 9.9% | 13.5% |
+
+**France: no sex in the past year**
+
+| Age | Women 1992 | Women 2006 | Women 2023 | Men 1992 | Men 2006 | Men 2023 |
+|---|--:|--:|--:|--:|--:|--:|
+| 18–29 | 16.3% (15–18) | 14.5% (13–17) | 20.4% (18–23) | 14.1% (13–16) | 14.7% (13–17) | 25.8% (23–28) |
+
+**France: times had sex in the past four weeks, people with a partner**
+
+| Age | Women 1992 | Women 2006 | Women 2023 | Men 1992 | Men 2006 | Men 2023 |
+|---|--:|--:|--:|--:|--:|--:|
+| 18–29 | 10.1 | 11.0 | 7.9 | 11.1 | 12.3 | 9.1 |
+
+**Finland: intercourse at least twice a week**
+
+| Age | Women 1992 | Women 1999 | Women 2007 | Women 2015 | Men 1992 | Men 1999 | Men 2007 | Men 2015 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| 18–24 | 44% | 41% | 39% | 42% | 35% | 38% | 43% | 32% |
+| 25–34 | 42% | 37% | 25% | 25% | 49% | 47% | 34% | 26% |
+:::
+
+:::{tab-item} Notes
+```{note}
+US: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files, weighted, opposite-sex partners, including those who never had sex. 2022–23 is multimode with lower response and isn't comparable with earlier rounds.
+
+Britain: Natsal-3, 2010–12 ([Mercer et al. 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/), tables 2 and 3, no opposite-sex partner) and Natsal-4, 2022–24 ([Clifton et al. 2026](https://doi.org/10.1016/S0140-6736(26)01766-6), tables 1 and 2, no partner of any gender; weighted). The two definitions differ, so the rise is an underestimate, since people with only same-sex partners count as none in the first and not in the second.
+
+Netherlands: CBS Leefstijlmonitor, [news release 2023](https://www.cbs.nl/nl-nl/nieuws/2023/11/toename-seksuele-activiteit-onder-75-plussers), 2014 and 2022, 100% minus the published share who had sex in the past 12 months, of people who answered; sexes together.
+
+France: [Bajos et al. 2026](https://doi.org/10.1111/psrh.70078), table 3: ACSF 1992, CSF 2006 and CSF 2023 (n = 20,055, 12,364 and 19,015). 100% minus the published share who had sexual intercourse in the past 12 months, with 95% intervals; all respondents, weighted. Interviewer-led surveys; 1992 sampled from the phone directory, 2006 and 2023 by random digit dialling. The authors say falling response rates, or changes in what people understand by intercourse, may explain part of the change. Times in four weeks (table 4) is the mean for people who had sex in the past year and are in a couple or have a main partner.
+
+Britain, frequency: Natsal-1 to 4 [infographic](https://www.natsal.ac.uk/researchers/natsal-4/infographics/), medians at 16–44, people who never had sex counted as none.
+
+Finland, adults: FINSEX 1971–2015, [Väestöliitto](https://www.vaestoliitto.fi/artikkelit/ketka-haluavat-paljon-seksia/) charts 1 and 2. The charts print no values, so figures are read off the image, to within about 2 points. Sample sizes and response are not given there. No round after 2015 was found.
+```
+:::
+
+::::
+
+The share with no sex or no partner in a year rose through the 20s everywhere it can be compared. In Britain it rose 21 points for women and 10 for men at 16–24 over 12 years (1.8 and 0.8 a year), and 5 points for each at 25–34 (women 8.2% to 13.5%, men 9.9% to 15.0%; 0.4 a year). In the Netherlands it rose 7.6 points at 16–24 and 3.6 at 25–34 between 2014 and 2022 (1.0 and 0.5 a year). In the US, between 2006–10 and 2017–19, it rose from 19.8% to 27.0% of women and 24.3% to 29.5% of men at 20–24, and from 10.2% to 16.2% and 12.6% to 16.6% at 25–29, or 0.4–0.7 a year; women at 20–24 were level until 2015–17. The larger figures in 2022–23 aren't comparable. In France the share at 18–29 was flat before 2006, then rose 0.3 points a year for women (14.5% to 20.4%) and 0.7 for men (14.7% to 25.8%).
+
+People with partners have sex less often too. Partnered French women aged 18–29 had sex 11.0 times in four weeks in 2006 and 7.9 in 2023, down 28% or 0.2 times a year, and men 12.3 and 9.1; both had risen about one time between 1992 and 2006. In Britain the median at 16–44 fell from 3 to 2 between 2010–12 and 2022–24. Among married and cohabiting US women aged 25–29 the mean fell from 7.8 to 7.1 between 2006–10 and 2017–19. In Finland the fall at 25–34 came earlier: the share of women having intercourse at least twice a week was 37% in 1999 and 25% in both 2007 and 2015. No adult data there covers the period since.
+
+### Fewer relationships
+
+Young people also report fewer relationships, and where asked this is their main reason. In the Netherlands the share of 13–17-year-olds who had ever had a steady relationship fell from 69% to 53% of girls and 76% to 53% of boys between 2012 and 2023, faster than first sex (25% to 14% and 26% to 13%). In Germany in 2025 the reason most often given for no experience was not having found the right partner (51% of adolescents, 53% of young adults), then shyness (37% and 33%) ([Scharmanski & Dinger 2026](https://doi.org/10.1007/s00103-026-04203-z)). The French paper says the fall in sexual activity was larger among single people than couples. Those are stated reasons, not causes, and neither the surveys nor this page separates them from wider [partnership formation](partnership-formation.md).
+
+## Births
+
+### How much could it carry
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/sex_vs_births.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Ages and measure | Survey | Share active | Change | Births | Births per 1,000 | Change | Upper limit carried |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| US, 14–18, sex in past 3 months | 2011 → 2023 | 34% → 22% | −37% | 2011 → 2023 | 18.0 → 7.0 | −61% | 49% |
+| US, 20–24, partner in past year | 2006–10 → 2017–19 | 80% → 73% | −9% | 2008 → 2018 | 101.8 → 66.6 | −35% | 22% |
+| US, 25–29, partner in past year | 2006–10 → 2017–19 | 90% → 84% | −7% | 2008 → 2018 | 115.2 → 97.6 | −15% | 42% |
+| Britain, 16–24, ever had sex | 2010–12 → 2022–24 | 81% → 62% | −23% | 2011 → 2022 | 50.2 → 26.8 | −47% | 42% |
+| Netherlands, 21–24, ever had sex | 2012 → 2023 | 88% → 73% | −17% | 2012 → 2023 | 38.6 → 22.7 | −41% | 35% |
+| Germany, 17–20, ever had sex | 2019 → 2025 | 70% → 50% | −28% | 2019 → 2024 | 12.8 → 10.6 | −17% | all |
+| Sweden, 16–29, ever had sex | 2015 → 2023 | 86% → 78% | −9% | 2015 → 2023 | 56.8 → 39.3 | −31% | 27% |
+| Finland, 16–18, ever had sex | 2010 → 2025 | 57% → 45% | −21% | 2010 → 2024 | 5.5 → 1.9 | −65% | 22% |
+| France, 18–29, sex in past year | 2006 → 2023 | 86% → 80% | −7% | 2006 → 2023 | 86.2 → 56.4 | −35% | 17% |
+:::
+
+:::{tab-item} Notes
+```{note}
+Share active and births per 1,000 women at the same ages. Upper limit carried = log change in the share active divided by log change in births, i.e. the part of the fall that would follow if births per sexually active woman hadn't changed.
+
+Sexual activity: the surveys in [Never had sex](#never-had-sex) and [Less sex in a year](#less-sex-in-a-year); women, except the Netherlands and Germany (both sexes). Finland is the unweighted mean of the two upper secondary tracks; its survey runs to 2025 and births to 2024. US 14–18 is the share with intercourse in the past three months, [YRBS](https://www.cdc.gov/yrbs/data/index.html). Britain's share is set against UK births, which end in 2022.
+
+Births: [Human Fertility Database](https://www.humanfertility.org); Germany, Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table), 2024. The US 20–24 and 25–29 shares carry sampling error of a few points, so their ceilings are the least certain.
+```
+:::
+
+::::
+
+If births per sexually active woman had stayed as they were, the fall in women sexually active would account for 17–49% of the fall in births at the same ages, in every comparison but Germany. The other half or more came from fewer births among women who were active.
+
+These are ceilings. They treat every woman who isn't sexually active as if she would otherwise have had a child at the average rate, and not all would have. They leave out less frequent sex in couples, which could add to them, and no survey here measures what that does to births.
+
+Scaled to the whole fall in fertility the ceiling is lower, because most of the fall in Europe is at 25 and over. The share of the total fall that is under 25 is 29% in Finland and 28% in the Netherlands, so at those ceilings less sex under 25 would carry about 6% and 10% of the fall; in the UK (53% and 42%) about 22%. In the US it would be near 40% across all ages under 30, but that mixes periods and applies the 14–18 ceiling to all births under 20.
+
+Germany is the exception: the share active at 17–20 fell 28% but births only 17%. So births per sexually active woman rose there, or the few births at those ages are to women whose behaviour didn't change. Either way a fall in sex need not show up as a fall in births.
+
+### Timing
+
+In the US births fell before sex did. Births at 14–18 fell 42% between 2007 and 2013 (25.3 to 14.6 per 1,000), when the share of students who had never had sex didn't change, and another 43% by 2019 as it rose 8 points. Births at 20–24 fell 29% in 2008–2016 while the share of women with no partner in the past year stayed at 19–20%, and 8% more by 2018 as it reached 27%. At 25–29 births fell 10% in 2008–2016. Fewer sexually active young women can't explain the start of the fall, and the fall didn't speed up when they became fewer.
+
+In the UK the two can't be ordered. Births at 16–24 were level from 2000 to 2010 and fell 47% in 2011–2022, and the share never having had sex was level to 2010–12 and up by 2022–24, with no survey between. In Finland births at 16–18 fell 46% in 2013–2019, when girls' share of never having had sex rose 4–7 points, so most of the fall was elsewhere.
+
+### Childlessness
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/sex_cohorts_childless.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**NSFG, women: never had sex and childless**
+
+| Age | Never had sex, 2006–10 | 2017–19 | Childless, 2006–10 | 2017–19 |
+|---|--:|--:|--:|--:|
+| 20–24 | 13.7% | 17.8% | 70.3% | 82.4% |
+| 25–29 | 4.2% | 7.2% | 45.1% | 56.7% |
+| 30–34 | 2.2% | 2.5% | 23.3% | 30.5% |
+:::
+
+:::{tab-item} Notes
+```{note}
+[National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files, women, weighted. Childless is no live birth.
+```
+:::
+
+::::
+
+Never starting explains little of the rise in US childlessness so far, and less at each older age. Between 2006–10 and 2017–19 women who had never had sex were 4.1 of the 12.1-point rise at 20–24 (34%), 3.0 of 11.6 at 25–29 (26%) and 0.3 of 7.2 at 30–34 (4%). These are nearer to upper limits than estimates, since not all of them would have had a child had they started.
+
+### Teen births across countries
 
 ::::{tab-set}
 
@@ -400,45 +637,45 @@ Between 2014 and 2022 the share who had had sex fell for boys in 30 of 38 countr
 :::
 
 :::{tab-item} Data
-| Country | Girls had sex 2014 | 2022 | Boys had sex 2014 | 2022 | Births per 1,000 aged 15–19, 2014 | 2022 | Change |
-|---|--:|--:|--:|--:|--:|--:|--:|
-| Albania | 2% | 4% | 39% | 34% | 20.9 | 9.8 | -53% |
-| Armenia | 1% | 0% | 21% | 14% | 24.7 | 13.8 | -44% |
-| Austria | 19% | 17% | 24% | 21% | 7.4 | 3.9 | -47% |
-| Belgium (Flemish) | 18% | 19% | 20% | 19% | 4.8 | 3.3 | -31% |
-| Belgium (French) | 16% | 17% | 18% | 19% | 9.9 | 5.8 | -42% |
-| Bulgaria | 21% | 16% | 40% | 38% | 41.9 | 38.7 | -8% |
-| Canada | 21% | 18% | 22% | 18% | 10.0 | 4.3 | -57% |
-| Croatia | 6% | 7% | 21% | 16% | 10.4 | 7.1 | -31% |
-| Czechia | 24% | 14% | 23% | 18% | 11.9 | 7.2 | -39% |
-| Denmark | 25% | 21% | 29% | 23% | 3.6 | 1.2 | -68% |
-| England | 23% | 21% | 18% | 18% | 15.4 | 8.7 | -44% |
-| Estonia | 21% | 16% | 20% | 13% | 15.6 | 5.1 | -67% |
-| Finland | 24% | 29% | 25% | 31% | 7.2 | 3.3 | -55% |
-| France | 16% | 14% | 26% | 16% | 9.9 | 6.3 | -36% |
-| Germany | 19% | 19% | 22% | 19% | 7.8 | 5.9 | -25% |
-| Greece | 17% | 11% | 35% | 23% | 8.1 | 7.4 | -9% |
-| Hungary | 27% | 19% | 29% | 28% | 23.4 | 16.8 | -28% |
-| Iceland | 23% | 26% | 24% | 25% | 7.6 | 3.1 | -60% |
-| Ireland | 14% | 10% | 21% | 10% | 8.6 | 3.3 | -62% |
-| Israel | 7% | 7% | 31% | 11% | 11.8 | 8.1 | -31% |
-| Italy | 18% | 19% | 23% | 19% | 5.7 | 2.8 | -51% |
-| Latvia | 14% | 10% | 22% | 13% | 19.9 | 8.7 | -56% |
-| Lithuania | 7% | 9% | 22% | 14% | 13.3 | 6.0 | -55% |
-| Luxembourg | 21% | 22% | 25% | 25% | 5.7 | 2.8 | -50% |
-| Malta | 19% | 15% | 25% | 17% | 13.1 | 10.0 | -24% |
-| Netherlands | 16% | 12% | 15% | 14% | 3.7 | 2.1 | -42% |
-| North Macedonia | 3% | 5% | 36% | 30% | 17.9 | 14.0 | -22% |
-| Poland | 18% | 10% | 16% | 20% | 13.1 | 6.1 | -54% |
-| Portugal | 13% | 14% | 26% | 20% | 9.1 | 6.1 | -33% |
-| Romania | 12% | 12% | 33% | 30% | 36.2 | 31.8 | -12% |
-| Scotland | 27% | 21% | 24% | 22% | 15.7 | 7.2 | -54% |
-| Slovakia | 14% | 9% | 18% | 16% | 23.7 | 24.8 | +5% |
-| Slovenia | 17% | 13% | 24% | 20% | 5.0 | 3.3 | -34% |
-| Spain | 19% | 22% | 24% | 20% | 8.1 | 4.6 | -43% |
-| Sweden | 26% | 25% | 24% | 20% | 5.0 | 2.0 | -60% |
-| Switzerland | 13% | 13% | 17% | 17% | 2.9 | 1.4 | -51% |
-| Wales | 32% | 23% | 21% | 21% | 19.0 | 10.1 | -47% |
+| Country | Births per 1,000 aged 15–19, 2014 | 2022 | Change |
+|---|--:|--:|--:|
+| Albania | 20.9 | 9.8 | -53% |
+| Armenia | 24.7 | 13.8 | -44% |
+| Austria | 7.4 | 3.9 | -47% |
+| Belgium (Flemish) | 4.8 | 3.3 | -31% |
+| Belgium (French) | 9.9 | 5.8 | -42% |
+| Bulgaria | 41.9 | 38.7 | -8% |
+| Canada | 10.0 | 4.3 | -57% |
+| Croatia | 10.4 | 7.1 | -31% |
+| Czechia | 11.9 | 7.2 | -39% |
+| Denmark | 3.6 | 1.2 | -68% |
+| England | 15.4 | 8.7 | -44% |
+| Estonia | 15.6 | 5.1 | -67% |
+| Finland | 7.2 | 3.3 | -55% |
+| France | 9.9 | 6.3 | -36% |
+| Germany | 7.8 | 5.9 | -25% |
+| Greece | 8.1 | 7.4 | -9% |
+| Hungary | 23.4 | 16.8 | -28% |
+| Iceland | 7.6 | 3.1 | -60% |
+| Ireland | 8.6 | 3.3 | -62% |
+| Israel | 11.8 | 8.1 | -31% |
+| Italy | 5.7 | 2.8 | -51% |
+| Latvia | 19.9 | 8.7 | -56% |
+| Lithuania | 13.3 | 6.0 | -55% |
+| Luxembourg | 5.7 | 2.8 | -50% |
+| Malta | 13.1 | 10.0 | -24% |
+| Netherlands | 3.7 | 2.1 | -42% |
+| North Macedonia | 17.9 | 14.0 | -22% |
+| Poland | 13.1 | 6.1 | -54% |
+| Portugal | 9.1 | 6.1 | -33% |
+| Romania | 36.2 | 31.8 | -12% |
+| Scotland | 15.7 | 7.2 | -54% |
+| Slovakia | 23.7 | 24.8 | +5% |
+| Slovenia | 5.0 | 3.3 | -34% |
+| Spain | 8.1 | 4.6 | -43% |
+| Sweden | 5.0 | 2.0 | -60% |
+| Switzerland | 2.9 | 1.4 | -51% |
+| Wales | 19.0 | 10.1 | -47% |
 :::
 
 :::{tab-item} Notes
@@ -455,166 +692,20 @@ Countries where fewer 15-year-olds had sex did not have larger falls in teen bir
 
 The sizes say more. Births fell 36% on the unweighted mean (12.9 to 8.3 per 1,000) while the share of girls who had had sex fell 12% (17.1% to 15.1%). Births fell in all 16 places where girls' share didn't fall, by 40% on average, about the same as in the 21 where it did (42%). Most of the fall is therefore not fewer 15-year-olds having started. Contraception, abortion and sex at 16–19 aren't measured here.
 
-## Nordic countries
+Finland shows the same gap in size. Girls' experience in upper secondary schools fell about a fifth between 2010 and 2025; births at 15–19 fell 64% between 2010 and 2024 ([Human Fertility Database](https://www.humanfertility.org)).
 
-::::{tab-set}
+### Frequency and births in Finland
 
-:::{tab-item} Finland, schools
-```{raw} html
-<iframe src="../_static/surveys/nordic_finland_schools.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
+In Finland the fall in women's frequency came before the fall in births rather than with it. At 25–34 the share having intercourse at least twice a week fell from 37% in 1999 to 25% in 2007, while the total fertility rate rose from 1.73 to 1.83. It was still 25% in 2015, when fertility had fallen to 1.65. Fertility fell further to 1.25 by 2024, and those years have no adult data.
 
-:::{tab-item} Finland, adults
-```{raw} html
-<iframe src="../_static/surveys/nordic_finland_finsex.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
+[Hellstrand et al. 2022](https://doi.org/10.1007/s10680-022-09605-8) find that most of Finland's first-birth decline since 2010 is lower first-birth rates among couples (see [Partnership formation](partnership-formation.md)). Apart from the French paper's split by couple status, the surveys here don't separate fewer relationships from less sex within them.
 
-:::{tab-item} Sweden, never
-```{raw} html
-<iframe src="../_static/surveys/nordic_sweden_ungkab.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
+## How far to trust it
 
-:::{tab-item} Sweden, past year
-```{raw} html
-<iframe src="../_static/surveys/nordic_sweden_srhr.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
+**US 2022–23.** The 2022–23 survey has 30% of women born 1975–79 not having had sex by 20; interviews in 2002–19 have 24% for the same cohort. For women born 1980–94 the gap is 11–12 points. These cohorts were past 20 before 2022, so the gap comes from the survey, not from behaviour. Part of it is known error: NCHS says some women answered "never had sex" by mistake, and 41 women coded so have had a birth. Within that survey women born 2000–04 are 9 points above those born 1980–94 at 20 (43% against 34–35%), which fits a real delay; men are not (42% against 34–45%).
 
-:::{tab-item} Norway, schools
-```{raw} html
-<iframe src="../_static/surveys/nordic_norway_ungdata.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
+**Pandemic.** The last two waves of the British, German, Swedish, French and 15-year-olds' surveys span 2020, so in those a pandemic effect can't be told from a longer trend. US high-school students rose between 2013 and 2019, the Dutch between 2012 and 2017, Finnish girls and Japan before 2020, and New Zealand's surveys end in 2019.
 
-:::{tab-item} Norway, first sex
-```{raw} html
-<iframe src="../_static/surveys/nordic_norway_first_sex.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
+**Survey methods.** Natsal changed modes and French response rates fell. The Swedish past-year question was reworded, so its two years aren't comparable and aren't shown. The two British surveys define no partner differently. The German survey used the same method in 2019 and 2025.
 
-:::{tab-item} Denmark
-```{raw} html
-<iframe src="../_static/surveys/nordic_denmark_sexus.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-**Finland, schools: ever had intercourse**
-
-| Year | Grades 8–9 girls | boys | General upper secondary girls | boys | Vocational girls | boys |
-|---|--:|--:|--:|--:|--:|--:|
-| 2000 | 25% | 21% | 47% | 35% | – | – |
-| 2005 | 24% | 18% | 46% | 32% | – | – |
-| 2008 | 21% | 19% | 43% | 34% | 72% | 56% |
-| 2010 | 21% | 20% | 44% | 37% | 70% | 56% |
-| 2013 | 21% | 20% | 43% | 36% | 70% | 56% |
-| 2015 | 18% | 19% | 40% | 35% | 68% | 54% |
-| 2017 | 18% | 19% | 39% | 36% | 63% | 51% |
-| 2019 | 19% | 20% | 39% | 37% | 63% | 50% |
-| 2021 | 19% | 19% | 39% | 34% | 63% | 48% |
-| 2023 | 17% | 19% | 36% | 31% | 58% | 46% |
-| 2025 | 15% | 17% | 34% | 33% | 56% | 46% |
-
-**Finland, adults: intercourse at least twice a week**
-
-Women
-
-| Age | 1971 | 1992 | 1999 | 2007 | 2015 |
-|---|--:|--:|--:|--:|--:|
-| 18–24 | 45% | 44% | 41% | 39% | 42% |
-| 25–34 | 44% | 42% | 37% | 25% | 25% |
-| 35–44 | 32% | 39% | 38% | 28% | 21% |
-| 45–54 | 13% | 27% | 28% | 20% | 16% |
-| 55–64 | – | 12% | 14% | 13% | 14% |
-| 65–79 | – | 3% | 5% | 4% | 4% |
-
-Men
-
-| Age | 1971 | 1992 | 1999 | 2007 | 2015 |
-|---|--:|--:|--:|--:|--:|
-| 18–24 | 39% | 35% | 38% | 43% | 32% |
-| 25–34 | 50% | 49% | 47% | 34% | 26% |
-| 35–44 | 36% | 46% | 36% | 25% | 27% |
-| 45–54 | 20% | 37% | 35% | 27% | 29% |
-| 55–64 | – | 20% | 24% | 21% | 21% |
-| 65–79 | – | 4% | 4% | 8% | 10% |
-
-**Sweden, 16–29: never had sex**
-
-| Year | Women | Men |
-|---|--:|--:|
-| 2015 | 14% | 24% |
-| 2023 | 22% | 31% |
-
-**Sweden: no sex in the past year, among those who ever had sex**
-
-| Age | Women 2017 | Women 2024 | Men 2017 | Men 2024 |
-|---|--:|--:|--:|--:|
-| 16–29 | 5% | 5.7% | 13% | 13.9% |
-| 30–44 | 8% | 7.1% | 7% | 8.9% |
-| 45–64 | 21% | 17.6% | 15% | 13.0% |
-| 65–84 | 58% | 44.9% | 40% | 30.9% |
-
-**Norway, upper secondary pupils: ever had intercourse**
-
-| Years | Girls | Boys |
-|---|--:|--:|
-| 2017-2019 | 55% | 51% |
-| 2018-2020 | 56% | 52% |
-| 2021 | 56% | 50% |
-| 2022-2024 | 54% | 48% |
-| 2023-2025 | 53% | 48% |
-
-**Norway, adults: first intercourse by age**
-
-| By age | Women 1987 | 1992 | 1997 | 2002 | Men 1987 | 1992 | 1997 | 2002 |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| 15 | 16.6% | 17.0% | 21.1% | 23.5% | 18.3% | 17.2% | 18.1% | 19.5% |
-| 16 | 37.5% | 35.8% | 41.6% | 45.7% | 34.8% | 31.8% | 32.5% | 32.6% |
-| 17 | 57.0% | 54.4% | 59.3% | 64.5% | 49.4% | 45.4% | 51.9% | 50.2% |
-| 18 | 73.1% | 71.3% | 74.5% | 78.4% | 67.4% | 65.2% | 68.1% | 67.2% |
-| 20 | 89.2% | 87.0% | 89.3% | 91.1% | 85.4% | 82.4% | 84.9% | 83.5% |
-| 22 | 94.6% | 92.2% | 94.5% | 95.2% | 92.2% | 89.2% | 91.9% | 90.7% |
-| 24 | 97.3% | 94.5% | 97.6% | 97.4% | 96.5% | 93.2% | 96.0% | 95.2% |
-
-**Denmark 2017–18: no sexual experience with others**
-
-| Age | Women | Men |
-|---|--:|--:|
-| 15–24 | 24.2% | 28.4% |
-| 25–34 | 3.5% | 4.7% |
-| 35–44 | 1.9% | 1.5% |
-| 45–54 | 1.1% | 1.2% |
-| 55–64 | 1.0% | 1.1% |
-| 65–74 | 1.4% | 0.6% |
-| 75+ | 2.2% | 1.0% |
-:::
-
-:::{tab-item} Notes
-```{note}
-Finland, schools: THL school health survey, [Sotkanet](https://sotkanet.fi) indicators 3142, 3147 and 3152, whole country, whole percentages, 2000–2025. Vocational institutions from 2008. Percentages are of pupils answering.
-
-Finland, adults: FINSEX 1971–2015, [Väestöliitto](https://www.vaestoliitto.fi/artikkelit/ketka-haluavat-paljon-seksia/) charts 1 and 2. The charts print no values, so figures are read off the image, to within about 2 points. Sample sizes and response are not given there. No round after 2015 was found.
-
-Sweden: [UngKAB15](https://www.fohm.se/contentassets/11272529714342b390d40fe3200f48cf/sexualitet-halsa-bland-unga-sverige-01186-2017-1-webb.pdf) and [UngKAB23](https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/u/ungas-halsa-relationer-och-sexliv-resultat-fran-ungkab23/?pub=141028), 100% minus the published share who ever had sex; ages 16–29 only as one band. [SRHR 2017](https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/s/sexuell-och-reproduktiv-halsa-och-rattigheter-i-sverige-2017/?pub=60999) and [SRHR 2024](https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/s/sexuell-och-reproduktiv-halsa-och-rattigheter-srhr-i-sverige-2024/?pub=158186): the filter question was reworded and the 2024 report says it was misread, so the two years aren't comparable, most of all at 65–84. Most 2024 values are read from bar heights.
-
-Norway: [Ungdata 2025](https://kudos.dfo.no/documents/396463/files/48092.pdf), p. 40; periods overlap. First intercourse: [Seksualvaneundersøkelsen 1987–2002](https://www.fhi.no/publ/eldre/rapport-fra-seksualvane-undersokels/), table 5, all adult ages pooled (samples aged 18–60 in 1987 and 1992, 18–49 in 1997 and 2002), so earlier surveys include older cohorts.
-
-Denmark: [Project SEXUS 2017–18](https://files.projektsexus.dk/2019-10-26_SEXUS-rapport_2017-2018), table 3.06, 62,210 respondents, weighted.
-
-Printed tables, figure labels and the Sotkanet series were read again from the sources and match the extracts. Chart readings were repeated from the images and agree within about 2 points.
-```
-:::
-
-::::
-
-In Finland fewer teenagers had started sex, but the fall was much smaller than the fall in births. Between 2010 and 2025 the share of girls who had had intercourse went from 44% to 34% in general upper secondary schools and from 70% to 56% in vocational ones, about a fifth. Births at 15–19 fell 64% between 2010 and 2024 ([Human Fertility Database](https://www.humanfertility.org)). Boys went from 37% to 33% in general upper secondary and 56% to 46% in vocational schools.
-
-Among Finnish women aged 25–34 the share having intercourse at least twice a week fell from 37% in 1999 to 25% in 2007, while the total fertility rate rose from 1.73 to 1.83. It was still 25% in 2015, when fertility had fallen to 1.65. For men of that age it went on falling, from 34% to 26%. At 18–24 women were flat between 2007 and 2015 and men fell from 43% to 32%. So for women the fall in frequency came before the fall in births rather than with it. Fertility fell further to 1.25 by 2024, and those years have no adult data.
-
-The two Finnish school sources disagree. HBSC has 15-year-old girls rising from 24% to 29% between 2014 and 2022, and boys from 25% to 31%. The school health survey has grade 8–9 girls falling from 21% in 2013 to 17% in 2023 and boys flat at 19–20%. Dropping Finland doesn't change the cross-country result.
-
-In Sweden the share of 16–29s who had never had sex rose from 14% to 22% for women and from 24% to 31% for men between 2015 and 2023. In Norway the share of upper secondary pupils who had had intercourse fell 2–3 points between 2017–19 and 2023–25. Norwegian surveys from 1987 to 2002 show no delay: 87–91% of women and 82–85% of men had started by 20. Denmark has one wave, in which 4–5% of 25–34s and 1–2% of 35–54s had no sexual experience.
+**Conflicting sources.** The two Finnish school sources disagree. HBSC has 15-year-old girls rising from 24% to 29% between 2014 and 2022, and boys from 25% to 31%. The school health survey has grade 8–9 girls falling from 21% in 2013 to 17% in 2023 and boys flat at 19–20%. Dropping Finland doesn't change the cross-country result.

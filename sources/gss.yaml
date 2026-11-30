@@ -13,7 +13,6 @@ period:
 - 2024
 scripts:
 - GSS/scripts/education_sorting_us_gss.py
-- SURVEYS/scripts/sex_cohorts_us.py
 - GSS/scripts/political_gender_gap_us.py
 - GSS/scripts/young_adults_no_sex_us.py
 measurables:

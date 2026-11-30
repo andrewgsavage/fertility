@@ -9,7 +9,7 @@ period:
 - 2017
 - 2024
 scripts:
-- SURVEYS/scripts/nordic_sex_charts.py
+- SURVEYS/scripts/nordic_extract.py
 measurables:
 - sexual-inactivity
 notes: "Filter question changed, so the two years are not comparable."

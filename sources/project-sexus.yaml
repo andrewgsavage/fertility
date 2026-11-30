@@ -9,7 +9,7 @@ period:
 - 2017
 - 2018
 scripts:
-- SURVEYS/scripts/nordic_sex_charts.py
+- SURVEYS/scripts/nordic_extract.py
 measurables:
 - sexual-inactivity
 notes: "One wave, 62,210 respondents; second wave in the field in 2026."

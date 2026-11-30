@@ -9,7 +9,7 @@ period:
 - 1987
 - 2002
 scripts:
-- SURVEYS/scripts/nordic_sex_charts.py
+- SURVEYS/scripts/nordic_extract.py
 measurables:
 - sexual-inactivity
 notes: "Age at first intercourse, all ages pooled (18-60, then 18-49)."
