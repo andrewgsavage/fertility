@@ -90,7 +90,7 @@ In the table:
 | Female age-related infertility | Fecundity falls with age; postponed births are more often not realised | ✗ | ✓ | ✓ | ✗ ✓ | ✓ | ✓ |
 | Falling sperm counts | Reported declines in semen quality may lower conception rates at all ages | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
 | **Education and work** | | | | | | | |
-| [Education](education.md) | Longer schooling delays family formation; graduates have higher childlessness (coupling: delays marriage rather than preventing it) | ✓ | ✓ | ✓ | ✓ ✗ | ✗ | ✗ |
+| [Education](education-age-curves.md) | Longer schooling delays family formation; graduates have higher childlessness (coupling: delays marriage rather than preventing it) | ✓ | ✓ | ✓ | ✓ ✗ | ✗ | ✗ |
 | [Student debt](student-debt.md) | Repayments reduce disposable income during prime childbearing years | ✓ | ✓ | ✓ | ✓ ✗ | ✗ | ✗ |
 | Female employment | More women in paid work raises the cost of time out of work for children | ✗ | ✓ | ✓ | ✓ ✗ | ✓ | ? |
 | Motherhood earnings penalty | Mothers' lasting loss of earnings after a birth raises the price of each child | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |

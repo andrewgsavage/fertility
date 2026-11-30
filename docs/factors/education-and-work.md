@@ -5,7 +5,6 @@ Schooling, debt, insecure work and young men falling behind.
 ```{toctree}
 :maxdepth: 1
 
-education
 education-age-curves
 student-debt
 job-insecurity

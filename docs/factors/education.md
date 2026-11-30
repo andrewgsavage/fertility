@@ -1,4 +1,4 @@
-# Education
+# Education: evidence by country
 
 ```{warning}
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
@@ -25,7 +25,7 @@ See the [country comparison](country-comparison.md) for all factors side by side
 
 In rich countries, mostly not. Among women aged 25–44, birth rates fell at least as much for graduates as for women with less education in the US, Finland, Sweden, Denmark, Norway, Estonia, Poland and Turkey. Below 25, Nordic rates fell by 38–57% for women without a degree, and US rates fell most among women who had left school without one. Counting all ages from 18 to 44, US women out of school lost about a quarter of their births at every education level. In Korea, first births for women born in the early 1980s fell most among university graduates. In Mexico and Brazil since the mid-2010s, the fall at 25–44 was also largest among graduates. In lower-income countries surveyed by DHS, and in Uruguay, the fall was largest among the least educated.
 
-Annual rates and completed family size give different answers. Graduates have their children later, so a delay shows up first as a fall in their annual rates. Completed family size by birth cohort is falling most among the least educated, because more of them stay childless. That is the finding for the Nordic countries (see [Nordic register studies](#nordic-register-studies) below).
+Annual rates and completed family size give different answers. Graduates have their children later, so a delay shows up first as a fall in their annual rates. Completed family size by birth cohort is falling most among the least educated, because more of them stay childless. That is the finding for the Nordic countries (see [Nordic register studies](#nordic-register-studies) below and [Childlessness by education](education-childlessness.md)).
 
 ### United States, 2008–2024
 
@@ -144,23 +144,15 @@ US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/
 
 ::::
 
-### United States: birth certificates and children ever born
+### United States: birth certificates
 
 Birth certificates show the same pattern at 25–44, more sharply than the ACS. Between 2017 and 2024, graduates' births per woman fell from 1.37 to 1.21 (−12%). Women with a high-school diploma or less had slightly more births (+5–6%), and women with some college about the same. At 20–24, the birth rate fell by about a quarter for high-school graduates (122 to 92 per 1,000) and for women with some college, and by 11% for women with no diploma.
-
-Children ever born shows family size so far. Between 2016 and 2024, childlessness at 30–39 rose by 8 points for high-school graduates (17% to 25%), 6 for some college, 5 for graduates (35% to 40%) and 3 for women with no diploma. Children per woman at 30–39 fell by 9–14% in every group. At 40–50 nothing has changed yet, since those women had most of their children before 2010.
 
 ::::{tab-set}
 
 :::{tab-item} Birth certificates
 ```{raw} html
 <iframe src="../_static/nchs/births_by_education_us.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Children ever born
-```{raw} html
-<iframe src="../_static/cps/children_ever_born_by_education_us.html" style="width: 100%; height: 660px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -182,39 +174,11 @@ Children ever born shows family size so far. Between 2016 and 2024, childlessnes
 | 2019 | 185 | 117 | 45 | 19 | 67 |
 | 2022 | 159 | 98 | 39 | 18 | 58 |
 | 2024 | 166 | 92 | 36 | 17 | 56 |
-
-**Children ever born per woman**
-
-| Age | Year | Less than high school | High school | Some college | Bachelor's or more |
-|---|---|--:|--:|--:|--:|
-| 20–29 | 2016 | 1.33 | 0.84 | 0.55 | 0.29 |
-| 20–29 | 2020 | 1.18 | 0.73 | 0.43 | 0.26 |
-| 20–29 | 2024 | 0.93 | 0.66 | 0.35 | 0.23 |
-| 30–39 | 2016 | 2.63 | 2.11 | 1.80 | 1.28 |
-| 30–39 | 2020 | 2.56 | 1.80 | 1.63 | 1.23 |
-| 30–39 | 2024 | 2.28 | 1.82 | 1.64 | 1.13 |
-| 40–50 | 2016 | 2.67 | 2.06 | 1.99 | 1.78 |
-| 40–50 | 2020 | 2.68 | 2.09 | 2.08 | 1.80 |
-| 40–50 | 2024 | 2.58 | 2.07 | 2.05 | 1.75 |
-
-**Childless**
-
-| Age | Year | Less than high school | High school | Some college | Bachelor's or more |
-|---|---|--:|--:|--:|--:|
-| 20–29 | 2016 | 34% | 51% | 67% | 81% |
-| 20–29 | 2020 | 44% | 58% | 73% | 84% |
-| 20–29 | 2024 | 48% | 62% | 78% | 85% |
-| 30–39 | 2016 | 12% | 17% | 20% | 35% |
-| 30–39 | 2020 | 14% | 23% | 27% | 37% |
-| 30–39 | 2024 | 15% | 25% | 26% | 40% |
-| 40–50 | 2016 | 12% | 14% | 15% | 19% |
-| 40–50 | 2020 | 8% | 13% | 15% | 19% |
-| 40–50 | 2024 | 9% | 16% | 15% | 20% |
 :::
 
 :::{tab-item} Notes
 ```{note}
-Birth certificates: NCHS [natality public-use files](https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm), 2017, 2019, 2022 and 2024, US residents; mother's age at birth (MAGER) and education (MEDUC); births with unknown education (1.3–1.7%) spread over the known levels in proportion. Women by age and education come from the ACS, as above, so these rates mix registrations with a survey; age at the birth and age at the survey differ by about half a year. At 20–24 the denominator includes women still in school. Children ever born: Census Bureau [Fertility of Women in the United States](https://www.census.gov/data/tables/2022/demo/fertility/women-fertility.html), Table 3c, Current Population Survey June Fertility Supplement, 2016–2024; education categories combined as above, weighted by women. Education is measured at the survey, so at 20–29 many women's education is unfinished.
+Birth certificates: NCHS [natality public-use files](https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm), 2017, 2019, 2022 and 2024, US residents; mother's age at birth (MAGER) and education (MEDUC); births with unknown education (1.3–1.7%) spread over the known levels in proportion. Women by age and education come from the ACS, as above, so these rates mix registrations with a survey; age at the birth and age at the survey differ by about half a year. At 20–24 the denominator includes women still in school.
 ```
 :::
 
@@ -317,21 +281,13 @@ Births: Eurostat [demo_faeduc](https://ec.europa.eu/eurostat/databrowser/view/de
 
 ### Estonia, register data
 
-Statistics Estonia publishes births, women and children ever born by education from the same register. Between 2018 and 2025, births per woman at 25–44 fell by about 30% at every level: from 1.22 to 0.85 below upper secondary, 1.34 to 0.90 for upper secondary and 1.56 to 1.10 for tertiary. Most of the fall came after 2021. At 20–24 the rate fell 40% below upper secondary (98 to 59 per 1,000) and 48% for upper secondary.
-
-Childlessness at 25–34 rose between 2012 and 2026 at every level, most for women with upper secondary education (28% to 46%), then below upper secondary (20% to 34%) and tertiary (42% to 54%). At 35–44 it barely moved.
+Statistics Estonia publishes births and women by education from the same register. Between 2018 and 2025, births per woman at 25–44 fell by about 30% at every level: from 1.22 to 0.85 below upper secondary, 1.34 to 0.90 for upper secondary and 1.56 to 1.10 for tertiary. Most of the fall came after 2021. At 20–24 the rate fell 40% below upper secondary (98 to 59 per 1,000) and 48% for upper secondary.
 
 ::::{tab-set}
 
 :::{tab-item} Birth rates
 ```{raw} html
 <iframe src="../_static/nso/estonia_fertility_by_education.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Children ever born
-```{raw} html
-<iframe src="../_static/nso/estonia_children_ever_born_by_education.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -349,24 +305,11 @@ Childlessness at 25–34 rose between 2012 and 2026 at every level, most for wom
 | 2023 | 1.07 | 1.02 | 1.19 | 1.12 | 76 | 28 | 31 | 36 |
 | 2024 | 0.94 | 0.93 | 1.09 | 1.02 | 64 | 24 | 21 | 30 |
 | 2025 | 0.85 | 0.90 | 1.10 | 1.00 | 59 | 21 | 24 | 28 |
-
-**Children ever born per woman (childless in brackets)**
-
-| Age | 1 January | Below upper secondary | Upper secondary | Tertiary |
-|---|---|--:|--:|--:|
-| 25–34 | 2012 | 1.57 (20%) | 1.14 (28%) | 0.87 (42%) |
-| 25–34 | 2018 | 1.52 (23%) | 1.05 (36%) | 0.80 (48%) |
-| 25–34 | 2022 | 1.43 (28%) | 0.93 (43%) | 0.67 (55%) |
-| 25–34 | 2026 | 1.36 (34%) | 0.91 (46%) | 0.69 (54%) |
-| 35–44 | 2012 | 2.21 (13%) | 1.84 (10%) | 1.66 (13%) |
-| 35–44 | 2018 | 2.15 (13%) | 1.83 (11%) | 1.71 (14%) |
-| 35–44 | 2022 | 2.12 (14%) | 1.80 (13%) | 1.64 (16%) |
-| 35–44 | 2026 | 2.15 (13%) | 1.80 (14%) | 1.61 (16%) |
 :::
 
 :::{tab-item} Notes
 ```{note}
-Statistics Estonia, register-based: [RV142U](https://andmed.stat.ee/en/stat/RV142U) (live births by mother's age group and education, 2017–2025), [RV0231U](https://andmed.stat.ee/en/stat/RV0231U) (persons by education, sex and age group, 1 January 2018–2026) and [RV096](https://andmed.stat.ee/en/stat/RV096) (women by number of live-born children, education and age group, 1 January 2012–2026). Women in a year are the mean of 1 January that year and the next; 2017 uses 1 January 2018 only. Births at 40 and over are divided by women 40–44. Births with unknown education are spread in proportion within age. Below upper secondary = ISCED 0–2; upper secondary includes post-secondary non-tertiary. At 20–24 education is unfinished for many. Children ever born excludes women whose number of children is unknown. The children-ever-born series has a one-year jump at 1 January 2022, the first date after the 2021 census.
+Statistics Estonia, register-based: [RV142U](https://andmed.stat.ee/en/stat/RV142U) (live births by mother's age group and education, 2017–2025) and [RV0231U](https://andmed.stat.ee/en/stat/RV0231U) (persons by education, sex and age group, 1 January 2018–2026). Women in a year are the mean of 1 January that year and the next; 2017 uses 1 January 2018 only. Births at 40 and over are divided by women 40–44. Births with unknown education are spread in proportion within age. Below upper secondary = ISCED 0–2; upper secondary includes post-secondary non-tertiary. At 20–24 education is unfinished for many.
 ```
 :::
 
