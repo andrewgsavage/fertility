@@ -1,0 +1,10 @@
+woman,man,actual_m,expected_m,ratio
+High school or less,High school or less,3.076,3.747,0.821
+High school or less,Some college,0.904,1.16,0.779
+High school or less,Bachelor's or more,0.419,0.429,0.977
+Some college,High school or less,1.885,2.072,0.909
+Some college,Some college,2.478,2.766,0.896
+Some college,Bachelor's or more,1.26,1.509,0.835
+Bachelor's or more,High school or less,1.219,1.063,1.146
+Bachelor's or more,Some college,2.414,2.345,1.029
+Bachelor's or more,Bachelor's or more,8.251,8.239,1.001

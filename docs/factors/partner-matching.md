@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-**Group:** Education and work. Related: [Left-behind young men](left-behind-young-men.md), [Coupling over time](coupling-trends.md), and the literature review on [educational assortative mating](../research/assortative-mating-and-fertility.md).
+**Group:** Education and work. Related: [Educational sorting of couples](../research/education-sorting.md), [Left-behind young men](left-behind-young-men.md), [Coupling over time](coupling-trends.md), and the literature review on [educational assortative mating](../research/assortative-mating-and-fertility.md).
 
 Two measures at ages 25–39: who is paired with whom in existing couples, and how many single men there are per single woman at each education level. If women hold most degrees and still prefer partners with at least their own education, single tertiary-educated women and single non-tertiary men should pile up on opposite sides of the market.
 
@@ -17,20 +17,21 @@ Terms: **hypogamy** = woman more educated than her partner; **hypergamy** = man 
 ```
 
 ```{note}
-US Census Bureau [American Community Survey PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 1-year person files 2008, 2013, 2018, 2024. Opposite-sex couples of a householder and spouse or unmarried partner, woman aged 25–39, weighted by her person weight; about 160,000–173,000 couples per year. Couples where neither partner is the householder are missed. Three education levels: high school or less; some college or associate degree; bachelor's or more.
+US Census Bureau [American Community Survey PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 1-year person files 2008, 2013, 2018, 2024. Opposite-sex couples of a householder and spouse or unmarried partner, woman aged 25–39, weighted by her person weight; about 149,000–167,000 couples per year. Education shares leave out couples where the Census Bureau imputed either partner's schooling (3.7% of couples in 2008, 12.9% in 2024), because imputed answers make partners look less alike; age gaps use all couples. Couples where neither partner is the householder are missed. Three education levels: high school or less; some college or associate degree; bachelor's or more.
 ```
 
 | Woman aged 25–39 | 2008 | 2013 | 2018 | 2024 |
 |---|--:|--:|--:|--:|
-| Woman more educated | 24.5% | 25.4% | 25.7% | 25.7% |
-| Same level | 60.3% | 60.3% | 60.6% | 60.5% |
-| Woman less educated | 15.2% | 14.3% | 13.7% | 13.8% |
+| Woman more educated | 24.4% | 25.3% | 25.5% | 25.3% |
+| Same level | 60.6% | 61.2% | 61.8% | 62.3% |
+| Woman less educated | 14.9% | 13.5% | 12.7% | 12.3% |
 | Mean age gap (man − woman, years) | 2.87 | 2.83 | 2.77 | 2.58 |
 | Man 5+ years older | 27% | 27% | 25% | 23% |
 | Woman older | 19% | 19% | 18% | 18% |
 
-- Hypogamous couples outnumbered hypergamous ones in every year, by 1.6 to 1 in 2008 and 1.9 to 1 in 2024. Each share moved by about 1.5 points from 2008 to 2018 and was flat from 2018 to 2024; the shift from hypergamy to hypogamy described in the literature had mostly happened before 2008 for these ages.
-- Cohabiting couples are more often hypogamous than married ones: 28.2% against 25.0% in 2024.
+- Hypogamous couples outnumbered hypergamous ones in every year, by 1.6 to 1 in 2008 and 2.1 to 1 in 2024. The hypogamous share rose by 1 point to 2018 and was flat after; the hypergamous share fell by 2.6 points over the period, and the fall has slowed. The shift from hypergamy to hypogamy described in the literature had mostly happened before 2008 for these ages.
+- The same-level share rose from 60.6% to 62.3%, about 1 point a decade. Changes in education account for all of it; see [Educational sorting of couples](../research/education-sorting.md).
+- Cohabiting couples are more often hypogamous than married ones: 28.1% against 24.6% in 2024.
 - The age gap is narrowing slowly. The median stayed at 2 years for all couples; for cohabiting couples it fell to 1 year in 2024.
 
 ## US singles: men per woman by education
@@ -40,7 +41,7 @@ US Census Bureau [American Community Survey PUMS](https://www.census.gov/program
 ```
 
 ```{note}
-US Census Bureau [American Community Survey PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 1-year person files, ages 25–39, households only (group quarters such as prisons, barracks and dorms excluded). Single = not married and not the householder's cohabiting partner (or a householder living with one); unmarried couples in which neither partner is the householder count as single, and married people whose spouse lives elsewhere count as partnered. Weighted counts.
+US Census Bureau [American Community Survey PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 1-year person files, ages 25–39, households only (group quarters such as prisons, barracks and dorms excluded). Single = not married and not the householder's cohabiting partner (or a householder living with one); unmarried couples in which neither partner is the householder count as single, and married people whose spouse lives elsewhere count as partnered. Weighted counts, imputed schooling included.
 ```
 
 | Single, aged 25–39 | 2008 | 2013 | 2018 | 2024 |
