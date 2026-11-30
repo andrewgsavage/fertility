@@ -9,6 +9,7 @@ period:
 - 2002
 - 2023
 scripts:
+- SURVEYS/scripts/sex_cohorts_us.py
 - SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity

@@ -1,0 +1,16 @@
+id: eurostat-demo-r-frate2
+type: dataset
+title: "Fertility rates by age and NUTS 2 region (demo_r_frate2)"
+publisher: "Eurostat"
+url: https://ec.europa.eu/eurostat/databrowser/view/demo_r_frate2/default/table
+countries:
+- BEL
+period:
+- 2013
+- 2024
+scripts:
+- SURVEYS/scripts/hbsc_vs_teen_births.py
+measurables:
+- asfr
+notes: "Single ages; used for Flanders and Wallonia."
+accessed: 2026-11-30

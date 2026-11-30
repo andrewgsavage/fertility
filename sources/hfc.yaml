@@ -17,6 +17,7 @@ period:
 - 1978
 - 2023
 scripts:
+- SURVEYS/scripts/hbsc_vs_teen_births.py
 - eurostat/scripts/change_matrix.py
 - HFC/scripts/korea_by_order.py
 - HFC/scripts/uruguay_by_order.py
