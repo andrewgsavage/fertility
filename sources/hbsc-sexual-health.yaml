@@ -9,6 +9,7 @@ period:
 - 2014
 - 2022
 scripts:
+- SURVEYS/scripts/hbsc_vs_teen_births.py
 - SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity

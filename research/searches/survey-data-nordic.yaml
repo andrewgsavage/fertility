@@ -212,6 +212,16 @@ attempts:
     outcome: blocked
     why: Not open access in Europe PMC. Age at first intercourse and lifetime partners (search summary only); the only adult Icelandic source seen.
     retry: The user's library access; also Hansen et al. 2014 and 2019 for the 2011-12 wave.
+  - date: 2026-11-30
+    tried: Second read of the Nordic extracts against their sources
+    outcome: found
+    why: >-
+      Sotkanet 3142, 3147 and 3152 downloaded again (98 values) and the 192 SEXUS table rows parsed with a second PDF library,
+      no differences. FHI tables 3-5 and 7, Traen 2021 tables 2-3, Fischer 2022 tables 1-2, Ungdata, UngKAB, SRHR 2017 and
+      Skolbarns labels read again, no differences. FINSEX chart readings repeated by eye, and charts 1-2 by pixel, within
+      about 2 points. Figure 34's swapped 1999 and 2007 legend agrees with the page 130 means and with Vaestoliitto chart 2.
+      HBSC Finland (girls 24 to 29, 2014 to 2022) conflicts with Sotkanet grades 8-9 (21 to 17, 2013 to 2023).
+      The household registers (SSB, SCB, Iceland) and the 2006 couples survey weren't read again.
 next:
   - Aila download of FSD1242 and FSD1243 (user registration).
   - Order the SRHR 2024 and UngKAB23 result appendices (user email).
