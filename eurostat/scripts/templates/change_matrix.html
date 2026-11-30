@@ -35,9 +35,17 @@
   td.region { text-align: center; height: 14px; }
   td.region span { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: middle; }
   td.region.block { font-size: 10px; color: var(--muted); border-top: 3px solid; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 0; padding-top: 1px; }
+  td.cell.val { font-size: 9.5px; letter-spacing: -0.2px; }
+  .ctrl { padding: 8px 8px 0; color: var(--muted); font-size: 11px; display: flex; gap: 12px; align-items: center; }
+  .ctrl label { cursor: pointer; color: var(--ink); }
 </style>
 </head>
 <body>
+<div class="ctrl" id="ctrl">Show:
+  <label><input type="radio" name="mode" value="change" checked> change</label>
+  <label><input type="radio" name="mode" value="base"> <span id="lb"></span> value</label>
+  <label><input type="radio" name="mode" value="end"> <span id="le"></span> value</label>
+</div>
 <div class="wrap"><table id="m"></table></div>
 <div class="legend">
   <span><span class="sw" style="background:#eb6834"></span>moved towards fewer births (as the factor is proposed to act)</span>
@@ -47,8 +55,9 @@
   <span>• start or end value is from a different year (hover for years)</span>
   <span>f FT series, both sexes</span>
   <span>~ survey change smaller than two standard errors</span>
-  <span>faded: census change not confirmed by another series, or UK abortion cells filled from its 20–34 group; left out of counts</span>
+  <span>faded: census change not confirmed by another series, or UK abortion cells filled from its 20–34 group, or abortion rates covering part of a country (US, Poland); left out of counts</span>
   <span>≈ child by 30 estimated from first births per woman</span>
+  <span><span class="sw" style="background:linear-gradient(90deg,#f1f1ef,#4a6fb0)"></span>value views: darker is higher within the row</span>
 </div>
 <div id="tip"></div>
 <script>
@@ -64,6 +73,24 @@ const FALLING_NOTE = D.falling_note || "Falling countries (TFR down more than 0.
 const maxDt = Math.max(...C0.map(c => Math.abs(c.d_tfr)));
 const REGION_COLORS = ["#8fb8de", "#b9a3d9", "#f0b27a", "#9ccfa3", "#e8a0a8", "#d6c27a", "#b5a08a"];
 const regionColor = c => REGION_COLORS[c.region_rank % REGION_COLORS.length];
+
+// View: "change" (the default), or the row's value at the start ("base") or end ("end") of the window.
+let mode = "change";
+const BLUE = [74, 111, 176];
+document.getElementById("lb").textContent = D.base;
+document.getElementById("le").textContent = D.end;
+const series = (key, iso) => (D.series[key] || {})[iso] || {};
+const near = (s, y) => s[y] ?? s[y - 1] ?? s[y + 1];
+// Start and end values of a cell, from the years the change used.
+const ends = (r, c) => {
+  const s = series(r.key, c.iso), yrs = r.years && r.years[c.iso];
+  return [yrs ? s[yrs[0]] : near(s, D.base), yrs ? s[yrs[1]] : near(s, D.end)];
+};
+const cellValue = (r, c) => {
+  if (r.cells[c.iso] === null || r.cells[c.iso] === undefined) return undefined;
+  return ends(r, c)[mode === "base" ? 0 : 1];
+};
+const fmtAbs = v => { const a = Math.abs(v); return v.toFixed(a >= 10 ? 0 : a >= 1 ? 1 : 2).replace("-", "−"); };
 
 // Sorting: "region" (the default; by child-by-30 change within each region), "tfr", "m30", or a row index. Missing values go last.
 let sortKey = "region";
@@ -98,10 +125,19 @@ function render() {
     return `<th><div class="bar"><span style="background:${col};height:${px}px;${up ? `bottom:23px` : `top:23px`}"></span>` +
            `<span style="background:#9ca3af;height:1px;top:23px"></span></div></th>`;
   }) + `<th></th></tr>`;
-  h += `<tr><th class="row key" style="color:var(--muted)">${sortMark("tfr")}TFR change ${D.base}–${D.end}</th>` +
-       cols(c => `<td class="dt">${fmt(c.d_tfr, 2)}</td>`) + "<th></th></tr>";
-  h += `<tr><th class="row key" style="color:var(--muted)">${sortMark("m30")}With a child by 30, change (pts)</th>` +
-       cols(c => `<td class="dt">${c.d_m30 === null ? "–" : (c.m30_source ? "≈" : "") + fmt(c.d_m30, 0)}</td>`) + "<th></th></tr>";
+  if (mode === "change") {
+    h += `<tr><th class="row key" style="color:var(--muted)">${sortMark("tfr")}TFR change ${D.base}–${D.end}</th>` +
+         cols(c => `<td class="dt">${fmt(c.d_tfr, 2)}</td>`) + "<th></th></tr>";
+    h += `<tr><th class="row key" style="color:var(--muted)">${sortMark("m30")}With a child by 30, change (pts)</th>` +
+         cols(c => `<td class="dt">${c.d_m30 === null ? "–" : (c.m30_source ? "≈" : "") + fmt(c.d_m30, 0)}</td>`) + "<th></th></tr>";
+  } else {
+    const yr = mode === "base" ? D.base : D.end, k = mode === "base" ? "_base" : "_end";
+    const v = (x, d) => x === null || x === undefined ? "–" : x.toFixed(d);
+    h += `<tr><th class="row key" style="color:var(--muted)">${sortMark("tfr")}TFR ${yr}</th>` +
+         cols(c => `<td class="dt">${v(c["tfr" + k], 2)}</td>`) + "<th></th></tr>";
+    h += `<tr><th class="row key" style="color:var(--muted)">${sortMark("m30")}With a child by 30, ${yr} (%)</th>` +
+         cols(c => `<td class="dt">${c["m30" + k] === null || c["m30" + k] === undefined ? "–" : (c.m30_source ? "≈" : "") + v(c["m30" + k], 0)}</td>`) + "<th></th></tr>";
+  }
   // Region row: one swatch per country, or one labelled block per region when sorted by region.
   h += `<tr><th class="row key" style="color:var(--muted)">${sortMark("region")}Region</th>`;
   if (sortKey === "region") {
@@ -133,6 +169,19 @@ function render() {
     }
     const label = r.page ? `<a href="${PAGES}${r.page}.html" target="_top">${r.label}</a>` : r.label;
     h += `<tr${r.detail ? ` class="detail g${gi}"${expanded.has(gi) ? "" : " hidden"}` : ""}><th class="row" title="${r.long || r.label}">${sortMark(ri)}${label}</th>`;
+    if (mode !== "change") {
+      const vals = C.map(c => cellValue(r, c)).filter(x => x !== undefined && x !== null);
+      const lo = Math.min(...vals), hi = Math.max(...vals);
+      h += cols((c, ci) => {
+        const x = cellValue(r, c);
+        if (x === undefined || x === null) return `<td class="cell na" data-r="${ri}" data-c="${ci}"></td>`;
+        const tt = hi > lo ? (x - lo) / (hi - lo) : 0.5;
+        const low = r.low_confidence && r.low_confidence[c.iso];
+        return `<td class="cell val" style="background:${mix(NEUTRAL, BLUE, 0.85 * tt)};color:${tt > 0.6 ? "#fff" : "#1f2328"}${low ? ";opacity:.35" : ""}" data-r="${ri}" data-c="${ci}">${fmtAbs(x)}</td>`;
+      });
+      h += `<td class="num">–</td></tr>`;
+      return;
+    }
     h += cols((c, ci) => {
       const v = r.cells[c.iso];
       if (v === null || v === undefined) return `<td class="cell na" data-r="${ri}" data-c="${ci}"></td>`;
@@ -171,15 +220,19 @@ t.addEventListener("click", e => {
 });
 window.addEventListener("load", fitFrame);
 window.addEventListener("resize", fitFrame);
+document.getElementById("ctrl").addEventListener("change", e => {
+  if (e.target.name !== "mode") return;
+  mode = e.target.value;
+  tip.style.display = "none";
+  render();
+});
 
-const series = (key, iso) => (D.series[key] || {})[iso] || {};
-const near = (s, y) => s[y] ?? s[y - 1] ?? s[y + 1];
 t.addEventListener("mousemove", e => {
   const td = e.target.closest("td.cell");
   if (!td) { tip.style.display = "none"; return; }
   const r = D.rows[+td.dataset.r], c = C[+td.dataset.c];
-  const s = series(r.key, c.iso), yrs = r.years && r.years[c.iso];
-  const a = yrs ? s[yrs[0]] : near(s, D.base), b = yrs ? s[yrs[1]] : near(s, D.end);
+  const yrs = r.years && r.years[c.iso];
+  const [a, b] = ends(r, c);
   const dp = r.dp ?? (r.pct ? 2 : 1);
   const change = r.pct ? `${fmt(100 * (b / a - 1), 0)}%` : fmt(b - a, r.dp ?? 1);
   const body = a === undefined || b === undefined ? "No data" :

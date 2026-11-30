@@ -16,11 +16,12 @@ Writes to eurostat/outputs/:
                                       countries in GROUPS, each group under a heading
   education_curves_facet_change.html  the same, each rate over the country's mean in its first three
                                       years at that age, log axis; bases under 5 per 1,000 dropped
-  education_by_year_facet.html        the first two GROUPS (..._other.html: the other two), grouped the same way: rate by year, a panel per age band
-                                      20-24 ... 35-39 per country, a line per education level
-  education_by_year_facet_log.html    the same on a log axis (and ..._other_log.html)
+  education_by_year_facet.html        the first of GROUPS (..._latam.html: Latin America; ..._other.html: the other
+                                      two): rate by year, a panel per age band 20-24 ... 35-39 per country,
+                                      a line per education level
+  education_by_year_facet_log.html    the same on a log axis (and ..._latam_log.html, ..._other_log.html)
   education_share_facet.html          % of women in each education group by year and age band, in the
-                                      by-year layout (..._other.html: the other two GROUPS); women from
+                                      by-year layout (and ..._latam.html, ..._other.html); women from
                                       eurostat/outputs/fertility_by_education_{nordic,europe}_women.csv,
                                       the NSO outputs and ACS/outputs/acs_births_by_education.csv (US:
                                       women not enrolled in school)
@@ -57,14 +58,15 @@ US_LEVELS = [("Less than high school", "No HS"), ("High school", "HS"),
 US_FULL = {short: full for full, short in US_LEVELS}  # full names where the US has a chart to itself
 NORDIC = ["FI", "SE", "DK", "NO"]
 EUROPE_ORDER = ["EE"]  # the one register series first, then alphabetical
-# Country groups, each starting a new row under its heading. Grouped on the change in the low-education
-# rate at 20-24 (mean of the first three years vs the last three) and the tertiary vs low ratio at
-# 30-34 in the last three years; within a group, by that change, largest fall (or rise) first.
+# Country groups, each starting a new row under its heading. Latin America is a group of its own; the rest
+# are grouped on the change in the low-education rate at 20-24 (mean of the first three years vs the last
+# three). Within a group, by that change, largest fall (or rise) first.
 GROUPS = [
     ("Births to low-educated women at 20–24 fell by a quarter or more",
-     ["Norway", "Finland", "Latvia", "Denmark", "United States", "Sweden", "Estonia", "Poland"]),
-    ("Graduates' rates after 30 fell too, to about other women's",
-     ["Mexico", "Taiwan", "Colombia", "Brazil"]),
+     ["Norway", "Finland", "Latvia", "Denmark", "United States", "Sweden", "Estonia", "Taiwan",
+      "Poland"]),
+    ("Latin America",
+     ["Mexico", "Colombia", "Brazil"]),
     ("Births to low-educated women at 20–24 fell by less than a fifth, or rose",
      ["Portugal", "North Macedonia", "Hungary", "Greece", "Slovakia", "Turkey", "Serbia", "Romania", "Czechia"]),
     ("Too few low-educated women under 30 to measure",
@@ -354,16 +356,14 @@ def main():
     figs = {
         "education_curves_facet.html": facet(rest),
         "education_curves_facet_change.html": facet(rest, change=True),
-        # by year: the first two groups, then the other two in charts of their own
-        "education_by_year_facet.html": year_facet(rows, groups=GROUPS[:2]),
-        "education_by_year_facet_log.html": year_facet(rows, log=True, groups=GROUPS[:2]),
-        "education_by_year_facet_other.html": year_facet(rows, groups=GROUPS[2:]),
-        "education_by_year_facet_other_log.html": year_facet(rows, log=True, groups=GROUPS[2:]),
-        "education_share_facet.html": year_facet(shares, groups=GROUPS[:2], share=True),
-        "education_share_facet_other.html": year_facet(shares, groups=GROUPS[2:], share=True),
         "education_curves_us.html": facet([us], per_row=1, row_height=300,
                                           title=f"Birth rate by age and education, {us_title}"),
     }
+    # by year: a chart per set of groups
+    for suffix, groups in [("", GROUPS[:1]), ("_latam", GROUPS[1:2]), ("_other", GROUPS[2:])]:
+        figs[f"education_by_year_facet{suffix}.html"] = year_facet(rows, groups=groups)
+        figs[f"education_by_year_facet{suffix}_log.html"] = year_facet(rows, log=True, groups=groups)
+        figs[f"education_share_facet{suffix}.html"] = year_facet(shares, groups=groups, share=True)
     out = outputs_dir("eurostat")
     for name, fig in figs.items():
         # fixedrange: no zoom/pan, so no axis drag zones (an up-down resize cursor on hover)

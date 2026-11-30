@@ -13,12 +13,15 @@ answer: >-
   (SINASC) TFR by birth order are on the FT birth-rates page. Brazil's first- and second-birth
   rates per woman at risk, with parity from cohort-cumulated order rates, are on the first vs
   second birth page. Mexico's registers give more than one first birth per woman over a cohort,
-  so no conditional rates for Mexico. Eurostat demo_fordagec gives births by order and single-year age for
+  so its conditional rates are used only at 20-24. Colombia 1998-2024 (DANE EEVV microdata, age in
+  5-year groups) is on the country comparison pages with Brazil and Mexico. Cuba (HFC to 2013, then ONEI rates times UN DYB
+  order shares) and Puerto Rico (NCHS territory files) give rates by order in 5-year groups for the
+  country comparison. Eurostat demo_fordagec gives births by order and single-year age for
   about 50 European countries, and the Human Fertility Collection has order-specific ASFRs for about
   ten countries missing from HFD. Both give order-specific rates per woman, not parity-conditional
   rates, because neither has exposure by parity.
 measurables: [births, asfr, tfr]
-countries: [FRA, GRC, LVA, ROU, CYP, LUX, MLT, SRB, MKD, ALB, MDA, GEO, ARM, TUR, MUS, CUB, HKG, AUS, ISR, MEX, SGP, BRA, NZL]
+countries: [FRA, GRC, LVA, ROU, CYP, LUX, MLT, SRB, MKD, ALB, MDA, GEO, ARM, TUR, MUS, CUB, HKG, AUS, ISR, MEX, SGP, BRA, NZL, COL, ARG, THA, MYS, PHL, PRI, EGY, MAR, DZA, TUN, LBY, DOM, JAM, TTO, HTI]
 attempts:
   - date: 2026-11-26
     tried: Eurostat demo_fordagec (live births by mother's age and birth order), JSON API
@@ -186,9 +189,310 @@ attempts:
       European Demographic Observatory (ODE) estimates only, 1960-2008, single ages, ACY and
       ARDY. Joined to Eurostat at 1992 for TFR by order 1960-2024, and cumulated by cohort for
       rates per woman at risk.
+  - date: 2026-11-29
+    tried: DANE Estadisticas Vitales (EEVV) births microdata, NADA catalog releases 1998-2007 to 2024
+    url: https://microdatos.dane.gov.co/index.php/catalog/MICRODATOS/about_collection/25/1
+    outcome: found
+    why: >-
+      Direct download, no login: one births zip per release (catalog/<id>/download/<file id>, listed
+      on catalog/<id>/get-microdata). 2008-2011 and 2017-2018 come in multi-year releases; 2012-2013
+      needs the TXT zip (download/5824), the other has no CSV. N_HIJOSV (children born alive,
+      including this one) and ANO on every record, with order unknown for 5% in 1998 and under 1%
+      from 2008. EDAD_MADRE is a 5-year group code only (1 = 10-14 ... 9 = 50-54), so single-age
+      rates need a split. Registered TFR is 10-13% below UN WPP 2024 in 2010-2019.
+  - date: 2026-11-29
+    tried: Eurostat demo_fordagec for Turkiye (geo=TR), JSON API
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_fordagec?geo=TR&format=JSON&lang=en
+    outcome: partial
+    why: >-
+      Age x order cross-tab (single ages 15-49, orders 1, 2, 3, 4+), but values only for 2018, 2019,
+      2020, 2022 and 2024. Nothing for 2010, so no 2010-2019 change.
+  - date: 2026-11-29
+    tried: TurkStat data portal, Birth Statistics bulletin and statistical tables (data.tuik.gov.tr)
+    url: https://data.tuik.gov.tr/Kategori/GetKategori?p=nufus-ve-demografi-109
+    outcome: blocked
+    why: >-
+      Redirects to veriportali.tuik.gov.tr, which returns an empty page to scripts (rendered by
+      JavaScript), so no bulletin list or table links were visible.
+    retry: >-
+      Open the Birth Statistics bulletin in a browser and download its statistical tables (live births
+      by birth order and mother's age group, 2009 onward).
+  - date: 2026-11-29
+    tried: TurkStat MEDAS database (biruni.tuik.gov.tr/medas), birth statistics
+    url: https://biruni.tuik.gov.tr/medas/?locale=tr
+    outcome: blocked
+    why: JavaScript application; no tables or variables readable without an interactive session.
+    retry: Query "dogum sirasi" by "anne yas grubu" in a browser and export.
+  - date: 2026-11-29
+    tried: Thailand NSO Statistical Yearbook, Table 1.10 "Live births by age group of mother and birth order"
+    url: https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2025/toc/
+    outcome: blocked
+    why: >-
+      The table exists (SYB-2016 covers 2012-2014, SYB-2025 covers 2021-2023, 3 years per edition),
+      but the e-book pages fetched by script show only the contents lists, not the table pages.
+    retry: >-
+      Open the flipbook's PDF (files/publication link on each e-book page) in a browser for each
+      edition from about 2012 to 2025; or search the NSO statistics portal
+      (nso.go.th/nsoweb/nso/statistics_and_indicators, Excel per table) for a births table.
+  - date: 2026-11-29
+    tried: Thailand Ministry of Public Health, Public Health Statistics (bps.moph.go.th)
+    url: https://bps.moph.go.th
+    outcome: blocked
+    why: TLS certificate expired; the fetch was refused.
+    retry: Open in a browser, accepting the certificate warning.
+  - date: 2026-11-29
+    tried: Argentina Ministry of Health DEIS, nacidos vivos CSVs 2005-2024 (nacwebYY.csv) and descnac.xlsx
+    url: https://www.argentina.gob.ar/salud/deis/datos/nacidosvivos
+    outcome: lacks-it
+    why: >-
+      Counts by province, delivery type, sex, mother's age group (under 15, 15-19 ... 40-44, 45+),
+      gestation, mother's education and birth weight; no birth order. Used for TFR and births per woman
+      by age group (within 0.03 of UN WPP TFR, 2005-2022). Files use comma separators to 2022 and
+      semicolons with a BOM from 2023.
+  - date: 2026-11-29
+    tried: datos.gob.ar, "Nacidos vivos registrados por jurisdiccion de residencia de la madre" (Ministerio de Salud)
+    url: https://datos.gob.ar/dataset/salud-nacidos-vivos-registrados-por-jurisdiccion-residencia-madre---republica-argentina
+    outcome: lacks-it
+    why: >-
+      Description lists province, delivery type and other selected variables, no birth order; CSV
+      columns not opened. The DEIS files above are the same data, more recent.
+  - date: 2026-11-29
+    tried: Thailand NSO Statistical Yearbook Table 1.10, e-book page images (files/assets/common/page-html5-substrates/page<NNNN>_4.jpg)
+    url: https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2021/files/assets/common/page-html5-substrates/page0088_4.jpg
+    outcome: partial
+    why: >-
+      The page images open by script (zoom levels _1 to _4; editions SYB-2012 to SYB-2025 online,
+      none before). Table 1.10 is image 88 (SYB-2021, SYB-2025) or 89 (SYB-2013); SYB-2012's page is
+      missing. It gives births by mother's 5-year age group and births by order as two separate
+      marginals, not a cross-tab, so no first births by age. Transcribed for 2009-2011, 2017-2019 and
+      2021-2023 (age groups sum to the totals) for TFR and births per woman by age.
+  - date: 2026-11-29
+    tried: SingStat Table Builder API, birth-order and births tables (M810081, M810761, M810091, M810741)
+    url: https://tablebuilder.singstat.gov.sg/api/table/tabledata/M810081
+    outcome: lacks-it
+    why: >-
+      Births by order (M810081, 1967-2025; M810761 residents and citizens, 1990-2025) have no mother's
+      age dimension; M810091 has resident ASFR by 5-year group and TFR, 1960-2025, with no order;
+      M810741 is median age at first birth only. No age x order table in keyword searches for
+      "birth order", "live-births", "mother" and "fertility".
+  - date: 2026-11-29
+    tried: ICA Singapore, Report on Registration of Births and Deaths
+    url: https://www.ica.gov.sg/reports-and-statistics
+    outcome: blocked
+    why: HTTP 404 on the reports page; the report PDFs (which may tabulate births by age and order) were not found.
+    retry: Find the report PDFs by browser or a search engine.
+  - date: 2026-11-29
+    tried: OpenDOSM and data.gov.my data catalogues (Malaysia), births and fertility datasets
+    url: https://open.dosm.gov.my/data-catalogue/fertility
+    outcome: lacks-it
+    why: >-
+      ASFR by 5-year group and TFR, 1958-2025 (storage.dosm.gov.my/demography/fertility.csv, per 1,000
+      women; 2010-2019 to be revised) and annual births totals, by state, sex, ethnicity and district.
+      No birth order. The Vital Statistics Malaysia publication was not reached.
+  - date: 2026-11-29
+    tried: PSA OpenSTAT PXWeb, Births (DB/1A/VS/BI), Philippines
+    url: https://openstat.psa.gov.ph/PXWeb/api/v1/en/DB/1A/VS/BI/
+    outcome: partial
+    why: >-
+      Registered live births by birth order and age group of mother only for 2016 (0441A1AVBA4.px),
+      2023 (0301A1ABIA8.px) and 2024 (0081A1ABIC5.px); nothing for 2010 or 2019. Data need a POST
+      query to the PXWeb API. psa.gov.ph births pages returned HTTP 403.
+  - date: 2026-11-29
+    tried: Hong Kong C&SD web tables and API (115-01016, 115-01017), and Human Fertility Collection HKG_ASFRstand_TOT.txt
+    url: https://www.censtatd.gov.hk/api/get.php?id=115-01016&lang=en
+    outcome: lacks-it
+    why: >-
+      C&SD pages are rendered by JavaScript; the API rejects 115-01016 without a parameter that wasn't
+      identified, and 115-01017 doesn't exist. No birth-order table found. HFC has official (STAT)
+      ASFR by single age for 1971-2024, used for TFR and births per woman.
+  - date: 2026-11-29
+    tried: UNdata Demographic Statistics (DYB) legacy download, tableCode 58 (live births by birth order and age of mother) and 260 (by age of mother and sex)
+    url: https://data.un.org/legacy/Handlers/DownloadHandler.ashx?DataFilter=tableCode:58;countryCode:608&DataMartId=POP&Format=csv
+    outcome: partial
+    why: >-
+      Zipped CSV per country (M49 code). Use the /legacy/Handlers/ path: /Handlers/ now serves the UN Data
+      Commons HTML, tableCode 10 doesn't exist, and a c= column list returns an empty file. Coverage found:
+      Philippines age x order 1986-2015 (no 2008 or 2010; 2003 has 21% unknown order), age only incl. 2010,
+      nothing after 2015; Morocco age x order 2002 and 2018 only; Tunisia age 1960-1998 and some years to 2021,
+      order only to 1997; Algeria and Libya nothing recent; Egypt age x order 2005-2012 (unreliable, see
+      below) and age 2022; Cuba age x order 2006-2023 (matches HFC); Puerto Rico 2005-08 and 2013-25 but 2005
+      order broken and 2013-14 third-plus inflated; Jamaica age to 2011; Trinidad to 2009; Dominican Republic
+      and Haiti empty.
+  - date: 2026-11-29
+    tried: UN Demographic Yearbook table 10 xls, editions 2016-2025
+    url: https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table10.xls
+    outcome: partial
+    why: >-
+      Latest year per country only. Tunisia 2016, 2017, 2019, 2021, 2024 with rates; Morocco always 2018;
+      Egypt 2022; Libya 2009 (57% unknown age); Algeria absent. The 2016, 2017 and 2021-2023 files are BIFF
+      flagged encrypted (xlrd refuses; the PDFs work with pdftotext); 2018-2020 and 2024-2025 are XML
+      Spreadsheet 2003.
+  - date: 2026-11-29
+    tried: PSA OpenSTAT PXWeb birth order x age tables, downloaded by POST
+    url: https://openstat.psa.gov.ph/PXWeb/api/v1/en/DB/1A/VS/BI/
+    outcome: partial
+    why: >-
+      POST {"query":[],"response":{"format":"csv"}} works. 2016, 2023 and 2024 only; DB/1A/VS has only BI/DE/MA.
+  - date: 2026-11-29
+    tried: PSA Registered Live Births in the Philippines 2019 special release and tables (psa.gov.ph)
+    url: https://psa.gov.ph/statistics/vital-statistics/node/163858
+    outcome: blocked
+    why: Cloudflare bot check (403 "Just a moment") for scripts and the built-in browser.
+    retry: A person opens the page in a normal browser and downloads P.R. 2021-032 and the 2019 Table 1-8 xlsx.
+  - date: 2026-11-29
+    tried: Human Fertility Collection, Philippines (PHL_TFRMAB_TOT.txt)
+    url: https://www.fertilitydata.org/Country/Country?code=PHL
+    outcome: lacks-it
+    why: Survey (DHS/NDHS) rates at about 5-year points to 2022; no registration data and no birth order.
+  - date: 2026-11-29
+    tried: HCP Morocco, Les indicateurs sociaux du Maroc 2011 and 2026, Annuaire statistique 2021-2022, projections 2014-2050, RGPH 2024 notes
+    url: https://www.hcp.ma/file/248623/
+    outcome: partial
+    why: >-
+      ASFR and ISF from censuses (1994, 2004, 2014, 2024) and END 2009-10 (ISF 2.19; TFR by order 0.64, 0.55,
+      0.42 ...). Annual ISF 2015-2021 in the yearbook are projections from the 2014 census, which overshot (2.1
+      against 1.97 measured in 2024). No civil-registration births by age.
+  - date: 2026-11-29
+    tried: Morocco Ministry of Health ENPSF 2018 report (UNICEF copy) and ENPSF 2011
+    url: https://www.unicef.org/morocco/media/1626/file/Enqu%C3%AAte%20Nationale%20sur%20La%20Population%20et%20la%20Sant%C3%A9%20Familiale%20(ENPSF%20-2018).pdf
+    outcome: partial
+    why: Survey ASFR for about 2015-2017 (ISF 2.38); the 2011 report wasn't found (ISF 2.59 only, from secondary sources).
+  - date: 2026-11-29
+    tried: ONS Algeria, Demographie algerienne 2019 (N 890 bis) tableau 2, 2020-2023 (N 1030), Annuaire statistique tableau 19
+    url: https://www.ons.dz/IMG/pdf/Demographie2019bis.pdf
+    outcome: found
+    why: >-
+      ASFR by 5-year group and ICF for 2002, 2003, 2005 and 2008-2019 (2010-2019 revised). Births are corrected
+      for under-registration and split by age with the mother's-age structure of the labour force surveys,
+      not registered by age. N 1030 (2020-2023) has births and crude birth rate only. No birth order anywhere.
+      The server omits its intermediate certificate: add Sectigo DV R36 to the CA bundle.
+  - date: 2026-11-29
+    tried: INS Tunisia, Annuaire statistique 2005-2023, Rapport annuel sur la situation demographique 2005, ins.tn statistics pages
+    url: https://www.ins.tn/publication/annuaire-statistique-de-la-tunisie-2019-2023
+    outcome: found
+    why: >-
+      ASFR by 5-year group and ISF, and births by age with an unknown column (13-41% unknown in some years),
+      one year per edition, 2000-2024 except 2013 (the 2009-2013 edition is 404). The 2011 PDF and the Arabic
+      2005 report have no text layer. ins.tn web tables give ISF 2016-2024 only. No birth order after 1997.
+  - date: 2026-11-29
+    tried: Libya Bureau of Statistics and Census, vital statistics bulletins
+    url: https://bsc.ly/vital-administrative/
+    outcome: nothing-found
+    why: Arabic bulletins for 2007, 2008 and 2011 only; nothing for 2010 or 2019 onward.
+  - date: 2026-11-29
+    tried: UNdata DYB table 58 for Egypt (age x order 2005-2012)
+    url: https://data.un.org/legacy/Handlers/DownloadHandler.ashx?DataFilter=tableCode:58;countryCode:818&DataMartId=POP&Format=csv
+    outcome: unreliable
+    why: >-
+      By year of registration. Unknown age is 20-58% of births and unknown-age births are mostly coded order 1;
+      the first-order share swings 48-79%; 2010 has 88,854 births at 45+ and 2012 has 1.30M at 20-24. Only 2005
+      looks plausible.
+  - date: 2026-11-29
+    tried: CAPMAS Egypt Annual Bulletin of Births and Deaths 2015-2022, via Wayback captures
+    url: https://censusinfo.capmas.gov.eg/metadata-ar-v4.2/index.php/catalog/1853/download/6743
+    outcome: partial
+    why: >-
+      2021 and 2022 table 12 give registered births by mother's age (totals 2,184,581 and 2,192,947). The
+      2019-2022 ASFR tables are US Census Bureau PAS model output from the crude birth rate, not births by
+      age; 2015-2018 bulletins have no age tables. censusinfo.capmas.gov.eg has no DNS record.
+  - date: 2026-11-29
+    tried: UN Egypt / Sayed (2019), Trends of Fertility Levels in Egypt, table 3 and annex B11-B12
+    url: https://egypt.un.org/sites/default/files/2019-09/Trends%20of%20Fertility%20Levels%20Final%20Version%2012Sept2019.pdf
+    outcome: partial
+    why: Births by age for 2017 and 2018 from electronic registration shares scaled to CAPMAS totals (TFR 3.38 and 3.11).
+  - date: 2026-11-29
+    tried: CAPMAS main website and press releases
+    url: https://www.capmas.gov.eg/
+    outcome: blocked
+    why: React single-page app; script fetches return the HTML shell.
+    retry: Open the births press releases in a browser.
+  - date: 2026-11-29
+    tried: Human Fertility Collection, Egypt
+    url: https://www.fertilitydata.org/Country/Country?code=EGY
+    outcome: lacks-it
+    why: Research estimates and DHS survey rates to 2011 only.
+  - date: 2026-11-29
+    tried: Human Fertility Collection <CODE>_ASFRstand_TOT/BO.txt for 47 countries not in the comparison grid
+    url: https://www.fertilitydata.org/File/GetFile/Country/<CODE>%5C<CODE>_ASFRstand_TOT.txt
+    outcome: found
+    why: >-
+      Official rates for both 2010 and 2019 for ARM AZE BGD BHR BIH FRO GEO GRL IND ISR KAZ LIE LUX MDA MKD MNE
+      MNG SMR SRB SYC. Order files for both years only for GBR_NIR. No 2019 for ABW, BHS, BLR (to 2018), CRI,
+      PAN, QAT. Moldova's official series breaks in 2014; North Macedonia's and Bosnia's official TFR runs 0.3
+      below UN WPP in 2019 (pre-census populations).
+  - date: 2026-11-29
+    tried: Human Fertility Collection, Cuba CUB_01_TOT and CUB_01_BO
+    url: https://www.fertilitydata.org/File/GetFile/Country/CUB%5CCUB_01_BO.txt
+    outcome: found
+    why: 5-year rates by order 1-4+ for 1989-2013, unpublished CEPDE/ONEI data; 2010 matches the MINSAP yearbook.
+  - date: 2026-11-29
+    tried: ONEI Cuba website (Anuario Demografico de Cuba)
+    url: https://www.onei.gob.cu/
+    outcome: blocked
+    why: HTTPS certificate expired; HTTP redirects to HTTPS.
+    retry: Retry once the certificate is renewed, or use the mirrors (oncubanews.com, files.sld.cu).
+  - date: 2026-11-29
+    tried: Anuario Demografico de Cuba 2021 (oncubanews mirror) and MINSAP Anuario Estadistico de Salud 2023 and 2025
+    url: https://files.sld.cu/dne/files/2026/10/AES-18-10-26.-Versi%c3%b3n-electr%c3%b3nica.pdf
+    outcome: found
+    why: >-
+      ASFR by 5-year group 2012-2021 (ONEI table 2.4) and 2018-2025 (MINSAP cuadro 9; TFR 1.54 in 2023, 1.29 in
+      2024 and 2025, after a change in the population base). No birth order.
+  - date: 2026-11-29
+    tried: NCHS natality public-use territory files Nat2005ps-Nat2025ps, Puerto Rico
+    url: https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/natality/Nat2019ps.zip
+    outcome: found
+    why: >-
+      Births by single age and live-birth order for mothers resident in Puerto Rico. Some zips are Deflate64
+      (read through 7-Zip). With Census July 1 women, TFR matches the World Bank's for 2010-2019 (1.63, 0.98).
+  - date: 2026-11-29
+    tried: ONE Republica Dominicana, estadisticas vitales
+    url: https://www.one.gob.do/datos-y-estadisticas/temas/estadisticas-demograficas/estadisticas-vitales/
+    outcome: blocked
+    why: HTTP 403 with a Cloudflare bot check. The health ministry's facility database (repositorio.sns.gob.do) covers about 56% of registered births.
+    retry: A person downloads the vital statistics yearbook or births-by-age table from one.gob.do.
+  - date: 2026-11-29
+    tried: STATIN Jamaica Demographic Statistics 2016 and births web tables (dataZoa)
+    url: https://statinja.gov.jm/Demo_SocialStats/newbirthdeathmarriage.aspx
+    outcome: partial
+    why: Births by age 2005-2016 and 2020-2025; nothing for 2017-2019. Previous live births by age only for 2015-2016.
+  - date: 2026-11-29
+    tried: Trinidad and Tobago CSO site, births
+    url: https://cso.gov.tt/?s=births
+    outcome: nothing-found
+    why: Births tables end in 2009.
+  - date: 2026-11-29
+    tried: PSA 2019 statistical tables (Table 1-8 ... Philippines_2019.xlsx), downloaded by hand in a browser
+    url: https://psa.gov.ph/statistics/vital-statistics/node/163858
+    outcome: found
+    why: >-
+      Table 7 gives 2019 registered live births by mother's 5-year age group and birth order (1,673,923 births,
+      242 order not stated, 3,195 age not stated). With UN DYB to 2015 and OpenSTAT 2023-2024, the Philippines is
+      in the country comparison; registered TFR is 30% below UN WPP in 2010 and 16% below in 2019.
+  - date: 2026-11-29
+    tried: ONE Republica Dominicana estadisticas vitales page, in the user's Chrome
+    url: https://www.one.gob.do/datos-y-estadisticas/temas/estadisticas-demograficas/estadisticas-vitales/
+    outcome: partial
+    why: >-
+      Loads in a real browser. Tabulados list cuadro 1-10-3, births occurring by mother's age group 2001-2025
+      (xlsx), and cuadro 1-10-4, births registered by year of registration and year of occurrence. Script
+      downloads of the xlsx were refused, so files must be saved by hand.
+  - date: 2026-11-29
+    tried: ONE Republica Dominicana cuadros 1.10.3 and 1.10.4 (xlsx), saved by hand in a browser
+    url: https://www.one.gob.do/media/tqrl3tny/cuadro-1-10-3-nacimientos-por-grupo-edad-madre-al-nacimiento-hijo.xlsx
+    outcome: found
+    why: >-
+      1.10.3 gives births occurring by mother's 5-year age group (under 15 to 50+, not stated), 2001-2025, as
+      registered by 2025; no birth order. 1.10.4 gives births by year of registration and year of occurrence:
+      84% of 2010 births were registered within two years, 97% of 2019's. Over UN WPP women the TFR is 13-19%
+      below WPP's (2.08 in 2010, 2.06 in 2019). In the country comparison to 2023.
 next:
-  - Colombia DANE EEVV, Chile INE and Costa Rica INEC vital-statistics microdata (previous live births per birth).
-  - Japan and Taiwan are already in HFD; Thailand and Malaysia registration data not checked.
+  - Chile INE and Costa Rica INEC vital-statistics microdata (previous live births per birth).
+  - C&SD "Fertility Trend in Hong Kong" feature articles (TFR by birth order) and ICA Singapore birth reports.
+  - Vietnam and Indonesia have no registration-based births by age; survey or census only.
+  - Jamaica previous live births by mother's age, 2015-2016 (STATIN Demographic Statistics 2016, tables 18-19).
+  - Turkiye TurkStat birth-order tables by browser for 2009-2017.
+  - Argentina DEIS yearbooks (Serie 5) for a births by mother's age group x birth order table.
   - INED for a corrected French TFR by order.
 notes: >-
   HFD derives parity-conditional rates from births by order plus census parity distributions, so

@@ -17,8 +17,17 @@ Outcomes:
 - Uruguay (not in HFD): TFR from MSP births over INE women; with a child by age
   from HFC first-birth rates to 2011 and MSP/INE/SIP estimates for 2013 and 2021
   (uruguay_outcomes; MSP, INE and SIP files via HFC/scripts/uruguay_by_order.py).
-- Brazil (not in HFD): TFR, with a child by age and conditional rates from SINASC birth records
-  over UN WPP women (brazil_outcomes; NSO/outputs from NSO/scripts/births_by_order_rates.py).
+- Brazil, Mexico and Colombia (not in HFD): TFR, with a child by age and conditional rates from
+  birth records (SINASC, INEGI, DANE) over UN WPP women (nso_outcomes; NSO/outputs from
+  NSO/scripts/births_by_order_rates.py). Colombia's mother's age is in 5-year groups.
+- Argentina (not in HFD): TFR and births per woman by 5-year group from DEIS births over UN WPP
+  women (group_outcomes; NSO/scripts/argentina_births_by_age.py). No birth order.
+- Thailand, Malaysia, Singapore and Hong Kong (no births by age and order): TFR and births per woman
+  by 5-year group (group_outcomes; NSO/scripts/asia_births_by_age.py).
+- The Philippines, the Dominican Republic, Cuba, Puerto Rico, Tunisia, Algeria and Human Fertility Collection countries: TFR and births per woman by
+  5-year group (group_outcomes; NSO/scripts/more_births_by_age.py). The Philippines, Cuba and Puerto Rico also have rates by
+  birth order, so first births per woman summed over the groups before give % with a child by 25-40.
+- Türkiye: Eurostat TFR and births per woman only; its births by order start in 2018.
 - Mauritius (not in HFD): TFR, all-birth rates and with a child by age from Human Fertility
   Collection order-specific rates, 2005 onward (mauritius_outcomes; HFC/outputs from
   HFC/scripts/mauritius_by_order.py).
@@ -91,19 +100,32 @@ COUNTRIES = {
     "SVK": ("SK", "Slovakia"), "CYP": ("CY", "Cyprus"), "MLT": ("MT", "Malta"),
     "ISL": ("IS", "Iceland"), "AUS": (None, "Australia"), "NZL": (None, "New Zealand"),
     "CHL": (None, "Chile"), "URY": (None, "Uruguay"), "TWN": (None, "Taiwan"),  # Uruguay is not in HFD: see uruguay_outcomes()
-    "BRA": (None, "Brazil"),  # not in HFD: see brazil_outcomes()
+    "BRA": (None, "Brazil"), "MEX": (None, "Mexico"), "COL": (None, "Colombia"),  # not in HFD: see nso_outcomes()
+    "ARG": (None, "Argentina"),  # not in HFD, no birth order: see group_outcomes()
+    "THA": (None, "Thailand"), "MYS": (None, "Malaysia"), "SGP": (None, "Singapore"),
+    "HKG": (None, "Hong Kong"),  # no birth order: see group_outcomes()
+    "TUR": ("TR", "Türkiye"),  # Eurostat births by order only from 2018
     "MUS": (None, "Mauritius"),  # not in HFD: see mauritius_outcomes()
+    # Births per woman by 5-year group only, or by order in groups (Cuba, Puerto Rico): see group_outcomes()
+    "PHL": (None, "Philippines"), "CUB": (None, "Cuba"), "PRI": (None, "Puerto Rico"), "DOM": (None, "Dominican Republic"), "TUN": (None, "Tunisia"), "DZA": (None, "Algeria"),
+    "ARM": (None, "Armenia"), "AZE": (None, "Azerbaijan"), "BGD": (None, "Bangladesh"), "BHR": (None, "Bahrain"),
+    "GEO": (None, "Georgia"), "IND": (None, "India"), "ISR": (None, "Israel"), "KAZ": (None, "Kazakhstan"),
+    "LUX": ("LU", "Luxembourg"), "MNE": (None, "Montenegro"), "MNG": (None, "Mongolia"), "SRB": (None, "Serbia"),
 }
 # Region, for grouping countries in the matrix. "English-speaking" is outside Europe; GBR and IRL sit with Western Europe.
 REGION_MEMBERS = {
     "Nordic": ("DNK", "FIN", "ISL", "NOR", "SWE"),
-    "Western Europe": ("AUT", "BEL", "CHE", "DEU", "FRA", "GBR", "IRL", "NLD"),
+    "Western Europe": ("AUT", "BEL", "CHE", "DEU", "FRA", "GBR", "IRL", "LUX", "NLD"),
     "Southern Europe": ("CYP", "ESP", "GRC", "ITA", "MLT", "PRT"),
-    "Central & Eastern Europe": ("BGR", "CZE", "EST", "HRV", "HUN", "LTU", "LVA", "POL", "ROU", "SVK", "SVN"),
+    "Central & Eastern Europe": ("BGR", "CZE", "EST", "HRV", "HUN", "LTU", "LVA", "MNE", "POL", "ROU", "SRB", "SVK", "SVN"),
     "English-speaking": ("AUS", "CAN", "NZL", "USA"),
-    "East Asia": ("JPN", "KOR", "TWN"),
-    "Latin America": ("BRA", "CHL", "URY"),
-    "Africa": ("MUS",),
+    "East Asia": ("HKG", "JPN", "KOR", "MNG", "TWN"),
+    "Southeast Asia": ("MYS", "PHL", "SGP", "THA"),
+    "South & Central Asia": ("BGD", "IND", "KAZ"),
+    "Latin America": ("ARG", "BRA", "CHL", "COL", "MEX", "URY"),
+    "Caribbean": ("CUB", "DOM", "PRI"),
+    "West Asia": ("ARM", "AZE", "BHR", "GEO", "ISR", "TUR"),
+    "Africa": ("DZA", "MUS", "TUN"),
 }
 REGIONS = {iso: r for r, members in REGION_MEMBERS.items() for iso in members}
 assert set(REGIONS) == set(COUNTRIES), set(COUNTRIES) ^ set(REGIONS)
@@ -135,6 +157,19 @@ ABORTION_ROWS = {f"abort_{kind}_{a}": (col, age) for kind, col in (("first", "fi
                  for a, age in ABORTION_AGES.items()}
 ABORTION_TOL = {"GBR": 3, "ESP": 3}
 ABORTION_NAMES = {"England & Wales": "GBR"}
+# Abortions per 1,000 women by age (abortions: abortion_by_age.py; women: abortion_change.py).
+ABORTION_RATE_CSV = OUT / "abortion_by_age.csv"
+ABORTION_RATE_ROWS = {"abortion_rate_under_20": "Under 20", "abortion_rate_20_24": "20–24", "abortion_rate_25_29": "25–29",
+                      "abortion_rate_30_34": "30–34", "abortion_rate_35": "35+"}
+ABORTION_RATE_NAMES = {**ABORTION_NAMES, "United States (43 areas)": "USA"}
+ABORTION_RATE_TOL = {"USA": 3}  # starts in 2013
+# Latvia 2019 has abortions in the wrong age groups: 135 at 20–24 (553 in 2018, 379 in 2020) and 1,886 at 35+ (1,091, 927).
+ABORTION_RATE_DROP = {("Latvia", 2019)}
+# Shown faded and left out of counts and fits.
+ABORTION_RATE_LOW = {
+    "USA": "Indicative: abortions cover 43 reporting areas but women the whole country, so levels and changes are understated by about a quarter.",
+    "POL": "Indicative: hospital-recorded legal abortions only, under 0.2 per 1,000 women.",
+}
 # Census women in a couple. Every country is shown; a change counts in summaries only if another series confirms it:
 # within 3 points of EU-LFS at 25-49, a national register, the FT or ILO, and not contradicted by another of them.
 CENSUS_COUPLE_PASSED = {
@@ -204,7 +239,12 @@ M30_ESTIMATES = {**{c: "estimate, Human Fertility Collection first-birth rates" 
                  "URY": "estimate, Human Fertility Collection first-birth rates to 2011; "
                         "MSP births by age × SIP first-birth shares over INE women, 2013 and 2021",
                  "BRA": "estimate, SINASC first births over UN WPP women",
-                 "MUS": "estimate, Human Fertility Collection first-birth rates"}
+                 "MEX": "estimate, INEGI first births over UN WPP women",
+                 "COL": "estimate, DANE first births by 5-year age group over UN WPP women",
+                 "MUS": "estimate, Human Fertility Collection first-birth rates",
+                 "CUB": "estimate, first births per woman by 5-year group (HFC to 2013, then ONEI rates × UN DYB order shares)",
+                 "PRI": "estimate, NCHS first births by 5-year group over Census women",
+                 "PHL": "estimate, PSA registered first births by 5-year group over UN WPP women; 2009 for 2010"}
 EU2ISO = {v[0]: k for k, v in COUNTRIES.items() if v[0]}
 EUROSTAT_COUPLE_BREAKS = ("DNK", "SWE")  # jumps of 15-25 points between years
 MIN_FIT_N = 10  # below this a cross-country correlation isn't shown
@@ -481,6 +521,18 @@ def load_abortion_order():
     return out
 
 
+def load_abortion_rates():
+    """{row key: {iso: {year: abortions per 1,000 women of that age}}}"""
+    from abortion_change import eurostat_women, hfd_women, ons_women
+    ons, hfd = ons_women(), hfd_women()
+    hfd = hfd[~((hfd.country == "England & Wales") & hfd.year.isin(ons.year))]
+    d = pd.read_csv(ABORTION_RATE_CSV)
+    d = d[[k not in ABORTION_RATE_DROP for k in zip(d.country, d.year)]].merge(pd.concat([eurostat_women(), hfd, ons]), on=["country", "year", "age"])
+    iso = {**{v[1]: k for k, v in COUNTRIES.items()}, **ABORTION_RATE_NAMES}
+    d = d[d.country.isin(iso)].assign(iso=lambda x: x.country.map(iso), value=lambda x: 1000 * x.abortions / x.women)
+    return {key: series(d[d.age == age]) for key, age in ABORTION_RATE_ROWS.items()}
+
+
 # (key, label, direction, factor page or None, group)
 # direction +1: a rise is proposed to lower fertility; -1: a fall is.
 COUPLE_GROUP = "Women in a couple"
@@ -489,9 +541,11 @@ PARENTS_GROUP = "Women living with their parents"
 ALONE_GROUP = "Women living alone"
 UNSIGNED = ("alone_18_24", "alone_25_34")  # no proposed direction: coloured by rise or fall, left out of counts
 ABORTION_GROUPS = {"first": "First pregnancies ended by abortion", "later": "Later pregnancies ended by abortion"}
+ABORTION_RATE_GROUP = "Abortion rate"
 IDEAL_GROUP = "Ideal number of children"
 INTENDED_GROUP = "Intended number of children"
 GROUP_NOTES = {COUPLE_GROUP: "% of women living with a partner, married or not",
+               ABORTION_RATE_GROUP: "abortions per 1,000 women of that age; under 20 per woman aged 15–19, 35+ per woman aged 35–44",
                ABORTION_GROUPS["first"]: "abortions to women with no children per 100 first births",
                ABORTION_GROUPS["later"]: "abortions to mothers per 100 second or later births",
                RATIO_GROUP: "% of women with a child by the given age ÷ % in a couple in the age band",
@@ -512,6 +566,7 @@ FACTORS = [
     ("couple_census_25_34", "25–34 · census", -1, "partnership-formation", COUPLE_GROUP),
     ("couple_census_35_39", "35–39 · census", -1, "partnership-formation", COUPLE_GROUP),
     ("couple_ess_25_34", "25–34 · ESS survey", -1, "partnership-formation", COUPLE_GROUP),
+    *[(k, age, +1, "abortion-by-age", ABORTION_RATE_GROUP) for k, age in ABORTION_RATE_ROWS.items()],
     *[(k, ABORTION_AGES[k.split("_", 2)[2]], +1, "abortion-by-age", ABORTION_GROUPS[k.split("_", 2)[1]])
       for k in ABORTION_ROWS],
     ("parents_20_24", "20–24 · EU-SILC", +1, "living-arrangements", PARENTS_GROUP),
@@ -535,7 +590,8 @@ FACTORS = [
     ("mobile_internet", "Mobile internet use, 16–24", +1, "smartphones", "Technology"),
 ]
 UNITS = {"leaving_home": " yrs", "price_to_income": " (index)", "youth_unemployment": "%"}
-UNITS.update({k: " children" for k in IDEAL_ROWS} | {k: " per 100 births" for k in ABORTION_ROWS})
+UNITS.update({k: " children" for k in IDEAL_ROWS} | {k: " per 100 births" for k in ABORTION_ROWS}
+             | {k: " per 1,000 women" for k in ABORTION_RATE_ROWS})
 DP = {k: 2 for k in IDEAL_ROWS}  # means of about 2 children: 1 dp hides the change
 
 
@@ -558,7 +614,10 @@ def load_tfr():
         if r["value"] is not None:
             other.setdefault(r["countryiso3code"], {})[int(r["date"])] = r["value"]
     other["URY"] = uruguay_outcomes()["tfr"]
-    other["BRA"] = brazil_outcomes()["tfr"]
+    for iso in NSO_CODES:
+        other[iso] = nso_outcomes(iso)["tfr"]
+    for iso in GROUP_SOURCE:
+        other[iso] = group_outcomes(iso)["tfr"]
     other["MUS"] = mauritius_outcomes()["tfr"]
     for c in missing:
         if c in other:
@@ -606,33 +665,85 @@ NSO_OUT = ROOT / "NSO" / "outputs"
 # 2000's rates: a conditional rate is used only where those years hold at most this share of the
 # cohort's births (as in HFD/scripts/cond_asfr_facet.py).
 BRA_MAX_BACKFILL_SHARE = 0.10
-_BRAZIL = {}
+# Countries with birth records by mother's age and order in NSO/scripts/births_by_order_rates.py.
+NSO_CODES = {"BRA": "bra", "MEX": "mex", "COL": "col"}
+NSO_SOURCE = {"BRA": "SINASC", "MEX": "INEGI", "COL": "DANE"}
+# Mexico's registered births run 3-9% above UN WPP in 1990-2010, mostly first births, so cohort-cumulated
+# first births leave too few childless women from the mid-20s (13% at 29 in 2010, none by 33): its
+# first- and second-birth rates are used only to this age.
+NSO_RATE_MAX_AGE = {"MEX": 24}
+_NSO = {}
 
 
-def brazil_outcomes():
-    """Brazil, which HFD doesn't cover: {"tfr": {year: TFR}, age: {year: % with a child}, "rates": DataFrame}.
+def nso_outcomes(iso):
+    """Brazil, Mexico or Colombia, which HFD doesn't cover: {"tfr": {year: TFR}, age: {year: % with a child},
+    "asfr": DataFrame, "rates": DataFrame}.
 
-    SINASC live-birth records by mother's age and birth order over UN WPP 2024 women, 2000-2024. With
-    a child by age: first births per woman summed over the ages before, as for the other estimates.
-    Conditional rates per woman at risk, with women by parity from cohort-cumulated rates.
+    Live-birth records by mother's age and birth order over UN WPP 2024 women (SINASC 2000-2024, INEGI
+    1990-2024 completed for late registration, DANE 1998-2024 with age in 5-year groups). With a child by
+    age: first births per woman summed over the ages before, as for the other estimates. Conditional rates
+    per woman at risk, with women by parity from cohort-cumulated rates.
     """
-    if _BRAZIL:
-        return _BRAZIL
+    if iso in _NSO:
+        return _NSO[iso]
+    out = _NSO[iso] = {}
+    code = NSO_CODES[iso]
     s = pd.read_csv(NSO_OUT / "tfr_by_order_mex_bra.csv")
-    s = s[s.country == "Brazil"]
-    _BRAZIL["tfr"] = {int(y): float(v) for y, v in zip(s.year, s.TFR)}
-    f = pd.read_csv(NSO_OUT / "asfr_by_order_bra.csv")
+    s = s[s.country == COUNTRIES[iso][1]]
+    out["tfr"] = {int(y): float(v) for y, v in zip(s.year, s.TFR)}
+    f = pd.read_csv(NSO_OUT / f"asfr_by_order_{code}.csv")
     for age in CHILD_AGES:
         g = f[f.age < age].groupby("year").f1.sum()
-        _BRAZIL[age] = {int(y): 100 * float(v) for y, v in g.items()}
+        out[age] = {int(y): 100 * float(v) for y, v in g.items()}
+    out["asfr"] = f.assign(asfr=f[[c for c in f if c.startswith("f")]].sum(axis=1))
     sys.path.insert(0, str(ROOT / "NSO" / "scripts"))
     from births_by_order_rates import women
-    w = women("BRA").rename("women").reset_index().rename(columns={"Time": "year", "AgeGrpStart": "age"})
-    c = pd.read_csv(NSO_OUT / "cond_asfr_bra.csv").merge(w, on=["year", "age"])
+    w = women(iso).rename("women").reset_index().rename(columns={"Time": "year", "AgeGrpStart": "age"})
+    c = pd.read_csv(NSO_OUT / f"cond_asfr_{code}.csv").merge(w, on=["year", "age"])
     c["ok1"] = c.backfill_share1 <= BRA_MAX_BACKFILL_SHARE
     c["ok2"] = c.ok1 & (c.backfill_share2 <= BRA_MAX_BACKFILL_SHARE)
-    _BRAZIL["rates"] = c
-    return _BRAZIL
+    if iso in NSO_RATE_MAX_AGE:
+        young = c.age <= NSO_RATE_MAX_AGE[iso]
+        c["ok1"], c["ok2"] = c.ok1 & young, c.ok2 & young
+    out["rates"] = c
+    return out
+
+
+# Countries with births per woman by 5-year age group only (no birth order): source label for the ASFR rows.
+GROUP_SOURCE = {"ARG": "DEIS births ÷ UN WPP women", "THA": "Ministry of Public Health births ÷ UN WPP women",
+                "MYS": "DOSM", "SGP": "SingStat (residents)", "HKG": "Human Fertility Collection",
+                "CUB": "ONEI / Human Fertility Collection", "PHL": "PSA registered births ÷ UN WPP women", "DOM": "ONE births ÷ UN WPP women", "PRI": "NCHS births ÷ Census women", "TUN": "INS",
+                "DZA": "ONS (births split by age from labour force surveys)",
+                **{c: "Human Fertility Collection (official)" for c in
+                   ("ARM", "AZE", "BGD", "BHR", "GEO", "IND", "ISR", "KAZ", "LUX", "MNE", "MNG", "SRB")}}
+# Of those, countries with rates by birth order in 5-year groups (NSO/outputs/asfr_more.csv).
+GROUP_ORDER = ("CUB", "PRI", "PHL")
+_GROUP = {}
+
+
+def group_outcomes(iso):
+    """{"tfr": {year: TFR}, "asfr": DataFrame(year, group, asfr)} for a country with births by 5-year age group
+    but no birth order: Argentina (NSO/scripts/argentina_births_by_age.py); Thailand, Malaysia, Singapore and
+    Hong Kong (NSO/scripts/asia_births_by_age.py); Cuba, Puerto Rico, Tunisia, Algeria and HFC countries
+    (NSO/scripts/more_births_by_age.py). For GROUP_ORDER countries, also age: {year: % with a child}, from
+    first births per woman summed over the 5-year groups before that age."""
+    if not _GROUP:
+        more = pd.read_csv(NSO_OUT / "asfr_more.csv")
+        t = pd.concat([pd.read_csv(NSO_OUT / "tfr_arg.csv").assign(iso="ARG"), pd.read_csv(NSO_OUT / "tfr_asia.csv"),
+                       pd.read_csv(NSO_OUT / "tfr_more.csv")])
+        a = pd.concat([pd.read_csv(NSO_OUT / "asfr_arg.csv").assign(iso="ARG"), pd.read_csv(NSO_OUT / "asfr_asia.csv"),
+                       more[more.order == "total"]])
+        for c in GROUP_SOURCE:
+            x = t[t.iso == c]
+            _GROUP[c] = {"tfr": {int(y): float(v) for y, v in zip(x.year, x.TFR)}, "asfr": a[a.iso == c]}
+        for c in GROUP_ORDER:
+            f1 = more[(more.iso == c) & (more.order == "1")].assign(lo=lambda f: f.group.str[:2].astype(int))
+            n = f1.groupby("year").group.nunique()
+            f1 = f1[f1.year.isin(n[n == 7].index)]
+            for age in CHILD_AGES:
+                g = f1[f1.lo + 5 <= age].groupby("year").asfr.sum()
+                _GROUP[c][age] = {int(y): 500 * float(v) for y, v in g.items()}
+    return _GROUP[iso]
 
 
 HFC_OUT = ROOT / "HFC" / "outputs"
@@ -760,8 +871,11 @@ def load_parity():
         out[f"mothers_by_{age}"]["AUS"] = census[age]
         out[f"mothers_by_{age}"]["NZL"] = nz[age]
         out[f"mothers_by_{age}"]["URY"] = uruguay_outcomes()[age]
-        out[f"mothers_by_{age}"]["BRA"] = brazil_outcomes()[age]
+        for iso in NSO_CODES:
+            out[f"mothers_by_{age}"][iso] = nso_outcomes(iso)[age]
         out[f"mothers_by_{age}"]["MUS"] = mauritius_outcomes()[age]
+        for iso in GROUP_ORDER:
+            out[f"mothers_by_{age}"][iso] = group_outcomes(iso)[age]
     return out
 
 
@@ -787,7 +901,8 @@ ASFR_ROWS = [(f"asfr_{b.replace('-', '_')}", f"ASFR, {b.replace('-', '–')}", b
 def load_asfr_rows():
     """key -> iso -> {year: births per 100 women, % a year}, and key -> iso -> source. Eurostat demo_frate; HFD asfrRR
     (UK is the whole UK, not England and Wales); HFC for Australia and New Zealand; MSP births over INE women
-    for Uruguay; SINASC births over UN WPP women for Brazil (NSO/outputs/asfr_by_order_bra.csv, all orders);
+    for Uruguay; SINASC, INEGI and DANE births over UN WPP women for Brazil, Mexico and Colombia
+    (NSO/outputs/asfr_by_order_{bra,mex,col}.csv, all orders); DEIS births over UN WPP women for Argentina; group_outcomes for Thailand, Malaysia, Singapore and Hong Kong;
     HFC order-specific rates summed for Mauritius (HFC/outputs/mus_asfr_by_order.csv)."""
     import smartphone_milestones as sm
     asfr = sm.load_asfr(tuple(b for *_, b in ASFR_ROWS))
@@ -797,13 +912,18 @@ def load_asfr_rows():
         out[key] = {c: {int(y): 100 * v for y, v in d[band].dropna().items()} for c, d in asfr.items()
                     if c in COUNTRIES and band in d}
         sources[key] = {c: src(c) for c in out[key]}
-    f = pd.read_csv(NSO_OUT / "asfr_by_order_bra.csv")
-    f = f.assign(asfr=f[[c for c in f if c.startswith("f")]].sum(axis=1))
     for key, _, band in ASFR_ROWS:
         lo = int(band[:2])
-        g = f[f.age.between(lo, lo + 4)].groupby("year").asfr.agg(["mean", "count"])
-        out[key]["BRA"] = {int(y): 100 * v for y, v in g[g["count"] == 5]["mean"].items()}
-        sources[key]["BRA"] = "SINASC births ÷ UN WPP women"
+        for iso in NSO_CODES:
+            f = nso_outcomes(iso)["asfr"]
+            g = f[f.age.between(lo, lo + 4)].groupby("year").asfr.agg(["mean", "count"])
+            out[key][iso] = {int(y): 100 * v for y, v in g[g["count"] == 5]["mean"].items()}
+            sources[key][iso] = f"{NSO_SOURCE[iso]} births ÷ UN WPP women"
+        for iso, label in GROUP_SOURCE.items():
+            g = group_outcomes(iso)["asfr"]
+            g = g[g.group == band]
+            out[key][iso] = {int(y): 100 * v for y, v in zip(g.year, g.asfr)}
+            sources[key][iso] = label
         g = mauritius_outcomes()["asfr"]
         g = g[g.age.between(lo, lo + 4)].groupby("year").asfr.agg(["mean", "count"])
         out[key]["MUS"] = {int(y): 100 * v for y, v in g[g["count"] == 5]["mean"].items()}
@@ -838,7 +958,7 @@ def load_rates(e):
         for year, row in x[x.n == hi - lo + 1].iterrows():
             if row.r > 0:
                 out[key].setdefault("GBR", {})[int(year)] = 100 * row.b / row.r
-        # Brazil, Greece, Mauritius: births over women at risk, both from the rate and the estimated parity share
+        # Brazil, Mexico, Colombia, Greece, Mauritius: births over women at risk, both from the rate and the estimated parity share
         for iso, b in cumulated_rates().items():
             b = b[b.age.between(lo, hi)].dropna(subset=[col]).copy()
             risk = b.p0 if col == "m1x" else b.p1
@@ -859,12 +979,13 @@ _CUMULATED = {}
 
 
 def cumulated_rates():
-    """{iso: DataFrame(year, age, p0, p1, m1x, m2x, women, ok1, ok2)}: Brazil, Greece and Mauritius, with women
+    """{iso: DataFrame(year, age, p0, p1, m1x, m2x, women, ok1, ok2)}: Brazil, Mexico, Colombia, Greece and Mauritius, with women
     by single age from UN WPP 2024 as weights and the same backfill rule as Brazil."""
     if _CUMULATED:
         return _CUMULATED
     out = _CUMULATED
-    out["BRA"] = brazil_outcomes()["rates"]
+    for iso in NSO_CODES:
+        out[iso] = nso_outcomes(iso)["rates"]
     sys.path.insert(0, str(ROOT / "NSO" / "scripts"))
     from births_by_order_rates import women
     for iso, path in CUMULATED_CSV.items():
@@ -948,12 +1069,13 @@ def median(v):
 # ---------- child:coupling ratios and coupling by age ----------
 
 NSO_ISO = {"Denmark": "DNK", "Finland": "FIN", "Netherlands": "NLD", "US": "USA"}
-ILO_ISO = ("CAN", "JPN", "KOR", "AUS", "CHL", "URY")
+ILO_ISO = ("CAN", "JPN", "KOR", "AUS", "CHL", "URY", "ARG", "COL", "MEX", "TUR", "THA", "HKG",
+           "ARM", "GEO", "IND", "ISR", "MNG", "TUN", "PHL", "DOM")
 # Uruguay's ILO coupling jumps 7-9 points at every age between 2005 and 2006, when its household
 # survey (ECH) was extended from towns of 5,000 or more to the whole country.
 ILO_FROM = {"URY": 2006}
 FT_ISO = {"Spain": "ESP", "UK": "GBR", "France": "FRA", "Germany": "DEU", "Poland": "POL", "Brazil": "BRA"}
-UN_NAMES = {**{v[1]: k for k, v in COUNTRIES.items()}, "S Korea": "KOR"}
+UN_NAMES = {**{v[1]: k for k, v in COUNTRIES.items()}, "S Korea": "KOR", "Turkey": "TUR"}
 SINGLE_AGE = ("DNK", "FIN", "NLD")
 MATCHED_BANDS = [(18, 24), (25, 29), (30, 34), (35, 39)]
 UN_BANDS = ["15-19", "20-24", "25-29", "30-34", "35-39"]
@@ -1229,7 +1351,7 @@ def ratio_row(key, label, s, order, sources):
 def row_tols(key):
     """{iso: years} a row's start and end values may sit from the window's ends."""
     return (CENSUS_TOL if key.startswith("mothers_by_") else COUPLING_TOL if key in COUPLING_TOL_ROWS
-            else ABORTION_TOL if key in ABORTION_ROWS else IDEAL_TOL if key in IDEAL_ROWS
+            else ABORTION_TOL if key in ABORTION_ROWS else ABORTION_RATE_TOL if key in ABORTION_RATE_ROWS else IDEAL_TOL if key in IDEAL_ROWS
             else CENSUS_COUPLE_TOL if key in CENSUS_COUPLE_ROWS else ESS_TOL if key == "couple_ess_25_34"
             else sparse_tols(key) if key in RATIO_OF_SPARSE else {})
 
@@ -1334,6 +1456,7 @@ def build(reference=None, own_target=False):
     census, census_sources = load_census_couples()
     factors.update(census)
     factors.update(load_abortion_order())
+    factors.update(load_abortion_rates())
     sources.update(census_sources)
     ideals, ideal_sources = load_ideals()
     factors.update(ideals)
@@ -1386,7 +1509,7 @@ def build(reference=None, own_target=False):
     for key, label, direction, page, group in FACTORS:
         s = factors[key]
         tols = (COUPLING_TOL if key in COUPLING_TOL_ROWS else ABORTION_TOL if key in ABORTION_ROWS
-                else IDEAL_TOL if key in IDEAL_ROWS else CENSUS_COUPLE_TOL if key in CENSUS_COUPLE_ROWS
+                else ABORTION_RATE_TOL if key in ABORTION_RATE_ROWS else IDEAL_TOL if key in IDEAL_ROWS else CENSUS_COUPLE_TOL if key in CENSUS_COUPLE_ROWS
                 else ESS_TOL if key == "couple_ess_25_34" else None)
         cells = {c: child_change(s.get(c), c, tols) if tols else change(s.get(c)) for c in order}
         before = [direction * change(s.get(c), 2001, BASE) for c in order if change(s.get(c), 2001, BASE) is not None]
@@ -1420,6 +1543,12 @@ def build(reference=None, own_target=False):
             r["low_confidence"] = {c: c in spread for c, v in r["cells"].items() if v is not None}
             r["low_note"] = {c: ABORTION_SPREAD_NOTE for c in spread}
             r["sources"] = {**(r.get("sources") or {}), **{c: "DHSC 20–34 value" for c in spread}}
+            r["after"] = median([r["direction"] * v for c, v in r["cells"].items() if v is not None and not r["low_confidence"][c]])
+
+    for r in rows:  # abortion rates for part of a country's abortions: faded, out of counts and fits
+        if r["key"] in ABORTION_RATE_ROWS:
+            r["low_confidence"] = {c: c in ABORTION_RATE_LOW for c, v in r["cells"].items() if v is not None}
+            r["low_note"] = ABORTION_RATE_LOW
             r["after"] = median([r["direction"] * v for c, v in r["cells"].items() if v is not None and not r["low_confidence"][c]])
 
     ts = {"tfr": tfr, **parity, **rates, **asfr, **factors, **ratios}
