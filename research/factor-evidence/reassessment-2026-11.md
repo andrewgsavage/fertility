@@ -2,7 +2,7 @@
 
 # Reassessment of the factor table, November 2026
 
-Each mark was checked against the source registry findings (abstract or full text) and the pages added since the last review (2026-11-19). A cell becomes `?` when its findings conflict or none supports the mark, or when it follows from another column of the same factor. Other cells with no study keep their mark. Sexual inactivity is a new row: no survey on its page tests births. The Observed rows come from `eurostat/scripts/observed_rows.py`.
+Each mark was checked against the source registry findings (abstract or full text) and the pages added since the last review (2026-11-19). A cell becomes `?` when its findings conflict or none supports the mark, or when it follows from another column of the same factor. Other cells with no study keep their mark. Sexual inactivity is a new row: its page finds no cross-country link between sex at 15 and teen births, never starting explains little of the US rise in childlessness, and its other columns are untested. The Observed rows come from `eurostat/scripts/observed_rows.py`.
 
 | Factor | Column | Before | After | Why |
 |---|---|:-:|:-:|---|
