@@ -1,5 +1,10 @@
 # Birth rates by age and education
 
+```{warning}
+The data shown on this page uses different classifiers for education levels, for example Mexico counts only primary as 'low' while Brazil and Colombia include lower secondary.
+Some countries' data includes women in education in their counts, others do not. For these reasons data is often not comparable across countries.
+```
+
 ## Birth rates against year and education
 
 
@@ -8,31 +13,63 @@ The general trends in countries that have seen significant fertility declines si
 - In percentage terms, graduates' rates usually fell the most at a given age; the least educated had the largest absolute falls because they started from much higher rates.
 - The least educated saw declines in their early 20s, declines in their late 20s, declines or little change in their early 30s, and stable rates in their late 30s. Their rates in their early 20s started from much higher levels, so they saw large absolute falls.
 - Graduates' birth rates fell in their 20s and early 30s, and fell or changed little in their late 30s.
-- The least educated are a small group, 3–19% of women aged 25–34 outside Latin America, so their large falls per woman move the total less than those of middle-educated women and graduates, who make up over 80%.
+- The least educated are a small group, 3–19% of women aged 25–34, so their large falls per woman move the total less than those of middle-educated women and graduates, who make up over 80%.
 
 ::::{tab-set}
 
 :::{tab-item} By year
 ```{raw} html
-<iframe src="../_static/eurostat/education_by_year_facet.html" style="width: 100%; height: 1080px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_by_year_facet.html" style="width: 100%; height: 692px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} By year, log
 ```{raw} html
-<iframe src="../_static/eurostat/education_by_year_facet_log.html" style="width: 100%; height: 1080px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_by_year_facet_log.html" style="width: 100%; height: 692px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Share of women
 ```{raw} html
-<iframe src="../_static/eurostat/education_share_facet.html" style="width: 100%; height: 1080px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_share_facet.html" style="width: 100%; height: 692px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Notes
 ```{note}
-Sources and education definitions are in the Notes tab below. The US has four groups; its by-year rates average single years of age within each band. The charts stop at 35–39; Norway's 30–39 band is drawn in the 30–34 panel. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three. Share of women: each education group's share of women in the age band, from the counts behind the rates, plus Labour Force Survey cells flagged as low reliability, which the rates leave out (US: women not enrolled in school, so the share with less than high school is of those who left school); years where a group's count is missing are left out.
+Sources and education definitions are in the Notes tab below. The US has four groups; its by-year rates average single years of age within each band. The charts stop at 35–39; Norway's 30–39 band is drawn in the 30–34 panel. Countries outside Latin America are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three. Share of women: each education group's share of women in the age band, from the counts behind the rates, plus Labour Force Survey cells flagged as low reliability, which the rates leave out (US: women not enrolled in school, so the share with less than high school is of those who left school); years where a group's count is missing are left out.
+```
+:::
+
+::::
+
+Birth rates in developing regions such as Latin America have fallen sharply in recent years. The reasons are similar to those in the countries above, but as these countries have a larger proportion of women with low education they've seen faster declines.
+
+An additional factor contributing to the fertility decline is their populations becoming more educated. In these countries, women with more education see lower birth rates in their 20s, which leads to the population overall having a lower fertility rate.
+
+::::{tab-set}
+
+:::{tab-item} By year
+```{raw} html
+<iframe src="../_static/eurostat/education_by_year_facet_latam.html" style="width: 100%; height: 380px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By year, log
+```{raw} html
+<iframe src="../_static/eurostat/education_by_year_facet_latam_log.html" style="width: 100%; height: 380px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share of women
+```{raw} html
+<iframe src="../_static/eurostat/education_share_facet_latam.html" style="width: 100%; height: 380px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Notes
+```{note}
+Sources and education definitions are in the Notes tab below. The charts stop at 35–39. Mexico 2015–2024, Brazil 2014–2024, Colombia 2010–2024. Low education is primary or less in Mexico, lower secondary or less in Colombia and below secondary complete in Brazil, so Mexico's low group is narrower than the others. Share of women: each education group's share of women in the age band, from the survey counts behind the rates.
 ```
 :::
 
@@ -65,7 +102,7 @@ Several central, eastern and southern European countries saw different trends:
 
 :::{tab-item} Notes
 ```{note}
-Sources and education definitions are in the Notes tab below. The charts stop at 35–39. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Share of women: each education group's share of women in the age band, from the Labour Force Survey counts, including cells flagged as low reliability, which the rates leave out.
+Sources and education definitions are in the Notes tab below. The charts stop at 35–39. Countries outside Latin America are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Share of women: each education group's share of women in the age band, from the Labour Force Survey counts, including cells flagged as low reliability, which the rates leave out.
 ```
 :::
 
@@ -85,13 +122,13 @@ Age specific fertility rates for each education group in the US are useful to un
 
 :::{tab-item} By age
 ```{raw} html
-<iframe src="../_static/eurostat/education_curves_facet.html" style="width: 100%; height: 1762px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_curves_facet.html" style="width: 100%; height: 1606px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Change since first years
 ```{raw} html
-<iframe src="../_static/eurostat/education_curves_facet_change.html" style="width: 100%; height: 1762px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_curves_facet_change.html" style="width: 100%; height: 1606px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -149,7 +186,7 @@ Low, middle, high: Mexico primary or less, secondary or preparatoria, some unive
 
 :::{tab-item} Notes
 ```{note}
-Low, middle and high are lower secondary or less (ISCED 0–2), upper secondary (ISCED 3–4) and tertiary (ISCED 5–8) for the European countries; for Mexico, Brazil, Colombia and Taiwan they are defined below. The US has four groups; its age curves are charted separately. Countries are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Change is relative to the same country's mean at that age in its first three years; ages where that mean is under 5 per 1,000 are left out.
+Low, middle and high are lower secondary or less (ISCED 0–2), upper secondary (ISCED 3–4) and tertiary (ISCED 5–8) for the European countries; for Mexico, Brazil, Colombia and Taiwan they are defined below. The US has four groups; its age curves are charted separately. Latin American countries are a group of their own; the rest are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Change is relative to the same country's mean at that age in its first three years; ages where that mean is under 5 per 1,000 are left out.
 ```
 
 ```{note}
