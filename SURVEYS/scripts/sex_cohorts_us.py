@@ -3,10 +3,9 @@
 NSFG: share who haven't had vaginal intercourse by each exact age, by five-year birth cohort, from age at
 first intercourse (VRY1STAG) and age at interview. Life table, weighted, 95% intervals from a Rao-Wu
 bootstrap of the sampling units. Interviews from 2002-2019 were face to face; 2022-23 (three-quarters on the
-web) is kept apart. GSS: share with no male or female partner since 18 (NUMMEN and NUMWOMEN both 0), by
-ten-year birth cohort and age.
+web) is kept apart.
 
-Inputs: data_dir("SURVEYS")/nsfg (see nsfg_measures.py) and data_dir("GSS") (see gss_measures.py).
+Inputs: data_dir("SURVEYS")/nsfg (see nsfg_measures.py).
 Run from the repo root: pixi run python SURVEYS/scripts/sex_cohorts_us.py
 """
 
@@ -21,7 +20,6 @@ from plotly.subplots import make_subplots
 from common.paths import REPO, outputs_dir
 from common.plot_colors import COHORT_COLORSCALE, cohort_axis, sample_color
 from common.plotting import write_html
-from gss_measures import DATA as GSS_DATA
 from nsfg_measures import WAVES, read
 
 warnings.simplefilter("ignore")
@@ -126,7 +124,7 @@ def two_panels():
 
 
 def plot_cohorts(t):
-    t = t[(t.design == "old") & t.age.between(18, 35)]
+    t = t[(t.design == "old") & t.age.between(18, 30)]
     color = colorer(t.cohort.min(), t.cohort.max())
     fig = two_panels()
     for col, s in enumerate(COLORS, 1):
@@ -159,7 +157,7 @@ def childless(d):
     """Women by age and wave: never had sex and no child, had sex and no child."""
     w = d[d.sex == "Women"].assign(ch=lambda z: (z.parity == 0).astype(float))
     rows = []
-    for (p, a), g in w[w.ager.between(20, 44)].assign(a=lambda z: z.ager // 5 * 5).groupby(["period", "a"], sort=False):
+    for (p, a), g in w[w.ager.between(20, 34)].assign(a=lambda z: z.ager // 5 * 5).groupby(["period", "a"], sort=False):
         rows.append(dict(period=p, age=f"{int(a)}–{int(a) + 4}", childless=100 * np.average(g.ch, weights=g.w),
                          never=100 * np.average(g.never * g.ch, weights=g.w), n=len(g)))
     t = pd.DataFrame(rows)
@@ -177,50 +175,7 @@ def childless(d):
     fig.update_layout(barmode="stack", bargap=0.2)
     write_html(finish(fig, "Childless women, by whether they have had sex, by age, US (NSFG)"), OUT / "sex_cohorts_childless.html")
 
-    x = w[(w.design == "old") & w.ager.between(35, 44)].copy()
-    x["first"] = pd.cut(x.age1, [0, 15, 17, 19, 21, 24, 60], labels=["under 16", "16–17", "18–19", "20–21", "22–24", "25+"]).astype(object)
-    x.loc[x.never == 1, "first"] = "never"
-    late = x.groupby("first").apply(lambda g: pd.Series(dict(share=100 * g.w.sum() / x.w.sum(), childless=100 * np.average(g.ch, weights=g.w), n=len(g))))
-    return t, late
-
-
-def gss():
-    d = pd.read_stata(GSS_DATA, convert_categoricals=False, columns=["year", "age", "sex", "cohort", "numwomen", "nummen", "wtssps"])
-    # 990, 992-994 and 996 up are uncodable or refused; 989, 991 and 995 mean one or more
-    for c in ("numwomen", "nummen"):
-        d[c] = d[c].where(~d[c].isin([990, 992, 993, 994, 996, 997, 998, 999]))
-    known = (d.numwomen.notna() & d.nummen.notna()) | (d.numwomen > 0) | (d.nummen > 0)
-    d["none"] = ((d.numwomen == 0) & (d.nummen == 0)).astype(float).where(known)
-    d["Sex"] = d.sex.map({1: "Men", 2: "Women"})
-    d["c"] = d.cohort // 10 * 10
-    bands = [(18, 24), (25, 29), (30, 34), (35, 39), (40, 49)]
-    d["age_band"] = None
-    for lo, hi in bands:
-        d.loc[d.age.between(lo, hi), "age_band"] = f"{lo}–{hi}"
-    d["era"] = np.where(d.year >= 2021, "2021–24", "to 2018")
-    d = d[d.none.notna() & d.wtssps.notna() & d.c.between(1950, 2000) & d.age_band.notna()]
-
-    def cell(g):
-        p, w = np.average(g.none, weights=g.wtssps), g.wtssps
-        return pd.Series(dict(value=100 * p, n=len(g), se=100 * np.sqrt(p * (1 - p) * (w ** 2).sum()) / w.sum()))
-
-    r = d.groupby(["Sex", "c", "age_band", "era"]).apply(cell).reset_index()
-    r = r[r.n >= 40]
-    color = colorer(1950, 2000)
-    fig = two_panels()
-    for col, s in enumerate(COLORS, 1):
-        for (c, e), g in r[r.Sex == s].groupby(["c", "era"]):
-            new = e != "to 2018"
-            fig.add_trace(go.Scatter(x=g.age_band, y=g.value, name=f"{int(c)}s" + (", 2021–24" if new else ""), legendgroup=f"{c}{e}",
-                                     showlegend=col == 1, mode="lines+markers", customdata=g[["n"]],
-                                     line=dict(color=color(c), width=2, dash="dot" if new else "solid"),
-                                     marker=dict(size=8, symbol="circle-open" if new else "circle"),
-                                     error_y=dict(type="data", symmetric=False, array=1.96 * g.se,
-                                          arrayminus=np.minimum(1.96 * g.se, g.value), thickness=1, width=2),
-                                     hovertemplate=f"born {int(c)}s, {e}" + ", age %{x}: %{y:.1f}% (n=%{customdata[0]:.0f})<extra></extra>"), row=1, col=col)
-    fig.update_xaxes(type="category", title_text="Age", categoryorder="array", categoryarray=[f"{a}–{b}" for a, b in bands])
-    write_html(finish(fig, "No sexual partner since 18, by birth cohort, US (GSS)", "Born"), OUT / "sex_cohorts_gss.html")
-    return r
+    return t
 
 
 def main():
@@ -235,12 +190,8 @@ def main():
             x = t[(t.sex == s) & (t.design == e) & t.age.isin([18, 20, 22, 25, 27, 30, 33])]
             x = x.assign(v=x.value.round(1).astype(str) + " ±" + (1.96 * x.se).round(1).astype(str))
             print("\n", s, e, "\n", x.pivot(index="cohort", columns="age", values="v").fillna("").to_string())
-    tab, late = childless(d)
-    print(tab.round(1).to_string(), "\n", late.round(1).to_string())
-    g = gss()
-    g.round(2).to_csv(CSV / "sex_cohorts_gss.csv", index=False, lineterminator="\n")
-    g = g.assign(v=g.value.round(1).astype(str) + " ±" + (1.96 * g.se).round(1).astype(str) + " n" + g.n.astype(int).astype(str))
-    print(g.pivot(index=["Sex", "era", "c"], columns="age_band", values="v").fillna("").to_string())
+    tab = childless(d)
+    print(tab.round(1).to_string())
 
 
 if __name__ == "__main__":

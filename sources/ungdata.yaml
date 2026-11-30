@@ -9,7 +9,7 @@ period:
 - 2017
 - 2025
 scripts:
-- SURVEYS/scripts/nordic_sex_charts.py
+- SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity
 notes: "Upper secondary pupils, overlapping periods."

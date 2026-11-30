@@ -9,7 +9,7 @@ period:
 - 1971
 - 2015
 scripts:
-- SURVEYS/scripts/nordic_sex_charts.py
+- SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity
 notes: "Charts without printed values; read off the image to about 2 points."

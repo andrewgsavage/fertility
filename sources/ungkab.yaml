@@ -9,7 +9,7 @@ period:
 - 2015
 - 2023
 scripts:
-- SURVEYS/scripts/nordic_sex_charts.py
+- SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity
 notes: "Ever had sex, one age band."
