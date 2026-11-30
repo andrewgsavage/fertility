@@ -1,0 +1,99 @@
+id: papers-with-sex-survey-tables
+question: >-
+  Published papers that tabulate the surveys in research/sex-and-partnership-surveys.md by age and
+  survey year (never had sex, no sex in the past year, frequency, partners), to take data from.
+status: partial
+answer: >-
+  Best open tables by age and wave: Bajos-team CSF paper for France 1992, 2006 and 2023 (PMC13727500),
+  Korean youth survey 2006-2017 (PMC7285420). Open with useful but narrower tables: Natsal-3
+  inactivity types (PMC6830683), NSSHB 2009/2018 (PMC8604196, already extracted), NSFG 2008-19
+  (PMC9735137). Open but values only in charts: GSS 2000-2018 (PMC7293001), HBSC 2002-2022
+  (PMC11932834). Extracted: French tables 1, 3 and 4 (survey_csf_bajos2026_by_age.csv) and
+  Korean table 1 (survey_kyrbs_ever_had_sex.csv), by SURVEYS/scripts/paper_tables.py.
+factors: [partnership-formation]
+measurables: [sexual-inactivity]
+countries: [FRA, KOR, GBR, USA, DEUTNP, JPN, all]
+attempts:
+  - date: 2026-11-30
+    tried: Reference list of Clifton 2026 (Lancet, Natsal-4)
+    url: https://doi.org/10.1016/S0140-6736(26)01766-6
+    outcome: found
+    why: Cites trend papers for the US, Germany, Japan, France, Australia and HBSC.
+  - date: 2026-11-30
+    tried: OpenAlex, 30 queries by survey name
+    url: https://api.openalex.org/works
+    outcome: partial
+    why: >-
+      Only the top 8 hits per query. Nothing tabulating FINSEX, Seksualvane, SRHR, ASHR, GeSiD or
+      pairfam trends by age was seen beyond what the regional logs already list.
+  - date: 2026-11-30
+    tried: Historical Trends in Sexual Activity and Sexual Health in France 1992-2023 (10.1111/psrh.70078)
+    url: https://europepmc.org/article/PMC/PMC13727500
+    outcome: found
+    why: >-
+      CC BY. Table 3 gives sex in the past 12 months by sex, 10-year age (18-69) and 1992/2006/2023 with
+      CIs; table 4 frequency; table 1 lifetime partners. Women 18-69 in 2023 are 77.7, against 77.2
+      (text) and 85.3 (table) in the 2024 report. A correction of 17 October 2026 changed table 1.
+      2023 past-year values run up to 0.5 point above the report; 2023 lifetime partners up to 0.2 above.
+      No never-had-sex share. Table 4 covers partnered people only and its question differs in 2006.
+  - date: 2026-11-30
+    tried: Prevalence of sexual experience among Korean adolescents (10.4178/epih.e2020008)
+    url: https://europepmc.org/article/PMC/PMC7285420
+    outcome: found
+    why: Table 1, boys and girls, ages 12-13 to 16-17, 2006-07 to 2016-17. One printed n looks wrong (boys 12-13, 197,274).
+  - date: 2026-11-30
+    tried: Trends in Early Sexual Initiation among Korean Adolescents (10.3390/children10040613)
+    url: https://europepmc.org/article/PMC/PMC10136636
+    outcome: lacks-it
+    why: Tables 2 and 3 give early initiation by household, for 2006-2008 and 2014-2016 pooled, not by age and year. Table 2 read.
+  - date: 2026-11-30
+    tried: Prevalence and types of sexual inactivity in Britain (10.1136/bmjopen-2019-030708)
+    url: https://europepmc.org/article/PMC/PMC6830683
+    outcome: partial
+    why: Natsal-3 only. Figure 1 has inactivity type by age; captions read only.
+  - date: 2026-11-30
+    tried: Ueda 2020, GSS 2000-2018, ages 18-44 (10.1001/jamanetworkopen.2020.3833)
+    url: https://europepmc.org/article/PMC/PMC7293001
+    outcome: lacks-it
+    why: Trends by age are charts with no table. The GSS microdata is already held, so it adds only a check.
+  - date: 2026-11-30
+    tried: NSFG papers (10.1007/s10508-022-02485-3, 10.1177/15579883211057710)
+    url: https://europepmc.org/article/PMC/PMC9735137
+    outcome: partial
+    why: Ages 15-44 pooled or modelled. NSFG microdata is already held, so they add only checks. Captions read only.
+  - date: 2026-11-30
+    tried: Cross-national trends in early sexual initiation, HBSC 2002-2022 (10.3389/ijph.2025.1607711)
+    url: https://europepmc.org/article/PMC/PMC11932834
+    outcome: lacks-it
+    why: Country percentages are in figures 1 and 2, not tables. 24 countries for six rounds. Captions read only; supplement not checked.
+  - date: 2026-11-30
+    tried: Trends and the gender gap in sexual initiation, 33 European countries (10.1080/00224499.2023.2297906)
+    outcome: blocked
+    why: Not in PMC; OpenAlex lists it as hybrid open access, publisher page not tried.
+    retry: Open the DOI in a browser.
+  - date: 2026-11-30
+    tried: Burghardt 2020, German women 2005 and 2016 (10.1007/s10508-019-01525-9)
+    outcome: blocked
+    why: Not in PMC and not open per Europe PMC. Abstract only.
+    retry: Journal access in a browser.
+  - date: 2026-11-30
+    tried: Japan, scoping review of sexual inactivity (10.1080/00224499.2025.2564192) and 2022 survey (10.1080/00224499.2023.2178614)
+    outcome: blocked
+    why: Not in PMC. OpenAlex lists both as hybrid open access; publisher pages not tried. The review covers 38 publications.
+    retry: Open the DOIs in a browser.
+  - date: 2026-11-30
+    tried: Nordic women 2005 and 2012, age at first intercourse and partners (10.1111/aogs.13732)
+    outcome: blocked
+    why: Not in PMC; OpenAlex lists it as free at the publisher, page not tried.
+    retry: Open the DOI in a browser.
+  - date: 2026-11-30
+    tried: Twenge 2017, no partners since 18 (10.1007/s10508-016-0798-z) and sexual frequency 1989-2014 (10.1007/s10508-017-0953-1)
+    outcome: blocked
+    why: Not open per Europe PMC or the query timed out. GSS microdata is already held.
+    retry: Journal access in a browser.
+next: >-
+  Open the Japanese scoping review, the 33-country
+  HBSC paper and the Nordic women's paper in a browser; the HBSC 2002-2022 supplement.
+notes: >-
+  Europe PMC returned 503 after several quick requests; one request every few seconds worked. Full
+  texts are in SURVEYS/data/papers-epmc.

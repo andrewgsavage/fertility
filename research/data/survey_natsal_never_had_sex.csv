@@ -1,0 +1,47 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+Natsal-1,GBR,1990-91,men,16,18,ever_had_vaginal_intercourse_opposite_sex,all in age group,55.1,%,384,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-2,GBR,1999-2001,men,16,18,ever_had_vaginal_intercourse_opposite_sex,all in age group,57.6,%,445,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-3,GBR,2010-12,men,16,18,ever_had_vaginal_intercourse_opposite_sex,all in age group,61.4,%,656,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-1,GBR,1990-91,men,19,21,ever_had_vaginal_intercourse_opposite_sex,all in age group,84.7,%,480,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-2,GBR,1999-2001,men,19,21,ever_had_vaginal_intercourse_opposite_sex,all in age group,90.8,%,365,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-3,GBR,2010-12,men,19,21,ever_had_vaginal_intercourse_opposite_sex,all in age group,84.9,%,565,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-1,GBR,1990-91,men,22,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,92.2,%,560,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-2,GBR,1999-2001,men,22,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,93.1,%,390,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-3,GBR,2010-12,men,22,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,90.2,%,492,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-1,GBR,1990-91,men,16,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,78.6,%,1424,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-2,GBR,1999-2001,men,16,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,79.2,%,1200,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-3,GBR,2010-12,men,16,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,79.0,%,1713,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-1,GBR,1990-91,women,16,18,ever_had_vaginal_intercourse_opposite_sex,all in age group,52.9,%,484,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-2,GBR,1999-2001,women,16,18,ever_had_vaginal_intercourse_opposite_sex,all in age group,57.4,%,465,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-3,GBR,2010-12,women,16,18,ever_had_vaginal_intercourse_opposite_sex,all in age group,60.4,%,758,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-1,GBR,1990-91,women,19,21,ever_had_vaginal_intercourse_opposite_sex,all in age group,87.5,%,619,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-2,GBR,1999-2001,women,19,21,ever_had_vaginal_intercourse_opposite_sex,all in age group,91.9,%,483,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-3,GBR,2010-12,women,19,21,ever_had_vaginal_intercourse_opposite_sex,all in age group,85.2,%,631,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-1,GBR,1990-91,women,22,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,94.7,%,707,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-2,GBR,1999-2001,women,22,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,95.8,%,477,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-3,GBR,2010-12,women,22,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,89.3,%,729,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-1,GBR,1990-91,women,16,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,79.8,%,1810,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-2,GBR,1999-2001,women,16,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,81.2,%,1425,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-3,GBR,2010-12,women,16,24,ever_had_vaginal_intercourse_opposite_sex,all in age group,78.8,%,2118,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5723633/,Table 1
+Natsal-3,GBR,2010-12,men,16,24,no_female_partners_in_lifetime,all in age group; opposite-sex partners only,19.8,%,1729,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,25,34,no_female_partners_in_lifetime,all in age group; opposite-sex partners only,5.2,%,1525,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,35,44,no_female_partners_in_lifetime,all in age group; opposite-sex partners only,1.5,%,806,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,45,54,no_female_partners_in_lifetime,all in age group; opposite-sex partners only,2.0,%,794,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,55,64,no_female_partners_in_lifetime,all in age group; opposite-sex partners only,2.2,%,772,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,65,74,no_female_partners_in_lifetime,all in age group; opposite-sex partners only,1.8,%,667,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,men,16,74,no_female_partners_in_lifetime,all in age group; opposite-sex partners only,5.5,%,6293,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 2 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,16,24,no_male_partners_in_lifetime,all in age group; opposite-sex partners only,19.8,%,2140,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,25,34,no_male_partners_in_lifetime,all in age group; opposite-sex partners only,2.6,%,2487,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,35,44,no_male_partners_in_lifetime,all in age group; opposite-sex partners only,0.5,%,1215,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,45,54,no_male_partners_in_lifetime,all in age group; opposite-sex partners only,0.6,%,1123,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,55,64,no_male_partners_in_lifetime,all in age group; opposite-sex partners only,0.9,%,1030,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,65,74,no_male_partners_in_lifetime,all in age group; opposite-sex partners only,0.9,%,874,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-3,GBR,2010-12,women,16,74,no_male_partners_in_lifetime,all in age group; opposite-sex partners only,4.2,%,8869,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC3899021/,Table 3 (n = whole age group before item non-response)
+Natsal-1,GBR,1990-91,women,16,24,never_had_sex,all in age group,19.4,%,,yes,https://www.natsal.ac.uk/researchers/natsal-4/infographics/,SOCIAL-02.png printed labels
+Natsal-2,GBR,1999-2001,women,16,24,never_had_sex,all in age group,18.2,%,,yes,https://www.natsal.ac.uk/researchers/natsal-4/infographics/,SOCIAL-02.png printed labels
+Natsal-3,GBR,2010-12,women,16,24,never_had_sex,all in age group,18.9,%,,yes,https://www.natsal.ac.uk/researchers/natsal-4/infographics/,SOCIAL-02.png printed labels
+Natsal-4,GBR,2022-24,women,16,24,never_had_sex,all in age group,37.7,%,,yes,https://www.natsal.ac.uk/researchers/natsal-4/infographics/,SOCIAL-02.png printed labels
+Natsal-1,GBR,1990-91,men,16,24,never_had_sex,all in age group,19.8,%,,yes,https://www.natsal.ac.uk/researchers/natsal-4/infographics/,SOCIAL-02.png printed labels
+Natsal-2,GBR,1999-2001,men,16,24,never_had_sex,all in age group,19.5,%,,yes,https://www.natsal.ac.uk/researchers/natsal-4/infographics/,SOCIAL-02.png printed labels
+Natsal-3,GBR,2010-12,men,16,24,never_had_sex,all in age group,18.2,%,,yes,https://www.natsal.ac.uk/researchers/natsal-4/infographics/,SOCIAL-02.png printed labels
+Natsal-4,GBR,2022-24,men,16,24,never_had_sex,all in age group,28.4,%,,yes,https://www.natsal.ac.uk/researchers/natsal-4/infographics/,SOCIAL-02.png printed labels

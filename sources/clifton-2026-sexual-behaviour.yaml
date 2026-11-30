@@ -1,0 +1,18 @@
+id: clifton-2026-sexual-behaviour
+type: paper
+title: "Prevalence and trends in sexual behaviour in Britain from 1990 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal)"
+authors: ["Clifton, S.", "Muschialli, L.", "Paul, E.", "Knuppel, A.", "Mitchell, K. R.", "Lewis, R.", "Bonell, C.", "Field, N.", "Macdowall, W.", "Pathak, N.", "Sadler, K.", "Tanton, C.", "Gibbs, J.", "Unemo, M.", "Aldridge, R.", "Oakley, L. L.", "Light, R.", "Sturrock, B.", "Trickett, E.", "Parsons, V. L.", "Copas, A.", "Sonnenberg, P.", "Mercer, C. H."]
+year: 2026
+doi: 10.1016/S0140-6736(26)01766-6
+oa: hybrid
+countries:
+- GBR_NP
+period:
+- 1990
+- 2024
+scripts:
+- SURVEYS/scripts/natsal4_lancet_tables.py
+- SURVEYS/scripts/sexual_inactivity.py
+measurables:
+- sexual-inactivity
+notes: "Covers Britain (no Northern Ireland). Four-wave values by age are in the appendix, not downloaded. The abstract prints 36.2-43.1 for women 16-24; p. 8 gives 32.6-43.1."

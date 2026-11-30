@@ -1,0 +1,48 @@
+id: sex-and-partnership-surveys
+question: >-
+  Which national surveys measure sexual activity (first sex, frequency, partners, sexlessness) and
+  partnership status by age, with their waves, age ranges and access, to start data searches from.
+status: partial
+answer: >-
+  A list of about 50 surveys by country in research/sex-and-partnership-surveys.md. Some
+  details of Natsal-4, Norway's Seksualvaneundersøkelsen, Sweden's SRHR and France's CSF 2023 were
+  seen in web-search summaries; no survey page was opened and the rest was from memory. Agents
+  then gathered data and corrected the list; see survey-data-*.yaml.
+factors: [partnership-formation]
+measurables: [sexual-inactivity, share-in-couple]
+countries: [GBR, USA, NOR, SWE, FRA, all]
+pages: [research/sex-and-partnership-surveys.md, docs/factors/sexual-inactivity.md]
+attempts:
+  - date: 2026-11-29
+    tried: Web search for Natsal-4 results and data (summary only, pages not opened)
+    url: https://www.natsal.ac.uk/researchers/access-the-data/
+    outcome: partial
+    why: >-
+      Natsal-4 fieldwork Sep 2022-Apr 2024, ~19,000 aged 16-59. First results due end of November
+      2026; data under Secure Access at the UK Data Archive, dates given as late 2026 and early 2027
+      on different pages. No tables yet.
+    retry: Check for the first-results report after November 2026; apply for Secure Access when archived.
+  - date: 2026-11-29
+    tried: Web search for Seksualvaneundersøkelsen waves (summary only, UiO and FHI pages not opened)
+    url: https://www.sv.uio.no/psi/forskning/prosjekter/seksualvaneundersokelsen/index.html
+    outcome: partial
+    why: >-
+      Waves 1987, 1992 (18-60), 1997, 2002 (18-49), 2020 (18-89, n=4,160, web panel). 2008 round
+      never analysed (low response). No microdata seen.
+  - date: 2026-11-29
+    tried: Web search for Folkhälsomyndigheten SRHR (summary only, reports not opened)
+    url: https://www.fohm.se/publikationer-och-material/publikationsarkiv/s/sexual-and-reproductive-health-and-rights-in-sweden-2017/?pub=61789
+    outcome: partial
+    why: >-
+      Ages 16-84, 2017 (~14,500) and 2024 (~16,000, 26% response). Neither full
+      report was read; microdata access not checked.
+  - date: 2026-11-29
+    tried: Web search for CSF 2023 (summary only, ANRS report not opened)
+    url: https://anrs.fr/en/all-news/first-results-national-survey-contexts-of-sexualities-in-france-2023/
+    outcome: partial
+    why: n=31,518, mainland France; age range not confirmed. Report PDF not read; microdata access not checked.
+next: >-
+  Download NSFG public-use files and GSS sex items (free); Natsal-3 from the UK Data Service (free
+  registration); Japan IPSS National Fertility Survey report tables (no sexual experience among
+  never-married 18-34); check whether SRHR, FINSEX, SEXUS and Seksualvaneundersøkelsen microdata
+  can be requested.

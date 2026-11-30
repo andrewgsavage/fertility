@@ -1,0 +1,16 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+HPA Youth Health Behaviour Survey,TWN,2023,both,13,15,ever_sex,junior high students,1.3,percent,17626,yes,https://crc.sfaa.gov.tw/Uploadfile/Statiscs/80_20250915151529_4363724.pdf,p1
+HPA Youth Health Behaviour Survey,TWN,2023,male,13,15,ever_sex,junior high students,1.1,percent,8951,yes,https://crc.sfaa.gov.tw/Uploadfile/Statiscs/80_20250915151529_4363724.pdf,p1
+HPA Youth Health Behaviour Survey,TWN,2023,female,13,15,ever_sex,junior high students,1.4,percent,8577,yes,https://crc.sfaa.gov.tw/Uploadfile/Statiscs/80_20250915151529_4363724.pdf,p1
+HPA Youth Health Behaviour Survey,TWN,2021,both,13,15,ever_sex,junior high students,4.4,percent,2514,yes,https://crc.sfaa.gov.tw/Uploadfile/Statiscs/80_20250915151529_4363724.pdf,p2
+HPA Youth Health Behaviour Survey,TWN,2021,male,13,15,ever_sex,junior high students,3.9,percent,1316,yes,https://crc.sfaa.gov.tw/Uploadfile/Statiscs/80_20250915151529_4363724.pdf,p2
+HPA Youth Health Behaviour Survey,TWN,2021,female,13,15,ever_sex,junior high students,4.7,percent,1189,yes,https://crc.sfaa.gov.tw/Uploadfile/Statiscs/80_20250915151529_4363724.pdf,p2
+HPA Youth Health Behaviour Survey,TWN,2018,both,13,15,ever_sex,junior high students,5.7,percent,5102,yes,https://crc.sfaa.gov.tw/Uploadfile/Statiscs/80_20250915151529_4363724.pdf,p3
+HPA Youth Health Behaviour Survey,TWN,2018,male,13,15,ever_sex,junior high students,5.3,percent,2688,yes,https://crc.sfaa.gov.tw/Uploadfile/Statiscs/80_20250915151529_4363724.pdf,p3
+HPA Youth Health Behaviour Survey,TWN,2018,female,13,15,ever_sex,junior high students,6.2,percent,2405,yes,https://crc.sfaa.gov.tw/Uploadfile/Statiscs/80_20250915151529_4363724.pdf,p3
+HPA Youth Health Behaviour Survey,TWN,2018,both,13,15,ever_sex,"junior high students, contradictory answers excluded",1.6,percent,5378,yes,https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/34_20220629151135_893378.pdf,"Table 10, p34"
+HPA Youth Health Behaviour Survey,TWN,2018,male,13,15,ever_sex,"junior high students, contradictory answers excluded",1.8,percent,2855,yes,https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/34_20220629151135_893378.pdf,"Table 10, p34"
+HPA Youth Health Behaviour Survey,TWN,2018,female,13,15,ever_sex,"junior high students, contradictory answers excluded",1.4,percent,2513,yes,https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/34_20220629151135_893378.pdf,"Table 10, p34"
+HPA Youth Health Behaviour Survey,TWN,2019,both,15,18,ever_sex,"senior high, vocational and junior college students (ages approximate)",9.3,percent,4897,yes,https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/34_20220629151112_0843767.pdf,"Table 10, p34"
+HPA Youth Health Behaviour Survey,TWN,2019,male,15,18,ever_sex,"senior high, vocational and junior college students (ages approximate)",10.4,percent,2360,yes,https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/34_20220629151112_0843767.pdf,"Table 10, p34"
+HPA Youth Health Behaviour Survey,TWN,2019,female,15,18,ever_sex,"senior high, vocational and junior college students (ages approximate)",8.3,percent,2536,yes,https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/34_20220629151112_0843767.pdf,"Table 10, p34"

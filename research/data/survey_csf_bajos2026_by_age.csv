@@ -1,0 +1,145 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator,ci_low,ci_high,interval
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,18,29,mean_lifetime_partners,ever had a sexual partner,4.1,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,3.9,4.3,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,18,29,mean_lifetime_partners,ever had a sexual partner,4.0,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,3.8,4.3,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,18,29,mean_lifetime_partners,ever had a sexual partner,7.3,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,6.7,7.8,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,18,29,mean_lifetime_partners,ever had a sexual partner,10.5,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,9.8,11,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,18,29,mean_lifetime_partners,ever had a sexual partner,7.8,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,7.2,8.5,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,18,29,mean_lifetime_partners,ever had a sexual partner,11.3,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,10,13,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,30,39,mean_lifetime_partners,ever had a sexual partner,4.4,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,4.2,4.7,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,30,39,mean_lifetime_partners,ever had a sexual partner,5.2,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,4.9,5.4,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,30,39,mean_lifetime_partners,ever had a sexual partner,9.9,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,9.2,10.7,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,30,39,mean_lifetime_partners,ever had a sexual partner,12.4,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,12,13,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,30,39,mean_lifetime_partners,ever had a sexual partner,12.1,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,11,13,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,30,39,mean_lifetime_partners,ever had a sexual partner,17.2,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,15,19,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,40,49,mean_lifetime_partners,ever had a sexual partner,3.3,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,3.0,3.5,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,40,49,mean_lifetime_partners,ever had a sexual partner,5.2,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,4.4,5.9,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,40,49,mean_lifetime_partners,ever had a sexual partner,8.9,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,8.3,9.6,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,40,49,mean_lifetime_partners,ever had a sexual partner,11.8,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,11,13,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,40,49,mean_lifetime_partners,ever had a sexual partner,14.2,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,12,16,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,40,49,mean_lifetime_partners,ever had a sexual partner,17.7,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,16,19,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,50,59,mean_lifetime_partners,ever had a sexual partner,2.3,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,2.1,2.4,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,50,59,mean_lifetime_partners,ever had a sexual partner,4.3,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,3.6,5.0,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,50,59,mean_lifetime_partners,ever had a sexual partner,7.5,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,6.9,8.1,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,50,59,mean_lifetime_partners,ever had a sexual partner,10.7,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,9.5,12,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,50,59,mean_lifetime_partners,ever had a sexual partner,13.8,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,12,16,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,50,59,mean_lifetime_partners,ever had a sexual partner,18.0,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,17,19,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,60,69,mean_lifetime_partners,ever had a sexual partner,1.8,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,1.7,2.0,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,60,69,mean_lifetime_partners,ever had a sexual partner,3.2,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,2.4,4.1,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,60,69,mean_lifetime_partners,ever had a sexual partner,6.3,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,5.5,7.1,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,60,69,mean_lifetime_partners,ever had a sexual partner,9.6,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,8.3,11,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,60,69,mean_lifetime_partners,ever had a sexual partner,11.8,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,9.4,14,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,60,69,mean_lifetime_partners,ever had a sexual partner,17.7,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,16,20,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,18,69,mean_lifetime_partners,ever had a sexual partner,3.4,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,3.3,3.5,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,18,69,mean_lifetime_partners,ever had a sexual partner,4.5,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,4.3,4.7,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,18,69,mean_lifetime_partners,ever had a sexual partner,8.0,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,7.7,8.3,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,18,69,mean_lifetime_partners,ever had a sexual partner,11.2,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,11,12,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,18,69,mean_lifetime_partners,ever had a sexual partner,11.9,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,11,13,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,18,69,mean_lifetime_partners,ever had a sexual partner,16.4,partners,,yes,https://doi.org/10.1111/psrh.70078,table 1,16,17,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,18,29,had_sex_past_12_months,all respondents,83.7,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,82,85,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,18,29,more_than_one_partner_past_12_months,ever had a sexual partner,9.6,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,8.6,11,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,18,29,had_sex_past_12_months,all respondents,85.5,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,83,87,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,18,29,more_than_one_partner_past_12_months,ever had a sexual partner,19.3,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,17,21,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,18,29,had_sex_past_12_months,all respondents,79.6,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,77,82,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,18,29,more_than_one_partner_past_12_months,ever had a sexual partner,23.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,22,26,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,18,29,had_sex_past_12_months,all respondents,85.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,84,87,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,18,29,more_than_one_partner_past_12_months,ever had a sexual partner,22.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,21,25,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,18,29,had_sex_past_12_months,all respondents,85.3,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,83,87,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,18,29,more_than_one_partner_past_12_months,ever had a sexual partner,29.0,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,27,31,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,18,29,had_sex_past_12_months,all respondents,74.2,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,72,77,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,18,29,more_than_one_partner_past_12_months,ever had a sexual partner,32.3,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,30,35,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,30,39,had_sex_past_12_months,all respondents,96.6,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,96,97,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,30,39,more_than_one_partner_past_12_months,ever had a sexual partner,5.0,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,4.4,5.7,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,30,39,had_sex_past_12_months,all respondents,93.5,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,92,95,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,30,39,more_than_one_partner_past_12_months,ever had a sexual partner,6.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,6.1,7.9,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,30,39,had_sex_past_12_months,all respondents,91.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,89,93,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,30,39,more_than_one_partner_past_12_months,ever had a sexual partner,11.0,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,9.3,13,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,30,39,had_sex_past_12_months,all respondents,97.0,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,96,98,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,30,39,more_than_one_partner_past_12_months,ever had a sexual partner,9.7,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,8.8,11,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,30,39,had_sex_past_12_months,all respondents,91.4,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,90,93,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,30,39,more_than_one_partner_past_12_months,ever had a sexual partner,10.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,9.6,12,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,30,39,had_sex_past_12_months,all respondents,89.2,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,87,91,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,30,39,more_than_one_partner_past_12_months,ever had a sexual partner,16.6,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,14,19,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,40,49,had_sex_past_12_months,all respondents,93.5,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,92,94,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,40,49,more_than_one_partner_past_12_months,ever had a sexual partner,3.8,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,3.2,4.6,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,40,49,had_sex_past_12_months,all respondents,89.5,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,87,92,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,40,49,more_than_one_partner_past_12_months,ever had a sexual partner,5.6,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,4.4,7.1,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,40,49,had_sex_past_12_months,all respondents,85.4,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,83,87,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,40,49,more_than_one_partner_past_12_months,ever had a sexual partner,8.3,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,6.8,10,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,40,49,had_sex_past_12_months,all respondents,97.3,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,96,98,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,40,49,more_than_one_partner_past_12_months,ever had a sexual partner,8.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,7.9,10,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,40,49,had_sex_past_12_months,all respondents,92.4,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,90,94,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,40,49,more_than_one_partner_past_12_months,ever had a sexual partner,7.3,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,5.8,9.2,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,40,49,had_sex_past_12_months,all respondents,89.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,87,91,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,40,49,more_than_one_partner_past_12_months,ever had a sexual partner,13.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,11,15,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,50,59,had_sex_past_12_months,all respondents,83.0,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,81,85,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,50,59,more_than_one_partner_past_12_months,ever had a sexual partner,1.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,1.4,2.5,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,50,59,had_sex_past_12_months,all respondents,78.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,76,82,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,50,59,more_than_one_partner_past_12_months,ever had a sexual partner,1.7,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,1.2,2.5,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,50,59,had_sex_past_12_months,all respondents,74.0,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,71,76,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,50,59,more_than_one_partner_past_12_months,ever had a sexual partner,3.0,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,2.3,3.9,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,50,59,had_sex_past_12_months,all respondents,95.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,94,96,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,50,59,more_than_one_partner_past_12_months,ever had a sexual partner,4.5,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,3.6,5.6,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,50,59,had_sex_past_12_months,all respondents,91.2,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,88,93,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,50,59,more_than_one_partner_past_12_months,ever had a sexual partner,8.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,6.4,10,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,50,59,had_sex_past_12_months,all respondents,80.8,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,78,83,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,50,59,more_than_one_partner_past_12_months,ever had a sexual partner,11.5,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,9.8,14,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,60,69,had_sex_past_12_months,all respondents,66.6,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,64,69,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,60,69,more_than_one_partner_past_12_months,ever had a sexual partner,0.3,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,0.15,0.78,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,60,69,had_sex_past_12_months,all respondents,59.0,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,55,63,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,60,69,more_than_one_partner_past_12_months,ever had a sexual partner,1.2,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,0.66,2.1,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,60,69,had_sex_past_12_months,all respondents,59.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,56,62,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,60,69,more_than_one_partner_past_12_months,ever had a sexual partner,1.5,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,0.87,2.5,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,60,69,had_sex_past_12_months,all respondents,85.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,83,87,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,60,69,more_than_one_partner_past_12_months,ever had a sexual partner,3.2,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,2.4,4.1,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,60,69,had_sex_past_12_months,all respondents,83.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,80,87,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,60,69,more_than_one_partner_past_12_months,ever had a sexual partner,4.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,2.8,6.0,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,60,69,had_sex_past_12_months,all respondents,78.2,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,75,81,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,60,69,more_than_one_partner_past_12_months,ever had a sexual partner,6.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,5.5,8.8,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,18,69,had_sex_past_12_months,all respondents,86.4,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,86,87,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,18,69,more_than_one_partner_past_12_months,ever had a sexual partner,4.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,4.5,5.3,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,18,69,had_sex_past_12_months,all respondents,82.9,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,82,84,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,18,69,more_than_one_partner_past_12_months,ever had a sexual partner,7.3,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,6.7,7.9,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,18,69,had_sex_past_12_months,all respondents,77.7,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,77,79,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,18,69,more_than_one_partner_past_12_months,ever had a sexual partner,9.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,8.5,9.9,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,18,69,had_sex_past_12_months,all respondents,92.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,91,93,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,18,69,more_than_one_partner_past_12_months,ever had a sexual partner,11.6,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,11,12,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,18,69,had_sex_past_12_months,all respondents,89.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,88,90,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,18,69,more_than_one_partner_past_12_months,ever had a sexual partner,12.6,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,12,14,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,18,69,had_sex_past_12_months,all respondents,82.1,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,81,83,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,18,69,more_than_one_partner_past_12_months,ever had a sexual partner,16.0,percent,,yes,https://doi.org/10.1111/psrh.70078,table 3,15,17,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,18,29,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,10.1,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,8.8,11,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,18,29,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,11.0,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,11,12,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,18,29,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,7.9,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,7.4,8.3,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,18,29,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,11.1,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,10,12,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,18,29,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,12.3,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,12,13,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,18,29,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,9.1,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,8.2,9.9,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,30,39,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,9.3,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,8.5,10,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,30,39,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,9.5,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,9.2,9.8,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,30,39,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,6.9,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,6.5,7.4,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,30,39,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,10.4,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,9.6,11,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,30,39,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,9.4,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,9.0,9.7,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,30,39,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,7.7,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,7.1,8.2,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,40,49,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,9.1,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,8.1,10,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,40,49,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,8.5,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,8.0,9.0,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,40,49,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,6.2,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,5.9,6.6,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,40,49,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,9.9,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,8.7,11,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,40,49,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,8.8,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,8.0,9.6,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,40,49,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,7.1,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,6.5,7.6,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,50,59,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,5.3,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,4.3,6.3,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,50,59,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,7.0,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,6.4,7.5,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,50,59,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,5.0,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,4.7,5.3,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,50,59,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,6.9,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,5.7,8.2,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,50,59,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,6.9,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,6.4,7.4,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,50,59,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,5.8,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,5.4,6.2,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,60,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,4.4,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,2.0,6.8,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,60,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,5.2,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,4.7,5.6,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,60,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,3.3,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,3.1,3.6,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,60,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,5.4,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,4.1,6.7,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,60,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,5.7,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,5.1,6.3,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,60,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,4.3,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,3.9,4.6,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,18,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,8.1,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,7.5,8.7,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,18,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,8.6,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,8.4,8.8,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,18,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,6.0,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,5.8,6.2,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,18,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,9.0,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,8.5,9.5,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,18,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,8.7,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,8.4,9.0,95% CI
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,18,69,mean_times_sex_past_4_weeks,had sex in the past 12 months and in a couple or with a main partner,6.7,times,,yes,https://doi.org/10.1111/psrh.70078,table 4,6.5,7.0,95% CI

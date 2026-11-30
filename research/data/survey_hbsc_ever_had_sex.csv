@@ -1,0 +1,483 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+HBSC,Albania,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),2,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Albania,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),39,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Albania,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),5,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Albania,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),45,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Albania,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),4,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Albania,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),34,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Armenia,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),2,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Armenia,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),45,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Armenia,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),1,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Armenia,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Armenia,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),1,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Armenia,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Armenia,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),0,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Armenia,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Austria,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),19.1,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Austria,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),22.1,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Austria,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Austria,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),31,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Austria,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),28,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Austria,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),36,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Austria,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Austria,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Austria,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Austria,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Austria,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Austria,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (Flemish),2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),23.7,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Belgium (Flemish),2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),26.3,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Belgium (Flemish),2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Belgium (Flemish),2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Belgium (Flemish),2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),28,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Belgium (Flemish),2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Belgium (Flemish),2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (Flemish),2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (Flemish),2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (Flemish),2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (Flemish),2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (Flemish),2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (French),2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),23.2,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Belgium (French),2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),34.4,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Belgium (French),2014,female,15,15,ever_had_sex,subset of 15-year-olds asked the question,16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (French),2014,male,15,15,ever_had_sex,subset of 15-year-olds asked the question,18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (French),2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (French),2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (French),2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Belgium (French),2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Bulgaria,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),31,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Bulgaria,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),47,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Bulgaria,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Bulgaria,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),40,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Bulgaria,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Bulgaria,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),37,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Bulgaria,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Bulgaria,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),38,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Canada,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),24.0,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Canada,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),24.7,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Canada,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Canada,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Canada,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Canada,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Canada,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Canada,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Canada,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Canada,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Canada,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Canada,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Croatia,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),9.7,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Croatia,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),23.2,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Croatia,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Croatia,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),29,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Croatia,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),13,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Croatia,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Croatia,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),6,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Croatia,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Croatia,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),6,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Croatia,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Croatia,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),7,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Croatia,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Cyprus,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),6,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Cyprus,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Czechia,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),17.2,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Czechia,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),19.4,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Czechia,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Czechia,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Czechia,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Czechia,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Czechia,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Czechia,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Czechia,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Czechia,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Czechia,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Czechia,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Denmark,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),40,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Denmark,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),37,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Denmark,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),38,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Denmark,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),38,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Denmark,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Denmark,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),29,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Denmark,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Denmark,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Denmark,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Denmark,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,England,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),40.4,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,England,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),35.7,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,England,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),31,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,England,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,England,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),32,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,England,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,England,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,England,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,England,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,England,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,England,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,England,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Estonia,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),15.8,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Estonia,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),20.1,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Estonia,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Estonia,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Estonia,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Estonia,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Estonia,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Estonia,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Estonia,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Estonia,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Estonia,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Estonia,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),13,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Finland,1998,female,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Finland,1998,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Finland,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),33.1,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Finland,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),23.0,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Finland,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Finland,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Finland,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Finland,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Finland,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Finland,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Finland,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Finland,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),28,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Finland,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),29,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Finland,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),31,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,France,1998,female,15,15,ever_had_sex,15-year-olds in some regions only,20,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,France,1998,male,15,15,ever_had_sex,15-year-olds in some regions only,30,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,France,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),18.3,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,France,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),26.1,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,France,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,France,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),33,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,France,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,France,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),32,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,France,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,France,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,France,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),9,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,France,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,France,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,France,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Georgia,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),3,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Georgia,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),45,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Germany,2002,female,15,15,ever_had_sex,15-year-olds in Saxony and Berlin,33.5,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Germany,2002,male,15,15,ever_had_sex,15-year-olds in Saxony and Berlin,22.5,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Germany,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Germany,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Germany,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Germany,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Germany,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Germany,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Germany,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Germany,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Germany,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Germany,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Greece,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),9.6,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Greece,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),33.6,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Greece,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Greece,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),46,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Greece,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Greece,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),39,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Greece,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Greece,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),35,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Greece,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Greece,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),34,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Greece,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),11,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Greece,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Greenland,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),78.8,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Greenland,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),70.8,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Greenland,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),66,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Greenland,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),55,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Greenland,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),71,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Greenland,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),46,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Greenland,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),46,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Greenland,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),31,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Greenland,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),49,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Greenland,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,HBSC average,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),20.2,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,HBSC average,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),28.1,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,HBSC average,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,HBSC average,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,HBSC average,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,HBSC average,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),29,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,HBSC average,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,HBSC average,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,HBSC average,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,HBSC average,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,HBSC average,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),15,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,HBSC average,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Hungary,1998,female,15,15,ever_had_sex,all 15-year-olds (school survey),34,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Hungary,1998,male,15,15,ever_had_sex,all 15-year-olds (school survey),47,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Hungary,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),16.4,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Hungary,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),25.5,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Hungary,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Hungary,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Hungary,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Hungary,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),37,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Hungary,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Hungary,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),29,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Hungary,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Hungary,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Hungary,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Hungary,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),28,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Iceland,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),36,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Iceland,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),29,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Iceland,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Iceland,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),28,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Iceland,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Iceland,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Iceland,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Iceland,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Iceland,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Iceland,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Ireland,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Ireland,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Ireland,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Ireland,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Ireland,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),11,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Ireland,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Ireland,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),10,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Ireland,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),10,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Israel,1998,female,15,15,ever_had_sex,"15-year-olds, Jewish secular population",11,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Israel,1998,male,15,15,ever_had_sex,"15-year-olds, Jewish secular population",44,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Israel,2002,female,15,15,ever_had_sex,15-year-olds excluding religious schools,9.7,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Israel,2002,male,15,15,ever_had_sex,15-year-olds excluding religious schools,32.4,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Israel,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),8,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Israel,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Israel,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),7,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Israel,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),31,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Israel,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),5,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Israel,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Israel,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),7,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Israel,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),11,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Italy,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),20.5,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Italy,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),27.2,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Italy,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Italy,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Italy,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Italy,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Italy,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Italy,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Italy,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Italy,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),28,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Italy,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Italy,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Kazakhstan,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),1,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Kazakhstan,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Kazakhstan,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),2,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Kazakhstan,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),11,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Kyrgyzstan,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),1,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Kyrgyzstan,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),5,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Latvia,1998,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Latvia,1998,male,15,15,ever_had_sex,all 15-year-olds (school survey),36,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Latvia,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),14.1,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Latvia,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),21.8,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Latvia,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Latvia,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Latvia,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Latvia,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Latvia,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Latvia,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Latvia,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),11,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Latvia,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Latvia,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),10,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Latvia,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),13,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Lithuania,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),10.8,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Lithuania,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),26.4,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Lithuania,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),12,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Lithuania,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Lithuania,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),12,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Lithuania,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Lithuania,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),7,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Lithuania,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Lithuania,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),10,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Lithuania,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Lithuania,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),9,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Lithuania,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Luxembourg,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),28,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Luxembourg,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),32,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Luxembourg,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Luxembourg,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),37,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Luxembourg,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Luxembourg,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Luxembourg,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Luxembourg,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Luxembourg,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Luxembourg,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Malta,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Malta,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Malta,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),15,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Malta,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Malta,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),15,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Malta,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Netherlands,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),21.6,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Netherlands,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),24.2,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Netherlands,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Netherlands,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Netherlands,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Netherlands,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Netherlands,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Netherlands,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),15,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Netherlands,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),13,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Netherlands,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Netherlands,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),12,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Netherlands,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,North Macedonia,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),3.6,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,North Macedonia,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),37.4,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,North Macedonia,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),5,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,North Macedonia,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),34,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,North Macedonia,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),3,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,North Macedonia,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),31,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,North Macedonia,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),3,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,North Macedonia,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),36,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,North Macedonia,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),4,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,North Macedonia,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),38,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,North Macedonia,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),5,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,North Macedonia,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Northern Ireland,1998,female,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Northern Ireland,1998,male,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Norway,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Norway,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Poland,1998,female,15,15,ever_had_sex,all 15-year-olds (school survey),13,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Poland,1998,male,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Poland,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),9.2,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Poland,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),20.9,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Poland,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),13,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Poland,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Poland,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Poland,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Poland,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),10,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Poland,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Poland,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),10,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Poland,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Portugal,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),20.3,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Portugal,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),30.2,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Portugal,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Portugal,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Portugal,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Portugal,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Portugal,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),13,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Portugal,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Portugal,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),15,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Portugal,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Portugal,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Portugal,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Republic of Moldova,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),4,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Republic of Moldova,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),33,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Republic of Moldova,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),4,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Republic of Moldova,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Republic of Moldova,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),6,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Republic of Moldova,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Romania,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),12,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Romania,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),46,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Romania,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Romania,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),48,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Romania,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),12,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Romania,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),33,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Romania,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),8,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Romania,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),29,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Romania,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),12,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Romania,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Russian Federation,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),16.4,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Russian Federation,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),40.9,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Russian Federation,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Russian Federation,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),44,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Russian Federation,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Russian Federation,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),37,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Russian Federation,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),11,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Russian Federation,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Russian Federation,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),5,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Russian Federation,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Scotland,1998,female,15,15,ever_had_sex,all 15-year-olds (school survey),37,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Scotland,1998,male,15,15,ever_had_sex,all 15-year-olds (school survey),33,percent,,,https://iris.who.int/handle/10665/108253,"Fig. 10.1, p.117"
+HBSC,Scotland,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),34.6,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Scotland,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),32.9,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Scotland,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),34,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Scotland,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Scotland,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),35,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Scotland,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Scotland,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),27,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Scotland,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Scotland,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Scotland,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Scotland,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Scotland,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Serbia,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),9,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Serbia,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),38,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Serbia,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),8,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Serbia,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovakia,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),11,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Slovakia,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),13,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Slovakia,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),10,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Slovakia,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),15,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Slovakia,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),14,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovakia,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovakia,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),11,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovakia,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovakia,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),9,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovakia,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovenia,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),21.6,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Slovenia,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),30.8,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Slovenia,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Slovenia,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Slovenia,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Slovenia,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),31,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Slovenia,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovenia,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovenia,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),15,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovenia,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovenia,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),13,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Slovenia,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Spain,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),14.8,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Spain,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),18.0,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Spain,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Spain,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Spain,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Spain,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Spain,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Spain,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Spain,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Spain,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Spain,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),22,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Spain,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Sweden,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),30.9,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Sweden,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),25.3,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Sweden,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),32,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Sweden,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Sweden,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),32,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Sweden,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),31,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Sweden,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Sweden,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Sweden,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Sweden,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Sweden,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),25,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Sweden,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Switzerland,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),20.6,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Switzerland,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),25.1,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Switzerland,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Switzerland,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Switzerland,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),16,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Switzerland,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Switzerland,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),13,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Switzerland,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Switzerland,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),10,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Switzerland,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),20,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Switzerland,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),13,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Switzerland,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Ukraine,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),24.0,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Ukraine,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),47.2,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Ukraine,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),18,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Ukraine,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),40,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Ukraine,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),17,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Ukraine,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),40,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Ukraine,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),9,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Ukraine,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),24,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Ukraine,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),7,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Ukraine,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),19,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Wales,2002,female,15,15,ever_had_sex,all 15-year-olds (school survey),40.1,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Wales,2002,male,15,15,ever_had_sex,all 15-year-olds (school survey),28.7,percent,,,https://iris.who.int/handle/10665/107560,"Fig. 3.42, p.156"
+HBSC,Wales,2006,female,15,15,ever_had_sex,all 15-year-olds (school survey),41,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Wales,2006,male,15,15,ever_had_sex,all 15-year-olds (school survey),30,percent,,,https://iris.who.int/handle/10665/326503,p.144 chart
+HBSC,Wales,2010,female,15,15,ever_had_sex,all 15-year-olds (school survey),39,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Wales,2010,male,15,15,ever_had_sex,all 15-year-olds (school survey),29,percent,,,https://iris.who.int/handle/10665/326406,p.174 chart
+HBSC,Wales,2014,female,15,15,ever_had_sex,all 15-year-olds (school survey),32,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Wales,2014,male,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Wales,2018,female,15,15,ever_had_sex,all 15-year-olds (school survey),26,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Wales,2018,male,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Wales,2022,female,15,15,ever_had_sex,all 15-year-olds (school survey),23,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex
+HBSC,Wales,2022,male,15,15,ever_had_sex,all 15-year-olds (school survey),21,percent,,,https://data-browser.hbsc.org/wp-content/uploads/csvs/data.csv,HBSC_id=d_sex

@@ -1,0 +1,13 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+GeSiD,DEU,2018-19,men,18,25,vaginal_intercourse_past_year,heterosexual context; denominator not stated,72,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,men,26,35,vaginal_intercourse_past_year,heterosexual context; denominator not stated,89,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,men,36,45,vaginal_intercourse_past_year,heterosexual context; denominator not stated,90,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,men,46,55,vaginal_intercourse_past_year,heterosexual context; denominator not stated,86,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,men,56,65,vaginal_intercourse_past_year,heterosexual context; denominator not stated,77,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,men,66,75,vaginal_intercourse_past_year,heterosexual context; denominator not stated,54,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,18,25,vaginal_intercourse_past_year,heterosexual context; denominator not stated,78,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,26,35,vaginal_intercourse_past_year,heterosexual context; denominator not stated,92,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,36,45,vaginal_intercourse_past_year,heterosexual context; denominator not stated,89,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,46,55,vaginal_intercourse_past_year,heterosexual context; denominator not stated,79,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,56,65,vaginal_intercourse_past_year,heterosexual context; denominator not stated,58,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3
+GeSiD,DEU,2018-19,women,66,75,vaginal_intercourse_past_year,heterosexual context; denominator not stated,36,%,,yes,https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_3.pdf,Infoblatt 3

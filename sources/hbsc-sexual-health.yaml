@@ -1,0 +1,16 @@
+id: hbsc-sexual-health
+type: survey
+title: "Health Behaviour in School-aged Children, data browser"
+publisher: "HBSC"
+url: https://data-browser.hbsc.org/
+countries:
+- all
+period:
+- 2014
+- 2022
+scripts:
+- SURVEYS/scripts/sexual_inactivity.py
+measurables:
+- sexual-inactivity
+notes: "15-year-olds who have had sex (d_sex); whole percentages, no sample sizes."
+accessed: 2026-11-29

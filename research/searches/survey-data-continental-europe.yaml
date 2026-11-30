@@ -1,0 +1,203 @@
+id: survey-data-continental-europe
+question: >-
+  Never had sex, no sex in the past year or month, frequency, partners in the past year, age at first
+  sex, and single / living apart / cohabiting / married, by narrow age, sex and survey year, from
+  national surveys in France, Germany, the Netherlands, Spain, Belgium, Switzerland, Italy, Austria,
+  Czechia and Slovenia.
+status: partial
+answer: >-
+  Extracts in research/data/survey_{csf,gesid,juse,so25,msg_nl,cbs_leefstijl,enss,enss2009,ine_ef2018,efg_ch,
+  his_be,czechsex,iss_it}_*.csv. Trends across waves: France 1992/2006/2023 (sex in the past year 18-29
+  and 18-69, frequency in 10-year bands), Germany ever had intercourse by single year of age 14-25
+  (2014, 2019, 2025; 14-17 without migration background from 1994), Netherlands ever had intercourse
+  by 3-4 year bands (2012, 2017, 2023), sex in the past six months (2017, 2023) and year (2014, 2022).
+  Spain 2025 comes from open microdata, 2009 from a report. No open microdata found elsewhere.
+factors: [partnership-formation]
+measurables: [sexual-inactivity, share-in-couple]
+countries: [FRATNP, DEUTNP, NLD, ESP, BEL, CHE, ITA, AUT, CZE, SVN]
+attempts:
+  - date: 2026-11-29
+    tried: CSF 2023 first-results report (ANRS/Inserm)
+    url: https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf
+    outcome: partial
+    why: >-
+      Read. Ages 15-89 (1992 and 2006 covered 18-69), n=31,518 of which 21,259 mainland, 34% response.
+      Sex in the past 12 months for 18-29 and 18-69 only, frequency and lifetime partners in 10-year bands,
+      for 1992, 2006 and 2023. No share never having had sex. The past-year table prints 85.3 for women 18-69
+      in 2023 while the headline and text say 77.2; 77.2 was used. Bajos 2026
+      (10.1111/psrh.70078, table 3) gives 77.7.
+    retry: A later CSF 2023 publication with a never-had-sex table (Bajos 2026 has 10-year ages but not that).
+  - date: 2026-11-29
+    tried: CSF-2023 articles in BEH 2026, no. 12-13 (Santé publique France)
+    url: https://beh.santepubliquefrance.fr/beh/2026/12-13/pdf/2026_12-13_5.pdf
+    outcome: partial
+    why: >-
+      Tables on sex education, dysfunction, chemsex, screening and contraception. Only the contraception
+      article's sample flow helps: 980 of 5,924 women 18-49 without heterosexual sex in 12 months, unweighted.
+  - date: 2026-11-29
+    tried: CSF 2006 press file, March 2007 (Inserm)
+    url: https://presse.inserm.fr/wp-content/uploads/2017/01/2007_03_13_CP_1erResultEnqueteCSF.pdf
+    outcome: partial
+    why: >-
+      Two-plus partners in text for 18-19, 20-24 and 18-69; other ages are unlabelled charts. Gives 87.2%
+      of women and 91.4% of men with sex in the past year, against 82.9% and 89.1% for 2006 in the 2024 report.
+  - date: 2026-11-29
+    tried: Ined catalogue entries for ACSF 1992 and CSF 2006 microdata
+    url: https://data.ined.fr/index.php/catalog/231
+    outcome: blocked
+    why: Host did not resolve from here. A search summary says CSF 2006 is not currently distributed and ACSF 1992 has an access link.
+    retry: Open data.ined.fr/index.php/catalog/39 and /231 in a browser, then apply through Progedo-Quetelet or Ined.
+  - date: 2026-11-29
+    tried: Web search for a Population et Sociétés or journal article with CSF inactivity by age
+    outcome: nothing-found
+    why: Only press coverage and a commercial Ifop report (2024) came up.
+  - date: 2026-11-29
+    tried: GeSiD Infoblätter 1-3 (liebesleben.de)
+    url: https://www.liebesleben.de/media/presse/GeSiD/Infoblaetter_GeSiD_2.pdf
+    outcome: found
+  - date: 2026-11-29
+    tried: Dekker et al. 2020, GeSiD, English version on PMC
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7829450/
+    outcome: found
+  - date: 2026-11-29
+    tried: Dekker et al. 2020, GeSiD, Deutsches Ärzteblatt page
+    url: https://www.aerzteblatt.de/archiv/215850
+    outcome: blocked
+    why: Full text needs a login.
+    retry: Not needed; the PMC version has the tables.
+  - date: 2026-11-29
+    tried: Burghardt 2020 (women) and Beutel 2018 (men), sexual activity in Germany 2005 vs 2016
+    url: https://doi.org/10.1007/s10508-019-01525-9
+    outcome: blocked
+    why: Europe PMC lists no open full text for either (10.1007/s10508-019-01525-9, 10.1016/j.jsxm.2018.03.010). Publisher pages not tried.
+    retry: A library copy or journal subscription.
+  - date: 2026-11-29
+    tried: pairfam and FReDA microdata at GESIS (ZA5678, ZA7777)
+    url: https://search.gesis.org/research_data/ZA5678
+    outcome: blocked
+    why: GESIS pages return HTTP 403 to scripts; files are scientific-use files that must be requested.
+    retry: The user requests both from GESIS (free for scientific use).
+  - date: 2026-11-29
+    tried: Search for published pairfam or FReDA tables of sex frequency, virginity or singlehood by age
+    outcome: nothing-found
+    why: Only papers on satisfaction within couples came up.
+  - date: 2026-11-29
+    tried: BIÖG Jugendsexualität wave 10 short report (2025 data) and Scharmanski & Dinger 2026
+    url: https://www.sexualaufklaerung.de/fileadmin/user_upload/08_Publikation_pdfs/Jugendsexualit%C3%A4t/2026_ShortReport_JuSe10_sexu-erfahrungen_1-0.pdf
+    outcome: found
+  - date: 2026-11-29
+    tried: BZgA Jugendsexualität wave 9 fact sheets 07, 15 and 17 (2019 data)
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/732840
+    outcome: found
+  - date: 2026-11-29
+    tried: BZgA Jugendsexualität 2015 main report (2014 data)
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/285989
+    outcome: found
+  - date: 2026-11-29
+    tried: StatLine Landelijke Jeugdmonitor tables 72034ned, 20129NED, 20241NED, 20368NED
+    url: https://dataderden.cbs.nl/ODataApi/OData/20368NED
+    outcome: found
+  - date: 2026-11-29
+    tried: Rutgers Seks onder je 25e 2017 and 2023 reports
+    url: https://rutgers.nl/wp-content/uploads/2024/01/onderzoek-seks-onder-je-25e-2023.pdf
+    outcome: found
+  - date: 2026-11-29
+    tried: Rutgers Monitor Seksuele Gezondheid 2023 and Seksuele Gezondheid in Nederland 2017 reports
+    url: https://rutgers.nl/wp-content/uploads/2024/09/Rapport_monitor_seksuele_gezondheid_2023.pdf
+    outcome: partial
+    why: >-
+      18-80, bands of 7 to 15 years. No sex in the past year not found by age; six months is. Definitions of
+      sex with a partner differ between the two reports' age tables. 18-24s are the Seks onder je 25e sample.
+      The 2006, 2009 and 2012 reports were not looked for.
+  - date: 2026-11-29
+    tried: CBS StatLine health survey tables 85457NED, 86326NED, 85464NED, 83385NED, 83021NED, 81175ned, 81177ned (table definitions)
+    url: https://opendata.cbs.nl/ODataApi/OData/85457NED
+    outcome: lacks-it
+    why: Sexual health topics are risky sex, unintended-pregnancy risk, STI tests and contraception; no share with or without sex.
+  - date: 2026-11-29
+    tried: CBS news article 2023/11 and tailored table 2017/14
+    url: https://www.cbs.nl/nl-nl/nieuws/2023/11/toename-seksuele-activiteit-onder-75-plussers
+    outcome: partial
+    why: Sex in the past 12 months for 2014 and 2022 only (by sex 2022 only); more than one partner 2014-16 pooled.
+    retry: Ask CBS for a tailored table, or CBS microdata (needs an authorised institution).
+  - date: 2026-11-29
+    tried: Spain ENSS 2025 (CIS 3515) microdata, tables and codebook, Ministry of Health
+    url: https://www.sanidad.gob.es/areas/DCVIHT/saludSexual/encNacSalSexual.htm
+    outcome: found
+  - date: 2026-11-29
+    tried: Spain ENSS 2009 (CIS 2780) microdata and published marginals
+    url: https://www.cis.es/estudios/encuesta-nacional-de-salud-sexual
+    outcome: blocked
+    why: >-
+      The data file is offered through a form asking for personal details and agreement to conditions of use.
+      A direct file URL is in the page source but was not used, as it bypasses that form. The marginals PDF is
+      public and saved, and has totals by sex only.
+    retry: The user fills in the CIS form for the study 2780 data file.
+  - date: 2026-11-29
+    tried: Spain ENSS 2009 report with tables by age and sex (called an executive summary), English version
+    url: https://www.mscbs.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/EncuestaNacionaSaludSexual2009/executiveSummaryNationalSurveySexualHealth_2009.pdf
+    outcome: partial
+    why: >-
+      Never had relations, past-12-month practices, frequency, age at first relations and partners by 7 age bands and
+      sex. The past-12-month question was filtered on ever having had relations but is percentaged on everyone, and
+      19-26% of 16-17s give no answer. Totals match the CIS marginals.
+  - date: 2026-11-29
+    tried: INE Encuesta de Fecundidad 2018 tables 30162, 30201, 30205, 30315, 30352
+    url: https://www.ine.es/dynt3/inebase/index.htm?padre=5497
+    outcome: found
+  - date: 2026-11-29
+    tried: Sciensano Health Interview Survey sexual health reports 2018 and 2023-24
+    url: https://www.sciensano.be/sites/default/files/rh_report_2018_fr_v3.pdf
+    outcome: partial
+    why: Sex in the past 12 months 2001-2018 for 15-64 only; the 2023-24 summary table has no such row and the partner question changed. First sex before 15 only.
+    retry: HISIA (healthinformation.sciensano.be/shiny/hisia), an interactive app that opened (HTTP 200) but was not searched, may have age bands.
+  - date: 2026-11-29
+    tried: BFS Erhebung zu Familien und Generationen 2023 first results
+    url: https://dam-api.bfs.admin.ch/hub/api/dam/assets/32646267/master
+    outcome: partial
+    why: Partner in household / elsewhere / none by 7-16 year bands, 2023 only. The 2013 and 2018 rounds were not looked up.
+  - date: 2026-11-29
+    tried: Swiss Health Survey 2022, "Gesundheit und Geschlecht"
+    url: https://dam-api.bfs.admin.ch/hub/api/dam/assets/35269344/master
+    outcome: lacks-it
+    why: A text search found sex and gender identity only; no sexual activity table.
+  - date: 2026-11-29
+    tried: Swiss young adults 2017 survey, "Virgins at age 26" (search summary only)
+    url: https://serval.unil.ch/notice/serval:BIB_CBD4661054FB
+    outcome: partial
+    why: Not opened. The summary gives 5.3% without any partner at about 26, one wave.
+    retry: Open the serval.unil.ch PDF.
+  - date: 2026-11-29
+    tried: Italy ISS Studio Nazionale Fertilità, Rapporto ISTISAN 20/35
+    url: https://sigo.it/wp-content/uploads/2024/10/Rapporto_Istisan_Progetto_Fertilita.pdf
+    outcome: partial
+    why: Ever had sex for 16-17 year-olds and university students, 2017-18. A text search found no such table for the adult survey.
+  - date: 2026-11-29
+    tried: Web search for Istat or Censis data on sexual activity by age
+    outcome: nothing-found
+    why: Istat covers ages 11-19; Censis 2025 is a poll of 1,000 aged 18-60, seen in summaries only.
+  - date: 2026-11-29
+    tried: CZECHSEX 2023-24 press release (NUDZ, Czech)
+    url: https://www.nudz.cz/fileadmin/user_upload/Tiskove_zpravy/TZ-prvni_vysledky_CZECHSEX.pdf
+    outcome: partial
+    why: >-
+      Preliminary figures. Its 54.4% of men and 30% of women at 18-25 are worded as shares of those who never
+      had sex, while a search summary of press coverage gives 36% and 24% of the age group, so neither was extracted.
+    retry: The detailed CZECHSEX report when published.
+  - date: 2026-11-29
+    tried: Slovenian second national survey of sexual lifestyles (2016-17, 18-49), PMC8991734 and sjph-2021-0030
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8991734/
+    outcome: lacks-it
+    why: Infection tables; says only that 98.3% of men and 99.0% of women 25+ giving a sample were sexually experienced. Other papers from the survey not looked for.
+  - date: 2026-11-29
+    tried: Search for Austrian and Portuguese representative sex surveys (one web query and Europe PMC title searches)
+    outcome: nothing-found
+    why: No general-population survey with age tables came up.
+next: >-
+  User registration - GESIS (pairfam, FReDA), CIS 2780 form, Progedo/Ined (ACSF, CSF 2006). Open - HISIA
+  for Belgium, BFS family survey 2013 and 2018, Rutgers 2006-2012 reports, "Virgins at age 26". Poland, Hungary, Greece, Croatia, Slovakia and Portugal were not searched in
+  their own languages.
+notes: >-
+  Narrower follow-up to sex-and-partnership-surveys. CSF, BZgA and BFS print their numbers inside images
+  or scrambled tables - render the page (pdftoppm) and read the labels. JuSe uses quota samples. ENSS
+  weights - PESO reproduces the published tables, PESOMUJ doesn't.

@@ -1,0 +1,311 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+NSFG,USA,1982,female,15,17,never had vaginal intercourse since first menstrual period,all respondents,67.8,percent,939,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,18,19,never had vaginal intercourse since first menstrual period,all respondents,35.94,percent,949,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,15,19,never had vaginal intercourse since first menstrual period,all respondents,53.08,percent,1888,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,20,24,never had vaginal intercourse since first menstrual period,all respondents,14.57,percent,1490,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,25,29,never had vaginal intercourse since first menstrual period,all respondents,3.26,percent,1501,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,30,34,never had vaginal intercourse since first menstrual period,all respondents,2.04,percent,1348,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,35,39,never had vaginal intercourse since first menstrual period,all respondents,2.12,percent,948,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,40,44,never had vaginal intercourse since first menstrual period,all respondents,1.85,percent,794,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,15,15,never had vaginal intercourse since first menstrual period,all respondents,80.75,percent,269,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,16,16,never had vaginal intercourse since first menstrual period,all respondents,69.63,percent,300,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,17,17,never had vaginal intercourse since first menstrual period,all respondents,57.03,percent,370,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,18,18,never had vaginal intercourse since first menstrual period,all respondents,41.86,percent,480,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,19,19,never had vaginal intercourse since first menstrual period,all respondents,29.3,percent,469,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,20,20,never had vaginal intercourse since first menstrual period,all respondents,22.99,percent,342,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,21,21,never had vaginal intercourse since first menstrual period,all respondents,21.29,percent,282,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,22,22,never had vaginal intercourse since first menstrual period,all respondents,10.73,percent,280,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,23,23,never had vaginal intercourse since first menstrual period,all respondents,8.77,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,24,24,never had vaginal intercourse since first menstrual period,all respondents,7.74,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,SEXEVER
+NSFG,USA,1982,female,15,17,married,all respondents,2.73,percent,939,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,18,19,married,all respondents,10.73,percent,949,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,15,19,married,all respondents,6.42,percent,1888,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,20,24,married,all respondents,38.85,percent,1490,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,25,29,married,all respondents,62.77,percent,1501,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,30,34,married,all respondents,69.1,percent,1348,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,35,39,married,all respondents,73.26,percent,948,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,40,44,married,all respondents,74.6,percent,794,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,15,15,married,all respondents,0.0,percent,269,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,16,16,married,all respondents,2.64,percent,300,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,17,17,married,all respondents,4.75,percent,370,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,18,18,married,all respondents,8.01,percent,480,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,19,19,married,all respondents,13.79,percent,469,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,20,20,married,all respondents,23.35,percent,342,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,21,21,married,all respondents,32.3,percent,282,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,22,22,married,all respondents,31.92,percent,280,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,23,23,married,all respondents,48.43,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,24,24,married,all respondents,61.42,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,15,17,cohabiting,all respondents,0.19,percent,939,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,18,19,cohabiting,all respondents,3.08,percent,949,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,15,19,cohabiting,all respondents,1.52,percent,1888,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,20,24,cohabiting,all respondents,3.6,percent,1490,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,25,29,cohabiting,all respondents,5.79,percent,1501,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,30,34,cohabiting,all respondents,3.41,percent,1348,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,35,39,cohabiting,all respondents,1.85,percent,948,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,40,44,cohabiting,all respondents,0.72,percent,794,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,15,15,cohabiting,all respondents,0.0,percent,269,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,16,16,cohabiting,all respondents,0.0,percent,300,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,17,17,cohabiting,all respondents,0.46,percent,370,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,18,18,cohabiting,all respondents,2.29,percent,480,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,19,19,cohabiting,all respondents,3.96,percent,469,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,20,20,cohabiting,all respondents,1.64,percent,342,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,21,21,cohabiting,all respondents,3.98,percent,282,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,22,22,cohabiting,all respondents,6.46,percent,280,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,23,23,cohabiting,all respondents,4.48,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,24,24,cohabiting,all respondents,1.74,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,15,17,never married and not cohabiting,all respondents,96.8,percent,939,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,18,19,never married and not cohabiting,all respondents,84.8,percent,949,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,15,19,never married and not cohabiting,all respondents,91.26,percent,1888,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,20,24,never married and not cohabiting,all respondents,51.78,percent,1490,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,25,29,never married and not cohabiting,all respondents,20.13,percent,1501,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,30,34,never married and not cohabiting,all respondents,10.94,percent,1348,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,35,39,never married and not cohabiting,all respondents,6.55,percent,948,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,40,44,never married and not cohabiting,all respondents,5.0,percent,794,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,15,15,never married and not cohabiting,all respondents,99.0,percent,269,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,16,16,never married and not cohabiting,all respondents,97.36,percent,300,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,17,17,never married and not cohabiting,all respondents,94.78,percent,370,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,18,18,never married and not cohabiting,all respondents,88.28,percent,480,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,19,19,never married and not cohabiting,all respondents,80.88,percent,469,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,20,20,never married and not cohabiting,all respondents,72.84,percent,342,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,21,21,never married and not cohabiting,all respondents,60.23,percent,282,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,22,22,never married and not cohabiting,all respondents,52.59,percent,280,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,23,23,never married and not cohabiting,all respondents,40.83,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,24,24,never married and not cohabiting,all respondents,28.09,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,15,17,formerly married and not cohabiting,all respondents,0.29,percent,939,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,18,19,formerly married and not cohabiting,all respondents,1.4,percent,949,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,15,19,formerly married and not cohabiting,all respondents,0.8,percent,1888,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,20,24,formerly married and not cohabiting,all respondents,5.77,percent,1490,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,25,29,formerly married and not cohabiting,all respondents,11.31,percent,1501,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,30,34,formerly married and not cohabiting,all respondents,16.55,percent,1348,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,35,39,formerly married and not cohabiting,all respondents,18.35,percent,948,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,40,44,formerly married and not cohabiting,all respondents,19.68,percent,794,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,15,15,formerly married and not cohabiting,all respondents,1.0,percent,269,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,16,16,formerly married and not cohabiting,all respondents,0.0,percent,300,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,17,17,formerly married and not cohabiting,all respondents,0.0,percent,370,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,18,18,formerly married and not cohabiting,all respondents,1.43,percent,480,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,19,19,formerly married and not cohabiting,all respondents,1.37,percent,469,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,20,20,formerly married and not cohabiting,all respondents,2.17,percent,342,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,21,21,formerly married and not cohabiting,all respondents,3.5,percent,282,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,22,22,formerly married and not cohabiting,all respondents,9.04,percent,280,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,23,23,formerly married and not cohabiting,all respondents,6.25,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1982,female,24,24,formerly married and not cohabiting,all respondents,8.75,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1982NSFGData.dat,MARITAL
+NSFG,USA,1988,female,15,17,never had vaginal intercourse since first menstrual period,all respondents,62.37,percent,713,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,18,19,never had vaginal intercourse since first menstrual period,all respondents,25.65,percent,518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,15,19,never had vaginal intercourse since first menstrual period,all respondents,47.45,percent,1231,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,20,24,never had vaginal intercourse since first menstrual period,all respondents,14.65,percent,1309,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,25,29,never had vaginal intercourse since first menstrual period,all respondents,5.09,percent,1607,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,30,34,never had vaginal intercourse since first menstrual period,all respondents,2.09,percent,1689,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,35,39,never had vaginal intercourse since first menstrual period,all respondents,2.21,percent,1436,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,40,44,never had vaginal intercourse since first menstrual period,all respondents,1.55,percent,1158,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,15,15,never had vaginal intercourse since first menstrual period,all respondents,72.76,percent,210,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,16,16,never had vaginal intercourse since first menstrual period,all respondents,64.98,percent,240,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,17,17,never had vaginal intercourse since first menstrual period,all respondents,51.69,percent,263,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,18,18,never had vaginal intercourse since first menstrual period,all respondents,32.82,percent,258,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,19,19,never had vaginal intercourse since first menstrual period,all respondents,18.69,percent,260,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,20,20,never had vaginal intercourse since first menstrual period,all respondents,24.27,percent,259,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,21,21,never had vaginal intercourse since first menstrual period,all respondents,19.01,percent,238,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,22,22,never had vaginal intercourse since first menstrual period,all respondents,10.22,percent,280,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,23,23,never had vaginal intercourse since first menstrual period,all respondents,11.92,percent,240,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,24,24,never had vaginal intercourse since first menstrual period,all respondents,8.66,percent,292,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,SEXEVER
+NSFG,USA,1988,female,15,17,married,all respondents,0.84,percent,713,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,18,19,married,all respondents,6.39,percent,518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,15,19,married,all respondents,3.1,percent,1231,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,20,24,married,all respondents,31.44,percent,1309,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,25,29,married,all respondents,58.2,percent,1607,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,30,34,married,all respondents,67.4,percent,1689,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,35,39,married,all respondents,67.09,percent,1436,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,40,44,married,all respondents,71.44,percent,1158,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,15,15,married,all respondents,0.0,percent,210,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,16,16,married,all respondents,0.97,percent,240,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,17,17,married,all respondents,1.41,percent,263,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,18,18,married,all respondents,4.61,percent,258,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,19,19,married,all respondents,8.11,percent,260,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,20,20,married,all respondents,14.77,percent,259,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,21,21,married,all respondents,25.01,percent,238,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,22,22,married,all respondents,34.47,percent,280,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,23,23,married,all respondents,41.97,percent,240,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,24,24,married,all respondents,41.0,percent,292,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,15,17,cohabiting,all respondents,1.39,percent,713,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,18,19,cohabiting,all respondents,7.05,percent,518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,15,19,cohabiting,all respondents,3.69,percent,1231,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,20,24,cohabiting,all respondents,8.79,percent,1309,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,25,29,cohabiting,all respondents,6.4,percent,1607,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,30,34,cohabiting,all respondents,5.01,percent,1689,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,35,39,cohabiting,all respondents,3.18,percent,1436,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,40,44,cohabiting,all respondents,3.47,percent,1158,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,15,15,cohabiting,all respondents,0.15,percent,210,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,16,16,cohabiting,all respondents,0.76,percent,240,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,17,17,cohabiting,all respondents,2.94,percent,263,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,18,18,cohabiting,all respondents,4.35,percent,258,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,19,19,cohabiting,all respondents,9.67,percent,260,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,20,20,cohabiting,all respondents,6.62,percent,259,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,21,21,cohabiting,all respondents,9.25,percent,238,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,22,22,cohabiting,all respondents,7.34,percent,280,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,23,23,cohabiting,all respondents,7.96,percent,240,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,24,24,cohabiting,all respondents,12.71,percent,292,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,15,17,never married and not cohabiting,all respondents,97.77,percent,713,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,18,19,never married and not cohabiting,all respondents,86.31,percent,518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,15,19,never married and not cohabiting,all respondents,93.11,percent,1231,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,20,24,never married and not cohabiting,all respondents,54.92,percent,1309,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,25,29,never married and not cohabiting,all respondents,25.56,percent,1607,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,30,34,never married and not cohabiting,all respondents,13.36,percent,1689,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,35,39,never married and not cohabiting,all respondents,9.63,percent,1436,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,40,44,never married and not cohabiting,all respondents,7.01,percent,1158,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,15,15,never married and not cohabiting,all respondents,99.85,percent,210,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,16,16,never married and not cohabiting,all respondents,98.27,percent,240,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,17,17,never married and not cohabiting,all respondents,95.65,percent,263,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,18,18,never married and not cohabiting,all respondents,90.76,percent,258,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,19,19,never married and not cohabiting,all respondents,81.99,percent,260,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,20,20,never married and not cohabiting,all respondents,76.76,percent,259,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,21,21,never married and not cohabiting,all respondents,62.75,percent,238,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,22,22,never married and not cohabiting,all respondents,54.02,percent,280,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,23,23,never married and not cohabiting,all respondents,41.83,percent,240,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,24,24,never married and not cohabiting,all respondents,39.05,percent,292,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,15,17,formerly married and not cohabiting,all respondents,0.0,percent,713,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,18,19,formerly married and not cohabiting,all respondents,0.25,percent,518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,15,19,formerly married and not cohabiting,all respondents,0.1,percent,1231,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,20,24,formerly married and not cohabiting,all respondents,4.84,percent,1309,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,25,29,formerly married and not cohabiting,all respondents,9.84,percent,1607,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,30,34,formerly married and not cohabiting,all respondents,14.24,percent,1689,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,35,39,formerly married and not cohabiting,all respondents,20.1,percent,1436,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,40,44,formerly married and not cohabiting,all respondents,18.07,percent,1158,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,15,15,formerly married and not cohabiting,all respondents,0.0,percent,210,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,16,16,formerly married and not cohabiting,all respondents,0.0,percent,240,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,17,17,formerly married and not cohabiting,all respondents,0.0,percent,263,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,18,18,formerly married and not cohabiting,all respondents,0.28,percent,258,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,19,19,formerly married and not cohabiting,all respondents,0.23,percent,260,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,20,20,formerly married and not cohabiting,all respondents,1.86,percent,259,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,21,21,formerly married and not cohabiting,all respondents,2.99,percent,238,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,22,22,formerly married and not cohabiting,all respondents,4.17,percent,280,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,23,23,formerly married and not cohabiting,all respondents,8.25,percent,240,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1988,female,24,24,formerly married and not cohabiting,all respondents,7.24,percent,292,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1988FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,17,never had vaginal intercourse,all respondents,61.36,percent,815,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,18,19,never had vaginal intercourse,all respondents,28.85,percent,581,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,15,19,never had vaginal intercourse,all respondents,48.35,percent,1396,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,20,24,never had vaginal intercourse,all respondents,11.01,percent,1518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,25,29,never had vaginal intercourse,all respondents,3.99,percent,1739,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,30,34,never had vaginal intercourse,all respondents,2.62,percent,2149,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,35,39,never had vaginal intercourse,all respondents,1.39,percent,2144,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,40,44,never had vaginal intercourse,all respondents,1.43,percent,1862,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,15,15,never had vaginal intercourse,all respondents,75.43,percent,253,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,16,16,never had vaginal intercourse,all respondents,61.15,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,17,17,never had vaginal intercourse,all respondents,48.28,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,18,18,never had vaginal intercourse,all respondents,34.52,percent,298,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,19,19,never had vaginal intercourse,all respondents,22.96,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,20,20,never had vaginal intercourse,all respondents,17.81,percent,289,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,21,21,never had vaginal intercourse,all respondents,13.01,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,22,22,never had vaginal intercourse,all respondents,11.83,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,23,23,never had vaginal intercourse,all respondents,7.59,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,24,24,never had vaginal intercourse,all respondents,5.43,percent,344,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,HADSEX
+NSFG,USA,1995,female,15,17,married,all respondents,1.07,percent,815,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,18,19,married,all respondents,8.4,percent,581,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,19,married,all respondents,4.01,percent,1396,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,20,24,married,all respondents,28.01,percent,1518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,25,29,married,all respondents,52.25,percent,1739,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,30,34,married,all respondents,64.42,percent,2149,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,35,39,married,all respondents,67.97,percent,2144,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,40,44,married,all respondents,68.68,percent,1862,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,15,married,all respondents,0.4,percent,253,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,16,16,married,all respondents,0.89,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,17,17,married,all respondents,1.9,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,18,18,married,all respondents,6.9,percent,298,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,19,19,married,all respondents,9.96,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,20,20,married,all respondents,15.88,percent,289,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,21,21,married,all respondents,21.53,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,22,22,married,all respondents,25.0,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,23,23,married,all respondents,33.53,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,24,24,married,all respondents,42.26,percent,344,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,17,cohabiting,all respondents,2.19,percent,815,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,18,19,cohabiting,all respondents,7.18,percent,581,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,19,cohabiting,all respondents,4.19,percent,1396,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,20,24,cohabiting,all respondents,11.18,percent,1518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,25,29,cohabiting,all respondents,9.9,percent,1739,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,30,34,cohabiting,all respondents,7.6,percent,2149,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,35,39,cohabiting,all respondents,5.12,percent,2144,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,40,44,cohabiting,all respondents,4.44,percent,1862,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,15,cohabiting,all respondents,0.0,percent,253,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,16,16,cohabiting,all respondents,2.42,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,17,17,cohabiting,all respondents,4.02,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,18,18,cohabiting,all respondents,4.49,percent,298,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,19,19,cohabiting,all respondents,9.99,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,20,20,cohabiting,all respondents,9.65,percent,289,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,21,21,cohabiting,all respondents,7.53,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,22,22,cohabiting,all respondents,13.18,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,23,23,cohabiting,all respondents,15.4,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,24,24,cohabiting,all respondents,10.17,percent,344,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,17,never married and not cohabiting,all respondents,96.74,percent,815,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,18,19,never married and not cohabiting,all respondents,83.02,percent,581,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,19,never married and not cohabiting,all respondents,91.24,percent,1396,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,20,24,never married and not cohabiting,all respondents,55.3,percent,1518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,25,29,never married and not cohabiting,all respondents,29.09,percent,1739,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,30,34,never married and not cohabiting,all respondents,16.16,percent,2149,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,35,39,never married and not cohabiting,all respondents,12.06,percent,2144,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,40,44,never married and not cohabiting,all respondents,8.53,percent,1862,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,15,never married and not cohabiting,all respondents,99.6,percent,253,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,16,16,never married and not cohabiting,all respondents,96.68,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,17,17,never married and not cohabiting,all respondents,94.08,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,18,18,never married and not cohabiting,all respondents,87.18,percent,298,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,19,19,never married and not cohabiting,all respondents,78.69,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,20,20,never married and not cohabiting,all respondents,74.11,percent,289,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,21,21,never married and not cohabiting,all respondents,67.19,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,22,22,never married and not cohabiting,all respondents,55.69,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,23,23,never married and not cohabiting,all respondents,42.49,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,24,24,never married and not cohabiting,all respondents,39.2,percent,344,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,17,formerly married and not cohabiting,all respondents,0.0,percent,815,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,18,19,formerly married and not cohabiting,all respondents,1.39,percent,581,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,19,formerly married and not cohabiting,all respondents,0.56,percent,1396,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,20,24,formerly married and not cohabiting,all respondents,5.5,percent,1518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,25,29,formerly married and not cohabiting,all respondents,8.76,percent,1739,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,30,34,formerly married and not cohabiting,all respondents,11.82,percent,2149,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,35,39,formerly married and not cohabiting,all respondents,14.84,percent,2144,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,40,44,formerly married and not cohabiting,all respondents,18.35,percent,1862,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,15,15,formerly married and not cohabiting,all respondents,0.0,percent,253,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,16,16,formerly married and not cohabiting,all respondents,0.0,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,17,17,formerly married and not cohabiting,all respondents,0.0,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,18,18,formerly married and not cohabiting,all respondents,1.43,percent,298,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,19,19,formerly married and not cohabiting,all respondents,1.36,percent,283,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,20,20,formerly married and not cohabiting,all respondents,0.36,percent,289,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,21,21,formerly married and not cohabiting,all respondents,3.75,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,22,22,formerly married and not cohabiting,all respondents,6.13,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,23,23,formerly married and not cohabiting,all respondents,8.58,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,24,24,formerly married and not cohabiting,all respondents,8.38,percent,344,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,RMARITAL
+NSFG,USA,1995,female,20,24,first vaginal intercourse before age 15,all respondents,15.19,percent,1518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,25,29,first vaginal intercourse before age 15,all respondents,12.88,percent,1739,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,30,34,first vaginal intercourse before age 15,all respondents,11.94,percent,2149,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,35,39,first vaginal intercourse before age 15,all respondents,9.29,percent,2144,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,40,44,first vaginal intercourse before age 15,all respondents,5.43,percent,1862,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,20,20,first vaginal intercourse before age 15,all respondents,13.85,percent,289,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,21,21,first vaginal intercourse before age 15,all respondents,20.12,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,22,22,first vaginal intercourse before age 15,all respondents,15.59,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,23,23,first vaginal intercourse before age 15,all respondents,16.1,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,24,24,first vaginal intercourse before age 15,all respondents,11.13,percent,344,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,20,24,first vaginal intercourse before age 16,all respondents,28.58,percent,1518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,25,29,first vaginal intercourse before age 16,all respondents,25.18,percent,1739,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,30,34,first vaginal intercourse before age 16,all respondents,23.74,percent,2149,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,35,39,first vaginal intercourse before age 16,all respondents,19.97,percent,2144,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,40,44,first vaginal intercourse before age 16,all respondents,11.82,percent,1862,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,20,20,first vaginal intercourse before age 16,all respondents,24.86,percent,289,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,21,21,first vaginal intercourse before age 16,all respondents,37.48,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,22,22,first vaginal intercourse before age 16,all respondents,31.12,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,23,23,first vaginal intercourse before age 16,all respondents,28.03,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,24,24,first vaginal intercourse before age 16,all respondents,22.7,percent,344,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,20,24,first vaginal intercourse before age 18,all respondents,63.46,percent,1518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,25,29,first vaginal intercourse before age 18,all respondents,55.65,percent,1739,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,30,34,first vaginal intercourse before age 18,all respondents,53.61,percent,2149,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,35,39,first vaginal intercourse before age 18,all respondents,52.91,percent,2144,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,40,44,first vaginal intercourse before age 18,all respondents,40.8,percent,1862,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,20,20,first vaginal intercourse before age 18,all respondents,61.55,percent,289,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,21,21,first vaginal intercourse before age 18,all respondents,65.83,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,22,22,first vaginal intercourse before age 18,all respondents,63.73,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,23,23,first vaginal intercourse before age 18,all respondents,64.07,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,24,24,first vaginal intercourse before age 18,all respondents,62.42,percent,344,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,20,24,first vaginal intercourse before age 20,all respondents,80.7,percent,1518,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,25,29,first vaginal intercourse before age 20,all respondents,75.39,percent,1739,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,30,34,first vaginal intercourse before age 20,all respondents,76.07,percent,2149,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,35,39,first vaginal intercourse before age 20,all respondents,75.46,percent,2144,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,40,44,first vaginal intercourse before age 20,all respondents,69.57,percent,1862,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,20,20,first vaginal intercourse before age 20,all respondents,80.98,percent,289,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,21,21,first vaginal intercourse before age 20,all respondents,81.95,percent,279,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,22,22,first vaginal intercourse before age 20,all respondents,81.17,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,23,23,first vaginal intercourse before age 20,all respondents,83.95,percent,303,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG
+NSFG,USA,1995,female,24,24,first vaginal intercourse before age 20,all respondents,76.15,percent,344,yes,https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/1995FemRespData.dat,VRY1STAG

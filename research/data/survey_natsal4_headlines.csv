@@ -1,0 +1,6 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+Natsal-4,GBR,2022-24,both,16,59,ever_had_sex,all participants,89.4,%,6719,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"abstract, read on Europe PMC (PMID 43078112)"
+Natsal-4,GBR,2022-24,both,16,59,had_sex_past_year,all participants,77.0,%,6719,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"abstract, read on Europe PMC (PMID 43078112)"
+Natsal-4,GBR,2022-24,both,16,59,one_partner_past_year,all participants,65.5,%,6719,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"abstract, read on Europe PMC (PMID 43078112)"
+Natsal-4,GBR,2022-24,women,16,24,new_partner_past_year,all in age group,21.7,%,,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"abstract, read on Europe PMC (PMID 43078112)"
+Natsal-4,GBR,2022-24,men,16,24,new_partner_past_year,all in age group,30.1,%,,yes,https://doi.org/10.1016/S0140-6736(26)01766-6,"abstract, read on Europe PMC (PMID 43078112)"

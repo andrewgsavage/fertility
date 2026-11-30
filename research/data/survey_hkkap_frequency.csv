@@ -1,0 +1,29 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+FPAHK KAP Survey,HKG,2007,female,15,24,mean_times_sex_past_30_days,married or cohabiting women 15-49,6.6,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2012,female,15,24,mean_times_sex_past_30_days,married or cohabiting women 15-49,7.4,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2017,female,15,24,mean_times_sex_past_30_days,married or cohabiting women 15-49,5.2,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2007,female,25,29,mean_times_sex_past_30_days,married or cohabiting women 15-49,5.3,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2012,female,25,29,mean_times_sex_past_30_days,married or cohabiting women 15-49,5.8,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2017,female,25,29,mean_times_sex_past_30_days,married or cohabiting women 15-49,4.4,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2007,female,30,34,mean_times_sex_past_30_days,married or cohabiting women 15-49,4.5,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2012,female,30,34,mean_times_sex_past_30_days,married or cohabiting women 15-49,5.1,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2017,female,30,34,mean_times_sex_past_30_days,married or cohabiting women 15-49,3.7,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2007,female,35,39,mean_times_sex_past_30_days,married or cohabiting women 15-49,3.8,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2012,female,35,39,mean_times_sex_past_30_days,married or cohabiting women 15-49,4.2,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2017,female,35,39,mean_times_sex_past_30_days,married or cohabiting women 15-49,3.7,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2007,female,40,44,mean_times_sex_past_30_days,married or cohabiting women 15-49,3.5,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2012,female,40,44,mean_times_sex_past_30_days,married or cohabiting women 15-49,4.1,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2017,female,40,44,mean_times_sex_past_30_days,married or cohabiting women 15-49,3.4,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2007,female,45,49,mean_times_sex_past_30_days,married or cohabiting women 15-49,3.3,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2012,female,45,49,mean_times_sex_past_30_days,married or cohabiting women 15-49,3.4,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2017,female,45,49,mean_times_sex_past_30_days,married or cohabiting women 15-49,2.8,times,,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.2, p100"
+FPAHK KAP Survey,HKG,2007,female,15,49,no_sex_past_30_days,married or cohabiting women 15-49 (no answer included; 16.3% in 2017),23.6,percent,1510,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.1, p100"
+FPAHK KAP Survey,HKG,2012,female,15,49,no_sex_past_30_days,married or cohabiting women 15-49 (no answer included; 16.3% in 2017),9.5,percent,1518,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.1, p100"
+FPAHK KAP Survey,HKG,2017,female,15,49,no_sex_past_30_days,married or cohabiting women 15-49 (no answer included; 16.3% in 2017),12.2,percent,1514,,https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf,"Table 7.7.1, p100"
+FPAHK KAP Survey,HKG,2022,female,,,no_sex_past_30_days,"couples where both answered (base 1,052 couples in 2022)",19.4,percent,1052,,https://www.famplan.org.hk/fpahk/Research/KAP2022Chi.pdf,slide 57
+FPAHK KAP Survey,HKG,2017,female,,,no_sex_past_30_days,"couples where both answered (base 1,052 couples in 2022)",9.8,percent,,,https://www.famplan.org.hk/fpahk/Research/KAP2022Chi.pdf,slide 57
+FPAHK KAP Survey,HKG,2012,female,,,no_sex_past_30_days,"couples where both answered (base 1,052 couples in 2022)",9.8,percent,,,https://www.famplan.org.hk/fpahk/Research/KAP2022Chi.pdf,slide 57
+FPAHK KAP Survey,HKG,2007,female,,,no_sex_past_30_days,"couples where both answered (base 1,052 couples in 2022)",23.1,percent,,,https://www.famplan.org.hk/fpahk/Research/KAP2022Chi.pdf,slide 57
+FPAHK KAP Survey,HKG,2022,male,,,no_sex_past_30_days,"couples where both answered (base 1,052 couples in 2022)",19.4,percent,1052,,https://www.famplan.org.hk/fpahk/Research/KAP2022Chi.pdf,slide 57
+FPAHK KAP Survey,HKG,2017,male,,,no_sex_past_30_days,"couples where both answered (base 1,052 couples in 2022)",11.0,percent,,,https://www.famplan.org.hk/fpahk/Research/KAP2022Chi.pdf,slide 57
+FPAHK KAP Survey,HKG,2012,male,,,no_sex_past_30_days,"couples where both answered (base 1,052 couples in 2022)",9.4,percent,,,https://www.famplan.org.hk/fpahk/Research/KAP2022Chi.pdf,slide 57

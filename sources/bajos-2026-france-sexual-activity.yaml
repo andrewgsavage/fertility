@@ -1,0 +1,18 @@
+id: bajos-2026-france-sexual-activity
+type: paper
+title: "Historical Trends in Sexual Activity and Sexual Health in France (1992–2023): A Gendered Perspective"
+authors: ["Bajos, N.", "Bozon, M.", "Bellamine, R.", "Andro, A."]
+year: 2026
+doi: 10.1111/psrh.70078
+oa: hybrid
+countries:
+- FRATNP
+period:
+- 1992
+- 2023
+scripts:
+- SURVEYS/scripts/paper_tables.py
+- SURVEYS/scripts/sexual_inactivity.py
+measurables:
+- sexual-inactivity
+notes: "Table 1 was corrected on 17 October 2026. The abstract still gives 16.6 lifetime partners for men in 2023; corrected table 1 gives 16.4."

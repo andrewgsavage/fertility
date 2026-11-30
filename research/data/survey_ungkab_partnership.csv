@@ -1,0 +1,5 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+UngKAB,SWE,2023,both,16,29,single,all respondents,51,percent,,yes,https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/u/ungas-halsa-relationer-och-sexliv-resultat-fran-ungkab23/?pub=141028,'Relationsstatus'
+UngKAB,SWE,2023,both,16,29,in a relationship,all respondents,46,percent,,yes,https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/u/ungas-halsa-relationer-och-sexliv-resultat-fran-ungkab23/?pub=141028,'Relationsstatus'
+UngKAB,SWE,2023,female,16,29,in a relationship,all respondents,54,percent,,yes,https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/u/ungas-halsa-relationer-och-sexliv-resultat-fran-ungkab23/?pub=141028,'Relationsstatus'
+UngKAB,SWE,2023,male,16,29,in a relationship,all respondents,40,percent,,yes,https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/u/ungas-halsa-relationer-och-sexliv-resultat-fran-ungkab23/?pub=141028,'Relationsstatus'

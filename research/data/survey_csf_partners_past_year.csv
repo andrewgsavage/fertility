@@ -1,0 +1,11 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,women,18,29,two_plus_partners_past_12_months,not stated,9.6,%,,yes,https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf,"p. 12, text"
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,women,18,29,two_plus_partners_past_12_months,not stated,19.3,%,,yes,https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf,"p. 12, text"
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,women,18,29,two_plus_partners_past_12_months,not stated,23.9,%,,yes,https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf,"p. 12, text"
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,1992,men,18,29,two_plus_partners_past_12_months,not stated,22.9,%,,yes,https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf,"p. 12, text"
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2006,men,18,29,two_plus_partners_past_12_months,not stated,29.0,%,,yes,https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf,"p. 12, text"
+"CSF (ACSF 1992, CSF 2006, CSF 2023)",FRA,2023,men,18,29,two_plus_partners_past_12_months,not stated,32.3,%,,yes,https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf,"p. 12, text"
+CSF 2006 (2007 press file),FRA,2006,women,18,69,two_plus_partners_past_12_months,not stated,7.1,%,,yes,https://presse.inserm.fr/wp-content/uploads/2017/01/2007_03_13_CP_1erResultEnqueteCSF.pdf,"p. 11, text"
+CSF 2006 (2007 press file),FRA,2006,men,18,69,two_plus_partners_past_12_months,not stated,12.5,%,,yes,https://presse.inserm.fr/wp-content/uploads/2017/01/2007_03_13_CP_1erResultEnqueteCSF.pdf,"p. 11, text"
+CSF 2006 (2007 press file),FRA,2006,women,18,19,two_plus_partners_past_12_months,not stated,22.3,%,,yes,https://presse.inserm.fr/wp-content/uploads/2017/01/2007_03_13_CP_1erResultEnqueteCSF.pdf,"p. 11, text"
+CSF 2006 (2007 press file),FRA,2006,men,20,24,two_plus_partners_past_12_months,not stated,31.7,%,,yes,https://presse.inserm.fr/wp-content/uploads/2017/01/2007_03_13_CP_1erResultEnqueteCSF.pdf,"p. 11, text"

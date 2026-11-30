@@ -1,0 +1,19 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+FINSEX,FIN,2007,male,18,74,a year or more since last sex,all respondents,10,percent,,,https://www.vaestoliitto.fi/uploads/2020/12/3fd15898-between-sexual-desire-and-reality.pdf,"p. 127, text"
+FINSEX,FIN,2007,male,55,74,a year or more since last sex,all respondents,17,percent,,,https://www.vaestoliitto.fi/uploads/2020/12/3fd15898-between-sexual-desire-and-reality.pdf,"p. 127, text"
+FINSEX,FIN,2007,female,18,74,a year or more since last sex,all respondents,14,percent,,,https://www.vaestoliitto.fi/uploads/2020/12/3fd15898-between-sexual-desire-and-reality.pdf,"p. 127, text"
+FINSEX,FIN,2007,female,55,74,a year or more since last sex,all respondents,32,percent,,,https://www.vaestoliitto.fi/uploads/2020/12/3fd15898-between-sexual-desire-and-reality.pdf,"p. 127, text"
+FINSEX,FIN,2015,male,18,24,no intercourse in the past year,single,6,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,male,25,34,no intercourse in the past year,single,17,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,male,35,44,no intercourse in the past year,single,34,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,male,45,54,no intercourse in the past year,single,36,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,male,55,64,no intercourse in the past year,single,55,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,male,65,74,no intercourse in the past year,single,68,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,female,18,24,no intercourse in the past year,single,7,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,female,25,34,no intercourse in the past year,single,27,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,female,35,44,no intercourse in the past year,single,38,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,female,45,54,no intercourse in the past year,single,55,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,female,55,64,no intercourse in the past year,single,79,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,female,65,74,no intercourse in the past year,single,86,percent (read from chart),,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,Kuvio 4
+FINSEX,FIN,2015,male,18,79,no intercourse in the past year,single,26,percent,,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,text above Kuvio 4
+FINSEX,FIN,2015,female,18,79,no intercourse in the past year,single,45,percent,,,https://www.vaestoliitto.fi/artikkelit/ketka-eivat-halua-seksia/,text above Kuvio 4
