@@ -1,0 +1,26 @@
+id: rackin-2025-partisan-florida
+type: paper
+title: Partisan Divergence in Fertility Change Before and During the COVID-19 Pandemic in Florida
+authors:
+- Rackin, H. M.
+- Gibson-Davis, C. M.
+- Williams, C. E.
+- Hughes, D.
+- Yoo, S.
+year: 2025
+doi: 10.1007/s11113-025-09972-0
+oa: hybrid
+oa_url: https://link.springer.com/content/pdf/10.1007/s11113-025-09972-0.pdf
+countries:
+- USA
+period:
+- 2018
+- 2022
+factors:
+- political-divide
+measurables:
+- births
+notes: 56 Florida counties, quarterly births 2018-22 against 2014-17, difference-in-difference by 2020 Trump vote
+  share. Fertility fell less in Republican-leaning counties, peaking in January-March 2021 at about 0.8 per 1,000
+  women on a quarterly rate of 11-12; White women only; gone by late 2021. County-level, no parity or age. Full
+  text read. Published in Population Research and Policy Review.

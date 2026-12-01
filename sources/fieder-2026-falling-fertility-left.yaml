@@ -1,0 +1,32 @@
+id: fieder-2026-falling-fertility-left
+type: paper
+title: Falling fertility on the left as key driver of US birth decline
+authors:
+- Fieder, M.
+- Huber, S.
+year: 2026
+doi: 10.1038/s41598-026-57582-3
+oa: gold
+oa_url: https://www.nature.com/articles/s41598-026-57582-3_reference.pdf
+countries:
+- USA
+period:
+- 1970
+- 2022
+factors:
+- political-divide
+measurables:
+- completed-fertility
+findings:
+- factor: political-divide
+  measure: ppr-0-1
+  verdict: no-evidence
+  tick: 'yes'
+  basis: fulltext
+  ref: docs/factors/political-divide-between-young-men-and-women.md
+  note: 'US, women and men over 40: children ever born by own left-right views. No parity or union detail, no male-female
+    gap, and cohorts born to 1982, so it does not test the cell.'
+notes: GSS 1970-2022, N=22,975, all over 40, birth cohorts 1903-07 to 1978-82; abstract counts 16 cohorts, methods
+  17. Right-leaning mean children stayed near replacement in almost all cohorts after 1943-47, left-leaning fell
+  well below; White Americans only. Reverse causality (parenthood shifting views) acknowledged. Table 2 has identical
+  coefficients in two adjacent cohorts, which looks like a copy error. Published in Scientific Reports.

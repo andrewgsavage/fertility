@@ -13,6 +13,7 @@ period:
 - 2024
 scripts:
 - GSS/scripts/education_sorting_us_gss.py
+- GSS/scripts/parenthood_by_politics_us.py
 - GSS/scripts/political_gender_gap_us.py
 - GSS/scripts/young_adults_no_sex_us.py
 measurables:
@@ -21,5 +22,5 @@ measurables:
 - marriage
 - educational-attainment
 notes: >-
-  Variables polviews, sexfreq (from 1989), partners, marital; weight wtssps. In 2012 sexfreq is coded
+  Variables polviews, childs, sexfreq (from 1989), partners, marital; weight wtssps. In 2012 sexfreq is coded
   inapplicable (.i) for all 405 respondents with partners = 0; count them as no sex.

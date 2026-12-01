@@ -1,0 +1,86 @@
+id: political-divide-effect-on-partnership-and-births
+question: Studies of whether the political gap between young men and women, or political differences between potential or actual partners, affects coupling, separation or births, any country.
+status: partial
+answer: >-
+  No study found that tests the young male-female gap against coupling or births. Adjacent evidence: experiments show
+  out-party rejection in dating (US), mismatched couples separate more (UK, US), conservatives have more children than
+  liberals (US), and a cohort-country gap in attitudes to housework goes with lower fertility (Europe). Used on the political divide page.
+sources: [taflinger-2026-cross-partisan-dating, arpino-2025-sleeping-enemy, fordham-2026-house-divided, briselli-2025-mens-attitudes, kim-2023-antifeminist-marital-desire, fieder-2026-falling-fertility-left, wilcox-2025-left-family-problem, flynn-2026-ideological-fertility-divide, rackin-2024-political-identity-desires, rackin-2025-partisan-florida]
+factors: [political-divide]
+measurables: [political-gender-gap]
+countries: [all]
+pages: [docs/factors/political-divide-between-young-men-and-women.md]
+attempts:
+  - date: 2026-12-01
+    tried: "Web search: ideological gender gap and fertility decline; political polarization and marriage rates, causal evidence"
+    outcome: nothing-found
+    why: "No study tests the male-female gap against coupling or births; the hits are the papers below."
+  - date: 2026-12-01
+    tried: "Taflinger and Hudde 2026, cross-partisan dating"
+    url: https://doi.org/10.1093/esr/jcag020
+    outcome: partial
+    why: "US dating-profile experiment, ages 20-33, N=1,097; tests interest, not coupling. Abstract and news coverage read."
+  - date: 2026-12-01
+    tried: "Arpino and Di Nallo 2025, Sleeping With the Enemy (Demography)"
+    url: https://doi.org/10.1215/00703370-11983537
+    outcome: partial
+    why: "UK panel 1991-2019, existing couples' separation; association. Submitted manuscript read."
+  - date: 2026-12-01
+    tried: "Fordham and Tiburcio 2026, A House Divided (working paper), Berkeley news item"
+    url: https://vcresearch.berkeley.edu/news/politically-mismatched-couples-are-more-likely-break
+    outcome: partial
+    why: "US voter-file couples 2014-2024, separation only; news item read, not the paper. Not peer reviewed."
+    retry: "Find the working paper PDF."
+  - date: 2026-12-01
+    tried: "Briselli and Gonzalez 2025, BSE Working Paper 1506"
+    url: https://bw.bse.eu/wp-content/uploads/2025/09/1506.pdf
+    outcome: partial
+    why: "Gap in attitudes to men's housework and childcare, not politics; cohort-country two-way fixed effects, about 40 European countries. Read in part. The stated result is negative; the size sentence (almost 1% higher TFR) has the wrong sign, apparently a slip. Table coefficients were not extractable."
+  - date: 2026-12-01
+    tried: "Kim 2023, Antifeminist Sentiments and Marital Desire (Socius)"
+    url: https://doi.org/10.1177/23780231231196791
+    outcome: partial
+    why: "South Korean men only (n=1,061), cross-section, marital desire not marriage. Abstract read; DOAJ page 403."
+  - date: 2026-12-01
+    tried: "Fieder and Huber 2026, Falling fertility on the left (Scientific Reports)"
+    url: https://doi.org/10.1038/s41598-026-57582-3
+    outcome: partial
+    why: "US GSS 1970-2022, all over 40, cohorts born to 1982, by own ideology; not the male-female gap and too early for births after 2010 at 20-30. Full text read."
+  - date: 2026-12-01
+    tried: "Wilcox and Bailey 2025, The Left's Family Problem (IFS)"
+    url: https://ifstudies.org/blog/the-lefts-family-problem-marriage-and-kids-cratering-among-liberal-young-adults
+    outcome: partial
+    why: "US GSS ages 25-35, ever married and ever had a child by own ideology and sex; descriptive, no sample sizes. 2020s figures reproduced from the GSS file."
+  - date: 2026-12-01
+    tried: "Flynn et al. 2026, The Ideological Fertility Divide (IFS)"
+    url: https://ifstudies.org/report-brief/the-ideological-fertility-divide
+    outcome: partial
+    why: "US survey ages 18-54, one date, children by own ideology; no trend."
+  - date: 2026-12-01
+    tried: "Rackin and Gibson-Davis 2024, Youth's political identity and fertility desires"
+    url: https://doi.org/10.1111/jomf.13000
+    outcome: partial
+    why: "US 12th graders 1989-2019, desired children only. Submitted manuscript read."
+  - date: 2026-12-01
+    tried: "Rackin et al. 2025, Partisan Divergence in Fertility Change, Florida"
+    url: https://doi.org/10.1007/s11113-025-09972-0
+    outcome: partial
+    why: "Florida counties 2018-2022 by Trump vote share; a short-lived pandemic effect among White women. Full text read (Springer PDF)."
+  - date: 2026-12-01
+    tried: "NPR 2025, What a political birthrate divide could mean for the future"
+    url: https://npr.org/2025/12/01/nx-s1-5620773/what-a-political-birthrate-divide-could-mean-for-the-future
+    outcome: blocked
+    why: "Timed out twice."
+    retry: "Open in a browser."
+  - date: 2026-12-01
+    tried: "OpenAlex works search"
+    url: https://api.openalex.org/works
+    outcome: blocked
+    why: "HTTP 429 on every query."
+    retry: "Retry another day."
+  - date: 2026-12-01
+    tried: "Crossref bibliographic search: political gender gap, polarization, marriage formation"
+    url: https://api.crossref.org/works
+    outcome: nothing-found
+    why: "No paper on political gap and coupling; known-title lookups worked."
+next: Dahl, Lu and Mullins 2022 Partisan fertility and presidential elections (10.1257/aeri.20210485); Hudde and Grunow 2024 couples in Germany (Social Forces soae133); Huber and Malhotra 2017 (10.1086/687533) full text; Xu and Tokumaru 2026 (10.1007/s40844-026-00355-4); Edlund and Pande 2002 for the reverse direction (marriage decline to political gap).
