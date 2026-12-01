@@ -1,0 +1,130 @@
+id: sex-and-coupling-by-education
+question: >-
+  Sex (never had sex, no sex in the past year, frequency) and coupling (share in a couple, union
+  formation, singlehood) by education, by sex and age 20-40, and how the gap has changed since 2010;
+  causal evidence on education and partnering. Any high-income country.
+status: partial
+answer: >-
+  Coupling by education is well covered (Finland, Sweden, West Germany, 28 ESS countries, US, Japan,
+  Taiwan). For adults, no publication found with the trend in sex by education; only
+  single-survey gradients (Japan 2010, Britain 2010-12, US pooled). For teenagers, Finland has ever had sex by school
+  track 2000-2025 (research/data/survey_kouluterveyskysely_ever_sex.csv). NSFG (HIEDUC), GSS (degree) and ACS (SCHL) microdata held
+  locally give the US trend; charted on the page. The causal evidence is
+  Finnish and other admission cutoffs.
+factors: [partnership-formation, education]
+measurables: [sexual-inactivity, share-in-couple, educational-attainment]
+countries: [USA, FIN, SWE, DEUTW, GBR, JPN, TWN, NOR, NLD, all]
+pages: [docs/factors/sex-and-coupling-by-education.md]
+sources: [hudde-2023-family-inequality, sturm-2024-left-behind, ueda-2019-sexual-inactivity, ueda-2020-trends-frequency, ghaznavi-2019-heterosexual-inexperience, virtanen-2024-family-formation, nsfg, census-acs-pums, ess-integrated, thl-school-health-survey]
+attempts:
+  - date: 2026-12-01
+    tried: NSFG 2002 to 2017-2019 microdata, HIEDUC (12+ is a bachelor's degree or more) x HADSEX, PARTS1YR, RMARITAL
+    outcome: found
+    why: >-
+      HIEDUC is in every round. Ages 25-34; under about 25 education is unfinished. 2022-2023 has
+      hieduc but mostly web mode, so left out. The degree against no-degree difference in change is not significant.
+  - date: 2026-12-01
+    tried: GSS degree x sexfreq, ages 25-39, 1989-2024
+    outcome: partial
+    why: Cells of 136-490 after 2010 and a move to web in 2021, so too noisy for the trend by education and sex.
+  - date: 2026-12-01
+    tried: ACS PUMS 2010, 2013, 2018, 2024, SCHL x living with spouse or partner, ages 25-39
+    outcome: found
+    why: Misses couples living in someone else's household.
+  - date: 2026-12-01
+    tried: Ueda 2020, GSS 2000-2018 (10.1001/jamanetworkopen.2020.3833)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7293001/
+    outcome: partial
+    why: Age-adjusted odds of inactivity by education, pooled over years; no trend by education in the main tables.
+  - date: 2026-12-01
+    tried: Ueda and Mercer 2019, Natsal-3 (10.1136/bmjopen-2019-030708), Table 4
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6830683/
+    outcome: partial
+    why: One survey, 2010-12; ages 16-74; the top education group includes those still studying.
+  - date: 2026-12-01
+    tried: Ghaznavi 2019, Japanese National Fertility Survey 2010 (SURVEYS/data/jnfs/ghaznavi2019.html), Table 2
+    outcome: partial
+    why: Heterosexual inexperience by education at 25-39, 2010 only.
+  - date: 2026-12-01
+    tried: IFS posts by Wolfinger 2021, Stone 2018, Lehman 2019 (NSFG, GSS)
+    url: https://ifstudies.org/blog/contours-of-the-sex-recession
+    outcome: partial
+    why: Education results are in image charts; not peer reviewed; no trend by education.
+  - date: 2026-12-01
+    tried: Twenge 2017, sexual inactivity by cohort (10.1007/s10508-016-0798-z)
+    url: https://link.springer.com/article/10.1007/s10508-016-0798-z
+    outcome: blocked
+    why: Springer login redirect; academia.edu copy 403. Search snippet says the rise was larger for non-graduates.
+    retry: Open in a browser or pixi run sources-fetch.
+  - date: 2026-12-01
+    tried: Netherlands Seks onder je 25e 2017 and 2023, Monitor Seksuele Gezondheid 2023, held locally
+    outcome: partial
+    why: >-
+      MSG gives sex by education for all adults together, so age confounds it. SO25 table 2.1.3 has intercourse by low and
+      high education, but under 18 only and in different bands (2017: 12-13, 14-15, 16-17; 2023: 13-17), so no trend.
+  - date: 2026-12-01
+    tried: CSF 2023 report and BEH articles, Clifton 2026 (Natsal-4), held locally
+    outcome: lacks-it
+    why: Text search for education terms found no sex-by-education results; tables not all read.
+  - date: 2026-12-01
+    tried: Hellstrand 2022, Finland (10.1007/s10680-022-09605-8)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9127029
+    outcome: found
+    why: Springer redirects to a login; PMC opens. Values by education are in charts and read only through a summary.
+  - date: 2026-12-01
+    tried: Cantalini 2024, Sweden (10.1007/s10680-024-09703-9)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11111655/
+    outcome: partial
+    why: Marriage by education in levels; calendar year x education is "available upon request".
+  - date: 2026-12-01
+    tried: Hudde and Engelhardt 2023, West Germany Microcensus 1976-2019 (10.4054/DemRes.2023.48.20)
+    url: https://www.demographic-research.org/volumes/vol48/20/48-20.pdf
+    outcome: found
+    why: Abstract and conclusion read.
+  - date: 2026-12-01
+    tried: Sturm and Van Bavel 2024, ESS, 28 countries (Demographic Research 51(43))
+    url: https://www.demographic-research.org/volumes/vol51/43/51-43.pdf
+    outcome: found
+    why: Cohorts 1960-85 at 35-45, so it does not cover those aged 20-34 after 2010.
+  - date: 2026-12-01
+    tried: Van den Berg 2023, single living after leaving home, 30 countries (10.4054/DemRes.2023.48.6)
+    url: https://www.demographic-research.org/volumes/vol48/6/48-6.pdf
+    outcome: partial
+    why: SSOAR copy is behind bot protection. The outcome is living single after leaving home, not being unpartnered. Abstract only.
+  - date: 2026-12-01
+    tried: Virtanen 2024, Finnish admission cutoffs, ETLA Working Paper 116
+    url: https://www.etla.fi/wp-content/uploads/ETLA-Working-Papers-116.pdf
+    outcome: found
+    why: Regression discontinuity at secondary and tertiary admission. Working paper.
+  - date: 2026-12-01
+    tried: Kirkeboen 2025, Norwegian admission cutoffs, College as a Marriage Market
+    url: https://blueprintlabs.mit.edu/research/college-as-a-marriage-market
+    outcome: partial
+    why: Who marries whom and fertility, not whether people partner. Summary page only.
+  - date: 2026-12-01
+    tried: Kaufmann, Messner and Solis, Chilean admission cutoffs (CRC TR 224 working paper 269)
+    url: https://www.wiwi.uni-bonn.de/bgsepapers/boncrc/CRCTR224_2021_269.pdf
+    outcome: partial
+    why: Search snippet only - no effect on marriage or having a child. Not read.
+  - date: 2026-12-01
+    tried: Fukuda, Raymo and Yoda 2020 (Japan); Cheng 2014 (Taiwan, Demographic Research 31(33))
+    url: https://www.demographic-research.org/volumes/vol31/33/31-33.pdf
+    outcome: partial
+    why: Marriage gradient for women turned positive in both. Abstract snippets only.
+  - date: 2026-12-01
+    tried: Pew, Share of U.S. adults living without a romantic partner, January 2025
+    url: https://www.pewresearch.org/short-reads/2025/01/08/share-of-us-adults-living-without-a-romantic-partner-has-ticked-down-in-recent-years/
+    outcome: partial
+    why: Unpartnered by education in 2023 for all aged 25 and over, no trend.
+  - date: 2026-12-01
+    tried: Web searches on compulsory schooling reforms and age at first sex
+    outcome: nothing-found
+    why: Reform studies cover teen births and marriage, not first sex or partners.
+  - date: 2026-12-01
+    tried: Mendelian randomisation of age at first sex and education
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7295202/
+    outcome: unreliable
+    why: Authors report pleiotropy and do not infer causality. Runs from first sex to degree, not degree to sex.
+next:
+  - HCMST and NHANES microdata (held) by education; ENSS 2025 (Spain) microdata by estudios.
+  - Read Hellstrand 2022 charts by education.

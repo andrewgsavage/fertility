@@ -13,6 +13,7 @@ period:
 - 2008
 - 2024
 scripts:
+- NSO/scripts/coupling_by_education_us.py
 - ACS/scripts/acs_births_by_union.py
 - NSO/scripts/education_sorting_us_acs.py
 - NSO/scripts/partner_matching_us.py
