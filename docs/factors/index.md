@@ -219,7 +219,7 @@ Observed rows: medians of the [country comparison](country-comparison.md) cells 
 
 ## How factors influence each other
 
-Arrows show proposed influences: education, for example, delays partnership and so raises age at first birth. Factors act through the life-stage outcomes (blue), which feed the two conditional rates (yellow) and then TFR (red). Low TFR then feeds back: population ageing shifts politics towards pensions and away from family policy, and the low-fertility trap lowers ideal family size in the next generation. Those feedback arrows are left off to keep the layout readable. Like the table, this is a map of hypotheses, not estimated effects.
+Arrows show proposed influences: education, for example, raises age at first birth. Factors act through the life-stage outcomes (blue), which feed the two conditional rates (yellow) and then TFR (red). Arrows into partnership formation and the two rates follow the table: solid for ✓, dashed for ?. Arrows between factors are solid where a source supports the link or it holds by definition, and dashed where evidence is mixed or no study was found; [Links between factors](factor-links.md) has the evidence for each. Low TFR feeds back: population ageing shifts politics towards pensions and away from family policy, and the low-fertility trap lowers ideal family size in the next generation. Those arrows are left off to keep the layout readable. Like the table, this is a map of hypotheses, not estimated effects.
 
 ```{raw} html
 <p><a href="../_static/factor-graph.html">Open the factor influence graph</a></p>
