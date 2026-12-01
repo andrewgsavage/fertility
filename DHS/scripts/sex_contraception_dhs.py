@@ -8,7 +8,7 @@ chapter on unions; its contraception tables are for women who have ever used a m
 
 Inputs: read from https://api.dhsprogram.com (nothing saved); births from DHS/outputs/births_by_intention_dhs.csv
 Outputs: DHS/outputs/sex_contraception_dhs.csv, <country>_sex.html, <country>_contraception.html,
-  <country>_exposure.html
+  <country>_exposure.html, turkey_marriage_contraception.html (no turkey_sex.html)
 """
 
 import json
@@ -95,13 +95,35 @@ def lines(x, series, title, name, ytitle="% of women"):
     write_html(fig, OUT / f"{name}.html", log=False)
 
 
+def stacked_turkey(x):
+    """Married not using, married using and not married: 100% of women at each survey."""
+    x = x.assign(not_married=100 - x.union)
+    series = {"not_using": ("Married, not using", "#b2182b"), "using": ("Married, using a method", "#1b7837"),
+              "not_married": ("Not married", "#bdbdbd")}
+    fig = make_subplots(1, 3, subplot_titles=[f"Women {a}" for a in AGES.values()], shared_yaxes=True, horizontal_spacing=0.06)
+    for m, (n, c) in series.items():
+        for i, a in enumerate(AGES, 1):
+            g = x[x.age == a]
+            fig.add_scatter(x=g.year, y=g[m], mode="lines", stackgroup="s", name=n, legendgroup=m, showlegend=i == 1, row=1, col=i,
+                            fillcolor=c, line=dict(color="white", width=0 if m == "not_married" else 2),
+                            hovertemplate=n + ", %{x}: %{y:.1f}%<extra></extra>")
+    fig.update_yaxes(range=[0, 100], ticksuffix="%")
+    fig.update_yaxes(title="% of women", col=1)
+    years = sorted(x.year.unique())
+    fig.update_xaxes(tickvals=years, tickangle=-45, showgrid=False, range=[years[0], years[-1]])
+    fig.update_xaxes(title="Survey year", col=2)
+    fig.update_layout(title="Women by marriage and contraception, Turkey", template="plotly_white",
+                      margin=dict(t=80, l=60, r=20, b=160),
+                      legend=dict(orientation="h", yref="container", y=0.01, yanchor="bottom", x=0, traceorder="reversed"))
+    write_html(fig, OUT / "turkey_marriage_contraception.html", log=False)
+
+
 def plots(d):
     for c, n in COUNTRIES.items():
         x, low = d[d.code == c], n.lower()
         sex = {"never": ("Never had sex", "#7f7f7f"), "sex4": ("Had sex in past 4 weeks", "#b2182b"), "union": ("In a union", "#1f5fa8")}
         if c == "TR":
-            sex = {"union": ("Married", "#1f5fa8")}
-            lines(x, sex, "Married women, Turkey", f"{low}_sex")
+            stacked_turkey(x)
             ex = {"using": ("Married, using a method", "#1b7837"), "not_using": ("Married, not using", "#b2182b")}
         else:
             lines(x, sex, f"Sex and unions, {n}", f"{low}_sex")
