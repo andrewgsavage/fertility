@@ -21,156 +21,195 @@
 <body>
 <h1>Factor influence graph</h1>
 <p>Written by AI and not fully reviewed. Arrows are proposed influences, not estimated effects.</p>
-<p>Grey: factors. Underlined nodes link to their page. Blue: life stages. Yellow: conditional ASFRs. Red: TFR and its consequences. Feedback from low TFR (through population ageing and the low-fertility trap) back to policy and preferences is left off to keep the layout readable.</p>
-<p><a href="../factors/index.html">Back to Factors</a></p>
+<p>Grey: factors. Underlined nodes link to their page. Blue: life stages. Yellow: conditional ASFRs. Red: TFR and its consequences. Arrows into partnership formation and the conditional ASFRs are the marks in the factors table: solid for ✓, dashed for ?. Arrows between factors are solid where a source supports the link or it holds by definition, dashed where evidence is mixed or no study was found. Feedback from low TFR is left off.</p>
+<p><a href="../factors/index.html">Back to Factors</a> · <a href="../factors/factor-links.html">Evidence for the links</a></p>
 <div class="graph">
 <pre class="mermaid">
 flowchart LR
+  leavehome[Leaving home]
+  form[Partnership formation]
+  stable[Partnership stability]
+  sexinact[Sexual inactivity]
+  afb[Age at first birth]
+  infert[Female age-related<br>infertility]
+  sperm[Falling sperm counts]
   edu[Education]
   debt[Student debt]
-  urban[Urbanisation]
-  planning[Planning rules]
+  femp[Female employment]
+  penalty[Motherhood<br>earnings penalty]
+  hours[Long working hours]
+  insecure[Job insecurity]
+  men[Left-behind young men]
   price[House prices and<br>home ownership]
   rent[Rents]
   size[Home size]
-  hours[Long working hours]
-  insecure[Job insecurity]
-  men[Left-behind young men<br>and NEETs]
+  childcare[Childcare costs]
+  cost[Cost of raising children]
   income[Income level]
   uncert[Economic uncertainty]
-  femp[Female employment]
-  penalty[Motherhood<br>earnings penalty]
-  ratios[Childcare staff ratios]
-  childcare[Childcare costs]
-  provision[Childcare provision]
   pleave[Parental leave]
   benefits[Child benefits<br>and tax credits]
+  provision[Childcare provision]
   tax[Tax system]
-  carseat[Car-seat rules]
-  cost[Cost of raising children]
-  intensive[Intensive<br>parenting norms]
   pensions[Pensions and<br>welfare state]
-  mort[Child mortality decline]
+  carseat[Car-seat rules]
+  ratios[Childcare staff ratios]
+  planning[Planning rules]
   contra[Contraception]
   abortion[Abortion]
   sexed[Sex education and<br>teen pregnancy campaigns]
   aware[Low fertility<br>awareness]
   secular[Secularisation]
   gender[Gender equality<br>at home]
+  ideal[Ideal family size]
+  intensive[Intensive<br>parenting norms]
   phones[Smartphones]
   apps[Dating apps]
   social[Social media]
   divide[Political divide<br>between young<br>men and women]
-  ideal[Ideal family size]
-  sperm[Falling sperm counts]
-
-  leavehome[Leaving home]
-  form[Partnership formation]
-  stable[Partnership stability]
-  afb[Age at first birth]
-  infert[Female age-related<br>infertility]
-
+  trap[Low-fertility trap]
+  urban[Urbanisation]
+  mort[Child mortality decline]
+  ageing[Population ageing<br>and politics]
   c1([First-birth cond. ASFR])
   c2([Second+ cond. ASFR])
   tfr[[TFR]]
-  ageing[Population ageing<br>and politics]
-  trap[Low-fertility trap]
 
-  urban --> price
-  urban --> rent
-  planning --> price
-  planning --> rent
-  edu --> debt
-  edu --> femp
-  edu --> form
-  edu --> afb
-  edu --> divide
-  debt --> leavehome
-  price --> leavehome
-  rent --> leavehome
-  price --> form
-  price --> c2
-  size --> c2
-  insecure --> form
-  insecure --> uncert
-  edu --> men
-  insecure --> men
-  men --> form
-  men --> divide
-  hours --> c2
-  income --> c1
-  income --> c2
-  uncert --> c1
-  uncert --> c2
-  femp --> c1
-  femp --> c2
-  penalty --> c1
-  penalty --> c2
-  ratios --> childcare
-  childcare --> femp
-  childcare --> c2
-  provision --> femp
-  provision --> c2
-  pleave --> c1
-  pleave --> c2
-  benefits --> c1
-  benefits --> c2
-  tax --> femp
-  tax --> c2
-  carseat --> cost
-  intensive --> cost
-  cost --> c2
-  pensions --> ideal
-  mort --> ideal
-  secular --> form
-  secular --> ideal
-  phones --> form
-  apps --> form
-  social --> divide
-  social --> ideal
-  social --> intensive
-  divide --> form
-  contra --> afb
-  contra --> c1
-  abortion --> afb
-  sexed --> contra
-  sexed --> afb
-  aware --> afb
-  aware --> c1
-  aware --> c2
-  abortion --> c1
-  gender --> c2
-  ideal --> c1
-  ideal --> c2
-  sperm --> c1
-  sperm --> c2
-
-  leavehome --> form
-  form --> afb
   form --> c1
-  stable --> c2
-  afb --> infert
-  afb --> c2
-  infert --> c1
-  infert --> c2
-
   c1 --> tfr
   c2 --> tfr
   tfr --> ageing
   tfr --> trap
+  leavehome --> form
+  stable -.-> c1
+  stable -.-> c2
+  sexinact -.-> form
+  sexinact -.-> c1
+  afb -.-> c2
+  infert --> c1
+  infert --> c2
+  sperm -.-> c1
+  sperm -.-> c2
+  edu --> form
+  edu --> c1
+  debt --> form
+  debt --> c1
+  femp -.-> c1
+  femp -.-> c2
+  penalty --> c1
+  penalty --> c2
+  hours -.-> c1
+  hours --> c2
+  insecure -.-> form
+  insecure --> c1
+  men -.-> form
+  men -.-> c1
+  price --> form
+  price --> c1
+  price -.-> c2
+  rent --> form
+  rent -.-> c1
+  size --> c2
+  childcare --> c1
+  childcare --> c2
+  cost --> c2
+  income --> c1
+  income -.-> c2
+  uncert -.-> c1
+  uncert --> c2
+  pleave -.-> c1
+  pleave --> c2
+  benefits --> c1
+  benefits --> c2
+  provision --> c1
+  provision -.-> c2
+  tax --> c2
+  contra --> c1
+  contra --> c2
+  abortion --> c1
+  abortion -.-> c2
+  aware --> c1
+  aware --> c2
+  secular --> form
+  secular --> c1
+  secular --> c2
+  gender -.-> c1
+  gender --> c2
+  ideal -.-> c1
+  ideal -.-> c2
+  phones -.-> form
+  apps -.-> form
+  divide --> form
+  edu --> afb
+  edu --> leavehome
+  edu --> debt
+  edu --> men
+  edu -.-> femp
+  edu -.-> divide
+  debt -.-> leavehome
+  insecure --> leavehome
+  insecure --> income
+  insecure -.-> uncert
+  insecure --> men
+  men --> leavehome
+  men -.-> divide
+  price -.-> leavehome
+  rent -.-> leavehome
+  planning -.-> price
+  planning -.-> rent
+  urban -.-> price
+  urban -.-> rent
+  ratios -.-> childcare
+  childcare -.-> femp
+  provision --> femp
+  tax --> femp
+  mort --> femp
+  mort -.-> ideal
+  pensions -.-> ideal
+  carseat -.-> cost
+  intensive -.-> cost
+  contra --> afb
+  abortion -.-> afb
+  sexed -.-> contra
+  aware -.-> afb
+  secular -.-> ideal
+  gender -.-> ideal
+  phones -.-> sexinact
+  phones --> apps
+  phones --> social
+  social -.-> divide
+  social -.-> ideal
+  social -.-> intensive
+  form -.-> afb
+  afb --> infert
 
   click leavehome "../factors/leaving-home.html" _top
-  click edu "../factors/education.html" _top
+  click form "../factors/partnership-formation.html" _top
+  click stable "../factors/union-stability.html" _top
+  click sexinact "../factors/sexual-inactivity.html" _top
+  click edu "../factors/education-age-curves.html" _top
+  click debt "../factors/student-debt.html" _top
+  click insecure "../factors/job-insecurity.html" _top
+  click men "../factors/left-behind-young-men.html" _top
   click price "../factors/housing.html" _top
   click rent "../factors/housing.html" _top
   click size "../factors/housing.html" _top
+  click pleave "../factors/parental-leave.html" _top
+  click benefits "../factors/child-benefits.html" _top
+  click provision "../factors/childcare-provision.html" _top
+  click abortion "../factors/abortion.html" _top
+  click ideal "../factors/ideal-family-size.html" _top
+  click phones "../factors/smartphones.html" _top
+  click apps "../factors/dating-apps.html" _top
+  click social "../factors/social-media.html" _top
+  click divide "../factors/political-divide-between-young-men-and-women.html" _top
   click trap "../owid/the-low-fertility-trap.html" _top
   click ageing "../democracy/index.html" _top
 
   classDef stage fill:#dbeafe,stroke:#3b82f6,color:#111
   classDef rate fill:#fde68a,stroke:#d97706,color:#111
   classDef out fill:#fecaca,stroke:#dc2626,color:#111
-  class leavehome,form,stable,afb,infert stage
+  class leavehome,form,stable,sexinact,afb,infert stage
   class c1,c2 rate
   class tfr,ageing,trap out
 </pre>
