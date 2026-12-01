@@ -1,0 +1,18 @@
+test,n,countries,r,lo,hi,slope,slope_lo,slope_hi
+Births two years before the survey,153,32,0.188,-0.030,0.371,1.170,-0.184,2.392
+Births in the survey year,153,32,0.274,0.056,0.450,1.850,0.334,3.150
+Births 2 years later,151,32,0.286,0.067,0.465,1.998,0.457,3.290
+Births 4 years later,121,32,0.420,0.180,0.591,2.585,1.064,3.802
+"Survey year, West only",92,19,0.203,-0.059,0.414,1.098,-0.315,2.303
+"Survey year, East only",61,13,0.158,-0.127,0.392,1.107,-0.787,3.263
+"Survey year, boys",153,32,0.084,-0.206,0.368,0.488,-1.096,2.409
+Placebo: births at 30–34,153,32,0.155,-0.076,0.375,0.491,-0.258,1.143
+Births relative to 30–34,153,32,0.238,0.049,0.395,1.359,0.267,2.279
+Change 2006–2014,28,28,0.696,0.355,0.865,,,
+"Change 2006–2014, West only",17,17,0.461,0.201,0.686,,,
+"Change 2006–2014, region averages removed",28,28,0.575,0.302,0.787,,,
+"Change 2006–2014, placebo births at 30–34",28,28,0.347,0.045,0.633,,,
+Change 2014–2022,32,32,-0.159,-0.444,0.168,,,
+"Change 2014–2022, West only",19,19,-0.207,-0.618,0.336,,,
+"Change 2014–2022, region averages removed",32,32,-0.090,-0.386,0.239,,,
+"Change 2014–2022, placebo births at 30–34",32,32,-0.199,-0.518,0.153,,,

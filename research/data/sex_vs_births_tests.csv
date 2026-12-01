@@ -1,0 +1,61 @@
+scope,test,steps,series,r,lo,hi
+All ages,All steps,48,16,0.552,0.375,0.717
+All ages,Within series,45,13,0.547,0.339,0.779
+All ages,"Points of sex and births per 1,000",48,16,0.194,0.060,0.418
+All ages,Steps centred before 2010,21,11,0.323,-0.100,0.595
+All ages,Steps centred from 2010,27,16,0.541,0.200,0.782
+All ages,"Common trend removed, bent at 2010",48,16,0.357,-0.017,0.577
+All ages,Common trend and series averages removed,48,16,0.306,-0.120,0.603
+All ages,Placebo: births at 30–34,43,14,0.368,-0.112,0.668
+All ages,Births relative to 30–34,43,14,0.389,0.051,0.712
+All ages,Sex one step before births,32,13,0.244,-0.053,0.607
+All ages,Births one step before sex,32,13,0.351,-0.039,0.768
+All ages,One average per series,16,16,0.467,0.080,0.823
+Under 20,All steps,25,7,0.507,0.093,0.700
+Under 20,Within series,23,5,0.585,0.417,0.859
+Under 20,"Points of sex and births per 1,000",25,7,0.162,-0.018,0.772
+Under 20,Steps centred before 2010,11,4,0.448,0.004,0.685
+Under 20,Steps centred from 2010,14,7,0.330,-0.357,0.734
+Under 20,"Common trend removed, bent at 2010",25,7,0.277,-0.269,0.494
+Under 20,Common trend and series averages removed,25,7,0.357,-0.149,0.712
+Under 20,Placebo: births at 30–34,25,7,0.448,-0.110,0.780
+Under 20,Births relative to 30–34,25,7,0.281,-0.179,0.725
+Under 20,Sex one step before births,18,5,0.052,-0.628,0.710
+Under 20,Births one step before sex,18,5,0.177,-0.395,0.777
+Under 20,One average per series,7,7,-0.003,-0.852,0.838
+"Under 20, nine series",All steps,35,9,0.608,0.330,0.787
+"Under 20, nine series",Within series,33,7,0.698,0.532,0.900
+"Under 20, nine series","Points of sex and births per 1,000",35,9,0.164,0.052,0.769
+"Under 20, nine series",Steps centred before 2010,13,5,0.533,0.077,0.827
+"Under 20, nine series",Steps centred from 2010,22,9,0.582,0.135,0.845
+"Under 20, nine series","Common trend removed, bent at 2010",35,9,0.483,0.085,0.737
+"Under 20, nine series",Common trend and series averages removed,35,9,0.608,0.187,0.881
+"Under 20, nine series",Placebo: births at 30–34,35,9,0.499,0.126,0.722
+"Under 20, nine series",Births relative to 30–34,35,9,0.401,0.029,0.720
+"Under 20, nine series",Sex one step before births,26,7,-0.217,-0.821,0.246
+"Under 20, nine series",Births one step before sex,26,7,-0.203,-0.629,0.402
+"Under 20, nine series",One average per series,9,9,-0.051,-0.767,0.706
+Ages 16–39 (bands reaching 20),All steps,23,9,0.467,0.192,0.871
+Ages 16–39 (bands reaching 20),Within series,22,8,0.351,0.159,0.814
+Ages 16–39 (bands reaching 20),"Points of sex and births per 1,000",23,9,0.327,0.155,0.663
+Ages 16–39 (bands reaching 20),Steps centred before 2010,10,7,-0.494,-0.805,0.490
+Ages 16–39 (bands reaching 20),Steps centred from 2010,13,9,0.689,0.158,0.943
+Ages 16–39 (bands reaching 20),"Common trend removed, bent at 2010",23,9,0.136,-0.226,0.664
+Ages 16–39 (bands reaching 20),Common trend and series averages removed,23,9,-0.188,-0.490,0.481
+Ages 16–39 (bands reaching 20),Placebo: births at 30–34,18,7,0.173,-0.309,0.749
+Ages 16–39 (bands reaching 20),Births relative to 30–34,18,7,0.471,0.293,0.705
+Ages 16–39 (bands reaching 20),Sex one step before births,14,8,0.531,0.086,0.838
+Ages 16–39 (bands reaching 20),Births one step before sex,14,8,0.325,-0.154,0.942
+Ages 16–39 (bands reaching 20),One average per series,9,9,0.765,0.229,0.964
+All 21 series,All steps,61,21,0.635,0.464,0.788
+All 21 series,Within series,55,15,0.661,0.478,0.858
+All 21 series,"Points of sex and births per 1,000",61,21,0.166,0.041,0.347
+All 21 series,Steps centred before 2010,23,12,0.449,0.076,0.743
+All 21 series,Steps centred from 2010,38,21,0.661,0.392,0.837
+All 21 series,"Common trend removed, bent at 2010",61,21,0.515,0.183,0.726
+All 21 series,Common trend and series averages removed,61,21,0.552,0.144,0.811
+All 21 series,Placebo: births at 30–34,56,19,0.444,0.085,0.661
+All 21 series,Births relative to 30–34,56,19,0.471,0.181,0.722
+All 21 series,Sex one step before births,40,15,0.025,-0.369,0.375
+All 21 series,Births one step before sex,40,15,0.069,-0.275,0.544
+All 21 series,One average per series,21,21,0.482,0.148,0.811

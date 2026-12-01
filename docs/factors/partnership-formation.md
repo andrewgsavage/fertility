@@ -164,6 +164,7 @@ coupling-trends
 marriage
 coupling-vs-mothers
 sexual-inactivity
+sex-vs-births
 union-to-first-birth
 couples-vs-births-per-couple
 ```
