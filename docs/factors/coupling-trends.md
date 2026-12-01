@@ -290,10 +290,10 @@ US and European series by sex and age since 2002 are on [Sex and coupling by edu
 ```{note}
 FT analysis of the UK Household Longitudinal Study, UK Family Resources Survey and US Current Population Survey. RF analysis of DWP Households Below Average Income.
 
-UK: without a degree 71.1% (1992) to 56.4% (2019), graduates 66.3% to 61.2%. Resolution Foundation Figure 7 (25–29): non-graduates 60% in 1998–99, flat until 2010–11, 53% in 2023–24; graduates 54%, 63% (2010–11), 57%.
+UK: without a degree 71.1% (1992) to 56.4% (2019), graduates 66.3% to 61.2%. Resolution Foundation Figure 7 (25–29): non-graduates 60% in 1998–99, 57% in 2010–11, 53% in 2023–24; graduates 54%, 63% (2010–11), 57%.
 ```
 :::
 
 ::::
 
-People without a degree used to couple more than graduates in both countries, and now couple less. The share fell for both groups, but further for those without a degree: in the US from 70% (1980) to 49% (2024), against 67% to 58% for graduates. The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) shows the same crossover for the UK at 25–29.
+People without a degree used to couple more than graduates in both countries, and now couple less. The share fell for both groups, but further for those without a degree: in the US from 70% (1980) to 49% (2024), against 67% to 58% for graduates. The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) shows the same crossover for the UK at 25–29, because graduates rose until 2010; since then they have [fallen at least as much](sex-and-coupling-by-education.md).

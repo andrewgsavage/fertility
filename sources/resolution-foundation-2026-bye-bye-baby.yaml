@@ -14,7 +14,10 @@ countries:
 scripts:
 - resolution/scripts/plot_mashup.py
 - resolution/scripts/plot_grads_nongrads.py
+- resolution/scripts/extract_figure7.py
+- resolution/scripts/coupling_by_education_uk.py
 measurables:
+- share-in-couple
 - childlessness
 - completed-fertility
 - housing-tenure

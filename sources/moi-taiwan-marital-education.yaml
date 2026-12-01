@@ -1,0 +1,19 @@
+id: moi-taiwan-marital-education
+type: dataset
+title: Taiwan household register, population by marital status, education, age and sex
+publisher: Ministry of the Interior, Taiwan
+url: https://data.gov.tw/dataset/117988
+oa: gold
+local:
+- NSO/data/marriage_by_education/
+countries:
+- TWN
+period:
+- 2015
+- 2024
+scripts:
+- NSO/scripts/marriage_by_education_asia.py
+measurables:
+- marriage
+- educational-attainment
+accessed: 2026-12-01
