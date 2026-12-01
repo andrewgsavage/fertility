@@ -1,0 +1,14 @@
+id: eurostat-lfst-hhinded
+type: dataset
+title: Population by sex, age, educational attainment and household composition (EU-LFS) (lfst_hhinded)
+publisher: Eurostat
+url: https://ec.europa.eu/eurostat/databrowser/view/lfst_hhinded/default/table
+oa: gold
+local:
+- eurostat/data/lfst_hhinded.csv
+scripts:
+- eurostat/scripts/coupling_by_education_eulfs.py
+measurables:
+- share-in-couple
+- educational-attainment
+notes: Couple households (married or cohabiting, own household); couples living with parents or other adults not counted. Ages 18-24, 20-49 and 25-49 only.

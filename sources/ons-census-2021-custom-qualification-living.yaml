@@ -1,0 +1,20 @@
+id: ons-census-2021-custom-qualification-living
+type: dataset
+title: Census 2021 custom dataset, qualification by living arrangements by age and sex, England and Wales
+publisher: Office for National Statistics
+url: https://www.ons.gov.uk/datasets/create
+oa: gold
+local:
+- ONS/data/census2021/qualification_living_arrangements_age_sex_ew.csv
+countries:
+- GBRTENW
+period:
+- 2021
+- 2021
+scripts:
+- ONS/scripts/coupling_by_education_census2021.py
+measurables:
+- share-in-couple
+- educational-attainment
+accessed: 2026-12-01
+notes: 2011 has no published table crossing qualification with living arrangements by age.

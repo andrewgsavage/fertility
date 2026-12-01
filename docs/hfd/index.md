@@ -4,7 +4,6 @@
 :maxdepth: 1
 :hidden:
 
-first-vs-second-birth
 motherhood-probability
 smaller-families
 ivf-births

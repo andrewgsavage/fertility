@@ -232,7 +232,6 @@ For which of these links have studies separated cause from correlation, see the 
 :maxdepth: 1
 :hidden:
 
-background
 life-course
 education-and-work
 costs-and-housing

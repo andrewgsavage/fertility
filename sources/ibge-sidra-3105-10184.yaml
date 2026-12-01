@@ -1,0 +1,19 @@
+id: ibge-sidra-3105-10184
+type: dataset
+title: Brazil census tables 3105 (2010) and 10184 (2022), people living in a union by education and age
+publisher: IBGE
+url: https://sidra.ibge.gov.br/tabela/10184
+oa: gold
+local:
+- NSO/data/marriage_by_education/
+countries:
+- BRA
+period:
+- 2010
+- 2022
+scripts:
+- NSO/scripts/marriage_by_education_asia.py
+measurables:
+- share-in-couple
+- educational-attainment
+accessed: 2026-12-01

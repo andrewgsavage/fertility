@@ -6,16 +6,16 @@ question: >-
 status: partial
 answer: >-
   Coupling by education is well covered (Finland, Sweden, West Germany, 28 ESS countries, US, Japan,
-  Taiwan). For adults, no publication found with the trend in sex by education; only
+  Taiwan, the UK at 25-29, EU27 at 25-49, marriage in Japan, China and Taiwan, unions in Brazil). For adults, no publication found with the trend in sex by education; only
   single-survey gradients (Japan 2010, Britain 2010-12, US pooled). For teenagers, Finland has ever had sex by school
   track 2000-2025 (research/data/survey_kouluterveyskysely_ever_sex.csv). NSFG (HIEDUC), GSS (degree) and ACS (SCHL) microdata held
   locally give the US trend; charted on the page. The causal evidence is
   Finnish and other admission cutoffs.
 factors: [partnership-formation, education]
 measurables: [sexual-inactivity, share-in-couple, educational-attainment]
-countries: [USA, FIN, SWE, DEUTW, GBR, JPN, TWN, NOR, NLD, all]
+countries: [USA, FIN, SWE, DEUTW, GBR, JPN, TWN, CHN, BRA, NOR, NLD, all]
 pages: [docs/factors/sex-and-coupling-by-education.md]
-sources: [hudde-2023-family-inequality, sturm-2024-left-behind, ueda-2019-sexual-inactivity, ueda-2020-trends-frequency, ghaznavi-2019-heterosexual-inexperience, virtanen-2024-family-formation, nsfg, census-acs-pums, ess-integrated, thl-school-health-survey]
+sources: [hudde-2023-family-inequality, sturm-2024-left-behind, ueda-2019-sexual-inactivity, ueda-2020-trends-frequency, ghaznavi-2019-heterosexual-inexperience, virtanen-2024-family-formation, nsfg, census-acs-pums, ess-integrated, thl-school-health-survey, resolution-foundation-2026-bye-bye-baby, eurostat-lfst-hhinded, ons-census-2021-custom-qualification-living, jalovaara-2023-register-based, estat-jp-census-marital-education, nbs-china-census-5-3, moi-taiwan-marital-education, ibge-sidra-3105-10184]
 attempts:
   - date: 2026-12-01
     tried: NSFG 2002 to 2017-2019 microdata, HIEDUC (12+ is a bachelor's degree or more) x HADSEX, PARTS1YR, RMARITAL
@@ -125,6 +125,129 @@ attempts:
     url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7295202/
     outcome: unreliable
     why: Authors report pleiotropy and do not infer causality. Runs from first sex to degree, not degree to sex.
+  - date: 2026-12-01
+    tried: Resolution Foundation, Bye bye baby, Figure 7 (PDF vector lines)
+    url: https://www.resolutionfoundation.org/app/uploads/2026/03/Bye-bye-baby.pdf
+    outcome: found
+    why: >-
+      25-29 by sex and degree, 1998-99 to 2023-24; values in resolution/intermediate/figure7_coupling.csv. Levels are
+      about ten points or more above Census 2021.
+  - date: 2026-12-01
+    tried: ONS Census 2021 custom dataset API, highest_qualification x living_arrangements_11a x resident_age_18a x sex, England and Wales
+    url: https://www.ons.gov.uk/datasets/create
+    outcome: partial
+    why: 2021 only, so a level with no trend. No account needed. Level 4+ is wider than a degree.
+  - date: 2026-12-01
+    tried: ONS published Census 2021 tables (RM051, RM055, RM067, RM074, TS002, TS010, RM182)
+    url: https://api.beta.ons.gov.uk/v1/datasets
+    outcome: lacks-it
+    why: None crosses qualification, partnership and age; RM051 has no age.
+  - date: 2026-12-01
+    tried: Nomis Census 2011 tables (DC1107EW, DC1108EW, DC5102EW, DC5106EW, CT0071, CT0072), titles
+    url: https://www.nomisweb.co.uk/sources/census_2011
+    outcome: lacks-it
+    why: None crosses qualification with living arrangements by age; DC5106EW has family type and no age.
+    retry: ONS bespoke table request (census.customerservices@ons.gov.uk).
+  - date: 2026-12-01
+    tried: Marriage Foundation, Centre for Social Justice, IFS, Understanding Society published tables (web searches)
+    outcome: nothing-found
+    why: Search results only; no partner share by degree over time. UKHLS microdata need a UK Data Service account.
+  - date: 2026-12-01
+    tried: CSO Ireland PxStat, all 13,296 table titles
+    url: https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadCollection
+    outcome: lacks-it
+    why: No table crosses education with marital or cohabiting status and age. Census 2022 small-area tables not checked.
+  - date: 2026-12-01
+    tried: Eurostat lfst_hhinded (household composition x education x age x sex), 2006-2025
+    url: https://ec.europa.eu/eurostat/databrowser/view/lfst_hhinded/default/table
+    outcome: found
+    why: 18-24, 20-49 and 25-49 only. Breaks in Belgium, Denmark, Sweden, Malta, Portugal, Bulgaria, Croatia and North Macedonia; EU27 is smooth but for 2021.
+  - date: 2026-12-01
+    tried: Eurostat census hub, 2021 (cens_21fe_r2, cens_21he_r2, cens_21me_r2) and 2011
+    url: https://ec.europa.eu/eurostat/databrowser/view/cens_21fe_r2/default/table
+    outcome: partial
+    why: 2021 crosses education with family status and 5-year age; the 2011 hub tables have no education, so no trend.
+  - date: 2026-12-01
+    tried: Jalovaara and Andersson 2023, Finland registers (10.4054/DemRes.2023.48.14)
+    url: https://www.demographic-research.org/volumes/vol48/14/48-14.pdf
+    outcome: partial
+    why: Union prevalence by education and 5-year age 1989-2019, in charts only; text read by a subagent. Data on request; the OSF record (n47kw) has no files.
+  - date: 2026-12-01
+    tried: Statistics Denmark API, 2,317 table titles
+    url: https://api.statbank.dk/v1/tables
+    outcome: lacks-it
+    why: No table crosses education with family type or civil status.
+  - date: 2026-12-01
+    tried: Statistics Norway 09692 (persons in couples by education)
+    url: https://data.ssb.no/api/v0/no/table/09692
+    outcome: partial
+    why: 2001 and 2011 only; no age and no denominator. Nothing else crosses education with couple status.
+  - date: 2026-12-01
+    tried: StatFin PxWeb folders perh and vkour
+    url: https://statfin.stat.fi/PXWeb/api/v1/en/StatFin
+    outcome: lacks-it
+    why: No table crosses education with family status. A crawl of the other folders hit HTTP 429 partway.
+  - date: 2026-12-01
+    tried: Statistics Sweden PxWeb, BE0101S, BE0101L, UF0506
+    url: https://api.scb.se/OV0104/v1/doris/en/ssd
+    outcome: lacks-it
+    why: Household type and education are in separate tables. A crawl of the other folders was stopped unfinished; ULF not checked.
+  - date: 2026-12-01
+    tried: CBS StatLine 85834NED, 83613NED, 82123NED
+    url: https://opendata.cbs.nl/statline/
+    outcome: lacks-it
+    why: Education of people with a partner, 25 and over only; no narrower age.
+  - date: 2026-12-01
+    tried: INSEE (Insee Premiere 1937) and Destatis Mikrozensus, web searches
+    outcome: nothing-found
+    why: Search results only; GENESIS and INSEE census detail files not queried.
+  - date: 2026-12-01
+    tried: INE Spain census tables (operations 8 and 463), titles
+    url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/8
+    outcome: lacks-it
+    why: No table crosses education with marital status. ECH and EPA not checked.
+  - date: 2026-12-01
+    tried: "Japan census 2010 table 10-1 and 2020 table 11-1"
+    url: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032201216&fileKind=0
+    outcome: found
+    why: "Marital status x education x 5-year age x sex. 13-18% have unknown education at 25-39, and its bias changed between the censuses."
+  - date: 2026-12-01
+    tried: "China census 2010 and 2020, table 5-3"
+    url: https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/B0503.xls
+    outcome: found
+    why: "National, single-year age. Long-form sample. The 7rp index page is JS; its left.htm lists the tables."
+  - date: 2026-12-01
+    tried: "Taiwan MOI household register, data.gov.tw 32944 (2015) and 117988 (2024)"
+    url: https://data.gov.tw/dataset/117988
+    outcome: found
+    why: "From 2015 only. The zip, not the 6,834-page API. ris.gov.tw needs DNS over HTTPS (curl --doh-url)."
+  - date: 2026-12-01
+    tried: "IBGE SIDRA 3105 (2010) and 10184 (2022)"
+    url: https://sidra.ibge.gov.br/tabela/10184
+    outcome: found
+    why: "Living in a union by education and age; the 2010 table has no sex."
+  - date: 2026-12-01
+    tried: "DHS API MA_MBAY_W_NMA, MA_MBAY_M_NMA (never married at 20-24) and SX_SBAY_W_NSX (never had sex) by education"
+    url: https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_NMA&breakdown=all&f=json
+    outcome: partial
+    why: "Education only at 20-24 (never had sex at 15-24), where it mixes enrolment and age; not used."
+  - date: 2026-12-01
+    tried: "Statistics Canada WDS cube list"
+    url: https://www150.statcan.gc.ca/t1/wds/rest/getAllCubesListLite
+    outcome: lacks-it
+    why: "By title only farm operators cross marital status with education."
+  - date: 2026-12-01
+    tried: "ABS Data API dataflow list (1,228 flows)"
+    url: https://data.api.abs.gov.au/rest/dataflow/ABS?detail=allstubs
+    outcome: lacks-it
+    why: "Marital status and qualification are in separate tables; the cross needs TableBuilder, which needs an account."
+  - date: 2026-12-01
+    tried: Stats NZ Aotearoa Data Explorer API
+    url: https://api.data.stats.govt.nz/rest/dataflow/STATSNZ
+    outcome: blocked
+    why: 404 without a subscription key; NZ.Stat host does not resolve.
+    retry: Free API subscription key, or the explorer in a browser.
 next:
+  - Mexico INEGI, Chile CASEN, Korea KOSIS (blocked), INSEE census files, GENESIS, Statbel, BFS, ISTAT - not tried for coupling by education.
   - HCMST and NHANES microdata (held) by education; ENSS 2025 (Spain) microdata by estudios.
   - Read Hellstrand 2022 charts by education.
