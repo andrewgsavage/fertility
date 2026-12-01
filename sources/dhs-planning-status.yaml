@@ -1,0 +1,21 @@
+id: dhs-planning-status
+type: dataset
+title: 'DHS indicators PR_PLST_W_THN, PR_PLST_W_LAT, PR_PLST_W_NOM: planning status of births by mother''s age at birth, and sex, unions and contraception by age'
+publisher: The DHS Program (ICF / USAID)
+url: https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_PLST_W_THN&breakdown=all&f=json
+oa: gold
+countries:
+- PHL
+- COL
+- TUR
+period:
+- 1990
+- 2025
+scripts:
+- DHS/scripts/births_by_intention_dhs.py
+- DHS/scripts/sex_contraception_dhs.py
+measurables:
+- contraceptive-use
+- sexual-inactivity
+notes: 'Read from the API by the scripts, nothing saved. Also SX_LSEX_W, MA_MSTA_W_UNI, FP_CUSA_W and FP_CUSM_W by age; Colombia 2025 unions and sex from the ENDS 2025 chapter 5. Turkey 2018 from tables 5.1 and 6.5 of report FR372.'
+accessed: 2026-12-01

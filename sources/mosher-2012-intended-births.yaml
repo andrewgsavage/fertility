@@ -1,0 +1,22 @@
+id: mosher-2012-intended-births
+type: report
+title: 'Intended and Unintended Births in the United States: 1982–2010'
+authors:
+- Mosher, W. D.
+- Jones, J.
+- Abma, J. C.
+year: 2012
+publisher: National Center for Health Statistics (CDC), National Health Statistics Reports no. 55
+url: https://www.cdc.gov/nchs/data/nhsr/nhsr055.pdf
+countries:
+- USA
+period:
+- 1982
+- 2010
+measurables:
+- young-first-births
+scripts:
+- SURVEYS/scripts/nsfg_pregnancy_breakdown.py
+- SURVEYS/scripts/nsfg_births_by_intention_1995.py
+notes: "Table 2 (births in the 5 years before interview by intention and mother's age) used to check figures computed from the NSFG file. Technical notes on why the 1995 intention data are unreliable read."
+accessed: 2026-11-30

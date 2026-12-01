@@ -1,0 +1,20 @@
+id: nchs-databrief-388
+type: report
+title: 'Current Contraceptive Status Among Women Aged 15–49: United States, 2017–2019'
+authors:
+- Daniels, K.
+- Abma, J. C.
+year: 2020
+publisher: National Center for Health Statistics (CDC)
+url: https://www.cdc.gov/nchs/products/databriefs/db388.htm
+countries:
+- USA
+period:
+- 2017
+- 2019
+measurables:
+- contraceptive-use
+scripts:
+- SURVEYS/scripts/nsfg_pregnancy_breakdown.py
+notes: "Used only to check method shares computed from the NSFG public-use file; the 15-19 and 20-29 figures in the text matched."
+accessed: 2026-11-30

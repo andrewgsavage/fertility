@@ -1,0 +1,25 @@
+id: guttmacher-pregnancies-births-abortions
+type: report
+title: 'Pregnancies, Births and Abortions in the United States, 1973–2020: National and State Trends by Age'
+authors:
+- Chiu, D. W.
+- Maddow-Zimet, I.
+- Kost, K.
+year: 2024
+doi: 10.1363/2024.300581
+publisher: Guttmacher Institute
+url: https://www.guttmacher.org/report/pregnancies-births-abortions-in-united-states-1973-2020
+countries:
+- USA
+period:
+- 1973
+- 2020
+local:
+- GUTTMACHER/data/
+scripts:
+- SURVEYS/scripts/nsfg_pregnancy_breakdown.py
+- SURVEYS/scripts/nsfg_births_by_intention_1995.py
+measurables:
+- abortions
+notes: "National tables 3, 4, 6 and 7 used; abortions by age and year of the abortion. Method appendix read by keyword search on 2026-11-30."
+accessed: 2026-11-30

@@ -1,0 +1,109 @@
+id: us-births-by-intention
+question: >-
+  US births by whether they were intended, and sexual activity, contraceptive use and
+  contraceptive failure rates by age and year, to explain the fall in births under 30
+  between 2006-10 and 2015-19.
+status: partial
+answer: >-
+  NSFG respondent files already downloaded hold pregnancy outcome, date, age and wantedness,
+  so births by intention and the risk split come from them. Failure rates are from Sundaram et al.
+  2017. Abortions by age are from Guttmacher's 1973-2020 appendix tables. Failure rates by age for each method and 2022-23 were not obtained.
+factors: [contraception, abortion]
+measurables: [contraceptive-use, sexual-inactivity]
+countries: [USA]
+pages: [docs/factors/us-unintended-births.md]
+sources: [nsfg, sundaram-2017-contraceptive-failure, nchs-databrief-388, mosher-2012-intended-births, guttmacher-pregnancies-births-abortions, cdc-abortion-surveillance-2022]
+attempts:
+  - date: 2026-11-30
+    tried: NSFG female respondent files 2006-10 to 2017-19 (OUTCOM, DATEND, AGEPRG, WANTRP, CONSTAT1, SEX3MO, HADSEX)
+    url: https://www.cdc.gov/nchs/nsfg/
+    outcome: found
+    why: >-
+      Respondent files carry pregnancy recodes, so no separate pregnancy file is needed. From 2015 dates
+      are calendar years and ages whole years; before that century months and hundredths of a year.
+      2002 uses different contraceptive codes and wasn't used. NSFG's own birth rate at 20-24 is 15%
+      above HFD in 2015-19, 37% in 2015-17.
+  - date: 2026-11-30
+    tried: Sundaram et al. 2017 (PMC5363251), tables 1 and 3
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5363251/
+    outcome: partial
+    why: >-
+      Table 1 (12-month failure by method) and table 3 (by age, pill, condom, withdrawal) read. No
+      failure rate by age for LARC or injectable, none for fertility awareness or no method.
+  - date: 2026-11-30
+    tried: NSFG Key Statistics, listing I, intendedness of births
+    url: https://www.cdc.gov/nchs/nsfg/key_statistics/i-keystat.htm
+    outcome: partial
+    why: >-
+      Not by age. The figures match all births in the files, not births in the past five years as
+      labelled; don't know is counted with intended.
+  - date: 2026-11-30
+    tried: NCHS Report 55 (Mosher, Jones and Abma 2012), table 2
+    url: https://www.cdc.gov/nchs/data/nhsr/nhsr055.pdf
+    outcome: found
+    why: 2002 and 2006-10 by age at birth. Used to check the computed 2006-10 shares.
+  - date: 2026-11-30
+    tried: NCHS Data Brief 388 (contraceptive status 2017-19)
+    url: https://www.cdc.gov/nchs/products/databriefs/db388.htm
+    outcome: found
+    why: Text gives 15-19, 20-29 and older method shares; used as a check. The data-table PDF was not opened.
+  - date: 2026-11-30
+    tried: Guttmacher 1973-2020 appendix tables (XLSX) and method appendix (PDF)
+    url: https://www.guttmacher.org/report/pregnancies-births-abortions-in-united-states-1973-2020
+    outcome: found
+    why: >-
+      National abortion and birth rates and counts by age, every year 1973-2020 (tables 3, 4, 6, 7),
+      age and year at the abortion, provider counts split by CDC age shares. Non-survey years
+      interpolated. The report page gives no 15-19 or 25-29 rates; the workbook does.
+  - date: 2026-11-30
+    tried: Guttmacher data on OSF (kthnf)
+    url: https://osf.io/kthnf/
+    outcome: blocked
+    why: The page is rendered by JavaScript and returned no file list to a script.
+    retry: OSF API, or a browser.
+  - date: 2026-11-30
+    tried: Web searches for CDC MMWR abortion rates by age 2003-2012 and for unintended pregnancy rates by age
+    outcome: partial
+    why: >-
+      Summaries only; no pages opened. CDC 2012 report has rates by age for 47 areas; Guttmacher
+      fact sheets give unintended pregnancy rates by age for 2011 and changes 2009-2015. The
+      1973-2017 appendix PDF was fetched but superseded by the 1973-2020 workbook.
+  - date: 2026-12-01
+    tried: NSFG rounds before 2006-10 (setup files for 1982, 1988, 1995, 2002; CDC FTP listing for 1973 and 1976)
+    url: https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/
+    outcome: partial
+    why: >-
+      1995 and 2002 analysed (docs/research/us-births-by-intention-since-1992.md); NHSR 55 calls the
+      1995 intention answers unreliable, so births 1992-94 use 2002 histories. 2002 and 1995 respondent files have OUTCOMnn, DATENDnn,
+      AGEPRGnn, WANTRPnn and CONSTAT1 (other method codes before 2006); sex in 3 months is SEX3MO in 2002, SEXP3MO in
+      1995. 1982 and 1988 have CONSTAT and SEXL3MO but respondent recodes give intention only for
+      first and last birth and as counts; 1988 pregnancy file (1988PregData.dat) and 1982 interval
+      data not read. 1973 and 1976 data files are listed, not downloaded.
+  - date: 2026-12-01
+    tried: NSFG after 2017-19 (2022-23 file held; CDC FTP listing, NSFG index page, NCHS Data Brief 578)
+    url: https://ftp.cdc.gov/pub/Health_Statistics/NCHS/NSFG/
+    outcome: partial
+    why: >-
+      2024-2025 female respondent and pregnancy files are on the server (dated 2026-10-19),
+      respondent file downloaded and used; 5,782 women 15-49. 2022-23 respondent file has OUTCOMn, DATENDn, AGEPRGn, WANTRPn,
+      CONSTAT1 and SEX3MO (no leading zeros), strata VEST and VECL. Both rounds are multimode and
+      NCHS urges caution comparing them with earlier rounds. NSFG 2024-2025 web pages returned 404.
+  - date: 2026-12-01
+    tried: US abortions by age after 2020 (Guttmacher fact sheet, March 2026; CDC Abortion Surveillance page; web search)
+    url: https://www.guttmacher.org/fact-sheet/induced-abortion-united-states
+    outcome: partial
+    why: >-
+      Guttmacher gives national totals to 2025 but ages only as patient shares, June 2021-July 2022.
+      CDC Abortion Surveillance 2022 (reporting areas) is the latest found with rates by age; no 2023
+      report was seen.
+  - date: 2026-12-01
+    tried: CDC Abortion Surveillance 2022 by age (cdc.gov page; PubMed Central API copy); web search for a 2023 report
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11616987/
+    outcome: partial
+    why: >-
+      cdc.gov returned 403 to a script; the PubMed Central API copy was read. Percentages and rates by age
+      2013-2022, 43 areas without California, Florida, Maryland, New Jersey. No 2023 report found. Guttmacher's 2026
+      fact sheet gives national rates for 2023 (15.9), 2024 and 2025 (16.7). Together they give estimated rates by
+      age 2021-2024.
+next:
+  - NSFG method history (METHHIST) for consistency of use, and intended family size by age.
