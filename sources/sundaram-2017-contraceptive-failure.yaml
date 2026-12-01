@@ -1,0 +1,26 @@
+id: sundaram-2017-contraceptive-failure
+type: paper
+title: 'Contraceptive Failure in the United States: Estimates from the 2006–2010 National Survey of Family Growth'
+authors:
+- Sundaram, A.
+- Vaughan, B.
+- Kost, K.
+- Bankole, A.
+- Finer, L.
+- Singh, S.
+- Trussell, J.
+year: 2017
+doi: 10.1363/psrh.12017
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5363251/
+countries:
+- USA
+period:
+- 2006
+- 2010
+measurables:
+- contraceptive-use
+scripts:
+- SURVEYS/scripts/nsfg_pregnancy_breakdown.py
+- SURVEYS/scripts/nsfg_births_by_intention_1995.py
+notes: "Table 1 twelve-month typical-use failure rates by method, read on PMC by a fetch agent on 2026-11-30; the page was cut off partway and the local file was not read. Table 3 gives rates by age. Published in Perspectives on Sexual and Reproductive Health."
+accessed: 2026-11-30

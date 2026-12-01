@@ -6,8 +6,10 @@ Research notes not yet worked into a factor or country page, and charts taken of
 :maxdepth: 1
 
 assortative-mating-and-fertility
+births-by-intention-philippines-colombia-turkey
 education-sorting
 ft-birth-rates-everywhere
 sexual-inactivity-and-births
 unused-plots
+us-births-by-intention-since-1992
 ```
