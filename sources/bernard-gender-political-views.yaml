@@ -1,0 +1,18 @@
+id: bernard-gender-political-views
+type: web
+title: 'Gender and political views in Europe: Is the divide widening among youth?'
+authors:
+- Bernard, A.
+- Jacobs, A.
+url: https://clsbe.lisboa.ucp.pt/node/94061
+publisher: Católica-Lisbon SBE
+period:
+- 2008
+- 2022
+factors:
+- political-divide
+measurables:
+- political-gender-gap
+accessed: '2026-12-01'
+notes: 'Press page; date and full country list not shown. ESS, 16 countries, ages 18-29: gap 0.2 points in 2008/09,
+  0.7 in 2021/22 on the 0-10 scale. No test of partnership or births.'

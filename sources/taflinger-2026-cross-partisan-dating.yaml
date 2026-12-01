@@ -1,0 +1,29 @@
+id: taflinger-2026-cross-partisan-dating
+type: paper
+title: Why do young US Americans avoid cross-partisan dating? A closer look at mediators and variation by gender
+  and party
+authors:
+- Taflinger, S.
+- Hudde, A.
+year: 2026
+doi: 10.1093/esr/jcag020
+oa: hybrid
+oa_url: https://doi.org/10.1093/esr/jcag020
+countries:
+- USA
+factors:
+- political-divide
+measurables:
+- political-gender-gap
+findings:
+- factor: political-divide
+  measure: share-in-couple
+  verdict: no-evidence
+  tick: 'yes'
+  basis: abstract
+  ref: docs/factors/political-divide-between-young-men-and-women.md
+  note: 'US experiment, ages 20-33, N=1,097: less romantic interest in out-party profiles, most among Democratic
+    women. Interest in profiles, not coupling.'
+notes: Dating-profile experiment, partisans and leaners aged 20-33, N=1,097. Out-party rejection outweighs in-party
+  preference and is strongest among Democratic women. Romantic interest only, so no coupling finding is recorded.
+  Abstract and news coverage read. Published in European Sociological Review.

@@ -1,0 +1,32 @@
+id: wilcox-2025-left-family-problem
+type: web
+title: 'The Left''s Family Problem: Marriage and Kids Cratering Among Liberal Young Adults'
+authors:
+- Wilcox, B.
+- Bailey, G.
+year: 2025
+url: https://ifstudies.org/blog/the-lefts-family-problem-marriage-and-kids-cratering-among-liberal-young-adults
+publisher: Institute for Family Studies
+countries:
+- USA
+period:
+- 1980
+- 2024
+factors:
+- political-divide
+measurables:
+- marriage
+- childlessness
+accessed: '2026-12-01'
+findings:
+- factor: political-divide
+  measure: ppr-0-1
+  verdict: no-evidence
+  tick: 'yes'
+  basis: fulltext
+  ref: docs/factors/political-divide-between-young-men-and-women.md
+  note: 'US, ages 25-35: parenthood fell among liberals and not conservatives. Own ideology, not the male-female
+    gap; views may follow parenthood.'
+notes: GSS, ages 25-35, ever married and ever had a child by own ideology and sex. Figures for the 2020s reproduced
+  from the GSS file (71/40% of conservative/liberal women and 47/22% of men have a child). Descriptive, moderates
+  excluded, no sample sizes. Think tank promoting marriage.
