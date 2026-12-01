@@ -1,0 +1,9 @@
+band,sex,edu,mean,fell,k,se
+25–34,Men,Degree,-1.66,11,19,1.78
+25–34,Men,No degree,-3.93,12,19,1.48
+25–34,Women,Degree,-0.57,11,19,1.47
+25–34,Women,No degree,-1.81,12,19,1.52
+25–39,Men,Degree,-0.22,10,19,1.41
+25–39,Men,No degree,-3.39,11,19,1.18
+25–39,Women,Degree,0.02,11,19,1.16
+25–39,Women,No degree,-1.21,13,19,1.2
