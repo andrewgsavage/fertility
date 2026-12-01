@@ -9,6 +9,7 @@ period:
 - 2000
 - 2025
 scripts:
+- SURVEYS/scripts/sex_by_education_us.py
 - SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity

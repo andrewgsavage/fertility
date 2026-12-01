@@ -276,6 +276,8 @@ At 30–44 the share in a couple is flat or slightly up, with cohabitation repla
 
 ## Coupling by education, UK and US
 
+US and European series by sex and age since 2002 are on [Sex and coupling by education](sex-and-coupling-by-education.md).
+
 ::::{tab-set}
 
 :::{tab-item} Chart

@@ -1,0 +1,33 @@
+id: arpino-2025-sleeping-enemy
+type: paper
+title: 'Sleeping With the Enemy: Partners’ Heterogamy by Political Preferences and Union Dissolution. Evidence From
+  the United Kingdom'
+authors:
+- Arpino, B.
+- Di Nallo, A.
+year: 2025
+doi: 10.1215/00703370-11983537
+oa: gold
+oa_url: https://read.dukeupress.edu/demography/article-pdf/doi/10.1215/00703370-11983537/2279051/11983537.pdf
+countries:
+- GBR_NP
+period:
+- 1991
+- 2019
+factors:
+- political-divide
+measurables:
+- separation
+findings:
+- factor: political-divide
+  measure: separation
+  verdict: no-evidence
+  tick: 'yes'
+  basis: fulltext
+  ref: docs/factors/political-divide-between-young-men-and-women.md
+  note: 'UK 1991-2019: partners with different party preferences separate more than same-party couples, stable across
+    controls. Existing couples of all ages; association, and does not test whether couples form.'
+notes: British Household Panel Study and UK Household Longitudinal Study; 28,173 couples, both partners over 18,
+  mean ages in the 40s and 50s. Separation odds ratio 1.39 for partners preferring different parties (preprint Table
+  1), 2.3 for Remain/Leave; annual separation about 0.8% vs 1.1%. Selection and convergence not ruled out. Full
+  text read is the submitted manuscript (osf.io/w8etr). Published in Demography.

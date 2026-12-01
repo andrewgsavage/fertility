@@ -1,0 +1,49 @@
+measure,sex,edu,period,value,lo,hi
+Never had sex,Women,No degree,change from 2002,2.48,0.78,4.38
+Never had sex,Women,Degree,change from 2002,2.26,-0.2,4.64
+Never had sex,Women,No degree minus degree,change from 2002,0.22,-2.68,3.49
+Never had sex,Women,No degree,change from 2006–10,2.56,0.8,4.34
+Never had sex,Women,Degree,change from 2006–10,0.25,-2.23,2.7
+Never had sex,Women,No degree minus degree,change from 2006–10,2.3,-0.94,5.47
+Never had sex,Men,No degree,change from 2002,0.68,-1.1,2.73
+Never had sex,Men,Degree,change from 2002,3.66,0.38,7.28
+Never had sex,Men,No degree minus degree,change from 2002,-2.98,-7.09,0.89
+Never had sex,Men,No degree,change from 2006–10,1.95,0.51,3.54
+Never had sex,Men,Degree,change from 2006–10,0.55,-2.98,4.15
+Never had sex,Men,No degree minus degree,change from 2006–10,1.4,-2.45,5.03
+No partner in past year,Women,No degree,change from 2002,1.88,-0.73,4.89
+No partner in past year,Women,Degree,change from 2002,0.02,-3.3,3.96
+No partner in past year,Women,No degree minus degree,change from 2002,1.85,-3.52,6.06
+No partner in past year,Women,No degree,change from 2006–10,3.47,0.86,6.11
+No partner in past year,Women,Degree,change from 2006–10,0.31,-3.25,3.89
+No partner in past year,Women,No degree minus degree,change from 2006–10,3.15,-1.63,7.08
+No partner in past year,Men,No degree,change from 2002,4.4,1.38,7.73
+No partner in past year,Men,Degree,change from 2002,2.4,-3.4,8.0
+No partner in past year,Men,No degree minus degree,change from 2002,2.01,-4.51,8.74
+No partner in past year,Men,No degree,change from 2006–10,5.11,2.33,8.07
+No partner in past year,Men,Degree,change from 2006–10,1.52,-3.36,6.57
+No partner in past year,Men,No degree minus degree,change from 2006–10,3.59,-1.87,9.15
+"No partner in past year, among singles",Women,No degree,change from 2002,5.57,-0.96,12.08
+"No partner in past year, among singles",Women,Degree,change from 2002,-2.46,-10.01,7.24
+"No partner in past year, among singles",Women,No degree minus degree,change from 2002,8.03,-4.5,17.48
+"No partner in past year, among singles",Women,No degree,change from 2006–10,8.68,1.99,14.5
+"No partner in past year, among singles",Women,Degree,change from 2006–10,-2.54,-11.0,7.05
+"No partner in past year, among singles",Women,No degree minus degree,change from 2006–10,11.22,-0.53,20.3
+"No partner in past year, among singles",Men,No degree,change from 2002,3.29,-3.67,11.01
+"No partner in past year, among singles",Men,Degree,change from 2002,-3.58,-14.37,8.26
+"No partner in past year, among singles",Men,No degree minus degree,change from 2002,6.88,-6.27,19.39
+"No partner in past year, among singles",Men,No degree,change from 2006–10,10.34,4.06,16.84
+"No partner in past year, among singles",Men,Degree,change from 2006–10,2.21,-7.33,11.38
+"No partner in past year, among singles",Men,No degree minus degree,change from 2006–10,8.13,-1.69,18.98
+Living with a partner,Women,No degree,change from 2002,-5.34,-9.04,-1.13
+Living with a partner,Women,Degree,change from 2002,-1.94,-7.9,3.88
+Living with a partner,Women,No degree minus degree,change from 2002,-3.4,-10.63,3.61
+Living with a partner,Women,No degree,change from 2006–10,-3.12,-6.96,0.46
+Living with a partner,Women,Degree,change from 2006–10,-2.45,-8.49,2.63
+Living with a partner,Women,No degree minus degree,change from 2006–10,-0.67,-7.55,5.8
+Living with a partner,Men,No degree,change from 2002,-9.79,-15.06,-4.45
+Living with a partner,Men,Degree,change from 2002,-9.15,-16.81,-1.36
+Living with a partner,Men,No degree minus degree,change from 2002,-0.64,-10.7,8.24
+Living with a partner,Men,No degree,change from 2006–10,-5.63,-10.05,-1.11
+Living with a partner,Men,Degree,change from 2006–10,-1.7,-8.69,6.18
+Living with a partner,Men,No degree minus degree,change from 2006–10,-3.93,-11.93,3.59

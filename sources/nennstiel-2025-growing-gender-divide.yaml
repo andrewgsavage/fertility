@@ -1,0 +1,65 @@
+id: nennstiel-2025-growing-gender-divide
+type: paper
+title: Is there a growing gender divide among young adults in regard to ideological left–right self-placement? Evidence
+  from 32 European countries
+authors:
+- Nennstiel, R.
+- Hudde, A.
+year: 2025
+doi: 10.1093/esr/jcaf021
+oa: hybrid
+oa_url: https://academic.oup.com/esr/advance-article-pdf/doi/10.1093/esr/jcaf021/63491117/jcaf021.pdf
+countries:
+- AUT
+- BEL
+- BGR
+- HRV
+- CYP
+- CZE
+- DNK
+- EST
+- FIN
+- FRATNP
+- DEUTNP
+- GRC
+- HUN
+- IRL
+- ITA
+- LVA
+- LTU
+- LUX
+- MLT
+- MNE
+- NLD
+- MKD
+- NOR
+- POL
+- PRT
+- ROU
+- SVK
+- SVN
+- ESP
+- SWE
+- TUR
+- GBR_NP
+period:
+- 1990
+- 2023
+factors:
+- political-divide
+measurables:
+- political-gender-gap
+findings:
+- factor: political-divide
+  measure: share-in-couple
+  verdict: no-evidence
+  tick: 'yes'
+  basis: fulltext
+  ref: docs/factors/political-divide-between-young-men-and-women.md
+  note: '32 European countries, 1990-2023: measures the gap only. Says it may deter relationship formation, but
+    tests no partnership outcome.'
+notes: Eurobarometer left-right self-placement (1-10), ages 20-29, N=466,089. Near equal in 14 countries, stable
+  gap in 7, emerged or widened in 11; small to moderate throughout, shown only in figures. ESS replication similar,
+  but with a divergence in Italy and Poland and a more pronounced one in Spain, France and the UK. Full text read
+  is the submitted manuscript (osf.io/zude5), which also lists Moldova; the published page was read for the groups.
+  Published in European Sociological Review.

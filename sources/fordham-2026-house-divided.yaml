@@ -1,0 +1,21 @@
+id: fordham-2026-house-divided
+type: report
+title: 'A House Divided: Partisan Mismatch, Abortion Bans, and Relationship Duration'
+authors:
+- Fordham, R. F.
+- Tiburcio, E.
+year: 2026
+url: https://vcresearch.berkeley.edu/news/politically-mismatched-couples-are-more-likely-break
+publisher: Democracy Policy Lab, UC Berkeley
+countries:
+- USA
+period:
+- 2014
+- 2024
+factors:
+- political-divide
+measurables:
+- separation
+notes: Working paper, not peer reviewed; the link is the university news item, the only part read. L2 voter files,
+  couples in 35 states with party registration. Mismatched couples separate more; the difference grew for new couples
+  in abortion-ban states after Dobbs. No test of coupling or births.

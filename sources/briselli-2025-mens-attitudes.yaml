@@ -1,0 +1,20 @@
+id: briselli-2025-mens-attitudes
+type: report
+title: Are Men's Attitudes Holding Back Fertility and Women's Careers? Evidence from Europe
+authors:
+- Briselli, G.
+- González, L.
+year: 2025
+url: https://bw.bse.eu/wp-content/uploads/2025/09/1506.pdf
+publisher: Barcelona School of Economics Working Paper 1506
+oa: green
+factors:
+- gender-equality-home
+- political-divide
+measurables:
+- tfr
+notes: EVS 1999, 2008 and 2017, over 40 European countries, cohorts born 1950-89 matched to period TFR in 1985,
+  1995, 2005 and 2015. The women-men gap in attitudes to sharing housework goes with lower TFR (cohort and country-by-survey-year
+  fixed effects). The text's size statement (almost 1% 'higher' TFR at the widest gap) has the opposite sign to
+  its stated result and looks like a slip; coefficients in Table 2 were not readable in the extract. Attitudes to
+  housework, not politics. Read in part.

@@ -1,0 +1,41 @@
+id: hellstrand-2025-growing-divergences
+type: paper
+title: 'Growing divergences: a research note forecasting ultimate childlessness by education in the Nordic countries'
+authors:
+- Hellstrand, J.
+- Andersson, L.
+- Dommermuth, L.
+- Fallesen, P.
+- Jónsson, A. K.
+- Jalovaara, M.
+- Myrskylä, M.
+year: 2025
+doi: 10.4054/MPIDR-WP-2025-029
+url: https://www.demogr.mpg.de/papers/working/wp-2025-029.pdf
+oa: gold
+oa_url: https://www.demogr.mpg.de/papers/working/wp-2025-029.pdf
+countries:
+- DNK
+- FIN
+- ISL
+- NOR
+- SWE
+factors:
+- education
+measurables:
+- childlessness
+- ppr-0-1
+- educational-attainment
+findings:
+- factor: education
+  measure: ppr-0-1
+  verdict: mixed
+  tick: '?'
+  direction: +
+  basis: fulltext
+  ref: docs/factors/education-childlessness.md
+  note: 'DNK, FIN, ISL, NOR, SWE (registers, native-born women born 1970-1987/88, observed to 1978/79, then forecast):
+    ultimate childlessness rises most among the basic educated (Finland 20% to 36%, Denmark about 20% to 35%) and
+    is stable for higher tertiary. Education is now associated with less childlessness, the reverse of older cohorts.'
+notes: 'MPIDR working paper WP-2025-029. Childlessness at 44, education at 35. Most values in Figure 3 only. Men
+  included: childlessness of low-educated men forecast to approach 50% in some countries. Migrants not included.'

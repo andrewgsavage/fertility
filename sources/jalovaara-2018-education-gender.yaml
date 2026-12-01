@@ -1,0 +1,43 @@
+id: jalovaara-2018-education-gender
+type: paper
+title: Education, Gender, and Cohort Fertility in the Nordic Countries
+authors:
+- Jalovaara, M.
+- Neyer, G.
+- Andersson, G.
+- Dahlberg, J.
+- Dommermuth, L.
+- Fallesen, P.
+- Lappegård, T.
+year: 2018
+doi: 10.1007/s10680-018-9492-2
+oa: hybrid
+oa_url: https://doi.org/10.1007/s10680-018-9492-2
+countries:
+- DNK
+- FIN
+- NOR
+- SWE
+period:
+- 1940
+- 1974
+factors:
+- education
+measurables:
+- completed-fertility
+- childlessness
+- ppr-0-1
+- educational-attainment
+findings:
+- factor: education
+  measure: ppr-0-1
+  verdict: mixed
+  tick: '?'
+  direction: +
+  basis: fulltext
+  ref: research/searches/nordic-childlessness-by-education.yaml
+  note: 'DNK, FIN, NOR, SWE (registers, women born 1940-1972/74, childless at 40): in the oldest cohorts childlessness
+    of the highly educated was 4-9 points above the low educated; in the most recent it is highest among the lowest
+    educated, by 1 point in Finland to 8 in Sweden. Fig. 6b.'
+notes: European Journal of Population 35(3):563-586. Period is birth cohorts. These cohorts had most of their births
+  before 2010. Finland is an 11% sample.

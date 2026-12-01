@@ -1,6 +1,11 @@
 id: political-gap-by-age-cross-country
 question: Gap in political ideology between young men and women, by age group and year, for countries other than the US.
-status: open
+status: partial
+answer: >-
+  Nennstiel & Hudde 2025 (esr/jcaf021) give left-right self-placement of men and women aged 20-29 in 32 European
+  countries, 1990-2023: near equal in 14, stable gap with women further left in 7, emerged or widened in 11. Values by
+  country and year are in its figures and supplement. Used on the political divide page.
+sources: [nennstiel-2025-growing-gender-divide, bernard-gender-political-views, lee-2024-anti-gender-politics, mo-2025-fight-gender-equality-korea]
 factors: [political-divide]
 measurables: [political-gender-gap]
 countries: [all]
@@ -16,4 +21,35 @@ attempts:
     tried: Search for a published cross-country table of ideology by age and sex
     outcome: nothing-found
     why: No aggregated table found to cite.
-next: Published papers or Gallup/FT charts that tabulate these surveys by age and sex.
+  - date: 2026-12-01
+    tried: "Web search: modern gender gap, young adults, left-right, Europe"
+    url: https://doi.org/10.1093/esr/jcaf021
+    outcome: partial
+    why: Nennstiel & Hudde 2025 (Eurobarometer) read in part; country-year values are in figure images and the supplement, which was not opened. Submitted manuscript (osf.io/zude5) also has no values in its text. Europe only; does not test partnership or births.
+    retry: Open the supplement at academic.oup.com in a browser.
+  - date: 2026-12-01
+    tried: Bernard and Jacobs, Gender and political views in Europe (ESS 2008-2022, 16 countries, ages 18-29), Catolica-Lisbon press page
+    url: https://clsbe.lisboa.ucp.pt/node/94061
+    outcome: partial
+    why: Press summary with pooled gap only (0.2 points in 2008/09, 0.7 in 2021/22); country values are in images.
+  - date: 2026-12-01
+    tried: ODI, Rethinking the Gen Z gender divide (ESS)
+    url: https://odi.org/en/insights/rethinking-the-gen-z-gender-divide/
+    outcome: blocked
+    why: HTTP 403 to automated fetch.
+    retry: Open in a browser.
+  - date: 2026-12-01
+    tried: Burn-Murdoch 2024, A new global gender divide is emerging (FT), by web search
+    outcome: lacks-it
+    why: Only secondary coverage surfaced; the article itself was not retrieved and the coverage tabulates nothing by year.
+  - date: 2026-12-01
+    tried: Mo and You 2025, The Fight Over Gender Equality in South Korea (Carnegie)
+    url: https://carnegieendowment.org/research/2025/04/the-fight-over-gender-equality-in-south-korea
+    outcome: partial
+    why: South Korea, ages 18-29, 2024 only (13-point ideology gap, Gallup Korea); no series.
+  - date: 2026-12-01
+    tried: Lee 2024, Anti-Gender Politics, Economic Insecurity, and Right-Wing Populism (Social Politics)
+    url: https://doi.org/10.1093/sp/jxae016
+    outcome: partial
+    why: South Korea 2022 vote by age and sex; no series. Read in part.
+next: Supplement of Nennstiel & Hudde 2025; FES EqualiZe report (collections.fes.de/publikationen/content/pagetext/1973951); CEU thesis by Ahlfeld 2025 (etd.ceu.edu/2025/ahlfeld_chris.pdf).

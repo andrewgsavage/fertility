@@ -1,0 +1,57 @@
+id: comolli-2020-economic-gaze
+type: paper
+title: 'Beyond the Economic Gaze: Childbearing During and After Recessions in the Nordic Countries'
+authors:
+- Comolli, C. L.
+- Neyer, G.
+- Andersson, G.
+- Dommermuth, L.
+- Fallesen, P.
+- Jalovaara, M.
+- Jónsson, A. K.
+- Kolk, M.
+- Lappegård, T.
+year: 2020
+doi: 10.1007/s10680-020-09570-0
+oa: hybrid
+oa_url: https://doi.org/10.1007/s10680-020-09570-0
+countries:
+- DNK
+- FIN
+- ISL
+- NOR
+- SWE
+period:
+- 1987
+- 2017
+factors:
+- education
+- economic-uncertainty
+measurables:
+- cond-asfr-1
+- cond-asfr-2plus
+- educational-attainment
+findings:
+- factor: education
+  measure: cond-asfr-1
+  verdict: mixed
+  tick: 'yes'
+  direction: +
+  basis: fulltext
+  ref: docs/factors/education-childlessness.md
+  note: 'DNK, FIN, NOR, SWE (registers, native-born women, relative to 2008): first-birth risks fell to a similar
+    extent at each level to 2013-14 (somewhat more for the less educated in Norway and Sweden), then faster for
+    the primary educated. 2017, primary against tertiary: Finland 0.60 and 0.76, Denmark 0.68 and 0.92; 15 points
+    lower in Finland, about 25 in Sweden and Norway (Table 7, Fig. 4). Not split by age.'
+- factor: education
+  measure: cond-asfr-2plus
+  verdict: mixed
+  tick: 'no'
+  direction: +
+  basis: fulltext
+  ref: research/searches/nordic-childlessness-by-education.yaml
+  note: 'DNK, FIN, NOR, SWE (registers, relative to 2008): second-birth risks developed fairly uniformly across
+    education after 2008, with a somewhat faster fall for the primary educated (Finland 2017: 0.79 primary, 0.87
+    tertiary). Tertiary-educated women had the steepest fall at fourth births.'
+notes: European Journal of Population 37(2):473-520; a correction is at 37(2):521 (not read). Iceland has no education
+  data. The text says 30 percent for Denmark, Table 7 gives 24 points.

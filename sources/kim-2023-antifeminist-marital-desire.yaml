@@ -1,0 +1,28 @@
+id: kim-2023-antifeminist-marital-desire
+type: paper
+title: 'Antifeminist Sentiments and Marital Desire among Young Men: Evidence from South Korea'
+authors:
+- Kim, J.
+year: 2023
+doi: 10.1177/23780231231196791
+oa: gold
+oa_url: https://doi.org/10.1177/23780231231196791
+countries:
+- KOR
+factors:
+- political-divide
+measurables:
+- political-gender-gap
+findings:
+- factor: political-divide
+  measure: share-in-couple
+  verdict: no-evidence
+  tick: 'yes'
+  basis: abstract
+  ref: docs/factors/political-divide-between-young-men-and-women.md
+  note: 'Korea, young men, n=1,061: perceived victimhood goes with lower, and male superiority with higher, desire
+    to marry. Intentions of men only; not coupling.'
+notes: 'Young Korean men, n=1,061. Perceived male victimhood predicts less favourable attitudes to marriage and
+  lower intention to marry; support for male superiority predicts more favourable attitudes. Men only, intention
+  not marriage. Abstract read; publisher and DOAJ pages returned 403. Published in Socius: Sociological Research
+  for a Dynamic World.'
