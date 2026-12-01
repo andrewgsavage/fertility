@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-**Group:** Social and cultural. Back to the [factors table](index.md).
+Young women in the US have recently become much more liberal than young men. The gap opened after 2020, a decade after births started to fall, so it is too late to have started the decline. See the [factors table](index.md).
 
 ## Proposed mechanism
 
@@ -19,8 +19,6 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 | ✓ | ✗ | ✓ | ✓ ✗ | ✗ | ✗ |
 
 ## Young men and women's political views
-
-Share of US adults describing themselves as liberal (slightly liberal to extremely liberal on the seven-point scale) or conservative, by sex and age, pooled in four-year windows from the [General Social Survey](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip) 1972–2024 file. The right panel is women minus men, by age group.
 
 ::::{tab-set}
 
@@ -41,9 +39,13 @@ Share of US adults describing themselves as liberal (slightly liberal to extreme
 
 ::::
 
-Until 2017–20 the gap among 18–29 year-olds stayed within about ±7 points and changed sign several times. In 2021–24 it was 14.2 points, with young women's liberal share up and young men's flat; among those aged 30–49 and 50+ the gap was 3.8 and 1.5 points. So the divergence is recent and specific to the young, in the US. The data don't show whether it makes partners harder to match, or whether the gap is wide enough to affect partnering; each window has 175–748 respondents per sex, so single-window changes are noisy.
+Until 2017–20 the gap between young women and men was small and changed sign several times. In 2021–24 it was 14 points, as young women's liberal share rose and young men's was flat. It is far smaller at older ages, so the divergence is recent and specific to the young.
 
-Only the US is covered.
+The data do not show whether this makes partners harder to match, and cover only the US.
+
+```{note}
+[General Social Survey](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip) 1972–2024 file. US adults describing themselves as liberal (slightly to extremely liberal on the seven-point scale) or conservative, pooled in four-year windows. The right panel is women minus men. Until 2017–20 the gap at 18–29 stayed within about ±7 points; in 2021–24 it was 14.2, 3.8 at 30–49 and 1.5 at 50+. Each window has 175–748 respondents per sex, so single-window changes are noisy.
+```
 
 ## Causal evidence
 

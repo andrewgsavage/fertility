@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-**Group:** Education and work. Back to the [factors table](index.md).
+Countries with more young people on temporary contracts have later first births, but changes in contracts over time do not match changes in first births. Studies of individuals do find that insecure work delays first births, so it appears to be one cause of delay but not the main cause of the fall since 2010. See the [factors table](index.md).
 
 ## Proposed mechanism
 
@@ -19,8 +19,6 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 | ? | ✓ | ? | ? ✗ | ✗ | ✗ |
 
 ## Temporary contracts among young employees
-
-Temporary employees as a share of all employees aged 15–29, 1995–2025, and against each country's mean age at first birth (slider: year). A high share means more young workers are on fixed-term or agency contracts. It doesn't show that contract type delayed births: countries and years also differ in housing, education length and norms.
 
 ```{raw} html
 <iframe src="../_static/eurostat/temp_contracts_youth_europe.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
@@ -51,18 +49,20 @@ Temporary employees as a share of all employees aged 15–29, 1995–2025, and a
 :::{tab-item} Notes
 ```{note}
 Eurostat [temporary employees by age](https://ec.europa.eu/eurostat/databrowser/view/lfsa_etpgan/default/table) (38 countries, 1995–2025, many series start later) and [mean age at first birth](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table) (34 countries in the scatter, 1995–2024). Youth unemployment is not shown.
+
+Temporary employees (fixed-term or agency contracts) as a share of all employees aged 15–29, including students working part-time, which inflates the share. Correlation with mean age at first birth 0.63 in 2005 (25 countries), 0.48 in 2015 and 0.50 in 2023 (33 each). Poland: share 9% to 48% between 2000 and 2010, first-birth age 24.5 to 26.5. Spain: share 54% in 2015 to 34% in 2025, first-birth age 29.8 in 2010 to 31.5 in 2023. Youth unemployment fell in 15 of the 19 countries where fertility fell.
 ```
 :::
 
 ::::
 
-Across countries the two are positively related: correlation 0.63 in 2005 (25 countries), 0.48 in 2015 and 0.50 in 2023 (33 each). Over time within countries the link is weak. Poland's share rose from 9% to 48% between 2000 and 2010 as first-birth age rose from 24.5 to 26.5. But Spain's share fell from 54% in 2015 to 34% in 2025 while its first-birth age rose from 29.8 in 2010 to 31.5 in 2023. The cross-country link may reflect other differences, such as long education or late home-leaving in southern Europe. The 15–29 group includes students working part-time, which inflates the share.
+The link across countries is moderate. Over time within countries it is weak: Poland's first births moved later as temporary contracts became common, but Spain's temporary share fell sharply while first births kept getting later. The cross-country link may reflect other differences, such as long education or late home-leaving in southern Europe.
 
-Coupling rates of full-time, part-time and non-employed adults, with a shift-share of the fall, are on [Coupling by employment status](coupling-by-employment.md).
+Coupling rates by employment are on [Coupling by employment status](coupling-by-employment.md).
 
 ## Across countries, 2010–2019
 
-Temporary contracts have a weak relation to the change in women with a child by 30. Youth unemployment fell in 15 of the 19 countries where fertility fell.
+Temporary contracts have a weak relation to the change in women with a child by 30. Youth unemployment fell in most countries where fertility fell, the opposite of what would be expected if it were the cause.
 
 ```{raw} html
 <iframe src="../_static/eurostat/change_scatter_temp_contracts.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>

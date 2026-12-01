@@ -4,11 +4,11 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-How much of the fall in UK fertility since 2010 can be explained by applying effect sizes from earlier studies to what actually changed? Each row below takes a published effect, multiplies it by the measured change in England & Wales, and gives the implied change in TFR.
+Published effects of policies and economic conditions explain almost none of the fall in UK fertility since 2010. Taking each published effect and multiplying it by what changed in England & Wales gives at most 0.03 of the 0.45 drop in TFR.
 
 ## The drop to explain
 
-England & Wales TFR fell from 1.94 in 2010 to 1.49 in 2022, a drop of 0.45 ([HFD](https://www.humanfertility.org), GBRTENW). ONS reports 1.44 for 2023 and 1.41 for 2024.
+England & Wales TFR fell from 1.94 in 2010 to 1.49 in 2022.
 
 | Age | ASFR sum 2010 | ASFR sum 2022 | Change | Share of drop |
 |---|--:|--:|--:|--:|
@@ -18,11 +18,15 @@ England & Wales TFR fell from 1.94 in 2010 to 1.49 in 2022, a drop of 0.45 ([HFD
 | 35+ | 0.374 | 0.367 | −0.007 | 2% |
 | **TFR** | **1.939** | **1.489** | **−0.450** | |
 
-Half the drop is in births under 25. Births at 35+ did not rise to make up for it, so this is not only postponement, at least not yet.
+Half the drop is in births under 25. Births at 35+ did not rise to make up for it, so this is not only postponement so far.
+
+```{note}
+TFR and ASFRs: [HFD](https://www.humanfertility.org), GBRTENW. ONS reports 1.44 for 2023 and 1.41 for 2024.
+```
 
 ## Pregnancies and abortions
 
-Births can fall because fewer pregnancies happen or because more pregnancies end in abortion. Abortions to England & Wales residents rose from 189,574 in 2010 to 251,377 in 2022 ([DHSC abortion statistics](https://www.gov.uk/government/collections/abortion-statistics-for-england-and-wales)). Births fell from 723,165 to 605,479 ([ONS](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths); HFD gives the same counts).
+Births can fall because fewer pregnancies happen or because more pregnancies end in abortion.
 
 | | 2010 | 2022 | Change |
 |---|--:|--:|--:|
@@ -31,9 +35,11 @@ Births can fall because fewer pregnancies happen or because more pregnancies end
 | Births + abortions | 912,739 | 856,856 | −55,883 |
 | Abortions as share of births + abortions | 20.8% | 29.3% | +8.6 points |
 
-About half of the fall in births appears as a rise in abortions, and half as fewer pregnancies in the first place. Miscarriages aren't counted.
+About half of the fall in births appears as a rise in abortions, and half as fewer pregnancies. If the abortion share had stayed at its 2010 level, TFR would have been at most 0.18 higher, less some births that would have happened later instead. This is how births were lost, not why: people who became pregnant more often decided not to have a child.
 
-As a ceiling: if abortions had stayed at 20.8% of births + abortions, and every extra abortion would otherwise have been a birth, 2022 would have had about 73,000 more births, roughly 0.18 on TFR. The real effect is smaller, since some of those births would have happened later instead. This is the route by which births were lost, not a cause: it says people who became pregnant were more often deciding not to have a child.
+```{note}
+[DHSC abortion statistics](https://www.gov.uk/government/collections/abortion-statistics-for-england-and-wales), residents: 189,574 in 2010 and 251,377 in 2022. Births: [ONS](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths), 723,165 and 605,479 (HFD gives the same). Miscarriages aren't counted. The ceiling holds abortions at 20.8% of births + abortions and counts every extra abortion as a lost birth: about 73,000 births in 2022.
+```
 
 ## Applying published effects
 
@@ -46,28 +52,26 @@ As a ceiling: if abortions had stayed at 20.8% of births + abortions, and every 
 | Childcare and parental leave | Expansions raise births slightly, often only by bringing them forward | 30 funded hours (2017), Shared Parental Leave (2015): both expansions | ≥ 0 |
 | **Sum of quantified causes** | | | **−0.03 to +0.1** |
 
-Notes on the rows:
+- Unemployment explains the dip in births during the 2008–12 recession in harder-hit countries. In the UK it then fell to its lowest since the 1970s while fertility kept falling.
+- House prices predict a small rise, as owners gain from them. This is a short-run effect, which mostly shifts timing. Young adults buying later or not at all is a more plausible route to fewer births, and is not quantified.
+- The two-child limit explains almost none of the fall in third and later births.
+- Child benefit cuts predict a small fall. This is an upper end, as the Israeli subsidies behind the estimate were larger relative to income, and the UK withdrawal hit high earners, where the study finds no effect.
+- Childcare and leave became more generous, so published effects predict a small rise.
 
-- **Unemployment** explains the dip in birth rates during the 2008–12 recession in harder-hit countries. In the UK, unemployment then fell to its lowest level since the 1970s while fertility kept falling.
-- **House prices**: the house-price calculation uses the working-paper figures per 10% rise and assumes half of births are to owners (an assumption, not a measured share): 3.6 × (0.5 × 4.5% − 0.5 × 1%) ≈ +6% births, about +0.1 TFR. The published per-$10,000 figures also give a net rise. Both studies measure short-run effects, which mostly shift timing, so +0.1 overstates the effect. Neither measures the long-run effect of young adults buying later or not at all, which is the more plausible route to fewer births. That effect is unquantified.
-- **Two-child limit**: third and later births did fall, but the study finds the policy explains almost none of that.
-- **Child benefit**: losing 20% of the subsidy's value, scaled linearly from the Israeli estimate, gives 0.2 × 7.8% ≈ 1.6% fewer births, about −0.03 TFR. This is an upper end: Israeli subsidies were larger relative to income, and the UK withdrawal hit high earners, where the study finds no effect. Cuts to child tax credits and Universal Credit over the same years are not included.
-- **Childcare and leave** became more generous over the period, so published effects predict a small rise.
-
-Real wages stagnated over the period, but published income effects on fertility have both signs, so no row is given for income.
+```{note}
+House prices use the working-paper figures per 10% rise and assume half of births are to owners (an assumption, not a measured share): 3.6 × (0.5 × 4.5% − 0.5 × 1%) ≈ +6% births, about +0.1 TFR; the published per-$10,000 figures also give a net rise. Child benefit: 20% of the subsidy's value lost, scaled linearly: 0.2 × 7.8% ≈ 1.6% fewer births, about −0.03 TFR; cuts to child tax credits and Universal Credit are not included. Income: real wages stagnated, but published effects have both signs, so no row is given.
+```
 
 ## What's left
 
-Applied to what changed in England & Wales, the quantified evidence explains at most about 0.03 of the 0.45 drop, through the cut in child benefit. The other measured factors either moved in the direction that should raise births, or have effects too small to matter.
+The other measured factors either moved in the direction that should raise births, or have effects too small to matter. [Kearney, Levine & Pardue (2022)](https://www.nber.org/papers/w29286) find the same for the US after 2007, and suggest the shifting priorities of more recent cohorts as the explanation.
 
-This matches the US. [Kearney, Levine & Pardue (2022)](https://www.nber.org/papers/w29286) tested state-level economic and policy measures previously shown to affect birth rates and found that none accounted for much of the US decline after 2007. They suggest shifting priorities of more recent cohorts as the explanation.
+The candidates left mostly have no published effect size:
 
-The candidates left are mostly factors with no published effect size:
+- Fewer and later partnerships, and what drives them.
+- Smartphones and social media.
+- Perceived uncertainty about the future, as distinct from measured economic conditions.
+- [Intensive parenting norms](index.md) and a lower ideal family size.
+- Long-run housing effects through delayed home ownership.
 
-- fewer and later partnerships, and what drives them: [left-behind young men](index.md), [dating apps](index.md), the political divide between young men and women;
-- smartphones and social media;
-- perceived uncertainty about the future, as distinct from measured economic conditions;
-- [intensive parenting norms](index.md) and a lower ideal family size;
-- long-run housing effects through delayed home ownership.
-
-The two facts above narrow it down. Any explanation has to account for a fall concentrated under 25, with no catch-up at 35+, and for a rising share of pregnancies ending in abortion. Both point to people choosing not to have children now, rather than being unable to.
+Any explanation has to account for a fall concentrated under 25, with no catch-up at 35+, and a rising share of pregnancies ending in abortion. **These suggest people are choosing not to have children now, rather than being unable to.**

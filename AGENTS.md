@@ -49,3 +49,20 @@ Eurostat [demo_fabort](https://ec.europa.eu/eurostat/databrowser/view/demo_fabor
 `````
 
 Reach raw downloads through `common.paths.data_dir("<folder>")`, never `REPO / "<folder>" / "data"`. It points at the main checkout's data folders, which every worktree shares, so a file downloaded once is there for all of them.
+
+## Writing style
+
+Write findings as an argument, not an inventory of results. Models: the opening and closing of `docs/hfd/first-vs-second-birth.md`, the intro of `docs/hfd/smaller-families.md`, and the bullets in `docs/factors/education-age-curves.md`. Copy their structure, not typos or unsupported claims.
+
+- Open with the general trend or the question, in one to three sentences. No "Part of X" line, list of related pages, or scope and comparability caveats first.
+- Describe patterns across age, education, cohort or groups of countries. Don't go through countries one by one; the chart and Data tab do that.
+- Cover exceptions with accurate qualifiers ("almost all", "generally", "mostly"). Name one only if it has its own explanation or changes the conclusion. If several countries differ in the same way, describe them as a second group with its own trend.
+- Use a number only when its size matters to the argument: usually none or one per sentence, rounded. Put intervals, robustness checks and other variants in the Data or Notes tab, but say in the prose if one undermines the finding.
+- Follow each trend with why it happens or what it implies, when the data or a cited source supports it. Use plain connectives (because, so, consequently, however). Say "suggests" or "appears" for inference.
+- If a reader needs a measure explained, say in a sentence what it means, and why it is used over the usual one. A worked example is fine. Put formulas and construction in the note.
+- When discussing a report or expert claim, quote it, test it against the data, and say plainly whether it holds. Check whether the result comes from the choice of measure, age band, axis or base.
+- End a section with what the evidence means for the fertility decline, if it supports a conclusion. One sentence is enough; don't end on a list of what the data can't show or suggested next steps.
+- Use plain paragraphs, or a short list of parallel trends. Don't start every paragraph or bullet with a bold claim; keep bold for the main conclusion. Avoid semicolon chains and strings of parenthesised figures.
+- Be brief: for a typical chart, two to five sentences or three to five bullets. Leave out findings that don't change the reader's understanding.
+- Check every general claim against all the data before writing it. If it fails, change the qualifier instead of adding a list of exceptions.
+- When adding a country to a page, update the general statement if needed; don't append a paragraph about that country.

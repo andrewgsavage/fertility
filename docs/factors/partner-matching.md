@@ -4,11 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-**Group:** Education and work. Related: [Educational sorting of couples](../research/education-sorting.md), [Left-behind young men](left-behind-young-men.md), [Coupling over time](coupling-trends.md), and the literature review on [educational assortative mating](../research/assortative-mating-and-fertility.md).
+If women hold most degrees and still prefer partners with at least their own education, single graduate women and single men without degrees should build up on opposite sides of the market. In the US the opposite has happened: there are fewer single men without a degree for each single graduate woman than in 2008, and the couples that form more often have a more educated woman.
 
-Two measures at ages 25–39: who is paired with whom in existing couples, and how many single men there are per single woman at each education level. If women hold most degrees and still prefer partners with at least their own education, single tertiary-educated women and single non-tertiary men should pile up on opposite sides of the market.
-
-Terms: **hypogamy** = woman more educated than her partner; **hypergamy** = man more educated; **tertiary** = ISCED 5–8 (in the US, associate degree or more; in England and Wales, qualification level 4 or above). "Single" means not living with a spouse or cohabiting partner, so it includes people living with their parents.
+Background is on [Educational sorting of couples](../research/education-sorting.md), [Left-behind young men](left-behind-young-men.md) and the [assortative mating literature](../research/assortative-mating-and-fertility.md).
 
 ## US couples: relative education and age gap
 
@@ -18,6 +16,8 @@ Terms: **hypogamy** = woman more educated than her partner; **hypergamy** = man 
 
 ```{note}
 US Census Bureau [American Community Survey PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 1-year person files 2008, 2013, 2018, 2024. Opposite-sex couples of a householder and spouse or unmarried partner, woman aged 25–39, weighted by her person weight; about 149,000–167,000 couples per year. Education shares leave out couples where the Census Bureau imputed either partner's schooling (3.7% of couples in 2008, 12.9% in 2024), because imputed answers make partners look less alike; age gaps use all couples. Couples where neither partner is the householder are missed. Three education levels: high school or less; some college or associate degree; bachelor's or more.
+
+Hypogamous couples per hypergamous couple: 1.6 in 2008, 2.1 in 2024. Cohabiting couples 28.1% hypogamous in 2024, married 24.6%. Median age gap 2 years for all couples; 1 year for cohabiting couples in 2024. Hypogamy: woman more educated; hypergamy: man more educated.
 ```
 
 | Woman aged 25–39 | 2008 | 2013 | 2018 | 2024 |
@@ -29,10 +29,9 @@ US Census Bureau [American Community Survey PUMS](https://www.census.gov/program
 | Man 5+ years older | 27% | 27% | 25% | 23% |
 | Woman older | 19% | 19% | 18% | 18% |
 
-- Hypogamous couples outnumbered hypergamous ones in every year, by 1.6 to 1 in 2008 and 2.1 to 1 in 2024. The hypogamous share rose by 1 point to 2018 and was flat after; the hypergamous share fell by 2.6 points over the period, and the fall has slowed. The shift from hypergamy to hypogamy described in the literature had mostly happened before 2008 for these ages.
-- The same-level share rose from 60.6% to 62.3%, about 1 point a decade. Changes in education account for all of it; see [Educational sorting of couples](../research/education-sorting.md).
-- Cohabiting couples are more often hypogamous than married ones: 28.1% against 24.6% in 2024.
-- The age gap is narrowing slowly. The median stayed at 2 years for all couples; for cohabiting couples it fell to 1 year in 2024.
+Couples where the woman is more educated (hypogamy) outnumber those where the man is (hypergamy), and increasingly so. Most of this shift happened before 2008. Couples with the same level of education are slowly becoming more common, which is explained by changes in education alone ([Educational sorting of couples](../research/education-sorting.md)). Cohabiting couples are more often hypogamous than married ones.
+
+The age gap between partners is narrowing slowly.
 
 ## US singles: men per woman by education
 
@@ -42,6 +41,8 @@ US Census Bureau [American Community Survey PUMS](https://www.census.gov/program
 
 ```{note}
 US Census Bureau [American Community Survey PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 1-year person files, ages 25–39, households only (group quarters such as prisons, barracks and dorms excluded). Single = not married and not the householder's cohabiting partner (or a householder living with one); unmarried couples in which neither partner is the householder count as single, and married people whose spouse lives elsewhere count as partnered. Weighted counts, imputed schooling included.
+
+Single: not living with a spouse or cohabiting partner, so includes people living with their parents. Single tertiary women 4.2 million in 2008, 6.6 million in 2024; single non-tertiary men 7.9 million, 9.2 million (2018) and 8.9 million. Ratios ignore age differences within 25–39, partners outside the age band, same-sex couples and migration.
 ```
 
 | Single, aged 25–39 | 2008 | 2013 | 2018 | 2024 |
@@ -53,9 +54,9 @@ US Census Bureau [American Community Survey PUMS](https://www.census.gov/program
 | Non-tertiary men per non-tertiary woman | 1.19 | 1.22 | 1.26 | 1.34 |
 | All single men per single woman | 1.08 | 1.08 | 1.11 | 1.13 |
 
-- **The number of low-educated single men per tertiary single woman fell, not rose.** Non-tertiary single men per tertiary single woman went from 1.88 in 2008 to 1.35 in 2024, because single tertiary women grew from 4.2 million to 6.6 million while single non-tertiary men rose from 7.9 million to 9.2 million (2018) and then fell to 8.9 million.
-- Among the tertiary-educated, single women outnumber single men in every year: 0.88–0.93 men per woman, with no trend.
-- The surplus of single men is among the non-tertiary: 1.34 men per woman in 2024, up from 1.19 in 2008. That is a widening shortage of non-tertiary single women for non-tertiary single men, not a growing pool of low-educated men per graduate woman.
+The number of single graduate women grew much faster than the number of single men without a degree, so the ratio fell. Among graduates, single women slightly outnumber single men, with no trend.
+
+The surplus of single men is among those without a degree, and it is growing because there are fewer single women without a degree for each of them. This suggests a widening shortage of partners for men without degrees, not a growing pool of less educated men for each graduate woman.
 
 ## Europe and England & Wales, 2021
 
@@ -65,6 +66,8 @@ US Census Bureau [American Community Survey PUMS](https://www.census.gov/program
 
 ```{note}
 Eurostat [population by family status, age and education](https://ec.europa.eu/eurostat/databrowser/view/cens_21fe_r2/default/table) (cens_21fe_r2), census 2021, 30 countries; single = total minus persons in a couple minus status unknown, including people outside private households; low = ISCED 0–2. England and Wales: ONS [Census 2021 custom dataset](https://www.ons.gov.uk/datasets/create) (usual residents by age, sex, highest qualification and living arrangements), household residents only; low = no qualifications to level 2, medium = level 3 or apprenticeship; "other qualifications" dropped. One census only, so no trend.
+
+Tertiary: ISCED 5–8 (US: associate degree or more; England and Wales: level 4 or above). Non-tertiary single men outnumber tertiary single women in 30 of 31 countries (Ireland 0.86; highest Finland and Romania 2.69, Czechia 2.54, Germany 2.50). Tertiary single men are fewer than tertiary single women in 25 (Latvia 0.61), more in Switzerland (1.20), Germany (1.14), Luxembourg (1.12), Malta (1.08), the Netherlands (1.03) and Austria (1.01). Low-educated single men outnumber tertiary single women in Iceland (1.30) and Malta (1.09). Single men per single woman: median 1.35, from 1.04 (England & Wales) to 1.55 (Slovenia).
 ```
 
 | Single, aged 25–39, 2021 | Non-tertiary men per tertiary woman | Low-educated men per tertiary woman | Tertiary men per tertiary woman | Non-tertiary men per non-tertiary woman |
@@ -80,13 +83,10 @@ Eurostat [population by family status, age and education](https://ec.europa.eu/e
 | Ireland | 0.86 | 0.23 | 0.87 | 1.37 |
 | Median of 31 | 1.70 | 0.54 | 0.87 | 1.74 |
 
-- Non-tertiary single men outnumber tertiary single women in 30 of 31 countries; only Ireland is below 1 (0.86). The highest ratios are Finland and Romania (2.69), Czechia (2.54) and Germany (2.50).
-- Single tertiary men are fewer than single tertiary women in 25 of 31 countries (from 0.61 in Latvia); they outnumber them only in Switzerland (1.20), Germany (1.14), Luxembourg (1.12), Malta (1.08), the Netherlands (1.03) and Austria (1.01).
-- Low-educated (ISCED 0–2) single men outnumber tertiary single women only in Iceland (1.30) and Malta (1.09). In most countries the excess single men have upper-secondary education, not less.
-- Men aged 25–39 are single more often than women everywhere (median 1.35 single men per single woman; lowest England & Wales 1.04, highest Slovenia 1.55), consistent with men partnering later and with younger women.
+Single men without a degree outnumber single graduate women in almost all European countries, and single graduate men are generally fewer than single graduate women. Men aged 25–39 are single more often than women everywhere, consistent with men partnering later and with younger women.
+
+Men with the lowest education rarely outnumber single graduate women. In most countries the excess single men have upper-secondary education.
 
 ## What this does and does not show
 
-- The US is the only series with a trend. There, the ratio of low-educated single men to tertiary single women has fallen since 2008. The European figures are one census year, so whether that ratio has risen in Europe cannot be said from these tables.
-- The ratios count stocks of singles, not who is looking for a partner, and they ignore age differences within 25–39, partners outside the age band, same-sex couples and migration.
-- US couple shares concern couples that formed. They cannot show how many matches did not happen; see the counterfactual studies in the [literature review](../research/assortative-mating-and-fertility.md) (section 2).
+There are fewer graduate men than graduate women among singles, so a preference for a partner with a degree could leave some women without one. In the US, though, that shortage hasn't grown since 2008, so it does not explain the fall in coupling since. The European figures are one census year, and counts of singles do not show who is looking for a partner, or matches that did not happen; counterfactual studies are in the [literature review](../research/assortative-mating-and-fertility.md) (section 2).

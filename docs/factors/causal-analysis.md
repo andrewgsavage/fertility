@@ -4,30 +4,22 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-The [factors table](index.md) lists what has been proposed. This page asks a harder question: for each factor, is there evidence that it *causes* lower fertility, and at which stage? It is based on abstract-level reading of the studies collected for the table (full texts were not read), so treat the grades as a first pass.
+There is good causal evidence that policies and circumstances move the timing of births, and little that any factor lowers how many children women end up with. This grades the studies collected for the [factors table](index.md) from their abstracts, so is a first pass.
 
 ## Why correlation is not enough here
 
-Four problems recur across the factors.
-
-1. **Timing versus quantum.** Most studies measure period birth rates or hazards. A factor that delays births lowers those rates without lowering completed family size. Only the parity progression columns (PPR 0→1, PPR 1→2+) are about final levels, and they are rarely tested directly.
-2. **Reverse causation.** People who want children soon choose housing, partners and jobs differently. Fertility intentions can cause the factor, not the reverse.
-3. **Selection and confounding.** Education, region, cohort and cultural background all shift both the factor and fertility. Urbanisation, secularisation and female employment move together over the same decades.
-4. **Feedback.** Low fertility feeds back into [politics](../democracy/index.md) and into [ideal family size](../owid/the-low-fertility-trap.md), so some "causes" are also consequences.
+- Most studies measure period birth rates. A factor that delays births lowers those rates without lowering completed family size.
+- People who want children soon choose housing, partners and jobs differently, so intentions can cause the factor instead of the reverse.
+- Education, region and cultural background shift both the factor and fertility.
+- Low fertility feeds back into [politics](../democracy/index.md) and [ideal family size](../owid/the-low-fertility-trap.md), so some causes are also consequences.
 
 ## Causal structure
 
-The graph in the [factor influence graph](../_static/factor-graph.html) implies three layers:
-
-- **Upstream factors** (planning rules, urbanisation, secularisation, technology, welfare state) act mostly through other factors.
-- **Mediating factors** (house prices, education, employment, partnership formation, age at first birth) act on the two conditional rates.
-- **Outcomes**: first-birth and second+ conditional ASFR, which combine into TFR.
-
-Mediation matters for interpretation. A study that controls for income when estimating the effect of house prices removes part of the causal path, and a study that does not control for it mixes in the effect of whatever drives both. Neither estimate is "the" effect of housing.
+Upstream factors (planning rules, urbanisation, secularisation, technology, welfare state) act mostly through others, such as house prices, education, employment and partnership, which act on first and later birth rates ([factor influence graph](../_static/factor-graph.html)). This matters because a study that controls for income when estimating the effect of house prices removes part of the causal path, while one that doesn't mixes in whatever drives both. Neither estimate is "the" effect of housing.
 
 ## Strength of evidence
 
-Grades describe the research design, not the size of the effect. Every study found for a factor is listed below, including weak designs and studies that cut against the tick, because a factor with one quasi-experiment and five correlations reads differently from one with only the quasi-experiment.
+Grades describe the research design, not the size of the effect. Every study found is listed, including those that cut against the tick, because a factor with one quasi-experiment and five correlations reads differently from one with only the quasi-experiment.
 
 - **A**: quasi-experiment or natural experiment (policy reform, birth-date cut-off, law change).
 - **B**: panel or register data with fixed effects or a potential-outcomes design. Controls for stable confounders but not for reverse causation.
@@ -106,18 +98,16 @@ Direction: **+** supports the factor lowering fertility, **−** contradicts it,
 
 ## What the evidence supports
 
-**Well identified, but mostly about timing.** The best designs (education cut-offs, leave reforms, benefit cuts, contraception and abortion law) show that policies and institutions move births. The education result is the clearest example of a delay with no change in completed fertility.
+The best designs (education cut-offs, leave reforms, benefit cuts, contraception and abortion law) show that policies and institutions move births. Most of this is timing: staying in education longer, for example, delays first births with no change in completed fertility.
 
-**Few designs reach completed fertility.** Almost no study in the set tests whether a factor lowers the proportion of women who ever become mothers or who have a second child. That is where the final TFR is decided, so the strongest causal claims in the table are about the wrong quantity for a long-run decline.
+Almost no study tests whether a factor lowers the proportion of women who become mothers or have a second child. These decide the long-run decline, so the strongest causal claims are about the wrong quantity.
 
-**Postponement is the linking mechanism, not a cause on its own.** The chain is: a factor delays first births (well supported for education, job insecurity and house prices), and biological decline with age converts some of the delay into permanent childlessness or smaller families (supported by simulation, not by observed cohorts). This predicts that factors acting at young ages matter most when recovery at older ages is weakest. The table's "Young first births" column marks these factors, but the recovery question is open.
+Postponement is what links the factors to fewer births. A factor delays first births, which is well supported for education, job insecurity and house prices, and decline in fertility with age turns some of the delay into childlessness or smaller families, which is supported by simulation but not by observed cohorts. This predicts that factors acting at young ages matter most where recovery at older ages is weakest.
 
-**The weakest-evidenced factors are the most talked about.** Technology and social-media explanations have the least causal evidence in the set, since they have no policy or institutional variation to exploit.
+Technology and social media are the most talked about factors and have the least causal evidence, since there is no policy or institutional variation to test them with.
+
+**The evidence supports delay as the common route, and leaves open how much of that delay becomes permanent.**
 
 ## Gaps
 
-- Link each factor to **completed cohort outcomes** (childlessness, second births by age 45), not only to rates. Cohort data from the [Human Fertility Database](../hfd/index.md) and UK administrative data could do this for factors with regional or cohort variation, such as housing and education.
-- Separate the **tenure effect in housing**: owners and renters respond with opposite signs, so a pooled estimate hides both.
-- Test **mediation explicitly** (for example, how much of the education effect runs through partnership formation versus age at first birth).
-- Quantify **how much postponement becomes permanent**, by factor, using cohorts old enough to have finished childbearing.
-- Check the abstract-only readings against full texts, especially the "mixed" and "no evidence found" verdicts, many of which come from truncated abstracts.
+The main gaps are studies that use completed cohort outcomes, that separate owners from renters in housing, and that measure how much of each effect runs through partnership. The abstract-only readings also need checking against full texts, especially the "mixed" verdicts.

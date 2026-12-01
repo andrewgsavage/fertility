@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Major national changes to cash support for families (child benefits, birth grants, child tax credits, maternity capital) in 48 countries from 2004 to 2025, and young-age fertility in the 4 years before and after each.
+Expanding cash support was followed by a small improvement in young fertility relative to other countries, most of which comes from South Korea. Without it, the improvement is within the noise.
 
 ::::{tab-set}
 
@@ -153,11 +153,11 @@ Major national changes to cash support for families (child benefits, birth grant
 :::{tab-item} Notes
 ```{note}
 Changes: found by the same search for 48 countries; sources and the rule for 'major' are on [Country timelines](country-timelines.md). Rates: ASFR at 20–24 and 25–29 and first-birth rates from Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) and [demo_fordagec](https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table), the [Human Fertility Database](https://www.humanfertility.org), the [Human Fertility Collection](https://www.fertilitydata.org/) and Uruguay's MSP, 2005–2024. Each line is the % difference from the year before the change, minus the same difference averaged over all other countries in those years. Change in trend: the slope over the year before to 4 years after, minus the slope over 4 years before to the year before, in points a year; a change needs 3 or more years on each side. Changes in one country a year or two apart share years, so they are not independent. Governments often act after births have fallen, so a later rise can be a rebound rather than an effect.
+
+National changes to child benefits, birth grants, child tax credits and maternity capital, 2004–2025, 48 countries. 72 expansions: +1.2 points a year at 20–24 and +0.8 at 25–29, 60% followed by any improvement; about +0.5 at every age without South Korea (payments 2022–2024). 23 cuts: −0.3 to −0.6 for all births, no change in first births. Steepest relative falls at 25–29 after an expansion: Belarus's 2015 family capital, Poland's 2019 extension of 500+, Latvia's 2022 benefit reform.
 ```
 :::
 
 ::::
 
-Expansions of cash support were followed by a small improvement in young fertility relative to other countries: the trend at 20–24 improved by 1.2 points a year on average across 72 expansions, and by 0.8 at 25–29, with 60% of changes followed by any improvement. Most of that comes from South Korea, whose four payments of 2022–2024 overlap and run into its 2024 rise in births; without them the average is about +0.5 points a year at every age, inside the noise.
-
-Cuts were followed by a slightly worse trend for all births, −0.3 to −0.6 points a year across 23 cuts, and no change in first births; both are too small to tell from no change. The steepest relative falls at 25–29 after an expansion followed Belarus's 2015 family capital, Poland's 2019 extension of 500+ to every child and Latvia's 2022 benefit reform.
+South Korea's four payments overlap and run into its 2024 rise in births, so it is difficult to say they caused it. Cuts elsewhere were followed by a slightly worse trend, too small to tell from no change. Steep falls also followed some large expansions, such as Poland's extension of 500+ to every child. Cash support has therefore not been enough to reverse the decline in young fertility.

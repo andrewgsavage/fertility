@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-**Group:** Social and cultural. Back to the [factors table](index.md).
+The share of pregnancies ending in abortion has risen in some countries where fertility fell, such as England & Wales and Spain, and been flat or falling in others. A falling birth rate therefore doesn't need a rising abortion share. See the [factors table](index.md).
 
 ## Proposed mechanism
 
@@ -20,7 +20,7 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 ## Abortion share of pregnancies
 
-Abortions as a share of births + abortions (miscarriages aren't counted). A rising share means more pregnancies are ending in abortion rather than a birth. It doesn't show that access caused fewer births, since the same choice not to have a child could otherwise have been made through contraception.
+A rising abortion share means more pregnancies end in abortion rather than a birth. It doesn't show that access caused fewer births, since the same choice could otherwise have been made through contraception.
 
 ::::{tab-set}
 
@@ -47,12 +47,14 @@ Abortions as a share of births + abortions (miscarriages aren't counted). A risi
 :::{tab-item} Notes
 ```{note}
 Eurostat [abortions](https://ec.europa.eu/eurostat/databrowser/view/demo_fabort/default/table) and [live births](https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table). England & Wales uses [DHSC abortion statistics](https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2023) (residents, 1968–2023) with HFD and ONS births. Sweden's series ends in 2010, Norway's in 2006 and the Netherlands' in 1997; France's starts in 1994.
+
+Abortions as a share of births + abortions; miscarriages aren't counted. Eurostat has no French data for 1995–2014. Polish women who travel abroad or use pills by post aren't counted.
 ```
 :::
 
 ::::
 
-Since 2010 the share has risen in England & Wales and Spain, and in France since 2015 (Eurostat has no French data for 1995–2014), while fertility fell. In Italy, Germany and Finland it has been flat or falling while fertility also fell, and in Central and Eastern Europe it has fallen steeply since 1990 as contraception replaced abortion. So a falling birth rate doesn't need a rising abortion share. Poland, where abortion is almost entirely illegal, records almost none, though some women travel abroad or use pills by post, which aren't counted. Fertility in Poland is now among the lowest in Europe.
+Since 2010 the share has risen in England & Wales and Spain, and since 2015 in France, while in Italy, Germany and Finland it has been flat or falling. Fertility fell in all of them. In Central and Eastern Europe it has fallen steeply since 1990 as contraception replaced abortion. Poland records almost no abortions, as it is almost entirely illegal, yet its fertility is now among the lowest in Europe.
 
 ### England & Wales by age
 
@@ -76,9 +78,13 @@ Since 2010 the share has risen in England & Wales and Spain, and in France since
 
 ::::
 
-The share rose at every age. By 2022, nearly half of pregnancies to women aged 20–24 ended in abortion. The share of abortions to women who already had a child rose from 53% in 2013 to 57% in 2021 (DHSC Table 3a), so the rise is not only among the childless. For how this enters the UK's post-2010 fall in births, see [Explaining the 2010s Drop](explaining-the-2010s-drop.md).
+The share rose at every age in England & Wales, and by 2022 nearly half of pregnancies at 20–24 ended in abortion. A growing share of abortions are to women who already have a child, so the rise is not only among the childless. This makes abortion an important part of the UK fall ([Explaining the 2010s Drop](explaining-the-2010s-drop.md)).
 
-For abortions and births by age in 31 European countries, the US and Japan, see [Abortions and Births by Age](abortion-by-age.md). For how much of the fall in births to young women comes from fewer pregnancies and how much from more abortions, see [Fewer Pregnancies or More Abortions](young-pregnancies.md).
+Other countries are on [Abortions and Births by Age](abortion-by-age.md), and the split between fewer pregnancies and more abortions is on [Fewer Pregnancies or More Abortions](young-pregnancies.md).
+
+```{note}
+Abortions to women who already had a child: 53% in 2013, 57% in 2021 (DHSC Table 3a).
+```
 
 ## Causal evidence
 

@@ -4,9 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-The share of young adults living with a partner has fallen since 2010 (see [Coupling over time](coupling-trends.md)). This page asks where the uncoupled live instead: with their parents, alone, or with others (lone parents, flatmates, other relatives, institutions). Home-leaving ages are on [Leaving home](leaving-home.md).
+Where the young adults who no longer live with a partner live instead depends on the country. In Finland more live alone, while in the Netherlands and the US more live with their parents. Flatsharing and lone parenthood did not absorb the fall in coupling anywhere.
 
-The answer depends on the country. In Finland the fall in coupling was matched by more people living alone. In the Netherlands and the US it was matched mostly by more people living with their parents.
+The fall itself is on [Coupling over time](coupling-trends.md) and home-leaving ages are on [Leaving home](leaving-home.md).
 
 ## By country, sex and age
 
@@ -50,13 +50,7 @@ Change from 2010 to the latest year, percentage points:
 | US, women | 2023 | −5.4 | +6.2 | −0.1 | −0.7 |
 | US, men | 2023 | −1.6 | +1.6 | +0.7 | −0.7 |
 
-In Finland, men aged 25–34 living with a partner fell from 56.9% to 46.1% and those living alone rose from 25.9% to 34.5%; the share living with parents stayed near 8%. Women aged 18–24 living alone rose from 22.0% to 33.1%.
-
-In the Netherlands, women aged 25–29 living with their parents rose from 9.0% to 16.0% and men from 21.2% to 27.4%, while living with a partner fell by 9.2 and 7.7 points. Women aged 18–24 living at home rose from 49.6% to 58.0%.
-
-In the US, men aged 25–34 living with their parents rose from 15.1% (2010) to 18.8% (2023), up from 12.4% in 2000. Living alone moved by 1.5 points.
-
-The "other" group barely moved anywhere: flatsharing and lone parenthood did not absorb the fall in coupling.
+In Finland the fall in coupling is matched by a rise in living alone for both sexes at both ages. In the Netherlands and the US it is matched mostly by living with parents, especially for women aged 18–24.
 
 ### By single year of age
 
@@ -66,9 +60,13 @@ The "other" group barely moved anywhere: flatsharing and lone parenthood did not
 
 ```{note}
 [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) and Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/), as above. Change 2010 to 2025, percentage points; the four bars at each age sum to zero.
+
+Finland, men 25–34: with a partner 56.9% to 46.1%, alone 25.9% to 34.5%; women 18–24 alone 22.0% to 33.1%. Netherlands, 25–29 with parents: women 9.0% to 16.0%, men 21.2% to 27.4%; women 18–24 49.6% to 58.0%. US men 25–34 with parents: 12.4% (2000), 15.1% (2010), 18.8% (2023).
+
+Netherlands: living with parents peaks at +13.5 points for women aged 23 and +8.6 for men aged 25, and is under +3 from 30. Finland: living alone rose by up to 14.7 points (women aged 21); living with parents fell 4–6 points for men aged 18–22 and changed by less than 1.5 from 25.
 ```
 
-In the Netherlands the rise in living with parents peaks at 22–25: +13.5 points for women aged 23 and +8.6 for men aged 25. From 30 on it is under 3 points, about the same as the rise in living alone. In Finland living alone rose at every age from 18 to 39, by up to 14.7 points (women aged 21). Living with parents fell 4–6 points for men aged 18–22 and changed by less than 1.5 points from 25 on.
+In the Netherlands the rise in living with parents is largest in the early to mid 20s and small from 30, where it is about the same as the rise in living alone. In Finland living alone rose at every age, most in the early 20s.
 
 ## Across Europe, 18–24
 
@@ -78,9 +76,11 @@ In the Netherlands the rise in living with parents peaks at 22–25: +13.5 point
 
 ```{note}
 Eurostat [persons by household composition](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table) (EU Labour Force Survey) for with a partner (adult in a couple household) and alone (one adult, no children); Eurostat [young adults living with their parents](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps08/default/table) (EU-SILC) for with parents. Other is the remainder, so it also carries the difference between the two surveys. Countries where the remainder is below −5 points in either year are left out: Czechia, Germany, Estonia, Greece, Poland, Slovenia and Sweden. 2010 to 2019 (UK 2018), before the SILC break in Germany (2020) and the EU-LFS household methodology break (2021). Neither source publishes these splits for 25–34.
+
+Region figures are unweighted means of both sexes, 2010 to 2019. Finland is the only Nordic country that passes the consistency check.
 ```
 
-Unweighted region means, both sexes, 2010 to 2019, percentage points:
+Change from 2010 to 2019, percentage points:
 
 | Region | Countries | With a partner | With parents | Alone | Other |
 |---|---|--:|--:|--:|--:|
@@ -90,6 +90,6 @@ Unweighted region means, both sexes, 2010 to 2019, percentage points:
 | Nordic | FI | −3.8 | +0.4 | +5.7 | −2.3 |
 | Türkiye | TR | −3.4 | +6.7 | +1.2 | −4.5 |
 
-At 18–24 the fall in coupling in Western and Southern Europe and Türkiye came with a rise in living with parents of 4–7 points, larger than the coupling fall itself. In Central and Eastern Europe coupling at 18–24 did not fall and fewer young adults lived with their parents. Finland is the only Nordic country that passes the consistency check, and there the shift was to living alone, as in its register.
+At 18–24 coupling fell in Western and Southern Europe and more young adults stayed with their parents. The rise in living with parents was larger than the fall in coupling, so it is not only the uncoupled who stayed home: some who would otherwise have lived alone or shared also stayed. In Central and Eastern Europe coupling at 18–24 did not fall and fewer lived with their parents.
 
-The rise in living with parents outweighs the coupling fall in most of the West and South, so it is not only the uncoupled who stayed home: young adults who would otherwise have lived alone or shared also stayed. Living with parents is a symptom here, not a measured cause; the same 18–24 data cannot say whether people stayed home because they had no partner or did not partner because they stayed home.
+Staying at home suggests a barrier to forming a household, but people may also stay home because they have no partner, or not partner because they stay home. As Finland's young adults lived alone instead, living with parents can't be a general explanation for the fall in coupling.

@@ -4,11 +4,11 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Part of [Partnership formation](partnership-formation.md), which counts married and cohabiting couples together. This page has the data and studies on legal marriage alone.
+In Europe marriage is no longer a precondition for having children, so later marriage does not by itself mean later births. In East Asia less marriage is the main recent driver of falling fertility ([Tan, Cui & Uchikoshi 2025](https://doi.org/10.1080/21620555.2025.2480296)). This page covers legal marriage only; [Partnership formation](partnership-formation.md) counts married and cohabiting couples together.
 
 ## Age at first marriage and first birth
 
-Mean age of women at first marriage (solid) and of mothers at first birth (dotted), 1990 onward where Eurostat has data. If births waited on marriage, the two lines would move together.
+If births waited on marriage, the two ages would rise together. Between 2000 and 2020 women's age at first marriage rose by more than the age at first birth in every country with both series, and marriage now comes after the first birth in most of these countries. In France, Spain and Sweden half or more of births are outside marriage. Poland, where marriage and first birth still coincide, is the closest to the pattern expected if births waited on marriage.
 
 ::::{tab-set}
 
@@ -35,12 +35,12 @@ Mean age of women at first marriage (solid) and of mothers at first birth (dotte
 :::{tab-item} Notes
 ```{note}
 Eurostat [marriages and divorces](https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table) and [fertility indicators](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table). Series start in 1990 or later and have gaps (Germany's marriage ages end in 2017; first-birth ages for several countries start after 2000).
+
+Mean age of women at first marriage and of mothers at first birth. These are period means, not cohort ages. Rise 2000–2020, marriage against first birth: France 5.1 and 1.1 years, Spain 6.8 and 2.1, Sweden 4.4 and 1.8, Poland 3.8 and 3.4.
 ```
 :::
 
 ::::
-
-Between 2000 and 2020 the age at first marriage rose by more than the age at first birth in every country with both series: France +5.1 years against +1.1, Spain +6.8 against +2.1, Sweden +4.4 against +1.8, Poland +3.8 against +3.4. Marriage is now later than the first birth in most of these countries, and half or more of births in France, Spain and Sweden are outside marriage. So later marriage is not by itself later childbearing; Poland, where marriage and first birth still coincide, is the closest to the proposed mechanism. Marriage is not the same as partnership, and these are period means, not cohort ages.
 
 ## Marriage decline in East Asia
 
@@ -51,8 +51,6 @@ Between 2000 and 2020 the age at first marriage rose by more than the age at fir
 | Raymo, Park, Xie & Yeung 2015, *Marriage and family in East Asia*, Annual Review of Sociology 41: 471–492, [10.1146/annurev-soc-073014-112428](https://doi.org/10.1146/annurev-soc-073014-112428) | Later and less marriage and childbearing in China, Japan, Korea and Taiwan, with little change in family expectations. |
 
 ## Sources checked
-
-Sources linked from the FT article and the Resolution Foundation report that cover marriage only.
 
 | Source | What it has |
 |---|---|

@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-**Group:** Education and work. Back to the [factors table](index.md).
+Student debt rose several-fold in England and the US while fertility fell. This alone is weak evidence, as the data does not compare borrowers with non-borrowers. See the [factors table](index.md).
 
 ## Proposed mechanism
 
@@ -19,8 +19,6 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 | ✓ | ✓ | ✓ | ✓ ✗ | ✗ | ✗ |
 
 ## Student loan balances
-
-England: average balance per borrower with a loan balance, as at the end of each financial year (the x-axis is the year it ends). US: total student loans outstanding at Q4 each year. Both nominal.
 
 ::::{tab-set}
 
@@ -41,14 +39,14 @@ England: average balance per borrower with a loan balance, as at the end of each
 :::{tab-item} Notes
 ```{note}
 Student Loans Company, [Student Loans in England: Financial Year 2024-25](https://www.gov.uk/government/statistics/student-loans-in-england-2024-to-2025), Table 5A, income-contingent borrowers who were England-domiciled or EU-domiciled studying in England, 2006-07 to 2023-24 (2024-25 is suppressed). US: Federal Reserve, [Student Loans Owned and Securitized, Outstanding](https://fred.stlouisfed.org/series/SLOAS), 2006–2024.
+
+England: average balance per borrower with a loan balance at the end of each financial year. US: total student loans outstanding at Q4 ($1,733bn in 2021, $1,777bn in 2024). Both nominal and for all borrowers, not only those of childbearing age. The number of borrowers with a balance in England also rose about four-fold, 2007–2024. England's loans are [income-contingent](https://www.gov.uk/government/statistics/student-loans-in-england-2024-to-2025). No comparable cross-country series was found in a downloadable form.
 ```
 :::
 
 ::::
 
-In England the average balance rose about four-fold and the number of borrowers with a balance about four-fold between 2007 and 2024. US balances tripled between 2007 and 2024 but have been roughly flat since 2021 ($1,733bn in 2021, $1,777bn in 2024). Both series cover all borrowers, not only those of childbearing age, and say nothing about repayments. England's loans are [income-contingent](https://www.gov.uk/government/statistics/student-loans-in-england-2024-to-2025), so a larger balance does not mean proportionally larger repayments. Fertility fell over the same years. The data here has no comparison of borrowers with non-borrowers.
-
-No comparable cross-country series (debt per borrower or share of graduates with debt) was found in a downloadable form, so only England and the US are shown.
+Balances roughly quadrupled in England and tripled in the US, where they have been flat since 2021. In England repayments depend on income, so a larger balance does not mean proportionally larger repayments. Debt therefore overstates the reduction in income during childbearing years.
 
 ## Causal evidence
 
