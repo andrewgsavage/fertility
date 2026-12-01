@@ -1,0 +1,24 @@
+id: cdc-abortion-surveillance-2022
+type: report
+title: 'Abortion Surveillance — United States, 2022'
+publisher: Centers for Disease Control and Prevention (MMWR Surveillance Summaries)
+authors:
+- Ramer, S.
+- Nguyen, A. T.
+- Hollier, L. M.
+- Rodenhizer, J.
+- Warner, L.
+- Whiteman, M. K.
+year: 2024
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11616987/
+countries:
+- USA
+period:
+- 2013
+- 2022
+scripts:
+- SURVEYS/scripts/nsfg_births_by_intention_1995.py
+measurables:
+- abortions
+notes: 'Table of % and rate by known age and year, 43 reporting areas, read through the PubMed Central API; other tables not read. Used for age shares 2020-2022.'
+accessed: 2026-12-01

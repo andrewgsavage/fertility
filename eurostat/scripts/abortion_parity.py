@@ -350,7 +350,7 @@ def plot_abs_by_age(cols=4):
                            .replace("no children", "women with no children")}])
                for col, label in groups.items()]
     fig.update_layout(updatemenus=[dict(type="buttons", direction="right", x=1.0, xanchor="right",
-                                        y=1.0 + 45 / (190 * rows), yanchor="bottom", active=0,
+                                        y=1.0 + 80 / (190 * rows), yanchor="bottom", active=0,
                                         buttons=buttons)])
     return fig
 

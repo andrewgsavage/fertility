@@ -101,8 +101,8 @@ def plot(r):
         title="Single men per single tertiary-educated woman, ages 25-39, 2021",
         xaxis_title="Single men per single tertiary-educated woman",
         height=max(500, 26 * len(r) + 160),
-        legend=dict(orientation="h", x=0, y=1.06, xanchor="left", yanchor="bottom"),
-        margin=dict(l=130, t=110),
+        legend=dict(orientation="h", x=0, xanchor="left", yref="container", y=0.01, yanchor="bottom"),
+        margin=dict(l=130, t=60, b=130),
     )
     return fig
 

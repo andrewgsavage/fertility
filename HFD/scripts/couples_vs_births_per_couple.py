@@ -235,7 +235,8 @@ def chart(s):
             marker=dict(symbol="line-ns-open", size=14, color="black", line=dict(width=2)), showlegend=r == 1,
             hovertemplate="%{y}<br>Total: %{x:.1f}%<extra></extra>"), row=r, col=1)
     fig.update_layout(barmode="relative", template="plotly_white", height=260 + 26 * len(s),
-                      legend=dict(orientation="h", y=-0.06), margin=dict(l=10, r=20, t=40, b=40))
+                      legend=dict(orientation="h", yref="container", y=0.01, yanchor="bottom"),
+                      margin=dict(l=10, r=20, t=40, b=150))
     fig.update_xaxes(zeroline=True, zerolinecolor="#444")
     fig.update_xaxes(title_text="% of base-year TFR", row=2, col=1)
     fig.update_yaxes(autorange="reversed")  # largest fall at the top
