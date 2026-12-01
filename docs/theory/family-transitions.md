@@ -454,4 +454,10 @@ The age-matched evidence comes from Denmark, Finland and the Netherlands, where 
 
 ## What the chain supports
 
+The fall is mostly under 30 ([The 2010s Drop](../factors/explaining-the-2010s-drop.md)), and the other evidence narrows down where it happened:
+
+- Birth rates in the 20s generally fell at every education level, so more women staying in education is only a part of it ([Birth rates by age and education](../factors/education-age-curves.md)).
+- Outside Britain the fall since 2011 is mostly fewer pregnancies, not more abortions, so whatever lowered first births acted mostly before conception ([Fewer Pregnancies or More Abortions](../factors/young-pregnancies.md)).
+- Fewer sexually active people could account for less than half of the fall in births at ages reaching 20 and over in almost all series, so most of it lies elsewhere ([Less sex and births](../factors/sex-vs-births.md)).
+
 **Since 2010 fewer women have become mothers at young ages, through both fewer couples and fewer mothers per coupled woman, with the second the larger part at 25–29. Second-birth rates among mothers have broadly held, so second births have fallen largely because fewer women become mothers.** It is not yet clear whether the missing first births are delayed or forgone, or which link is the cause.

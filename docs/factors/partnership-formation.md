@@ -160,11 +160,8 @@ Each row is one source's verdict on one cell of the [factor table](index.md), ag
 ```{toctree}
 :hidden:
 
-coupling-trends
 marriage
-coupling-vs-mothers
 sexual-inactivity
-sex-vs-births
 union-to-first-birth
 couples-vs-births-per-couple
 ```
