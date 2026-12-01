@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Young women are further left than young men in the US and in just over half of European countries. The gap is mostly too small, too old or too recent to explain a fall in births that began around 2010. In the US it opened after 2020. No study tests whether it reduces coupling or births. See the [factors table](index.md).
+Young women are further left than young men in the US and in just over half of European countries. The gap is mostly too small, too old or too recent to explain a fall in births that began around 2010. In the US it opened between 2016 and 2022, after births at 20–24 had already fallen by nearly a third. No study tests whether it reduces coupling or births. See the [factors table](index.md).
 
 ## Proposed mechanism
 
@@ -39,10 +39,10 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 ::::
 
-Until 2017–20 the gap between young women and men was small and changed sign several times. In 2021–24 it was 14 points, as young women's liberal share rose and young men's was flat. It is far smaller at older ages, so the divergence is recent and specific to the young.
+Until 2017–20 the gap between young women and men was small and changed sign several times. In 2021–24 it was clearly wider, as young women's liberal share rose and young men's was flat. The survey can't date the start of the gap more closely than between 2016 and 2022, because few young people were interviewed in 2018 and 2021 was the first year by web. It is far smaller at older ages, so the divergence is recent and specific to the young.
 
 ```{note}
-[General Social Survey](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip) 1972–2024 file. US adults describing themselves as liberal (slightly to extremely liberal on the seven-point scale) or conservative, pooled in four-year windows. The right panel is women minus men. Until 2017–20 the gap at 18–29 stayed within about ±7 points; in 2021–24 it was 14.2, 3.8 at 30–49 and 1.5 at 50+. Each window has 175–748 respondents per sex, so single-window changes are noisy.
+[General Social Survey](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip) 1972–2024 file. US adults describing themselves as liberal (slightly to extremely liberal on the seven-point scale) or conservative, pooled in four-year windows. The right panel is women minus men. Until 2017–20 the gap at 18–29 stayed within about ±7 points; in 2021–24 it was 14.2, 3.8 at 30–49 and 1.5 at 50+. Each window has 175–748 respondents per sex, so single-window changes are noisy. 2017–20 is the 2018 survey alone (373 people). Gap at 18–29 with approximate 95% intervals (design effect 1.3): 2009–16 0.2 (±7), 2018 4 (±14), 2021 7 (±14), 2022 22 (±15), 2024 12 (±14), 2021–24 14 (±8). 2021 was mostly web and 2022 and 2024 mixed mode, so part of the change may be the mode. Births at 20–24 per 1,000: 105 in 2007, 73 in 2016, 54 in 2024 ([Human Fertility Database](https://www.humanfertility.org)).
 ```
 
 ### Europe

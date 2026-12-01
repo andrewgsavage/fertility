@@ -8,6 +8,7 @@ local:
 - housing/data/
 scripts:
 - eurostat/scripts/change_matrix.py
+- eurostat/scripts/drop_published_effects.py
 - housing/scripts/house_prices_vs_tfr.py
 measurables:
 - house-price-index
