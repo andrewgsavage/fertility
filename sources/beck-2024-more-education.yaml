@@ -1,0 +1,42 @@
+id: beck-2024-more-education
+type: paper
+title: More education and fewer children? The contribution of educational enrollment and attainment to the fertility
+  decline in Norway
+authors:
+- Beck, K. C.
+- Hellstrand, J.
+- Myrskylä, M.
+year: 2024
+doi: 10.4054/MPIDR-WP-2024-009
+url: https://www.demogr.mpg.de/papers/working/wp-2024-009.pdf
+oa: gold
+oa_url: https://www.demogr.mpg.de/papers/working/wp-2024-009.pdf
+countries:
+- NOR
+period:
+- 1964
+- 2018
+factors:
+- education
+measurables:
+- tfr
+- completed-fertility
+- childlessness
+- educational-attainment
+- ppr-0-1
+findings:
+- factor: education
+  measure: ppr-0-1
+  verdict: mixed
+  tick: '?'
+  direction: mixed
+  basis: fulltext
+  ref: docs/factors/education-childlessness.md
+  note: 'NOR (registers, women born 1964-2002, forecast from age 30): ultimate childlessness about 10% for 1964-73
+    cohorts, predicted nearly 19% for 1988. Educational expansion would have raised it across the 1964-74 cohorts;
+    from the 1975 cohort the rise comes from falling first-birth rates, most among the primary and secondary educated.
+    Tertiary-educated women''s rates slightly lowered it until around the 1984 cohort (pp. 22-24).'
+notes: MPIDR working paper WP-2024-009. Multistate model of enrolment, attainment and births. Women's TFR 1.95 (2010)
+  to 1.51 (2018), fully from falling birth rates, with the highest educated not enrolled contributing most; completed
+  fertility of cohorts born from 1974 also from birth rates alone, with the lower educated contributing most. Period
+  in this entry is first cohort to last TFR year.

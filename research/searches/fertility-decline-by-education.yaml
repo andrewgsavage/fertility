@@ -22,7 +22,8 @@ answer: >-
 factors: [education]
 measurables: [tfr, asfr, cond-asfr-1, births]
 countries: [NOR, FIN, SWE, DNK, EST, USA, URY, GBR_NP, CHL, COL, TWN, all]
-pages: [docs/factors/education.md]
+pages: [docs/factors/education.md, docs/factors/education-age-curves.md]
+sources: [beck-2024-more-education, hellstrand-2022-educational-field, tan-2022-educational-differentials, comolli-2020-economic-gaze]
 attempts:
   - date: 2026-11-27
     tried: Eurostat demo_faeduc (live births by mother's age and ISCED level), SDMX-CSV API, divided by LFS lfsa_pgaed women by age and ISCED

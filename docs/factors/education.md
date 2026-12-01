@@ -28,11 +28,11 @@ In rich countries, mostly not.
 
 Annual rates and completed family size give different answers. Graduates have their children later, so a delay shows up first as a fall in their annual rates. In the Nordic countries completed family size is falling most among the least educated, because more of them stay childless (see [Nordic register studies](#nordic-register-studies) and [Childlessness by education](education-childlessness.md)).
 
-### United States, 2008–2024
+### United States, since 2010
 
-Births per woman fell by about a quarter at every education level among US women not in school, but at different ages. For women without a degree, rates fell in the early and mid 20s and rose after 31. For graduates they fell until the mid 30s and barely rose later.
+At 25–44 only graduates had fewer births per woman in 2024 than in 2010. Their rates fell at 25–34 and recovered only partly after 35. For women without a degree falls at 25–29 were offset by rises after 35. Graduates consequently went from a higher rate than women with a high-school diploma or some college to about the same one.
 
-At 25–44 only graduates' birth rate fell, because the falls for other women were at younger ages. Graduates went from the highest rate to level with, or below, most other groups.
+Most of the US fall was at younger ages than this. Births under 25, school enrolment and the education mix are on [Birth rates by age and education](education-age-curves.md#how-much-of-the-us-fall-is-due-to-education).
 
 ::::{tab-set}
 
@@ -42,106 +42,41 @@ At 25–44 only graduates' birth rate fell, because the falls for other women we
 ```
 :::
 
-:::{tab-item} Age curves
-```{raw} html
-<iframe src="../_static/acs/fertility_by_education_us_curves.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-
-The age at which birth rates peak moved later at every education level, and the peak became lower. This is delay, and also fewer births, as rates at later ages rose by less than rates at young ages fell.
-:::
-
-:::{tab-item} Ages 20–24
-```{raw} html
-<iframe src="../_static/acs/fertility_by_education_us_20_24.html" style="width: 100%; aspect-ratio: 7 / 4; height: auto; min-height: 380px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-
-Among women aged 20–24 who had left school, the birth rate roughly halved for those without a degree. Births to women still enrolled also halved. The share enrolled barely moved, so the fall at 20–24 is not more women staying in school.
-:::
-
 :::{tab-item} By age group
 ```{raw} html
 <iframe src="../_static/acs/fertility_by_education_us_age.html" style="width: 100%; aspect-ratio: 7 / 4; height: auto; min-height: 380px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-
-Graduates' rates fell at 25–29 and 30–34 and only partly recovered later. For women without a degree, falls at 25–29 were offset by rises after 35.
-:::
-
-:::{tab-item} Under and over 25
-```{raw} html
-<iframe src="../_static/acs/fertility_by_education_us_ages.html" style="width: 100%; aspect-ratio: 7 / 4; height: auto; min-height: 380px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-
-Births under 25 account for three-quarters of the fall at 15–44. Few women of that age have a degree, so most of the fall is among women who did not, or did not yet, have one.
-:::
-
-:::{tab-item} Education mix
-```{raw} html
-<iframe src="../_static/acs/fertility_by_education_us_share.html" style="width: 100%; aspect-ratio: 7 / 4; height: auto; min-height: 380px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-
-The share of women with a bachelor's degree rose from a third to almost half. Despite this, falls within education groups explain all of the drop at 25–44, and the change in education slightly offset it.
 :::
 
 :::{tab-item} Data
-**Births per woman, ages 25–44, by education; all women at 15–24**
+**Births per woman, ages 25–44, by education**
 
-| Year | Less than high school | High school | Some college | Bachelor's or more | All women | All women, 15–24 |
-|---|--:|--:|--:|--:|--:|--:|
-| 2008 | 1.66 | 1.34 | 1.40 | 1.71 | 1.52 | 0.62 |
-| 2010 | 1.58 | 1.32 | 1.31 | 1.52 | 1.42 | 0.56 |
-| 2012 | 1.52 | 1.24 | 1.24 | 1.48 | 1.35 | 0.49 |
-| 2015 | 1.54 | 1.25 | 1.30 | 1.47 | 1.38 | 0.41 |
-| 2017 | 1.57 | 1.31 | 1.34 | 1.48 | 1.42 | 0.38 |
-| 2019 | 1.57 | 1.24 | 1.33 | 1.41 | 1.37 | 0.33 |
-| 2022 | 1.74 | 1.38 | 1.40 | 1.50 | 1.47 | 0.30 |
-| 2024 | 1.60 | 1.38 | 1.39 | 1.42 | 1.42 | 0.27 |
+| Year | Less than high school | High school | Some college | Bachelor's or more | All women |
+|---|--:|--:|--:|--:|--:|
+| 2008 | 1.66 | 1.34 | 1.40 | 1.71 | 1.52 |
+| 2010 | 1.58 | 1.32 | 1.31 | 1.52 | 1.42 |
+| 2012 | 1.52 | 1.24 | 1.24 | 1.48 | 1.35 |
+| 2015 | 1.54 | 1.25 | 1.30 | 1.47 | 1.38 |
+| 2017 | 1.57 | 1.31 | 1.34 | 1.48 | 1.42 |
+| 2019 | 1.57 | 1.24 | 1.33 | 1.41 | 1.37 |
+| 2022 | 1.74 | 1.38 | 1.40 | 1.50 | 1.47 |
+| 2024 | 1.60 | 1.38 | 1.39 | 1.42 | 1.42 |
 
-**Births per woman, ages 18–44, women not in school**
-
-| Year | Less than high school | High school | Some college | Bachelor's or more |
-|---|--:|--:|--:|--:|
-| 2008 | 3.17 | 2.36 | 2.42 | 2.06 |
-| 2012 | 2.86 | 2.07 | 2.11 | 1.84 |
-| 2017 | 2.63 | 2.02 | 2.02 | 1.70 |
-| 2024 | 2.35 (−26%) | 1.84 (−22%) | 1.83 (−24%) | 1.57 (−24%) |
-
-**Births per 1,000 women aged 20–24**
-
-| Year | Less than high school, not in school | High school, not in school | Some college, not in school | Bachelor's or more, not in school | Enrolled in school | All women | Share enrolled |
-|---|--:|--:|--:|--:|--:|--:|--:|
-| 2008 | 215 | 163 | 142 | 35 | 35 | 96 | 44% |
-| 2010 | 194 | 147 | 121 | 35 | 35 | 85 | 46% |
-| 2012 | 193 | 130 | 122 | 26 | 31 | 77 | 47% |
-| 2015 | 167 | 120 | 105 | 21 | 25 | 67 | 45% |
-| 2017 | 165 | 119 | 98 | 23 | 22 | 64 | 45% |
-| 2019 | 137 | 109 | 88 | 19 | 19 | 56 | 45% |
-| 2022 | 129 | 93 | 78 | 23 | 18 | 52 | 42% |
-| 2024 | 117 | 81 | 72 | 25 | 17 | 47 | 42% |
-
-**Births per 1,000 women by age, 2008 → 2024**
+**Births per 1,000 women by age, 2010 → 2024**
 
 | Age | Less than high school | High school | Some college | Bachelor's or more |
 |---|--:|--:|--:|--:|
-| 25–29 | 157 → 125 (−20%) | 132 → 109 (−18%) | 127 → 104 (−18%) | 99 → 62 (−37%) |
-| 30–34 | 104 → 99 (−5%) | 83 → 86 (+4%) | 93 → 94 (+1%) | 136 → 112 (−18%) |
-| 35–39 | 54 → 64 (+18%) | 38 → 56 (+45%) | 46 → 56 (+24%) | 81 → 82 (+0%) |
-| 40–44 | 17 → 33 (+89%) | 15 → 25 (+68%) | 14 → 23 (+58%) | 25 → 28 (+14%) |
-
-**Share of women aged 25–44**
-
-| Year | Less than high school | High school | Some college | Bachelor's or more |
-|---|--:|--:|--:|--:|
-| 2008 | 11% | 23% | 33% | 33% |
-| 2012 | 10% | 21% | 33% | 36% |
-| 2017 | 9% | 20% | 31% | 40% |
-| 2024 | 7% | 20% | 27% | 46% |
+| 25–29 | 142 → 125 (−13%) | 126 → 109 (−13%) | 118 → 104 (−12%) | 79 → 62 (−21%) |
+| 30–34 | 97 → 99 (+2%) | 83 → 86 (+5%) | 87 → 94 (+8%) | 127 → 112 (−12%) |
+| 35–39 | 58 → 64 (+10%) | 42 → 56 (+34%) | 42 → 56 (+33%) | 76 → 82 (+7%) |
+| 40–44 | 19 → 33 (+73%) | 14 → 25 (+82%) | 15 → 23 (+49%) | 23 → 28 (+21%) |
 :::
 
 :::{tab-item} Notes
 ```{note}
-US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 2008, 2010, 2012, 2015, 2017, 2019, 2022 and 2024, weighted. A birth is a woman reporting a birth in the past 12 months (FER); age is age at the survey, so some births happened a year younger. Births per woman is the sum of single-year rates over the age range. The ACS gives higher rates than birth registrations (about 1.52 against 1.36 at 25–44 in 2008), and single years such as 2022 are noisy. Education (SCHL): less than high school = no diploma; high school = diploma or GED; some college includes associate degrees. 2020 is skipped (experimental weights). The split into within-group change and education mix is a Kitagawa decomposition by single year of age. "Not in school" is SCH = 1 (no school or college attendance in the past 3 months); enrolled women are left out of the age curves and the 18–44 totals. Those totals sum rates of women who had left school by each age, so they run above a TFR, and the no-diploma group at young ages is a selected group. Age curves are 3-year centred moving averages of births and women; graduates are shown from age 21.
+US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 2008, 2010, 2012, 2015, 2017, 2019, 2022 and 2024, weighted. A birth is a woman reporting a birth in the past 12 months (FER); age is age at the survey, so some births happened a year younger. Births per woman is the sum of single-year rates over the age range. The ACS gives higher rates than birth registrations, and single years such as 2022 are noisy. Education (SCHL): less than high school = no diploma; high school = diploma or GED; some college includes associate degrees. 2020 is skipped (experimental weights).
 
-Ages 18–44, women not in school: −22% to −26% at every level; without a degree rates fell before about 28 and rose after 31, graduates fell at 22–34. Ages 25–44: graduates 1.71 to 1.42 births per woman. Peak, high-school diploma: age 21 to 27, 166 to 114 per 1,000; no diploma 20 to 24, 227 to 131; graduates 30 to 33, 152 to 121. Age 20, out of school without a degree: −55% to −65%. Ages 20–24, left school: high-school diploma 163 to 81 per 1,000, no diploma 215 to 117, some college 142 to 72, graduates 35 to 25; enrolled 35 to 17, share enrolled 44% to 42%. Graduates −37% at 25–29, −18% at 30–34, +14% at 40–44; without a degree +18% to +89% after 35. Births per woman at 15–24: 0.62 to 0.27. Degree share at 25–44: 33% to 46%; drop of 0.11 births per woman, −0.12 within groups and +0.01 from the mix.
+Births per woman at 25–44, 2010 to 2024: graduates 1.52 to 1.42 (−7%), less than high school +1%, high school +5%, some college +6%. In 2008 graduates were at 1.71, so a 2008 start gives them a fall of 17%; part of that drop may be noise in one survey year.
 ```
 :::
 
@@ -376,7 +311,9 @@ Odds of a first birth, women born 1980–84 against 1960–64: −39% high schoo
 
 ### Lower-income countries, DHS surveys
 
-In lower-income countries the fall was concentrated among the least educated, who had the most children. More women also became educated and moved into lower-fertility groups. Where the TFR fell most, falls within groups account for over half of the fall and rising education for over a third, so education is a much larger driver than in rich countries.
+Since around 2010 the fall in lower-income countries has been mostly among the least educated, who had the most children. The rate of women with secondary schooling or more has generally changed little. This group has also grown, taking in women who would earlier have left school after primary, which may hold up its rate.
+
+Women moving into the lower-fertility, more educated group are a second cause. Where the TFR fell most, falls within groups account for about two-thirds of the fall and rising education for about three-tenths, so education is a larger driver than in rich countries.
 
 ::::{tab-set}
 
@@ -388,7 +325,7 @@ In lower-income countries the fall was concentrated among the least educated, wh
 
 :::{tab-item} Within groups vs more education
 ```{raw} html
-<iframe src="../_static/dhs/tfr_by_education_dhs_decomposition.html" style="width: 100%; height: 920px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/dhs/tfr_by_education_dhs_decomposition.html" style="width: 100%; height: 1090px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -399,71 +336,58 @@ In lower-income countries the fall was concentrated among the least educated, wh
 :::
 
 :::{tab-item} Data
-**Total fertility rate, first to last DHS survey**
+**Total fertility rate, DHS survey nearest 2010 to the last**
 
-| Country | Surveys | TFR | No education or primary | Secondary or higher | From falls within groups | From more education |
-|---|---|--:|--:|--:|--:|--:|
-| Kenya | 1989–2025 | 6.7 → 3.1 | 7.1 → 3.9 | 4.9 → 2.9 | – | – |
-| Yemen | 1991–2013 | 7.7 → 4.4 | 7.8 → 4.8 | 3.1 → 2.8 | – | – |
-| Malawi | 1992–2024 | 6.7 → 3.7 | 6.8 → 4.1 | 4.4 → 2.9 | −2.3 | −0.6 |
-| Jordan | 1990–2023 | 5.6 → 2.6 | 6.4 → 3.4 | 5.1 → 2.5 | −2.5 | −0.5 |
-| Ghana | 1988–2022 | 6.4 → 3.9 | 6.6 → 5.3 | 3.6 → 3.4 | – | – |
-| Liberia | 1986–2019 | 6.7 → 4.2 | 7.0 → 5.1 | 4.7 → 3.2 | – | – |
-| Rwanda | 1992–2025 | 6.2 → 3.7 | 6.4 → 4.0 | 4.2 → 3.4 | −2.0 | −0.4 |
-| Zambia | 1992–2024 | 6.5 → 4.0 | 6.9 → 5.0 | 4.9 → 3.3 | −1.7 | −0.6 |
-| Nepal | 1996–2022 | 4.6 → 2.1 | 4.9 → 2.6 | 2.5 → 1.9 | −1.4 | −0.9 |
-| Senegal | 1986–2023 | 6.4 → 4.0 | 6.6 → 4.5 | 3.6 → 3.5 | – | – |
-| Guatemala | 1987–2015 | 5.5 → 3.1 | 5.9 → 3.8 | 2.7 → 2.2 | – | – |
-| Philippines | 1993–2022 | 4.1 → 1.9 | 5.5 → 2.9 | 3.4 → 1.9 | −1.7 | −0.4 |
-| Burkina Faso | 1993–2021 | 6.5 → 4.4 | 6.7 → 4.9 | 3.1 → 3.3 | −1.3 | −0.6 |
-| Morocco | 1987–2003 | 4.6 → 2.5 | 5.0 → 2.8 | 2.3 → 1.8 | – | – |
-| Uganda | 1988–2016 | 7.4 → 5.4 | 7.5 → 6.0 | 5.6 → 4.2 | – | – |
-| Namibia | 1992–2013 | 5.4 → 3.6 | 6.1 → 4.9 | 4.1 → 3.3 | −0.9 | −0.8 |
-| Madagascar | 1992–2021 | 6.1 → 4.3 | 6.7 → 4.9 | 4.3 → 3.4 | −1.5 | −0.3 |
-| Haiti | 1994–2016 | 4.8 → 3.0 | 5.4 → 4.3 | 2.5 → 2.2 | −0.6 | −1.0 |
-| Nigeria | 1990–2025 | 6.0 → 4.2 | 6.4 → 5.5 | 4.4 → 3.4 | −0.8 | −0.9 |
-| Togo | 1988–2013 | 6.4 → 4.8 | 6.7 → 5.5 | 4.5 → 3.5 | – | – |
-| Ethiopia | 2000–2024 | 5.5 → 4.0 | 5.7 → 4.5 | 3.2 → 3.1 | −0.6 | −0.7 |
-| Bolivia | 1989–2008 | 5.0 → 3.5 | 6.2 → 4.9 | 3.3 → 2.6 | – | – |
-| Peru | 1986–2012 | 4.1 → 2.6 | 5.4 → 3.6 | 2.9 → 2.3 | – | – |
-| Tanzania | 1992–2022 | 6.2 → 4.8 | 6.3 → 5.4 | 4.2 → 3.8 | −0.8 | −0.5 |
-| Zimbabwe | 1988–2015 | 5.4 → 4.0 | 6.0 → 5.1 | 3.7 → 3.7 | – | – |
-| Burundi | 1987–2016 | 6.9 → 5.5 | 7.0 → 6.1 | 5.8 → 4.1 | – | – |
-| India | 1993–2020 | 3.4 → 2.0 | 3.8 → 2.6 | 2.4 → 1.8 | −0.8 | −0.5 |
-| Colombia | 1986–2015 | 3.2 → 2.0 | 4.1 → 3.1 | 2.4 → 1.9 | – | – |
-| Dominican Republic | 1986–2013 | 3.7 → 2.5 | 4.3 → 3.3 | 2.7 → 2.3 | – | – |
-| Bangladesh | 1994–2022 | 3.4 → 2.3 | 3.7 → 2.6 | 2.6 → 2.3 | −0.8 | −0.3 |
-| Mali | 1987–2023 | 7.1 → 6.0 | 7.1 → 6.5 | 3.8 → 5.1 | – | – |
-| Cambodia | 2000–2021 | 3.8 → 2.7 | 3.9 → 3.2 | 2.7 → 2.5 | −0.5 | −0.4 |
-| Guinea | 1999–2024 | 5.5 → 4.5 | 5.8 → 5.0 | 3.5 → 3.1 | −0.7 | −0.3 |
-| Cameroon | 1991–2018 | 5.8 → 4.8 | 6.3 → 5.9 | 4.5 → 3.8 | −0.5 | −0.6 |
-| Egypt | 1988–2014 | 4.5 → 3.5 | 5.0 → 3.7 | 3.3 → 3.5 | – | – |
-| Lesotho | 2004–2023 | 3.5 → 2.5 | 4.0 → 3.4 | 2.9 → 2.3 | −0.5 | −0.5 |
-| Cote d'Ivoire | 1994–2021 | 5.3 → 4.3 | 5.6 → 4.8 | 3.4 → 3.2 | −0.5 | −0.4 |
-| Brazil | 1986–1996 | 3.4 → 2.5 | 3.9 → 3.5 | 2.0 → 2.1 | – | – |
-| Sierra Leone | 2008–2019 | 5.1 → 4.2 | 5.7 → 5.0 | 3.1 → 3.0 | −0.5 | −0.4 |
-| Congo Democratic Republic | 2007–2023 | 6.3 → 5.5 | 7.1 → 6.5 | 5.0 → 4.7 | −0.4 | −0.5 |
-| Indonesia | 1987–2017 | 3.1 → 2.4 | 3.4 → 2.9 | 2.5 → 2.4 | – | – |
-| Pakistan | 2006–2017 | 4.1 → 3.6 | 4.6 → 4.1 | 2.8 → 2.9 | −0.4 | −0.2 |
-| Gabon | 2000–2019 | 4.2 → 3.9 | 5.3 → 5.3 | 3.5 → 3.7 | +0.3 | −0.5 |
-| Mozambique | 1997–2022 | 5.2 → 4.9 | 5.3 → 5.7 | 3.5 → 3.2 | +0.2 | −0.5 |
-| Comoros | 1996–2012 | 4.6 → 4.3 | 5.1 → 5.5 | 3.6 → 3.1 | +0.2 | −0.5 |
-| South Africa | 1998–2016 | 2.9 → 2.6 | 3.9 → 3.4 | 2.5 → 2.6 | −0.0 | −0.2 |
-| Tajikistan | 2012–2023 | 3.8 → 3.5 | 4.2 → 3.6 | 3.7 → 3.5 | −0.3 | −0.0 |
-| Benin | 1996–2017 | 6.0 → 5.7 | 6.3 → 6.1 | 2.8 → 4.2 | +0.2 | −0.4 |
-| Turkey | 1993–2013 | 2.5 → 2.3 | 2.8 → 3.1 | 1.7 → 2.0 | +0.4 | −0.6 |
-| Armenia | 2000–2016 | 1.7 → 1.7 | – | 1.7 → 1.7 | – | – |
-| Chad | 1997–2014 | 6.4 → 6.4 | 6.4 → 6.7 | 4.8 → 4.8 | +0.2 | −0.1 |
-| Kyrgyz Republic | 1997–2012 | 3.4 → 3.6 | – | 3.4 → 3.6 | – | – |
-| Niger | 1992–2012 | 7.0 → 7.6 | 7.1 → 7.9 | 3.9 → 4.9 | +0.9 | −0.2 |
-| Mauritania | 2000–2020 | 4.5 → 5.2 | 4.7 → 5.8 | 3.2 → 3.6 | +0.9 | −0.2 |
+| Country | TFR, earliest survey | Surveys | TFR | No education or primary | Secondary or higher | From falls within groups | From more education |
+|---|--:|---|--:|--:|--:|--:|--:|
+| Malawi | 6.7 (1992) | 2010–2024 | 5.7 → 3.7 | 6.2 → 4.1 | 3.6 → 2.9 | −1.6 | −0.2 |
+| Burkina Faso | 6.5 (1993) | 2010–2021 | 6.0 → 4.4 | 6.4 → 4.9 | 3.1 → 3.3 | −1.1 | −0.4 |
+| Nigeria | 6.0 (1990) | 2008–2025 | 5.7 → 4.2 | 7.0 → 5.5 | 4.2 → 3.4 | −1.1 | −0.4 |
+| Timor-Leste | – | 2009–2016 | 5.7 → 4.2 | 6.3 → 4.7 | 4.9 → 4.0 | −1.1 | −0.2 |
+| Kenya | 6.7 (1989) | 2008–2025 | 4.6 → 3.1 | 5.4 → 3.9 | 3.1 → 2.9 | −0.9 | −0.5 |
+| Philippines | 4.1 (1993) | 2008–2022 | 3.3 → 1.9 | 4.5 → 2.9 | 3.0 → 1.9 | −1.1 | −0.1 |
+| Zambia | 6.5 (1992) | 2013–2024 | 5.3 → 4.0 | 6.4 → 5.0 | 3.8 → 3.3 | −0.9 | −0.2 |
+| Jordan | 5.6 (1990) | 2009–2023 | 3.8 → 2.6 | 4.1 → 3.4 | 3.8 → 2.5 | −1.2 | −0.0 |
+| Gambia | – | 2013–2019 | 5.6 → 4.4 | 6.5 → 5.5 | 4.1 → 3.4 | −0.9 | −0.2 |
+| Congo Democratic Republic | 6.3 (2007) | 2013–2023 | 6.6 → 5.5 | 7.5 → 6.5 | 5.6 → 4.7 | −0.9 | −0.3 |
+| Mozambique | 5.2 (1997) | 2011–2022 | 5.9 → 4.9 | 6.4 → 5.7 | 3.4 → 3.2 | −0.6 | −0.4 |
+| Senegal | 6.4 (1986) | 2010–2023 | 5.0 → 4.0 | 5.5 → 4.5 | 2.9 → 3.5 | −0.5 | −0.3 |
+| Burundi | 6.9 (1987) | 2010–2016 | 6.4 → 5.5 | 6.6 → 6.1 | 4.4 → 4.1 | −0.5 | −0.3 |
+| Sierra Leone | – | 2008–2019 | 5.1 → 4.2 | 5.7 → 5.0 | 3.1 → 3.0 | −0.5 | −0.4 |
+| Rwanda | 6.2 (1992) | 2010–2025 | 4.6 → 3.7 | 4.8 → 4.0 | 3.0 → 3.4 | −0.6 | −0.3 |
+| Lesotho | 3.5 (2004) | 2009–2023 | 3.3 → 2.5 | 4.2 → 3.4 | 2.5 → 2.3 | −0.4 | −0.4 |
+| Ethiopia | 5.5 (2000) | 2011–2024 | 4.8 → 4.0 | 5.2 → 4.5 | 1.6 → 3.1 | −0.2 | −0.5 |
+| Uganda | 7.4 (1988) | 2011–2016 | 6.2 → 5.4 | 6.8 → 6.0 | 4.8 → 4.2 | −0.7 | −0.1 |
+| Cote d'Ivoire | 5.3 (1994) | 2012–2021 | 5.0 → 4.3 | 5.5 → 4.8 | 2.6 → 3.2 | −0.4 | −0.2 |
+| Tanzania | 6.2 (1992) | 2010–2022 | 5.4 → 4.8 | 5.9 → 5.4 | 3.0 → 3.8 | −0.2 | −0.3 |
+| Guinea | 5.5 (1999) | 2012–2024 | 5.1 → 4.5 | 5.6 → 5.0 | 3.0 → 3.1 | −0.5 | −0.1 |
+| Madagascar | 6.1 (1992) | 2008–2021 | 4.8 → 4.3 | 5.6 → 4.9 | 3.1 → 3.4 | −0.3 | −0.2 |
+| Liberia | 6.7 (1986) | 2013–2019 | 4.7 → 4.2 | 5.5 → 5.1 | 3.4 → 3.2 | −0.3 | −0.2 |
+| Nepal | 4.6 (1996) | 2011–2022 | 2.6 → 2.1 | 3.3 → 2.6 | 1.9 → 1.9 | −0.3 | −0.1 |
+| Maldives | – | 2009–2016 | 2.5 → 2.1 | 2.7 → 2.4 | 2.7 → 2.2 | −0.5 | +0.0 |
+| Tajikistan | – | 2012–2023 | 3.8 → 3.5 | 4.2 → 3.6 | 3.7 → 3.5 | −0.3 | −0.0 |
+| Cambodia | 3.8 (2000) | 2010–2021 | 3.0 → 2.7 | 3.4 → 3.2 | 2.4 → 2.5 | −0.1 | −0.1 |
+| Cameroon | 5.8 (1991) | 2011–2018 | 5.1 → 4.8 | 6.2 → 5.9 | 3.8 → 3.8 | −0.2 | −0.1 |
+| Indonesia | 3.1 (1987) | 2012–2017 | 2.6 → 2.4 | 2.9 → 2.9 | 2.6 → 2.4 | −0.1 | −0.0 |
+| Pakistan | 4.1 (2006) | 2012–2017 | 3.8 → 3.6 | 4.3 → 4.1 | 2.9 → 2.9 | −0.2 | −0.1 |
+| Gabon | 4.2 (2000) | 2012–2019 | 4.1 → 3.9 | 5.7 → 5.3 | 3.6 → 3.7 | −0.1 | −0.2 |
+| Colombia | 3.2 (1986) | 2010–2015 | 2.1 → 2.0 | 3.3 → 3.1 | 2.0 → 1.9 | −0.1 | −0.1 |
+| Ghana | 6.4 (1988) | 2008–2022 | 4.0 → 3.9 | 5.5 → 5.3 | 3.0 → 3.4 | +0.2 | −0.3 |
+| Mali | 7.1 (1987) | 2012–2023 | 6.1 → 6.0 | 6.5 → 6.5 | 4.0 → 5.1 | +0.3 | −0.3 |
+| Zimbabwe | 5.4 (1988) | 2010–2015 | 4.1 → 4.0 | 4.9 → 5.1 | 3.8 → 3.7 | −0.1 | −0.1 |
+| Bangladesh | 3.4 (1994) | 2011–2022 | 2.3 → 2.3 | 2.6 → 2.6 | 2.2 → 2.3 | +0.0 | −0.1 |
+| Armenia | 1.7 (2000) | 2010–2016 | 1.7 → 1.7 | 1.8 → 2.7 | 1.7 → 1.7 | +0.0 | +0.0 |
+| Turkey | 2.5 (1993) | 2008–2013 | 2.2 → 2.3 | 2.3 → 3.1 | 1.5 → 2.0 | +0.4 | −1.0 |
+| Albania | – | 2008–2017 | 1.6 → 1.8 | 1.9 → 2.4 | 1.2 → 1.7 | +0.4 | −0.1 |
+| Egypt | 4.5 (1988) | 2008–2014 | 3.0 → 3.5 | 3.3 → 3.7 | 3.0 → 3.5 | +0.4 | −0.0 |
+| Benin | 6.0 (1996) | 2012–2017 | 4.9 → 5.7 | 5.3 → 6.1 | 3.8 → 4.2 | +0.7 | −0.1 |
 :::
 
 :::{tab-item} Notes
 ```{note}
-DHS Program [API](https://api.dhsprogram.com/), indicator FE_FRTR_W_TFR (TFR for the three years before each survey) by education, standard DHS surveys only; education is the highest level attended. Countries with a first and last survey at least 10 years apart. The split into falls within groups and more education uses the share of all women 15–49 by education (ED_EDUC_W), not shares by age, so it is approximate; the remainder is small. Some surveys don't report every education group.
+DHS Program [API](https://api.dhsprogram.com/), indicator FE_FRTR_W_TFR (TFR for the three years before each survey) by education, standard DHS surveys only; education is the highest level attended. First survey: the one nearest 2010 within 2008–2013 (the later if tied); last survey at least 5 years later, so India, whose surveys are in 2006 and 2015, and others without one in 2008–2013 are left out. Each TFR covers the three years before its survey, and the last surveys range from 2013 to 2025. The split into falls within groups and more education uses the share of all women 15–49 by education (ED_EDUC_W), not shares by age, so it is approximate; the remainder is small. Some surveys don't report every education group.
 
-49 countries where the TFR fell between surveys at least 10 years apart: larger percentage fall for no or primary schooling in 37; median −20% against −12% for secondary or more (1.1 children against 0.4). 23 countries where it fell by at least 0.5: median 57% within groups, 38% from more education.
+35 of 41 countries where the TFR fell: larger percentage fall for no or primary schooling in 27; median −12% against −5% for secondary or more (0.7 children against 0.1). 24 countries where it fell by at least 0.5: median 67% within groups, 29% from more education. From each country's first survey, mostly before 2000, the fall was larger for the least educated in 37 of 49 countries, 57% within groups and 38% from more education. Very small groups give extreme changes, such as Ethiopia's secondary or more (1.6 to 3.1) and Armenia's primary or less (1.8 to 2.7). Turkey's split is unreliable: the two parts miss the published change by 0.7.
 ```
 :::
 

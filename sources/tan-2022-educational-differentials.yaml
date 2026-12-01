@@ -1,0 +1,32 @@
+id: tan-2022-educational-differentials
+type: paper
+title: Educational differentials on the transition to first birth in South Korea
+authors:
+- Tan, J.
+year: 2022
+doi: 10.1016/j.ssresearch.2022.102728
+oa: closed
+oa_url: https://ipc2021.popconf.org/uploads/210423
+countries:
+- KOR
+period:
+- 2007
+- 2018
+factors:
+- education
+measurables:
+- cond-asfr-1
+- educational-attainment
+findings:
+- factor: education
+  measure: cond-asfr-1
+  verdict: supports
+  tick: 'yes'
+  direction: '-'
+  basis: fulltext
+  ref: docs/factors/education.md
+  note: 'KOR (KLoWF 2007-18, women born 1960-84): odds of a first birth lower for university graduates than high
+    school or less in every cohort (0.66 for 1960-64, 0.77 for 1965-69, 0.38 for 1980-84). Read in the 2021 IUSSP
+    conference version, Table 3. All ages together.'
+notes: Social Science Research 105:102728, paywalled. oa_url is the open 2021 IUSSP conference version, not the
+  published article. The 1980-84 cohort was 34-38 at the last wave.

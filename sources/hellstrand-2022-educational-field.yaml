@@ -1,0 +1,38 @@
+id: hellstrand-2022-educational-field
+type: paper
+title: Educational field, economic uncertainty, and fertility decline in Finland in 2010–2019
+authors:
+- Hellstrand, J.
+- Nisén, J.
+- Myrskylä, M.
+year: 2022
+doi: 10.4054/MPIDR-WP-2022-022
+url: https://www.demogr.mpg.de/papers/working/wp-2022-022.pdf
+oa: gold
+oa_url: https://www.demogr.mpg.de/papers/working/wp-2022-022.pdf
+countries:
+- FIN
+period:
+- 2010
+- 2019
+factors:
+- education
+- economic-uncertainty
+measurables:
+- tfr
+- ppr-0-1
+- educational-attainment
+findings:
+- factor: education
+  measure: ppr-0-1
+  verdict: mixed
+  tick: '?'
+  direction: mixed
+  basis: fulltext
+  ref: docs/factors/education.md
+  note: 'FIN (registers, 153 fields of education, 2009-11 to 2017-19): the expected share of women having a first
+    birth (TFRp1) fell somewhat more for the secondary and lower-tertiary than for the higher-tertiary educated;
+    field mattered more than level (secondary: -12% in health and welfare, -40% in ICT).'
+notes: MPIDR working paper WP-2022-022. TFR fell by similar amounts at each level. TFR falls weakest in health,
+  welfare and agriculture (about 23%), strongest in ICT, arts and humanities. Field-level unemployment, income and
+  public-sector share explain 24% of the TFR decline and 40% of the first-birth decline.
