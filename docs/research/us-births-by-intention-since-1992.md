@@ -4,19 +4,19 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-[Were the Lost US Births Wanted?](../factors/us-unintended-births.md) compares births in 2003–09 and 2012–18. This page takes the same measures back to births in 1992–94, using the 1995 and 2002 rounds of the National Survey of Family Growth (NSFG), and on to 2019–24 with the 2022–23 and 2024–25 rounds. The same split for three other countries is on [Births by Intention in the Philippines, Colombia and Turkey](births-by-intention-philippines-colombia-turkey.md).
+The fall in unintended births to US women aged 20–24 began only after 2003–09, whereas intended births were already falling. Since 2018 the order has reversed: most of the fall at 20–24 is in intended births, and more pregnancies end in abortion.
+
+This extends [Were the Lost US Births Wanted?](../factors/us-unintended-births.md) back to births in 1992–94 and on to 2019–24, using other rounds of the National Survey of Family Growth (NSFG).
 
 ## Births by intention
 
-Births wanted at the time are called intended; births wanted later (mistimed) or not at all (unwanted) are unintended. A mother who said she was indifferent or didn't know counts as intended.
+Births wanted at the time are called intended; births wanted later (mistimed) or not at all (unwanted) are unintended.
 
-**At 20–24, unintended births didn't fall before 2003–09.** They were 50 per 1,000 women in 1992–94, 48 in 1999–2002 and 54 in 2003–09, then 35 in 2012–18. So the fall on the factor page didn't continue an earlier trend.
+- Under 20, unintended births fell throughout, and faster after 2003–09. Intended births fell by about half before 2003–09 and not measurably since.
+- At 20–24, unintended births held level until 2003–09 and then fell by a third. Intended births fell by about a fifth in each period.
+- At 25–29, little changed until 2003–09. Intended births have fallen since, and unintended births have not changed measurably.
 
-**Intended births at 20–24 were already falling.** They went from 61 to 49 between 1992–94 and 2003–09 (−20%, 95% interval −32% to −7%) and on to 40 by 2012–18 (−18%, −31% to −2%).
-
-**Under 20, unintended births fell throughout, and faster after 2003–09.** They went from 42 to 32 (−23%) and then to 14 (−56%). Intended births fell by about half before 2003–09 (−49%, −67% to −27%).
-
-**At 25–29, little changed before 2003–09.** Intended births were 83 and then 84 per 1,000 women, falling to 71 by 2012–18. Unintended births stayed at 30–34 except for 29 in 2008–14, all within the intervals.
+**The fall in unintended births at 20–24 was therefore not the continuation of an earlier trend**, so it needs a cause that began around then.
 
 ::::{tab-set}
 
@@ -85,6 +85,10 @@ Births wanted at the time are called intended; births wanted later (mistimed) or
 The 1992–94 split is from mothers interviewed in 2002, 8 to 10 years after the birth (286, 456 and 455 births at 15–19, 20–24 and 25–29). [NCHS Report 55](https://www.cdc.gov/nchs/data/nhsr/nhsr055.pdf) finds the 1995 answers unreliable: a programming error meant fewer women than expected were asked one of the questions leading to "unwanted", so too many births count as intended. The 1995 answers are in the Data tab for comparison. Intention recalled after 8 to 10 years may differ from intention reported after one to three; NCHS finds the other rounds agree with each other for births within 10–15 years of the interview.
 
 Checks: intended births in the five years before interview are 69.4% in 1995 (NCHS 69.4%) and 65.3% in 2002 (NCHS 65.1%). In 2002 the shares at 20–24 are within 0.8 points of NCHS and those under 20 within 2.7; NCHS counts five years to the interview and this counts five whole calendar years. The five-year window gives unintended births at 20–24 of 51, 47, 50, 41 and 36 per 1,000.
+
+A mother who said she was indifferent or didn't know counts as intended.
+
+Not used: NSFG 1988 needs a separate pregnancy file for the intention of each birth, and 1982's interval data were not read. 1973 and 1976 files are on [CDC's server](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/), not read.
 ```
 :::
 
@@ -92,13 +96,9 @@ Checks: intended births in the five years before interview are 69.4% in 1995 (NC
 
 ## Births since 2018
 
-**After 2018 births under 25 kept falling, and at 20–24 the fall was mostly in intended births.** Among mothers interviewed in 2022–25, intended births at 20–24 fell from 44 per 1,000 women in 2012–18 to 31 in 2019–24 (−29%, −39% to −18%). Unintended births went from 31 to 27 (−14%, −29% to +3%, so possibly no change). Intended births account for about three quarters of the fall.
+Births under 25 kept falling after 2018. At 20–24 about three quarters of the fall was in intended births, which is the reverse of the years before. Under 20 the fall was still mostly in unintended births, and at 25–29 it was in intended ones. However, the share of births that were intended hasn't changed measurably at any age.
 
-**Under 20 unintended births fell 40% (27–52%).** At 25–29 intended births fell 14% (7–20%) and unintended births didn't change measurably (−6%, −26% to +18%).
-
-**Shares didn't change measurably.** Intended births went from 59% to 54% of births at 20–24, 29% to 34% under 20 and 75% to 74% at 25–29 (interviewed 2022–25), all within the intervals.
-
-**The new interviews can't be joined to the old ones.** For the same 2012–18 births, mothers interviewed in 2022–25 said the birth was wanted later less often than mothers interviewed in 2015–19, and not wanted at all more often: at 25–29, 8% and 16% against 19% and 10%. Intended shares were higher too, at 59% against 53% at 20–24 and 75% against 70% at 25–29. So only births described in the same interviews are compared here, and wanted-later and not-wanted births are kept together.
+The new interviews can't be joined to the old ones. Mothers interviewed in 2022–25 described the same 2012–18 births differently from mothers interviewed in 2015–19, with more of them intended and fewer wanted later. Only births described in the same interviews are compared here.
 
 ::::{tab-set}
 
@@ -166,6 +166,8 @@ Checks: intended births in the five years before interview are 69.4% in 1995 (NC
 From 2022 most interviews were by web (76% in 2024–25) and the overall response rate was 29.3% in 2024–25. The [User's Guide](https://www.cdc.gov/nchs/data/nsfg/usingthensfg/2024-2025-NSFG-UsersGuide.pdf) says differences from earlier rounds mix real change, measurement and nonresponse, and that 2022–23 and 2024–25 can be compared and combined. The time since birth also differs between the two interview groups, so the comparison doesn't separate web interviewing from longer recall; that also affects the 2012–18 to 2019–24 comparison within the new rounds.
 
 Sexual activity and contraception are not carried on to 2022–25: the share of 15–19-year-olds coded sterile goes from 0.6% to 3.7%, and never having had sex at 20–24 from 16% to 29%. Check: method shares for 2022–23 at 15–49 are within 0.1 points of [NCHS Data Brief 539](https://www.cdc.gov/nchs/products/databriefs/db539.htm) (any 54.3%, pill 11.4%, condom 7.1%).
+
+Change in unintended births at 20–24, −14% (−29 to +3), includes no change. Intended share of births 2012–18 and 2019–24, interviewed 2022–25: 29% and 34% under 20, 59% and 54% at 20–24, 75% and 74% at 25–29. All 2012–18 births, interviewed 2022–25 against 2015–19: intended 59% against 53% at 20–24 and 75% against 70% at 25–29; at 25–29, wanted later 8% against 19% and not wanted 16% against 10%. Wanted-later and not-wanted births are kept together for that reason.
 ```
 :::
 
@@ -173,9 +175,9 @@ Sexual activity and contraception are not carried on to 2022–25: the share of 
 
 ## Unintended pregnancies and abortions
 
-**Before 2003–09 unintended pregnancies at 20–24 fell only through fewer abortions.** Abortions fell 28% from 1992–94 to 2003–09 while unintended births held level, so the abortion share of unintended pregnancies fell from 52% to 42%. After 2003–09 abortions and unintended births fell together (−35% and −36%) and the share stayed at 42%.
+Before 2003–09 unintended pregnancies at 20–24 fell only because abortions did, as unintended births held level. Fewer unintended pregnancies therefore ended in abortion. After 2003–09 abortions and unintended births fell together, and the share ending in abortion stayed the same.
 
-**Under 20, abortions fell faster than unintended births before 2003–09** (−44% and −23%) and at the same pace after (−54% and −56%).
+Under 20, abortions also fell faster than unintended births before 2003–09, and at the same pace after. **Under 25, the falls in unintended births since 2003–09 come from fewer unintended pregnancies, not from more of them being ended.**
 
 ::::{tab-set}
 
@@ -236,6 +238,8 @@ Sexual activity and contraception are not carried on to 2022–25: the share of 
 Abortions: Guttmacher, [Pregnancies, Births and Abortions in the United States, 1973–2020](https://www.guttmacher.org/report/pregnancies-births-abortions-in-united-states-1973-2020), appendix tables 3 and 4, for the same years as the births, without sampling intervals. Years without a provider survey are interpolated. All abortions are counted as ending unintended pregnancies; miscarriages are left out. Unintended births are as above.
 
 Predicted risk is the share of women at risk by method, times the failure rates on the [factor page](../factors/us-unintended-births.md) (40% a year with no method), which are for 2006–10 and held fixed at every date.
+
+Abortion share of unintended pregnancies at 20–24: 52% (1992–94), 42% (2003–09), 42% (2012–18).
 ```
 :::
 
@@ -243,13 +247,11 @@ Predicted risk is the share of women at risk by method, times the failure rates 
 
 ## Pregnancies since 2018
 
-Pregnancies here are births plus abortions. Abortions from 2021 to 2024 are estimated (see Notes).
+Abortions almost stopped falling after about 2017 while births did not, so abortions have become a larger share of pregnancies at every age. The turn appears in provider counts up to 2020, and so doesn't depend on the estimates used for later years.
 
-**Abortions stopped falling, so they became a larger share of pregnancies at every age.** Between 2012–18 and 2019–24 abortions went from 29% to 37% of pregnancies under 20, 25% to 31% at 20–24 and 18% to 21% at 25–29. Births fell while the abortion rate changed by −5%, +3% and +11%. The turn doesn't rest on the estimates: in Guttmacher's counts the rate at 20–24 and 25–29 was lowest in 2017 and had risen to 24.8 and 24.0 per 1,000 by 2020.
+Which births gave way differs by age. At 20–24 the share of pregnancies that were intended births fell, and unintended births kept theirs. Under 20 it was the reverse, and more unintended pregnancies ended in abortion, although unintended pregnancies themselves also fell. At 20–24 and 25–29 unintended pregnancies did not change measurably.
 
-**At 20–24 the share that were intended births fell from 44% to 37%** (−7 points, −13 to −1). Unintended births kept their share (31% and 32%). Under 20 it was the other way round: unintended births fell from 50% to 41% of pregnancies (−9 points, −18 to 0) and intended births kept theirs (20% and 21%).
-
-**Under 20, more unintended pregnancies ended in abortion:** 37% to 48% (+11 points, +6 to +16). At 20–24 and 25–29 the share rose by 5 and 4 points, within the intervals. Unintended pregnancies fell 27% (18–35%) under 20 and didn't change measurably at 20–24 (−6%, −15% to +3%) or 25–29 (+2%, −9% to +15%).
+**After 2018, unlike before, a rising abortion share contributed to the fall in births.**
 
 ::::{tab-set}
 
@@ -335,6 +337,8 @@ Births as in Births since 2018. Abortions to 2020: Guttmacher, as above. Abortio
 The estimates for 2024 are 9.2, 29.1 and 27.2 per 1,000 at 15–19, 20–24 and 25–29; with age shares held at 2020 they are 9.0, 28.8 and 28.2. CDC's own rates in those areas fell in 2022, when some states banned abortion; the national rate rose. The estimates leave out self-managed abortions, which have increased since 2022, and the intervals don't include error in abortions.
 
 All abortions are counted as ending unintended pregnancies; miscarriages are left out. The abortion share of all pregnancies doesn't depend on the interviews; the split of births does, and the limits given in Births since 2018 apply.
+
+Pregnancies are births plus abortions. Abortions as a share of pregnancies, 2012–18 and 2019–24: 29% and 37% under 20, 25% and 31% at 20–24, 18% and 21% at 25–29. Guttmacher's rates at 20–24 and 25–29 were lowest in 2017 and were 24.8 and 24.0 per 1,000 in 2020. Changes in shares: intended births at 20–24 −7 points (−13 to −1); unintended births under 20 −9 (−18 to 0); abortion share of unintended pregnancies +11 (+6 to +16) under 20, and +5 and +4, within the intervals, at 20–24 and 25–29.
 ```
 :::
 
@@ -342,11 +346,9 @@ All abortions are counted as ending unintended pregnancies; miscarriages are lef
 
 ## Sex and contraception
 
-**At 20–24, implants and IUDs rose only after 2002, and the pill fell throughout.** The pill, patch or ring went from 32% of women in 1995 to 26% in 2006–10 and 18% in 2015–19. Implants and IUDs were 2.5% in 1995, 1.1% in 2002 and 10% in 2015–19.
+At 20–24 the pill fell throughout, while implants and IUDs rose only after 2002. The share of 15–19-year-olds who had never had sex rose mostly before 2006–10.
 
-**The share of 15–19-year-olds who had never had sex rose mostly before 2006–10,** from 48% in 1995 to 57%, then 58% in 2015–19.
-
-**Measured risk at 20–24 didn't change in either period** (−1%, −12% to +12% before 2006–10; +6%, −9% to +21% after). Under 20 it fell 22% (−34% to −10%) before 2006–10, against a 33% fall in unintended pregnancies; after that it fell 11% against 56%.
+As these changes offset each other, predicted risk at 20–24 didn't change measurably in either period. Under 20 it fell by about two thirds as much as unintended pregnancies before 2006–10, but by only a fifth as much after. **Sex and contraception could explain much of the earlier fall in teenage pregnancies, but not the faster one since 2003–09.**
 
 ::::{tab-set}
 
@@ -382,12 +384,13 @@ All abortions are counted as ending unintended pregnancies; miscarriages are lef
 :::{tab-item} Notes
 ```{note}
 NSFG, as above, all from the interview year. Method codes for 1995 and 2002 are mapped to the 2006–10 scheme. 1995 LARC includes Norplant; patch and ring did not exist in 1995. "Sterile" is a sterilising operation or infertility, of the woman or her husband or live-in partner.
+
+Predicted risk: at 20–24, −1% (−12 to +12) before 2006–10 and +6% (−9 to +21) after. Under 20, −22% (−34 to −10) against −33% for unintended pregnancies, then −11% against −56%.
 ```
 :::
 
 ::::
 
-## What this leaves to explain
+## What this means for the decline
 
-- **20–24:** what started the fall in unintended births after 2003–09. Measured sex and method use don't account for it, and fewer pregnancies ended in abortion before it, not after.
-- **1988 and 1982:** NSFG has them, but intention for each birth needs a separate pregnancy file for 1988 and unread interval data for 1982. 1973 and 1976 files are on [CDC's server](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/), not read.
+The decline at 20–24 appears to have had two stages. From about 2010 fewer women became pregnant unintentionally, for reasons that measured sex and method use don't capture. Since 2018 fewer have had births they intended and more pregnancies have ended in abortion, so a single explanation is unlikely to cover both.

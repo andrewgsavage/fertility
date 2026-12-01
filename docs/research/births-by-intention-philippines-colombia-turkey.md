@@ -4,9 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-[US Births by Intention Since 1992](us-births-by-intention-since-1992.md) splits births by whether the mother had wanted a baby then. This page does the same for three countries with several Demographic and Health Surveys (DHS). Rich countries other than the US publish no such series by age that a [search](../searches.md) could open.
+Where births under 30 fell, it wasn't always the same births. Falls in intended births mostly came with fewer women in unions, except in Colombia. The largest falls in unintended births at 20–29, in the Philippines to 2017 and Turkey from 2003 to 2013, came with much smaller changes in unions and contraception.
 
-**Where births under 30 fell, it wasn't always the same births.** Falls in intended births in the Philippines since 2017 and Turkey from 1998 to 2003 came with fewer women in unions. Falls in unintended births, including the Philippines from 2003 to 2017 and Turkey from 2003 to 2013, came with smaller changes in unions (−17% and −5% at 20–24) and modest or no growth in contraception.
+Intended means wanted at the time; unintended means wanted later or not at all. [US Births by Intention Since 1992](us-births-by-intention-since-1992.md) has the same split for the US.
 
 | Country | Years | Under 20 | 20–24 | 25–29 |
 |---|---|---|---|---|
@@ -16,15 +16,15 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 | Colombia | 2005 to 2015 | Mostly intended | Both | Mostly unintended |
 | Turkey | 2003 to 2013 | Mostly intended | Unintended | Unintended, with intended births rising |
 
-Intended means wanted at the time; unintended means wanted later or not at all.
+```{note}
+Summary of the sections below and of [Were the Lost US Births Wanted?](../factors/us-unintended-births.md). The countries have several Demographic and Health Surveys (DHS). Rich countries other than the US publish no such series by age that a [search](../searches.md) could open.
+```
 
 ## Philippines
 
-**At 20–24 unintended births fell first, then intended ones.** Unintended births fell from 79 per 1,000 women in 2003 to 40 in 2017, while intended births went from 99 to 91. From 2017 to 2022 intended births fell to 58 and unintended ones to 26. That order is also the US one: mostly unintended births until 2012–18, mostly intended ones since.
+At 20–24 unintended births fell first and then both kinds, with intended births making up most of the later fall. The share of births that were unintended fell until 2013 and has been steady since. The order is similar to the US, where the fall was mostly in unintended births until 2012–18 and mostly in intended ones since.
 
-**The unintended share at 20–24 fell from 44% to 30% between 2003 and 2013, then stayed there.**
-
-**Under 20, births halved between 2017 and 2022,** from 47 to 25. Intended births fell more (32 to 14) than unintended ones (15 to 11), so the unintended share rose from 32% to 44%.
+Under 20, births changed little until 2017 and then halved, with intended births falling more.
 
 ::::{tab-set}
 
@@ -74,6 +74,8 @@ Intended means wanted at the time; unintended means wanted later or not at all.
 [DHS API](https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_PLST_W_THN&breakdown=all&f=json) indicators PR_PLST_W_THN, PR_PLST_W_LAT, PR_PLST_W_NOM, FE_FRTR_W_A15, FE_FRTR_W_A20 and FE_FRTR_W_A25; surveys of 1993, 1998, 2003, 2008, 2013, 2017 and 2022.
 
 Planning status of births in the three years before each survey, including current pregnancies, by the mother's age at birth, times the survey's age-specific fertility rate for the same three years. "Unintended" is wanted later plus wanted no more; the two aren't shown apart because the split between them jumps between rounds in some countries. Mothers answer after the birth, so unintended births are probably understated. Under 20 the shares include births before age 15; the rate is for 15–19. Abortions aren't included. Intervals are approximate: a design effect of 1.5 on the number of births, with the fertility rate taken as known.
+
+Under 20, 2017 to 2022: births 47 to 25 per 1,000, intended 32 to 14, unintended 15 to 11. Unintended share at 20–24: 44% (2003), 30% (2013).
 ```
 :::
 
@@ -81,9 +83,11 @@ Planning status of births in the three years before each survey, including curre
 
 ### Sex and contraception
 
-**From 2017 to 2022 the fall in births at 20–24 matches the fall in unions.** Women in a union went from 41% to 28% of 20–24-year-olds (−32%), and births fell 36%. Births per woman in a union fell 6%. Never having had sex rose from 47% to 59%. At 25–29 the share in a union fell 14% and births 22%; under 20 unions fell 34% and births 47%.
+From 2017 to 2022 the fall in births at 20–24 matches the fall in unions, as births per woman in a union changed little. More women had never had sex. At the other ages births fell somewhat faster than unions.
 
-**From 2003 to 2017 neither unions, sex nor contraception accounts for the fall in unintended births at 20–24** (−49%). Women who had sex in the past year and used no method fell 26% (30% to 22% of women), because 13% more used one and fewer had sex. Women in a union fell 17%. At 25–29 unintended births fell 60% and women not using 15%.
+From 2003 to 2017 neither unions, sex nor contraception accounts for the fall in unintended births at 20–29. The share of women having sex and using no method fell by much less than unintended births did.
+
+**Fewer unions appear to explain most of the recent fall, but not the earlier one.**
 
 ::::{tab-set}
 
@@ -176,6 +180,8 @@ Planning status of births in the three years before each survey, including curre
 [DHS API](https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SX_LSEX_W_NSX&breakdown=all&f=json) indicators SX_LSEX_W, MA_MSTA_W_UNI and FP_CUSA_W, all women, at the survey. 
 
 Births are for the three years before each survey and these are at the survey, so a change in unions reaches births later. Women not using include those pregnant or trying to conceive. Births per woman in a union divides all births by women now in a union. Method groups: female sterilisation only; traditional is withdrawal, rhythm and others; injectables, pill and condom as reported. Sampling error is about 2–3 points for a share near 50% with 2,000 women.
+
+2017 to 2022: at 20–24 unions −32%, births −36%; at 25–29 −14% and −22%; under 20 −34% and −47%. Never had sex at 20–24: 47% to 59%. 2003 to 2017 at 20–24: 13% more women used a method.
 ```
 :::
 
@@ -183,11 +189,7 @@ Births are for the three years before each survey and these are at the survey, s
 
 ## Colombia
 
-**Under 20, the fall since 2005 was nearly all in intended births,** from 37 to 25 per 1,000; unintended births went from 53 to 50. The unintended share rose at every survey, from 30% in 1990 to 67% in 2015.
-
-**At 20–24 both fell by about 10 per 1,000,** with the unintended share level at 54–56% since 2000.
-
-**At 25–29 unintended births fell from 59 to 40** and intended births from 57 to 52.
+Since 2005 the older the women, the more of the fall was in unintended births. Under 20 it was nearly all in intended births, so that by 2015 two thirds of births were unintended, against less than a third in 1990. At 20–24 both kinds fell equally, and at 25–29 unintended births fell most. This is the reverse of the US pattern by age.
 
 ::::{tab-set}
 
@@ -234,6 +236,8 @@ Births are for the three years before each survey and these are at the survey, s
 [DHS API](https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_PLST_W_THN&breakdown=all&f=json) indicators PR_PLST_W_THN, PR_PLST_W_LAT, PR_PLST_W_NOM, FE_FRTR_W_A15, FE_FRTR_W_A20 and FE_FRTR_W_A25; surveys of 1990, 1995, 2000, 2005, 2010 and 2015. The 2025 survey's chapters found (unions, contraception, maternal health) don't have births by intention.
 
 Planning status of births in the three years before each survey, including current pregnancies, by the mother's age at birth, times the survey's age-specific fertility rate for the same three years. "Unintended" is wanted later plus wanted no more; the two aren't shown apart because the split between them jumps between rounds in some countries. Mothers answer after the birth, so unintended births are probably understated. Under 20 the shares include births before age 15; the rate is for 15–19. Abortions aren't included. Intervals are approximate: a design effect of 1.5 on the number of births, with the fertility rate taken as known.
+
+2005 to 2015, per 1,000: under 20 intended 37 to 25, unintended 53 to 50; at 20–24 61 to 50 and 71 to 62; at 25–29 57 to 52 and 59 to 40. The 2025 survey's fertility chapter wasn't found at the Ministry's site.
 ```
 :::
 
@@ -241,11 +245,9 @@ Planning status of births in the three years before each survey, including curre
 
 ### Sex and contraception
 
-**Contraception rose at every age from 2005 to 2015, but not enough to account for the fall at 25–29.** Any method went from 20% to 30% of women under 20, 52% to 63% at 20–24 and 65% to 72% at 25–29, while more women had sex. Those who had sex in the past year and used no method fell 14%, 15% and 8%. At 25–29 unintended births fell 33%.
+Contraception rose at every age from 2005 to 2015, but more women had sex as well, so the share having sex without a method fell only a little. At 20–24 that fall is similar to the fall in unintended births. At 25–29 it is far too small, and under 20 unintended births barely fell although contraceptive use rose by half. Unions hardly changed, so they don't account for the fall in intended births.
 
-**Under 20 unintended births barely changed (−6%) though use rose by half,** as the share who had sex in the past year rose from 39% to 46%. The share in a union didn't change, so fewer unions don't account for the fall in intended births (−33%).
-
-**By 2025 fewer women were having sex or in a union.** From 2015 to 2025 the share who had never had sex rose from 9% to 16% at 20–24 and from 49% to 61% at 15–19. Women in a union fell from 42% to 35% at 20–24 and from 61% to 48% at 25–29. The 2025 survey's births by intention haven't been published, so what that did to intended and unintended births isn't known.
+By 2025 fewer women were having sex or in a union. If births follow unions as they did in the Philippines, intended births may have fallen further, but the 2025 births by intention haven't been published.
 
 ::::{tab-set}
 
@@ -332,6 +334,8 @@ Planning status of births in the three years before each survey, including curre
 [DHS API](https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SX_LSEX_W_NSX&breakdown=all&f=json) indicators SX_LSEX_W, MA_MSTA_W_UNI and FP_CUSA_W, all women, at the survey, to 2015. 2025: tables 5.9 and 5.12 of the [ENDS 2025 chapter on unions](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/ED/GCFI/publicacion-nupcialidad-ends-2025.pdf) (interviews May 2024 to January 2025); 3–6% of women at these ages are in a column whose heading couldn't be read. The [contraception chapter](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/ED/GCFI/publicacion-anticoncepcion-preferencias-fecundidad-ends-2025.pdf) gives use among women who have ever used a method, where earlier surveys cover all women, so it isn't shown. 
 
 Births are for the three years before each survey and these are at the survey, so a change in unions reaches births later. Women not using include those pregnant or trying to conceive. Births per woman in a union divides all births by women now in a union. Method groups: female sterilisation only; traditional is withdrawal, rhythm and others; injectables, pill and condom as reported. Sampling error is about 2–3 points for a share near 50% with 2,000 women.
+
+2005 to 2015: any method 20% to 30% under 20, 52% to 63% at 20–24, 65% to 72% at 25–29; under 20, sex in the past year 39% to 46%. Having sex and using no method −14%, −15% and −8%; unintended births −6%, −13% and −33%.
 ```
 :::
 
@@ -339,13 +343,9 @@ Births are for the three years before each survey and these are at the survey, s
 
 ## Turkey
 
-**At 20–24 the fall between 2003 and 2013 was all in unintended births,** from 42 to 25 per 1,000. Intended births were 94 to 99 throughout. From 1998 to 2003 it was the reverse: intended births fell from 124 to 94 and unintended ones didn't change.
+At 20–24 intended births fell first, from 1998 to 2003, and unintended births then fell until 2013. At 25–29 unintended births fell over the same years while intended births rose, so births overall hardly changed. Under 20 both kinds fell in step. Births in 2018 look like 2013 under 25, and are slightly higher at 25–29.
 
-**At 25–29 intended births rose** from 86 in 2003 to 104 in 2013 while unintended ones fell from 48 to 32.
-
-**Under 20 the share of births that were unintended stayed near 20%,** so both kinds fell in step from 2003.
-
-**2018 looks like 2013 under 25.** At 25–29 unintended births were 37 against 32 in 2013, within the intervals.
+Turkey's order is therefore the opposite of the one in the US and the Philippines.
 
 ::::{tab-set}
 
@@ -392,6 +392,8 @@ Births are for the three years before each survey and these are at the survey, s
 [DHS API](https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_PLST_W_THN&breakdown=all&f=json) indicators PR_PLST_W_THN, PR_PLST_W_LAT, PR_PLST_W_NOM, FE_FRTR_W_A15, FE_FRTR_W_A20 and FE_FRTR_W_A25; surveys of 1993, 1998, 2003, 2008 and 2013, and tables 5.1 and 6.5 of the [2018 report](https://dhsprogram.com/pubs/pdf/FR372/FR372.pdf). The 2018 shares cover five years, not three, and the birth counts are weighted; in 2013 the five-year unintended shares were 19%, 19% and 23% against 21%, 20% and 24% over three years.
 
 Planning status of births in the three years before each survey, including current pregnancies, by the mother's age at birth, times the survey's age-specific fertility rate for the same three years. "Unintended" is wanted later plus wanted no more; the two aren't shown apart because the split between them jumps between rounds in some countries. Mothers answer after the birth, so unintended births are probably understated. Under 20 the shares include births before age 15; the rate is for 15–19. Abortions aren't included. Intervals are approximate: a design effect of 1.5 on the number of births, with the fertility rate taken as known.
+
+Per 1,000. At 20–24: intended 124 (1998), 94 (2003), 99 (2013); unintended 39, 42 and 25. At 25–29: intended 86 (2003) and 104 (2013); unintended 48 and 32, and 37 in 2018, within the intervals. Unintended share under 20: 19–25%. The survey's [institute](https://hips.hacettepe.edu.tr/tr/nufus_ve_saglik_arastirmalari_serisi-59) lists 2018 as its latest round.
 ```
 :::
 
@@ -399,11 +401,9 @@ Planning status of births in the three years before each survey, including curre
 
 ### Marriage and contraception
 
-**From 1998 to 2003 intended births at 20–24 fell 24% while marriages fell 18%** (59% to 49% of women), and births per married woman didn't change (+2%).
+From 1998 to 2003 the fall in births at 20–24 came from fewer marriages, as births per married woman didn't change. From 2003 to 2013 unintended births fell sharply with no more contraception and little change in marriage, so neither explains it.
 
-**From 2003 to 2013 unintended births at 20–24 fell 40% with no more contraception.** The share of married women using a method went from 59% to 56%, and the share of all women who were married and not using one went from 19.8% to 20.6%. Married women fell 5%.
-
-**From 2013 to 2018 marriage kept falling (46% to 40% at 20–24) but births didn't,** so births per married woman rose 17%. That is one survey, with 411 married women at 20–24.
+From 2013 to 2018 marriage kept falling at 20–24 but births didn't. This rests on one survey with few married women at that age.
 
 ::::{tab-set}
 
@@ -490,14 +490,13 @@ Planning status of births in the three years before each survey, including curre
 [DHS API](https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SX_LSEX_W_NSX&breakdown=all&f=json) indicators MA_MSTA_W_UNI and FP_CUSM_W; 2018 from tables 4.1 and 7.4 of the [2018 report](https://dhsprogram.com/pubs/pdf/FR372/FR372.pdf). Not married is everyone not currently married, including widowed and divorced women. Sex isn't asked, and contraception is asked of married women only, so use among all women is use among married women times the share married; that is within 1.2 points of the published all-women figures for 1998, 2013 and 2018. 
 
 Births are for the three years before each survey and these are at the survey, so a change in unions reaches births later. Women not using include those pregnant or trying to conceive. Births per woman in a union divides all births by women now in a union. Method groups: female sterilisation only; traditional is withdrawal, rhythm and others; injectables, pill and condom as reported. Sampling error is about 2–3 points for a share near 50% with 2,000 women.
+
+At 20–24. 1998 to 2003: married 59% to 49%, intended births −24%, births per married woman +2%. 2003 to 2013: unintended births −40%, married women using a method 59% to 56%, all women married and not using one 19.8% to 20.6%, married −5%. 2013 to 2018: married 46% to 40%, births per married woman +17% (411 married women in 2018).
 ```
 :::
 
 ::::
 
-## What this leaves to explain
+## What this means for the decline
 
-- **Unintended births in the Philippines (2003–2017) and Turkey (2003–2013):** they fell 40–60% with a smaller change in sex, unions and use. Abortion, how consistently methods are used and how mothers describe births aren't measured here.
-- **Abortion:** a fall in unintended births can come from more abortion or from fewer unintended pregnancies. DHS abortion reports are too incomplete to tell them apart.
-- **After 2015 in Colombia:** the 2025 survey's published chapters don't give births by intention. Its fertility chapter wasn't found at the Ministry's site.
-- **After 2018 in Turkey:** the survey's [institute](https://hips.hacettepe.edu.tr/tr/nufus_ve_saglik_arastirmalari_serisi-59) lists 2018 as its latest round, and no later one was found.
+Fewer unions account for most of the falls in intended births in the Philippines and Turkey, so there the decline in wanted births appears to be a decline in couples. In both countries unintended births at 20–29 fell by a third or more in some periods without a matching change in sex, unions or contraceptive use. As in the US, that could reflect more consistent use of methods or more abortion, which DHS does not measure well enough to separate. **The decline is therefore not the same kind of fall everywhere, and unions explain only some of it.**
