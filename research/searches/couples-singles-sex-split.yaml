@@ -1,0 +1,58 @@
+id: couples-singles-sex-split
+question: >-
+  No sex, or frequency of sex, separately for couples and singles by age and survey year, with the
+  share in couples, to split the rise in sexual inactivity.
+status: partial
+answer: >-
+  NSFG microdata (US, 2002 to 2017-19) give the full split. The CSF 2024 report (France, p. 23) gives
+  couples, singles and everyone for 18-29 and 18-69 but not the share in couples. Nothing for Britain.
+  Used on docs/research/couples-and-singles-sex.md.
+factors: [partnership-formation]
+measurables: [sexual-inactivity, share-in-couple]
+countries: [USA, FRATNP, GBR]
+attempts:
+  - date: 2026-11-30
+    tried: NSFG public-use files 2002 to 2017-19 (held), RMARITAL, PARTS1YR, HADSEX, PST4WKSX and SEXFREQ
+    url: https://www.cdc.gov/nchs/nsfg/
+    outcome: found
+    why: >-
+      Married or cohabiting against everyone else, so partners living apart count as single. Strata and
+      clusters are SEST and SECU (SECU_R in the 2002 female file). 2022-23 and later not used (new design).
+  - date: 2026-11-30
+    tried: CSF 2023 first results (rapp-csf-web.pdf, held), p. 23, couples and singles
+    url: https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf
+    outcome: partial
+    why: >-
+      Text searched for couple and single. 18-29 and 18-69 only, no share in couples, no definition of a
+      couple, no intervals. The share solved from the three figures is 13-16 points lower in 1992 than
+      2006 at 18-29, so 1992 may not be comparable.
+  - date: 2026-11-30
+    tried: Bajos et al. 2026 (10.1111/psrh.70078) text and main tables, couples and singles
+    url: https://europepmc.org/article/PMC/PMC13727500
+    outcome: partial
+    why: >-
+      Says the fall was larger for singles and not significant for couples from 2006 to 2023 by age, data
+      not shown. Supplement tables S4 (among the ever partnered) and S5 (frequency, cohabiting with one
+      partner) are listed but were not downloaded.
+    retry: Download the supplement from the publisher page in a browser.
+  - date: 2026-11-30
+    tried: GSS cumulative file (held), sexfreq with marital, marcohab, posslq and posslqy
+    url: https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip
+    outcome: partial
+    why: >-
+      Not used. marcohab is extracted from 2012 only; posslq and posslqy have different wording and ran on
+      different ballots from 2012, with half samples.
+  - date: 2026-11-30
+    tried: Natsal-4 published tables (Clifton 2026, infographics) for never had sex within 16-24
+    url: https://doi.org/10.1016/S0140-6736(26)01766-6
+    outcome: lacks-it
+    why: >-
+      One figure for 16-24, so it can't be set against 20-24 pregnancies. Natsal-1 to 3 have 16-18, 19-21
+      and 22-24 (survey_natsal_never_had_sex.csv). Relationship status by age in 2022-24 has empty cells
+      for small groups at 16-24.
+  - date: 2026-11-30
+    tried: Human Fertility Database (held), first births by age, England and Wales
+    url: https://www.humanfertility.org
+    outcome: partial
+    why: Births by order run 2013 to 2022 for GBRTENW.
+next: Bajos 2026 supplement tables S4 and S5; the Natsal-4 appendix for finer ages.

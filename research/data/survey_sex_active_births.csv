@@ -1,0 +1,54 @@
+country,start,end,age_low,age_high,measure,change_pct,ci_low,ci_high
+USA,2002,2015-2019,15,19,births,-57.18,,
+USA,2002,2015-2019,15,19,first births,-54.98,,
+USA,2002,2015-2019,15,19,implied by ever had sex,-10.72,-20.61,0.96
+USA,2002,2015-2019,15,19,implied by partner in past year,-10.21,-22.37,1.64
+USA,2002,2015-2019,15,19,implied by sex in past 4 weeks,-14.7,-29.2,0.62
+USA,2002,2015-2019,20,24,births,-33.21,,
+USA,2002,2015-2019,20,24,first births,-25.2,,
+USA,2002,2015-2019,20,24,implied by ever had sex,-3.03,-7.59,1.71
+USA,2002,2015-2019,20,24,implied by partner in past year,-4.98,-10.21,0.92
+USA,2002,2015-2019,20,24,implied by sex in past 4 weeks,-8.08,-14.4,0.07
+USA,2002,2015-2019,25,29,births,-14.66,,
+USA,2002,2015-2019,25,29,first births,-12.44,,
+USA,2002,2015-2019,25,29,implied by ever had sex,-4.56,-6.76,-2.2
+USA,2002,2015-2019,25,29,implied by partner in past year,-4.2,-7.55,-0.61
+USA,2002,2015-2019,25,29,implied by sex in past 4 weeks,-10.32,-15.18,-6.02
+USA,2006-2010,2015-2019,15,19,births,-54.32,,
+USA,2006-2010,2015-2019,15,19,first births,-52.67,,
+USA,2006-2010,2015-2019,15,19,implied by ever had sex,-3.49,-14.4,8.82
+USA,2006-2010,2015-2019,15,19,implied by partner in past year,-3.9,-15.99,8.97
+USA,2006-2010,2015-2019,15,19,implied by sex in past 4 weeks,-3.85,-19.69,15.04
+USA,2006-2010,2015-2019,20,24,births,-30.24,,
+USA,2006-2010,2015-2019,20,24,first births,-25.75,,
+USA,2006-2010,2015-2019,20,24,implied by ever had sex,-2.43,-7.22,2.83
+USA,2006-2010,2015-2019,20,24,implied by partner in past year,-4.06,-9.85,1.77
+USA,2006-2010,2015-2019,20,24,implied by sex in past 4 weeks,-5.17,-11.22,2.41
+USA,2006-2010,2015-2019,25,29,births,-12.21,,
+USA,2006-2010,2015-2019,25,29,first births,-10.32,,
+USA,2006-2010,2015-2019,25,29,implied by ever had sex,-3.68,-6.38,-1.19
+USA,2006-2010,2015-2019,25,29,implied by partner in past year,-4.9,-8.22,-1.52
+USA,2006-2010,2015-2019,25,29,implied by sex in past 4 weeks,-4.0,-9.46,0.77
+USA,2011-2015,2015-2019,15,19,births,-29.81,,
+USA,2011-2015,2015-2019,15,19,first births,-28.93,,
+USA,2011-2015,2015-2019,15,19,pregnancies,-25.08,,
+USA,2011-2015,2015-2019,15,19,implied by ever had sex,-2.68,-13.84,11.06
+USA,2011-2015,2015-2019,15,19,implied by partner in past year,-1.68,-13.78,12.83
+USA,2011-2015,2015-2019,15,19,implied by sex in past 4 weeks,3.43,-13.04,26.58
+USA,2011-2015,2015-2019,20,24,births,-13.64,,
+USA,2011-2015,2015-2019,20,24,first births,-10.9,,
+USA,2011-2015,2015-2019,20,24,pregnancies,-12.55,,
+USA,2011-2015,2015-2019,20,24,implied by ever had sex,-2.97,-6.92,1.64
+USA,2011-2015,2015-2019,20,24,implied by partner in past year,-3.56,-7.71,1.98
+USA,2011-2015,2015-2019,20,24,implied by sex in past 4 weeks,-4.89,-10.76,2.41
+USA,2011-2015,2015-2019,25,29,births,-6.65,,
+USA,2011-2015,2015-2019,25,29,first births,-7.19,,
+USA,2011-2015,2015-2019,25,29,pregnancies,-5.84,,
+USA,2011-2015,2015-2019,25,29,implied by ever had sex,-3.89,-6.02,-1.35
+USA,2011-2015,2015-2019,25,29,implied by partner in past year,-1.99,-5.39,1.84
+USA,2011-2015,2015-2019,25,29,implied by sex in past 4 weeks,-2.22,-8.28,3.86
+GBR,2010-12,2022-24,16,24,births,-50.83,,
+GBR,2010-12,2022-24,16,24,births 2013 to 2022,-39.13,,
+GBR,2010-12,2022-24,16,24,first births 2013 to 2022,-26.32,,
+GBR,2010-12,2022-24,16,24,pregnancies,-29.79,,
+GBR,2010-12,2022-24,16,24,implied by ever had sex,-23.18,-29.84,-16.89
