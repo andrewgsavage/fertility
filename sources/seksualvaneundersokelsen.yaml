@@ -1,0 +1,16 @@
+id: seksualvaneundersokelsen
+type: survey
+title: "Seksualvaneundersøkelsen 1987, 1992, 1997 and 2002"
+publisher: "FHI"
+url: https://www.fhi.no/publ/eldre/rapport-fra-seksualvane-undersokels/
+countries:
+- NOR
+period:
+- 1987
+- 2002
+scripts:
+- SURVEYS/scripts/nordic_extract.py
+measurables:
+- sexual-inactivity
+notes: "Age at first intercourse, all ages pooled (18-60, then 18-49)."
+accessed: 2026-11-30

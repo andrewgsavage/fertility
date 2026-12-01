@@ -121,6 +121,18 @@ attempts:
     outcome: blocked
     why: HTTP 403 to scripts; data need an ICPSR account and terms.
     retry: Browser sign-in to ICPSR by the user.
+  - date: 2026-11-30
+    tried: NSFG 2002 to 2022-23 public-use files, birth-cohort life tables of age at first intercourse (VRY1STAG)
+    outcome: partial
+    why: >-
+      Cohorts born 1960-84 can be followed to 30 in the 2002-2019 interviews; 1990-94 only to the mid-20s. 2022-23
+      can't extend them, as it has 10 to 12 points more women born 1980-94 not having had sex by 20 than the same
+      cohorts gave in 2002-2019. 41 women coded never had sex in 2022-23 have had a birth.
+    retry: The next NSFG release, if its design matches 2022-23, can be set against 2022-23 alone.
+  - date: 2026-11-30
+    tried: GSS NUMWOMEN and NUMMEN (no partner since 18) by birth cohort and age
+    outcome: partial
+    why: 79 men and 83 women born in the 1990s at 25-29 up to 2018; 2021-24 is web and mixed mode.
 next: >-
   Not tried: Add Health, NLSY97 (NLS Investigator), HCMST beyond the copy in the repo, CPS and ACS union status by
   single year of age, NSFG 1973 and 1976, NSFG standard errors (strata and PSU variables are in the files).

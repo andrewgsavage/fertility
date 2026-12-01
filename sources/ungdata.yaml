@@ -1,0 +1,16 @@
+id: ungdata
+type: survey
+title: "Ungdata 2025, national results"
+publisher: "NOVA, OsloMet"
+url: https://kudos.dfo.no/documents/396463/files/48092.pdf
+countries:
+- NOR
+period:
+- 2017
+- 2025
+scripts:
+- SURVEYS/scripts/sexual_inactivity.py
+measurables:
+- sexual-inactivity
+notes: "Upper secondary pupils, overlapping periods."
+accessed: 2026-11-30

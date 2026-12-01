@@ -1,0 +1,13 @@
+id: choo-2006-who-marries-whom
+type: paper
+title: Who Marries Whom and Why
+authors:
+- Choo, E.
+- Siow, A.
+year: 2006
+doi: 10.1086/498585
+oa: green
+oa_url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=881048
+factors:
+- partnership-formation
+notes: Method only (marriage matching function with transferable utility), used on the educational sorting page. Paper not read; the formula is implemented in common/assortative.py.

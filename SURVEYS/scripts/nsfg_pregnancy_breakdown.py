@@ -13,7 +13,7 @@ Abortions: national rates by age and year (Guttmacher, provider counts; age and 
 abortion). Every abortion is counted as ending an unintended pregnancy.
 
 Inputs: data_dir("SURVEYS")/nsfg (see nsfg_measures.py); HFD asfrRR.txt;
-  data_dir("GUTTMACHER")/pregnancies-births-abortions-us-1973-2020-appendix-tables.xlsx, from
+  data_dir("SURVEYS")/guttmacher/pregnancies-births-abortions-us-1973-2020-appendix-tables.xlsx, from
   https://www.guttmacher.org/report/pregnancies-births-abortions-in-united-states-1973-2020
 Output: SURVEYS/outputs/nsfg_pregnancy_breakdown.csv and nsfg_*.html charts
 """
@@ -106,7 +106,7 @@ def exposure(d, window):
 
 def guttmacher(table):
     """Appendix table as a year x age-group frame of numbers."""
-    f = data_dir("GUTTMACHER") / "pregnancies-births-abortions-us-1973-2020-appendix-tables.xlsx"
+    f = data_dir("SURVEYS") / "guttmacher" / "pregnancies-births-abortions-us-1973-2020-appendix-tables.xlsx"
     g = pd.read_excel(f, sheet_name=f"Table {table}", header=None)
     g.columns = ["year"] + [str(c).strip() for c in g.iloc[3, 1:]]
     g = g[pd.to_numeric(g.year, errors="coerce").between(1973, 2020)].set_index("year")

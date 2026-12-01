@@ -212,7 +212,69 @@ attempts:
     outcome: blocked
     why: Not open access in Europe PMC. Age at first intercourse and lifetime partners (search summary only); the only adult Icelandic source seen.
     retry: The user's library access; also Hansen et al. 2014 and 2019 for the 2011-12 wave.
+  - date: 2026-11-30
+    tried: Second read of the Nordic extracts against their sources
+    outcome: found
+    why: >-
+      Sotkanet 3142, 3147 and 3152 downloaded again (98 values) and the 192 SEXUS table rows parsed with a second PDF library,
+      no differences. FHI tables 3-5 and 7, Traen 2021 tables 2-3, Fischer 2022 tables 1-2, Ungdata, UngKAB, SRHR 2017 and
+      Skolbarns labels read again, no differences. FINSEX chart readings repeated by eye, and charts 1-2 by pixel, within
+      about 2 points. Figure 34's swapped 1999 and 2007 legend agrees with the page 130 means and with Vaestoliitto chart 2.
+      HBSC Finland (girls 24 to 29, 2014 to 2022) conflicts with Sotkanet grades 8-9 (21 to 17, 2013 to 2023).
+      The household registers (SSB, SCB, Iceland) and the 2006 couples survey weren't read again.
+  - date: 2026-11-30
+    tried: FHI report on Seksualvaneundersøkelsen 1987-2002, read again for design and cohorts
+    url: https://www.fhi.no/publ/eldre/rapport-fra-seksualvane-undersokels/
+    outcome: partial
+    why: >-
+      Response 63, 48, 38 and 36% (SSB notat 2003/37 gives 34.8% for 2002); women 52% of respondents in 1987 and
+      59% in 2002. Table 4 medians for 18-22 with intervals are the only cohort-like figures: men 18.2, 18.4, 18.2,
+      17.5, women 17.2, 17.5, 17.4, 17.1. The report ties its 2002 figures to Pedersen and Samuelsen 2003.
+  - date: 2026-11-30
+    tried: Pedersen and Samuelsen 2003, Nye mønstre av seksualatferd blant ungdom (Ung i Norge 1992 and 2002)
+    url: https://tidsskriftet.no/2003/11/originalartikkel/nye-monstre-av-seksualatferd-blant-ungdom
+    outcome: found
+    why: >-
+      Table 1 has ever had intercourse by sex and single age 13-19, 1992 and 2002, with intervals; school samples of
+      10,443 and 11,258, response 97 and 92%. HTTP 403 to scripts; opened in Chrome. Not extracted.
+  - date: 2026-11-30
+    tried: Pedersen, Slagstad and von Soest 2021 (Ung i Oslo), chapter 13
+    url: https://cdforskning.no/cdf/catalog/view/142/771/5911
+    outcome: found
+    why: >-
+      Figure 1 prints ever had intercourse in Vg1, Oslo only, sexes together: 44, 40, 36 and 32% in 1996, 2006, 2012
+      and 2018. The 1996 and 2006 points are drawn about 1 point off their labels, and the text says five studies. Not
+      extracted.
+  - date: 2026-11-30
+    tried: Stigum, Samuelsen and Traeen 2010, Analysis of First Coitus (10.1007/s10508-009-9494-6)
+    url: https://link.springer.com/article/10.1007/s10508-009-9494-6
+    outcome: blocked
+    why: >-
+      Paywall; abstract only. Pools the four adult surveys (18,000 people) by birth cohort 1927-1984: debut 1 year
+      earlier for men and 2.3 for women over those cohorts. Cohort curves are not in the abstract.
+    retry: The user's library access.
+  - date: 2026-11-30
+    tried: Sundet et al. 1992, coital debut age in Norway (10.1007/bf01542995)
+    url: https://doi.org/10.1007/bf01542995
+    outcome: blocked
+    why: Abstract only (Europe PMC). 1987 survey, 63% response, median 18.2, younger cohorts earlier.
+    retry: The user's library access.
+  - date: 2026-11-30
+    tried: Hansen et al. 2020, women 18-45 in 2005 and 2012 (10.1111/aogs.13732), abstract
+    url: https://doi.org/10.1111/aogs.13732
+    outcome: partial
+    why: >-
+      Abstract only. Norway, debut at 14 or younger was 12.9% of women born 1989-1994 and 6.3% of those born 1971-1976.
+      Publisher page not tried.
+    retry: OpenAlex lists it as free at the publisher.
+  - date: 2026-11-30
+    tried: Web searches for the 1987-2002 surveys by birth cohort, and Ungdom og seksualitet i Utkant-Norge 1997-2001
+    outcome: partial
+    why: >-
+      Three searches. The Utkant-Norge item (tidsskriftet.no) gave HTTP 403 to scripts and was not opened.
+    retry: Open in Chrome.
 next:
+  - Extract Pedersen and Samuelsen 2003 table 1 and the Ung i Oslo 2021 figure if a Norwegian 1992-2018 series is wanted.
   - Aila download of FSD1242 and FSD1243 (user registration).
   - Order the SRHR 2024 and UngKAB23 result appendices (user email).
   - SEXUS-2 results; Skolbarns hälsovanor 2025/26.

@@ -1,0 +1,16 @@
+id: project-sexus
+type: survey
+title: "Project SEXUS 2017-2018"
+publisher: "Statens Serum Institut and Aalborg University"
+url: https://files.projektsexus.dk/2019-10-26_SEXUS-rapport_2017-2018
+countries:
+- DNK
+period:
+- 2017
+- 2018
+scripts:
+- SURVEYS/scripts/nordic_extract.py
+measurables:
+- sexual-inactivity
+notes: "One wave, 62,210 respondents; second wave in the field in 2026."
+accessed: 2026-11-30

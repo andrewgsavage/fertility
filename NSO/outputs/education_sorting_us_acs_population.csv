@@ -1,0 +1,10 @@
+levels,case,same_m,mixed_m,mixed_pct
+Degree or not,2008,15.833,4.298,21.351
+Degree or not,2024 expected,18.005,5.313,22.785
+Degree or not,2024 actual,16.593,5.312,24.248
+Three levels,2008,12.299,7.832,38.906
+Three levels,2024 expected,14.752,8.579,36.771
+Three levels,2024 actual,13.805,8.1,36.978
+Five levels,2008,9.402,10.73,53.297
+Five levels,2024 expected,10.807,12.535,53.701
+Five levels,2024 actual,10.016,11.889,54.276

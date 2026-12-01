@@ -1,0 +1,16 @@
+id: ungkab
+type: survey
+title: "UngKAB, ages 16-29"
+publisher: "Folkhälsomyndigheten"
+url: https://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/u/ungas-halsa-relationer-och-sexliv-resultat-fran-ungkab23/?pub=141028
+countries:
+- SWE
+period:
+- 2015
+- 2023
+scripts:
+- SURVEYS/scripts/sexual_inactivity.py
+measurables:
+- sexual-inactivity
+notes: "Ever had sex, one age band."
+accessed: 2026-11-30

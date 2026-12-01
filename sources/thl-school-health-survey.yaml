@@ -1,0 +1,16 @@
+id: thl-school-health-survey
+type: survey
+title: "School health survey, ever had intercourse (Sotkanet 3142, 3147, 3152)"
+publisher: "THL"
+url: https://sotkanet.fi
+countries:
+- FIN
+period:
+- 2000
+- 2025
+scripts:
+- SURVEYS/scripts/sexual_inactivity.py
+measurables:
+- sexual-inactivity
+notes: "Grades 8-9, general upper secondary, vocational (from 2008); whole percentages."
+accessed: 2026-11-30

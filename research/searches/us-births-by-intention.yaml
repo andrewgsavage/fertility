@@ -12,7 +12,7 @@ factors: [contraception, abortion]
 measurables: [contraceptive-use, sexual-inactivity]
 countries: [USA]
 pages: [docs/factors/us-unintended-births.md]
-sources: [nsfg, sundaram-2017-contraceptive-failure, nchs-databrief-388, mosher-2012-intended-births, guttmacher-pregnancies-births-abortions, cdc-abortion-surveillance-2022]
+sources: [nsfg, sundaram-2017-contraceptive-failure, nchs-databrief-388, mosher-2012-intended-births, guttmacher-pregnancies-1973-2020, cdc-abortion-surveillance-2022]
 attempts:
   - date: 2026-11-30
     tried: NSFG female respondent files 2006-10 to 2017-19 (OUTCOM, DATEND, AGEPRG, WANTRP, CONSTAT1, SEX3MO, HADSEX)

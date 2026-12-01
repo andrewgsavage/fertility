@@ -1,0 +1,91 @@
+id: nordic-childlessness-by-education
+question: >-
+  Childlessness among women (and men) by education level in the Nordic countries, by age or birth
+  cohort, from 2010 onward: values or tables, not only a gradient.
+status: partial
+answer: >-
+  No public table by education found. Hellstrand et al. 2025 (MPIDR WP 2025-029) covers Denmark,
+  Finland, Iceland, Norway and Sweden, native-born cohorts 1970-1987/88, observed to 1978/79 and
+  forecast after; most values are in Figure 3 only. Jalovaara & Miettinen 2024 has Finland by
+  education at 30, 35, 40 and 45, yearly 1987-2022 (Figures 4a-d, read off charts). Beck et al. 2024
+  has Norway, women born 1964-1988, with contributions by education. Comolli et al. 2020 gives first-birth relative
+  risks by education to 2017. Without education: HFD exposRRpa (25-45, to 2024/2025) and Statistics
+  Denmark BARNLOS (Danish-born, 1986-2026).
+factors: [education]
+measurables: [childlessness, ppr-0-1]
+countries: [FIN, SWE, NOR, DNK, ISL]
+pages: [docs/factors/education-childlessness.md]
+attempts:
+  - date: 2026-11-30
+    tried: Hellstrand et al. 2025, MPIDR WP 2025-029, ultimate childlessness by education
+    url: https://www.demogr.mpg.de/papers/working/wp-2025-029.pdf
+    outcome: partial
+    why: >-
+      Read in full. Text gives women with basic education rising from 20% to 36% in Finland and
+      about 20% to 35% in Denmark; other values in Figure 3 only. Childlessness at 44, education at
+      35, native-born only. No replication data link seen. Web-fetch can't decode the PDF.
+  - date: 2026-11-30
+    tried: Comolli et al. 2020, European Journal of Population 37(2), first-birth risks by education
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7676408
+    outcome: partial
+    why: >-
+      First-birth relative risks by education 2003-2017 (Table 7; Iceland has no education), not
+      childlessness. Table values were read through a summary, not checked against the paper.
+  - date: 2026-11-30
+    tried: Jalovaara et al. 2018, European Journal of Population 35(3), cohorts to 1972/74
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6639448
+    outcome: partial
+    why: >-
+      Childlessness at 40 by education for women born 1940-1972/74; values by country are in Fig. 6b.
+      Cohorts finished before most of the 2010s fall.
+    retry: The supplement DOCX (10680_2018_9492_MOESM1_ESM.docx) has tabulations; not downloaded.
+  - date: 2026-11-30
+    tried: Statistics Denmark table list and BARNLOS (childless per 1,000 by sex and age)
+    url: https://api.statbank.dk/v1/tableinfo/BARNLOS?lang=en
+    outcome: partial
+    why: Single ages from 20, 1986-2026, Danish-born only; no education. No other table crosses childlessness with education.
+  - date: 2026-11-30
+    tried: StatFin table lists synt, vaerak, perh and vkour
+    url: https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/synt/
+    outcome: lacks-it
+    why: No table of women by number of children or childlessness by education in the titles of these four folders.
+  - date: 2026-11-30
+    tried: Statistics Sweden PxWeb API v2 and Statistics Norway PxWeb API v2, keyword search (childless, women number of children education, fruktbarhet)
+    outcome: nothing-found
+    why: Table-title search only; the Norwegian search returned unrelated tables, so it may be missing some.
+    retry: Browse the SSB and SCB population folders by hand.
+  - date: 2026-11-30
+    tried: Jalovaara & Miettinen 2024, SocArXiv tmqhz (INVEST WP 90), Finland by education 1987-2022
+    url: https://doi.org/10.31235/osf.io/tmqhz
+    outcome: partial
+    why: >-
+      Women and men born in Finland, four levels, ages 30/35/40/45, all values in Figures 3a-4d only
+      (few in text). Web-fetch saves the PDF; pdftotext reads it and pdftoppm renders the figures.
+  - date: 2026-11-30
+    tried: Beck, Hellstrand & Myrskylä 2024, MPIDR WP-2024-009, ultimate childlessness (Norway)
+    url: https://www.demogr.mpg.de/papers/working/wp-2024-009.pdf
+    outcome: partial
+    why: >-
+      Women's ultimate childlessness about 10% for 1964-1973 cohorts, predicted nearly 19% for 1988,
+      driven by first-birth rates of the primary and secondary educated (pp. 22-24). No childlessness
+      level by education.
+  - date: 2026-11-30
+    tried: ssb.no home page for articles on childlessness by education
+    url: https://www.ssb.no
+    outcome: nothing-found
+    why: Home page only; site search not tried.
+    retry: Site search for barnløse and utdanning.
+  - date: 2026-11-30
+    tried: Web search for Statistics Sweden 2020 release on childlessness at 45 by education (born 1973)
+    url: https://scb.se/en/finding-statistics/statistics-by-subject-area/population/population-projections/demographic-analysis-demog/pong/statistical-news/demographic-analysis
+    outcome: blocked
+    why: The URL returns 404. The search summary says Swedish-born 45-year-olds, highest childlessness with compulsory schooling.
+    retry: Find the report on scb.se by title or ask the user for a link.
+  - date: 2026-11-30
+    tried: Web search for women childless at 25 by education, Nordic registers, 2010-2020
+    outcome: nothing-found
+    why: Only studies at 30 and over or of ultimate childlessness; Jalovaara & Miettinen 2024 starts at 30.
+    retry: Statistics offices' custom tables or register microdata.
+next:
+  - Statistics Sweden 2020 DEMOG release on childlessness by education (current URL).
+  - Read off Figure 3 of WP 2025-029, or ask the authors for the values.

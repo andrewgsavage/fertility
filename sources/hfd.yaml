@@ -7,6 +7,7 @@ oa: gold
 local:
 - HFD/data/
 scripts:
+- SURVEYS/scripts/hbsc_vs_teen_births.py
 - eurostat/scripts/change_matrix.py
 - HFD/scripts/asfr_uk.py
 - HFD/scripts/births_per_mother_facet.py
