@@ -220,7 +220,7 @@ Youth unemployment fell in 23 of 34 falling countries, young men's NEET rates in
 
 ## How factors influence each other
 
-Factors influence each other as well as births. Education, for example, delays partnership and so raises age at first birth. Low TFR also feeds back: population ageing shifts politics towards pensions and away from family policy, and the low-fertility trap lowers ideal family size in the next generation. Like the table, this is a map of hypotheses, not estimated effects.
+Factors influence each other as well as births. Education, for example, delays partnership and so raises age at first birth. Low TFR also feeds back: population ageing shifts politics towards pensions and away from family policy, and the low-fertility trap lowers ideal family size in the next generation. Only about a third of the proposed [links between factors](factor-links.md) are supported by a study or hold by definition, and about half have no study in the source registry. Like the table, this is a map of hypotheses, not estimated effects.
 
 ```{raw} html
 <p><a href="../_static/factor-graph.html">Open the factor influence graph</a></p>
