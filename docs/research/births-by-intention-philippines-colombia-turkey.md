@@ -407,9 +407,9 @@ Planning status of births in the three years before each survey, including curre
 
 ::::{tab-set}
 
-:::{tab-item} Married women
+:::{tab-item} Marriage and contraception
 ```{raw} html
-<iframe src="../_static/dhs/turkey_sex.html" width="100%" height="560px" style="border:none;" loading="lazy"></iframe>
+<iframe src="../_static/dhs/turkey_marriage_contraception.html" width="100%" height="560px" style="border:none;" loading="lazy"></iframe>
 ```
 :::
 
@@ -428,26 +428,26 @@ Planning status of births in the three years before each survey, including curre
 :::{tab-item} Data
 **% of all women**
 
-| Age | Survey | Married | Married, using | Married, not using |
-|---|---|--:|--:|--:|
-| 15–19 | 1993 | 13.4 | 3.2 | 10.2 |
-| 15–19 | 1998 | 15.2 | 5.1 | 10.1 |
-| 15–19 | 2003 | 11.9 | 5.3 | 6.6 |
-| 15–19 | 2008 | 9.6 | 3.9 | 5.7 |
-| 15–19 | 2013 | 7.1 | 3.3 | 3.8 |
-| 15–19 | 2018 | 4.8 | 1.7 | 3.1 |
-| 20–24 | 1993 | 57.7 | 29.5 | 28.2 |
-| 20–24 | 1998 | 59.3 | 31.4 | 27.9 |
-| 20–24 | 2003 | 48.5 | 28.7 | 19.8 |
-| 20–24 | 2008 | 44.7 | 28.3 | 16.4 |
-| 20–24 | 2013 | 46.3 | 25.7 | 20.6 |
-| 20–24 | 2018 | 39.7 | 20.9 | 18.8 |
-| 25–29 | 1993 | 82.9 | 56.4 | 26.5 |
-| 25–29 | 1998 | 85.6 | 57.4 | 28.2 |
-| 25–29 | 2003 | 77.6 | 58.0 | 19.6 |
-| 25–29 | 2008 | 75.0 | 55.2 | 19.8 |
-| 25–29 | 2013 | 78.1 | 55.2 | 22.9 |
-| 25–29 | 2018 | 71.2 | 49.2 | 22.0 |
+| Age | Survey | Not married | Married | Married, using | Married, not using |
+|---|---|--:|--:|--:|--:|
+| 15–19 | 1993 | 86.6 | 13.4 | 3.2 | 10.2 |
+| 15–19 | 1998 | 84.8 | 15.2 | 5.1 | 10.1 |
+| 15–19 | 2003 | 88.1 | 11.9 | 5.3 | 6.6 |
+| 15–19 | 2008 | 90.4 | 9.6 | 3.9 | 5.7 |
+| 15–19 | 2013 | 92.9 | 7.1 | 3.3 | 3.8 |
+| 15–19 | 2018 | 95.2 | 4.8 | 1.7 | 3.1 |
+| 20–24 | 1993 | 42.3 | 57.7 | 29.5 | 28.2 |
+| 20–24 | 1998 | 40.7 | 59.3 | 31.4 | 27.9 |
+| 20–24 | 2003 | 51.5 | 48.5 | 28.7 | 19.8 |
+| 20–24 | 2008 | 55.3 | 44.7 | 28.3 | 16.4 |
+| 20–24 | 2013 | 53.7 | 46.3 | 25.7 | 20.6 |
+| 20–24 | 2018 | 60.3 | 39.7 | 20.9 | 18.8 |
+| 25–29 | 1993 | 17.1 | 82.9 | 56.4 | 26.5 |
+| 25–29 | 1998 | 14.4 | 85.6 | 57.4 | 28.2 |
+| 25–29 | 2003 | 22.4 | 77.6 | 58.0 | 19.6 |
+| 25–29 | 2008 | 25.0 | 75.0 | 55.2 | 19.8 |
+| 25–29 | 2013 | 21.9 | 78.1 | 55.2 | 22.9 |
+| 25–29 | 2018 | 28.8 | 71.2 | 49.2 | 22.0 |
 
 **Method used, % of all women**
 
@@ -487,7 +487,7 @@ Planning status of births in the three years before each survey, including curre
 
 :::{tab-item} Notes
 ```{note}
-[DHS API](https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SX_LSEX_W_NSX&breakdown=all&f=json) indicators MA_MSTA_W_UNI and FP_CUSM_W; 2018 from tables 4.1 and 7.4 of the [2018 report](https://dhsprogram.com/pubs/pdf/FR372/FR372.pdf). Sex isn't asked, and contraception is asked of married women only, so use among all women is use among married women times the share married; that is within 1.2 points of the published all-women figures for 1998, 2013 and 2018. 
+[DHS API](https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SX_LSEX_W_NSX&breakdown=all&f=json) indicators MA_MSTA_W_UNI and FP_CUSM_W; 2018 from tables 4.1 and 7.4 of the [2018 report](https://dhsprogram.com/pubs/pdf/FR372/FR372.pdf). Not married is everyone not currently married, including widowed and divorced women. Sex isn't asked, and contraception is asked of married women only, so use among all women is use among married women times the share married; that is within 1.2 points of the published all-women figures for 1998, 2013 and 2018. 
 
 Births are for the three years before each survey and these are at the survey, so a change in unions reaches births later. Women not using include those pregnant or trying to conceive. Births per woman in a union divides all births by women now in a union. Method groups: female sterilisation only; traditional is withdrawal, rhythm and others; injectables, pill and condom as reported. Sampling error is about 2–3 points for a share near 50% with 2,000 women.
 ```
