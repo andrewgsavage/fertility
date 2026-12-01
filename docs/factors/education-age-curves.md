@@ -225,9 +225,9 @@ Birth rates can fall because young women stay in school longer or more of them h
 - All of the fall in US births per woman since 2010 is below age 25. The rates of women aged 25–29 also fell, but births at 35–44 rose by as much, so the total at 25–44 did not change.
 - Births per woman fell at every education level among women not in school, the least among graduates. Graduates' rates fell the most at 25–34, but other women have more of their births in their early 20s, when rates fell the most.
 - Staying in school longer does not explain the fall at 20–24. The share enrolled did not rise, and birth rates fell both for women in school and at every education level for women who had left.
-- More women having degrees explains about a quarter of the fall at 25–29 and under a tenth of it at 20–24. At 30–39 graduates have the highest birth rates, so more degrees slightly raised births at those ages.
+- More women having degrees explains about a quarter of the fall at 25–29, where the share of graduates rose from 35% to 45%. It explains under a tenth of the larger fall at 20–24, so about 15% of the fall across the 20s. At 30–39 graduates have the highest birth rates, so more degrees slightly raised births at those ages.
 
-Rising education therefore accounts for little of the US fall, which came mostly from lower birth rates within every education group in their 20s.
+Rising education is therefore a substantial part of the US fall in the late 20s, but most of the fall came from lower birth rates within every education group in their 20s.
 
 ::::{tab-set}
 
@@ -313,7 +313,7 @@ Rising education therefore accounts for little of the US fall, which came mostly
 ```{note}
 US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 2008, 2010, 2012, 2015, 2017, 2019, 2022 and 2024, weighted. Births (FER), age and education (SCHL) as in the Notes tab above. Births per woman is the sum of single-year rates over the age range; single years such as 2022 are noisy. "Not in school" is no school or college attendance in the past 3 months (SCH = 1). The 18–44 totals sum the rates of women who had left school by each age, so they run above a TFR, and the no-diploma group at young ages is a selected group. The split between rates and education mix is a Kitagawa decomposition by single year of age over the four education groups.
 
-Changes are from 2010; percentages in the 2024 row are against 2010. Births per woman 2010 to 2024: 15–24 0.56 to 0.27 (−0.29), 25–44 1.42 in both years, made up of −0.11 at 25–29, no change at 30–34 and +0.10 at 35–44. Women not in school, 18–44: −21% less than high school, −18% high school, −17% some college, −12% graduates. Ages 20–24: share enrolled 46% to 42%; births per 1,000 −51% enrolled, −40% to −45% left school without a degree, −29% graduates. Split, 25–29: −0.08 rates, −0.03 mix of −0.11; 20–24: −0.18 rates, −0.015 mix of −0.195 (−0.010 if women in school are a group of their own). The mix adds +0.01 to +0.02 at 30–34 and at 35–39.
+Changes are from 2010; percentages in the 2024 row are against 2010. Births per woman 2010 to 2024: 15–24 0.56 to 0.27 (−0.29), 25–44 1.42 in both years, made up of −0.11 at 25–29, no change at 30–34 and +0.10 at 35–44. Women not in school, 18–44: −21% less than high school, −18% high school, −17% some college, −12% graduates. Ages 20–24: share enrolled 46% to 42%; births per 1,000 −51% enrolled, −40% to −45% left school without a degree, −29% graduates. Split, 25–29: −0.08 rates, −0.03 mix of −0.11; 20–24: −0.18 rates, −0.015 mix of −0.195 (−0.010 if women in school are a group of their own). 20–29 together: −0.26 rates, −0.045 mix (15%) of −0.305. The mix adds +0.01 to +0.02 at 30–34 and at 35–39.
 ```
 :::
 
