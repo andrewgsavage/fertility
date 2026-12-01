@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-**Group:** Social and cultural. Back to the [factors table](index.md).
+Young fertility does not turn downward when smartphones spread. In the West it turned at the 2008 recession, at or before mobile internet passed 60% among young people, and in much of Central and Eastern Europe it rose for several years after phones had spread. See the [factors table](index.md).
 
 ## Proposed mechanism
 
@@ -20,7 +20,7 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 ## Mobile internet use and young fertility
 
-Share of 16–24-year-olds using a mobile phone or smartphone to access the internet away from home or work (last 3 months), beside births per woman across ages 20–29 (5 × (ASFR 20–24 + ASFR 25–29)). This tests timing only: if smartphones cut young fertility, the fall should start or steepen as adoption passes a threshold. It can't separate smartphones from other changes in the same years.
+If smartphones cut young fertility, the fall should start or steepen as adoption passes a threshold.
 
 ::::{tab-set}
 
@@ -47,9 +47,7 @@ Share of 16–24-year-olds using a mobile phone or smartphone to access the inte
 
 ::::
 
-Peak year is the maximum of the 3-year average of 20–29 fertility from 1985; "≤1985" means the series was already falling at the start of that window.
-
-Adoption was fast and nearly universal: among 28 countries with both years, use by 16–24s was 6–69% in 2011 and 80–98% in 2019. Fertility at 20–29 had peaked before 2000 in all 26 countries with data back to 1985, so the fall predates smartphones. Among those, in the 19 where use passed 50% by 2013, the latest 20–29 peak was 1993. The timing is consistent with a long decline that smartphones joined late, not with a decline that started when they spread.
+Adoption was fast and nearly universal within a decade. Fertility at 20–29 had peaked before 2000 in all countries with data back to 1985, so the fall predates smartphones.
 
 ::::{tab-set}
 
@@ -62,16 +60,16 @@ Adoption was fast and nearly universal: among 28 countries with both years, use 
 :::{tab-item} Notes
 ```{note}
 Eurostat [isoc_ci_im_i](https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_im_i/default/table) (mobile internet, 2011–2019) and [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) (fertility rates by age; the UK ends in 2018 and Germany's 2023 value is missing). This series ends in 2019 and measures mobile internet use, not smartphone ownership. Not included: ITU/World Bank mobile subscriptions (phones, not smartphones), Pew ownership surveys, and time-use data on in-person socialising (ATUS, HETUS), which have no consistent multi-country annual series.
+
+Use of a mobile phone or smartphone to access the internet away from home or work in the last 3 months, ages 16–24: 6–69% in 2011 and 80–98% in 2019 (28 countries). Births per woman at 20–29 is 5 × (ASFR 20–24 + ASFR 25–29). Peak year is the maximum of the 3-year average from 1985; "≤1985" means the series was already falling. In the 19 countries of 26 where use passed 50% by 2013, the latest peak was 1993. Poland held at 0.72 births per woman.
 ```
 :::
 
 ::::
 
-In Western and Southern Europe, 20–29 fertility fell while mobile internet use climbed from 20–70% to over 90%. In Bulgaria, Czechia, Hungary, Latvia, Romania and Slovakia it rose over the same climb, and in Poland it held at 0.72. The late adopters are where 20–29 fertility recovered after earlier postponement, so the same spread of phones went with falling young fertility in some countries and rising in others.
+In Western and Southern Europe fertility at 20–29 fell while mobile internet use climbed. In Bulgaria, Czechia, Hungary, Latvia, Romania and Slovakia it rose over the same climb, as they were recovering from earlier postponement. The same spread of phones went with falling young fertility in some countries and rising in others.
 
 ## Turning points in young fertility
-
-If smartphones cut young fertility, the rate at 20–24 or 25–29 should bend downward around the year most 16–24s were online on their phones. Each country's log ASFR from 2005 is fitted with straight segments joined at up to two break years, the number of breaks chosen by BIC.
 
 ::::{tab-set}
 
@@ -137,16 +135,18 @@ If smartphones cut young fertility, the rate at 20–24 or 25–29 should bend d
 :::{tab-item} Notes
 ```{note}
 ASFR: Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table), 2005–2024; [Human Fertility Database](https://www.humanfertility.org) single-year rates averaged over each 5-year group for the UK (whose Eurostat series ends in 2018), the US, Canada, Japan, South Korea, Taiwan, Chile, Russia, Belarus and Ukraine; [Human Fertility Collection](https://www.fertilitydata.org/) vital-registration rates for Australia and New Zealand; Uruguay MSP births over INE women. Russia and Belarus end in 2018, Ukraine in 2013, Chile in 2020, Uruguay in 2021. Mobile internet: Eurostat [isoc_ci_im_i](https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_im_i/default/table), 16–24, 2011–2019, European countries only; "≤" marks a series already above 60% in its first year. Peaks are the maximum of a 3-year centred average from 2005; "≤2005" means already falling. Breaks: continuous piecewise-linear fits to log ASFR, each segment at least 3 years, break years by least squares, 0–2 breaks chosen by BIC; breaks in 2020–21 rest on 3–4 later years. FT take-off from the FT's [smartphone chart](https://www.ft.com/content/fba35eca-df3a-4ad6-b42d-eb08eb7c9ad3) (Burn-Murdoch, May 2026); search take-off is the first year Google Trends searches for app stores reach 25% of their peak year. Tinder arrival dates are from press reports listed on [Dating apps](dating-apps.md). Kosovo has too few years to fit.
+
+Each country's log ASFR from 2005 is fitted with straight segments joined at up to two break years, the number chosen by BIC. First turn in 2008–2010: Belgium, Finland, Italy, the Netherlands, Norway, Spain, Sweden, the UK, Canada, Chile, New Zealand and the US (in Canada, Chile and the US two to three years before app-store searches took off). Later falls: Sweden 20–24 −9% a year from 2019, Japan −10% from 2019, Canada −8% from 2017. Rises of 2–4% a year from about 2011–2015 to 2016–2021, then falls of up to 10% a year from 2019–2021: Czechia, Hungary, Poland, Romania, Slovakia; same shape in Germany and Latvia; Russia and Belarus turned down at 25–29 in 2015. Breaks closest to the 60% year (2012–2013): France 25–29 −0.3% to −2.1% a year, Austria's 20–24 decline slowed, Germany's rates turned upward. Taiwan −5% to −12% a year in 2005–2010. South Korea 25–29 −4% a year from 2005 and −12% from 2015; 20–24 −9% from 2012 and −14% from 2016.
 ```
 :::
 
 ::::
 
-The West's first turn came in 2008–2010: Belgium, Finland, Italy, the Netherlands, Norway, Spain, Sweden and the UK went from flat or rising to falling, at or before mobile internet passed 60% among 16–24s, and in step with the 2008 recession. Canada, Chile, New Zealand and the US turned at the same time; in Canada, Chile and the US that was two to three years before app-store searches took off. Several countries then fell faster from 2014–2021 (Sweden's 20–24 rate at −9% a year from 2019, Japan's at −10% from 2019, Canada's at −8% from 2017), 3–10 years after phones spread.
+Most Western countries turned from flat or rising to falling in 2008–2010, in step with the recession and at or before the spread of phones. Several then fell faster between 2014 and 2021, 3–10 years after phones spread.
 
-In Central and Eastern Europe the rates rose by 2–4% a year from about 2011–2015 to 2016–2021, after phones had spread, then fell by up to 10% a year from 2019–2021: Czechia, Hungary, Poland, Romania and Slovakia. Germany and Latvia show the same rise and fall, and Russia and Belarus turned down in 2015 after rises at 25–29. The breaks closest to the 60% year go the wrong way for the mechanism: in 2012–2013 France's 25–29 decline steepened only from −0.3% to −2.1% a year, Austria's 20–24 decline slowed, and Germany's rates turned upward.
+In Central and Eastern Europe rates rose after phones had spread, then fell sharply from around 2019–2021. The breaks closest to the spread of phones mostly go the wrong way for the mechanism, with Germany's rates turning upward. In Taiwan and South Korea rates were already falling quickly before phones, though South Korea's falls later steepened.
 
-Taiwan's rates were already falling 5–12% a year in 2005–2010. South Korea's 25–29 rate fell 4% a year from 2005 and 12% from 2015; its 20–24 rate fell 9% a year from 2012 and 14% from 2016.
+This timing suggests smartphones joined a decline that had already started. They could still have contributed to the faster falls that came later, which this can't separate from other changes in those years.
 
 ## Causal evidence
 

@@ -6,12 +6,15 @@ url: https://www.cdc.gov/nchs/nsfg/
 countries:
 - USA
 period:
-- 2002
-- 2023
+- 1995
+- 2025
 scripts:
 - SURVEYS/scripts/sex_cohorts_us.py
 - SURVEYS/scripts/sexual_inactivity.py
+- SURVEYS/scripts/nsfg_pregnancy_breakdown.py
+- SURVEYS/scripts/nsfg_births_by_intention_1995.py
 measurables:
 - sexual-inactivity
-notes: "Public-use files; HADSEX and PARTS1YR by age. 2022-23 is multimode with lower response; compare with care."
+- contraceptive-use
+notes: "Public-use files; HADSEX and PARTS1YR by age. 2022-23 and 2024-25 are multimode with lower response; compare with care."
 accessed: 2026-11-29

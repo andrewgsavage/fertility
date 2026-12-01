@@ -4,15 +4,17 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If a childless woman of a given age lived through the rest of her childbearing years at one calendar year's [conditional first-birth rates](first-vs-second-birth.md) (first births per childless woman at each age), the chance she has a first child before 45 is
+The chance that a childless woman goes on to have a child has fallen for women of 25 in most countries since 2005. The falls are largest in East Asia and large in parts of the Nordics and southern Europe: in South Korea it fell from 75% to 54%. In several countries, mostly in central and eastern Europe, it rose.
+
+For childless women of 35 it has risen in almost all countries, as more first births happen in the late 30s. At 30 the change is mixed. This is the pattern expected when first births are delayed, but the fall at 25 already counts births up to 45, so in most countries later births do not make up for all the births lost at younger ages.
+
+The chance is calculated for a woman who lives through the rest of her childbearing years at one calendar year's [conditional first-birth rates](first-vs-second-birth.md) (first births per childless woman at each age):
 
 ```{math}
 P(\text{mother before 45} \mid \text{childless at } a) = 1 - \exp\Big(-\sum_{x=a}^{44} m_1(x)\Big)
 ```
 
 where {math}`m_1(x)` is the year's first-birth rate per person-year lived childless at age {math}`x`.
-
-Since 2005 the chance has fallen for childless women of 25 in most countries: from 75% to 54% in South Korea, 66% to 50% in Taiwan (2006), 71% to 59% in Finland, 73% to 62% in Spain and 77% to 67% in the United States. For childless women of 35 it has risen in most countries, from 22% to 34% in Austria and 41% to 54% in Portugal, as more first births happen in the late 30s. At 30 the change is mixed: down 6 to 10 points in South Korea, Taiwan, Spain, Sweden, Finland and the United States, and up in most of Central Europe.
 
 ::::{tab-set}
 

@@ -1,0 +1,25 @@
+id: goodreau-2022-declines
+type: paper
+title: 'Declines in Pregnancies among U.S. Adolescents from 2007 to 2017: Behavioral Contributors to the Trend'
+authors:
+- Goodreau, S. M.
+- Pollock, E. D.
+- Wang, L.
+- Li, J.
+- Aslam, M. V.
+- Katz, D. A.
+- Hamilton, D. T.
+- Rosenberg, E. S.
+year: 2022
+doi: 10.1016/j.jpag.2022.07.008
+oa: bronze
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9701145
+countries:
+- USA
+period: [2007, 2017]
+factors:
+- contraception
+measurables:
+- sexual-inactivity
+- contraceptive-use
+notes: YRBS, girls 14-18. About half the page was read through a page fetch; no findings recorded. Published in Journal of Pediatric and Adolescent Gynecology.

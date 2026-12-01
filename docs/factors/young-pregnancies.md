@@ -4,25 +4,21 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Back to [Abortion](abortion.md).
+Most of the fall in births at 20–24 since 2011 comes from fewer pregnancies, not more abortions. This is seen in almost all countries with data. Britain is the exception: about half of its fall comes from more pregnancies ending in abortion. See [Abortion](abortion.md).
 
-Births to women under 25 account for half of England & Wales's fall in fertility since 2010 (see [Explaining the 2010s Drop](explaining-the-2010s-drop.md)). A birth rate can fall for two reasons: fewer women get pregnant, or more of those who do end the pregnancy. Counting a known pregnancy as a live birth or an induced abortion,
+Births under 25 account for half of England & Wales's fall in fertility since 2010 ([Explaining the 2010s Drop](explaining-the-2010s-drop.md)). A birth rate falls if fewer women get pregnant, or if more of those who do end the pregnancy. Counting a known pregnancy as a live birth or an induced abortion,
 
 birth rate = pregnancy rate × (1 − abortion share)
 
-so the fall in the birth rate splits into a part from fewer pregnancies and a part from more of them ending in abortion. The two parts add up to the total change.
+so the fall in births splits into the two parts.
 
 ## Where the fall in young births came from
 
-**Since 2011, most of the fall at 20–24 is fewer pregnancies.** Births at 20–24 fell in 20 of the 23 countries with data. In 19 of those, fewer pregnancies account for more than half of the fall. In Italy, Croatia, Germany, the US and Slovenia they account for 90% or more, and in Lithuania, Estonia, Czechia and Romania the pregnancy rate fell by more than the birth rate did. In the Nordic countries it is 84–85%: Norway's birth rate at 20–24 fell 61% (54 to 21 per 1,000 women), and fewer pregnancies account for 84% of that fall.
+Since 2019 the pattern has changed in Western Europe. A rising abortion share explains about half or more of the fall in several countries, and in England & Wales all of it, as the pregnancy rate at 20–24 did not fall. In Central and Eastern Europe and the US it is still mostly fewer pregnancies.
 
-**Britain is the exception.** In England & Wales the birth rate at 20–24 fell 47% from 2011 to 2023 (72 to 38 per 1,000 women), and the rising abortion share (29% to 51%) accounts for 56% of the fall. In Scotland it accounts for 48%. Spain (36%) and Japan (28%) are next.
+Under 20, abortion takes a bigger part in the Nordics and Britain, but fewer pregnancies are the larger part everywhere births fell.
 
-**Since 2019 a rising abortion share explains most of the fall in Western Europe.** In England & Wales the pregnancy rate at 20–24 was 76 per 1,000 women in 2019 and 77 in 2023, while births fell from 47 to 38. The whole fall since 2019 is pregnancies ending in abortion: half of them did in 2023, against 39% in 2019. The abortion share accounts for over half the fall since 2019 in Scotland (65%), Spain (56%) and France (55%), and about half in Norway (49%). In Central and Eastern Europe and the US, fewer pregnancies still explain most of it: 85% of the US fall, and 95% of Czechia's, where the birth rate at 20–24 fell 31% from 2019 to 2024.
-
-**Under 20, abortion takes a bigger part.** Norway's birth rate under 20 fell 80% from 2011 to 2024, and the abortion share (64% to 83%) accounts for 45% of that fall. In England & Wales it accounts for 44% of a 62% fall, in Scotland 44% of a 65% fall, and in Sweden 31% of a 75% fall. Fewer pregnancies are still the larger part in every country where births fell.
-
-**In Central and Eastern Europe a falling abortion share held births up.** In Romania the abortion share at 20–24 fell from 32% to 18%, so the birth rate fell 22% although the pregnancy rate fell 36%. Hungary, Slovakia, Bulgaria and Latvia show the same thing. This continues the shift from abortion to contraception since 1990 described on the [Abortion](abortion.md) page.
+In parts of Central and Eastern Europe a falling abortion share held births up: in Romania, for example, the birth rate fell much less than the pregnancy rate. This continues the shift from abortion to contraception since 1990 ([Abortion](abortion.md)).
 
 ::::{tab-set}
 
@@ -60,7 +56,7 @@ so the fall in the birth rate splits into a part from fewer pregnancies and a pa
 ```{raw} html
 <iframe src="../_static/eurostat/young_pregnancy_rates.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-In England & Wales the pregnancy rate at 20–24 fell from 101 per 1,000 women in 2011 to 73 in 2021, then rose to 77 in 2022 and stayed there. Sweden and Japan show no such levelling: their pregnancy rates at 20–24 kept falling to 2024, by 27% and 28% from 2019.
+In England & Wales the pregnancy rate at 20–24 stopped falling after 2021, whereas in Sweden and Japan it kept falling to 2024.
 :::
 
 :::{tab-item} Data
@@ -224,9 +220,11 @@ In England & Wales the pregnancy rate at 20–24 fell from 101 per 1,000 women i
 
 :::{tab-item} Notes
 ```{note}
-Abortions and births by age as on [Abortions and Births by Age](abortion-by-age.md#sources-and-coverage): Eurostat [demo_fabort](https://ec.europa.eu/eurostat/databrowser/view/demo_fabort/default/table) and [demo_fasec](https://ec.europa.eu/eurostat/databrowser/view/demo_fasec/default/table), national abortion series for Sweden, Norway and Germany, DHSC [abortion statistics](https://www.gov.uk/government/collections/abortion-statistics-for-england-and-wales) with ONS births for England & Wales, Public Health Scotland with NRS births for Scotland, CDC for the US and MHLW with HFD births for Japan. Women by age: ONS [mid-year population estimates](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates) for England & Wales, Eurostat [demo_pjan](https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table) (mean of 1 January of the year and the next) for other European countries, and [Human Fertility Database](https://www.humanfertility.org) exposures for Scotland, Japan and the US. Under 20 counts all births and abortions under 20 against women aged 15–19. The change in the birth rate is split between the pregnancy rate and the abortion share in proportion to the logarithm of each one's change, which makes the two parts add up to the total.
+Abortions and births by age as on [Abortions and Births by Age](abortion-by-age.md): Eurostat [demo_fabort](https://ec.europa.eu/eurostat/databrowser/view/demo_fabort/default/table) and [demo_fasec](https://ec.europa.eu/eurostat/databrowser/view/demo_fasec/default/table), national abortion series for Sweden, Norway and Germany, DHSC [abortion statistics](https://www.gov.uk/government/collections/abortion-statistics-for-england-and-wales) with ONS births for England & Wales, Public Health Scotland with NRS births for Scotland, CDC for the US and MHLW with HFD births for Japan. Women by age: ONS [mid-year population estimates](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates) for England & Wales, Eurostat [demo_pjan](https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table) (mean of 1 January of the year and the next) for other European countries, and [Human Fertility Database](https://www.humanfertility.org) exposures for Scotland, Japan and the US. Under 20 counts all births and abortions under 20 against women aged 15–19. The change in the birth rate is split between the pregnancy rate and the abortion share in proportion to the logarithm of each one's change, which makes the two parts add up to the total.
 
 Miscarriages and stillbirths aren't counted, nor are abortions abroad or with pills obtained outside the health system, which matters most for Poland, where legal abortions are near zero. Abortions are counted in the year they happen and births in the year they happen, months apart for the same conception. The US abortion share is for the 43 areas that reported abortions by age every year from 2013 to 2022 in CDC's [Abortion Surveillance 2022](https://www.cdc.gov/mmwr/volumes/73/ss/ss7307a1.htm), Table 4, about three-quarters of US births, and is applied to national births from HFD. Japan's abortions are for fiscal years starting in April. The 2011 start is the first year of ONS's census-consistent population series; Slovenia starts in 2012 and the US in 2013. France has no abortions by age for 2011–2013, so it appears only in the since-2019 tab. Countries are those with abortions and births by age for a start year and a year from 2019 on (2022 on for the since-2019 tab).
+
+20–24 since 2011: births fell in 20 of 23 countries, and fewer pregnancies account for more than half in 19 (90% or more in Italy, Croatia, Germany, the US and Slovenia; more than the whole fall in Lithuania, Estonia, Czechia and Romania; 84–85% in the Nordic countries). Norway −61% (54 to 21 per 1,000 women), 84% from pregnancies. England & Wales −47% (2011–2023, 72 to 38), 56% from the abortion share (29% to 51%); Scotland 48%, Spain 36%, Japan 28%. Since 2019: England & Wales pregnancies 76 per 1,000 in 2019 and 77 in 2023, births 47 to 38, abortion share 39% to half; from the abortion share Scotland 65%, Spain 56%, France 55%, Norway 49%; from pregnancies US 85%, Czechia 95% (births −31%, 2019–2024). Under 20 since 2011: Norway −80%, 45% from the abortion share (64% to 83%); England & Wales −62%, 44%; Scotland −65%, 44%; Sweden −75%, 31%. Romania at 20–24: abortion share 32% to 18%, births −22%, pregnancies −36%; same direction in Hungary, Slovakia, Bulgaria and Latvia. England & Wales pregnancy rate at 20–24: 101 (2011), 73 (2021), 77 (2022). Sweden −27% and Japan −28% from 2019 to 2024.
 ```
 :::
 
@@ -234,9 +232,8 @@ Miscarriages and stillbirths aren't counted, nor are abortions abroad or with pi
 
 ## What this leaves to explain
 
-The two parts point to different causes, and the countries split between them.
+Fewer pregnancies could come from less sex, fewer couples or better contraception. The share of young women living with a partner fell over the same years ([Partnership formation](partnership-formation.md)), but this data can't separate these causes.
 
-- **Fewer pregnancies**, the larger part in most countries and years, can come from less sex or fewer partnerships at young ages, or from better contraception. The share of young women living with a partner fell over the same years (see [Partnership formation](partnership-formation.md)), but these data can't separate exposure from contraception.
-- **A rising abortion share**, the main source in Britain and, since 2019, in much of Western Europe, means that more young women who conceive decide not to have a child then. In England and Wales, early medical abortion could be taken at home after a remote consultation from 2020, and the abortion share at 20–24 rose fastest in 2022. These data can't tell whether easier access or a change in what pregnant women want drove it.
+A rising abortion share suggests more women who conceive are choosing not to have a child then. In England and Wales early medical abortion could be taken at home from 2020, and the share rose fastest in 2022, so easier access may also contribute. The two trends point to different causes, so a single explanation is unlikely to cover both Britain and the rest of Europe.
 
-The next step is to find out whether the lost young births were intended. Surveys that ask about pregnancy intention, such as the US National Survey of Family Growth and the British Natsal surveys, can show whether the fall is mostly in unintended pregnancies, and data on contraceptive use by age can show how much of the fall in pregnancies is contraception rather than less exposure.
+For the US, [Were the Lost US Births Wanted?](us-unintended-births.md) splits the fall by whether the births were intended, and tests whether sex and contraception account for it.

@@ -1,0 +1,235 @@
+id: births-by-intention-other-countries
+question: >-
+  Births outside the US by whether the mother wanted them at the time (intended, mistimed, unwanted),
+  by mother's age (15-19, 20-24, 25-29), for two or more periods since about 2005; also unintended
+  pregnancy rates by age, whether abortions are included, and contraception and sexual activity by
+  age in the same surveys.
+status: partial
+answer: >-
+  The DHS StatCompiler API has planning status of births by mother's age at birth, in both 3-year and
+  5-year windows, for 78 countries, many with 3-5 rounds since 2003 (Colombia, Peru to 2012, Dominican
+  Republic, Philippines, Turkey, Nepal, Bangladesh, India, Indonesia, Jordan, Cambodia, Kenya). Among high-income countries
+  the only repeated figures by age opened are France's births after contraceptive failure (2010, 2016).
+  Uruguay publishes births by planning and five-year age 2013-2024 but the portal returned 403.
+factors: [contraception, abortion]
+measurables: [contraceptive-use, sexual-inactivity]
+countries: all
+pages: [docs/research/births-by-intention-philippines-colombia-turkey.md]
+sources: [dhs-planning-status]
+attempts:
+  - date: 2026-12-01
+    tried: DHS StatCompiler API, PR_PLST_W_THN, PR_PLST_W_LAT, PR_PLST_W_NOM, PR_PLST_W_UNW with breakdown=all, and FE_FRTR_W_A15/A20/A25
+    url: https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_PLST_W_THN&breakdown=all&f=json
+    outcome: found
+    why: >-
+      Category "Age at birth" (<20, 20-24, 25-29 ... ), 78 countries. ByVariableLabel separates the five-
+      and three-year windows; surveys from about 2021 and Bangladesh from 2014 have only three years.
+      Births include current pregnancies; no abortions. Shares times the 3-year age-specific rates give
+      wanted and unintended births per 1,000. Turkey stops at 2013, Peru at 2012, Colombia at 2015 in the API.
+      No confidence intervals returned. Response wording seems to change between rounds (Kenya <20 unwanted
+      19% in 2008, 0.1% in 2014), so use then against later+no more.
+  - date: 2026-12-01
+    tried: DHS API PR_PLSA_W_* (planning status of all pregnancy outcomes)
+    url: https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_PLSA_W_THN&f=json
+    outcome: partial
+    why: 25 surveys from 2021 on, so no trend except two each in Kenya and Nigeria. Includes miscarriages, abortions and stillbirths as reported; induced abortions under-reported.
+  - date: 2026-12-01
+    tried: DHS API contraception and sexual activity indicators (FP_CUSA_W_MOD, FP_CUSU_W_MOD, SX_LSEX_W_4WK, SX_LSEX_W_NSX)
+    url: https://api.dhsprogram.com/rest/dhs/indicators?f=json
+    outcome: found
+    why: Pulled by age for the Philippines, Colombia and Turkey (married women only in Turkey); perpage is capped at 5000, so pages are needed.
+  - date: 2026-12-01
+    tried: DHS Guide to Statistics, fertility planning status page
+    url: https://dhsprogram.com/data/Guide-to-DHS-Statistics/Fertility_Planning_Status.htm
+    outcome: blocked
+    why: Page removed or renamed, so the question wording by DHS phase wasn't checked.
+    retry: Questionnaires in final reports, or the DHS-8 guide PDF.
+  - date: 2026-12-01
+    tried: Turkey DHS 2018 final report FR372, table 6.5 (p. 79)
+    url: https://dhsprogram.com/pubs/pdf/FR372/FR372.pdf
+    outcome: found
+    why: Planning status by age at birth, 5-year window; <20 n=200. Age-specific rates in chapter 5. Extends the API to 2018.
+  - date: 2026-12-01
+    tried: Colombia ENDS 2025, general results and chapter on contraception and fertility preferences
+    url: https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/ED/GCFI/publicacion-anticoncepcion-preferencias-fecundidad-ends-2025.pdf
+    outcome: lacks-it
+    why: Text search of the 101-page chapter found future preferences only, no planning status of past births. General results are mostly charts as images.
+    retry: ENDS 2025 microdata or the fertility chapter, not found at guessed addresses.
+  - date: 2026-12-01
+    tried: Peru ENDES 2020 chapter 6 (INEI Lib1795), section 6.3
+    url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1795/pdf/cap006.pdf
+    outcome: partial
+    why: By birth order, not mother's age; the 2020 chart covers currently partnered women and face-to-face interviews. All - 48.0 then, 32.8 later, 19.3 no more.
+    retry: ENDES annual microdata (INEI, open download) from 2013 on, or the table archives.
+  - date: 2026-12-01
+    tried: Peru ENDES 2023 and later (INEI Lib1950, Lib2037)
+    url: https://www.gob.pe/en/institucion/inei/informes-publicaciones/5601739-peru-demographic-and-family-health-survey-endes-2023
+    outcome: blocked
+    why: The book PDFs returned no readable text to the script; cuadros2023.rar (search summary only) not downloaded.
+    retry: Download the rar of tables by hand.
+  - date: 2026-12-01
+    tried: Mexico ENADID 2023, INEGI press release 128/25
+    url: https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2025/EAP_EmbAdolesnt25.docx
+    outcome: partial
+    why: Adolescents, last live birth in five years - 51.4% wanted, 25.0% wanted to wait, 23.3% not wanted. One year, one age group.
+    retry: ENADID open microdata 2006, 2009, 2014, 2018, 2023 have the question.
+  - date: 2026-12-01
+    tried: Mexico ENADID 2009 (CONAPO Perfiles de salud reproductiva, p. 37 and table A.6)
+    url: https://www.gob.mx/cms/uploads/attachment/file/90043/Perfiles_SR_Republica_Mexicana.pdf
+    outcome: partial
+    why: Women pregnant at the interview, not births, so not comparable with 2023. Unplanned or unwanted 33.4% overall, 40.6% adolescents, 32.7% young women.
+  - date: 2026-12-01
+    tried: Mexico ENADID 2009 main results, ENADID 2014 booklet, ENADID 2018 (search), ENADID 2023 bulletin and extended results
+    url: https://uisp.insp.mx/resources/docs/encuestoteca/enadid/2014/documentacion/ENADID14_La_anticoncepcion.pdf
+    outcome: blocked
+    why: ENADID 2014 booklet and 2023 extended results are encrypted PDFs the script couldn't read; 2009 and the 2023 bulletin were read and lack it. A search summary gives 51.5% planned among pregnant 15-19 in 2014.
+    retry: Open in a browser.
+  - date: 2026-12-01
+    tried: Uruguay MSP, reply to information request 3-8605-2025, pointing to uins.msp.gub.uy (live births by planning and five-year age, 2013-2024)
+    url: https://uins.msp.gub.uy/#perina
+    outcome: blocked
+    why: The reply (read) says the series is published there. The portal returned 403 to a script and to the built-in browser.
+    retry: The user's own browser, perhaps from a Uruguayan address, or ask MSP.
+  - date: 2026-12-01
+    tried: Uruguay, Brunet et al. in Rev Med Uruguay (ENDIS, SIP)
+    url: https://revista.rmu.org.uy/index.php/rmu/article/download/642/653/1517
+    outcome: partial
+    why: Unintended births 46% (SIP 2012) and 45% to 39% between 2015 and 2018, not by age; the paper's own analysis drops mothers under 20.
+  - date: 2026-12-01
+    tried: Uruguay, Rev Panam (PMC8359754), MSP adolescent note 2022, ENDIS 2023 cohort report
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8359754
+    outcome: lacks-it
+    why: Two-thirds of adolescent pregnancies unplanned 2013-14 only; the MSP note and ENDIS 2023 report have no planning share by age.
+  - date: 2026-12-01
+    tried: Argentina SIP-Gestion (web search, ossyr.org.ar reports)
+    outcome: partial
+    why: Search summary only - about 7 in 10 mothers 10-19 unplanned in 2015 and 2021, so flat in share. Public-hospital births only. No series or other ages.
+    retry: DNSSR/SIP-G annual reports at ossyr.org.ar.
+  - date: 2026-12-01
+    tried: Brazil PNDS 2006, Nascer no Brasil 2011-12 and 2 (web search)
+    outcome: partial
+    why: Search summary only - 55% not planned 2011-12, 44-46% in PNDS 2006; different measures. Nascer no Brasil 2 by age not found.
+  - date: 2026-12-01
+    tried: Chile youth survey INJUV and MICS/RHS for Paraguay, El Salvador, Cuba, Costa Rica, Ecuador (web searches; PMC8378377 opened)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8378377/
+    outcome: nothing-found
+    why: INJUV asks ever had an unplanned pregnancy; PMC8378377 has fertility rates only. MICS6 unmet-need module asks about last birth in two years; no tables by age and round found.
+    retry: MICS microdata (registration).
+  - date: 2026-12-01
+    tried: Guttmacher Bearak et al. 2022 (PMC8943721)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8943721
+    outcome: lacks-it
+    why: Modelled unintended pregnancy for 150 countries 2015-19, women 15-49 only, no age breakdown. Inputs for share of births unintended cover 139 countries (supplement, XLSX not downloaded).
+  - date: 2026-12-01
+    tried: Guttmacher and WHO estimates by age (web search)
+    outcome: nothing-found
+    why: Only developing-region totals for 15-19 (2018) and single years.
+  - date: 2026-12-01
+    tried: France, Bonnet, Blondel and Moreau 2021 (PMC7981992), table 3, national perinatal surveys 2010 and 2016
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7981992/
+    outcome: found
+    why: Live births after contraceptive failure by mother's age. A narrower measure than unintended (users only, adults, no infertility treatment).
+  - date: 2026-12-01
+    tried: France, national perinatal survey 2021 report, table 9 (p. 115 of the PDF)
+    url: https://enp.inserm.fr/wp-content/uploads/2022/10/rapport-2022-v5.pdf
+    outcome: partial
+    why: Wanted later 12.2 to 12.6%, not wanted 3.5 to 4.0% (2016, 2021), metropolitan France; not by age. Four-answer question D1.
+    retry: Microdata by application; check 2010 report for the same question.
+  - date: 2026-12-01
+    tried: France FECOND (PMC3972317) and Sante publique France download links
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3972317
+    outcome: lacks-it
+    why: Modelled unintended pregnancy index 2000, 2005, 2010, not by age. The SPF links returned HTML pages.
+  - date: 2026-12-01
+    tried: Britain Natsal-3 (Lancet 2013; UCL repository, PubMed, LSHTM, UCL news)
+    url: https://discovery-pp.ucl.ac.uk/id/eprint/1422435/
+    outcome: blocked
+    why: 403 or cookie wall on every copy. Search summaries say 45.2% of pregnancies at 16-19 unplanned; pregnancies with known outcomes, so abortions in.
+    retry: The user's browser, or the Natsal-3 file on UK Data Service (registration).
+  - date: 2026-12-01
+    tried: Britain Natsal-COVID (BMJ press release opened; medRxiv 403; Natsal-4 searches and Glasgow eprint 404)
+    url: https://bmjgroup.com/less-risky-sex-of-early-pandemic-still-evident-year-after-first-lockdown
+    outcome: partial
+    why: Fewer pregnancies and less likely unplanned than 2010-12, no figures by age. No Natsal-4 pregnancy results found.
+    retry: Natsal-4 releases from 2026.
+  - date: 2026-12-01
+    tried: England and Scotland maternity records with the London Measure of Unplanned Pregnancy (web searches)
+    outcome: nothing-found
+    why: Summaries only - a pilot at two London hospitals 2019-22; nothing national.
+  - date: 2026-12-01
+    tried: Germany frauen leben 3 (PMC8549921; BZgA FORUM 2023)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8549921/
+    outcome: partial
+    why: By age for pregnancies 1983-2018 pooled, abortions counted as unwanted. No trend by period. Full BZgA report PDF encrypted.
+  - date: 2026-12-01
+    tried: Spain INE fertility survey 2018 and SEC contraception survey; Italy Istat birth surveys 2002, 2005, 2012 (web searches)
+    outcome: nothing-found
+    why: No tables of planning by age in results; pages not opened. Istat 2012 questionnaire and "Avere figli in Italia negli anni 2000" not read.
+  - date: 2026-12-01
+    tried: Netherlands RIVM monitor 2024 page; Belgium (web search)
+    url: https://www.rivm.nl/publicaties/monitor-onbedoelde-zwangerschappen-cijferoverzicht-2024
+    outcome: lacks-it
+    why: Page defines risk of unintended pregnancy and gives abortion rates; no births by intention. Full PDF not read.
+  - date: 2026-12-01
+    tried: Sweden, Norway, Denmark, Finland (web search)
+    outcome: nothing-found
+    why: Summary of one Swedish cohort (2012-13, 69% planned); no repeat.
+  - date: 2026-12-01
+    tried: Generations and Gender Survey (NIUSSP article on Brzozowska et al. 2021)
+    url: https://www.niussp.org/fertility-and-reproduction/unintended-and-sooner-than-intended-childbearing-in-eastern-and-western-europe/
+    outcome: lacks-it
+    why: Births against prior intentions in one wave pair each, 2003-2015, not by age.
+  - date: 2026-12-01
+    tried: Japan National Fertility Survey 16 (ipss.go.jp); Japanese and English searches
+    url: https://www.ipss.go.jp/ps-doukou/e/doukou16/Nfs16_gaiyoEng.html
+    outcome: blocked
+    why: 403 to scripts. Married couples only. Search summary - 17.9% of 5,861 couples ever had an unintended pregnancy, year unclear.
+    retry: The user's browser.
+  - date: 2026-12-01
+    tried: South Korea KIHASA fertility surveys 2015 and 2021 (Korean and English searches; repository PDF)
+    url: https://repository.kihasa.re.kr/en/bitstream/201002/16568/1/2016.06%20No.236.02.pdf
+    outcome: blocked
+    why: The repository returned HTML, not the PDF. Married women 15-49 to 2018, all 19-49 from 2021.
+    retry: Browser.
+  - date: 2026-12-01
+    tried: Taiwan, Thailand, Vietnam (web search)
+    outcome: nothing-found
+    why: Only Vietnam MICS 2020-21 variable pages, small numbers.
+  - date: 2026-12-01
+    tried: Canada Maternity Experiences Survey 2006 (PMC4604620) and Statistics Canada CSRHS 2024 questionnaire
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4604620
+    outcome: partial
+    why: 2006 - under 20 72.6%, 20-29 29.8% wanted later or not at all, singleton live births. CSRHS 2024 asks timing of the most recent pregnancy, women 18-49; no results by age found.
+    retry: CSRHS 2024 file, which uses a different question, so not a clean trend.
+  - date: 2026-12-01
+    tried: Australia, Taft et al. 2018 (MJA) and Organon 2022 report
+    url: https://www.mja.com.au/journal/2018/209/9/unintended-and-unwanted-pregnancy-australia-cross-sectional-national-random
+    outcome: lacks-it
+    why: One survey (2014-15), pregnancies in ten years, n=362; age split of unintended only. Organon PDF unreadable.
+  - date: 2026-12-01
+    tried: New Zealand Health Survey 2014/15 pregnancy planning report
+    url: https://www.health.govt.nz/system/files/2019-11/pregnancy-planning-findings-from-the-2014-15-new-zealand-health-survey-jan20.pdf
+    outcome: lacks-it
+    why: One year; at 16-24 30% unplanned, 20% planned (London Measure), most recent pregnancy in five years.
+  - date: 2026-12-01
+    tried: Russia and Eastern Europe CDC/Rosstat reproductive health surveys (web search)
+    outcome: nothing-found
+    why: Russia 2011 only, report not opened; others end around 2005.
+  - date: 2026-12-01
+    tried: Colombia ENDS 2025 chapters on unions (5) and maternal health (8), general results, demographic-change leaflet
+    url: https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/ED/GCFI/publicacion-nupcialidad-ends-2025.pdf
+    outcome: lacks-it
+    why: Text search found no planning status of births. Chapter 5 has recent sex (table 5.9) and unions (5.12) by age, used. Chapter 6 contraception is for women who have ever used a method, so not comparable. Guessed fertility-chapter names returned 404.
+  - date: 2026-12-01
+    tried: Turkey survey after 2018 (Hacettepe institute series page; Turkish and English web searches)
+    url: https://hips.hacettepe.edu.tr/tr/nufus_ve_saglik_arastirmalari_serisi-59
+    outcome: nothing-found
+    why: The institute's page describes the 2018 survey as its latest; no later report found.
+next:
+  - Read ENADID, ENDES and Colombia 2015/2025 microdata by age at birth.
+  - DHS microdata (registration) for confidence intervals and single calendar periods.
+  - MICS6 microdata, Cuba, Paraguay, Costa Rica, Thailand, Mongolia.
+  - Uruguay series from a browser that can reach uins.msp.gub.uy.
+notes: >-
+  us-births-by-intention.yaml covers the US. The DHS API call needs breakdown=all; filter
+  CharacteristicCategory "Age at birth" and one ByVariableLabel.

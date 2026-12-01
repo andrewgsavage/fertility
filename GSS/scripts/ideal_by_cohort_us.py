@@ -6,9 +6,9 @@ weight, age 18-49. Birth cohort = survey year - age, in 5-year groups 1965-69 to
 with fewer than 40 respondents are dropped.
 
 Input (not tracked in git): GSS/data/GSS_stata/gss7224_r3a.dta
-Outputs: GSS/outputs/ideal_by_cohort_us.html, ideal_by_cohort_us.csv, and ideal_matrix_us.csv (US rows
-for eurostat/scripts/change_matrix.py: women 18-29 and 30-39, survey years pooled around 2005,
-2010 and 2018)
+Outputs: GSS/outputs/ideal_by_cohort_us.html, ideal_by_cohort_us_under_35.html,
+ideal_by_cohort_us_cohort_axis.html, ideal_by_cohort_us.csv, and ideal_matrix_us.csv (US rows for
+eurostat/scripts/change_matrix.py: women 18-29 and 30-39, survey years pooled around 2005, 2010 and 2018)
 """
 
 import warnings
@@ -66,9 +66,10 @@ def matrix_series():
     return pd.DataFrame(rows)
 
 
-def plot(d):
+def plot(d, max_age=AGES[-1][1]):
     axis = cohort_axis(COHORTS[0][0], COHORTS[-1][1])
-    ages = [f"{a}-{b}" for a, b in AGES]
+    ages = [f"{a}-{b}" for a, b in AGES if b <= max_age]
+    d = d[d.age.isin(ages)]
     fig = make_subplots(rows=1, cols=2, shared_yaxes=True, horizontal_spacing=0.04,
                         subplot_titles=["Women", "Men"])
     for col, sex in enumerate(["Women", "Men"], start=1):
@@ -87,12 +88,37 @@ def plot(d):
     return fig
 
 
+AGE_COLORS = {"18-24": "#1d4ed8", "25-29": "#d97706", "30-34": "#059669"}
+
+
+def plot_by_cohort(d):
+    cohorts = [f"{a}-{b}" for a, b in COHORTS]
+    fig = make_subplots(rows=1, cols=2, shared_yaxes=True, horizontal_spacing=0.04,
+                        subplot_titles=["Women", "Men"])
+    for col, sex in enumerate(["Women", "Men"], start=1):
+        for age, color in AGE_COLORS.items():
+            g = d[(d.sex == sex) & (d.age == age)].sort_values("cohort_mid")
+            fig.add_trace(go.Scatter(
+                x=g.cohort, y=g.ideal, mode="lines+markers", name=f"Aged {age}", legendgroup=age,
+                showlegend=col == 1, line=dict(color=color), customdata=g[["years", "n"]],
+                hovertemplate=f"Aged {age}, born " + "%{x}: %{y:.2f}<br>Surveyed %{customdata[0]}, "
+                              "n=%{customdata[1]}<extra></extra>"), row=1, col=col)
+    fig.update_xaxes(categoryorder="array", categoryarray=cohorts, title_text="Birth cohort", tickangle=-45)
+    fig.update_yaxes(range=[2.0, 3.1], title_text="Mean ideal number of children", col=1)
+    fig.update_layout(template="plotly_white", title="US ideal number of children by birth cohort and age",
+                      legend=dict(x=1.02, y=1, xanchor="left"), margin=dict(t=80, r=120, b=100),
+                      hovermode="closest")
+    return fig
+
+
 if __name__ == "__main__":
     d = load()
     OUT.mkdir(parents=True, exist_ok=True)
     d.to_csv(OUT / "ideal_by_cohort_us.csv", index=False)
     print(d.pivot_table(index=["sex", "cohort"], columns="age", values="ideal").to_string())
     write_html(plot(d), OUT / "ideal_by_cohort_us.html")
+    write_html(plot(d, max_age=34), OUT / "ideal_by_cohort_us_under_35.html")
+    write_html(plot_by_cohort(d), OUT / "ideal_by_cohort_us_cohort_axis.html")
     m = matrix_series()
     print(m.to_string(index=False))
     m.to_csv(OUT / "ideal_matrix_us.csv", index=False)

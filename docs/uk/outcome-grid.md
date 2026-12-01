@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-This page applies the [outcome grid](../factors/outcome-grid.md) to England & Wales: which of the nine stage-and-channel outcomes moved between 2010 and 2022.
+Fertility falls if fewer people couple, if fewer couples have a first child, or if fewer mothers have another. In England & Wales between 2010 and 2022 the share of women in a couple hardly moved, while women had first births later and mothers had fewer children. This applies the [outcome grid](../factors/outcome-grid.md) to England & Wales.
 
 ::::{tab-set}
 
@@ -38,22 +38,17 @@ Synthetic cohort: a woman who lives through each year's first-, second- and late
 
 ## What moved
 
-**Coupling hardly moved.** The share of women aged 30–44 living with a partner rose by 3–4 points. Under 30 it fell by 1.4 points. Factors whose mechanism is fewer partnerships (smartphones, dating apps, the political divide, left-behind young men) predict a fall that is not in these data, at least for co-resident couples. They could still act through the quality or stability of couples, which this measure does not capture.
+The share of women aged 30–44 living with a partner rose slightly, and under 30 it fell slightly. Factors that act through fewer partnerships (smartphones, dating apps, the political divide, left-behind young men) predict a fall, which is not seen here. They could still act through the quality or stability of couples, or couples who live apart, which this measure does not capture.
 
-**First births moved most in timing.** The share of women who are mothers by 30 fell by 15.5 points. By 45 the fall is 5.4 points, so at 2022 rates about two-thirds of the delay is made up at later ages and a third is not. The age cell is the largest change in the grid.
+First births moved most in timing. At 2022 rates far fewer women are mothers by 30 than at 2010 rates, and about two-thirds of that gap is made up by 45. The remaining third is first births that do not happen.
 
-**Desire for a first child fell.** Among childless 18–25-year-olds, the share saying they will definitely not have a child rose from 5–10% in 2005–07 to 15% in 2022–23. Over half said "definitely yes" in 2005–07. In 2022–23, just over half said "definitely" or "probably" yes ([Berrington, Kuang & Perelli-Harris 2024](https://www.cpc.ac.uk/res/docs/PB72_Intending_to__remain_childless_are_concerns_about_climate_change_and_overpopulation_the_cause.pdf), comparing the UK Generations and Gender Survey with [Ní Bhrolcháin et al. 2010](https://doi.org/10.1057/pt.2010.19)). The two surveys differ in mode and wording, so the size of the shift is uncertain; the direction is not.
+Desire for a first child also fell. The share of childless 18–25-year-olds who say they will definitely not have a child rose from 5–10% to 15% ([Berrington, Kuang & Perelli-Harris 2024](https://www.cpc.ac.uk/res/docs/PB72_Intending_to__remain_childless_are_concerns_about_climate_change_and_overpopulation_the_cause.pdf)). The surveys differ in mode and wording, so the size of the shift is uncertain, but the direction is clear.
 
-**Mothers went on to fewer births.** The share of mothers who have a second child fell 4.1 points, and children per mother fell from 2.23 to 2.02. Splitting the fall in synthetic TFR (1.84 to 1.56) into its two parts, 42% comes from fewer women becoming mothers and 58% from fewer children per mother.
-
-HFD's birth-order data for England & Wales starts in 2013 and shows the same direction: mean age at first birth 28.3 → 29.2 and at second birth 30.3 → 31.5 (2013–2022).
+Mothers went on to have fewer children. Consequently fewer children per mother account for over half of the fall in the synthetic TFR, and fewer women becoming mothers for the rest.
 
 ## What this means for the factors table
 
-- The table's preset, "young first births, not second+", picks the factors that have their own pages. It leaves out the second+ cells, which account for over half the fall. Factors acting on mothers (childcare costs, home size, working hours, gender equality at home, intensive parenting) need pages too.
-- Factors that act only through forming couples are not supported as drivers of the 2010s drop.
-- The first-birth cells that moved are age and desire. A factor that only delays first births explains at most the third of the delay that is not made up later. A factor that lowers desire can explain the fall by 45 directly.
-- No cell for ability can be isolated, because desire for coupling and for second births has no trend series. The Generations and Gender Survey's second wave and [Natsal-4](https://www.natsal.ac.uk/projects/natsal-4/) results, due in late 2026, could fill the desire cells.
+Factors that act only through forming couples are not supported as drivers of the 2010s drop in England & Wales. Factors that only delay first births explain at most the third of the delay that is not made up later, while factors that lower desire can explain fewer mothers by 45 directly. The table's preset, "young first births, not second+", leaves out the second+ cells, so factors acting on mothers (childcare costs, home size, working hours, gender equality at home, intensive parenting) matter too.
 
 ```{note}
 Couples: ONS [population estimates by marital status and living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements), England & Wales, Table 6 (women), from the Labour Force Survey.
@@ -61,4 +56,6 @@ Couples: ONS [population estimates by marital status and living arrangements](ht
 Births: ONS [childbearing for women born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), Table 3, differenced into parity-progression rates by age and regrouped by calendar year. Births before 21 come from the parity mix at age 20 of the cohort turning 20 that year.
 
 HFD: [Human Fertility Database](https://www.humanfertility.org), GBRTENW, mabRRbo.
+
+Synthetic TFR fell from 1.84 to 1.56: 42% from fewer women becoming mothers, 58% from fewer children per mother. Desire: over half said "definitely yes" in 2005–07 ([Ní Bhrolcháin et al. 2010](https://doi.org/10.1057/pt.2010.19)); in 2022–23 just over half said "definitely" or "probably" yes (UK Generations and Gender Survey). HFD's birth-order data for England & Wales starts in 2013 and shows the same direction: mean age at first birth 28.3 to 29.2 and at second birth 30.3 to 31.5 (2013–2022). Desire for coupling and for second births has no UK trend series, so no cell for ability can be isolated.
 ```

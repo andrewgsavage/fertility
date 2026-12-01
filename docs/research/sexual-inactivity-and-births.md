@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Charts taken off [Sexual inactivity](../factors/sexual-inactivity.md).
+Charts taken off [Sexual inactivity](../factors/sexual-inactivity.md). [Less sex and births](../factors/sex-vs-births.md) tests the link further.
 
 ## Share sexually active and births
 
@@ -19,20 +19,20 @@ Charts taken off [Sexual inactivity](../factors/sexual-inactivity.md).
 :::{tab-item} Data
 | Ages and measure | Survey | Share active | Change | Births | Births per 1,000 | Change | Upper limit carried |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| US, 14–18, sex in past 3 months | 2011 → 2023 | 34% → 22% | −37% | 2011 → 2023 | 18.0 → 7.0 | −61% | 49% |
-| US, 20–24, partner in past year | 2006–10 → 2017–19 | 80% → 73% | −9% | 2008 → 2018 | 101.8 → 66.6 | −35% | 22% |
-| US, 25–29, partner in past year | 2006–10 → 2017–19 | 90% → 84% | −7% | 2008 → 2018 | 115.2 → 97.6 | −15% | 42% |
-| Britain, 16–24, ever had sex | 2010–12 → 2022–24 | 81% → 62% | −23% | 2011 → 2022 | 50.2 → 26.8 | −47% | 42% |
-| Netherlands, 21–24, ever had sex | 2012 → 2023 | 88% → 73% | −17% | 2012 → 2023 | 38.6 → 22.7 | −41% | 35% |
+| US, 14–18, sex in past 3 months | 2011 → 2023 | 34% → 22% | −37% | 2011 → 2023 | 18.0 → 7.0 | −61% | 60% |
+| US, 20–24, partner in past year | 2006–10 → 2017–19 | 80% → 73% | −9% | 2008 → 2018 | 101.8 → 66.6 | −35% | 26% |
+| US, 25–29, partner in past year | 2006–10 → 2017–19 | 90% → 84% | −7% | 2008 → 2018 | 115.2 → 97.6 | −15% | 44% |
+| Britain, 16–24, ever had sex | 2010–12 → 2022–24 | 81% → 62% | −23% | 2011 → 2022 | 50.2 → 26.8 | −47% | 50% |
+| Netherlands, 21–24, ever had sex | 2012 → 2023 | 88% → 73% | −17% | 2012 → 2023 | 38.6 → 22.7 | −41% | 41% |
 | Germany, 17–20, ever had sex | 2019 → 2025 | 70% → 50% | −28% | 2019 → 2024 | 12.8 → 10.6 | −17% | all |
-| Sweden, 16–29, ever had sex | 2015 → 2023 | 86% → 78% | −9% | 2015 → 2023 | 56.8 → 39.3 | −31% | 27% |
-| Finland, 16–18, ever had sex | 2010 → 2025 | 57% → 45% | −21% | 2010 → 2024 | 5.5 → 1.9 | −65% | 22% |
-| France, 18–29, sex in past year | 2006 → 2023 | 86% → 80% | −7% | 2006 → 2023 | 86.2 → 56.4 | −35% | 17% |
+| Sweden, 16–29, ever had sex | 2015 → 2023 | 86% → 78% | −9% | 2015 → 2023 | 56.8 → 39.3 | −31% | 30% |
+| Finland, 16–18, ever had sex | 2010 → 2025 | 57% → 45% | −21% | 2010 → 2024 | 5.5 → 1.9 | −65% | 32% |
+| France, 18–29, sex in past year | 2006 → 2023 | 86% → 80% | −7% | 2006 → 2023 | 86.2 → 56.4 | −35% | 20% |
 :::
 
 :::{tab-item} Notes
 ```{note}
-Share active and births per 1,000 women at the same ages. Upper limit carried = log change in the share active divided by log change in births, i.e. the part of the fall that would follow if births per sexually active woman hadn't changed. It treats every woman who isn't sexually active as if she would otherwise have had a child at the average rate, and leaves out less frequent sex in couples.
+Share active and births per 1,000 women at the same ages. Upper limit carried = percentage fall in the share active divided by percentage fall in births, i.e. the fall that would follow if births per sexually active woman hadn't changed, as a share of the actual fall. It treats every woman who isn't sexually active as if she would otherwise have had a child at the average rate, and leaves out less frequent sex in couples.
 
 Sexual activity: the surveys in [Never had sex](../factors/sexual-inactivity.md#never-had-sex) and [Less sex in a year](../factors/sexual-inactivity.md#less-sex-in-a-year); women, except the Netherlands and Germany (both sexes). Finland is the unweighted mean of the two upper secondary tracks; its survey runs to 2025 and births to 2024. US 14–18 is the share with intercourse in the past three months, [YRBS](https://www.cdc.gov/yrbs/data/index.html). Britain's share is set against UK births, which end in 2022.
 
