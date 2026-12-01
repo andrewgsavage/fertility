@@ -8,13 +8,17 @@ Indicators (DHS Program API, standard DHS surveys only):
   ED_EDUC_W.json  https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_EDUC_W_NED,ED_EDUC_W_PRI,ED_EDUC_W_SSC,ED_EDUC_W_CSC,ED_EDUC_W_HGH&breakdown=national&f=json&perpage=5000
     Share of women 15-49 by highest level attended (secondary = some + completed).
 
-Decomposition: first vs last survey with a TFR for every group present in both. With shares
+Change: from the survey nearest to 2010 (2008-2013; the later one if tied) to the last survey, at
+least 5 years later.
+
+Decomposition: those two surveys, over groups with a TFR in both (at least 3). With shares
 s and group TFRs f, the change in sum(s*f) splits into within = sum(mean s * diff f) and
 composition = sum(mean f * diff s). Shares are of all women 15-49, not by age, so this is an
 approximation; "residual" is the published TFR change minus the two.
 
 Writes DHS/outputs/tfr_by_education_dhs.{csv,html} (country dropdown) and
-tfr_by_education_dhs_change.{csv,html} (first vs last survey, per group, plus decomposition).
+tfr_by_education_dhs_change.{csv,html} (survey nearest 2010 vs last, per group, plus
+decomposition).
 """
 
 import json
@@ -35,7 +39,8 @@ EDU = [
 ]
 GROUPS = [e for e, _ in EDU]
 TWO = ["No education or primary", "Secondary or higher"]
-MIN_SPAN = 10  # years between first and last survey in the change chart
+BASE, BASE_WINDOW = 2010, (2008, 2013)  # first survey in the change charts: nearest to BASE
+MIN_SPAN = 5  # years between first and last survey in the change charts
 DEFAULT = "Kenya"
 
 
@@ -67,9 +72,10 @@ def change_table(t, s):
     rows = []
     for c, g in t.groupby(level=0):
         g = g.droplevel(0).dropna(subset=["Secondary"])
-        if len(g) < 2:
+        base = [y for y in g.index if BASE_WINDOW[0] <= y <= BASE_WINDOW[1]]
+        if not base:
             continue
-        y0, y1 = g.index[0], g.index[-1]
+        y0, y1 = min(base, key=lambda y: (abs(y - BASE), -y)), g.index[-1]
         if y1 - y0 < MIN_SPAN:
             continue
         a, b = g.loc[y0], g.loc[y1]
@@ -140,7 +146,7 @@ def change_chart(c):
     fig.add_vline(x=0, line=dict(color="#6b6b6b", width=1))
     fig.update_layout(
         template="plotly_white", barmode="relative", bargap=0.3,
-        title="Change in total fertility rate, first to last DHS survey, split by source",
+        title="Change in total fertility rate, DHS survey nearest 2010 to the last",
         title_y=0.99, title_yanchor="top",
         xaxis_title="Change in TFR (children per woman)", height=max(500, 22 * len(c) + 170),
         legend=dict(orientation="h", x=0, y=1.0, xanchor="left", yanchor="bottom"),
@@ -153,7 +159,7 @@ def group_change_chart(c):
     lo, hi = TWO
     c = c.dropna(subset=[f"{lo}_change", f"{hi}_change"])
     fig = go.Figure()
-    lim = [-60, 60]
+    lim = [-50, 100]
     fig.add_trace(go.Scatter(x=lim, y=lim, mode="lines", line=dict(color="#6b6b6b", dash="dot", width=1),
                              hoverinfo="skip", showlegend=False))
     fig.add_trace(go.Scatter(
@@ -164,17 +170,17 @@ def group_change_chart(c):
                        "%{customdata[2]:.1f} → %{customdata[3]:.1f} (%{x:+.0f}%)<br>Secondary or higher: "
                        "%{customdata[4]:.1f} → %{customdata[5]:.1f} (%{y:+.0f}%)<extra></extra>"),
     ))
-    fig.add_annotation(x=-57, y=50, text="Fell more among the<br>less educated", showarrow=False,
+    fig.add_annotation(x=-47, y=90, text="Fell more among the<br>less educated", showarrow=False,
                        xanchor="left", font=dict(color="#6b6b6b"))
-    fig.add_annotation(x=57, y=-50, text="Fell more among the<br>more educated", showarrow=False,
+    fig.add_annotation(x=58, y=-43, text="Fell more among the<br>more educated", showarrow=False,
                        xanchor="right", font=dict(color="#6b6b6b"))
     fig.update_layout(
         template="plotly_white", height=560,
-        title="Change in TFR, first to last DHS survey: less vs more educated women",
+        title="Change in TFR since about 2010: less vs more educated women",
         xaxis_title="Change, no education or primary (%)", yaxis_title="Change, secondary or higher (%)",
         margin=dict(l=70, r=20, t=70, b=60),
     )
-    fig.update_xaxes(range=lim, ticksuffix="%", zeroline=True)
+    fig.update_xaxes(range=[-50, 60], ticksuffix="%", zeroline=True)
     fig.update_yaxes(range=lim, ticksuffix="%", zeroline=True)
     return fig
 

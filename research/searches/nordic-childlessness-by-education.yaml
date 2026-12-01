@@ -15,6 +15,7 @@ factors: [education]
 measurables: [childlessness, ppr-0-1]
 countries: [FIN, SWE, NOR, DNK, ISL]
 pages: [docs/factors/education-childlessness.md]
+sources: [hellstrand-2025-growing-divergences, jalovaara-2024-childlessness-trends, beck-2024-more-education, comolli-2020-economic-gaze, jalovaara-2018-education-gender]
 attempts:
   - date: 2026-11-30
     tried: Hellstrand et al. 2025, MPIDR WP 2025-029, ultimate childlessness by education
@@ -30,7 +31,8 @@ attempts:
     outcome: partial
     why: >-
       First-birth relative risks by education 2003-2017 (Table 7; Iceland has no education), not
-      childlessness. Table values were read through a summary, not checked against the paper.
+      childlessness. Read in the Europe PMC full text (2026-12-01): the text and Table 7 agree with the page, except that the text's
+      "30 percent" for Denmark is 24 points in the table.
   - date: 2026-11-30
     tried: Jalovaara et al. 2018, European Journal of Population 35(3), cohorts to 1972/74
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6639448

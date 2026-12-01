@@ -1,0 +1,36 @@
+id: jalovaara-2024-childlessness-trends
+type: paper
+title: Childlessness trends at different ages by educational attainment for men and women in Finland
+authors:
+- Jalovaara, M.
+- Miettinen, A.
+year: 2024
+doi: 10.31235/osf.io/tmqhz
+oa: green
+oa_url: https://doi.org/10.31235/osf.io/tmqhz
+countries:
+- FIN
+period:
+- 1987
+- 2022
+scripts:
+- NSO/scripts/finland_childlessness_by_education.py
+factors:
+- education
+measurables:
+- childlessness
+- ppr-0-1
+- educational-attainment
+findings:
+- factor: education
+  measure: ppr-0-1
+  verdict: mixed
+  tick: '?'
+  direction: mixed
+  basis: fulltext
+  ref: docs/factors/education-childlessness.md
+  note: 'FIN (total population registers, women born in Finland, 1987-2022): education is positively associated
+    with childlessness at 30; at 40 and 45 the association has shifted from positive to negative. Childlessness
+    at 35 rose at every level over the last decade.'
+notes: INVEST Working Paper 90/2024 (SocArXiv); values in Figures 3a-4d only, digitised here. Later published as
+  a research note in Population Studies (2025), doi 10.1080/00324728.2025.2592578, not read.
