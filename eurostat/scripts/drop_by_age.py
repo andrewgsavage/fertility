@@ -70,7 +70,7 @@ def table():
     return pd.DataFrame(rows)
 
 
-def chart(d):
+def chart(d, file="drop_by_age.html"):
     d = d.assign(young=(d["Under 20"] + d["20–24"]) / d.change).sort_values("young")
     lab = [f"{c} ({s}–{str(e)[2:]}, {x:+.2f})" for c, s, e, x in zip(d.country, d.start, d.end, d.change)]
     fig = go.Figure()
@@ -82,7 +82,7 @@ def chart(d):
                       margin=dict(t=90, l=10, r=20, b=50), height=180 + 22 * len(d))
     fig.update_yaxes(automargin=True, tickfont=dict(size=11))
     fig.update_xaxes(title_text="Share of the fall (negative: births at that age rose)", ticksuffix="%", zeroline=True, zerolinecolor="#444")
-    write_html(fig, OUT / "drop_by_age.html", height=f"{fig.layout.height}px")
+    write_html(fig, OUT / file, height=f"{fig.layout.height}px")
 
 
 def main():

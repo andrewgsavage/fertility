@@ -6,7 +6,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 Most of the fall in births at 20–24 since 2011 comes from fewer pregnancies, not more abortions. This is seen in almost all countries with data. Britain is the exception: about half of its fall comes from more pregnancies ending in abortion. See [Abortion](abortion.md).
 
-Births under 25 account for half of England & Wales's fall in fertility since 2010 ([Explaining the 2010s Drop](explaining-the-2010s-drop.md)). A birth rate falls if fewer women get pregnant, or if more of those who do end the pregnancy. Counting a known pregnancy as a live birth or an induced abortion,
+Births under 25 account for half of England & Wales's fall in fertility since 2010 ([The 2010s Drop](explaining-the-2010s-drop.md)). A birth rate falls if fewer women get pregnant, or if more of those who do end the pregnancy. Counting a known pregnancy as a live birth or an induced abortion,
 
 birth rate = pregnancy rate × (1 − abortion share)
 
@@ -229,6 +229,29 @@ Miscarriages and stillbirths aren't counted, nor are abortions abroad or with pi
 :::
 
 ::::
+
+## By age
+
+Since 2011 fewer pregnancies are nearly the whole of the fall in births at 20–34 in the typical country. Abortion takes a larger part under 20, and at every age since 2019.
+
+Britain is the exception. There about half or more of the fall in births at 20–34 is a higher share of pregnancies ending in abortion. Elsewhere **whatever lowered births acted mostly before conception.**
+
+| Births at | Since | Countries where births fell | Median part from abortion | Over half from abortion |
+|---|---|--:|--:|---|
+| Under 20 | 2011 | 21 | 13% | None |
+| 20–24 | 2011 | 20 | 7% | England & Wales |
+| 25–29 | 2011 | 18 | 6% | England & Wales, Scotland |
+| 30–34 | 2011 | 13 | −13% | England & Wales, Scotland |
+| Under 20 | 2019 | 21 | 45% | England & Wales, France, Germany, Italy, Japan, Norway, Scotland, Spain, Sweden |
+| 20–24 | 2019 | 22 | 22% | England & Wales, France, Scotland, Spain |
+| 25–29 | 2019 | 20 | 14% | England & Wales, Scotland |
+| 30–34 | 2019 | 16 | 12% | England & Wales, Scotland |
+
+```{note}
+Countries with abortions and births by age, up to 24; sources and coverage are in the Notes tab above. Only countries where births at that age fell by more than 3%. Part from abortion: the share of the fall in the birth rate from a rising share of pregnancies ending in abortion; negative where that share fell. Miscarriages aren't counted.
+
+England & Wales, all ages, 2010 to 2022: births 723,165 to 605,479, abortions 189,574 to 251,377 ([DHSC abortion statistics](https://www.gov.uk/government/collections/abortion-statistics-for-england-and-wales), [ONS](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths)). If abortions had stayed at 20.8% of births + abortions and every extra abortion had been a birth, there would have been about 73,000 more births in 2022, at most 0.18 on TFR.
+```
 
 ## What this leaves to explain
 

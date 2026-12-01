@@ -1,11 +1,10 @@
 # Education and work
 
-Schooling, debt, insecure work and young men falling behind.
+Schooling, debt, insecure work and young men falling behind. Birth rates by education are on [Birth rates by age and education](education-age-curves.md).
 
 ```{toctree}
 :maxdepth: 1
 
-education-age-curves
 student-debt
 job-insecurity
 left-behind-young-men

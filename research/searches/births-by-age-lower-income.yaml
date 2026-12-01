@@ -1,0 +1,18 @@
+id: births-by-age-lower-income
+question: >-
+  Age-specific fertility rates (15-49, 5-year groups) around 2010 and in a recent year for lower-income
+  countries without usable birth registration, mainly sub-Saharan Africa and South Asia.
+status: answered
+answer: >-
+  The DHS API has 3-year age-specific rates by survey; 31 countries outside Europe have a survey in
+  2007-2013 and another from 2017 on, at least five years apart. Charted by
+  eurostat/scripts/drop_by_age_developing.py but not used on a page.
+countries: all
+attempts:
+  - date: 2026-12-01
+    tried: DHS StatCompiler API, FE_FRTR_W_A15 to FE_FRTR_W_A45, breakdown=national
+    url: https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_A25&breakdown=national&f=json
+    outcome: found
+    why: >-
+      One page of results per indicator, up to 2025 surveys. Rates cover the three years before the survey.
+      No confidence intervals returned. India, Colombia and Egypt have no survey in both windows.
