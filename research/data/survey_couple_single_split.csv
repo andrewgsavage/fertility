@@ -1,0 +1,209 @@
+survey,country,period,sex,age_low,age_high,measure,part,value,ci_low,ci_high
+NSFG,USA,2002 to 2015-2019,female,18,24,no opposite-sex partner in past 12 months,composition,2.71,1.1,4.44
+NSFG,USA,2002 to 2015-2019,female,18,24,no opposite-sex partner in past 12 months,couples,0.31,-0.32,1.12
+NSFG,USA,2002 to 2015-2019,female,18,24,no opposite-sex partner in past 12 months,singles,1.72,-2.27,5.37
+NSFG,USA,2002 to 2015-2019,female,18,24,no opposite-sex partner in past 12 months,total,4.74,0.48,8.67
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,no opposite-sex partner in past 12 months,composition,1.67,0.41,3.34
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,no opposite-sex partner in past 12 months,couples,0.21,-0.42,1.0
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,no opposite-sex partner in past 12 months,singles,-0.34,-4.67,3.95
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,no opposite-sex partner in past 12 months,total,1.55,-2.98,5.96
+NSFG,USA,2002 to 2015-2019,female,18,24,no vaginal intercourse in past 4 weeks,composition,3.71,1.44,6.15
+NSFG,USA,2002 to 2015-2019,female,18,24,no vaginal intercourse in past 4 weeks,couples,0.4,-0.7,1.71
+NSFG,USA,2002 to 2015-2019,female,18,24,no vaginal intercourse in past 4 weeks,singles,1.43,-2.27,5.2
+NSFG,USA,2002 to 2015-2019,female,18,24,no vaginal intercourse in past 4 weeks,total,5.54,1.56,10.03
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,no vaginal intercourse in past 4 weeks,composition,2.34,0.47,4.62
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,no vaginal intercourse in past 4 weeks,couples,0.37,-0.61,1.55
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,no vaginal intercourse in past 4 weeks,singles,-1.05,-4.69,2.94
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,no vaginal intercourse in past 4 weeks,total,1.66,-1.97,5.84
+NSFG,USA,2002 to 2015-2019,female,18,24,never had vaginal intercourse,composition,2.2,0.9,3.59
+NSFG,USA,2002 to 2015-2019,female,18,24,never had vaginal intercourse,couples,0.32,0.0,0.97
+NSFG,USA,2002 to 2015-2019,female,18,24,never had vaginal intercourse,singles,1.18,-2.07,4.83
+NSFG,USA,2002 to 2015-2019,female,18,24,never had vaginal intercourse,total,3.71,0.32,7.59
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,never had vaginal intercourse,composition,1.37,0.33,2.74
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,never had vaginal intercourse,couples,0.24,-0.13,0.86
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,never had vaginal intercourse,singles,-0.77,-5.22,3.54
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,never had vaginal intercourse,total,0.85,-3.86,5.28
+NSFG,USA,2002 to 2015-2019,female,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,-0.44,-0.73,-0.17
+NSFG,USA,2002 to 2015-2019,female,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,-0.65,-1.1,-0.2
+NSFG,USA,2002 to 2015-2019,female,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,-0.6,-1.11,-0.13
+NSFG,USA,2002 to 2015-2019,female,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),total,-1.69,-2.37,-1.07
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,-0.27,-0.54,-0.05
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,-0.48,-0.84,-0.14
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,-0.04,-0.53,0.35
+NSFG,USA,2006-2010 to 2015-2019,female,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),total,-0.79,-1.31,-0.24
+NSFG,USA,2002 to 2015-2019,female,25,34,no opposite-sex partner in past 12 months,composition,1.06,0.14,2.05
+NSFG,USA,2002 to 2015-2019,female,25,34,no opposite-sex partner in past 12 months,couples,-0.91,-1.47,-0.35
+NSFG,USA,2002 to 2015-2019,female,25,34,no opposite-sex partner in past 12 months,singles,1.21,-0.56,3.1
+NSFG,USA,2002 to 2015-2019,female,25,34,no opposite-sex partner in past 12 months,total,1.37,-1.06,3.63
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,no opposite-sex partner in past 12 months,composition,0.71,-0.21,1.7
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,no opposite-sex partner in past 12 months,couples,-0.21,-0.81,0.34
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,no opposite-sex partner in past 12 months,singles,1.96,0.02,3.87
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,no opposite-sex partner in past 12 months,total,2.45,0.13,4.94
+NSFG,USA,2002 to 2015-2019,female,25,34,no vaginal intercourse in past 4 weeks,composition,1.59,0.19,3.07
+NSFG,USA,2002 to 2015-2019,female,25,34,no vaginal intercourse in past 4 weeks,couples,-0.38,-1.63,0.95
+NSFG,USA,2002 to 2015-2019,female,25,34,no vaginal intercourse in past 4 weeks,singles,2.67,0.61,4.69
+NSFG,USA,2002 to 2015-2019,female,25,34,no vaginal intercourse in past 4 weeks,total,3.88,0.76,6.89
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,no vaginal intercourse in past 4 weeks,composition,1.21,-0.35,2.89
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,no vaginal intercourse in past 4 weeks,couples,-1.01,-2.12,0.16
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,no vaginal intercourse in past 4 weeks,singles,0.63,-1.67,2.8
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,no vaginal intercourse in past 4 weeks,total,0.83,-2.18,4.26
+NSFG,USA,2002 to 2015-2019,female,25,34,never had vaginal intercourse,composition,0.41,0.05,0.81
+NSFG,USA,2002 to 2015-2019,female,25,34,never had vaginal intercourse,couples,0.06,0.0,0.17
+NSFG,USA,2002 to 2015-2019,female,25,34,never had vaginal intercourse,singles,2.06,0.74,3.38
+NSFG,USA,2002 to 2015-2019,female,25,34,never had vaginal intercourse,total,2.54,1.15,4.01
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,never had vaginal intercourse,composition,0.3,-0.09,0.76
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,never had vaginal intercourse,couples,0.03,-0.06,0.16
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,never had vaginal intercourse,singles,1.53,0.11,3.03
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,never had vaginal intercourse,total,1.87,0.38,3.46
+NSFG,USA,2002 to 2015-2019,female,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,-0.13,-0.26,-0.02
+NSFG,USA,2002 to 2015-2019,female,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,-0.03,-0.35,0.28
+NSFG,USA,2002 to 2015-2019,female,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,-0.27,-0.57,0.03
+NSFG,USA,2002 to 2015-2019,female,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),total,-0.43,-0.94,-0.02
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,-0.1,-0.25,0.03
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,-0.27,-0.68,0.07
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,-0.15,-0.38,0.11
+NSFG,USA,2006-2010 to 2015-2019,female,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),total,-0.52,-1.07,-0.07
+NSFG,USA,2002 to 2015-2019,female,35,44,no opposite-sex partner in past 12 months,composition,1.1,-0.11,2.44
+NSFG,USA,2002 to 2015-2019,female,35,44,no opposite-sex partner in past 12 months,couples,-1.42,-2.67,-0.3
+NSFG,USA,2002 to 2015-2019,female,35,44,no opposite-sex partner in past 12 months,singles,-0.19,-2.04,1.58
+NSFG,USA,2002 to 2015-2019,female,35,44,no opposite-sex partner in past 12 months,total,-0.52,-3.19,2.28
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,no opposite-sex partner in past 12 months,composition,0.67,-0.54,1.84
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,no opposite-sex partner in past 12 months,couples,0.2,-0.55,1.07
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,no opposite-sex partner in past 12 months,singles,0.85,-0.99,2.44
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,no opposite-sex partner in past 12 months,total,1.73,-0.44,3.84
+NSFG,USA,2002 to 2015-2019,female,35,44,no vaginal intercourse in past 4 weeks,composition,1.45,-0.4,3.67
+NSFG,USA,2002 to 2015-2019,female,35,44,no vaginal intercourse in past 4 weeks,couples,0.49,-1.6,2.5
+NSFG,USA,2002 to 2015-2019,female,35,44,no vaginal intercourse in past 4 weeks,singles,1.58,-0.31,3.55
+NSFG,USA,2002 to 2015-2019,female,35,44,no vaginal intercourse in past 4 weeks,total,3.52,-0.21,7.37
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,no vaginal intercourse in past 4 weeks,composition,1.08,-0.83,2.95
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,no vaginal intercourse in past 4 weeks,couples,1.55,0.1,3.14
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,no vaginal intercourse in past 4 weeks,singles,0.7,-1.02,2.32
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,no vaginal intercourse in past 4 weeks,total,3.33,0.09,6.53
+NSFG,USA,2002 to 2015-2019,female,35,44,never had vaginal intercourse,composition,0.14,-0.02,0.34
+NSFG,USA,2002 to 2015-2019,female,35,44,never had vaginal intercourse,couples,0.0,0.0,0.0
+NSFG,USA,2002 to 2015-2019,female,35,44,never had vaginal intercourse,singles,-0.42,-1.08,0.38
+NSFG,USA,2002 to 2015-2019,female,35,44,never had vaginal intercourse,total,-0.28,-0.91,0.51
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,never had vaginal intercourse,composition,0.08,-0.07,0.22
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,never had vaginal intercourse,couples,0.0,0.0,0.0
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,never had vaginal intercourse,singles,-0.09,-0.7,0.63
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,never had vaginal intercourse,total,-0.01,-0.62,0.72
+NSFG,USA,2002 to 2015-2019,female,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,-0.09,-0.24,0.03
+NSFG,USA,2002 to 2015-2019,female,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,-0.27,-0.66,0.21
+NSFG,USA,2002 to 2015-2019,female,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,-0.31,-0.55,-0.09
+NSFG,USA,2002 to 2015-2019,female,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),total,-0.67,-1.19,-0.1
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,-0.07,-0.21,0.05
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,-0.23,-0.68,0.26
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,-0.14,-0.41,0.12
+NSFG,USA,2006-2010 to 2015-2019,female,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),total,-0.44,-1.04,0.15
+NSFG,USA,2002 to 2015-2019,male,18,24,no opposite-sex partner in past 12 months,composition,2.59,1.11,3.99
+NSFG,USA,2002 to 2015-2019,male,18,24,no opposite-sex partner in past 12 months,couples,-0.19,-0.52,0.14
+NSFG,USA,2002 to 2015-2019,male,18,24,no opposite-sex partner in past 12 months,singles,4.86,0.39,8.98
+NSFG,USA,2002 to 2015-2019,male,18,24,no opposite-sex partner in past 12 months,total,7.26,2.86,11.74
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,no opposite-sex partner in past 12 months,composition,2.59,1.26,3.95
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,no opposite-sex partner in past 12 months,couples,-0.17,-0.49,0.12
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,no opposite-sex partner in past 12 months,singles,2.1,-2.88,6.55
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,no opposite-sex partner in past 12 months,total,4.52,-0.0,9.24
+NSFG,USA,2002 to 2015-2019,male,18,24,no vaginal intercourse in past 4 weeks,composition,3.75,1.56,5.76
+NSFG,USA,2002 to 2015-2019,male,18,24,no vaginal intercourse in past 4 weeks,couples,-0.55,-1.36,0.23
+NSFG,USA,2002 to 2015-2019,male,18,24,no vaginal intercourse in past 4 weeks,singles,3.93,-0.74,8.17
+NSFG,USA,2002 to 2015-2019,male,18,24,no vaginal intercourse in past 4 weeks,total,7.13,1.83,12.24
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,no vaginal intercourse in past 4 weeks,composition,3.93,1.95,6.04
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,no vaginal intercourse in past 4 weeks,couples,0.07,-0.44,0.69
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,no vaginal intercourse in past 4 weeks,singles,0.85,-3.47,5.16
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,no vaginal intercourse in past 4 weeks,total,4.85,0.17,9.18
+NSFG,USA,2002 to 2015-2019,male,18,24,never had vaginal intercourse,composition,1.95,0.81,3.07
+NSFG,USA,2002 to 2015-2019,male,18,24,never had vaginal intercourse,couples,0.0,0.0,0.0
+NSFG,USA,2002 to 2015-2019,male,18,24,never had vaginal intercourse,singles,2.68,-1.58,6.88
+NSFG,USA,2002 to 2015-2019,male,18,24,never had vaginal intercourse,total,4.62,0.4,8.96
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,never had vaginal intercourse,composition,1.96,0.92,3.08
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,never had vaginal intercourse,couples,0.0,0.0,0.0
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,never had vaginal intercourse,singles,0.22,-4.72,4.68
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,never had vaginal intercourse,total,2.18,-2.59,6.35
+NSFG,USA,2002 to 2015-2019,male,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,-0.48,-0.74,-0.22
+NSFG,USA,2002 to 2015-2019,male,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,-0.13,-0.5,0.25
+NSFG,USA,2002 to 2015-2019,male,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,-0.72,-1.29,-0.12
+NSFG,USA,2002 to 2015-2019,male,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),total,-1.33,-2.1,-0.59
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,-0.48,-0.73,-0.24
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,-0.06,-0.33,0.25
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,-0.16,-0.63,0.31
+NSFG,USA,2006-2010 to 2015-2019,male,18,24,mean times vaginal intercourse in past 4 weeks (capped at 60),total,-0.7,-1.34,-0.06
+NSFG,USA,2002 to 2015-2019,male,25,34,no opposite-sex partner in past 12 months,composition,3.08,1.64,4.44
+NSFG,USA,2002 to 2015-2019,male,25,34,no opposite-sex partner in past 12 months,couples,0.3,-0.16,0.89
+NSFG,USA,2002 to 2015-2019,male,25,34,no opposite-sex partner in past 12 months,singles,0.63,-1.72,3.08
+NSFG,USA,2002 to 2015-2019,male,25,34,no opposite-sex partner in past 12 months,total,4.01,0.87,6.93
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,no opposite-sex partner in past 12 months,composition,1.3,0.24,2.35
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,no opposite-sex partner in past 12 months,couples,-0.31,-0.94,0.31
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,no opposite-sex partner in past 12 months,singles,3.31,1.05,5.54
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,no opposite-sex partner in past 12 months,total,4.3,1.56,6.89
+NSFG,USA,2002 to 2015-2019,male,25,34,no vaginal intercourse in past 4 weeks,composition,4.81,2.65,6.97
+NSFG,USA,2002 to 2015-2019,male,25,34,no vaginal intercourse in past 4 weeks,couples,1.14,-0.88,3.43
+NSFG,USA,2002 to 2015-2019,male,25,34,no vaginal intercourse in past 4 weeks,singles,0.93,-1.63,3.55
+NSFG,USA,2002 to 2015-2019,male,25,34,no vaginal intercourse in past 4 weeks,total,6.89,2.4,11.64
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,no vaginal intercourse in past 4 weeks,composition,2.04,0.26,3.76
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,no vaginal intercourse in past 4 weeks,couples,0.97,-0.41,2.34
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,no vaginal intercourse in past 4 weeks,singles,3.5,1.02,5.9
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,no vaginal intercourse in past 4 weeks,total,6.51,2.82,10.1
+NSFG,USA,2002 to 2015-2019,male,25,34,never had vaginal intercourse,composition,1.14,0.61,1.68
+NSFG,USA,2002 to 2015-2019,male,25,34,never had vaginal intercourse,couples,0.0,0.0,0.0
+NSFG,USA,2002 to 2015-2019,male,25,34,never had vaginal intercourse,singles,0.63,-0.92,2.31
+NSFG,USA,2002 to 2015-2019,male,25,34,never had vaginal intercourse,total,1.77,0.11,3.65
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,never had vaginal intercourse,composition,0.51,0.1,0.94
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,never had vaginal intercourse,couples,0.0,0.0,0.0
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,never had vaginal intercourse,singles,1.33,-0.07,2.89
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,never had vaginal intercourse,total,1.84,0.31,3.52
+NSFG,USA,2002 to 2015-2019,male,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,-0.37,-0.53,-0.2
+NSFG,USA,2002 to 2015-2019,male,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,-0.31,-0.74,0.14
+NSFG,USA,2002 to 2015-2019,male,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,-0.27,-0.57,0.03
+NSFG,USA,2002 to 2015-2019,male,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),total,-0.95,-1.47,-0.41
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,-0.16,-0.29,-0.02
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,-0.24,-0.62,0.16
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,-0.44,-0.68,-0.18
+NSFG,USA,2006-2010 to 2015-2019,male,25,34,mean times vaginal intercourse in past 4 weeks (capped at 60),total,-0.84,-1.34,-0.29
+NSFG,USA,2002 to 2015-2019,male,35,44,no opposite-sex partner in past 12 months,composition,-1.61,-3.03,-0.19
+NSFG,USA,2002 to 2015-2019,male,35,44,no opposite-sex partner in past 12 months,couples,-0.99,-2.4,0.37
+NSFG,USA,2002 to 2015-2019,male,35,44,no opposite-sex partner in past 12 months,singles,-0.0,-1.9,1.94
+NSFG,USA,2002 to 2015-2019,male,35,44,no opposite-sex partner in past 12 months,total,-2.6,-5.71,0.54
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,no opposite-sex partner in past 12 months,composition,-0.61,-1.7,0.75
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,no opposite-sex partner in past 12 months,couples,-0.05,-0.86,0.85
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,no opposite-sex partner in past 12 months,singles,-0.0,-1.89,1.81
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,no opposite-sex partner in past 12 months,total,-0.66,-3.23,1.92
+NSFG,USA,2002 to 2015-2019,male,35,44,no vaginal intercourse in past 4 weeks,composition,-2.25,-4.34,-0.13
+NSFG,USA,2002 to 2015-2019,male,35,44,no vaginal intercourse in past 4 weeks,couples,0.82,-2.16,3.63
+NSFG,USA,2002 to 2015-2019,male,35,44,no vaginal intercourse in past 4 weeks,singles,-0.05,-2.22,1.99
+NSFG,USA,2002 to 2015-2019,male,35,44,no vaginal intercourse in past 4 weeks,total,-1.48,-6.41,2.82
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,no vaginal intercourse in past 4 weeks,composition,-0.9,-2.54,1.1
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,no vaginal intercourse in past 4 weeks,couples,2.3,0.15,4.54
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,no vaginal intercourse in past 4 weeks,singles,-0.02,-1.73,1.65
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,no vaginal intercourse in past 4 weeks,total,1.38,-2.4,4.89
+NSFG,USA,2002 to 2015-2019,male,35,44,never had vaginal intercourse,composition,-0.41,-0.78,-0.05
+NSFG,USA,2002 to 2015-2019,male,35,44,never had vaginal intercourse,couples,0.0,0.0,0.0
+NSFG,USA,2002 to 2015-2019,male,35,44,never had vaginal intercourse,singles,0.94,-0.38,2.25
+NSFG,USA,2002 to 2015-2019,male,35,44,never had vaginal intercourse,total,0.53,-0.84,1.91
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,never had vaginal intercourse,composition,-0.16,-0.48,0.21
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,never had vaginal intercourse,couples,0.0,0.0,0.0
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,never had vaginal intercourse,singles,0.72,-0.54,2.02
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,never had vaginal intercourse,total,0.57,-0.77,2.06
+NSFG,USA,2002 to 2015-2019,male,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,0.13,0.01,0.26
+NSFG,USA,2002 to 2015-2019,male,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,0.56,0.06,1.01
+NSFG,USA,2002 to 2015-2019,male,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,0.03,-0.15,0.24
+NSFG,USA,2002 to 2015-2019,male,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),total,0.72,0.17,1.24
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),composition,0.06,-0.07,0.16
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),couples,0.34,-0.06,0.79
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),singles,0.07,-0.08,0.23
+NSFG,USA,2006-2010 to 2015-2019,male,35,44,mean times vaginal intercourse in past 4 weeks (capped at 60),total,0.47,0.01,0.95
+CSF,FRA,2006 to 2023,male,18,29,no sex in past 12 months,composition,2.18,,
+CSF,FRA,2006 to 2023,male,18,29,no sex in past 12 months,couples,0.82,,
+CSF,FRA,2006 to 2023,male,18,29,no sex in past 12 months,singles,8.2,,
+CSF,FRA,2006 to 2023,male,18,29,no sex in past 12 months,total,11.2,,
+CSF,FRA,2006 to 2023,male,18,69,no sex in past 12 months,composition,2.45,,
+CSF,FRA,2006 to 2023,male,18,69,no sex in past 12 months,couples,2.2,,
+CSF,FRA,2006 to 2023,male,18,69,no sex in past 12 months,singles,2.85,,
+CSF,FRA,2006 to 2023,male,18,69,no sex in past 12 months,total,7.5,,
+CSF,FRA,2006 to 2023,female,18,29,no sex in past 12 months,composition,3.32,,
+CSF,FRA,2006 to 2023,female,18,29,no sex in past 12 months,couples,0.47,,
+CSF,FRA,2006 to 2023,female,18,29,no sex in past 12 months,singles,2.32,,
+CSF,FRA,2006 to 2023,female,18,29,no sex in past 12 months,total,6.1,,
+CSF,FRA,2006 to 2023,female,18,69,no sex in past 12 months,composition,3.0,,
+CSF,FRA,2006 to 2023,female,18,69,no sex in past 12 months,couples,1.78,,
+CSF,FRA,2006 to 2023,female,18,69,no sex in past 12 months,singles,0.92,,
+CSF,FRA,2006 to 2023,female,18,69,no sex in past 12 months,total,5.7,,

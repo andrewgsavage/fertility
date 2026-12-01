@@ -12,6 +12,8 @@ scripts:
 - SURVEYS/scripts/sex_by_education_us.py
 - SURVEYS/scripts/sex_cohorts_us.py
 - SURVEYS/scripts/sexual_inactivity.py
+- SURVEYS/scripts/couple_single_split.py
+- SURVEYS/scripts/sex_active_births.py
 - SURVEYS/scripts/nsfg_pregnancy_breakdown.py
 - SURVEYS/scripts/nsfg_births_by_intention_1995.py
 measurables:
