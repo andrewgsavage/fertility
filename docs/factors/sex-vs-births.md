@@ -4,14 +4,14 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Births fell faster where and when sexual activity fell faster, but by far more than less sex could explain. Since about 2009 the typical fall in births is over twice the fall in the share of young people who are sexually active, and in the US births fell first. Sexual activity itself is on [Sexual inactivity](sexual-inactivity.md).
+Births fell faster where and when sexual activity fell faster, but generally by more than fewer sexually active people could explain. Since about 2009 the typical fall in births is over twice the fall in the share of young people who are sexually active, and in the US births fell first. Sexual activity itself is on [Sexual inactivity](sexual-inactivity.md).
 
 - Much of the link is shared timing, as both fell faster after 2010.
 - Under 20, countries where fewer girls had sex had larger falls in births up to 2014, but not since, when births fell fastest ([Under 20](#under-20)).
 - Following the same cohorts to 20–24 gives a link in one dataset and not in others.
 - Counting abortions as well as births does not strengthen the link.
 
-**Less sex may have contributed to fewer young births, but it at most accounts for a minority of the fall in most series.**
+**Less sex may have contributed to fewer young births. In age bands reaching 20 and over, the fall in the share active could account for less than half of the fall in births in almost all series. Under 20 no general answer holds, because the most it could account for runs from a tenth of the fall to all of it.** Less frequent sex among those still active isn't counted.
 
 ## Between rounds of the same survey
 
@@ -176,7 +176,7 @@ Births per 1,000 women at the survey's ages: [Human Fertility Database](https://
 
 Changes a year are compound percentages. Since about 2009 starts at the round nearest 2009, for some series as late as 2019. Steps are at least four years; a shorter remainder is joined to the last one. Survey errors of 2–4 points are large against some steps. 95% intervals resample whole series. Births relative to 30–34 and the placebo leave out the two series aged 30 and over.
 
-Correlation of yearly percentage changes 0.55 (95% interval 0.37 to 0.72), 48 steps in 16 series; within series 0.55 (0.34 to 0.78); one average per series 0.47 (0.08 to 0.82); dropping any series 0.49 to 0.58; 0.51 under 20 and 0.47 at other ages; in points and births per 1,000, 0.19 (0.06 to 0.42), which mostly reflects birth levels from under 1 to 118. Before 2010 0.32 (−0.10 to 0.59), after 0.54 (0.20 to 0.78). Common trend removed 0.36 (−0.02 to 0.58), series averages as well 0.31 (−0.12 to 0.60). Births at 30–34 0.37 (−0.11 to 0.67); own ages relative to them 0.39 (0.05 to 0.71). Sex one step before births 0.24 (−0.05 to 0.61), births one step before sex 0.35 (−0.04 to 0.77). In 11 series spanning 2010 sex went from −0.2% to −1.2% a year and births from −1.0% to −3.9%. Since about 2009, median births −38% and share active −14% in the 14 series where births fell. Three of the 16 series have only two rounds, and the last step of nine spans the pandemic.
+Correlation of yearly percentage changes 0.55 (95% interval 0.37 to 0.72), 48 steps in 16 series; within series 0.55 (0.34 to 0.78); one average per series 0.47 (0.08 to 0.82); dropping any series 0.49 to 0.58; 0.51 under 20 and 0.47 at other ages; in points and births per 1,000, 0.19 (0.06 to 0.42), which mostly reflects birth levels from under 1 to 118. Before 2010 0.32 (−0.10 to 0.59), after 0.54 (0.20 to 0.78). Common trend removed 0.36 (−0.02 to 0.58), series averages as well 0.31 (−0.12 to 0.60). Births at 30–34 0.37 (−0.11 to 0.67); own ages relative to them 0.39 (0.05 to 0.71). Sex one step before births 0.24 (−0.05 to 0.61), births one step before sex 0.35 (−0.04 to 0.77). In 11 series spanning 2010 sex went from −0.2% to −1.2% a year and births from −1.0% to −3.9%. Since about 2009, median births −38% and share active −14% in the 14 series where births fell by more than 5%. Fall in the share active as a share of the fall in births: below half in 9 of those 14 (6 of 7 at 20 and over or in bands reaching it, 3 of 7 under 20); median 43%, or 39% on logs; 41% at 20 and over, 75% under 20. Three of the 16 series have only two rounds, and the last step of nine spans the pandemic.
 ```
 :::
 
@@ -184,7 +184,7 @@ Correlation of yearly percentage changes 0.55 (95% interval 0.37 to 0.72), 48 st
 
 A faster fall in sex goes with a faster fall in births between survey rounds, and this holds when any one series is left out. However, both sped up after 2010. With a common trend removed the link is weaker and no longer clear, and births at 30–34 over the same years show a similar link, so some of it is whatever lowered births at all ages. It is not clear which fell first.
 
-Births fell more than the share active in almost every series. If nothing else changed, less sex would cut births by at most the fall in the share active, so fewer births per active woman account for the rest. Germany at 17–20 is the only series where sex fell further.
+Births fell more than the share active in almost every series. If nothing else changed, and those no longer active would have had births at the average rate, less sex would cut births by the fall in the share active, so fewer births per active woman account for the rest. Germany at 17–20 is the only series with a clear fall in births where sex fell further. Among teenagers in the Netherlands, Germany and South Korea, and at 20–24 in Japan, it fell more than half as far as births.
 
 Over longer spans sex fell even less relative to births, because births were falling before sex was. For example, French births at 18–29 fell 38% from 1992 to 2023 while the share active fell 5%.
 

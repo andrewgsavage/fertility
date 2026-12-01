@@ -366,4 +366,4 @@ Poland's 500+, paid for second and later children from 2016, is the clearest mat
 
 Elsewhere policies were often followed by falls, or came too late to explain a turn. New or larger payments in 2019–2020 were followed by the steepest falls here, in Czechia and Romania. Spain's birth payment ended three years after its rates had turned down, and Finland's daycare limit and its reversal both fall within unbroken declines.
 
-This suggests policies have had at most small effects on young births compared with the forces driving the decline.
+**Policies did not set the timing of the decline.** This does not show that their effects are small, because a turn in the rate has to be large to appear here. On average cash expansions were followed by an improvement of a fifth to under a half of the typical yearly fall at 20–29, which can't be told from zero ([Child benefits](child-benefits.md)).

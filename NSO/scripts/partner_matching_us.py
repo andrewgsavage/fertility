@@ -22,7 +22,7 @@ Inputs (not tracked in git), the 1-year PUMS person files from the Census Bureau
 Variables: SERIALNO, SPORDER, REL (2008) / RELP (2013, 2018) / RELSHIPP (2024), SEX, AGEP, MAR, SCHL,
 FSCHLP (schooling imputed), PWGTP (person weight).
 
-Writes NSO/outputs/partner_matching_us_{pairing,age_gap,singles}.csv and
+Writes NSO/outputs/partner_matching_us_{pairing,age_gap,singles,everyone}.csv and
 partner_matching_us_{pairing,singles}.html.
 """
 
@@ -140,6 +140,23 @@ def singles(d, year):
     )
 
 
+def everyone(d, year):
+    """Men per woman by education and the share in a couple, coupled or not, ages 25-39."""
+    p = d[(d.AGEP >= 25) & (d.AGEP <= 39) & (d.role != "gq")].dropna(subset=["SCHL"])
+    heads_with_mate = set(d.SERIALNO[d.role.isin(["spouse", "partner"])])
+    p = p.assign(coupled=(p.MAR == 1) | p.role.isin(["spouse", "partner"]) | ((p.role == "head") & p.SERIALNO.isin(heads_with_mate)))
+    m, f = p[p.SEX == 1], p[p.SEX == 2]
+    share = lambda g: np.average(g.coupled, weights=g.PWGTP)
+    n = lambda g: g.PWGTP.sum()
+    out = dict(year=year, coupled_women=share(f), coupled_men=share(m))
+    for name, cut in (("tertiary", 20), ("ba", 21)):
+        out[f"{name}_men_per_woman"] = n(m[m.SCHL >= cut]) / n(f[f.SCHL >= cut])
+        out[f"non_{name}_men_per_woman"] = n(m[m.SCHL < cut]) / n(f[f.SCHL < cut])
+        out[f"coupled_{name}_women"] = share(f[f.SCHL >= cut])
+        out[f"coupled_non_{name}_women"] = share(f[f.SCHL < cut])
+    return out
+
+
 def plot_pairing(pair, gaps):
     a = pair[pair.couples == "All couples"].set_index("year")
     g = gaps[gaps.couples == "All couples"].set_index("year")
@@ -180,19 +197,21 @@ def plot_singles(s):
 
 
 def main():
-    pair, gaps, sing = [], [], []
+    pair, gaps, sing, every = [], [], [], []
     for year in YEARS:
         d = read_year(year)
         r, g = summarise_couples(couples(d), year)
         pair += r
         gaps += g
         sing.append(singles(d, year))
+        every.append(everyone(d, year))
         print(year, "done")
     pair, gaps, sing = pd.DataFrame(pair), pd.DataFrame(gaps), pd.DataFrame(sing)
     OUTDIR.mkdir(parents=True, exist_ok=True)
     pair.round(4).to_csv(OUTDIR / "partner_matching_us_pairing.csv", index=False)
     gaps.round(3).to_csv(OUTDIR / "partner_matching_us_age_gap.csv", index=False)
     sing.round(4).to_csv(OUTDIR / "partner_matching_us_singles.csv", index=False)
+    pd.DataFrame(every).round(4).to_csv(OUTDIR / "partner_matching_us_everyone.csv", index=False)
     with pd.option_context("display.width", 250, "display.max_columns", 20):
         print(pair.round(3), gaps.round(2), sing.round(3), sep="\n")
     write_html(plot_pairing(pair, gaps), OUTDIR / "partner_matching_us_pairing.html")

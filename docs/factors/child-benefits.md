@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Expanding cash support was followed by a small improvement in young fertility relative to other countries, most of which comes from South Korea. Without it, the improvement is within the noise.
+Expanding cash support was followed by a small improvement in young fertility relative to other countries, most of which comes from South Korea. Without it, the improvement can't be told from zero, though neither can a moderate effect be ruled out at 25–29.
 
 ::::{tab-set}
 
@@ -154,10 +154,10 @@ Expanding cash support was followed by a small improvement in young fertility re
 ```{note}
 Changes: found by the same search for 48 countries; sources and the rule for 'major' are on [Country timelines](country-timelines.md). Rates: ASFR at 20–24 and 25–29 and first-birth rates from Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) and [demo_fordagec](https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table), the [Human Fertility Database](https://www.humanfertility.org), the [Human Fertility Collection](https://www.fertilitydata.org/) and Uruguay's MSP, 2005–2024. Each line is the % difference from the year before the change, minus the same difference averaged over all other countries in those years. Change in trend: the slope over the year before to 4 years after, minus the slope over 4 years before to the year before, in points a year; a change needs 3 or more years on each side. Changes in one country a year or two apart share years, so they are not independent. Governments often act after births have fallen, so a later rise can be a rebound rather than an effect.
 
-National changes to child benefits, birth grants, child tax credits and maternity capital, 2004–2025, 48 countries. 72 expansions: +1.2 points a year at 20–24 and +0.8 at 25–29, 60% followed by any improvement; about +0.5 at every age without South Korea (payments 2022–2024). 23 cuts: −0.3 to −0.6 for all births, no change in first births. Steepest relative falls at 25–29 after an expansion: Belarus's 2015 family capital, Poland's 2019 extension of 500+, Latvia's 2022 benefit reform.
+National changes to child benefits, birth grants, child tax credits and maternity capital, 2004–2025, 48 countries. 67 expansions with enough years: +1.1 points a year at 20–24 (95% interval −0.1 to +2.5, resampling countries) and +0.8 at 25–29 (−0.1 to +1.9), 60% followed by any improvement; without South Korea (payments 2022–2024) +0.7 (−0.3 to +1.8) and +0.6 (−0.2 to +1.4), and first births +0.4 and +0.5. Random dates in the same countries give +0.1 to +0.2 (−0.6 to +1.2). 23 cuts: −0.3 and −0.6 for all births (−1.5 to +1.1 and −1.6 to +0.4), no change in first births. The median country's rate fell 3.6% a year at 20–24 and 1.8% at 25–29 in 2010–2019. Steepest relative falls at 25–29 after an expansion: Belarus's 2015 family capital, Poland's 2019 extension of 500+, Latvia's 2022 benefit reform.
 ```
 :::
 
 ::::
 
-South Korea's four payments overlap and run into its 2024 rise in births, so it is difficult to say they caused it. Cuts elsewhere were followed by a slightly worse trend, too small to tell from no change. Steep falls also followed some large expansions, such as Poland's extension of 500+ to every child. Cash support has therefore not been enough to reverse the decline in young fertility.
+South Korea's four payments overlap and run into its 2024 rise in births, so it is difficult to say they caused it. Cuts elsewhere were followed by a slightly worse trend, too small to tell from no change. Steep falls also followed some large expansions, such as Poland's extension of 500+ to every child. **On average cash support has therefore not been enough to reverse the decline in young fertility, although it may have slowed it.** Benefits may act more on births after the first and over 30, which these rates don't cover.

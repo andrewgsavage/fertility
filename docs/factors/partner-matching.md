@@ -42,7 +42,7 @@ The age gap between partners is narrowing slowly.
 ```{note}
 US Census Bureau [American Community Survey PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 1-year person files, ages 25–39, households only (group quarters such as prisons, barracks and dorms excluded). Single = not married and not the householder's cohabiting partner (or a householder living with one); unmarried couples in which neither partner is the householder count as single, and married people whose spouse lives elsewhere count as partnered. Weighted counts, imputed schooling included.
 
-Single: not living with a spouse or cohabiting partner, so includes people living with their parents. Single tertiary women 4.2 million in 2008, 6.6 million in 2024; single non-tertiary men 7.9 million, 9.2 million (2018) and 8.9 million. Ratios ignore age differences within 25–39, partners outside the age band, same-sex couples and migration.
+Single: not living with a spouse or cohabiting partner, so includes people living with their parents. Single tertiary women 4.2 million in 2008, 6.6 million in 2024; single non-tertiary men 7.9 million, 9.2 million (2018) and 8.9 million. Everyone: couples and singles together, tertiary women's and men's numbers (bachelor's or more: 0.83, 0.80, 0.81, 0.82 men per woman), and share not single as defined here; non-tertiary men per non-tertiary woman 1.13, 1.14, 1.17 and 1.22. Coupling rose slightly from 2018 to 2024. Ratios ignore age differences within 25–39, partners outside the age band, same-sex couples and migration.
 ```
 
 | Single, aged 25–39 | 2008 | 2013 | 2018 | 2024 |
@@ -53,6 +53,11 @@ Single: not living with a spouse or cohabiting partner, so includes people livin
 | Tertiary men per tertiary woman | 0.91 | 0.88 | 0.93 | 0.92 |
 | Non-tertiary men per non-tertiary woman | 1.19 | 1.22 | 1.26 | 1.34 |
 | All single men per single woman | 1.08 | 1.08 | 1.11 | 1.13 |
+| **Everyone, aged 25–39** | | | | |
+| Tertiary men per tertiary woman | 0.82 | 0.80 | 0.82 | 0.82 |
+| Tertiary women in a couple | 68% | 65% | 65% | 65% |
+| Non-tertiary women in a couple | 61% | 57% | 55% | 56% |
+| All women in a couple | 64% | 61% | 60% | 61% |
 
 The number of single graduate women grew much faster than the number of single men without a degree, so the ratio fell. Among graduates, single women slightly outnumber single men, with no trend.
 
@@ -89,4 +94,4 @@ Men with the lowest education rarely outnumber single graduate women. In most co
 
 ## What this does and does not show
 
-There are fewer graduate men than graduate women among singles, so a preference for a partner with a degree could leave some women without one. In the US, though, that shortage hasn't grown since 2008, so it does not explain the fall in coupling since. The European figures are one census year, and counts of singles do not show who is looking for a partner, or matches that did not happen; counterfactual studies are in the [literature review](../research/assortative-mating-and-fertility.md) (section 2).
+There are fewer graduate men than graduate women among singles, so a preference for a partner with a degree could leave some women without one. In the US, though, it does not explain the fall in coupling since 2008. The ratio among singles can't settle this alone, because it depends on who has already paired. But among everyone aged 25–39, in a couple or not, there are as many graduate men for each graduate woman as in 2008, and coupling fell about twice as much among women without a degree, for whom men became more plentiful. The shortage is real and older than 2008, so it may hold coupling down without explaining the change. The European figures are one census year, and counts of singles do not show who is looking for a partner, or matches that did not happen; counterfactual studies are in the [literature review](../research/assortative-mating-and-fertility.md) (section 2).
