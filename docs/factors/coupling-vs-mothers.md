@@ -4,9 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Part of [Partnership formation](partnership-formation.md). The share of women with at least one child against the share living in a couple (married or cohabiting), by age group and by single year of age.
-
-**Reading the arrows.** Each arrow runs from a country's first year to its latest. Both axes are shares of all women at that age, drawn at the same scale, so the direction of an arrow says which share moved.
+If fewer couples were the only cause of fewer mothers, the share of women with a child would fall in step with the share in a couple. Comparing the two shows whether fewer women form couples, or fewer women in couples go on to have a child. Both axes are shares of all women at that age, drawn at the same scale, so the direction of an arrow from a country's first year to its latest shows which share moved.
 
 ```{raw} html
 <svg viewBox="0 0 360 250" role="img" aria-label="Arrow directions on a chart of % in a couple (x) against % with a child (y)" style="max-width: 360px; width: 100%; display: block; margin: 0.5em auto; color: var(--color-foreground-primary);">
@@ -32,25 +30,23 @@ Part of [Partnership formation](partnership-formation.md). The share of women wi
 </svg>
 ```
 
-- **A, straight down:** the share in a couple stays the same while the share with a child falls: couples form at a constant rate but fewer go on to have a child by that age.
-- **B, diagonal down and left (45°):** both shares fall by the same number of points: every woman who no longer forms a couple is one fewer mother, as if each lost couple would have had a child.
-- **C, straight left:** fewer couples, but the same share with a child: the women who no longer form couples were not the ones having children (or have them outside a couple).
+- **A, straight down:** couples form at a constant rate but fewer women have a child by that age.
+- **B, diagonal down and left (45°):** every lost couple is one fewer mother.
+- **C, straight left:** fewer couples but no fewer mothers, so the women who no longer form couples were not the ones having children, or have them outside a couple.
 - **D, diagonal up and right:** more couples and more mothers, point for point.
 
-An arrow pointing straight at the origin (0%, 0%) means fewer couples with the same share of them having a child; since fewer than all couples have a child, that line is shallower than 45° when the share with a child is below the share in a couple. Arrows steeper than that mean the share of couples having a child fell as well. Shares of all women do not say whether the mothers are the women in couples; the lines above are the simplest reading, not the only one.
+An arrow pointing at the origin means fewer couples with the same number of mothers per couple. Steeper arrows mean mothers per couple fell as well. This is the simplest reading, as shares of all women do not say whether the mothers are the women in couples.
 
-Each chart has a *middle of age range* panel (with a child by the middle of the coupling age range) and an *end of age range* panel (by its end). The measured lag from coupling to a first birth, on [Couple to first birth](union-to-first-birth.md), is 2–5 years, which favours the end-of-range panels.
+It takes couples 2–5 years to have a first child ([Couple to first birth](union-to-first-birth.md)), so the panels that count mothers by the end of the coupling age range are a fairer comparison than those by the middle.
 
-The **Ratio over time** tab on each chart plots % with a child divided by % in a couple, year by year. A flat line is an arrow aimed at the origin; a falling line is an arrow steeper than that. It is mothers per coupled woman, not the share of couples with a child: mothers outside a couple raise it, and it can exceed 1. The y axis is logarithmic, so a halving and a doubling are the same distance from the dotted line at 1.
+Mothers per coupled woman over time is in the **Ratio over time** tabs. A flat line means fewer couples explain the fall in mothers, and a falling line means they do not explain all of it. Mothers outside a couple raise the ratio, so it can exceed 1.
 
 ## HFD
-
-\% with a child from the [Human Fertility Database](https://www.humanfertility.org/), at single years of age.
 
 (with-child-eurostat-18-24)=
 ### Eurostat
 
-Eurostat provides data on % living in a couple for 18-24 and 25-49 year olds. The 25-49 year bucket is too big to be useful. 
+Eurostat's 25–49 group is too wide to be useful, as it mixes the ages where the decline is with ages where it is not.
 
 ::::{tab-set}
 
@@ -74,6 +70,8 @@ Eurostat provides data on % living in a couple for 18-24 and 25-49 year olds. Th
 
 ```{note}
 Eurostat [household composition table](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table) (EU Labour Force Survey), adults living in a couple (married or cohabiting, in their own couple household) over all persons in the group. A couple sharing a home with parents or other adults counts as "another type of household", not as a couple, so the share is low where young couples live with family: in Croatia in 2020, 1.1k of 138k women 18–24 were in a couple household and 135.9k in another type. First-birth rates and % with a child from the Human Fertility Database as in the charts below; UK births are England and Wales (ONS reconstruction, ages 21 and over, so no first-birth rate at 20–24). 20 countries have both. EU-LFS household data has a methodology break in 2021. Denmark, Sweden and Norway start hidden (click their names to show them): Denmark and Sweden jump 15–25 points between years at 25–49 and Denmark falls to 1% at 18–24, which look like series breaks; Norway has data only from 2021, at about 3%. Values Eurostat flags u (low reliability) are drawn but left out of the trend arrows, are marked on hover, and are dashed on the ratio lines: Croatia in every year but 2022, Bulgaria 2015–2016 and 2019–2023, Denmark, Ireland, Slovakia and Slovenia from 2020–2021, Lithuania 2006–2008, Norway 2021 and 2023. End-of-range ratios divide % with a child by the end age by the coupling share averaged over the whole age range, youngest ages included, so they run above the middle-of-range ratios even if every mother is in a couple.
+
+\% with a child from the [Human Fertility Database](https://www.humanfertility.org/), at single years of age. Ratio axes are logarithmic.
 ```
 
 :::
@@ -82,8 +80,6 @@ Eurostat [household composition table](https://ec.europa.eu/eurostat/databrowser
 
 (with-child-15-24-25-34)=
 ### ILO, FT & National registers
-
-Other sources provide data on  % living in a couple for 18-24 and 25-34 year olds.
 
 ::::{tab-set}
 
@@ -124,7 +120,6 @@ First births per childless woman from the [Human Fertility Database](https://www
 ::::
 
 ### National registers: Not aggregated by age
-
 
 ::::{tab-set}
 
@@ -191,8 +186,6 @@ Coupling from UN World Marriage Data 2019 ([Coupling over time](coupling-trends.
 
 ## ONS
 
-\% with a child and coupling from the Office for National Statistics, England and Wales.
-
 (coupling-ew-ons)=
 ### England and Wales
 
@@ -218,6 +211,8 @@ Coupling from UN World Marriage Data 2019 ([Coupling over time](coupling-trends.
 
 ```{note}
 \% with a child by 30: ONS [childbearing for women born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), table 3 (parity distribution by age and year of birth), 100 minus the share of each cohort still childless at 30, plotted at year = birth cohort + 30. In a couple at 16–29: ONS [population estimates by marital status and living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements) (Labour Force Survey weighted to mid-year population estimates), women living as a married, civil partnered or cohabiting couple over all women 16–29. England and Wales, 2002–2025. ONS publishes living arrangements under 30 only as one 16–29 group, 18–29 in 2025 after the minimum marriage age rose to 18. ONS suspended the accredited status of LFS-based estimates in November 2023 over falling response; the 2023–2024 dip in coupling may reflect that.
+
+\% with a child and coupling from the Office for National Statistics, England and Wales.
 ```
 
 :::
@@ -226,12 +221,8 @@ Coupling from UN World Marriage Data 2019 ([Coupling over time](coupling-trends.
 
 ## DHS
 
-\% with a child from [Demographic and Health Surveys](https://dhsprogram.com/), by 5-year age group, for countries not in the Human Fertility Database.
-
 (with-child-un-dhs)=
 ### UN: 5-year age groups
-
-DHS countries: the share of women in a 5-year age group with at least one child against the share of the same age group married or in a union. Each arrow is a country's straight-line trend from its first to its latest survey year, labelled with its country code. All panels run 0–100% on both axes.
 
 ::::{tab-set}
 
@@ -255,6 +246,8 @@ DHS countries: the share of women in a 5-year age group with at least one child 
 
 ```{note}
 \% with a child from the [DHS Program API](https://api.dhsprogram.com/) (indicator `FE_CEBA_W_CH0`, women with no children ever born, by 5-year age group), DHS surveys of all women only. Coupling from UN World Marriage Data 2019 ([Coupling over time](coupling-trends.md), women married or in a union), one point per survey year, usually from the same DHS survey. 30 countries with at least two such years.
+
+\% with a child from [Demographic and Health Surveys](https://dhsprogram.com/) (DHS), by 5-year age group, for countries not in the Human Fertility Database. Each arrow is a country's straight-line trend from its first to its latest survey year.
 ```
 
 :::
@@ -262,8 +255,6 @@ DHS countries: the share of women in a 5-year age group with at least one child 
 ::::
 
 ### ILO, FT & UN
-
-Share of women in a 5-year age group with at least one child against the coupling rate, for countries with Demographic and Health Surveys (DHS), which are not in the Human Fertility Database. The left dropdown picks the coupling age group; the right one picks the motherhood age group (20–24 to 35–39). Markers grow with the year.
 
 ::::{tab-set}
 
@@ -291,6 +282,8 @@ Share of women in a 5-year age group with at least one child against the couplin
 
 ```{note}
 \% with a child from the [DHS Program API](https://api.dhsprogram.com/) (indicator `FE_CEBA_W_CH0`, women with no children ever born, by 5-year age group), DHS surveys of all women only; surveys of ever-married women (most of Egypt, Jordan, Pakistan and Bangladesh) are left out. HFD rows of the table: childless women's share of all women in the age group, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`). Coupling from ILOSTAT (women) for 14 DHS countries, FT (both sexes, 25–34) for Angola, Cambodia, Ghana, India, Kenya and Nigeria; UN tab: UN World Marriage Data ([Coupling over time](coupling-trends.md)), 30 DHS countries, one point per survey year, usually from the same DHS survey.
+
+In South Africa and Namibia at least 45% of women aged 25–29 are mothers who are not married or in a union (mothers minus coupled).
 ```
 :::
 
@@ -308,4 +301,4 @@ Share of women in a 5-year age group with at least one child against the couplin
 
 ::::
 
-At the same coupling rate, DHS countries have far more mothers than HFD countries. In South Africa and Namibia at least 45% of women aged 25–29 are mothers who are not married or in a union (mothers minus coupled), so coupling there says little about first births.
+At the same coupling rate, DHS countries have far more mothers than HFD countries. In South Africa and Namibia almost half of women aged 25–29 are mothers outside a couple, so coupling there says little about first births.

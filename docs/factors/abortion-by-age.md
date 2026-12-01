@@ -4,11 +4,11 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Back to [Abortion](abortion.md).
+Fewer pregnancies explain most of the fall in first births in Europe up to 2019, as women who conceived a first child kept it as often as before in most countries. Since 2020 more first pregnancies are being ended, mostly at young ages. Britain is different, as abortions rose among mothers as well as women with no children. See [Abortion](abortion.md).
 
 ## First and later pregnancies by age
 
-These charts compare abortions with births of the same order. Abortions to women with no children are set against first births, abortions to women with one child against second births, and abortions to mothers against second and later births. A value of 20 means that for every 100 first pregnancies carried to a birth, 20 others ended in abortion. Unlike the share of abortions to mothers [further down](#abortions-to-women-who-already-have-a-child), the ratio doesn't move just because fewer women are mothers.
+Abortions are compared with births of the same order, so that the ratio doesn't move just because fewer women are mothers. A value of 20 means that for every 100 first pregnancies carried to a birth, 20 others ended in abortion.
 
 ::::{tab-set}
 
@@ -17,7 +17,7 @@ These charts compare abortions with births of the same order. Abortions to women
 <iframe src="../_static/eurostat/abortion_order_ratio_first_by_age.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-In England & Wales the ratio at 20–34 held at 26–32 from 2013 to 2021, then rose to 42 in 2022; under 20 it rose from 117 to 188. In Spain, women aged 20–24 now end more first pregnancies in abortion than in a birth.
+In England & Wales the ratio under 25 was stable for years and then jumped in 2022. In Spain women aged 20–24 now end more first pregnancies in abortion than in a birth.
 :::
 
 :::{tab-item} Second pregnancies by age
@@ -25,7 +25,7 @@ In England & Wales the ratio at 20–34 held at 26–32 from 2013 to 2021, then 
 <iframe src="../_static/eurostat/abortion_order_ratio_second_by_age.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-All ages, the ratio rose in Spain (19 to 21, 2013–2024) and Finland (9 to 11), held in Portugal, Scotland and Germany, and fell in Italy and Central Europe. By age the clearest rises are in Portugal at 20–29, Finland at 25–34 and Spain at 30 and over: more women with one child at the ages a second child usually comes are ending that pregnancy. In Hungary and Slovakia it halved at 35+, as in the later-pregnancy chart.
+At all ages together the ratio rose slightly in Spain and Finland and fell in Italy and Central Europe. In Portugal, Finland and Spain, more women with one child are ending a pregnancy at the ages a second child usually comes.
 :::
 
 :::{tab-item} Later pregnancies by age
@@ -33,7 +33,7 @@ All ages, the ratio rose in Spain (19 to 21, 2013–2024) and Finland (9 to 11),
 <iframe src="../_static/eurostat/abortion_order_ratio_later_by_age.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-In Spain the later-pregnancy ratio fell for young mothers and rose slightly at 30+, the opposite of the first-pregnancy trend. England & Wales rose steadily at every age from 2013, unlike its first-pregnancy ratio, which only moved after 2021.
+In Spain the ratio fell for young mothers, the opposite of its first-pregnancy trend. England & Wales rose steadily at every age from 2013, unlike its first-pregnancy ratio, which only moved after 2021.
 :::
 
 :::{tab-item} Data
@@ -82,6 +82,10 @@ In Spain the later-pregnancy ratio fell for young mothers and rose slightly at 3
 :::{tab-item} Notes
 ```{note}
 Abortions by parity: Eurostat [demo_fabortord](https://ec.europa.eu/eurostat/databrowser/view/demo_fabortord/default/table), 2007–2024, and for England & Wales DHSC Table 2 by age and parity, 2013–2023 ([collection](https://www.gov.uk/government/collections/abortion-statistics-in-england-and-wales)). Births by order: Eurostat [demo_fordagec](https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table), and the [Human Fertility Database](https://www.humanfertility.org/) for England & Wales (to 2022). Births of unknown order and abortions of unknown parity are spread in proportion. Country-years with 15% or more of abortions of unknown parity are dropped, as are Serbia, Albania and Croatia. Only countries that publish abortions by previous live births are shown. Sweden's abortion tables give previous abortions, not previous births; Denmark's give no parity. England & Wales runs to 2022, when HFD births by order end, and uses DHSC's age groups (Under 20, 20–34, 35+), so its panels aren't directly comparable with the five-group panels. England & Wales splits out women with one child only from 2021, too few years to show second pregnancies.
+
+First pregnancies. England & Wales, 20–24: 26–32 from 2013 to 2021, 42 in 2022; under 20: 117 to 188. Spain, 2013 to 2024: 68 to 110 at 20–24, 22 to 41 at 25–29, where first births fell 36% and first pregnancies 26%. At 25–29, 2013–2024: Czechia 8, Slovenia 9, Italy 13 to 15, Hungary 13 to 6, Slovakia 10 to 5; first births −30% to −37% in Czechia, Slovenia and Italy, first pregnancies −33%, −30% and −36%. Finland 20–24: first births −51%, first pregnancies −44%. Portugal 20–24, 2008–2024: −39% and −23%. The ratio also rose at 20–29 in Estonia. At 30–34: 4–9 everywhere but Spain (14) and Estonia (13). At 20–24, 2020 to 2024: Czechia 17 to 23, Estonia 38 to 50, Finland 44 to 58, Italy 42 to 55, Portugal 36 to 56, Slovakia 10 to 13, Slovenia 22 to 27, Spain 73 to 110, no rise in Hungary; at 25–29 +2 to 6 points in most and +15 in Spain.
+
+Second pregnancies, all ages: Spain 19 to 21 (2013–2024), Finland 9 to 11. By age the clearest rises are Portugal at 20–29, Finland at 25–34 and Spain at 30 and over; Hungary and Slovakia halved at 35+. Later pregnancies: at 35+ Hungary 59 to 27 (2013–2023), Slovakia 46 to 23, Czechia 43 to 31, Estonia 64 to 41; England & Wales, all ages, 23 to 40 (2013–2022); rises at 25–34 in Finland and Portugal.
 ```
 :::
 
@@ -89,21 +93,17 @@ Abortions by parity: Eurostat [demo_fabortord](https://ec.europa.eu/eurostat/dat
 
 ### What these show
 
-**Where the first-pregnancy ratio held or fell, women who got pregnant with a first child still kept it.** The fall in first births there is a fall in first pregnancies. At 25–29, the age at which most first births used to happen, the ratio was flat from 2013 to 2024 in Czechia (8 per 100 first births), Slovenia (9) and Italy (13 to 15), and halved in Hungary (13 to 6) and Slovakia (10 to 5). First births at 25–29 fell 30–37% in Czechia, Slovenia and Italy, and first pregnancies (abortions plus first births) fell by almost the same: 33%, 30% and 36%. Once conceived, a first child is kept as often as before. What changed is how many women conceive one. That can be partnership, contraception or postponement, and these charts can't separate them.
+Where the first-pregnancy ratio held or fell, the fall in first births is a fall in first pregnancies. This is seen at 25–29 in much of Central Europe and Italy: first births fell by about a third, and first pregnancies fell by almost the same. Once conceived, a first child is kept as often as before, and fewer women conceive one. This can come from fewer partnerships, contraception or postponement.
 
-**Where the ratio rose, fewer pregnancies still explain most of the fall.** It rose at 20–29 in Spain, Portugal, Finland and Estonia. Spain moved fastest: at 20–24 from 68 to 110 (about +4 a year) and at 25–29 from 22 to 41 (+1.7 a year). Even there, two-thirds of the fall in first births at 25–29 is fewer pregnancies: first births fell 36% and first pregnancies 26%. In Finland at 20–24, first births fell 51% and first pregnancies 44%, so about 80% of the fall is fewer pregnancies. In Portugal at 20–24 it is about half (births −39%, pregnancies −23%, 2008–2024).
+Where the ratio rose, such as Spain, Portugal and Finland, fewer pregnancies still explain half or more of the fall in first births. At 30–34 almost every first pregnancy is kept.
 
-**At 30–34 almost every first pregnancy is kept.** The ratio is 4–9 per 100 first births in every country but Spain (14) and Estonia (13), and it barely moved. Women who conceive a first child at the ages most now do mostly carry it to term.
+Since 2020 the ratio has risen at 20–24 in almost all countries with data, and by smaller amounts at 25–29. So far this is mostly at ages where first births are now uncommon.
 
-**Since 2020 the ratio has been rising at young ages almost everywhere.** At 20–24 it rose from 2020 to 2024 in every country with data except Hungary: Czechia 17 to 23, Estonia 38 to 50, Finland 44 to 58, Italy 42 to 55, Portugal 36 to 56, Slovakia 10 to 13, Slovenia 22 to 27 and Spain 73 to 110. At 25–29 it rose by 2–6 points in most of them and by 15 in Spain. Up to 2019, first pregnancies were kept as often as before in most of Europe. Since 2020 more are being ended, so far mostly at ages where first births are now uncommon.
-
-**Later pregnancies show family limitation falling in Central Europe and rising in Britain.** For mothers the ratio is highest at the youngest ages and again at 35+, where women stop after the children they want. At 35+ it halved in Hungary (59 to 27, 2013–2023) and Slovakia (46 to 23), and fell in Czechia (43 to 31) and Estonia (64 to 41). It rose at every age in England & Wales (23 to 40, all ages, 2013–2022), and at 25–34 in Finland and Portugal.
-
-These ratios are also rows in the [country comparison](country-comparison.md), against the change in the share of women with a child by 30.
+For mothers, the ratio is highest at the youngest ages and again at 35 and over, where women stop after the children they want. At 35 and over it fell sharply in Central Europe, and it rose at every age in England & Wales. The ratios are set against motherhood by 30 on the [country comparison](country-comparison.md).
 
 ### Abrupt changes and policy
 
-Most of these series move smoothly. The steps below are larger than the usual year-to-year noise. Only some line up with a change in the law or in how abortion is provided.
+Most of these series move smoothly. Only some of the abrupt steps line up with a change in the law or in how abortion is provided.
 
 | Country | Year | What moved | At the same time |
 |---|--:|---|---|
@@ -121,11 +121,11 @@ Most of these series move smoothly. The steps below are larger than the usual ye
 Ratios from the charts above. England & Wales 2022 counts: DHSC [Abortion statistics, England and Wales: 2022](https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2022). Slovakia 2019: NCZI [press release on 2019 abortions](https://www.nczisk.sk/Documents/aktuality/tlacove_spravy/2020/TS_Pocet_potratov_klesol_13052020.pdf) and Eurostat [demo_fabort](https://ec.europa.eu/eurostat/databrowser/view/demo_fabort/default/table). Policy dates: DHSC [temporary approval of home use](https://www.gov.uk/government/publications/temporary-approval-of-home-use-for-both-stages-of-early-medical-abortion--2) (England, 30 March 2020; Wales issued its own); Scottish Government [CMO(2020)09](https://www.publications.scot.nhs.uk/files/cmo-2020-09.pdf) (31 March 2020); [Health and Care Act 2022, s.178](https://www.legislation.gov.uk/ukpga/2022/31/section/178) and DHSC [press release](https://www.gov.uk/government/news/at-home-early-medical-abortions-made-permanent-in-england-and-wales) (permanent from 30 August 2022); Germany, repeal of §219a StGB, [BGBl. I 2022 S. 1082](https://dejure.org/BGBl/BGBl%20I%202022,%201082), law of 11 July 2022, published 18 July; Finland, Ministry of Social Affairs and Health, [amendments to the Abortion Act](https://stm.fi/en/-/amendments-to-the-abortion-act-approved) (in force 1 September 2023); Spain, [Ley Orgánica 1/2023](https://www.boe.es/boe/dias/2023/03/01/pdfs/BOE-A-2023-5364.pdf) (BOE, 1 March 2023); Hungary, decree 29/2022 (IX. 12.) BM amending decree 32/1992, in force 15 September 2022 ([Böll Foundation summary](https://cz.boell.org/en/2022/10/19/heartbeat-decree-hungary)); Portugal, [Lei n.º 16/2007](https://diariodarepublica.pt/dr/detalhe/lei/16-2007-519464) of 17 April 2007, regulated by Portaria 741-A/2007 of 21 June 2007.
 ```
 
-COVID also moves the 2020 and 2021 ratios: births dipped in 2020 and rebounded in 2021 in several countries, which shifts the ratio for a year with no change in abortions.
+COVID also moves the 2020 and 2021 ratios, as births dipped and rebounded with no change in abortions.
 
 ## All pregnancies by age
 
-Abortions and live births by the woman's age, for 31 European countries (England & Wales and Scotland counted separately), the United States and Japan, and abortions per 100 live births. A value above 100 means more pregnancies at that age ended in abortion than in a birth. Miscarriages aren't counted.
+A value above 100 means more pregnancies at that age ended in abortion than in a birth.
 
 ::::{tab-set}
 
@@ -144,6 +144,8 @@ Abortions and live births by the woman's age, for 31 European countries (England
 :::{tab-item} Notes
 ```{note}
 Sources are listed under Sources and coverage at the end of the page. Countries with fewer than three years of data in the period are left out. On the shared log y-axis Poland (under 1 per 100) is off the scale.
+
+31 European countries (England & Wales and Scotland counted separately), the United States and Japan; abortions per 100 live births by the woman's age. Miscarriages aren't counted. At 30–34, 7–29 per 100 in Western and Northern Europe. The ratio rises with age in Russia, Belarus, Georgia, Azerbaijan, Bulgaria and Romania. Japan: 2.5 abortions per teenage birth, under 9 per 100 births at 30–34. US teenage ratio 38 per 100, 114,000 births in the 43 reporting areas in 2022, against 4,300 in Japan. In the latest-year table abortions and births are rounded to the nearest 100. England & Wales 2023: 70,300 abortions and 68,800 births at 20–24; teenagers had twice as many abortions as births.
 ```
 :::
 
@@ -204,11 +206,9 @@ The full table (country, year, age group, abortions, births, abortions per 100 b
 | Switzerland | 2020 | 208.8 | 39.0 | 12.0 | 7.4 | 12.2 | 12.5 | 10,800 | 85,900 |
 | United States (43 areas) | 2022 | 37.9 | 28.4 | 18.2 | 12.5 | 13.6 | 18.3 | 498,100 | 2,719,300 |
 
-Abortions and births are rounded to the nearest 100.
+In Western and Northern Europe the ratio falls steeply with age: teenagers mostly have more abortions than births, while at 30–34 there are few abortions per birth. In the former Soviet Union and parts of Eastern Europe it rises with age instead, which fits abortion being used to stop after the wanted number of children rather than to postpone the first.
 
-Two patterns stand out. In Western and Northern Europe the ratio falls steeply with age: teenagers mostly have more abortions than births, while women aged 30–34 have 7–29 abortions per 100 births. In the former Soviet Union and the Caucasus (Russia, Belarus, Georgia, Azerbaijan, Bulgaria, Romania) the ratio instead rises with age, which fits abortion being used to stop childbearing after the wanted number of children, rather than to postpone the first.
-
-Teenage births are now so rare in Sweden and Norway that teenagers there have about five abortions for every birth. Japan follows the same pattern: 2.5 abortions per teenage birth, but under 9 per 100 births at 30–34. The United States is flatter. Its teenage ratio (38 per 100) is a fifth of Western Europe's, because US teen births are still common: 114,000 in the 43 reporting areas in 2022, against 4,300 in Japan.
+Teenage births are now so rare in Sweden and Norway that there are about five abortions for every birth, and Japan follows the same pattern. The US teenage ratio is far lower because teenage births are still common.
 
 ## Absolute numbers by age, largest countries
 
@@ -225,11 +225,9 @@ Abortions / live births.
 | United States (43 areas) | 2022 | 43,334 / 114,455 | 141,957 / 499,849 | 140,463 / 771,774 | 101,611 / 812,891 | 70,729 / 520,370 |
 | Russia | 2014 | 38,971 / 87,270 | 173,390 / 419,931 | 263,282 / 679,821 | 232,717 / 471,127 | 221,603 / 255,324 |
 
-In England & Wales in 2023, women aged 20–24 had more abortions (70,300) than births (68,800), and teenagers had twice as many abortions as births. In Spain, women aged 20–24 had almost as many abortions as births in 2024.
+Women aged 20–24 had more abortions than births in England & Wales, and almost as many in Spain.
 
 ## Change since 2013
-
-Abortions per 100 births, 2013 and the latest year in the table above, sorted by the change at 20–24. Countries without 2013 data by age (France, Sweden and others) are left out.
 
 | Country | Under 20, 2013 | Under 20, latest | 20–24, 2013 | 20–24, latest | 30–34, 2013 | 30–34, latest |
 |---|--:|--:|--:|--:|--:|--:|
@@ -259,7 +257,7 @@ Abortions per 100 births, 2013 and the latest year in the table above, sorted by
 | Latvia | 40.3 | 31.5 | 29.9 | 17.6 | 21.8 | 12.9 |
 | Romania | 43.2 | 21.0 | 42.4 | 21.7 | 41.2 | 17.0 |
 
-Under 20 and 20–24, the ratio rose in most of Western Europe and in Japan, most in England & Wales and Scotland, where it more than doubled at 20–24. The rise comes mostly from fewer births:
+Under 25 the ratio rose in most of Western Europe and in Japan, and more than doubled at 20–24 in England & Wales and Scotland. The rise comes mostly from fewer births:
 
 | Country | Age | Abortions, 2013 → latest | Births, 2013 → latest | Change in abortions |
 |---|---|--:|--:|--:|
@@ -275,11 +273,11 @@ Under 20 and 20–24, the ratio rose in most of Western Europe and in Japan, mos
 | Japan | 20–24 | 40,268 → 33,663 | 91,291 → 42,758 | −16% |
 | United States (43 areas) | Under 20 | 64,308 → 43,334 | 213,142 → 114,455 | −33% |
 
-Only at 20–24 in England & Wales, Scotland and Spain did abortions rise. Everywhere else young women had fewer abortions and far fewer births, so fewer pregnancies overall. In England & Wales, pregnancies at 20–24 (abortions + births) fell 20%, from 174,000 to 139,000, while births fell 42%. In Central and Eastern Europe the ratio fell at every age.
+Abortions at 20–24 rose only in England & Wales, Scotland and Spain. Everywhere else young women had fewer abortions and far fewer births, so there were fewer pregnancies overall. Even in England & Wales pregnancies at 20–24 fell. In Central and Eastern Europe the ratio fell at every age.
 
 ### Births, abortions and women, by age
 
-Per woman, the rise at 20–24 in England & Wales is real: abortions per 1,000 women aged 20–24 went from 28 to 39 between 2013 and 2023 while births per 1,000 fell from 63 to 38, so both moved the ratio. Spain's abortion rate at 20–24 was flat (19.4 to 19.3) and everywhere else it fell, apart from Azerbaijan and, slightly, Croatia. Under 20, abortion rates fell or held level everywhere except Azerbaijan (3.1 to 4.1 per 1,000), so the higher teenage ratios in Western Europe and Japan come from births falling faster than abortions.
+Per woman, abortion rates at 20–24 rose in England & Wales and fell or were flat almost everywhere else. Under 20 they fell or held level almost everywhere, so the higher teenage ratios in Western Europe and Japan come from births falling faster than abortions.
 
 ::::{tab-set}
 
@@ -330,6 +328,8 @@ The full series (country, year, age group, abortions, births, women, rates) is i
 :::{tab-item} Notes
 ```{note}
 Abortions and births as listed under Sources and coverage at the end of the page. Women by age: Eurostat [demo_pjan](https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table) (women on 1 January, mean of the year and the next), ONS [mid-year population estimates](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland) for England & Wales from 2011, and [Human Fertility Database](https://www.humanfertility.org/) female exposures for Scotland, the United States, Japan and England & Wales before 2011. HFD ends in 2022 for Scotland, so its rates stop there. Under 20 is divided by women aged 15–19 and 35+ by women aged 35–44. The US population is the whole country while abortions and births cover 43 reporting areas, so US rates are understated by about a quarter; the change since 2013 is unaffected. Countries without data by age for 2013, or whose latest year is before 2018 (Russia), are left out.
+
+Countries without 2013 data by age (France, Sweden and others) are left out of the change since 2013. England & Wales at 20–24: pregnancies 174,000 to 139,000 (−20%), births −42%; per 1,000 women abortions 28 to 39 and births 63 to 38 (2013–2023). Spain 19.4 to 19.3 abortions per 1,000. Azerbaijan rose (under 20: 3.1 to 4.1), Croatia slightly at 20–24. Under 20, per 100 first births: England & Wales 139 (2019) to 188 (2022), Spain 157 to 225 (2024), Italy 168 (2021) to 229, Finland 160 to 200, Estonia 104 to 176; no rise in Slovakia and Hungary. Abortions under 20: England & Wales 18,661 (2021) to 24,058 (2022), Spain 8,762 to 11,023 (2024). Per 1,000 women aged 15–19: England & Wales 14.4 (2019), 12.4 (2021), 16.1 (2023); Spain 9.1 in 2024, its 2019 rate. The number of teenage women grew by about 7% and 13%.
 ```
 :::
 
@@ -337,11 +337,11 @@ Abortions and births as listed under Sources and coverage at the end of the page
 
 ### Under 20 since 2020
 
-Under 20, abortions to women with no children per 100 first births rose faster after 2020: England & Wales 139 (2019) to 188 (2022), Spain 157 to 225 (2024), Italy 168 (2021) to 229, Finland 160 to 200, Estonia 104 to 176, while Slovakia and Hungary did not rise. Until 2021 the rise came from births falling faster than abortions; after 2021 the number of abortions itself rose (England & Wales 18,661 in 2021 to 24,058 in 2022, Spain 8,762 to 11,023 by 2024) while first births stayed flat or kept falling. Abortions dipped in 2020–21, so part of the later rise may be a rebound. Per woman aged 15–19, England & Wales went from 14.4 abortions per 1,000 in 2019 to 12.4 in 2021 and 16.1 in 2023, above the 2019 level, while Spain returned to its 2019 rate (9.1 per 1,000 in 2024); the number of teenage women grew by about 7% and 13% over those years.
+Under 20, abortions per first birth rose faster after 2020 in most countries with data. Until 2021 this came from births falling faster than abortions, and after 2021 the number of abortions itself rose. Abortions dipped in 2020–21, so part of the rise may be a rebound.
 
 ## Abortions to women who already have a child
 
-Share of abortions to women with at least one previous birth. A high share means abortion is mostly used to stop or space births after the first, not to delay or avoid the first. The share also moves when the number of women who are mothers changes, so it is a rough guide to behaviour.
+A high share means abortion is mostly used to stop or space births after the first, rather than to delay or avoid the first. The share also moves when the number of mothers changes, so it is a rough guide to behaviour.
 
 ::::{tab-set}
 
@@ -350,7 +350,7 @@ Share of abortions to women with at least one previous birth. A high share means
 <iframe src="../_static/eurostat/abortion_parity_trend.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-In Central Europe about three-quarters of abortions are to mothers, and that hasn't changed. In Britain and Finland the share rose until about 2020, so more of the growth in abortions was among women limiting or spacing later births. In Spain, Portugal, Germany and Italy it fell: more abortions now go to women with no children, which fits their late first births. The US has been flat at about 60% since 2014. In England & Wales, abortions to women with no children rose from about 98,000 in 2004 to 128,000 in 2023 (+30%), and to mothers from 87,000 to 150,000 (+72%).
+In Central Europe about three-quarters of abortions are to mothers, with little change. In Britain and Finland the share rose until about 2020. In Spain, Portugal, Germany and Italy it fell, so more abortions now go to women with no children, which fits their late first births.
 :::
 
 :::{tab-item} Absolute numbers
@@ -358,7 +358,7 @@ In Central Europe about three-quarters of abortions are to mothers, and that has
 <iframe src="../_static/eurostat/abortion_parity_abs.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-England & Wales is the only country where abortions rose a lot in both groups, mothers more than women with no children. In Spain abortions to women with no children rose while those to mothers fell, which is why the share to mothers fell from 55% to 47%. In Germany both rose slightly after 2021. In Italy, Finland and Central Europe both fell.
+England & Wales is the only country where abortions rose a lot in both groups, mothers more than women with no children. In Spain they rose for women with no children and fell for mothers.
 :::
 
 :::{tab-item} Absolute numbers by age
@@ -366,7 +366,7 @@ England & Wales is the only country where abortions rose a lot in both groups, m
 <iframe src="../_static/eurostat/abortion_parity_abs_by_age.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-In Spain and Portugal, abortions to women in their twenties with no children rose while abortions to mothers of the same age fell. In Italy and Hungary both fell. Abortions to women aged 30 and over with no children are rising in Finland and Czechia from a low base, as first births get later. In England & Wales abortions rose in both groups. At 20–34, abortions to women with no children were flat until 2021 and then jumped 44% in two years (67,830 to 97,450). At 35+ the rise is almost all mothers (23,400 to 45,705 since 2013).
+In Spain and Portugal abortions to women in their twenties with no children rose while those to mothers fell. In England & Wales they rose in both groups: for women with no children mostly in a jump after 2021, and at 35 and over almost all among mothers.
 :::
 
 :::{tab-item} By age
@@ -374,17 +374,16 @@ In Spain and Portugal, abortions to women in their twenties with no children ros
 <iframe src="../_static/eurostat/abortion_parity_by_age.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-In England & Wales the share to mothers at 20–34 fell from 55% to 51% between 2019 and 2023, after years of no change. The fall is clearest at 25–34: the share of abortions at 25–29 to women with a child fell in Spain (55% to 44%, 2013–2024), Portugal (61% to 49%, 2008–2024), Germany (64% to 52%, 2008–2022), Estonia (83% to 63%) and Finland (58% to 50%). More women at the usual age for a first birth are ending a first pregnancy.
+At 25–29 the share of abortions to women with a child fell in several countries, including Spain, Portugal and Germany. More women at the usual age for a first birth are ending a first pregnancy.
 :::
 
 :::{tab-item} Per 100 births of the same order
-The share above moves when the number of women who are mothers changes. This version, the all-ages form of the [charts at the top](#first-and-later-pregnancies-by-age), doesn't. It compares abortions to women with no children with first births, and abortions to mothers with second and later births.
 
 ```{raw} html
 <iframe src="../_static/eurostat/abortion_order_ratio.html" style="width: 100%; height: 980px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-In Spain the rise is almost all in first pregnancies: 22 to 35 abortions per 100 first births, while later pregnancies stayed near 30. That is the clearest sign of more women ending a first pregnancy. In England & Wales both rose, later pregnancies more (23 to 40), so the British rise is as much about family limitation as about first births. In Central Europe both fell.
+In Spain the rise is almost all in first pregnancies. In England & Wales both rose, later pregnancies more, so the British rise is as much about limiting family size as about first births. In Central Europe both fell.
 :::
 
 :::{tab-item} Data
@@ -456,6 +455,8 @@ Eurostat [demo_fabortord](https://ec.europa.eu/eurostat/databrowser/view/demo_fa
 Births by order come from Eurostat [demo_fordagec](https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table), and for England & Wales and Scotland from the Human Fertility Database (to 2022). Births of unknown order and abortions of unknown parity are spread in proportion. Scotland has all ages only. Germany is covered 2009–2020 from Eurostat (with three years missing) and, for all ages only, 2021–2024 from Destatis. England & Wales by age uses DHSC Table 2 (below) against HFD births grouped the same way. The US is left out: CDC's abortion counts cover a changing 40–45 areas, so there are no matching births. The data is in [`abortion_order_ratio.csv`](../_static/eurostat/abortion_order_ratio.csv).
 
 England & Wales covers 2013–2023. England & Wales uses DHSC's own age groups (Under 20, 20–34, 35+), so its panel isn't directly comparable with the five-group panels.
+
+England & Wales: no children about 98,000 (2004) to 128,000 (2023), mothers 87,000 to 150,000; at 20–34, no children 67,830 to 97,450 in two years after 2021; at 35+ mothers 23,400 to 45,705 since 2013; share to mothers at 20–34 55% (2019) to 51% (2023). Spain's share to mothers 55% to 47%. Share to mothers at 25–29: Spain 55% to 44% (2013–2024), Portugal 61% to 49% (2008–2024), Germany 64% to 52% (2008–2022), Estonia 83% to 63%, Finland 58% to 50%. The US has been flat at about 60% since 2014. Abortions to women aged 30 and over with no children are rising in Finland and Czechia from a low base. Per 100 births of the same order: Spain first 22 to 35, later near 30; England & Wales later 23 to 40.
 ```
 :::
 

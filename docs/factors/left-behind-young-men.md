@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-**Group:** Education and work. Back to the [factors table](index.md).
+Young men have fallen behind women in education almost everywhere, but fewer of them are out of work and study than in the early 2010s in most countries. Fewer first births are seen among men and women in strong economic positions too, so a growing group of left-behind men does not explain the decline. See the [factors table](index.md).
 
 ## Proposed mechanism
 
@@ -19,8 +19,6 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 | ? | ? | ? | ? ✗ | ✗ | ✗ |
 
 ## Young men's education and NEET rates
-
-Two measures of young men's position: the tertiary-educated share of 25–34s (women minus men) and the NEET rate (not in employment, education or training) of 15–29s by sex. Neither measures partnership prospects directly, and neither shows that a gap reduced births.
 
 ```{raw} html
 <iframe src="../_static/eurostat/tertiary_gender_gap_europe.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
@@ -51,22 +49,26 @@ Two measures of young men's position: the tertiary-educated share of 25–34s (w
 :::{tab-item} Notes
 ```{note}
 Eurostat [attainment by sex and age](https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table) (edat_lfse_03; 38 countries, 1992–2025) and [NEET rates](https://ec.europa.eu/eurostat/databrowser/view/lfsi_neet_a/default/table) (lfsi_neet_a; 37 countries, 2003–2025, most from 2013 or later).
+
+Tertiary-educated share of 25–34s (women minus men); NEET rate of 15–29s by sex. Women were ahead in tertiary attainment in 29 of 32 countries in 2005 and all 35 in 2024; Finland's gap was already about 16 points in 2000. Men's NEET rate was below women's in 30 of 35 countries in 2024.
 ```
 :::
 
 ::::
 
-Women were ahead of men in tertiary attainment among 25–34s in 29 of 32 countries with data in 2005 and in all 35 in 2024. The gap has widened since 2000 in most countries shown, but not in Finland, where it was already about 16 points. NEET rates tell a different story: in 2024 men's rate was below women's in 30 of 35 countries, and men's rate fell from 2013 in most of those shown. So the data supports an education gap in women's favour, not a rising share of young men outside work and study. It cannot show whether women see the average man as a less suitable partner, nor how the lowest-educated men fare; NEET is not split by education here. Male childlessness and young men's partnership rates were not fetched.
+More young women than men have degrees in all countries with data, and the gap has widened since 2000 in most. In contrast, men's NEET rate (not in employment, education or training) is below women's in almost all countries and fell in most. The data supports an education gap in women's favour, not a rising share of young men outside work and study.
+
+Neither measure shows partnership prospects directly. NEET rates are not split by education here, so the least educated men may fare worse.
 
 ## Coupling by employment status
 
-Coupling fell among employed and non-employed men alike, and changes in the employment mix explain little of the fall: see [Coupling by employment status](coupling-by-employment.md).
+Coupling fell among employed and non-employed men alike, and changes in employment explain little of the fall: see [Coupling by employment status](coupling-by-employment.md).
 
-Single men per single woman by education, and who partners with whom, are on [Partner matching by education](partner-matching.md): in the US, non-tertiary single men per tertiary single woman aged 25–39 fell from 1.88 in 2008 to 1.35 in 2024.
+In the US there are fewer single men without a degree for each single graduate woman than in 2008: see [Partner matching by education](partner-matching.md).
 
 ## Labour market activity and first births: Sweden
 
-[Ohlsson-Wijk & Andersson (2022)](https://doi.org/10.4054/DemRes.2022.47.12) model first-birth rates of Swedish-born men and women aged 16–45 from population registers, 1991–2018, by their main activity in the previous year:
+[Ohlsson-Wijk & Andersson (2022)](https://doi.org/10.4054/DemRes.2022.47.12) model first-birth rates of Swedish-born men and women by their main activity in the previous year:
 
 | Group | Definition |
 |---|---|
@@ -75,20 +77,13 @@ Single men per single woman by education, and who partners with whom, are on [Pa
 | Students | Student grants or loans exceed unemployment benefits, earnings below the second quintile |
 | Low to high earners | Earnings quintiles of all 16–59s in 2000, inflation-adjusted; not sex-specific |
 
-Their findings:
+First births declined in the 2010s in every group, including high earners, and men and women follow almost the same pattern. The relative decline was steepest among those outside work and study, the unemployed and the lowest earners, who already had the lowest first-birth rates. So a weak position goes with fewer first births, and that link strengthened.
 
-- **The 2010s decline in first births happened in every group**, including the high earners.
-- **It was steepest, relative to 2010, among non-participants**, followed by the unemployed and the lowest earners, and weakest among medium-high and high earners. Groups that already had the lowest first-birth rates fell furthest, so the gap by labour-market position widened.
-- **Men and women follow almost the same pattern.**
-- **The decline is not explained by more people falling behind.** Over the 2010s the shares unemployed or studying fell and the share of high earners rose, for men and for women. First births fell during an economic upturn.
-
-The paper reports these results only as charts (its Figure 4), so no rates are quoted here. It covers Sweden, and only a person's own labour-market position, not that of potential partners. It doesn't analyse second and later births by activity, because a birth also changes a parent's activity.
-
-For this factor: a weak labour-market position goes with fewer first births for men as well as women, and that link strengthened in the 2010s. But in Sweden fewer men, not more, were outside work and study, so a growing left-behind group did not drive the decline. This matches the Eurostat NEET rates above.
+However, over the 2010s fewer people were unemployed and more were high earners, and first births fell during an economic upturn. A growing left-behind group therefore did not drive the decline in Sweden. The study covers a person's own position, not that of potential partners.
 
 ## Across countries, 2010–2019
 
-The share of young men not in work or study fell in 8 of the 13 countries with data where fertility fell, and its change has a weak relation to the change in women with a child by 30.
+The share of young men not in work or study fell in over half the countries with data where fertility fell, and its change has a weak relation to the change in women with a child by 30.
 
 ```{raw} html
 <iframe src="../_static/eurostat/change_scatter_neet_men.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>

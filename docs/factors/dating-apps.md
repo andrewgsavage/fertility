@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-**Group:** Social and cultural. Back to the [factors table](index.md).
+A third of US couples formed in 2015–17 met online, up from almost none in the 1980s. However, the share of 25–49-year-olds in couples did not generally fall in Europe over the app era, and meeting online does not predict breaking up. This gives little support to apps as a cause of fewer couples, although these measures could miss young adults who never formed one. See the [factors table](index.md).
 
 ## Proposed mechanism
 
@@ -37,13 +37,11 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 Press reports and company statements collected for this page. Tinder's iOS app had no single international launch date: it spread from the US through 2013, and these dates are first local reports or local-language versions, not release dates. Figures for Germany, the Netherlands and Spain are company claims; the UK figure is unattributed in the Finnish article. Nothing dated was found for Italy or Sweden.
 ```
 
-Tinder reached most of the European countries on this page between late 2013 and early 2014, about a year after the US. The 2013 columns of the European first-birth-age table below are therefore roughly pre-Tinder, though Badoo was already widely used in Spain, Italy and France, and Lovoo in Germany.
+Tinder reached most European countries between late 2013 and early 2014, about a year after the US. The 2013 figures below are therefore roughly pre-Tinder, though other apps such as Badoo and Lovoo were already widely used in some countries.
 
 ## Where couples meet, and who is partnered
 
 ### How US couples met
-
-Share of couples by the period in which they first met, from the [How Couples Meet and Stay Together](https://data.stanford.edu/hcmst2017) 2017 wave (Rosenfeld, Thomas and Hausen; weighted, n = 3,341 couples). Categories overlap. Couples that split before 2017 are missing, which understates short-lived relationships in earlier periods.
 
 ::::{tab-set}
 
@@ -65,7 +63,11 @@ Share of couples by the period in which they first met, from the [How Couples Me
 
 ::::
 
-Online meeting went from 0.0% of couples formed in the 1980s (2.2% in the 1990s) to a third of those formed in 2015–17, alongside declines in meeting through family, work and friends. This shows where couples that did form met. It says nothing about how many people failed to form a couple.
+Meeting online replaced meeting through family, work and friends. This shows where couples that did form met, not how many people failed to form one.
+
+```{note}
+[How Couples Meet and Stay Together](https://data.stanford.edu/hcmst2017) 2017 wave (Rosenfeld, Thomas and Hausen; weighted, n = 3,341 couples). Categories overlap. Couples that split before 2017 are missing, which understates short-lived relationships in earlier periods. Met online: 0.0% of couples formed in the 1980s, 2.2% in the 1990s.
+```
 
 ### Couple households and first-birth age, Europe
 
@@ -94,12 +96,14 @@ Online meeting went from 0.0% of couples formed in the 1980s (2.2% in the 1990s)
 :::{tab-item} Notes
 ```{note}
 Eurostat [couple households](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table) (EU-LFS, 2006–2025; the UK ends in 2019) and [mean age at first birth](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table), 35 and 34 countries.
+
+EU share 50.9% (2012) to 51.2% (2024). It fell in 12 of 30 countries (median change +1.2 points). The Spanish and Swedish series show apparent breaks. Cohabiting and married couples at ages 25–49.
 ```
 :::
 
 ::::
 
-The EU share of 25–49 year-olds in couple households was flat (50.9% to 51.2%) while the first-birth age rose in every country shown. The couple share fell in 12 of 30 countries between 2012 and 2024 (median change +1.2 points), so there is no general fall in partnering over the app era. Spain, France, the Netherlands and Finland fell; Poland and Sweden rose, and the Spanish and Swedish series show apparent breaks. The measure counts cohabiting and married couples at ages 25–49, not young adults or relationship formation, and it can't separate apps from other causes.
+The first-birth age rose in every country shown while the EU share of 25–49-year-olds in couple households was flat, so births came later without a general fall in partnering. The share fell in some countries, such as Spain, France, the Netherlands and Finland, and rose in others. This age group is mostly settled couples, so it could miss a fall among young adults.
 
 ### US young adults
 
@@ -122,12 +126,14 @@ The EU share of 25–49 year-olds in couple households was flat (50.9% to 51.2%)
 :::{tab-item} Notes
 ```{note}
 [General Social Survey](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip) 1972–2024 file, pooled in four-year windows, weighted. In 2012 the sex-frequency item is coded inapplicable for all 405 respondents (all ages) with no partner in the past year; they are counted here as having had no sex. Groups have 90–716 respondents. From 2021 many interviews are by web.
+
+No sex: men 16.2% (2009–12) to 21.0% (2021–24), women 12.7% to 22.3%. Groups are small, so changes of a few points aren't reliable.
 ```
 :::
 
 ::::
 
-Men's no-sex share was 16.2% in 2009–12 and 21.0% in 2021–24, women's 12.7% and 22.3%. Groups are small, so changes of a few points aren't reliable. The series doesn't isolate apps.
+More young US adults had no sex in the past year in 2021–24 than in 2009–12, especially women. This doesn't isolate apps from other causes.
 
 ## Causal evidence
 

@@ -4,15 +4,15 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-In Finland, childlessness at 40 and 45 has risen most among the least educated since 2010, while graduates' has been flat or falling. Forecasts for five Nordic countries show the same split. At 30 it has risen at every level, so for Finnish graduates the fall in birth rates is so far mostly later births. Their childlessness at 35 has also risen, and those women have not yet reached 45.
+Childlessness at young ages has risen in all countries with data, but who it rises most for depends on the country. In the Nordic countries it rises most among the least educated and is flat among graduates by 40, so their fall in births is so far mostly later births. In the US and Estonia it rises most in the middle of the education range, and in the UK among non-graduates at 25–29.
 
-In the US at 30–39 and Estonia at 25–34, the rise is largest in the middle of the education range, and it is smaller or absent at older ages. In the UK the rise is mainly at 25–29 and is larger in points for non-graduates; at 40, the latest cohorts with data show childlessness still highest among the most educated, the reverse of the Nordic countries. Birth rates by education are on [Birth rates by age and education](education-age-curves.md).
+Women whose births fell after 2010 have mostly not reached 40, so it is too early to tell how much of the rise is delay. Birth rates are on [Birth rates by age and education](education-age-curves.md).
 
 ## Nordic countries
 
 ### Finland, by age
 
-In 2010 women with higher tertiary education were the most often childless at 30, 35 and 40. By 2022 the least educated were the most often childless at 35, 40 and 45, although at 35 only in the last year. At 40 the share rose from 21% to 32% for the least educated and from 20% to 24% for upper secondary, and stayed at about 21–23% for the tertiary groups. At 35 it rose by 14 points for the least educated and 7 to 8 points for each other group.
+In 2010 the most educated women were the most often childless at 30, 35 and 40. By 2022 it was the least educated at 35 and over. At 40 childlessness rose by half for the least educated and did not change for graduates. At 35 it rose at every level.
 
 ::::{tab-set}
 
@@ -36,6 +36,8 @@ In 2010 women with higher tertiary education were the most often childless at 30
 :::{tab-item} Notes
 ```{note}
 [Jalovaara & Miettinen (2024)](https://doi.org/10.31235/osf.io/tmqhz), working paper, Figures 4a–d: total population register data, women born in Finland, 1987–2022. The paper publishes charts only, so the values are digitised from them, to about 1 point; where one line hides another they are interpolated. Low = no qualification after basic school (ISCED 0–2); upper secondary = ISCED 3–4; lower tertiary = ISCED 5–6; higher tertiary = ISCED 7–8. The paper has nothing below age 30. Each age in a year is a different birth cohort. Education is unfinished for some at 30.
+
+Women at 40, 2010 to 2022: low 21% to 32%, upper secondary 20% to 24%, tertiary about 21–23%. At 35: low +14 points, other groups +7 to 8; the least educated were the most often childless at 35 only in the last year.
 ```
 :::
 
@@ -43,7 +45,7 @@ In 2010 women with higher tertiary education were the most often childless at 30
 
 ### Five countries, by birth cohort
 
-Hellstrand et al. forecast childlessness at 44 for women born up to 1987–88. It rises most among women with basic education in every country, and stays about flat for higher tertiary. In Denmark the total barely changes, but the gap between basic and higher tertiary widens from about 4 to 20 points.
+Forecasts for five countries show childlessness rising most among women with basic education in every country, and staying about flat for those with the highest education. In Denmark the total barely changes, but the gap between the two groups widens fivefold.
 
 | Country (first → last cohort) | Basic | Upper secondary | Lower tertiary | Higher tertiary |
 |---|--:|--:|--:|--:|
@@ -55,17 +57,19 @@ Hellstrand et al. forecast childlessness at 44 for women born up to 1987–88. I
 
 ```{note}
 [Hellstrand et al. (2025)](https://www.demogr.mpg.de/papers/working/wp-2025-029.pdf), MPIDR working paper, Figure 3: percent of women childless at 44, national registers, women born in the country and living there at 35. Cohorts after 1978 (1979 in Denmark) are forecasts, median of the nonparametric method. Read off the chart to about 1 point, except Finland's basic group, which the text gives; the text rounds Denmark's basic group to about 20% → 35%. Education at 35: basic = ISCED 0–2, upper secondary 3–4, lower tertiary 5–6, higher tertiary 7–8. Basic is about 6% of women in Finland and 11–14% elsewhere in the youngest cohorts. People born abroad, 17–33% of those aged 35–44, are not included. Iceland's figures are noisy.
+
+Denmark, basic against higher tertiary: gap of about 4 to 20 points. Women born up to 1987–88, childlessness at 44. Norway: about 10% for cohorts born 1964–73, nearly 19% predicted for 1988; graduates' rates slightly lowered childlessness until around the 1984 cohort. Comolli et al., by 2017: 15 points larger fall for primary than tertiary in Finland, about 25 in Sweden and Norway.
 ```
 
 ### First births and what drove the rise
 
-From 2008 to 2014 first-birth risks fell by similar amounts across education levels in Finland and Denmark, and somewhat more for less-educated women in Norway and Sweden. After 2014 they fell faster for women with primary education: by 2017 their fall was 15 points larger than for tertiary in Finland and about 25 points larger in Sweden and Norway ([Comolli et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7676408), native-born women).
+From 2008 to 2014 first-birth risks fell by similar amounts across education levels. After 2014 they fell faster for the least educated, by 15–25 points more than for graduates in Finland, Sweden and Norway ([Comolli et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7676408), native-born women).
 
-In Norway, women's childlessness was about 10% for cohorts born 1964–73 and is predicted to reach nearly 19% for 1988. From the 1975 cohort the rise comes from falling first-birth rates and not from more education. The rates of primary- and secondary-educated women contributed most; graduates' slightly lowered childlessness until around the 1984 cohort ([Beck, Hellstrand & Myrskylä 2024](https://www.demogr.mpg.de/papers/working/wp-2024-009.pdf)).
+In Norway childlessness is predicted to almost double between women born around 1970 and 1988. The rise comes from falling first-birth rates and not from more education, with women without degrees contributing most ([Beck, Hellstrand & Myrskylä 2024](https://www.demogr.mpg.de/papers/working/wp-2024-009.pdf)). Rising education is therefore not the cause in Norway.
 
 ## Estonia, register data
 
-Childlessness at 25–34 rose between 2012 and 2026 at every level, most for women with upper secondary education (28% to 46%), then below upper secondary (20% to 34%) and tertiary (42% to 54%). At 35–44 it rose by about 4 points for upper secondary (10% to 14%) and tertiary (13% to 16%) and stayed at 13% below upper secondary.
+Childlessness at 25–34 rose at every level, most for women with upper secondary education. At 35–44 the rises were small.
 
 ::::{tab-set}
 
@@ -93,6 +97,8 @@ Childlessness at 25–34 rose between 2012 and 2026 at every level, most for wom
 :::{tab-item} Notes
 ```{note}
 Statistics Estonia, register-based: [RV096](https://andmed.stat.ee/en/stat/RV096) (women by number of live-born children, education and age group, 1 January 2012–2026). Below upper secondary = ISCED 0–2; upper secondary includes post-secondary non-tertiary. Women whose number of children is unknown are left out. The series has a one-year jump at 1 January 2022, the first date after the 2021 census. Education is unfinished for some at 25–34.
+
+2012 to 2026, ages 25–34: upper secondary 28% to 46%, below upper secondary 20% to 34%, tertiary 42% to 54%. Ages 35–44: upper secondary 10% to 14%, tertiary 13% to 16%, below upper secondary 13%.
 ```
 :::
 
@@ -100,11 +106,9 @@ Statistics Estonia, register-based: [RV096](https://andmed.stat.ee/en/stat/RV096
 
 ## United Kingdom
 
-Between 2010 and 2023 childlessness at 25–29 rose from 36% to 53% for non-graduates and from 78% to 85% for graduates. In relative terms the share with a child fell by a similar amount in both: by 27% for non-graduates (64% to 47%) and 32% for graduates (22% to 15%). At 30–34 it rose for non-graduates (20% to 26%) and barely moved for graduates (44% to 45%). See [Bye Bye Baby?](../uk/childlessness-by-education.md) for problems with this series.
+At 25–29 childlessness rose much more for non-graduates in percentage points, but the share with a child fell by a similar proportion in both groups. At 30–34 it rose for non-graduates and barely moved for graduates. [Bye Bye Baby?](../uk/childlessness-by-education.md) describes problems with this data.
 
-At 40, childlessness is highest for the most educated in all three countries: 26% for high and 16% for low in England and Wales, for women born 1975–78, who reached 40 in 2015–18. It fell slightly at every level from the 1970–74 cohort. Women whose twenties were after 2010 have not reached 40, so these cohorts say little about the later fall in first births.
-
-First-birth rates at 15–29 in England and Wales fell by about a third for low-educated women between 2010–14 and 2015–17, but rose for the high-educated ([Kulu et al. 2025](https://doi.org/10.1080/00324728.2025.2491354), on [Education vs Fertility](../uk/education-vs-fertility.md)).
+At 40 childlessness is highest for the most educated in all three countries, the reverse of the Nordic countries. These women had most of their children before the decline, so this says little about the later fall in first births. In England and Wales first-birth rates at 15–29 have since fallen by about a third for the low-educated and risen for the high-educated ([Kulu et al. 2025](https://doi.org/10.1080/00324728.2025.2491354), on [Education vs Fertility](../uk/education-vs-fertility.md)).
 
 ::::{tab-set}
 
@@ -143,6 +147,8 @@ First-birth rates at 15–29 in England and Wales fell by about a third for low-
 Ages 25–39: Resolution Foundation, [Bye Bye Baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/), Figure 6, digitised; women who haven't had a biological child, 1993–2023. The last digitised point is at 2022.8 and is taken as 2023. 40–44 is left out because its non-graduate line is above 35–39, which is impossible within a cohort; the graduate lines at 30 and over are noisy, so 35–39 is unreliable too. Graduate and non-graduate are measured at the survey, so some at 25–29 have not finished.
 
 Age 40: Kuang, Berrington & Falkingham (2024), [Demographic Research 51(36)](https://www.demographic-research.org/volumes/vol51/36/51-36.pdf), Figure 5, digitised to about 0.5 points: ONS, Scottish and Northern Ireland Longitudinal Studies, women born 1956–78 (Northern Ireland 1965–78). Education groups are low, medium and high (degree). The 2010s fall in first births is after most of these women's twenties.
+
+2010 to 2023, ages 25–29: non-graduates 36% to 53% (share with a child −27%), graduates 78% to 85% (−32%). Ages 30–34: non-graduates 20% to 26%, graduates 44% to 45%. At 40, England and Wales, born 1975–78 (reached 40 in 2015–18): high 26%, low 16%. Kulu et al.: 2010–14 to 2015–17.
 ```
 :::
 
@@ -150,7 +156,7 @@ Age 40: Kuang, Berrington & Falkingham (2024), [Demographic Research 51(36)](htt
 
 ## United States
 
-Between 2016 and 2024, childlessness at 30–39 rose by 8 points for high-school graduates (17% to 25%), 6 for some college, 5 for graduates (35% to 40%) and 3 for women with no diploma. Children per woman at 30–39 fell by 9–14% in every group. At 40–50 nothing has changed yet, since those women had most of their children before 2010.
+Childlessness at 30–39 rose at every level, most for high-school graduates and least for women with no diploma. Children per woman fell by about a tenth in every group. At 40–50 nothing has changed yet, as those women had most of their children before 2010.
 
 ::::{tab-set}
 
@@ -193,6 +199,8 @@ Between 2016 and 2024, childlessness at 30–39 rose by 8 points for high-school
 :::{tab-item} Notes
 ```{note}
 Children ever born: Census Bureau [Fertility of Women in the United States](https://www.census.gov/data/tables/2022/demo/fertility/women-fertility.html), Table 3c, Current Population Survey June Fertility Supplement, 2016–2024; education categories combined as above, weighted by women. Education is measured at the survey, so at 20–29 many women's education is unfinished.
+
+2016 to 2024, ages 30–39: high school 17% to 25%, some college +6 points, graduates 35% to 40%, no diploma +3. Children per woman −9% to −14%.
 ```
 :::
 

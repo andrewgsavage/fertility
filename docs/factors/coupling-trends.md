@@ -4,13 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Part of [Partnership formation](partnership-formation.md), which sets these coupling rates against first-birth rates. This page has the share of young adults in a couple, by year.
-
-Where young adults live instead of with a partner (with parents, alone or with others) is on [Living arrangements](living-arrangements.md).
+Fewer young adults live with a partner than in 2010, in almost all countries with data. The fall is largest at the youngest ages and smaller or absent in the 30s in some countries, so it is partly couples forming later. How coupling relates to first births is on [Partnership formation](partnership-formation.md), and where the uncoupled live instead is on [Living arrangements](living-arrangements.md).
 
 ## Coupling rate at 25–34, by country
-
-Share of people aged 25–34 who are married or cohabiting, as published in the FT's [The relationship recession is going global](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) (John Burn-Murdoch, 11 January 2025). Values were read from the article's chart data. Ten countries are shown by default; click names to add the rest.
 
 ::::{tab-set}
 
@@ -42,16 +38,20 @@ Share of people aged 25–34 who are married or cohabiting, as published in the 
 :::{tab-item} Notes
 ```{note}
 FT analysis of ILO harmonised labour force microdata ([ILO data explorer](https://rshiny.ilo.org/dataexplorer5/)), [Arab Barometer](https://www.arabbarometer.org/survey-data/), [Demographic and Health Surveys](https://dhsprogram.com/) and national statistics agencies. Both sexes; 25–34 only.
+
+Values read from the chart data of the FT's [The relationship recession is going global](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) (John Burn-Murdoch, 11 January 2025), people aged 25–34 married or cohabiting. Countries with falls under 2.5 points: Germany, the Netherlands, Poland, Algeria, Bangladesh, Pakistan, Cambodia and Kenya. The US TFR split uses the American Community Survey, following [Lyman Stone](https://ifstudies.org/blog/no-ring-no-baby).
 ```
 :::
 
 ::::
 
-The share fell after 2010 in all 41 countries with a 2010 value. In eight it fell by less than 2.5 points: Germany, the Netherlands, Poland, Algeria, Bangladesh, Pakistan, Cambodia and Kenya. The FT also splits the change in the US TFR into fewer couples and fewer births per couple (American Community Survey, following [Lyman Stone](https://ifstudies.org/blog/no-ring-no-baby)): 1960–1980, −14.0% from fewer couples and −35.7% from fewer births among couples; 2000–2022, −14.5% from fewer couples and −2.5% from fewer births among couples.
+The share of 25–34-year-olds in a couple fell after 2010 in all 41 countries with data, with large falls in places as different as South Korea, Jordan, Türkiye and Mexico. In a few, such as Germany, Poland and Pakistan, the falls are small.
+
+The FT also splits the change in the US TFR into fewer couples and fewer births per couple. In 1960–1980 most of the fall was fewer births among couples (−35.7%, against −14.0% from fewer couples). In 2000–2022 it was the reverse, with fewer couples accounting for −14.5% and fewer births among couples −2.5%. [Fewer couples or fewer births per couple](couples-vs-births-per-couple.md) shows this split depends on how births outside couples are counted.
 
 ## Coupling by single-year age, national sources
 
-The FT's Western series traced back to the national statistics offices that publish them openly: share of women and men living with a spouse or cohabiting partner. Registers for Denmark, Finland and the Netherlands give single years of age; the US Census Bureau's CPS tables give 18–24 and 25–34 only. The dropdown picks the age or age group.
+National sources give single years of age for a few countries, which avoids the 10-year bands that hide when couples form.
 
 ::::{tab-set}
 
@@ -85,16 +85,16 @@ The FT's Western series traced back to the national statistics offices that publ
 :::{tab-item} Notes
 ```{note}
 [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) (persons in households by position, 1 January 1995–2025; married and unmarried partners over all persons in households); Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) (adults by family type, 1 January 1986–2026; married, registered, consensual-union and cohabiting couples) over [BEFOLK1](https://www.statbank.dk/BEFOLK1) (population); Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/) (population by family status, 31 December 1992–2025; spouses and cohabiting partners over population); US Census Bureau [Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html) (CPS ASEC, living with spouse or with partner, 1967–2023; partners are measured indirectly before 1996 and only where one partner is the householder in 1996–2006). Canada is from ILO above; Spain, Poland, France and Germany are still from the FT.
+
+Share living with a spouse or cohabiting partner. Registers for Denmark, Finland and the Netherlands give single years of age; the US Census Bureau's CPS tables give 18–24 and 25–34 only. Both sexes is the mean of the women's and men's shares. Denmark and the US match the FT to within 2 points in every year, so those are the FT's sources. Finland's register is a steady 4 points below the FT and the Netherlands 2–9 points below, so for those the FT probably used survey data.
 ```
 :::
 
 ::::
 
-Denmark and the US match the FT to within 2 points in every year, so those are the FT's sources. Finland's register runs a steady 4 points below the FT with the same trend, and the Netherlands 2–9 points below, so for those two the FT probably used survey data. Both sexes here is the mean of the women's and men's shares.
+The national sources show the same trends as the FT, although the levels differ in Finland and the Netherlands.
 
 ### Women in a couple and with a child, every age and year
-
-The age by which 20%, 40% and 60% of women are in a couple (top panel) and have a child (bottom panel). By birth cohort, each point follows the same women as they age; dotted lines mark calendar years on the cohort charts and birth cohorts on the year charts.
 
 ::::::{tab-set}
 
@@ -155,6 +155,8 @@ The age by which 20%, 40% and 60% of women are in a couple (top panel) and have 
 :::::{tab-item} Notes
 ```{note}
 Couples as above. % with a child: 100 minus childless women's share of all women at that age and year, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`).
+
+Lines are the age by which 20%, 40% and 60% of women are in a couple (top) and have a child (bottom). Dotted lines mark calendar years on the cohort charts and birth cohorts on the year charts.
 ```
 :::::
 
@@ -162,7 +164,7 @@ Couples as above. % with a child: 100 minus childless women's share of all women
 
 ## Coupling by sex and age band
 
-Share of women and men married or in a union, by 10-year age band, from ILOSTAT. Surveys in Europe, the US, Canada and Australia that record legal marital status only count cohabiting couples as single, so those country-years are dropped. Each series is cut at its largest coding break (a jump of 10 points or more in one year, e.g. Thailand 2020–21).
+Men couple later than women, so fewer of them live with a partner at 25–34. The share fell for both sexes in almost all countries.
 
 ::::{tab-set}
 
@@ -194,6 +196,8 @@ Share of women and men married or in a union, by 10-year age band, from ILOSTAT.
 :::{tab-item} Notes
 ```{note}
 ILOSTAT [working-age population by sex, age and marital status](https://ilostat.ilo.org/data/) (`POP_XWAP_SEX_AGE_MTS_NB_A`), annual, from national labour force surveys; 52 countries with 8 or more usable years. Married + union / cohabiting as a share of all persons in the band. The finest age split ILOSTAT publishes is 10 years.
+
+Married or in a union, 10-year age bands. Surveys in Europe, the US, Canada and Australia that record legal marital status only count cohabiting couples as single, so those country-years are dropped. Each series is cut at its largest coding break (a jump of 10 points or more in one year, e.g. Thailand 2020–21).
 ```
 :::
 
@@ -201,7 +205,7 @@ ILOSTAT [working-age population by sex, age and marital status](https://ilostat.
 
 ## Coupling by 5-year age, long run
 
-Share of women and men married or in a consensual union, by 5-year age group, from 1970, for 116 countries. Points are census, survey or register years, so most countries have one every 5–10 years.
+The decline goes back well before 2010 in many countries, and is largest in East Asia.
 
 ::::{tab-set}
 
@@ -232,14 +236,14 @@ Share of women and men married or in a consensual union, by 5-year age group, fr
 :::{tab-item} Notes
 ```{note}
 UN DESA Population Division, [World Marriage Data 2019](https://www.un.org/development/desa/pd/data/world-marriage-data) (marital status by age, CC BY 3.0 IGO). A source counts only if it reports cohabitation, either as "married or in consensual union" or as a separate consensual-union category of at least 2%. In East and South Asia, the Middle East and North Africa, where cohabitation is rare, married alone is used. Register estimates that record only registered partnerships (most of northern and western Europe after 2000) and the US are therefore missing. Census and survey figures for the same country can differ by 10–20 points (Hungary 2001 census 56%, 2002 GGS survey 73%, women 25–29). Countries need 3 or more years at 25–29.
+
+Married or in a consensual union, 116 countries. Points are census, survey or register years, so most countries have one every 5–10 years.
 ```
 :::
 
 ::::
 
 ## Living in a couple by age, England and Wales
-
-Share of women and men living in a couple (married, civil partnered or cohabiting), by 5-year age group, 2002–2025. Dotted lines are the cohabiting share alone.
 
 ::::{tab-set}
 
@@ -261,16 +265,16 @@ Share of women and men living in a couple (married, civil partnered or cohabitin
 :::{tab-item} Notes
 ```{note}
 ONS [population estimates by marital status and living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements), England and Wales, 2002–2025 (Labour Force Survey weighted to mid-year population estimates), tables 5–6. The youngest group is 18–29 in 2025.
+
+Living in a couple: married, civil partnered or cohabiting. Dotted lines are the cohabiting share alone. Women aged 30–34 cohabiting: 18.2% to 25.8%.
 ```
 :::
 
 ::::
 
-At 30–44 the share in a couple is flat or slightly up, with cohabitation replacing marriage (women 30–34 cohabiting: 18.2% to 25.8%). The FT's UK series (25–34) and the Resolution Foundation's (25–29, below) both fall, so the UK decline sits below age 30, which ONS publishes only as one 16–29 band.
+At 30–44 the share in a couple is flat or slightly up, with cohabitation replacing marriage. The FT's UK series (25–34) and the Resolution Foundation's (25–29) both fall, so the UK decline sits below age 30, which ONS publishes only as one 16–29 band.
 
 ## Coupling by education, UK and US
-
-Share of people aged 25–34 in a couple, by whether they have a degree, from the same FT article.
 
 ::::{tab-set}
 
@@ -283,9 +287,11 @@ Share of people aged 25–34 in a couple, by whether they have a degree, from th
 :::{tab-item} Notes
 ```{note}
 FT analysis of the UK Household Longitudinal Study, UK Family Resources Survey and US Current Population Survey. RF analysis of DWP Households Below Average Income.
+
+UK: without a degree 71.1% (1992) to 56.4% (2019), graduates 66.3% to 61.2%. Resolution Foundation Figure 7 (25–29): non-graduates 60% in 1998–99, flat until 2010–11, 53% in 2023–24; graduates 54%, 63% (2010–11), 57%.
 ```
 :::
 
 ::::
 
-In the US the share without a degree fell from 70.4% (1980) to 48.9% (2024), and with a degree from 66.8% to 57.6%. In the UK the share without a degree fell from 71.1% (1992) to 56.4% (2019), against 66.3% to 61.2% for graduates. The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) (Figure 7, ages 25–29, UK) has the same crossover: non-graduates 60% partnered in 1998-99, flat until 2010-11, 53% in 2023-24; graduates 54% to 63% (2010-11) to 57%.
+People without a degree used to couple more than graduates in both countries, and now couple less. The share fell for both groups, but further for those without a degree: in the US from 70% (1980) to 49% (2024), against 67% to 58% for graduates. The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) shows the same crossover for the UK at 25–29.

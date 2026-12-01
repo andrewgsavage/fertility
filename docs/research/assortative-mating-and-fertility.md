@@ -4,48 +4,27 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Scope: trends in couples' relative education; whether the reversed gender gap in education
-reduces partnering; whether couple education type predicts first and later births; how much of
-fertility decline couple composition explains. Europe, UK, US, East Asia. Researched 2026-11-19.
+Women now have more education than their partners in more couples than the reverse in most Western countries, because women have more degrees. This shift appears to have little effect on births within couples. Any effect on fertility is more likely through who stays single: less educated men, and women without degrees in the US.
 
-Terms (woman's perspective throughout): **homogamy** = same education level; **hypergamy** =
-man more educated; **hypogamy** = woman more educated. Most studies use 3–4 broad levels, so
-"homogamy" includes e.g. two upper-secondary partners. Shares depend heavily on the number of
-categories, so compare trends within a study, not levels across studies.
+Homogamy means partners have the same education level, hypergamy that the man has more and hypogamy that the woman has more. Shares depend heavily on the number of levels, so compare trends within a study, not levels across studies. Researched 2026-11-19 for Europe, the UK, the US and East Asia.
 
 ## Bottom line
 
-- **The flip from hypergamy to hypogamy is near-universal and tracks the gender education gap.**
-  US: among couples with different education, the hypogamous share went from ~35% (marriages of
-  the early 1950s) to >60% (2005–09). Europe (27 countries, ESS): from 1.5 hypergamous couples per
-  hypogamous one (born before 1955) to 1.6 hypogamous per hypergamous (born 1980+); hypogamy
-  outnumbers hypergamy in 23 of 27 countries. Germany, Austria, Switzerland and Slovakia are the
-  laggards. Japan: hypogamy reached 20% of couples (wife 30–39) by 2010. Urban China (marriages
-  2000–08): hypergamy 28%, hypogamy 14%. Homogamy stays the largest type everywhere.
-- **Highly educated women in the West are not partnering less.** The losers are low-educated men
-  and (US) non-college women. US cohorts 1930→1980: college women married at 45 fell
-  77.7%→71.0%, non-college women 78.7%→52.4% (Chambers et al. 2026, working paper).
-- **In Japan and Korea, marriage-market composition explains a minority of the marriage decline
-  for university women** (Japan 1980→1995: ~15%; Korea 1985–89→2005–09: 8–17%), more for
-  junior-college women (33%; 39–57%) and a lot for low-educated Korean men (14–37% for
-  <high school; 73–86% for high school, by ages 40/45). Most of the decline is lower
-  propensity to marry at given availability.
-- **Fertility: the pattern is "pooling", not "who is more educated".** Couples where both are
-  tertiary-educated start later but have the highest second and third birth rates (EU-SILC 13
-  country groups; Finland; Sweden; US NLSY79). Couples with a low-educated partner have the
-  lowest. Hypogamous vs hypergamous couples at the same education levels mostly don't differ
-  (Finland register: not significant; Spain LFS: 1.9 children for both).
-- **Hypogamy is penalised in more gender-traditional settings**: GGS odds of childlessness ×2.6
-  (Austria) and ×1.5 (Bulgaria) for hypogamous vs medium-medium couples; not significant in France.
-  Hypergamous couples (educated man, less educated woman) have among the *lowest* second/third
-  birth rates in most EU-SILC countries, against Becker's specialisation model.
-- **All couple-fertility evidence is descriptive.** None has a causal design for pairing → fertility.
-  Most can't separate timing from quantum, and all condition on being in a union.
-- **No study found that decomposes fertility decline into changes in couple education
-  composition.** Since hypo- and hypergamous couples have similar fertility in most settings,
-  the shift between them probably matters little. The plausible channel is the extensive margin:
-  fewer unions among low-educated men and non-college women. The only causal evidence on that
-  channel is about male earnings shocks (Autor, Dorn & Hanson 2019), not education ratios.
+- The flip from hypergamy to hypogamy follows the gender gap in education in almost all countries. Couples with the same level remain the largest type everywhere.
+- Highly educated women in the West are not partnering less. Less educated men, and in the US women without degrees, are.
+- In Japan and Korea, a shortage of suitable partners explains a minority of the fall in marriage for university women, and more for women with junior-college degrees and less educated Korean men.
+- Couples where both have degrees start later but have the highest second and third birth rates, and couples with a less educated partner the lowest. Which of the two has more education mostly doesn't matter.
+- Hypogamous couples are more often childless in more gender-traditional settings such as Austria and Bulgaria, but not in France.
+
+All evidence on births within couples is descriptive and covers people already in a union. No study splits the fall in fertility into changes in who couples with whom and changes in births for each kind of couple. The only causal evidence on fewer unions is about men's earnings (Autor, Dorn & Hanson 2019), not education.
+
+::::{dropdown} Figures
+US: among couples with different education, the hypogamous share went from about 35% (marriages of the early 1950s) to over 60% (2005–09). Europe (27 countries, ESS): 1.5 hypergamous couples per hypogamous one (born before 1955) to 1.6 hypogamous per hypergamous (born 1980+); hypogamy outnumbers hypergamy in 23 of 27 countries, with Germany, Austria, Switzerland and Slovakia the laggards. Japan: hypogamy 20% of couples (wife 30–39) by 2010. Urban China (marriages 2000–08): hypergamy 28%, hypogamy 14%.
+
+US cohorts 1930 to 1980, married at 45: college women 77.7% to 71.0%, non-college women 78.7% to 52.4% (Chambers et al. 2026, working paper). Share of the marriage decline from composition: university women about 15% (Japan 1980→1995) and 8–17% (Korea 1985–89→2005–09); junior-college women 33% and 39–57%. Less educated Korean men: 14–37% below high school and 73–86% high school, by ages 40/45. Most of the decline is lower propensity to marry at given availability.
+
+Both tertiary: highest second and third birth rates in EU-SILC (13 country groups), Finland, Sweden and the US NLSY79. Hypogamous against hypergamous: not significant in the Finnish register, 1.9 children for both in the Spanish LFS. GGS odds of childlessness for hypogamous against medium-medium couples ×2.6 (Austria) and ×1.5 (Bulgaria). Hypergamous couples have among the lowest second and third birth rates in most EU-SILC countries, against Becker's specialisation model.
+::::
 
 ## 1. Trends in couple education composition
 
@@ -223,13 +202,11 @@ Southern Europe. The negative gradient is linked to agreement with "men have mor
     men), college women's marriage at 45 would have fallen 16.7 pp instead of 6.7 pp.
   - Autor, Dorn & Hanson 2019: causal effect of male earnings shocks on births. This is the
     marriageable-men channel, not education ratios per se.
-- Inference (mine, not from a paper): in Finland and Spain, hypo- and hypergamous couples at
-  similar education levels have about the same fertility. So the hyper→hypo shift itself is
-  unlikely to account for much decline there. Any composition effect runs through who stays
-  unpartnered (low-educated men; non-college women in the US) and through more both-tertiary
-  couples, who have *higher* parity progression but later starts. In Austria and Bulgaria, where
-  hypogamy carries a childlessness penalty, the shift could plausibly lower fertility, but nobody
-  has quantified it.
+- Inference (not from a paper): in Finland and Spain hypo- and hypergamous couples at similar
+  education levels have about the same fertility, so the shift between them is unlikely to account
+  for much decline. Any effect runs through who stays unpartnered, and through more both-tertiary
+  couples, who have more later births but start later. In Austria and Bulgaria the shift could
+  plausibly lower fertility, but nobody has quantified it.
 
 ## Data in this repo
 

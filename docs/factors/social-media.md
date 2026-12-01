@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-**Group:** Social and cultural. Back to the [factors table](index.md).
+Countries where social media use rose most did not see larger falls in young fertility; if anything they saw smaller ones. Most young people already used it by 2011, so the data mostly misses the years of adoption. See the [factors table](index.md).
 
 ## Proposed mechanism
 
@@ -19,8 +19,6 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 | ? | ? | ? | ? ✗ | ✗ | ✗ |
 
 ## Social network use and young fertility
-
-Share of 16–24-year-olds who took part in social networks (created a profile or posted messages) in the last 3 months, beside births per woman across ages 20–29 (5 × (ASFR 20–24 + ASFR 25–29)). Eurostat's series starts in 2011, so it shows the later phase of adoption, not the first years of social media. Some countries have series breaks around 2020–21 (for example Germany and France).
 
 ::::{tab-set}
 
@@ -48,7 +46,11 @@ Share of 16–24-year-olds who took part in social networks (created a profile o
 
 ::::
 
-By 2011 use among 16–24s was already 55–96% (30 countries with data), and in 2025 it was 81–99% (36 countries). With so little room to rise, the data has little cross-country variation to test a threshold. Several countries where use was high and flat (Sweden, Finland, Germany) had very different fertility paths, and Romania, Czechia and Hungary had rising use and rising young fertility.
+By 2011 use among 16–24s was already a majority in every country and has little room to rise since, so it is difficult to test a threshold. Countries with high and flat use, such as Sweden, Finland and Germany, saw very different fertility paths. In Romania, Czechia and Hungary use and young fertility rose together.
+
+```{note}
+Took part in social networks (created a profile or posted messages) in the last 3 months, ages 16–24; births per woman at 20–29 is 5 × (ASFR 20–24 + ASFR 25–29). Use was 55–96% in 2011 (30 countries) and 81–99% in 2025 (36). Eurostat's series starts in 2011. Some countries have series breaks around 2020–21 (for example Germany and France).
+```
 
 ::::{tab-set}
 
@@ -61,12 +63,14 @@ By 2011 use among 16–24s was already 55–96% (30 countries with data), and in
 :::{tab-item} Notes
 ```{note}
 Eurostat [isoc_ci_ac_i](https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table) (social network participation, 2011–2025) and [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) (fertility rates by age; the UK ends in 2018). Participation is not time spent. Not included: HBSC adolescent social media use and Pew surveys, which were not retrieved.
+
+r = 0.27 across 29 countries.
 ```
 :::
 
 ::::
 
-Across 29 countries, a larger rise in use between 2011 and 2019 goes with a smaller fall in 20–29 fertility (r = 0.27), again the opposite sign to the mechanism and driven by Central and Eastern Europe. Neither chart supports social media as the cause of the fall; neither rules out an effect that operates through individual exposure rather than national averages.
+A larger rise in use between 2011 and 2019 goes with a smaller fall in fertility at 20–29, the opposite of what the mechanism predicts, driven by Central and Eastern Europe. This does not support social media as the cause of the fall, though national averages can't rule out an effect on individuals.
 
 ## Causal evidence
 

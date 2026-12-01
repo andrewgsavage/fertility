@@ -4,16 +4,14 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Back to [Sexual inactivity](sexual-inactivity.md). This page tests whether births fell more, or sooner, where and when sexual activity fell, at ages 13–39.
+Births fell faster where and when sexual activity fell faster, but by far more than less sex could explain. Since about 2009 the typical fall in births is over twice the fall in the share of young people who are sexually active, and in the US births fell first. Sexual activity itself is on [Sexual inactivity](sexual-inactivity.md).
 
-- **Between survey rounds a faster fall in sex goes with a faster fall in births.** The correlation of the yearly percentage changes is 0.55 (95% interval 0.37 to 0.72), over 48 steps in 16 series.
-- **Part of that is shared timing.** Both fell faster after 2010. With a common trend removed the correlation is 0.36 (−0.02 to 0.58), and the same steps correlate 0.37 (−0.11 to 0.67) with births at 30–34.
-- **In 11 series that span 2010 the fall in sex sped up by 1.0 point a year and the fall in births by 2.9.** Sex went from −0.2% to −1.2% a year and births from −1.0% to −3.9%.
-- **Since about 2009 births fell a median of 38% and the share active a median of 14%,** in the 14 series where births fell. Less sex alone would have cut births by the fall in the share active, at most. It exceeded the fall in births only in Germany at 17–20.
-- **Under 20 the countries where fewer girls had sex had larger falls in births from 2006 to 2014, and not since.** Across 28 countries the correlation of the changes is 0.70 (0.35 to 0.86) for 2006–2014, and −0.16 (−0.44 to 0.17) across 32 for 2014–2022, when births fell fastest. [Under 20](#under-20).
-- **In the US births fell first.** Births at 14–18 fell 42% from 2007 to 2013, with no change in the share of high-school girls sexually active, and 42% from 2013 to 2019, when that share fell by a fifth.
-- **Following the same cohorts to 20–24 gives a link in one dataset and not in others.** Across 32 countries sex by 15 correlates 0.46 (0.22 to 0.63) with births at 20–24 seven years later, but births at other ages do too. School surveys in the US, Finland, Germany and Korea don't show it.
-- **Adding abortions to births strengthens none of these links.** It matters to the size of the fall in England & Wales and Norway.
+- Much of the link is shared timing, as both fell faster after 2010.
+- Under 20, countries where fewer girls had sex had larger falls in births up to 2014, but not since, when births fell fastest ([Under 20](#under-20)).
+- Following the same cohorts to 20–24 gives a link in one dataset and not in others.
+- Counting abortions as well as births does not strengthen the link.
+
+**Less sex may have contributed to fewer young births, but it at most accounts for a minority of the fall in most series.**
 
 ## Between rounds of the same survey
 
@@ -177,22 +175,18 @@ Share active: surveys as on [Sexual inactivity](sexual-inactivity.md), women, or
 Births per 1,000 women at the survey's ages: [Human Fertility Database](https://www.humanfertility.org), and Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) for Germany after 2017. Births are all births, for Germany too. Years are those of the births, the survey year or within one of it.
 
 Changes a year are compound percentages. Since about 2009 starts at the round nearest 2009, for some series as late as 2019. Steps are at least four years; a shorter remainder is joined to the last one. Survey errors of 2–4 points are large against some steps. 95% intervals resample whole series. Births relative to 30–34 and the placebo leave out the two series aged 30 and over.
+
+Correlation of yearly percentage changes 0.55 (95% interval 0.37 to 0.72), 48 steps in 16 series; within series 0.55 (0.34 to 0.78); one average per series 0.47 (0.08 to 0.82); dropping any series 0.49 to 0.58; 0.51 under 20 and 0.47 at other ages; in points and births per 1,000, 0.19 (0.06 to 0.42), which mostly reflects birth levels from under 1 to 118. Before 2010 0.32 (−0.10 to 0.59), after 0.54 (0.20 to 0.78). Common trend removed 0.36 (−0.02 to 0.58), series averages as well 0.31 (−0.12 to 0.60). Births at 30–34 0.37 (−0.11 to 0.67); own ages relative to them 0.39 (0.05 to 0.71). Sex one step before births 0.24 (−0.05 to 0.61), births one step before sex 0.35 (−0.04 to 0.77). In 11 series spanning 2010 sex went from −0.2% to −1.2% a year and births from −1.0% to −3.9%. Since about 2009, median births −38% and share active −14% in the 14 series where births fell. Three of the 16 series have only two rounds, and the last step of nine spans the pandemic.
 ```
 :::
 
 ::::
 
-**A faster fall in sex goes with a faster fall in births.** Within series the correlation is 0.55 (0.34 to 0.78), one average per series gives 0.47 (0.08 to 0.82), and dropping any one series leaves 0.49 to 0.58. It is 0.51 under 20 and 0.47 at other ages. With points of sex and births per 1,000 instead of percentage changes it is 0.19 (0.06 to 0.42). Birth rates run from under 1 to 118 per 1,000, so a change per 1,000 mostly reflects the level, and percentage changes compare the series better.
+A faster fall in sex goes with a faster fall in births between survey rounds, and this holds when any one series is left out. However, both sped up after 2010. With a common trend removed the link is weaker and no longer clear, and births at 30–34 over the same years show a similar link, so some of it is whatever lowered births at all ages. It is not clear which fell first.
 
-**Much of the link is that both sped up after 2010.** Steps centred before 2010 correlate 0.32 (−0.10 to 0.59) and those after 0.54 (0.20 to 0.78).
+Births fell more than the share active in almost every series. If nothing else changed, less sex would cut births by at most the fall in the share active, so fewer births per active woman account for the rest. Germany at 17–20 is the only series where sex fell further.
 
-- **Common trend.** Removing a trend that bends at 2010 leaves 0.36 (−0.02 to 0.58), and series averages as well leaves 0.31 (−0.12 to 0.60).
-- **Placebo.** Births at 30–34 over the same steps correlate 0.37 (−0.11 to 0.67), against 0.55 for births at the survey's own ages. Own ages relative to 30–34 give 0.39 (0.05 to 0.71), so some of it is specific to the age group.
-- **Order.** Sex one step before births correlates 0.24 (−0.05 to 0.61) and births one step before sex 0.35 (−0.04 to 0.77). Neither direction is clear.
-
-**Births fell more than the share active, in most series.** In US 20–24-year-olds from 2008 to 2018 the share active fell 9% (0.9% a year) and births 35% (4.1% a year). In Finland from 2009 to 2024 the share of 16–18-year-olds who had had sex fell 23% (1.6% a year) and births 66% (7.0% a year). In Britain from 2011 to 2022 the share of 16–24s fell 23% (2.2% a year) and births 47% (5.5% a year). Births per active woman rose only in Germany at 17–20 since 2019, a single step.
-
-Over longer spans sex fell less relative to births, because births were falling before sex was. US births at 14–18 fell 80% from 1991 to 2019 and the share active 26%; German births at 15–17 fell 61% from 1994 to 2024 and the share active 20%; French births at 18–29 fell 38% from 1992 to 2023 and the share active 5%. Japanese 20–24-year-olds were more sexually active in 2015 than in 1992 and had 35% fewer births.
+Over longer spans sex fell even less relative to births, because births were falling before sex was. For example, French births at 18–29 fell 38% from 1992 to 2023 while the share active fell 5%.
 
 ## Under 20
 
@@ -265,25 +259,16 @@ Over longer spans sex fell less relative to births, because births were falling 
 :::{tab-item} Notes
 ```{note}
 HBSC: girls aged 15 who have had sex, and births per 1,000 women aged 15–19 in the survey year or within one of it; sources as in [HBSC countries](#hbsc-countries). Rows with a slope are panels with an effect for each country and each wave, on percentage differences in births. Changes are points of girls' sex against the percentage change in births. Births at 30–34 are the placebo. Survey steps: as in [Between rounds of the same survey](#between-rounds-of-the-same-survey), for ages 13–20; the seven series have 25 steps. 95% intervals resample countries or whole series.
+
+HBSC: 2006–2014, 28 countries, girls' sex by 15 −4.8 points and births −22% (r 0.70, 0.35 to 0.86; regions removed 0.57, West alone 0.46; West −6.8 points and −32%, East −1.8 and −7%; births at 30–34 0.35); 2014–2022, 32 countries, −2.1 points and −41% (r −0.16, −0.44 to 0.17). All waves with country and wave effects 0.27 (0.06 to 0.45), boys 0.08; a point less of girls' sex goes with 1.9% (0.3 to 3.1) fewer births. National surveys: 0.51 (0.09 to 0.70), 25 steps in seven series; births at 30–34 0.45, trend removed 0.28 (−0.27 to 0.49), one average per series 0.00. With Finland 14–16 and vocational 0.61, and 0.48 with the trend removed. Since about 2009, median births −46% and share active −23%: US 14–18 63% and 20%, Finland 66% and 23%, Norway 43% and 4%, Germany 15–17 46% and 36%, Netherlands 13–17 59% and 44%.
 ```
 :::
 
 ::::
 
-**Across countries the link was strong before 2014 and absent since.** From 2006 to 2014 girls' sex by 15 fell 4.8 points on average (0.6 a year) and births at 15–19 fell 22% (3.0% a year). Countries with a bigger fall in sex had a bigger fall in births (r 0.70, 0.35 to 0.86). From 2014 to 2022 sex fell 2.1 points (0.3 a year) and births fell 41% (6.4% a year), and the two are unrelated (−0.16, −0.44 to 0.17). The fall in births doubled in speed while the fall in sex halved.
+Across countries the link at 15–19 was strong before 2014 and absent since. The fall in births then doubled in speed while the fall in sex halved. Part of the earlier link is a difference between Western countries, where both fell, and Eastern ones, and part is seen in births at 30–34 too, so isn't about teenagers.
 
-- **East and West.** The 2006–2014 link is partly a difference between regions: girls' sex fell 6.8 points in the West and 1.8 in the East, and births 32% and 7%. With region averages removed it is 0.57 (0.30 to 0.79), and in the West alone 0.46 (0.20 to 0.69).
-- **Births at 30–34** over 2006–2014 correlate 0.35 (0.04 to 0.63) with the same change in sex, so part of it isn't about teenagers.
-- **Panel.** All waves since 2006 together, with country and wave effects, give 0.27 (0.06 to 0.45), and 0.24 (0.05 to 0.40) relative to births at 30–34. A point less of girls' sex goes with 1.9% (0.3 to 3.1) fewer births. Two years later it is 0.29, and four years later 0.42 (0.18 to 0.59). Boys' sex gives 0.08 (−0.21 to 0.37).
-
-**The national surveys say less.** Under 20 the steps correlate 0.51 (0.09 to 0.70), and 0.58 (0.42 to 0.86) within series, over 25 steps in seven series.
-
-- **Shared timing.** Births at 30–34 over the same steps correlate 0.45 (−0.11 to 0.78), and births relative to them 0.28 (−0.18 to 0.72). With a common trend removed the link is 0.28 (−0.27 to 0.49). So little of it is specific to the age.
-- **Order.** Sex one step before births gives 0.05 (−0.63 to 0.71), births one step before sex 0.18 (−0.40 to 0.78).
-- **More Finnish groups.** Adding Finland at 14–16 and vocational pupils raises it to 0.61 (0.33 to 0.79), and 0.48 (0.08 to 0.74) with the trend removed. They are three groups of one country and share much of their births.
-- **Differences between series.** One average per series gives 0.00 (−0.85 to 0.84): the series where sex fell faster aren't the ones where births fell faster.
-
-**Size.** Since about 2009 births under 20 fell a median of 46% in the seven series and the share active a median of 23%. Births fell at least twice as much as the share active in the US at 14–18 (63% against 20%), Finland (66%, 23%) and Norway (43%, 4%), and by less than that in Germany at 15–17 (46%, 36%) and the Netherlands at 13–17 (59%, 44%).
+National surveys show a link between steps, but little of it remains once shared timing is removed, and the series where sex fell faster aren't the ones where births fell faster. Births under 20 fell about twice as much as the share active in the typical series.
 
 ## Timing
 
@@ -343,17 +328,14 @@ HBSC: girls aged 15 who have had sex, and births per 1,000 women aged 15–19 in
 :::{tab-item} Notes
 ```{note}
 US: girls in grades 9–12 with intercourse in the past three months, [YRBS](https://www.cdc.gov/yrbs/data/index.html), and births at 14–18. Finland: general upper secondary girls who have had intercourse, THL school health survey, [Sotkanet](https://sotkanet.fi), and births at 16–18. Births per 1,000 women: [Human Fertility Database](https://www.humanfertility.org). Correlations are of percentage changes unless stated, at survey years, 15 in the US and 18 in Finland; detrending removes a constant percentage change a year.
+
+US: levels 0.91, detrended 0.69, changes 0.43 (−0.02 to 0.72); births −8.8% a year in 2007–2013 with sex flat and −8.8% in 2013–2019 with sex −3.5%. Finland: levels 0.96, detrended 0.30, changes 0.11 (−0.40 to 0.55); births −2.3% a year in 2017–2021 with sex flat and −13% in 2021–2024 with sex −3.4%; the girls' shares are whole percentages. Sex one survey ahead: US 0.25, Finland 0.44 (two ahead −0.20).
 ```
 :::
 
 ::::
 
-In both countries the series fall together, so they correlate strongly in levels (US 0.91, Finland 0.96), as any two falling series do. Tests that remove the trend are weaker.
-
-- **US.** Detrended, sex and births correlate 0.69 (0.59 in absolute values). Changes from one survey to the next correlate 0.43 (−0.02 to 0.72). Births fell 8.8% a year in 2007–2013 with sex flat, and 8.8% a year in 2013–2019 with sex falling 3.5% a year, so the fall in births didn't speed up when sex started falling.
-- **Finland.** Detrended, they correlate 0.30 (0.23 in absolute values), and changes between surveys 0.11 (−0.40 to 0.55). Births fell 2.3% a year in 2017–2021 with sex unchanged, and 13% a year in 2021–2024 when sex fell 3.4% a year, so the last step pulls towards a link. The girls' shares are whole percentages.
-
-Letting sex lead by one or two surveys gives no consistent improvement in either country. One survey ahead it is 0.25 in the US, and 0.44 in Finland, where two ahead is −0.20.
+In the US and Finland the series fall together, so they correlate strongly, as any two falling series do. Tests that remove the trend are weaker. US births fell as fast while sex was flat as they did once sex started to fall, so less sex did not speed up the fall. In Finland births fell much faster in the last step, when sex fell too, which fits a link but is a single step.
 
 ## Following cohorts to 20–24
 
@@ -409,17 +391,16 @@ Letting sex lead by one or two surveys gives no consistent improvement in either
 Had sex: Health Behaviour in School-aged Children, [data browser](https://data-browser.hbsc.org/), 15-year-olds, 2014 and 2018; 2006 and 2010 from the printed [2006](https://iris.who.int/handle/10665/326503) and [2010](https://iris.who.int/handle/10665/326406) reports. Whole percentages, no sample sizes. Births: Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table), and the [Human Fertility Database](https://www.humanfertility.org) for Scotland, Canada, England & Wales and Norway; births seven years after the survey, or the nearest year within one.
 
 Panel of births, as percentage differences, on points of sex, with an effect for each country and each survey wave, so only differences between countries in the timing of change count and the fall common to all is removed. 95% intervals resample countries. West and East is this page's grouping; East is the former Eastern bloc and Yugoslavia.
+
+r 0.46 (0.22 to 0.63) at seven years, −0.04 two years before to 0.48 at eight; dropping any country 0.41 to 0.49; separate West and East 0.35; births per 1,000 0.43. Births at 15–19 0.42 (0.10 per 1,000), at 25–39 0.27–0.32, at 20–24 relative to 30–34 0.38. West alone 0.25 (−0.02 to 0.47), boys 0.19 (−0.15 to 0.49). Slope 1.8% fewer births per point (0.9% relative to 30–34), between countries. Many variants were tried, so some would look significant by chance.
 ```
 :::
 
 ::::
 
-**Births at 20–24 are related to girls' sex by 15 seven years earlier (r 0.46, 0.22 to 0.63), but less than that looks.** The correlation builds with the lag, from −0.04 two years before to 0.48 at eight years. It survives dropping any one country (0.41 to 0.49) and separate wave effects for West and East (0.35). With births per 1,000 instead of percentage differences it is 0.43, and with percentage differences in girls' shares 0.35.
+Births at 20–24 are related to girls' sex by 15 seven years earlier across countries. Births to other girls and at older ages show a weaker version of the same link, so something that moves a whole country's births is part of it. In the West alone the link is weaker, and boys' sex shows little.
 
-- **It isn't specific to the cohort.** Births at 15–19 seven years later, to other girls, correlate 0.42 (0.10 in births per 1,000), and births at 25–39 correlate 0.27–0.32. Something that moves a whole country's births is part of it. Births at 20–24 relative to those at 30–34 still correlate 0.38, and 0.30 with West and East apart.
-- **The West alone is 0.25 (−0.02 to 0.47)** and 0.33 (0.14 to 0.52) in births per 1,000. Boys' sex gives 0.19 (−0.15 to 0.49).
-
-The slope is 1.8% fewer births per point. Between the 2006 and 2014 waves girls' share fell 4.8 points (0.6 a year), and births at 20–24 fell 21% (3% a year) over the years those cohorts reached that age. At 1.8% a point that is about 8 of the 21 points, and about 4 with the slope relative to 30–34 (0.9%). That extends a slope measured between countries to the fall they share, which wave effects can't test. Many variants were tried, so some would look significant by chance.
+At the size of this link, less sex among these cohorts would account for at most about 8 of the 21 points that births at 20–24 fell, and about half that once births at 30–34 are used as a comparison.
 
 ### National school surveys
 
@@ -453,14 +434,14 @@ The slope is 1.8% fewer births per point. Between the 2006 and 2014 waves girls'
 Girls who have had sex, or for the US had it in the past three months, against births per 1,000 women aged 20–24 when the cohort is about 22: five years after the survey for upper secondary (about 17), six for US grades 9–12 and Germany 15–17, 5.5 for Korea, seven for grades 8–9. US: [YRBS](https://www.cdc.gov/yrbs/data/index.html), 1991–2019. Finland: THL school health survey, [Sotkanet](https://sotkanet.fi). Germany: [Scharmanski & Dinger 2026](https://doi.org/10.1007/s00103-026-04203-z), mean of ages 15, 16 and 17. Korea: Korea Youth Risk Behavior Survey, [table 1](https://doi.org/10.4178/epih.e2020008), ages 16–17. By lag: series with at least 15 points.
 
 Births: [Human Fertility Database](https://www.humanfertility.org), and Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) for Germany after 2017. Correlations are of percentage changes; detrended removes a constant percentage change a year from each series, and steps are yearly changes from one survey to the next. Germany's German-nationality (later no migration background) samples are set against all births. New Zealand has no birth series here; Britain, the Netherlands and Norway have too few comparable rounds.
+
+Detrended: US 0.11, Finnish groups −0.10 to 0.03, Finnish vocational −0.57, Germany and Korea −0.76 (six to eight points); in absolute values US −0.18, Finland −0.24 and −0.09, vocational −0.66, Germany −0.84, Korea 0.74. Pooled over 18 steps in four series 0.10 (−0.25 to 0.18). Korean girls' sex −18% and births at 20–24 −75%; Finnish general-track −17% and −55%.
 ```
 :::
 
 ::::
 
-The national surveys, which compare a country with itself, don't reproduce the HBSC link. Levels correlate 0.75–0.90 in five of six series because both fell. Detrended, sex in the teens correlates with births at 20–24 at 0.11 in the US, −0.10 to 0.03 in two Finnish groups, −0.57 in Finnish vocational schools, and −0.76 in Germany and Korea. The last three have six to eight points. In absolute values the US is −0.18, the Finnish groups −0.24 and −0.09, the vocational schools −0.66 and Germany −0.84, but Korea flips to 0.74, so its sign means nothing. Pooled over 18 steps in four series the correlation is 0.10 (−0.25 to 0.18).
-
-The US correlation is highest when births come *before* the survey and falls steadily to near zero at the cohort's lag, so the earlier series was births. Korean girls' sex fell 18% while births at 20–24 fell 75%, and Finnish general-track girls' sex fell 17% while births fell 55%.
+National surveys, which compare a country with itself, don't reproduce the link. Once the trend is removed, sex in the teens has little or an opposite relation to births at 20–24. In the US the fall in births came before the fall in sex.
 
 ### US birth cohorts
 
@@ -488,18 +469,18 @@ The US correlation is highest when births come *before* the survey and falls ste
 :::{tab-item} Notes
 ```{note}
 Had sex: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) women, 2002–2017/19 interviews, life table by five-year birth cohort (as on [Sexual inactivity](sexual-inactivity.md)). Births at 20–24 for women born in those years: [Human Fertility Database](https://www.humanfertility.org).
+
+Detrended correlation with births at 20–24: started by 18 0.88, by 20 0.58, by 22 0.60. Cohorts born 1980–84 to 1995–99: births at 20–24 104 to 64 (−38%), started by 22 87% to 84%.
 ```
 :::
 
 ::::
 
-This is the exception. Detrended, the share who had started by 18 correlates 0.88 with births at 20–24, by 20 0.58 and by 22 0.60. But these are eight smooth points that both bend after the 1980–84 cohort, and the change in sex is small. Between the cohorts born in 1980–84 and 1995–99 births at 20–24 fell 38% (104 to 64, about 3% per year of birth), and the share who had started by 22 fell from 87% to 84%, which could carry about 7% of the fall.
+US birth cohorts are the exception: the share who had started having sex follows births at 20–24 closely. But these are eight smooth points that both bend after the same cohort, and the change in sex is small enough to carry only about 7% of the fall in births.
 
 ## Where abortion matters
 
-Less sex should lower births and abortions together, so births plus abortions should track it more closely than births. They don't. On the 25 survey steps that have abortion figures the correlation is 0.27 with abortions added and 0.45 without, and in the HBSC cohorts (20 countries) 0.27 and 0.41. The intervals overlap, so this is a prediction that wasn't met.
-
-Two countries' falls in births look different once abortions are counted.
+Less sex should lower births and abortions together, so births plus abortions should track it more closely than births alone. They don't. Abortions do change the size of the fall in two countries:
 
 | | Births | Births + abortions | Abortion share of pregnancies | Share active |
 |---|--:|--:|--:|--:|
@@ -508,21 +489,16 @@ Two countries' falls in births look different once abortions are counted.
 
 ```{note}
 Births and abortions: sources as on [Fewer Pregnancies or More Abortions](young-pregnancies.md). Share active: Britain 16–24 (Natsal) and Norwegian upper secondary pupils (Ungdata), as on [Sexual inactivity](sexual-inactivity.md).
+
+Correlation with abortions added 0.27 and without 0.45 on 25 survey steps; HBSC cohorts (20 countries) 0.27 and 0.41; the intervals overlap. England & Wales: less sex alone −23%, abortion share alone −29%, births −51%; births −5.8% a year, births plus abortions −2.9%, sex −2.2%, from two surveys. Goodreau et al.: 496,200 of 615,400 pregnancies averted by later first sex, 40,700 by contraception.
 ```
 
-In England & Wales less sex alone would have cut births by 23% and the higher abortion share alone by 29%, against a fall of 51%. Births fell 5.8% a year and births plus abortions 2.9%, against a fall in sex of 2.2% a year. That rests on two surveys. In Norway births plus abortions were flat, so the whole fall in births is the abortion share.
+In England & Wales the higher abortion share alone would have cut births by more than less sex would. In Norway births plus abortions were flat, so the whole fall in births is the abortion share.
 
 ## What other studies find
 
-Two US studies that split the fall in teenage pregnancy disagree, partly because of the years they cover.
-
-- [Lindberg et al. 2016](https://doi.org/10.1016/j.jadohealth.2016.06.024) (NSFG, women 15–19, 2007–2012) attribute the whole fall in pregnancy risk to better contraception and none to sexual activity, which didn't change significantly. That agrees with the US timing above.
-- [Goodreau et al. 2022](https://doi.org/10.1016/j.jpag.2022.07.008) (YRBS, girls 14–18, 2007–2017) model later first sex as the largest of three behaviours, with 496,200 of 615,400 pregnancies averted, against 40,700 for contraception. Their period runs past 2013, and the three together didn't reproduce the observed fall in births.
+Two US studies disagree, partly because of the years they cover. [Lindberg et al. 2016](https://doi.org/10.1016/j.jadohealth.2016.06.024) attribute the whole fall in teenage pregnancy risk in 2007–2012 to better contraception and none to less sex, which agrees with the timing above. [Goodreau et al. 2022](https://doi.org/10.1016/j.jpag.2022.07.008) model later first sex as the largest part in 2007–2017, when sex had begun to fall, although their model did not reproduce the observed fall in births.
 
 ## How far to trust it
 
-The sex figures are the weak part: few rounds, whole percentages or unknown sampling error in many, and reported behaviour. Errors in them hide correlations, so a missing correlation says less than the sizes and the timing do. Three of the 16 series have only two rounds, and the last step of nine spans the pandemic.
-
-Nothing here identifies a cause. Contraception isn't measured, and fewer births per active woman may be contraception, abortion, less frequent sex, or all three.
-
-A state-by-state US test would be stronger: Guttmacher has births by age for every state to 2020, and the state YRBS has sexual activity. It hasn't been done here.
+The sex figures are the weak part, as there are few rounds and behaviour is self-reported. Errors in them hide correlations, so a missing correlation says less than the sizes and the timing do. Contraception isn't measured, so fewer births per active woman may be contraception, abortion or less frequent sex.

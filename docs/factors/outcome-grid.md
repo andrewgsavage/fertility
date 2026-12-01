@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Every factor in the [factors table](index.md) lowers fertility by acting on one of nine outcomes. A woman's path to a family has three stages: forming a couple, having a first child, and having a second or later child. A factor can act on each stage through one of three channels.
+A factor can only explain a fall in fertility if it acts on an outcome that moved. A woman's path to a family has three stages: forming a couple, having a first child, and having a second or later child. Every factor in the [factors table](index.md) acts on one or more of these stages, by changing what people want, when they do it, or whether they can.
 
 |  | Desire | Age | Ability |
 |---|---|---|---|
@@ -16,17 +16,19 @@ Every factor in the [factors table](index.md) lowers fertility by acting on one 
 - **Age** is measured by timing: age at partnership, mean age at each birth order, or the share who have reached a stage by a given age.
 - **Ability** can't be measured directly. The realised outcome (ever partnered, ever a mother, mothers who go on to a second child) reflects desire and ability together. Where it falls by more than desire, the gap is ability: partners not found, infertility after delay, or costs that block intended births.
 
-The split follows the motivation → intention → realisation chain used in fertility research. In Miller's traits–desires–intentions–behaviour model, motivations shape desires, desires become intentions about how many children to have and when, and intentions lead to behaviour ([Miller 1994](https://pubmed.ncbi.nlm.nih.gov/8045374/)). The desire column covers the first steps, and the age column covers intentions about timing. Ideal, intended and completed family size are measured separately: in 168 surveys from 37 European countries since 1979, the average ideal has stayed near two children while completed fertility fell below it ([Sobotka & Beaujouan 2014](https://doi.org/10.1111/j.1728-4457.2014.00691.x)). For women born in the early 1970s in 19 European countries and the US, completed fertility fell short of the intentions they stated at ages 20–24 in every country, and more women remained childless than had intended to ([Beaujouan & Berghammer 2019](https://doi.org/10.1007/s11113-019-09516-3)). That shortfall is the ability column, with one caveat: not all of it is unmet need. In the British Household Panel Survey, people revise their expected family size in both directions as they age, change partner and have children, so part of the gap is changed minds rather than blocked intentions ([Iacovou & Tavares 2011](https://doi.org/10.1111/j.1728-4457.2011.00391.x)).
+Desire and ability need separating because people have fewer children than they say they want. The average ideal in Europe has stayed near two children while completed fertility fell below it ([Sobotka & Beaujouan 2014](https://doi.org/10.1111/j.1728-4457.2014.00691.x)), and women born in the early 1970s had fewer children than they intended at 20–24 in every country studied ([Beaujouan & Berghammer 2019](https://doi.org/10.1007/s11113-019-09516-3)). Not all of this is unmet need, however, as people revise their expected family size as they age, change partner and have children ([Iacovou & Tavares 2011](https://doi.org/10.1111/j.1728-4457.2011.00391.x)).
+
+The split follows the motivation → intention → realisation chain used in fertility research ([Miller 1994](https://pubmed.ncbi.nlm.nih.gov/8045374/)).
 
 ## Using the grid
 
-Check which cells moved before asking which factors explain a fall. A factor only explains a decline if it acts on a cell that actually moved in that country and period. A factor that acts only on age explains the part of the delay that is never made up at older ages, not the delay itself. Whether couples at 30–44 split more often or re-partner less, which would act on the second+ child row, is checked on [Union stability](union-stability.md).
+Check which outcomes moved before asking which factors explain a fall. A factor that acts only on age explains the part of the delay that is never made up, not the delay itself. Whether couples at 30–44 split more often, which would act on second and later births, is checked on [Union stability](union-stability.md).
 
-The cells need different data:
+The outcomes need different data:
 
-- **Couple**: living arrangements by age from labour force surveys and censuses. These count co-resident couples, not relationships.
-- **First and second+ child**: births by order and mother's age, from the [Human Fertility Database](https://www.humanfertility.org) or national registers. Parity-specific rates (births to women at each parity, divided by women at that parity) separate a fall in first births from a fall in births to existing mothers.
-- **Desire**: repeated surveys with the same question, such as the Generations and Gender Survey, Eurobarometer fertility modules and national family surveys. These are the sparsest series, and question wording and survey mode change between rounds.
+- Couples come from labour force surveys and censuses, which count people living together, not relationships.
+- Births by order come from the [Human Fertility Database](https://www.humanfertility.org) or national registers. Rates for women at each parity separate a fall in first births from a fall in births to mothers.
+- Desire comes from repeated surveys with the same question. These are the sparsest, and wording and survey mode change between rounds.
 
 ## By country
 

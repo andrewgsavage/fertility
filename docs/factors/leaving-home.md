@@ -4,13 +4,13 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Childbearing almost always happens after young adults leave their parental home, so a later move-out could delay or reduce childbearing. Billari & Kohler (2002) found a clear negative association across Europe between the median age women born in 1960 left home and their completed fertility: every country with "latest-late" home-leaving (Italy, Spain) also had lowest-low fertility, while Sweden, the earliest leaver, was among the highest.
+Childbearing almost always happens after young adults leave their parental home, so a later move-out could delay or reduce childbearing. Billari & Kohler (2002) found that European countries where women left home later had lower completed fertility: the latest leavers (Italy, Spain) had lowest-low fertility, while Sweden, the earliest, was among the highest. They warned this need not be causal:
 
 > Concluding this paper, we also emphasize an important caveat of our descriptive analyses that do not necessarily identify causal relations; causal patterns are almost impossible to disentangle with the aggregate-level data used in these introductory investigations. The patterns we have described may either be part of a complex web of causation where fertility and fertility-related factors influence each other, or they may just be the indication that other general factors are simultaneously driving changes in fertility and fertility-related behaviors.
 
 F.C. Billari and H.-P. Kohler, [*Patterns of Lowest-Low Fertility in Europe*](https://www.demogr.mpg.de/papers/working/wp-2002-040.pdf), MPIDR Working Paper WP-2002-040, 2002, p.26.
 
-Eurostat's annual estimates of the average age young people leave home show this relationship held through the 2000s, then broke down. In 2005, each extra year of women's leaving age went with 0.065 fewer children per woman (r = -0.75). By 2024 the slope was zero (r = -0.02). Holding the country set fixed to the 28 countries with data in every year from 2010 to 2024 gives the same picture: r went from -0.71 to -0.07.
+Across countries the relationship with the total fertility rate (TFR) held through the 2000s, then disappeared. In 2005 each extra year of women's leaving age went with fewer children; by 2024 there was no relation.
 
 ::::{tab-set}
 
@@ -39,15 +39,11 @@ Eurostat's annual estimates of the average age young people leave home show this
 
 ::::
 
-The collapse comes from fertility falling in the early-leaving countries, not from leaving ages converging.
-
-Finland, Denmark, France and the Netherlands kept leaving home at 21-23 but lost 0.36-0.62 children per woman. Southern Europe left home later still and fell by less. Much of Central and Eastern Europe left home earlier, with smaller falls in fertility. Late home-leaving still goes with low fertility in Southern Europe, but early home-leaving no longer goes with high fertility.
-
-For how the share of young adults living with their parents changed alongside the fall in coupling, see [Living arrangements](living-arrangements.md).
+This is because fertility fell in the early-leaving countries, not because leaving ages converged. Finland, Denmark, France and the Netherlands kept leaving home at 21–23 and lost 0.36–0.62 children per woman. Southern Europe left even later and fell by less, and much of Central and Eastern Europe left earlier, with smaller falls. Late home-leaving still goes with low fertility in Southern Europe, but early home-leaving no longer protects against it. [Living arrangements](living-arrangements.md) shows how living with parents changed alongside coupling.
 
 ## Leaving age and age at first birth
 
-If leaving home late delayed families, countries where women leave later would also have later first births. They don't. Across countries, women's leaving age has almost no relation to mothers' mean age at first birth: r stayed between -0.25 and +0.17 from 2002 to 2024, and was +0.01 in 2024. Leaving ages span 9 years (20.8 in Finland to 29.8 in Croatia), while mean age at first birth spans 5 (26.9 in Bulgaria to 31.9 in Italy).
+If leaving home late delayed families, countries where women leave later would also have later first births. They don't: women's leaving age has almost no relation to mothers' mean age at first birth. Leaving ages differ by 9 years across countries, while age at first birth differs by 5.
 
 ::::{tab-set}
 
@@ -74,26 +70,25 @@ If leaving home late delayed families, countries where women leave later would a
 | Central & Eastern | 25.9 | 28.4 | 2.5 |
 | Balkans & Türkiye | 27.5 | 27.9 | 0.4 |
 
-Unweighted country means. The gap is between two averages, not the time between leaving home and first birth for individual women.
 :::
 
 ::::
 
-Nordic women leave home almost 9 years before the average first birth; Southern European women leave about 2.5 years before it. First births everywhere cluster around 27-32, regardless of when women leave home. Leaving home late shortens the gap between moving out and having a first child, rather than pushing the first child later.
+Nordic women leave home almost 9 years before the average first birth, and Southern European women about 2.5 years before. Leaving home late shortens the gap between moving out and having a first child, rather than pushing the first child later.
 
 > The direct effect is not as important as it might seem.
 
 G. Dalla Zuanna, [*The banquet of Aeolus: A familistic interpretation of Italy's lowest low fertility*](https://doi.org/10.4054/DemRes.2001.4.5), Demographic Research 4(5), 2001, p.147.
 
-Dalla Zuanna made the same point for Italy in the 1990s. Italian women's mean age at first birth in 1996 was 27.8, the same as in the UK and France, where young people left home early. He argued that the problem was not a late start to childbearing but how few women went on to have a first, second or third child, with late home-leaving often ending in never marrying or having children.
+Dalla Zuanna made this point for Italy in the 1990s. Italian women's age at first birth was the same as in the UK and France, where people left home early. He argued the problem was how few women went on to have a first, second or third child, with late home-leaving often ending in never marrying or having children.
 
 ## Following cohorts
 
-TFR is a period measure: in any year it adds up births to women born across three decades, most of whom left home long before that year. Mean age at first birth has the same problem and also only counts women who became mothers. Following each birth cohort avoids both. Each cohort's leaving age is Eurostat's estimate for the year it turned 25, compared with that cohort's own fertility from the Human Fertility Database.
+The TFR adds up births to women born across three decades, most of whom left home long before. Mean age at first birth has the same problem and only counts mothers. Following birth cohorts avoids both.
 
-By this measure the relationship has not broken down. For the 11 countries with data for every cohort from 1979 to 1988, r between leaving age and children per woman by 35 stayed between -0.72 and -0.83, and each extra year of leaving age went with about 0.07 fewer children by 35 (-0.071 for the 1979 cohort, -0.062 for 1988). The collapse in the TFR chart is a period effect, not a change in how cohorts behave.
+By cohort the relationship has not broken down. Countries where women left home later have fewer children by 35, and this is as strong for women born in 1988 as in 1979. The disappearance in the TFR chart is therefore a period effect, not a change in how cohorts behave.
 
-Leaving age is not related to whether women become mothers by 30. For the 10 countries with data for every cohort from 1981 to 1992, r stayed between -0.03 and +0.08. Southern Europe leaves late and has the fewest mothers by 30, but Central and Eastern Europe also leaves late and has the most:
+Leaving age is not related to whether women become mothers by 30. Southern Europe leaves late and has the fewest mothers by 30, but Central and Eastern Europe also leaves late and has the most:
 
 ::::{tab-set}
 
@@ -119,16 +114,15 @@ Leaving age is not related to whether women become mothers by 30. For the 10 cou
 | Central & Eastern | 26.3-26.9 | 1.25 | 47% |
 | Southern | 28.2-28.5 | 0.92 | 27% |
 
-Unweighted means over all countries with data for each cohort (15 per cohort). Leaving age ranges over the two cohorts' regional means.
 :::
 
 ::::
 
-Late home-leaving goes with fewer children by 35 mainly through Southern Europe, where women both leave late and have few children. Central and Eastern Europe leaves almost as late but becomes mothers earlier and reaches similar fertility by 35 to the early-leaving north and west.
+The link with children by 35 is therefore mainly Southern Europe, where women both leave late and have few children. Central and Eastern Europe leaves almost as late but has children earlier, reaching similar fertility by 35 to the early-leaving north and west. Late home-leaving alone does not prevent early motherhood.
 
 ## Across countries, 2010–2019
 
-Women left home later where the share with a child by 30 fell most, but the median shift was about 0.1 years.
+Women left home later where the share with a child by 30 fell most, but the typical change was only about 0.1 years. This is too small to explain the fall.
 
 ::::{tab-set}
 
@@ -143,6 +137,8 @@ Women left home later where the share with a child by 30 fell most, but the medi
 Data: Eurostat, [Estimated average age of young people leaving the parental household by sex](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women; [Fertility indicators](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table) (demo_find), total fertility rate and mean age of women at birth of first child. Cohort fertility: [Human Fertility Database](https://www.humanfertility.org), cumulative cohort fertility rates by age and birth order (ccfrVH, ccfrVHbo). Leaving age is estimated from the Labour Force Survey and has series breaks in some countries; Sweden's series is noisy, dropping to about 17.6 in 2019-20. Leaving-age series start in 2009 for Sweden, 2010 for Denmark and 2021 for Norway, and the UK series ends in 2019 (2018 for the scatter). Assigning a year's average leaving age to the cohort aged 25 that year is an approximation; the estimate covers everyone who left home that year.
 
 Billari, F.C. and Kohler, H.-P. (2002), [*Patterns of Lowest-Low Fertility in Europe*](https://www.demogr.mpg.de/papers/working/wp-2002-040.pdf), MPIDR Working Paper WP-2002-040, Figure 6.
+
+Leaving age against TFR: 0.065 fewer children per extra year in 2005 (r = -0.75), slope zero in 2024 (r = -0.02); in the 28 countries with data in every year from 2010 to 2024, r from -0.71 to -0.07. Against age at first birth: r between -0.25 and +0.17 from 2002 to 2024, +0.01 in 2024; leaving age from 20.8 (Finland) to 29.8 (Croatia), first birth from 26.9 (Bulgaria) to 31.9 (Italy). Region tables are unweighted country means; the gap is between two averages, not the time for individual women. Cohorts: each cohort's leaving age is Eurostat's estimate for the year it turned 25, fertility from the Human Fertility Database. Children by 35, 11 countries, cohorts 1979–1988: r -0.72 to -0.83, -0.071 children per year of leaving age (1979) and -0.062 (1988). Mothers by 30, 10 countries, cohorts 1981–1992: r -0.03 to +0.08. The cohort region table has 15 countries per cohort; leaving age ranges over the two cohorts' regional means.
 ```
 :::
 

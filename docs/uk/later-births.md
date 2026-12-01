@@ -4,9 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-The [Conditional ASFR](cond-asfr) page reconstructs conditional (parity-progression) ASFR for the UK, since HFD has no such tables for it. HFD does, however, publish plain ASFR (all birth orders combined, not split by parity) directly for England & Wales — no reconstruction needed here.
-
-Each chart below is colored by birth cohort — one line per cohort, tracing that cohort's fertility across its own lifetime — rather than one calendar year's cross-section across all ages. The chart below shows plain ASFR; further down, the same conditional and cumulative first/second-birth charts from the Conditional ASFR page, colored by cohort instead of period. Drag either handle to narrow the cohorts shown across all three charts at once.
+Following birth cohorts shows whether women who have fewer births when young go on to have them later. Calendar years can't show this, as each year mixes women from different cohorts. The trends between cohorts are described on [Historic Trends](historic-trends), and the same rates by calendar year are on [Conditional ASFR](cond-asfr).
 
 ::::{tab-set}
 
@@ -59,6 +57,8 @@ Each chart below is colored by birth cohort — one line per cohort, tracing tha
 HFD. Human Fertility Database. Max Planck Institute for Demographic Research (Germany)
 and Vienna Institute of Demography (Austria). Available at [www.humanfertility.org](https://www.humanfertility.org/).
 Data downloaded on 2026-07-13.
+
+Plain ASFRs (all birth orders combined) for England & Wales are published by HFD directly. The conditional and cumulative rates by birth order are reconstructed from the ONS data below, as HFD has no such tables for the UK.
 ```
 
 ```{note}
