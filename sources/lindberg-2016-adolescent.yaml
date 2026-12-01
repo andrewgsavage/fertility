@@ -1,0 +1,20 @@
+id: lindberg-2016-adolescent
+type: paper
+title: Understanding the Decline in Adolescent Fertility in the United States, 2007–2012
+authors:
+- Lindberg, L.
+- Santelli, J.
+- Desai, S.
+year: 2016
+doi: 10.1016/j.jadohealth.2016.06.024
+oa: hybrid
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5498007
+countries:
+- USA
+period: [2007, 2012]
+factors:
+- contraception
+measurables:
+- sexual-inactivity
+- contraceptive-use
+notes: NSFG, women 15-19. Read through a page fetch; no findings recorded. Published in Journal of Adolescent Health.

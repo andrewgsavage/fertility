@@ -9,7 +9,8 @@ Part of [Partnership formation](partnership-formation.md). Births have fallen si
 - **Young people now start later, and this is new.** The share of US high-school students who had never had sex was flat from 2001 to 2013, then rose from 53% to 71% by 2025. The Netherlands, Britain, Germany and Sweden moved too. Finnish girls turned earliest and Norway has moved least.
 - **People in their 20s have less sex in a year too.** Having no partner or no sex in the past year became more common in Britain, the Netherlands, France and the US. Partnered French women aged 18–29 had sex 28% less often in 2023 than in 2006.
 - **In the US, the one country where the timing is clear, births fell first.** Births at 14–18 fell 42% between 2007 and 2013, and at 20–24 they fell 29% between 2008 and 2016, with no change in the share of women sexually active.
-- **At most a sixth to a half of the fall in births at these ages could be carried by fewer women being sexually active**, Germany apart. Over the whole fertility fall the ceiling is lower, because in Europe most of it is at 25 and over.
+- **At most a fifth to three-fifths of the fall in births at these ages could be carried by fewer women being sexually active**, Germany apart. Over the whole fertility fall the ceiling is lower, because in Europe most of it is at 25 and over.
+- **Less sex goes with fewer births in some comparisons and not others.** [Less sex and births](sex-vs-births.md) tests it between survey rounds, over time and by cohort.
 - **Whether the delay turns into never isn't known yet.** The cohorts that fell behind have only been followed to their mid-20s in comparable surveys.
 
 ## What there is to explain
@@ -553,20 +554,20 @@ Young people also report fewer relationships, and where asked this is their main
 :::{tab-item} Data
 | Ages and measure | Survey | Share active | Change | Births | Births per 1,000 | Change | Upper limit carried |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| US, 14–18, sex in past 3 months | 2011 → 2023 | 34% → 22% | −37% | 2011 → 2023 | 18.0 → 7.0 | −61% | 49% |
-| US, 20–24, partner in past year | 2006–10 → 2017–19 | 80% → 73% | −9% | 2008 → 2018 | 101.8 → 66.6 | −35% | 22% |
-| US, 25–29, partner in past year | 2006–10 → 2017–19 | 90% → 84% | −7% | 2008 → 2018 | 115.2 → 97.6 | −15% | 42% |
-| Britain, 16–24, ever had sex | 2010–12 → 2022–24 | 81% → 62% | −23% | 2011 → 2022 | 50.2 → 26.8 | −47% | 42% |
-| Netherlands, 21–24, ever had sex | 2012 → 2023 | 88% → 73% | −17% | 2012 → 2023 | 38.6 → 22.7 | −41% | 35% |
+| US, 14–18, sex in past 3 months | 2011 → 2023 | 34% → 22% | −37% | 2011 → 2023 | 18.0 → 7.0 | −61% | 60% |
+| US, 20–24, partner in past year | 2006–10 → 2017–19 | 80% → 73% | −9% | 2008 → 2018 | 101.8 → 66.6 | −35% | 26% |
+| US, 25–29, partner in past year | 2006–10 → 2017–19 | 90% → 84% | −7% | 2008 → 2018 | 115.2 → 97.6 | −15% | 44% |
+| Britain, 16–24, ever had sex | 2010–12 → 2022–24 | 81% → 62% | −23% | 2011 → 2022 | 50.2 → 26.8 | −47% | 50% |
+| Netherlands, 21–24, ever had sex | 2012 → 2023 | 88% → 73% | −17% | 2012 → 2023 | 38.6 → 22.7 | −41% | 41% |
 | Germany, 17–20, ever had sex | 2019 → 2025 | 70% → 50% | −28% | 2019 → 2024 | 12.8 → 10.6 | −17% | all |
-| Sweden, 16–29, ever had sex | 2015 → 2023 | 86% → 78% | −9% | 2015 → 2023 | 56.8 → 39.3 | −31% | 27% |
-| Finland, 16–18, ever had sex | 2010 → 2025 | 57% → 45% | −21% | 2010 → 2024 | 5.5 → 1.9 | −65% | 22% |
-| France, 18–29, sex in past year | 2006 → 2023 | 86% → 80% | −7% | 2006 → 2023 | 86.2 → 56.4 | −35% | 17% |
+| Sweden, 16–29, ever had sex | 2015 → 2023 | 86% → 78% | −9% | 2015 → 2023 | 56.8 → 39.3 | −31% | 30% |
+| Finland, 16–18, ever had sex | 2010 → 2025 | 57% → 45% | −21% | 2010 → 2024 | 5.5 → 1.9 | −65% | 32% |
+| France, 18–29, sex in past year | 2006 → 2023 | 86% → 80% | −7% | 2006 → 2023 | 86.2 → 56.4 | −35% | 20% |
 :::
 
 :::{tab-item} Notes
 ```{note}
-Share active and births per 1,000 women at the same ages. Upper limit carried = log change in the share active divided by log change in births, i.e. the part of the fall that would follow if births per sexually active woman hadn't changed.
+Share active and births per 1,000 women at the same ages. Upper limit carried = percentage fall in the share active divided by percentage fall in births, i.e. the fall that would follow if births per sexually active woman hadn't changed, as a share of the actual fall.
 
 Sexual activity: the surveys in [Never had sex](#never-had-sex) and [Less sex in a year](#less-sex-in-a-year); women, except the Netherlands and Germany (both sexes). Finland is the unweighted mean of the two upper secondary tracks; its survey runs to 2025 and births to 2024. US 14–18 is the share with intercourse in the past three months, [YRBS](https://www.cdc.gov/yrbs/data/index.html). Britain's share is set against UK births, which end in 2022.
 
@@ -576,11 +577,11 @@ Births: [Human Fertility Database](https://www.humanfertility.org); Germany, Eur
 
 ::::
 
-If births per sexually active woman had stayed as they were, the fall in women sexually active would account for 17–49% of the fall in births at the same ages, in every comparison but Germany. The other half or more came from fewer births among women who were active.
+If births per sexually active woman had stayed as they were, the fall in women sexually active would account for 20–60% of the fall in births at the same ages, in every comparison but Germany. Births fell 1.7 to 5 times as much as the share active, so births among women who were active fell too.
 
 These are ceilings. They treat every woman who isn't sexually active as if she would otherwise have had a child at the average rate, and not all would have. They leave out less frequent sex in couples, which could add to them, and no survey here measures what that does to births.
 
-Scaled to the whole fall in fertility the ceiling is lower, because most of the fall in Europe is at 25 and over. The share of the total fall that is under 25 is 29% in Finland and 28% in the Netherlands, so at those ceilings less sex under 25 would carry about 6% and 10% of the fall; in the UK (53% and 42%) about 22%. In the US it would be near 40% across all ages under 30, but that mixes periods and applies the 14–18 ceiling to all births under 20.
+Scaled to the whole fall in fertility the ceiling is lower, because most of the fall in Europe is at 25 and over. The share of the total fall that is under 25 is 29% in Finland and 28% in the Netherlands, so at those ceilings less sex under 25 would carry about 9% and 12% of the fall; in the UK (53% and 50%) about 26%. In the US it would be near 46% across all ages under 30, but that mixes periods and applies the 14–18 ceiling to all births under 20.
 
 Germany is the exception: the share active at 17–20 fell 28% but births only 17%. So births per sexually active woman rose there, or the few births at those ages are to women whose behaviour didn't change. Either way a fall in sex need not show up as a fall in births.
 

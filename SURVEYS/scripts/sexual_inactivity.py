@@ -200,8 +200,8 @@ def rates():
 
 
 def births():
-    """Women's share sexually active against births at the same ages. `carried` is the part of the (log) fall in
-    births that the fall in the share active would give if births per active woman hadn't changed."""
+    """Women's share sexually active against births at the same ages. `carried` is the fall in the share active as a
+    share of the fall in births: an upper limit on what less sex explains."""
     school, older = never_series()
     r = rates()
 
@@ -224,7 +224,7 @@ def births():
     for (label, code, (lo, hi), by), (a0, a1) in zip(COMPARE, active):
         f0, f1 = (1000 * np.mean([r[code, yr, a] for a in range(lo, hi + 1)]) for yr in by)
         rows.append(dict(label=label, a0=a0, a1=a1, by=by, f0=f0, f1=f1, active=100 * (a1 / a0 - 1), births=100 * (f1 / f0 - 1),
-                         carried=100 * np.log(a1 / a0) / np.log(f1 / f0)))
+                         carried=100 * (a1 / a0 - 1) / (f1 / f0 - 1)))
     t = pd.DataFrame(rows)
     fig = go.Figure()
     for name, col, color in (("Share sexually active", "active", "#d62728"), ("Births at those ages", "births", GREY)):
