@@ -1,0 +1,37 @@
+id: npp-fertility-assumption-charts
+question: >-
+  ONS national population projections, UK, each round 2012- to 2024-based: the chart data for
+  assumed TFR, completed family size and age-specific fertility rates, as CSV.
+status: partial
+answer: >-
+  2012, 2014, 2018, 2022 and 2024 rounds downloaded from each page's chart "Download as csv" link
+  (/generator?uri=<page>/<chart id>&format=csv). No CSV found for the 2016 round; its input was
+  rebuilt from the tracked chart. Used on the UK projections page.
+countries: [GBR]
+pages: [docs/uk/projections.md]
+attempts:
+  - date: 2026-12-02
+    tried: NPP fertility assumptions 2024-based, 2022-based and 2018-based methodology pages, chart CSVs
+    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/methodologies/nationalpopulationprojectionsfertilityassumptions2024based
+    outcome: found
+    why: >-
+      2024 Figures 3 (multi-round TFR) and 4 (ASFR); 2022 Figures 3 and 4; 2018 Figures 5 (TFR and
+      CFS) and 8 (assumed ASFR). ONS returns Cloudflare error 1015 (rate limit) after about six quick
+      requests; one request every 25 seconds got through.
+  - date: 2026-12-02
+    tried: 2014-based and 2012-based NPP reference volumes, chapter 3 fertility, chart CSVs
+    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/compendium/nationalpopulationprojections/2014basedreferencevolumeseriespp2/chapter3fertility2014basednationalpopulationprojectionsreferencevolume
+    outcome: found
+    why: 2014 Figure 3.1 and 2012 Figure 3-1 (TFR and CFS, actual and assumed).
+  - date: 2026-12-02
+    tried: 2016-based NPP fertility chart (guessed methodology and reference-volume URLs; 2016-based statistical bulletin)
+    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/bulletins/nationalpopulationprojections/2016basedstatisticalbulletin
+    outcome: lacks-it
+    why: >-
+      Guessed URLs return 404; the bulletin's charts are population only. The 2016 consultation PDF
+      (linked from the projections page) has the chart as an image.
+    retry: Find the 2016-based reference volume fertility chapter through the ONS site navigation.
+notes: >-
+  2016_tfr_cfs.csv and the US CDC parity file (eurostat/data/national/us_cdc_parity.csv, used by
+  abortion_parity.py) were rebuilt on 2026-12-02 from the values in tracked outputs; rebuilt charts
+  matched the old data exactly.
