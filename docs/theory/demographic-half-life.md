@@ -65,7 +65,7 @@ A fertility rate of 2.1 is stable. A fertility rate of 1.05 means the population
 
 :::{tab-item} Notes
 ```{note}
-Half-life = 30 × ln(0.5) / ln(TFR / 2.1), where 30 years is the mean age of childbirth and 2.1 is the replacement TFR. Each generation multiplies the population by TFR / 2.1, so this is just the number of generations to halve, converted to years. Computed for TFR = 0.50 to 2.09 in steps of 0.01, including the chart and the Data tab's table; see `democracy/scripts/half_life_tfr.py`.
+Half-life = 30 × ln(0.5) / ln(TFR / 2.1), where 30 years is the mean age of childbirth and 2.1 is the replacement TFR. Each generation multiplies the population by TFR / 2.1, so this is just the number of generations to halve, converted to years. Computed for TFR = 0.50 to 2.09 in steps of 0.01, including the chart and the Data tab's table.
 ```
 :::
 
