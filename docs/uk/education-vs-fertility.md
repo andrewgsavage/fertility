@@ -50,9 +50,22 @@ ONS, ["National population projections: fertility assumptions, 2018-based"](http
 
 It was only between the 1965-79 cohorts where the peak of the Cond. 1st rate shifted later AND increased in magnitude (likelihood), resulting in more first births overall. see [Historic Trends](historic-trends).
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/ons/historic_trends_uk_1965_1979.html" style="width: 100%; height: 400px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
+
+:::{tab-item} Notes
+```{note}
+Human Fertility Database [ASFR](https://www.humanfertility.org/), England and Wales. Office for National Statistics, ["Childbearing for women born in different years"](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), England and Wales, Table 3 (women by number of live-born children, by age and year of birth); conditional and cumulative first- and second-birth rates are reconstructed from it.
+```
+:::
+
+::::
+
 ## Education
 
 
@@ -65,12 +78,6 @@ During this time period there was an increase in the age students left school (+
 :::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/ons/childlessness_by_age_uk.html" style="width: 100%; aspect-ratio: 11 / 9; height: auto; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-
-```{note}
-Age Participation Index (API) and Higher Education Initial Participation Rate (HEIPR) are measures of entry to full-time higher education. HEIPR replaced API. These values have been plotted assuming students enter university at 18.
-
-Data and sources for each line are given in Data tab.
 ```
 :::
 
@@ -163,6 +170,14 @@ Data and sources for each line are given in Data tab.
 12. Department for Education, ["Participation Rates in Higher Education: Academic Years 2006/07-2017/18 (Provisional)"](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/834341/HEIPR_publication_2019.pdf), September 2019
 :::
 
+:::{tab-item} Notes
+```{note}
+Age Participation Index (API) and Higher Education Initial Participation Rate (HEIPR) are measures of entry to full-time higher education. HEIPR replaced API. These values have been plotted assuming students enter university at 18.
+
+Data and sources for each line are given in Data tab.
+```
+:::
+
 ::::
 
 Kuang, Berrington & Falkingham (2025), ["Educational trends in cohort fertility by birth order: A comparison of England and Wales, Scotland, and Northern Ireland"](https://www.demographic-research.org/volumes/vol51/36/51-36.pdf), *Demographic Research* 51(36), used longitudinal studies to determine education and fertility metrics. They find the same trends in education levels - stable until 1969 then increasing (Fig 2). They also examine fertility metrics seperated by education level.  They find roughly 0.1 CPM decrease between medium (A level or eqv) and high (degree) education, a 3-4 year increase in mean age at first birth, and 4-7% increase in childlessness.
@@ -171,33 +186,29 @@ Kuang, Berrington & Falkingham (2025), ["Educational trends in cohort fertility 
 
 :::{tab-item} Figure 2: education by cohort
 <iframe src="../_static/ons/education_attainment_by_cohort_uk.html" style="width: 100%; aspect-ratio: 7 / 4; height: auto; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-
-```{note}
-Digitized from the figure's own pixels -- see the calibration method in `ONS/scripts/education_attainment_by_cohort_uk.py`. Segment proportions are approximate to roughly ±0.01 each and aren't independently cross-checked against a second source.
-```
 :::
 
 :::{tab-item} Figure 3: family size
 <iframe src="../_static/ons/family_size_by_education_uk.html" style="width: 100%; aspect-ratio: 7 / 4; height: auto; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-
-```{note}
-Digitized from the figure's own pixels (it's a raster image in the source PDF, not published as a table) -- see the calibration method in `ONS/scripts/family_size_by_education_uk.py`. Values are approximate to roughly ±0.02 children and aren't independently cross-checked against a second source.
-```
 :::
 
 :::{tab-item} Figure 4: age at first birth
 <iframe src="../_static/ons/mean_age_first_birth_by_education_uk.html" style="width: 100%; aspect-ratio: 7 / 4; height: auto; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-
-```{note}
-Digitized from the figure's own pixels -- see the calibration method in `ONS/scripts/mean_age_first_birth_by_education_uk.py`. Values are approximate to roughly ±0.05 years and aren't independently cross-checked against a second source.
-```
 :::
 
 :::{tab-item} Figure 5: childlessness
 <iframe src="../_static/ons/childless_at_40_by_education_uk.html" style="width: 100%; aspect-ratio: 7 / 4; height: auto; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+:::
 
+:::{tab-item} Notes
 ```{note}
-Digitized from the figure's own pixels -- see the calibration method in `ONS/scripts/childless_at_40_by_education_uk.py`. Values are approximate to roughly ±0.5pp and aren't independently cross-checked against a second source.
+**Figure 2: education by cohort.** Digitized from the figure's own pixels. Segment proportions are approximate to roughly ±0.01 each and aren't independently cross-checked against a second source.
+
+**Figure 3: family size.** Digitized from the figure's own pixels (it's a raster image in the source PDF, not published as a table). Values are approximate to roughly ±0.02 children and aren't independently cross-checked against a second source.
+
+**Figure 4: age at first birth.** Digitized from the figure's own pixels. Values are approximate to roughly ±0.05 years and aren't independently cross-checked against a second source.
+
+**Figure 5: childlessness.** Digitized from the figure's own pixels. Values are approximate to roughly ±0.5pp and aren't independently cross-checked against a second source.
 ```
 :::
 
@@ -221,7 +232,7 @@ Kulu, Kuang, Christison & Berrington (2025), ["Long-term fertility trends by bir
 <iframe src="../_static/ons/first_birth_rates_by_education_uk.html" style="width: 100%; aspect-ratio: 4 / 3; height: auto; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 
 ```{note}
-Rates are relative to "Low educated, 2000-04" for each country (=1.0), not absolute fertility rates. Digitized from the figure's own pixels (it's a raster image in the source PDF) -- see the calibration method in `ONS/scripts/first_birth_rates_by_education_uk.py`. High and Low use the same near-black colour in the source (distinguished only by solid vs. dash-dot line style), so those two series are harder to tell apart automatically than Medium -- treat values as approximate to roughly ±0.03-0.05 where the lines cross or run close together, and ±0.02 elsewhere.
+Rates are relative to "Low educated, 2000-04" for each country (=1.0), not absolute fertility rates. Digitized from the figure's own pixels (it's a raster image in the source PDF). High and Low use the same near-black colour in the source (distinguished only by solid vs. dash-dot line style), so those two series are harder to tell apart automatically than Medium -- treat values as approximate to roughly ±0.03-0.05 where the lines cross or run close together, and ±0.02 elsewhere.
 ```
 :::
 

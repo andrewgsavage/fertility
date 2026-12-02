@@ -25,6 +25,12 @@ This is correct but misleading. It is an artefact of using childlessness rates r
 ```
 :::
 
+:::{tab-item} Notes
+```{note}
+Data digitized from the Resolution Foundation's [Bye Bye Baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) report, Figure 6.
+```
+:::
+
 ::::
 
 **Graduate women set the trend for delay; now non-graduate women appear to be following suit**
@@ -50,6 +56,12 @@ This appears to be the same data as plotted in Figure 6. However Figure 6 only p
 ```{image} /_static/resolution/grads_nongrads.png
 :alt: Proportion of women without a biological child, by age and education, plotted against reporting year
 :width: 100%
+```
+:::
+
+:::{tab-item} Notes
+```{note}
+Data digitized from the Resolution Foundation's [Bye Bye Baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) report, Figure 6.
 ```
 :::
 
@@ -107,6 +119,12 @@ The report's narrative links the non-graduate childlessness rise to two other tr
 | All | 45% | 54% | +9pp |
 :::
 
+:::{tab-item} Notes
+```{note}
+Figure 9 reproduced from the Resolution Foundation's [Bye Bye Baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) report; copyright remains with the Resolution Foundation. The shared-axis chart and its table use data digitized from Figures 6a, 7a and 8, described on [Bye Bye Baby](../dataisugly/bye-bye-baby).
+```
+:::
+
 ::::
 
 Childlessness fell from 42% in 1999 to 33% in 2011, a 10pp decline. It then rose from 33% in 2011 to 53% in 2022, a 20pp increase. The report asserts that coupling and housing costs are driving the change. However it does not directly compare rates during the decline and increase in childnlessness, so let's do that.
@@ -116,9 +134,3 @@ Childlessness fell from 42% in 1999 to 33% in 2011, a 10pp decline. It then rose
 
 
 **The decline in coupling and increase in living with parents contribute to the increase in childlessness. Housing costs show limited relation to the decline in childlessness.**
-
-```{note}
-Data digitized from the Resolution Foundation's [Bye Bye Baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) report, Figure 6.
-
-The shared-axis chart and slope table use the digitized Figures 6a, 7a, and 8 data described in [Bye Bye Baby](../dataisugly/bye-bye-baby).
-```

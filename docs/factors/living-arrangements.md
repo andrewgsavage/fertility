@@ -24,11 +24,13 @@ The fall itself is on [Coupling over time](../background/coupling-trends.md) and
 ```
 :::
 
-::::
-
+:::{tab-item} Notes
 ```{note}
 [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) (persons in households by position, 1 January 1995–2025); Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/) (population by family status, 31 December 1992–2025); US Census Bureau [Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html) (CPS ASEC, 1967–2023, 18–24 and 25–34 only). Netherlands and Finland are population registers; the US is a survey. With parents is "child living at home" (NL), "child" in a family (FI) or "child of householder" (US). Other is lone parents, other household members and institutions (NL), lone parents, people not in a family who do not live alone, and the institutionalised (FI), and living with other relatives or non-relatives (US). US shares are rescaled to sum to 100 after rounding. The CPS counts college students in dormitories as living in their parents' home.
 ```
+:::
+
+::::
 
 Change from 2010 to the latest year, percentage points:
 
@@ -54,10 +56,15 @@ In Finland the fall in coupling is matched by a rise in living alone for both se
 
 ### By single year of age
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/nso/living_arrangements_nso_change_by_age.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
 
+:::{tab-item} Notes
 ```{note}
 [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) and Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/), as above. Change 2010 to 2025, percentage points; the four bars at each age sum to zero.
 
@@ -65,20 +72,31 @@ Finland, men 25–34: with a partner 56.9% to 46.1%, alone 25.9% to 34.5%; women
 
 Netherlands: living with parents peaks at +13.5 points for women aged 23 and +8.6 for men aged 25, and is under +3 from 30. Finland: living alone rose by up to 14.7 points (women aged 21); living with parents fell 4–6 points for men aged 18–22 and changed by less than 1.5 from 25.
 ```
+:::
+
+::::
 
 In the Netherlands the rise in living with parents is largest in the early to mid 20s and small from 30, where it is about the same as the rise in living alone. In Finland living alone rose at every age, most in the early 20s.
 
 ## Across Europe, 18–24
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/eurostat/living_arrangements_europe_change.html" style="width: 100%; height: 760px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
 
+:::{tab-item} Notes
 ```{note}
 Eurostat [persons by household composition](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table) (EU Labour Force Survey) for with a partner (adult in a couple household) and alone (one adult, no children); Eurostat [young adults living with their parents](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps08/default/table) (EU-SILC) for with parents. Other is the remainder, so it also carries the difference between the two surveys. Countries where the remainder is below −5 points in either year are left out: Czechia, Germany, Estonia, Greece, Poland, Slovenia and Sweden. 2010 to 2019 (UK 2018), before the SILC break in Germany (2020) and the EU-LFS household methodology break (2021). Neither source publishes these splits for 25–34.
 
 Region figures are unweighted means of both sexes, 2010 to 2019. Finland is the only Nordic country that passes the consistency check.
 ```
+:::
+
+::::
 
 Change from 2010 to 2019, percentage points:
 

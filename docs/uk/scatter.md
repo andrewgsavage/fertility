@@ -36,6 +36,14 @@ In the 20-24 and 25-29 age groups, the sharpest declines in fertility (drops lar
 :width: 100%
 ```
 :::
+:::{tab-item} Notes
+```{note}
+Fertility: Office for National Statistics, "Live births in England and Wales: birth rates down to local authority areas". Available at [nomisweb.co.uk/datasets/lebirthrates](https://www.nomisweb.co.uk/datasets/lebirthrates).
+
+Population: Office for National Statistics, "Population estimates - local authority based by five year age band". Available at [nomisweb.co.uk/datasets/pestnew](https://www.nomisweb.co.uk/datasets/pestnew).
+```
+:::
+
 ::::
 
 **Housing**
@@ -72,6 +80,16 @@ High housing costs correlate with lower fertility rates. This is most clearly se
 :width: 100%
 ```
 :::
+:::{tab-item} Notes
+```{note}
+Fertility: Office for National Statistics, "Live births in England and Wales: birth rates down to local authority areas". Available at [nomisweb.co.uk/datasets/lebirthrates](https://www.nomisweb.co.uk/datasets/lebirthrates).
+
+Population: Office for National Statistics, "Population estimates - local authority based by five year age band". Available at [nomisweb.co.uk/datasets/pestnew](https://www.nomisweb.co.uk/datasets/pestnew).
+
+Housing: Office for National Statistics, "Average house price" and "Housing affordability ratio (residence-based)". Available at [ons.gov.uk/explore-local-statistics/indicators](https://www.ons.gov.uk/explore-local-statistics/indicators).
+```
+:::
+
 ::::
 
 The Resolution Foundation's report [Bye Bye Baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) ([PDF](https://www.resolutionfoundation.org/app/uploads/2026/03/Bye-bye-baby.pdf)) has a few interesting points. 
@@ -85,12 +103,4 @@ why isn't there a drop in second births if house prices are an issue?
 
 
 ```{scatter-controls}
-```
-
-```{note}
-Fertility: Office for National Statistics, "Live births in England and Wales: birth rates down to local authority areas". Available at [nomisweb.co.uk/datasets/lebirthrates](https://www.nomisweb.co.uk/datasets/lebirthrates).
-
-Population: Office for National Statistics, "Population estimates - local authority based by five year age band". Available at [nomisweb.co.uk/datasets/pestnew](https://www.nomisweb.co.uk/datasets/pestnew).
-
-Housing: Office for National Statistics, "Average house price" and "Housing affordability ratio (residence-based)". Available at [ons.gov.uk/explore-local-statistics/indicators](https://www.ons.gov.uk/explore-local-statistics/indicators).
 ```

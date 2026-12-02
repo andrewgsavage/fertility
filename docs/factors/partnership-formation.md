@@ -9,11 +9,9 @@ There's a few difficulties here:
 - Social norms have changed with time. In western countries especially, couples have kids outside marriage more than in the past, making marriage rates a less useful metric.
 - Coupling rate data often aggregates ages, which makes trends that change with cohort take time to show up against noise in surveys. This is especially difficult when the data is aggregated into 10 year buckets, eg 25-34, as the recent fertility declines since the 2010s have been predominantly in younger women below 30, which makes looking at childbearing at end of term difficult.
 
-
 - Studies and articles relating coupling rates and fertility rates often use TFR. TFR is difficult to reason around as it includes second and n-th births, which makes it sensitive to when couples form AND the desire for multiple children. My preference is to use metrics like % with child which does not suffer these issues, however this requires birth order data which is not always available.
 
 Data and studies on marriage alone (age at first marriage, marriage decline in East Asia) are on the [Marriage](marriage.md) subpage, and coupling rates by year on [Coupling over time](../background/coupling-trends.md). This page counts married and cohabiting couples together. The share of women with a child against coupling rates, by age, is on [Coupling and motherhood](../background/coupling-vs-mothers.md). The share of people who have never had sex, or had no partner in the past year, is on [Sexual inactivity](sexual-inactivity.md). How long couples take to have a first child is on [Couple to first birth](union-to-first-birth.md).
-
 
 ## Literature
 
@@ -113,13 +111,27 @@ Sources of % of women with a child by age, for countries with coupling data but 
 
 The share of women in a couple fell in all 8 countries with data under 25 and 11 of 13 at 25–34.
 
+::::{tab-set}
+
+:::{tab-item} Under 25
 ```{raw} html
 <iframe src="../_static/eurostat/change_scatter_couple_under_25.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
 
+:::{tab-item} 25–34
 ```{raw} html
 <iframe src="../_static/eurostat/change_scatter_couple_25_34.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
+
+:::{tab-item} Notes
+```{note}
+Change 2010–2019 by country in the share of women in a couple, under 25 and at 25–34, against the change in the share of women with a child by 30; from the [country comparison](country-comparison.md) matrix, whose Notes tab lists the coupling and birth sources and coverage. A correlation across countries, which doesn't show cause.
+```
+:::
+
+::::
 
 See the [country comparison](country-comparison.md) for all factors side by side.
 

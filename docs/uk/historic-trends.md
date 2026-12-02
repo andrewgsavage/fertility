@@ -12,31 +12,54 @@ Cohorts have been grouped together based on where these trends change and plotte
 
 ## Cohort Plots
 
-Let's start with the baby boomers. This generation is characterised by first birth fertility rates reducing up to age 32, then increasing later in life. Second births followed a similar trend. These trends gave fewer births at the end of motherhood.
+::::{tab-set}
 
+:::{tab-item} 1945–1965
+Let's start with the baby boomers. This generation is characterised by first birth fertility rates reducing up to age 32, then increasing later in life. Second births followed a similar trend. These trends gave fewer births at the end of motherhood.
 
 ```{raw} html
 <iframe src="../_static/ons/historic_trends_uk_1945_1965.html" style="width: 100%; height: 400px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
 
+:::{tab-item} 1965–1979
 The 1965-79 cohorts saw a slightly different trend in first birth fertility; first birth fertility rates reducing up to age 30 and later ages. This caused the peak in the Cond. 1st rate to shift later AND increase in magnitude (likelihood), resulting in more first births overall. Second birth fertility rates fell at ages below 35, and stayed stable at later ages. Combined with the later first births this led to fewer second births.
 
 ```{raw} html
 <iframe src="../_static/ons/historic_trends_uk_1965_1979.html" style="width: 100%; height: 400px; display: block; border: 1px solid var(--color-background-border); margin-top: 8px;" loading="lazy"></iframe>
 ```
+:::
 
+:::{tab-item} 1979–1989
 The 1979-1989 cohorts saw very stable fertility rates compared to other cohorts.
 
 ```{raw} html
 <iframe src="../_static/ons/historic_trends_uk_1979_1989.html" style="width: 100%; height: 400px; display: block; border: 1px solid var(--color-background-border); margin-top: 8px;" loading="lazy"></iframe>
 ```
+:::
 
+:::{tab-item} 1989 onwards
 Post-1989 cohorts have seen a significant reduction in fertility in their early years, and the trend shows no sign of slowing; At every age each successive cohort has fewer children than the previous cohort. There are no signs that the peak of the Cond. 1st rate will shift to a later year thus far.
 
 ```{raw} html
 <iframe src="../_static/ons/historic_trends_uk_1989_.html" style="width: 100%; height: 400px; display: block; border: 1px solid var(--color-background-border); margin-top: 8px;" loading="lazy"></iframe>
 ```
+:::
 
+:::{tab-item} Notes
+```{note}
+HFD. Human Fertility Database. Max Planck Institute for Demographic Research (Germany)
+and Vienna Institute of Demography (Austria). Available at [www.humanfertility.org](https://www.humanfertility.org/).
+Data downloaded on 2026-07-13.
+
+Office for National Statistics, "Childbearing for women born in different years,
+England and Wales", Table 3 (percentage of women by number of live-born children, by
+age and year of birth). Available at
+[ons.gov.uk](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable).
+```
+:::
+
+::::
 
 ## All Cohorts
 
