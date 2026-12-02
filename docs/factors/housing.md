@@ -26,6 +26,12 @@ Some of the largest fertility falls came where real house prices fell, such as F
 ```
 :::
 
+:::{tab-item} Notes
+```{note}
+OECD [analytical house price indicators](https://data-explorer.oecd.org/) (real house prices, real rents, price-to-income), 2013–2024. TFR: Eurostat [demo_find](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table), World Bank [SP.DYN.TFRT.IN](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN) outside Europe, and ONS [birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsummarytables) for England and Wales. OECD and EU countries only.
+```
+:::
+
 ::::
 
 Within the Netherlands the relationship is clearer. After 2010 fertility fell more in regions where house prices rose more, enough to account for a substantial part of the national decline, while before 2010 the link ran slightly the other way (Van Wijk 2024). Higher prices go with fewer births among renters and more among owners, and part of the effect is that fewer young people in expensive regions own their home (Feijten and van Wijk 2025). UK evidence finds the same split (Washbrook; Buh 2026).
@@ -36,9 +42,21 @@ Cross-country comparisons mix owners and renters, so effects in opposite directi
 
 Changes in the price-to-income ratio have a weak relation to changes in the share of women with a child by 30.
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/eurostat/change_scatter_price_to_income.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
+
+:::{tab-item} Notes
+```{note}
+Change 2010–2019 by country, price-to-income ratio (OECD [analytical house price indicators](https://data-explorer.oecd.org/)), against the change in the share of women with a child by 30; from the [country comparison](country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
+```
+:::
+
+::::
 
 See the [country comparison](country-comparison.md) for all factors side by side.
 
@@ -46,27 +64,43 @@ See the [country comparison](country-comparison.md) for all factors side by side
 
 Overcrowding among young adults fell steeply in the post-communist countries and rose in parts of northern Europe, as well as Spain and Germany. Housing cost overburden fell slightly in the typical country, with rises in some such as Greece, Norway and Finland.
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/eurostat/housing_young_levels.html" style="width: 100%; height: 780px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
 
+:::{tab-item} Notes
 ```{note}
 Eurostat EU-SILC, [overcrowding rate by age](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho05a/default/table) (ilc_lvho05a) and [housing cost overburden rate by age](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table) (ilc_lvho07a), both sexes, 2010 and latest year (2023 or later). Neither table has a 25–34 band. Overcrowded: the household lacks the rooms the EU standard gives its composition. Overburden: housing costs net of allowances above 40% of disposable income. Values Eurostat flags as low reliability are dropped. UK data end in 2018.
 
 Overcrowding at 25–29: from 2.0% (Cyprus) to 50.1% (Romania) in the latest year. Change 2010–2024: Hungary −35.8 points, Slovenia −28.8, Latvia −20.7, Poland −17.1, Finland +7.6, Sweden +7.3, Netherlands +6.7, Spain +6.7, Germany +4.4; median −1.0 across 28 countries. Overburden at 25–29: Denmark 24.1%, Croatia 1.1%; change 2010–2024 Greece +12.8, Norway +8.4, Portugal +5.1, Finland +4.7; median −0.4 across 27.
 ```
+:::
+
+::::
 
 Owner-occupation among 25–34-year-olds fell slightly in the typical country, with a large fall in Finland and rises in Ireland and Hungary. It ranges from about a fifth in Switzerland to over nine in ten in Slovakia.
 
+::::{tab-set}
+
+:::{tab-item} Tenure
 ```{raw} html
 <iframe src="../_static/eurostat/housing_young_tenure.html" style="width: 100%; height: 800px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
 
+:::{tab-item} Notes
 ```{note}
 Eurostat EU-SILC, [distribution of population by sex, age and tenure status](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps05/default/table) (ilc_lvps05), ages 25–34, latest year (2023 or later); the tick marks owners in 2015. The table starts in 2015. Tenure is that of the household the person lives in, so young adults living with owner-occupier parents count as owners.
 
 Owner-occupation at 25–34: Switzerland 19.5% (2024), Slovakia 92.3%. Change 2015–2024: median −1.5 points across 28 countries, Malta −12.7, Finland −9.6 (52.1% to 42.5%), Romania −7.9, Ireland +12.2, Hungary +8.2. Renting at a reduced rent or free: 35.3% in the Netherlands, mostly social housing.
 ```
+:::
+
+::::
 
 ## Housing conditions and coupling or births, across countries
 
@@ -94,13 +128,15 @@ Neither is related to the change in women living in a couple. First-birth rates 
 ```
 :::
 
-::::
-
+:::{tab-item} Notes
 ```{note}
 Housing: Eurostat EU-SILC [ilc_lvho05a](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho05a/default/table), [ilc_lvho07a](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table) (ages 25–29) and [ilc_lvps05](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps05/default/table) (ages 25–34). Coupling: Eurostat 2011 and 2021 census rounds ([cens_11fs_r3](https://ec.europa.eu/eurostat/databrowser/view/cens_11fs_r3/default/table), [cens_21fe_r2](https://ec.europa.eu/eurostat/databrowser/view/cens_21fe_r2/default/table)), women 25–34 in a couple of those with a stated status; open markers are census changes no other series confirms. First-birth rates: [Human Fertility Database](https://www.humanfertility.org) conditional rates (mi) pooled with parity exposures (exposRRpa). With a child by 30: synthetic cohort through HFD period fertility tables by birth order, as on the [country comparison](country-comparison.md). Each end year takes the nearest year within one. EU-SILC has series breaks in some countries (Germany 2020). Correlations are Pearson across countries, unweighted.
 
 Child by 30, 2010–2019: overcrowding r = −0.40 (n = 29; −0.11, n = 18, without the 11 post-communist countries, where overcrowding fell 3–35 points and the share with a child by 30 fell by 4.7 points on average, against 11.1 elsewhere); overburden −0.35 (n = 28; −0.24, n = 17), with Greece (+20.1 points) an outlier. Women 25–34 in a couple, 2011–2021 censuses: −0.06 and −0.12 (n = 29); in the 8 countries confirmed by another source −0.64 and +0.34. First-birth rates 2010–2022: overcrowding −0.10 at 25–29 and −0.20 at 30–34 (n = 15); overburden −0.04 and −0.46 (n = 14; −0.57 to −0.37 dropping any one country; Norway, Finland, Bulgaria, Portugal and the Netherlands). Tenure at 25–34, 2015–2022: |r| ≤ 0.17 (n = 15).
 ```
+:::
+
+::::
 
 ## The UK since 2022
 

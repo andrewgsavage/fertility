@@ -61,13 +61,15 @@ Tinder reached most European countries between late 2013 and early 2014, about a
 | Through family | 15.6% | 14.1% | 10.8% | 5.6% |
 :::
 
-::::
-
-Meeting online replaced meeting through family, work and friends. This shows where couples that did form met, not how many people failed to form one.
-
+:::{tab-item} Notes
 ```{note}
 [How Couples Meet and Stay Together](https://data.stanford.edu/hcmst2017) 2017 wave (Rosenfeld, Thomas and Hausen; weighted, n = 3,341 couples). Categories overlap. Couples that split before 2017 are missing, which understates short-lived relationships in earlier periods. Met online: 0.0% of couples formed in the 1980s, 2.2% in the 1990s.
 ```
+:::
+
+::::
+
+Meeting online replaced meeting through family, work and friends. This shows where couples that did form met, not how many people failed to form one.
 
 ### Couple households and first-birth age, Europe
 

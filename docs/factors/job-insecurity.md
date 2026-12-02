@@ -20,13 +20,16 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 ## Temporary contracts among young employees
 
-```{raw} html
-<iframe src="../_static/eurostat/temp_contracts_youth_europe.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
 
 ::::{tab-set}
 
-:::{tab-item} Chart
+:::{tab-item} Temporary share
+```{raw} html
+<iframe src="../_static/eurostat/temp_contracts_youth_europe.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Vs first-birth age
 ```{raw} html
 <iframe src="../_static/eurostat/temp_contracts_vs_first_birth_age.html" style="width: 100%; height: 540px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
@@ -64,13 +67,27 @@ Coupling rates by employment are on [Coupling by employment status](coupling-by-
 
 Temporary contracts have a weak relation to the change in women with a child by 30. Youth unemployment fell in most countries where fertility fell, the opposite of what would be expected if it were the cause.
 
+::::{tab-set}
+
+:::{tab-item} Temporary contracts
 ```{raw} html
 <iframe src="../_static/eurostat/change_scatter_temp_contracts.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
 
+:::{tab-item} Youth unemployment
 ```{raw} html
 <iframe src="../_static/eurostat/change_scatter_youth_unemployment.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
+
+:::{tab-item} Notes
+```{note}
+Change 2010–2019 by country in the share of employees aged 15–29 on temporary contracts (Eurostat [lfsa_etpgan](https://ec.europa.eu/eurostat/databrowser/view/lfsa_etpgan/default/table)) and in youth unemployment (World Bank [SL.UEM.1524.ZS](https://data.worldbank.org/indicator/SL.UEM.1524.ZS), ILO modelled), against the change in the share of women with a child by 30; from the [country comparison](country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
+```
+:::
+
+::::
 
 See the [country comparison](country-comparison.md) for all factors side by side.
 

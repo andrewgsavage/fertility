@@ -44,13 +44,15 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 | Romania | 55% | 79% | 85% | 94% | 0.81 | 0.91 | 0.79 |
 :::
 
-::::
-
-By 2011 use among 16–24s was already a majority in every country and has little room to rise since, so it is difficult to test a threshold. Countries with high and flat use, such as Sweden, Finland and Germany, saw very different fertility paths. In Romania, Czechia and Hungary use and young fertility rose together.
-
+:::{tab-item} Notes
 ```{note}
 Took part in social networks (created a profile or posted messages) in the last 3 months, ages 16–24; births per woman at 20–29 is 5 × (ASFR 20–24 + ASFR 25–29). Use was 55–96% in 2011 (30 countries) and 81–99% in 2025 (36). Eurostat's series starts in 2011. Some countries have series breaks around 2020–21 (for example Germany and France).
 ```
+:::
+
+::::
+
+By 2011 use among 16–24s was already a majority in every country and has little room to rise since, so it is difficult to test a threshold. Countries with high and flat use, such as Sweden, Finland and Germany, saw very different fertility paths. In Romania, Czechia and Hungary use and young fertility rose together.
 
 ::::{tab-set}
 
