@@ -7,6 +7,8 @@ once" (16 May 2026) against UN World Population Prospects 2024 (via Our World in
 
 Inputs: OWID/data/fertility-rate-with-projections.csv (estimates to 2023, medium-variant
 projections after), OWID/data/population.csv, FT/outputs/ft_birth_rates_everywhere.csv.
+Download the OWID CSVs from https://ourworldindata.org/grapher/fertility-rate-with-projections
+and https://ourworldindata.org/grapher/population ("Download", full CSV).
 Outputs: FT/outputs/ft_headline_counts.csv, FT/outputs/ft_mexico_vs_us.csv.
 """
 

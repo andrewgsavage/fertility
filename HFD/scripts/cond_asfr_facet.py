@@ -151,18 +151,22 @@ def make_facet(df, countries, change=False):
                     year_rows = year_rows.sort_values("age").dropna(subset=[column])
                     if year_rows.empty:
                         continue
+                    # Rounded plain lists, not numpy arrays: Plotly writes arrays as base64
+                    # float64, which made the ~950-trace change chart over 1 MB.
                     if change:
                         hover = (
                             f"{hover_name}, {label}<br>Year {year}<br>Age %{{x}}<br>"
                             f"%{{customdata:+.0%}} vs {BASELINE_YEARS[0]}-{BASELINE_YEARS[1]}<extra></extra>"
                         )
-                        customdata = year_rows[column] - 1
+                        y = year_rows[column].round(4)
+                        customdata = (year_rows[column] - 1).round(3).tolist()
                     else:
                         hover = f"{hover_name}, {label}<br>Year {year}<br>Age %{{x}}<br>%{{y:.1%}}<extra></extra>"
+                        y = year_rows[column].round(5)
                         customdata = None
                     fig.add_trace(
                         go.Scatter(
-                            x=year_rows["age"], y=year_rows[column],
+                            x=year_rows["age"].tolist(), y=y.tolist(),
                             mode="lines", line=dict(width=0.8, color=_year_color(year, ymin, ymax)),
                             name=str(year), legendgroup=str(year), showlegend=False,
                             customdata=customdata, hovertemplate=hover,
