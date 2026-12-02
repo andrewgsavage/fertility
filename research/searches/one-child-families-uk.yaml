@@ -1,0 +1,35 @@
+id: one-child-families-uk
+question: >-
+  Source of the BBC's "44% of families have one dependent child" (December 2025) and the families
+  by number of dependent children series behind it, UK, 1996 onward.
+status: answered
+answer: >-
+  ONS Families and households in the UK 2025, Table 3 (Labour Force Survey): families with one
+  dependent child over all families with dependent children gives 44.3% in 2024, 41.7% in 2000 and
+  47.1% in 2012, matching the BBC. It is UK-wide, although the BBC called it England and Wales.
+countries: [GBR]
+pages: [docs/background/first-vs-second-birth.md]
+attempts:
+  - date: 2026-12-02
+    tried: BBC article https://www.bbc.co.uk/news/articles/cwyv7211jljo via WebFetch
+    outcome: blocked
+    why: WebFetch refuses bbc.co.uk.
+    retry: Open it in Claude in Chrome (get_page_text works).
+  - date: 2026-12-02
+    tried: BBC article in Claude in Chrome
+    outcome: partial
+    why: Gives 44% (latest), 42% (2000) and a 47% early-2010s peak, but names no table and links no source.
+  - date: 2026-12-02
+    tried: ONS Families and households dataset, familiesandhouseholdsuk2025.xlsx (Table 3)
+    outcome: found
+    why: Families with dependent children by family type and number of dependent children (1, 2, 3+), UK, 1996-2025, thousands with CVs and CIs. The file downloads by curl with a browser user agent. UK only; no England and Wales split in this file.
+  - date: 2026-12-02
+    tried: Eurostat lfst_hhnhtych (private households by composition, number of children and age of youngest child), JSON API
+    outcome: found
+    why: Annual 2006-2025, households with dependent children (phhcomp=DCH) by 1, 2, 3+ children, about 30 countries plus EU27 and EA. Starts later for Sweden (2010), Denmark (2015) and Norway (2021); the UK ends in 2019 (43.3% one child, ONS 43.7%). Households, not families, and Eurostat's dependent children run to 24 if inactive, against ONS's 18. LFS break in 2021; Sweden dips to 34.5% in 2019.
+  - date: 2026-12-02
+    tried: Eurostat lfst_hhnhwch
+    outcome: lacks-it
+    why: Code not disseminated (ERR_NOT_FOUND_4). lfst_hhnhwhtc has the same breakdown by labour status, so isn't needed.
+notes: >-
+  Cross-country version: Eurostat lfst_hhnhtych. HFD can't give it: it has children ever born, not children at home.

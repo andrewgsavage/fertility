@@ -10,7 +10,7 @@ answer: >-
 factors: [partnership-formation]
 measurables: [share-in-couple]
 countries: [GBRTENW, NLD, DNK, FIN, USA, CAN, ESP, all]
-pages: [docs/factors/partnership-formation.md, docs/factors/coupling-vs-mothers.md]
+pages: [docs/factors/partnership-formation.md, docs/background/coupling-vs-mothers.md]
 sources: [ilostat-marital-status, un-world-marriage-data-2019, ons-living-arrangements, cbs-37620, dst-fam100n, statfin-12c6, eurostat-lfst-hhindws, eurostat-household-composition]
 attempts:
   - date: 2026-11-17

@@ -1,4 +1,4 @@
-"""Sex in the teens against births at 20-24 for the same cohorts: docs/factors/sex-vs-births.md.
+"""Sex in the teens against births at 20-24 for the same cohorts: docs/background/sex-vs-births.md.
 
   hbsc()     15-year-old girls who have had sex (HBSC 2006-2018 waves) against births at 20-24 seven years later, panel with
              country and wave effects; the same at other lags, ages and subsets

@@ -54,7 +54,7 @@ Reach raw downloads through `common.paths.data_dir("<folder>")`, never `REPO / "
 
 ## Writing style
 
-Write findings as an argument, not an inventory of results. Models: the opening and closing of `docs/hfd/first-vs-second-birth.md`, the intro of `docs/hfd/smaller-families.md`, and the bullets in `docs/factors/education-age-curves.md`. Copy their structure, not typos or unsupported claims.
+Write findings as an argument, not an inventory of results. Models: the opening and closing of `docs/hfd/first-vs-second-birth.md`, the intro of `docs/hfd/smaller-families.md`, and the bullets in `docs/background/education-age-curves.md`. Copy their structure, not typos or unsupported claims.
 
 - Open with the general trend or the question, in one to three sentences. No "Part of X" line, list of related pages, or scope and comparability caveats first.
 - Describe patterns across age, education, cohort or groups of countries. Don't go through countries one by one; the chart and Data tab do that.

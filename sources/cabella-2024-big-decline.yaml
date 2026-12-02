@@ -19,7 +19,6 @@ period:
 - 2021
 scripts:
 - HFC/scripts/uruguay_first_births_fig5.py
-- HFD/scripts/cond_asfr_facet.py
 factors:
 - education
 measurables:

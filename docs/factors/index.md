@@ -91,7 +91,7 @@ A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the 
 | Female age-related infertility | Fecundity falls with age; postponed births are more often not realised | ✗ | ✓ | ✓ | ✗ ✓ | ✓ | ✓ |
 | Falling sperm counts | Reported declines in semen quality may lower conception rates at all ages | ✗ | ? | ? | ? ? | ? | ? |
 | **Education and work** | | | | | | | |
-| [Education](education-age-curves.md) | Longer schooling delays family formation; graduates have higher childlessness (coupling: delays marriage rather than preventing it) | ✓ | ✓ | ? | ✓ ✗ | ✗ | ✗ |
+| [Education](../background/education-age-curves.md) | Longer schooling delays family formation; graduates have higher childlessness (coupling: delays marriage rather than preventing it) | ✓ | ✓ | ? | ✓ ✗ | ✗ | ✗ |
 | [Student debt](student-debt.md) | Repayments reduce disposable income during prime childbearing years | ✓ | ✓ | ✓ | ✓ ✗ | ✗ | ✗ |
 | Female employment | More women in paid work raises the cost of time out of work for children | ✗ | ? | ? | ? ✗ | ? | ? |
 | Motherhood earnings penalty | Mothers' lasting loss of earnings after a birth raises the price of each child | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
@@ -215,8 +215,8 @@ Youth unemployment fell in 23 of 34 falling countries, young men's NEET rates in
 - Economic conditions mostly moved towards more births: in most falling countries youth unemployment fell, and childcare expanded.
 - Mobile internet and women's degrees rose in every falling country, but more where fertility fell least.
 - House prices and temporary contracts have a weak relation to the fall across countries, and policy changes were followed by little or no change in [young fertility](policy-and-the-state.md).
-- Births at 20–29 generally fell at every [education level](education-age-curves.md), and men's coupling fell in every [employment group](coupling-by-employment.md). A factor that acts on one group therefore can't explain most of the fall.
-- Since 2011 fewer pregnancies explain most of the fall at 20–24 in almost all countries. Since 2019 a rising abortion share explains over half of it in several Western European countries ([young pregnancies](young-pregnancies.md)).
+- Births at 20–29 generally fell at every [education level](../background/education-age-curves.md), and men's coupling fell in every [employment group](coupling-by-employment.md). A factor that acts on one group therefore can't explain most of the fall.
+- Since 2011 fewer pregnancies explain most of the fall at 20–24 in almost all countries. Since 2019 a rising abortion share explains over half of it in several Western European countries ([young pregnancies](../background/young-pregnancies.md)).
 
 ## How factors influence each other
 

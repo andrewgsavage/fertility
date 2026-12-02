@@ -10,7 +10,7 @@ Areas where more women live in a couple generally have higher birth rates, but c
 - At 30–34 the link holds outside London too.
 - The share of women in a couple fell in almost all areas between 2011 and 2021, more at 25–29 than at 30–34. Areas where it fell more did not see bigger falls in birth rates.
 
-This suggests coupling helps explain why areas differ in level, but not which areas saw the largest falls in fertility. National trends are on [Coupling over time](../factors/coupling-trends.md) and [Coupling and motherhood](../factors/coupling-vs-mothers.md).
+This suggests coupling helps explain why areas differ in level, but not which areas saw the largest falls in fertility. National trends are on [Coupling over time](../background/coupling-trends.md) and [Coupling and motherhood](../background/coupling-vs-mothers.md).
 
 ## Coupling vs ASFR, 2021
 

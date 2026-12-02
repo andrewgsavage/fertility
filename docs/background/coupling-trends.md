@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer young adults live with a partner than in 2010, in almost all countries with data. The fall is largest at the youngest ages and smaller or absent in the 30s in some countries, so it is partly couples forming later. How coupling relates to first births is on [Partnership formation](partnership-formation.md), and where the uncoupled live instead is on [Living arrangements](living-arrangements.md).
+Fewer young adults live with a partner than in 2010, in almost all countries with data. The fall is largest at the youngest ages and smaller or absent in the 30s in some countries, so it is partly couples forming later. How coupling relates to first births is on [Partnership formation](../factors/partnership-formation.md), and where the uncoupled live instead is on [Living arrangements](../factors/living-arrangements.md).
 
 ## Coupling rate at 25–34, by country
 
@@ -47,7 +47,7 @@ Values read from the chart data of the FT's [The relationship recession is going
 
 The share of 25–34-year-olds in a couple fell after 2010 in all 41 countries with data, with large falls in places as different as South Korea, Jordan, Türkiye and Mexico. In a few, such as Germany, Poland and Pakistan, the falls are small.
 
-The FT also splits the change in the US TFR into fewer couples and fewer births per couple. In 1960–1980 most of the fall was fewer births among couples (−35.7%, against −14.0% from fewer couples). In 2000–2022 it was the reverse, with fewer couples accounting for −14.5% and fewer births among couples −2.5%. [Fewer couples or fewer births per couple](couples-vs-births-per-couple.md) shows this split depends on how births outside couples are counted.
+The FT also splits the change in the US TFR into fewer couples and fewer births per couple. In 1960–1980 most of the fall was fewer births among couples (−35.7%, against −14.0% from fewer couples). In 2000–2022 it was the reverse, with fewer couples accounting for −14.5% and fewer births among couples −2.5%. [Fewer couples or fewer births per couple](../factors/couples-vs-births-per-couple.md) shows this split depends on how births outside couples are counted.
 
 ## Coupling by single-year age, national sources
 
@@ -276,7 +276,7 @@ At 30–44 the share in a couple is flat or slightly up, with cohabitation repla
 
 ## Coupling by education, UK and US
 
-US and European series by sex and age since 2002 are on [Sex and coupling by education](sex-and-coupling-by-education.md).
+US and European series by sex and age since 2002 are on [Sex and coupling by education](../factors/sex-and-coupling-by-education.md).
 
 ::::{tab-set}
 
@@ -296,4 +296,4 @@ UK: without a degree 71.1% (1992) to 56.4% (2019), graduates 66.3% to 61.2%. Res
 
 ::::
 
-People without a degree used to couple more than graduates in both countries, and now couple less. The share fell for both groups, but further for those without a degree: in the US from 70% (1980) to 49% (2024), against 67% to 58% for graduates. The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) shows the same crossover for the UK at 25–29, because graduates rose until 2010; since then they have [fallen at least as much](sex-and-coupling-by-education.md).
+People without a degree used to couple more than graduates in both countries, and now couple less. The share fell for both groups, but further for those without a degree: in the US from 70% (1980) to 49% (2024), against 67% to 58% for graduates. The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) shows the same crossover for the UK at 25–29, because graduates rose until 2010; since then they have [fallen at least as much](../factors/sex-and-coupling-by-education.md).

@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Charts taken off [Sexual inactivity](../factors/sexual-inactivity.md). [Less sex and births](../factors/sex-vs-births.md) tests the link further.
+Charts taken off [Sexual inactivity](../factors/sexual-inactivity.md). [Less sex and births](../background/sex-vs-births.md) tests the link further.
 
 ## Share sexually active and births
 

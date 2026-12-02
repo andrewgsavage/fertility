@@ -7,7 +7,7 @@ age band, the mean birth rate in 2022 and 2024 divided by the mean of 2008, 2010
 (the ACS years tabulated around 2010).
 Rates are computed by single year of age and averaged unweighted within the band, so a change
 in the age mix within a band doesn't move the ratio. Women enrolled in school are left out.
-Used for the education grid on docs/theory/family-transitions.md.
+Used for the education grid on docs/background/family-transitions.md.
 """
 
 import pandas as pd

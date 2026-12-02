@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If fertility fell after 2010 because people wanted fewer children, mothers would also have become less likely to have a second child. In most countries they did not: first-birth rates fell while second-birth rates, for mothers of one at the same ages, held or rose. This extends [First vs Second Birth](../hfd/first-vs-second-birth.md) to more countries and to abortions.
+If fertility fell after 2010 because people wanted fewer children, mothers would also have become less likely to have a second child. In most countries they did not: first-birth rates fell while second-birth rates, for mothers of one at the same ages, held or rose. This extends [First vs Second Birth](../background/first-vs-second-birth.md) to more countries and to abortions.
 
 ::::{tab-set}
 

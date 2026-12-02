@@ -1,4 +1,4 @@
-"""Less sex against births + abortions (known pregnancies): the abortion section of docs/factors/sex-vs-births.md.
+"""Less sex against births + abortions (known pregnancies): the abortion section of docs/background/sex-vs-births.md.
 
 For women in an age group, with `active` the share sexually active:
     births = active x (pregnancies / active) x (share of pregnancies not aborted)

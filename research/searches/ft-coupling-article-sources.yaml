@@ -9,7 +9,7 @@ answer: >-
 factors: [partnership-formation]
 measurables: [share-in-couple]
 countries: [USA, FIN, GBRTENW]
-pages: [docs/factors/partnership-formation.md, docs/factors/coupling-trends.md]
+pages: [docs/factors/partnership-formation.md, docs/background/coupling-trends.md]
 attempts:
   - date: 2026-11-18
     tried: Stone 2018, No ring, no baby (IFS blog)

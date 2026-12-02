@@ -6,7 +6,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 Where the young adults who no longer live with a partner live instead depends on the country. In Finland more live alone, while in the Netherlands and the US more live with their parents. Flatsharing and lone parenthood did not absorb the fall in coupling anywhere.
 
-The fall itself is on [Coupling over time](coupling-trends.md) and home-leaving ages are on [Leaving home](leaving-home.md).
+The fall itself is on [Coupling over time](../background/coupling-trends.md) and home-leaving ages are on [Leaving home](leaving-home.md).
 
 ## By country, sex and age
 
