@@ -13,6 +13,7 @@ pixi install            # create the environment
 pixi run docs-serve     # live-reloading docs at http://127.0.0.1:8000
 pixi run docs-host      # same, in the background for 12 hours (`--stop` to end it)
 pixi run tidy           # list worktrees, running docs-host servers and stale PRs
+pixi run check          # AGENTS.md rules on changed pages, plus sources-check and searches-check
 pixi run docs-build     # one-off build into docs/_build/html
 pixi run python HFD/scripts/mdf_facet.py   # run a single analysis script
 pixi run outputs        # rerun every analysis script (or `pixi run outputs ONS` for one folder)
