@@ -2,8 +2,8 @@
 
     pixi run tidy                  report only
     pixi run tidy --stop-servers   also stop every worktree's docs-host server
-    pixi run tidy --remove         also stop servers in, and remove, worktrees that are
-                                   merged and have no uncommitted changes
+    pixi run tidy --remove         also remove worktrees that are merged and have no
+                                   uncommitted changes (stopping their docs-host first)
 
 A worktree counts as merged when its HEAD is already in origin/main, or its branch's
 pull request was merged. Branches are kept (`git worktree remove` only deletes the
@@ -13,7 +13,9 @@ only the ancestry check is used.
 
 import argparse
 import json
+import os
 import shutil
+import stat
 import subprocess
 import time
 from datetime import datetime, timezone
@@ -80,6 +82,36 @@ def stop_host(path):
     (path / "docs" / "_build" / "host.json").unlink(missing_ok=True)
 
 
+def remove_worktree(path):
+    """`git worktree remove`, then delete whatever it left behind.
+
+    On Windows git often unregisters the worktree but fails partway through deleting
+    the folder (read-only files in .pixi, slow-to-close handles); finish the job.
+    """
+    out = run("git", "worktree", "remove", str(path), check=False)
+    if path.exists():
+        def force(func, p, _):
+            os.chmod(p, stat.S_IWRITE)
+            func(p)
+        shutil.rmtree(path, onexc=force)
+    if path.exists():
+        return "unregistered, folder still in use: delete it once nothing has it open"
+    return "removed" if out.returncode == 0 or not path.exists() else out.stderr.strip()[:60]
+
+
+def orphans(registered):
+    """Folders under .claude/worktrees that git no longer knows as worktrees."""
+    root = trees_root()
+    if not root.is_dir():
+        return []
+    known = {p.resolve() for p in registered}
+    return sorted(d for d in root.iterdir() if d.is_dir() and d.resolve() not in known)
+
+
+def trees_root():
+    return Path(run("git", "rev-parse", "--path-format=absolute", "--git-common-dir").stdout.strip()).parent / ".claude" / "worktrees"
+
+
 def dirty(path):
     """Uncommitted changes to tracked files, or untracked files that aren't ignored."""
     return bool(run("git", "status", "--porcelain", cwd=path, check=False).stdout.strip())
@@ -112,13 +144,14 @@ def main():
         is_merged = merged(wt, pr_state)
         is_dirty = dirty(path)
         action = ""
-        if port and (args.stop_servers or args.remove):
+        removing = args.remove and is_merged and not is_dirty and path.resolve() != here
+        if port and (args.stop_servers or removing):
             stop_host(path)
             action = f"stopped :{port}"
-        if args.remove and is_merged and not is_dirty and path.resolve() != here:
-            time.sleep(3)  # let the supervisor exit and release files
-            out = run("git", "worktree", "remove", str(path), check=False)
-            action = "removed" if out.returncode == 0 else f"remove failed: {out.stderr.strip()[:60]}"
+        if removing:
+            if port:
+                time.sleep(5)  # let the supervisor exit and release files
+            action = remove_worktree(path)
         status = ", ".join(s for s in [
             "merged" if is_merged else "unmerged",
             "dirty" if is_dirty else "",
@@ -135,6 +168,12 @@ def main():
     if removable and not args.remove:
         print(f"\n{len(removable)} merged and clean: `pixi run tidy --remove` removes them "
               "(branches are kept). Close their sessions in the app first.")
+
+    stray = orphans([wt["path"] for wt in trees])
+    if stray:
+        print(f"\nFolders in {trees_root()} that aren't git worktrees (check, then delete by hand):")
+        for d in stray:
+            print(f"  {d.name}")
 
     now = datetime.now(timezone.utc)
     stale = [pr for pr in open_prs
