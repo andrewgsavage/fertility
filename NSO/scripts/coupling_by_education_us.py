@@ -15,13 +15,13 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
-from common.assortative import BLUE, GREY, ORANGE
+from common.plot_colors import edu_colors
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 
 OUT = outputs_dir("NSO")
 YEARS = [2008, 2010, 2012, 2015, 2017, 2019, 2022, 2024]
-EDU = {"High school or less": ORANGE, "Some college": GREY, "Degree": BLUE}
+EDU = edu_colors(["High school or less", "Some college", "Degree"])
 SEXES, BANDS = {2: "Women", 1: "Men"}, ["25–29", "30–34", "35–39"]
 
 

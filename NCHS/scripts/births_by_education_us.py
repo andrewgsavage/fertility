@@ -22,6 +22,7 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
+from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID, EDU_UPPER_MID
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 
@@ -30,8 +31,8 @@ SEVEN_ZIP = r"C:\Program Files\7-Zip\7z.exe"
 MEDUC = {b"1": "Less than high school", b"2": "Less than high school", b"3": "High school",
          b"4": "Some college", b"5": "Some college", b"6": "Bachelor's or more",
          b"7": "Bachelor's or more", b"8": "Bachelor's or more"}
-EDU = [("Less than high school", "#eb6834"), ("High school", "#eda100"),
-       ("Some college", "#1baf7a"), ("Bachelor's or more", "#2a78d6")]
+EDU = [("Less than high school", EDU_LOW), ("High school", EDU_LOWER_MID),
+       ("Some college", EDU_UPPER_MID), ("Bachelor's or more", EDU_HIGH)]
 
 
 def count(year):

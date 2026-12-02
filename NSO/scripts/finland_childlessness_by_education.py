@@ -13,11 +13,12 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
+from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID, EDU_UPPER_MID
 from common.paths import intermediate_dir, outputs_dir
 from common.plotting import write_html
 
-SERIES = [("Low", "#eb6834"), ("Upper secondary", "#eda100"), ("Lower tertiary", "#1baf7a"),
-          ("Higher tertiary", "#2a78d6")]
+SERIES = [("Low", EDU_LOW), ("Upper secondary", EDU_LOWER_MID), ("Lower tertiary", EDU_UPPER_MID),
+          ("Higher tertiary", EDU_HIGH)]
 AGES = [30, 35, 40, 45]  # the paper has nothing below 30
 
 

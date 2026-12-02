@@ -19,6 +19,7 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.flourish import flourish
+from common.plot_colors import EDU_HIGH, EDU_LOW
 from common.plotting import write_html
 from common.paths import data_dir
 
@@ -57,7 +58,7 @@ def plot_countries(d):
 def plot_education(d):
     d = d[d.series.isin(["Degree or higher", "Below degree"])]
     fig = make_subplots(rows=1, cols=2, subplot_titles=["UK", "US"], shared_yaxes=True)
-    colors = {"Degree or higher": "#1f77b4", "Below degree": "#d62728"}
+    colors = {"Degree or higher": EDU_HIGH, "Below degree": EDU_LOW}
     for j, c in enumerate(["UK", "US"], start=1):
         for s, col in colors.items():
             x = d[(d.facet == c) & (d.series == s)].sort_values("year")

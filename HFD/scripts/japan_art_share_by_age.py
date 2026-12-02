@@ -9,6 +9,7 @@ import pandas as pd
 import plotly.graph_objects as go
 
 from common.hfd import read_hfd
+from common.plot_colors import age_color
 from common.paths import REPO, outputs_dir
 from common.plotting import write_html
 
@@ -16,7 +17,7 @@ JSOG = REPO / "research" / "data" / "jsog_japan_art_livebirth_cycles_by_age_2015
 OUTPUT = outputs_dir("HFD") / "japan_art_share_by_age.html"
 
 BANDS = [("25-29", 25, 29), ("30-34", 30, 34), ("35-39", 35, 39), ("40-44", 40, 44), ("All ages", 0, 99)]
-COLORS = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4"]
+COLORS = [age_color(label) for label, _, _ in BANDS]
 
 
 def load():

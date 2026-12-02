@@ -30,6 +30,7 @@ from plotly.subplots import make_subplots
 
 import abortion_by_age_national as nat_src
 from common.hfd import HFD_DIR
+from common.plot_colors import age_color
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 
@@ -140,7 +141,7 @@ def load():
     return d.sort_values(["country", "year", "age"])
 
 
-COLORS = dict(zip(AGES, ["#d62728", "#ff7f0e", "#2ca02c", "#1f77b4", "#9467bd"]))
+COLORS = {a: age_color(a) for a in AGES}
 
 
 def plot(d):

@@ -31,6 +31,7 @@ from plotly.subplots import make_subplots
 from common.country_names import COUNTRY_REGIONS, country_title
 from common.hfd import age_to_int, read_hfd
 from common.ons_table3 import load_period_rates
+from common.plot_colors import age_color
 from common.paths import outputs_dir
 from common.plotting import write_html
 
@@ -40,7 +41,7 @@ OUTPUT_CSV = outputs_dir("HFD") / "motherhood_probability.csv"
 AGES = [25, 30, 35]
 END_AGE = 45  # exclusive: probability of a first birth before this age
 # Categorical slots 1-3 of the dataviz reference palette (blue, orange, aqua).
-AGE_COLORS = {25: "#2a78d6", 30: "#eb6834", 35: "#1baf7a"}
+AGE_COLORS = {a: age_color(a) for a in AGES}
 COLS = 3
 ROW_HEIGHT = 200
 TOP_MARGIN = 120

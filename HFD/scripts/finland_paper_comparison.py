@@ -35,6 +35,7 @@ from plotly.subplots import make_subplots
 
 from births_per_mother_period_grid import load_data
 from births_per_mother_region_grid import X_LIM, Y_LIM
+from common.plot_colors import period_axis, period_color
 from common.paths import outputs_dir
 from common.plotting import write_html
 
@@ -56,12 +57,7 @@ PAPER_CURVES = {
     "2002-06": [3.30, 3.40, 3.45, 2.90, 2.72, 2.47, 2.27, 2.07,
                 1.97, 1.82, 1.67, 1.52, 1.37, 1.27, 1.12, 1.35],
 }
-PAPER_COLORS = {
-    "1987-91": "#1b1b1b",
-    "1992-96": "#4c78a8",
-    "1997-01": "#59a14f",
-    "2002-06": "#e45756",
-}
+PAPER_COLORS = {p: period_color(p, period_axis(1987, 2006)) for p in ("1987-91", "1992-96", "1997-01", "2002-06")}
 # Inclusive calendar-year range each paper period covers, used to average
 # HFD's period-basis curve over the matching years.
 PAPER_PERIODS = {

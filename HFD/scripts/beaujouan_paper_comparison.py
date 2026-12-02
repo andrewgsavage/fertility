@@ -24,6 +24,7 @@ from plotly.subplots import make_subplots
 
 from births_per_mother_region_grid import X_LIM, Y_LIM, load_data
 from common.country_names import COUNTRY_NAMES
+from common.plot_colors import cohort_axis, cohort_color
 from common.paths import outputs_dir
 from common.plotting import write_html
 
@@ -93,11 +94,7 @@ DECADE_RANGES = {
     "1950-59": (1950, 1959),
     "1960-69": (1960, 1969),
 }
-DECADE_COLORS = {
-    "1940-49": "#1b1b1b",
-    "1950-59": "#4c78a8",
-    "1960-69": "#e45756",
-}
+DECADE_COLORS = {d: cohort_color(d, cohort_axis(1940, 1969)) for d in DECADE_RANGES}
 
 LABEL_FONT = dict(size=12, family='"Open Sans", verdana, arial, sans-serif', color="#2a3f5f")
 ROW_HEIGHT = 170

@@ -13,11 +13,12 @@ import pandas as pd
 import plotly.graph_objects as go
 
 from common.paths import data_dir, outputs_dir
+from common.plot_colors import ORDER_COLORS
 from common.plotting import write_html
 
 SOURCE = data_dir("ONS") / "families" / "familiesandhouseholdsuk2025.xlsx"
 OUT = outputs_dir("ONS")
-LINES = {"One child": "#e07b39", "Two children": "#b63679", "Three or more children": "#5c3a8c"}
+LINES = {"One child": ORDER_COLORS[1], "Two children": ORDER_COLORS[2], "Three or more children": ORDER_COLORS[3]}
 
 
 def load():

@@ -28,6 +28,7 @@ Outputs (eurostat/outputs/):
 import pandas as pd
 import plotly.graph_objects as go
 
+from common.plot_colors import LIVING_COLORS
 from common.plotting import write_html
 from eurostat.scripts._common import DATA, NAMES, OUTDIR
 
@@ -36,7 +37,7 @@ MIN_OTHER = -5
 CATS = ["partner", "parents", "alone", "other"]
 LABELS = {"partner": "With a partner", "parents": "With parents", "alone": "Alone",
           "other": "Other (lone parent, shared, relatives)"}
-COLORS = {"partner": "#4c78a8", "parents": "#f58518", "alone": "#54a24b", "other": "#bab0ac"}
+COLORS = LIVING_COLORS
 REGION = {
     "Nordic": ["DK", "FI", "NO", "SE", "IS"],
     "Western": ["AT", "BE", "CH", "DE", "FR", "IE", "LU", "NL", "UK"],

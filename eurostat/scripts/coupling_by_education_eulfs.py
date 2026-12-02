@@ -18,10 +18,11 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from _common import DATA, NAMES, OUTDIR
-from common.assortative import AQUA, BLUE, ORANGE
+from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID
 from common.plotting import write_html
 
-EDU = {"ED0-2": ("Lower secondary or less", ORANGE), "ED3_4": ("Upper secondary", AQUA), "ED5-8": ("Tertiary", BLUE)}
+EDU = {"ED0-2": ("Lower secondary or less", EDU_LOW), "ED3_4": ("Upper secondary", EDU_LOWER_MID),
+       "ED5-8": ("Tertiary", EDU_HIGH)}
 BREAK = 6
 BASE, LATEST = (2009, 2011), (2023, 2025)
 

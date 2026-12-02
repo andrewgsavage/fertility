@@ -27,6 +27,7 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.coupling_hfd import _read_hfd
+from common.plot_colors import age_color
 from common.plotting import write_html
 from common.ratio_lines import write_ratio_lines
 from common.trend_arrows import write_trend_arrows
@@ -147,7 +148,7 @@ def ages_chart(name, cp, mo, xlab="Year"):
 
 
 SCATTER_AGES = [25, 30, 35]
-AGE_COLORS = {25: "#e66101", 30: "#1b9e77", 35: "#5e3c99", "18-24": "#e7298a", "25-34": "#666666"}
+AGE_COLORS = {a: age_color(a) for a in (25, 30, 35, "18-24", "25-34")}
 US_BANDS = {"18-24": (18, 24), "25-34": (25, 34)}
 
 

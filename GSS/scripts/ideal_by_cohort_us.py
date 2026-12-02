@@ -19,7 +19,7 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.paths import data_dir, outputs_dir
-from common.plot_colors import COHORT_COLORSCALE, cohort_axis, sample_color
+from common.plot_colors import COHORT_COLORSCALE, age_color, cohort_axis, sample_color
 from common.plotting import write_html
 
 warnings.simplefilter("ignore")
@@ -88,7 +88,7 @@ def plot(d, max_age=AGES[-1][1]):
     return fig
 
 
-AGE_COLORS = {"18-24": "#1d4ed8", "25-29": "#d97706", "30-34": "#059669"}
+AGE_COLORS = {a: age_color(a) for a in ("18-24", "25-29", "30-34")}
 
 
 def plot_by_cohort(d):

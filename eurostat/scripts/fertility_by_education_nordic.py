@@ -42,6 +42,7 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from _common import DATA, NAMES, OUTDIR
+from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID
 from common.plotting import write_html
 
 RAW = DATA / "nordic"
@@ -51,9 +52,9 @@ AGES5 = [(20, 24), (25, 29), (30, 34), (35, 39), (40, 44)]
 # (low-educated share 11% -> 15%), Norway in 2008 and 2011 (unknown 10-13% -> 3.5%) and Finland in
 # 2022 (low-educated 12.5% -> 5% as unknown rises to 8%). Years outside these spans are dropped.
 SPANS = {"FI": (2007, 2021), "SE": (2013, 2024), "DK": (2008, 2024), "NO": (2011, 2022)}
-EDU = [("low", "Lower secondary or less", "#eb6834"),
-       ("medium", "Upper secondary", "#eda100"),
-       ("tertiary", "Tertiary", "#2a78d6")]
+EDU = [("low", "Lower secondary or less", EDU_LOW),
+       ("medium", "Upper secondary", EDU_LOWER_MID),
+       ("tertiary", "Tertiary", EDU_HIGH)]
 COUNTRIES = ["FI", "SE", "DK", "NO"]
 
 

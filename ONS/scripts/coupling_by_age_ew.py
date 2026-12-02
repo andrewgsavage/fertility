@@ -16,6 +16,7 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
+from common.plot_colors import age_color
 from common.plotting import write_html
 from common.paths import data_dir
 
@@ -25,7 +26,7 @@ OUTDIR = ROOT / "outputs"
 
 SHEETS = {"6": "Women", "5": "Men"}
 AGES = ["16 to 29", "30 to 34", "35 to 39", "40 to 44", "45 to 49"]
-COLORS = dict(zip(AGES, ["#440154", "#3b528b", "#21918c", "#5ec962", "#c8a800"]))
+COLORS = {a: age_color(a) for a in AGES}
 
 
 def load():

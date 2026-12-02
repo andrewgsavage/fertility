@@ -7,12 +7,12 @@ explain can be read off the same cohort scale.
 
 import bisect
 
-import plotly.colors as pc
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 import pupils_leaving_age_uk as staying_on
 from common.ons_table3 import load_table3
+from common.plot_colors import age_color
 from common.paths import outputs_dir
 from common.plotting import write_html
 
@@ -20,7 +20,7 @@ OUTPUT = outputs_dir("ONS") / "childlessness_by_age_uk.html"
 
 AGES = [20, 25, 30, 35, 40, 45]
 
-AGE_COLORS = pc.qualitative.Safe
+AGE_COLORS = [age_color(a) for a in AGES]
 X_RANGE = [1932, 2009]
 
 

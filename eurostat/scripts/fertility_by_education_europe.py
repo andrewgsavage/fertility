@@ -22,13 +22,14 @@ import pandas as pd
 import plotly.graph_objects as go
 
 from _common import DATA, NAMES, OUTDIR
+from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID
 from common.plotting import write_html
 
 AGES = ["Y25-29", "Y30-34", "Y35-39", "Y40-44"]
 EDU = [  # code, label, color (low to high, matches the US chart)
-    ("ED0-2", "Lower secondary or less", "#eb6834"),
-    ("ED3_4", "Upper secondary", "#eda100"),
-    ("ED5-8", "Tertiary", "#2a78d6"),
+    ("ED0-2", "Lower secondary or less", EDU_LOW),
+    ("ED3_4", "Upper secondary", EDU_LOWER_MID),
+    ("ED5-8", "Tertiary", EDU_HIGH),
 ]
 ED = [c for c, _, _ in EDU]
 LABEL = {c: lab for c, lab, _ in EDU}

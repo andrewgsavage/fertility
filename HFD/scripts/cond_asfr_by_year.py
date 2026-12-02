@@ -23,14 +23,14 @@ from common.country_names import COUNTRY_REGIONS, country_title
 from common.hfd import age_to_int, read_hfd
 from common.ons_table3 import load_period_rates, load_table3
 from common.paths import outputs_dir
+from common.plot_colors import age_color
 from common.plotting import write_html
 
 OUT = outputs_dir("HFD")
 FIRST_YEAR = 1990
 BASELINE = (2009, 2011)
-# Colours of the same age groups on The 2010s Drop (eurostat/scripts/drop_by_age.py).
-GROUPS = {"15–19": (15, 19, "#f0c14b"), "20–24": (20, 24, "#e07b39"), "25–29": (25, 29, "#b63679"),
-          "30–34": (30, 34, "#5c3a8c"), "35–39": (35, 39, "#8a8a8a")}
+GROUPS = {g: (lo, hi, age_color((lo, hi))) for g, lo, hi in
+          (("15–19", 15, 19), ("20–24", 20, 24), ("25–29", 25, 29), ("30–34", 30, 34), ("35–39", 35, 39))}
 ORDERS = {1: "First birth", 2: "Second birth"}
 MIN_AGE = {1: 15, 2: 20}
 PAIRS_PER_ROW, ROW_HEIGHT = 3, 150

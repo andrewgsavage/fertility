@@ -25,6 +25,7 @@ import urllib.request
 import pandas as pd
 import plotly.graph_objects as go
 
+from common.plot_colors import ORDER_COLORS
 from common.paths import REPO, data_dir, outputs_dir
 from common.plotting import write_html
 
@@ -39,7 +40,7 @@ URLS = {
 AGES = range(15, 50)
 ORDERS = {"1": "TFR1", "2": "TFR2", "3": "TFR3", "GE4": "TFR4P"}
 SHOWN = {"TFR1": "First", "TFR2": "Second", "TFR3P": "Third+"}  # as the Korea, Uruguay and Mexico charts
-COLORS = ["#1f77b4", "#ff7f0e", "#2ca02c"]
+COLORS = [ORDER_COLORS[1], ORDER_COLORS[2], ORDER_COLORS[3]]
 SPLICE = 1992  # first year from Eurostat
 
 

@@ -27,6 +27,7 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 
+from common.plot_colors import ORDER_COLORS
 from common.paths import data_dir, intermediate_dir, outputs_dir
 from common.plotting import write_html
 
@@ -36,7 +37,7 @@ GROUPED = {"col"}  # mother's age recorded as the first age of a 5-year group
 AGES = range(12, 56)
 ORDERS = {1: "TFR1", 2: "TFR2", 3: "TFR3", 4: "TFR4p"}
 SHOWN = {"TFR1": "First", "TFR2": "Second", "TFR3p": "Third+"}  # as the Korea and Uruguay charts
-COLORS = ["#1f77b4", "#ff7f0e", "#2ca02c"]
+COLORS = [ORDER_COLORS[1], ORDER_COLORS[2], ORDER_COLORS[3]]
 WPP = data_dir("UN")
 BASE_YEARS = range(2010, 2015)  # birth years whose registration is complete, for the lag pattern
 MAX_COMPLETION = 1.10  # drop years with more than 10% of births still to be registered

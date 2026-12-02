@@ -2,12 +2,13 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 from common.paths import data_dir, outputs_dir
+from common.plot_colors import age_color
 
 AGE_GROUPS = ["25-29", "30-34", "35-39", "40-44"]
 MEDIAN_AGE = {"25-29": 27, "30-34": 32, "35-39": 37, "40-44": 42}
 # Youngest -> oldest: purple, cyan, yellow, red, so the same age group always
 # gets the same colour across charts (grads/nongrads panels, year/birth-year axes).
-AGE_COLORS = {"25-29": "#6A3D9A", "30-34": "#1F9E9E", "35-39": "#D4A017", "40-44": "#E31A1C"}
+AGE_COLORS = {g: age_color(g) for g in AGE_GROUPS}
 
 
 def load_series(path):

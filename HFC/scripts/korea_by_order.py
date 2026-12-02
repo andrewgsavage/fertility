@@ -13,6 +13,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import requests
 
+from common.plot_colors import ORDER_COLORS
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 
@@ -54,7 +55,7 @@ def main():
     print(overlap.assign(ode_gap=overlap.ODE - overlap.HFD, kye_gap=overlap.RE - overlap.HFD))
 
     s = spliced.sort_values("year")
-    colors = ["#1f77b4", "#ff7f0e", "#2ca02c"]
+    colors = [ORDER_COLORS[1], ORDER_COLORS[2], ORDER_COLORS[3]]
     fig = go.Figure()
     for (col, name), c in zip(ORDERS.items(), colors):
         fig.add_trace(go.Scatter(x=s.year, y=s[col], mode="lines", name=name, line=dict(color=c, width=2),

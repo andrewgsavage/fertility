@@ -1,6 +1,6 @@
 # Plotting conventions (for agents)
 
-Colors for every Plotly chart that colors lines by birth cohort or calendar year. All of it lives in `common/plot_colors.py` (`from common.plot_colors import ...`) — import from there, never hardcode a colorscale name or a year range in a chart script.
+Colors for every chart that colors lines by birth cohort, calendar year, age, birth order, sex, education or living arrangement. All of it lives in `common/plot_colors.py` (`from common.plot_colors import ...`) — import from there, never hardcode a colorscale name, year range or hex color for these groupings in a chart script.
 
 ## Colormaps
 
@@ -9,7 +9,30 @@ Colors for every Plotly chart that colors lines by birth cohort or calendar year
 | Birth cohort | Viridis, reversed — first cohort **yellow**, later cohorts fade to purple | `COHORT_COLORSCALE` (`"Viridis_r"`) |
 | Calendar (period) year | Plasma | `PERIOD_COLORSCALE` |
 
-The colormap tells the reader which basis a chart uses, so don't swap them or use Turbo for either. Colormaps for anything else (maps, scatter, projection rounds, categorical groups) are out of scope.
+| Age (single ages or bands) | Thermal, trimmed at both ends | `age_color(label)` |
+
+The colormap tells the reader which basis a chart uses, so don't swap them or use Turbo for any of them. Colormaps for maps, scatter value scales and diverging change scales are out of scope.
+
+## Buckets of cohorts or years
+
+A line for a group of cohorts ("1950-54", "1950s") or calendar years ("2016-21", "1997-01") takes the cohort or period color at the group's midpoint: `cohort_color(label, axis)` / `period_color(label, axis)`, with `axis` from `cohort_axis` / `period_axis` over the buckets' full span. Projection rounds named after a base year are period buckets.
+
+## Ages
+
+`age_color(label)` maps an age onto one fixed axis, `AGE_AXIS = (15, 45)`, so 30 or "30-34" is the same color on every page. It accepts `25`, `"25-29"`, `"25–29"`, `"25 to 29"`, `(25, 29)`, `"Under 20"` (read as 15–19) and `"35+"` (read as 35–39); a band takes the color at its midpoint, and anything it can't read as an age ("All ages") gets `ALL_AGES_COLOR`. Ages outside 15–45 clamp to the end colors, so charts of wider adult age ranges (voters 18–65+, school-leaving ages) keep their own categorical colors.
+
+## Categories
+
+Fixed colors for groupings that recur across pages:
+
+| Grouping | Use | Colors |
+|---|---|---|
+| Birth order | `ORDER_COLORS[n]`, `order_color("Second births")` | 1st blue, 2nd orange, 3rd (or 3rd+) aqua, 4th amber |
+| Sex | `sex_color("Women")` (also female/male, F/M) | women red, men blue, total grey |
+| Education, low to high | `edu_colors(labels)` for 2–4 levels, or `EDU_LOW`, `EDU_LOWER_MID`, `EDU_UPPER_MID`, `EDU_HIGH` | orange, amber, aqua, blue; three levels skip aqua, degree-or-not uses orange and blue |
+| Living arrangement | `LIVING_COLORS` | partner, parents, alone, other |
+
+Paper reproductions that copy a figure's own greyscale or line colors (so the reader can match them against the original) keep those colors.
 
 ## Common color axis
 
@@ -20,11 +43,15 @@ Long-running charts share one axis, so the same color means the same cohort/year
 
 Groups outside the axis clamp to the end color (clip `t` to `[0, 1]` — `pc.sample_colorscale` raises on values outside it).
 
-## Short charts do not use the long-term axis
+## Choosing the axis: recent, long or own range
 
-A chart covering fewer than `SHORT_SPAN` (30) cohorts or years would show only a sliver of the scale (one hue), so it stretches the full colormap over its own range: first cohort/year yellow (cohort) or dark (period), last at the other end. Use `cohort_axis(lo, hi)` / `period_axis(lo, hi)`, which return `(lo, hi)` for short charts and the common axis otherwise. Examples: the fixed-era copies of the historic-trends chart; the 2005–2025 conditional-ASFR grid.
+Use `cohort_axis(lo, hi)` / `period_axis(lo, hi)` with the real range of the data; they pick one of three:
 
-Use the real range of the data. If an era has an open-ended upper bound or right-censored (empty) trailing cohorts, take the last group that actually has data.
+1. **Recent axis** — `PERIOD_RECENT_CAXIS = (2000, 2025)`, `COHORT_RECENT_CAXIS = (1970, 2005)` — when the data starts inside it and covers at least `RECENT_MIN_COVER` (40%) of it. Charts of the recent past share colors with each other, with more contrast than the long axis gives. Examples: the 2005–2025 conditional-ASFR grid, the education age curves, the 1989–2005 historic-trends era.
+2. **Long axis** (above) — when the data spans `SHORT_SPAN` (30) or more cohorts/years and doesn't qualify as recent.
+3. **Own range** — anything else: a short slice of older history, or a recent chart covering too little of the recent axis (it would come out nearly one hue). The full colormap is stretched over the data: first cohort/year yellow (cohort) or dark (period), last at the other end. Examples: the 1945–1965 and 1979–1989 historic-trends eras, the 2019–2025 sexual-inactivity survey years.
+
+If an era has an open-ended upper bound or right-censored (empty) trailing cohorts, take the last group that actually has data.
 
 ## Rules
 

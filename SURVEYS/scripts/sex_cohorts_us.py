@@ -18,14 +18,14 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.paths import REPO, outputs_dir
-from common.plot_colors import COHORT_COLORSCALE, cohort_axis, sample_color
+from common.plot_colors import COHORT_COLORSCALE, cohort_axis, sample_color, sex_color
 from common.plotting import write_html
 from nsfg_measures import WAVES, read
 
 warnings.simplefilter("ignore")
 OUT = outputs_dir("SURVEYS")
 CSV = REPO / "research" / "data"
-COLORS = {"Women": "#d62728", "Men": "#1f77b4"}
+COLORS = {s: sex_color(s) for s in ("Women", "Men")}
 NEW = "2022-2023"
 AGES = range(12, 45)
 REPS = 200

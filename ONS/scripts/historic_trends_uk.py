@@ -270,8 +270,8 @@ def _add_trend_arrows(fig, cond_rates, cumulative, lo, hi):
 def build_figure(cohort_range=None, trend_arrows=False):
     """cohort_range: optional (lo, hi) to restrict which birth cohorts get
     plotted at all (used for the fixed-era copies below) — the full chart
-    uses the shared COHORT_CAXIS; an era stretches the same scale over its
-    own (short) range, first cohort yellow to last purple. When set, the
+    uses the shared COHORT_CAXIS; an era uses cohort_axis() (the recent
+    cohort axis, or its own short range). When set, the
     CONTEXT_YEARS cohorts immediately before lo are also included, colored
     dark grey (most recent)/light grey (older) instead of by the viridis
     scale. trend_arrows: when True (and cohort_range is set), adds
@@ -290,10 +290,10 @@ def build_figure(cohort_range=None, trend_arrows=False):
         hfd_df = hfd_df[(hfd_df["cohort"] >= plot_lo) & (hfd_df["cohort"] <= hi)]
         cond_rates = {c: v for c, v in cond_rates.items() if plot_lo <= c <= hi}
         cumulative = {c: v for c, v in cumulative.items() if plot_lo <= c <= hi}
-        # An era covers few cohorts, so it stretches the full scale (first
-        # cohort yellow -> last purple) over its own range rather than a
-        # sliver of the long-term axis. hi may be the 9999 sentinel, so
-        # use the latest cohort that actually has data.
+        # An era covers few cohorts, so it uses the recent cohort axis or its
+        # own range rather than a sliver of the long-term axis (see
+        # plot_colors.py). hi may be the 9999 sentinel, so use the latest
+        # cohort that actually has data.
         last = max(c for c in {**cond_rates, **cumulative} if cond_rates.get(c) or cumulative.get(c))
         axis = cohort_axis(lo, min(hi, last))
 

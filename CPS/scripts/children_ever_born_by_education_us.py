@@ -20,16 +20,17 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
+from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID, EDU_UPPER_MID
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 
 YEARS = [2016, 2018, 2020, 2022, 2024]
 AGES = ["20-29", "30-39", "40-50"]
 EDU = [
-    ("Less than high school", "#eb6834", ["not a high school graduate"]),
-    ("High school", "#eda100", ["high school graduate"]),
-    ("Some college", "#1baf7a", ["some college, no degree", "associate's degree"]),
-    ("Bachelor's or more", "#2a78d6", ["bachelor's degree", "graduate or professional degree"]),
+    ("Less than high school", EDU_LOW, ["not a high school graduate"]),
+    ("High school", EDU_LOWER_MID, ["high school graduate"]),
+    ("Some college", EDU_UPPER_MID, ["some college, no degree", "associate's degree"]),
+    ("Bachelor's or more", EDU_HIGH, ["bachelor's degree", "graduate or professional degree"]),
 ]
 
 

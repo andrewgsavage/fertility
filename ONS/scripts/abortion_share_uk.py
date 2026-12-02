@@ -10,11 +10,11 @@ Inputs (not in git):
   HFD/data/HFD/birthsRR.txt  (Human Fertility Database, all-countries zip)
 """
 
-import plotly.colors as pc
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.ons_abortion import ONS_BIRTHS, ODS, abortions_total, births, read_ods_sheet
+from common.plot_colors import age_color
 from common.paths import outputs_dir
 from common.plotting import write_html
 
@@ -63,7 +63,7 @@ def plot():
     ), row=1, col=1)
 
     by_age = abortions_by_age()
-    colors = pc.qualitative.Safe
+    colors = [age_color(g) for g in AGE_GROUPS]
     for i, (group, (_, (lo, hi))) in enumerate(AGE_GROUPS.items()):
         ys = sorted(y for y in by_age[group] if y in bi)
         b = [sum(v for a, v in bi[y].items() if lo <= a <= hi) for y in ys]

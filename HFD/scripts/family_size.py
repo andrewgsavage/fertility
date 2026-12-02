@@ -16,11 +16,12 @@ from common.country_names import COUNTRY_REGIONS, country_title
 from common.hfd import age_to_int, read_hfd
 from common.ons_table3 import load_table3_shares
 from common.paths import outputs_dir
+from common.plot_colors import age_color
 from common.plotting import write_html
 
 OUT = outputs_dir("HFD")
 FIRST_YEAR = 1990
-AGES = {25: "#440154", 30: "#3b528b", 35: "#21918c", 40: "#5ec962", 45: "#c9a800"}
+AGES = {a: age_color(a) for a in (25, 30, 35, 40, 45)}
 PARITIES = ["n0", "n1", "n2", "n3", "n4"]
 COLS, ROW_HEIGHT = 5, 170
 
