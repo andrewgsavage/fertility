@@ -11,6 +11,7 @@ couples-and-singles-sex
 education-sorting
 ft-birth-rates-everywhere
 ideal-family-size-over-35
+one-and-done
 sexual-inactivity-and-births
 unused-plots
 us-births-by-intention-since-1992

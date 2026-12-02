@@ -8,7 +8,7 @@ answer: >-
   dependent child over all families with dependent children gives 44.3% in 2024, 41.7% in 2000 and
   47.1% in 2012, matching the BBC. It is UK-wide, although the BBC called it England and Wales.
 countries: [GBR]
-pages: [docs/background/first-vs-second-birth.md]
+pages: [docs/research/one-and-done.md]
 attempts:
   - date: 2026-12-02
     tried: BBC article https://www.bbc.co.uk/news/articles/cwyv7211jljo via WebFetch
