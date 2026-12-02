@@ -17,9 +17,9 @@ saved to ONS/data/projection_rounds/ (gitignored, not redistributed):
 
 import csv
 
-import plotly.colors as pc
 import plotly.graph_objects as go
 
+from common.plot_colors import age_color, period_axis, period_color
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 
@@ -42,18 +42,9 @@ ASFR_BANDS = {
 
 OBSERVED_COLOR = "#333333"
 
-# Fixed categorical order/hues for the six age bands (dataviz skill's
-# validated default palette, slots 1-6 -- adjacent-pair safe for a line
-# chart with this many series). Kept as one dict so color assignment
-# never depends on which bands happen to be present.
-BAND_COLORS = {
-    "Under 20": "#2a78d6",
-    "20-24": "#eb6834",
-    "25-29": "#1baf7a",
-    "30-34": "#eda100",
-    "35-39": "#e87ba4",
-    "40+": "#008300",
-}
+# Age bands take the shared age colors (common/plot_colors.py), so a band
+# is the same color here as on every other page.
+BAND_COLORS = {b: age_color(b) for b in ("Under 20", "20-24", "25-29", "30-34", "35-39", "40+")}
 
 # Line style distinguishes observed vs. which round's projection, so
 # color is free to carry age-band identity when every band is overlaid
@@ -62,9 +53,8 @@ ASFR_ROUND_DASH = {"2018": "dash", "2022": "dot", "2024": "dashdot"}
 
 
 def _round_color(round_label):
-    i = ROUNDS.index(round_label)
-    t = i / (len(ROUNDS) - 1)
-    return pc.sample_colorscale("Turbo", [t])[0]
+    # Each round is named after its base year, so it takes that year's period color.
+    return period_color(round_label, period_axis(int(ROUNDS[0]), int(ROUNDS[-1])))
 
 
 def _split_observed_projected(series_by_round):

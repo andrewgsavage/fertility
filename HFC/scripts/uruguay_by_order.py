@@ -28,6 +28,7 @@ import plotly.graph_objects as go
 import requests
 import truststore
 
+from common.plot_colors import ORDER_COLORS
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 
@@ -145,7 +146,7 @@ def main():
 
     # Reindex to every year so the HFC gaps (1989-92, 1994-95) show as breaks.
     hh = h.set_index("year").reindex(range(h.year.min(), h.year.max() + 1)).reset_index()
-    colors = ["#1f77b4", "#ff7f0e", "#2ca02c"]
+    colors = [ORDER_COLORS[1], ORDER_COLORS[2], ORDER_COLORS[3]]
     fig = go.Figure()
     for (col, name), c in zip(ORDERS.items(), colors):
         fig.add_trace(go.Scatter(x=hh.year, y=hh[col], mode="lines+markers", name=name, legendgroup=name,

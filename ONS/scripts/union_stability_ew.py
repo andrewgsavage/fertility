@@ -31,6 +31,7 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
+from common.plot_colors import age_color
 from common.plotting import write_html
 from common.paths import data_dir
 
@@ -40,7 +41,7 @@ OUTDIR = ROOT / "outputs"
 
 SHEETS = {"6": "Women", "5": "Men"}
 AGES = ["30 to 34", "35 to 39", "40 to 44"]
-COLORS = dict(zip(AGES, ["#3b528b", "#21918c", "#5ec962"]))
+COLORS = {a: age_color(a) for a in AGES}
 PANELS = {"prev_single": "Previously married, not in a couple (% of all)",
           "prev_cohab": "Previously married, cohabiting (% of all)",
           "repartnered": "Cohabiting with a new partner (% of previously married, not remarried)"}

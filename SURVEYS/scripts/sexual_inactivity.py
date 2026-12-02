@@ -17,12 +17,12 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.paths import REPO, data_dir, outputs_dir
-from common.plot_colors import PERIOD_COLORSCALE, period_axis, sample_color
+from common.plot_colors import PERIOD_COLORSCALE, period_axis, sample_color, sex_color
 from common.plotting import write_html
 
 DATA = REPO / "research" / "data"
 OUT = outputs_dir("SURVEYS")
-COLORS = {"Women": "#d62728", "Men": "#1f77b4"}
+COLORS = {s: sex_color(s) for s in ("Women", "Men")}
 GREY = "#7f7f7f"
 XRANGE, TICKS = [1990, 2027], [1990, 2000, 2010, 2020]  # every chart over survey years
 SEX = {"women": "Women", "female": "Women", "men": "Men", "male": "Men"}

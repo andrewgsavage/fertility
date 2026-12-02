@@ -29,6 +29,7 @@ import json
 import pandas as pd
 import plotly.graph_objects as go
 
+from common.plot_colors import LIVING_COLORS
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 
@@ -38,7 +39,7 @@ OUTDIR = outputs_dir("NSO")
 CATS = ["partner", "parents", "alone", "other"]
 LABELS = {"partner": "With a partner", "parents": "With parents", "alone": "Alone",
           "other": "Other (lone parent, relatives, shared, institution)"}
-COLORS = {"partner": "#4c78a8", "parents": "#f58518", "alone": "#54a24b", "other": "#bab0ac"}
+COLORS = LIVING_COLORS
 BANDS = {"18-24": (18, 24), "25-29": (25, 29), "30-34": (30, 34), "35-39": (35, 39), "25-34": (25, 34)}
 SINGLE = range(18, 40)
 BASE_YEAR = 2010

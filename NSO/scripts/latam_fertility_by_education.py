@@ -9,16 +9,17 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
+from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID
 from common.paths import outputs_dir
 from common.plotting import write_html
 
 COUNTRIES = [("mexico", "Mexico"), ("brazil", "Brazil")]
 OLD = ["25-29", "30-34", "35-39", "40-44"]
 SERIES = {
-    "mexico": [("low", "Primary or less", "#eb6834"), ("medium", "Secondary or preparatoria", "#eda100"),
-               ("tertiary", "Some university", "#2a78d6")],
-    "brazil": [("low", "Below secondary complete", "#eb6834"), ("medium", "Secondary complete", "#eda100"),
-               ("tertiary", "Tertiary complete", "#2a78d6")],
+    "mexico": [("low", "Primary or less", EDU_LOW), ("medium", "Secondary or preparatoria", EDU_LOWER_MID),
+               ("tertiary", "Some university", EDU_HIGH)],
+    "brazil": [("low", "Below secondary complete", EDU_LOW), ("medium", "Secondary complete", EDU_LOWER_MID),
+               ("tertiary", "Tertiary complete", EDU_HIGH)],
 }
 
 

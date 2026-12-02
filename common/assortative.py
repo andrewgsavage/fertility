@@ -15,7 +15,9 @@ import numpy as np
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
-BLUE, ORANGE, AQUA, GREY = "#2a78d6", "#eb6834", "#1baf7a", "#9ca3af"
+from common.plot_colors import AQUA, BLUE, ORANGE
+
+GREY = "#9ca3af"
 
 
 def expected(base, t, n=300):

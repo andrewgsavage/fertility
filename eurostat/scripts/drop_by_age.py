@@ -17,13 +17,14 @@ import pandas as pd
 import plotly.graph_objects as go
 
 from common.hfd import age_to_int, read_hfd
+from common.plot_colors import age_color
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 from smartphone_milestones import COUNTRIES, HFD_CODES, NAMES
 
 OUT = outputs_dir("eurostat")
 GROUPS = [("Under 20", 15, 19), ("20–24", 20, 24), ("25–29", 25, 29), ("30–34", 30, 34), ("35+", 35, 49)]
-COLORS = {"Under 20": "#f0c14b", "20–24": "#e07b39", "25–29": "#b63679", "30–34": "#5c3a8c", "35+": "#8a8a8a"}
+COLORS = {g: age_color(g) for g in ("Under 20", "20–24", "25–29", "30–34", "35+")}
 START, MIN_END, MIN_FALL = 2010, 2021, 0.1
 LABEL = {"GBR": "England & Wales"}
 

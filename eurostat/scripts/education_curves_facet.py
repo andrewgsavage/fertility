@@ -37,7 +37,7 @@ from plotly.subplots import make_subplots
 
 from _common import NAMES
 from common.paths import outputs_dir
-from common.plot_colors import PERIOD_COLORSCALE, period_axis
+from common.plot_colors import PERIOD_COLORSCALE, age_color, edu_colors, period_axis
 from common.plotting import write_html
 
 GROUPS_PER_ROW = 3
@@ -77,10 +77,9 @@ ROW_GAP = 6  # px between grid rows
 
 BANDS = ["20-24", "25-29", "30-34", "35-39"]  # 40-44 left out: rates near zero everywhere
 BAND_SLOT = {**{b: i for i, b in enumerate(BANDS)}, "30-39": 2}  # Norway's population has a 30-39 band
-BAND_COLORS = dict(zip(BANDS, pc.sample_colorscale("Viridis", [0.0, 0.33, 0.62, 0.88])))
+BAND_COLORS = {b: age_color(b) for b in BANDS}
 BAND_COLORS["30-39"] = BAND_COLORS["30-34"]
-LEVEL_COLORS = {"Low": "#d95f02", "Middle": "#7570b3", "High": "#1b9e77",
-                "No HS": "#d95f02", "HS": "#e6ab02", "Some coll.": "#7570b3", "BA+": "#1b9e77"}
+LEVEL_COLORS = {**edu_colors(["Low", "Middle", "High"]), **edu_colors(["No HS", "HS", "Some coll.", "BA+"])}
 
 
 def mid(band):

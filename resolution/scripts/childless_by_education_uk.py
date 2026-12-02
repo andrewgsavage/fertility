@@ -13,12 +13,13 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
+from common.plot_colors import EDU_HIGH, EDU_LOW
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 from plot_grads_nongrads import load_series
 
 AGES = ["25-29", "30-34", "35-39"]
-GROUPS = [("Non-graduates", "nongrads", "#eb6834"), ("Graduates", "grads", "#2a78d6")]
+GROUPS = [("Non-graduates", "nongrads", EDU_LOW), ("Graduates", "grads", EDU_HIGH)]
 YEARS = np.arange(1993, 2024)
 
 

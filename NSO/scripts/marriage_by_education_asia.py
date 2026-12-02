@@ -27,13 +27,13 @@ import plotly.graph_objects as go
 from bs4 import BeautifulSoup
 from plotly.subplots import make_subplots
 
-from common.assortative import AQUA, BLUE, GREY, ORANGE
+from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID, EDU_UPPER_MID, edu_colors
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 
 D = data_dir("NSO") / "marriage_by_education"
 OUT = outputs_dir("NSO")
-EDU = {"Upper secondary or less": ORANGE, "Junior college": AQUA, "University": BLUE}
+EDU = edu_colors(["Upper secondary or less", "Junior college", "University"])
 LOW, JC, UNI = EDU
 AGES = {"25": "25–29", "30": "30–34", "35": "35–39"}
 
@@ -134,9 +134,10 @@ def brazil():
     return d
 
 
-BR_EDU = {"Sem instrução e fundamental incompleto": ("Primary incomplete or less", GREY),
-          "Fundamental completo e médio incompleto": ("Primary complete", ORANGE),
-          "Médio completo e superior incompleto": ("Secondary complete", AQUA), "Superior completo": ("Degree", BLUE)}
+BR_EDU = {"Sem instrução e fundamental incompleto": ("Primary incomplete or less", EDU_LOW),
+          "Fundamental completo e médio incompleto": ("Primary complete", EDU_LOWER_MID),
+          "Médio completo e superior incompleto": ("Secondary complete", EDU_UPPER_MID),
+          "Superior completo": ("Degree", EDU_HIGH)}
 
 
 def brazil_chart(b):

@@ -23,15 +23,16 @@ Writes ACS/outputs/:
 import pandas as pd
 import plotly.graph_objects as go
 
+from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID, EDU_UPPER_MID
 from common.paths import outputs_dir
 from common.plotting import write_html
 
 OUT = outputs_dir("ACS")
 EDU = [  # low to high, fixed colors
-    ("Less than high school", "#eb6834"),
-    ("High school", "#eda100"),
-    ("Some college", "#1baf7a"),
-    ("Bachelor's or more", "#2a78d6"),
+    ("Less than high school", EDU_LOW),
+    ("High school", EDU_LOWER_MID),
+    ("Some college", EDU_UPPER_MID),
+    ("Bachelor's or more", EDU_HIGH),
 ]
 START = 2010  # base year for changes
 ALL = ("All women", "#6b6b6b")

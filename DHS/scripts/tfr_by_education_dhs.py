@@ -26,16 +26,17 @@ import json
 import pandas as pd
 import plotly.graph_objects as go
 
+from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID, EDU_UPPER_MID
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 
 DATA = data_dir("DHS")
 OUT = outputs_dir("DHS")
 EDU = [
-    ("No education", "#eb6834"),
-    ("Primary", "#eda100"),
-    ("Secondary", "#1baf7a"),
-    ("Higher", "#2a78d6"),
+    ("No education", EDU_LOW),
+    ("Primary", EDU_LOWER_MID),
+    ("Secondary", EDU_UPPER_MID),
+    ("Higher", EDU_HIGH),
 ]
 GROUPS = [e for e, _ in EDU]
 TWO = ["No education or primary", "Secondary or higher"]

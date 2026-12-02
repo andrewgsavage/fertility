@@ -24,6 +24,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import requests
 
+from common.plot_colors import ORDER_COLORS
 from common.paths import REPO, data_dir, outputs_dir
 from common.plotting import write_html
 
@@ -33,7 +34,7 @@ OUT = outputs_dir("HFC")
 BREAK = 2005  # first year of the consistent order coding
 ORDERS = {"ASFR1": "f1", "ASFR2": "f2", "ASFR3": "f3", "ASFR4": "f4", "ASFR5P": "f5p"}
 SHOWN = {"TFR1": "First", "TFR2": "Second", "TFR3P": "Third+"}  # as the Korea, Uruguay and Mexico charts
-COLORS = ["#1f77b4", "#ff7f0e", "#2ca02c"]
+COLORS = [ORDER_COLORS[1], ORDER_COLORS[2], ORDER_COLORS[3]]
 
 
 def load():
