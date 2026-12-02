@@ -12,9 +12,21 @@ The UK saw this in two stages. Rising school-leaving ages and university entry d
 
 The share of women aged 25–34 with a degree rose in every country, but rose more where the share of women with a child by 30 fell least. Rising education therefore doesn't explain which countries saw the largest falls.
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/eurostat/change_scatter_tertiary_women.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
+
+:::{tab-item} Notes
+```{note}
+Change 2010–2019 by country, share of women aged 25–34 with a degree (Eurostat [edat_lfse_03](https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table)), against the change in the share of women with a child by 30; from the [country comparison](country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
+```
+:::
+
+::::
 
 See the [country comparison](country-comparison.md) for all factors side by side.
 

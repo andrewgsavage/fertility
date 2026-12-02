@@ -20,13 +20,16 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 ## Young men's education and NEET rates
 
-```{raw} html
-<iframe src="../_static/eurostat/tertiary_gender_gap_europe.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
 
 ::::{tab-set}
 
-:::{tab-item} Chart
+:::{tab-item} Degrees
+```{raw} html
+<iframe src="../_static/eurostat/tertiary_gender_gap_europe.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} NEET
 ```{raw} html
 <iframe src="../_static/eurostat/neet_by_sex_europe.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
@@ -85,9 +88,21 @@ However, over the 2010s fewer people were unemployed and more were high earners,
 
 The share of young men not in work or study fell in over half the countries with data where fertility fell, and its change has a weak relation to the change in women with a child by 30.
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/eurostat/change_scatter_neet_men.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
+
+:::{tab-item} Notes
+```{note}
+Change 2010–2019 by country, NEET rate of men aged 15–29 (Eurostat [lfsi_neet_a](https://ec.europa.eu/eurostat/databrowser/view/lfsi_neet_a/default/table)), against the change in the share of women with a child by 30; from the [country comparison](country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
+```
+:::
+
+::::
 
 See the [country comparison](country-comparison.md) for all factors side by side.
 

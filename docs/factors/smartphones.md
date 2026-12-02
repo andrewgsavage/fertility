@@ -45,6 +45,12 @@ If smartphones cut young fertility, the fall should start or steepen as adoption
 | Romania | 6% | 22% | 62% | 92% | 2015 | 0.81 | 0.91 | 1986 |
 :::
 
+:::{tab-item} Notes
+```{note}
+Eurostat [isoc_ci_im_i](https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_im_i/default/table) (mobile internet use away from home or work, ages 16–24, 2011–2019) and [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) (fertility rates by age; the UK ends in 2018). The series measures mobile internet use, not smartphone ownership. Births per woman at 20–29 is 5 × (ASFR 20–24 + ASFR 25–29); peak year is the maximum of the 3-year average from 1985.
+```
+:::
+
 ::::
 
 Adoption was fast and nearly universal within a decade. Fertility at 20–29 had peaked before 2000 in all countries with data back to 1985, so the fall predates smartphones.

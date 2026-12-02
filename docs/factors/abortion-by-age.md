@@ -165,6 +165,12 @@ Sources are listed under Sources and coverage at the end of the page. Countries 
 The full table (country, year, age group, abortions, births, abortions per 100 births) is in [`abortion_by_age.csv`](../_static/eurostat/abortion_by_age.csv).
 :::
 
+:::{tab-item} Notes
+```{note}
+Abortions and births as listed under Sources and coverage at the end of the page. Miscarriages aren't counted.
+```
+:::
+
 ::::
 
 ## Abortions per 100 births, latest year

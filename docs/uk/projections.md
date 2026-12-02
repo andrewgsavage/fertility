@@ -216,7 +216,6 @@ Other forces experts identified as important drivers of family size over the nex
 
 :::{tab-item} References
 
-
 ```{note}
 Office for National Statistics (ONS), fertility assumptions for the UK national population projections, by round:
 
@@ -230,23 +229,45 @@ Office for National Statistics (ONS), fertility assumptions for the UK national 
 
 :::
 
-
-
 ::::
 
 ## Projections
 
 Recent projections are shown below. Each projection has been extremely optimistic in the short term, and justified as being based on expert opinion. **A linear model based on the last 3-5 years gives a signifcantly better projection than any ONS projection.** More detailed mathematical models to project fertility for population forecasting exist, so I do not understand why does the ONS projects based on expert opinion.
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/ons/projections_tfr.html" style="width: 100%; aspect-ratio: 16 / 9; height: auto; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
+
+:::{tab-item} Notes
+```{note}
+ONS national population projections fertility assumptions (links under References above), each round's own chart data: actual and assumed UK TFR, 2012- to 2024-based rounds.
+```
+:::
+
+::::
 
 It appears the short and long term assumptions are based on the trends in ASFRs going back to the 1980s - 45 years ago. It seems ludicrious to create short term assumptions using trends that go back to the previous generation and earlier. The gradient of the 30-34 and 35-39 forecast ASFRs are unconceivably differnt to the observed trends.
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/ons/projections_asfr.html" style="width: 100%; aspect-ratio: 16 / 9; height: auto; display: block; border: 1px solid var(--color-background-border); margin-top: 8px;" loading="lazy"></iframe>
 ```
+:::
+
+:::{tab-item} Notes
+```{note}
+ONS national population projections fertility assumptions (links under References above), each round's own chart data: assumed age-specific fertility rates for the 2018-, 2022- and 2024-based rounds. Age bands differ slightly between rounds: under 20 (2018) against 15–19, and 40 and over (2018) against 40–46.
+```
+:::
+
+::::
 
 ::::{tab-set}
 

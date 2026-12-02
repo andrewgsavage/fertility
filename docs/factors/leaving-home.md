@@ -37,6 +37,12 @@ Across countries the relationship with the total fertility rate (TFR) held throu
 | Central & Eastern | 11 | -0.13 | -1.0 |
 :::
 
+:::{tab-item} Notes
+```{note}
+Eurostat [average age of young people leaving the parental household](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women; Eurostat [demo_find](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table), total fertility rate. Earlier pattern: Billari, F.C. and Kohler, H.-P. (2002), [*Patterns of Lowest-Low Fertility in Europe*](https://www.demogr.mpg.de/papers/working/wp-2002-040.pdf), MPIDR Working Paper WP-2002-040, Figure 6. 0.065 fewer children per extra year of leaving age in 2005 (r = -0.75), slope zero in 2024 (r = -0.02); in the 28 countries with data in every year from 2010 to 2024, r from -0.71 to -0.07. Region tables are unweighted country means. Leaving age is estimated from the Labour Force Survey and has series breaks in some countries; Sweden's series is noisy, dropping to about 17.6 in 2019-20. Leaving-age series start in 2009 for Sweden, 2010 for Denmark and 2021 for Norway, and the UK series ends in 2019 (2018 for the scatter).
+```
+:::
+
 ::::
 
 This is because fertility fell in the early-leaving countries, not because leaving ages converged. Finland, Denmark, France and the Netherlands kept leaving home at 21–23 and lost 0.36–0.62 children per woman. Southern Europe left even later and fell by less, and much of Central and Eastern Europe left earlier, with smaller falls. Late home-leaving still goes with low fertility in Southern Europe, but early home-leaving no longer protects against it. [Living arrangements](living-arrangements.md) shows how living with parents changed alongside coupling.
@@ -70,6 +76,12 @@ If leaving home late delayed families, countries where women leave later would a
 | Central & Eastern | 25.9 | 28.4 | 2.5 |
 | Balkans & Türkiye | 27.5 | 27.9 | 0.4 |
 
+:::
+
+:::{tab-item} Notes
+```{note}
+Eurostat [average age of young people leaving the parental household](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women; Eurostat [demo_find](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table), mean age of women at birth of first child. r between -0.25 and +0.17 from 2002 to 2024, +0.01 in 2024; leaving age from 20.8 (Finland) to 29.8 (Croatia), first birth from 26.9 (Bulgaria) to 31.9 (Italy). Region tables are unweighted country means; the gap is between two averages, not the time for individual women. Leaving age is estimated from the Labour Force Survey and has series breaks in some countries; Sweden's series is noisy, dropping to about 17.6 in 2019-20. Leaving-age series start in 2009 for Sweden, 2010 for Denmark and 2021 for Norway, and the UK series ends in 2019 (2018 for the scatter).
+```
 :::
 
 ::::
@@ -116,6 +128,12 @@ Leaving age is not related to whether women become mothers by 30. Southern Europ
 
 :::
 
+:::{tab-item} Notes
+```{note}
+Eurostat [average age of young people leaving the parental household](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women; [Human Fertility Database](https://www.humanfertility.org) cumulative cohort fertility rates by age and birth order (ccfrVH, ccfrVHbo). Each cohort's leaving age is Eurostat's estimate for the year it turned 25, an approximation since the estimate covers everyone who left home that year. Children by 35, 11 countries, cohorts 1979–1988: r -0.72 to -0.83, -0.071 children per year of leaving age (1979) and -0.062 (1988). Mothers by 30, 10 countries, cohorts 1981–1992: r -0.03 to +0.08. The cohort region table has 15 countries per cohort; leaving age ranges over the two cohorts' regional means. Leaving age is estimated from the Labour Force Survey and has series breaks in some countries; Sweden's series is noisy, dropping to about 17.6 in 2019-20. Leaving-age series start in 2009 for Sweden, 2010 for Denmark and 2021 for Norway, and the UK series ends in 2019 (2018 for the scatter).
+```
+:::
+
 ::::
 
 The link with children by 35 is therefore mainly Southern Europe, where women both leave late and have few children. Central and Eastern Europe leaves almost as late but has children earlier, reaching similar fertility by 35 to the early-leaving north and west. Late home-leaving alone does not prevent early motherhood.
@@ -134,11 +152,7 @@ Women left home later where the share with a child by 30 fell most, but the typi
 
 :::{tab-item} Notes
 ```{note}
-Data: Eurostat, [Estimated average age of young people leaving the parental household by sex](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women; [Fertility indicators](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table) (demo_find), total fertility rate and mean age of women at birth of first child. Cohort fertility: [Human Fertility Database](https://www.humanfertility.org), cumulative cohort fertility rates by age and birth order (ccfrVH, ccfrVHbo). Leaving age is estimated from the Labour Force Survey and has series breaks in some countries; Sweden's series is noisy, dropping to about 17.6 in 2019-20. Leaving-age series start in 2009 for Sweden, 2010 for Denmark and 2021 for Norway, and the UK series ends in 2019 (2018 for the scatter). Assigning a year's average leaving age to the cohort aged 25 that year is an approximation; the estimate covers everyone who left home that year.
-
-Billari, F.C. and Kohler, H.-P. (2002), [*Patterns of Lowest-Low Fertility in Europe*](https://www.demogr.mpg.de/papers/working/wp-2002-040.pdf), MPIDR Working Paper WP-2002-040, Figure 6.
-
-Leaving age against TFR: 0.065 fewer children per extra year in 2005 (r = -0.75), slope zero in 2024 (r = -0.02); in the 28 countries with data in every year from 2010 to 2024, r from -0.71 to -0.07. Against age at first birth: r between -0.25 and +0.17 from 2002 to 2024, +0.01 in 2024; leaving age from 20.8 (Finland) to 29.8 (Croatia), first birth from 26.9 (Bulgaria) to 31.9 (Italy). Region tables are unweighted country means; the gap is between two averages, not the time for individual women. Cohorts: each cohort's leaving age is Eurostat's estimate for the year it turned 25, fertility from the Human Fertility Database. Children by 35, 11 countries, cohorts 1979–1988: r -0.72 to -0.83, -0.071 children per year of leaving age (1979) and -0.062 (1988). Mothers by 30, 10 countries, cohorts 1981–1992: r -0.03 to +0.08. The cohort region table has 15 countries per cohort; leaving age ranges over the two cohorts' regional means.
+Change 2010–2019 by country, women's average age at leaving the parental home (Eurostat [average age of young people leaving the parental household](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women), against the change in the share of women with a child by 30; from the [country comparison](country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
 ```
 :::
 

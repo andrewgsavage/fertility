@@ -16,10 +16,15 @@ Only the US and England and Wales publish births by whether the mother lives in 
 
 ## Results
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/hfd/couples_vs_births_per_couple.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
 
+:::{tab-item} Notes
 ```{note}
 US: American Community Survey [1-year PUMS](https://www2.census.gov/programs-surveys/acs/data/pums/) person records, 2008 and 2024, women 15–50 by single year of age; births = gave birth in the past 12 months; couple = married with spouse present, or the household reference person or her unmarried partner. ACS births give a TFR of 2.19 in 2008 and 1.75 in 2024, above the vital-statistics rates. England and Wales: ONS [birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations) 2025 edition, table 6 (registration type by mother's age) and table 10 (rates, from which women by age); couple births = within marriage or civil partnership, or jointly registered by parents at the same address; couple shares from ONS [living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements) (LFS), which pools all ages under 30, so ages 15–29 are one group and 40+ births are set against women 40–44. Other countries: period ASFR from the [Human Fertility Database](https://www.humanfertility.org/); women's couple shares from national registers (Denmark, Finland, Netherlands; 5-year groups 15–49), ILOSTAT (15–24, 25–34, 35–44) or UN [World Marriage Data 2019](https://www.un.org/development/desa/pd/data/world-marriage-data) (5-year groups, census and survey years; sources for the same year averaged), in that order of preference; see [Coupling over time](../background/coupling-trends.md). Years: latest year with both series, and the year nearest 2010 at least 5 years earlier; countries whose latest year is before 2010 are left out. "Other ages" is the change in fertility at ages outside the coupling groups.
 
@@ -27,6 +32,9 @@ Shares and rates in each product are the means of the two years. Each part is su
 
 In England and Wales "same address" on a joint registration stands in for cohabitation, and married parents who live apart count as a couple. The ACS misses cohabiting couples where neither partner is the householder. LFS shares are for the year as a whole and registrations are by year of birth. ILOSTAT gives 10-year groups and ONS one group under 30. ACS births and the E&W pooled groups give TFRs that differ from the official ones (US 2024: 1.75 against about 1.6). UN couple shares can differ by 10–20 points for the same country and year.
 ```
+:::
+
+::::
 
 - In the US most of the fall since 2008 is fewer births to women not in a couple. Counting every birth as a couple's birth more than doubles the part from fewer couples, to about half of the fall.
 - In England and Wales most of the fall is fewer births per coupled woman, however births are counted.
