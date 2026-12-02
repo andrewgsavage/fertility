@@ -103,4 +103,4 @@ Second births per woman with one child at 30–44 rose between 2010 and 2019 in 
 
 ## Related pages
 
-Studies on union dissolution, repartnering and completed fertility are on [Partnership formation](partnership-formation.md). The share in a couple by age is on [Coupling over time](coupling-trends.md) and [Coupling and motherhood](coupling-vs-mothers.md), and the second+ child row is set out on the [Outcome grid](outcome-grid.md).
+Studies on union dissolution, repartnering and completed fertility are on [Partnership formation](partnership-formation.md). The share in a couple by age is on [Coupling over time](../background/coupling-trends.md) and [Coupling and motherhood](../background/coupling-vs-mothers.md), and the second+ child row is set out on the [Outcome grid](outcome-grid.md).

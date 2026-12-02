@@ -484,7 +484,7 @@ Ideal family size barely moved in the UK, France and Finland and fell slightly i
 
 :::{tab-item} Notes
 ```{note}
-FT chart data, Flourish visualisation 28955750. FT sources: International Labour Organization, Arab Barometer, Demographic and Health Surveys, national statistics agencies. Some countries count only legal marriage; see [coupling trends](../factors/coupling-trends.md) for the ILO and UN series.
+FT chart data, Flourish visualisation 28955750. FT sources: International Labour Organization, Arab Barometer, Demographic and Health Surveys, national statistics agencies. Some countries count only legal marriage; see [coupling trends](../background/coupling-trends.md) for the ILO and UN series.
 
 2015 to 2023: East Asia 54% to 48%, Latin America 57% to 52%, Middle East and north Africa 58% to 46%, South Asia 83–85%, Sub-Saharan Africa 63–64%.
 ```

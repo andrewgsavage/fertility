@@ -37,7 +37,7 @@ If fewer couples were the only cause of fewer mothers, the share of women with a
 
 An arrow pointing at the origin means fewer couples with the same number of mothers per couple. Steeper arrows mean mothers per couple fell as well. This is the simplest reading, as shares of all women do not say whether the mothers are the women in couples.
 
-It takes couples 2–5 years to have a first child ([Couple to first birth](union-to-first-birth.md)), so the panels that count mothers by the end of the coupling age range are a fairer comparison than those by the middle.
+It takes couples 2–5 years to have a first child ([Couple to first birth](../factors/union-to-first-birth.md)), so the panels that count mothers by the end of the coupling age range are a fairer comparison than those by the middle.
 
 Mothers per coupled woman over time is in the **Ratio over time** tabs. A flat line means fewer couples explain the fall in mothers, and a falling line means they do not explain all of it. Mothers outside a couple raise the ratio, so it can exceed 1.
 

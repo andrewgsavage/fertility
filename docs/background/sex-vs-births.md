@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Births fell faster where and when sexual activity fell faster, but generally by more than fewer sexually active people could explain. Since about 2009 the typical fall in births is over twice the fall in the share of young people who are sexually active, and in the US births fell first. Sexual activity itself is on [Sexual inactivity](sexual-inactivity.md).
+Births fell faster where and when sexual activity fell faster, but generally by more than fewer sexually active people could explain. Since about 2009 the typical fall in births is over twice the fall in the share of young people who are sexually active, and in the US births fell first. Sexual activity itself is on [Sexual inactivity](../factors/sexual-inactivity.md).
 
 - Much of the link is shared timing, as both fell faster after 2010.
 - Under 20, countries where fewer girls had sex had larger falls in births up to 2014, but not since, when births fell fastest ([Under 20](#under-20)).
@@ -170,7 +170,7 @@ Births fell faster where and when sexual activity fell faster, but generally by 
 
 :::{tab-item} Notes
 ```{note}
-Share active: surveys as on [Sexual inactivity](sexual-inactivity.md), women, or women and men together for the Netherlands at 21–24, 16–24 and 25–34 and Germany at 17–20. "Ever" has had intercourse. "Past year" is an opposite-sex partner in the [NSFG](https://www.cdc.gov/nchs/nsfg/) and Natsal, and sex in the past 12 months elsewhere. US 14–18 is girls in grades 9–12 with intercourse in the past three months, [YRBS](https://www.cdc.gov/yrbs/data/index.html). US rounds after 2020 are left out: YRBS 2021 was in autumn and the NSFG changed. Germany 15–17 is the mean of ages 15, 16 and 17; its samples are German-nationality, later without migration background. Finland is the school health survey, Norway Ungdata. Japan is women 20–24 who are ever married or have had sex, National Fertility Survey, [e-Stat](https://www.e-stat.go.jp/), with marital status from census estimates. Korea 16–17 is under 5% of girls.
+Share active: surveys as on [Sexual inactivity](../factors/sexual-inactivity.md), women, or women and men together for the Netherlands at 21–24, 16–24 and 25–34 and Germany at 17–20. "Ever" has had intercourse. "Past year" is an opposite-sex partner in the [NSFG](https://www.cdc.gov/nchs/nsfg/) and Natsal, and sex in the past 12 months elsewhere. US 14–18 is girls in grades 9–12 with intercourse in the past three months, [YRBS](https://www.cdc.gov/yrbs/data/index.html). US rounds after 2020 are left out: YRBS 2021 was in autumn and the NSFG changed. Germany 15–17 is the mean of ages 15, 16 and 17; its samples are German-nationality, later without migration background. Finland is the school health survey, Norway Ungdata. Japan is women 20–24 who are ever married or have had sex, National Fertility Survey, [e-Stat](https://www.e-stat.go.jp/), with marital status from census estimates. Korea 16–17 is under 5% of girls.
 
 Births per 1,000 women at the survey's ages: [Human Fertility Database](https://www.humanfertility.org), and Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) for Germany after 2017. Births are all births, for Germany too. Years are those of the births, the survey year or within one of it.
 
@@ -468,7 +468,7 @@ National surveys, which compare a country with itself, don't reproduce the link.
 
 :::{tab-item} Notes
 ```{note}
-Had sex: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) women, 2002–2017/19 interviews, life table by five-year birth cohort (as on [Sexual inactivity](sexual-inactivity.md)). Births at 20–24 for women born in those years: [Human Fertility Database](https://www.humanfertility.org).
+Had sex: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) women, 2002–2017/19 interviews, life table by five-year birth cohort (as on [Sexual inactivity](../factors/sexual-inactivity.md)). Births at 20–24 for women born in those years: [Human Fertility Database](https://www.humanfertility.org).
 
 Detrended correlation with births at 20–24: started by 18 0.88, by 20 0.58, by 22 0.60. Cohorts born 1980–84 to 1995–99: births at 20–24 104 to 64 (−38%), started by 22 87% to 84%.
 ```
@@ -488,7 +488,7 @@ Less sex should lower births and abortions together, so births plus abortions sh
 | Norway, under 20, 2018–2024 | −44% | +2% | 68% → 83% | −4% |
 
 ```{note}
-Births and abortions: sources as on [Fewer Pregnancies or More Abortions](young-pregnancies.md). Share active: Britain 16–24 (Natsal) and Norwegian upper secondary pupils (Ungdata), as on [Sexual inactivity](sexual-inactivity.md).
+Births and abortions: sources as on [Fewer Pregnancies or More Abortions](young-pregnancies.md). Share active: Britain 16–24 (Natsal) and Norwegian upper secondary pupils (Ungdata), as on [Sexual inactivity](../factors/sexual-inactivity.md).
 
 Correlation with abortions added 0.27 and without 0.45 on 25 survey steps; HBSC cohorts (20 countries) 0.27 and 0.41; the intervals overlap. England & Wales: less sex alone −23%, abortion share alone −29%, births −51%; births −5.8% a year, births plus abortions −2.9%, sex −2.2%, from two surveys. Goodreau et al.: 496,200 of 615,400 pregnancies averted by later first sex, 40,700 by contraception.
 ```

@@ -1,6 +1,6 @@
 """% of women in a 5-year age group with a child against the coupling rate: Demographic and
 Health Survey (DHS) countries (the HFD countries are built here too but left off the charts:
-they are on the other charts of docs/factors/coupling-vs-mothers.md). Connected time series, with separate
+they are on the other charts of docs/background/coupling-vs-mothers.md). Connected time series, with separate
 dropdowns for the coupling age group (x) and the motherhood age group (y).
 
 y: % of women aged 20-24 / 25-29 / 30-34 / 35-39 with at least one child.
@@ -122,7 +122,7 @@ ISO3 = pd.read_csv(OUTDIR / "dhs_mothers.csv").drop_duplicates("country").set_in
 
 def write_grid(series):
     """UN coupling against DHS % with a child, one panel per age group (2 x 2), all panels on
-    one 0-100% range; trend arrows as on docs/factors/coupling-vs-mothers.md's other grids."""
+    one 0-100% range; trend arrows as on docs/background/coupling-vs-mothers.md's other grids."""
     write_trend_arrows(
         OUTDIR / "coupling_vs_mothers_un_grid.html", series,
         {a: f"% married or in a union, {a}" for a in GRID_AGES}, GRID_Y,

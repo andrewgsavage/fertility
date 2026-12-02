@@ -6,7 +6,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 At young ages the rise in having no sexual partner in the past year comes almost entirely from fewer people living in couples and fewer singles having a partner. Couples having no sex at all adds very little, so the rise is mostly a matter of how many people are in couples and how singles live.
 
-This adds to [Sexual inactivity](../factors/sexual-inactivity.md) and [Less sex and births](../factors/sex-vs-births.md).
+This adds to [Sexual inactivity](../factors/sexual-inactivity.md) and [Less sex and births](../background/sex-vs-births.md).
 
 ## Couples and singles
 
@@ -183,7 +183,7 @@ Births per woman are the share sexually active times births per active woman; th
 
 US: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) as above, women; births from the [Human Fertility Database](https://www.humanfertility.org), about a year after the interviews (2003, 2007–10 and 2016–19).
 
-England & Wales: births and abortions as on [Fewer pregnancies or more abortions](../factors/young-pregnancies.md), per woman aged 15–24; first births from the Human Fertility Database, which starts in 2013. Never had sex is [Natsal](https://doi.org/10.1016/S0140-6736(26)01766-6) women aged 16–24 in Britain, and the interval covers the 2022–24 survey only. Natsal-4 gives one figure for 16–24, so the rise may be among the youngest, who have few pregnancies. Pregnancies at 20–24 were 76 per 1,000 in 2019 and 77 in 2023.
+England & Wales: births and abortions as on [Fewer pregnancies or more abortions](../background/young-pregnancies.md), per woman aged 15–24; first births from the Human Fertility Database, which starts in 2013. Never had sex is [Natsal](https://doi.org/10.1016/S0140-6736(26)01766-6) women aged 16–24 in Britain, and the interval covers the 2022–24 survey only. Natsal-4 gives one figure for 16–24, so the rise may be among the youngest, who have few pregnancies. Pregnancies at 20–24 were 76 per 1,000 in 2019 and 77 in 2023.
 ```
 :::
 

@@ -12,7 +12,7 @@ There's a few difficulties here:
 
 - Studies and articles relating coupling rates and fertility rates often use TFR. TFR is difficult to reason around as it includes second and n-th births, which makes it sensitive to when couples form AND the desire for multiple children. My preference is to use metrics like % with child which does not suffer these issues, however this requires birth order data which is not always available.
 
-Data and studies on marriage alone (age at first marriage, marriage decline in East Asia) are on the [Marriage](marriage.md) subpage, and coupling rates by year on [Coupling over time](coupling-trends.md). This page counts married and cohabiting couples together. The share of women with a child against coupling rates, by age, is on [Coupling and motherhood](coupling-vs-mothers.md). The share of people who have never had sex, or had no partner in the past year, is on [Sexual inactivity](sexual-inactivity.md). How long couples take to have a first child is on [Couple to first birth](union-to-first-birth.md).
+Data and studies on marriage alone (age at first marriage, marriage decline in East Asia) are on the [Marriage](marriage.md) subpage, and coupling rates by year on [Coupling over time](../background/coupling-trends.md). This page counts married and cohabiting couples together. The share of women with a child against coupling rates, by age, is on [Coupling and motherhood](../background/coupling-vs-mothers.md). The share of people who have never had sex, or had no partner in the past year, is on [Sexual inactivity](sexual-inactivity.md). How long couples take to have a first child is on [Couple to first birth](union-to-first-birth.md).
 
 
 ## Literature
@@ -83,7 +83,7 @@ Sources linked from the FT article and the Resolution Foundation report, as they
 | Stone 2025, [How Western dreams became demographic nightmares](https://lymanstone.substack.com/p/how-western-dreams-became-demographic) | Claims fertility below desires is mainly due to delayed marriage and coupling. |
 | Eurostat, [household composition statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Household_composition_statistics) | EU 2025: 20.2% of men and 12.2% of women aged 25–54 living as single adults without children, up from 16.5% and 10.1% in 2016. |
 | [GSMA Mobile Gender Gap](https://www.gsma.com/r/gender-gap/) | Mobile internet use by sex and region; the FT's explanation, not coupling data. See [smartphones](smartphones.md). |
-| Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) | Figure 7 numbers on [Coupling over time](coupling-trends.md). Also: 6% of non-graduates aged 25–29 living with parents are cohabiting or married, against 68% of private renters and 89% of homeowners; a third of the 1989–90 cohort not trying for children at 32 said they had no suitable partner. |
+| Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) | Figure 7 numbers on [Coupling over time](../background/coupling-trends.md). Also: 6% of non-graduates aged 25–29 living with parents are cohabiting or married, against 68% of private renters and 89% of homeowners; a third of the 1989–90 cohort not trying for children at 32 said they had no suitable partner. |
 
 ## To do
 
@@ -98,7 +98,7 @@ Coupling sources with finer age detail than ILOSTAT's 10-year bands, not yet add
 | [UK Data Service](https://ukdataservice.ac.uk/): UK Household Longitudinal Study, Family Resources Survey (the FT's UK sources) | Single year | Annual | Yes | Free registration |
 | [Statistics Canada 17-10-0060](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710006001) (married and common-law by age) | Single year | Annual | Yes | Manual download |
 
-UN World Marriage Data is already used on [Coupling and motherhood](coupling-vs-mothers.md) (5-year bands, census and survey years).
+UN World Marriage Data is already used on [Coupling and motherhood](../background/coupling-vs-mothers.md) (5-year bands, census and survey years).
 
 Sources of % of women with a child by age, for countries with coupling data but no HFD parity data, not yet added:
 

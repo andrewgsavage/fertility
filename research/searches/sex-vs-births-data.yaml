@@ -9,7 +9,7 @@ answer: >-
 factors: [abortion, partnership-formation, contraception]
 measurables: [abortions, sexual-inactivity]
 countries: [USA, NLD]
-pages: [docs/factors/sex-vs-births.md]
+pages: [docs/background/sex-vs-births.md]
 sources: [guttmacher-pregnancies-1973-2020, lindberg-2016-adolescent, goodreau-2022-declines]
 attempts:
   - date: 2026-11-30

@@ -16,7 +16,7 @@ The UK reconstruction (common.ons_table3) gives discrete yearly hazards
 age) for ages 21-45, so for it the survival is prod_{x=a}^{44} (1 - h_x).
 
 Greece and Mauritius are not in HFD. Their m1x come from cohort-cumulated order-specific rates
-(HFD/scripts/cond_asfr_facet.py, MAX_BACKFILL_SHARE rule), so a probability is drawn only for years
+(CUMULATED_CSV, MAX_BACKFILL_SHARE rule), so a probability is drawn only for years
 where every age from the starting age to 44 passes that rule: Greece from 1984 at 25, Mauritius not
 at all, since its rates start in 2005.
 
@@ -46,6 +46,13 @@ COLS = 3
 ROW_HEIGHT = 200
 TOP_MARGIN = 120
 X_RANGE = (1950, 2026)
+# Non-HFD countries: rates per woman at risk from cohort-cumulated order-specific rates
+# (births_by_order_rates.cond_asfr).
+GRC_CODE = "GRC_EST"
+MUS_CODE = "MUS_HFC"
+CUMULATED_CSV = {GRC_CODE: outputs_dir("eurostat") / "cond_asfr_grc.csv",
+                 MUS_CODE: outputs_dir("HFC") / "cond_asfr_mus.csv"}
+MAX_BACKFILL_SHARE = 0.10  # of a cohort's cumulated births from years before the data begin, filled with the first year's rates
 LABEL_FONT = dict(size=13, family='"Open Sans", verdana, arial, sans-serif', color="#2a3f5f")
 
 
@@ -77,10 +84,9 @@ def uk_probabilities():
 
 
 def cumulated_probabilities():
-    from cond_asfr_facet import GRC_CODE, MUS_CODE, MAX_BACKFILL_SHARE, CUMULATED_CSV
     rows = []
-    for code in (GRC_CODE, MUS_CODE):
-        d = pd.read_csv(CUMULATED_CSV[code])
+    for code, path in CUMULATED_CSV.items():
+        d = pd.read_csv(path)
         d["m1x"] = d.m1x.where(d.backfill_share1 <= MAX_BACKFILL_SHARE)
         for year, group in d.groupby("year"):
             m = group.set_index("age")["m1x"]
@@ -146,7 +152,6 @@ def make_facet(df, countries):
 if __name__ == "__main__":
     df = load()
     countries = [code for codes in COUNTRY_REGIONS.values() for code in codes]
-    from cond_asfr_facet import GRC_CODE, MUS_CODE
     for code, after in ((GRC_CODE, "PRT"), (MUS_CODE, "TWN")):
         if (df["code"] == code).any():
             countries.insert(countries.index(after) + 1, code)

@@ -6,7 +6,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 Childlessness at young ages has risen in all countries with data, but who it rises most for depends on the country. In the Nordic countries it rises most among the least educated and is flat among graduates by 40, so their fall in births is so far mostly later births. In the US and Estonia it rises most in the middle of the education range, and in the UK among non-graduates at 25–29.
 
-Women whose births fell after 2010 have mostly not reached 40, so it is too early to tell how much of the rise is delay. Birth rates are on [Birth rates by age and education](education-age-curves.md).
+Women whose births fell after 2010 have mostly not reached 40, so it is too early to tell how much of the rise is delay. Birth rates are on [Birth rates by age and education](../background/education-age-curves.md).
 
 ## Nordic countries
 

@@ -38,16 +38,16 @@ Having children can be drawn as a chain of transitions: single to couple, couple
 <text x="588" y="50" font-weight="bold">Static</text>
 </g>
 <g font-size="13" text-anchor="middle">
-<a href="../factors/coupling-trends.html"><text x="168" y="160" fill="var(--color-link)">Coupling</text></a>
-<a href="../factors/coupling-vs-mothers.html"><text x="378" y="160" fill="var(--color-link)">Coupling and</text><text x="378" y="176" fill="var(--color-link)">motherhood</text></a>
-<a href="../hfd/first-vs-second-birth.html"><text x="588" y="160" fill="var(--color-link)">First vs second</text><text x="588" y="176" fill="var(--color-link)">birth</text></a>
+<a href="coupling-trends.html"><text x="168" y="160" fill="var(--color-link)">Coupling</text></a>
+<a href="coupling-vs-mothers.html"><text x="378" y="160" fill="var(--color-link)">Coupling and</text><text x="378" y="176" fill="var(--color-link)">motherhood</text></a>
+<a href="first-vs-second-birth.html"><text x="588" y="160" fill="var(--color-link)">First vs second</text><text x="588" y="176" fill="var(--color-link)">birth</text></a>
 </g>
 </svg>
 ```
 
-- Fewer young adults live with a partner in most countries, especially under 25. Rises are few and small, mainly among women in their 30s and early 40s. See [Coupling over time](../factors/coupling-trends.md).
-- Fewer women in couples have a first child at young ages, while by the late 30s there is little change. See [Coupling and motherhood](../factors/coupling-vs-mothers.md).
-- Second-birth rates among mothers have mostly held or risen, with clear falls in only a few countries such as South Korea and Finland. Second births still fell overall, largely because fewer women become mothers. See [First vs Second Birth](../hfd/first-vs-second-birth.md).
+- Fewer young adults live with a partner in most countries, especially under 25. Rises are few and small, mainly among women in their 30s and early 40s. See [Coupling over time](coupling-trends.md).
+- Fewer women in couples have a first child at young ages, while by the late 30s there is little change. See [Coupling and motherhood](coupling-vs-mothers.md).
+- Second-birth rates among mothers have mostly held or risen, with clear falls in only a few countries such as South Korea and Finland. Second births still fell overall, largely because fewer women become mothers. See [First vs Second Birth](first-vs-second-birth.md).
 
 ## By age
 
@@ -310,7 +310,7 @@ Coupling was already falling before 2011, but mothers per coupled woman held ste
 
 The share in a couple can fall because people couple later, couple less or separate more. In Finland, fewer marriages explain 19% of the first-birth decline since 2010, more separations 6% and fewer cohabitations 2–4% (Hellstrand et al.).
 
-The fall is not universal. In England and Wales the share of women in a couple at 30–44 is flat or slightly up ([Coupling over time](../factors/coupling-trends.md)), and in Sweden fewer people entered a first marriage but not a cohabitation ([Cantalini, Ohlsson-Wijk & Andersson 2024](https://doi.org/10.1007/s10680-024-09703-9)).
+The fall is not universal. In England and Wales the share of women in a couple at 30–44 is flat or slightly up ([Coupling over time](coupling-trends.md)), and in Sweden fewer people entered a first marriage but not a cohabitation ([Cantalini, Ohlsson-Wijk & Andersson 2024](https://doi.org/10.1007/s10680-024-09703-9)).
 
 ### Couple → first birth
 
@@ -392,7 +392,7 @@ Censuses that split couples by whether they live with children point both ways (
 
 ### The chain is not a single path
 
-Couples separate and repartner, and some women have a first birth without a co-resident partner. In South Africa and Namibia at least 45% of women aged 25–29 are mothers outside a union ([Coupling and motherhood](../factors/coupling-vs-mothers.md)), so the chain describes low-fertility countries better than high-fertility ones.
+Couples separate and repartner, and some women have a first birth without a co-resident partner. In South Africa and Namibia at least 45% of women aged 25–29 are mothers outside a union ([Coupling and motherhood](coupling-vs-mothers.md)), so the chain describes low-fertility countries better than high-fertility ones.
 
 ```{raw} html
 <svg viewBox="0 0 760 210" role="img" aria-label="Block diagram with the extra paths: couples separating back to single, single people having a first birth directly, and parents separating and repartnering" style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
@@ -454,10 +454,10 @@ The age-matched evidence comes from Denmark, Finland and the Netherlands, where 
 
 ## What the chain supports
 
-The fall is mostly under 30 ([The 2010s Drop](../factors/explaining-the-2010s-drop.md)), and the other evidence narrows down where it happened:
+The fall is mostly under 30 ([The 2010s Drop](explaining-the-2010s-drop.md)), and the other evidence narrows down where it happened:
 
-- Birth rates in the 20s generally fell at every education level, so more women staying in education is only a part of it ([Birth rates by age and education](../factors/education-age-curves.md)).
-- Outside Britain the fall since 2011 is mostly fewer pregnancies, not more abortions, so whatever lowered first births acted mostly before conception ([Fewer Pregnancies or More Abortions](../factors/young-pregnancies.md)).
-- Fewer sexually active people could account for less than half of the fall in births at ages reaching 20 and over in almost all series, so most of it lies elsewhere ([Less sex and births](../factors/sex-vs-births.md)).
+- Birth rates in the 20s generally fell at every education level, so more women staying in education is only a part of it ([Birth rates by age and education](education-age-curves.md)).
+- Outside Britain the fall since 2011 is mostly fewer pregnancies, not more abortions, so whatever lowered first births acted mostly before conception ([Fewer Pregnancies or More Abortions](young-pregnancies.md)).
+- Fewer sexually active people could account for less than half of the fall in births at ages reaching 20 and over in almost all series, so most of it lies elsewhere ([Less sex and births](sex-vs-births.md)).
 
 **Since 2010 fewer women have become mothers at young ages, through both fewer couples and fewer mothers per coupled woman, with the second the larger part at 25–29. Second-birth rates among mothers have broadly held, so second births have fallen largely because fewer women become mothers.** It is not yet clear whether the missing first births are delayed or forgone, or which link is the cause.
