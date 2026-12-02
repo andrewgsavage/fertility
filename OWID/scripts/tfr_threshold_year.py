@@ -15,6 +15,8 @@ import plotly.graph_objects as go
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
 
+# CSVs from https://ourworldindata.org/grapher/children-born-per-woman and
+# https://ourworldindata.org/grapher/population ("Download", full CSV).
 INPUT = data_dir("OWID") / "children-born-per-woman.csv"
 POPULATION_INPUT = data_dir("OWID") / "population.csv"
 OUTPUT = outputs_dir("OWID") / "tfr_threshold_year.html"

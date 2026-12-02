@@ -9,6 +9,7 @@ AFFORDABILITY_IN = data_dir("ONS") / "housing-affordability-ratio-line.csv"
 OUTPUT = intermediate_dir("ONS") / "housing_by_lad.json"
 
 # Both are simple long-format ONS "Explore Local Statistics" exports
+# (https://www.ons.gov.uk/explore-local-statistics/indicators, CSV download per indicator)
 # (areacd, areanm, period, value) rather than the wide Nomis layout used
 # elsewhere — house price is monthly, affordability is already annual
 # (dated each April), so both are read at the April row for a given year to
