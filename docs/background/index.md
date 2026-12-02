@@ -8,6 +8,7 @@ Which births fell in the 2010s, and at which step on the way to a family.
 :maxdepth: 1
 
 explaining-the-2010s-drop
+fewer-or-smaller-families
 first-vs-second-birth
 education-age-curves
 ```

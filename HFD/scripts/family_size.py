@@ -1,5 +1,5 @@
 """Children per mother, one-child share, childless share and children per woman at single ages against year, one panel per country:
-the family size section of docs/background/first-vs-second-birth.md. Same countries as cond_asfr_by_year.py.
+docs/background/fewer-or-smaller-families.md. Same countries as cond_asfr_by_year.py.
 
 HFD women by parity (exposRRpa.txt) at each age in completed years. Four or more children count as four.
 England & Wales: ONS cohort Table 3 (common.ons_table3) at exact ages, year = cohort + age.
