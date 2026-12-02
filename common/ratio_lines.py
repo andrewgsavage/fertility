@@ -1,6 +1,6 @@
 """Ratio over time: % of women with a child divided by % of women in a couple, by year, one
 line per series, in a grid of panels. The companion of the trend-arrow charts on
-docs/factors/coupling-vs-mothers.md: a constant ratio is an arrow pointing at the origin
+docs/background/coupling-vs-mothers.md: a constant ratio is an arrow pointing at the origin
 (fewer couples, the same number of mothers per coupled woman); a falling ratio is an arrow
 steeper than that.
 

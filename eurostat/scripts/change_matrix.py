@@ -663,7 +663,7 @@ def uruguay_outcomes():
 NSO_OUT = ROOT / "NSO" / "outputs"
 # Brazil's women by parity come from cumulating each cohort's rates, with years before 2000 taking
 # 2000's rates: a conditional rate is used only where those years hold at most this share of the
-# cohort's births (as in HFD/scripts/cond_asfr_facet.py).
+# cohort's births (as in HFD/scripts/motherhood_probability.py).
 BRA_MAX_BACKFILL_SHARE = 0.10
 # Countries with birth records by mother's age and order in NSO/scripts/births_by_order_rates.py.
 NSO_CODES = {"BRA": "bra", "MEX": "mex", "COL": "col"}

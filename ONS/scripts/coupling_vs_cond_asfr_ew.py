@@ -45,7 +45,7 @@ def load():
     return {"name": "England and Wales", "color": "#444444", "years": years, "x": x, "y": y}
 
 
-# % with a child only (docs/factors/coupling-vs-mothers.md): by exact age, and among women in
+# % with a child only (docs/background/coupling-vs-mothers.md): by exact age, and among women in
 # a 5-year age group.
 MOTHER_OPTS = {f"mother {a}": f"% of women with a child by {a}" for a in CHILDLESS_AGES} | GROUP_OPTS
 
@@ -53,7 +53,7 @@ MOTHER_OPTS = {f"mother {a}": f"% of women with a child by {a}" for a in CHILDLE
 def write_mothers(s):
     """In a couple at 16-29 (married, civil partnered or cohabiting; 18-29 in 2025) against % with
     a child by 30, the end of that age range, as a trend arrow (common/trend_arrows.py), as the
-    other charts on docs/factors/coupling-vs-mothers.md."""
+    other charts on docs/background/coupling-vs-mothers.md."""
     write_trend_arrows(
         OUTDIR / "coupling_vs_mothers_ew.html",
         [{"name": "England and Wales", "label": "E&W", "color": "#444444", "years": s["years"],

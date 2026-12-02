@@ -14,7 +14,7 @@ Several trends contribute to the changing gap:
 
 The US also shows a trend the other way: more women become pregnant within the first years of a first premarital cohabitation. This covers cohabitations before marriage only, up to 2006–2010.
 
-With a lag of 2–5 years, a fall in coupling takes years to appear in first births. For [Coupling and motherhood](coupling-vs-mothers.md) this means the end-of-range panels are the fairer comparison almost everywhere, and the middle-of-range panels increasingly understate motherhood as the lag grows, which can look like couples having fewer children.
+With a lag of 2–5 years, a fall in coupling takes years to appear in first births. For [Coupling and motherhood](../background/coupling-vs-mothers.md) this means the end-of-range panels are the fairer comparison almost everywhere, and the middle-of-range panels increasingly understate motherhood as the lag grows, which can look like couples having fewer children.
 
 ## Time from union to first child, around 1990
 

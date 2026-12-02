@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If coupling fell because more men are out of work or badly paid, it should have fallen mainly among those men, or because there are more of them. Neither is the main story: coupling fell across employment and earnings groups, and most of the fall comes from men in work. Background is on [Left-behind young men](left-behind-young-men.md), [Job insecurity](job-insecurity.md) and [Coupling over time](coupling-trends.md).
+If coupling fell because more men are out of work or badly paid, it should have fallen mainly among those men, or because there are more of them. Neither is the main story: coupling fell across employment and earnings groups, and most of the fall comes from men in work. Background is on [Left-behind young men](left-behind-young-men.md), [Job insecurity](job-insecurity.md) and [Coupling over time](../background/coupling-trends.md).
 
 The change is split into two parts: employment mix, from groups growing or shrinking, and within groups, from the couple share of each group changing.
 

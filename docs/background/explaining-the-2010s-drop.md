@@ -1,18 +1,12 @@
 # The 2010s Drop
 
-```{warning}
-This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
-```
+Fertility has fallen since 2010 in most countries. Fertility rates have not fallen across all age groups; the trends for teenagers are different to women in their late 30s.
 
-Fertility has fallen since 2010 in most rich countries. The fall is mostly in births to women in their twenties and early thirties.
+## High-income countries
 
-## By age of mother
+In most high-income countries, fertility rates have fallen at all ages below 35, and have fallen most at lower ages. There are significantly fewer births from women in their 20s which has led to lower total fertility rates. Countries which had high teenage pregnancy rates have seen far fewer teenage pregnancies.
 
-The fall is largest at 25–29, and in most countries ages 25–34 account for more of it than ages under 25. This is seen in almost all of northern, western and southern Europe and in East Asia.
-
-A second group has a younger fall, with most of it under 25: the US, England & Wales, Turkey and several Central and Eastern European countries. In the US the fall at 25–34 is less than half of that under 25. Explanations built on the US or the UK, such as fewer unplanned young births, therefore fit those countries better than the rest.
-
-Births at 35 and over rose in most countries, but the rise offsets only a small part of the fall at younger ages. Little of the fall has been made up at later ages so far, although women now in their twenties may still have births later.
+Births at 35 and over rose in most countries, but the rise is small compared to the declines at younger ages. 
 
 ::::{tab-set}
 
@@ -71,7 +65,7 @@ Ages 25–34 exceed under 25 in 20 of the 29; the exceptions are Austria, Englan
 
 ## Middle-income countries
 
-The fall is generally younger in middle-income countries, about half of them in Latin America, than in rich ones. Teenagers account for about a quarter of the fall in the typical country, against under a tenth in rich countries, and the fall generally fades out in the thirties. This age pattern is closest to that of the US. Malaysia and Tunisia are the main exceptions, with a fall centred on the late twenties and thirties. **The fall in young births is therefore shared by rich and middle-income countries.**
+Middle-income countries have seen sharp declines in total fertility rates. The trends by age are similar but have a greater effect on TFR as they see more births at younger ages, where fertility rates have declined fastest. Some countries see the fall fade out in the thirties like in richer countries, while others see rates continue to decline in the thirties. **The fall in young births is therefore shared by rich and middle-income countries.**
 
 ::::{tab-set}
 
@@ -114,10 +108,12 @@ The fall is generally younger in middle-income countries, about half of them in 
 ```{note}
 Countries outside Europe and Turkey that were low or middle income around 2010; Chile and Uruguay have since become high income. Births at 35+ are 35–44 in the rates and run to 49 in the shares.
 
-Registered births or official rates by 5-year age group, 2010 to the latest year from 2019 on. Sources as on [Country Comparison](country-comparison.md): health ministries and statistics offices of Brazil, Mexico, Colombia, Argentina, Uruguay, Thailand, Malaysia, the Philippines, the Dominican Republic, Cuba and Tunisia, over [UN WPP 2024](https://population.un.org/wpp/downloads) women where no official rate exists; [Human Fertility Collection](https://www.fertilitydata.org/) for Azerbaijan, Georgia and India (Sample Registration System); [Human Fertility Database](https://www.humanfertility.org) for Chile. The 15 of 21 where TFR fell by more than 0.1; Algeria, Armenia, Bangladesh, Kazakhstan, Mauritius and Mongolia are the others. Registration is incomplete in the Philippines (TFR about 30% below UN WPP in 2010), the Dominican Republic (13–19%) and Colombia (10–13%), so their levels are too low, and the fall can be off if coverage changed. Philippine shares by age agree with its DHS.
+Registered births or official rates by 5-year age group, 2010 to the latest year from 2019 on. Sources as on [Country Comparison](../factors/country-comparison.md): health ministries and statistics offices of Brazil, Mexico, Colombia, Argentina, Uruguay, Thailand, Malaysia, the Philippines, the Dominican Republic, Cuba and Tunisia, over [UN WPP 2024](https://population.un.org/wpp/downloads) women where no official rate exists; [Human Fertility Collection](https://www.fertilitydata.org/) for Azerbaijan, Georgia and India (Sample Registration System); [Human Fertility Database](https://www.humanfertility.org) for Chile. The 15 of 21 where TFR fell by more than 0.1; Algeria, Armenia, Bangladesh, Kazakhstan, Mauritius and Mongolia are the others. Registration is incomplete in the Philippines (TFR about 30% below UN WPP in 2010), the Dominican Republic (13–19%) and Colombia (10–13%), so their levels are too low, and the fall can be off if coverage changed. Philippine shares by age agree with its DHS.
 
 Under 25 exceeds 25–34 in 11 of the 15 middle-income countries (not Cuba, Malaysia, the Philippines or Tunisia); medians 58% and 36%, against 44% and 66% in the 29 rich countries. Median share under 20: 26%, against 9%. 35+ fell in 11 of 15. Shares of a small fall are unstable, as in Brazil and the Dominican Republic.
 ```
 :::
 
 ::::
+
+As rates have fallen most at the ages when women usually have their first child, the next question is whether fewer women are becoming mothers, or mothers are having fewer children.

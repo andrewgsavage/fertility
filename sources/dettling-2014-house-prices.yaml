@@ -14,6 +14,6 @@ measurables:
 - house-price-index
 - housing-tenure
 - births
-notes: 'Imported from the citation on docs/factors/explaining-the-2010s-drop.md; the page''s summary of
+notes: 'Imported from the citation on docs/background/explaining-the-2010s-drop.md; the page''s summary of
   the finding is not carried over (AI-written, unreviewed). Metadata from Crossref/OpenAlex. Published
   in Journal of Public Economics. NBER working paper version: https://www.nber.org/papers/w17485'

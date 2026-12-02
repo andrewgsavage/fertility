@@ -1,5 +1,5 @@
 """Share of women sexually active against births at the same ages, between rounds of national surveys:
-docs/factors/sex-vs-births.md. All charts are of births only; sex_vs_pregnancies.py adds abortions.
+docs/background/sex-vs-births.md. All charts are of births only; sex_vs_pregnancies.py adds abortions.
 
 Sexual activity: research/data/survey_*.csv. Births per 1,000 women at each survey's own ages:
 data_dir("HFD")/HFD.zip (asfrRR) and data_dir("eurostat")/demo_frate.csv for Germany after 2017.
