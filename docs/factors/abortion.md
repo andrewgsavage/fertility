@@ -84,9 +84,9 @@ Since 2010 the share has risen in England & Wales and Spain, and since 2015 in F
 
 ::::
 
-The share rose at every age in England & Wales, and by 2022 nearly half of pregnancies at 20–24 ended in abortion. A growing share of abortions are to women who already have a child, so the rise is not only among the childless. This makes abortion an important part of the UK fall ([Fewer Pregnancies or More Abortions](../background/young-pregnancies.md)).
+The share rose at every age in England & Wales, and by 2022 nearly half of pregnancies at 20–24 ended in abortion. A growing share of abortions are to women who already have a child, so the rise is not only among the childless. This makes abortion an important part of the UK fall ([Fewer Pregnancies or More Abortions](young-pregnancies.md)).
 
-Other countries are on [Abortions and Births by Age](abortion-by-age.md), and the split between fewer pregnancies and more abortions is on [Fewer Pregnancies or More Abortions](../background/young-pregnancies.md).
+Other countries are on [Abortions and Births by Age](abortion-by-age.md), and the split between fewer pregnancies and more abortions is on [Fewer Pregnancies or More Abortions](young-pregnancies.md).
 
 ## Causal evidence
 
@@ -123,5 +123,6 @@ Each row is one source's verdict on one cell of the [factor table](index.md), ag
 :hidden:
 
 abortion-by-age
+young-pregnancies
 us-unintended-births
 ```

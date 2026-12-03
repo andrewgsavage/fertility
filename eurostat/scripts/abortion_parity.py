@@ -242,6 +242,7 @@ def order_ratios():
     d = ab.merge(b, on=["country", "year", "age"])
     d["first_pregnancies"] = 100 * d.ab_none / d["first"]
     d["later_pregnancies"] = 100 * d.ab_mother / d.later
+    d["all_pregnancies"] = 100 * (d.ab_none + d.ab_mother) / (d["first"] + d.later)
     return d[~d.country.isin(["Serbia", "Albania", "Croatia"])]
 
 
@@ -313,6 +314,11 @@ def plot_order_later_by_age(d):
     return plot_by_age_lines(d, "later_pregnancies",
                              "Abortions to mothers per 100 second-or-later births, by age",
                              " per 100 later births")
+
+
+def plot_order_all_by_age(d):
+    return plot_by_age_lines(d, "all_pregnancies", "Abortions per 100 births, all orders, by age",
+                             " per 100 births")
 
 
 def plot_abs_by_age(cols=4):
@@ -494,6 +500,7 @@ if __name__ == "__main__":
     write_html(plot_order_all_ages(o), OUTDIR / "abortion_order_ratio.html")
     write_html(plot_order_first_by_age(o), OUTDIR / "abortion_order_ratio_first_by_age.html")
     write_html(plot_order_later_by_age(o), OUTDIR / "abortion_order_ratio_later_by_age.html")
+    write_html(plot_order_all_by_age(o), OUTDIR / "abortion_order_ratio_all_by_age.html")
     write_html(plot_abs_by_age(), OUTDIR / "abortion_parity_abs_by_age.html")
     lt = o[o.age.isin(["20–24", "25–29", "30–34", "35+"])].pivot_table(
         index=["country", "age"], columns="year", values="later_pregnancies").round(0)
@@ -513,6 +520,10 @@ if __name__ == "__main__":
         q = t.pivot_table(index="country", columns="year", values=col).round(0)
         print(col)
         print(q[[y for y in (2004, 2008, 2013, 2019, 2021, 2022, 2023, 2024) if y in q.columns]].to_string())
+    f = o[o.age.isin(["Under 20", "20–24", "25–29", "30–34", "35+", "20–34"])].pivot_table(
+        index=["country", "age"], columns="year", values="all_pregnancies").round(0)
+    print("all orders by age")
+    print(f[[c for c in f.columns if c in (2008, 2013, 2019, 2022, 2024)]].to_string())
     f = o[o.age.isin(["20–24", "25–29", "30–34"])].pivot_table(
         index=["country", "age"], columns="year", values="first_pregnancies").round(0)
     print(f[[c for c in f.columns if c in (2008, 2013, 2019, 2022, 2024)]].to_string())

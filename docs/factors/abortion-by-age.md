@@ -36,6 +36,14 @@ At all ages together the ratio rose slightly in Spain and Finland and fell in It
 In Spain the ratio fell for young mothers, the opposite of its first-pregnancy trend. England & Wales rose steadily at every age from 2013, unlike its first-pregnancy ratio, which only moved after 2021.
 :::
 
+:::{tab-item} All pregnancies by age
+```{raw} html
+<iframe src="../_static/eurostat/abortion_order_ratio_all_by_age.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+
+Without the split by order, countries fall into two groups. In Spain, Portugal, Finland and England & Wales the ratio rose since 2010 at every age under 35, most under 25 and fastest since 2019. Italy joined them under 25 after about 2020. In Central Europe and Estonia it fell at every age to 2019, most at 35 and over, and has changed little since, apart from a rise under 20 in some. At 30–34 the ratio stays low everywhere, so where abortion has risen it is mostly at ages where births are now uncommon.
+:::
+
 :::{tab-item} Data
 **First pregnancies**
 
@@ -77,6 +85,21 @@ In Spain the ratio fell for young mothers, the opposite of its first-pregnancy t
 | Slovakia | 35+ | 46 | 23 (2024) |
 | England & Wales | 20–34 | 22 | 40 (2022) |
 | England & Wales | 35+ | 22 | 38 (2022) |
+
+**All pregnancies**
+
+| Country | Under 20, 2010 | Under 20, latest | 20–24, 2010 | 20–24, latest | 35+, 2010 | 35+, latest |
+|---|--:|--:|--:|--:|--:|--:|
+| Spain | 144 (2013) | 212 (2024) | 72 (2013) | 97 (2024) | 17 (2013) | 20 (2024) |
+| Finland | 143 | 195 (2024) | 30 | 49 (2024) | 16 | 16 (2024) |
+| Portugal | 59 | 88 (2024) | 33 | 55 (2024) | 21 | 15 (2024) |
+| Italy | 100 | 144 (2024) | 39 | 44 (2024) | 19 | 16 (2024) |
+| Estonia | 112 | 171 (2024) | 54 | 51 (2024) | 62 | 34 (2024) |
+| Slovenia | 135 | 123 (2024) | 28 | 26 (2024) | 37 | 29 (2024) |
+| Czechia | 61 | 58 (2024) | 28 | 26 (2024) | 39 | 24 (2024) |
+| Hungary | 95 | 67 (2023) | 64 | 47 (2023) | 62 | 20 (2023) |
+| Slovakia | 25 | 11 (2024) | 20 | 13 (2024) | 42 | 18 (2024) |
+| England & Wales | 100 (2013) | 176 (2022) | 24 (2013, 20–34) | 41 (2022, 20–34) | 19 (2013) | 30 (2022) |
 :::
 
 :::{tab-item} Notes
@@ -85,7 +108,7 @@ Abortions by parity: Eurostat [demo_fabortord](https://ec.europa.eu/eurostat/dat
 
 First pregnancies. England & Wales, 20–24: 26–32 from 2013 to 2021, 42 in 2022; under 20: 117 to 188. Spain, 2013 to 2024: 68 to 110 at 20–24, 22 to 41 at 25–29, where first births fell 36% and first pregnancies 26%. At 25–29, 2013–2024: Czechia 8, Slovenia 9, Italy 13 to 15, Hungary 13 to 6, Slovakia 10 to 5; first births −30% to −37% in Czechia, Slovenia and Italy, first pregnancies −33%, −30% and −36%. Finland 20–24: first births −51%, first pregnancies −44%. Portugal 20–24, 2008–2024: −39% and −23%. The ratio also rose at 20–29 in Estonia. At 30–34: 4–9 everywhere but Spain (14) and Estonia (13). At 20–24, 2020 to 2024: Czechia 17 to 23, Estonia 38 to 50, Finland 44 to 58, Italy 42 to 55, Portugal 36 to 56, Slovakia 10 to 13, Slovenia 22 to 27, Spain 73 to 110, no rise in Hungary; at 25–29 +2 to 6 points in most and +15 in Spain.
 
-Second pregnancies, all ages: Spain 19 to 21 (2013–2024), Finland 9 to 11. By age the clearest rises are Portugal at 20–29, Finland at 25–34 and Spain at 30 and over; Hungary and Slovakia halved at 35+. Later pregnancies: at 35+ Hungary 59 to 27 (2013–2023), Slovakia 46 to 23, Czechia 43 to 31, Estonia 64 to 41; England & Wales, all ages, 23 to 40 (2013–2022); rises at 25–34 in Finland and Portugal.
+Second pregnancies, all ages: Spain 19 to 21 (2013–2024), Finland 9 to 11. By age the clearest rises are Portugal at 20–29, Finland at 25–34 and Spain at 30 and over; Hungary and Slovakia halved at 35+. Later pregnancies: at 35+ Hungary 59 to 27 (2013–2023), Slovakia 46 to 23, Czechia 43 to 31, Estonia 64 to 41; England & Wales, all ages, 23 to 40 (2013–2022); rises at 25–34 in Finland and Portugal. All pregnancies: all abortions per 100 births at that age, with abortions of unknown parity included.
 ```
 :::
 
