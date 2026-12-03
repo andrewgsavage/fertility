@@ -1,0 +1,40 @@
+id: milligan-2005-subsidizing-stork
+type: paper
+title: 'Subsidizing the Stork: New Evidence on Tax Incentives and Fertility'
+authors:
+- Milligan, K.
+year: 2005
+doi: 10.1162/0034653054638382
+oa: green
+oa_url: https://www.nber.org/papers/w8845.pdf
+countries:
+- CAN
+factors:
+- child-benefits
+measurables:
+- births
+notes: 'Metadata from Crossref/OpenAlex. Quebec Allowance for Newborn Children, 1988-1997. NBER working
+  paper w8845 (2002). Added for issue #34.'
+findings:
+- factor: child-benefits
+  measure: cond-asfr-2plus
+  verdict: supports
+  direction: +
+  tick: 'yes'
+  basis: fulltext
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'Quebec Allowance for Newborn Children 1988-1997, triple differences against the rest of Canada
+    (Census 1991, 1996): fertility up 12% on average and 25% for families eligible for the full C$8,000;
+    C$1,000 more raised the birth probability 16.9% (p. 5). Third+ parity TFR rose 41% from 1987 to 1995
+    (0.217 to 0.305) while the rest of Canada fell (p. 14, Fig. 3). Benefit scaled with parity.'
+- factor: child-benefits
+  measure: cond-asfr-1
+  verdict: supports
+  direction: +
+  tick: '?'
+  basis: fulltext
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'Same reform: first- and second-parity TFR in Quebec converged on the rest of Canada after 1988,
+    though first and second children got only C$500-1,000 (p. 14, Fig. 3). No age split: an interaction
+    with women aged 25-34 was positive but not significant (p. 31). Whether births were brought forward
+    or added is left open; completed cohort fertility was not yet observable (p. 15).'

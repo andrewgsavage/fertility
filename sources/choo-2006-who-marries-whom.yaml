@@ -11,3 +11,7 @@ oa_url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=881048
 factors:
 - partnership-formation
 notes: Method only (marriage matching function with transferable utility), used on the educational sorting page. Paper not read; the formula is implemented in common/assortative.py.
+countries:
+- unknown
+measurables:
+- marriage

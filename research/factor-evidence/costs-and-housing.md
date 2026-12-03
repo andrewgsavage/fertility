@@ -32,7 +32,7 @@ Pilot: Costs and housing group. Verdicts say whether a paper supports the tick (
 | Childcare costs | Coupling | blank | no evidence found | – | – |
 | Childcare costs | PPR 0→1 | ✓ | no evidence found | – | – |
 | Childcare costs | First-birth cond. ASFR | ✓ | mixed | Blau & Robins 1989, *Fertility, Employment, and Child-Care Costs*, [10.2307/2061526](https://doi.org/10.2307/2061526) | US: higher childcare costs lower the birth rate for non-employed women but not employed women (not first-birth specific). |
-| | | | no evidence found | Mörk, Sjögren & Svaleryd 2011, *Childcare costs and the demand for children — evidence from a nationwide reform*, [10.1007/s00148-011-0399-z](https://doi.org/10.1007/s00148-011-0399-z) | Sweden fee reform (natural experiment). Abstract was empty; result not read. Worth checking. |
+| | | | supports | Mörk, Sjögren & Svaleryd 2011, *Childcare costs and the demand for children — evidence from a nationwide reform*, [10.1007/s00148-011-0399-z](https://doi.org/10.1007/s00148-011-0399-z) | Sweden 2002 fee reform: a 10,000 euro cut in future childcare costs raised fertility about 10% (as cited by Pronzato 2017; paper not reached). Updated for issue #34, see `issue-34-coverage.md`. |
 | Childcare costs | Young first births | blank | no evidence found | – | – |
 | Childcare costs | PPR 1→2+ | ✓ | no evidence found | – | No parity split in the abstracts seen. |
 | Childcare costs | Second+ cond. ASFR | ✓ | no evidence found | Pronzato, Picco & Ottone 2017, *Fertility decisions and alternative types of childcare*, [10.15185/izawol.382.v2](https://doi.org/10.15185/izawol.382.v2) | Relative costs and family characteristics determine effectiveness of childcare types; no parity detail. |
@@ -48,7 +48,7 @@ Pilot: Costs and housing group. Verdicts say whether a paper supports the tick (
 | Income level | Young first births | blank | no evidence found | – | – |
 | Income level | PPR 1→2+ | ✓ | mixed | Strulik 2024, *Higher education and the income-fertility nexus*, [10.1007/s00148-024-01017-8](https://doi.org/10.1007/s00148-024-01017-8) | Theory: aggregate income–fertility is negative via education, but within an education level higher income raises fertility. |
 | Income level | Second+ cond. ASFR | ✓ | no evidence found | Hansen, Jensen & Lønstrup 2017, *The fertility decline in the United States: schooling and income*, [10.1017/s136510051600081x](https://doi.org/10.1017/s136510051600081x) | US 1850–2000: no robust relation between income per capita and fertility; schooling explains ~60% of the decline. |
-| | | | no evidence found | Kornstad & Rønsen 2017, *Women's wages and fertility revisited: Norway*, [10.1007/s10680-017-9435-3](https://doi.org/10.1007/s10680-017-9435-3) | Abstract empty; not read. Listed for later check. |
+| | | | contradicts | Kornstad & Rønsen 2017, *Women's wages and fertility revisited: Norway*, [10.1007/s10680-017-9435-3](https://doi.org/10.1007/s10680-017-9435-3) | Norway registers: women's wages raise second and third birth hazards and lower first-birth hazards; timing only. Updated for issue #34, see `issue-34-coverage.md`. |
 | Economic uncertainty | Coupling | blank | no evidence found | – | – |
 | Economic uncertainty | PPR 0→1 | ✓ | no evidence found | – | Period studies only. |
 | Economic uncertainty | First-birth cond. ASFR | ✓ | mixed | Comolli 2017, *The fertility response to the Great Recession in Europe and the United States*, [10.4054/demres.2017.36.51](https://doi.org/10.4054/demres.2017.36.51) | 31 European countries + US 2000–13: age-, parity-, education-specific rates respond to unemployment and uncertainty measures. |
@@ -66,4 +66,4 @@ Pilot: Costs and housing group. Verdicts say whether a paper supports the tick (
 4. **Economic uncertainty × Young first births** (✓ → doubtful): van Wijk & Billari find perceived uncertainty not consistently linked to postponement.
 5. **Home size**: no direct space/bedrooms studies surfaced; ticks neither supported nor contradicted.
 
-Searches: 13 OpenAlex queries in 3 batches, plus 1 grep of the literature review. Dettling & Kearney, Lovenheim & Mumford and Black et al. (US housing-wealth studies) did not surface in the top 5 and were not found.
+Searches: 13 OpenAlex queries in 3 batches, plus 1 grep of the literature review. Dettling & Kearney, Lovenheim & Mumford and Black et al. (US housing-wealth studies) did not surface in the top 5 and were not found. They were added by name for issue #34; see `issue-34-coverage.md`.

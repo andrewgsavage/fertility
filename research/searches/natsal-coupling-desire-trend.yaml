@@ -1,0 +1,51 @@
+id: natsal-coupling-desire-trend
+question: >-
+  Can Natsal give a UK trend from 2010 in the desire to form a couple or to have a second (or any
+  further) child, or an independent check on the share living in a couple at 20-44, for the
+  outcome grid's desire cells (issue #89)?
+status: partial
+answer: >-
+  Not for desire, and not independently for coupling. Natsal-4's questionnaire has no
+  fertility-intention topic (reproductive health covers pregnancies, contraception and fertility
+  tracking). Natsal-4's weights are calibrated to APS 2022 cohabiting status within sex, so its
+  weighted couple shares partly reproduce the APS, which the grid already uses; Natsal-3 was
+  calibrated on age, sex and region only. The gap and the reasons are noted on the UK outcome grid.
+  Sex and partner series from Natsal were already in the repo (survey-data-uk-ireland.yaml).
+factors: [partnership-formation]
+measurables: [share-in-couple]
+countries: [GBR]
+pages: [docs/uk/outcome-grid.md, research/sex-and-partnership-surveys.md]
+attempts:
+  - date: 2026-12-03
+    tried: Natsal-4 technical report (NatCen), section 3.2 questionnaire topics (table 3.1) and section 3.1.4 questionnaire changes
+    url: https://www.natsal.ac.uk/researchers/natsal-4/
+    outcome: lacks-it
+    why: >-
+      Topics are health, family and learning about sex, contraception, sexual experience and
+      practices, partners, reproductive health, STIs, sexual function and wellbeing, attitudes and
+      demographics. No fertility-intention or wanting-children topic; the only fertility item added
+      after piloting is use of fertility-tracking devices. Local copy in SURVEYS/data/natsal-4.
+  - date: 2026-12-03
+    tried: Natsal-4 technical report, chapter 9 weighting (calibration targets, table 9.1)
+    url: https://www.natsal.ac.uk/researchers/natsal-4/
+    outcome: unreliable
+    why: >-
+      Calibrated to Annual Population Survey 2022 cohabiting status (cohabiting / not) within sex,
+      along with age, region, tenure, ethnicity and household composition. Weighted couple shares
+      therefore lean on the APS and can't test it. Natsal-3 calibrated on age, sex and region only,
+      so its 2010-12 partnership table (Mercer 2013, table 1) is independent but a single point.
+  - date: 2026-12-03
+    tried: Clifton et al. 2026 Lancet Natsal-4 trend paper, full text (local PDF), searched for cohabitation and intention terms
+    url: https://doi.org/10.1016/S0140-6736(26)01766-6
+    outcome: lacks-it
+    why: >-
+      Mentions later entry into cohabiting relationships only as background; tables 1 and 2 give
+      no relationship status by age and no fertility intentions.
+next:
+  - Natsal-3 questionnaire, to confirm it has no fertility-intention item (not checked).
+  - Natsal-4 reproductive-health papers (infertility and help-seeking, as in Natsal-3's Datta et al. 2016), when published, for the ability side.
+  - UK Generations and Gender Survey 2022-23 or Understanding Society for intentions to have another child.
+notes: >-
+  For coupling the ONS LFS/APS series on the outcome grid remains the better source; Natsal-4 adds
+  living-apart-together, but only as unweighted counts in the Sex Stats tool
+  (survey_natsal4_partnership_counts.csv).

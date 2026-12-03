@@ -40,7 +40,7 @@ Births: ONS [childbearing for women born in different years](https://www.ons.gov
 
 HFD: [Human Fertility Database](https://www.humanfertility.org), GBRTENW, mabRRbo.
 
-Synthetic TFR fell from 1.84 to 1.56: 42% from fewer women becoming mothers, 58% from fewer children per mother. Desire: over half said "definitely yes" in 2005–07 ([Ní Bhrolcháin et al. 2010](https://doi.org/10.1057/pt.2010.19)); in 2022–23 just over half said "definitely" or "probably" yes (UK Generations and Gender Survey). HFD's birth-order data for England & Wales starts in 2013 and shows the same direction: mean age at first birth 28.3 to 29.2 and at second birth 30.3 to 31.5 (2013–2022). Desire for coupling and for second births has no UK trend series, so no cell for ability can be isolated.
+Synthetic TFR fell from 1.84 to 1.56: 42% from fewer women becoming mothers, 58% from fewer children per mother. Desire: over half said "definitely yes" in 2005–07 ([Ní Bhrolcháin et al. 2010](https://doi.org/10.1057/pt.2010.19)); in 2022–23 just over half said "definitely" or "probably" yes (UK Generations and Gender Survey). HFD's birth-order data for England & Wales starts in 2013 and shows the same direction: mean age at first birth 28.3 to 29.2 and at second birth 30.3 to 31.5 (2013–2022). Desire for coupling and for second births has no UK trend series, so no cell for ability can be isolated. [Natsal](https://www.natsal.ac.uk/researchers/natsal-4/), the survey of sexual behaviour, does not fill the gap: Natsal-4 (2022–24) asks no fertility-intention questions, and its weights are calibrated to Annual Population Survey cohabiting status by sex, so its couple shares cannot check the LFS series above.
 ```
 :::
 

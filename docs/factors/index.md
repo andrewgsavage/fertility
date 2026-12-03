@@ -112,7 +112,7 @@ A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the 
 | [Childcare provision](childcare-provision.md) | Availability of childcare places, separate from their price | ✗ | ✓ | ✓ | ? ? | ? | ? |
 | Tax system | Individual vs household taxation, marginal rates on second earners | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
 | Pensions and welfare state | State old-age support removes children's role as old-age security | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
-| Car-seat rules | Mandatory child seats mean a third child often needs a bigger car | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
+| Car-seat rules | Mandatory child seats mean a third child often needs a bigger car | ✗ | ✗ | ✗ | ✗ ✗ | ✗ | ✓ |
 | Childcare staff ratios | Strict staff-to-child ratios raise the cost of formal childcare | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
 | Planning rules | Restricting housing supply raises house prices and rents | ✓ | ✓ | ✓ | ✓ ✗ | ? | ? |
 | **Social and cultural** | | | | | | | |

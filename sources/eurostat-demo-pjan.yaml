@@ -15,3 +15,5 @@ measurables:
 - population-by-age
 notes: Women by single year of age. Exposure for a year is the mean of 1 January that year and the next.
 accessed: 2026-11-23
+regions:
+- europe

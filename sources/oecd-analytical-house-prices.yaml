@@ -13,3 +13,5 @@ scripts:
 measurables:
 - house-price-index
 - rent-cost
+regions:
+- oecd

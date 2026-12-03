@@ -13,3 +13,5 @@ scripts:
 measurables:
 - leaving-home-timing
 notes: LFS-based; series breaks in some countries; UK ends 2019.
+regions:
+- europe

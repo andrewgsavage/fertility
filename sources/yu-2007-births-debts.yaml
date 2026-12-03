@@ -21,3 +21,7 @@ findings:
   note: Australia/US; abstracts were empty.
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in Journal of Population Research.
+countries:
+- AUS
+measurables:
+- student-loan-debt

@@ -81,13 +81,16 @@ measurables:
   births:             {label: Birth counts, kind: outcome}
   art-births:         {label: Births after assisted reproduction (IVF/ART), kind: outcome, page: hfd/ivf-births.md}
   conceptions:        {label: Conceptions or pregnancies, kind: outcome}
-  ideal-children:     {label: Desired or intended number of children, kind: outcome}
+  ideal-children:     {label: Ideal or desired number of children, kind: outcome}
+  fertility-intentions: {label: Intention to have a child, or intended number of children, kind: outcome}
 
   # Exposures (each belongs to a factor)
   leaving-home-timing: {label: Age at leaving home or share living with parents, kind: exposure, factor: leaving-home}
   share-in-couple:    {label: Share married or cohabiting, kind: exposure, factor: partnership-formation}
   marriage:           {label: Marriage rate or share married, kind: exposure, factor: partnership-formation}
   sexual-inactivity:  {label: Share sexually inactive, kind: exposure, factor: partnership-formation}
+  repartnering:      {label: Repartnering after separation, kind: exposure, factor: partnership-stability}
+  art-use:            {label: Use of assisted reproduction (IVF/ART), kind: exposure, factor: female-infertility}
   separation:         {label: Separation or divorce, kind: exposure, factor: partnership-formation}
   how-couples-met:    {label: How couples met (incl. online), kind: exposure, factor: dating-apps}
   he-participation:   {label: Higher-education participation, kind: exposure, factor: education}
@@ -95,7 +98,8 @@ measurables:
   student-loan-debt:  {label: Student loan debt, kind: exposure, factor: student-debt}
   employment:         {label: Employment rate, kind: exposure, factor: female-employment}
   temporary-contracts: {label: Temporary or insecure employment, kind: exposure, factor: job-insecurity}
-  male-earnings:      {label: Young men's earnings or NEET status, kind: exposure, factor: left-behind-young-men}
+  neet-rate:          {label: Young people not in employment, education or training (NEET), kind: exposure, factor: left-behind-young-men}
+  male-earnings:      {label: Young men's earnings, kind: exposure, factor: left-behind-young-men}
   house-price-index:  {label: House price index or price-to-income ratio, kind: exposure, factor: house-prices}
   housing-tenure:     {label: Housing tenure (owner, renter, with parents), kind: exposure, factor: house-prices}
   rent-cost:          {label: Rent level or rent-to-income ratio, kind: exposure, factor: rents}
@@ -109,4 +113,6 @@ measurables:
   screen-time:        {label: Smartphone or mobile internet use, kind: exposure, factor: smartphones}
   social-media-use:   {label: Social media use, kind: exposure, factor: social-media}
   population-by-age:  {label: Population by age, kind: exposure, factor: population-ageing}
+  semen-quality:      {label: Semen quality or sperm counts, kind: exposure, factor: sperm-counts}
+  fecundability:      {label: Fecundability or time to pregnancy by age, kind: exposure, factor: female-infertility}
   turnout-by-age:     {label: Voter turnout by age, kind: exposure, factor: population-ageing}

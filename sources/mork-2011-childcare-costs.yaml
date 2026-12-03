@@ -14,10 +14,18 @@ factors:
 findings:
 - factor: childcare-costs
   measure: cond-asfr-1
-  verdict: no-evidence
+  verdict: supports
+  direction: '-'
   tick: 'yes'
   basis: abstract
-  ref: research/factor-evidence/costs-and-housing.md
-  note: Sweden fee reform (natural experiment). Abstract was empty; result not read. Worth checking.
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'Sweden, 2002 maximum-fee reform, register data: a 10,000 euro cut in the present value of future
+    childcare costs raised fertility by about 10%, as summarised by Pronzato 2017 (p. 4), which cites it.
+    The paper itself was not reached (Springer login, SSRN 403, IFAU and IZA links wrong or dead), so the
+    split by parity is unread.'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in Journal of Population Economics.
+countries:
+- SWE
+measurables:
+- childcare-price

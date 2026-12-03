@@ -9,3 +9,6 @@ factors:
 - population-ageing
 notes: Imported from the literature review page (docs/literature-review.md, removed). Metadata from the
   citation on the former literature review page; no DOI found.
+countries:
+- unknown
+no_measurable: Political-economy of ageing and voting; no outcome or exposure in the vocabulary matches (turnout-by-age only where turnout is the data).

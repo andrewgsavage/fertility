@@ -18,3 +18,5 @@ measurables:
 - young-first-births
 notes: First births over women (demo_pjan), summed by age, estimate women with a child by age. France breaks between 2006 and 2013 (first births 58% to 42% of births, 2007-2012 missing), so only 2013 onward is used. Luxembourg breaks in 2006 (30% to 50%).
 accessed: 2026-11-23
+regions:
+- europe

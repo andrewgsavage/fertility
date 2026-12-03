@@ -8,3 +8,6 @@ publisher: Penguin
 url: https://www.davidwilletts.co.uk/books
 notes: Imported from the literature review page (docs/literature-review.md, removed). Political history
   of British conservatism; no factor fits.
+countries:
+- GBR
+no_measurable: Source is about background context; no measurable in the vocabulary fits what it reports.

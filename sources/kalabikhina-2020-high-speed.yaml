@@ -28,3 +28,6 @@ findings:
   note: As above.
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in Moscow University Economics Bulletin.
+countries:
+- RUS
+no_measurable: Source is about smartphones; no measurable in the vocabulary fits what it reports.

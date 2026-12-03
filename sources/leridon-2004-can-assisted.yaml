@@ -14,6 +14,7 @@ measurables:
 - cond-asfr-2plus
 - ppr-0-1
 - ppr-1-2plus
+- art-use
 findings:
 - factor: female-infertility
   measure: ppr-0-1
@@ -46,3 +47,5 @@ findings:
   note: As above.
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in Human Reproduction.
+countries:
+- unknown

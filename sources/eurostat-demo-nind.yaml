@@ -11,3 +11,5 @@ scripts:
 measurables:
 - marriage
 notes: European countries; see the script for the download query.
+regions:
+- europe

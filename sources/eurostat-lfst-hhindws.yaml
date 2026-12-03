@@ -15,3 +15,5 @@ measurables:
 - share-in-couple
 - separation
 notes: Couple households (married or cohabiting, own household); people living with parents not counted.
+regions:
+- europe
