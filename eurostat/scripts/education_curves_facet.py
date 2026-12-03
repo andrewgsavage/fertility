@@ -276,8 +276,9 @@ def by_band(d):
     return d[d.band.isin(BAND_SLOT)].groupby(["level", "band", "year"]).rate.mean().reset_index()
 
 
-LEGEND = [("Low (US less than high school)", "Low"), ("US high school", "HS"),
-          ("Middle (US some college)", "Middle"), ("High (US bachelor's or more)", "High")]
+# US lines use the four-level colours, so high school shares Middle's colour and some college has its own.
+LEGEND = [("Low (US less than high school)", "Low"), ("Middle (US high school)", "Middle"),
+          ("US some college", "Some coll."), ("High (US bachelor's or more)", "High")]
 
 
 def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, log=False, groups=GROUPS, share=False):
