@@ -89,6 +89,8 @@ measurables:
   share-in-couple:    {label: Share married or cohabiting, kind: exposure, factor: partnership-formation}
   marriage:           {label: Marriage rate or share married, kind: exposure, factor: partnership-formation}
   sexual-inactivity:  {label: Share sexually inactive, kind: exposure, factor: partnership-formation}
+  repartnering:      {label: Repartnering after separation, kind: exposure, factor: partnership-stability}
+  art-use:            {label: Use of assisted reproduction (IVF/ART), kind: exposure, factor: female-infertility}
   separation:         {label: Separation or divorce, kind: exposure, factor: partnership-formation}
   how-couples-met:    {label: How couples met (incl. online), kind: exposure, factor: dating-apps}
   he-participation:   {label: Higher-education participation, kind: exposure, factor: education}
