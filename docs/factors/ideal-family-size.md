@@ -165,13 +165,69 @@ CDC NCHS [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) publ
 
 ::::
 
-Other surveys point the same way. In Finland, as above, the share of 25-year-olds whose ideal is no children rose from almost none to about a fifth. In Japan, the share of never-married women aged 18–34 who expect to marry but want no children more than doubled between 2010 and 2021, to 13%, after staying between 3% and 7% from 1982 to 2015; their average desired number fell from 2.0 to about 1.5. In France, the share of adults aged 18–49 who want no children doubled between 2005 and 2024, to 12%. Pew found a rising share of childless Americans under 50 who expect never to have children. In Korea in 2024, nearly half of women aged 19–49 without a spouse had no plan to have children, with no comparable earlier figure. Across the EU, by contrast, about 4% of women of childbearing age in 2006, and at most 8% of women aged 15–24 in 2011, gave no children as their personal ideal; no later survey has published the same share for young women.
+### Japan
+
+The share of never-married Japanese women aged 18–34 who expect to marry but want no children stayed between 3% and 7% from 1982 to 2015, then roughly doubled by 2021, to 13%. Men's rose more steadily over the same period. Their average desired number fell after 2010 too, and it fell further among all never-married young adults, who now want about 1.5 children, because the growing group who never intend to marry want almost none.
+
+::::{tab-set}
+
+:::{tab-item} Want no children
+```{raw} html
+<iframe src="../_static/surveys/jnfs_want_no_children.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Mean desired
+```{raw} html
+<iframe src="../_static/surveys/jnfs_desired_children.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Want no children, % (never married, intends to marry)**
+
+| Survey | Women | Men |
+|---|--:|--:|
+| 1982 | 3.8 | 2.3 |
+| 1987 | 3.3 | 2.5 |
+| 1992 | 4.1 | 2.3 |
+| 1997 | 5.1 | 3.2 |
+| 2002 | 6.4 | 4.9 |
+| 2005 | 5.3 | 4.0 |
+| 2010 | 5.3 | 6.0 |
+| 2015 | 6.9 | 8.5 |
+| 2021 | 13.1 | 11.1 |
+
+**Mean desired number of children**
+
+| Survey | Women, intends to marry | Men, intends to marry | Women, all never married | Men, all never married |
+|---|--:|--:|--:|--:|
+| 1982 | 2.28 | 2.33 | | |
+| 1987 | 2.23 | 2.30 | | |
+| 1992 | 2.17 | 2.23 | | |
+| 1997 | 2.13 | 2.15 | | |
+| 2002 | 2.03 | 2.05 | 1.96 | 1.96 |
+| 2005 | 2.10 | 2.07 | 2.01 | 1.98 |
+| 2010 | 2.12 | 2.04 | 2.00 | 1.90 |
+| 2015 | 2.02 | 1.91 | 1.88 | 1.74 |
+| 2021 | 1.79 | 1.82 | 1.55 | 1.56 |
+:::
+
+:::{tab-item} Notes
+```{note}
+IPSS, [16th Japanese National Fertility Survey report](https://www.ipss.go.jp/ps-doukou/j/doukou16/doukou16_gaiyo.asp) (2023), Part I section 3.3: Figure 3-3-3 for the share wanting none, read from the page image (small rotated labels); Figure 3-3-1 for the mean desired number; and its note for the mean of all never-married 18–34-year-olds, including those who never intend to marry (2002 on only). Base for the first two: never-married 18–34-year-olds who say they will marry some day. Five or more counts as 5; unknown answers excluded. Unweighted.
+```
+:::
+
+::::
+
+### Other countries
+
+Surveys elsewhere point the same way, though most have only one or two comparable points. In Finland, as above, the share of 25-year-olds whose ideal is no children rose from almost none to about a fifth. In France, the share of adults aged 18–49 who want no children doubled between 2005 and 2024, to 12%. Pew found a rising share of childless Americans under 50 who expect never to have children. In Korea in 2024, nearly half of women aged 19–49 without a spouse had no plan to have children, with no comparable earlier figure. Across the EU, by contrast, about 4% of women of childbearing age in 2006, and at most 8% of women aged 15–24 in 2011, gave no children as their personal ideal; no later survey has published the same share for young women.
 
 | Country | Survey | Group | Earlier | Later |
 |---|---|---|--:|--:|
 | Finland | Family Barometers | Women aged 25, ideal is no children | 2% (born 1975–79) | 21% (born 1990–94) |
-| Japan | National Fertility Survey | Never-married women 18–34 who intend to marry, want no children | 5.3% (2010) | 13.1% (2021) |
-| Japan | National Fertility Survey | Never-married women 18–34, mean desired children | 2.00 (2010) | 1.55 (2021) |
 | US | Pew Research Center | Non-parents 18–49 unlikely ever to have children | 37% (2018) | 47% (2023) |
 | Korea | KIHASA Family and Fertility Survey | Women 19–49 without a spouse, no plan to have children | | 45.7% (2024) |
 | France | INED Erfi | Adults 18–49, want no children | 6% (2005) | 12% (2024) |
@@ -179,7 +235,7 @@ Other surveys point the same way. In Finland, as above, the share of 25-year-old
 | Europe, 8 countries | Eurobarometer | Women 15–24, personal ideal is no children | 0–8% (2011) | |
 
 ```{note}
-Finland: Golovina et al. 2024, as in the Finland note above. Japan: IPSS, [16th Japanese National Fertility Survey report](https://www.ipss.go.jp/ps-doukou/j/doukou16/doukou16_gaiyo.asp) (2023), Part I section 3.3: Figure 3-3-3 for the share wanting none, read from the page image, never-married 18–34-year-olds who say they will marry some day (women 1982 3.8%, 1987 3.3%, 1992 4.1%, 1997 5.1%, 2002 6.4%, 2005 5.3%, 2010 5.3%, 2015 6.9%, 2021 13.1%; men 2.3%, 2.5%, 2.3%, 3.2%, 4.9%, 4.0%, 6.0%, 8.5%, 11.1%), and the note to Figure 3-3-1 for the mean of all never-married women 18–34 (2002 1.96, 2005 2.01, 2010 2.00, 2015 1.88, 2021 1.55; men 1.56 in 2021). US: Pew Research Center, [The experiences of U.S. adults who don't have children](https://www.pewresearch.org/social-trends/2024/07/25/the-experiences-of-u-s-adults-who-dont-have-children/) (2024), and [2021 short read](https://www.pewresearch.org/short-reads/2021/11/19/growing-share-of-childless-adults-in-u-s-dont-expect-to-ever-have-children/) (44% in 2021); "not too" or "not at all likely", both sexes. Korea: KIHASA, [2024 Family and Fertility Survey](https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627), Table 5-25, respondents without a spouse (96% never married); men 30.0%, both sexes at 19–24 26.0%, 25–29 29.3%, 30–34 30.6%; mean planned children of those planning any 1.54. The 2021 survey asked plans only of those ever married. France: Bouchet-Valat & Toulemon 2025, as in the Europe note; women and men together. EU-25 2006: M R Testa, [Childbearing preferences and family issues in Europe](https://www.austriaca.at/0xc1aa5576%200x0017f0e8.pdf), Vienna Yearbook of Population Research 2007 (Special Eurobarometer 253; Austria 11%); the full Eurobarometer report has country values by age but was not reached. Europe 2011: M R Testa, [Family sizes in Europe](https://www.oeaw.ac.at/fileadmin/subsites/Institute/VID/PDF/Publications/EDRP/edrp_2012_02.pdf) (2012), Table A.2.6, read from the page image: Finland 8%, Austria, Germany and the Netherlands 6%, Czechia and the UK 3%, Denmark 2%, Estonia 0%, with 44–97 respondents per country.
+Finland: Golovina et al. 2024, as in the Finland note above. US: Pew Research Center, [The experiences of U.S. adults who don't have children](https://www.pewresearch.org/social-trends/2024/07/25/the-experiences-of-u-s-adults-who-dont-have-children/) (2024), and [2021 short read](https://www.pewresearch.org/short-reads/2021/11/19/growing-share-of-childless-adults-in-u-s-dont-expect-to-ever-have-children/) (44% in 2021); "not too" or "not at all likely", both sexes. Korea: KIHASA, [2024 Family and Fertility Survey](https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627), Table 5-25, respondents without a spouse (96% never married); men 30.0%, both sexes at 19–24 26.0%, 25–29 29.3%, 30–34 30.6%; mean planned children of those planning any 1.54. The 2021 survey asked plans only of those ever married. France: Bouchet-Valat & Toulemon 2025, as in the Europe note; women and men together. EU-25 2006: M R Testa, [Childbearing preferences and family issues in Europe](https://www.austriaca.at/0xc1aa5576%200x0017f0e8.pdf), Vienna Yearbook of Population Research 2007 (Special Eurobarometer 253; Austria 11%); the full Eurobarometer report has country values by age but was not reached. Europe 2011: M R Testa, [Family sizes in Europe](https://www.oeaw.ac.at/fileadmin/subsites/Institute/VID/PDF/Publications/EDRP/edrp_2012_02.pdf) (2012), Table A.2.6, read from the page image: Finland 8%, Austria, Germany and the Netherlands 6%, Czechia and the UK 3%, Denmark 2%, Estonia 0%, with 44–97 respondents per country.
 ```
 
 Rising intended childlessness among young women, rather than smaller ideal families, appears to be where changing preferences most plausibly contribute to the decline since 2010.
