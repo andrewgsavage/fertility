@@ -33,3 +33,6 @@ findings:
     a cost-of-time effect that postpones first births. Timing only.'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in European Journal of Population.
+countries:
+- NOR
+no_measurable: Source is about income; no measurable in the vocabulary fits what it reports.

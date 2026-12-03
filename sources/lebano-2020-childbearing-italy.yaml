@@ -20,3 +20,8 @@ findings:
   note: Qualitative study of childless partnered women 30-35; abstract does not test awareness.
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in Population and Development Review.
+countries:
+- ITA
+- ESP
+measurables:
+- childlessness

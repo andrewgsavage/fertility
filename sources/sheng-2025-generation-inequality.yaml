@@ -23,3 +23,5 @@ findings:
     favour pensions. Policy bias shown, effect on births not tested.
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Evidence file cites it as 2026; OpenAlex gives 2025. Published in Social Policy &amp; Administration.
+countries:
+- JPN

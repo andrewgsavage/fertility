@@ -53,3 +53,5 @@ countries:
 period:
 - 2010
 - 2016
+measurables:
+- house-price-index

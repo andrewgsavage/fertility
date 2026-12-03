@@ -16,3 +16,5 @@ measurables:
 - tfr
 - mab1
 notes: European countries; see the script for the download query.
+regions:
+- europe

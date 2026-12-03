@@ -15,6 +15,8 @@ factors:
 measurables:
 - cond-asfr-2plus
 - ppr-1-2plus
+- separation
+- repartnering
 findings:
 - factor: partnership-stability
   measure: ppr-1-2plus

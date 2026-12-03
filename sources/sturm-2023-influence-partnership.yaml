@@ -12,7 +12,9 @@ oa: hybrid
 oa_url: https://link.springer.com/content/pdf/10.1007/s10680-023-09664-5.pdf
 measurables:
 - share-in-couple
-- ideal-children
+- fertility-intentions
 notes: Imported from the citation on docs/factors/partnership-formation.md; the page's summary of the
   finding is not carried over (AI-written, unreviewed). Metadata from Crossref/OpenAlex. Published in
   European Journal of Population.
+countries:
+- unknown

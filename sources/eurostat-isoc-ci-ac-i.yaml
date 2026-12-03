@@ -12,3 +12,5 @@ scripts:
 measurables:
 - social-media-use
 notes: Indicator I_IUSNET (social networks), ages 16-24.
+regions:
+- europe

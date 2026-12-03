@@ -15,6 +15,7 @@ period:
 - 2010
 measurables:
 - young-first-births
+- fertility-intentions
 scripts:
 - SURVEYS/scripts/nsfg_pregnancy_breakdown.py
 - SURVEYS/scripts/nsfg_births_by_intention_1995.py

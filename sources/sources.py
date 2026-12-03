@@ -33,11 +33,12 @@ BASES = {"abstract", "fulltext"}
 FINDING_FIELDS = {"factor", "measure", "direction", "verdict", "tick", "basis", "ref", "note"}
 FIELDS = {
     "id", "type", "title", "authors", "publisher", "year", "doi", "url", "oa", "oa_url",
-    "local", "scripts", "countries", "period", "factors", "measurables", "findings",
+    "local", "scripts", "countries", "regions", "period", "factors", "measurables", "no_measurable", "findings",
     "notes", "accessed",
 }
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 COUNTRY_RE = re.compile(r"^[A-Z]{3}[A-Z_]{0,6}$")  # ISO3, or HFD codes: GBRTENW, GBR_NP, DEUTE
+REGIONS = {"europe", "oecd", "multi"}
 DOI_RE = re.compile(r"^10\.\d{4,9}/\S+$")
 
 
@@ -113,8 +114,14 @@ def check_source(path: pathlib.Path, src: dict, vocab: dict) -> tuple[list[str],
         errors.append(f"oa must be one of {sorted(OA)}")
 
     for c in _as_list(src.get("countries")):
-        if c != "all" and not COUNTRY_RE.match(str(c)):
+        if c not in ("all", "unknown") and not COUNTRY_RE.match(str(c)):
             errors.append(f"country {c!r} is not an HFD code, ISO3 code or 'all'")
+
+    for r in _as_list(src.get("regions")):
+        if r not in REGIONS:
+            errors.append(f"region {r!r} must be one of {sorted(REGIONS)}")
+    if not src.get("countries") and not src.get("regions"):
+        warnings.append("no countries or regions (use unknown if the source does not say)")
 
     period = src.get("period")
     if period is not None and not (
@@ -162,6 +169,8 @@ def check_source(path: pathlib.Path, src: dict, vocab: dict) -> tuple[list[str],
 
     if not (src.get("factors") or src.get("measurables")):
         warnings.append("no factor or measurable tags")
+    if not src.get("measurables") and not src.get("no_measurable"):
+        warnings.append("no measurables (add tags, or no_measurable: reason)")
     return errors, warnings
 
 

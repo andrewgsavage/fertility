@@ -14,3 +14,6 @@ factors:
 notes: Imported from the literature review page (docs/literature-review.md, removed). Published in European
   Journal of Political Economy. The literature review gave article number 102730, which belongs to a different
   paper.
+countries:
+- unknown
+no_measurable: Political-economy of ageing and voting; no outcome or exposure in the vocabulary matches (turnout-by-age only where turnout is the data).

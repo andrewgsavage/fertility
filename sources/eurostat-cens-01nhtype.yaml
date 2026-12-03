@@ -13,3 +13,7 @@ scripts:
 - eurostat/scripts/change_matrix.py
 notes: Women in a couple is married couples plus consensual unions. Consensual unions are missing for some countries.
 accessed: 2026-11-23
+regions:
+- europe
+measurables:
+- share-in-couple

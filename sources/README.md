@@ -24,10 +24,12 @@ DOI, or a `scripts` path that doesn't exist.
 | `oa_url` | | Free full-text link, if `url`/`doi` is paywalled. Docs link here, never to a local file. |
 | `local` | | Repo paths where downloaded data lives (usually a gitignored `data/` folder). |
 | `scripts` | | Repo scripts that read this source. |
-| `countries` | | HFD population codes (`GBRTENW`, `GBR_NP`, `DEUTE`) where HFD has one, else ISO3; `all` for global. |
+| `countries` | | HFD population codes (`GBRTENW`, `GBR_NP`, `DEUTE`) where HFD has one, else ISO3; `all` for global, `unknown` if the source doesn't say. |
+| `regions` | | For sources covering many unnamed countries: `europe`, `oecd` or `multi` (other multi-country sets). Use with or instead of `countries`. |
 | `period` | | `[start_year, end_year]` covered. |
 | `factors` | | Factor tags. Exposure measurables already imply their factor, so add a factor only when the source is about it but none of its measurables fits. |
 | `measurables` | | Outcome and exposure tags. |
+| `no_measurable` | | Why no measurable in the vocabulary fits, when `measurables` is empty. |
 | `findings` | | What the source finds; see below. |
 | `notes` | | Free text. |
 | `accessed` | | Date accessed, for web pages and data that change. |

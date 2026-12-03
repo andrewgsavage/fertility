@@ -16,3 +16,5 @@ measurables:
 notes: Moved from the See Also page (docs/see-also.md, removed). Hierarchical Bayesian model that forecasts
   still-incomplete cohorts' fertility by borrowing the age pattern of more advanced cohorts. Volume 109(506).
   Published in Journal of the American Statistical Association.
+countries:
+- unknown

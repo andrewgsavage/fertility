@@ -10,5 +10,7 @@ scripts:
 - eurostat/scripts/change_matrix.py
 - eurostat/scripts/neet_by_sex_europe.py
 measurables:
-- male-earnings
+- neet-rate
 notes: European countries; see the script for the download query.
+regions:
+- europe

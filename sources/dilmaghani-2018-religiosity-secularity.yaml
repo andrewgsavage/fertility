@@ -19,3 +19,7 @@ findings:
   note: Abstract empty; listed for later check.
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in European Journal of Population.
+countries:
+- CAN
+measurables:
+- religiosity
