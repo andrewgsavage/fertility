@@ -23,7 +23,7 @@ Writes ACS/outputs/:
 import pandas as pd
 import plotly.graph_objects as go
 
-from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID, EDU_UPPER_MID
+from common.plot_colors import EDU_HIGH, EDU_LOW, EDU_LOWER_MID, EDU_UPPER_MID, age_color
 from common.paths import outputs_dir
 from common.plotting import write_html
 
@@ -194,7 +194,7 @@ def main():
                           "US births per 1,000 women aged 20-24, by education and enrolment",
                           "Births per 1,000 women aged 20-24", ".0f", dash_last=True),
                OUT / "fertility_by_education_us_20_24.html")
-    write_html(line_chart(ages, [("15-24", "#eb6834"), ("25-44", "#2a78d6")],
+    write_html(line_chart(ages, [(a, age_color(a)) for a in ("15-24", "25-44")],
                           "US births per woman under and over 25, all women",
                           "Births per woman in the age range", ".2f"),
                OUT / "fertility_by_education_us_ages.html")
