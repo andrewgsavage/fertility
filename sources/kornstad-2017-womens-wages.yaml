@@ -13,10 +13,23 @@ factors:
 findings:
 - factor: income
   measure: cond-asfr-2plus
-  verdict: no-evidence
+  verdict: contradicts
+  direction: +
+  tick: '?'
+  basis: abstract
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'Norway, registers, all women born 1955-74, births 1974-2009, simultaneous hazard model of first,
+    second and third births with predicted wages: wage effects on second and third births are mostly
+    positive (U-shaped in wages). Timing only: the authors say they cannot conclude about completed
+    fertility. Read from the PMC abstract; coefficients came from a summary and were not checked.'
+- factor: income
+  measure: cond-asfr-1
+  verdict: supports
+  direction: '-'
   tick: 'yes'
   basis: abstract
-  ref: research/factor-evidence/costs-and-housing.md
-  note: Abstract empty; not read. Listed for later check.
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'Same paper: women''s wages lower the first-birth hazard over most of the wage range, consistent with
+    a cost-of-time effect that postpones first births. Timing only.'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in European Journal of Population.

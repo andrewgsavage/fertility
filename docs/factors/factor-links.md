@@ -18,7 +18,8 @@ Most of the links in the <a href="../_static/factor-graph.html">factor influence
 | Childcare provision | Female employment | supported | A review says easier childcare lets women work more, which offsets part of its effect on births ([Pronzato 2017](https://doi.org/10.15185/izawol.382.v2)). |
 | Tax system | Female employment | supported | Italy: joint taxation would cut married women's participation ([Colonna 2015](https://doi.org/10.1186/s40173-015-0030-0)). |
 | Child mortality decline | Female employment | supported | US child-mortality decline after sulfa drugs raised women's participation by 2.6 points ([Bhalotra 2023](https://doi.org/10.1093/jeea/jvac072)). |
-| Contraception | Age at first birth | supported | Swedish teen fertility falls with pill access ([Ragan 2025](https://doi.org/10.1093/ej/ueaf017), abstract). In Finland the pill spread alongside postponement, with no causal link established ([Pasila 2011](https://doi.org/10.23979/fypr.45065)). |
+| Car-seat rules | Cost of raising children | supported | US state mandates lowered births only among women with two children below the mandate age, and only in households with a car: about 8,000 fewer births in 2017 ([Nickerson 2024](https://doi.org/10.1086/731812), abstract). |
+| Contraception | Age at first birth | supported | Swedish teen fertility falls with pill access ([Ragan 2025](https://doi.org/10.1093/ej/ueaf017), abstract). In Finland the pill spread alongside postponement, with no causal link established ([Pasila 2011](https://doi.org/10.23979/fypr.45065)). US state laws giving young single women the pill raised college graduates' age at first marriage ([Goldin 2002](https://doi.org/10.1086/340778)). |
 | Age at first birth | Female age-related infertility | supported | US women's monthly chance of conceiving is 14% lower at 34–35 and 53% lower at 40–41 than at 30–31 ([Steiner 2016](https://doi.org/10.1016/j.fertnstert.2016.02.028)). |
 | Low-fertility trap | Ideal family size | supported | Urban China: being an only child lowers one's ideal number of children ([Chen 2025](https://doi.org/10.1007/s10680-025-09755-5)). A feedback. |
 | Education | Student debt | by definition | Only students take on student debt. |
@@ -49,7 +50,6 @@ Most of the links in the <a href="../_static/factor-graph.html">factor influence
 | Childcare costs | Female employment | no study found |  |
 | Child mortality decline | Ideal family size | no study found |  |
 | Pensions and welfare state | Ideal family size | no study found | Namibian pensions led women to stop having children earlier ([Rossi 2022](https://doi.org/10.1257/pol.20200466)). That is births, in a high-fertility country; an effect on ideals isn't shown. |
-| Car-seat rules | Cost of raising children | no study found |  |
 | Intensive parenting norms | Cost of raising children | no study found | Theory only: comparison motives raise parental investment ([Mahler 2025](https://doi.org/10.1353/eca.2025.a994511), abstract). |
 | Sex education and teen pregnancy campaigns | Contraception | no study found | Promoting long-acting contraception in England had small, mostly insignificant effects on teen pregnancy ([Girma 2015](https://doi.org/10.1016/j.socscimed.2015.02.040), abstract). |
 | Low fertility awareness | Age at first birth | no study found | An online tool shifted beliefs about ideal timing, with no birth outcomes ([Daniluk 2014](https://doi.org/10.1093/humrep/deu328), abstract). |

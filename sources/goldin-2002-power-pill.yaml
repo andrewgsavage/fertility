@@ -1,0 +1,38 @@
+id: goldin-2002-power-pill
+type: paper
+title: 'The Power of the Pill: Oral Contraceptives and Women''s Career and Marriage Decisions'
+authors:
+- Goldin, C.
+- Katz, L. F.
+year: 2002
+doi: 10.1086/340778
+oa: green
+oa_url: http://nrs.harvard.edu/urn-3:HUL.InstRepos:2624453
+countries:
+- USA
+measurables:
+- contraceptive-use
+- marriage
+notes: 'Metadata from Crossref/OpenAlex. US college-graduate women, cohorts born 1940s-1950s. Added for
+  issue #34.'
+findings:
+- factor: contraception
+  measure: share-in-couple
+  verdict: contradicts
+  direction: '-'
+  tick: 'no'
+  basis: fulltext
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'US college-graduate women, cohorts born 1935-1957 (NBER WP 7527 version): the share married before
+    23 fell from about 50% (1950 cohort) to 30% (1957), and state laws that gave young single women the pill
+    in the late 1960s explain part of it (pp. 2-4, 30). Marriage, not cohabitation, and only college
+    graduates in the 1970s, so it argues against the Single -> couple ✗ only for that era.'
+- factor: contraception
+  measure: young-first-births
+  verdict: supports
+  direction: '-'
+  tick: 'yes'
+  basis: fulltext
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'Same paper: pill access let young single women delay marriage and invest in careers; first births
+    before 23 are discussed but not estimated separately (p. 9).'

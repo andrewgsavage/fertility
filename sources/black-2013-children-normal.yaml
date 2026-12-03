@@ -1,0 +1,32 @@
+id: black-2013-children-normal
+type: paper
+title: 'Are Children "Normal"?'
+authors:
+- Black, D. A.
+- Kolesnikova, N.
+- Sanders, S. G.
+- Taylor, L. J.
+year: 2013
+doi: 10.1162/rest_a_00257
+oa: green
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4507829/
+countries:
+- USA
+measurables:
+- household-income
+- births
+notes: 'Metadata from Crossref/OpenAlex (online 2012, print vol. 95(1), 2013). Appalachian coal boom of
+  the 1970s, an income shock, not housing wealth: the "Black et al. (housing wealth)" in issue #34 appears
+  to be this paper, cited next to the housing studies. Added for issue #34.'
+findings:
+- factor: income
+  measure: cond-asfr-2plus
+  verdict: contradicts
+  direction: +
+  tick: '?'
+  basis: abstract
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'US: in the 1990 Census, completed fertility of white married women 40-50 rises with husband''s
+    income once housing costs are held fixed; the 1970s Appalachian coal boom raised county birth rates,
+    higher-order births included. Read from the PMC abstract; table coefficients came from a summary and
+    were not checked. Men''s income raises births, against a cost-of-time effect.'

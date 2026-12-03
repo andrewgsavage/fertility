@@ -1,0 +1,32 @@
+id: fenge-2017-pensions-fertility
+type: paper
+title: 'Pensions and fertility: back to the roots'
+authors:
+- Fenge, R.
+- Scheubel, B.
+year: 2017
+doi: 10.1007/s00148-016-0608-x
+oa: green
+oa_url: https://www.econstor.eu/bitstream/10419/145689/1/VfS_2016_pid_6661.pdf
+countries:
+- DEU
+period:
+- 1895
+- 1907
+factors:
+- pensions-welfare
+measurables:
+- births
+findings:
+- factor: pensions-welfare
+  measure: cond-asfr-2plus
+  verdict: supports
+  direction: '-'
+  tick: 'yes'
+  basis: fulltext
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'Imperial Germany, 23 provinces, 1895 and 1907 occupational censuses, after Bismarck''s 1891 pension
+    insurance: higher enrolment goes with a lower marital birth rate, about 0.5 fewer marital births per
+    1,000 over 1895-1907, while the crude birth rate fell from over 33 to under 30 (introduction and data section). Births of
+    all orders in a high-fertility era; no parity split.'
+notes: 'Metadata from Crossref/OpenAlex (online 2016, vol. 30(1), 2017). Added for issue #34.'

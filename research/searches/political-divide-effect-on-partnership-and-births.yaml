@@ -83,4 +83,15 @@ attempts:
     url: https://api.crossref.org/works
     outcome: nothing-found
     why: "No paper on political gap and coupling; known-title lookups worked."
+  - date: 2026-12-03
+    tried: "OpenAlex works search (retry of the 429 above): political polarization gender gap fertility"
+    url: https://api.openalex.org/works
+    outcome: nothing-found
+    why: "Worked this time. Ten hits; none tests the male-female gap against coupling or births. New adjacent hit: Cheung and Lui 2024 (10.1007/s11113-024-09868-5), Hong Kong married couples (N = 1,586), stronger support for democracy and affective polarization go with lower fertility preferences; preferences, not births, and own attitudes, not a gap between partners."
+  - date: 2026-12-03
+    tried: "Semantic Scholar paper search"
+    url: https://api.semanticscholar.org/graph/v1/paper/search
+    outcome: blocked
+    why: "HTTP 429 on every query, five retries with doubling backoff from 5 s."
+    retry: "Use an API key, or retry another day."
 next: Dahl, Lu and Mullins 2022 Partisan fertility and presidential elections (10.1257/aeri.20210485); Hudde and Grunow 2024 couples in Germany (Social Forces soae133); Huber and Malhotra 2017 (10.1086/687533) full text; Xu and Tokumaru 2026 (10.1007/s40844-026-00355-4); Edlund and Pande 2002 for the reverse direction (marriage decline to political gap).

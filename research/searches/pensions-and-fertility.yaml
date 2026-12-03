@@ -1,0 +1,42 @@
+id: pensions-and-fertility
+question: Studies of whether public pensions or welfare-state old-age support lower fertility, especially second and later births, any country and period; causal designs preferred.
+status: partial
+answer: >-
+  Three causal studies, none in a low-fertility country: Namibia's social pension (Rossi and Godard 2022, already in
+  the review), Brazil's rural pension expansion (Danzer and Zyska 2023: childbearing down 8% short run, completed
+  fertility down 1.3 children, strongest at higher parities) and Bismarck's pension in Imperial Germany (Fenge and
+  Scheubel 2017). All support the PPR 1→2 and Second+ ticks; none speaks to the post-2010 decline.
+sources: [danzer-2023-pensions-fertility, fenge-2017-pensions-fertility]
+factors: [pensions-welfare]
+countries: [all]
+pages: [research/factor-evidence/issue-34-coverage.md]
+attempts:
+  - date: 2026-12-03
+    tried: "Crossref bibliographic search: pension reform fertility natural experiment; social security old-age security motive fertility Europe; public pension generosity fertility decline OECD"
+    url: https://api.crossref.org/works
+    outcome: partial
+    why: "Mostly pension-finance hits. Relevant: Rossi and Godard 2022 (already in the review), Rendall and Bahchieva 1998 (US old-age support from coresident family, no fertility outcome), Wang 2025 SSRN pension-generosity index (no abstract), 'Can Fertility be Increased With a Pension Reform?' 2014 (10.1007/s12126-014-9206-y)."
+  - date: 2026-12-03
+    tried: "Semantic Scholar paper search, same three queries"
+    url: https://api.semanticscholar.org/graph/v1/paper/search
+    outcome: blocked
+    why: "HTTP 429 on every query, five retries with doubling backoff from 5 s."
+    retry: "Use an API key, or retry another day."
+  - date: 2026-12-03
+    tried: "OpenAlex works search: pension fertility"
+    url: https://api.openalex.org/works
+    outcome: found
+    why: "Worked (the 429s of the first review had cleared). Danzer and Zyska 2023 (abstract via OpenAlex) and Fenge and Scheubel 2017 (full text from EconStor); the rest are overlapping-generations theory."
+  - date: 2026-12-03
+    tried: "Fenge and Scheubel 2017 at Springer, CESifo and an EconStor handle"
+    url: https://link.springer.com/article/10.1007/s00148-016-0608-x
+    outcome: partial
+    why: "Springer redirects to a login, CESifo shows a bot challenge, the EconStor handle tried was a different paper. RePEc had the abstract; the EconStor PDF from OpenAlex's oa_url downloaded."
+  - date: 2026-12-03
+    tried: "'Can Fertility be Increased With a Pension Reform?' 2014, Springer"
+    url: https://doi.org/10.1007/s12126-014-9206-y
+    outcome: blocked
+    why: "Redirects to a Springer login; no abstract in Crossref or OpenAlex, so authors' method and result unread."
+    retry: "Open in a browser with institutional access."
+next: Rossi and Godard 2022 full text for parity; the 2014 Ageing International paper; Wang 2025 SSRN index; pension studies in a low-fertility country.
+notes: Searches lost to HTTP 429/503 in the first factor-evidence review (issue #34). Hypothesis tag pensions-welfare.
