@@ -14,3 +14,6 @@ factors:
 - home-size
 notes: Imported from the citation on docs/factors/housing.md; the page's summary of the finding is not
   carried over (AI-written, unreviewed). Metadata from the page's citation; no DOI.
+measurables:
+- house-price-index
+- dwelling-size

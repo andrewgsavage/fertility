@@ -15,3 +15,5 @@ scripts:
 - eurostat/scripts/change_matrix.py
 notes: Married or living common-law by 5-year age.
 accessed: 2026-11-23
+measurables:
+- marriage

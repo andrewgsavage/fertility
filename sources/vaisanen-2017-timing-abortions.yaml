@@ -63,3 +63,7 @@ countries:
 period:
 - 1980
 - 2010
+measurables:
+- abortions
+- separation
+- births

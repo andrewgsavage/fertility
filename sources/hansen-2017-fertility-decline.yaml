@@ -24,3 +24,6 @@ notes: Imported from research/factor-evidence; findings are from abstracts only 
   Published in Macroeconomic Dynamics.
 countries:
 - USA
+measurables:
+- educational-attainment
+- household-income
