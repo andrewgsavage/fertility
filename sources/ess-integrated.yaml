@@ -15,3 +15,5 @@ scripts:
 - eurostat/scripts/education_sorting_europe.py
 notes: Downloaded after login, not redistributed. Editions ESS1e06_7, ESS2e03_6, ESS3e03_7, ESS4e04_6, ESS5e03_6, ESS6e02_7, ESS7e02_3, ESS8e02_3, ESS9e03_3, ESS10e03_3, ESS11e04_2. Education of respondent and partner is edulvla/edulvlpa (rounds 1-4) and edulvlb/edulvlpb (5 onward). The country comparison uses rounds 2, 3, 5, 6, 8 and 9. Partner in household is partner (rounds 1-4), icpart1 (5-8) and rshpsts (9 onward).
 accessed: 2026-11-23
+regions:
+- europe

@@ -17,3 +17,5 @@ measurables:
 - tfr
 notes: 'Series read from the article''s Flourish chart embeds: % of 25-34s in couples, 44 countries; UK/US
   by degree; US TFR change split into fewer couples vs fewer births per couple.'
+regions:
+- multi

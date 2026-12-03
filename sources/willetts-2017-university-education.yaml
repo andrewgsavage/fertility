@@ -10,3 +10,5 @@ factors:
 - student-debt
 notes: Imported from the literature review page (docs/literature-review.md, removed). Metadata from the
   citation on the former literature review page; no DOI found.
+countries:
+- GBR

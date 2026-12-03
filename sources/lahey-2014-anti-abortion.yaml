@@ -21,3 +21,5 @@ findings:
   note: '19th-century US: state abortion restrictions raised birth rates by 4-12%.'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in Demography.
+countries:
+- USA

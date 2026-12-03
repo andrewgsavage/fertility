@@ -14,3 +14,5 @@ measurables:
 - leaving-home-timing
 notes: Imported from the literature review page (docs/literature-review.md, removed). Metadata from the
   citation on the former literature review page; no DOI found. MPIDR Working Paper WP-2002-040.
+regions:
+- europe

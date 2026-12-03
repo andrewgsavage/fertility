@@ -12,3 +12,5 @@ measurables:
 - share-in-couple
 - educational-attainment
 notes: Couple households (married or cohabiting, own household); couples living with parents or other adults not counted. Ages 18-24, 20-49 and 25-49 only.
+regions:
+- europe

@@ -13,3 +13,5 @@ measurables:
 - tfr
 notes: Imported from the literature review page (docs/literature-review.md, removed). Published in Labour
   Economics.
+regions:
+- multi

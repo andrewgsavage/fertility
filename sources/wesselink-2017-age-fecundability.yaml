@@ -24,3 +24,6 @@ findings:
   note: Cohort fecundability studies; abstracts were empty, results not read.
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in American Journal of Obstetrics and Gynecology.
+countries:
+- USA
+- CAN

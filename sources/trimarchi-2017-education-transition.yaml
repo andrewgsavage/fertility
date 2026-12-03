@@ -15,3 +15,5 @@ measurables:
 notes: Imported from the citation on docs/factors/partnership-formation.md; the page's summary of the
   finding is not carried over (AI-written, unreviewed). Metadata from Crossref/OpenAlex. Published in
   Demography.
+countries:
+- unknown
