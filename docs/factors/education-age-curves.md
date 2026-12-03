@@ -86,25 +86,25 @@ Several central, eastern and southern European countries saw different trends:
 
 :::{tab-item} By year
 ```{raw} html
-<iframe src="../_static/eurostat/education_by_year_facet_other.html" style="width: 100%; height: 924px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_by_year_facet_other.html" style="width: 100%; height: 1196px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} By year, log
 ```{raw} html
-<iframe src="../_static/eurostat/education_by_year_facet_other_log.html" style="width: 100%; height: 924px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_by_year_facet_other_log.html" style="width: 100%; height: 1196px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Share of women
 ```{raw} html
-<iframe src="../_static/eurostat/education_share_facet_other.html" style="width: 100%; height: 924px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_share_facet_other.html" style="width: 100%; height: 1196px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Notes
 ```{note}
-Sources and education definitions are in the Notes tab below. The charts stop at 35–39. Countries outside Latin America are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Share of women: each education group's share of women in the age band, from the Labour Force Survey counts, including cells flagged as low reliability, which the rates leave out.
+Sources and education definitions are in the Notes tab below. The charts stop at 35–39. Countries outside Latin America are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Countries where that rate fell by less than a fifth or rose are split by whether the low-educated share of women at 20–24 and 25–29 at least halved, on the same comparison. Share of women: each education group's share of women in the age band, from the Labour Force Survey counts, including cells flagged as low reliability, which the rates leave out.
 ```
 :::
 
@@ -124,13 +124,13 @@ Age specific fertility rates for each education group in the US are useful to un
 
 :::{tab-item} By age
 ```{raw} html
-<iframe src="../_static/eurostat/education_curves_facet.html" style="width: 100%; height: 1606px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_curves_facet.html" style="width: 100%; height: 1860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Change since first years
 ```{raw} html
-<iframe src="../_static/eurostat/education_curves_facet_change.html" style="width: 100%; height: 1606px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/education_curves_facet_change.html" style="width: 100%; height: 1860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -188,7 +188,7 @@ Low, middle, high: Mexico primary or less, secondary or preparatoria, some unive
 
 :::{tab-item} Notes
 ```{note}
-Low, middle and high are lower secondary or less (ISCED 0–2), upper secondary (ISCED 3–4) and tertiary (ISCED 5–8) for the European countries; for Mexico, Brazil, Colombia and Taiwan they are defined below. The US has four groups; its age curves are charted separately. Latin American countries are a group of their own; the rest are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Change is relative to the same country's mean at that age in its first three years; ages where that mean is under 5 per 1,000 are left out.
+Low, middle and high are lower secondary or less (ISCED 0–2), upper secondary (ISCED 3–4) and tertiary (ISCED 5–8) for the European countries; for Mexico, Brazil, Colombia and Taiwan they are defined below. The US has four groups; its age curves are charted separately. Latin American countries are a group of their own; the rest are grouped by the change in the low-education rate at 20–24, mean of the first three years against the last three; Croatia and Slovenia have too few low-educated women under 30 for a rate. Countries where that rate fell by less than a fifth or rose are split by whether the low-educated share of women at 20–24 and 25–29 at least halved, on the same comparison. Change is relative to the same country's mean at that age in its first three years; ages where that mean is under 5 per 1,000 are left out.
 ```
 
 ```{note}
@@ -200,7 +200,7 @@ Nordic countries: Births: Eurostat [demo_faeduc](https://ec.europa.eu/eurostat/d
 ```
 
 ```{note}
-Other European countries: Births: Eurostat [demo_faeduc](https://ec.europa.eu/eurostat/databrowser/view/demo_faeduc/default/table), from national birth registrations; unknown education spread in proportion within age. Women by education and age: Eurostat [lfsa_pgaed](https://ec.europa.eu/eurostat/databrowser/view/lfsa_pgaed/default/table) (EU Labour Force Survey), 2008–2024, except Estonia. Births and women come from different sources that classify education separately, so a jump between years can be a classification change, and the LFS has a methodology break in 2021. LFS cells flagged as low reliability are dropped, which leaves gaps for the least educated in Croatia and Slovenia and for some young tertiary groups. Survey estimates for small groups, including the least educated in small countries, are noisy. Estonia: Statistics Estonia [RV142U](https://andmed.stat.ee/en/stat/RV142U) births and [RV0231U](https://andmed.stat.ee/en/stat/RV0231U) population by education, both from the register, 2017–2025; births at 40 and over are divided by women aged 40–44. Latvia's births by education start in 2017, Serbia's in 2010 and Turkey's in 2011; North Macedonia's end in 2021. Lower secondary or less = ISCED 0–2; upper secondary = ISCED 3–4; tertiary = ISCED 5–8.
+Other European countries: Births: Eurostat [demo_faeduc](https://ec.europa.eu/eurostat/databrowser/view/demo_faeduc/default/table), from national birth registrations; unknown education spread in proportion within age. Women by education and age: Eurostat [lfsa_pgaed](https://ec.europa.eu/eurostat/databrowser/view/lfsa_pgaed/default/table) (EU Labour Force Survey), 2008–2024, except Estonia. Births and women come from different sources that classify education separately, so a jump between years can be a classification change, and the LFS has a methodology break in 2021. LFS cells flagged as low reliability are dropped, which leaves gaps for the least educated in Croatia and Slovenia and for some young tertiary groups. Survey estimates for small groups, including the least educated in small countries, are noisy. Estonia: Statistics Estonia [RV142U](https://andmed.stat.ee/en/stat/RV142U) births and [RV0231U](https://andmed.stat.ee/en/stat/RV0231U) population by education, both from the register, 2017–2025; births at 40 and over are divided by women aged 40–44. Latvia's births by education start in 2017, Serbia's in 2010 and Turkey's are used from 2015, after a break in the coding of mother's education; North Macedonia's end in 2021. Lower secondary or less = ISCED 0–2; upper secondary = ISCED 3–4; tertiary = ISCED 5–8.
 ```
 
 ```{note}

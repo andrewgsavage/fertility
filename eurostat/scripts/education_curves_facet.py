@@ -46,7 +46,7 @@ ROW_HEIGHT = 150
 WITHIN_GAP = 0.004
 BETWEEN_GAP = 0.03
 RATE_RANGE = (0, 300)
-LOG_RATE_RANGE = (5, 300)  # by-year log axis; Turkey graduates at 20-24 in 2014 (3.4) fall below
+LOG_RATE_RANGE = (5, 300)  # by-year log axis
 LOG_RATE_TICKS = [5, 10, 20, 50, 100, 200]
 CHANGE_RANGE = (0.22, 3.3)
 CHANGE_TICKS = [0.25, 0.5, 0.75, 1, 1.5, 2, 3]
@@ -60,7 +60,9 @@ NORDIC = ["FI", "SE", "DK", "NO"]
 EUROPE_ORDER = ["EE"]  # the one register series first, then alphabetical
 # Country groups, each starting a new row under its heading. Latin America is a group of its own; the rest
 # are grouped on the change in the low-education rate at 20-24 (mean of the first three years vs the last
-# three). Within a group, by that change, largest fall (or rise) first.
+# three). Within a group, by that change, largest fall (or rise) first. A group's countries may instead be
+# a list of (subheading, countries): the third group is split on the low-education share of women at 20-24
+# and 25-29, mean of the first three years vs the last three (halved or more in both bands, or not).
 GROUPS = [
     ("Births to low-educated women at 20–24 fell by a quarter or more",
      ["Norway", "Finland", "Latvia", "Denmark", "United States", "Sweden", "Estonia", "Taiwan",
@@ -68,11 +70,14 @@ GROUPS = [
     ("Latin America",
      ["Mexico", "Colombia", "Brazil"]),
     ("Births to low-educated women at 20–24 fell by less than a fifth, or rose",
-     ["Portugal", "North Macedonia", "Hungary", "Greece", "Slovakia", "Turkey", "Serbia", "Romania", "Czechia"]),
+     [("Share of women in their 20s with low education halved or more",
+       ["Portugal", "North Macedonia", "Greece", "Turkey"]),
+      ("Share of women in their 20s with low education fell less, or rose",
+       ["Hungary", "Slovakia", "Serbia", "Romania", "Czechia"])]),
     ("Too few low-educated women under 30 to measure",
      ["Croatia", "Slovenia"]),
 ]
-HEAD_HEIGHT = 34  # px of a group-heading row
+HEAD_HEIGHT = 34  # px of a group- or subgroup-heading row
 ROW_GAP = 6  # px between grid rows
 
 BANDS = ["20-24", "25-29", "30-34", "35-39"]  # 40-44 left out: rates near zero everywhere
@@ -169,39 +174,51 @@ def group_domains(k, per_row):
              for p in range(k)] for g in range(per_row)]
 
 
+def subgroups(cs):
+    """A group's countries as [(subheading or None, countries)]."""
+    return cs if cs and isinstance(cs[0], tuple) else [(None, cs)]
+
+
 def grouped(rows, per_row, groups=GROUPS):
-    """Lines of the grid: ("head", heading) or ("panels", [rows]); each group starts a new line.
-    groups may be a subset of GROUPS; every country must still be in one of GROUPS."""
+    """Lines of the grid: ("head", heading), ("sub", subheading) or ("panels", [rows]); each group and
+    subgroup starts a new line. groups may be a subset of GROUPS; every country must still be in one of GROUPS."""
     by_name = {r[0]: r for r in rows}
-    missing = set(by_name) - {c for _, cs in GROUPS for c in cs}
+    missing = set(by_name) - {c for _, cs in GROUPS for _, sub in subgroups(cs) for c in sub}
     if missing:
         raise ValueError(f"countries in no group: {sorted(missing)}")
     lines = []
     for head, cs in groups:
-        rs = [by_name[c] for c in cs if c in by_name]
-        if rs:
-            lines.append(("head", head))
+        parts = [(sh, [by_name[c] for c in sub if c in by_name]) for sh, sub in subgroups(cs)]
+        if not any(rs for _, rs in parts):
+            continue
+        lines.append(("head", head))
+        for sh, rs in parts:
+            if rs and sh:
+                lines.append(("sub", sh))
             lines += [("panels", rs[i:i + per_row]) for i in range(0, len(rs), per_row)]
     return lines
 
 
 def grid_figure(lines, per_row, row_height, tick_px=0):
-    """Subplots with a short row for each group heading; returns the figure and the grid's height in px.
-    Headings after the first sit tick_px lower, below the x tick labels of the group above."""
-    heights = [(HEAD_HEIGHT + (tick_px if r else 0)) if kind == "head" else row_height
+    """Subplots with a short row for each group or subgroup heading; returns the figure and the grid's height
+    in px. Headings below panels sit tick_px lower, below the x tick labels of the panels above."""
+    heights = [row_height if kind == "panels" else
+               HEAD_HEIGHT + (tick_px if r and lines[r - 1][0] == "panels" else 0)
                for r, (kind, _) in enumerate(lines)]
     total = sum(heights) + ROW_GAP * (len(lines) - 1)
     fig = make_subplots(rows=len(lines), cols=per_row * SLOTS, horizontal_spacing=0.001,
                         vertical_spacing=ROW_GAP / total if len(lines) > 1 else 0, row_heights=heights)
     for r, (kind, head) in enumerate(lines, start=1):
-        if kind == "head":
+        if kind != "panels":
             for col in range(1, per_row * SLOTS + 1):
                 fig.update_xaxes(visible=False, row=r, col=col)
                 fig.update_yaxes(visible=False, row=r, col=col)
             lo, hi = fig.get_subplot(r, 1).yaxis.domain
-            fig.add_annotation(text=f"<b>{head}</b>", x=0, y=hi if r == 1 else lo, xref="paper", yref="paper",
-                               xanchor="left", yanchor="top" if r == 1 else "bottom", showarrow=False,
-                               font=dict(LABEL_FONT, size=13))
+            # top of the row when nothing is above it but a heading, so the band labels below stay clear
+            top = r == 1 or lines[r - 2][0] == "head"
+            fig.add_annotation(text=f"<b>{head}</b>" if kind == "head" else head, x=0, y=hi if top else lo,
+                               xref="paper", yref="paper", xanchor="left", yanchor="top" if top else "bottom",
+                               showarrow=False, font=dict(LABEL_FONT, size=13 if kind == "head" else 12))
     return fig, total
 
 
@@ -223,7 +240,7 @@ def facet(rows, change=False, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, tit
     fig, plot_px = grid_figure(lines, per_row, row_height, tick_px=18)
     first = next(i for i, (k, _) in enumerate(lines, start=1) if k == "panels")
     for r, (kind, line) in enumerate(lines, start=1):
-        if kind == "head":
+        if kind != "panels":
             continue
         for g, (country, _, levels, d) in enumerate(line):
             if change:
@@ -294,7 +311,7 @@ def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, log=False, g
         fig.add_trace(go.Scatter(x=[None], y=[None], mode="lines", name=lab,
                                  line=dict(color=LEVEL_COLORS[lv], width=2)), row=first, col=1)
     for r, (kind, line) in enumerate(lines, start=1):
-        if kind == "head":
+        if kind != "panels":
             continue
         for g, (country, _, levels, d) in enumerate(line):
             b = by_band(d)
