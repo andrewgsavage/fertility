@@ -29,6 +29,7 @@ DOI, or a `scripts` path that doesn't exist.
 | `period` | | `[start_year, end_year]` covered. |
 | `factors` | | Factor tags. Exposure measurables already imply their factor, so add a factor only when the source is about it but none of its measurables fits. |
 | `measurables` | | Outcome and exposure tags. |
+| `no_measurable` | | Why no measurable in the vocabulary fits, when `measurables` is empty. |
 | `findings` | | What the source finds; see below. |
 | `notes` | | Free text. |
 | `accessed` | | Date accessed, for web pages and data that change. |
