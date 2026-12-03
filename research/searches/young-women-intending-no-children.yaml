@@ -9,7 +9,9 @@ answer: >-
   Japan NFS round 16 report gives the share of never-married 18-34-year-olds wanting none for 2015
   and 2021 and mean desired children since 2002. Pew gives non-parents 18-49 unlikely to have
   children, 2018 and 2023. KIHASA 2024 Table 5-25 gives the share without a spouse planning none
-  (2024 only). Eurobarometer 2006 and INED France 2024 not obtained.
+  (2024 only). Japan NFS Figure 3-3-3 read from the rendered page image (rounds 8-16). INED France
+  from Population & Societes 635 on Cairn (ined.fr is down). Eurobarometer 2006 only via Testa's 2007
+  summary article (EU-25 and Austria shares, no young-women country table).
 factors: [ideal-family-size]
 measurables: [ideal-children]
 countries: [USA, JPN, KOR, FIN, FRA]
@@ -61,9 +63,35 @@ attempts:
     outcome: blocked
     why: Not retried; ined.fr returned HTTP 503 on every page on 2026-11-29 (see survey-data-cross-national).
     retry: Try ined.fr in a browser.
+  - date: 2026-12-03
+    tried: Japan NFS round 16 report page 50 rendered with pdftoppm (MiKTeX) at 400 dpi, Figure 3-3-3 cropped and rotated
+    outcome: found
+    why: Share wanting no children, never-married 18-34 who intend to marry, by sex, rounds 8-16 (1982-2021). Labels are small and rotated; read by eye.
+  - date: 2026-12-03
+    tried: LUISS IRIS record 11385/198163 (ebs_253_en.pdf) in Claude in Chrome
+    url: https://iris.luiss.it/handle/11385/198163
+    outcome: blocked
+    why: Cloudflare bot check ("Just a moment...") in Chrome too.
+    retry: The user opens it in their own browser and saves the PDF to data_dir("SURVEYS")/eurobarometer.
+  - date: 2026-12-03
+    tried: Testa 2007, Childbearing preferences and family issues in Europe, Vienna Yearbook of Population Research (austriaca.at PDF)
+    url: https://www.austriaca.at/0xc1aa5576%200x0017f0e8.pdf
+    outcome: partial
+    why: Summary of Eurobarometer 2006; text gives women of reproductive age with a no-child ideal, EU-25 4% and Austria 11%. Country means by age are in figure images only; no 15-24 share by country.
+  - date: 2026-12-03
+    tried: INED Population & Societies 635 English page in Claude in Chrome
+    url: https://www.ined.fr/en/publications/editions/population-and-societies/people-france-want-fewer-children
+    outcome: blocked
+    why: ined.fr shows "Site web indisponible", infrastructure down for an indefinite period; points to Cairn for Population & Societes.
+    retry: Use Cairn (worked).
+  - date: 2026-12-03
+    tried: Cairn, Population & Societes 2025/7-8 no. 635, Bouchet-Valat & Toulemon, Les Francais veulent moins d'enfants
+    url: https://shs.cairn.info/revue-population-societes-2025-7-8-page-1?lang=fr
+    outcome: found
+    why: Free full text. Erfi 2005 vs 2024, under 30 intended 2.5 to 1.9 (women), 2.3 to 1.8 (men); 18-49 wanting no children 6% to 12%. Young-adult shares of zero only as "0 or 1" (women 27%) in text; Figure 3 detail is an image.
 next:
-  - Japan NFS Figure 3-3-3 (share wanting none, rounds 8-16) from the page image or e-Stat.
   - GGS round 2 microdata for the share of women 18-29 intending none (needs a research affiliation).
-  - Special Eurobarometer 253 via LUISS IRIS in a browser.
+  - Special Eurobarometer 253 PDF saved by the user from LUISS IRIS.
+  - Erfi 2024 Figure 3 (under-30 distribution by sex) from the Cairn PDF image.
 notes: >-
   The Friedrich & Bujard 2025 GGS-II tables give intended zero only for all women 18-49, so no young-women share for Europe after 2011.
