@@ -9,8 +9,8 @@ England & Wales: ONS cohort Table 3 (common.ons_table3), hazards at exact ages 2
 of the cohort childless or with one child a year earlier. No group under 25, as its ages start at 21.
 Second births start at 20-24: few women under 20 have one child.
 
-Outputs (HFD/outputs/): cond_asfr_by_year.html, cond_asfr_by_year_change.html (over the mean of 2009-2011, log
-axis), cond_asfr_by_year.csv.
+Outputs (HFD/outputs/): cond_asfr_by_year.html, cond_asfr_by_year_change.html (first births only, from 2010,
+over the mean of 2009-2011, log axis), cond_asfr_by_year.csv.
 """
 
 import math
@@ -36,7 +36,8 @@ MIN_AGE = {1: 15, 2: 20}
 PAIRS_PER_ROW, ROW_HEIGHT = 3, 150
 WITHIN_PAIR_GAP, BETWEEN_PAIR_GAP = 0.012, 0.028
 RATE_RANGE = (0, 0.28)
-CHANGE_RANGE, CHANGE_TICKS = (0.2, 4), [0.25, 0.5, 1, 2, 4]
+CHANGE_FIRST_YEAR, CHANGE_PER_ROW = 2010, 5
+CHANGE_RANGE, CHANGE_TICKS = (0.15, 2.5), [0.25, 0.5, 1, 2]
 FONT = '"Open Sans", verdana, arial, sans-serif'
 LABEL_FONT = dict(size=14, family=FONT, color="#2a3f5f")
 
@@ -76,7 +77,7 @@ def pooled():
     return p.assign(ratio=p.rate / p.base)
 
 
-def facet(p, countries, change=False):
+def facet(p, countries):
     nrows, ncols = -(-len(countries) // PAIRS_PER_ROW), 2 * PAIRS_PER_ROW
     fig = make_subplots(rows=nrows, cols=ncols, horizontal_spacing=0.001, vertical_spacing=0.012,
                         subplot_titles=[o for _ in range(PAIRS_PER_ROW) for o in ORDERS.values()])
@@ -101,20 +102,14 @@ def facet(p, countries, change=False):
                 if lo < MIN_AGE[order]:
                     continue
                 s = s.set_index("year").reindex(range(FIRST_YEAR, last + 1))
-                value = s.ratio if change else s.rate
-                hover = f"{group}: %{{customdata:+.0%}}<extra></extra>" if change else f"{group}: %{{y:.1%}}<extra></extra>"
-                fig.add_scatter(x=s.index, y=value, customdata=value - 1, mode="lines", line=dict(width=1.6, color=color),
-                                name=group, legendgroup=group, showlegend=False, hovertemplate=hover, row=row, col=col)
+                fig.add_scatter(x=s.index, y=s.rate, mode="lines", line=dict(width=1.6, color=color), name=group, legendgroup=group,
+                                showlegend=False, hovertemplate=f"{group}: %{{y:.1%}}<extra></extra>", row=row, col=col)
             fig.add_vline(x=2010, line=dict(color="#999", width=1, dash="dot"), row=row, col=col)
             lowest = i + PAIRS_PER_ROW >= len(countries)
             fig.update_xaxes(range=[FIRST_YEAR, last + 1], tickvals=[1990, 2000, 2010, 2020], ticktext=["'90", "'00", "'10", "'20"],
                              tickfont=dict(size=10), showticklabels=lowest, unifiedhovertitle=dict(text=f"<b>{name}</b>, {label}, %{{x}}"),
                              row=row, col=col)
-            if change:
-                fig.update_yaxes(type="log", range=[math.log10(v) for v in CHANGE_RANGE], tickvals=CHANGE_TICKS,
-                                 ticktext=[f"{v - 1:+.0%}" if v != 1 else "0%" for v in CHANGE_TICKS], showticklabels=col == 1, row=row, col=col)
-            else:
-                fig.update_yaxes(range=list(RATE_RANGE), dtick=0.1, tickformat=".0%", showticklabels=col == 1, row=row, col=col)
+            fig.update_yaxes(range=list(RATE_RANGE), dtick=0.1, tickformat=".0%", showticklabels=col == 1, row=row, col=col)
     for i in range(len(countries), nrows * PAIRS_PER_ROW):
         for col in (2 * (i % PAIRS_PER_ROW) + 1, 2 * (i % PAIRS_PER_ROW) + 2):
             fig.update_xaxes(visible=False, row=nrows, col=col)
@@ -123,8 +118,41 @@ def facet(p, countries, change=False):
         fig.add_scatter(x=[None], y=[None], mode="lines", line=dict(width=3, color=color), name=group, legendgroup=group, row=1, col=1)
     height = ROW_HEIGHT * nrows + 140
     fig.update_layout(template="plotly_white", height=height, hovermode="x unified", margin=dict(t=110, l=50, r=20, b=40),
-                      title=dict(text=f"Change in conditional ASFR since {BASELINE[0]}–{BASELINE[1]} by age group (log scale)" if change
-                                 else "First and second birth conditional ASFRs by age group", y=1, yref="container", yanchor="top", pad=dict(t=14)),
+                      title=dict(text="First and second birth conditional ASFRs by age group", y=1, yref="container", yanchor="top", pad=dict(t=14)),
+                      legend=dict(orientation="h", x=0, xanchor="left", yref="container", y=1 - 48 / height, yanchor="top"))
+    return fig
+
+
+def change_facet(p, countries):
+    """First births only, one panel per country, from 2010, as a ratio to the 2009-2011 mean on a log axis."""
+    nrows = -(-len(countries) // CHANGE_PER_ROW)
+    fig = make_subplots(rows=nrows, cols=CHANGE_PER_ROW, horizontal_spacing=0.02, vertical_spacing=0.035,
+                        subplot_titles=[f"<b>{country_title(c)}</b>" for c in countries])
+    fig.update_annotations(font=LABEL_FONT)
+    last = int(p.year.max())
+    ticks = list(range(2010, last + 1, 5))
+    for i, code in enumerate(countries):
+        row, col = i // CHANGE_PER_ROW + 1, i % CHANGE_PER_ROW + 1
+        name = country_title(code)
+        for group, (_, _, color) in GROUPS.items():
+            s = p[(p.code == code) & (p.order == 1) & (p.group == group)].set_index("year").reindex(range(CHANGE_FIRST_YEAR, last + 1))
+            fig.add_scatter(x=s.index, y=s.ratio, customdata=s.ratio - 1, mode="lines", line=dict(width=1.6, color=color),
+                            name=group, legendgroup=group, showlegend=False, hovertemplate=f"{group}: %{{customdata:+.0%}}<extra></extra>",
+                            row=row, col=col)
+        fig.update_xaxes(range=[CHANGE_FIRST_YEAR, last + 1], tickvals=ticks, ticktext=[f"'{t % 100:02d}" for t in ticks],
+                         tickfont=dict(size=10), showticklabels=i + CHANGE_PER_ROW >= len(countries),
+                         unifiedhovertitle=dict(text=f"<b>{name}</b>, %{{x}}"), row=row, col=col)
+        fig.update_yaxes(type="log", range=[math.log10(v) for v in CHANGE_RANGE], tickvals=CHANGE_TICKS,
+                         ticktext=[f"{v - 1:+.0%}" if v != 1 else "0%" for v in CHANGE_TICKS], showticklabels=col == 1, row=row, col=col)
+    for i in range(len(countries), nrows * CHANGE_PER_ROW):
+        fig.update_xaxes(visible=False, row=nrows, col=i % CHANGE_PER_ROW + 1)
+        fig.update_yaxes(visible=False, row=nrows, col=i % CHANGE_PER_ROW + 1)
+    for group, (_, _, color) in GROUPS.items():
+        fig.add_scatter(x=[None], y=[None], mode="lines", line=dict(width=3, color=color), name=group, legendgroup=group, row=1, col=1)
+    height = 170 * nrows + 130
+    fig.update_layout(template="plotly_white", height=height, hovermode="x unified", margin=dict(t=110, l=50, r=20, b=40),
+                      title=dict(text=f"Change in first-birth conditional ASFR since {BASELINE[0]}–{BASELINE[1]} by age group (log scale)",
+                                 y=1, yref="container", yanchor="top", pad=dict(t=14)),
                       legend=dict(orientation="h", x=0, xanchor="left", yref="container", y=1 - 48 / height, yanchor="top"))
     return fig
 
@@ -134,6 +162,5 @@ if __name__ == "__main__":
     p = pooled()
     p = p[p.code.isin(countries) & (p.year >= FIRST_YEAR)]
     p.round(5).sort_values(["code", "order", "group", "year"]).to_csv(OUT / "cond_asfr_by_year.csv", index=False)
-    for change in (False, True):
-        fig = facet(p, countries, change)
-        write_html(fig, OUT / f"cond_asfr_by_year{'_change' if change else ''}.html", height=f"{fig.layout.height}px")
+    for fig, name in ((facet(p, countries), "cond_asfr_by_year"), (change_facet(p, countries), "cond_asfr_by_year_change")):
+        write_html(fig, OUT / f"{name}.html", height=f"{fig.layout.height}px")

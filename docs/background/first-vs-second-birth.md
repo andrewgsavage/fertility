@@ -1,22 +1,48 @@
 # Conditional Birth Rates
 
-The global drop in fertility since the 2000s is almost entirely down to the drop in fertility of first time mothers. The drop is strongest in younger women and reduces with age. By age 35–39 first birth rates are back to their 2009–11 values in most countries. This can be seen by comparing the [conditional age specific fertility rates (ASFR)](https://www.humanfertility.org/Data/ExplanatoryNotes) for first and second births.
+Birth rates can be split into first, second and nth birth rates in countries that record birth order, and can also be split by age. These are known as [conditional age specific fertility rates (ASFR)](https://www.humanfertility.org/Data/ExplanatoryNotes), which give the probability that a woman will give birth to her next child in a given year. The charts below show that a childless 30–34-year-old woman in South Korea in 2005 had approximately a 12% chance of having a child, and in 2024 that dropped to 7%.
 
-The conditional ASFR gives the probability that a woman will give birth to their next child in a given year. The charts below show that a childless 30–34 year old woman in South Korea in 2005 had approximately a 12% chance of having a child, and in 2024 that dropped to 7%.
+## First Births
 
-This reduction in first birth fertility rates can be seen in almost all countries the [Human Fertility Database](https://www.humanfertility.org/) has data on. In contrast, the second birth fertility rates do not show the same trend; in most countries the second birth rates are fairly static. The same rates by single year of age are on [First vs second birth by single age](../hfd/first-vs-second-birth.md).
+The conditional first birth ASFRs (ASFR1) have declined for women below 35 in the countries that have seen large fertility declines since the 2010s. The drop is strongest in younger women and reduces with age. By age 35–39 first birth rates are close to their 2009–11 values in most countries.
+
+## Second Births
+
+Conditional second birth ASFRs have stayed relatively stable since the 2010s.\* This suggests the desire for additional children among mothers has not declined, as found in the children per mother statistics.
+
+Since second birth rates have remained stable, while first birth rates have fallen, **the factors causing the global fertility decline must affect first birth rates, but NOT second birth rates.**\*
+
+\* Except in South Korea, Finland, Chile, Canada and Sweden, which have seen declining second birth rates.
 
 ::::{tab-set}
 
-:::{tab-item} Linear
+:::{tab-item} Chart
 ```{raw} html
 <iframe src="../_static/hfd/cond_asfr_by_year.html" style="width: 100%; height: 1500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
-:::{tab-item} Change since 2009–11
+:::{tab-item} Notes
+```{note}
+[Human Fertility Database](https://www.humanfertility.org/) conditional rates (mi.txt), downloaded 2026-07-13, from 1990 or the first year available: first births per childless woman and second births per woman with one child, pooled over each 5-year age group with the database's women by number of children as weights. Within a group the women at risk can get older or younger, which moves the rate without a change at any single age. Second births start at 20–24, as few women under 20 have one child.
+
+England & Wales: ONS [Childbearing for women born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), Table 3. The database has limited data for the UK, so the rate at each age is the rise in the percentage of the cohort with at least one or two children, over those with none or one a year earlier. Its ages start at 21, so the groups under 25 are left out.
+
+Latest years are 2019–2025; Hungary, Lithuania and Chile end in 2020 and Slovenia in 2019.
+```
+:::
+
+::::
+
+## Changes since 2010
+
+Fertility rates in the late teens and early 20s are low, so their changes are hard to see on the linear chart. The change compared with the 2009–11 rates has been plotted with a logarithmic scale to emphasise these changes. This shows how the decline is much stronger in percentage terms at younger ages. It follows that **the factors causing these trends should be strongest at younger ages.** Factors that make it less likely for people to form couples, or factors that make it less likely for a couple to have their first child would explain these trends.
+
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
-<iframe src="../_static/hfd/cond_asfr_by_year_change.html" style="width: 100%; height: 1500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/hfd/cond_asfr_by_year_change.html" style="width: 100%; height: 995px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -51,42 +77,11 @@ This reduction in first birth fertility rates can be seen in almost all countrie
 | Bulgaria | 2021 | −19% | −23% | −18% | −29% | −12% |
 | Croatia | 2024 | −55% | −48% | −28% | −7% | +27% |
 | **Median** | | **−62%** | **−47%** | **−34%** | **−23%** | **−1%** |
-
-**Second birth: change in the rate since 2009–11**
-
-| Country | Latest | 20–24 | 25–29 | 30–34 | 35–39 |
-|---|--:|--:|--:|--:|--:|
-| Canada | 2023 | −9% | −16% | −15% | +2% |
-| United States | 2024 | +3% | +9% | +4% | +17% |
-| Chile | 2020 | −19% | −17% | −13% | −11% |
-| Japan | 2024 | −19% | −13% | −3% | +13% |
-| South Korea | 2024 | −21% | −33% | −36% | 0% |
-| Taiwan | 2024 | +9% | +13% | +7% | +25% |
-| Denmark | 2025 | 0% | +3% | −2% | +4% |
-| Finland | 2024 | −11% | −19% | −20% | −9% |
-| Norway | 2024 | +5% | +6% | −1% | 0% |
-| Sweden | 2024 | −6% | −5% | −12% | −15% |
-| Estonia | 2024 | +21% | −14% | −15% | +5% |
-| Lithuania | 2020 | +13% | 0% | +18% | +85% |
-| Belgium | 2022 | +4% | −8% | −8% | +24% |
-| Ireland | 2022 | +32% | +1% | −16% | −20% |
-| Netherlands | 2023 | +4% | −6% | −11% | 0% |
-| Spain | 2023 | +20% | +17% | −7% | −5% |
-| Portugal | 2024 | +13% | +20% | +12% | +28% |
-| England & Wales | 2025 | – | −7% | +2% | +5% |
-| Austria | 2023 | +11% | −3% | −1% | +23% |
-| Switzerland | 2024 | +3% | +3% | 0% | +2% |
-| Czechia | 2021 | +17% | +16% | +20% | +55% |
-| Hungary | 2020 | +25% | +27% | +34% | +56% |
-| Slovenia | 2019 | +36% | +17% | +13% | +42% |
-| Bulgaria | 2021 | +26% | +21% | +33% | +53% |
-| Croatia | 2024 | +11% | +2% | +11% | +26% |
-| **Median** | | **+7%** | **+1%** | **−1%** | **+5%** |
 :::
 
 :::{tab-item} Notes
 ```{note}
-[Human Fertility Database](https://www.humanfertility.org/) conditional rates (mi.txt), downloaded 2026-07-13, from 1990 or the first year available: first births per childless woman and second births per woman with one child, pooled over each 5-year age group with the database's women by number of children as weights. Within a group the women at risk can get older or younger, which moves the rate without a change at any single age. Second births start at 20–24, as few women under 20 have one child. The change chart divides each rate by its 2009–2011 mean, on a log axis; early years beyond four times it are cut off.
+[Human Fertility Database](https://www.humanfertility.org/) conditional rates (mi.txt), downloaded 2026-07-13, from 1990 or the first year available: first births per childless woman and second births per woman with one child, pooled over each 5-year age group with the database's women by number of children as weights. Within a group the women at risk can get older or younger, which moves the rate without a change at any single age. The chart shows first births only, dividing each rate by its 2009–2011 mean, on a log axis, from 2010.
 
 England & Wales: ONS [Childbearing for women born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), Table 3. The database has limited data for the UK, so the rate at each age is the rise in the percentage of the cohort with at least one or two children, over those with none or one a year earlier. Its ages start at 21, so the groups under 25 are left out.
 
@@ -96,8 +91,4 @@ Latest years are 2019–2025; Hungary, Lithuania and Chile end in 2020 and Slove
 
 ::::
 
-From this it is clear the factors causing the global fertility decline must affect first birth rates, but NOT second birth rates.\*
-
-The logarithmic chart shows how the decline is significantly stronger in percentage terms at younger ages. It follows that the factors causing these trends should be strongest at younger ages. Factors that make it less likely for people to form couples, or factors that make it less likely for a couple to have their first child would explain these trends.
-
-\* Except in South Korea, Finland, Chile and Canada, which have seen declining second birth rates.
+The fall in fertility since 2010 is mainly a fall in first births, and it is steepest for women in their late teens and 20s. Fewer women are becoming mothers, however those who do have a second child at similar rates. This points the search towards factors that delay or prevent the start of a family (forming a couple, and a couple having their first child) rather than factors that affect having a first or second child alike, which would also be expected to reduce second births.
