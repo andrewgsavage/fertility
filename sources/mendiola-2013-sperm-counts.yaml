@@ -21,6 +21,7 @@ factors:
 - sperm-counts
 measurables:
 - cond-asfr-1
+- semen-quality
 findings:
 - factor: sperm-counts
   measure: cond-asfr-1
