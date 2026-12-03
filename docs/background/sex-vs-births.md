@@ -488,7 +488,7 @@ Less sex should lower births and abortions together, so births plus abortions sh
 | Norway, under 20, 2018–2024 | −44% | +2% | 68% → 83% | −4% |
 
 ```{note}
-Births and abortions: sources as on [Fewer Pregnancies or More Abortions](young-pregnancies.md). Share active: Britain 16–24 (Natsal) and Norwegian upper secondary pupils (Ungdata), as on [Sexual inactivity](../factors/sexual-inactivity.md).
+Births and abortions: sources as on [Fewer Pregnancies or More Abortions](../factors/young-pregnancies.md). Share active: Britain 16–24 (Natsal) and Norwegian upper secondary pupils (Ungdata), as on [Sexual inactivity](../factors/sexual-inactivity.md).
 
 Correlation with abortions added 0.27 and without 0.45 on 25 survey steps; HBSC cohorts (20 countries) 0.27 and 0.41; the intervals overlap. England & Wales: less sex alone −23%, abortion share alone −29%, births −51%; births −5.8% a year, births plus abortions −2.9%, sex −2.2%, from two surveys. Goodreau et al.: 496,200 of 615,400 pregnancies averted by later first sex, 40,700 by contraception.
 ```

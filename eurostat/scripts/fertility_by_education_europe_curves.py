@@ -9,6 +9,8 @@ Women by education and age:
   the others  Eurostat lfsa_pgaed, EU Labour Force Survey, 2008-2024. Cells flagged "u" (low
               reliability) are dropped, so small groups can be missing.
 Levels: ISCED 0-2, 3-4, 5-8.
+Turkey's births by education break between 2014 and 2015 (graduates' rate at 20-24 goes from 3 to 48
+per 1,000 while the upper-secondary rate at 25-29 falls by 60), so its years before 2015 are dropped.
 
 Writes eurostat/outputs/fertility_by_education_europe_curves.csv, and
 fertility_by_education_europe_women.csv: women by education and age (Estonia from the register, the
@@ -25,6 +27,7 @@ from common.paths import REPO
 LFS = ["CZ", "EL", "HR", "HU", "LV", "MK", "PL", "PT", "RO", "RS", "SI", "SK", "TR"]
 AGES = ["20-24", "25-29", "30-34", "35-39", "40-44"]
 EDU = [("low", "ED0-2"), ("medium", "ED3_4"), ("tertiary", "ED5-8")]
+BIRTHS_FROM = {"TR": 2015}  # first year after a break in the coding of mother's education
 
 
 def lfs_rates():
@@ -32,7 +35,8 @@ def lfs_rates():
     b = pd.read_csv(DATA / "demo_faeduc.csv")
     b = b[b.geo.isin(LFS) & b.age.str.fullmatch(r"Y\d\d") & b.isced11.isin(list(codes) + ["TOTAL"])].copy()
     a = b.age.str[1:].astype(int)
-    b = b[a.between(20, 44)].copy()
+    first = b.geo.map(BIRTHS_FROM).fillna(0)
+    b = b[a.between(20, 44) & (b.TIME_PERIOD >= first)].copy()
     lo = (a[b.index] // 5) * 5
     b["age5"] = lo.astype(str) + "-" + (lo + 4).astype(str)
     b = b.groupby(["geo", "TIME_PERIOD", "age5", "isced11"]).OBS_VALUE.sum(min_count=1).unstack()

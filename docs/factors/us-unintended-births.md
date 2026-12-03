@@ -6,7 +6,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 Most of the fall in US births under 25 between 2003–09 and 2012–18 was in births the mother hadn't wanted at the time, and it came from fewer pregnancies rather than more abortions. Measured changes in sex and contraception don't account for it. At 25–29 it was intended births that fell.
 
-The National Survey of Family Growth (NSFG) asks mothers whether they wanted each birth when they conceived, and records women's sexual activity and contraception. [US Births by Intention Since 1992](../research/us-births-by-intention-since-1992.md) covers earlier and later births. See [Fewer Pregnancies or More Abortions](../background/young-pregnancies.md).
+The National Survey of Family Growth (NSFG) asks mothers whether they wanted each birth when they conceived, and records women's sexual activity and contraception. [US Births by Intention Since 1992](../research/us-births-by-intention-since-1992.md) covers earlier and later births. See [Fewer Pregnancies or More Abortions](young-pregnancies.md).
 
 ## Births by intention
 
