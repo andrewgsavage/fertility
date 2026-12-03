@@ -86,7 +86,7 @@ Social and cultural, and Population structure groups. Verdicts say whether a pap
 | Social media | Young first births | ✓ | no evidence found | – | – |
 | Social media | PPR 1→2+ | blank | no evidence found | – | – |
 | Social media | Second+ cond. ASFR | blank | no evidence found | – | – |
-| Political divide | Coupling | ✓ | no evidence found | – | Two searches failed with server errors and one returned only unrelated partnership papers. Not a conclusive absence. |
+| Political divide | Coupling | ✓ | no evidence found | – | Two searches failed with server errors and one returned only unrelated partnership papers. Not a conclusive absence. Re-run in December 2026 (web, Crossref, OpenAlex): still no study of the gap against coupling or births; see the political divide page and `issue-34-coverage.md`. |
 | Political divide | PPR 0→1 | ✓ | no evidence found | – | – |
 | Political divide | First-birth cond. ASFR | ✓ | no evidence found | – | – |
 | Political divide | Young first births | ✓ | no evidence found | – | – |
@@ -113,7 +113,7 @@ Social and cultural, and Population structure groups. Verdicts say whether a pap
 | | | | mixed | Lawson 2012, *The life-history trade-off between fertility and child survival*, [10.1098/rspb.2012.1635](https://doi.org/10.1098/rspb.2012.1635) | Says current literature gives mixed evidence for a fertility-child-survival trade-off. |
 | Child mortality decline | Second+ cond. ASFR | ✓ | no evidence found | Palloni 1999, *effects of infant mortality on fertility revisited: Latin America*, [10.2307/2648133](https://doi.org/10.2307/2648133) | 1920-90 aggregate and yearly series; abstract truncated before result. Schellekens (Netherlands 1860-1939, [10.1007/s13524-012-0112-1](https://doi.org/10.1007/s13524-012-0112-1)) also truncated. |
 | Population ageing and politics | Coupling | blank | no evidence found | – | – |
-| Population ageing and politics | PPR 0→1 | ✓ | no evidence found | – | No study linking electorate age to fertility found; one pensions search failed with a server error. |
+| Population ageing and politics | PPR 0→1 | ✓ | no evidence found | – | No study linking electorate age to fertility found; one pensions search failed with a server error. Re-run for issue #34; pension studies are under Pensions in `issue-34-coverage.md`. |
 | Population ageing and politics | First-birth cond. ASFR | ✓ | no evidence found | – | – |
 | Population ageing and politics | Young first births | blank | no evidence found | – | – |
 | Population ageing and politics | PPR 1→2+ | ✓ | mixed | Wilkoszewski 2009 (lit-review) | Older respondents less supportive of transfers to families. Only the first link (voters to policy) is covered. |
@@ -131,4 +131,4 @@ Social and cultural, and Population structure groups. Verdicts say whether a pap
 
 Smartphones, social media, political divide and low-fertility trap: no direct evidence surfaced; ticks neither supported nor contradicted. Smartphones only had adjacent broadband studies (Billari 2019, Kalabikhina 2020, Guldi & Herbst 2016), which point the opposite way (broadband raises fertility in some groups) but are not about partnership or screen time.
 
-Searches: about 55 OpenAlex requests (about 40 returned results; the rest failed with 429/503 and some were retries), plus 2 greps of the literature review. Not found: Goldin & Katz on the pill and marriage age, any study on dating apps and fertility, and any study on political polarisation between young men and women and partnership.
+Searches: about 55 OpenAlex requests (about 40 returned results; the rest failed with 429/503 and some were retries), plus 2 greps of the literature review. Not found then (added by name for issue #34, see `issue-34-coverage.md`): Goldin & Katz on the pill and marriage age, any study on dating apps and fertility, and any study on political polarisation between young men and women and partnership.

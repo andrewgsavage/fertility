@@ -1,0 +1,27 @@
+id: gonzalez-2013-universal-child
+type: paper
+title: 'The Effect of a Universal Child Benefit on Conceptions, Abortions, and Early Maternal Labor Supply'
+authors:
+- González, L.
+year: 2013
+doi: 10.1257/pol.5.3.160
+oa: green
+countries:
+- ESP
+factors:
+- child-benefits
+measurables:
+- conceptions
+- abortions
+notes: 'Metadata from Crossref/OpenAlex. Spain''s 2,500 euro birth payment, July 2007 to 2010. The
+  OpenAlex oa_url is the online appendix, not the paper. Added for issue #34.'
+findings:
+- factor: child-benefits
+  verdict: supports
+  direction: +
+  tick: 'yes'
+  basis: abstract
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'Spain, unanticipated 2,500 euro payment per birth from July 2007, regression discontinuity: it
+    raised fertility, partly through fewer abortions; mothers stayed out of work longer. Read from the AEA
+    abstract only (paper paywalled, the UPF working paper did not load); size, parity and age not read.'

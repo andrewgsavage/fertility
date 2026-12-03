@@ -1,0 +1,73 @@
+id: factor-evidence-named-papers
+question: Full texts or abstracts, with effect sizes, for the papers issue #34 says the factor-evidence keyword searches missed or read only from empty or truncated abstracts (housing wealth, baby bonuses and child benefits, the pill and marriage age, car-seat rules, women's wages, childcare fees).
+status: partial
+answer: >-
+  All seven named papers found and added to sources/ with findings; full texts read for Dettling and Kearney, Milligan
+  and Goldin and Katz, abstracts for the rest. Kornstad and Rønsen's abstract read on PMC. Mörk, Sjögren and Svaleryd
+  not reached; its result is taken from a citing review. See research/factor-evidence/issue-34-coverage.md.
+sources: [dettling-2014-house-prices, lovenheim-2013-family-wealth, black-2013-children-normal, milligan-2005-subsidizing-stork, gonzalez-2013-universal-child, goldin-2002-power-pill, nickerson-2024-car-seats, kornstad-2017-womens-wages, mork-2011-childcare-costs]
+factors: [house-prices, child-benefits, contraception, car-seat-rules, income, childcare-costs]
+countries: [USA, CAN, ESP, NOR, SWE]
+pages: [research/factor-evidence/issue-34-coverage.md]
+attempts:
+  - date: 2026-12-03
+    tried: "Crossref title and author lookups for the seven named papers"
+    url: https://api.crossref.org/works
+    outcome: found
+    why: "Every paper found by title. Black et al. 2013 is the Appalachian coal-boom income study; no Black et al. housing-wealth paper exists in Crossref under these authors."
+  - date: 2026-12-03
+    tried: "sources-fetch (OpenAlex open-access locations)"
+    outcome: partial
+    why: "Milligan 2005 downloaded (NBER w8845). Black, Goldin and Katz, González and Nickerson failed; Lovenheim and Mumford closed."
+  - date: 2026-12-03
+    tried: "NBER WP 7527 (Goldin and Katz 2000 working-paper version)"
+    url: https://www.nber.org/system/files/working_papers/w7527/w7527.pdf
+    outcome: found
+  - date: 2026-12-03
+    tried: "Europe PMC full-text XML and PDF render for PMC4507829 (Black) and PMC6241157 (Kornstad)"
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/
+    outcome: blocked
+    why: "XML returned HTTP 500 (timeout) twice; the PDF render returned 403 to curl."
+    retry: "The PMC article pages (pmc.ncbi.nlm.nih.gov) load in a fetcher and gave the abstracts."
+  - date: 2026-12-03
+    tried: "PMC article pages for Black et al. and Kornstad and Rønsen"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6241157/
+    outcome: partial
+    why: "Abstracts read. Table coefficients were only summarised by the fetcher, so they are not cited."
+  - date: 2026-12-03
+    tried: "St Louis Fed WP 2008-040 (Black et al. working paper)"
+    url: https://files.stlouisfed.org/files/htdocs/wp/2008/2008-040.pdf
+    outcome: blocked
+    why: "HTTP 301 redirect that curl did not resolve to a PDF."
+    retry: "Follow the redirect in a browser."
+  - date: 2026-12-03
+    tried: "Lovenheim and Mumford 2013 at MIT Press, SSRN 1544607 and RePEc"
+    url: https://ideas.repec.org/a/tpr/restat/v95y2013i2p464-475.html
+    outcome: partial
+    why: "MIT Press and SSRN returned 403; RePEc gave the abstract only."
+    retry: "Download the SSRN version in a browser."
+  - date: 2026-12-03
+    tried: "González 2013 at AEA, RePEc and UPF working paper 1251"
+    url: https://www.aeaweb.org/articles?id=10.1257/pol.5.3.160
+    outcome: partial
+    why: "AEA page gave the abstract; the AEA PDF is paywalled; the UPF PDF dropped the connection twice. OpenAlex's oa_url is the online appendix."
+    retry: "UPF or Barcelona GSE working paper in a browser."
+  - date: 2026-12-03
+    tried: "Nickerson and Solomon 2024 at the Journal of Law and Economics, SSRN 3665046 and RePEc"
+    url: https://ideas.repec.org/a/ucp/jlawec/doi10.1086-731812.html
+    outcome: partial
+    why: "Journal and SSRN returned 403; RePEc gave the abstract with the main effect sizes."
+    retry: "Download the SSRN version in a browser."
+  - date: 2026-12-03
+    tried: "Mörk, Sjögren and Svaleryd at Springer, IFAU (wp08-2), IZA (dp3953) and RePEc hhs/ifauwp/2008_002"
+    url: https://link.springer.com/article/10.1007/s00148-011-0399-z
+    outcome: blocked
+    why: "Springer redirects to a login; the IFAU PDF link was 404; IZA dp3953 and RePEc 2008_002 are different papers (wrong numbers guessed)."
+    retry: "Find the right IFAU or IZA working-paper number, or download SSRN 1752111 in a browser."
+  - date: 2026-12-03
+    tried: "Semantic Scholar paper search for open PDFs of the same titles"
+    url: https://api.semanticscholar.org/graph/v1/paper/search
+    outcome: blocked
+    why: "HTTP 429 on four of five queries; the fifth (Lovenheim) showed only the SSRN version as open."
+    retry: "Use an API key."
+next: Full texts of Lovenheim and Mumford, Nickerson and Solomon, González and Mörk et al. via SSRN or working-paper versions in a browser, for parity and age splits.

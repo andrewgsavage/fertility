@@ -1,0 +1,29 @@
+id: lovenheim-2013-family-wealth
+type: paper
+title: 'Do Family Wealth Shocks Affect Fertility Choices? Evidence from the Housing Market'
+authors:
+- Lovenheim, M. F.
+- Mumford, K. J.
+year: 2013
+doi: 10.1162/rest_a_00266
+oa: closed
+countries:
+- USA
+measurables:
+- house-price-index
+- housing-tenure
+- births
+notes: 'Metadata from Crossref/OpenAlex (online 2012, print vol. 95(2), 2013). Added for issue #34
+  (named papers the keyword searches missed).'
+findings:
+- factor: house-prices
+  measure: cond-asfr-1
+  verdict: mixed
+  direction: +
+  tick: 'yes'
+  basis: abstract
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'US, PSID 1985-2007: a USD 100,000 rise in housing wealth raises homeowners'' probability of a
+    birth by 16-18%; no effect for renters. Read from the RePEc abstract (full text paywalled); parity and
+    age splits not read. Owners gain, renters unaffected, so it neither confirms nor rules out the
+    young non-owner channel behind the tick.'

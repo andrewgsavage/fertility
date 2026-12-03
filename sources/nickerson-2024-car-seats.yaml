@@ -1,0 +1,46 @@
+id: nickerson-2024-car-seats
+type: paper
+title: Car Seats as Contraception
+authors:
+- Nickerson, J.
+- Solomon, D. H.
+year: 2024
+doi: 10.1086/731812
+oa: green
+oa_url: https://doi.org/10.2139/ssrn.3665046
+countries:
+- USA
+factors:
+- car-seat-rules
+measurables:
+- births
+notes: 'Metadata from Crossref/OpenAlex. Journal of Law and Economics 67(3); SSRN working paper 3665046
+  (2020). Added for issue #34.'
+findings:
+- factor: car-seat-rules
+  measure: cond-asfr-2plus
+  verdict: supports
+  direction: '-'
+  tick: 'yes'
+  basis: abstract
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'US state car-seat mandates: women with two children below the mandate age have a 0.73 point lower
+    annual probability of a birth. About 8,000 fewer births in 2017 and 145,000 since 1980. Read from the
+    RePEc abstract (journal and SSRN return 403).'
+- factor: car-seat-rules
+  measure: ppr-1-2plus
+  verdict: contradicts
+  direction: '0'
+  tick: 'yes'
+  basis: abstract
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'Same paper: the effect is limited to third children (and to households with a car and a man
+    present), so the mandates do not deter second births.'
+- factor: car-seat-rules
+  measure: cond-asfr-1
+  verdict: supports
+  direction: '0'
+  tick: 'no'
+  basis: abstract
+  ref: research/factor-evidence/issue-34-coverage.md
+  note: 'Same paper: no effect outside third births, consistent with the ✗ on first-birth columns.'
