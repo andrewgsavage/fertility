@@ -5,6 +5,7 @@ Schooling, debt, insecure work and young men falling behind. Birth rates by educ
 ```{toctree}
 :maxdepth: 1
 
+education-age-curves
 education-childlessness
 education
 student-debt
