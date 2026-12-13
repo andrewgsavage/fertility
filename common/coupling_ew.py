@@ -1,6 +1,6 @@
 """First-birth rates and % of women with a child for England and Wales (ONS cohort Table 3,
 via common.ons_table3), and the connected-scatter figure with independent x and y
-dropdowns, shared by the coupling-vs-first-birth-rate charts (ONS/scripts/
+dropdowns, shared by the coupling-vs-first-birth-rate charts (analysis/ONS/scripts/
 coupling_vs_cond_asfr_ew.py, ILO/, UN/, eurostat/ and DHS/ equivalents).
 """
 

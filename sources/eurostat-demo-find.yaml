@@ -5,13 +5,13 @@ publisher: Eurostat
 url: https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table
 oa: gold
 local:
-- eurostat/data/
+- data/eurostat/
 scripts:
-- eurostat/scripts/change_matrix.py
-- eurostat/scripts/leaving_home_vs_tfr.py
-- eurostat/scripts/temp_contracts_vs_first_birth_age.py
-- eurostat/scripts/couples_firstbirth_age_europe.py
-- eurostat/scripts/first_marriage_birth_age_europe.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/eurostat/scripts/leaving_home_vs_tfr.py
+- analysis/eurostat/scripts/temp_contracts_vs_first_birth_age.py
+- analysis/eurostat/scripts/couples_firstbirth_age_europe.py
+- analysis/eurostat/scripts/first_marriage_birth_age_europe.py
 measurables:
 - tfr
 - mab1

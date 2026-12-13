@@ -5,10 +5,11 @@
     pixi run check --all    page-style rules on every page too
 
 Structural (always, every file):
-  static-missing   a docs page links ../_static/<dir>/<file> that no <SOURCE>/outputs/ or
+  static-missing   a docs page links ../_static/<dir>/<file> that no analysis/<SOURCE>/outputs/ or
                    tracked docs/_static/ file provides
   ai-warning       a page added on this branch lacks the AI warning directly under its title
-  data-path        a script builds REPO / "<folder>" / "data" instead of using data_dir()
+  data-path        a script builds REPO / "data" / "<folder>" (or the old REPO / "<folder>" / "data")
+                   instead of using data_dir()
   sources, searches  `sources-check` and `searches-check` fail
 
 Page style (changed pages, or all with --all):
@@ -41,7 +42,8 @@ CAPTION_RE = re.compile(
 )
 STATIC_RE = re.compile(r"_static/([A-Za-z0-9_-]+)/([^\"')\s>]+)")
 CHART_RE = re.compile(r"<iframe\b|^\s*!\[|^\s*[:`]{3,}\{(?:image|figure)\}", re.M)
-REPO_DATA_RE = re.compile(r"""REPO\s*/\s*["']([^"']+)["']\s*/\s*["']data["']""")
+REPO_DATA_RE = re.compile(r"""REPO\s*/\s*["']([^"']+)["']\s*/\s*["']data["']"""
+                          r"""|REPO\s*/\s*["']data["']\s*/\s*["']([^"']+)["']""")
 SCRIPT_RE = re.compile(r"\b[\w./-]+\.py\b")
 OPEN_RE = re.compile(r"^(:{3,})\s*\{([\w-]+)\}\s*(.*)$")
 CLOSE_RE = re.compile(r"^(:{3,})\s*$")
@@ -86,7 +88,7 @@ def branch_changes():
 def static_targets():
     """{(dir, file)} that docs/_static/<dir>/<file> will hold after conf.py mirrors outputs."""
     have = set()
-    for out in REPO.glob("*/outputs"):
+    for out in (REPO / "analysis").glob("*/outputs"):
         for f in out.rglob("*"):
             if f.is_file():
                 have.add((out.parent.name.lower(), f.relative_to(out).as_posix()))
@@ -170,14 +172,15 @@ def check_style(page, text, errors):
 
 
 def check_scripts(errors):
-    for path in sorted(REPO.glob("*/scripts/*.py")) + sorted(REPO.glob("common/*.py")):
+    for path in sorted((REPO / "analysis").glob("*/scripts/*.py")) + sorted(REPO.glob("common/*.py")):
         if path.name == "check.py":
             continue
         text = path.read_text(encoding="utf-8")
         for m in REPO_DATA_RE.finditer(text):
-            if m.group(1) not in TRACKED_DATA:
+            folder = m.group(1) or m.group(2)
+            if folder not in TRACKED_DATA:
                 errors.append((path, lineno(text, m.start()), "data-path",
-                               f'use data_dir("{m.group(1)}"), not REPO / "{m.group(1)}" / "data"'))
+                               f'use data_dir("{folder}"), not a path built from REPO'))
 
 
 def run_task(name, cmd, errors):

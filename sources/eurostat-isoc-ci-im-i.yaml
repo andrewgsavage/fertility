@@ -5,13 +5,13 @@ publisher: Eurostat
 url: https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_im_i/default/table
 oa: gold
 local:
-- eurostat/data/
+- data/eurostat/
 scripts:
-- eurostat/scripts/change_matrix.py
-- eurostat/scripts/smartphone_adoption_timeline.py
-- eurostat/scripts/smartphone_vs_young_fertility.py
-- eurostat/scripts/smartphone_milestones.py
-- eurostat/scripts/country_timelines.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/eurostat/scripts/smartphone_adoption_timeline.py
+- analysis/eurostat/scripts/smartphone_vs_young_fertility.py
+- analysis/eurostat/scripts/smartphone_milestones.py
+- analysis/eurostat/scripts/country_timelines.py
 measurables:
 - screen-time
 notes: Indicator I_IUMP, ages 16-24.

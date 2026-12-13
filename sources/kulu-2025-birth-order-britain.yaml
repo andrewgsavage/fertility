@@ -13,7 +13,7 @@ countries:
 - GBRTENW
 - GBR_SCO
 scripts:
-- ONS/scripts/first_birth_rates_by_education_uk.py
+- analysis/ONS/scripts/first_birth_rates_by_education_uk.py
 factors:
 - education
 measurables:

@@ -9,8 +9,8 @@ period:
 - 2000
 - 2025
 scripts:
-- SURVEYS/scripts/sex_by_education_us.py
-- SURVEYS/scripts/sexual_inactivity.py
+- analysis/SURVEYS/scripts/sex_by_education_us.py
+- analysis/SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity
 notes: "Grades 8-9, general upper secondary, vocational (from 2008); whole percentages."

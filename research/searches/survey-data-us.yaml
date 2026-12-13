@@ -138,7 +138,7 @@ next: >-
   single year of age, NSFG 1973 and 1976, NSFG standard errors (strata and PSU variables are in the files).
   Recode of NSFG 2022-23 women with VRY1STSX=9996.
 notes: >-
-  Raw files are in SURVEYS/data/{nsfg,yrbss,nhanes,nsshb,gss-papers} in the main checkout. Scripts are SURVEYS/scripts/*_measures.py,
-  nsfg_early_women.py and nsshb_extract.py. The published chart from GSS/scripts/young_adults_no_sex_us.py uses sexfreq==0 alone,
+  Raw files are in data/SURVEYS/{nsfg,yrbss,nhanes,nsshb,gss-papers} in the main checkout. Scripts are analysis/SURVEYS/scripts/*_measures.py,
+  nsfg_early_women.py and nsshb_extract.py. The published chart from analysis/GSS/scripts/young_adults_no_sex_us.py uses sexfreq==0 alone,
   so its 2009-2012 point is too low (men 18-29 7.4%, 16.2% when the skipped 2012 cases are counted; women 7.2%, 12.7%).
   Broader question: sex-and-partnership-surveys.

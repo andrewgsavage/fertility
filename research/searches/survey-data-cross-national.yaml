@@ -8,7 +8,7 @@ answer: >-
   HBSC share of 15-year-olds who have had sex, seven waves 1998-2022
   (research/data/survey_hbsc_ever_had_sex.csv); DHS API recent sex, first sex, partners and union
   status by 5-year age group, 1985-2025 (survey_dhs_*.csv, not in git; rebuild
-  with SURVEYS/scripts/dhs_extract.py); CDC Reproductive Health Surveys never had
+  with analysis/SURVEYS/scripts/dhs_extract.py); CDC Reproductive Health Surveys never had
   sex 15-24, 1993-2001 (survey_rhs_never_had_sex.csv); MICS share of 15-19s in union
   (survey_mics_in_union_15_19.csv); GGS wave 1 union status all ages 18-79
   (survey_ggs_union_status.csv). ESS, ISSP, GGS, GSHS and MICS microdata need a sign-in or were refused.
@@ -160,5 +160,5 @@ next: >-
 notes: >-
   HBSC reports print the numbers as labels on the bars, so they were read from the rendered page, not
   estimated. PDF links on iris.who.int come from citation_pdf_url in the item page. Extraction scripts
-  are hbsc_extract.py, dhs_extract.py and cross_national_small.py in SURVEYS/scripts. See also
+  are hbsc_extract.py, dhs_extract.py and cross_national_small.py in analysis/SURVEYS/scripts. See also
   sex-and-partnership-surveys.

@@ -7,4 +7,4 @@ attempts:
     url: https://www.humanfertility.org/
     outcome: blocked
     why: Needs a login, which agents don't have.
-    retry: The user downloads the zip by hand into HFD/data/HFD/ (gitignored; copy it into each new worktree).
+    retry: The user downloads the zip by hand into data/HFD/HFD/ (gitignored; copy it into each new worktree).

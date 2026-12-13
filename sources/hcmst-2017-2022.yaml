@@ -10,11 +10,11 @@ year: 2023
 url: https://data.stanford.edu/hcmst2017
 oa: gold
 local:
-- HCMST/data/
+- data/HCMST/
 countries:
 - USA
 scripts:
-- HCMST/scripts/how_couples_meet_us.py
+- analysis/HCMST/scripts/how_couples_meet_us.py
 measurables:
 - how-couples-met
 notes: Wave 1 (2017) partnered respondents; retrospective, so couples that split before 2017 are missing.

@@ -5,17 +5,17 @@ publisher: NORC at the University of Chicago
 url: https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip
 oa: gold
 local:
-- GSS/data/
+- data/GSS/
 countries:
 - USA
 period:
 - 1972
 - 2024
 scripts:
-- GSS/scripts/education_sorting_us_gss.py
-- GSS/scripts/parenthood_by_politics_us.py
-- GSS/scripts/political_gender_gap_us.py
-- GSS/scripts/young_adults_no_sex_us.py
+- analysis/GSS/scripts/education_sorting_us_gss.py
+- analysis/GSS/scripts/parenthood_by_politics_us.py
+- analysis/GSS/scripts/political_gender_gap_us.py
+- analysis/GSS/scripts/young_adults_no_sex_us.py
 measurables:
 - political-gender-gap
 - sexual-inactivity

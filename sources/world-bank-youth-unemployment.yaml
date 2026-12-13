@@ -5,12 +5,12 @@ publisher: World Bank
 url: https://data.worldbank.org/indicator/SL.UEM.1524.ZS
 oa: gold
 local:
-- eurostat/data/change_matrix/
+- data/eurostat/change_matrix/
 period:
 - 2000
 - 2023
 scripts:
-- eurostat/scripts/change_matrix.py
+- analysis/eurostat/scripts/change_matrix.py
 factors:
 - job-insecurity
 measurables:

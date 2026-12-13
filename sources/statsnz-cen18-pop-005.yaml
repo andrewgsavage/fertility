@@ -10,7 +10,7 @@ period:
 - 2006
 - 2018
 scripts:
-- eurostat/scripts/change_matrix.py
+- analysis/eurostat/scripts/change_matrix.py
 measurables:
 - childlessness
 notes: No children and total stated by 5-year age are copied into NZ_CENSUS in the script. The 2018 question dropped the word "alive". Counts are randomly rounded.

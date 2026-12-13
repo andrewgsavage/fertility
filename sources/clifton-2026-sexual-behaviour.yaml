@@ -11,8 +11,8 @@ period:
 - 1990
 - 2024
 scripts:
-- SURVEYS/scripts/natsal4_lancet_tables.py
-- SURVEYS/scripts/sexual_inactivity.py
+- analysis/SURVEYS/scripts/natsal4_lancet_tables.py
+- analysis/SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity
 notes: "Covers Britain (no Northern Ireland). Four-wave values by age are in the appendix, not downloaded. The abstract prints 36.2-43.1 for women 16-24; p. 8 gives 32.6-43.1."

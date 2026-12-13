@@ -9,7 +9,7 @@ period:
 - 2013
 - 2024
 scripts:
-- SURVEYS/scripts/hbsc_vs_teen_births.py
+- analysis/SURVEYS/scripts/hbsc_vs_teen_births.py
 measurables:
 - asfr
 notes: "Single ages; used for Flanders and Wallonia."

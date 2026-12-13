@@ -5,8 +5,8 @@ publisher: Max Planck Institute for Demographic Research and Vienna Institute of
 url: https://www.fertilitydata.org/
 oa: gold
 local:
-- eurostat/data/change_matrix/
-- HFC/data/
+- data/eurostat/change_matrix/
+- data/HFC/
 countries:
 - ISL
 - ITA
@@ -17,11 +17,11 @@ period:
 - 1978
 - 2023
 scripts:
-- SURVEYS/scripts/hbsc_vs_teen_births.py
-- eurostat/scripts/change_matrix.py
-- HFC/scripts/korea_by_order.py
-- HFC/scripts/uruguay_by_order.py
-- HFD/scripts/mdf_facet.py
+- analysis/SURVEYS/scripts/hbsc_vs_teen_births.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/HFC/scripts/korea_by_order.py
+- analysis/HFC/scripts/uruguay_by_order.py
+- analysis/HFD/scripts/mdf_facet.py
 measurables:
 - asfr
 - tfr

@@ -5,7 +5,7 @@ enough for the multi-million-row birth registers.
 
 A .dbc file is the .dbf header stored as is, a 4-byte CRC, then the records compressed with
 PKWARE's DCL "implode". dbc_to_dbf expands it with common/dbc2dbf.c (after the structure of
-Mark Adler's blast.c in zlib's contrib), compiled with gcc on first use into NSO/data/bin/.
+Mark Adler's blast.c in zlib's contrib), compiled with gcc on first use into data/NSO/bin/.
 """
 
 import shutil

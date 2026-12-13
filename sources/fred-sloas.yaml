@@ -7,6 +7,6 @@ oa: gold
 countries:
 - USA
 scripts:
-- ONS/scripts/student_loan_debt_england_us.py
+- analysis/ONS/scripts/student_loan_debt_england_us.py
 measurables:
 - student-loan-debt

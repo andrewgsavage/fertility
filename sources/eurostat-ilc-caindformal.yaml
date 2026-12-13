@@ -5,9 +5,9 @@ publisher: Eurostat
 url: https://ec.europa.eu/eurostat/databrowser/view/ilc_caindformal/default/table
 oa: gold
 local:
-- eurostat/data/change_matrix/
+- data/eurostat/change_matrix/
 scripts:
-- eurostat/scripts/change_matrix.py
+- analysis/eurostat/scripts/change_matrix.py
 factors:
 - childcare-provision
 notes: Children under 3 in formal childcare (EU-SILC).

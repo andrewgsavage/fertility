@@ -12,8 +12,8 @@ period:
 - 1990
 - 2025
 scripts:
-- DHS/scripts/births_by_intention_dhs.py
-- DHS/scripts/sex_contraception_dhs.py
+- analysis/DHS/scripts/births_by_intention_dhs.py
+- analysis/DHS/scripts/sex_contraception_dhs.py
 measurables:
 - contraceptive-use
 - sexual-inactivity

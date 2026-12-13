@@ -3,7 +3,7 @@ birth cohort) use reversed Viridis, period-basis charts (one line per
 calendar year) use Plasma, and lines by age use Thermal on a fixed age axis.
 Buckets of cohorts or years take the color at their midpoint. Birth order,
 sex, education and living arrangement have fixed categorical colors.
-See agents-plotting.md.
+See .claude/plotting.md.
 """
 
 import re

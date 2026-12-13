@@ -5,10 +5,10 @@ publisher: Eurostat
 url: https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table
 oa: gold
 local:
-- eurostat/data/
+- data/eurostat/
 scripts:
-- eurostat/scripts/social_media_use_timeline.py
-- eurostat/scripts/social_media_vs_young_fertility.py
+- analysis/eurostat/scripts/social_media_use_timeline.py
+- analysis/eurostat/scripts/social_media_vs_young_fertility.py
 measurables:
 - social-media-use
 notes: Indicator I_IUSNET (social networks), ages 16-24.

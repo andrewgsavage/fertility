@@ -15,10 +15,10 @@ countries:
 - GBR_SCO
 - GBR_NIR
 scripts:
-- ONS/scripts/childless_at_40_by_education_uk.py
-- ONS/scripts/education_attainment_by_cohort_uk.py
-- ONS/scripts/family_size_by_education_uk.py
-- ONS/scripts/mean_age_first_birth_by_education_uk.py
+- analysis/ONS/scripts/childless_at_40_by_education_uk.py
+- analysis/ONS/scripts/education_attainment_by_cohort_uk.py
+- analysis/ONS/scripts/family_size_by_education_uk.py
+- analysis/ONS/scripts/mean_age_first_birth_by_education_uk.py
 factors:
 - education
 measurables:

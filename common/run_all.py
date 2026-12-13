@@ -1,11 +1,11 @@
-"""Regenerate every output: run each <SOURCE>/scripts/*.py entry point in dependency order.
+"""Regenerate every output: run each analysis/<SOURCE>/scripts/*.py entry point in dependency order.
 
     pixi run outputs            # every source folder
     pixi run outputs ONS HFD    # only these source folders
 
 A script whose input data isn't downloaded is skipped with a "missing data" note
-rather than stopping the run: either its own <SOURCE>/data folder is absent, or it
-fails with FileNotFoundError on a path under some */data/ folder. Downloads are
+rather than stopping the run: either its own data/<SOURCE> folder is absent, or it
+fails with FileNotFoundError on a path under data/. Downloads are
 separate (see README.md); nothing here fetches data.
 """
 
@@ -15,74 +15,74 @@ import subprocess
 import sys
 import time
 
-from common.paths import DATA_ROOT, REPO, data_dir
+from common.paths import ANALYSIS, DATA_ROOT, REPO, data_dir
 
 # Modules other scripts import, or that only print a sample: they write nothing.
 NOT_ENTRY_POINTS = {
-    "eurostat/scripts/_common.py",
-    "eurostat/scripts/abortion_by_age_national.py",
-    "eurostat/scripts/scatter_chart.py",
-    "eurostat/scripts/timeline_chart.py",
-    "eurostat/scripts/young_fertility.py",
-    "HFD/scripts/births_per_mother_period_grid.py",
-    "HFD/scripts/births_per_mother_region_grid.py",
-    "ONS/scripts/metrics.py",
-    "ONS/scripts/pupils_leaving_age_uk.py",
-    "ONS/scripts/births_per_mother_uk_ons.py",  # prints a sample from common/ons_births_per_mother.py
-    "ONS/scripts/mdf_uk_ons.py",  # prints a sample from common/ons_mdf.py
-    "NSO/scripts/download.py",  # downloads data; not part of regenerating outputs
-    "NSO/scripts/births_by_order_download.py",  # downloads data; not part of regenerating outputs
-    "FT/scripts/google_trends_app_stores.py",  # downloads data; not part of regenerating outputs
+    "analysis/eurostat/scripts/_common.py",
+    "analysis/eurostat/scripts/abortion_by_age_national.py",
+    "analysis/eurostat/scripts/scatter_chart.py",
+    "analysis/eurostat/scripts/timeline_chart.py",
+    "analysis/eurostat/scripts/young_fertility.py",
+    "analysis/HFD/scripts/births_per_mother_period_grid.py",
+    "analysis/HFD/scripts/births_per_mother_region_grid.py",
+    "analysis/ONS/scripts/metrics.py",
+    "analysis/ONS/scripts/pupils_leaving_age_uk.py",
+    "analysis/ONS/scripts/births_per_mother_uk_ons.py",  # prints a sample from common/ons_births_per_mother.py
+    "analysis/ONS/scripts/mdf_uk_ons.py",  # prints a sample from common/ons_mdf.py
+    "analysis/NSO/scripts/download.py",  # downloads data; not part of regenerating outputs
+    "analysis/NSO/scripts/births_by_order_download.py",  # downloads data; not part of regenerating outputs
+    "analysis/FT/scripts/google_trends_app_stores.py",  # downloads data; not part of regenerating outputs
 }
 
 # Scripts whose outputs other scripts read, in the order they must run. Everything
 # else runs after these, alphabetically.
 RUN_FIRST = [
-    "ONS/scripts/dhsc_parity_by_age.py",  # -> eurostat/scripts/abortion_parity.py
-    "NSO/scripts/births_by_order_rates.py",  # -> eurostat/scripts/change_matrix.py
-    "NSO/scripts/argentina_births_by_age.py",  # -> eurostat/scripts/change_matrix.py
-    "NSO/scripts/asia_births_by_age.py",  # -> eurostat/scripts/change_matrix.py
-    "NSO/scripts/more_births_by_age.py",  # -> eurostat/scripts/change_matrix.py
-    "HFC/scripts/mauritius_by_order.py",  # -> HFD/scripts/motherhood_probability.py, eurostat/scripts/change_matrix.py
-    "eurostat/scripts/greece_by_order.py",  # -> same
-    "ILO/scripts/coupling_ilo.py",  # -> common/coupling_hfd.py
-    "FT/scripts/ft_birth_rates_everywhere.py",  # -> FT/scripts/ft_birth_rates_charts.py, ft_headline_checks.py
-    "FT/scripts/ft_coupling.py",  # -> common/coupling_hfd.py
-    "NSO/scripts/coupling_nso.py",  # -> common/coupling_hfd.py
-    "UN/scripts/coupling_un.py",  # -> UN, DHS coupling charts
-    "DHS/scripts/dhs_mothers.py",  # -> DHS/scripts/coupling_vs_mothers.py
-    "ONS/scripts/parse_csv.py",  # -> build_plotly_map.py, build_plotly_scatter.py
-    "ONS/scripts/parse_housing_csv.py",  # -> build_plotly_scatter.py
-    "ONS/scripts/parse_population_csv.py",  # -> build_plotly_scatter.py
-    "ONS/scripts/simplify_geojson.py",  # -> build_plotly_map.py
-    "ILO/scripts/separated_ilo.py",  # -> ILO/scripts/separation_vs_second_birth.py
-    "eurostat/scripts/lone_parents_divorce_europe.py",  # -> ILO/scripts/separation_vs_second_birth.py
-    "ONS/scripts/coupling_by_age_ew.py",  # -> ONS/scripts/births_by_union_ew.py
-    "ONS/scripts/births_by_union_ew.py",  # -> HFD/scripts/couples_vs_births_per_couple.py
-    "ACS/scripts/acs_births_by_union.py",  # -> HFD/scripts/couples_vs_births_per_couple.py
-    "ACS/scripts/acs_births_by_education.py",  # -> ACS/scripts/fertility_by_education_us.py, NCHS/scripts/births_by_education_us.py, birth_rate_ratio_by_education_us.py
-    "NSO/scripts/brazil_births_by_education.py",  # -> NSO/scripts/latam_fertility_by_education.py, eurostat/scripts/education_curves_facet.py
-    "NSO/scripts/mexico_births_by_education.py",  # -> NSO/scripts/latam_fertility_by_education.py, eurostat/scripts/education_curves_facet.py
-    "ACS/scripts/fertility_by_education_us.py",  # -> eurostat/scripts/education_curves_facet.py
-    "NSO/scripts/colombia_fertility_by_education.py",  # -> eurostat/scripts/education_curves_facet.py
-    "NSO/scripts/taiwan_fertility_by_education.py",  # -> eurostat/scripts/education_curves_facet.py
-    "eurostat/scripts/fertility_by_education_nordic.py",  # -> same
-    "eurostat/scripts/fertility_by_education_europe_curves.py",  # -> same
-    "GGS/scripts/young_ideals_europe.py",  # -> eurostat/scripts/change_matrix.py
-    "GSS/scripts/ideal_by_cohort_us.py",  # -> eurostat/scripts/change_matrix.py
-    "FT/scripts/smartphone_takeoff.py",  # -> eurostat/scripts/smartphone_milestones.py
+    "analysis/ONS/scripts/dhsc_parity_by_age.py",  # -> analysis/eurostat/scripts/abortion_parity.py
+    "analysis/NSO/scripts/births_by_order_rates.py",  # -> analysis/eurostat/scripts/change_matrix.py
+    "analysis/NSO/scripts/argentina_births_by_age.py",  # -> analysis/eurostat/scripts/change_matrix.py
+    "analysis/NSO/scripts/asia_births_by_age.py",  # -> analysis/eurostat/scripts/change_matrix.py
+    "analysis/NSO/scripts/more_births_by_age.py",  # -> analysis/eurostat/scripts/change_matrix.py
+    "analysis/HFC/scripts/mauritius_by_order.py",  # -> analysis/HFD/scripts/motherhood_probability.py, analysis/eurostat/scripts/change_matrix.py
+    "analysis/eurostat/scripts/greece_by_order.py",  # -> same
+    "analysis/ILO/scripts/coupling_ilo.py",  # -> common/coupling_hfd.py
+    "analysis/FT/scripts/ft_birth_rates_everywhere.py",  # -> analysis/FT/scripts/ft_birth_rates_charts.py, ft_headline_checks.py
+    "analysis/FT/scripts/ft_coupling.py",  # -> common/coupling_hfd.py
+    "analysis/NSO/scripts/coupling_nso.py",  # -> common/coupling_hfd.py
+    "analysis/UN/scripts/coupling_un.py",  # -> UN, DHS coupling charts
+    "analysis/DHS/scripts/dhs_mothers.py",  # -> analysis/DHS/scripts/coupling_vs_mothers.py
+    "analysis/ONS/scripts/parse_csv.py",  # -> build_plotly_map.py, build_plotly_scatter.py
+    "analysis/ONS/scripts/parse_housing_csv.py",  # -> build_plotly_scatter.py
+    "analysis/ONS/scripts/parse_population_csv.py",  # -> build_plotly_scatter.py
+    "analysis/ONS/scripts/simplify_geojson.py",  # -> build_plotly_map.py
+    "analysis/ILO/scripts/separated_ilo.py",  # -> analysis/ILO/scripts/separation_vs_second_birth.py
+    "analysis/eurostat/scripts/lone_parents_divorce_europe.py",  # -> analysis/ILO/scripts/separation_vs_second_birth.py
+    "analysis/ONS/scripts/coupling_by_age_ew.py",  # -> analysis/ONS/scripts/births_by_union_ew.py
+    "analysis/ONS/scripts/births_by_union_ew.py",  # -> analysis/HFD/scripts/couples_vs_births_per_couple.py
+    "analysis/ACS/scripts/acs_births_by_union.py",  # -> analysis/HFD/scripts/couples_vs_births_per_couple.py
+    "analysis/ACS/scripts/acs_births_by_education.py",  # -> analysis/ACS/scripts/fertility_by_education_us.py, analysis/NCHS/scripts/births_by_education_us.py, birth_rate_ratio_by_education_us.py
+    "analysis/NSO/scripts/brazil_births_by_education.py",  # -> analysis/NSO/scripts/latam_fertility_by_education.py, analysis/eurostat/scripts/education_curves_facet.py
+    "analysis/NSO/scripts/mexico_births_by_education.py",  # -> analysis/NSO/scripts/latam_fertility_by_education.py, analysis/eurostat/scripts/education_curves_facet.py
+    "analysis/ACS/scripts/fertility_by_education_us.py",  # -> analysis/eurostat/scripts/education_curves_facet.py
+    "analysis/NSO/scripts/colombia_fertility_by_education.py",  # -> analysis/eurostat/scripts/education_curves_facet.py
+    "analysis/NSO/scripts/taiwan_fertility_by_education.py",  # -> analysis/eurostat/scripts/education_curves_facet.py
+    "analysis/eurostat/scripts/fertility_by_education_nordic.py",  # -> same
+    "analysis/eurostat/scripts/fertility_by_education_europe_curves.py",  # -> same
+    "analysis/GGS/scripts/young_ideals_europe.py",  # -> analysis/eurostat/scripts/change_matrix.py
+    "analysis/GSS/scripts/ideal_by_cohort_us.py",  # -> analysis/eurostat/scripts/change_matrix.py
+    "analysis/FT/scripts/smartphone_takeoff.py",  # -> analysis/eurostat/scripts/smartphone_milestones.py
 ]
 
 # A script that reads its own source's data folder this way is skipped up front
 # when that folder is absent.
 OWN_DATA_RE = re.compile(r'data_dir\(\s*"(?P<src>[^"]+)"\s*\)')
 TIMEOUT = 600  # seconds per script; the slowest takes well under a minute
-MISSING_DATA_RE =re.compile(r"FileNotFoundError: .*[\\/]data[\\/][^\n]*")
+MISSING_DATA_RE = re.compile(r"FileNotFoundError: .*[\\/]data[\\/][^\n]*")
 
 
 def entry_points(sources=None):
     scripts = sorted(
-        (p.relative_to(REPO).as_posix() for p in REPO.glob("*/scripts/*.py")),
+        (p.relative_to(REPO).as_posix() for p in ANALYSIS.glob("*/scripts/*.py")),
         key=str.lower,
     )
     scripts = [s for s in scripts if s not in NOT_ENTRY_POINTS]
@@ -90,12 +90,12 @@ def entry_points(sources=None):
     ordered = first + [s for s in scripts if s not in first]
     if sources:
         wanted = {s.strip("/\\").lower() for s in sources}
-        ordered = [s for s in ordered if s.split("/")[0].lower() in wanted]
+        ordered = [s for s in ordered if s.split("/")[1].lower() in wanted]
     return ordered
 
 
 def own_data_missing(script):
-    source = script.split("/")[0]
+    source = script.split("/")[1]
     text = (REPO / script).read_text(encoding="utf-8")
     if OWN_DATA_RE.search(text) and not data_dir(source).exists():
         return data_dir(source).relative_to(DATA_ROOT).as_posix() + "/"

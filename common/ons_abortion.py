@@ -1,10 +1,10 @@
 """England & Wales abortions (DHSC abortion statistics) and births (HFD), shared by
-ONS/scripts/abortion_share_uk.py and the eurostat abortion charts.
+analysis/ONS/scripts/abortion_share_uk.py and the eurostat abortion charts.
 
 Inputs (not in git):
-  ONS/data/abortion-statistics-2023-england-and-wales-residents.ods
+  data/ONS/abortion-statistics-2023-england-and-wales-residents.ods
       https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2023
-  HFD/data/HFD/birthsRR.txt  (Human Fertility Database, all-countries zip)
+  data/HFD/HFD/birthsRR.txt  (Human Fertility Database, all-countries zip)
 """
 
 import re

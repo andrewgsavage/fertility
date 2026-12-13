@@ -32,6 +32,6 @@ attempts:
       (linked from the projections page) has the chart as an image.
     retry: Find the 2016-based reference volume fertility chapter through the ONS site navigation.
 notes: >-
-  2016_tfr_cfs.csv and the US CDC parity file (eurostat/data/national/us_cdc_parity.csv, used by
+  2016_tfr_cfs.csv and the US CDC parity file (data/eurostat/national/us_cdc_parity.csv, used by
   abortion_parity.py) were rebuilt on 2026-12-02 from the values in tracked outputs; rebuilt charts
   matched the old data exactly.

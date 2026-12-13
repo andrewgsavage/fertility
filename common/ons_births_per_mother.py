@@ -33,7 +33,7 @@ VALUE_4PLUS = 4.0
 # no more children past this age" — safe near the end of the fertile
 # window, but a severe *under*-estimate for a cohort simply too young for
 # the data to have caught up with yet. Only cohorts whose tracked hazards
-# reach this age are used at all (mirrors HFD/scripts/births_per_mother_region_grid.py's
+# reach this age are used at all (mirrors analysis/HFD/scripts/births_per_mother_region_grid.py's
 # MIN_COMPLETE_AGE for the same reason).
 MIN_COMPLETE_AGE = 40
 
@@ -88,7 +88,7 @@ def _expected_children_curve(hazards):
 def load_expected_children_curves():
     """{cohort: {age: expected total children given first birth at that
     age}} — the reusable entry point for other scripts (see
-    HFD/scripts/births_per_mother_region_grid.py, which folds this into
+    analysis/HFD/scripts/births_per_mother_region_grid.py, which folds this into
     the Western Europe region grid as a "UK_ONS" column)."""
     by_cohort = load_table3_shares()
     curves = {}

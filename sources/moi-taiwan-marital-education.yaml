@@ -5,14 +5,14 @@ publisher: Ministry of the Interior, Taiwan
 url: https://data.gov.tw/dataset/117988
 oa: gold
 local:
-- NSO/data/marriage_by_education/
+- data/NSO/marriage_by_education/
 countries:
 - TWN
 period:
 - 2015
 - 2024
 scripts:
-- NSO/scripts/marriage_by_education_asia.py
+- analysis/NSO/scripts/marriage_by_education_asia.py
 measurables:
 - marriage
 - educational-attainment

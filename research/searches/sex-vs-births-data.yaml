@@ -42,4 +42,4 @@ attempts:
 next: >-
   State YRBS sexual activity 2005-2019 against Guttmacher state tables 8-40. Abortions by age in New Zealand (Stats NZ) for
   the Youth2000 surveys. Older IGJ/IGZ annual reports.
-notes: The Guttmacher xlsx is in SURVEYS/data/guttmacher in the main checkout; SURVEYS/scripts/guttmacher_us.py extracts it.
+notes: The Guttmacher xlsx is in data/SURVEYS/guttmacher in the main checkout; analysis/SURVEYS/scripts/guttmacher_us.py extracts it.

@@ -254,7 +254,7 @@ Same data as the Chart tab, with a log y-axis -- useful here since the reference
 | 2010-14 | 0.96 | 0.58 | 0.50 | 0.87 | 0.45 | 0.55 | 1.04 | 1.32 | 1.59 | 0.93 | 1.30 | 1.57 |
 | 2015-17 | 0.62 | 0.50 | 0.64 | 0.52 | 0.37 | 0.67 | 1.00 | 1.21 | 1.53 | 0.83 | 1.17 | 1.46 |
 
-Digitized from Kulu, Kuang, Christison & Berrington (2025) Figure 11 -- see `ONS/scripts/first_birth_rates_by_education_uk.py` for the calibration method and per-point confidence notes.
+Digitized from Kulu, Kuang, Christison & Berrington (2025) Figure 11 -- see `analysis/ONS/scripts/first_birth_rates_by_education_uk.py` for the calibration method and per-point confidence notes.
 :::
 
 :::{tab-item} Age colour comparison

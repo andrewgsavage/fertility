@@ -5,14 +5,14 @@ publisher: Statistics Bureau of Japan
 url: https://www.e-stat.go.jp/stat-search/files?tclass=000001038689&cycle=0&layout=datalist
 oa: gold
 local:
-- NSO/data/marriage_by_education/
+- data/NSO/marriage_by_education/
 countries:
 - JPN
 period:
 - 2010
 - 2020
 scripts:
-- NSO/scripts/marriage_by_education_asia.py
+- analysis/NSO/scripts/marriage_by_education_asia.py
 measurables:
 - marriage
 - educational-attainment

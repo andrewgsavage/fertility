@@ -5,16 +5,16 @@ publisher: Statistics Netherlands (CBS)
 url: https://opendata.cbs.nl/ODataApi/odata/37620
 oa: gold
 local:
-- NSO/data/
+- data/NSO/
 countries:
 - NLD
 period:
 - 1995
 - 2025
 scripts:
-- eurostat/scripts/change_matrix.py
-- NSO/scripts/download.py
-- NSO/scripts/coupling_nso.py
-- NSO/scripts/coupling_mothers_lexis.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/NSO/scripts/download.py
+- analysis/NSO/scripts/coupling_nso.py
+- analysis/NSO/scripts/coupling_mothers_lexis.py
 measurables:
 - share-in-couple

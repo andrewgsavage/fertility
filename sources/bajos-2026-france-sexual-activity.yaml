@@ -11,8 +11,8 @@ period:
 - 1992
 - 2023
 scripts:
-- SURVEYS/scripts/paper_tables.py
-- SURVEYS/scripts/sexual_inactivity.py
+- analysis/SURVEYS/scripts/paper_tables.py
+- analysis/SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity
 notes: "Table 1 was corrected on 17 October 2026. The abstract still gives 16.6 lifetime partners for men in 2023; corrected table 1 gives 16.4."

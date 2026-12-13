@@ -10,7 +10,7 @@ period:
 - 2006
 - 2017
 scripts:
-- SURVEYS/scripts/paper_tables.py
+- analysis/SURVEYS/scripts/paper_tables.py
 measurables:
 - sexual-inactivity
 notes: "Boys 12-13 in 2006-07 print n = 197,274, which looks wrong; left blank in the extract."

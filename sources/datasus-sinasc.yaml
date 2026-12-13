@@ -5,15 +5,15 @@ publisher: DATASUS, Ministério da Saúde, Brazil
 url: ftp://ftp.datasus.gov.br/dissemin/publicos/SINASC/1996_/Dados/DNRES/
 oa: gold
 local:
-- NSO/data/bra/
+- data/NSO/bra/
 countries:
 - BRA
 period:
 - 1996
 - 2024
 scripts:
-- NSO/scripts/births_by_order_download.py
-- NSO/scripts/births_by_order_rates.py
+- analysis/NSO/scripts/births_by_order_download.py
+- analysis/NSO/scripts/births_by_order_rates.py
 measurables:
 - births
 notes: >-

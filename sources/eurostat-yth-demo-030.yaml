@@ -5,11 +5,11 @@ publisher: Eurostat
 url: https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table
 oa: gold
 local:
-- eurostat/data/
+- data/eurostat/
 scripts:
-- eurostat/scripts/change_matrix.py
-- eurostat/scripts/leaving_home_vs_tfr.py
-- eurostat/scripts/leaving_home_cohort.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/eurostat/scripts/leaving_home_vs_tfr.py
+- analysis/eurostat/scripts/leaving_home_cohort.py
 measurables:
 - leaving-home-timing
 notes: LFS-based; series breaks in some countries; UK ends 2019.

@@ -5,15 +5,15 @@ publisher: Instituto Nacional de Estadística y Geografía (INEGI), Mexico
 url: https://www.inegi.org.mx/programas/natalidad/
 oa: gold
 local:
-- NSO/data/mex/
+- data/NSO/mex/
 countries:
 - MEX
 period:
 - 1985
 - 2025
 scripts:
-- NSO/scripts/births_by_order_download.py
-- NSO/scripts/births_by_order_rates.py
+- analysis/NSO/scripts/births_by_order_download.py
+- analysis/NSO/scripts/births_by_order_rates.py
 measurables:
 - births
 notes: >-

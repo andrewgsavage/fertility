@@ -10,11 +10,11 @@ year: 2024
 doi: 10.1363/2024.300581
 url: https://www.guttmacher.org/report/pregnancies-births-abortions-in-united-states-1973-2020
 local:
-- SURVEYS/data/guttmacher/
+- data/SURVEYS/guttmacher/
 scripts:
-- SURVEYS/scripts/guttmacher_us.py
-- SURVEYS/scripts/nsfg_pregnancy_breakdown.py
-- SURVEYS/scripts/nsfg_births_by_intention_1995.py
+- analysis/SURVEYS/scripts/guttmacher_us.py
+- analysis/SURVEYS/scripts/nsfg_pregnancy_breakdown.py
+- analysis/SURVEYS/scripts/nsfg_births_by_intention_1995.py
 countries:
 - USA
 period: [1973, 2020]

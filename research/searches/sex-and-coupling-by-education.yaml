@@ -42,7 +42,7 @@ attempts:
     outcome: partial
     why: One survey, 2010-12; ages 16-74; the top education group includes those still studying.
   - date: 2026-12-01
-    tried: Ghaznavi 2019, Japanese National Fertility Survey 2010 (SURVEYS/data/jnfs/ghaznavi2019.html), Table 2
+    tried: Ghaznavi 2019, Japanese National Fertility Survey 2010 (data/SURVEYS/jnfs/ghaznavi2019.html), Table 2
     outcome: partial
     why: Heterosexual inexperience by education at 25-39, 2010 only.
   - date: 2026-12-01
@@ -130,7 +130,7 @@ attempts:
     url: https://www.resolutionfoundation.org/app/uploads/2026/03/Bye-bye-baby.pdf
     outcome: found
     why: >-
-      25-29 by sex and degree, 1998-99 to 2023-24; values in resolution/intermediate/figure7_coupling.csv. Levels are
+      25-29 by sex and degree, 1998-99 to 2023-24; values in analysis/resolution/intermediate/figure7_coupling.csv. Levels are
       about ten points or more above Census 2021.
   - date: 2026-12-01
     tried: ONS Census 2021 custom dataset API, highest_qualification x living_arrangements_11a x resident_age_18a x sex, England and Wales

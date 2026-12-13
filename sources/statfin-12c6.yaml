@@ -5,13 +5,13 @@ publisher: Statistics Finland
 url: https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/perh/12c6.px
 oa: gold
 local:
-- NSO/data/
+- data/NSO/
 countries:
 - FIN
 scripts:
-- eurostat/scripts/change_matrix.py
-- NSO/scripts/download.py
-- NSO/scripts/coupling_nso.py
-- NSO/scripts/coupling_mothers_lexis.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/NSO/scripts/download.py
+- analysis/NSO/scripts/coupling_nso.py
+- analysis/NSO/scripts/coupling_mothers_lexis.py
 measurables:
 - share-in-couple

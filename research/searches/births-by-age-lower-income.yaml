@@ -6,7 +6,7 @@ status: answered
 answer: >-
   The DHS API has 3-year age-specific rates by survey; 31 countries outside Europe have a survey in
   2007-2013 and another from 2017 on, at least five years apart. Charted by
-  eurostat/scripts/drop_by_age_developing.py but not used on a page.
+  analysis/eurostat/scripts/drop_by_age_developing.py but not used on a page.
 countries: all
 attempts:
   - date: 2026-12-01

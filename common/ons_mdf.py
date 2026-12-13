@@ -3,7 +3,7 @@ Table 3 (percentage distribution of women by number of live-born children,
 by age and year of birth) -- HFD's tfrRRbo.txt (docs/hfd/mdf.md's main data
 source) only has UK birth-order data from 2013, so this extends coverage
 back using the same cohort-hazard reslicing approach as
-ONS/scripts/cond_asfr_uk_ons.py.
+analysis/ONS/scripts/cond_asfr_uk_ons.py.
 
 At each age, Table 3's cumulative % distribution (0, 1, 2, 3, 4+ children)
 differences into discrete parity-progression hazards -- q1: probability of

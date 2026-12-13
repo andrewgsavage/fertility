@@ -9,13 +9,13 @@ period:
 - 1995
 - 2025
 scripts:
-- SURVEYS/scripts/sex_by_education_us.py
-- SURVEYS/scripts/sex_cohorts_us.py
-- SURVEYS/scripts/sexual_inactivity.py
-- SURVEYS/scripts/couple_single_split.py
-- SURVEYS/scripts/sex_active_births.py
-- SURVEYS/scripts/nsfg_pregnancy_breakdown.py
-- SURVEYS/scripts/nsfg_births_by_intention_1995.py
+- analysis/SURVEYS/scripts/sex_by_education_us.py
+- analysis/SURVEYS/scripts/sex_cohorts_us.py
+- analysis/SURVEYS/scripts/sexual_inactivity.py
+- analysis/SURVEYS/scripts/couple_single_split.py
+- analysis/SURVEYS/scripts/sex_active_births.py
+- analysis/SURVEYS/scripts/nsfg_pregnancy_breakdown.py
+- analysis/SURVEYS/scripts/nsfg_births_by_intention_1995.py
 measurables:
 - sexual-inactivity
 - contraceptive-use

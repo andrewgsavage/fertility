@@ -24,7 +24,7 @@ attempts:
       Topics are health, family and learning about sex, contraception, sexual experience and
       practices, partners, reproductive health, STIs, sexual function and wellbeing, attitudes and
       demographics. No fertility-intention or wanting-children topic; the only fertility item added
-      after piloting is use of fertility-tracking devices. Local copy in SURVEYS/data/natsal-4.
+      after piloting is use of fertility-tracking devices. Local copy in data/SURVEYS/natsal-4.
   - date: 2026-12-03
     tried: Natsal-4 technical report, chapter 9 weighting (calibration targets, table 9.1)
     url: https://www.natsal.ac.uk/researchers/natsal-4/

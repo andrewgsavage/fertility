@@ -9,7 +9,7 @@ period:
 - 1997
 - 2021
 scripts:
-- SURVEYS/scripts/sexual_inactivity.py
+- analysis/SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity
 notes: "Rounds 11-16, e-Stat count tables; sexual experience of the never-married, unweighted."

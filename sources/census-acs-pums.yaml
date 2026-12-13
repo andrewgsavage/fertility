@@ -5,18 +5,18 @@ publisher: US Census Bureau
 url: https://www2.census.gov/programs-surveys/acs/data/pums/
 oa: gold
 local:
-- ACS/data/
-- NSO/data/acs_pums/
+- data/ACS/
+- data/NSO/acs_pums/
 countries:
 - USA
 period:
 - 2008
 - 2024
 scripts:
-- NSO/scripts/coupling_by_education_us.py
-- ACS/scripts/acs_births_by_union.py
-- NSO/scripts/education_sorting_us_acs.py
-- NSO/scripts/partner_matching_us.py
+- analysis/NSO/scripts/coupling_by_education_us.py
+- analysis/ACS/scripts/acs_births_by_union.py
+- analysis/NSO/scripts/education_sorting_us_acs.py
+- analysis/NSO/scripts/partner_matching_us.py
 measurables:
 - births
 - asfr
