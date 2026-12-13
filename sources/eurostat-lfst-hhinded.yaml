@@ -5,9 +5,9 @@ publisher: Eurostat
 url: https://ec.europa.eu/eurostat/databrowser/view/lfst_hhinded/default/table
 oa: gold
 local:
-- eurostat/data/lfst_hhinded.csv
+- data/eurostat/lfst_hhinded.csv
 scripts:
-- eurostat/scripts/coupling_by_education_eulfs.py
+- analysis/eurostat/scripts/coupling_by_education_eulfs.py
 measurables:
 - share-in-couple
 - educational-attainment

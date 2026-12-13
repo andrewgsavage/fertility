@@ -6,7 +6,7 @@ question: >-
 status: partial
 answer: >-
   Extracts in research/data/survey_{seksualvane,norcouples2006,ungdata,srhr,ungkab,skolbarn,finsex,
-  kouluterveyskysely,sexus,ssb,scb,hagstofa}_*.csv, built by SURVEYS/scripts/nordic_extract.py. No
+  kouluterveyskysely,sexus,ssb,scb,hagstofa}_*.csv, built by analysis/SURVEYS/scripts/nordic_extract.py. No
   open microdata found. Longest age-specific trends: FINSEX frequency 1971-2015 (read from charts),
   Finnish school surveys 2000-2025, SSB cohabitation by 5-year age 1977-2022, and single-year
   household registers for Sweden 2011-2025 and Iceland 1998-2026. Ever had sex at 16-29 in Sweden
@@ -282,8 +282,8 @@ next:
   - NorLAG, and Norwegian coital frequency by age 1987-2002 beyond two searches.
 notes: >-
   Denmark FAM100N and Finland StatFin 12c6 are in coupling-by-narrow-age. SRHR 2017 and 2024 are not
-  cleanly comparable because the filter question changed. SURVEYS/data/ungdata holds four files named
+  cleanly comparable because the filter question changed. data/SURVEYS/ungdata holds four files named
   .pdf that are HTML error pages (kudos48092, kudos40699, ungdata2019, ungdata2022); the good ones are
-  ungdata_nova_48092.pdf and ungdata_nova_40699.pdf. SURVEYS/data/scb/HushallT07CKM_2025.json is
+  ungdata_nova_48092.pdf and ungdata_nova_40699.pdf. data/SURVEYS/scb/HushallT07CKM_2025.json is
   superseded by HushallT07CKM_2025_allhouseholds.json. Not used: ung_i_agder_2025.pdf,
   finsex/tornava_2026.pdf, srhr/norrland.pdf, srhr/sthlm_2022_8.pdf.

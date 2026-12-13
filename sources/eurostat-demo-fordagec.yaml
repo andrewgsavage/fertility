@@ -5,14 +5,14 @@ publisher: Eurostat
 url: https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table
 oa: gold
 local:
-- eurostat/data/change_matrix/
+- data/eurostat/change_matrix/
 period:
 - 2000
 - 2024
 scripts:
-- eurostat/scripts/change_matrix.py
-- eurostat/scripts/country_timelines.py
-- eurostat/scripts/policy_event_study.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/eurostat/scripts/country_timelines.py
+- analysis/eurostat/scripts/policy_event_study.py
 measurables:
 - births
 - young-first-births

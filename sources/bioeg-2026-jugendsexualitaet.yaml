@@ -11,7 +11,7 @@ period:
 - 2019
 - 2025
 scripts:
-- SURVEYS/scripts/sexual_inactivity.py
+- analysis/SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity
 notes: "Ever had heterosexual sex by single age 14-25, p. 8."

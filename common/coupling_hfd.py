@@ -1,12 +1,12 @@
 """First-birth rates and % of women with a child for every HFD country (plus the UK from
 ONS), and coupling rates from ILO, national statistics offices and the FT, shared by
-ILO/scripts/coupling_vs_cond_asfr.py and the UN, eurostat and DHS equivalents.
+analysis/ILO/scripts/coupling_vs_cond_asfr.py and the UN, eurostat and DHS equivalents.
 
 y: first births per childless woman (HFD mi.txt, m1x), pooled over the chosen single ages
    with HFD childless-women exposures (exposRRpa.txt, E0x) as weights. UK: England and
    Wales reconstruction from ONS cohort table 3 (ages 21-45 only).
-x: % married or cohabiting (coupling()), from the CSV outputs of ILO/scripts/coupling_ilo.py,
-   NSO/scripts/coupling_nso.py and FT/scripts/ft_coupling.py.
+x: % married or cohabiting (coupling()), from the CSV outputs of analysis/ILO/scripts/coupling_ilo.py,
+   analysis/NSO/scripts/coupling_nso.py and analysis/FT/scripts/ft_coupling.py.
 """
 
 import pandas as pd
@@ -78,7 +78,7 @@ def coupling(ilo_codes=ILO_CODES, ft_codes=FT_CODES):
                       nso[["code", "year", "age", "share"]]])
 
 
-# UN World Marriage Data countries with HFD rates (UN/scripts/coupling_vs_cond_asfr_un.py).
+# UN World Marriage Data countries with HFD rates (analysis/UN/scripts/coupling_vs_cond_asfr_un.py).
 UN_X_AGES = ["15-19", "20-24", "25-29", "30-34", "35-39", "40-44"]
 UN_HFD_CODES = {
     "Austria": "AUT", "Bulgaria": "BGR", "Belarus": "BLR", "Canada": "CAN", "Chile": "CHL", "Czechia": "CZE",

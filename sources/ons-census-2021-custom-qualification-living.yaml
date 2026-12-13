@@ -5,14 +5,14 @@ publisher: Office for National Statistics
 url: https://www.ons.gov.uk/datasets/create
 oa: gold
 local:
-- ONS/data/census2021/qualification_living_arrangements_age_sex_ew.csv
+- data/ONS/census2021/qualification_living_arrangements_age_sex_ew.csv
 countries:
 - GBRTENW
 period:
 - 2021
 - 2021
 scripts:
-- ONS/scripts/coupling_by_education_census2021.py
+- analysis/ONS/scripts/coupling_by_education_census2021.py
 measurables:
 - share-in-couple
 - educational-attainment

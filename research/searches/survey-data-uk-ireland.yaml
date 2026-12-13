@@ -22,7 +22,7 @@ attempts:
     url: https://www.natsal.ac.uk/researchers/natsal-4/
     outcome: found
     why: >-
-      Files in SURVEYS/data/natsal-4. Never had sex at 16-24 and median occasions in 4 weeks at 16-44 for
+      Files in data/SURVEYS/natsal-4. Never had sex at 16-24 and median occasions in 4 weeks at 16-44 for
       all four waves. The behaviour trend paper uses the probability samples only (n=6,719; 16-17s only in
       the address-based sample), not the ~19,000 total, which includes a 12,268 non-probability panel.
       The technical report was saved, not read.
@@ -31,7 +31,7 @@ attempts:
     url: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01766-6/fulltext
     outcome: partial
     why: >-
-      HTTP 403 to scripts; the user downloaded the PDF (SURVEYS/data/natsal-4/lancet). Tables 1 and 2 give
+      HTTP 403 to scripts; the user downloaded the PDF (data/SURVEYS/natsal-4/lancet). Tables 1 and 2 give
       Natsal-4 by sex and age with CIs; figures 1-4 plot all four waves without value labels. The abstract's
       36.2-43.1 interval for women 16-24 is 32.6-43.1 on p. 8. The four-wave values are in the appendix
       (pp 14-15, 17-20), not downloaded. Tables 1 and 2 are in research/data/survey_natsal4_lancet_by_age.csv.

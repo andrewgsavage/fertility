@@ -88,7 +88,7 @@ Trends scales each country to its own peak, so it doesn't show what share of peo
 ```{note}
 TFR: [UN WPP 2024](https://population.un.org/wpp/) via [Our World in Data](https://ourworldindata.org/grapher/children-born-per-woman), estimates to 2023, so countries with later take-off have shorter series. Take-off: [Google Trends](https://trends.google.com/) app-store searches, as in the table above. The FT median line uses the FT's eight countries, dates and TFR. Countries: the FT's eight plus 57 others, mostly with population over 10 million, with enough search volume. The y-axis is cut at ±50%: Taiwan (to +168%, a trend fitted through its 2010 low heads towards zero), Nepal and Bangladesh go above it, Ukraine (−54%, war) below.
 
-Per-country series: `FT/outputs/smartphone_vs_trend.csv`. 63 of 65 countries cross the search threshold in 2010–2013 (Japan, South Korea, Taiwan and Sweden in 2010), China in 2014 (Google is blocked) and Ethiopia in 2016. Median gap 5–7 years after take-off −6%, against −13.7% for the FT's eight; six years after, −5.8% against −14.4%. FT dates: US 2007, Iran 2015.
+Per-country series: `analysis/FT/outputs/smartphone_vs_trend.csv`. 63 of 65 countries cross the search threshold in 2010–2013 (Japan, South Korea, Taiwan and Sweden in 2010), China in 2014 (Google is blocked) and Ethiopia in 2016. Median gap 5–7 years after take-off −6%, against −13.7% for the FT's eight; six years after, −5.8% against −14.4%. FT dates: US 2007, Iran 2015.
 ```
 :::
 
@@ -118,7 +118,7 @@ With search dates the gap opens 3–4 years after take-off and grows steadily, w
 ```{note}
 Gap = mean % difference between TFR and a linear trend over the 10 years up to the moved date, 5–7 years after that date. TFR: FT chart data (FT's eight) and [UN WPP 2024](https://population.un.org/wpp/) via [Our World in Data](https://ourworldindata.org/grapher/children-born-per-woman) (65 countries). Moving dates later shortens the post-period before 2023, so the +3 and +4 points cover fewer countries.
 
-Per-country values: `FT/outputs/smartphone_placebo.csv`. FT countries: median −17% to −18% with dates 1–3 years later, −13.7% at the FT dates, above trend 3+ years earlier. Early anchors give large positive gaps because a 10-year line through the steeper falls of earlier decades overshoots downward. Hudson and Moscoso Boedo: teen births 3.5% lower four to six years after a cable upgrade (October 2026 version).
+Per-country values: `analysis/FT/outputs/smartphone_placebo.csv`. FT countries: median −17% to −18% with dates 1–3 years later, −13.7% at the FT dates, above trend 3+ years earlier. Early anchors give large positive gaps because a 10-year line through the steeper falls of earlier decades overshoots downward. Hudson and Moscoso Boedo: teen births 3.5% lower four to six years after a cable upgrade (October 2026 version).
 ```
 :::
 
@@ -402,7 +402,7 @@ Brazil's fall in the 2000s was all second and later births. Since 2015 first bir
 ```{note}
 FT chart data, Flourish visualisation 28957389. FT sources: UN World Population Prospects, national statistics agencies, Birth Gauge. Regional groupings and weights are the FT's and aren't documented.
 
-Redrawn from the article's Flourish charts, as are those below; data in `FT/outputs/ft_birth_rates_everywhere.csv`. Eastern Asia 1.65 (2010) to 0.96 (2025); Latin America 2.06 to 1.39, with a drop of 0.18 from 2023 to 2024; Northern Europe and high-income average 1.39–1.40.
+Redrawn from the article's Flourish charts, as are those below; data in `analysis/FT/outputs/ft_birth_rates_everywhere.csv`. Eastern Asia 1.65 (2010) to 0.96 (2025); Latin America 2.06 to 1.39, with a drop of 0.18 from 2023 to 2024; Northern Europe and high-income average 1.39–1.40.
 ```
 :::
 

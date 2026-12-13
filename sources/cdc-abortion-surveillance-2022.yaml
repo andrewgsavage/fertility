@@ -17,7 +17,7 @@ period:
 - 2013
 - 2022
 scripts:
-- SURVEYS/scripts/nsfg_births_by_intention_1995.py
+- analysis/SURVEYS/scripts/nsfg_births_by_intention_1995.py
 measurables:
 - abortions
 notes: 'Table of % and rate by known age and year, 43 reporting areas, read through the PubMed Central API; other tables not read. Used for age shares 2020-2022.'

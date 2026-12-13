@@ -6,13 +6,13 @@ from sphinx.application import Sphinx
 from sphinx.util.docutils import SphinxDirective
 
 _REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
-_ONS_SCRIPTS = _REPO_ROOT / "ONS" / "scripts"
+_ONS_SCRIPTS = _REPO_ROOT / "analysis" / "ONS" / "scripts"
 if str(_ONS_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_ONS_SCRIPTS))
 
 from metrics import ASFR_BASE_KEYS, METRIC_LABELS, POPULATION_ORDER  # noqa: E402
 
-_FERTILITY_JSON = _REPO_ROOT / "ONS" / "intermediate" / "fertility_by_lad.json"
+_FERTILITY_JSON = _REPO_ROOT / "analysis" / "ONS" / "intermediate" / "fertility_by_lad.json"
 
 
 def _cohort_label(asfr_key):
@@ -23,7 +23,7 @@ def _cohort_label(asfr_key):
 # One preset per 5-year ASFR band (skipping "under 18", which has no
 # button) paired with its matching female-population age band —
 # ASFR_BASE_KEYS/POPULATION_ORDER are the same lists
-# ONS/scripts/build_plotly_scatter.py builds its dropdowns from, so a band
+# analysis/ONS/scripts/build_plotly_scatter.py builds its dropdowns from, so a band
 # added/removed there is picked up here too without editing this file.
 _COHORT_PRESETS = [
     (_cohort_label(asfr_key), asfr_key, pop_key) for asfr_key, pop_key in zip(ASFR_BASE_KEYS[1:], POPULATION_ORDER[1:])
@@ -37,8 +37,8 @@ _YEAR_MIN, _YEAR_MAX = _YEARS[0], _YEARS[-1]
 class ScatterControlsDirective(SphinxDirective):
     """The Explore page's cohort-preset buttons, sync-axes checkbox, and
     year/play controls above the scatter iframe. Built live at Sphinx
-    build time from ONS/scripts/metrics.py's ASFR/population key lists and
-    ONS/intermediate/fertility_by_lad.json's year range, so the buttons and the
+    build time from analysis/ONS/scripts/metrics.py's ASFR/population key lists and
+    analysis/ONS/intermediate/fertility_by_lad.json's year range, so the buttons and the
     slider's min/max always match what scatter_plotly.html actually
     contains rather than being hand-copied into this page."""
 

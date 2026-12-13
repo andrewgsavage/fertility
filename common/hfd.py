@@ -1,5 +1,5 @@
 """Human Fertility Database (humanfertility.org) .txt tables, from the all-countries zip
-unpacked into HFD/data/HFD/ (not tracked in git)."""
+unpacked into data/HFD/HFD/ (not tracked in git)."""
 
 import pandas as pd
 

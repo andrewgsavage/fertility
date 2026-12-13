@@ -5,9 +5,9 @@ publisher: Eurostat
 url: https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table
 oa: gold
 local:
-- eurostat/data/
+- data/eurostat/
 scripts:
-- eurostat/scripts/first_marriage_birth_age_europe.py
+- analysis/eurostat/scripts/first_marriage_birth_age_europe.py
 measurables:
 - marriage
 notes: European countries; see the script for the download query.

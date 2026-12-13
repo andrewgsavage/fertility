@@ -9,7 +9,7 @@ period:
 - 2013
 - 2025
 scripts:
-- SURVEYS/scripts/hbsc_vs_teen_births.py
+- analysis/SURVEYS/scripts/hbsc_vs_teen_births.py
 measurables:
 - asfr
 notes: "Under-20 and under-18 rates, England and Wales separately."

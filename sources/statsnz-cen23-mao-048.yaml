@@ -10,7 +10,7 @@ period:
 - 2013
 - 2023
 scripts:
-- eurostat/scripts/change_matrix.py
+- analysis/eurostat/scripts/change_matrix.py
 measurables:
 - childlessness
 notes: Total across Maori descent. No children and total stated by 5-year age for 2023 are copied into NZ_CENSUS in the script.

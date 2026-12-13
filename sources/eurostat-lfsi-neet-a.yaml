@@ -5,10 +5,10 @@ publisher: Eurostat
 url: https://ec.europa.eu/eurostat/databrowser/view/lfsi_neet_a/default/table
 oa: gold
 local:
-- eurostat/data/
+- data/eurostat/
 scripts:
-- eurostat/scripts/change_matrix.py
-- eurostat/scripts/neet_by_sex_europe.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/eurostat/scripts/neet_by_sex_europe.py
 measurables:
 - neet-rate
 notes: European countries; see the script for the download query.

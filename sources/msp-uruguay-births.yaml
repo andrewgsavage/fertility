@@ -5,16 +5,16 @@ publisher: Ministerio de Salud Pública, Uruguay
 url: https://uins.msp.gub.uy/
 oa: gold
 local:
-- HFC/data/
+- data/HFC/
 countries:
 - URY
 period:
 - 1996
 - 2021
 scripts:
-- eurostat/scripts/change_matrix.py
-- HFC/scripts/uruguay_by_order.py
-- HFC/scripts/uruguay_births_by_education.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/HFC/scripts/uruguay_by_order.py
+- analysis/HFC/scripts/uruguay_births_by_education.py
 measurables:
 - births
 - asfr

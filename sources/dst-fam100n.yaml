@@ -5,14 +5,14 @@ publisher: Statistics Denmark
 url: https://api.statbank.dk/v1/data/FAM100N/CSV
 oa: gold
 local:
-- NSO/data/
+- data/NSO/
 countries:
 - DNK
 scripts:
-- eurostat/scripts/change_matrix.py
-- NSO/scripts/download.py
-- NSO/scripts/coupling_nso.py
-- NSO/scripts/coupling_mothers_lexis.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/NSO/scripts/download.py
+- analysis/NSO/scripts/coupling_nso.py
+- analysis/NSO/scripts/coupling_mothers_lexis.py
 measurables:
 - share-in-couple
 notes: Denominator from BEFOLK1.

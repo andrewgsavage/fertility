@@ -8,14 +8,14 @@ year: 2026
 url: https://www.resolutionfoundation.org/publications/bye-bye-baby/
 oa: gold
 local:
-- resolution/data/
+- data/resolution/
 countries:
 - GBR
 scripts:
-- resolution/scripts/plot_mashup.py
-- resolution/scripts/plot_grads_nongrads.py
-- resolution/scripts/extract_figure7.py
-- resolution/scripts/coupling_by_education_uk.py
+- analysis/resolution/scripts/plot_mashup.py
+- analysis/resolution/scripts/plot_grads_nongrads.py
+- analysis/resolution/scripts/extract_figure7.py
+- analysis/resolution/scripts/coupling_by_education_uk.py
 measurables:
 - share-in-couple
 - childlessness

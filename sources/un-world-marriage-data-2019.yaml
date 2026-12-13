@@ -5,16 +5,16 @@ publisher: UN DESA Population Division
 url: https://www.un.org/development/desa/pd/data/world-marriage-data
 oa: gold
 local:
-- UN/data/
+- data/UN/
 countries:
 - all
 period:
 - 1950
 - 2019
 scripts:
-- eurostat/scripts/change_matrix.py
-- UN/scripts/coupling_un.py
-- UN/scripts/coupling_vs_cond_asfr_un.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/UN/scripts/coupling_un.py
+- analysis/UN/scripts/coupling_vs_cond_asfr_un.py
 measurables:
 - share-in-couple
 - marriage

@@ -5,17 +5,17 @@ publisher: Office for National Statistics
 url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements
 oa: gold
 local:
-- ONS/data/
+- data/ONS/
 countries:
 - GBRTENW
 period:
 - 2002
 - 2025
 scripts:
-- eurostat/scripts/change_matrix.py
-- ONS/scripts/coupling_by_age_ew.py
-- ONS/scripts/coupling_vs_cond_asfr_ew.py
-- ONS/scripts/union_stability_ew.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/ONS/scripts/coupling_by_age_ew.py
+- analysis/ONS/scripts/coupling_vs_cond_asfr_ew.py
+- analysis/ONS/scripts/union_stability_ew.py
 measurables:
 - share-in-couple
 - marriage

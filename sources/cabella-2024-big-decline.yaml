@@ -18,7 +18,7 @@ period:
 - 2015
 - 2021
 scripts:
-- HFC/scripts/uruguay_first_births_fig5.py
+- analysis/HFC/scripts/uruguay_first_births_fig5.py
 factors:
 - education
 measurables:

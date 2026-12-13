@@ -30,19 +30,17 @@ html_static_path = ["_static"]
 
 # --- Copy generated outputs into _static so pages can reference them ---
 #
-# Each top-level <SOURCE>/outputs folder (HFD, ONS, OWID, eurostat, ...) holds
+# Each analysis/<SOURCE>/outputs folder (HFD, ONS, OWID, eurostat, ...) holds
 # the git-tracked, canonical outputs of that source's analysis scripts. At
 # build time every one is mirrored into docs/_static/<source, lowercased>/
-# (e.g. HFD/outputs -> _static/hfd/) so pages can reference the files as
+# (e.g. analysis/HFD/outputs -> _static/hfd/) so pages can reference the files as
 # ordinary static assets. The copies are gitignored, not duplicated in git.
-# A new source folder with an outputs/ dir is picked up automatically.
+# A new analysis/ folder with an outputs/ dir is picked up automatically.
 _REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 _OUTPUT_DIRS = {
     src.parent.name.lower(): src
-    for src in sorted(_REPO_ROOT.glob("*/outputs"))
+    for src in sorted((_REPO_ROOT / "analysis").glob("*/outputs"))
     if src.is_dir()
-    and src.parent.name != "docs"
-    and not src.parent.name.startswith((".", "_"))
 }
 
 

@@ -1,10 +1,10 @@
 """ONS cohort fertility tables, Table 3: percentage distribution of women by number of
 live-born children, by age and year of birth, England & Wales.
 
-Input (ONS/data/, not tracked in git): finalisingcohorttables2024finalforupload.xlsx.
+Input (data/ONS/, not tracked in git): finalisingcohorttables2024finalforupload.xlsx.
 
 Conditional (parity-progression) rates for first and second births, used by
-ONS/scripts/cond_asfr_uk_ons.py and folded into HFD and cross-country charts as the UK.
+analysis/ONS/scripts/cond_asfr_uk_ons.py and folded into HFD and cross-country charts as the UK.
 At each exact age, the conditional rate is estimated as a discrete hazard:
   cond1(age) = (P1(age) - P1(age-1)) / (100 - P1(age-1))
   cond2(age) = (P2(age) - P2(age-1)) / (P1(age-1) - P2(age-1))
@@ -85,7 +85,7 @@ def to_period(rates, min_period_year):
 
 def load_period_rates(min_period_year=MIN_PERIOD_YEAR):
     """{period_year: {age: (cond1, cond2)}} — the reusable entry point for
-    other scripts (see HFD/scripts/cond_asfr_facet.py, which folds this
+    other scripts (see analysis/HFD/scripts/cond_asfr_facet.py, which folds this
     in as a "UK_ONS" column)."""
     by_cohort = load_table3()
     rates = conditional_rates(by_cohort)

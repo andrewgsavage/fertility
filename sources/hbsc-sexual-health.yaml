@@ -9,8 +9,8 @@ period:
 - 2014
 - 2022
 scripts:
-- SURVEYS/scripts/hbsc_vs_teen_births.py
-- SURVEYS/scripts/sexual_inactivity.py
+- analysis/SURVEYS/scripts/hbsc_vs_teen_births.py
+- analysis/SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity
 notes: "15-year-olds who have had sex (d_sex); whole percentages, no sample sizes."

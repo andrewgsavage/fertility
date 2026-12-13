@@ -5,14 +5,14 @@ publisher: Eurostat
 url: https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table
 oa: gold
 local:
-- eurostat/data/
+- data/eurostat/
 scripts:
-- eurostat/scripts/drop_by_age.py
-- SURVEYS/scripts/hbsc_vs_teen_births.py
-- eurostat/scripts/young_fertility.py
-- eurostat/scripts/country_timelines.py
-- eurostat/scripts/policy_event_study.py
-- eurostat/scripts/change_matrix.py
+- analysis/eurostat/scripts/drop_by_age.py
+- analysis/SURVEYS/scripts/hbsc_vs_teen_births.py
+- analysis/eurostat/scripts/young_fertility.py
+- analysis/eurostat/scripts/country_timelines.py
+- analysis/eurostat/scripts/policy_event_study.py
+- analysis/eurostat/scripts/change_matrix.py
 measurables:
 - asfr
 notes: European countries; see the script for the download query.

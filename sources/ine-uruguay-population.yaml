@@ -5,15 +5,15 @@ publisher: Instituto Nacional de Estadística, Uruguay
 url: https://www.gub.uy/instituto-nacional-estadistica/estimaciones2025
 oa: gold
 local:
-- HFC/data/
+- data/HFC/
 countries:
 - URY
 period:
 - 1996
 - 2023
 scripts:
-- eurostat/scripts/change_matrix.py
-- HFC/scripts/uruguay_by_order.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/HFC/scripts/uruguay_by_order.py
 measurables:
 - population-by-age
 notes: File A.1.1 Uruguay.xlsx, single years of age, based on the 2023 census. Female population 15-49 used as exposure for age-specific fertility rates.

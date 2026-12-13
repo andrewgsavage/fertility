@@ -20,7 +20,7 @@ period:
 measurables:
 - contraceptive-use
 scripts:
-- SURVEYS/scripts/nsfg_pregnancy_breakdown.py
-- SURVEYS/scripts/nsfg_births_by_intention_1995.py
+- analysis/SURVEYS/scripts/nsfg_pregnancy_breakdown.py
+- analysis/SURVEYS/scripts/nsfg_births_by_intention_1995.py
 notes: "Table 1 twelve-month typical-use failure rates by method, read on PMC by a fetch agent on 2026-11-30; the page was cut off partway and the local file was not read. Table 3 gives rates by age. Published in Perspectives on Sexual and Reproductive Health."
 accessed: 2026-11-30

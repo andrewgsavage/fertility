@@ -5,14 +5,14 @@ publisher: United Nations Population Division
 url: https://population.un.org/wpp/downloads
 oa: gold
 local:
-- UN/data/
+- data/UN/
 countries:
 - all
 period:
 - 1950
 - 2100
 scripts:
-- NSO/scripts/births_by_order_rates.py
+- analysis/NSO/scripts/births_by_order_rates.py
 measurables:
 - tfr
 notes: >-

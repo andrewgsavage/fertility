@@ -4,6 +4,8 @@ import os
 import pathlib
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
+# Per-source analysis folders: analysis/<SOURCE>/scripts, outputs, intermediate.
+ANALYSIS = REPO / "analysis"
 
 
 def _main_checkout(repo):
@@ -23,16 +25,16 @@ DATA_ROOT = pathlib.Path(os.environ["FERTILITY_DATA"]) if os.environ.get("FERTIL
 
 
 def data_dir(folder):
-    """<main checkout>/<folder>/data (downloaded inputs, not tracked in git)."""
-    return DATA_ROOT / folder / "data"
+    """<main checkout>/data/<folder> (downloaded inputs, not tracked in git)."""
+    return DATA_ROOT / "data" / folder
 
 
 def outputs_dir(folder):
-    """<repo>/<folder>/outputs (generated charts and tables, tracked in git)."""
-    return REPO / folder / "outputs"
+    """<repo>/analysis/<folder>/outputs (generated charts and tables, tracked in git)."""
+    return ANALYSIS / folder / "outputs"
 
 
 def intermediate_dir(folder):
-    """<repo>/<folder>/intermediate (derived inputs shared between scripts, tracked in git
+    """<repo>/analysis/<folder>/intermediate (derived inputs shared between scripts, tracked in git
     but not published into the docs' _static like outputs/)."""
-    return REPO / folder / "intermediate"
+    return ANALYSIS / folder / "intermediate"

@@ -14,7 +14,7 @@ period:
 - 1987
 - 2022
 scripts:
-- NSO/scripts/finland_childlessness_by_education.py
+- analysis/NSO/scripts/finland_childlessness_by_education.py
 factors:
 - education
 measurables:

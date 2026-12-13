@@ -10,7 +10,7 @@ period:
 - 2013
 - 2023
 scripts:
-- eurostat/scripts/change_matrix.py
+- analysis/eurostat/scripts/change_matrix.py
 notes: Partnered and non-partnered women by 5-year age are copied into NZ_COUPLES in the script. Counts are randomly rounded.
 accessed: 2026-11-23
 measurables:

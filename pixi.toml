@@ -6,7 +6,7 @@ platforms = ["win-64", "linux-64"]
 version = "0.1.0"
 
 [tasks]
-# Rerun every <SOURCE>/scripts entry point (optionally only some folders: `pixi run outputs ONS HFD`).
+# Rerun every analysis/<SOURCE>/scripts entry point (optionally only some folders: `pixi run outputs ONS HFD`).
 outputs = "python -m common.run_all"
 docs-build = "sphinx-build -b html docs docs/_build/html"
 # Ignore files that builds and editors write into docs/ (generated _static/<name>/

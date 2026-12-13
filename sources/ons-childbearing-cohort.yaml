@@ -5,15 +5,15 @@ publisher: Office for National Statistics
 url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable
 oa: gold
 local:
-- ONS/data/
+- data/ONS/
 countries:
 - GBRTENW
 scripts:
-- eurostat/scripts/change_matrix.py
-- ONS/scripts/cond_asfr_uk_ons.py
-- ONS/scripts/mdf_uk_ons.py
-- ONS/scripts/births_per_mother_uk_ons.py
-- ONS/scripts/childlessness_by_age_uk.py
+- analysis/eurostat/scripts/change_matrix.py
+- analysis/ONS/scripts/cond_asfr_uk_ons.py
+- analysis/ONS/scripts/mdf_uk_ons.py
+- analysis/ONS/scripts/births_per_mother_uk_ons.py
+- analysis/ONS/scripts/childlessness_by_age_uk.py
 measurables:
 - childlessness
 - completed-fertility
