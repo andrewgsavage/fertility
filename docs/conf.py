@@ -1,4 +1,5 @@
 import filecmp
+import os
 import pathlib
 import shutil
 import sys
@@ -15,7 +16,12 @@ extensions = [
     "scatter_controls",
     "sources_registry",
     "search_log",
+    "ai_pages",
 ]
+
+# AI-drafted pages are hidden from the navigation unless the reader asks for them
+# (docs/_ext/ai_pages.py). DOCS_SHOW_AI=1 shows them by default, e.g. when hosting locally.
+ai_pages_show_default = os.environ.get("DOCS_SHOW_AI") == "1"
 
 myst_enable_extensions = [
     "colon_fence",

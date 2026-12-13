@@ -1,0 +1,13 @@
+/* See docs/_ext/ai_pages.py. */
+html:not(.show-ai) .ai-hidden {
+  display: none !important;
+}
+
+.sidebar-tree .ai-toggle {
+  margin: 1rem var(--sidebar-item-spacing-horizontal, 1rem) 0;
+  font-size: var(--sidebar-item-font-size, 0.875rem);
+}
+
+.sidebar-tree .ai-toggle a {
+  color: var(--color-foreground-muted);
+}
