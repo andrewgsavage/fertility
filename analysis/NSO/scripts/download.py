@@ -14,8 +14,9 @@ Living arrangements (living_arrangements_nso.py) also needs every household posi
 CBS 37620 (nl_37620_pos_*.json) and every family status from Statistics Finland 12c6
 (fi_12c6_status.json): children living with parents, living alone, other.
 
-Statistics Canada (17-10-0060) blocks scripted downloads with a browser check, so Canada is
-not included; ILO covers it.
+Downloaded by hand, because Statistics Canada blocks scripts with a browser check:
+  Canada       17-10-0060: population by marital status (including common-law), sex and single-year
+               age, 1 July 1971-2022. Download options > entire table, saved as ca_17100060.zip.
 """
 
 import json
