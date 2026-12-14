@@ -6,12 +6,13 @@ status: partial
 answer: >-
   FT 25-34 by country (Flourish embed data); ILOSTAT 10-year bands; ONS England & Wales 16-29 and
   30-44; UN World Marriage Data 5-year bands in census and survey years; national registers for the
-  Netherlands, Denmark and Finland. Used on the partnership-formation and coupling pages.
+  Netherlands, Denmark and Finland; censuses by 5-year age for Canada (2006-2021), Japan and South
+  Korea (2005, 2010, 2020); Statistics Canada estimates by single age, 1971-2016. Used on the partnership-formation and coupling pages.
 factors: [partnership-formation]
 measurables: [share-in-couple]
-countries: [GBRTENW, NLD, DNK, FIN, USA, CAN, ESP, all]
-pages: [docs/factors/partnership-formation.md, docs/background/coupling-vs-mothers.md]
-sources: [ilostat-marital-status, un-world-marriage-data-2019, ons-living-arrangements, cbs-37620, dst-fam100n, statfin-12c6, eurostat-lfst-hhindws, eurostat-household-composition]
+countries: [GBRTENW, NLD, DNK, FIN, USA, CAN, ESP, JPN, KOR, all]
+pages: [docs/factors/partnership-formation.md, docs/background/coupling-vs-mothers.md, docs/background/coupling-since-2000.md, docs/research/coupling-trends.md]
+sources: [ilostat-marital-status, un-world-marriage-data-2019, ons-living-arrangements, cbs-37620, dst-fam100n, statfin-12c6, eurostat-lfst-hhindws, eurostat-household-composition, statcan-98100125, statcan-17100060, ipss-population-statistics-marital-status, kosis-census-marital-status]
 attempts:
   - date: 2026-11-17
     tried: Eurostat lfst_hhindws and the household composition statistics
@@ -53,7 +54,31 @@ attempts:
     tried: Statistics Denmark FAM100N and BEFOLK1
     outcome: found
     why: Works through the CSV API, not the BULK format.
+  - date: 2026-11-23
+    tried: Statistics Canada 98-10-0125-01 (marital status by age and gender, censuses 2006-2021)
+    url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810012501
+    outcome: partial
+    why: Married or common-law by 5-year age, but census years only.
+  - date: 2026-11-24
+    tried: IPSS Population Statistics table 6-22 (Japan, censuses 2005, 2010, 2020)
+    url: https://www.ipss.go.jp/syoushika/tohkei/Popular/P_Detail2025.asp?fname=T06-22.htm
+    outcome: partial
+    why: 5-year bands, census years only. Counts women with a spouse, whether or not the marriage is registered.
+  - date: 2026-11-24
+    tried: KOSIS DT_1IN1005 and DT_1IN2010 (South Korea, censuses 2005, 2010, 2020)
+    url: https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1IN1005
+    outcome: partial
+    why: 5-year bands, census years only. Counts women with a spouse, whether or not the marriage is registered. 2005 includes foreigners.
+  - date: 2026-12-14
+    tried: Statistics Canada 17-10-0060 (married and common-law by age), downloaded by hand in a browser
+    url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710006001
+    outcome: partial
+    why: >-
+      Single ages, 1971-2022, but interpolated between censuses, and 2017-2022 hold the 2016 shares
+      almost constant (women 25-29 49.0% in 2021, while the census fell from 50.5% to 47.0%). Used to
+      2016 only.
+    retry: A release rebased on the 2021 census.
 next: >-
   IPUMS International and IPUMS CPS (free registration, single-year ages); EU-LFS microdata
-  (research application to Eurostat); UK Data Service UKHLS and FRS (free registration); e-Stat and
-  KOSIS for Japan and Korea (marriage only).
+  (research application to Eurostat); UK Data Service UKHLS and FRS (free registration);
+  yearly surveys for Japan and Korea between censuses.
