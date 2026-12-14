@@ -58,6 +58,7 @@ RUN_FIRST = [
     "analysis/ILO/scripts/separated_ilo.py",  # -> analysis/ILO/scripts/separation_vs_second_birth.py
     "analysis/eurostat/scripts/lone_parents_divorce_europe.py",  # -> analysis/ILO/scripts/separation_vs_second_birth.py
     "analysis/ONS/scripts/coupling_by_age_ew.py",  # -> analysis/ONS/scripts/births_by_union_ew.py
+    "analysis/ONS/scripts/coupling_by_education_census2021.py",  # -> analysis/HFD/scripts/coupling_since_2000.py
     "analysis/ONS/scripts/births_by_union_ew.py",  # -> analysis/HFD/scripts/couples_vs_births_per_couple.py
     "analysis/ACS/scripts/acs_births_by_union.py",  # -> analysis/HFD/scripts/couples_vs_births_per_couple.py
     "analysis/ACS/scripts/acs_births_by_education.py",  # -> analysis/ACS/scripts/fertility_by_education_us.py, analysis/NCHS/scripts/births_by_education_us.py, birth_rate_ratio_by_education_us.py

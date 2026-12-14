@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer young adults live with a partner than in 2010, in almost all countries with data. The fall is largest at the youngest ages and smaller or absent in the 30s in some countries, so it is partly couples forming later. How coupling relates to first births is on [Partnership formation](../factors/partnership-formation.md), and where the uncoupled live instead is on [Living arrangements](../factors/living-arrangements.md).
+Fewer young adults live with a partner than in 2010, in almost all countries with data. The fall is largest at the youngest ages and smaller or absent in the 30s in some countries, so it is partly couples forming later. Coupling and births by age and year are on [Coupling since 2000](../background/coupling-since-2000.md). How coupling relates to first births is on [Partnership formation](../factors/partnership-formation.md), and where the uncoupled live instead is on [Living arrangements](../factors/living-arrangements.md).
 
 ## Coupling rate at 25–34, by country
 

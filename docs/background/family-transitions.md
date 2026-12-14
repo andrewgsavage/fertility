@@ -38,14 +38,14 @@ Having children can be drawn as a chain of transitions: single to couple, couple
 <text x="588" y="50" font-weight="bold">Static</text>
 </g>
 <g font-size="13" text-anchor="middle">
-<a href="coupling-trends.html"><text x="168" y="160" fill="var(--color-link)">Coupling</text></a>
+<a href="coupling-since-2000.html"><text x="168" y="160" fill="var(--color-link)">Coupling</text></a>
 <a href="coupling-vs-mothers.html"><text x="378" y="160" fill="var(--color-link)">Coupling and</text><text x="378" y="176" fill="var(--color-link)">motherhood</text></a>
 <a href="first-vs-second-birth.html"><text x="588" y="160" fill="var(--color-link)">First vs second</text><text x="588" y="176" fill="var(--color-link)">birth</text></a>
 </g>
 </svg>
 ```
 
-- Fewer young adults live with a partner in most countries, especially under 25. Rises are few and small, mainly among women in their 30s and early 40s. See [Coupling over time](coupling-trends.md).
+- Fewer young adults live with a partner in most countries, especially under 25. Rises are few and small, mainly among women in their 30s and early 40s. See [Coupling over time](../research/coupling-trends.md).
 - Fewer women in couples have a first child at young ages, while by the late 30s there is little change. See [Coupling and motherhood](coupling-vs-mothers.md).
 - Second-birth rates among mothers have mostly held or risen, with clear falls in only a few countries such as South Korea and Finland. Second births still fell overall, largely because fewer women become mothers. See [First vs Second Birth](first-vs-second-birth.md).
 
@@ -310,7 +310,7 @@ Coupling was already falling before 2011, but mothers per coupled woman held ste
 
 The share in a couple can fall because people couple later, couple less or separate more. In Finland, fewer marriages explain 19% of the first-birth decline since 2010, more separations 6% and fewer cohabitations 2–4% (Hellstrand et al.).
 
-The fall is not universal. In England and Wales the share of women in a couple at 30–44 is flat or slightly up ([Coupling over time](coupling-trends.md)), and in Sweden fewer people entered a first marriage but not a cohabitation ([Cantalini, Ohlsson-Wijk & Andersson 2024](https://doi.org/10.1007/s10680-024-09703-9)).
+The fall is not universal. In England and Wales the share of women in a couple at 30–44 is flat or slightly up ([Coupling over time](../research/coupling-trends.md)), and in Sweden fewer people entered a first marriage but not a cohabitation ([Cantalini, Ohlsson-Wijk & Andersson 2024](https://doi.org/10.1007/s10680-024-09703-9)).
 
 ### Couple → first birth
 
