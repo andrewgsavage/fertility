@@ -8,6 +8,7 @@ Research notes not yet worked into a factor or country page, and charts taken of
 assortative-mating-and-fertility
 births-by-intention-philippines-colombia-turkey
 couples-and-singles-sex
+coupling-trends
 education-sorting
 ft-birth-rates-everywhere
 ideal-family-size-over-35
