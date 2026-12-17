@@ -50,6 +50,24 @@ _OUTPUT_DIRS = {
 }
 
 
+# The Dark Reader browser extension darkens Plotly charts but treats SVG fills as
+# text colours, so it turns the legend's white box light along with its text and
+# the legend becomes unreadable. When Dark Reader is on it marks the page's <html>;
+# only then, make legend boxes transparent (Dark Reader lightens any colour given
+# here, but leaves fill-opacity alone). Without Dark Reader nothing changes.
+_DARK_READER_STYLE = (
+    '<style>html[data-darkreader-scheme="dark"] .legend .bg { fill-opacity: 0 !important; }</style>'
+)
+
+
+def _static_bytes(path):
+    """A file's bytes as served from _static: chart pages get _DARK_READER_STYLE."""
+    data = path.read_bytes()
+    if path.suffix == ".html" and b"plotly" in data:
+        data = data.replace(b"<head>", b"<head>\n" + _DARK_READER_STYLE.encode(), 1)
+    return data
+
+
 def _sync_dir(src, dest):
     """Mirror src into dest, touching only files whose content differs.
 
@@ -63,6 +81,13 @@ def _sync_dir(src, dest):
         rel = path.relative_to(src)
         wanted.add(rel)
         target = dest / rel
+        if path.suffix == ".html":
+            data = _static_bytes(path)
+            if target.exists() and target.read_bytes() == data:
+                continue
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(data)
+            continue
         if target.exists() and filecmp.cmp(path, target, shallow=False):
             continue
         target.parent.mkdir(parents=True, exist_ok=True)
