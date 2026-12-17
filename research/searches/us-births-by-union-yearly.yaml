@@ -1,0 +1,32 @@
+id: us-births-by-union-yearly
+question: >-
+  US births in the past 12 months to women in and not in a couple (married spouse present or
+  cohabiting with the householder), and the share of women in a couple, by single year of age
+  15-50, every year 2008-2024, with the same couple definition in each year.
+status: answered
+answer: >-
+  ACS 1-year PUMS national person files for every year 2008-2024, including the 2020 experimental
+  release. Tabulated in analysis/ACS/scripts/acs_births_by_union.py; charted in the "Births in and
+  outside couples" section of the Coupling page.
+factors: [partnership-formation]
+measurables: [births, share-in-couple]
+countries: [USA]
+pages: [docs/background/coupling.md]
+sources: [census-acs-pums]
+attempts:
+  - date: 2026-12-17
+    tried: ACS 1-year PUMS csv_pus.zip, 2009, 2011, 2013, 2014, 2016, 2018, 2021, 2023 (other years already in data/ACS)
+    url: https://www2.census.gov/programs-surveys/acs/data/pums/
+    outcome: found
+    why: >-
+      Scripts download without a key. Relationship is REL in 2008-2009, RELP 2010-2018 (0 =
+      reference person, 13 = unmarried partner), RELSHIPP from 2019 (20 = reference person, 22/24 =
+      opposite- and same-sex unmarried partner); MSP and FER codes unchanged throughout.
+  - date: 2026-12-17
+    tried: ACS 2020 experimental 1-year PUMS (csv_pus.zip)
+    url: https://www2.census.gov/programs-surveys/acs/experimental/2020/data/pums/1-Year/csv_pus.zip
+    outcome: partial
+    why: >-
+      Not under data/pums/2020 (no standard 2020 1-year release); the experimental file has the same
+      layout and variables as 2019 and 2021, but its weights are experimental weights adjusted for
+      pandemic nonresponse, so the Census Bureau warns against comparing it with other years.
