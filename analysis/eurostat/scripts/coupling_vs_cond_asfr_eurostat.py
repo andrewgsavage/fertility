@@ -155,7 +155,9 @@ if __name__ == "__main__":
         write_ratio_lines(
             OUTDIR / f"coupling_vs_cond_asfr_eurostat_ratio{suffix}.html", styled,
             [{"x": X_DEFAULT, "y": yk, "title": ratio_title}],
-            title=f"{y_title} ÷ % of women 18-24 living in a couple, by year", legend=True, cols=1)
+            title="% with a child ÷ % in a couple, 3-year average", legend=True, cols=1,
+            # EU-LFS samples of couples aged 18-24 are small: a centred 3-year average steadies the lines.
+            smooth=3)
     for s in series:
         v = [v for v in s["x"][X_DEFAULT] if v is not None]
         print(f"{s['name']:12s} {s['years'][0]}-{s['years'][-1]}  women 18-24: {v[0]:.1f} -> {v[-1]:.1f}" if v else s["name"])

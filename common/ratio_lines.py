@@ -14,7 +14,13 @@ series: as common/trend_arrows.py (name, label, color, group, years, x {key: val
   y {key: values}, hidden, flags, flag_note). Line segments touching a flagged value are dashed.
 panels: [{"x": x key, "y": y key, "title": subplot title, optional "series": the panel's own
   series list}], `cols` wide, shared x (year) axes; each panel has its own y range.
+smooth: a window in years (e.g. 3): lines and their points show the centred moving average
+  (geometric for ratios, as the axis is logarithmic; arithmetic for differences) over the years
+  within the window that have a value, and the yearly values are faint dots. A smoothed point
+  counts as flagged if any year in its window is.
 """
+
+import math
 
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
@@ -37,9 +43,23 @@ def _diff(xs, ys):
     return [None if x is None or y is None or x != x or y != y else y - x for x, y in zip(xs, ys)]
 
 
+def _smooth(yrs, vals, flags, window, diff):
+    """Centred moving average over the years within window // 2 of each year that have a value."""
+    half = window // 2
+    out_v, out_f = [], []
+    for y in yrs:
+        idx = [k for k, t in enumerate(yrs) if abs(t - y) <= half]
+        if diff:
+            out_v.append(sum(vals[k] for k in idx) / len(idx))
+        else:
+            out_v.append(math.exp(sum(math.log(vals[k]) for k in idx) / len(idx)))
+        out_f.append(any(flags[k] for k in idx))
+    return tuple(out_v), tuple(out_f)
+
+
 def ratio_fig(series, panels, *, title, cols=2, legend=False, height=None, min_points=2, diff=False,
               y_title="% with a child ÷ % in a couple", hover_label="with a child ÷ in a couple",
-              y_suffix=""):
+              y_suffix="", smooth=None):
     rows = -(-len(panels) // cols)
     # Each panel gets its own y range: the ratio differs by an order of magnitude between ages.
     fig = make_subplots(rows=rows, cols=cols, shared_xaxes="all", shared_yaxes=False,
@@ -61,19 +81,28 @@ def ratio_fig(series, panels, *, title, cols=2, legend=False, height=None, min_p
                 continue
             yrs, vals, flags = zip(*pts)
             span += [v for v in vals if diff or v > 0]
+            raw = vals
+            if smooth:
+                vals, flags = _smooth(yrs, vals, flags, smooth, diff)
             group = s.get("group") or s["name"]
             first = group not in shown
             shown.add(group)
             label = s.get("label", s["name"])
             common = dict(legendgroup=group, visible="legendonly" if s.get("hidden") else True, cliponaxis=False)
             note = s.get("flag_note") or "flagged"
+            if smooth:
+                fig.add_trace(go.Scatter(
+                    x=yrs, y=raw, mode="markers", showlegend=False, marker=dict(size=4, color=s["color"], opacity=0.3),
+                    hovertemplate=f"<b>{s['name']}</b> %{{x}}<br>{hover_label}, that year: %{{y:.2f}}{y_suffix}<extra></extra>",
+                    **common), row=r + 1, col=c + 1)
+            avg = f", {smooth}-year average" if smooth else ""
             fig.add_trace(go.Scatter(
                 x=yrs, y=vals, mode="markers+text", name=group if legend else s["name"],
                 showlegend=legend and first, marker=dict(size=4, color=s["color"]),
                 text=[""] * (len(yrs) - 1) + [label], textposition="middle right",
                 textfont=dict(size=10, color=s["color"]),
                 customdata=[f"<br><i>{note}</i>" if f else "" for f in flags],
-                hovertemplate=f"<b>{s['name']}</b> %{{x}}<br>{hover_label}: %{{y:.2f}}{y_suffix}%{{customdata}}<extra></extra>",
+                hovertemplate=f"<b>{s['name']}</b> %{{x}}<br>{hover_label}{avg}: %{{y:.2f}}{y_suffix}%{{customdata}}<extra></extra>",
                 **common), row=r + 1, col=c + 1)
             # Solid line between reliable points; dashed for any segment touching a flagged one.
             for dash, keep in ((None, False), ("dash", True)):
