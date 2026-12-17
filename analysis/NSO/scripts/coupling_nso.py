@@ -6,6 +6,9 @@ Western coupling series where they are open (see download.py).
   Denmark      persons in married, registered, consensual-union or cohabiting couples
                (FAM100N) / population (BEFOLK1)
   Finland      (spouses + cohabiting partners) / population                Statistics Finland 12c6
+  Canada       (married + common-law) / population                         Statistics Canada 17-10-0060
+               - interpolated between censuses; years after 2016 are dropped because they
+               hold the 2016 shares almost constant, while the 2021 census shows a fall.
   US           living with spouse + living with partner, % of age group    Census AD-3 (CPS ASEC)
                - only 18-24 and 25-34. Partner measure changes in 1996 and 2007.
 
@@ -15,6 +18,7 @@ age dropdown.
 
 import json
 import pathlib
+import zipfile
 
 import pandas as pd
 import plotly.graph_objects as go
@@ -29,7 +33,8 @@ OUTDIR = ROOT / "outputs"
 BANDS = {"18-24": (18, 24), "20-24": (20, 24), "25-29": (25, 29), "30-34": (30, 34), "35-39": (35, 39),
          "40-44": (40, 44), "25-34": (25, 34), "15-24": (15, 24), "35-44": (35, 44)}
 SINGLE = list(range(18, 46))
-COLORS = {"Netherlands": "#ff7f0e", "Denmark": "#d62728", "Finland": "#1f77b4", "US": "#2ca02c"}
+COLORS = {"Netherlands": "#ff7f0e", "Denmark": "#d62728", "Finland": "#1f77b4", "US": "#2ca02c", "Canada": "#9467bd"}
+CANADA_LAST = 2016  # last census behind the 17-10-0060 estimates
 DEFAULT = "25-29"
 
 
@@ -79,6 +84,22 @@ def finland():
     return out.assign(country="Finland")
 
 
+def canada():
+    cols = ["REF_DATE", "GEO", "Marital status", "Sex", "Age group", "VALUE"]
+    with zipfile.ZipFile(DATA / "ca_17100060.zip") as z, z.open("17100060.csv") as fh:
+        d = pd.read_csv(fh, usecols=cols)
+    d["status"] = d["Marital status"].map({"Total marital status": "pop", "Marital status, living common law": "cohab",
+                                           "Marital status, married (and not separated)": "married"})
+    d["age"] = pd.to_numeric(d["Age group"].str.extract(r"^(\d+) years$")[0])
+    d["sex"] = d.Sex.map({"Females": "Women", "Males": "Men"})
+    d = d[(d.GEO == "Canada") & (d.REF_DATE <= CANADA_LAST)].dropna(subset=["status", "age", "sex"])
+    w = d.pivot(index=["sex", "age", "REF_DATE"], columns="status", values="VALUE").reset_index()
+    # Before 1991 "married" includes common-law couples and there is no separate common-law count.
+    w["couple"] = w.married + w.cohab.fillna(0)
+    return w.rename(columns={"REF_DATE": "year"})[["sex", "age", "year", "couple", "cohab", "pop"]].assign(
+        country="Canada")
+
+
 def us():
     rows = []
     for t, band in [("ad3-18-24", "18-24"), ("ad3-25-34", "25-34")]:
@@ -98,14 +119,14 @@ def to_shares(d):
     singles = d.assign(share=100 * d.couple / d["pop"], cohab_share=100 * d.cohab / d["pop"])
     out = [singles.assign(age=singles.age.astype(int).astype(str))]
     for name, (lo, hi) in BANDS.items():
-        g = d[d.age.between(lo, hi)].groupby(["country", "sex", "year"])[["couple", "cohab", "pop"]].sum()
+        g = d[d.age.between(lo, hi)].groupby(["country", "sex", "year"])[["couple", "cohab", "pop"]].sum(min_count=1)
         g = g.assign(share=100 * g.couple / g["pop"], cohab_share=100 * g.cohab / g["pop"], age=name)
         out.append(g.reset_index())
     return pd.concat(out)[["country", "sex", "age", "year", "share", "cohab_share"]]
 
 
 def load():
-    d = pd.concat([netherlands(), denmark(), finland()], ignore_index=True)
+    d = pd.concat([netherlands(), denmark(), finland(), canada()], ignore_index=True)
     return pd.concat([to_shares(d), us()], ignore_index=True)
 
 
@@ -127,7 +148,7 @@ def plot(d, sex):
                     args=[{"y": ys[a]}, {"yaxis.title.text": f"% of {sex.lower()} aged {a} living with a spouse or partner"}])
                for a in ages]
     fig.update_layout(
-        template="plotly_white", title=dict(text=f"{sex} living with a spouse or partner, national registers and CPS", x=0.01),
+        template="plotly_white", title=dict(text=f"{sex} living with a spouse or partner, national statistics", x=0.01),
         updatemenus=[dict(buttons=buttons, active=ages.index(DEFAULT), x=0.0, xanchor="left", y=1.01,
                           yanchor="bottom")],
         legend=dict(x=1.02, y=1.0, xanchor="left", yanchor="top"), margin=dict(t=110, r=130), hovermode="closest")

@@ -1,0 +1,19 @@
+id: statcan-17100060
+type: dataset
+title: Estimates of population as of July 1st, by marital status or legal marital status, age and sex (17-10-0060-01)
+publisher: Statistics Canada
+url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710006001
+oa: gold
+local:
+- data/NSO/ca_17100060.zip
+countries:
+- CAN
+period:
+- 1971
+- 2022
+scripts:
+- analysis/NSO/scripts/coupling_nso.py
+notes: Married and common-law by sex and single-year age. Scripts are blocked; download by hand. Interpolated between censuses, and 2017-2022 carry the 2016 shares forward almost unchanged, so used to 2016 only. Before 1991 common-law couples are counted as married.
+accessed: 2026-12-14
+measurables:
+- share-in-couple

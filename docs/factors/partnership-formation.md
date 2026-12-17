@@ -92,11 +92,9 @@ Coupling sources with finer age detail than ILOSTAT's 10-year bands, not yet add
 | [IPUMS International](https://international.ipums.org/) | Single year | Census samples, about every 10 years, ~100 countries | Yes | Free registration |
 | [IPUMS CPS](https://cps.ipums.org/) (US) | Single year | Annual | Yes, from 1995 | Free registration |
 | [EU-LFS microdata](https://ec.europa.eu/eurostat/web/microdata/european-union-labour-force-survey) | 5-year | Annual | Yes, via household relationships | Research application to Eurostat |
-| Japan and Korea national statistics (e-Stat, KOSIS) | 5-year | Census years, some annual surveys | Marriage only; cohabitation rare | Free |
 | [UK Data Service](https://ukdataservice.ac.uk/): UK Household Longitudinal Study, Family Resources Survey (the FT's UK sources) | Single year | Annual | Yes | Free registration |
-| [Statistics Canada 17-10-0060](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710006001) (married and common-law by age) | Single year | Annual | Yes | Manual download |
 
-UN World Marriage Data is already used on [Coupling and motherhood](../background/coupling-vs-mothers.md) (5-year bands, census and survey years).
+UN World Marriage Data is already used on [Coupling and motherhood](../background/coupling-vs-mothers.md) (5-year bands, census and survey years). Census shares by 5-year age for Canada, Japan and South Korea are on [Coupling since 2000](../background/coupling-since-2000.md).
 
 Sources of % of women with a child by age, for countries with coupling data but no HFD parity data, not yet added:
 

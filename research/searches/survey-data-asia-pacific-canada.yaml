@@ -157,6 +157,11 @@ attempts:
     outcome: blocked
     why: Found in the catalogue; download denied by the session's permission check (see above).
     retry: Download 17100060-eng.zip in a browser.
+  - date: 2026-12-14
+    tried: StatCan 17-10-0060, downloaded by hand in a browser
+    url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710006001
+    outcome: partial
+    why: Single ages by sex, married and common-law, but reliable to 2016 only; see coupling-by-narrow-age.
 next:
   - Australian census and HILDA partnership status, New Zealand GSS and census, Hong Kong and Taiwan census marital status were not searched.
   - NHK 1999 survey, Taiwan Family and Fertility Survey unmarried module, Quebec EQSJS.
