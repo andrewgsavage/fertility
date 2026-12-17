@@ -70,7 +70,7 @@ def chart(d, log=False):
                 marker=dict(size=6), hovertemplate=f"{name}, %{{x}}<br>{title}: %{{y:.1f}}<extra></extra>"),
                 row=i // 2 + 1, col=i % 2 + 1)
     fig.update_layout(template="plotly_white", height=680, hovermode="closest",
-                      legend=dict(orientation="h", yref="container", y=0.01, yanchor="bottom"),
+                      legend=dict(orientation="h", yref="container", y=0.01, yanchor="bottom", bgcolor="rgba(0,0,0,0)"),
                       margin=dict(l=50, r=20, t=40, b=80))
     fig.update_xaxes(range=[2001, 2026])
     if log:
