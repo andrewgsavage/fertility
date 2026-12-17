@@ -16,6 +16,8 @@ Inputs (not tracked in git): data/HFD/HFD/mi.txt and exposRRpa.txt (humanfertili
 plus the CSV outputs of coupling_ilo.py and ft_coupling.py.
 """
 
+import math
+
 import pandas as pd
 import plotly.colors as pc
 
@@ -23,7 +25,8 @@ from common.coupling_hfd import (FIRST_YEAR, FT_CODES, ILO_CODES, NSO_CODES, X_A
                                  hfd_first_birth_rates, uk_first_birth_rates)
 from common.paths import outputs_dir
 from common.ratio_lines import write_ratio_lines
-from common.trend_arrows import from_year, write_trend_arrows
+from common.plotting import write_html
+from common.trend_arrows import from_year, trend_arrows_fig, write_trend_arrows
 
 OUTDIR = outputs_dir("ILO")
 FROM_YEAR = 2000  # first year on docs/background/coupling.md; all years on research/unused-plots.md
@@ -111,6 +114,42 @@ def write_grid(series, grid, suffix="", height=None):
         title="% of women with a child ÷ % married or cohabiting, by year", height=height or 800, cols=COLS)
 
 
+def write_combined(series, grid, suffix=""):
+    """Both age ranges of `grid` on one equal-scale chart: each country appears once per age
+    range, and a dotted box with a label marks each age range's arrows."""
+    combined = []
+    for yk, xa in grid:
+        for s in series:
+            if not any(v is not None for v in s["x"][xa]) or not any(v is not None for v in s["y"][yk]):
+                continue
+            combined.append({**s, "name": f"{s['name']}, {xa}", "label": s["code"], "group": xa,
+                             "x": {"c": s["x"][xa]}, "y": {"m": s["y"][yk]}})
+    boxes, top = [], 0
+    for yk, xa in grid:
+        xs = [v for s in combined if s["group"] == xa for v in s["x"]["c"] if v is not None]
+        ys = [v for s in combined if s["group"] == xa for v in s["y"]["m"] if v is not None]
+        box = (max(min(xs) - 1.5, 0), max(xs) + 1.5, max(min(ys) - 1.5, 0), max(ys) + 1.5)
+        boxes.append((yk, xa, box))
+        top = max(top, box[1], box[3] + 5)  # room above each box for its label
+    # One range and the same gridlines on x and y, so they form squares.
+    axis = dict(range=[0, 10 * math.ceil(top / 10)], dtick=10, tick0=0)
+    fig, js = trend_arrows_fig(
+        combined, {"c": "% married or cohabiting"}, {"m": "% with a child"},
+        title="% of women with a child against % married or cohabiting",
+        x_suffix="%", y_suffix="%", equal=True, ratio_fan=([0.5, 1, 2, 4], "couples", "mothers"),
+        layout=dict(showlegend=False, height=640, margin=dict(t=50, r=20, l=60, b=50),
+                    xaxis=axis, yaxis=axis))
+    for yk, xa, (x0, x1, y0, y1) in boxes:
+        fig.add_shape(type="rect", x0=x0, x1=x1, y0=y0, y1=y1, layer="below",
+                      line=dict(color="#888888", width=1, dash="dot"))
+        lo, hi = (int(v) for v in xa.split("-"))
+        text = (f"Aged {xa}" if not yk.endswith("+2y")
+                else f"In a couple at {xa}, with a child at {lo + 2}-{hi + 2}")
+        fig.add_annotation(x=x0, y=y1, text=f"<b>{text}</b>", showarrow=False, xanchor="left",
+                           yanchor="bottom", font=dict(size=12, color="#555555"))
+    write_html(fig, OUTDIR / f"coupling_vs_mothers_one{suffix}.html", post_script=js)
+
+
 if __name__ == "__main__":
     series = build_series()
     rows = [{"country": s["name"], "year": yr, **{f"coupling_{a}": s["x"][a][i] for a in X_AGES},
@@ -126,6 +165,8 @@ if __name__ == "__main__":
     # docs/background/coupling.md: both rows, 2000 onward.
     write_grid(from_year(series, FROM_YEAR), GRID0, "_2000", height=480)
     write_grid(from_year(series, FROM_YEAR), GRID, "_2000_lead", height=480)
+    write_combined(from_year(series, FROM_YEAR), GRID0, "_2000")
+    write_combined(from_year(series, FROM_YEAR), GRID, "_2000_lead")
     for s in series:
         print(f"{s['name']:40s} {s['years'][0]}-{s['years'][-1]}",
               {a: sum(v is not None for v in s["x"][a]) for a in X_AGES})

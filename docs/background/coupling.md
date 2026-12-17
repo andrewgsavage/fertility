@@ -42,7 +42,9 @@ Births and first births per woman of that age (ASFR), whatever her partnership: 
 
 ## Couples and mothers
 
-Shares of women in couples is a stock so shouldn't be compared against fertility rates, which are flows. Childlessness is a stock so let's compare against that. 
+The share of women in couples is a stock, so it shouldn't be compared against fertility rates, which are flows. Childlessness is a stock, so let's compare against that. This isn't straightforward, as there's a lag between couples forming and having children. A 2-year lag has been assumed for simplicity, though in reality it will vary with country and age, and changes with year.
+
+:::::{dropdown} How to read these charts
 
 If fewer couples were the only cause of fewer mothers, the share of women with a child would fall in step with the share in a couple. Comparing the two shows whether fewer women form couples, or fewer women in couples go on to have a child. Both axes are shares of all women at that age, drawn at the same scale, so the direction of an arrow from a country's first year to its latest shows which share moved.
 
@@ -80,6 +82,8 @@ The dashed lines through the origin each mark a constant ratio of mothers to cou
 It takes couples 2–5 years to have a first child ([Couple to first birth](../factors/union-to-first-birth.md)), so many women in couples near the top of an age range have their first child after it. The **+0** tabs compare the share of women in a couple with the share of the same women who have a child in the same year; the **+2** tabs follow the same women two years on, which covers most of that gap.
 
 Mothers per coupled woman over time is in the **Ratio** tabs. A flat line means fewer couples explain the fall in mothers, and a falling line means they do not explain all of it. Mothers outside a couple raise the ratio, so it can exceed 1.
+
+:::::
 
 (with-child-eurostat-18-24)=
 ### Eurostat and US, 18–24
@@ -140,7 +144,7 @@ Eurostat [household composition table](https://ec.europa.eu/eurostat/databrowser
 :::{tab-item} +0
 
 ```{raw} html
-<iframe src="../_static/ilo/coupling_vs_mothers_grid_2000.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/ilo/coupling_vs_mothers_one_2000.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
 :::
@@ -148,7 +152,7 @@ Eurostat [household composition table](https://ec.europa.eu/eurostat/databrowser
 :::{tab-item} +2
 
 ```{raw} html
-<iframe src="../_static/ilo/coupling_vs_mothers_grid_2000_lead.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/ilo/coupling_vs_mothers_one_2000_lead.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
 :::
@@ -269,7 +273,7 @@ Under 30, fewer couples is the smallest part of the fall in births in both count
 
 :::{tab-item} Notes
 ```{note}
-US: American Community Survey [1-year PUMS](https://www2.census.gov/programs-surveys/acs/data/pums/) person records, every year 2008–2024; 2020 is the Census Bureau's [experimental release](https://www.census.gov/programs-surveys/acs/data/experimental-data/2020-1-year-pums.html), with experimental weights for pandemic nonresponse, so it is less comparable with other years; births = gave birth in the past 12 months; couple = married with spouse present, or the household reference person or her unmarried partner, which misses cohabiting couples where neither partner is the householder. ACS birth rates at 20–24 run 5–14% below the vital-statistics rates (NCHS births via the [Human Fertility Database](https://www.humanfertility.org/)), so the ACS fall there is slightly steeper (−45% against −40%, 2010–2024); at 25–29 they are within 8% either way. England and Wales: ONS [birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations), tables 6 and 10; couple births = within marriage or civil partnership, or jointly registered by parents at the same address; couple shares from ONS [living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements) (Labour Force Survey), which gives one group under 30 (18–29 in 2025), 2002–2025. Couple status is at the survey or registration, not at conception. In England and Wales most of the fewer-couples part comes after 2019 (−1 per 1,000 for 2010–2019, −5 for 2010–2024), when Labour Force Survey response fell; ONS suspended the accredited status of LFS-based estimates in November 2023, so part of that may be survey error.
+US: American Community Survey [1-year PUMS](https://www2.census.gov/programs-surveys/acs/data/pums/) person records, every year 2008–2024; 2020 is the Census Bureau's [experimental release](https://www.census.gov/programs-surveys/acs/data/experimental-data/2020-1-year-pums.html), with experimental weights for pandemic nonresponse, so it is less comparable with other years; births = gave birth in the past 12 months; couple = married with spouse present, or the household reference person or her unmarried partner, which misses cohabiting couples where neither partner is the householder. ACS birth rates at 20–24 run 5–14% below the vital-statistics rates (NCHS births via the [Human Fertility Database](https://www.humanfertility.org/)), so the ACS fall there is slightly steeper (−45% against −40%, 2010–2024); at 25–29 they are within 8% either way. England and Wales: ONS [birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations), tables 6 and 10; couple births = within marriage or civil partnership, or jointly registered by parents at the same address; couple shares from ONS [living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements) (Labour Force Survey), which gives one group under 30 (18–29 in 2025), 2002–2025. Couple status is at the survey or registration, not at conception. In England and Wales most of the fewer-couples part comes after 2019 (−1 per 1,000 for 2010–2019, −5 for 2010–2024), when Labour Force Survey response fell; ONS suspended the accredited status of LFS-based estimates in November 2023, so part of that may be survey error. US 2020, and England and Wales from 2020 in the series that use the LFS couple share, are dotted.
 
 The split: fewer couples = change in the share in a couple × the gap between coupled and uncoupled birth rates; births per coupled (uncoupled) woman = change in that rate × the share in (not in) a couple. Shares and rates are means of the two years, so the parts sum to the change.
 ```
