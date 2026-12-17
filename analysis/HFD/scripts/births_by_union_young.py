@@ -27,6 +27,11 @@ SPLIT_YEARS = {"US": (2008, 2024), "England and Wales": (2010, 2024)}
 COLORS = {"US, 20-24": "#7570b3", "US, 25-29": "#1b9e77", "England and Wales, 15-29": "#d95f02"}
 PANELS = [("c", "% of women in a couple"), ("f", "Births per 1,000 women"),
           ("g", "Births per 1,000 women in a couple"), ("h", "Births per 1,000 women not in a couple")]
+# Less reliable years, drawn dotted: the ACS 2020 experimental release (every panel), and
+# England and Wales couple shares from the Labour Force Survey from 2020, when its response fell
+# (every panel but births per woman, which uses registrations and population estimates).
+POOR = {"US": ({2020}, "c f g h"), "England and Wales": (set(range(2020, 2100)), "c g h")}
+POOR_NOTE = {"US": "ACS 2020 experimental release", "England and Wales": "LFS couple share, low response"}
 
 
 def rates():
@@ -63,12 +68,23 @@ def chart(d, log=False):
     for (country, age), g in d.groupby(["country", "age"], sort=False):
         g = g.sort_values("year")
         name = f"{country}, {age}"
+        poor_years, poor_keys = POOR[country]
         for i, (k, title) in enumerate(PANELS):
+            poor = g.year.isin(poor_years) & (k in poor_keys.split())
+            note = [f"<br>{POOR_NOTE[country]}" if p else "" for p in poor]
+            # Dotted line through every year, under a solid one with gaps at the poor years, so
+            # each segment touching a poor year shows dotted.
             fig.add_trace(go.Scatter(
-                x=g.year, y=g[k], name=name, legendgroup=name, showlegend=i == 0, mode="lines+markers",
-                line=dict(color=COLORS[name]),
-                marker=dict(size=6), hovertemplate=f"{name}, %{{x}}<br>{title}: %{{y:.1f}}<extra></extra>"),
+                x=g.year, y=g[k], name=name, legendgroup=name, showlegend=i == 0 and not poor.any(),
+                mode="lines+markers", line=dict(color=COLORS[name], dash="dot" if poor.any() else "solid"), customdata=note,
+                marker=dict(size=6),
+                hovertemplate=f"{name}, %{{x}}<br>{title}: %{{y:.1f}}%{{customdata}}<extra></extra>"),
                 row=i // 2 + 1, col=i % 2 + 1)
+            if poor.any():
+                fig.add_trace(go.Scatter(
+                    x=g.year, y=g[k].where(~poor), name=name, legendgroup=name, showlegend=i == 0,
+                    mode="lines+markers", line=dict(color=COLORS[name]), marker=dict(size=6), hoverinfo="skip"),
+                    row=i // 2 + 1, col=i % 2 + 1)
     fig.update_layout(template="plotly_white", height=680, hovermode="closest",
                       legend=dict(orientation="h", yref="container", y=0.01, yanchor="bottom", bgcolor="rgba(0,0,0,0)"),
                       margin=dict(l=50, r=20, t=40, b=80))
