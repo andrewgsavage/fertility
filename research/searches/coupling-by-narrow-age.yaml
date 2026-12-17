@@ -11,7 +11,7 @@ answer: >-
 factors: [partnership-formation]
 measurables: [share-in-couple]
 countries: [GBRTENW, NLD, DNK, FIN, USA, CAN, ESP, JPN, KOR, all]
-pages: [docs/factors/partnership-formation.md, docs/background/coupling-vs-mothers.md, docs/background/coupling-since-2000.md, docs/research/coupling-trends.md]
+pages: [docs/factors/partnership-formation.md, docs/background/coupling.md, docs/research/unused-plots.md, docs/research/coupling-trends.md]
 sources: [ilostat-marital-status, un-world-marriage-data-2019, ons-living-arrangements, cbs-37620, dst-fam100n, statfin-12c6, eurostat-lfst-hhindws, eurostat-household-composition, statcan-98100125, statcan-17100060, ipss-population-statistics-marital-status, kosis-census-marital-status]
 attempts:
   - date: 2026-11-17

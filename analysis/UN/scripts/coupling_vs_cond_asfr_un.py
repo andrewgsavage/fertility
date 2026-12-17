@@ -30,11 +30,11 @@ GRID = [(a0 + 2, a0 + 5, f"{a0}-{a0 + 4}") for a0 in (15, 20, 25, 30)]
 GRID_Y = {f"mother {a}": f"% of women with a child by {a}" for mid, end, _ in GRID for a in (mid, end)}
 
 
-def grid_axes(series):
+def grid_axes(series, grid):
     """Axis titles, and one range per row on both axes, shared within the row: 0-60% if the
     row's values stay below 60%, else 0-100%."""
     axes = {}
-    for row, (mid, end, xa) in enumerate(GRID):
+    for row, (mid, end, xa) in enumerate(grid):
         vals = [v for s in series for k in (f"mother {mid}", f"mother {end}") for v in s["y"][k] + s["x"][xa]
                 if v is not None]
         top = 60 if max(vals) < 60 else 100
@@ -69,6 +69,25 @@ def build_series():
     return series
 
 
+def write_grid(series, grid, suffix="", height=1500):
+    """Trend-arrow grid and its ratio lines: one row per 5-year coupling age group in grid."""
+    write_trend_arrows(
+        OUTDIR / f"coupling_vs_mothers_grid_un{suffix}.html", series,
+        {xa: f"% married or in a union, {xa}" for _, _, xa in grid}, GRID_Y,
+        title="% of women with a child against % married or in a union, by 5-year age group (UN)",
+        x_suffix="%", y_suffix="%", min_points=MIN_POINTS, equal=True,
+        panels=[p for mid, end, xa in grid for p in (
+            {"x": xa, "y": f"mother {mid}", "title": f"Middle of age range: with a child by {mid}"},
+            {"x": xa, "y": f"mother {end}", "title": f"End of age range: with a child by {end}"})],
+        layout=dict(showlegend=False, height=height, **grid_axes(series, grid)))
+    write_ratio_lines(
+        OUTDIR / f"coupling_vs_mothers_grid_un{suffix}_ratio.html", series,
+        [p for mid, end, xa in grid for p in (
+            {"x": xa, "y": f"mother {mid}", "title": f"Middle: child by {mid} ÷ couple {xa}"},
+            {"x": xa, "y": f"mother {end}", "title": f"End: child by {end} ÷ couple {xa}"})],
+        title="% of women with a child ÷ % married or in a union, by year (UN)", height=height)
+
+
 if __name__ == "__main__":
     series = build_series()
     rows = [{"country": s["name"], "year": yr, **{f"coupling_{a}": s["x"][a][i] for a in X_AGES},
@@ -81,20 +100,6 @@ if __name__ == "__main__":
         {a: f"% of women married or in a union, {a}" for a in X_AGES}, Y_OPTS, "25-29", "25-29",
         title="Each country's linear trend, first to latest census or survey year (points: every year)",
         x_suffix="%", y_suffix="%", min_points=MIN_POINTS)
-    write_trend_arrows(
-        OUTDIR / "coupling_vs_mothers_grid_un.html", series,
-        {xa: f"% married or in a union, {xa}" for _, _, xa in GRID}, GRID_Y,
-        title="% of women with a child against % married or in a union, by 5-year age group (UN)",
-        x_suffix="%", y_suffix="%", min_points=MIN_POINTS, equal=True,
-        panels=[p for mid, end, xa in GRID for p in (
-            {"x": xa, "y": f"mother {mid}", "title": f"Middle of age range: with a child by {mid}"},
-            {"x": xa, "y": f"mother {end}", "title": f"End of age range: with a child by {end}"})],
-        layout=dict(showlegend=False, height=1500, **grid_axes(series)))
-    write_ratio_lines(
-        OUTDIR / "coupling_vs_mothers_grid_un_ratio.html", series,
-        [p for mid, end, xa in GRID for p in (
-            {"x": xa, "y": f"mother {mid}", "title": f"Middle: child by {mid} ÷ couple {xa}"},
-            {"x": xa, "y": f"mother {end}", "title": f"End: child by {end} ÷ couple {xa}"})],
-        title="% of women with a child ÷ % married or in a union, by year (UN)", height=1500)
+    write_grid(series, GRID, height=1500)
     for s in series:
         print(f"{s['name']:12s}", s["years"])

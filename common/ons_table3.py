@@ -37,6 +37,23 @@ def load_table3():
     return by_cohort
 
 
+def load_table2():
+    """cohort -> {exact age: % with at least one live birth}, from Table 2 (ages 16-45; published
+    as proportions to 2 decimal places, so to the nearest percentage point). Table 3 starts at
+    age 20; this fills the younger ages."""
+    wb = openpyxl.load_workbook(SOURCE, read_only=True, data_only=True)
+    rows = list(wb["Table 2"].iter_rows(values_only=True))
+    # Header: "Age exact years - 16\n[note 4]", "17", ..., "45", "Final [note 5]", "Proportion ...".
+    heads = [str(h).split("\n")[0].split()[-1] if h else "" for h in rows[7]]
+    ages = [int(h) if h.isdigit() else None for h in heads]
+    by_cohort = {}
+    for r in rows[8:]:
+        if not isinstance(r[0], int):
+            continue
+        by_cohort[r[0]] = {a: 100 * v for a, v in zip(ages, r) if a is not None and v is not None}
+    return by_cohort
+
+
 def load_table3_shares():
     """cohort -> {age: (pct0, pct1, pct2, pct3, pct4plus)}"""
     by_cohort = {}

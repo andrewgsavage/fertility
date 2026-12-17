@@ -285,6 +285,55 @@ build(false);
 """
 
 
+def from_year(series, first):
+    """series with only the years from first on (x and y lists cut to match); series left
+    with no years are dropped."""
+    out = []
+    for s in series:
+        keep = [i for i, y in enumerate(s["years"]) if y >= first]
+        if keep:
+            out.append({**s, "years": [s["years"][i] for i in keep],
+                        "x": {k: [v[i] for i in keep] for k, v in s["x"].items()},
+                        "y": {k: [v[i] for i in keep] for k, v in s["y"].items()}})
+    return out
+
+
+def equal_dtick(span):
+    """Gridline spacing for an equal-scale chart: the same on x and y (AGENTS.md), so the
+    gridlines form squares."""
+    return 5 if span <= 30 else 10 if span <= 80 else 20
+
+
+def _add_ratio_fan(fig, ratios, axes, top, x_name="x", y_name="y"):
+    """Dashed lines through the origin where y = r * x, one per ratio r, on each (x axis, y axis)
+    pair, labelled inside the plot where they leave it. Each axis's own fixed range sets that
+    edge; an autoranged axis uses `top`, the highest data value, so the lines never stretch it.
+    Lines leaving through the right edge (shallow) get a horizontal label under their end; lines
+    leaving through the top (steep, and close together there) get a vertical one beside them."""
+    for xa, ya in axes:
+        xr = "x" + xa[5:]
+        yr = "y" + ya[5:]
+        x_max = (fig.layout[xa].range or [0, top])[1]
+        y_max = (fig.layout[ya].range or [0, top])[1]
+        for r in ratios:
+            x1 = min(x_max, y_max / r)
+            fig.add_shape(type="line", x0=0, y0=0, x1=x1, y1=r * x1, xref=xr, yref=yr, layer="below",
+                          line=dict(color="#aaaaaa", width=1, dash="dash"))
+            right = x1 == x_max and r <= 1  # shallow: leaves through the right edge (or the corner)
+            text = f"{y_name} = {x_name}" if r == 1 else f"{y_name} = {r:g}\u00d7 {x_name}"
+            fig.add_annotation(x=x1, y=r * x1, xref=xr, yref=yr, text=text, showarrow=False,
+                               textangle=0 if right else -90, xanchor="right" if right else "left",
+                               yanchor="top", xshift=-2 if right else 2, yshift=-2,
+                               font=dict(size=10, color="#888888"))
+
+
+def _fan_args(ratio_fan):
+    """ratio_fan as (ratios, x name, y name)."""
+    if isinstance(ratio_fan, tuple):
+        return ratio_fan
+    return ratio_fan, "x", "y"
+
+
 def _clean(values):
     return [None if v is None or (isinstance(v, float) and math.isnan(v)) else float(v) for v in values]
 
@@ -292,7 +341,7 @@ def _clean(values):
 def trend_arrows_fig(series, x_opts, y_opts, x_default=None, y_default=None, *, title,
                      start_year=None, min_points=3, x_fmt=".1f", y_fmt=".1f", x_suffix="",
                      y_suffix="", legend="group", layout=None, panels=None, cols=2, equal=False,
-                     y_log=False, spacing=(0.07, 0.28)):
+                     y_log=False, spacing=(0.07, 0.28), ratio_fan=None):
     """(figure, post_script) for a trend-arrow chart; pass both to write_html, or use
     write_trend_arrows.
 
@@ -309,6 +358,9 @@ def trend_arrows_fig(series, x_opts, y_opts, x_default=None, y_default=None, *, 
     y_log: log y axis; the y trend is fitted to log(y), so arrows are straight on it.
     spacing: (horizontal, vertical) gaps between panels, as fractions of the figure; the
       vertical one is divided by the number of rows.
+    ratio_fan: ratios r for dashed lines y = r * x through the origin (lines of constant y/x),
+      on every panel; for x and y on the same scale. Or (ratios, x name, y name) to label each
+      line "y name = r× x name".
     """
     x_default = x_default or next(iter(x_opts))
     y_default = y_default or next(iter(y_opts))
@@ -325,7 +377,8 @@ def trend_arrows_fig(series, x_opts, y_opts, x_default=None, y_default=None, *, 
         "legend": legend, "panels": None, "ylog": y_log, "xfmt": x_fmt, "yfmt": y_fmt, "xsuf": x_suffix, "ysuf": y_suffix,
     }
     if panels:
-        return _panels_fig(payload, panels, cols, title, x_suffix, y_suffix, equal, layout, y_log, spacing)
+        return _panels_fig(payload, panels, cols, title, x_suffix, y_suffix, equal, layout, y_log, spacing,
+                           ratio_fan)
     menus = []
     for name, opts, default, x in (("x", x_opts, x_default, 0.0), ("y", y_opts, y_default, 0.45)):
         if len(opts) > 1:
@@ -351,13 +404,19 @@ def trend_arrows_fig(series, x_opts, y_opts, x_default=None, y_default=None, *, 
             v = [u for s in payload["series"] for k in opts for u in s[key][k] if u is not None]
             lo = 0 if suf == "%" else 5 * math.floor(min(v) / 5)
             rng[ax] = [lo, 5 * math.ceil(max(v) / 5)]
-        fig.update_xaxes(range=rng["x"], constrain="domain")
-        fig.update_yaxes(range=rng["y"], scaleanchor="x", scaleratio=1, constrain="domain")
+        grid = dict(dtick=equal_dtick(max(r[1] - r[0] for r in rng.values())), tick0=0)
+        fig.update_xaxes(range=rng["x"], constrain="domain", **grid)
+        fig.update_yaxes(range=rng["y"], scaleanchor="x", scaleratio=1, constrain="domain", **grid)
     fig.update_layout(**(layout or {}))
+    if ratio_fan:
+        top = max(u for s in payload["series"] for key, opts in (("x", x_opts), ("y", y_opts))
+                  for k in opts for u in s[key][k] if u is not None)
+        _add_ratio_fan(fig, _fan_args(ratio_fan)[0], [("xaxis", "yaxis")], top, *_fan_args(ratio_fan)[1:])
     return fig, TREND_ARROWS_JS.replace("__PAYLOAD__", json.dumps(payload))
 
 
-def _panels_fig(payload, panels, cols, title, x_suffix, y_suffix, equal, layout, y_log=False, spacing=(0.07, 0.28)):
+def _panels_fig(payload, panels, cols, title, x_suffix, y_suffix, equal, layout, y_log=False, spacing=(0.07, 0.28),
+                ratio_fan=None):
     rows = -(-len(panels) // cols)
     fig = make_subplots(rows=rows, cols=cols, shared_xaxes="all", shared_yaxes="all",
                         subplot_titles=[p.get("title", "") for p in panels],
@@ -380,9 +439,15 @@ def _panels_fig(payload, panels, cols, title, x_suffix, y_suffix, equal, layout,
                 if v is not None]
         lo = 0 if x_suffix == "%" else 10 * math.floor(min(vals) / 10)
         rng = [lo, 10 * math.ceil(max(vals) / 10)]
-        fig.update_xaxes(range=rng)
-        fig.update_yaxes(range=rng)
+        grid = dict(dtick=equal_dtick(rng[1] - rng[0]), tick0=0)
+        fig.update_xaxes(range=rng, **grid)
+        fig.update_yaxes(range=rng, **grid)
     fig.update_layout(**(layout or {}))
+    if ratio_fan:
+        top = max(v for s in payload["series"] for p in panels for v in s["x"][p["x"]] + s["y"][p["y"]]
+                  if v is not None)
+        axes = [(p["xa"], p["ya"]) for p in payload["panels"]]
+        _add_ratio_fan(fig, _fan_args(ratio_fan)[0], axes, top, *_fan_args(ratio_fan)[1:])
     return fig, TREND_ARROWS_JS.replace("__PAYLOAD__", json.dumps(payload))
 
 

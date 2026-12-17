@@ -18,8 +18,11 @@ arrow per country and age: ages 25, 30 and 35 for Denmark, Finland and the Nethe
 
 Outputs: analysis/NSO/outputs/coupling_mothers_ages_<country>.html (by year),
 coupling_mothers_ages_cohort_<country>.html (by birth cohort), coupling_mothers_trends.html
-and coupling_mothers_trends_us.html (trend arrows).
+coupling_mothers_trends_us.html (trend arrows), and coupling_mothers_trends_ew.html with its ratio
+(England and Wales, for docs/research/coupling-trends.md).
 """
+
+import math
 
 import numpy as np
 import pandas as pd
@@ -27,10 +30,11 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.coupling_hfd import _read_hfd
+from common.paths import outputs_dir
 from common.plot_colors import age_color
 from common.plotting import write_html
 from common.ratio_lines import write_ratio_lines
-from common.trend_arrows import write_trend_arrows
+from common.trend_arrows import from_year, write_trend_arrows
 from coupling_nso import COLORS, OUTDIR, denmark, finland, netherlands, us
 
 COUNTRIES = {"Denmark": ("DNK", denmark), "Finland": ("FIN", finland), "Netherlands": ("NLD", netherlands)}
@@ -44,6 +48,14 @@ def mothers(code):
     e = e[(e.code == code) & e.age.isin(AGES)]
     e["mother"] = 100 - 100 * e.E0x / e[["E0x", "E1x", "E2x", "E3x", "E4px"]].sum(axis=1)
     return e.pivot(index="age", columns="year", values="mother")
+
+
+def lead(mo, k=2):
+    """age x year -> the same women k years later: % with a child at age a + k in year t + k,
+    filed under (a, t)."""
+    out = mo.reindex(index=[a + k for a in mo.index], columns=[t + k for t in mo.columns])
+    out.index, out.columns = mo.index, mo.columns
+    return out
 
 
 def couples(load):
@@ -171,6 +183,27 @@ CODES = {"Denmark": "DK", "Finland": "FI", "Netherlands": "NL", "US": "US"}
 COUNTRY_COLORS = {name: COLORS[name] for name in ("Denmark", "Finland", "Netherlands")}
 
 
+def ew_series():
+    """England and Wales: women in a couple at 16-29 (ONS living arrangements; 18-29 in 2025)
+    against % of women aged 20-29 with a child (ONS cohort table 3, which starts at 20), from
+    analysis/ONS/scripts/coupling_vs_cond_asfr_ew.py's CSV."""
+    d = pd.read_csv(outputs_dir("ONS") / "coupling_vs_cond_asfr_ew.csv")
+    d = d.assign(mother=(d["y_mothers 20-24"] + d["y_mothers 25-29"]) / 2).dropna(subset=["couple 16-29", "mother"])
+    return [{"name": "England and Wales, in a couple 16-29, with a child 20-29", "label": "E&W",
+             "group": "England and Wales: in a couple 16-29, with a child 20-29", "color": "#444444", "years": [int(y) for y in d.year],
+             "x": {"couple": [float(v) for v in d["couple 16-29"]]}, "y": {"mother": [float(v) for v in d.mother]}}]
+
+
+def us_ew_axes(series):  # England and Wales chart
+    """Equal-scale axes from 0 to the data's top, rounded up to 10, shrinking the plot area
+    (constrain="domain") instead of running the axes below 0."""
+    top = lambda k: 10 * math.ceil(max(v for s in series for v in s[k][next(iter(s[k]))]) / 10)
+    grid = dict(dtick=10, tick0=0, constrain="domain")
+    return dict(legend=dict(orientation="h", x=0, y=1.02, yanchor="bottom"), margin=dict(t=90),
+                xaxis=dict(range=[0, top("x")], **grid),
+                yaxis=dict(range=[0, top("y")], scaleanchor="x", scaleratio=1, **grid))
+
+
 def arrow_series(name, cp, mo, ages):
     """Trend-arrow series (common/trend_arrows.py) for one country: one per age. Single
     ages are coloured and grouped by country (age goes in an annotation by each cluster);
@@ -193,12 +226,13 @@ def arrow_series(name, cp, mo, ages):
 
 
 if __name__ == "__main__":
-    arrows = []
+    arrows, lead_arrows = [], []
     for name, (code, load) in COUNTRIES.items():
         cp, mo = couples(load), mothers(code)
         slug = name.lower()
         write_html(ages_chart(name, cp, mo), OUTDIR / f"coupling_mothers_ages_{slug}.html")
         arrows += arrow_series(name, cp, mo, SCATTER_AGES)
+        lead_arrows += arrow_series(name, cp, lead(mo), SCATTER_AGES)
         # Cohorts: every cohort with a couple share at some age in 18-45.
         cc, mc = to_cohort(cp), to_cohort(mo)
         mc = mc.reindex(columns=cc.columns)
@@ -209,7 +243,9 @@ if __name__ == "__main__":
         print(name, y0, y1, {q: (age_at(cp[[y0, y1]], q), age_at(mo.reindex(columns=[y0, y1]), q)) for q in QUANTILES})
     uc, um = us_series()
     # Both axes are % of women: one percentage point is the same length on each.
-    kw = dict(x_suffix="%", y_suffix="%", layout=dict(yaxis=dict(scaleanchor="x", scaleratio=1)))
+    # Same gridlines on both axes (AGENTS.md): % axes running over about 10-80%.
+    kw = dict(x_suffix="%", y_suffix="%", layout=dict(xaxis=dict(dtick=10, tick0=0),
+                                                       yaxis=dict(scaleanchor="x", scaleratio=1, dtick=10, tick0=0)))
     # Age labels: left of each age's cluster of points, at its mean height.
     age_notes = []
     for a in SCATTER_AGES:
@@ -236,3 +272,42 @@ if __name__ == "__main__":
         + [{"x": "couple", "y": "mother", "title": f"US, aged {b}", "series": [s for s in us_arrows if s["age"] == b]}
            for b in US_BANDS],
         title="% of women with a child ÷ % in a couple, by year", cols=3, height=750)
+    # England and Wales: its own chart, on docs/research/coupling-trends.md. The US 18-24 is on
+    # the Eurostat chart (analysis/eurostat/scripts/coupling_vs_cond_asfr_eurostat.py).
+    ew = ew_series()
+    # docs/background/coupling.md: ages 25, 30 and 35, 2000 onward; with a child at the same age,
+    # and 2 years later (the same women at age + 2, two years on).
+    for series_, suffix, y_title, ratio_title in [
+            (arrows, "", "% of women with a child", "% of women with a child ÷ % in a couple, by year"),
+            (lead_arrows, "_lead", "% of the same women with a child 2 years later",
+             "% with a child 2 years later ÷ % in a couple, by year")]:
+        p2000 = from_year([s for s in series_ if s["age"] in SCATTER_AGES], 2000)
+        p2000_notes = []
+        for a in SCATTER_AGES:
+            xs = [v for s in p2000 if s["age"] == a for v in s["x"]["couple"]]
+            ys = [v for s in p2000 if s["age"] == a for v in s["y"]["mother"]]
+            p2000_notes.append(dict(x=min(xs) - 2, y=sum(ys) / len(ys), text=f"<b>Age {a}</b>", showarrow=False,
+                                    xanchor="right", font=dict(size=13, color="#444444")))
+        write_trend_arrows(
+            OUTDIR / f"coupling_mothers_trends_2000{suffix}.html", p2000,
+            {"couple": "% of women in a couple"}, {"mother": y_title},
+            title="Each country's linear trend at each age, first to latest year (points: every year)",
+            ratio_fan=([0.25, 0.5, 0.75, 1, 1.25], "couples", "mothers"),
+            # 0-90% on both axes, so the fan starts at the origin and x does not run below 0.
+            **{**kw, "layout": {"xaxis": {**kw["layout"]["xaxis"], "range": [0, 90], "constrain": "domain"},
+                                "yaxis": {**kw["layout"]["yaxis"], "range": [0, 90], "constrain": "domain"},
+                                "annotations": p2000_notes}})
+        write_ratio_lines(
+            OUTDIR / f"coupling_mothers_trends_2000{suffix}_ratio.html", p2000,
+            [{"x": "couple", "y": "mother", "title": f"Age {a}" + (f", child at {a + 2}" if suffix else ""),
+              "series": [s for s in p2000 if s["age"] == a]} for a in SCATTER_AGES],
+            title=ratio_title, cols=3, height=420)
+    write_trend_arrows(
+        OUTDIR / "coupling_mothers_trends_ew.html", ew,
+        {"couple": "% of women in a couple"}, {"mother": "% of women with a child"},
+        title="England and Wales linear trend, first to latest year (points: every year)",
+        **{**kw, "layout": us_ew_axes(ew)})
+    write_ratio_lines(
+        OUTDIR / "coupling_mothers_trends_ew_ratio.html", ew,
+        [{"x": "couple", "y": "mother", "title": "In a couple 16-29, with a child 20-29", "series": ew}],
+        title="% of women with a child ÷ % in a couple, by year", cols=1, height=420)

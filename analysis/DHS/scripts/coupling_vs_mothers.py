@@ -1,6 +1,6 @@
 """% of women in a 5-year age group with a child against the coupling rate: Demographic and
 Health Survey (DHS) countries (the HFD countries are built here too but left off the charts:
-they are on the other charts of docs/background/coupling-vs-mothers.md). Connected time series, with separate
+they are on the other charts of docs/background/coupling.md). Connected time series, with separate
 dropdowns for the coupling age group (x) and the motherhood age group (y).
 
 y: % of women aged 20-24 / 25-29 / 30-34 / 35-39 with at least one child.
@@ -120,21 +120,26 @@ def series_un():
 ISO3 = pd.read_csv(OUTDIR / "dhs_mothers.csv").drop_duplicates("country").set_index("country").iso3.to_dict()
 
 
-def write_grid(series):
+def write_grid(series, ages=GRID_AGES, suffix="", height=850):
     """UN coupling against DHS % with a child, one panel per age group (2 x 2), all panels on
-    one 0-100% range; trend arrows as on docs/background/coupling-vs-mothers.md's other grids."""
+    one 0-100% range; trend arrows as on docs/background/coupling.md's other grids."""
     write_trend_arrows(
-        OUTDIR / "coupling_vs_mothers_un_grid.html", series,
-        {a: f"% married or in a union, {a}" for a in GRID_AGES}, GRID_Y,
+        OUTDIR / f"coupling_vs_mothers_un_grid{suffix}.html", series,
+        {a: f"% married or in a union, {a}" for a in ages}, GRID_Y,
         title="% of women with a child against % married or in a union, same age group, DHS countries (UN)",
         x_suffix="%", y_suffix="%", min_points=ilo.UN_MIN_POINTS, equal=True,
-        panels=[{"x": a, "y": f"mothers {a}", "title": f"Women aged {a}"} for a in GRID_AGES],
-        layout=dict(showlegend=False, height=850,
+        panels=[{"x": a, "y": f"mothers {a}", "title": f"Women aged {a}"} for a in ages],
+        layout=dict(showlegend=False, height=height,
                     **{f"xaxis{'' if i == 0 else i + 1}": dict(title_text=f"% married or in a union, {a}",
                                                                showticklabels=True)
-                       for i, a in enumerate(GRID_AGES)},
+                       for i, a in enumerate(ages)},
                     **{f"yaxis{'' if i == 0 else i + 1}": dict(title_text="% with a child", showticklabels=True)
-                       for i in range(len(GRID_AGES))}))
+                       for i in range(len(ages))}))
+    write_ratio_lines(
+        OUTDIR / f"coupling_vs_mothers_un_grid{suffix}_ratio.html", series,
+        [{"x": a, "y": f"mothers {a}", "title": f"Women aged {a}"} for a in ages],
+        title="% of women with a child ÷ % married or in a union, same age group, DHS countries (UN), by year",
+        height=height)
 
 
 def write(series, x_ages, x_default, title, x_label, fname):
@@ -155,11 +160,6 @@ if __name__ == "__main__":
           "% married or cohabiting", "coupling_vs_mothers.html")
     un_dhs = [s for s in series_un() if s["dhs"]]
     write_grid(un_dhs)
-    write_ratio_lines(
-        OUTDIR / "coupling_vs_mothers_un_grid_ratio.html", un_dhs,
-        [{"x": a, "y": f"mothers {a}", "title": f"Women aged {a}"} for a in GRID_AGES],
-        title="% of women with a child ÷ % married or in a union, same age group, DHS countries (UN), by year",
-        height=850)
     ilo_dhs = [s for s in series_ilo_ft() if s["dhs"]]
     write_ratio_lines(
         OUTDIR / "coupling_vs_mothers_ratio.html", ilo_dhs,

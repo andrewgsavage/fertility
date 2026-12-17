@@ -19,8 +19,7 @@ education-age-curves
 :maxdepth: 1
 
 abortion-by-age
-coupling-since-2000
-coupling-vs-mothers
+coupling
 sex-vs-births
 ```
 
