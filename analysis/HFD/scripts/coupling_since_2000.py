@@ -1,4 +1,5 @@
-"""Share of women in a couple against births per woman since 2000, by five-year age group, 2010 = 100.
+"""Share of women in a couple against births per woman since 2000, by five-year age group:
+2010 = 100, absolute, and absolute on a log axis.
 
 Small multiples, six per row: three countries, each at 20-24 and 25-29. Births and first births: HFD asfrRR.txt and asfrRRbo.txt
 (unweighted mean of single ages). Couples:
@@ -9,11 +10,12 @@ Small multiples, six per row: three countries, each at 20-24 and 25-29. Births a
     UK         census: 2001 and 2011 Eurostat (UK), 2021 ONS (England and Wales); no comparable 20-24.
                Births: England and Wales; HFD has no births by order before 2013
     US         American Community Survey, 2008, 2010, 2019 and 2024
-Where a census series has no 2010 value, its 2010 base is interpolated between the censuses either side.
+In the 2010 = 100 version, where a census series has no 2010 value, its 2010 base is interpolated between the censuses either side.
 
-Outputs: analysis/HFD/outputs/coupling_since_2000.html
+Outputs: analysis/HFD/outputs/coupling_since_2000.html, coupling_since_2000_abs.html, coupling_since_2000_log.html
 """
 
+import math
 import sys
 
 import pandas as pd
@@ -38,6 +40,10 @@ COUNTRIES = {"Denmark": "DNK", "Finland": "FIN", "Netherlands": "NLD", "UK": "GB
 BASE = 2010
 RANGE = [30, 135]
 RANGES = {"S Korea": [0, 300]}  # its changes are several times larger than the rest
+ABS_NAMES = {"couple": "In a couple (%)", "births": "Births per 1,000 women", "first": "First births per 1,000 women"}
+ABS_RANGE = [0, 155]
+LOG_RANGE = [1.5, 200]  # one range for every country, so equal slopes are equal % changes
+LOG_TICKS = [2, 5, 10, 20, 50, 100]
 
 
 def births():
@@ -94,7 +100,11 @@ def index_2010(s):
     return 100 * s / base
 
 
-def grid(coup, rates):
+def grid(coup, rates, scale="index"):
+    """scale: "index" (2010 = 100), "abs" (% and per 1,000 women) or "log" (the same on a log axis)"""
+    index = scale == "index"
+    common = {"index": RANGE, "abs": ABS_RANGE, "log": LOG_RANGE}[scale]
+    ranges = RANGES if index else {}
     per_row = 3
     n = -(-len(COUNTRIES) // per_row)
     fig = make_subplots(rows=n, cols=2 * per_row, shared_xaxes=True, vertical_spacing=0.11)
@@ -107,20 +117,22 @@ def grid(coup, rates):
             d = rates[code, a].join(coup.get((c, a), pd.Series(dtype=float)).rename("couple"), how="outer")
             d = d[d.index >= 2000]
             for k, (name, colour) in MEASURES.items():
-                s = index_2010(d[k])
-                if s is None:
+                s = index_2010(d[k]) if index else d[k].dropna()
+                if s is None or s.empty:
                     continue
-                lo, hi = RANGES.get(c, RANGE)
+                if not index:
+                    name = ABS_NAMES[k]
+                lo, hi = ranges.get(c, common)
                 assert lo <= s.min() and s.max() <= hi, (c, a, k)
                 points = k == "couple" and c not in REGISTERS
                 fig.add_trace(go.Scatter(x=s.index, y=s, name=name, legendgroup=k, showlegend=i == j == 0,
                                          mode="lines+markers" if points else "lines", marker=dict(size=6),
                                          line=dict(color=colour, width=2.2),
-                                         hovertemplate=f"{name} %{{x}}: %{{y:.0f}}<extra></extra>"),
+                                         hovertemplate=f"{name} %{{x}}: %{{y:{'.0f' if index else '.1f'}}}<extra></extra>"),
                               row=row, col=first + j)
             # Scale labels at the start of each row, and on the right edge for a country with its own scale.
-            own = c in RANGES and first + j == 4
-            fig.update_yaxes(range=RANGES.get(c, RANGE), showticklabels=first + j == 1 or own,
+            own = c in ranges and first + j == 4
+            fig.update_yaxes(range=ranges.get(c, common), showticklabels=first + j == 1 or own,
                              side="right" if own else "left", row=row, col=first + j)
         x0 = (i % per_row) * (2 * width + inner + outer)
         top = fig.get_subplot(row, first).yaxis.domain[1]
@@ -132,9 +144,15 @@ def grid(coup, rates):
         fig.add_annotation(text=f"<b>{c}</b>", x=x0 + width + inner / 2, yshift=15, **label)
     fig.add_vline(x=BASE, line=dict(color="#bbbbbb", width=1, dash="dot"))
     fig.update_layout(template="plotly_white", hovermode="closest", margin=dict(t=135, r=10, l=32, b=30),
-                      title=dict(text="Coupling and births, 2010 = 100", font=dict(size=15), x=0.01, y=0.985, yanchor="top"),
+                      title=dict(text="Coupling and births" + {"index": ", 2010 = 100", "abs": "", "log": ", log scale"}[scale],
+                                 font=dict(size=15), x=0.01, y=0.985, yanchor="top"),
                       legend=dict(orientation="h", x=0, y=1.07, yanchor="bottom"))
     fig.update_annotations(font_size=11)
+    if not index:
+        # These load in hidden tabs, where plotly measures legend text as 0 wide and overlaps the entries.
+        fig.update_layout(legend=dict(entrywidth=175, entrywidthmode="pixels"))
+    if scale == "log":
+        fig.update_yaxes(type="log", range=[math.log10(v) for v in LOG_RANGE], tickvals=LOG_TICKS)
     fig.update_xaxes(tickvals=[2000, 2010, 2020], ticktext=["’00", "", "’20"], range=[1999, 2026.5], tickfont=dict(size=10))
     for i in range(len(COUNTRIES) - per_row, len(COUNTRIES)):  # the lowest panel of each column
         for j in (1, 2):
@@ -145,4 +163,6 @@ def grid(coup, rates):
 
 
 if __name__ == "__main__":
-    write_html(grid(couples(), births()), OUT / "coupling_since_2000.html")
+    coup, rates = couples(), births()
+    for scale, suffix in (("index", ""), ("abs", "_abs"), ("log", "_log")):
+        write_html(grid(coup, rates, scale), OUT / f"coupling_since_2000{suffix}.html")
