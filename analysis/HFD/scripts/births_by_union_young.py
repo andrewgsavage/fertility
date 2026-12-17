@@ -6,7 +6,7 @@ birth rate split into fewer couples, births per coupled woman and births per unc
 births per 1,000 women of that age (the split of couples_vs_births_per_couple.py without dividing
 by the TFR).
 
-Inputs: analysis/ACS/outputs/acs_births_by_union.csv (single ages, 2008, 2010, 2019, 2024) and
+Inputs: analysis/ACS/outputs/acs_births_by_union.csv (single ages, 2008-2024) and
 analysis/ONS/outputs/births_by_union_ew.csv (15-29, 30-34, ..., 2002-2025).
 
 Outputs: analysis/HFD/outputs/births_by_union_young.csv (rates), births_by_union_young_split.csv,
