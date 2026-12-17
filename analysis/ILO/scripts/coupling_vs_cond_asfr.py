@@ -23,15 +23,37 @@ from common.coupling_hfd import (FIRST_YEAR, FT_CODES, ILO_CODES, NSO_CODES, X_A
                                  hfd_first_birth_rates, uk_first_birth_rates)
 from common.paths import outputs_dir
 from common.ratio_lines import write_ratio_lines
-from common.trend_arrows import write_trend_arrows
+from common.trend_arrows import from_year, write_trend_arrows
 
 OUTDIR = outputs_dir("ILO")
+FROM_YEAR = 2000  # first year on docs/background/coupling.md; all years on research/unused-plots.md
 
-# 2x2 grid: % with a child by an age against coupling in the age group leading up to it.
-# Rows: coupling at 15-24, 25-34. Columns: % with a child by the middle of that age range,
-# and by its end (the same layout as the eurostat young-adults chart).
-GRID = [(20, "15-24"), (25, "15-24"), (30, "25-34"), (35, "25-34")]
-GRID_Y = {f"mother {a}": f"% of women with a child by {a}" for a, _ in GRID}
+# Grids: coupling at 15-24 and 25-34, each against % of the same women with a child in the same
+# year (GRID0), and 2 years on (GRID: ages +2, two years later), for the gap between forming a
+# couple and a first birth.
+GRID0 = [("mothers 15-24", "15-24"), ("mothers 25-34", "25-34")]
+GRID = [("mothers 15-24 +2y", "15-24"), ("mothers 25-34 +2y", "25-34")]
+COLS = 2
+GRID_Y = {"mothers 15-24": "% of women aged 15-24 with a child",
+          "mothers 25-34": "% of women aged 25-34 with a child",
+          "mothers 15-24 +2y": "% of the same women with a child 2 years later (aged 17-26)",
+          "mothers 25-34 +2y": "% of the same women with a child 2 years later (aged 27-36)"}
+# Each panel's range on both axes (15-24 stays below 40%), with
+# gridlines that form squares.
+PANEL_RANGE = {"15-24": (40, 10), "25-34": (100, 20)}
+
+
+def grid_titles(grid, ratio=False):
+    """Panel titles: the coupling ages, and the same women's ages when % with a child is taken."""
+    out = []
+    for yk, xa in grid:
+        if not yk.endswith("+2y"):
+            out.append(f"Child {xa} ÷ couple {xa}" if ratio else f"Aged {xa}: in a couple, with a child")
+            continue
+        lo, hi = (int(v) + 2 for v in xa.split("-"))
+        out.append(f"Child {lo}-{hi}, 2 years later ÷ couple {xa}" if ratio
+                   else f"In a couple {xa}, with a child at {lo}-{hi} 2 years later")
+    return out
 
 
 def build_series():
@@ -60,17 +82,33 @@ def build_series():
     return series
 
 
-def grid_axes():
-    """Axis titles for the grid, and the 15-24 row's own 0-60% range on both axes (its values
-    stay below 60%; as the eurostat 18-24 chart), shared within the row; the 25-34 row keeps 0-100%."""
+def grid_axes(grid):
+    """Axis titles, and each panel's own range and gridlines (PANEL_RANGE), the same on x and y."""
     axes = {}
-    for n, xa in [("", "15-24"), ("2", "15-24"), ("3", "25-34"), ("4", "25-34")]:
-        axes[f"xaxis{n}"] = dict(title_text=f"% married or cohabiting, {xa}", showticklabels=True)
-        axes[f"yaxis{n}"] = dict(title_text="% with a child" if n in ("", "3") else None)
-    for n, m in [("", None), ("2", "x")]:
-        axes[f"xaxis{n}"] |= dict(range=[0, 60], matches=m)
-        axes[f"yaxis{n}"] |= dict(range=[0, 60], matches=m and "y")
+    for i, (_, xa) in enumerate(grid):
+        n = "" if i == 0 else str(i + 1)
+        top, dtick = PANEL_RANGE[xa]
+        grid_kw = dict(range=[0, top], dtick=dtick, tick0=0, matches=None, showticklabels=True)
+        axes[f"xaxis{n}"] = dict(title_text=f"% married or cohabiting, {xa}", **grid_kw)
+        axes[f"yaxis{n}"] = dict(title_text="% with a child" if i % COLS == 0 else None, **grid_kw)
     return axes
+
+
+def write_grid(series, grid, suffix="", height=None):
+    """Trend-arrow grid and its ratio lines, one panel per (age, coupling age group) in grid."""
+    # One figure: shared x and y, one 0-to-top range for every panel and both axes,
+    # so slopes and levels compare across panels.
+    write_trend_arrows(
+        OUTDIR / f"coupling_vs_mothers_grid{suffix}.html", [s | {"label": s["code"]} for s in series],
+        {xa: f"% married or cohabiting, {xa}" for _, xa in grid}, GRID_Y,
+        title="% of women with a child against % married or cohabiting, by age range",
+        x_suffix="%", y_suffix="%", equal=True, ratio_fan=([0.5, 1, 2, 4], "couples", "mothers"),
+        panels=[{"x": xa, "y": yk, "title": t} for (yk, xa), t in zip(grid, grid_titles(grid))], cols=COLS,
+        layout=dict(showlegend=False, **({"height": height} if height else {}), **grid_axes(grid)))
+    write_ratio_lines(
+        OUTDIR / f"coupling_vs_mothers_grid{suffix}_ratio.html", [s | {"label": s["code"]} for s in series],
+        [{"x": xa, "y": yk, "title": t} for (yk, xa), t in zip(grid, grid_titles(grid, ratio=True))],
+        title="% of women with a child ÷ % married or cohabiting, by year", height=height or 800, cols=COLS)
 
 
 if __name__ == "__main__":
@@ -84,21 +122,10 @@ if __name__ == "__main__":
         {a: f"% married or cohabiting, {a}" for a in X_AGES}, Y_OPTS, "25-34", "25-29",
         title="Each country's linear trend, first to latest year (points: every country-year)",
         x_suffix="%", y_suffix="%")
-    # 2x2 grid, one figure: shared x and y, one 0-to-top range for every panel and both axes,
-    # so slopes and levels compare across panels.
-    write_trend_arrows(
-        OUTDIR / "coupling_vs_mothers_grid.html", [s | {"label": s["code"]} for s in series],
-        {xa: f"% married or cohabiting, {xa}" for _, xa in GRID}, GRID_Y,
-        title="% of women with a child against % married or cohabiting, by age range",
-        x_suffix="%", y_suffix="%", equal=True,
-        panels=[{"x": xa, "y": f"mother {a}", "title": f"{when} of age range: with a child by {a}"}
-                for (a, xa), when in zip(GRID, ["Middle", "End"] * 2)],
-        layout=dict(showlegend=False, **grid_axes()))
-    write_ratio_lines(
-        OUTDIR / "coupling_vs_mothers_grid_ratio.html", [s | {"label": s["code"]} for s in series],
-        [{"x": xa, "y": f"mother {a}", "title": f"{when}: child by {a} ÷ couple {xa}"}
-         for (a, xa), when in zip(GRID, ["Middle", "End"] * 2)],
-        title="% of women with a child ÷ % married or cohabiting, by year", height=800)
+    write_grid(series, GRID, height=480)
+    # docs/background/coupling.md: both rows, 2000 onward.
+    write_grid(from_year(series, FROM_YEAR), GRID0, "_2000", height=480)
+    write_grid(from_year(series, FROM_YEAR), GRID, "_2000_lead", height=480)
     for s in series:
         print(f"{s['name']:40s} {s['years'][0]}-{s['years'][-1]}",
               {a: sum(v is not None for v in s["x"][a]) for a in X_AGES})

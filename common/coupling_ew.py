@@ -7,7 +7,7 @@ coupling_vs_cond_asfr_ew.py, ILO/, UN/, eurostat/ and DHS/ equivalents).
 import pandas as pd
 import plotly.graph_objects as go
 
-from common.ons_table3 import load_table3
+from common.ons_table3 import load_table2, load_table3
 from common.plot_colors import PERIOD_COLORSCALE, period_axis
 
 # First-birth rate age ranges (single ages pooled). ONS rates start at 21.
@@ -29,19 +29,22 @@ def y_options(ranges):
 GROUP_OPTS = {f"mothers {g}": f"% of women aged {g} with a child" for g in MOTHER_GROUPS}
 
 
-def mothers_ew():
+def mothers_ew(groups=MOTHER_GROUPS):
     """year -> % of women with at least one child by exact ages 25/30/35/40 (100 - childless;
-    ONS table 3, year = cohort + age), and among women in 5-year age groups (unweighted mean
-    over single ages; a group needs all its ages)."""
+    ONS table 3, year = cohort + age), and among women in the age groups (unweighted mean
+    over single ages; a group needs all its ages). Exact ages 16-19 come from table 2, which
+    rounds to the nearest percentage point; table 3 starts at 20."""
     rows = [{"year": cohort + age, "age": age, "p1": p1}
             for cohort, ages in load_table3().items() for age, (p1, _) in ages.items()]
+    rows += [{"year": cohort + age, "age": age, "p1": p1}
+             for cohort, ages in load_table2().items() for age, p1 in ages.items() if age < 20]
     d = pd.DataFrame(rows).drop_duplicates(["year", "age"])
     out = d[d.age.isin(CHILDLESS_AGES)].pivot(index="year", columns="age", values="p1")
     out.columns = [f"mother {a}" for a in out.columns]
     # Women aged a (last birthday) are on average a + 0.5: use the mean of p1 at exact a and a + 1.
     nxt = d.assign(age=d.age - 1).set_index(["year", "age"]).p1
     d["mid"] = (d.set_index(["year", "age"]).p1 + nxt).reindex(d.set_index(["year", "age"]).index).values / 2
-    for g, (lo, hi) in MOTHER_GROUPS.items():
+    for g, (lo, hi) in groups.items():
         s = d[d.age.between(lo, hi)].dropna(subset=["mid"]).groupby("year").mid.agg(["mean", "size"])
         out[f"mothers {g}"] = s["mean"].where(s["size"] == hi - lo + 1)
     return out

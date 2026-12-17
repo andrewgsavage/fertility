@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer young adults live with a partner than in 2010, in almost all countries with data. The fall is largest at the youngest ages and smaller or absent in the 30s in some countries, so it is partly couples forming later. Coupling and births by age and year are on [Coupling since 2000](../background/coupling-since-2000.md). How coupling relates to first births is on [Partnership formation](../factors/partnership-formation.md), and where the uncoupled live instead is on [Living arrangements](../factors/living-arrangements.md).
+Fewer young adults live with a partner than in 2010, in almost all countries with data. The fall is largest at the youngest ages and smaller or absent in the 30s in some countries, so it is partly couples forming later. Coupling and births by age and year are on [Coupling](../background/coupling.md). How coupling relates to first births is on [Partnership formation](../factors/partnership-formation.md), and where the uncoupled live instead is on [Living arrangements](../factors/living-arrangements.md).
 
 ## Coupling rate at 25–34, by country
 
@@ -277,6 +277,31 @@ Living in a couple: married, civil partnered or cohabiting. Dotted lines are the
 ::::
 
 At 30–44 the share in a couple is flat or slightly up, with cohabitation replacing marriage. The FT's UK series (25–34) and the Resolution Foundation's (25–29) both fall, so the UK decline sits below age 30, which ONS publishes only as one 16–29 band.
+
+(coupling-ew-mothers)=
+### Couples and mothers under 30, England and Wales
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/nso/coupling_mothers_trends_ew.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Ratio over time
+```{raw} html
+<iframe src="../_static/nso/coupling_mothers_trends_ew_ratio.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Notes
+```{note}
+England and Wales, % of women aged 20–29 with a child: ONS [childbearing for women born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), table 3 (parity distribution by age and year of birth), 100 minus the share childless at each age 20–29 in that year (cohort = year − age; women aged *a* taken as the mean of exact ages *a* and *a* + 1), averaged over the ages without population weights. Table 3 starts at age 20 and ends in 2024, so 16–19 and 2025 are missing. England and Wales, in a couple at 16–29: ONS [population estimates by marital status and living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements) (Labour Force Survey weighted to mid-year population estimates), women living as a married, civil partnered or cohabiting couple over all women 16–29. England and Wales, 2002–2025. ONS publishes living arrangements under 30 only as one 16–29 group, 18–29 in 2025 after the minimum marriage age rose to 18. ONS suspended the accredited status of LFS-based estimates in November 2023 over falling response; the 2023–2024 dip in coupling may reflect that.
+```
+:::
+
+::::
 
 ## Coupling by education, UK and US
 

@@ -1,5 +1,6 @@
 """First-birth conditional ASFR (or % of women with a child) against the share of young adults living in
-a couple, Eurostat EU-LFS, for every European country that also has HFD conditional rates.
+a couple, Eurostat EU-LFS, for every European country that also has HFD conditional rates, plus the
+US at 18-24 (Census Table AD-3, CPS ASEC; analysis/NSO/scripts/coupling_nso.py).
 Trend arrows (common/trend_arrows.py), 2006 onward, with separate dropdowns for x (sex x age
 group) and y.
 
@@ -17,6 +18,8 @@ Input (download into data/eurostat/ - not tracked in git):
 """
 
 import json
+import pathlib
+import sys
 
 import pandas as pd
 import plotly.colors as pc
@@ -26,6 +29,9 @@ from common.paths import data_dir, outputs_dir
 from common.ratio_lines import write_ratio_lines
 from common.trend_arrows import write_trend_arrows
 from leaving_home_vs_tfr import CODE_REGION, REGION_COLOR
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "NSO" / "scripts"))
+from coupling_nso import us  # noqa: E402
 
 DATA = data_dir("eurostat")
 OUTDIR = outputs_dir("eurostat")
@@ -46,8 +52,18 @@ AGES = {"Y18-24": "18-24", "Y20-49": "20-49", "Y25-49": "25-49"}
 SEXES = {"F": "women", "M": "men"}
 X_DEFAULT = "women 18-24"
 Y_DEFAULT = "mother 25"
-# Page chart: % with a child by the middle (21) and the end (25) of 18-24, as the ILO grid.
-PANEL_Y = {"mother 21": "% of women with a child by 21", "mother 25": "% of women with a child by 25"}
+# US: CPS ASEC publishes only 18-24 and 25-34, so only the 18-24 options have values.
+US_COLOR, US_GROUP = "#444444", "US (CPS)"
+# Page charts: women 18-24 in a couple against % of the same women with a child in the same year
+# (+0), and 2 years on (+2: aged 20-26 two years later), for the gap between forming a couple and
+# a first birth. (y key, file suffix, chart title, y axis title, ratio title)
+PAGE_CHARTS = [
+    ("mothers 18-24", "", "Women 18-24 in a couple, and with a child",
+     "% of women aged 18-24 with a child", "Child 18-24 ÷ couple 18-24"),
+    ("mothers 18-24 +2y", "_lead", "Women 18-24 in a couple, and the same women with a child 2 years later",
+     "% of the same women with a child 2 years later (aged 20-26)", "Child 20-26, 2 years later ÷ couple 18-24"),
+]
+PANEL_Y = {k: y_title for k, _, _, y_title, _ in PAGE_CHARTS}
 
 
 def load_couples():
@@ -91,7 +107,22 @@ def build_series():
         series.append({"name": NAMES[geo], "geo": geo, "color": colors[len(series) % len(colors)],
                        "years": years, "x": x, "y": y, "hidden": geo in HIDDEN,
                        "flags": flags, "flag_note": "low reliability (Eurostat u)"})
+    series.append(us_series(rates, x_opts, int(cp.year.min())))
     return series, x_opts
+
+
+def us_series(rates, x_opts, cp_start):
+    """US: women and men 18-24 living with a spouse or partner (Census AD-3), against HFD rates."""
+    c = us()
+    c = c[c.age == "18-24"].assign(x=lambda d: d.sex.str.lower() + " 18-24")
+    c = c.pivot(index="year", columns="x", values="share")
+    r = rates[rates.code == "USA"].set_index("year")
+    # From the first EU-LFS year, so the US arrow spans the same period as the others.
+    years = [y for y in sorted(set(r.index) & set(c.dropna(how="all").index)) if y >= cp_start]
+    x = {k: [None if k not in c or pd.isna(c.at[y, k]) else float(c.at[y, k]) for y in years] for k in x_opts}
+    y = {k: [None if k not in r or pd.isna(r.at[yr, k]) else float(r.at[yr, k]) for yr in years]
+         for k in {**hfd.Y_OPTS, **PANEL_Y}}
+    return {"name": "US", "geo": "US", "years": years, "x": x, "y": y}
 
 
 if __name__ == "__main__":
@@ -102,34 +133,29 @@ if __name__ == "__main__":
     pd.DataFrame(rows).round(3).to_csv(OUTDIR / "coupling_vs_cond_asfr_eurostat.csv", index=False)
     # Coloured and grouped by region, as on the leaving-home trend arrows.
     regions = list(REGION_COLOR)
-    by_region = sorted(series, key=lambda s: regions.index(CODE_REGION[s["geo"]]))
+    eu = [s for s in series if s["geo"] != "US"]
+    by_region = sorted(eu, key=lambda s: regions.index(CODE_REGION[s["geo"]]))
     styled = [s | {"label": s["geo"], "group": CODE_REGION[s["geo"]], "color": REGION_COLOR[CODE_REGION[s["geo"]]]}
-              for s in by_region]
+              for s in by_region] + [s | {"label": "US", "group": US_GROUP, "color": US_COLOR}
+                                     for s in series if s["geo"] == "US"]
     title = "Each country's linear trend, first to latest year (points: every country-year)"
     write_trend_arrows(
         OUTDIR / "coupling_vs_cond_asfr_eurostat_trends.html", styled,
         {k: f"% living in a couple, {k}" for k in x_opts}, hfd.Y_OPTS, X_DEFAULT, Y_DEFAULT,
         title=title, x_suffix="%", y_suffix="%", legend="series")
-    # Without dropdowns: women 18-24 in a couple against % with a child by the middle and the
-    # end of that age range, in the style of analysis/ILO/scripts/coupling_vs_cond_asfr.py's grid.
-    write_trend_arrows(
-        OUTDIR / "coupling_vs_cond_asfr_eurostat_default.html", styled,
-        {X_DEFAULT: f"% living in a couple, {X_DEFAULT}"}, PANEL_Y,
-        title="% of women with a child against % living in a couple, women 18-24",
-        x_suffix="%", y_suffix="%", legend="series", equal=True,
-        panels=[{"x": X_DEFAULT, "y": "mother 21", "title": "Middle of age range: with a child by 21"},
-                {"x": X_DEFAULT, "y": "mother 25", "title": "End of age range: with a child by 25"}],
-        # 0-60% on both axes, as the 15-24 row of the ILO grid.
-        layout=dict(xaxis=dict(title_text="% living in a couple, women 18-24", range=[0, 60]),
-                    xaxis2=dict(title_text="% living in a couple, women 18-24", range=[0, 60]),
-                    yaxis=dict(range=[0, 60]), yaxis2=dict(range=[0, 60]),
-                    yaxis_title_text="% with a child",
-                    legend=dict(orientation="h", y=-0.25, yanchor="top")))
-    write_ratio_lines(
-        OUTDIR / "coupling_vs_cond_asfr_eurostat_ratio.html", styled,
-        [{"x": X_DEFAULT, "y": "mother 21", "title": "Middle: child by 21 ÷ couple 18-24"},
-         {"x": X_DEFAULT, "y": "mother 25", "title": "End: child by 25 ÷ couple 18-24"}],
-        title="% of women with a child ÷ % of women 18-24 living in a couple, by year", legend=True)
+    # Without dropdowns: women 18-24 in a couple against the same women with a child, +0 and +2 years.
+    for yk, suffix, title, y_title, ratio_title in PAGE_CHARTS:
+        write_trend_arrows(
+            OUTDIR / f"coupling_vs_cond_asfr_eurostat_default{suffix}.html", styled,
+            {X_DEFAULT: f"% living in a couple, {X_DEFAULT}"}, {yk: y_title},
+            title=title, x_suffix="%", y_suffix="%", legend="series", equal=True,
+            ratio_fan=([0.5, 1, 2, 4], "couples", "mothers"),
+            # 0-40% on both axes, as the 15-24 panel of the ILO grid; same gridlines on both.
+            layout=dict(xaxis=dict(range=[0, 40], dtick=10, tick0=0), yaxis=dict(range=[0, 40], dtick=10, tick0=0)))
+        write_ratio_lines(
+            OUTDIR / f"coupling_vs_cond_asfr_eurostat_ratio{suffix}.html", styled,
+            [{"x": X_DEFAULT, "y": yk, "title": ratio_title}],
+            title=f"{y_title} ÷ % of women 18-24 living in a couple, by year", legend=True, cols=1)
     for s in series:
         v = [v for v in s["x"][X_DEFAULT] if v is not None]
         print(f"{s['name']:12s} {s['years'][0]}-{s['years'][-1]}  women 18-24: {v[0]:.1f} -> {v[-1]:.1f}" if v else s["name"])

@@ -11,7 +11,7 @@ There's a few difficulties here:
 
 - Studies and articles relating coupling rates and fertility rates often use TFR. TFR is difficult to reason around as it includes second and n-th births, which makes it sensitive to when couples form AND the desire for multiple children. My preference is to use metrics like % with child which does not suffer these issues, however this requires birth order data which is not always available.
 
-Data and studies on marriage alone (age at first marriage, marriage decline in East Asia) are on the [Marriage](marriage.md) subpage, and coupling and birth rates by age and year on [Coupling since 2000](../background/coupling-since-2000.md). This page counts married and cohabiting couples together. The share of women with a child against coupling rates, by age, is on [Coupling and motherhood](../background/coupling-vs-mothers.md). The share of people who have never had sex, or had no partner in the past year, is on [Sexual inactivity](sexual-inactivity.md). How long couples take to have a first child is on [Couple to first birth](union-to-first-birth.md).
+Data and studies on marriage alone (age at first marriage, marriage decline in East Asia) are on the [Marriage](marriage.md) subpage, and coupling and birth rates by age and year on [Coupling](../background/coupling.md). This page counts married and cohabiting couples together. The share of women with a child against coupling rates, by age, is on [Coupling and motherhood](../background/coupling.md#couples-and-mothers). The share of people who have never had sex, or had no partner in the past year, is on [Sexual inactivity](sexual-inactivity.md). How long couples take to have a first child is on [Couple to first birth](union-to-first-birth.md).
 
 ## Literature
 
@@ -94,7 +94,7 @@ Coupling sources with finer age detail than ILOSTAT's 10-year bands, not yet add
 | [EU-LFS microdata](https://ec.europa.eu/eurostat/web/microdata/european-union-labour-force-survey) | 5-year | Annual | Yes, via household relationships | Research application to Eurostat |
 | [UK Data Service](https://ukdataservice.ac.uk/): UK Household Longitudinal Study, Family Resources Survey (the FT's UK sources) | Single year | Annual | Yes | Free registration |
 
-UN World Marriage Data is already used on [Coupling and motherhood](../background/coupling-vs-mothers.md) (5-year bands, census and survey years). Census shares by 5-year age for Canada, Japan and South Korea are on [Coupling since 2000](../background/coupling-since-2000.md).
+UN World Marriage Data is already used on [Unused plots](../research/unused-plots.md) (5-year bands, census and survey years). Census shares by 5-year age for Canada, Japan and South Korea are on [Coupling](../background/coupling.md).
 
 Sources of % of women with a child by age, for countries with coupling data but no HFD parity data, not yet added:
 

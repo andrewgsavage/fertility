@@ -50,6 +50,8 @@ Eurostat [demo_fabort](https://ec.europa.eu/eurostat/databrowser/view/demo_fabor
 ::::
 `````
 
+When a chart draws x and y on the same scale (`equal=True` in `common/trend_arrows.py`, or `scaleanchor`), give both axes the same gridlines: the same `dtick` and `tick0` on x and y, and on every panel of a grid, so gridlines form squares.
+
 Reach raw downloads through `common.paths.data_dir("<folder>")`, never `REPO / "data" / "<folder>"`. It points at the main checkout's `data/<folder>/`, which every worktree shares, so a file downloaded once is there for all of them.
 
 Before committing, run `pixi run check` and fix what it reports. It tests the rules above that a script can (chart files exist, AI warning on new pages, charts and notes in tab-sets, no script names or chart descriptions in notes, `data_dir()`) on pages changed on the branch, so editing an older page means bringing it up to these rules. `pixi run check --all` lists every page that breaks them.

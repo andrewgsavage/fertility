@@ -23,6 +23,13 @@ ILO_CODES = {"CAN": "Canada", "CHL": "Chile", "JPN": "Japan", "KOR": "S Korea", 
 NSO_CODES = {"DNK": "Denmark", "FIN": "Finland", "NLD": "Netherlands", "USA": "US"}
 FT_CODES = {"POL": "Poland", "ESP": "Spain", "UK": "UK"}
 FIRST_YEAR = 1990
+# Coupling age ranges with a matching "% of women in the range with a child" (pooled exposures),
+# so both axes count the same women.
+COUPLE_RANGES = {"15-24": (15, 24), "18-24": (18, 24), "25-34": (25, 34)}
+# The same women LEAD years later: "mothers 18-24 +2y" in year t is % of women aged 20-26 with a
+# child in year t + 2, so first births in the couple-to-birth gap after year t count.
+LEAD = 2
+LEAD_RANGES = {g: (lo + LEAD, hi + LEAD) for g, (lo, hi) in COUPLE_RANGES.items()}
 
 
 def _read_hfd(name, cols):
@@ -49,19 +56,33 @@ def hfd_first_birth_rates():
     # only 25, 30, 35 and 40.
     for a in range(15, 50):
         out.append(e[e.age == a].set_index(["code", "year"]).mother.rename(f"mother {a}"))
-    # % of women in a 5-year age group with a child: pooled exposures.
+    # % of women in a 5-year age group, or a coupling age range, with a child: pooled exposures.
     e["all"] = e[["E0x", "E1x", "E2x", "E3x", "E4px"]].sum(axis=1)
-    for gname, (lo, hi) in ew.MOTHER_GROUPS.items():
+    lead = {f"{lo}-{hi}": (lo, hi) for lo, hi in LEAD_RANGES.values()}
+    for gname, (lo, hi) in (ew.MOTHER_GROUPS | COUPLE_RANGES | lead).items():
         g = e[e.age.between(lo, hi)].groupby(["code", "year"]).agg(E0x=("E0x", "sum"), all=("all", "sum"),
                                                                     n=("age", "size"))
         g = g[g.n == hi - lo + 1]
         out.append((100 - 100 * g.E0x / g["all"]).rename(f"mothers {gname}"))
-    return pd.concat(out, axis=1).reset_index()
+    return _add_leads(pd.concat(out, axis=1).reset_index())
+
+
+def _add_leads(d):
+    """"mothers <range> +2y" columns: "mothers <range + 2>" two years later, per code."""
+    for g, (lo, hi) in LEAD_RANGES.items():
+        col = f"mothers {lo}-{hi}"
+        if col not in d:
+            continue
+        later = d[["code", "year", col]].assign(year=d.year - LEAD)
+        d = d.merge(later.rename(columns={col: f"mothers {g} +{LEAD}y"}), on=["code", "year"], how="left")
+    return d
 
 
 def uk_first_birth_rates():
-    r = ew.first_birth_rates({k: v for k, v in Y_RANGES.items() if v[0] >= 21}).join(ew.mothers_ew(), how="outer")
-    return r.reset_index().rename(columns={"index": "year"}).assign(code="UK")
+    lead = {f"{lo}-{hi}": (lo, hi) for lo, hi in LEAD_RANGES.values()}
+    groups = ew.MOTHER_GROUPS | {g: r for g, r in (COUPLE_RANGES | lead).items() if r[0] >= 16}
+    r = ew.first_birth_rates({k: v for k, v in Y_RANGES.items() if v[0] >= 21}).join(ew.mothers_ew(groups), how="outer")
+    return _add_leads(r.reset_index().rename(columns={"index": "year"}).assign(code="UK"))
 
 
 def coupling(ilo_codes=ILO_CODES, ft_codes=FT_CODES):
