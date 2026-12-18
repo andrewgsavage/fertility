@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Women in a couple have substantially higher fertility rates: around 2010, young women in a couple in the US and in England and Wales had about 3 and 6 times the birth rate of those not in a couple ([Births in and outside couples](#births-in-and-outside-couples)).
+Women in a couple have substantially higher fertility rates: around 2010, young women in a couple in the US and in England and Wales had about 3 and 6 times the birth rate of those not in a couple, and the gap has since widened to about 5 and 8 times ([Births in and outside couples](#births-in-and-outside-couples)).
 
 ## Fewer Couples, even fewer Children
 
