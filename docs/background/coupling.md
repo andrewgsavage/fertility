@@ -4,6 +4,8 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
+Women in a couple have substantially higher fertility rates: around 2010, young women in a couple in the US and in England and Wales had about 3 and 6 times the birth rate of those not in a couple ([Births in and outside couples](#births-in-and-outside-couples)).
+
 ## Fewer Couples, even fewer Children
 
 The Financial Times did [an article](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) relating coupling rates to TFR (charts on [Coupling over time](../research/coupling-trends.md), TFR split on [Fewer couples or fewer births per couple](../factors/couples-vs-births-per-couple.md)). Let's compare against the reductions in fertility in younger women, where the bulk of fertility decline has occurred, instead of TFRs which include older women.
@@ -229,6 +231,54 @@ Denmark, Finland and the Netherlands provide data unaggregated by each age. This
 
 ```{note}
 Couples: women living with a spouse or partner (married, registered or cohabiting) over all women of that age, from national registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) (Netherlands), Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) over [BEFOLK1](https://www.statbank.dk/BEFOLK1), Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/). % with a child: 100 minus childless women's share of all women at that age and year, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`). The US 18–24 is on the [Eurostat chart](#with-child-eurostat-18-24), and England and Wales on [Coupling over time](#coupling-ew-mothers). More by age and year on [Coupling over time](../research/coupling-trends.md). The +2 tabs pair the couple share at each age with the same cohort's % with a child two years older, two years later, plotted at the couple year, so the last two years have no value. Years before 2000 are left out; all years are on [Unused plots](#coupling-over-30).
+```
+
+:::
+
+::::
+
+::::{tab-set}
+
+:::{tab-item} Age
+```{raw} html
+<iframe src="../_static/nso/coupling_mothers_ages_cohort_grid.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} % in a couple, with a child
+```{raw} html
+<iframe src="../_static/nso/coupling_share_cohort_grid.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Contours
+```{raw} html
+<iframe src="../_static/nso/coupling_mothers_contour.html" style="width: 100%; height: 760px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Contours, child 5 years later
+```{raw} html
+<iframe src="../_static/nso/coupling_mothers_contour_shift5.html" style="width: 100%; height: 760px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Flows
+```{raw} html
+<iframe src="../_static/nso/coupling_flow_contour.html" style="width: 100%; height: 760px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Flows, births 5 years later
+```{raw} html
+<iframe src="../_static/nso/coupling_flow_contour_shift5.html" style="width: 100%; height: 760px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Notes
+
+```{note}
+Same register and HFD sources as above. Birth cohort is calendar year minus age, so a cohort's line follows the same women as they age. Dotted lines are calendar years: on the Age tab, age = year − cohort; on the % tab, they join the couple shares observed in the same year. The Contours tab colours % in a couple and draws % with a child as lines, every 10 points, over single ages 18–45; age and cohort are on the same scale, so calendar years run at 45°. The child 5 years later tab draws the share with a child at each age plus 5 at that age, for the same cohort, so a line on the band of its own level means women reach that share with a child 5 years after reaching it in a couple. The Flows tabs colour the yearly change in % of women in a couple along each cohort (half the change from one age below to one age above, in percentage points) and draw first births per 100 women from the HFD [order-specific fertility rates](https://www.humanfertility.org/) (`asfrRRbo`, ASFR1, not conditional on parity) as lines, so both are % of women a year; first-birth rates rise and then fall with age, so most levels appear as two lines. Negative changes are couples splitting up faster than they form. A cohort's quantile age needs the share below the level at its youngest observed age and above it later, so the youngest cohorts are cut off. Cohorts born before 1980 are left out.
 ```
 
 :::

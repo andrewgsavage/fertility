@@ -17,7 +17,8 @@ arrow per country and age: ages 25, 30 and 35 for Denmark, Finland and the Nethe
 (HFD exposRRpa.txt), as in common/coupling_hfd.py.
 
 Outputs: analysis/NSO/outputs/coupling_mothers_ages_<country>.html (by year),
-coupling_mothers_ages_cohort_<country>.html (by birth cohort), coupling_mothers_trends.html
+coupling_mothers_ages_cohort_<country>.html (by birth cohort), coupling_mothers_ages_cohort_grid.html and
+coupling_share_cohort_grid.html (the three countries by cohort), coupling_mothers_trends.html,
 coupling_mothers_trends_us.html (trend arrows), and coupling_mothers_trends_ew.html with its ratio
 (England and Wales, for docs/research/coupling-trends.md).
 """
@@ -27,6 +28,7 @@ import math
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
+from contourpy import contour_generator
 from plotly.subplots import make_subplots
 
 from common.coupling_hfd import _read_hfd
@@ -159,6 +161,270 @@ def ages_chart(name, cp, mo, xlab="Year"):
     return fig
 
 
+FIRST_COHORT = 1980  # docs/background/coupling.md: cohorts born 1980 onward
+
+
+def cohort_ages_grid(grids):
+    """Quantile ages by birth cohort, a column per country: in a couple above, with a child below.
+    Same axes in every panel; dotted guides mark calendar years (age = year - cohort)."""
+    names = list(grids)
+    fig = make_subplots(rows=2, cols=len(names), shared_xaxes=True, shared_yaxes=True,
+                        horizontal_spacing=0.03, vertical_spacing=0.08,
+                        subplot_titles=[f"{n}: in a couple" for n in names] + [f"{n}: with a child" for n in names])
+    boxes = {}
+    for c, n in enumerate(names, 1):
+        cc, mc = grids[n]
+        cc = cc[[k for k in cc.columns if k >= FIRST_COHORT]]
+        cols = list(cc.columns)
+        lines = quantile_lines(cc, mc)
+        boxes[n] = box(cols, lines)
+        for label, q, ys in lines:
+            row = 1 if label == "in a couple" else 2
+            fig.add_trace(go.Scatter(
+                x=cols, y=ys, mode="lines", name=f"{q}% of women", legendgroup=str(q),
+                showlegend=row == 1 and c == 1, line=dict(color=Q_COLORS[q], width=2.5),
+                hovertemplate=f"{n}, " + _hover("Birth cohort", q, label)), row=row, col=c)
+    x0 = min(b[0] for b in boxes.values()); x1 = max(b[1] for b in boxes.values())
+    y0 = min(b[2] for b in boxes.values()); y1 = max(b[3] for b in boxes.values())
+    for c, n in enumerate(names, 1):
+        cc = grids[n][0].loc[:, lambda d: d.columns >= FIRST_COHORT].stack().reset_index()
+        ks = cc.iloc[:, 0] + cc.iloc[:, 1]  # calendar year = age + cohort
+        for k in range(5 * ((int(ks.min()) + 4) // 5), int(ks.max()) + 1, 5):
+            xa, xb = max(x0, k - y1), min(x1, k - y0)
+            if xa >= xb:
+                continue
+            for row in (1, 2):
+                fig.add_trace(go.Scatter(x=[xa, xb], y=[k - xa, k - xb], mode="lines", showlegend=False,
+                                         hoverinfo="skip", line=dict(color="#bbbbbb", width=1, dash="dot")),
+                              row=row, col=c)
+                if row == 2:  # label at the lower end, below the lines
+                    fig.add_annotation(x=xb, y=k - xb, text=str(k), showarrow=False, yanchor="bottom",
+                                       xanchor="right", font=dict(size=10, color="#999999"), row=row, col=c)
+    fig.update_xaxes(range=[x0, x1], dtick=10)
+    fig.update_yaxes(range=[y0, y1], dtick=5)
+    fig.update_yaxes(title_text="Age", col=1)
+    for c in range(1, len(names) + 1):
+        fig.update_xaxes(title_text="Birth cohort", row=2, col=c)
+    fig.update_layout(template="plotly_white", hovermode="closest",
+                      title=dict(text="Age by which 20%, 40% and 60% of women are in a couple, and have a child, "
+                                      f"by birth cohort ({FIRST_COHORT} onward)", x=0.01, y=0.98, yref="container", font=dict(size=14)),
+                      legend=dict(orientation="h", x=0, y=1.06, yanchor="bottom"),
+                      margin=dict(t=100, r=20, l=60, b=50))
+    return fig
+
+
+COHORT_AGES = [20, 25, 30, 35, 40]
+
+
+def cohort_share_grid(grids):
+    """% of women in a couple (solid) and with a child (dashed) by birth cohort, a line per age
+    and a panel per country, on the same axes. Dotted guides join the ages observed in the same
+    calendar year (every 5 years) on the couple lines."""
+    names = list(grids)
+    measures = [("in a couple", 0, "solid"), ("with a child", 1, "dash")]
+    fig = make_subplots(rows=1, cols=len(names), shared_yaxes=True, horizontal_spacing=0.03,
+                        subplot_titles=names)
+    for label, _, dash in measures:  # line-style key
+        fig.add_trace(go.Scatter(x=[None], y=[None], mode="lines", name=f"% {label}",
+                                 line=dict(color="#666666", width=2.5, dash=dash)), row=1, col=1)
+    xs, top = [], 0
+    for c, n in enumerate(names, 1):
+        for label, i, dash in measures:
+            g = grids[n][i]
+            for a in COHORT_AGES:
+                s = g.loc[a].dropna()
+                s = s[s.index - a >= FIRST_COHORT]
+                xs += [s.index.min() - a, s.index.max() - a]
+                top = max(top, s.max())
+                fig.add_trace(go.Scatter(
+                    x=[int(y - a) for y in s.index], y=s.values, mode="lines", name=f"Age {a}", showlegend=False,
+                    line=dict(color=age_color(a), width=2.5, dash=dash),
+                    customdata=[int(y) for y in s.index],
+                    hovertemplate=f"{n}, age {a}: born %{{x}} (in %{{customdata}}): %{{y:.0f}}% {label}<extra></extra>"),
+                    row=1, col=c)
+                if c == 1 and i == 0:  # age labels on the couple lines; the child lines share their colours
+                    fig.add_annotation(x=int(s.index[0] - a), y=float(s.iloc[0]), text=f"<b>Age {a}</b>",
+                                       showarrow=False, xanchor="right", xshift=-4, yshift={40: 9, 35: -7}.get(a, 0),
+                                       font=dict(size=12, color=age_color(a)), row=1, col=c)
+            # Year guides on the couple lines only: the child guides span 0-85% and cross every line.
+            for y in [y for y in g.columns if y % 5 == 0 and i == 0]:
+                pts = [(y - a, g.at[a, y]) for a in COHORT_AGES if pd.notna(g.at[a, y]) and y - a >= FIRST_COHORT]
+                if len(pts) < 2:
+                    continue
+                fig.add_trace(go.Scatter(x=[p[0] for p in pts], y=[p[1] for p in pts], mode="lines", showlegend=False,
+                                         hoverinfo="skip", line=dict(color="#cccccc", width=1, dash="dot")),
+                              row=1, col=c)
+                fig.add_annotation(x=pts[0][0], y=pts[0][1], text=str(y), showarrow=False, yanchor="top",
+                                   xanchor="center", font=dict(size=10, color="#999999"), row=1, col=c)
+    fig.update_xaxes(title_text="Birth cohort", range=[min(xs) - 12, max(xs) + 2], dtick=10)
+    fig.update_yaxes(range=[0, 10 * math.ceil(top / 10)], dtick=10, ticksuffix="%")
+    fig.update_yaxes(title_text="% of women", col=1)
+    fig.update_layout(template="plotly_white", hovermode="closest",
+                      title=dict(text=f"% of women in a couple, and with a child, at each age, by birth cohort "
+                                      f"({FIRST_COHORT} onward)", x=0.01, y=0.98, yref="container", font=dict(size=14)),
+                      legend=dict(orientation="h", x=0, y=1.06, yanchor="bottom"),
+                      margin=dict(t=100, r=20, l=60, b=50))
+    return fig
+
+LINE_COLOUR = "#3b0f4f"
+
+
+def _longest_run(path, keep, index=False):
+    """The longest run of consecutive points of path where keep is True (its first and last index
+    with index=True), or None."""
+    best, start = None, None
+    for i, k in enumerate(list(keep) + [False]):
+        if k and start is None:
+            start = i
+        elif not k and start is not None:
+            if best is None or i - start > best[1] - best[0] + 1:
+                best = (start, i - 1)
+            start = None
+    if best is None or best[1] == best[0]:
+        return None
+    return best if index else path[best[0]:best[1] + 1]
+
+
+def _cut_for_label(path, frac, half_gap):
+    """Split a contour path (n x 2, cohort and age) around the point frac of the way along it, leaving a
+    gap half_gap years of arc length either side for the label. Returns the pieces and the label's
+    position and angle (degrees, clockwise as Plotly's textangle; axes share one scale)."""
+    seg = np.hypot(*np.diff(path, axis=0).T)
+    s = np.concatenate([[0], np.cumsum(seg)])
+    at = frac * s[-1]
+    point = lambda t: np.array([np.interp(t, s, path[:, 0]), np.interp(t, s, path[:, 1])])
+    lo, hi = max(0, at - half_gap), min(s[-1], at + half_gap)
+    before = np.vstack([path[s < lo], point(lo)])
+    after = np.vstack([point(hi), path[s > hi]])
+    dx, dy = point(min(s[-1], at + 0.5)) - point(max(0, at - 0.5))
+    angle = -math.degrees(math.atan2(dy, dx))
+    angle = (angle + 90) % 180 - 90  # keep text upright whichever way the path runs
+    return [q for q in (before, after) if len(q) > 1], (*point(at), angle)
+
+
+def flow_grids(load, code):
+    """Age x cohort: the yearly change in % of women in a couple along each cohort (centred
+    difference over ages a - 1 to a + 1, halved), and first births per 100 women (HFD ASFR1)."""
+    cc = to_cohort(couples(load))
+    dc = (cc.shift(-1) - cc.shift(1)) / 2
+    a = _read_hfd("asfrRRbo.txt", ["code", "year", "age", "ASFR", "ASFR1", "ASFR2", "ASFR3", "ASFR4", "ASFR5p"])
+    a = a[(a.code == code) & a.age.isin(AGES)]
+    return dc, to_cohort(100 * a.pivot(index="age", columns="year", values="ASFR1"))
+
+
+# What contour_overlay draws: the couple measure as fill, the birth measure as lines. Stocks are
+# shares of women; flows are their yearly change along a cohort (percentage points a year into
+# couples) and first births per 100 women a year (ASFR1), so both flows are % of women a year.
+CONTOUR_SPECS = {
+    "stock": dict(fill=(10, 90, 10), zrange=(0, 100), dtick=20, fill_title="% of women in a couple",
+                  fill_hover="%{z:.0f}% in a couple", line=(10, 90, 10), line_fmt="{:.0f}%",
+                  line_hover="with a child", title="% of women in a couple (colour) and with a child"),
+    "flow": dict(fill=(-1, 10, 1), zrange=(-1, 10), dtick=2,
+                 fill_title="Change in % of women in a couple, points a year",
+                 fill_hover="%{z:.1f} points a year into couples", line=(1, 9, 1), line_fmt="{:.1f}",
+                 line_hover="first births per 100 women",
+                 title="Yearly change in % of women in a couple (colour) and first births per 100 women"),
+}
+
+
+def contour_overlay(grids, shift=0, kind="stock"):
+    """NCL overlay_9 style, a panel per country: filled contours of the couple measure and, on top,
+    labelled line contours of the birth measure (CONTOUR_SPECS[kind]), by single age (y) and birth
+    cohort (x), cohorts from FIRST_COHORT. grids: country -> (fill, lines), each age x cohort. Same
+    scale on both axes, so calendar years (dotted) run at 45 degrees."""
+    spec = CONTOUR_SPECS[kind]
+    names = list(grids)
+    # 2 x 2: the countries in reading order, the colour bar in the empty fourth cell.
+    cells = [(1, 1), (1, 2), (2, 1)]
+    fig = make_subplots(rows=2, cols=2, horizontal_spacing=0.08, vertical_spacing=0.1, subplot_titles=names)
+    levels = dict(zip(("start", "end", "size"), spec["fill"]))
+    line_levels = np.arange(spec["line"][0], spec["line"][1] + spec["line"][2] / 2, spec["line"][2])
+    x0, x1, y0, y1 = FIRST_COHORT, 0, min(AGES), max(AGES)
+    for c, n in enumerate(names, 1):
+        r, col = cells[c - 1]
+        cc, mc = grids[n]
+        cc = cc.loc[[a for a in cc.index if y0 <= a <= y1], cc.columns >= FIRST_COHORT]
+        # shift: the birth measure at age a + shift drawn at age a, so a line sitting on the band of
+        # the same level means births follow coupling by `shift` years.
+        mc = mc.set_axis(mc.index - shift, axis=0).reindex(index=cc.index, columns=cc.columns)
+        x1 = max(x1, int(cc.columns.max()))
+        fig.add_trace(go.Contour(
+            x=list(cc.columns), y=list(cc.index), z=cc.values, contours=dict(**levels, coloring="fill"),
+            colorscale="RdYlBu", reversescale=True, zmin=spec["zrange"][0], zmax=spec["zrange"][1],
+            line=dict(width=0.5, color="white"),
+            showscale=c == 1, connectgaps=False,
+            # Both measures on hover; the lines take none, so one box shows per point.
+            customdata=[["no data" if pd.isna(v) else spec["line_fmt"].format(v) for v in row] for row in mc.values],
+            colorbar=dict(title=dict(text=spec["fill_title"], side="top"), orientation="h", x=0.775,
+                          xanchor="center", y=0.25, yanchor="middle", len=0.35, thickness=14,
+                          ticksuffix="%" if kind == "stock" else "", dtick=spec["dtick"]),
+            hovertemplate=f"{n}: born %{{x}}, age %{{y}} (in %{{text}})<br>{spec['fill_hover']}"
+                          f"<br>%{{customdata}} {spec['line_hover']}{f' at age %{{y}} + {shift}' if shift else ''}"
+                          "<extra></extra>",
+            text=[[a + k for k in cc.columns] for a in cc.index]), row=r, col=col)
+        # Birth measure: lines traced here (contourpy), so each can be cut where its label goes.
+        # Labels (AGENTS.md): every other level from the first (10, 30, 50... or 1, 3, 5...) once each,
+        # 60% of the way along its longest piece from the oldest cohort, turned to follow the line,
+        # same font in every panel.
+        gen = contour_generator(np.asarray(mc.columns, float), np.asarray(mc.index, float),
+                                np.ma.masked_invalid(mc.values.astype(float)))
+        for li, level in enumerate(line_levels):
+            paths = [p for p in gen.lines(level) if len(p) > 1]
+            if not paths:
+                continue
+            # Label on the part of a line at least 0.6 years inside the bottom edge, so the text is not clipped.
+            inner = lambda p: _longest_run(p, p[:, 1] >= y0 + 0.6)
+            length = lambda q: np.hypot(*np.diff(q, axis=0).T).sum() if q is not None else 0
+            longest = max(paths, key=lambda p: length(inner(p)))
+            for p in paths:
+                pieces = [p]
+                if p is longest and li % 2 == 0 and length(inner(p)) > 2.4:
+                    i0, i1 = _longest_run(p, p[:, 1] >= y0 + 0.6, index=True)
+                    mid, (lx, ly, angle) = _cut_for_label(p[i0:i1 + 1], 0.6, half_gap=1.1)
+                    mid[0] = np.vstack([p[:i0], mid[0]]) if i0 else mid[0]
+                    mid[-1] = np.vstack([mid[-1], p[i1 + 1:]])
+                    pieces = mid
+                    fig.add_annotation(x=lx, y=ly, text=f"{level:g}", showarrow=False, textangle=angle,
+                                       font=dict(size=10, color=LINE_COLOUR), row=r, col=col)
+                for q in pieces:
+                    fig.add_trace(go.Scatter(x=q[:, 0], y=q[:, 1], mode="lines", showlegend=False,
+                                             hoverinfo="skip", line=dict(color=LINE_COLOUR, width=2)), row=r, col=col)
+        obs = cc.stack().reset_index()
+        last_year = int((obs.iloc[:, 0] + obs.iloc[:, 1]).max())
+        for k in range(1995, last_year + 1, 5):  # calendar years with data: age = year - cohort
+            xa, xb = max(x0, k - y1), min(int(cc.columns.max()), k - y0)
+            if xa >= xb:
+                continue
+            fig.add_trace(go.Scatter(x=[xa, xb], y=[k - xa, k - xb], mode="lines", showlegend=False, hoverinfo="skip",
+                                     line=dict(color="rgba(80,80,80,0.6)", width=1, dash="dot")), row=r, col=col)
+            if col == 1:  # label each year at its upper end, just inside the left edge
+                fig.add_annotation(x=xa, y=k - xa, text=str(k), showarrow=False, xanchor="left", xshift=2,
+                                   bgcolor="rgba(255,255,255,0.6)", font=dict(size=9, color="#444444"),
+                                   row=r, col=col)
+    grid = dict(dtick=10, tick0=0)
+    for c in range(1, len(names) + 1):
+        r, col = cells[c - 1]
+        # Major gridlines as shapes above the filled contours: Plotly draws its own gridlines under traces.
+        for v in range(10 * math.ceil(x0 / 10), x1 + 1, 10):
+            fig.add_vline(x=v, line=dict(color="rgba(0,0,0,0.3)", width=1), layer="above", row=r, col=col)
+        for v in range(10 * math.ceil(y0 / 10), y1 + 1, 10):
+            fig.add_hline(y=v, line=dict(color="rgba(0,0,0,0.3)", width=1), layer="above", row=r, col=col)
+        # Axis title on the bottom panels only; in the top row it would run into the panel titles below.
+        fig.update_xaxes(title_text="Birth cohort" if r == 2 else None,
+                         range=[x0, x1], constrain="domain", tickangle=0, **grid,
+                         row=r, col=col)
+        fig.update_yaxes(range=[y0, y1], scaleanchor=f"x{'' if c == 1 else c}", scaleratio=1, constrain="domain",
+                         **grid, row=r, col=col)
+    fig.update_yaxes(title_text="Age", col=1)
+    fig.update_xaxes(visible=False, row=2, col=2)
+    fig.update_yaxes(visible=False, row=2, col=2)
+    fig.update_layout(template="plotly_white", hovermode="closest", showlegend=False,
+                      title=dict(text=spec["title"] + (f" {shift} years later (lines)" if shift else " (lines)")
+                                      + f", by age and birth cohort ({FIRST_COHORT} onward)", x=0.01, font=dict(size=14)),
+                      margin=dict(t=70, r=30, l=70, b=50))
+    return fig
+
+
 SCATTER_AGES = [25, 30, 35]
 AGE_COLORS = {a: age_color(a) for a in (25, 30, 35, "18-24", "25-34")}
 US_BANDS = {"18-24": (18, 24), "25-34": (25, 34)}
@@ -227,6 +493,7 @@ def arrow_series(name, cp, mo, ages):
 
 if __name__ == "__main__":
     arrows, lead_arrows = [], []
+    cohort_grids, couple_grids = {}, {}
     for name, (code, load) in COUNTRIES.items():
         cp, mo = couples(load), mothers(code)
         slug = name.lower()
@@ -236,11 +503,20 @@ if __name__ == "__main__":
         # Cohorts: every cohort with a couple share at some age in 18-45.
         cc, mc = to_cohort(cp), to_cohort(mo)
         mc = mc.reindex(columns=cc.columns)
+        cohort_grids[name], couple_grids[name] = (cc, mc), (cp, mo.reindex(columns=cp.columns))
         write_html(ages_chart(name, cc, mc, "Birth cohort"), OUTDIR / f"coupling_mothers_ages_cohort_{slug}.html")
         print(name, "cohorts", {q: [(c, round(a, 1)) for c, a in zip(cc.columns, age_at(cc, q)) if a is not None][::8]
                                 for q in QUANTILES})
         y0, y1 = cp.columns[0], cp.columns[-1]
         print(name, y0, y1, {q: (age_at(cp[[y0, y1]], q), age_at(mo.reindex(columns=[y0, y1]), q)) for q in QUANTILES})
+    # docs/background/coupling.md: the three countries side by side, by birth cohort.
+    write_html(cohort_ages_grid(cohort_grids), OUTDIR / "coupling_mothers_ages_cohort_grid.html")
+    write_html(cohort_share_grid(couple_grids), OUTDIR / "coupling_share_cohort_grid.html")
+    stocks = {n: (to_cohort(cp), to_cohort(mo)) for n, (cp, mo) in couple_grids.items()}
+    flows = {n: flow_grids(load, code) for n, (code, load) in COUNTRIES.items()}
+    for kind, grids, stem in [("stock", stocks, "coupling_mothers_contour"), ("flow", flows, "coupling_flow_contour")]:
+        write_html(contour_overlay(grids, kind=kind), OUTDIR / f"{stem}.html")
+        write_html(contour_overlay(grids, shift=5, kind=kind), OUTDIR / f"{stem}_shift5.html")
     uc, um = us_series()
     # Both axes are % of women: one percentage point is the same length on each.
     # Same gridlines on both axes (AGENTS.md): % axes running over about 10-80%.
