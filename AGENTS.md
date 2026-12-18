@@ -52,6 +52,8 @@ Eurostat [demo_fabort](https://ec.europa.eu/eurostat/databrowser/view/demo_fabor
 
 When a chart draws x and y on the same scale (`equal=True` in `common/trend_arrows.py`, or `scaleanchor`), give both axes the same gridlines: the same `dtick` and `tick0` on x and y, and on every panel of a grid, so gridlines form squares.
 
+Label contour lines consistently: the same levels labelled on every panel (all, or every other one), each once, at the same place on each line (such as its end), in the same font and colour, with none missing or clipped. Plotly's `showlabels` places labels differently from line to line and drops or cuts some, so add the labels as annotations instead. To break the line under each label, as `showlabels` does, trace the lines with `contourpy` and draw them as Scatter traces with a gap (`_cut_for_label` in `analysis/NSO/scripts/coupling_mothers_lexis.py`).
+
 Reach raw downloads through `common.paths.data_dir("<folder>")`, never `REPO / "data" / "<folder>"`. It points at the main checkout's `data/<folder>/`, which every worktree shares, so a file downloaded once is there for all of them.
 
 Before committing, run `pixi run check` and fix what it reports. It tests the rules above that a script can (chart files exist, AI warning on new pages, charts and notes in tab-sets, no script names or chart descriptions in notes, `data_dir()`) on pages changed on the branch, so editing an older page means bringing it up to these rules. `pixi run check --all` lists every page that breaks them.
