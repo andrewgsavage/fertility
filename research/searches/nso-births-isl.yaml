@@ -8,7 +8,7 @@ answer: Fertility, births and living with a partner found to 2025. Marriages end
 countries:
 - ISL
 pages:
-- docs/countries/iceland.md
+- docs/country-data/iceland.md
 attempts:
 - date: 2026-12-24
   tried: MAN05202 total fertility rate and MAN05201 rates by age, 1853-2025

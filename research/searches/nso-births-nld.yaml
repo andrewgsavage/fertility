@@ -10,7 +10,7 @@ answer: >-
 factors: []
 measurables: [tfr, asfr, childlessness, births, marriage]
 countries: [NLD]
-pages: [docs/countries/netherlands.md]
+pages: [docs/country-data/netherlands.md]
 attempts:
   - date: 2026-12-23
     tried: CBS StatLine 85722NED (births, key figures)

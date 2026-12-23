@@ -8,7 +8,7 @@ answer: Everything found for England and Wales, to 2025 (marriages to 2023, birt
 countries:
 - GBR
 pages:
-- docs/countries/united-kingdom.md
+- docs/country-data/united-kingdom.md
 attempts:
 - date: 2026-12-24
   tried: ONS birth registrations 2025 edition, tables 1, 6, 7, 10, 11

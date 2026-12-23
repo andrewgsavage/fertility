@@ -8,7 +8,7 @@ answer: All wanted series found from NCHS and the Census Bureau, to 2024 or 2025
 countries:
 - USA
 pages:
-- docs/countries/united-states.md
+- docs/country-data/united-states.md
 attempts:
 - date: 2026-12-24
   tried: 'data.cdc.gov (Socrata): yt7u-eiyg birth rates by age 1940-2018, daba-4vfq birth rates by age

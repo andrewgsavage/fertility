@@ -7,7 +7,7 @@ answer: All wanted series found in StatFin, to 2025.
 countries:
 - FIN
 pages:
-- docs/countries/finland.md
+- docs/country-data/finland.md
 attempts:
 - date: 2026-12-24
   tried: 12dt, total fertility rate, 1776-2025

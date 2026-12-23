@@ -11,7 +11,7 @@ answer: >-
 factors: []
 measurables: [tfr, asfr, births, marriage]
 countries: [FRA]
-pages: [docs/countries/france.md]
+pages: [docs/country-data/france.md]
 attempts:
   - date: 2026-12-23
     tried: Insee national data on births and fertility, NAIS2, NAIS3 and NAIS4

@@ -10,7 +10,7 @@ answer: >-
 factors: []
 measurables: [tfr, asfr, births, marriage]
 countries: [NOR]
-pages: [docs/countries/norway.md]
+pages: [docs/country-data/norway.md]
 attempts:
   - date: 2026-12-23
     tried: StatBank 04232 (TFR), 08555 (rates by age), 07872 (age at first birth), 05736 (first marriage rates), 05525 (births by cohabitation status), 12482 (TFR by immigrant category)

@@ -8,7 +8,7 @@ answer: All wanted series found in StatBank Denmark, to 2025 (childlessness to 2
 countries:
 - DNK
 pages:
-- docs/countries/denmark.md
+- docs/country-data/denmark.md
 attempts:
 - date: 2026-12-24
   tried: FOD33, fertility rates by single year of age and total, 1973-2025

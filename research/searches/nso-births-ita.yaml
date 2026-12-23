@@ -9,7 +9,7 @@ answer: >-
   within 0.01 of HFD from 1981 and up to 0.04 below it before.
 measurables: [tfr, asfr, births, marriage]
 countries: [ITA]
-pages: [docs/countries/italy.md]
+pages: [docs/country-data/italy.md]
 attempts:
   - date: 2026-12-23
     tried: IstatData 25_944 (DCIS_ARCH_FEC, fertility tables by birth order), SDMX API

@@ -8,7 +8,7 @@ answer: >-
   analysis/NSO/outputs/countries/ESP.csv. TFR is within 0.01 of HFD in every year.
 measurables: [tfr, asfr, births, marriage]
 countries: [ESP]
-pages: [docs/countries/spain.md]
+pages: [docs/country-data/spain.md]
 attempts:
   - date: 2026-12-23
     tried: >-

@@ -6,7 +6,7 @@ answer: >-
   2001 to 2025, with monthly figures to November 2026 (nep0064). Used on the Hungary page. Births by order are in the
   Human Fertility Database to 2020 and Eurostat demo_fordagec.
 countries: [HUN]
-pages: [docs/countries/hungary.md]
+pages: [docs/country-data/hungary.md]
 attempts:
   - date: 2026-12-23
     tried: "KSH STADAT tables 22.1.1.6, 22.1.1.7, 22.1.1.8, 22.1.1.16 (nep0006, nep0007, nep0008, nep0016), CSV"

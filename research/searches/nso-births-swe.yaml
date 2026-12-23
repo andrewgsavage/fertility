@@ -12,7 +12,7 @@ answer: >-
 factors: []
 measurables: [tfr, asfr, births, marriage]
 countries: [SWE]
-pages: [docs/countries/sweden.md]
+pages: [docs/country-data/sweden.md]
 attempts:
   - date: 2026-12-24
     tried: SCB statistics database, PxWeb API v1 (BE0101H) and v2 table search, and www.scb.se

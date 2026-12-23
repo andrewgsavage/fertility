@@ -5,7 +5,7 @@ answer: >-
   All found for 2000-2025 in Statistics Poland's structure of the population tables 3 to 5, the Demographic Yearbooks
   and the demographic situation workbook. Used on the Poland page. No births by order or age at first birth for 2018.
 countries: [POL]
-pages: [docs/countries/poland.md]
+pages: [docs/country-data/poland.md]
 attempts:
   - date: 2026-12-23
     tried: "Structure of the population, tables 3, 4 and 5 (tabl3en.xls, tabl4en.xls, tabl5en.xls)"
