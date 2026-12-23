@@ -219,6 +219,22 @@
     (boxes[0].closest('li') || boxes[0]).scrollIntoView({block: 'nearest'});
   }
 
+  // A chart whose own script redraws every line alike, with a threshold that may hide this country's.
+  function keepBold() {
+    var slider = document.getElementById('threshold-slider'), gd = document.querySelector('.js-plotly-plot');
+    if (!slider || !gd) return;
+    var bold = function () {
+      var thin = view.own.filter(function (i) { return hasData(gd.data[i].y) && (gd.data[i].line || {}).width !== 3; });
+      if (thin.length) Plotly.restyle(gd, {'line.width': 3, 'line.color': ACCENT, opacity: 1}, thin);
+    };
+    while (!view.own.some(function (i) { return hasData(gd.data[i].y) && count(gd.data[i]) >= 5; }) && +slider.value < +slider.max) {
+      slider.value = +slider.value + 0.1;
+      slider.dispatchEvent(new Event('input', {bubbles: true}));
+    }
+    gd.on('plotly_restyle', function () { setTimeout(bold, 0); });
+    bold();
+  }
+
   // A menu (such as age groups) can start on a choice this country has no data for: use the nearest it has.
   function hasData(v) { return !!v && (Array.isArray(v) ? v.some(function (x) { return x !== null; }) : !!v.bdata); }
   function nearest(data, layout) {
@@ -244,7 +260,7 @@
       if (view.m === 'panels') return plot(panels(data, layout));
       if (view.m === 'mark') {
         var names = view.own.map(function (i) { return data[i].name; });
-        window.addEventListener('load', function () { setTimeout(function () { tick(names); }, 0); });
+        window.addEventListener('load', function () { setTimeout(function () { tick(names); keepBold(); }, 0); });
         var near = nearest(data, layout);
         return plot(mark(data, layout)).then(function (el) {
           if (near === null) return el;
