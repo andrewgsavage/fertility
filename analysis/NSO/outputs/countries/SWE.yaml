@@ -1,0 +1,63 @@
+office: Statistics Sweden
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: Statistics Sweden [Sveriges framtida befolkning 2026–2070](https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/befolkningens-sammansattning-och-utveckling/befolkningsframskrivningar/produktrelaterat/rapporter/sveriges-framtida-befolkning-2026-2070/),
+      observed rates, 1970–2025. The office’s summary tables give 1.42 for 2025, where this report gives 1.43. Up
+      to 0.02 below the Human Fertility Database in 2002–2005. Read from an archived copy of the page.
+  mab1:
+    tab: Age at first birth
+    title: Mean age of mothers at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: Statistics Sweden [Föräldrars ålder i Sverige](https://www.scb.se/hitta-statistik/sverige-i-siffror/manniskorna-i-sverige/foraldrars-alder-i-sverige/),
+      2000–2025. A mean over the births of the year, so it also moves with the age structure. Read from an archived
+      copy of the page.
+  births:
+    tab: Births
+    title: Live births
+    unit: Live births
+    decimals: 0
+    note: Statistics Sweden [Födda i Sverige](https://www.scb.se/hitta-statistik/sverige-i-siffror/manniskorna-i-sverige/fodda-i-sverige/),
+      1970–2025. Read from an archived copy of the page.
+  births_young_old:
+    tab: Teenage and over-40 mothers
+    title: Births to mothers under 20 and 40 and over
+    unit: Live births
+    decimals: 0
+    note: Statistics Sweden [Föräldrars ålder i Sverige](https://www.scb.se/hitta-statistik/sverige-i-siffror/manniskorna-i-sverige/foraldrars-alder-i-sverige/),
+      1970–2024. Counts, not rates. The page has no 2025 figure because of a change in disclosure control. Rates
+      by age and births by order are in the office’s database, which could not be reached. Read from an archived
+      copy of the page.
+  marriages:
+    tab: Marriages
+    title: Marriages per 1,000 people
+    unit: Per 1,000 people
+    decimals: 1
+    note: Statistics Sweden [Befolkningsutveckling 1749–2024](https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/befolkningens-sammansattning-och-utveckling/befolkningsstatistik/pong/tabell-och-diagram/befolkningsstatistik-i-sammandrag/befolkningsutveckling--fodda-doda-in--och-utvandring-samt-giftermal-och-skilsmassor-17492024/),
+      2000–2024. Marriages of all orders over the mean of the populations at the start and end of the year, both
+      from the table. The count was redefined from 2000, so earlier years are left out. Read from an archived copy
+      of the page.
+  age_first_marriage:
+    tab: Age at first marriage
+    title: Mean age of women at first marriage
+    unit: Years
+    decimals: 1
+    zero: false
+    note: Statistics Sweden [Gifta i Sverige](https://www.scb.se/hitta-statistik/sverige-i-siffror/manniskorna-i-sverige/gifta-i-sverige),
+      1970–2024. The 1989 peak is a change in the widow’s pension that led many older cohabiting couples to marry.
+      Read from an archived copy of the page.
+  tfr_origin:
+    tab: TFR by country of birth
+    title: Total fertility rate by mother’s region of birth
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: Statistics Sweden [Sveriges framtida befolkning 2026–2070](https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/befolkningens-sammansattning-och-utveckling/befolkningsframskrivningar/produktrelaterat/rapporter/sveriges-framtida-befolkning-2026-2070/),
+      observed rates, 2000–2025. Women born in the rest of Europe, the Americas and Oceania are left out. The office
+      says births soon after arrival raise the rate of women born in Africa. Read from an archived copy of the page.

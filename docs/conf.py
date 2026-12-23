@@ -1,10 +1,15 @@
 import filecmp
+import json
 import os
 import pathlib
 import shutil
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "_ext"))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+
+from common.country_views import views  # noqa: E402
+from country_pages import page_isos  # noqa: E402
 
 project = "Fertility"
 copyright = "2026, Andrew Savage"
@@ -17,6 +22,7 @@ extensions = [
     "sources_registry",
     "search_log",
     "ai_pages",
+    "country_pages",
 ]
 
 # AI-drafted pages are hidden from the navigation unless the reader asks for them
@@ -60,11 +66,28 @@ _DARK_READER_STYLE = (
 )
 
 
-def _static_bytes(path):
-    """A file's bytes as served from _static: chart pages get _DARK_READER_STYLE."""
+def _static_bytes(path, script=None, isos=()):
+    """A file's bytes as served from _static: chart pages get _DARK_READER_STYLE, and ones that
+    cover a country with a page (isos) can show it alone (docs/_static/country-view.js at script)."""
     data = path.read_bytes()
-    if path.suffix == ".html" and b"plotly" in data:
-        data = data.replace(b"<head>", b"<head>\n" + _DARK_READER_STYLE.encode(), 1)
+    if path.suffix != ".html":
+        return data
+    head = _DARK_READER_STYLE if b"plotly" in data else ""
+    mine = {iso: v for iso, v in views(path).items() if iso in isos and v["m"] != "whole"} if isos else {}
+    if mine:
+        head += (f"<script>window.COUNTRY_VIEWS={json.dumps(mine, separators=(',', ':'))}</script>"
+                 f'<script src="{script}"></script>')
+        data = data.replace(b"Plotly.newPlot(", b"countryPlot(", 1)
+        # The two kinds of chart that draw from one JSON object instead (see country_views.py).
+        for start, wrap in ((b"var P = {", b"countrySeries"), (b"const D = {", b"countryMatrix")):
+            i = data.find(start)
+            if i >= 0:
+                i += len(start) - 1
+                text = data[i:].decode("utf-8")
+                end = i + len(text[: json.JSONDecoder().raw_decode(text)[1]].encode("utf-8"))
+                data = data[:i] + wrap + b"(" + data[i:end] + b")" + data[end:]
+    if head:
+        data = data.replace(b"<head>", b"<head>\n" + head.encode(), 1)
     return data
 
 
@@ -75,6 +98,7 @@ def _sync_dir(src, dest):
     (which watches docs/), triggering an endless rebuild/reload loop.
     """
     wanted = set()
+    isos = set(page_isos().values())
     for path in src.rglob("*"):
         if not path.is_file():
             continue
@@ -82,7 +106,7 @@ def _sync_dir(src, dest):
         wanted.add(rel)
         target = dest / rel
         if path.suffix == ".html":
-            data = _static_bytes(path)
+            data = _static_bytes(path, "../" * len(rel.parts) + "country-view.js", isos)
             if target.exists() and target.read_bytes() == data:
                 continue
             target.parent.mkdir(parents=True, exist_ok=True)

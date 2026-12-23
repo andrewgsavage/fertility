@@ -1,0 +1,49 @@
+office: Statistics Poland (GUS)
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Children per woman
+    decimals: 2
+    zero: false
+    note: Statistics Poland [Structure of the population](https://stat.gov.pl/en/topics/population/population/structure-of-the-population,7,1.html), table 5, 2000–2025. Rates from 2020 use population based on the 2021 census. Within 0.02 of the Human Fertility Database in 2000–2023.
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: Statistics Poland [Structure of the population](https://stat.gov.pl/en/topics/population/population/structure-of-the-population,7,1.html), table 5, 2000–2025. Rates from 2020 use population based on the 2021 census. 2022 is from the [Demographic Yearbook 2023](https://stat.gov.pl/en/topics/statistical-yearbooks/statistical-yearbooks/demographic-yearbook-of-poland-2023,3,17.html), table 77, because the 2022 rates by age in table 5 don't add up to its total fertility rate.
+  mab1:
+    tab: Age at first birth
+    title: Mothers' median age at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: 'Statistics Poland [Structure of the population](https://stat.gov.pl/en/topics/population/population/structure-of-the-population,7,1.html), table 5, 2000–2025, no figure for 2018. Median, not mean: half of first-time mothers are younger. It also moves with the number of women at each age. The table''s mean ages aren''t used because their column headings appear to be swapped.'
+  births_order:
+    tab: Births by order
+    title: Live births by birth order
+    unit: Thousand births
+    decimals: 1
+    color: order
+    note: 'Statistics Poland [Structure of the population](https://stat.gov.pl/en/topics/population/population/structure-of-the-population,7,1.html), table 4, 2000–2025; 2021 from the [Demographic Yearbook 2022](https://stat.gov.pl/en/topics/statistical-yearbooks/statistical-yearbooks/demographic-yearbook-of-poland-2022,3,16.html), table 57. No figures for 2018. Births of unknown order are left out: 3.5% in 2024, 2.3% in 2025 and under 1% in other years. Counts, which fall with the number of women as well as with birth rates.'
+  marriages:
+    tab: Marriages
+    title: Marriages per 1,000 people
+    unit: Marriages per 1,000 people
+    decimals: 1
+    note: Statistics Poland [Demographic Yearbook 2025](https://stat.gov.pl/en/topics/statistical-yearbooks/statistical-yearbooks/demographic-yearbook-of-poland-2025,3,19.html), table I, 2000–2024; 2025 from [Demographic situation in Poland up to 2025](https://stat.gov.pl/en/topics/population/population/demographic-situation-in-poland-up-to-2025,13,6.html), table 1A. All marriages, including remarriages.
+  outside_marriage:
+    tab: Births outside marriage
+    title: Births outside marriage
+    unit: '% of live births'
+    decimals: 1
+    note: Statistics Poland [Structure of the population](https://stat.gov.pl/en/topics/population/population/structure-of-the-population,7,1.html), table 3, 2000–2025. Includes births to cohabiting couples.
+  tfr_area:
+    tab: Urban and rural
+    title: Total fertility rate in urban and rural areas
+    unit: Children per woman
+    decimals: 2
+    zero: false
+    note: Statistics Poland [Structure of the population](https://stat.gov.pl/en/topics/population/population/structure-of-the-population,7,1.html), table 5, 2000–2025. Rates from 2020 use population based on the 2021 census.

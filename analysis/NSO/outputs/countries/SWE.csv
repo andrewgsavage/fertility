@@ -1,0 +1,433 @@
+indicator,group,year,value
+tfr,,1970,1.92
+tfr,,1971,1.96
+tfr,,1972,1.91
+tfr,,1973,1.87
+tfr,,1974,1.87
+tfr,,1975,1.77
+tfr,,1976,1.68
+tfr,,1977,1.64
+tfr,,1978,1.6
+tfr,,1979,1.66
+tfr,,1980,1.68
+tfr,,1981,1.63
+tfr,,1982,1.62
+tfr,,1983,1.61
+tfr,,1984,1.66
+tfr,,1985,1.74
+tfr,,1986,1.8
+tfr,,1987,1.84
+tfr,,1988,1.96
+tfr,,1989,2.02
+tfr,,1990,2.14
+tfr,,1991,2.11
+tfr,,1992,2.07
+tfr,,1993,1.98
+tfr,,1994,1.88
+tfr,,1995,1.73
+tfr,,1996,1.6
+tfr,,1997,1.53
+tfr,,1998,1.51
+tfr,,1999,1.51
+tfr,,2000,1.55
+tfr,,2001,1.57
+tfr,,2002,1.65
+tfr,,2003,1.71
+tfr,,2004,1.75
+tfr,,2005,1.77
+tfr,,2006,1.86
+tfr,,2007,1.88
+tfr,,2008,1.91
+tfr,,2009,1.94
+tfr,,2010,1.98
+tfr,,2011,1.9
+tfr,,2012,1.91
+tfr,,2013,1.89
+tfr,,2014,1.88
+tfr,,2015,1.85
+tfr,,2016,1.85
+tfr,,2017,1.78
+tfr,,2018,1.76
+tfr,,2019,1.71
+tfr,,2020,1.67
+tfr,,2021,1.67
+tfr,,2022,1.53
+tfr,,2023,1.45
+tfr,,2024,1.43
+tfr,,2025,1.43
+mab1,,2000,28.22
+mab1,,2001,28.5
+mab1,,2002,28.61
+mab1,,2003,28.84
+mab1,,2004,28.98
+mab1,,2005,29.0
+mab1,,2006,29.04
+mab1,,2007,28.97
+mab1,,2008,28.89
+mab1,,2009,28.93
+mab1,,2010,28.91
+mab1,,2011,28.94
+mab1,,2012,28.97
+mab1,,2013,29.01
+mab1,,2014,29.07
+mab1,,2015,29.11
+mab1,,2016,29.15
+mab1,,2017,29.28
+mab1,,2018,29.37
+mab1,,2019,29.63
+mab1,,2020,29.86
+mab1,,2021,30.07
+mab1,,2022,30.27
+mab1,,2023,30.39
+mab1,,2024,30.59
+mab1,,2025,30.74
+births,,1970,110150.0
+births,,1971,114484.0
+births,,1972,112273.0
+births,,1973,109663.0
+births,,1974,109874.0
+births,,1975,103632.0
+births,,1976,98345.0
+births,,1977,96057.0
+births,,1978,93248.0
+births,,1979,96255.0
+births,,1980,97064.0
+births,,1981,94065.0
+births,,1982,92748.0
+births,,1983,91780.0
+births,,1984,93889.0
+births,,1985,98463.0
+births,,1986,101950.0
+births,,1987,104699.0
+births,,1988,112080.0
+births,,1989,116023.0
+births,,1990,123938.0
+births,,1991,123737.0
+births,,1992,122848.0
+births,,1993,117998.0
+births,,1994,112257.0
+births,,1995,103422.0
+births,,1996,95297.0
+births,,1997,90502.0
+births,,1998,89028.0
+births,,1999,88173.0
+births,,2000,90441.0
+births,,2001,91466.0
+births,,2002,95815.0
+births,,2003,99157.0
+births,,2004,100928.0
+births,,2005,101346.0
+births,,2006,105913.0
+births,,2007,107421.0
+births,,2008,109301.0
+births,,2009,111801.0
+births,,2010,115641.0
+births,,2011,111770.0
+births,,2012,113177.0
+births,,2013,113593.0
+births,,2014,114907.0
+births,,2015,114870.0
+births,,2016,117425.0
+births,,2017,115416.0
+births,,2018,115832.0
+births,,2019,114523.0
+births,,2020,113077.0
+births,,2021,114263.0
+births,,2022,104734.0
+births,,2023,100051.0
+births,,2024,98451.0
+births,,2025,97491.0
+births_young_old,Mothers under 20,1970,7071.0
+births_young_old,Mothers under 20,1971,7150.0
+births_young_old,Mothers under 20,1972,6807.0
+births_young_old,Mothers under 20,1973,6203.0
+births_young_old,Mothers under 20,1974,6287.0
+births_young_old,Mothers under 20,1975,5598.0
+births_young_old,Mothers under 20,1976,4714.0
+births_young_old,Mothers under 20,1977,4114.0
+births_young_old,Mothers under 20,1978,3608.0
+births_young_old,Mothers under 20,1979,3374.0
+births_young_old,Mothers under 20,1980,3147.0
+births_young_old,Mothers under 20,1981,2965.0
+births_young_old,Mothers under 20,1982,2699.0
+births_young_old,Mothers under 20,1983,2434.0
+births_young_old,Mothers under 20,1984,2115.0
+births_young_old,Mothers under 20,1985,2122.0
+births_young_old,Mothers under 20,1986,2192.0
+births_young_old,Mothers under 20,1987,2036.0
+births_young_old,Mothers under 20,1988,2115.0
+births_young_old,Mothers under 20,1989,2456.0
+births_young_old,Mothers under 20,1990,2691.0
+births_young_old,Mothers under 20,1991,2466.0
+births_young_old,Mothers under 20,1992,2170.0
+births_young_old,Mothers under 20,1993,1954.0
+births_young_old,Mothers under 20,1994,1676.0
+births_young_old,Mothers under 20,1995,1492.0
+births_young_old,Mothers under 20,1996,1349.0
+births_young_old,Mothers under 20,1997,1226.0
+births_young_old,Mothers under 20,1998,1146.0
+births_young_old,Mothers under 20,1999,1210.0
+births_young_old,Mothers under 20,2000,1238.0
+births_young_old,Mothers under 20,2001,1192.0
+births_young_old,Mothers under 20,2002,1225.0
+births_young_old,Mothers under 20,2003,1128.0
+births_young_old,Mothers under 20,2004,1176.0
+births_young_old,Mothers under 20,2005,1214.0
+births_young_old,Mothers under 20,2006,1237.0
+births_young_old,Mothers under 20,2007,1273.0
+births_young_old,Mothers under 20,2008,1307.0
+births_young_old,Mothers under 20,2009,1301.0
+births_young_old,Mothers under 20,2010,1262.0
+births_young_old,Mothers under 20,2011,1208.0
+births_young_old,Mothers under 20,2012,1040.0
+births_young_old,Mothers under 20,2013,957.0
+births_young_old,Mothers under 20,2014,893.0
+births_young_old,Mothers under 20,2015,785.0
+births_young_old,Mothers under 20,2016,794.0
+births_young_old,Mothers under 20,2017,808.0
+births_young_old,Mothers under 20,2018,793.0
+births_young_old,Mothers under 20,2019,628.0
+births_young_old,Mothers under 20,2020,515.0
+births_young_old,Mothers under 20,2021,454.0
+births_young_old,Mothers under 20,2022,410.0
+births_young_old,Mothers under 20,2023,358.0
+births_young_old,Mothers under 20,2024,312.0
+births_young_old,Mothers 40 and over,1970,1891.0
+births_young_old,Mothers 40 and over,1971,1750.0
+births_young_old,Mothers 40 and over,1972,1555.0
+births_young_old,Mothers 40 and over,1973,1310.0
+births_young_old,Mothers 40 and over,1974,1266.0
+births_young_old,Mothers 40 and over,1975,1072.0
+births_young_old,Mothers 40 and over,1976,1068.0
+births_young_old,Mothers 40 and over,1977,1056.0
+births_young_old,Mothers 40 and over,1978,1079.0
+births_young_old,Mothers 40 and over,1979,1304.0
+births_young_old,Mothers 40 and over,1980,1298.0
+births_young_old,Mothers 40 and over,1981,1362.0
+births_young_old,Mothers 40 and over,1982,1480.0
+births_young_old,Mothers 40 and over,1983,1678.0
+births_young_old,Mothers 40 and over,1984,1952.0
+births_young_old,Mothers 40 and over,1985,2173.0
+births_young_old,Mothers 40 and over,1986,2268.0
+births_young_old,Mothers 40 and over,1987,2427.0
+births_young_old,Mothers 40 and over,1988,2620.0
+births_young_old,Mothers 40 and over,1989,2718.0
+births_young_old,Mothers 40 and over,1990,2918.0
+births_young_old,Mothers 40 and over,1991,2945.0
+births_young_old,Mothers 40 and over,1992,2924.0
+births_young_old,Mothers 40 and over,1993,2933.0
+births_young_old,Mothers 40 and over,1994,2857.0
+births_young_old,Mothers 40 and over,1995,2688.0
+births_young_old,Mothers 40 and over,1996,2705.0
+births_young_old,Mothers 40 and over,1997,2646.0
+births_young_old,Mothers 40 and over,1998,2753.0
+births_young_old,Mothers 40 and over,1999,2848.0
+births_young_old,Mothers 40 and over,2000,2902.0
+births_young_old,Mothers 40 and over,2001,3091.0
+births_young_old,Mothers 40 and over,2002,3333.0
+births_young_old,Mothers 40 and over,2003,3666.0
+births_young_old,Mothers 40 and over,2004,4203.0
+births_young_old,Mothers 40 and over,2005,4332.0
+births_young_old,Mothers 40 and over,2006,4784.0
+births_young_old,Mothers 40 and over,2007,5178.0
+births_young_old,Mothers 40 and over,2008,5224.0
+births_young_old,Mothers 40 and over,2009,5392.0
+births_young_old,Mothers 40 and over,2010,5695.0
+births_young_old,Mothers 40 and over,2011,5708.0
+births_young_old,Mothers 40 and over,2012,5857.0
+births_young_old,Mothers 40 and over,2013,5869.0
+births_young_old,Mothers 40 and over,2014,6117.0
+births_young_old,Mothers 40 and over,2015,5843.0
+births_young_old,Mothers 40 and over,2016,6247.0
+births_young_old,Mothers 40 and over,2017,6257.0
+births_young_old,Mothers 40 and over,2018,5919.0
+births_young_old,Mothers 40 and over,2019,6269.0
+births_young_old,Mothers 40 and over,2020,6279.0
+births_young_old,Mothers 40 and over,2021,6318.0
+births_young_old,Mothers 40 and over,2022,6197.0
+births_young_old,Mothers 40 and over,2023,5929.0
+births_young_old,Mothers 40 and over,2024,6127.0
+marriages,,2000,4.862
+marriages,,2001,4.402
+marriages,,2002,4.652
+marriages,,2003,4.766
+marriages,,2004,5.232
+marriages,,2005,5.34
+marriages,,2006,5.561
+marriages,,2007,5.849
+marriages,,2008,6.122
+marriages,,2009,5.845
+marriages,,2010,6.031
+marriages,,2011,5.61
+marriages,,2012,5.908
+marriages,,2013,5.376
+marriages,,2014,5.478
+marriages,,2015,5.339
+marriages,,2016,5.423
+marriages,,2017,5.22
+marriages,,2018,4.992
+marriages,,2019,4.717
+marriages,,2020,3.631
+marriages,,2021,3.734
+marriages,,2022,4.566
+marriages,,2023,4.194
+marriages,,2024,4.244
+age_first_marriage,,1970,24.0
+age_first_marriage,,1971,24.2
+age_first_marriage,,1972,24.4
+age_first_marriage,,1973,24.6
+age_first_marriage,,1974,24.8
+age_first_marriage,,1975,25.1
+age_first_marriage,,1976,25.3
+age_first_marriage,,1977,25.5
+age_first_marriage,,1978,25.8
+age_first_marriage,,1979,26.2
+age_first_marriage,,1980,26.4
+age_first_marriage,,1981,26.6
+age_first_marriage,,1982,26.9
+age_first_marriage,,1983,27.1
+age_first_marriage,,1984,27.3
+age_first_marriage,,1985,27.5
+age_first_marriage,,1986,27.7
+age_first_marriage,,1987,27.7
+age_first_marriage,,1988,27.9
+age_first_marriage,,1989,31.0
+age_first_marriage,,1990,27.6
+age_first_marriage,,1991,27.8
+age_first_marriage,,1992,27.8
+age_first_marriage,,1993,28.3
+age_first_marriage,,1994,28.7
+age_first_marriage,,1995,29.0
+age_first_marriage,,1996,29.3
+age_first_marriage,,1997,29.6
+age_first_marriage,,1998,29.9
+age_first_marriage,,1999,30.4
+age_first_marriage,,2000,30.6
+age_first_marriage,,2001,30.6
+age_first_marriage,,2002,30.9
+age_first_marriage,,2003,31.3
+age_first_marriage,,2004,31.7
+age_first_marriage,,2005,32.0
+age_first_marriage,,2006,31.9
+age_first_marriage,,2007,32.2
+age_first_marriage,,2008,32.5
+age_first_marriage,,2009,32.5
+age_first_marriage,,2010,32.9
+age_first_marriage,,2011,33.1
+age_first_marriage,,2012,33.4
+age_first_marriage,,2013,33.0
+age_first_marriage,,2014,33.2
+age_first_marriage,,2015,33.5
+age_first_marriage,,2016,33.6
+age_first_marriage,,2017,33.6
+age_first_marriage,,2018,33.9
+age_first_marriage,,2019,33.9
+age_first_marriage,,2020,34.7
+age_first_marriage,,2021,34.2
+age_first_marriage,,2022,34.5
+age_first_marriage,,2023,34.9
+age_first_marriage,,2024,35.4
+tfr_origin,Born in Sweden,2000,1.49
+tfr_origin,Born in Sweden,2001,1.52
+tfr_origin,Born in Sweden,2002,1.6
+tfr_origin,Born in Sweden,2003,1.67
+tfr_origin,Born in Sweden,2004,1.7
+tfr_origin,Born in Sweden,2005,1.72
+tfr_origin,Born in Sweden,2006,1.8
+tfr_origin,Born in Sweden,2007,1.82
+tfr_origin,Born in Sweden,2008,1.85
+tfr_origin,Born in Sweden,2009,1.89
+tfr_origin,Born in Sweden,2010,1.94
+tfr_origin,Born in Sweden,2011,1.86
+tfr_origin,Born in Sweden,2012,1.87
+tfr_origin,Born in Sweden,2013,1.85
+tfr_origin,Born in Sweden,2014,1.83
+tfr_origin,Born in Sweden,2015,1.79
+tfr_origin,Born in Sweden,2016,1.78
+tfr_origin,Born in Sweden,2017,1.69
+tfr_origin,Born in Sweden,2018,1.67
+tfr_origin,Born in Sweden,2019,1.62
+tfr_origin,Born in Sweden,2020,1.6
+tfr_origin,Born in Sweden,2021,1.62
+tfr_origin,Born in Sweden,2022,1.47
+tfr_origin,Born in Sweden,2023,1.41
+tfr_origin,Born in Sweden,2024,1.39
+tfr_origin,Born in Sweden,2025,1.4
+tfr_origin,Born in other Nordic or EU countries,2000,1.5
+tfr_origin,Born in other Nordic or EU countries,2001,1.5
+tfr_origin,Born in other Nordic or EU countries,2002,1.54
+tfr_origin,Born in other Nordic or EU countries,2003,1.62
+tfr_origin,Born in other Nordic or EU countries,2004,1.65
+tfr_origin,Born in other Nordic or EU countries,2005,1.68
+tfr_origin,Born in other Nordic or EU countries,2006,1.77
+tfr_origin,Born in other Nordic or EU countries,2007,1.8
+tfr_origin,Born in other Nordic or EU countries,2008,1.8
+tfr_origin,Born in other Nordic or EU countries,2009,1.82
+tfr_origin,Born in other Nordic or EU countries,2010,1.8
+tfr_origin,Born in other Nordic or EU countries,2011,1.79
+tfr_origin,Born in other Nordic or EU countries,2012,1.7
+tfr_origin,Born in other Nordic or EU countries,2013,1.7
+tfr_origin,Born in other Nordic or EU countries,2014,1.65
+tfr_origin,Born in other Nordic or EU countries,2015,1.6
+tfr_origin,Born in other Nordic or EU countries,2016,1.58
+tfr_origin,Born in other Nordic or EU countries,2017,1.5
+tfr_origin,Born in other Nordic or EU countries,2018,1.51
+tfr_origin,Born in other Nordic or EU countries,2019,1.42
+tfr_origin,Born in other Nordic or EU countries,2020,1.38
+tfr_origin,Born in other Nordic or EU countries,2021,1.38
+tfr_origin,Born in other Nordic or EU countries,2022,1.23
+tfr_origin,Born in other Nordic or EU countries,2023,1.2
+tfr_origin,Born in other Nordic or EU countries,2024,1.15
+tfr_origin,Born in other Nordic or EU countries,2025,1.12
+tfr_origin,Born in Asia,2000,2.19
+tfr_origin,Born in Asia,2001,2.16
+tfr_origin,Born in Asia,2002,2.19
+tfr_origin,Born in Asia,2003,2.16
+tfr_origin,Born in Asia,2004,2.23
+tfr_origin,Born in Asia,2005,2.2
+tfr_origin,Born in Asia,2006,2.27
+tfr_origin,Born in Asia,2007,2.29
+tfr_origin,Born in Asia,2008,2.26
+tfr_origin,Born in Asia,2009,2.28
+tfr_origin,Born in Asia,2010,2.33
+tfr_origin,Born in Asia,2011,2.2
+tfr_origin,Born in Asia,2012,2.17
+tfr_origin,Born in Asia,2013,2.16
+tfr_origin,Born in Asia,2014,2.15
+tfr_origin,Born in Asia,2015,2.19
+tfr_origin,Born in Asia,2016,2.25
+tfr_origin,Born in Asia,2017,2.24
+tfr_origin,Born in Asia,2018,2.15
+tfr_origin,Born in Asia,2019,2.06
+tfr_origin,Born in Asia,2020,1.93
+tfr_origin,Born in Asia,2021,1.87
+tfr_origin,Born in Asia,2022,1.71
+tfr_origin,Born in Asia,2023,1.61
+tfr_origin,Born in Asia,2024,1.64
+tfr_origin,Born in Asia,2025,1.62
+tfr_origin,Born in Africa,2000,2.93
+tfr_origin,Born in Africa,2001,2.89
+tfr_origin,Born in Africa,2002,2.68
+tfr_origin,Born in Africa,2003,2.7
+tfr_origin,Born in Africa,2004,2.72
+tfr_origin,Born in Africa,2005,2.8
+tfr_origin,Born in Africa,2006,2.92
+tfr_origin,Born in Africa,2007,3.08
+tfr_origin,Born in Africa,2008,3.11
+tfr_origin,Born in Africa,2009,3.13
+tfr_origin,Born in Africa,2010,3.18
+tfr_origin,Born in Africa,2011,3.08
+tfr_origin,Born in Africa,2012,3.24
+tfr_origin,Born in Africa,2013,3.43
+tfr_origin,Born in Africa,2014,3.43
+tfr_origin,Born in Africa,2015,3.35
+tfr_origin,Born in Africa,2016,3.35
+tfr_origin,Born in Africa,2017,3.27
+tfr_origin,Born in Africa,2018,3.14
+tfr_origin,Born in Africa,2019,3.09
+tfr_origin,Born in Africa,2020,2.82
+tfr_origin,Born in Africa,2021,2.6
+tfr_origin,Born in Africa,2022,2.43
+tfr_origin,Born in Africa,2023,2.12
+tfr_origin,Born in Africa,2024,2.03
+tfr_origin,Born in Africa,2025,1.91

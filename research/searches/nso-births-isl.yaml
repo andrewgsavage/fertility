@@ -1,0 +1,42 @@
+id: nso-births-isl
+question: 'Iceland''s own statistics office series on births for its country page: total fertility rate,
+  birth rates by age, age at first birth, births by order, marriages, and up to three others, from 2000
+  or earlier to the latest year.'
+status: partial
+answer: Fertility, births and living with a partner found to 2025. Marriages end in 2020, and births by
+  order are not published by age.
+countries:
+- ISL
+pages:
+- docs/country-data/iceland.md
+attempts:
+- date: 2026-12-24
+  tried: MAN05202 total fertility rate and MAN05201 rates by age, 1853-2025
+  url: https://px.hagstofa.is/pxen/api/v1/en/Ibuar/Faeddirdanir/faeddir/faedingar/MAN05202.px
+  outcome: found
+- date: 2026-12-24
+  tried: MAN05103, mean age at first birth, 1961-2025
+  url: https://px.hagstofa.is/pxen/api/v1/en/Ibuar/Faeddirdanir/faeddir/faedingar/MAN05103.px
+  outcome: found
+- date: 2026-12-24
+  tried: MAN05104, births by order and parents' union, 1951-2025
+  url: https://px.hagstofa.is/pxen/api/v1/en/Ibuar/Faeddirdanir/faeddir/faedingar/MAN05104.px
+  outcome: partial
+  why: Order is not crossed with mother's age, so no total fertility rate by order.
+- date: 2026-12-24
+  tried: MAN06100, marriages per 1,000 people
+  url: https://px.hagstofa.is/pxen/api/v1/en/Ibuar/fjolsk/giftingarogskilnadir/giftingarogskilnadir/MAN06100.px
+  outcome: partial
+  why: Ends in 2020; no later table in the list. First marriages by age end in 2011 (MAN06104).
+- date: 2026-12-24
+  tried: MAN08213, mean population by single age and marital status including consensual union, 1998-2025
+  url: https://px.hagstofa.is/pxen/api/v1/en/Ibuar/fjolsk/Fjolskyldan/MAN08213.px
+  outcome: partial
+  why: Unknown marital status grows from 7% (2010) to 16% (2025) of women aged 25-29, which lowers couple
+    shares unless it is left out of the base.
+- date: 2026-12-24
+  tried: MAN05303, total fertility rate by mother's citizenship, 1998-2025
+  url: https://px.hagstofa.is/pxen/api/v1/en/Ibuar/Faeddirdanir/faeddir/faedingar/MAN05303.px
+  outcome: found
+notes: 'PxWeb POST. TFR for 2010 and 2011 is 0.04 and 0.08 below the Human Fertility Database: the rates
+  imply more women than the current mean population in MAN08213.'

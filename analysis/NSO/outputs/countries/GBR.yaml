@@ -1,0 +1,70 @@
+office: ONS, National Records of Scotland and NISRA
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate by country
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: 'England and Wales: ONS [birth summary tables](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsummarytables)
+      with refreshed populations, table 1, 1980–2022, and [birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations),
+      table 1, 2023–2025, each as first published; the 2025 edition’s rates by age add up to 1.43 for 2023, not
+      1.44. Scotland: National Records of Scotland [births time series](https://www.nrscotland.gov.uk/publications/vital-events-reference-tables-2024/),
+      table BT.08, 1991–2024. Northern Ireland: NISRA [Registrar General Annual Report 2025, births](https://www.nisra.gov.uk/publications/registrar-general-annual-report-2025-births),
+      table 3.14, 1986–2025. No UK rate on the revised populations was found, so none is shown.'
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age, England and Wales
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: 'ONS [Births in England and Wales: birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations),
+      2025 edition, table 10, 1980–2025. England and Wales only. 15–19 includes births to girls under 15 and 40–44
+      those to women 45 and over, over women aged 40–44.'
+  mab1:
+    tab: Age at first birth
+    title: Mean age at first birth, England and Wales
+    unit: Years
+    decimals: 1
+    zero: false
+    note: 'ONS [Births in England and Wales: birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations),
+      2025 edition, table 11, 1980–2025. England and Wales only. Standardised for the age structure of women. Birth
+      order was recorded for married women only before mid-2012 and estimated for others, so the method changes
+      slightly from 2013.'
+  births_order:
+    tab: TFR by birth order
+    title: Total fertility rate by birth order, England and Wales
+    unit: Births per woman
+    decimals: 2
+    color: order
+    note: 'ONS birth rates by age ([Births in England and Wales: birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations),
+      2025 edition, table 10) times each order’s share of births at that age: [births by parents’ characteristics](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsbyparentscharacteristics),
+      table 5, 2013–2022, and birth registrations, table 7, 2023–2025. England and Wales only. Six age groups; births
+      with the number of previous children not stated are left out of the shares. The series starts in 2013, the
+      first full year with birth order recorded for all mothers.'
+  marriages:
+    tab: Marriages
+    title: Women marrying per 1,000 unmarried women by age, England and Wales
+    unit: Per 1,000 unmarried women
+    decimals: 1
+    color: age
+    note: ONS [Marriages in England and Wales](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/marriagecohabitationandcivilpartnerships/datasets/marriagesinenglandandwales2013),
+      2023 edition, table 5a, 1991–2023. England and Wales only. Marriages to men, first and later, per 1,000 women
+      never married, divorced or widowed, so cohabiting women are in the denominator. Weddings were restricted in
+      2020 and 2021.
+  registration:
+    tab: Births by registration
+    title: Births by parents’ registration, England and Wales
+    unit: '% of live births'
+    decimals: 1
+    note: 'ONS [Births in England and Wales: birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations),
+      2025 edition, table 6, 1986–2025. England and Wales only. Shares computed from the table’s counts. Unmarried
+      parents registering jointly from the same address stand in for cohabiting couples.'
+  mother_origin:
+    tab: Births by mother’s birthplace
+    title: Births by mother’s country of birth, England and Wales
+    unit: Thousand live births
+    decimals: 1
+    note: ONS [parents’ country of birth](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/parentscountryofbirth),
+      2025 edition, table 1, 2008–2025. England and Wales only. Counts, not rates, so they also move with the number
+      of women. Births where the mother’s birthplace wasn’t stated are left out.

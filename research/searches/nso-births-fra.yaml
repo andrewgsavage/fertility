@@ -1,0 +1,46 @@
+id: nso-births-fra
+question: >-
+  France, from Insee: total fertility rate, birth rates by age, mean age at first birth, births or
+  TFR by birth order, marriages, and other birth series for the country page, from 1990 to the
+  latest year.
+status: answered
+answer: >-
+  All found as Insee xlsx tables and written to analysis/NSO/outputs/countries/FRA.csv. TFR and rates
+  by age to 2025 match HFD to 2023 within 0.005 (metropolitan France). Birth order exists for
+  2014-2024 only, and mean age at first birth for selected years before 2013.
+factors: []
+measurables: [tfr, asfr, births, marriage]
+countries: [FRA]
+pages: [docs/country-data/france.md]
+attempts:
+  - date: 2026-12-23
+    tried: Insee national data on births and fertility, NAIS2, NAIS3 and NAIS4
+    url: https://www.insee.fr/fr/statistiques/8999017
+    outcome: found
+  - date: 2026-12-23
+    tried: Insee NAIS9 (mean age by birth order) and NAIS10 (births by order and mother's age)
+    url: https://www.insee.fr/fr/statistiques/8999017
+    outcome: partial
+    why: >-
+      NAIS9 has 1967, 1974, 1981, 1989, 1998, 2006, 2010 and 2013-2024 only. NAIS10 starts in 2014.
+      Both take birth order from the census, so they now stop a year before the other births tables.
+      NAIS10 covers France with Mayotte, with no metropolitan version.
+    retry: A new release, for 2025.
+  - date: 2026-12-23
+    tried: Insee Bilan démographique 2025, marriages and PACS
+    url: https://www.insee.fr/fr/statistiques/8721187
+    outcome: partial
+    why: Marriages to 2025 (provisional) and PACS to 2024. PACS for 2025 not yet published.
+    retry: A new release.
+  - date: 2026-12-23
+    tried: Insee Les naissances en 2025 et en séries longues, T47 (births outside marriage) and T37TER (parents' birthplace)
+    url: https://www.insee.fr/fr/statistiques/9000195
+    outcome: found
+  - date: 2026-12-23
+    tried: Insee Focus 383, Les naissances en 2025 (EU fertility rates 2014 and 2024)
+    url: https://www.insee.fr/fr/statistiques/9017867
+    outcome: found
+notes: >-
+  openpyxl can't open several of these files (empty window attributes, inline fonts), so read the
+  sheet XML directly. T47 has a break in 2023, when a new birth form found more married parents.
+  The BDM SDMX service wasn't tried because the xlsx tables had everything.

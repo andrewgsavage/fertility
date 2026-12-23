@@ -6,7 +6,9 @@ links, unless one of its toctree descendants is reviewed. A section `index` page
 only if one of its descendants is reviewed, whatever its own tag, so no section is empty. Pages are still built and reachable by URL and search.
 
 The reader reveals them with the "Show AI-drafted pages" link in the sidebar, or `?ai=1`
-(`?ai=0` hides them again); the choice is kept in localStorage. `ai_pages_show_default`
+(`?ai=0` hides them again). The choice is kept in localStorage, and in a cookie because each
+worktree's docs-host has its own port: cookies are shared between ports, localStorage isn't.
+`ai_pages_show_default`
 (conf.py, from the DOCS_SHOW_AI env var) makes them visible unless the reader hid them.
 """
 
@@ -68,9 +70,14 @@ def _page_context(app: Sphinx, pagename, templatename, context, doctree) -> None
     # In <head>, so the html.show-ai class is set before the sidebar renders (no flash).
     default = "true" if app.config.ai_pages_show_default else "false"
     script = (
-        "<script>(function(){var q=new URLSearchParams(location.search).get('ai');"
-        "if(q==='1'||q==='0'){try{localStorage.setItem('showAI',q)}catch(e){}}"
-        "var s=null;try{s=localStorage.getItem('showAI')}catch(e){}"
+        "<script>(function(){"
+        "window.saveShowAI=function(v){try{localStorage.setItem('showAI',v)}catch(e){}"
+        "try{document.cookie='showAI='+v+';path=/;max-age=34560000;samesite=lax'}catch(e){}};"
+        "var q=new URLSearchParams(location.search).get('ai'),s=null;"
+        "try{var c=/(?:^|; )showAI=([01])/.exec(document.cookie);"
+        "s=c?c[1]:localStorage.getItem('showAI')}catch(e){}"
+        "if(q==='1'||q==='0')s=q;"
+        "if(s==='1'||s==='0')window.saveShowAI(s);"
         f"if(s==='1'||(s===null&&{default}))"
         "document.documentElement.classList.add('show-ai');})();</script>\n"
     )
@@ -98,4 +105,4 @@ def setup(app: Sphinx):
     app.add_js_file("ai-pages-data.js", defer="defer")
     app.add_js_file("ai-pages.js", defer="defer")
     app.add_css_file("ai-pages.css")
-    return {"version": "1", "parallel_read_safe": True, "env_version": 1}
+    return {"version": "1", "parallel_read_safe": True, "env_version": 2}

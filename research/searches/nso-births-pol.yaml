@@ -1,0 +1,35 @@
+id: nso-births-pol
+question: "Poland, Statistics Poland's own series: total fertility rate, birth rates by age, age at first birth, births by birth order, marriages and births outside marriage, from 2000 to the latest year."
+status: answered
+answer: >-
+  All found for 2000-2025 in Statistics Poland's structure of the population tables 3 to 5, the Demographic Yearbooks
+  and the demographic situation workbook. Used on the Poland page. No births by order or age at first birth for 2018.
+countries: [POL]
+pages: [docs/country-data/poland.md]
+attempts:
+  - date: 2026-12-23
+    tried: "Structure of the population, tables 3, 4 and 5 (tabl3en.xls, tabl4en.xls, tabl5en.xls)"
+    url: https://stat.gov.pl/en/topics/population/population/structure-of-the-population,7,1.html
+    outcome: found
+    why: "1960 or 1970 to 2025. Table 5's 2022 rates by age add up to 1.17, not its TFR of 1.26, and its headings for mean age at first birth and at childbearing appear to be swapped. Table 4 has no 2018 or 2021."
+  - date: 2026-12-23
+    tried: "Demographic Yearbooks of Poland 2022, 2023 and 2025, tables in ZIP"
+    url: https://stat.gov.pl/en/topics/statistical-yearbooks/statistical-yearbooks/demographic-yearbook-of-poland-2025,3,19.html
+    outcome: found
+    why: "Marriages every year from 1946 (table I); births by order for 2021; rates by age for 2022. Births by order for 2018 are blank in the 2019 yearbook."
+  - date: 2026-12-23
+    tried: "Demographic situation in Poland up to 2025 (XLSX)"
+    url: https://stat.gov.pl/en/topics/population/population/demographic-situation-in-poland-up-to-2025,13,6.html
+    outcome: found
+    why: "Marriage rate for 2025; otherwise every fifth year to 2020 and yearly after."
+  - date: 2026-12-23
+    tried: "BDL API (subjects K3, G534, G535)"
+    url: https://bdl.stat.gov.pl/api/v1/subjects
+    outcome: blocked
+    why: "Subject list read, then HTTP 429: the quota without a key is 1,000 calls per 12 hours. No data downloaded."
+    retry: "Wait 12 hours, or use a free API key."
+  - date: 2026-12-23
+    tried: "demografia.stat.gov.pl (result tables)"
+    url: https://demografia.stat.gov.pl/BazaDemografia/Tables.aspx
+    outcome: partial
+    why: "The page opens, but its tables are behind script postbacks. Not pursued, as the files above had the data."

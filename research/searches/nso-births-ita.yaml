@@ -1,0 +1,35 @@
+id: nso-births-ita
+question: >-
+  Italy, from Istat: total fertility rate, birth rates by age, mean age at first birth, TFR by birth
+  order, marriages, and other birth series for the country page, from 2000 or earlier to the latest year.
+status: answered
+answer: >-
+  All found in the IstatData SDMX API to 2025 and written to analysis/NSO/outputs/countries/ITA.csv.
+  TFR and birth order go back to 1952, rates by age to 1999, first marriage rates to 2004. TFR is
+  within 0.01 of HFD from 1981 and up to 0.04 below it before.
+measurables: [tfr, asfr, births, marriage]
+countries: [ITA]
+pages: [docs/country-data/italy.md]
+attempts:
+  - date: 2026-12-23
+    tried: IstatData 25_944 (DCIS_ARCH_FEC, fertility tables by birth order), SDMX API
+    url: https://esploradati.istat.it/SDMXWS/rest/data/IT1,25_944,1.0/A.IT.TOTFERR+MAVACH.TOTAL...
+    outcome: found
+  - date: 2026-12-23
+    tried: IstatData 25_326 (DCIS_FECONDITA1, fertility indicators by age and citizenship)
+    url: https://esploradati.istat.it/SDMXWS/rest/data/IT1,25_326,1.0/A.IT...
+    outcome: found
+  - date: 2026-12-24
+    tried: IstatData 24_84 (DCIS_MATRIND, marriage indicators)
+    url: https://esploradati.istat.it/SDMXWS/rest/data/IT1,24_84,1.0/A.IT...
+    outcome: partial
+    why: Total first marriage rates and mean ages at marriage, but only from 2004.
+  - date: 2026-12-24
+    tried: IstatData 25_74_DF_DCIS_NATI2_6 (births by parents' marriage)
+    url: https://esploradati.istat.it/SDMXWS/rest/data/IT1,25_74_DF_DCIS_NATI2_6,1.0/A.IT.LBIRTH...........
+    outcome: found
+notes: >-
+  Ask for application/vnd.sdmx.data+csv;version=1.0.0 and national data only (A.IT in the key). A
+  query for all of 25_944 for Italy returned HTTP 200 but was cut short, so check the last row. In
+  25_944 the year is YEAR_EVENT or YEAR_BIRTH_MOTHER and TIME_PERIOD is always 2017. Listing all
+  dataflows takes about two to four minutes. Mean ages by birth order jump between 2001 and 2003.

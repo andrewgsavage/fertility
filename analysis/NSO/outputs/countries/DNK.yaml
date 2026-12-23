@@ -1,0 +1,64 @@
+office: Statistics Denmark
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: Statistics Denmark [FOD33](https://www.statbank.dk/FOD33), 1973–2025, women aged 15–49.
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: Statistics Denmark [FOD33](https://www.statbank.dk/FOD33), 1973–2025. Each group is the mean of the five
+      published single-year rates.
+  mab1:
+    tab: Age at first birth
+    title: Mean age of women at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: Statistics Denmark [FOD11](https://www.statbank.dk/FOD11), 1960–2025.
+  births_order:
+    tab: Births by order
+    title: Total fertility rate by birth order
+    unit: Births per woman
+    decimals: 2
+    color: order
+    note: Statistics Denmark [FODPM](https://www.statbank.dk/FODPM), births by mother's age and birth order, 2007–2025,
+      the only years published, over women by single year of age, mean of 1 January counts ([BEFOLK1](https://www.statbank.dk/BEFOLK1)).
+      Ages 15–49. Births of unknown order are spread in proportion within age. The three lines add up to the total
+      fertility rate.
+  marriages:
+    tab: Marriages
+    title: Marriages per 1,000 people
+    unit: Marriages per 1,000 people
+    decimals: 1
+    note: Statistics Denmark [VIE7](https://www.statbank.dk/VIE7), 1989–2025, over mean population ([BEFOLK2](https://www.statbank.dk/BEFOLK2)).
+      All marriages, including remarriages, same-sex marriages and earlier registered partnerships.
+  mean_age_marriage:
+    tab: Age at first marriage
+    title: Mean age at first marriage
+    unit: Years
+    decimals: 1
+    zero: false
+    color: sex
+    note: Statistics Denmark [VIE1](https://www.statbank.dk/VIE1), 1960–2025; the table starts in 1901.
+  childless_men:
+    tab: Childless men
+    title: Men with no children by age
+    unit: '% of men'
+    decimals: 1
+    note: Statistics Denmark [BARNLOS](https://www.statbank.dk/BARNLOS), 1 January, 1986–2026. Men born in Denmark
+      only.
+  tfr_origin:
+    tab: Fertility by origin
+    title: Total fertility rate by origin
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: Statistics Denmark [FERT1](https://www.statbank.dk/FERT1), 1986–2025. Statistics Denmark's own grouping
+      of countries. Descendants of immigrants are not shown.

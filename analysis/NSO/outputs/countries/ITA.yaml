@@ -1,0 +1,56 @@
+office: Istat
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: IstatData, [Fertility tables by birth order](https://esploradati.istat.it/SDMXWS/rest/data/IT1,25_944,1.0/A.IT.TOTFERR+MAVACH.TOTAL...), 1952–2025. Within 0.01 of the Human Fertility Database from 1981 to 2023, and up to 0.04 below it before.
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: IstatData, [Fertility indicators](https://esploradati.istat.it/SDMXWS/rest/data/IT1,25_326,1.0/A.IT...), 1999–2025. All citizenships. Each group is the unweighted mean of Istat's five single-year rates.
+  mab1:
+    tab: Age at first birth
+    title: Mean age at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: IstatData, [Fertility tables by birth order](https://esploradati.istat.it/SDMXWS/rest/data/IT1,25_944,1.0/A.IT.TOTFERR+MAVACH.TOTAL...), 1952–2025. Rises about half a year in each of 2002 and 2003, when the ages for third births drop by two years, which suggests a change in how birth order was recorded.
+  births_order:
+    tab: Births by order
+    title: Total fertility rate by birth order
+    unit: Births per woman
+    decimals: 2
+    color: order
+    note: IstatData, [Fertility tables by birth order](https://esploradati.istat.it/SDMXWS/rest/data/IT1,25_944,1.0/A.IT.TOTFERR+MAVACH.TOTAL...), 1952–2025. Rates are published to two decimals. They are per woman of any parity.
+  marriages:
+    tab: First marriages
+    title: First marriages per person (total first marriage rate)
+    unit: First marriages per person
+    decimals: 2
+    color: sex
+    note: 'IstatData, [Marriages - Indicators](https://esploradati.istat.it/SDMXWS/rest/data/IT1,24_84,1.0/A.IT...), 2004–2025. First marriage rate at all ages, divided by 1,000: the sum of first-marriage rates by age in the year. It falls while marriage is being postponed.'
+  outside_marriage:
+    tab: Births outside marriage
+    title: Births outside marriage
+    unit: '% of births'
+    decimals: 1
+    note: IstatData, [Live births inside and out of wedlock](https://esploradati.istat.it/SDMXWS/rest/data/IT1,25_74_DF_DCIS_NATI2_6,1.0/A.IT.LBIRTH...........), 1999–2025. All births except those with both parents married, so it includes births where one parent is married to someone else, and is higher than Eurostat's share of births to unmarried mothers. Includes parents living together.
+  tfr_nationality:
+    tab: By citizenship
+    title: Total fertility rate by citizenship of mother
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: IstatData, [Fertility indicators](https://esploradati.istat.it/SDMXWS/rest/data/IT1,25_326,1.0/A.IT...), 2002–2025. Citizenship, not country of birth, so naturalised mothers count as Italian.
+  childless:
+    tab: Childlessness
+    title: Women with no children, by year they turned 45
+    unit: '% of women'
+    decimals: 0
+    note: 'IstatData, [Fertility tables by birth order](https://esploradati.istat.it/SDMXWS/rest/data/IT1,25_944,1.0/A.IT.TOTFERR+MAVACH.TOTAL...), 1978–2025. Women born 1933 to 1980: 100% minus first births per woman, summed by Istat over each birth cohort''s life. Published to two decimals, so whole percentages. Not adjusted for migration.'

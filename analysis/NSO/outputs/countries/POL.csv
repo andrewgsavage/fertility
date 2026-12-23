@@ -1,0 +1,387 @@
+indicator,group,year,value
+tfr,,2000,1.367
+tfr,,2001,1.315
+tfr,,2002,1.249
+tfr,,2003,1.222
+tfr,,2004,1.227
+tfr,,2005,1.243
+tfr,,2006,1.267
+tfr,,2007,1.306
+tfr,,2008,1.39
+tfr,,2009,1.398
+tfr,,2010,1.376
+tfr,,2011,1.297
+tfr,,2012,1.299
+tfr,,2013,1.256
+tfr,,2014,1.29
+tfr,,2015,1.289
+tfr,,2016,1.357
+tfr,,2017,1.453
+tfr,,2018,1.435
+tfr,,2019,1.419
+tfr,,2020,1.3871
+tfr,,2021,1.3297
+tfr,,2022,1.261
+tfr,,2023,1.158
+tfr,,2024,1.0989
+tfr,,2025,1.0677
+asfr,15–19,2000,17.0
+asfr,15–19,2001,15.9
+asfr,15–19,2002,15.2
+asfr,15–19,2003,14.5
+asfr,15–19,2004,13.8
+asfr,15–19,2005,13.5
+asfr,15–19,2006,13.9
+asfr,15–19,2007,14.8
+asfr,15–19,2008,16.3
+asfr,15–19,2009,16.3
+asfr,15–19,2010,15.2
+asfr,15–19,2011,13.9
+asfr,15–19,2012,14.2
+asfr,15–19,2013,13.7
+asfr,15–19,2014,13.1
+asfr,15–19,2015,12.3
+asfr,15–19,2016,11.9
+asfr,15–19,2017,10.9
+asfr,15–19,2018,10.3
+asfr,15–19,2019,9.4
+asfr,15–19,2020,8.26
+asfr,15–19,2021,6.88
+asfr,15–19,2022,6.0
+asfr,15–19,2023,5.2
+asfr,15–19,2024,4.58
+asfr,15–19,2025,3.79
+asfr,20–24,2000,83.3
+asfr,20–24,2001,76.0
+asfr,20–24,2002,68.4
+asfr,20–24,2003,64.1
+asfr,20–24,2004,60.9
+asfr,20–24,2005,58.7
+asfr,20–24,2006,57.7
+asfr,20–24,2007,58.2
+asfr,20–24,2008,61.0
+asfr,20–24,2009,58.8
+asfr,20–24,2010,56.1
+asfr,20–24,2011,51.3
+asfr,20–24,2012,50.8
+asfr,20–24,2013,48.4
+asfr,20–24,2014,47.8
+asfr,20–24,2015,47.2
+asfr,20–24,2016,48.3
+asfr,20–24,2017,50.6
+asfr,20–24,2018,48.9
+asfr,20–24,2019,47.1
+asfr,20–24,2020,44.19
+asfr,20–24,2021,40.59
+asfr,20–24,2022,37.1
+asfr,20–24,2023,32.2
+asfr,20–24,2024,28.06
+asfr,20–24,2025,24.79
+asfr,25–29,2000,94.6
+asfr,25–29,2001,92.3
+asfr,25–29,2002,88.8
+asfr,25–29,2003,88.1
+asfr,25–29,2004,89.1
+asfr,25–29,2005,90.3
+asfr,25–29,2006,91.1
+asfr,25–29,2007,91.7
+asfr,25–29,2008,96.2
+asfr,25–29,2009,96.0
+asfr,25–29,2010,94.7
+asfr,25–29,2011,89.1
+asfr,25–29,2012,89.2
+asfr,25–29,2013,85.8
+asfr,25–29,2014,88.0
+asfr,25–29,2015,87.5
+asfr,25–29,2016,92.2
+asfr,25–29,2017,99.1
+asfr,25–29,2018,98.1
+asfr,25–29,2019,97.1
+asfr,25–29,2020,96.16
+asfr,25–29,2021,92.37
+asfr,25–29,2022,88.6
+asfr,25–29,2023,80.8
+asfr,25–29,2024,76.03
+asfr,25–29,2025,73.16
+asfr,30–34,2000,51.7
+asfr,30–34,2001,52.4
+asfr,30–34,2002,51.8
+asfr,30–34,2003,52.9
+asfr,30–34,2004,55.5
+asfr,30–34,2005,59.2
+asfr,30–34,2006,62.8
+asfr,30–34,2007,67.0
+asfr,30–34,2008,72.5
+asfr,30–34,2009,74.4
+asfr,30–34,2010,74.0
+asfr,30–34,2011,70.9
+asfr,30–34,2012,70.8
+asfr,30–34,2013,69.4
+asfr,30–34,2014,73.1
+asfr,30–34,2015,74.3
+asfr,30–34,2016,79.2
+asfr,30–34,2017,86.1
+asfr,30–34,2018,84.8
+asfr,30–34,2019,84.6
+asfr,30–34,2020,83.69
+asfr,30–34,2021,82.47
+asfr,30–34,2022,78.7
+asfr,30–34,2023,73.6
+asfr,30–34,2024,71.82
+asfr,30–34,2025,72.36
+asfr,35–39,2000,21.4
+asfr,35–39,2001,21.5
+asfr,35–39,2002,21.4
+asfr,35–39,2003,20.9
+asfr,35–39,2004,21.9
+asfr,35–39,2005,22.7
+asfr,35–39,2006,24.0
+asfr,35–39,2007,25.9
+asfr,35–39,2008,28.2
+asfr,35–39,2009,29.9
+asfr,35–39,2010,31.0
+asfr,35–39,2011,29.9
+asfr,35–39,2012,30.6
+asfr,35–39,2013,29.5
+asfr,35–39,2014,31.3
+asfr,35–39,2015,31.5
+asfr,35–39,2016,34.1
+asfr,35–39,2017,37.2
+asfr,35–39,2018,37.9
+asfr,35–39,2019,38.3
+asfr,35–39,2020,37.79
+asfr,35–39,2021,36.08
+asfr,35–39,2022,34.1
+asfr,35–39,2023,32.1
+asfr,35–39,2024,31.66
+asfr,35–39,2025,31.64
+asfr,40–44,2000,4.8
+asfr,40–44,2001,4.8
+asfr,40–44,2002,4.7
+asfr,40–44,2003,4.6
+asfr,40–44,2004,4.8
+asfr,40–44,2005,4.8
+asfr,40–44,2006,4.9
+asfr,40–44,2007,5.2
+asfr,40–44,2008,5.5
+asfr,40–44,2009,5.8
+asfr,40–44,2010,6.1
+asfr,40–44,2011,6.1
+asfr,40–44,2012,6.2
+asfr,40–44,2013,6.2
+asfr,40–44,2014,6.5
+asfr,40–44,2015,6.6
+asfr,40–44,2016,7.0
+asfr,40–44,2017,7.5
+asfr,40–44,2018,7.7
+asfr,40–44,2019,7.9
+asfr,40–44,2020,7.93
+asfr,40–44,2021,7.73
+asfr,40–44,2022,7.4
+asfr,40–44,2023,7.1
+asfr,40–44,2024,6.8
+asfr,40–44,2025,6.78
+mab1,,2000,23.7
+mab1,,2001,24.0
+mab1,,2002,24.3
+mab1,,2003,24.7
+mab1,,2004,25.0
+mab1,,2005,25.4
+mab1,,2006,25.6
+mab1,,2007,25.8
+mab1,,2008,25.9
+mab1,,2009,26.3
+mab1,,2010,26.6
+mab1,,2011,26.9
+mab1,,2012,27.0
+mab1,,2013,27.2
+mab1,,2014,27.4
+mab1,,2015,27.6
+mab1,,2016,27.8
+mab1,,2017,27.8
+mab1,,2019,28.2
+mab1,,2020,28.5
+mab1,,2021,28.7
+mab1,,2022,28.8
+mab1,,2023,29.0
+mab1,,2024,29.1
+mab1,,2025,29.5
+births_order,First births,2000,180.914
+births_order,First births,2001,177.078
+births_order,First births,2002,172.17
+births_order,First births,2003,176.438
+births_order,First births,2004,180.664
+births_order,First births,2005,186.453
+births_order,First births,2006,191.856
+births_order,First births,2007,197.197
+births_order,First births,2008,210.546
+births_order,First births,2009,212.729
+births_order,First births,2010,207.124
+births_order,First births,2011,191.049
+births_order,First births,2012,188.203
+births_order,First births,2013,179.67
+births_order,First births,2014,178.003
+births_order,First births,2015,173.669
+births_order,First births,2016,175.888
+births_order,First births,2017,172.642
+births_order,First births,2019,160.077
+births_order,First births,2020,156.965
+births_order,First births,2021,145.911
+births_order,First births,2022,135.177
+births_order,First births,2023,121.647
+births_order,First births,2024,111.155
+births_order,First births,2025,110.13
+births_order,Second births,2000,114.843
+births_order,Second births,2001,113.336
+births_order,Second births,2002,109.909
+births_order,Second births,2003,108.628
+births_order,Second births,2004,111.962
+births_order,Second births,2005,117.104
+births_order,Second births,2006,122.383
+births_order,Second births,2007,129.79
+births_order,Second births,2008,141.989
+births_order,Second births,2009,143.541
+births_order,Second births,2010,145.256
+births_order,Second births,2011,139.434
+births_order,Second births,2012,140.281
+births_order,Second births,2013,134.376
+births_order,Second births,2014,140.603
+births_order,Second births,2015,138.681
+births_order,Second births,2016,146.967
+births_order,Second births,2017,161.272
+births_order,Second births,2019,134.014
+births_order,Second births,2020,124.135
+births_order,Second births,2021,113.419
+births_order,Second births,2022,101.377
+births_order,Second births,2023,90.844
+births_order,Second births,2024,85.432
+births_order,Second births,2025,80.34
+births_order,Third and later births,2000,82.566
+births_order,Third and later births,2001,77.769
+births_order,Third and later births,2002,71.654
+births_order,Third and later births,2003,65.979
+births_order,Third and later births,2004,63.495
+births_order,Third and later births,2005,60.819
+births_order,Third and later births,2006,59.982
+births_order,Third and later births,2007,60.875
+births_order,Third and later births,2008,61.961
+births_order,Third and later births,2009,61.241
+births_order,Third and later births,2010,60.908
+births_order,Third and later births,2011,57.925
+births_order,Third and later births,2012,57.76
+births_order,Third and later births,2013,55.521
+births_order,Third and later births,2014,56.545
+births_order,Third and later births,2015,54.63
+births_order,Third and later births,2016,59.296
+births_order,Third and later births,2017,68.054
+births_order,Third and later births,2019,80.843
+births_order,Third and later births,2020,74.127
+births_order,Third and later births,2021,72.045
+births_order,Third and later births,2022,68.467
+births_order,Third and later births,2023,59.908
+births_order,Third and later births,2024,46.503
+births_order,Third and later births,2025,42.365
+marriages,,2000,5.5
+marriages,,2001,5.1
+marriages,,2002,5.0
+marriages,,2003,5.1
+marriages,,2004,5.0
+marriages,,2005,5.4
+marriages,,2006,5.9
+marriages,,2007,6.5
+marriages,,2008,6.8
+marriages,,2009,6.6
+marriages,,2010,5.9
+marriages,,2011,5.4
+marriages,,2012,5.3
+marriages,,2013,4.7
+marriages,,2014,4.9
+marriages,,2015,4.9
+marriages,,2016,5.0
+marriages,,2017,5.0
+marriages,,2018,5.0
+marriages,,2019,4.8
+marriages,,2020,3.8
+marriages,,2021,4.4
+marriages,,2022,4.1
+marriages,,2023,3.9
+marriages,,2024,3.6
+marriages,,2025,3.6
+outside_marriage,,2000,12.1
+outside_marriage,,2001,13.1
+outside_marriage,,2002,14.4
+outside_marriage,,2003,15.8207
+outside_marriage,,2004,17.1
+outside_marriage,,2005,18.5
+outside_marriage,,2006,18.9
+outside_marriage,,2007,19.5
+outside_marriage,,2008,19.9
+outside_marriage,,2009,20.2
+outside_marriage,,2010,20.6
+outside_marriage,,2011,21.2231
+outside_marriage,,2012,22.3
+outside_marriage,,2013,23.3906
+outside_marriage,,2014,24.1766
+outside_marriage,,2015,24.6
+outside_marriage,,2016,25.0
+outside_marriage,,2017,24.1
+outside_marriage,,2018,26.4
+outside_marriage,,2019,25.4
+outside_marriage,,2020,26.4
+outside_marriage,,2021,26.7
+outside_marriage,,2022,28.1
+outside_marriage,,2023,28.7167
+outside_marriage,,2024,28.9
+outside_marriage,,2025,28.3698
+tfr_area,Urban areas,2000,1.201
+tfr_area,Urban areas,2001,1.171
+tfr_area,Urban areas,2002,1.11
+tfr_area,Urban areas,2003,1.107
+tfr_area,Urban areas,2004,1.124
+tfr_area,Urban areas,2005,1.149
+tfr_area,Urban areas,2006,1.179
+tfr_area,Urban areas,2007,1.216
+tfr_area,Urban areas,2008,1.3
+tfr_area,Urban areas,2009,1.33
+tfr_area,Urban areas,2010,1.292
+tfr_area,Urban areas,2011,1.211
+tfr_area,Urban areas,2012,1.212
+tfr_area,Urban areas,2013,1.176
+tfr_area,Urban areas,2014,1.217
+tfr_area,Urban areas,2015,1.24
+tfr_area,Urban areas,2016,1.325
+tfr_area,Urban areas,2017,1.418
+tfr_area,Urban areas,2018,1.416
+tfr_area,Urban areas,2019,1.407
+tfr_area,Urban areas,2020,1.3179
+tfr_area,Urban areas,2021,1.2693
+tfr_area,Urban areas,2022,1.208
+tfr_area,Urban areas,2023,1.106
+tfr_area,Urban areas,2024,1.069
+tfr_area,Urban areas,2025,1.0447
+tfr_area,Rural areas,2000,1.652
+tfr_area,Rural areas,2001,1.564
+tfr_area,Rural areas,2002,1.488
+tfr_area,Rural areas,2003,1.421
+tfr_area,Rural areas,2004,1.4
+tfr_area,Rural areas,2005,1.399
+tfr_area,Rural areas,2006,1.409
+tfr_area,Rural areas,2007,1.449
+tfr_area,Rural areas,2008,1.528
+tfr_area,Rural areas,2009,1.496
+tfr_area,Rural areas,2010,1.505
+tfr_area,Rural areas,2011,1.427
+tfr_area,Rural areas,2012,1.427
+tfr_area,Rural areas,2013,1.37
+tfr_area,Rural areas,2014,1.39
+tfr_area,Rural areas,2015,1.35
+tfr_area,Rural areas,2016,1.393
+tfr_area,Rural areas,2017,1.493
+tfr_area,Rural areas,2018,1.452
+tfr_area,Rural areas,2019,1.427
+tfr_area,Rural areas,2020,1.4908
+tfr_area,Rural areas,2021,1.4199
+tfr_area,Rural areas,2022,1.342
+tfr_area,Rural areas,2023,1.238
+tfr_area,Rural areas,2024,1.149
+tfr_area,Rural areas,2025,1.1081
