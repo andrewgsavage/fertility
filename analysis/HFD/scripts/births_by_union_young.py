@@ -13,6 +13,8 @@ Outputs: analysis/HFD/outputs/births_by_union_young.csv (rates), births_by_union
 births_by_union_young.html and births_by_union_young_log.html.
 """
 
+import math
+
 import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
@@ -90,7 +92,15 @@ def chart(d, log=False):
                       margin=dict(l=50, r=20, t=40, b=80))
     fig.update_xaxes(range=[2001, 2026])
     if log:
-        fig.update_yaxes(type="log")
+        # Same span of log units on every panel (AGENTS.md), so a given % change has the same
+        # gradient in each: each panel's range is centred on its own data.
+        spans = {k: (math.log10(d[k].min()), math.log10(d[k].max())) for k, _ in PANELS}
+        half = max(hi - lo for lo, hi in spans.values()) / 2 + 0.05
+        for i, (k, _) in enumerate(PANELS):
+            mid = sum(spans[k]) / 2
+            # A gridline at every doubling (10, 20, 40...), so grid spacing is the same in every panel.
+            fig.update_yaxes(type="log", range=[mid - half, mid + half], tick0=1, dtick=math.log10(2),
+                             row=i // 2 + 1, col=i % 2 + 1)
     else:
         fig.update_yaxes(rangemode="tozero")
     return fig
