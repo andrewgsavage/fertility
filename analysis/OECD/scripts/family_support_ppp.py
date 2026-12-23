@@ -13,6 +13,8 @@
 3. Cost to the state of one extra birth, from published studies.
 4. The spending of 1. by type and year (SOCX programmes, which add up to PF1.1's cash and services).
 5. The spending of 1. by type in 2019, split between first and later children (split_by_order: an estimate).
+6. What a first, second and third child each gets by type and year, for the years whose rates by child are
+   known (by_child).
 
 Inputs: data/OECD/PF1_1_public_spending.xlsx (webfs.oecd.org/els-com/Family_Database/PF1_1_Public_spending_on_family_benefits.xlsx);
 data/OECD/socx_pub_fam.csv (sdmx.oecd.org, OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_FAM,1.0);
@@ -21,7 +23,8 @@ and SF_2_1_Fertility_rates.xlsx (births by order); data/HFD births by order;
 data/WB/<indicator>.json (api.worldbank.org/v2/country/all/indicator/<indicator>?format=json&date=2000:2025&per_page=20000)
 and imf_ppp_twn.json (www.imf.org/external/datamapper/api/v1/PPPEX/TWN); data/UN WPP 2024. Outputs (analysis/OECD/outputs/): family_spending_per_child.html and .csv,
 cash_value_per_child.html and .csv, spending_vs_fertility.html, spending_by_type.html and .csv,
-cash_value_by_type.html and .csv, spending_first_later.html and .csv; prints the tables.
+cash_value_by_type.html and .csv, spending_first_later.html and .csv,
+spending_by_child.html and .csv; prints the tables.
 """
 
 import csv
@@ -245,7 +248,7 @@ SPLIT_YEAR = 2019
 
 
 def births_by_order():
-    """{iso3: DataFrame, index year 2000-, share of births that are first, second, third or later}.
+    """{iso3: DataFrame, index year 1990-, share of births that are first, second, third or later}.
     HFD, or OECD SF2.1 (Eurostat) where HFD has no series; gaps filled, ends held."""
     out = {}
     ws = openpyxl.load_workbook(data_dir("OECD") / "SF_2_1_Fertility_rates.xlsx", data_only=True)[
@@ -272,10 +275,10 @@ def births_by_order():
                 out[c] = s
     done = {}
     for c, d in out.items():
-        d = d[d.index >= (2013 if c == "FRA" else 2000)].dropna()  # France's earlier orders count within marriage
+        d = d[d.index >= (2013 if c == "FRA" else 1990)].dropna()  # France's earlier orders count within marriage
         if len(d):
             d = d.div(d.sum(axis=1), axis=0)
-            done[c] = d.reindex(range(2000, 2024)).interpolate(limit_direction="both")
+            done[c] = d.reindex(range(1990, 2024)).interpolate(limit_direction="both")
     return done
 
 
@@ -341,6 +344,90 @@ def split_chart(s):
                        yref="paper", x=0.5, y=0, yshift=-42, showarrow=False, font_size=12)
     fig.update_layout(template="plotly_white", height=height, margin=dict(t=90, l=100, r=10, b=60),
                       legend=dict(orientation="h", y=1 + 45 / (height - 150), yanchor="bottom", x=0))
+    return fig
+
+
+# child benefits: (first year, rates by child) where they differ from benefit_rates or changed after 2010.
+# Italy shows the average only, and Latvia is left out: their 2024 rates date from 2022, after the spending data end.
+SINCE = {"ITA": [(2022, None)],
+         "EST": [(2018, (60, 60, 400))],  # EUR a month: third child 100, plus 300 for a large family
+         "POL": [(2020, None)],  # 500+ paid for every child from July 2019; in 2016-2019 mainly from the second
+         "JPN": [(2010, (13, 13, 13)), (2012, (1980, 1980, 2520))],  # JPY 1,000 a month; to age 15
+         "LTU": [(2018, None)], "CAN": [(2017, None)], "SVN": [(2013, None)], "GRC": [(2018, None)],
+         "KOR": [(2018, None)]}
+NO_RATES = ("LVA", "LUX")
+FROM = 2010
+
+
+def by_child(d):
+    """For each type and year from 2010, what a first, second and third child each gets, $ from birth to 18,
+    or for types and years without rates by child only the average ("mean")."""
+    pop = pd.read_csv(data_dir("UN") / "WPP2024_PopulationBySingleAgeSex_Medium_1950-2023.csv.gz",
+                      usecols=["ISO3_code", "Time", "AgeGrpStart", "PopTotal"], low_memory=False)
+    pop = pop[(pop.Time >= FROM) & (pop.AgeGrpStart < 18) & pop.ISO3_code.notna()]
+    pop = pop.set_index(["ISO3_code", "Time", "AgeGrpStart"]).PopTotal.sort_index()
+    births, rates, out = births_by_order(), benefit_rates(), []
+    for r in d[(d.year >= FROM) & d.iso3.isin([c for c in rates if c in births and c not in NO_RATES])].itertuples():
+        for t in TYPES:
+            amount, rate = getattr(r, t), None
+            if amount != amount:
+                continue
+            if t == "benefits":
+                for start, own in SINCE.get(r.iso3, [(FROM, None)]):
+                    if r.year >= start:
+                        rate = own or rates[r.iso3]
+            elif t == "tax" and r.year >= 2011:
+                rate = TAX_RATES.get(r.iso3)
+            row = {"iso3": r.iso3, "name": r.name, "year": r.year, "type": t, "mean": amount}
+            if rate is not None:
+                n = sum(pop[r.iso3, r.year, a] * births[r.iso3].loc[r.year - a] for a in AGES[t])
+                n = n / n.sum()
+                row.update(zip(ORDERS, amount * np.array(rate) / (n * np.array(rate)).sum()))
+            out.append(row)
+    return pd.DataFrame(out).sort_values(["name", "type", "year"])
+
+
+DASH = {"first": "solid", "second": "dash", "third": "dot"}
+
+
+def by_child_chart(d, cols=3, top=None):
+    names = sorted(d.name.unique())
+    rows = -(-len(names) // cols)
+    height = 185 * rows + 130
+    years = range(FROM, d.year.max() + 1)
+    fig = make_subplots(rows=rows, cols=cols, shared_xaxes="all", shared_yaxes="all", subplot_titles=names,
+                        horizontal_spacing=0.03, vertical_spacing=44 / (height - 130))
+
+    for i, n in enumerate(names):
+        for t, (label, _, color) in TYPES.items():
+            g = d[(d.name == n) & (d.type == t)].set_index("year").reindex(years)
+            split = g["first"].notna()
+            lines = [("mean", "average child", "solid", 0.4, g["mean"].where(~split))]
+            lines += [(k, f"{k} child", DASH[k], 1, g[k]) for k in ORDERS]
+            for k, who, dash, opacity, y in lines:
+                if y.notna().any():
+                    fig.add_trace(go.Scatter(x=list(years), y=y, mode="lines", name=f"{label}, {who}", legendgroup=t,
+                                             showlegend=False, opacity=opacity, line=dict(color=color, width=2, dash=dash),
+                                             hovertemplate=n + ", %{x}<br>" + f"{label}, {who}" + ": $%{y:,.0f}<extra></extra>"),
+                                  row=i // cols + 1, col=i % cols + 1)
+    for t, (label, _, color) in TYPES.items():
+        fig.add_trace(go.Scatter(x=[None], y=[None], mode="lines", name=label, legendgroup=t,
+                                 line=dict(color=color, width=2)), row=1, col=1)
+    for name, dash, opacity in (("First child", "solid", 1), ("Second child", "dash", 1), ("Third child", "dot", 1),
+                                ("Average child (no split)", "solid", 0.4)):
+        fig.add_trace(go.Scatter(x=[None], y=[None], mode="lines", name=name, legend="legend2", opacity=opacity,
+                                 line=dict(color="#6b6b68", width=2, dash=dash)), row=1, col=1)
+    fig.update_xaxes(range=[FROM, d.year.max()], tickvals=[2010, 2015, 2020], gridcolor="#ecebe8", tickfont_size=10,
+                     showticklabels=True)
+    top = top or 1.03 * d[["mean", *ORDERS]].max().max()
+    fig.update_yaxes(range=[0, top], dtick=50_000, tickprefix="$", tickformat="~s", gridcolor="#ecebe8", tickfont_size=10)
+    fig.update_annotations(font_size=12)
+    fig.add_annotation(text="Public spending per child, birth to 18, 2024 PPP $", textangle=-90, xref="paper",
+                       yref="paper", x=0, xshift=-58, y=0.5, showarrow=False, font_size=12)
+    inner = height - 130
+    fig.update_layout(template="plotly_white", height=height, margin=dict(t=100, l=72, r=14, b=30),
+                      legend=dict(orientation="h", x=0, y=1 + 48 / inner, yanchor="bottom"),
+                      legend2=dict(orientation="h", x=0, bgcolor="rgba(0,0,0,0)", y=1 + 22 / inner, yanchor="bottom"))
     return fig
 
 
@@ -472,6 +559,11 @@ def main():
     s.round(3).to_csv(OUT / "spending_first_later.csv", index=False)
     fig = split_chart(s)
     write_html(fig, OUT / "spending_first_later.html", height=f"{fig.layout.height}px")
+    print(fig.layout.height, "px")
+    c = by_child(y)
+    c.round(0).to_csv(OUT / "spending_by_child.csv", index=False)
+    fig = by_child_chart(c)
+    write_html(fig, OUT / "spending_by_child.html", height=f"{fig.layout.height}px")
     print(fig.layout.height, "px")
     v = cash_values()
     v.round(0).to_csv(OUT / "cash_value_per_child.csv", index=False)

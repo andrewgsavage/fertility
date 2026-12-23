@@ -39,3 +39,15 @@ attempts:
   url: https://freepolicybriefs.org/2024/11/12/active-parent-poland/
   outcome: partial
   why: Amounts in euros only; the PLN amount is from the Prime Minister's Office page.
+- date: 2026-12-24
+  tried: EUROMOD country report Italy 2017-2020, for the pre-2022 family allowance (assegno al nucleo familiare) by number of children
+  url: https://euromod-web.jrc.ec.europa.eu/sites/default/files/2020-12/Y11_CR_IT_Final.pdf
+  outcome: blocked
+  why: The site redirected to a JRC "temporarily unavailable" page.
+  retry: Try the same link later.
+- date: 2026-12-24
+  tried: OECD TaxBEN country report Italy, for the pre-2022 family allowance by number of children
+  url: https://www.oecd.org/els/soc/TaxBEN-Italy-latest.pdf
+  outcome: blocked
+  why: HTTP 403 to automated fetches.
+  retry: Open it in a browser, and look for an edition before 2022.
