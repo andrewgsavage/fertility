@@ -287,7 +287,13 @@ Same register and HFD sources as above. Birth cohort is calendar year minus age,
 
 ## Births in and outside couples
 
-Under 30, fewer couples is the smallest part of the fall in births in both countries: most of it is fewer births per woman, in a couple or not. In the US the largest part at 20–24 is births to women not in a couple, which fell by more than half, while in England and Wales it is births per coupled woman, down by about a third. That US fall fits the drop in unintended births at 20–24 from about 2010, but it went on after 2018, when most of the fall at 20–24 was in intended births ([US births since 2018](../research/us-births-by-intention-since-1992.md#births-since-2018)), so fewer unintended pregnancies explain only its earlier part. Births per coupled woman also fall when couples form later, as a woman in a couple at a given age has then been in it for less time, so part of that column is a coupling effect ([Fewer couples or fewer births per couple](../factors/couples-vs-births-per-couple.md)).
+Although England and Wales and the US both have fewer young women in couples than in 2010, most of the fall in fertility under 30 comes from lower birth rates among women both in and out of couples.
+
+In England and Wales it is mainly women in couples having fewer children: their birth rate fell by about a quarter from 2010 to 2019, and because most births are to women in couples, this outweighs a similar proportional fall outside them.
+
+In the US, by contrast, most of the fall at 20–24 is in births to women not in a couple, whose birth rate fell by more than a third over the same years.
+
+Births per coupled woman also fall when couples form later, as a woman in a couple at a given age has then been in it for less time, so part of that fall is a coupling effect ([Fewer couples or fewer births per couple](../factors/couples-vs-births-per-couple.md)).
 
 ::::{tab-set}
 
