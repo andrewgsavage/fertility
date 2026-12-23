@@ -1,0 +1,24 @@
+country,type,first,second,third
+Australia,birth,-1993.0,-2657.0,-2657.0
+Belarus,birth,0.0,0.0,25793.0
+China,early,3037.0,3037.0,3037.0
+Estonia,child,14332.0,14332.0,109481.0
+Finland,early,1135.0,1135.0,1135.0
+Greece,birth,4025.0,4528.0,5031.0
+Hungary,home,0.0,14268.0,80851.0
+Hungary,tax,15409.0,46228.0,90915.0
+Italy,birth,1509.0,1509.0,1509.0
+Italy,child,17882.0,17882.0,17882.0
+Italy,early,1566.0,1566.0,1566.0
+Japan,child,13556.0,13556.0,47445.0
+Poland,child,81476.0,81476.0,81476.0
+Poland,early,16974.0,16974.0,16974.0
+Russia,birth,21835.0,7019.0,0.0
+Serbia,birth,8054.0,7189.0,31586.0
+Singapore,birth,6651.0,6651.0,21854.0
+South Korea,birth,2211.0,2211.0,2211.0
+South Korea,child,9284.0,9284.0,9284.0
+South Korea,early,19895.0,19895.0,19895.0
+Taiwan,early,21372.0,25646.0,29921.0
+Türkiye,birth,274.0,0.0,0.0
+Türkiye,early,0.0,4934.0,16447.0

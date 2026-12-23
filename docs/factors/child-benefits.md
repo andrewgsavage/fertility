@@ -23,10 +23,10 @@ Expanding cash support was followed by a small improvement in young fertility re
 | Cut | 1st birth 25–29 | -0.2 | -1.1 | 15 | 30% |
 | Cut | 20–24 | -0.6 | -1.3 | 25 | 40% |
 | Cut | 25–29 | -0.7 | -1.2 | 25 | 40% |
-| Expansion | 1st birth 20–24 | +1.1 | +0.5 | 64 | 60% |
-| Expansion | 1st birth 25–29 | +0.9 | +0.2 | 64 | 50% |
-| Expansion | 20–24 | +1.0 | +0.5 | 82 | 50% |
-| Expansion | 25–29 | +0.9 | +0.8 | 82 | 60% |
+| Expansion | 1st birth 20–24 | +0.9 | +0.5 | 65 | 60% |
+| Expansion | 1st birth 25–29 | +0.8 | +0.2 | 65 | 50% |
+| Expansion | 20–24 | +0.8 | +0.4 | 83 | 50% |
+| Expansion | 25–29 | +0.8 | +0.7 | 83 | 60% |
 
 **Changes**
 
@@ -51,7 +51,7 @@ Expanding cash support was followed by a small improvement in young fertility re
 | China | 2025 | National childcare subsidy: 3,600 yuan a year per child under 3 | Expansion | new; about 110bn yuan expected in 2026 | [National Health Commission](https://en.nhc.gov.cn/2025-09/12/c_86524.htm) |
 | Croatia | 2025 | One-off newborn grant doubled | Expansion | +100% (to €618) | [Leave network review 2025](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2025/Dobrotic_et_al__LPRN_2025.pdf) |
 | Cyprus | 2011 | Child benefit income-tested; one-child families above €39,000 excluded | Cut | 10-50% cuts above €39,000 | [EUROMOD working paper EM4/13](https://www.iser.essex.ac.uk/research/publications/working-papers/euromod/em4-13.pdf) |
-| Cyprus | 2025 | €200 a month for 24 months to first-time mothers under 30 | Expansion | births from Sept 2025 | [Politis 2026](https://en.politis.com.cy/news/economy/1031025/eur200-grant-paid-to-802-new-mothers-says-mousiouttas) |
+| Cyprus | 2025 | €200 a month for 24 months to first-time mothers under 30 | Expansion | births from Sept 2025 | [SigmaLive 2024](https://en.sigmalive.com/demographics-new-measures-announced-by-the-president/) |
 | Czechia | 2008 | Public-finance reform tightens child benefit income test; about 39% of families lose it | Cut | 39% of families lose benefit | [Radio Prague 2008](https://english.radio.cz/node/8454495) |
 | Estonia | 2015 | Child allowance for first and second child raised from EUR 19.18 to 45 a month | Expansion | +135% | [ERR News 2014 (2015 budget)](https://news.err.ee/114534/sports) |
 | Estonia | 2017 | New allowance for families with 3-6 children (EUR 300) and 7+ children (EUR 400) a month | Expansion | new benefit | [EUROMOD country report Estonia 2020-2023](https://euromod-web.jrc.ec.europa.eu/sites/default/files/2024-01/Y14_CR_EE_final.pdf) |
@@ -71,10 +71,11 @@ Expanding cash support was followed by a small improvement in young fertility re
 | Hungary | 2006 | Family allowance doubled (one child HUF 5100 to 11000) with child tax credit folded in | Expansion | about +100% | [EUROMOD country report Hungary 2005-2008](https://euromod-web.jrc.ec.europa.eu/sites/default/files/2020-05/CR_HU_2005-2008_final_13-01-11.pdf) |
 | Hungary | 2011 | Family tax allowance greatly expanded with the flat income tax | Expansion | about 0.7% of GDP by 2017 | [Hungarian Government 2017](https://2015-2019.kormany.hu/en/ministry-for-national-economy/news/over-the-past-seven-years-the-government-has-left-huf-1550bn-more-at-families-in-the-form-of-tax-incentives) |
 | Hungary | 2020 | Lifelong income tax exemption on wages for mothers of four or more children | Expansion | new | [Hungarian Government 2019](https://2015-2019.kormany.hu/en/ministry-of-human-resources/news/family-protection-action-plan-to-launch-on-1-july) |
+| Hungary | 2023 | Income tax exemption for mothers under 30, up to the average wage | Expansion | new, for children born from 2023 | [Portfolio 2022; Bloomberg Tax 2026](https://www.portfolio.hu/en/economy/20221228/tax-exemption-for-young-hungarian-mothers-to-be-extended-next-year-587388) |
 | Hungary | 2025 | Lifelong income tax exemption on wages for mothers of three children | Expansion |  | [Vialto Partners 2025](https://vialtopartners.com/regional-alerts/hungary-employment-tax-expanding-tax-benefits-for-mothers-in-hungary-new-exemptions-and-future-plans) |
 | Hungary | 2025 | Family tax allowance raised 50% (doubled from January 2026) | Expansion | +50% | [Hungarian Conservative 2024](https://www.hungarianconservative.com/articles/current/hungary-family-tax-allowance-increase-support/) |
 | Iran | 2010 | Savings account for newborns: USD 950 deposit, then USD 95 a year to age 18 | Expansion | new | [Roudi 2012](https://www.wilsoncenter.org/sites/default/files/media/documents/publication/iran_is_reversing_its_population_policy.pdf) |
-| Iran | 2021 | Youthful Population law: interest-free loan for each birth, larger marriage loans for young couples | Expansion |  | [Femena 2022](https://femena.net/wp-content/uploads/2022/11/Rejuvenating-the-Iranian-Population_eng.pdf) |
+| Iran | 2021 | Youthful Population law: interest-free loan for each birth, larger marriage loans for couples under 25 (women under 23) | Expansion |  | [Femena 2022](https://femena.net/wp-content/uploads/2022/11/Rejuvenating-the-Iranian-Population_eng.pdf) |
 | Ireland | 2006 | Early Childcare Supplement: EUR 1,000 a year per child under 6 | Expansion |  | [Comptroller and Auditor General 2010 report ch. 49](https://www.audit.gov.ie/en/find-report/publications/2011/2010-annual-report-chapter-49-childcare-facilities.pdf) |
 | Ireland | 2009 | Early Childcare Supplement halved, then abolished at end of 2009 | Cut |  | [Comptroller and Auditor General 2010 report ch. 49](https://www.audit.gov.ie/en/find-report/publications/2011/2010-annual-report-chapter-49-childcare-facilities.pdf) |
 | Ireland | 2010 | Child benefit cut by EUR 16 a month (lower rate EUR 166 to 150) | Cut | -10% | [RTE Budget 2010 report](https://www.rte.ie/news/2009/1209/125213-budget2010welfare) |
@@ -177,7 +178,7 @@ Expanding cash support was followed by a small improvement in young fertility re
 ```{note}
 Changes: found for 51 countries, 18 of them searched in more depth; sources and the rule for 'major' are on [Country timelines](country-timelines.md). Rates: ASFR at 20–24 and 25–29 and first-birth rates from Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) and [demo_fordagec](https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table), the [Human Fertility Database](https://www.humanfertility.org), the [Human Fertility Collection](https://www.fertilitydata.org/) Uruguay's MSP and [Singapore's Department of Statistics](https://tablebuilder.singstat.gov.sg/table/TS/M810091), 2005–2024. China and Iran are listed but not averaged, as their yearly rates by age were not available. Values are the % difference from the year before the change, minus the same difference averaged over all other countries in those years. Change in trend: the slope over the year before to 4 years after, minus the slope over 4 years before to the year before, in points a year; a change needs 3 or more years on each side. Changes in one country a year or two apart share years, so they are not independent. Governments often act after births have fallen, so a later rise can be a rebound rather than an effect.
 
-National changes to child benefits, birth grants, child tax credits and maternity capital, 2004–2025. 82 expansions with enough years: +1.0 points a year at 20–24 (95% interval 0.0 to +2.0, resampling countries) and +0.9 at 25–29 (+0.1 to +1.7), 54% and 60% followed by any improvement; without South Korea (payments 2018–2024) +0.6 (−0.1 to +1.5) and +0.6 (0.0 to +1.3), and first births +0.4 and +0.6. Random dates in the same countries give +0.4 (−0.5 to +1.3) and +0.3 (−0.4 to +1.0). 25 cuts: −0.6 and −0.7 for all births (−1.7 to +0.9 and −1.5 to +0.3), no clear change in first births. The median country's rate fell 3.6% a year at 20–24 and 1.8% at 25–29 in 2010–2019. Largest worsening in trend at 25–29 after an expansion: Taiwan's 2014 birth benefit, Belarus's 2015 family capital, Poland's 2019 extension of 500+, Latvia's 2022 benefit reform. Taiwan's and Singapore's rates also move with the Dragon year of 2012.
+National changes to child benefits, birth grants, child tax credits and maternity capital, 2004–2025. 83 expansions with enough years: +0.8 points a year at 20–24 (95% interval −0.1 to +2.0, resampling countries) and +0.8 at 25–29 (+0.1 to +1.6), 53% and 59% followed by any improvement; without South Korea (payments 2018–2024) +0.5 (−0.2 to +1.4) and +0.6 (−0.1 to +1.2), and first births +0.3 and +0.4. Random dates in the same countries give +0.4 (−0.5 to +1.3) and +0.3 (−0.4 to +1.0). 25 cuts: −0.6 and −0.7 for all births (−1.7 to +0.9 and −1.5 to +0.3), no clear change in first births. The median country's rate fell 3.6% a year at 20–24 and 1.8% at 25–29 in 2010–2019. Largest worsening in trend at 25–29 after an expansion: Taiwan's 2014 birth benefit, Belarus's 2015 family capital, Poland's 2019 extension of 500+, Latvia's 2022 benefit reform. Taiwan's and Singapore's rates also move with the Dragon year of 2012.
 ```
 :::
 
