@@ -38,3 +38,6 @@ Source: Väestöliitto, [Population Policy Programme](https://www.vaestoliitto.f
 
 Other figures in the chapter: the TFR has been below the EU average since 2011; 12–15% of adults aged 20–59 say zero children is ideal, about 45% prefer two and about 10% one; in the Helsinki region 62% of men and 45% of women have no plans for children or are unsure; 78% of 25–29-year-olds have no child (87% of men that age in Uusimaa); mean age of first-time mothers 29.6 in 2019.
 ```
+
+```{country-data} FIN
+```
