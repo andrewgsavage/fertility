@@ -1,0 +1,39 @@
+id: kim-2024-baby-bonus
+type: paper
+title: Baby Bonus, Fertility, and Missing Women
+authors:
+- Kim, W.
+year: 2024
+url: https://www.ifo.de/DocDL/cesifo1_wp11215.pdf
+oa: green
+countries:
+- KOR
+period:
+- 2000
+- 2015
+factors:
+- child-benefits
+measurables:
+- tfr
+- cond-asfr-1
+- cond-asfr-2plus
+findings:
+- factor: child-benefits
+  measure: cond-asfr-1
+  verdict: supports
+  tick: 'yes'
+  direction: +
+  basis: fulltext
+  ref: docs/countries/south-korea.md
+  note: 'KOR: a 10% larger district baby bonus for a first child raised first-birth rates 0.58%, at ages 20-39 only.'
+- factor: child-benefits
+  measure: cond-asfr-2plus
+  verdict: supports
+  tick: 'yes'
+  direction: +
+  basis: fulltext
+  ref: docs/countries/south-korea.md
+  note: 'KOR: a 10% larger bonus raised second-birth rates 0.34% and third-birth rates 0.36%, each only for the
+    birth order paid for. All orders together: 2015 TFR 4.7% lower without the bonuses.'
+notes: CESifo Working Paper 11215. District panel with district and city-by-year fixed effects. Birth rates are per
+  woman of any parity, not conditional on parity. The 2020 version (SMU working paper 2011) gave 3% instead of 4.7%.

@@ -1,0 +1,161 @@
+id: pronatalist-policies-japan
+question: What has Japan's government done with the stated aim of raising births (measures, dates, amounts, targets), and what do causal evaluations find by age and birth order?
+status: partial
+answer: >-
+  Policy history, the 1.8 goal and the 2023 strategy are documented; childcare expansion has causal
+  estimates (about +0.1 TFR for 1990-2020), leave shows little effect on births. No causal estimate found
+  for the 2010 or 2024 child allowance or for free preschool. Used on docs/countries/japan.md.
+factors: [childcare-provision, parental-leave, child-benefits, partnership-formation]
+measurables: [tfr, marriage]
+countries: [JPN]
+pages: [docs/countries/japan.md]
+sources: [fukai-2025-public-childcare, fukai-2026-employer-mandate, yamaguchi-2019-parental-leave, tan-2025-increasing-importance, fukai-2017-childcare-availability]
+attempts:
+  - date: 2026-12-23
+    tried: Matsuura 2026, Looking Back on 30 Years of Measures to Address the Declining Birthrate (Japan Labor Issues 58)
+    url: https://www.jil.go.jp/english/jli/documents/2026/058-01.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: Fukai and Toriyabe 2025, RIETI DP 25-E-033 (childcare places and fertility)
+    url: https://www.rieti.go.jp/jp/publications/dp/25e033.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: Fukai and Hara 2026, RIETI DP 26-E-050 (2005 employer mandate)
+    url: https://www.rieti.go.jp/jp/publications/dp/26e050.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: Yamaguchi 2019, Quantitative Economics (parental leave structural model)
+    url: https://doi.org/10.3982/QE965
+    outcome: found
+  - date: 2026-12-23
+    tried: Fukai 2017, Journal of the Japanese and International Economies (IDEAS abstract)
+    url: https://ideas.repec.org/a/eee/jjieco/v43y2017icp1-18.html
+    outcome: partial
+    why: Abstract only; the article is on ScienceDirect, probably paywalled.
+    retry: Manual download of 10.1016/j.jjie.2016.11.003.
+  - date: 2026-12-23
+    tried: Tanaka and Kouno 2011, supplementary birth allowances in health-insurance unions (EconPapers abstract)
+    url: https://econpapers.repec.org/RePEc:mes:jpneco:v:38:y:2011:i:1:p:40-58
+    outcome: partial
+    why: Abstract only (10.2753/JES1097-203X380102).
+  - date: 2026-12-23
+    tried: Unayama 2023, RIETI DP 23-J-030 (daycare and marriage), English summary
+    url: https://www.rieti.go.jp/en/publications/summary/23090003.html
+    outcome: partial
+    why: Summary only; the paper is in Japanese.
+  - date: 2026-12-23
+    tried: RIETI summary 25090011, progressive child allowance
+    url: https://www.rieti.go.jp/en/publications/summary/25090011.html
+    outcome: lacks-it
+    why: Theoretical overlapping-generations model, no estimate of an actual policy.
+  - date: 2026-12-23
+    tried: Web search for a causal estimate of the child allowance (kodomo teate) on fertility by birth order
+    outcome: nothing-found
+    why: Hits study employment, child outcomes or spending, not births.
+  - date: 2026-12-23
+    tried: Web search for the effect of free preschool (October 2019) on births
+    outcome: nothing-found
+    why: No fertility evaluation in the results.
+  - date: 2026-12-23
+    tried: Cabinet Office, Basic Policies 2023 (English), birth-rate section
+    url: https://www5.cao.go.jp/keizai-shimon/kaigi/cabinet/honebuto/2023/2023_basicpolicies_en.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: International IDEA Democracy Tracker, Japan December 2023 (strategy approval, 3.6 trillion yen)
+    url: https://www.idea.int/democracytracker/report/japan/december-2023
+    outcome: found
+  - date: 2026-12-23
+    tried: Children and Families Agency presentation (Nakahara), marriage and marital-fertility factors
+    url: https://www.mof.go.jp/pri/international_exchange/kouryu/fy2024/pri_kipf202501_1e.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: Gender Equality Bureau pamphlet 2020, childcare places, leave benefit, free preschool
+    url: https://www.gender.go.jp/english_contents/pr_act/pub/pamphlet/women-and-men20/pdf/3-10.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: Kagawa Prefecture, October 2024 child allowance changes
+    url: https://www.pref.kagawa.lg.jp/kosodate/jidoteate/seidokaisei.html
+    outcome: found
+  - date: 2026-12-23
+    tried: Kagoshima Prefecture, insurance cover for fertility treatment
+    url: https://www.pref.kagoshima.jp/ae32/funin-hoken/funin-hoken.html
+    outcome: partial
+    why: Start date and 30% patient share, but not the age and cycle limits.
+  - date: 2026-12-23
+    tried: MHLW page on the post-birth leave support benefit
+    url: https://www.mhlw.go.jp/stf/syussyougo_kanishindan_00001.html
+    outcome: partial
+    why: Rate (80% combined) and 28 days, but no start date.
+  - date: 2026-12-23
+    tried: Nippon.com, 2025 births, TFR and marriages
+    url: https://www.nippon.com/en/japan-data/h02802/
+    outcome: found
+  - date: 2026-12-23
+    tried: IMF Selected Issues Paper 2024/025, Japan's Fertility (markdown version)
+    url: https://www.imf.org/-/media/files/publications/selected-issues-papers/2024/english/sipea2024025.pdf.md
+    outcome: partial
+    why: Cross-country regressions, no Japan-specific policy effect. The .ashx version returned 403.
+  - date: 2026-12-23
+    tried: 17th Japanese National Fertility Survey (2025) English summary, IPSS
+    url: https://www.ipss.go.jp/ps-doukou/j/doukou17/doukou17_gaiyoEng.html
+    outcome: blocked
+    why: HTTP 403, HTML and PDF.
+    retry: Open in a browser by hand.
+  - date: 2026-12-23
+    tried: OECD Economic Survey of Japan 2024, chapter on fertility
+    url: https://www.oecd.org/en/publications/oecd-economic-surveys-japan-2024_41e807f9-en/full-report/component-4.html
+    outcome: blocked
+    why: HTTP 403.
+    retry: Open in a browser by hand.
+  - date: 2026-12-23
+    tried: Systematic review of pronatalist policies applied to Japan (PMC12206145)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12206145/
+    outcome: blocked
+    why: Bot check page.
+    retry: Open in a browser by hand.
+  - date: 2026-12-23
+    tried: Prefecture panel of low-fertility policies (10.1007/s42379-025-00192-9)
+    url: https://link.springer.com/article/10.1007/s42379-025-00192-9
+    outcome: blocked
+    why: Redirected to a Springer login page.
+    retry: Open in a browser by hand.
+  - date: 2026-12-23
+    tried: Kantei English pages (Kishida child policy; Basic Act 2003 translation)
+    url: https://japan.kantei.go.jp/ongoingtopics/policies_kishida/childsupport.html
+    outcome: blocked
+    why: HTTP 404 on both, though search still lists them.
+  - date: 2026-12-24
+    tried: MHLW 2022 fee-schedule summary, fertility treatment (age under 43, six or three transfers per child)
+    url: https://www.mhlw.go.jp/content/000901931.pdf
+    outcome: found
+  - date: 2026-12-24
+    tried: Tan, Cui and Uchikoshi 2025, decomposition into marriage and marital fertility
+    url: https://researchonline.lse.ac.uk/id/eprint/127749/1/The_increasing_importance_of_changes_in_nuptiality_policy_mismatch_and_fertility_decline_in_low-fertility_Asian_societies_JT_QC_FU.pdf
+    outcome: found
+  - date: 2026-12-24
+    tried: Ministry of Internal Affairs white paper on local finance 2024, Children's Future Strategy section
+    url: https://www.soumu.go.jp/menu_seisaku/hakusyo/chihou/r06data/2024data/r06czb03-01.html
+    outcome: partial
+    why: Confirms the 22 December 2023 approval and about 3.6 trillion yen (national and local), but does not say whether that is per year.
+  - date: 2026-12-24
+    tried: ESRI Research Note 66 (Japanese), survey of low-fertility policy studies
+    url: https://www.esri.cao.go.jp/jp/esri/archive/e_rnote/e_rnote070/e_rnote066_02.pdf
+    outcome: partial
+    why: The child-allowance passages checked cover other countries; not read in full.
+  - date: 2026-12-24
+    tried: Toda 2007, RIETI DP 07-J-007, prefecture panel of child allowance and childcare capacity (Japanese)
+    url: https://www.rieti.go.jp/jp/publications/dp/07j007.pdf
+    outcome: blocked
+    why: Encrypted PDF whose Japanese text could not be extracted here.
+    retry: Open in a PDF viewer; it covers allowance spending before 2007.
+  - date: 2026-12-24
+    tried: Cabinet Secretariat 2023 meeting paper on child-policy effects (kodomo_seisaku_kyouka, meeting 3, document 3)
+    url: https://www.cas.go.jp/jp/seisaku/kodomo_seisaku_kyouka/dai3/siryou3.pdf
+    outcome: blocked
+    why: HTTP 404; the search result says it compares the cost-effectiveness of cash and other measures.
+    retry: Look for the current location on cas.go.jp.
+  - date: 2026-12-24
+    tried: MHLW glossary, post-birth leave support benefit
+    url: https://www.bosei-navi.mhlw.go.jp/glossary/provide08.html
+    outcome: partial
+    why: Rate, days and conditions, but no start date, so the 2025 measure is left out of the page's table.

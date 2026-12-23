@@ -1,0 +1,31 @@
+id: paas-2026-child-benefits
+type: paper
+title: The impact of increased child benefits on tempo and quantum of fertility in Estonia
+authors:
+- Paas, T.
+- Puur, A.
+- Gortfelder, M.
+year: 2026
+doi: 10.4054/DemRes.2026.55.25
+oa: gold
+oa_url: https://www.demographic-research.org/volumes/vol55/25/55-25.pdf
+factors:
+- child-benefits
+measurables:
+- cond-asfr-2plus
+findings:
+- factor: child-benefits
+  measure: cond-asfr-2plus
+  verdict: supports
+  tick: 'yes'
+  direction: +
+  basis: fulltext
+  note: 'EST, large-family allowance of July 2017 (registers, mixture cure model with difference-in-differences
+    against women at risk of a second birth): probability of a third birth up about 4 pp from 37%, interval
+    to conception 22% shorter (16% shorter in the control group). Quantum gain only in the lower two
+    income quartiles and among women without tertiary education.'
+countries:
+- EST
+period:
+- 2005
+- 2024

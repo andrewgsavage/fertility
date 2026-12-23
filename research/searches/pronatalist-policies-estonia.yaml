@@ -1,0 +1,80 @@
+id: pronatalist-policies-estonia
+question: Which policies has Estonia adopted since 2000 with the aim of raising births, what were their amounts and dates, and did births respond, by age and birth order?
+status: partial
+answer: >-
+  Earnings-related parental benefit (2004) and large-family allowance (2017, raised 2023, cut 2024). Register studies
+  link the first to second and third births (+5.5 and +3.7 pp) and the second to third births (+4 pp). No numeric TFR
+  target found; the 2018 population policy principles aim at generations at least as large as their parents'.
+factors: [child-benefits, parental-leave]
+countries: [EST]
+pages: [docs/countries/estonia.md]
+sources: [puur-2023-parental-leave, paas-2026-child-benefits]
+attempts:
+  - date: 2026-12-23
+    tried: "Puur et al. 2023, European Journal of Population (2004 parental benefit)"
+    url: https://link.springer.com/article/10.1007/s10680-023-09669-0
+    outcome: found
+  - date: 2026-12-23
+    tried: "Paas, Puur and Gortfelder 2026, Demographic Research 55(25) (2017 large-family allowance)"
+    url: https://www.demographic-research.org/volumes/vol55/25/55-25.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: "Duret, Meriküll and Seim, seminar slides, Baltic comparison of the 2017 allowance"
+    url: https://rassssd.github.io/resources/papers/Slides_Fertility_Rasmus_06_02_2026.pdf
+    outcome: partial
+    why: "Work in progress on aggregate data; authors call it descriptive, not causal. Estimates large but insignificant."
+    retry: "Look for the finished paper using Estonian microdata."
+  - date: 2026-12-23
+    tried: "Riigikogu Toimetised no. 23, study of the 2003 parliamentary debates on the Parental Benefit Act"
+    url: https://rito.riigikogu.ee/en/previous-issues/no-23/estonian-parental-benefit-against-the-background-of-the-goal-of-the-european-union-employment-strategy/
+    outcome: partial
+    why: "English page is a summary only; explanatory memorandum and verbatim records of the bill not found."
+    retry: "Search the Riigikogu records of 2003 in Estonian."
+  - date: 2026-12-23
+    tried: "Võrk, Karu and Tiit 2009 (Praxis) evaluation of the parental benefit"
+    outcome: partial
+    why: "Original not opened. Puur et al. 2023 and Puur and Abdullayev 2024 summarise it as finding shorter birth intervals with descriptive methods, inconclusive on number of children."
+  - date: 2026-12-23
+    tried: "Family Benefits Act and Parental Benefit Act, Riigi Teataja"
+    url: https://www.riigiteataja.ee/en/eli/518122025003/consolide
+    outcome: blocked
+    why: "Page returns only a notice that Javascript is needed."
+    retry: "Open in a browser; check the current birth-interval rule for keeping the earlier parental benefit."
+  - date: 2026-12-23
+    tried: "EUROMOD country report Estonia"
+    url: https://euromod-web.jrc.ec.europa.eu/sites/default/files/2024-01/Y14_CR_EE_final.pdf
+    outcome: blocked
+    why: "Redirects to a JRC temporary-unavailability page."
+    retry: "Another day."
+  - date: 2026-12-23
+    tried: "Leave Network annual review 2006, URL in policy_events.csv"
+    url: https://www.leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2000-2007/2006_annual_review.pdf
+    outcome: blocked
+    why: "HTTP 404."
+    retry: "Find the new address from the annual reviews page."
+  - date: 2026-12-23
+    tried: "Estonia 2035 strategy pages (strategic goals, development needs)"
+    url: https://valitsus.ee/en/estonia-2035-development-strategy/strategy/strategic-goals
+    outcome: lacks-it
+    why: "Lists cohort fertility at age 40 as an indicator; the pages give no target value."
+  - date: 2026-12-24
+    tried: "Rahvastikupoliitika põhialused 2035 (population policy principles)"
+    url: https://sisu.ut.ee/wp-content/uploads/sites/265/rahvastikupoliitika_pohialused_2035.pdf
+    outcome: found
+    why: "Aim in section 4, no numeric target. Whether the full Riigikogu adopted it is not stated."
+  - date: 2026-12-24
+    tried: "Web searches in English and Estonian: home loan write-off on the birth of a child, large families"
+    outcome: nothing-found
+    why: "Only KredEx/EIS home grants for low-income large families and lower down payments on guaranteed loans."
+  - date: 2026-12-24
+    tried: "Social Insurance Board family benefit rates"
+    url: https://sotsiaalkindlustusamet.ee/en/family-benefits-and-allowances/family-benefits-overview/child-and-family-benefits-rates
+    outcome: found
+    why: "Large-family allowance EUR 450/650. Parental benefit ceiling still three times average income, so the cut to two times reported in 2024 as planned for 2026 is not visible."
+  - date: 2026-12-24
+    tried: "ERR News reports on benefit changes 2022-2026"
+    url: https://news.err.ee/1609979859/reform-party-backs-higher-benefits-for-first-time-parents-up-to-age-28
+    outcome: partial
+    why: "Reports the March 2026 proposal for first-time parents up to 28; no report found of it being passed."
+    retry: "After the 2027 election."
+next: Text of the Parental Benefit Act bill (2003); finished Duret, Meriküll and Seim paper; effects of either reform on first births.

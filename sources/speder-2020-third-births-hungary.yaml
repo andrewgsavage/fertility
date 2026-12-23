@@ -1,0 +1,22 @@
+id: speder-2020-third-births-hungary
+type: paper
+title: 'Cash support vs. tax incentives: The differential impact of policy interventions on third births in contemporary Hungary'
+authors:
+- Spéder, Z.
+- Murinkó, L.
+- Oláh, L. S.
+year: 2020
+doi: 10.1080/00324728.2019.1694165
+countries:
+- HUN
+factors:
+- child-benefits
+no_measurable: The outcome is the risk of a third birth by education, which the parity-pooled tags do not separate.
+findings:
+- factor: child-benefits
+  direction: +
+  basis: abstract
+  ref: docs/countries/hungary.md
+  note: 'HUN (Generations and Gender Survey, event history): flat-rate child-rearing support raised third-birth risk
+    among the least educated; tax relief did so among parents with tertiary education.'
+notes: Published in Population Studies 74(1), 39-54. Abstract only (RePEc page); full text is subscriber-only.

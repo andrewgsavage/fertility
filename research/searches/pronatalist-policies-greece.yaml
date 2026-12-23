@@ -1,0 +1,123 @@
+id: pronatalist-policies-greece
+question: >-
+  What has Greece's government done with the stated aim of raising births since 1990 (measures, dates,
+  amounts, targets, spending), and do evaluations by age and birth order find that births responded?
+status: partial
+answer: >-
+  Policy history from 1990, the 2020 birth allowance and its 2023 increase, the 2024 action plan and the
+  2026 tax cuts are documented, mostly from press reports after 2020. No causal evaluation of any Greek
+  measure was found. TFR by birth order comes from Eurostat and the Human Fertility Collection. Used on
+  docs/countries/greece.md.
+factors: [child-benefits, parental-leave]
+measurables: [tfr, asfr]
+countries: [GRC]
+pages: [docs/countries/greece.md]
+sources: [comolli-2017-fertility-response]
+attempts:
+  - date: 2026-12-23
+    tried: Web searches (English and Greek) for causal evaluations of the third-child benefit, large-family benefit and 2020 birth allowance
+    outcome: nothing-found
+    why: Results were laws, press reports and studies of other countries. Google Scholar and Greek journals were not searched directly.
+  - date: 2026-12-24
+    tried: Web search for Kotzamanis, Bagavos and Tragaki on parity, crisis fertility and family allowances
+    outcome: nothing-found
+    why: No policy evaluation in the results.
+  - date: 2026-12-23
+    tried: Sarikaki 2001, IUSSP conference poster paper on Greek family policy
+    url: https://iussp.org/sites/default/files/Brazil2001/s80/OtherPosters_P05_Sarikaki.pdf
+    outcome: partial
+    why: Law 1892/90 and the 1997 income limit; no estimate of an effect on births.
+  - date: 2026-12-23
+    tried: Hellenic Parliament explanatory report on the birth allowance (Law 4659/2020)
+    url: https://www.hellenicparliament.gr/UserFiles/2f026f42-950c-4efc-b950-340c4fb76a24/epidoma-genisis-olo.pdf
+    outcome: blocked
+    why: HTTP 403.
+    retry: Manual browser download.
+  - date: 2026-12-23
+    tried: Taxheaven, Law 3918/2011 article 42 (third-child benefit)
+    url: https://www.taxheaven.gr/law/3918/2011/arthro/42
+    outcome: blocked
+    why: HTTP 403.
+    retry: Open in a browser.
+  - date: 2026-12-23
+    tried: gov.gr, OPEKA birth allowance page
+    url: https://www.gov.gr/org/opeka/gennese/epidoma-genneses
+    outcome: blocked
+    why: HTTP 403.
+    retry: Open in a browser.
+  - date: 2026-12-23
+    tried: OECD, Challenges for young people in Greece, family policy chapter
+    url: https://www.oecd.org/en/publications/challenges-for-young-people-in-greece-to-reach-financial-independence_b8b55143-en/full-report/family-policy_252166d0.html
+    outcome: blocked
+    why: HTTP 403.
+    retry: Open in a browser. The best single overview by its search description.
+  - date: 2026-12-23
+    tried: OECD project page on the Greek demographic observatory
+    url: https://www.oecd.org/en/about/programmes/sg-reform/Supporting-Greeece-to-establish-a-demographic-observatory-through-evidence-based-tools.html
+    outcome: blocked
+    why: HTTP 403.
+    retry: Open in a browser.
+  - date: 2026-12-23
+    tried: EUROMOD country report Greece, May 2014 (end of the third-child benefit in 2013)
+    url: https://euromod-web.jrc.ec.europa.eu/sites/default/files/2020-05/CR_EL_Y5_May2014_FINAL_29052014.pdf
+    outcome: blocked
+    why: Site served a notice that the service is unavailable until 4 January.
+    retry: Same URL after 4 January 2027.
+  - date: 2026-12-23
+    tried: Family Policy Greece 2002, University of Bath
+    url: https://people.bath.ac.uk/hsstp/TP-Publications/TP_Family_Policy_Greece_2002.pdf
+    outcome: blocked
+    why: The URL returned the university home page instead of the PDF.
+    retry: Look for another copy.
+  - date: 2026-12-24
+    tried: Eurofound report ef1556 (Greek family benefits in 2013)
+    url: https://www.eurofound.europa.eu/system/files/2016-02/ef1556en_1.pdf
+    outcome: blocked
+    why: HTTP 429.
+    retry: Try again later.
+  - date: 2026-12-24
+    tried: Economic uncertainty and first births in Greece, EU-SILC panel (Genus 2019)
+    url: https://doi.org/10.1186/s41118-019-0070-1
+    outcome: blocked
+    why: Redirected to a Springer authorisation page, not followed.
+    retry: Open in a browser. About uncertainty, not policy.
+  - date: 2026-12-24
+    tried: Andriopoulou, Kanavitsa and Tsakloglou 2020, GreeSE Paper 149
+    url: https://www.lse.ac.uk/asset-library/hellenic-observatory/greese-no149.pdf
+    outcome: partial
+    why: Confirms the unified means-tested child benefit of 2013 replaced tax allowances; does not mention the third-child benefit.
+  - date: 2026-12-24
+    tried: Leventi and Matsaganis 2013, EUROMOD Working Paper EM 14/13
+    url: https://www.iser.essex.ac.uk/research/publications/working-papers/euromod/em14-13.pdf
+    outcome: lacks-it
+    why: Covers 2009-2012, before the benefit reform; lists a third-child benefit without amounts.
+  - date: 2026-12-24
+    tried: Leave Network annual reviews 2020 and 2025, Greece country notes
+    url: https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2020/Koslowski_et_al_Leave_Policies_2020.pdf
+    outcome: found
+  - date: 2026-12-24
+    tried: OT.gr, January 2024 (birth allowance raised by order)
+    url: https://ot.gr/2024/01/22/english-edition/support-measures-for-young-families-announced-on-monday
+    outcome: found
+  - date: 2026-12-24
+    tried: Press reports of the National Action Plan (To Vima, Proto Thema, Fortune, Reuters via the Express Tribune)
+    url: https://www.tovima.com/society/greek-demographic-crisis-greek-minister-presents-e20bln-plan-over-next-decade/amp/
+    outcome: partial
+    why: Budget, horizon and aims; no fertility target. The plan itself was not read.
+  - date: 2026-12-24
+    tried: ThePrint copy of the Reuters report on the 20 billion euro plan
+    url: https://theprint.in/world/greece-to-spend-20-billion-euros-on-lifting-low-birth-rate/2294591
+    outcome: blocked
+    why: Browser security check.
+    retry: Open in a browser. The AOL copy returned HTTP 404.
+  - date: 2026-12-24
+    tried: Euronews January 2026, Proto Thema September 2025 and September 2026 (tax cuts by number of children)
+    url: https://www.euronews.com/2026/01/06/greece-introduces-2026-tax-cuts-aimed-at-families-and-young-workers
+    outcome: found
+  - date: 2026-12-23
+    tried: Eurostat demo_fordagec and Human Fertility Collection, TFR by birth order for Greece
+    url: https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table
+    outcome: found
+next:
+  - The text of the National Action Plan on the family ministry's site.
+  - Greek-language journals and Google Scholar for an evaluation of the third-child benefit.

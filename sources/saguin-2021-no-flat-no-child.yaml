@@ -1,0 +1,23 @@
+id: saguin-2021-no-flat-no-child
+type: report
+title: 'No Flat, No Child in Singapore: Cointegration Analysis of Housing, Income, and Fertility'
+authors:
+- Saguin, K.
+year: 2021
+url: https://www.adb.org/publications/no-flat-no-child-singapore-analysis-housing-income-fertility
+countries:
+- SGP
+factors:
+- house-prices
+- income
+measurables:
+- tfr
+findings:
+- factor: house-prices
+  verdict: supports
+  direction: '-'
+  basis: abstract
+  ref: docs/countries/singapore.md
+  note: 'Resale public-flat prices have a negative long-run association with the TFR (cointegration; causality
+    found in both directions).'
+notes: ADBI Working Paper 1231. Read in abstract only.

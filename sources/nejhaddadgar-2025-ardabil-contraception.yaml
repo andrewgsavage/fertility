@@ -1,0 +1,29 @@
+id: nejhaddadgar-2025-ardabil-contraception
+type: paper
+title: "The impact of new population policies on women's reproductive health pattern in Ardabil, Iran: a comparative cross-sectional study"
+authors:
+- Nejhaddadgar, N.
+- Mardi, A.
+- Zare, M.
+year: 2025
+doi: 10.3389/frph.2025.1520027
+oa: gold
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12021829/
+factors:
+- contraception
+measurables:
+- contraceptive-use
+countries:
+- IRN
+period:
+- 2021
+- 2024
+findings:
+- factor: contraception
+  verdict: no-evidence
+  basis: fulltext
+  ref: docs/countries/iran.md
+  note: 'IRN, Ardabil city, before and after the 2022 ban on contraceptives in health centres: modern method use 67% to
+    31%, one unwanted pregnancy 28.5% to 49.25%. Does not measure birth rates.'
+notes: 400 women from clinic records in 2021, 400 from a convenience sample in 2024; some table statistics are
+  inconsistent. No causal design.

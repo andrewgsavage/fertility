@@ -1,0 +1,25 @@
+id: tsai-2022-maternity-pension-taiwan
+type: paper
+title: 'The Impact of Maternity Pension on Fertility Rate in Taiwan'
+authors:
+- Tsai, H.-C.
+year: 2022
+url: https://thesis.lib.nccu.edu.tw/thesis/detail/fd021ec030653041a450af1994a785b2
+countries:
+- TWN
+period:
+- 1999
+- 2019
+factors:
+- child-benefits
+measurables:
+- births
+findings:
+- factor: child-benefits
+  verdict: supports
+  tick: 'yes'
+  direction: '+'
+  basis: abstract
+  ref: docs/countries/taiwan.md
+  note: 'Local birth grants, 20 counties and cities: each extra NT$10,000 raises the TFR by about 0.1 (elasticity 0.055). The abstract does not mention migration between counties. All birth orders.'
+notes: 'Master thesis, National Chengchi University. Full text embargoed until 2027-07-05.'

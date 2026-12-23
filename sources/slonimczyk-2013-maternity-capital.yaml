@@ -1,0 +1,29 @@
+id: slonimczyk-2013-maternity-capital
+type: paper
+title: Assessing the Impact of the Maternity Capital Policy in Russia Using a Dynamic Model of Fertility
+  and Employment
+authors:
+- Slonimczyk, F.
+- Yurko, A.
+year: 2013
+url: https://docs.iza.org/dp7705.pdf
+oa: green
+factors:
+- child-benefits
+findings:
+- factor: child-benefits
+  measure: cond-asfr-2plus
+  verdict: supports
+  tick: 'yes'
+  direction: +
+  basis: fulltext
+  ref: docs/countries/russia.md
+  note: 'RUS: structural model of women aged 22+; maternity capital raises long-run fertility by about
+    0.15 children per woman, mostly second and later births. Much of the initial rise is retiming.'
+notes: IZA Discussion Paper 7705. Simple before/after and difference-in-differences estimates of about
+  0.4 children are judged upward biased by the authors.
+countries:
+- RUS
+measurables:
+- cond-asfr-2plus
+- completed-fertility

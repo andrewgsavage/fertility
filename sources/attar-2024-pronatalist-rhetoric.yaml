@@ -1,0 +1,18 @@
+id: attar-2024-pronatalist-rhetoric
+type: paper
+title: 'The post-2008 pronatalist rhetoric in Türkiye: There is no robust causal effect on actual fertility!'
+authors:
+- Attar, M. A.
+year: 2024
+url: https://dergipark.org.tr/tr/download/article-file/4559976
+oa: gold
+measurables:
+- tfr
+notes: 'Turkish Journal of Population Studies 46, 5-26. Read in full text. Synthetic control, 26 donor countries, outcome
+  period TFR to 2019: gap of about +0.09 by 2019, p above 0.10 in every year 2010-2019, not robust to leaving out
+  donors. Tests the 2008 call for three children, not the 2015 birth grant. No factor tag fits political rhetoric.'
+countries:
+- TUR
+period:
+- 2001
+- 2019

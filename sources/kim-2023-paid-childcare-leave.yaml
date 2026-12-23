@@ -1,0 +1,31 @@
+id: kim-2023-paid-childcare-leave
+type: paper
+title: Paid childcare leave, fertility, and female labor supply in South Korea
+authors:
+- Kim, K.
+- Lee, S.-H.
+- Halliday, T. J.
+year: 2023
+doi: 10.1007/s11150-022-09622-w
+oa: green
+oa_url: https://docs.iza.org/dp15223.pdf
+countries:
+- KOR
+period:
+- 2005
+- 2015
+factors:
+- parental-leave
+measurables:
+- conceptions
+- contraceptive-use
+findings:
+- factor: parental-leave
+  verdict: supports
+  direction: +
+  basis: fulltext
+  ref: docs/countries/south-korea.md
+  note: 'KOR: conception rose 2.3-2.5 pp among married employees whose leave pay rose in 2011. By parity: 7.2-8.2 pp
+    for childless women (imprecise), none with one child, 1.8-1.9 pp with two or more.'
+notes: Read as IZA Discussion Paper 15223 (2022). Difference-in-differences and regression kink on the National
+  Fertility and Family Health Survey. Married wage earners only.

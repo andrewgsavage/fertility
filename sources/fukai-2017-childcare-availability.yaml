@@ -1,0 +1,23 @@
+id: fukai-2017-childcare-availability
+type: paper
+title: "Childcare availability and fertility: Evidence from municipalities in Japan"
+authors:
+- Fukai, T.
+year: 2017
+doi: 10.1016/j.jjie.2016.11.003
+countries:
+- JPN
+period:
+- 2000
+- 2010
+factors:
+- childcare-provision
+measurables:
+- asfr
+findings:
+- factor: childcare-provision
+  direction: '+'
+  basis: abstract
+  ref: docs/countries/japan.md
+  note: 'JPN: small significant rise in fertility at ages 25-39 where women are more likely to work, none elsewhere.'
+notes: Published in Journal of the Japanese and International Economies 43.

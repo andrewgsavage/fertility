@@ -1,0 +1,26 @@
+id: akyol-2025-baby-bonus
+type: report
+title: How financial incentives shape fertility in Australia
+authors:
+- Akyol, P.
+- Vergili, A.
+year: 2025
+url: https://e61.in/wp-content/uploads/2025/09/RN_BabyBonus.pdf
+publisher: e61 Institute
+factors:
+- child-benefits
+measurables:
+- births
+- completed-fertility
+findings:
+- factor: child-benefits
+  direction: +
+  basis: fulltext
+  ref: docs/countries/australia.md
+  note: 'AUS, 2004 Baby Bonus (A$3,000 per birth): interrupted time series on administrative data, births +6.5% from
+    nine months after the announcement; first and second births +6-8%, third +9%; +10% among mothers with no taxable
+    income, none among high earners; about A$50,000 per extra birth in 2004 dollars. No change in birth spacing.'
+notes: e61 Research Note 31, a working paper. Mothers giving birth just after the start had 6.8% more children in total by
+  2022, but only 1% more per mother, so earlier timing of first births is not ruled out. Main text read, appendix skimmed.
+countries:
+- AUS

@@ -1,0 +1,148 @@
+id: pronatalist-policies-russia
+question: >-
+  Russia's pronatalist policies since 2006: stated aims and TFR targets, main measures (maternity
+  capital, leave benefit, abortion and childfree restrictions, student payments), and evaluations of
+  their effect on births by age and order; also what fertility data exist after HFD ends in 2018.
+status: partial
+answer: >-
+  Targets read in the 2007 Concept, the Demography project passport and Decree 309. Evaluations read
+  in full text: Sorvachev and Yakovlev 2020, Slonimczyk and Yurko 2013, Zakharov 2026 (data to 2024).
+  Rosstat TFR 1.41 (2023), 1.40 (2024), 1.36 (2025) via Zakharov; no full age and order breakdown
+  for 2024-2025. Used in docs/countries/russia.md.
+factors: [child-benefits, parental-leave, abortion]
+measurables: [tfr, completed-fertility]
+countries: [RUS]
+pages: [docs/countries/russia.md]
+sources: [sorvachev-2020-child-subsidy, slonimczyk-2013-maternity-capital, zakharov-2026-demographic-policy]
+attempts:
+  - date: 2026-12-23
+    tried: Sorvachev and Yakovlev 2020, IZA DP 13019
+    url: https://docs.iza.org/dp13019.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: Slonimczyk and Yurko 2013, IZA DP 7705
+    url: https://docs.iza.org/dp7705.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: Zakharov 2026, AlterEconomics 23(2), cohort effect of policy with data to 2024
+    url: https://www.hse.ru/data/2026/07/11/262852754/Zakharov_AlterEconomics_2026_23(2)_429-447.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: Zakharov 2016, modest demographic results of pronatalist policy, Demographic Review English selection
+    url: https://demreview.hse.ru/article/download/7310/8182
+    outcome: partial
+    why: Data to 2014 only; superseded by the 2026 paper. Introduction read, not the whole paper.
+  - date: 2026-12-23
+    tried: Kazenin, Zakharov and Billingsley 2024, maternity capital and ethnic minorities (Stockholm Research Reports in Demography 2024:51)
+    url: https://publications.hse.ru/pubs/share/direct/1011020463.pdf
+    outcome: partial
+    why: Abstract read only; second births by ethnic group from the 2010 census, no national effect size. Not cited.
+  - date: 2026-12-23
+    tried: Springer article s10680-023-09653-8 (European Journal of Population)
+    url: https://link.springer.com/article/10.1007/s10680-023-09653-8
+    outcome: blocked
+    why: Redirected to an identity-provider page; not followed.
+    retry: Open in a browser.
+  - date: 2026-12-24
+    tried: Biryukova, Sinyavskaya and Nurimanova, More money, more births (GGS panel 2004-2011), article page
+    url: https://cyberleninka.ru/article/n/more-money-more-births-estimating-effects-of-2007-family-policy-changes-on-probability-of-second-and-subsequent-births-in-russia
+    outcome: blocked
+    why: HTTP 403. A search summary says it finds no significant effect on second and later births, unlike a 2016 working paper version. Not read, so not cited.
+    retry: Open in a browser.
+  - date: 2026-12-24
+    tried: DOAJ record for the same 2021 article
+    url: https://doaj.org/article/8a63ce46efd948a097f80e6054cdd863
+    outcome: blocked
+    why: HTTP 403.
+    retry: Open in a browser.
+  - date: 2026-12-23
+    tried: Demographic Policy Concept to 2025 (Decree 1351, 9 October 2007)
+    url: https://legalacts.ru/doc/ukaz-prezidenta-rf-ot-09102007-n-1351/
+    outcome: found
+  - date: 2026-12-23
+    tried: Demography national project passport, TFR target 1.7 by 2024
+    url: https://legalacts.ru/doc/pasport-natsionalnogo-proekta-demografija-utv-prezidiumom-soveta-pri-prezidente/
+    outcome: found
+    why: Budget section not reached.
+  - date: 2026-12-23
+    tried: Decree 309 of 7 May 2024, TFR 1.6 by 2030 and 1.8 by 2036
+    url: https://legalacts.ru/doc/ukaz-prezidenta-rf-ot-07052024-n-309-o-natsionalnykh/
+    outcome: found
+  - date: 2026-12-23
+    tried: Putin's 10 May 2006 address, transcript on kremlin.ru
+    url: http://en.kremlin.ru/events/president/transcripts/23577
+    outcome: blocked
+    why: Connection timed out.
+    retry: Open in a browser.
+  - date: 2026-12-23
+    tried: Putin's 2006 address, copy on globalsecurity.org
+    url: https://www.globalsecurity.org/military/library/report/2006/putin-federalassembly_2006.htm
+    outcome: blocked
+    why: HTTP 403.
+    retry: Open in a browser.
+  - date: 2026-12-23
+    tried: RFE/RL report on the 2006 address
+    url: https://www.rferl.org/a/1068285.html
+    outcome: partial
+    why: Aim and date, but not the benefit amounts.
+  - date: 2026-12-23
+    tried: Social Fund, maternity capital rates from February 2026
+    url: https://sfr.gov.ru/grazhdanam/semyam_s_detmi/materinskij_kapital/razmer
+    outcome: found
+  - date: 2026-12-23
+    tried: dp.ru on the 2020 maternity capital law
+    url: https://www.dp.ru/a/2020/03/01/Putin_podpisal_zakon_o_ma
+    outcome: found
+  - date: 2026-12-23
+    tried: TASS on the 2020 payments for ages 3-7
+    url: https://tass.com/economy/1108739
+    outcome: found
+  - date: 2026-12-24
+    tried: buh.ru on Law 207-FZ, leave benefit from 2007
+    url: https://buh.ru/news/posobiya-na-detey-s-2007-goda-budut-vyplachivatsya-po-novomu.html
+    outcome: found
+  - date: 2026-12-24
+    tried: ppt.ru on the extension of maternity capital to 2030
+    url: https://ppt.ru/news/materinskij-kapital/matkapital-predlagayut-vyplachivat-eshche-6-let
+    outcome: blocked
+    why: Bot check (CAPTCHA).
+    retry: Open in a browser.
+  - date: 2026-12-24
+    tried: snob.ru on the extension of maternity capital to 2030
+    url: https://snob.ru/news/putin-podpisal-zakon-o-prodlenii-programmy-matkapitala-do-kontsa-2030-goda/
+    outcome: found
+  - date: 2026-12-23
+    tried: Center for Reproductive Rights, Russian abortion provisions
+    url: https://reproductiverights.org/maps/provision/russian-federations-abortion-provisions/
+    outcome: blocked
+    why: HTTP 403, so the 2012 cut in social grounds for abortion could not be checked.
+    retry: Open in a browser.
+  - date: 2026-12-24
+    tried: AP article on aol.com and a Moscow Times article, for the 2011-2012 abortion changes
+    url: https://www.aol.com/news/stalin-putin-abortion-had-complicated-045809050.html
+    outcome: blocked
+    why: Both returned HTTP 404.
+    retry: Find the text of the 2012 government decree.
+  - date: 2026-12-23
+    tried: Human Rights Watch 2026, abortion restrictions
+    url: https://www.hrw.org/news/2026/02/19/russia-attacks-on-abortion-undermine-womens-rights
+    outcome: found
+  - date: 2026-12-24
+    tried: International IDEA, childfree propaganda law, November 2024
+    url: https://idea.int/democracytracker/report/russian-federation/november-2024
+    outcome: found
+  - date: 2026-12-23
+    tried: Meduza on payments to pregnant students and schoolgirls
+    url: https://meduza.io/en/feature/2025/06/25/a-waste-of-money
+    outcome: found
+  - date: 2026-12-23
+    tried: Vedomosti on Rosstat TFR for December 2025
+    url: https://www.vedomosti.ru/society/articles/2026/01/23/1171174-summarnii-koeffitsient-rozhdaemosti-prodolzhil-snizhatsya
+    outcome: found
+  - date: 2026-12-23
+    tried: Meduza on Rosstat ending monthly demographic publication, 2025
+    url: https://meduza.io/en/feature/2025/07/14/no-births-no-deaths-no-data
+    outcome: found
+next:
+  - Russian Fertility Database (HSE, https://demogr.hse.ru/RFD) is cited by Zakharov 2026 with rates by age and birth order to 2023; not opened.
+  - Rosstat EMISS indicator 62852 (https://fedstat.ru/indicator/62852) holds the TFR to 2025; not opened.

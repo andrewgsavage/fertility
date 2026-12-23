@@ -1,0 +1,63 @@
+id: pronatalist-policies-poland
+question: "What Poland's government has done since 2000 with the stated aim of raising births (aims, amounts, dates, spending), and whether births responded, by age and birth order."
+status: partial
+answer: >-
+  Family 500+ (2016, extended 2019, 800+ in 2024) had an explicit demographic aim but no target. Three studies find a
+  small short-run rise (about 5%), none in first births, gone by mid-2019. The 2020 abortion ruling lowered births.
+  Used on docs/countries/poland.md. No study found of the 2013 leave extension, 800+ or Active Parent on births.
+factors: [child-benefits, parental-leave, childcare-provision, abortion]
+measurables: [tfr, asfr, births]
+countries: [POL]
+pages: [docs/countries/poland.md]
+sources: [bokun-2024-cash-transfers, gromadzki-2024-universal-child-benefit, bartnicki-2022-rodzina-500-plus, matysiak-2025-short-term, herman-2026-abortion-poland]
+attempts:
+  - date: 2026-12-23
+    tried: "Web search: Family 500+ effect on fertility, by birth order and age"
+    outcome: found
+    why: "Bokun 2024, Gromadzki 2024 (IZA DP 17456) and Bartnicki and Alimowski 2022, all read in full text."
+  - date: 2026-12-23
+    tried: "Web search: effect of the 2020 abortion ruling on births"
+    outcome: found
+    why: "Matysiak and van der Velde 2025 (full text) and Herman 2026 (abstract page only)."
+  - date: 2026-12-24
+    tried: "Demographic Strategy 2040, official text (Monitor Polski 2022 item 1196)"
+    url: https://eli.gov.pl/eli/MP/2022/1196/ogl/pol/pdf
+    outcome: blocked
+    why: "HTTP 500 on two tries. Goal taken from 300gospodarka/PAP (15 November 2022) and OKO.press instead."
+    retry: "Open in a browser, or try another day."
+  - date: 2026-12-23
+    tried: "Sejm API, ministry answer to interpellation 9107 on the Strategy's status (PDF attachment)"
+    url: https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDGGHUG/i09107-o1.pdf
+    outcome: blocked
+    why: "Timed out. A search summary says the government decided to write a new strategy; not verified, so not used."
+    retry: "Open in a browser. The question itself loads and confirms adoption in 2022."
+  - date: 2026-12-24
+    tried: "bankier.pl article on the Strategy's adoption"
+    url: https://www.bankier.pl/wiadomosc/Trwalosc-rodziny-ma-zachecic-do-posiadania-dzieci-Rzad-przyjal-Strategie-Demograficzna-2040-8439963.html
+    outcome: blocked
+    why: "HTTP 403."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "gov.pl pages: Aktywny Rodzic, 500+ without the income criterion, family care capital"
+    url: https://www.gov.pl/web/premier/rusza-program-aktywny-rodzic-czyli-tzw-babciowe
+    outcome: blocked
+    why: "Connection timed out on all three. Active Parent taken from the FREE Network brief; family care capital left off the page."
+    retry: "Try another day; the Family 800+ page loaded on 2026-12-23."
+  - date: 2026-12-23
+    tried: "gov.pl, 3 years of Family 500+"
+    url: https://www.gov.pl/web/family/3-years-of-family-500
+    outcome: partial
+    why: "Only menus and headlines in the first 100,000 characters; the rest was not read."
+    retry: "Read from offset 100000."
+  - date: 2026-12-24
+    tried: "Leave Network annual reviews 2013 and 2025, Poland notes"
+    url: https://www.leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2025/Dobrotic_et_al__LPRN_2025.pdf
+    outcome: blocked
+    why: "HTTP 404 at both addresses used in policy_events.csv. Used Kurowska 2019 (publisher's page) and a King's College London review that cites the 2025 Poland note."
+    retry: "Find the new addresses from https://www.leavenetwork.org/annual-review-reports."
+  - date: 2026-12-24
+    tried: "Web search: effect of the 2013 parental leave extension on fertility"
+    outcome: nothing-found
+    why: "Only an NCN project description planning such a study, and a conference deck on employment."
+    retry: "Search for output of NCN project 291152, or by its authors."
+next: "Herman 2026 full text; Paradysz 2022 and other Polish studies listed in Bokun 2024 section 2; the 2016 bill's justification (Sejm print 216)."

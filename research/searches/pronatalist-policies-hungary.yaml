@@ -1,0 +1,120 @@
+id: pronatalist-policies-hungary
+question: >-
+  What Hungary did since about 2000 with the stated aim of raising births (targets, measures, amounts, dates,
+  spending), and what causal or careful evaluations find on births by age and birth order.
+status: partial
+answer: >-
+  Target of a TFR of 2.1 by 2030 announced in May 2017. Measures 2011-2027 are tabled on the Hungary page. Tempo-adjusted
+  TFR was flat in 2010-2020 (Lutz, Sobotka and Zeman 2024); Spéder,
+  Murinkó and Oláh 2020 link tax relief to third births among graduates. No causal study of the CSOK grant's or the baby-expecting loan's effect on births was found.
+factors: [child-benefits, house-prices]
+countries: [HUN]
+pages: [docs/countries/hungary.md]
+sources: [speder-2020-third-births-hungary]
+attempts:
+  - date: 2026-12-23
+    tried: "N-IUSSP, Lutz, Sobotka and Zeman 2024, Evaluating pronatalist policies with TFR brings misleading conclusions"
+    url: https://www.niussp.org/fertility-and-reproduction/evaluating-pronatalist-policies-with-tfr-brings-misleading-conclusions-examples-fromhungary/
+    outcome: found
+  - date: 2026-12-23
+    tried: "Szabó 2022, Tax Incentives and Completed Fertility (working paper)"
+    url: https://benceszabo.github.io/papers_currentversion/bence_szabo_fertility_taxation_current.pdf
+    outcome: blocked
+    why: Unpublished draft marked not to be cited without the author's permission, so it is not used on the page.
+    retry: Ask the author, or look for a published version.
+  - date: 2026-12-23
+    tried: "Szabó thesis, Bocconi repository"
+    url: https://iris.unibocconi.it/bitstream/11565/4058658/2/Szabo_Thesis.pdf
+    outcome: blocked
+    why: HTTP 403 to a script.
+    retry: Open in a browser.
+  - date: 2026-12-23
+    tried: "Szabó 2017, Fertility Effects of the Family Tax Break Extension in Hungary (CEU thesis)"
+    url: https://www.etd.ceu.edu/2017/szabo_bence.pdf
+    outcome: blocked
+    why: The server returned something that is not a readable PDF. A search summary gives about 2% more births.
+    retry: Open in a browser.
+  - date: 2026-12-23
+    tried: "Gábos, Gál and Kézdi 2009, Population Studies (child-related benefits and fertility, post-war time series)"
+    url: https://energy.ceu.edu/sites/default/files/publications/gabos-gal-kezdi2009popstudies.pdf
+    outcome: blocked
+    why: HTTP 403 to a script. Covers years before 2010.
+    retry: Open in a browser.
+  - date: 2026-12-24
+    tried: "Spéder, Murinkó and Oláh 2020, third births (RePEc abstract)"
+    url: https://ideas.repec.org/a/taf/rpstxx/v74y2020i1p39-54.html
+    outcome: partial
+    why: Abstract only; no effect sizes, and it does not say which years of tax relief are covered. Full text is subscriber-only.
+    retry: Library access to doi 10.1080/00324728.2019.1694165.
+  - date: 2026-12-24
+    tried: "N-IUSSP digest of Spéder, Murinkó and Oláh 2020"
+    url: https://niussp.org/family-and-households/how-cash-support-and-tax-relief-may-matter-for-third-births-in-hungary-importance-du-soutien-en-especes-et-des-allegements-fiscaux-pour-les-troisiemes-naissances-en-hongrie/?print=pdf
+    outcome: blocked
+    why: HTTP 500.
+    retry: Try again later.
+  - date: 2026-12-24
+    tried: "Bördős and Szabó-Morvai 2021, family policy and births in Hungary 2000-2015 (Demográfia)"
+    url: https://demografia.hu/kiadvanyokonline/index.php/demografia/article/download/2840/2730/2931
+    outcome: blocked
+    why: >-
+      The link led to a login page. A search summary says policies raised first and second births, and stresses women's
+      employment and nursery places; not used on the page.
+    retry: Open the journal's issue page in a browser.
+  - date: 2026-12-24
+    tried: "European Commission Representation in Hungary, page on an English study of family policy and births"
+    url: https://hungary.representation.ec.europa.eu/hirek-es-esemenyek/kiadvanyok/csaladpolitikai-intezkedesek-szuletesszamra-gyakorolt-hatasat-feltaro-tanulmany-angol-nyelven_hu
+    outcome: blocked
+    why: HTTP 403.
+    retry: Open in a browser.
+  - date: 2026-12-23
+    tried: Web searches for causal studies of CSOK, the baby-expecting loan or GYED Extra on births
+    outcome: nothing-found
+    why: Results were on the 2011 tax break, credit demand, maternal employment, or interviews. No birth outcomes for these measures.
+  - date: 2026-12-23
+    tried: "Institute for Family Studies, Stone 2018, Is Hungary experiencing a policy-induced baby boom"
+    url: https://ifstudies.org/blog/is-hungary-experiencing-a-policy-induced-baby-boom
+    outcome: partial
+    why: Descriptive blog post, not causal. Says CSOK is not the main driver, as the TFR rose from 2012 and plateaued after 2016.
+  - date: 2026-12-23
+    tried: "OSW Commentary, April 2025 (measures, spending, TFR)"
+    url: https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-04-14/hungarys-ongoing-demographic-decline-increase-birth-rates-only
+    outcome: partial
+    why: Few start dates or amounts for the loans; dates the baby-expecting loan to 2016, while the government page says July 2019.
+  - date: 2026-12-23
+    tried: "Hungarian Government 2019, Family Protection Action Plan to launch on 1 July"
+    url: https://2015-2019.kormany.hu/en/ministry-of-human-resources/news/family-protection-action-plan-to-launch-on-1-july
+    outcome: found
+  - date: 2026-12-23
+    tried: "Portfolio, May 2017 (2.1 target)"
+    url: https://www.portfolio.hu/en/economy/20170526/orban-dreams-of-making-hungarys-population-great-again-383191
+    outcome: found
+  - date: 2026-12-23
+    tried: "Daily News Hungary, November 2026 (2027 tax and welfare laws)"
+    url: https://dailynewshungary.com/hungary-passes-new-tax-welfare-laws/
+    outcome: found
+  - date: 2026-12-24
+    tried: "CSOK amounts by number of children, 2015-16 (Portfolio December 2016, Daily News Hungary December 2015)"
+    url: https://www.portfolio.hu/en/economy/20161227/csok-housing-aid-applicants-in-hungary-total-34000-in-first-5-months-382294
+    outcome: partial
+    why: Maximum grant and loan only, no amounts for one or two children. Portfolio dates the launch to July 2016.
+  - date: 2026-12-24
+    tried: "csalad.hu, CSOK Plus"
+    url: https://csalad.hu/en/csok-plus-family-housing-subsidy
+    outcome: found
+  - date: 2026-12-24
+    tried: "Library of Congress Global Legal Monitor, 2022 abortion decree"
+    url: https://www.loc.gov/item/global-legal-monitor/2022-11-14/hungary-new-rules-oblige-doctors-to-present-fetal-vital-signs-to-women-before-terminating-their-pregnancies/
+    outcome: blocked
+    why: HTTP 403. The Heinrich Böll Foundation article was used instead; it gives no official birth-rate reason.
+    retry: Open in a browser.
+  - date: 2026-12-23
+    tried: "Eurostat demo_fordagec, births by order, Hungary 2010-2024"
+    url: https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table
+    outcome: found
+  - date: 2026-12-23
+    tried: "KSH STADAT 22.2.2.2 (nep0073)"
+    url: https://www.ksh.gov.hu/stadat_files/nep/en/nep0073.html
+    outcome: lacks-it
+    why: Births by county from 2022 only (72,017 in 2025); no total fertility rate.
+next:
+  - Bördős and Szabó-Morvai 2021 in Demográfia, for births by order and which policies moved them.

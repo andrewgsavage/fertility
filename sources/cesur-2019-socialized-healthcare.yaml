@@ -1,0 +1,26 @@
+id: cesur-2019-socialized-healthcare
+type: paper
+title: "Socialized Healthcare and Women's Fertility Decisions"
+authors:
+- Cesur, R.
+- Gunes, P. M.
+- Tekin, E.
+- Ulker, A.
+year: 2019
+url: https://www.iza.org/publications/dp/12186/socialized-healthcare-and-womens-fertility-decisions
+oa: green
+factors:
+- contraception
+measurables:
+- asfr
+findings:
+- factor: contraception
+  measure: asfr
+  direction: '-'
+  basis: abstract
+  ref: docs/countries/turkiye.md
+  note: 'TUR, Family Medicine Program from 2005, difference-in-differences on staggered provincial rollout: less
+    childbearing among teenagers (at once) and women 20-29 (gradually), attributed to cheaper family planning.'
+notes: IZA Discussion Paper 12186; later published in the Journal of Human Resources 58(3), 2023. Effect sizes not read.
+countries:
+- TUR

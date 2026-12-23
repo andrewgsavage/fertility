@@ -1,0 +1,22 @@
+id: herman-2026-abortion-poland
+type: paper
+title: The impact of tightening the abortion law in 2020 on fertility in Poland
+authors:
+- Herman, S.
+year: 2026
+doi: 10.14746/rpeis.2026.88.1.13
+oa_url: https://pressto.amu.edu.pl/index.php/rpeis/article/view/46465
+factors:
+- abortion
+measurables:
+- tfr
+- asfr
+findings:
+- factor: abortion
+  direction: +
+  basis: abstract
+  ref: docs/countries/poland.md
+  note: 'POL 2020 ruling, augmented synthetic control on 32 European countries: restricting abortion lowered fertility,
+    most at ages 15-19, among married women and in urban areas. Direction is for access to abortion.'
+countries:
+- POL

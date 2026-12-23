@@ -1,0 +1,25 @@
+id: fukai-2026-employer-mandate
+type: paper
+title: "Firms as Intermediaries in Social Policy: Evidence from Japan's 2005 Employer Mandate for Work-Childcare Support"
+authors:
+- Fukai, T.
+- Hara, H.
+year: 2026
+url: https://www.rieti.go.jp/jp/publications/dp/26e050.pdf
+oa: green
+countries:
+- JPN
+factors:
+- parental-leave
+measurables:
+- cond-asfr-2plus
+findings:
+- factor: parental-leave
+  measure: cond-asfr-2plus
+  verdict: contradicts
+  tick: 'yes'
+  direction: '0'
+  basis: fulltext
+  ref: docs/countries/japan.md
+  note: 'JPN: the 2005 mandate on firms with 301+ employees raised leave uptake and employment after a first birth, with no robust effect on further births (planned and ideal number of children not significant, imprecise).'
+notes: RIETI Discussion Paper 26-E-050. Read in part (introduction, results).

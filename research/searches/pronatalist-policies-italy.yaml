@@ -1,0 +1,112 @@
+id: pronatalist-policies-italy
+question: What Italy has done since about 2000 with the stated aim of raising births (aim, amounts, dates, spending), and careful evaluations of whether births responded, by age and birth order.
+status: partial
+answer: >-
+  Law 46/2021 states the aim of encouraging births. Measures from 2003 to 2025 are on the page with amounts. Evaluations read:
+  the Friuli-Venezia Giulia bonus of 2000-03 (Boccuzzo et al. 2008), the 2019 minimum income (Dachille et al. 2025)
+  and, as an abstract only, the assegno unico (Dal Bianco et al. 2024). No evaluation found of the national bonuses
+  of 2003, 2024 or 2025.
+sources: [boccuzzo-2008-bonus-birth, dachille-2025-minimum-income-fertility]
+factors: [child-benefits, parental-leave, childcare-provision]
+countries: [ITA]
+pages: [docs/countries/italy.md]
+attempts:
+  - date: 2026-12-23
+    tried: "Web searches: 2004 second-child bonus evaluation, in English and Italian"
+    outcome: nothing-found
+    why: "Only regional and minimum-income studies came up."
+  - date: 2026-12-24
+    tried: "Decree-law 269/2003 art. 21, Law 46/2021 art. 1 and Decree 230/2021 art. 4 on Normattiva"
+    url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-04-01;46
+    outcome: found
+  - date: 2026-12-24
+    tried: "Law 190/2014 comma 125 (2015 bonus bebe) and Decree-law 173/2022 (ministry's name) on Normattiva"
+    url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-12-23;190~art1-com125
+    outcome: blocked
+    why: "The page served stops at comma 100 of Law 190/2014, and at article 1 of the decree."
+    retry: "Open the whole act (visualizza atto intero) in a browser."
+  - date: 2026-12-23
+    tried: "Ministry of Labour press release on the 2015 bonus bebe"
+    url: https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/2015_02_11-bonus-bebe-dichiarazione-biondelli
+    outcome: blocked
+    why: "HTTP 403."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "Leave Network annual reviews 2019, 2020 and 2025, Italy country notes"
+    url: https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2025/Dobrotic_et_al__LPRN_2025.pdf
+    outcome: found
+  - date: 2026-12-24
+    tried: "INPS FAQ on the 2024 working mothers' contribution waiver"
+    url: https://www.inps.it/content/dam/inps-site/pdf/allegatinews/FAQ_Decontribuzione_mamme_02-2024.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: "CPI Observatory (Universita Cattolica) on public spending on births"
+    url: https://osservatoriocpi.unicatt.it/ocpi-pubblicazioni-la-spesa-pubblica-per-la-natalita-resta-bassa
+    outcome: found
+  - date: 2026-12-23
+    tried: "Boccuzzo et al. 2008, Vienna Yearbook of Population Research, full text"
+    url: http://austriaca.at/0xc1aa500d_0x001c9ea3
+    outcome: found
+  - date: 2026-12-23
+    tried: "Boccuzzo et al. working paper on CORE"
+    url: https://core.ac.uk/download/31144507.pdf
+    outcome: blocked
+    why: "HTTP 403; the published version was read instead."
+  - date: 2026-12-23
+    tried: "Dachille, De Paola and Nistico 2025, IZA DP 18105"
+    url: https://docs.iza.org/dp18105.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: "Dal Bianco, De Paola and Parodi 2024, assegno unico and fertility, VisitINPS"
+    url: https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/attivita-ricerca/visitinps-scholars/2024/Abstract_12_03.pdf
+    outcome: partial
+    why: "Abstract only, marked preliminary; no effect sizes."
+    retry: "Look for a working paper."
+  - date: 2026-12-23
+    tried: "INPS XXV annual report 2026, chapter on assegno unico and fertility"
+    url: https://www.affaritaliani.it/wp-content/uploads/2026/07/Rapporto_annuale_XXV_2026.pdf
+    outcome: blocked
+    why: "PDF over the 10 MB fetch limit. The president's summary report has no estimates."
+    retry: "Download in a browser and read section 2.1.2."
+  - date: 2026-12-24
+    tried: "Informazione Fiscale summary of the INPS 2026 report"
+    url: https://www.informazionefiscale.it/assegno-unico-bonus-famiglia-occupazione-femminile-dati-inps
+    outcome: partial
+    why: "Press summary: +0.5 pp second child in the third and fifth ISEE quintiles, no method. Also a Sardinian bonus in small municipalities (births +21%), not used without the original."
+  - date: 2026-12-23
+    tried: "Dalla-Zuanna and McDonald 2023 (Genus, 10.1186/s41118-023-00193-x) on PMC and DOAJ"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10202058
+    outcome: blocked
+    why: "PMC shows a bot check, DOAJ returns 403."
+    retry: "Open in a browser; the article is open access."
+  - date: 2026-12-23
+    tried: "Dimai 2023 (Genus, 10.1186/s41118-023-00194-w), daycare subsidy in Friuli-Venezia Giulia"
+    url: https://link.springer.com/article/10.1186/s41118-023-00194-w
+    outcome: blocked
+    why: "Springer redirects to a login host."
+    retry: "Open in a browser; the article is open access."
+  - date: 2026-12-23
+    tried: "Istat working paper IWP 2/2024 on nursery supply and births, and Istat's 2025 births report"
+    url: https://www.istat.it/wp-content/uploads/2025/09/IWP-2-2024.pdf
+    outcome: blocked
+    why: "Connection to www.istat.it timed out."
+    retry: "Try again or use a browser; the working paper uses difference-in-differences by municipality."
+  - date: 2026-12-23
+    tried: "National fertility plan 2015, full text (University of Padua copy) and press copies (Quotidiano Sanita, Dica33, AOGOI)"
+    url: https://testweb.sdb.unipd.it/sites/sdb.unipd.it/files/Piano%20Nazionale%20Fertilit%C3%A0%202015.pdf
+    outcome: blocked
+    why: "Timeout at Padua, HTTP 403 at the others. Il Post's 2016 article was read instead."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "Meloni's speech of 12 May 2023 and Avvenire on the 500,000 births goal"
+    url: https://governo.it/it/node/22625
+    outcome: found
+    why: "Avvenire attributes the goal to the president of the Fondazione per la natalita, not the government."
+  - date: 2026-12-23
+    tried: "Web search for comparisons of Bolzano or Trentino with other provinces"
+    outcome: nothing-found
+    why: "Only news and opinion on Bolzano; a Trento-Belluno regression is mentioned in Dimai 2023."
+next:
+  - "INPS 2026 annual report, section 2.1.2, for the assegno unico estimates."
+  - "Billari et al. 2005 on the 1999 allowance for families with three or more children (cited in Boccuzzo et al.)."
+  - "Restrictions on abortion or contraception with a pronatalist aim: not searched."

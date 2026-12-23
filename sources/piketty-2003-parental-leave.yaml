@@ -1,0 +1,27 @@
+id: piketty-2003-parental-leave
+type: report
+title: L'impact de l'allocation parentale d'éducation sur l'activité féminine et la fécondité, 1982-2002
+authors:
+- Piketty, T.
+year: 2003
+url: https://cepremap.fr/depot/couv_orange/co0309.pdf
+factors:
+- parental-leave
+measurables:
+- births
+countries:
+- FRA
+period:
+- 1982
+- 2002
+findings:
+- factor: parental-leave
+  measure: cond-asfr-2plus
+  verdict: mixed
+  tick: 'yes'
+  direction: mixed
+  basis: fulltext
+  ref: docs/countries/france.md
+  note: 'France, 1994 extension of paid leave to the second child: no clear effect on third births; at most
+    20-30% of the 1994-2001 rise in births, possibly much less. Could not separate earlier from extra births.'
+notes: CEPREMAP working paper 2003-09, dated December 2002.

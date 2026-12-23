@@ -1,0 +1,23 @@
+id: lai-2024-local-baby-bonus
+type: paper
+title: 'Direct and Indirect Effects of a Local Baby Bonus on Fertility: A Mediation Analysis Synthetic Control Approach'
+authors:
+- Lai, T.-C.
+year: 2024
+doi: '10.6277/TER.202404_52(2).0003'
+url: https://www.airitilibrary.com/Article/Detail/10183833-N202404260009-00003
+countries:
+- TWN
+factors:
+- child-benefits
+measurables:
+- births
+findings:
+- factor: child-benefits
+  verdict: mixed
+  tick: 'yes'
+  direction: 'mixed'
+  basis: abstract
+  ref: docs/countries/taiwan.md
+  note: 'Taoyuan first-year direct effect +0.128 TFR (43% of the total, not significant), the rest from in-migration. Changhua direct effect +0.187 TFR, significant, no migration effect. All birth orders.'
+notes: 'Taiwan Economic Review 52(2), 197-227, in Chinese. Abstract only.'

@@ -1,0 +1,33 @@
+id: sorvachev-2020-child-subsidy
+type: paper
+title: 'Short- and Long-Run Effects of a Sizable Child Subsidy: Evidence from Russia'
+authors:
+- Sorvachev, I.
+- Yakovlev, E.
+year: 2020
+url: https://docs.iza.org/dp13019.pdf
+oa: green
+factors:
+- child-benefits
+findings:
+- factor: child-benefits
+  measure: cond-asfr-2plus
+  verdict: supports
+  tick: 'yes'
+  direction: +
+  basis: fulltext
+  ref: docs/countries/russia.md
+  note: 'RUS: maternity capital raised births by about 10% in the short run (regression discontinuity),
+    driven by second and later births to women aged 33-40; over 20% in the longer run to 2017 (difference-in-differences).
+    Second and later birth rates rose 18% relative to first. Outcomes are birth rates by order, not conditional
+    rates.'
+notes: IZA Discussion Paper 13019. Estimated cost about USD 50,000 per additional birth.
+countries:
+- RUS
+period:
+- 2000
+- 2017
+measurables:
+- tfr
+- cond-asfr-2plus
+- completed-fertility

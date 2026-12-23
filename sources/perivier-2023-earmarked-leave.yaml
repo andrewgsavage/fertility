@@ -1,0 +1,28 @@
+id: perivier-2023-earmarked-leave
+type: report
+title: Where are the Fathers? The Effects of Earmarking Parental Leave on Fathers in France
+authors:
+- Périvier, H.
+- Verdugo, G.
+year: 2023
+url: https://www.ofce.sciences-po.fr/pdf/dtravail/OFCEWP2023-08.pdf
+factors:
+- parental-leave
+measurables:
+- births
+countries:
+- FRA
+period:
+- 2013
+- 2020
+findings:
+- factor: parental-leave
+  measure: cond-asfr-2plus
+  verdict: contradicts
+  tick: 'yes'
+  direction: '0'
+  basis: fulltext
+  ref: docs/countries/france.md
+  note: 'France, 2015 cut in paid leave from 36 to 24 months per parent, births in December 2014 against January
+    2015: no effect on number of children after 3 or 5 years (second-time parents -0.002, s.e. 0.011).'
+notes: OFCE working paper 08/2023; fertility result in online appendix table A1.

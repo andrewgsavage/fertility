@@ -1,0 +1,96 @@
+id: pronatalist-policies-south-korea
+question: What South Korea's government did with the stated aim of raising births since about 2000 (plans, TFR targets, amounts, spending), and causal evidence on whether births responded, by age and birth order.
+status: partial
+answer: >-
+  Basic Plans from 2006, TFR targets of 1.5 and then 1.0 by 2030, none in the 2026 draft strategy. Causal estimates
+  exist for local baby bonuses (2015 TFR 4.7% higher) and the 2011 leave reform (conception up 2.3-2.5 pp). None
+  found for the 2013 childcare reform, child allowance, voucher or parents' benefit. KIHASA decomposes the 2024-25 rise.
+sources: [kim-2024-baby-bonus, kim-2023-paid-childcare-leave, tan-2025-increasing-importance, yoo-2026-tracking-decline]
+factors: [child-benefits, parental-leave, childcare-provision, partnership-formation]
+countries: [KOR]
+pages: [docs/countries/south-korea.md]
+attempts:
+  - date: 2026-12-24
+    tried: "Kim 2024, Baby Bonus, Fertility, and Missing Women (CESifo WP 11215)"
+    url: https://www.ifo.de/DocDL/cesifo1_wp11215.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: "Kim, Lee and Halliday 2022, IZA DP 15223 (2011 leave reform)"
+    url: https://docs.iza.org/dp15223.pdf
+    outcome: found
+  - date: 2026-12-24
+    tried: "KIHASA Research in Brief 2026-07, decomposition of the 2024-25 rise in births"
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=34099
+    outcome: found
+  - date: 2026-12-24
+    tried: "KIPF slides, Low Fertility Rate and Policy Responses in Korea (January 2025)"
+    url: https://www.mof.go.jp/pri/international_exchange/kouryu/fy2024/pri_kipf202501_3.pdf
+    outcome: partial
+    why: "Has the Act, plan dates, the 2024 measures and the 1.0 by 2030 target. No budgets or targets for plans 1-3."
+  - date: 2026-12-24
+    tried: "Tan, Cui and Uchikoshi 2025, marriage against marital fertility, Korea 1970-2020"
+    url: https://researchonline.lse.ac.uk/id/eprint/127749/1/The_increasing_importance_of_changes_in_nuptiality_policy_mismatch_and_fertility_decline_in_low-fertility_Asian_societies_JT_QC_FU.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: "Yoo 2026, first marriage in South Korea (Demographic Research 54:3)"
+    url: https://www.demographic-research.org/volumes/vol54/3/54-3.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: "Web search for causal estimates of the 2013 universal childcare reform on fertility"
+    outcome: nothing-found
+    why: "KDI 2016 paper covers mothers' time and employment; a dissertation chapter (Jeong, ASU) was not opened."
+    retry: "Read https://keep.lib.asu.edu/system/files/c7/Jeong_asu_0010E_21933.pdf"
+  - date: 2026-12-23
+    tried: "OECD, Korea's Unborn Future (overview and executive summary)"
+    url: https://www.oecd.org/en/publications/korea-s-unborn-future_005ce8f7-en.html
+    outcome: blocked
+    why: "HTTP 403 on both chapter pages."
+    retry: "Open in a browser."
+  - date: 2026-12-23
+    tried: "PMC9623034 (Basic Plans) and PMC6927381 (abortion law enforcement)"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9623034
+    outcome: blocked
+    why: "Browser check page instead of the article, both papers."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "Framework Act on Low Birth Rate in an Aging Society, KLRI English text"
+    url: https://elaw.klri.re.kr/eng_service/lawViewTitle.do?hseq=17150
+    outcome: partial
+    why: "Page returns article titles only, so the purpose clause was not read."
+    retry: "Open the articles in a browser."
+  - date: 2026-12-23
+    tried: "FAOLEX PDF of the Framework Act"
+    url: https://faolex.fao.org/docs/pdf/kor219723.pdf
+    outcome: blocked
+    why: "HTTP 403."
+    retry: "Open in a browser."
+  - date: 2026-12-23
+    tried: "Choo and Jales 2021, fertility effects of Korean baby bonus (Syracuse summary page)"
+    url: https://www.maxwell.syr.edu/research/article/jales-study-on-the-fertility-effects-of-korean-baby-bonus-program-published-in-jour-of-asian-econ
+    outcome: blocked
+    why: "Fetch tool's domain check was rate-limited; not tried again. Unread, so not cited."
+    retry: "Try again; no site block was seen."
+  - date: 2026-12-24
+    tried: "Korea Economic Daily 2023 on the National Assembly Budget Office report"
+    url: https://www.kedglobal.com/newsView/ked202304260005
+    outcome: found
+  - date: 2026-12-24
+    tried: "Asia Business Daily 2021 on the Board of Audit and Inspection report"
+    url: https://view.asiae.co.kr/en/article/2021081313594120510
+    outcome: partial
+    why: "KRW 380.2tn for 2006-2020 including ageing measures; no split and no TFR targets."
+  - date: 2026-12-23
+    tried: "Korea JoongAng Daily, October 2026, draft population strategy 2026-2030 and past TFR targets"
+    url: https://koreajoongangdaily.com/korea/lee-shifts-focus-from-birthrate-to-quality-of-life-with-koreas-new-population-strategy/12920259
+    outcome: found
+  - date: 2026-12-23
+    tried: "Korea Times, final 2025 birth statistics"
+    url: https://koreatimes.co.kr/southkorea/society/20260826/koreas-births-rise-67-to-254300-in-2025
+    outcome: partial
+    why: "TFR and rates by age; no rates by birth order."
+  - date: 2026-12-23
+    tried: "Abortion enforcement and the birth rate: Korea Times 2009 and Human Rights Watch 2016"
+    url: https://www.koreatimes.co.kr/southkorea/20091202/anti-abortion-campaign-ignores-doctors-plight
+    outcome: partial
+    why: "Shows the policy intent; no estimate of an effect on births."
+next: Choo and Jales 2021; Hong et al. 2016 on the same bonuses (2005-2011), which Kim says found timing may explain the rise; plan-by-plan TFR targets from the Korean plan documents.

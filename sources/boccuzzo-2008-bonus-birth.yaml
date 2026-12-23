@@ -1,0 +1,34 @@
+id: boccuzzo-2008-bonus-birth
+type: paper
+title: 'The impact of the bonus at birth on reproductive behaviour in a lowest-low fertility context: Friuli-Venezia Giulia (Italy), 1989-2005'
+authors:
+- Boccuzzo, G.
+- Caltabiano, M.
+- Dalla Zuanna, G.
+- Loghi, M.
+year: 2008
+doi: 10.1553/populationyearbook2008s125
+oa: bronze
+oa_url: http://austriaca.at/0xc1aa500d_0x001c9ea3
+factors:
+- child-benefits
+measurables:
+- births
+- abortions
+countries:
+- ITA
+period:
+- 1989
+- 2005
+findings:
+- factor: child-benefits
+  measure: births
+  verdict: mixed
+  direction: mixed
+  basis: fulltext
+  ref: docs/countries/italy.md
+  note: 'Regional bonus 2000-03 (EUR 3,000 second birth, EUR 4,600 third or later, none for a first; married
+    couples with an Italian or EU partner, income-tested). Births in 2001-04 against the 1989-2000 trend, married
+    Italian women: +489 to women with two or more children, +537 with one, -1,072 with none, -46 in total. The
+    rise at two or more children was mostly among the less educated. Not a clear-cut causal design, as the
+    authors say.'

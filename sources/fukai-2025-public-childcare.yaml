@@ -1,0 +1,38 @@
+id: fukai-2025-public-childcare
+type: paper
+title: "Balancing family and career: The effect of public childcare on fertility in Japan"
+authors:
+- Fukai, T.
+- Toriyabe, T.
+year: 2025
+url: https://www.rieti.go.jp/jp/publications/dp/25e033.pdf
+oa: green
+countries:
+- JPN
+period:
+- 1990
+- 2020
+factors:
+- childcare-provision
+measurables:
+- tfr
+- cond-asfr-1
+- cond-asfr-2plus
+findings:
+- factor: childcare-provision
+  measure: cond-asfr-1
+  verdict: supports
+  tick: '?'
+  direction: '+'
+  basis: fulltext
+  ref: docs/countries/japan.md
+  note: 'JPN: a 70% rise in childcare places raised the TFR by 0.097, 53% of it from first births; first-birth hazards rose most for women in their 30s. Larger for university graduates.'
+- factor: childcare-provision
+  measure: cond-asfr-2plus
+  verdict: supports
+  tick: '?'
+  direction: '+'
+  basis: fulltext
+  ref: docs/countries/japan.md
+  note: 'JPN: second births 41% and third births 6% of the TFR effect; third births only for women about 28-31.'
+notes: RIETI Discussion Paper 25-E-033. Read in part (introduction, main results, decomposition).

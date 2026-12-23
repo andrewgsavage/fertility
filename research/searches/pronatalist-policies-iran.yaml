@@ -1,0 +1,113 @@
+id: pronatalist-policies-iran
+question: >-
+  What has Iran's government done with the stated aim of raising births since 2012 (family planning cuts, 2014 policies,
+  2021 law), and did births respond, by age and birth order?
+status: partial
+answer: >-
+  Measures 2010-2021 are in the table on docs/countries/iran.md. One causal estimate found (2013 maternity leave: no effect
+  overall or at 20-34, a rise at 35-45). No causal estimate of the 2012 family planning cut or the 2021 law found.
+  National TFR figures are from news reports of official statistics, not the statistics offices' own tables.
+factors: [parental-leave, contraception, abortion, child-benefits]
+measurables: [tfr, births, contraceptive-use]
+countries: [IRN]
+pages: [docs/countries/iran.md]
+sources:
+  - keshavarz-haddad-2026-maternity-leave
+  - hosseini-chavoshi-2024-iran-marriage-economy
+  - ladier-fouladi-2021-iran-population-policy
+  - nejhaddadgar-2025-ardabil-contraception
+attempts:
+  - date: 2026-12-23
+    tried: "Web searches: evaluations of the 2021 law; causal effect of the 2012 family planning reversal; marriage loan, newborn grant and childbirth loan effects"
+    outcome: partial
+    why: "Studies of the 2021 law measure attitudes, satisfaction or legal issues, not births. Led to the ERF, ANU, Iranian Studies and Ardabil papers."
+  - date: 2026-12-23
+    tried: "Keshavarz Haddad and Djalali, ERF 32nd annual conference paper on the 2013 maternity leave extension"
+    url: "https://erf.org.eg/app/uploads/2026/05/1781592462_411_779029_erf32ac_lb25_haddad_djalali.pdf"
+    outcome: found
+  - date: 2026-12-23
+    tried: "Khamenei's 2014 general population policies, IRNA translation in Population and Development Review 40(3)"
+    url: "https://demographic-challenge.com/files/downloads/b47e54a3ae1b9d423c909dde8ed9e72c/padr708-iran-pop-"
+    outcome: found
+  - date: 2026-12-23
+    tried: "Roudi, Iran Is Reversing Its Population Policy, Wilson Center Viewpoints 7 (August 2012)"
+    url: "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/iran_is_reversing_its_population_policy.pdf"
+    outcome: found
+  - date: 2026-12-23
+    tried: "Femena issue brief on the 2021 law (spring 2022)"
+    url: "https://femena.net/wp-content/uploads/2022/11/Rejuvenating-the-Iranian-Population_eng.pdf"
+    outcome: partial
+    why: "Describes the provisions but gives no loan amounts or land size; an advocacy source, not the law's text."
+  - date: 2026-12-23
+    tried: "Human Rights Watch on the 2021 law"
+    url: "https://www.hrw.org/news/2021/11/10/iran-population-law-violates-womens-rights"
+    outcome: found
+  - date: 2026-12-23
+    tried: "Ladier-Fouladi 2021, Iranian Studies, publisher page"
+    url: "https://doi.org/10.1080/00210862.2021.1884970"
+    outcome: blocked
+    why: "Paywalled; abstract and references only."
+    retry: "Library access; the full text may have birth intervals and rates by age."
+  - date: 2026-12-23
+    tried: "Hosseini-Chavoshi, McDonald and Abbasi-Shavazi 2024, ANU research portal"
+    url: "https://researchportalplus.anu.edu.au/en/publications/explaining-recent-fertility-trends-in-iran-the-predominance-of-ma/"
+    outcome: blocked
+    why: "HTTP 403."
+    retry: "Use the ANU open research repository for the abstract."
+  - date: 2026-12-24
+    tried: "Hosseini-Chavoshi, McDonald and Abbasi-Shavazi 2024, ANU open research repository"
+    url: "https://openresearch-repository.anu.edu.au/items/21bbafe6-60fa-4db2-87e1-e770fc83eab8"
+    outcome: partial
+    why: "Abstract only; full text restricted."
+    retry: "Library access."
+  - date: 2026-12-23
+    tried: "Hosseini-Chavoshi, Abbasi-Shavazi and McDonald 2016, Population Horizons 13(1)"
+    url: "https://doi.org/10.1515/pophzn-2016-0005"
+    outcome: partial
+    why: "Parity progression ratios and own-children TFR, but only to 2010. Read from the Minerva Access copy."
+  - date: 2026-12-24
+    tried: "Nejhaddadgar et al. 2025, contraception in Ardabil before and after the 2022 ban"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12021829/"
+    outcome: partial
+    why: "Contraceptive use and unwanted pregnancies in one city; no birth rates."
+  - date: 2026-12-23
+    tried: "Mizan news agency on the Statistical Centre of Iran TFR for 1398 (2019-20)"
+    url: "https://www.mizanonline.ir/fa/news/672535/نرخ-باروری-در-ایران-به-۱۶-فرزند-رسید"
+    outcome: partial
+    why: "One year only: 1.74 Iranian families, 1.6 all residents."
+  - date: 2026-12-24
+    tried: "Jam-e Jam on Statistical Centre of Iran TFR, 1390-1398"
+    url: "https://jamejamonline.ir/fa/news/1285956/میزان-باروری-در-ایران-به-پایین-ترین-نرخ-در-8-سال-اخیر-رسید"
+    outcome: unreliable
+    why: "Lead and body give different figures for the latest year (1.2 and 1.8)."
+  - date: 2026-12-24
+    tried: "Tehran Times reports of Civil Registration Organization data: articles 504303, 507022, 507470, 512692, 503149"
+    url: "https://www.tehrantimes.com/news/504303/"
+    outcome: partial
+    why: "TFR 2017-18 to 2022-23, total births and birth-order shares. No rates by age or order. Shares differ between articles (third births 17.6% or 18.97% in 2023-24), and 503149 swaps the totals of two years."
+  - date: 2026-12-23
+    tried: "Eberstadt, Middle East Forum, on 2024-25 births"
+    url: "https://www.meforum.org/mef-observer/irans-seemingly-unstoppable-birth-slump"
+    outcome: found
+  - date: 2026-12-24
+    tried: "Financial Tribune, Fertility Rate on Decline (Statistical Centre of Iran TFR by year)"
+    url: "https://financialtribune.com/articles/domestic-economy/115083/fertility-rate-on-decline"
+    outcome: blocked
+    why: "Page returned only a redirect notice. Node 116446 (loan amounts by birth order) did the same."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "bne IntelliNews on a TFR of 1.35 and births below 900,000"
+    url: "https://new.intellinews.com/articles/iran-s-fertility-rate-falls-to-1-35-as-births-drop-below-900-000-443620"
+    outcome: blocked
+    why: "Connection timed out on two days; a related article on www.intellinews.com returned HTTP 403."
+    retry: "Open in a browser. Would extend the birth counts to the year to March 2026."
+  - date: 2026-12-24
+    tried: "Implementing rules for article 4 (land) of the 2021 law, ekhtebar.ir"
+    url: "https://www.ekhtebar.ir/آیین-نامه-اجرایی-ماده-۴-قانون-حمایت-از-خ/"
+    outcome: blocked
+    why: "Bot check page."
+    retry: "Open in a browser."
+next:
+  - "Statistical Centre of Iran tables and civil registration yearbooks (amar.org.ir, sabteahval.ir), for rates by age and births by order. Not tried."
+  - "Official text of the 2021 law, for loan amounts and land size (wikihoghoogh.net has article 4). Not read."
+  - "Ebadi 2022 on Iran's pronatalist policies, cited in the ERF paper as Journal of Development Economics 157, 102865. One title search did not find it, so check it exists."

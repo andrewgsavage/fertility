@@ -1,0 +1,105 @@
+id: pronatalist-policies-belarus
+question: Which policies did Belarus adopt since 2000 to raise births, with what targets and amounts, and what evaluations exist of their effect by birth order?
+status: partial
+answer: >-
+  TFR targets, the main benefits with dates and amounts, and the family capital decree were found, and one
+  survey-based study of the 2000s-2010s rise. No causal evaluation of family capital was found, and no
+  birth-order data after 2018. Used on the Belarus country page.
+factors:
+- child-benefits
+- parental-leave
+countries:
+- BLR
+pages:
+- docs/countries/belarus.md
+sources:
+- kluesener-2019-retraditionalization
+- sharilova-2022-pronatalist-belarus
+attempts:
+- date: 2026-12-24
+  tried: 'Decree 345 (2019) on family capital, consolidated text, etalonline.by'
+  url: https://etalonline.by/webnpa/text.asp?RN=P31900345
+  outcome: found
+- date: 2026-12-24
+  tried: 'Rebenok 2017, BSU student conference paper on fertility in Belarus'
+  url: https://elib.bsu.by/bitstream/123456789/181015/1/%d0%a0%d0%b5%d0%b1%d0%b5%d0%bd%d0%be%d0%ba.pdf
+  outcome: partial
+  why: Table of planned and actual TFR for 2010, 2015 and 2020, but compiled second-hand from the programme texts. The text layer is garbled in pdftotext; the page images read fine.
+- date: 2026-12-24
+  tried: 'Klüsener, Jasilioniene and Yuodeshko 2019, MPIDR WP 2019-014'
+  url: https://www.demogr.mpg.de/papers/working/wp-2019-014.pdf
+  outcome: found
+- date: 2026-12-24
+  tried: 'Sharilova and Bandarenka 2022, pronatalist policy in Belarus (REME)'
+  url: https://journal.mostwiedzy.pl/reme/article/download/2772/2504/3832
+  outcome: partial
+  why: Before/after changes in third and later births only; no counterfactual.
+- date: 2026-12-24
+  tried: 'Amialchuk et al. 2014, Economic determinants of fertility in Belarus (Economics of Transition), abstract'
+  url: https://econpapers.repec.org/RePEc:bla:etrans:v:22:y:2014:i:3:p:577-604
+  outcome: blocked
+  why: Paywalled; the abstract says benefits were tested for first, second and third births, 1996-2007, but gives no results. BEROC's working paper PDF link returns 404.
+  retry: Download the paper through a library, or find BEROC Working Paper 13 (2011).
+- date: 2026-12-24
+  tried: 'BEROC, Shcherbina 2019, Demography in the trap of social policy (in Russian)'
+  url: https://www.beroc.org/en/publications/policy_papers/demography_in_the_trap_of_social_policy/
+  outcome: blocked
+  why: Connection failed. A search summary says it tests official claims about childcare benefits and family capital.
+  retry: Open in a browser; the most useful lead left.
+- date: 2026-12-24
+  tried: 'BEROC/FROGEE brief on childbearing and pronatalist policies, and its Belarus country report'
+  url: https://freepolicybriefs.org/2020/01/15/childbearing-pronatalist-policies/
+  outcome: lacks-it
+  why: The web page has nothing on Belarus and only links to the country report; the copy on beroc.org returns 404.
+- date: 2026-12-24
+  tried: 'Ishchanova 2022, childcare options and second childbearing in Belarus (Social Inclusion)'
+  url: https://www.cogitatiopress.com/socialinclusion/article/view/5223
+  outcome: partial
+  why: Childcare use and second-child intentions in the 2017 GGS, not births or a policy change.
+- date: 2026-12-24
+  tried: World Bank, Belarus Public Expenditure Review 2020
+  url: https://openknowledge.worldbank.org/server/api/core/bitstreams/21d40667-5b17-5afe-b4e3-bf6f8d764c91/content
+  outcome: lacks-it
+  why: Keyword search only. Covers child allowances as social assistance, with no mention of family capital or fertility effects.
+- date: 2026-12-24
+  tried: 'Family policy in Estonia and Belarus, Demography and Social Economy 2017 (dse.org.ua)'
+  url: https://dse.org.ua/arhcive/30/3.pdf
+  outcome: partial
+  why: Descriptive, in Ukrainian; only the abstract and references were read.
+- date: 2026-12-23
+  tried: 'pravo.by news items on the 2013 allowance, 2014 Decree 572 and support for families (2020, 2026)'
+  url: https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2014/december/7412/
+  outcome: blocked
+  why: HTTP 403 on all four pages.
+  retry: Open in a browser.
+- date: 2026-12-23
+  tried: 'Government sites: president.gov.by family support page, Ministry of Labour copy of the 2002 demographic security law, loev.gov.by'
+  url: https://www.president.gov.by/en/belarus/social/social-protection/family-life
+  outcome: blocked
+  why: Connections failed or timed out. A Gomel region PDF returned HTTP 503.
+  retry: Open in a browser.
+- date: 2026-12-23
+  tried: 'Fact-checks and news on family capital: investigatebel.org and pozirk.online'
+  url: https://investigatebel.org/en/fakenews/doubling-multichild-families-lukashenko-claims-checked
+  outcome: blocked
+  why: HTTP 403 on both sites.
+  retry: Open in a browser.
+- date: 2026-12-24
+  tried: Belarus Digest 2013 and RFE/RL 2019 on abortion law
+  url: https://belarusdigest.com/story/abortion-in-belarus/
+  outcome: partial
+  why: News accounts of the 2013 and 2014 changes; no legal text, and no stated demographic aim.
+- date: 2026-12-24
+  tried: Belarus national review for Beijing+20 (UN), for abortion policy
+  url: https://sustainabledevelopment.un.org/content/documents/13001Belarus_review_Beijing20.pdf
+  outcome: blocked
+  why: HTTP 403.
+  retry: Open in a browser.
+- date: 2026-12-24
+  tried: Nasha Niva April 2026, births in 2024 and 2025 from Belstat
+  url: https://nashaniva.com/en/393939
+  outcome: partial
+  why: Birth counts only; no TFR or birth order.
+next:
+- Belstat demographic yearbooks for births by order from 2019, if published.
+- Texts of the 2007-2010, 2011-2015, 2016-2020 and 2021-2025 programmes for the targets and spending.

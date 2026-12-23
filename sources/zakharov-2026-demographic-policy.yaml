@@ -1,0 +1,40 @@
+id: zakharov-2026-demographic-policy
+type: paper
+title: The Long-Term Transformation of Russia’s Fertility Pattern and Demographic Policy in 2006–2024
+authors:
+- Zakharov, S. V.
+year: 2026
+doi: 10.31063/AlterEconomics/2026.23-2.10
+oa_url: https://www.hse.ru/data/2026/07/11/262852754/Zakharov_AlterEconomics_2026_23(2)_429-447.pdf
+factors:
+- child-benefits
+findings:
+- factor: child-benefits
+  measure: cond-asfr-2plus
+  verdict: mixed
+  tick: 'yes'
+  direction: +
+  basis: fulltext
+  ref: docs/countries/russia.md
+  note: 'RUS: about 0.1 more births per woman for 1980s cohorts than for earlier ones, 6-7% of births
+    in 2007-2024; the author calls this optimistic. All birth orders together; cohort standardisation, not a causal estimate. The
+    first-to-second birth interval shortened sharply after 2007.'
+- factor: child-benefits
+  measure: ppr-0-1
+  verdict: contradicts
+  tick: 'yes'
+  direction: '0'
+  basis: fulltext
+  ref: docs/countries/russia.md
+  note: 'RUS: extending maternity capital to first children did not raise the probability of a first birth
+    (period fertility tables to 2023; descriptive).'
+notes: In Russian, with English abstract. Published in AlterEconomics 23(2), 429-447.
+countries:
+- RUS
+period:
+- 1960
+- 2025
+measurables:
+- tfr
+- ppr-0-1
+- completed-fertility
