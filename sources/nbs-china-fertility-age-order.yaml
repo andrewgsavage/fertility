@@ -1,0 +1,25 @@
+id: nbs-china-fertility-age-order
+type: dataset
+title: China, fertility of women aged 15-49 by single year of age and birth order (annual surveys, 1% surveys, 2000, 2010 and 2020 censuses)
+publisher: National Bureau of Statistics of China
+url: https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/B0603.xls
+oa: gold
+local:
+- data/NSO/chn/
+- research/data/nbs_china_fertility_age_order_2014_2015.csv
+countries:
+- CHN
+period:
+- 2000
+- 2020
+scripts:
+- analysis/NSO/scripts/china_births_by_age.py
+measurables:
+- asfr
+- tfr
+- births
+notes: >-
+  Years 2000, 2003-2015 and 2020. 2000 is from the census (5rp/html/l0606.htm). 2010 is from the census (6rp/html/B0603a.htm); other years to 2015 are in the
+  China Statistical Yearbook of the following year. The 2014 and 2015 tables are images, transcribed in research/data; every rate matches births over women, and sums match the printed totals to within rounding. Births are
+  under-reported in the surveys and the 2010 census, so levels are not comparable from year to year without adjustment.
+accessed: 2026-12-23

@@ -43,6 +43,7 @@ RUN_FIRST = [
     "analysis/NSO/scripts/argentina_births_by_age.py",  # -> analysis/eurostat/scripts/change_matrix.py
     "analysis/NSO/scripts/asia_births_by_age.py",  # -> analysis/eurostat/scripts/change_matrix.py
     "analysis/NSO/scripts/more_births_by_age.py",  # -> analysis/eurostat/scripts/change_matrix.py
+    "analysis/NSO/scripts/china_births_by_age.py",  # -> analysis/eurostat/scripts/change_matrix.py
     "analysis/HFC/scripts/mauritius_by_order.py",  # -> analysis/HFD/scripts/motherhood_probability.py, analysis/eurostat/scripts/change_matrix.py
     "analysis/eurostat/scripts/greece_by_order.py",  # -> same
     "analysis/ILO/scripts/coupling_ilo.py",  # -> common/coupling_hfd.py
