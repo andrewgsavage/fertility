@@ -30,6 +30,12 @@ At 2019 rates the typical OECD country spends about $130,000 on each child from 
 ```
 :::
 
+:::{tab-item} By type and child
+```{raw} html
+<iframe src="../_static/oecd/spending_by_child.html" style="width: 100%; height: 1815px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} Against fertility
 ```{raw} html
 <iframe src="../_static/oecd/spending_vs_fertility.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
@@ -161,6 +167,36 @@ At 2019 rates the typical OECD country spends about $130,000 on each child from 
 | Türkiye | 36% | – | – | – | – | – |
 | United Kingdom | 40% | 50% | $33,800 | $33,800 | $60,000 | $71,800 |
 | United States | 40% | – | – | – | – | – |
+
+**What each child gets, 2019 (estimate)**
+
+| Country | Type | First child | Second child | Third child |
+|---|---|--:|--:|--:|
+| Austria | Child benefits | $115,200 | $113,500 | $137,300 |
+| Belgium | Child benefits | $69,000 | $75,900 | $136,700 |
+| Canada | Child benefits | $65,200 | $79,900 | $94,700 |
+| Denmark | Child benefits | $60,900 | $48,400 | $48,400 |
+| Estonia | Child benefits | $14,900 | $14,900 | $99,400 |
+| Finland | Child benefits | $31,300 | $34,500 | $44,100 |
+| France | Child benefits | – | $54,700 | $145,200 |
+| Germany | Child benefits | $55,900 | $55,900 | $55,900 |
+| Greece | Child benefits | $26,300 | $26,300 | $52,600 |
+| Hungary | Child benefits | $15,900 | $18,800 | $65,100 |
+| Hungary | Tax breaks | $11,600 | $34,700 | $68,300 |
+| Iceland | Child benefits | $16,400 | $32,600 | $32,600 |
+| Ireland | Child benefits | $71,700 | $71,700 | $71,700 |
+| Japan | Child benefits | $31,000 | $31,000 | $39,500 |
+| Lithuania | Child benefits | $28,800 | $28,800 | $79,600 |
+| Netherlands | Child benefits | $32,500 | $56,200 | $82,900 |
+| Norway | Child benefits | $39,500 | $39,500 | $39,500 |
+| Romania | Child benefits | $24,900 | $24,900 | $24,900 |
+| Slovakia | Child benefits | $17,100 | $14,800 | $14,800 |
+| Slovenia | Child benefits | $13,600 | $32,900 | $58,100 |
+| South Korea | Child benefits | $15,400 | $15,400 | $15,400 |
+| Spain | Child benefits | $18,600 | $13,300 | $13,300 |
+| Sweden | Child benefits | $35,000 | $39,200 | $51,300 |
+| Switzerland | Child benefits | $88,200 | $88,200 | $110,200 |
+| United Kingdom | Child benefits | $84,800 | $56,200 | $56,200 |
 :::
 
 :::{tab-item} Notes
@@ -174,6 +210,8 @@ OECD Family Database [PF1.1](https://webfs.oecd.org/els-com/Family_Database/PF1_
 **First and later children.** An estimate for 2019: governments don't report spending by birth order. Each type is shared out by the birth order of the children it serves: all under 18 for child benefits, tax breaks and other support, ages 1–5 for childcare, and newborns for leave pay. Birth order is from the [Human Fertility Database](https://www.humanfertility.org/), or OECD [SF2.1](https://webfs.oecd.org/els-com/Family_Database/SF_2_1_Fertility_rates.xlsx) where it has no series, for births since 2000; years without data take the nearest one. The two amounts add up to the country's spending per child, so they depend on how many first and later children there are as well as on the rates.
 
 Child benefits are also weighted by what each extra child adds to family benefits in OECD [PF1.3](https://webfs.oecd.org/els-com/Family_Database/PF1_3_Family_Cash_Benefits.xlsx) (chart C): 2024 rates, two parents earning the median, one of them part-time, youngest child aged 6. Rates have changed since 2019 in some countries, such as Italy, Latvia and Estonia. In France the general allowance starts with the second child, but some of its spending reaches low-income families with one child, so its first-child amount is too low. South Korea pays the same for every child. Bulgaria, Chile, Croatia, Czechia, Portugal, Türkiye and the US have no child benefit split, because income tests distort the comparison or rates are missing. Hungary's tax breaks follow its statutory rates (HUF 10,000 a month with one child, 20,000 each with two, 33,000 each with three). Every other type is assumed to be worth the same for each child, so its split shows only the mix of children. Australia, Colombia, Israel, Mexico and New Zealand have no births by order here.
+
+**By type and child.** An estimate, 2010 to 2021–2022, of what one first, second or third child gets, unlike the split above, which divides up the total. Second and third children have their own line only where rates by child are known: child benefits (the same PF1.3 rates) and Hungary's tax breaks. Where all three get the same, the lines coincide. Faint lines are the average child, because no source gives the difference. The 2024 rates are held constant back to 2010, except where a reform changed them, so a split starts in 2013 in Slovenia, 2017 in Canada, 2018 in Estonia, Greece, Lithuania and South Korea, and 2020 in Poland, whose 500+ went mainly to second and later children in 2016–2019. Estonia (€60, €60 and €400 a month in 2018–2022) and Japan (equal in 2010–2011, then ¥15,000 rather than ¥10,000 a month for a third child aged 3–12) use national rates. Italy has only average lines, because its current rates began in 2022 and no source was found for how the earlier allowance differed by child. Latvia, whose rates also changed in 2022, is left out. Large-family supplements are counted for the whole of a third child's childhood, although families often lose them sooner, so the third child's line is too high and the others too low, most of all in Estonia, Hungary and Lithuania.
 
 **Tax breaks** were reported every other year before 2009. The file gives some unreported years as zero, including 2010 for Japan and the Netherlands, so a zero between two reported years is filled from the years either side. Jumps from about zero, as in Switzerland in 2007 and Austria in 2013, may be a change in what was reported rather than a new policy. The change in tax breaks has the highest rank correlation with the change in fertility of the five types (+0.46), but it is one of five tests, covers fewer countries and is affected by these gaps; for the others it is between −0.07 and +0.25.
 
