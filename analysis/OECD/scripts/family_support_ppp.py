@@ -12,12 +12,16 @@
    only to families who buy a home or take the loan, and are kept out of the totals.
 3. Cost to the state of one extra birth, from published studies.
 4. The spending of 1. by type and year (SOCX programmes, which add up to PF1.1's cash and services).
+5. The spending of 1. by type in 2019, split between first and later children (split_by_order: an estimate).
 
 Inputs: data/OECD/PF1_1_public_spending.xlsx (webfs.oecd.org/els-com/Family_Database/PF1_1_Public_spending_on_family_benefits.xlsx);
 data/OECD/socx_pub_fam.csv (sdmx.oecd.org, OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_FAM,1.0);
+data/OECD/PF1_3_family_cash_benefits.xlsx (webfs.oecd.org/els-com/Family_Database/PF1_3_Family_Cash_Benefits.xlsx)
+and SF_2_1_Fertility_rates.xlsx (births by order); data/HFD births by order;
 data/WB/<indicator>.json (api.worldbank.org/v2/country/all/indicator/<indicator>?format=json&date=2000:2025&per_page=20000)
 and imf_ppp_twn.json (www.imf.org/external/datamapper/api/v1/PPPEX/TWN); data/UN WPP 2024. Outputs (analysis/OECD/outputs/): family_spending_per_child.html and .csv,
-cash_value_per_child.html and .csv, spending_vs_fertility.html, spending_by_type.html and .csv; prints the tables.
+cash_value_per_child.html and .csv, spending_vs_fertility.html, spending_by_type.html and .csv,
+cash_value_by_type.html and .csv, spending_first_later.html and .csv; prints the tables.
 """
 
 import csv
@@ -223,6 +227,123 @@ def by_type_chart(d, cols=4):
     return fig
 
 
+# ---------- first and later children ----------
+
+PF13_ISO = {"Italy": "ITA", "Poland": "POL", "Luxembourg": "LUX", "Germany": "DEU", "Slovak Republic": "SVK",
+            "Austria": "AUT", "Lithuania": "LTU", "Estonia": "EST", "Belgium": "BEL", "Romania": "ROU",
+            "Denmark": "DNK", "Spain": "ESP", "Sweden": "SWE", "Ireland": "IRL", "United Kingdom": "GBR",
+            "Switzerland": "CHE", "Canada": "CAN", "Japan": "JPN", "Finland": "FIN", "Netherlands": "NLD",
+            "Hungary": "HUN", "Norway": "NOR", "Latvia": "LVA", "Slovenia": "SVN", "Greece": "GRC",
+            "Iceland": "ISL", "France": "FRA"}
+# not used: families at these earnings get nothing, or almost nothing, for one child only because of an
+# income test (Bulgaria, Croatia, Czechia, Portugal, Türkiye, US); Korea pays the same for every child but
+# only to age 8, so in the OECD's family only the youngest counts
+FLAT = {"KOR": (1, 1, 1)}
+TAX_RATES = {"HUN": (10, 30, 59)}  # HUF 10,000 a month with one child, 2 x 20,000, 3 x 33,000: what each adds
+AGES = {"benefits": range(18), "tax": range(18), "other": range(18), "leave": range(1), "childcare": range(1, 6)}
+SPLIT_YEAR = 2019
+
+
+def births_by_order():
+    """{iso3: DataFrame, index year 2000-, share of births that are first, second, third or later}.
+    HFD, or OECD SF2.1 (Eurostat) where HFD has no series; gaps filled, ends held."""
+    out = {}
+    ws = openpyxl.load_workbook(data_dir("OECD") / "SF_2_1_Fertility_rates.xlsx", data_only=True)[
+        "Births by Birth Order"]
+    rows = list(ws.iter_rows(values_only=True))
+    years = {i: int(v) for i, v in enumerate(rows[3]) if v is not None and str(v).isdigit()}
+    iso = {**{n: c for n, c in PF13_ISO.items()}, "Czechia": "CZE", "Portugal": "PRT", "Bulgaria": "BGR",
+           "Croatia": "HRV", "Türkiye": "TUR", "Korea": "KOR", "United States": "USA"}
+    for i in range(4, len(rows) - 2):
+        if rows[i][0] in iso and rows[i][1] == "First birth":
+            d = pd.DataFrame({k: {y: rows[i + j][c] for c, y in years.items()} for j, k in enumerate(ORDERS)})
+            out[iso[rows[i][0]]] = d.apply(pd.to_numeric, errors="coerce")
+    code = {"DEUTNP": "DEU", "GBR_NP": "GBR"}
+    for path in [data_dir("HFD") / "HFD" / "birthsRRbo.txt"]:
+        h = pd.read_csv(path, sep=r"\s+", skiprows=2, na_values=".")
+        h["Code"] = h.Code.replace(code)
+        for c in ("B1", "B2", "B3", "B4", "B5p"):
+            h[c] = pd.to_numeric(h[c], errors="coerce")
+        h["third"] = h[["B3", "B4", "B5p"]].sum(axis=1, min_count=1)
+        h = h.rename(columns={"B1": "first", "B2": "second"}).groupby(["Code", "Year"])[ORDERS].sum(min_count=1)
+        for c in h.index.get_level_values(0).unique():
+            s = h.loc[c].dropna()
+            if len(s[s.index >= 2005]) >= 8:
+                out[c] = s
+    done = {}
+    for c, d in out.items():
+        d = d[d.index >= (2013 if c == "FRA" else 2000)].dropna()  # France's earlier orders count within marriage
+        if len(d):
+            d = d.div(d.sum(axis=1), axis=0)
+            done[c] = d.reindex(range(2000, 2024)).interpolate(limit_direction="both")
+    return done
+
+
+def benefit_rates():
+    """{iso3: what a first, second and third child each adds to family benefits}, OECD PF1.3, 2024."""
+    ws = openpyxl.load_workbook(data_dir("OECD") / "PF1_3_family_cash_benefits.xlsx", data_only=True)["Chart PF1.3.C"]
+    out = dict(FLAT)
+    for r in ws.iter_rows(values_only=True):
+        v = [c for c in r if c is not None]
+        for i, c in enumerate(v[:-4]):
+            if str(c).strip() in PF13_ISO:
+                a, b, d = v[i + 1:i + 4]
+                out[PF13_ISO[str(c).strip()]] = (a, b - a, d - b)
+    return out
+
+
+def split_by_order(d, year=SPLIT_YEAR):
+    """For each type, the spending per child under 18 that goes to first and to later children. Children
+    are shared out by the birth order of the cohorts the type serves (AGES); child benefits also by
+    benefit_rates, Hungary's tax breaks by TAX_RATES, everything else at the same rate for every child."""
+    pop = pd.read_csv(data_dir("UN") / "WPP2024_PopulationBySingleAgeSex_Medium_1950-2023.csv.gz",
+                      usecols=["ISO3_code", "Time", "AgeGrpStart", "PopTotal"], low_memory=False)
+    pop = pop[(pop.Time == year) & (pop.AgeGrpStart < 18) & pop.ISO3_code.notna()].set_index(["ISO3_code", "AgeGrpStart"]).PopTotal
+    births, rates, out = births_by_order(), benefit_rates(), []
+    for r in d[d.year == year].itertuples():
+        if r.iso3 not in births:
+            continue
+        for t, ages in AGES.items():
+            amount = getattr(r, t)
+            rate = rates.get(r.iso3) if t == "benefits" else TAX_RATES.get(r.iso3, (1, 1, 1)) if t == "tax" else (1, 1, 1)
+            if amount != amount or rate is None:
+                continue
+            n = sum(pop[r.iso3, a] * births[r.iso3].loc[year - a] for a in ages)
+            w = n * np.array(rate)
+            out.append({"iso3": r.iso3, "name": r.name, "type": t, "children_first": n["first"] / n.sum(),
+                        "spending_first": w["first"] / w.sum(), "first": amount * w["first"] / w.sum(),
+                        "later": amount * (1 - w["first"] / w.sum())})
+    return pd.DataFrame(out)
+
+
+def split_chart(s):
+    s = s[s.iso3 != "LUX"]
+    names = sorted(s.name.unique(), reverse=True)
+    fig = make_subplots(rows=1, cols=len(TYPES), shared_yaxes=True, horizontal_spacing=0.02,
+                        subplot_titles=[TYPES[t][0].replace(" and ", "<br>and ") for t in TYPES])
+    for i, t in enumerate(TYPES, start=1):
+        g = s[s.type == t].set_index("name")
+        for n, r in g.iterrows():
+            fig.add_trace(go.Scatter(x=[r["first"], r.later], y=[n, n], mode="lines", showlegend=False, hoverinfo="skip",
+                                     line=dict(color="#c9c8c4", width=2)), row=1, col=i)
+        for k, label, color in (("first", "First children", COLOR["first"]), ("later", "Later children", COLOR["second"])):
+            fig.add_trace(go.Scatter(x=g[k], y=g.index, mode="markers", name=label, legendgroup=k, showlegend=i == 1,
+                                     marker=dict(size=8, color=color),
+                                     hovertemplate="%{y}, " + label.lower() + "<br>" + TYPES[t][0]
+                                     + ": $%{x:,.0f}<extra></extra>"), row=1, col=i)
+    top = s[["first", "later"]].max().max()
+    fig.update_xaxes(range=[-0.04 * top, 1.05 * top], dtick=40_000, tickprefix="$", tickformat="~s",
+                     gridcolor="#ecebe8", tickfont_size=10)
+    fig.update_yaxes(categoryorder="array", categoryarray=names, dtick=1, tickfont_size=11, gridcolor="#f4f3f1")
+    fig.update_annotations(font_size=11)
+    height = 20 * len(names) + 150
+    fig.add_annotation(text=f"Public spending per child under 18, birth to 18, {SPLIT_YEAR}, 2024 PPP $", xref="paper",
+                       yref="paper", x=0.5, y=0, yshift=-42, showarrow=False, font_size=12)
+    fig.update_layout(template="plotly_white", height=height, margin=dict(t=90, l=100, r=10, b=60),
+                      legend=dict(orientation="h", y=1 + 45 / (height - 150), yanchor="bottom", x=0))
+    return fig
+
+
 # ---------- 2. cash changes ----------
 
 def cash_values():
@@ -230,7 +351,7 @@ def cash_values():
     out = []
     for r in csv.DictReader(VALUES.open(encoding="utf-8")):
         c, y = r["iso3"], int(r["year"])
-        row = dict(iso3=c, country=NAMES[c], year=y, policy=r["policy"], conditional=r["conditional"], basis=r["basis"],
+        row = dict(iso3=c, country=NAMES[c], year=y, policy=r["policy"], type=r["type"], conditional=r["conditional"], basis=r["basis"],
                    url=r["url"])
         for k in ORDERS:
             v = r[k]
@@ -251,6 +372,50 @@ def cash_chart(t):
                       legend=dict(orientation="h", y=1.0, yanchor="bottom", x=0, traceorder="reversed"))
     fig.update_xaxes(title="Change in cash support from birth to 18, policies since 2010, 2024 PPP $", tickprefix="$",
                      tickformat=",", gridcolor="#ecebe8", zeroline=True, zerolinecolor="#9a9995")
+    return fig
+
+
+# how a cash change is paid (the type column of VALUES): (label, colour)
+PAID = {"birth": ("Birth payments", "#f2a600"),
+        "early": ("Allowances for the first years (to age 1–5)", "#00b894"),
+        "child": ("Child allowances (to age 7–19)", "#257de0"),
+        "tax": ("Tax breaks", "#ec4647"),
+        "home": ("Home grant and loan write-off", "#8f8e8a")}
+
+
+def cash_by_type(v):
+    """country, type and the summed change for a first, second and third child."""
+    return v.groupby(["country", "type"])[ORDERS].sum().reset_index()
+
+
+def cash_by_type_chart(t, cols=4):
+    names = sorted(t.country.unique())
+    rows = -(-len(names) // cols)
+    height = 190 * rows + 110
+    fig = make_subplots(rows=rows, cols=cols, shared_yaxes="all", subplot_titles=names, horizontal_spacing=0.025,
+                        vertical_spacing=46 / (height - 110))
+    x = [k.capitalize() for k in ORDERS]
+    for i, n in enumerate(names):
+        g = t[t.country == n].set_index("type")
+        for k, (label, color) in PAID.items():
+            if k in g.index:
+                fig.add_trace(go.Bar(x=x, y=g.loc[k, ORDERS], name=label, legendgroup=k, showlegend=False,
+                                     marker_color=color,
+                                     hovertemplate=n + ", %{x} child<br>" + label + ": $%{y:,.0f}<extra></extra>"),
+                              row=i // cols + 1, col=i % cols + 1)
+    for k, (label, color) in PAID.items():
+        fig.add_trace(go.Scatter(x=[None], y=[None], mode="markers", name=label, legendgroup=k,
+                                 marker=dict(color=color, size=11, symbol="square")), row=1, col=1)
+    top = t[ORDERS].max().max()
+    fig.update_yaxes(range=[-0.07 * top, 1.05 * top], dtick=25_000, tickprefix="$", tickformat="~s",
+                     gridcolor="#ecebe8", zeroline=True, zerolinecolor="#9a9995", tickfont_size=10)
+    fig.update_xaxes(categoryorder="array", categoryarray=x, tickfont_size=10)
+    fig.update_annotations(font_size=12)
+    fig.add_annotation(text="Change in support, birth to 18, policies since 2010, 2024 PPP $", textangle=-90,
+                       xref="paper", yref="paper", x=0, xshift=-58, y=0.5, showarrow=False, font_size=12)
+    fig.update_layout(template="plotly_white", barmode="group", bargap=0.25, bargroupgap=0.08, height=height,
+                      margin=dict(t=80, l=72, r=14, b=30),
+                      legend=dict(orientation="h", y=1 + 24 / (height - 110), yanchor="bottom", x=0))
     return fig
 
 
@@ -303,12 +468,23 @@ def main():
     fig = by_type_chart(y)
     write_html(fig, OUT / "spending_by_type.html", height=f"{fig.layout.height}px")
     print(fig.layout.height, "px")
+    s = split_by_order(y)
+    s.round(3).to_csv(OUT / "spending_first_later.csv", index=False)
+    fig = split_chart(s)
+    write_html(fig, OUT / "spending_first_later.html", height=f"{fig.layout.height}px")
+    print(fig.layout.height, "px")
     v = cash_values()
     v.round(0).to_csv(OUT / "cash_value_per_child.csv", index=False)
     tot = v[~v.conditional.isin(APART)].groupby("country")[ORDERS].sum()
     fig = cash_chart(tot)
     write_html(fig, OUT / "cash_value_per_child.html", height=f"{fig.layout.height}px")
     print(fig.layout.height, "px")
+    t = cash_by_type(v)
+    t.round(0).to_csv(OUT / "cash_value_by_type.csv", index=False)
+    fig = cash_by_type_chart(t)
+    write_html(fig, OUT / "cash_value_by_type.html", height=f"{fig.layout.height}px")
+    print(fig.layout.height, "px")
+    print(t.round(-2).to_string())
     print(v[["country", "year", "policy", *ORDERS, "conditional"]].to_string(float_format="{:,.0f}".format))
     print(tot.round(-2).sort_values("third").to_string())
     f = tfr()

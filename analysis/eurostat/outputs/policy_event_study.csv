@@ -3113,26 +3113,70 @@ HUN,Hungary,2020,cash,pro,Lifelong income tax exemption on wages for mothers of 
 HUN,Hungary,2020,cash,pro,Lifelong income tax exemption on wages for mothers of four or more children,1st birth 25–29,2,12.62
 HUN,Hungary,2020,cash,pro,Lifelong income tax exemption on wages for mothers of four or more children,1st birth 25–29,3,15.64
 HUN,Hungary,2020,cash,pro,Lifelong income tax exemption on wages for mothers of four or more children,1st birth 25–29,4,3.05
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,20–24,-4,0.86
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,20–24,-3,5.83
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,20–24,-2,3.94
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,20–24,-1,0.0
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,20–24,0,-5.59
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,25–29,-4,-14.25
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,25–29,-3,-11.8
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,25–29,-2,-5.72
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,25–29,-1,0.0
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,25–29,0,-6.7
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,1st birth 20–24,-4,-0.03
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,1st birth 20–24,-3,5.51
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,1st birth 20–24,-2,1.58
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,1st birth 20–24,-1,0.0
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,1st birth 20–24,0,-7.26
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,1st birth 25–29,-4,-8.58
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,1st birth 25–29,-3,-5.67
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,1st birth 25–29,-2,-2.45
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,1st birth 25–29,-1,0.0
-HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child,1st birth 25–29,0,-10.33
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",20–24,-4,-9.47
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",20–24,-3,-2.99
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",20–24,-2,1.65
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",20–24,-1,0.0
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",20–24,0,-3.79
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",20–24,1,-9.88
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",25–29,-4,-12.98
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",25–29,-3,-9.19
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",25–29,-2,-6.53
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",25–29,-1,0.0
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",25–29,0,6.06
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",25–29,1,-2.29
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 20–24,-4,-8.64
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 20–24,-3,-1.47
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 20–24,-2,4.12
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 20–24,-1,0.0
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 20–24,0,-1.55
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 20–24,1,-8.76
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 25–29,-4,-11.2
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 25–29,-3,-6.15
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 25–29,-2,-3.21
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 25–29,-1,0.0
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 25–29,0,2.51
+HUN,Hungary,2023,cash,pro,"Income tax exemption for mothers under 30, up to the average wage",1st birth 25–29,1,-8.36
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,20–24,-4,0.86
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,20–24,-3,5.83
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,20–24,-2,3.94
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,20–24,-1,0.0
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,20–24,0,-5.59
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,25–29,-4,-14.25
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,25–29,-3,-11.8
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,25–29,-2,-5.72
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,25–29,-1,0.0
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,25–29,0,-6.7
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,1st birth 20–24,-4,-0.03
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,1st birth 20–24,-3,5.51
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,1st birth 20–24,-2,1.58
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,1st birth 20–24,-1,0.0
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,1st birth 20–24,0,-7.26
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,1st birth 25–29,-4,-8.58
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,1st birth 25–29,-3,-5.67
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,1st birth 25–29,-2,-2.45
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,1st birth 25–29,-1,0.0
+HUN,Hungary,2024,housing,cut,Baby-expecting loan limited to couples where the wife is under 30,1st birth 25–29,0,-10.33
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),20–24,-4,0.86
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),20–24,-3,5.83
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),20–24,-2,3.94
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),20–24,-1,0.0
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),20–24,0,-5.59
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),25–29,-4,-14.25
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),25–29,-3,-11.8
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),25–29,-2,-5.72
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),25–29,-1,0.0
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),25–29,0,-6.7
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),1st birth 20–24,-4,-0.03
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),1st birth 20–24,-3,5.51
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),1st birth 20–24,-2,1.58
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),1st birth 20–24,-1,0.0
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),1st birth 20–24,0,-7.26
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),1st birth 25–29,-4,-8.58
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),1st birth 25–29,-3,-5.67
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),1st birth 25–29,-2,-2.45
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),1st birth 25–29,-1,0.0
+HUN,Hungary,2024,housing,pro,CSOK Plus: 3% housing loan up to HUF 50m with HUF 10m written off per later child (wife under 41),1st birth 25–29,0,-10.33
 IRL,Ireland,2006,leave,pro,Paid maternity leave extended from 18 to 22 weeks,20–24,-4,5.9
 IRL,Ireland,2006,leave,pro,Paid maternity leave extended from 18 to 22 weeks,20–24,-3,4.26
 IRL,Ireland,2006,leave,pro,Paid maternity leave extended from 18 to 22 weeks,20–24,-2,3.58

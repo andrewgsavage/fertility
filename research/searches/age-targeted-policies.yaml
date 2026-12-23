@@ -1,0 +1,37 @@
+id: age-targeted-policies
+question: Which pronatalist policies set an age limit for the parents, and do they bring first births forward?
+status: partial
+answer: >-
+  Hungary exempts mothers under 30 from income tax (births from 2023, up to the average wage; no limit from 2026) and
+  mothers of two under 40 from 2026, and since 2024 limits its baby-expecting loan to wives under 30; at least nine Russian
+  regions introduced payments for first births to mothers under about 25 in 2024; Cyprus pays first-time mothers under 30 from September 2025; Iran's larger marriage
+  loans are for couples under 25 (women under 23). No study of the effect of an age limit was found.
+factors: [child-benefits]
+measurables: [asfr]
+countries: [HUN, CYP, IRN, RUS]
+attempts:
+- date: 2026-12-24
+  tried: Web search, Hungary's income tax exemption for mothers under 30
+  url: https://www.portfolio.hu/en/economy/20221228/tax-exemption-for-young-hungarian-mothers-to-be-extended-next-year-587388
+  outcome: found
+  why: Start date from Portfolio; average-wage limit and its removal in 2026 from the open part of a Bloomberg Tax article.
+- date: 2026-12-24
+  tried: Bankmonitor on the age limit of the baby-expecting loan
+  url: https://bankmonitor.hu/?p=84517
+  outcome: found
+- date: 2026-12-24
+  tried: Verstka on Russian regional payments for early first births
+  url: https://verstka.media/vyplaty-za-rannie-rody-news
+  outcome: found
+- date: 2026-12-24
+  tried: SigmaLive on Cyprus's payment to first-time mothers under 30
+  url: https://en.sigmalive.com/demographics-new-measures-announced-by-the-president/
+  outcome: found
+- date: 2026-12-24
+  tried: Web search, birth payments limited to mothers under 25 or 30 in any country
+  outcome: partial
+  why: Nothing beyond Hungary, Cyprus and Russian regional payments.
+- date: 2026-12-24
+  tried: Web search, studies of age-limited birth incentives and first-birth timing
+  outcome: nothing-found
+  why: Results covered Hungarian and Russian policies in general; none isolates an age limit.

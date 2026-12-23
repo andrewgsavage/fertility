@@ -24,6 +24,12 @@ At 2019 rates the typical OECD country spends about $130,000 on each child from 
 ```
 :::
 
+:::{tab-item} First and later children
+```{raw} html
+<iframe src="../_static/oecd/spending_first_later.html" style="width: 100%; height: 850px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} Against fertility
 ```{raw} html
 <iframe src="../_static/oecd/spending_vs_fertility.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
@@ -115,6 +121,46 @@ At 2019 rates the typical OECD country spends about $130,000 on each child from 
 | Türkiye | $600 → $1,500 | $300 → $700 | $2,000 → $6,600 | – → $100 | $1,400 → $2,900 |
 | United Kingdom | $98,400 → $67,600 | $7,800 → $7,000 | $35,000 → $27,700 | $15,500 → $4,100 | $41,100 → $25,400 |
 | United States | $5,200 → $3,600 | – | $19,800 → $21,600 | $24,400 → $26,600 | $14,200 → $14,200 |
+
+**First and later children, 2019 (estimate)**
+
+| Country | First-born, share of children | First-born, share of child benefits | Child benefits: first | Child benefits: later | All types: first | All types: later |
+|---|--:|--:|--:|--:|--:|--:|
+| Austria | 47% | 46% | $54,200 | $64,300 | $121,600 | $139,400 |
+| Belgium | 44% | 35% | $30,200 | $55,900 | $77,600 | $118,500 |
+| Bulgaria | 54% | – | – | – | – | – |
+| Canada | 42% | 37% | $28,500 | $48,100 | $45,700 | $71,200 |
+| Chile | 43% | – | – | – | – | – |
+| Croatia | 47% | – | – | – | – | – |
+| Czechia | 48% | – | – | – | – | – |
+| Denmark | 44% | 50% | $26,800 | $27,200 | $107,500 | $124,600 |
+| Estonia | 44% | 16% | $5,200 | $27,000 | $52,100 | $96,500 |
+| Finland | 42% | 36% | $13,000 | $22,600 | $73,000 | $107,700 |
+| France | 42% | 0% | – | $51,600 | $54,100 | $125,400 |
+| Germany | 49% | 49% | $27,400 | $28,400 | $124,400 | $130,900 |
+| Greece | 48% | 42% | $12,700 | $17,300 | $28,700 | $34,800 |
+| Hungary | 46% | 27% | $7,400 | $19,800 | $49,700 | $87,700 |
+| Iceland | 40% | 25% | $6,600 | $19,600 | $80,700 | $124,900 |
+| Ireland | 40% | 40% | $28,500 | $43,200 | $54,000 | $83,200 |
+| Italy | 50% | 47% | $11,100 | $12,400 | $58,100 | $62,300 |
+| Japan | 48% | 44% | $14,300 | $18,100 | $57,100 | $66,100 |
+| Latvia | 47% | 19% | $3,200 | $13,500 | $34,300 | $57,500 |
+| Lithuania | 48% | 38% | $13,800 | $22,900 | $54,000 | $69,400 |
+| Luxembourg | 50% | 47% | $104,600 | $116,200 | $241,000 | $240,000 |
+| Netherlands | 46% | 30% | $14,800 | $35,300 | $52,800 | $80,900 |
+| Norway | 42% | 42% | $16,800 | $22,700 | $125,400 | $167,600 |
+| Poland | 49% | 47% | $29,700 | $33,000 | $67,900 | $77,600 |
+| Portugal | 53% | – | – | – | – | – |
+| Romania | 53% | 53% | $13,100 | $11,800 | $42,600 | $37,000 |
+| Slovakia | 49% | 52% | $8,300 | $7,600 | $44,700 | $43,900 |
+| Slovenia | 48% | 24% | $6,600 | $20,500 | $38,600 | $57,100 |
+| South Korea | 52% | 52% | $8,000 | $7,400 | $52,600 | $47,500 |
+| Spain | 53% | 61% | $9,900 | $6,300 | $48,800 | $43,000 |
+| Sweden | 44% | 39% | $15,400 | $24,400 | $89,100 | $122,900 |
+| Switzerland | 49% | 47% | $43,100 | $48,300 | $97,600 | $105,700 |
+| Türkiye | 36% | – | – | – | – | – |
+| United Kingdom | 40% | 50% | $33,800 | $33,800 | $60,000 | $71,800 |
+| United States | 40% | – | – | – | – | – |
 :::
 
 :::{tab-item} Notes
@@ -124,6 +170,10 @@ OECD Family Database [PF1.1](https://webfs.oecd.org/els-com/Family_Database/PF1_
 2021 is in the table but not the chart, because one-off pandemic payments raise it, most of all in Chile. Total fertility rates from the same UN source. Rank correlation with the change in fertility 2010–2019: spending per child in 2010 −0.18, change in spending +0.33 (p about 0.05). GDP growth has the same correlation, +0.32. Luxembourg's figure includes benefits paid to cross-border workers. The OECD says the UK is probably underestimated in recent years because the tax part of its tax credits is no longer reported, so its fall is partly a change in the data.
 
 **By type.** OECD Social Expenditure Database [family programmes](https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_FAM,1.0/all?startPeriod=2000), which add up to PF1.1's cash and services; tax breaks from PF1.1. 2000 to 2021–2023, depending on the country. Other covers one-off and birth grants, home help and accommodation, and the remaining cash and services. Luxembourg, up to about $307,000 for child benefits alone, is in the table only. Chile's 2020–2021 pandemic payments run off the top of the scale. A dash means nothing reported in either year. Bulgaria, Croatia and Romania are not in PF1.1, so their tax breaks are unknown.
+
+**First and later children.** An estimate for 2019: governments don't report spending by birth order. Each type is shared out by the birth order of the children it serves: all under 18 for child benefits, tax breaks and other support, ages 1–5 for childcare, and newborns for leave pay. Birth order is from the [Human Fertility Database](https://www.humanfertility.org/), or OECD [SF2.1](https://webfs.oecd.org/els-com/Family_Database/SF_2_1_Fertility_rates.xlsx) where it has no series, for births since 2000; years without data take the nearest one. The two amounts add up to the country's spending per child, so they depend on how many first and later children there are as well as on the rates.
+
+Child benefits are also weighted by what each extra child adds to family benefits in OECD [PF1.3](https://webfs.oecd.org/els-com/Family_Database/PF1_3_Family_Cash_Benefits.xlsx) (chart C): 2024 rates, two parents earning the median, one of them part-time, youngest child aged 6. Rates have changed since 2019 in some countries, such as Italy, Latvia and Estonia. In France the general allowance starts with the second child, but some of its spending reaches low-income families with one child, so its first-child amount is too low. South Korea pays the same for every child. Bulgaria, Chile, Croatia, Czechia, Portugal, Türkiye and the US have no child benefit split, because income tests distort the comparison or rates are missing. Hungary's tax breaks follow its statutory rates (HUF 10,000 a month with one child, 20,000 each with two, 33,000 each with three). Every other type is assumed to be worth the same for each child, so its split shows only the mix of children. Australia, Colombia, Israel, Mexico and New Zealand have no births by order here.
 
 **Tax breaks** were reported every other year before 2009. The file gives some unreported years as zero, including 2010 for Japan and the Netherlands, so a zero between two reported years is filled from the years either side. Jumps from about zero, as in Switzerland in 2007 and Austria in 2013, may be a change in what was reported rather than a new policy. The change in tax breaks has the highest rank correlation with the change in fertility of the five types (+0.46), but it is one of five tests, covers fewer countries and is affected by these gaps; for the others it is between −0.07 and +0.25.
 
@@ -135,6 +185,8 @@ OECD Family Database [PF1.1](https://webfs.oecd.org/els-com/Family_Database/PF1_
 
 Most of the growth went into childcare rather than cash. Spending on childcare and early education rose in almost every country, and in about two thirds it rose more than any other type. Child benefits barely changed in the typical country and fell in about half, with Poland, Canada and Lithuania the main exceptions. Leave pay generally rose a little. Support has therefore shifted towards helping parents work, and in many countries it added little to a family's income.
 
+Child benefits often favour later children. First children are a little under half of all children in most countries, but in 11 of the 27 with benefit rates a later child brings in at least a quarter more than a first. The gap is widest in France, Estonia, Latvia and Slovenia, whose benefits rise steeply with family size. The estimate can't show whether leave, childcare or most tax breaks lean the same way.
+
 Spending more was at best weakly linked to a smaller fall. Countries that raised spending faster between 2010 and 2019 tended to do slightly better, but so did countries whose economies grew faster, and the two overlap. The exceptions are large. South Korea tripled its spending per child from a very low level and had the steepest fall in fertility of all, while Finland and Norway fell by over a fifth from among the highest levels.
 
 ## Cash policies since 2010
@@ -143,9 +195,15 @@ This is what the changes since 2010 are worth to a family whose child was born i
 
 ::::{tab-set}
 
-:::{tab-item} Chart
+:::{tab-item} By child
 ```{raw} html
 <iframe src="../_static/oecd/cash_value_per_child.html" style="width: 100%; height: 738px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By type and child
+```{raw} html
+<iframe src="../_static/oecd/cash_value_by_type.html" style="width: 100%; height: 890px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -173,51 +231,53 @@ This is what the changes since 2010 are worth to a family whose child was born i
 
 **Each change**
 
-| Country | Year | Change | First | Second | Third | How valued | Condition |
-|---|--:|---|--:|--:|--:|---|---|
-| Australia | 2013 | [Baby Bonus cut for later children](https://population.gov.au/sites/population.gov.au/files/2022-03/ANU_Impacts-of-Policies-on-Fertility-Rates-Full-report.pdf) | – | −$1,300 | −$1,300 | A$5,000 to A$3,000 |  |
-| Australia | 2014 | [Baby Bonus abolished](https://formerministers.dss.gov.au/13091/a-more-sustainable-family-payments-system/) | −$2,000 | −$1,300 | −$1,300 | A$5,000 (later children A$3,000) replaced by A$2,000 (A$1,000) |  |
-| Belarus | 2015 | [Family capital](https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2014/december/7412/) | – | – | $25,800 | 22,500 roubles (2020 amount; USD 10,000 in 2015), mostly locked until age 18 |  |
-| China | 2025 | [National childcare subsidy](https://en.nhc.gov.cn/2025-09/12/c_86524.htm) | $3,000 | $3,000 | $3,000 | 3,600 yuan x 3 years |  |
-| Estonia | 2015 | [Child allowance raised](https://news.err.ee/114534/sports) | $8,100 | $8,100 | – | EUR 25.82 x 216 months |  |
-| Estonia | 2017 | [Large-family allowance](https://euromod-web.jrc.ec.europa.eu/sites/default/files/2024-01/Y14_CR_EE_final.pdf) | – | – | $73,000 | EUR 300 x 168 months |  |
-| Estonia | 2023 | [Child and large-family allowances raised](https://euromod-web.jrc.ec.europa.eu/sites/default/files/2024-01/Y14_CR_EE_final.pdf) | $6,300 | $6,300 | $85,200 | EUR 20 x 216 months; third child EUR 350 x 168 months |  |
-| Estonia | 2024 | [Large-family allowance cut](https://news.err.ee/1609007345/riigikogu-passes-amendments-reducing-benefits-for-large-families) | – | – | −$48,700 | EUR 200 x 168 months |  |
-| Finland | 2024 | [Child benefit raised under 3](https://pam.fi/en/stories/in-2024-the-government-will-cut-social-security-and-try-to-push-through-cuts-to-employment-conditions-see-the-list-of-changes) | $1,100 | $1,100 | $1,100 | EUR 26 x 36 months |  |
-| Greece | 2020 | [Birth allowance](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2020/Koslowski_et_al_Leave_Policies_2020.pdf) | $3,400 | $3,400 | $3,400 | one payment |  |
-| Greece | 2023 | [Birth allowance raised](https://ot.gr/2024/01/22/english-edition/support-measures-for-young-families-announced-on-monday) | $700 | $1,200 | $1,700 | EUR 2,400, 2,700 and 3,000, from 2,000 |  |
-| Hungary | 2011 | [Family tax allowance](https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-04-14/hungarys-ongoing-demographic-decline-increase-birth-rates-only) | $10,300 | $30,800 | $60,600 | HUF 10,000 a month with one child, 20,000 each with two and 33,000 each with three; x 216 months | Needs enough income tax to use it |
-| Hungary | 2016 | [Home grant (CSOK), third child](https://dailynewshungary.com/government-offers-eur-32000-for-third-child/) | – | – | $47,600 | HUF 10m grant | Only when buying a home; not in totals |
-| Hungary | 2019 | [Baby-expecting loan written off](https://2015-2019.kormany.hu/en/ministry-of-human-resources/news/family-protection-action-plan-to-launch-on-1-july) | – | $14,300 | $33,300 | 30% of a HUF 10m loan at a second child, the rest at a third | Only with the loan; not in totals |
-| Hungary | 2025 | [Family tax allowance raised by half](https://www.hungarianconservative.com/articles/current/hungary-family-tax-allowance-increase-support/) | $5,100 | $15,400 | $30,300 | half of the 2011 amounts | Needs enough income tax to use it |
-| Italy | 2022 | [Assegno unico](https://blogs.lse.ac.uk/socialpolicy/2022/04/08/a-historical-act-the-single-universal-allowance-in-italy) | $17,900 | $17,900 | $17,900 | EUR 6bn a year of extra spending, net of the benefits replaced, / children under 18, x 18 years |  |
-| Italy | 2023 | [Assegno unico raised in first year](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-12-29;230~art4) | $1,600 | $1,600 | $1,600 | half of the average EUR 173 a month x 12 |  |
-| Italy | 2025 | [Birth bonus](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2025/Dobrotic_et_al__LPRN_2025.pdf) | $1,500 | $1,500 | $1,500 | one payment |  |
-| Japan | 2010 | [Child allowance (kodomo teate)](https://ja.wikipedia.org/wiki/児童手当) | $13,600 | $13,600 | $8,500 | JPY 13,000 x 180 months, less JPY 10,000 to age 3 and 5,000 to age 12 (third child 10,000 to 12) |  |
-| Japan | 2012 | [Child allowance cut](https://ja.wikipedia.org/wiki/児童手当) | −$3,400 | −$3,400 | $1,700 | JPY 15,000 to age 3, 10,000 to age 15 (third child 15,000 to 12), less the 2010 amount |  |
-| Japan | 2024 | [Child allowance expanded](https://www.pref.kagawa.lg.jp/kosodate/jidoteate/seidokaisei.html) | $3,400 | $3,400 | $37,300 | paid to 18; third child JPY 30,000 x 216 months |  |
-| South Korea | 2018 | [Child allowance](https://www.koreatimes.co.kr/southkorea/health/20190101/govt-to-expand-monthly-allowance-for-children) | $9,300 | $9,300 | $9,300 | KRW 100,000 x 84 months |  |
-| South Korea | 2022 | [First Meeting Voucher and infant allowance](https://view.asiae.co.kr/en/article/2021120312131259663) | $10,200 | $10,200 | $10,200 | KRW 2m + KRW 300,000 x 24 months |  |
-| South Korea | 2023 | [Parents' benefit](https://view.asiae.co.kr/en/article/2023010310031334005) | $6,000 | $6,000 | $6,000 | KRW 700,000 and 350,000 x 12 months, less the 2022 infant allowance |  |
-| South Korea | 2024 | [Parents' benefit raised](https://view.asiae.co.kr/en/article/2024011109331307656) | $6,000 | $6,000 | $6,000 | KRW 1m and 500,000 x 12 months, less the 2023 amounts |  |
-| Poland | 2016 | [Family 500+](https://www.gov.pl/web/family/3-years-of-family-500) | – | $50,900 | $50,900 | PLN 500 x 216 months |  |
-| Poland | 2019 | [500+ extended to first children](https://www.gov.pl/web/family/as-of-1-july-2019-the-family-500-programme-without-the-income-criterion) | $50,900 | – | – | PLN 500 x 216 months |  |
-| Poland | 2022 | [Family care capital](https://www.gov.pl/web/rodzina/wiecej-o-rodzinnym-kapitale-opiekunczym) | – | $5,700 | $5,700 | PLN 12,000 |  |
-| Poland | 2024 | [500+ raised to 800+](https://www.gov.pl/web/family/family-800) | $30,600 | $30,600 | $30,600 | PLN 300 x 216 months |  |
-| Poland | 2024 | [Active Parent](https://www.gov.pl/web/premier/rusza-program-aktywny-rodzic-czyli-tzw-babciowe) | $17,000 | $11,300 | $11,300 | PLN 1,500 x 24 months, less the care capital it replaced | Working parents; less at home |
-| Russia | 2020 | [Maternity capital extended to first births](https://sfr.gov.ru/grazhdanam/semyam_s_detmi/materinskij_kapital/razmer/chto_nuzh_znat) | $21,800 | $7,000 | – | voucher at its 2025 rate (RUB 466,617 and 150,000 in 2020) |  |
-| Serbia | 2018 | [Parental allowance raised](https://ideas.repec.org/a/beo/ekidpr/y2019i34p61-71.html) | $1,100 | $1,500 | $21,300 | RSD 100,000, 240,000 and 1.44m, less 39,898, 156,024 and 280,824 |  |
-| Serbia | 2022 | [First-child allowance raised; one-off for others](https://www.novosti.rs/drustvo/vesti/1155978/prvo-dete-321-900-dinara-svakih-6-meseci-uvecava-pomoc-drzave-namenjena-prosirenju-porodice) | $3,700 | $1,800 | $1,800 | RSD 100,000 to 300,000; RSD 100,000 |  |
-| Serbia | 2024 | [Parental allowance raised](https://www.021.rs/info/srbija/389023/usvojen-rebalans-budzeta-i-povecan-roditeljski-dodatak) | $3,300 | $3,800 | $8,400 | RSD 500,000, 600,000 and 2.28m, less the late-2022 amounts |  |
-| Singapore | 2013 | [Baby Bonus raised](https://www.population.gov.sg/media-centre/speeches/speech-by-minister-grace-fu-at-the-2013-marriage-and-parenthood-package-press-conference/) | $1,900 | $1,900 | $1,900 | S$4,000 to S$6,000 (third child S$6,000 to S$8,000) |  |
-| Singapore | 2015 | [Baby Bonus raised](https://www.population.gov.sg/media-centre/press-releases/jubilee-marriage-and-parenthood-package-to-better-support-families/) | $1,900 | $1,900 | $1,900 | to S$8,000 (third child S$10,000) |  |
-| Singapore | 2023 | [Baby Bonus raised](https://www.msf.gov.sg/article/programmes/Baby-Bonus-Scheme) | $2,800 | $2,800 | $2,800 | to S$11,000 (third child S$13,000) |  |
-| Singapore | 2025 | [Large Families Scheme](https://www.msf.gov.sg/what-we-do/support-families-and-parents/article/programmes/large-families-scheme) | – | – | $15,200 | S$16,000 |  |
-| Taiwan | 2018 | [Childcare allowance opened to working parents](https://mohw.gov.tw/cp-4344-46545-2.html) | $4,300 | $4,300 | $4,300 | NT$2,500 x 24 months |  |
-| Taiwan | 2019 | [Childcare allowance to age 5](https://www.sw.ntpc.gov.tw/userfiles/1102400/files/%E6%88%91%E5%9C%8B%E5%B0%91%E5%AD%90%E5%A5%B3%E5%8C%96%E5%B0%8D%E7%AD%96%E8%A8%88%E7%95%AB%28107%E5%B9%B4-113%E5%B9%B4%29.pdf) | $6,400 | $6,400 | $6,400 | NT$2,500 x 36 months |  |
-| Taiwan | 2022 | [Childcare allowance raised (2021 and 2022)](https://www.sw.ntpc.gov.tw/userfiles/1102400/files/%E6%88%91%E5%9C%8B%E5%B0%91%E5%AD%90%E5%A5%B3%E5%8C%96%E5%B0%8D%E7%AD%96%E8%A8%88%E7%95%AB%28107%E5%B9%B4-113%E5%B9%B4%29.pdf) | $10,700 | $15,000 | $19,200 | NT$5,000, 6,000 and 7,000 x 60 months, less NT$2,500 |  |
-| Türkiye | 2015 | [Birth payment](https://www.dailysabah.com/business/2015/06/21/100000-mothers-applied-for-birth-allowance-in-may) | – | – | – | one payment |  |
-| Türkiye | 2025 | [Birth support](https://aile.gov.tr/sss/sosyal-yardimlar-genel-mudurlugu/yeni-dogum-yardimi/) | $300 | $4,900 | $16,400 | TL 5,000 once; TL 1,500 or 5,000 x 60 months; less the 2015 payment |  |
+| Country | Year | Change | Type | First | Second | Third | How valued | Condition |
+|---|--:|---|---|--:|--:|--:|---|---|
+| Australia | 2013 | [Baby Bonus cut for later children](https://population.gov.au/sites/population.gov.au/files/2022-03/ANU_Impacts-of-Policies-on-Fertility-Rates-Full-report.pdf) | Birth payment | – | −$1,300 | −$1,300 | A$5,000 to A$3,000 |  |
+| Australia | 2014 | [Baby Bonus abolished](https://formerministers.dss.gov.au/13091/a-more-sustainable-family-payments-system/) | Birth payment | −$2,000 | −$1,300 | −$1,300 | A$5,000 (later children A$3,000) replaced by A$2,000 (A$1,000) |  |
+| Belarus | 2015 | [Family capital](https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2014/december/7412/) | Birth payment | – | – | $25,800 | 22,500 roubles (2020 amount; USD 10,000 in 2015), mostly locked until age 18 |  |
+| China | 2025 | [National childcare subsidy](https://en.nhc.gov.cn/2025-09/12/c_86524.htm) | First years | $3,000 | $3,000 | $3,000 | 3,600 yuan x 3 years |  |
+| Estonia | 2015 | [Child allowance raised](https://news.err.ee/114534/sports) | Child allowance | $8,100 | $8,100 | – | EUR 25.82 x 216 months |  |
+| Estonia | 2017 | [Large-family allowance](https://euromod-web.jrc.ec.europa.eu/sites/default/files/2024-01/Y14_CR_EE_final.pdf) | Child allowance | – | – | $73,000 | EUR 300 x 168 months |  |
+| Estonia | 2023 | [Child and large-family allowances raised](https://euromod-web.jrc.ec.europa.eu/sites/default/files/2024-01/Y14_CR_EE_final.pdf) | Child allowance | $6,300 | $6,300 | $85,200 | EUR 20 x 216 months; third child EUR 350 x 168 months |  |
+| Estonia | 2024 | [Large-family allowance cut](https://news.err.ee/1609007345/riigikogu-passes-amendments-reducing-benefits-for-large-families) | Child allowance | – | – | −$48,700 | EUR 200 x 168 months |  |
+| Finland | 2024 | [Child benefit raised under 3](https://pam.fi/en/stories/in-2024-the-government-will-cut-social-security-and-try-to-push-through-cuts-to-employment-conditions-see-the-list-of-changes) | First years | $1,100 | $1,100 | $1,100 | EUR 26 x 36 months |  |
+| Greece | 2020 | [Birth allowance](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2020/Koslowski_et_al_Leave_Policies_2020.pdf) | Birth payment | $3,400 | $3,400 | $3,400 | one payment |  |
+| Greece | 2023 | [Birth allowance raised](https://ot.gr/2024/01/22/english-edition/support-measures-for-young-families-announced-on-monday) | Birth payment | $700 | $1,200 | $1,700 | EUR 2,400, 2,700 and 3,000, from 2,000 |  |
+| Hungary | 2011 | [Family tax allowance](https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-04-14/hungarys-ongoing-demographic-decline-increase-birth-rates-only) | Tax break | $10,300 | $30,800 | $60,600 | HUF 10,000 a month with one child, 20,000 each with two and 33,000 each with three; x 216 months | Needs enough income tax to use it |
+| Hungary | 2016 | [Home grant (CSOK), third child](https://dailynewshungary.com/government-offers-eur-32000-for-third-child/) | Home or loan | – | – | $47,600 | HUF 10m grant | Only when buying a home; not in totals |
+| Hungary | 2019 | [Baby-expecting loan written off](https://2015-2019.kormany.hu/en/ministry-of-human-resources/news/family-protection-action-plan-to-launch-on-1-july) | Home or loan | – | $14,300 | $33,300 | 30% of a HUF 10m loan at a second child, the rest at a third | Only with the loan; not in totals |
+| Hungary | 2025 | [Family tax allowance raised by half](https://www.hungarianconservative.com/articles/current/hungary-family-tax-allowance-increase-support/) | Tax break | $5,100 | $15,400 | $30,300 | half of the 2011 amounts | Needs enough income tax to use it |
+| Italy | 2022 | [Assegno unico](https://blogs.lse.ac.uk/socialpolicy/2022/04/08/a-historical-act-the-single-universal-allowance-in-italy) | Child allowance | $17,900 | $17,900 | $17,900 | EUR 6bn a year of extra spending, net of the benefits replaced, / children under 18, x 18 years |  |
+| Italy | 2023 | [Assegno unico raised in first year](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-12-29;230~art4) | First years | $1,600 | $1,600 | $1,600 | half of the average EUR 173 a month x 12 |  |
+| Italy | 2025 | [Birth bonus](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2025/Dobrotic_et_al__LPRN_2025.pdf) | Birth payment | $1,500 | $1,500 | $1,500 | one payment |  |
+| Japan | 2010 | [Child allowance (kodomo teate)](https://ja.wikipedia.org/wiki/児童手当) | Child allowance | $13,600 | $13,600 | $8,500 | JPY 13,000 x 180 months, less JPY 10,000 to age 3 and 5,000 to age 12 (third child 10,000 to 12) |  |
+| Japan | 2012 | [Child allowance cut](https://ja.wikipedia.org/wiki/児童手当) | Child allowance | −$3,400 | −$3,400 | $1,700 | JPY 15,000 to age 3, 10,000 to age 15 (third child 15,000 to 12), less the 2010 amount |  |
+| Japan | 2024 | [Child allowance expanded](https://www.pref.kagawa.lg.jp/kosodate/jidoteate/seidokaisei.html) | Child allowance | $3,400 | $3,400 | $37,300 | paid to 18; third child JPY 30,000 x 216 months |  |
+| South Korea | 2018 | [Child allowance](https://www.koreatimes.co.kr/southkorea/health/20190101/govt-to-expand-monthly-allowance-for-children) | Child allowance | $9,300 | $9,300 | $9,300 | KRW 100,000 x 84 months |  |
+| South Korea | 2022 | [First Meeting Voucher](https://view.asiae.co.kr/en/article/2021120312131259663) | Birth payment | $2,200 | $2,200 | $2,200 | KRW 2m, one payment |  |
+| South Korea | 2022 | [Infant allowance](https://view.asiae.co.kr/en/article/2021120312131259663) | First years | $8,000 | $8,000 | $8,000 | KRW 300,000 x 24 months |  |
+| South Korea | 2023 | [Parents' benefit](https://view.asiae.co.kr/en/article/2023010310031334005) | First years | $6,000 | $6,000 | $6,000 | KRW 700,000 and 350,000 x 12 months, less the 2022 infant allowance |  |
+| South Korea | 2024 | [Parents' benefit raised](https://view.asiae.co.kr/en/article/2024011109331307656) | First years | $6,000 | $6,000 | $6,000 | KRW 1m and 500,000 x 12 months, less the 2023 amounts |  |
+| Poland | 2016 | [Family 500+](https://www.gov.pl/web/family/3-years-of-family-500) | Child allowance | – | $50,900 | $50,900 | PLN 500 x 216 months |  |
+| Poland | 2019 | [500+ extended to first children](https://www.gov.pl/web/family/as-of-1-july-2019-the-family-500-programme-without-the-income-criterion) | Child allowance | $50,900 | – | – | PLN 500 x 216 months |  |
+| Poland | 2022 | [Family care capital](https://www.gov.pl/web/rodzina/wiecej-o-rodzinnym-kapitale-opiekunczym) | First years | – | $5,700 | $5,700 | PLN 12,000 |  |
+| Poland | 2024 | [500+ raised to 800+](https://www.gov.pl/web/family/family-800) | Child allowance | $30,600 | $30,600 | $30,600 | PLN 300 x 216 months |  |
+| Poland | 2024 | [Active Parent](https://www.gov.pl/web/premier/rusza-program-aktywny-rodzic-czyli-tzw-babciowe) | First years | $17,000 | $11,300 | $11,300 | PLN 1,500 x 24 months, less the care capital it replaced | Working parents; less at home |
+| Russia | 2020 | [Maternity capital extended to first births](https://sfr.gov.ru/grazhdanam/semyam_s_detmi/materinskij_kapital/razmer/chto_nuzh_znat) | Birth payment | $21,800 | $7,000 | – | voucher at its 2025 rate (RUB 466,617 and 150,000 in 2020) |  |
+| Serbia | 2018 | [Parental allowance raised](https://ideas.repec.org/a/beo/ekidpr/y2019i34p61-71.html) | Birth payment | $1,100 | $1,500 | $21,300 | RSD 100,000, 240,000 and 1.44m, less 39,898, 156,024 and 280,824 |  |
+| Serbia | 2022 | [First-child allowance raised; one-off for others](https://www.novosti.rs/drustvo/vesti/1155978/prvo-dete-321-900-dinara-svakih-6-meseci-uvecava-pomoc-drzave-namenjena-prosirenju-porodice) | Birth payment | $3,700 | $1,800 | $1,800 | RSD 100,000 to 300,000; RSD 100,000 |  |
+| Serbia | 2024 | [Parental allowance raised](https://www.021.rs/info/srbija/389023/usvojen-rebalans-budzeta-i-povecan-roditeljski-dodatak) | Birth payment | $3,300 | $3,800 | $8,400 | RSD 500,000, 600,000 and 2.28m, less the late-2022 amounts |  |
+| Singapore | 2013 | [Baby Bonus raised](https://www.population.gov.sg/media-centre/speeches/speech-by-minister-grace-fu-at-the-2013-marriage-and-parenthood-package-press-conference/) | Birth payment | $1,900 | $1,900 | $1,900 | S$4,000 to S$6,000 (third child S$6,000 to S$8,000) |  |
+| Singapore | 2015 | [Baby Bonus raised](https://www.population.gov.sg/media-centre/press-releases/jubilee-marriage-and-parenthood-package-to-better-support-families/) | Birth payment | $1,900 | $1,900 | $1,900 | to S$8,000 (third child S$10,000) |  |
+| Singapore | 2023 | [Baby Bonus raised](https://www.msf.gov.sg/article/programmes/Baby-Bonus-Scheme) | Birth payment | $2,800 | $2,800 | $2,800 | to S$11,000 (third child S$13,000) |  |
+| Singapore | 2025 | [Large Families Scheme](https://www.msf.gov.sg/what-we-do/support-families-and-parents/article/programmes/large-families-scheme) | Birth payment | – | – | $15,200 | S$16,000 |  |
+| Taiwan | 2018 | [Childcare allowance opened to working parents](https://mohw.gov.tw/cp-4344-46545-2.html) | First years | $4,300 | $4,300 | $4,300 | NT$2,500 x 24 months |  |
+| Taiwan | 2019 | [Childcare allowance to age 5](https://www.sw.ntpc.gov.tw/userfiles/1102400/files/%E6%88%91%E5%9C%8B%E5%B0%91%E5%AD%90%E5%A5%B3%E5%8C%96%E5%B0%8D%E7%AD%96%E8%A8%88%E7%95%AB%28107%E5%B9%B4-113%E5%B9%B4%29.pdf) | First years | $6,400 | $6,400 | $6,400 | NT$2,500 x 36 months |  |
+| Taiwan | 2022 | [Childcare allowance raised (2021 and 2022)](https://www.sw.ntpc.gov.tw/userfiles/1102400/files/%E6%88%91%E5%9C%8B%E5%B0%91%E5%AD%90%E5%A5%B3%E5%8C%96%E5%B0%8D%E7%AD%96%E8%A8%88%E7%95%AB%28107%E5%B9%B4-113%E5%B9%B4%29.pdf) | First years | $10,700 | $15,000 | $19,200 | NT$5,000, 6,000 and 7,000 x 60 months, less NT$2,500 |  |
+| Türkiye | 2015 | [Birth payment](https://www.dailysabah.com/business/2015/06/21/100000-mothers-applied-for-birth-allowance-in-may) | Birth payment | – | – | – | one payment |  |
+| Türkiye | 2025 | [Birth payment raised for first children, ended for others](https://aile.gov.tr/sss/sosyal-yardimlar-genel-mudurlugu/yeni-dogum-yardimi/) | Birth payment | $300 | – | – | TL 5,000 once for a first child; less the 2015 payment |  |
+| Türkiye | 2025 | [Monthly birth support for later children](https://aile.gov.tr/sss/sosyal-yardimlar-genel-mudurlugu/yeni-dogum-yardimi/) | First years | – | $4,900 | $16,400 | TL 1,500 or 5,000 x 60 months |  |
 :::
 
 :::{tab-item} Notes
@@ -226,13 +286,17 @@ National changes to cash support, 2010–2025, at 2025 rates, in the 18 countrie
 
 Family: two parents on average earnings. The value of a second or third child is what the family gains by having it, including higher rates for older children. Payments only for low-income families, those lost only by high earners (France 2013–2015) and paid leave are left out. Leave pay depends on each parent's earnings and on how the parents share it, so it has no single value per child. France therefore has no entry, and Iran has none because no reliable amounts were found. Belarus's 2013 childcare allowance and Taiwan's 2014 birth benefit depend on wages and could not be valued.
 
-Older benefits whose value inflation has eroded are not subtracted, so totals overstate the real gain, most of all in Hungary, where the basic family allowance stayed fixed from 2008, and in Türkiye. Estonia: third child's allowance for 14 years, until the eldest of children born 2.5 years apart turns 19. Hungary: tax relief before the January 2026 doubling; home grant and loan write-off not in totals. Italy: average, as amounts depend on income. Rank correlation of the total with the change in fertility 2010–2023 across 16 countries: about +0.3 for each birth order, not distinguishable from zero.
+By type: birth payments include vouchers and grants that are paid in instalments, as for later children in Serbia. Allowances for the first years stop by age 5; child allowances run at least to age 7. Childcare, leave pay and general services are not valued by birth order, because no source splits them that way.
+
+Older benefits whose value inflation has eroded are not subtracted, so totals overstate the real gain, most of all in Hungary, where the basic family allowance stayed fixed from 2008, and in Türkiye. Estonia: third child's allowance for 14 years, until the eldest of children born 2.5 years apart turns 19. Hungary: tax relief before the January 2026 doubling; home grant and loan write-off not in totals, but shown by type. Italy: average, as amounts depend on income. Rank correlation of the total with the change in fertility 2010–2023 across 16 countries: about +0.3 for each birth order, not distinguishable from zero.
 ```
 :::
 
 ::::
 
 Most of the new money goes to larger families. In nine of the 16 countries a third child gained more than a first, often several times as much, and in Belarus only the third counts. The fall in births, however, has mostly been in [first births](country-comparison-first-births.md), so much of this support reaches people who have already started a family.
+
+No single type of payment explains the tilt. The extra for a third child comes through child allowances in Estonia and Japan, tax breaks and housing in Hungary, and birth payments in Belarus, Serbia and Singapore. Allowances for the first years of life are the most even, usually paying the same for every child. Only in Russia did a first child gain more than a third.
 
 Size alone has not protected births. Poland's changes are worth almost $100,000 per child, by far the most for a first child, and its fertility is now lower than before they began. Finland's changes are worth about $1,000 and its fall was much steeper, so the money may have softened the decline, but across these countries the link is too weak to tell from chance.
 
