@@ -1,0 +1,69 @@
+office: Statistics Norway
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: Statistics Norway [table 04232, total fertility rate, women](https://www.ssb.no/en/statbank/table/04232),
+      1968–2025.
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: Statistics Norway [table 08555, age-specific fertility rates](https://www.ssb.no/en/statbank/table/08555),
+      1986–2025, five-year groups as published.
+  mab1:
+    tab: Age at first birth
+    title: Mean age of mothers at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: Statistics Norway [table 07872, mean age of parent at first child’s birth](https://www.ssb.no/en/statbank/table/07872),
+      1961–2025. A mean over the births of the year, so it also moves with the age structure.
+  births_order:
+    tab: Births by order
+    title: Births by birth order
+    unit: Live births
+    decimals: 0
+    color: order
+    note: Statistics Norway [table 05523, live births, by parity](https://www.ssb.no/en/statbank/table/05523), 1986–2025.
+      Counts, not rates. Births of unspecified order, under 0.5% in every year, are left out.
+  marriages:
+    tab: First marriages
+    title: First marriages per 1,000 never-married women by age
+    unit: Per 1,000 never-married women
+    decimals: 1
+    color: age
+    note: Statistics Norway [table 05736, marriage rates for first time married males and females](https://www.ssb.no/en/statbank/table/05736),
+      1977–2025. Rate per 1,000 mean population of women never married; same-sex marriages not included.
+  couples:
+    tab: Women in couples
+    title: Share of women living in a couple
+    unit: '% of women in private households'
+    decimals: 1
+    note: 'Statistics Norway [table 06090, persons in private households, by sex, cohabiting arrangements and age](https://www.ssb.no/en/statbank/table/06090),
+      2005–2026, 1 January. Share computed from the table’s counts of women married, cohabiting and not in a couple.
+      Figures before 2014 aren’t comparable: among other changes, a number of students were moved from their formal
+      home address to their place of study. The age groups are the narrowest published, so the shares also move
+      with the age structure within them.'
+  births_status:
+    tab: Births by union
+    title: Births by mother’s cohabitation status
+    unit: '% of live births'
+    decimals: 1
+    note: Statistics Norway [table 05525, live births, by cohabitation status](https://www.ssb.no/en/statbank/table/05525),
+      2002–2025. Shares computed from the table’s counts. “Single or other” adds the single and other marital status
+      groups.
+  tfr_origin:
+    tab: TFR by immigrant background
+    title: Total fertility rate by mother’s immigrant background
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: 'Statistics Norway [table 12482, total fertility rate for immigration women](https://www.ssb.no/en/statbank/table/12482),
+      2011–2025. “Other women” is the table’s “other population”: everyone who is neither an immigrant nor Norwegian-born
+      to two immigrant parents.'

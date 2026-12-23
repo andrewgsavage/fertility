@@ -70,10 +70,11 @@ def main(isos):
             raise SystemExit(f"{iso}: in only one of the CSV and the YAML: {sorted(unknown)}")
         if data.duplicated(["indicator", "group", "year"]).any():
             raise SystemExit(f"{iso}: duplicate rows")
-        for old in FOLDER.glob(f"{iso}_*.html"):
-            old.unlink()
         for key, ind in meta["indicators"].items():
             chart(iso, key, ind, data[data["indicator"] == key])
+        for old in FOLDER.glob(f"{iso}_*.html"):
+            if old.stem.removeprefix(f"{iso}_") not in meta["indicators"]:
+                old.unlink()
 
 
 if __name__ == "__main__":

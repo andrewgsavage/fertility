@@ -1,0 +1,46 @@
+id: nso-births-dnk
+question: 'Denmark''s own statistics office series on births for its country page: total fertility rate,
+  birth rates by age, age at first birth, births by order, marriages, and up to three others, from 2000
+  or earlier to the latest year.'
+status: partial
+answer: All wanted series found in StatBank Denmark, to 2025 (childlessness to 2026). Births by order
+  start in 2007. No current table of births by marital status.
+countries:
+- DNK
+pages:
+- docs/countries/denmark.md
+attempts:
+- date: 2026-12-24
+  tried: FOD33, fertility rates by single year of age and total, 1973-2025
+  url: https://www.statbank.dk/FOD33
+  outcome: found
+- date: 2026-12-24
+  tried: FOD11, mean age at first birth, 1960-2025
+  url: https://www.statbank.dk/FOD11
+  outcome: found
+- date: 2026-12-24
+  tried: FODPM, births by mother's age and birth order
+  url: https://www.statbank.dk/FODPM
+  outcome: partial
+  why: 2007-2025 only.
+- date: 2026-12-24
+  tried: VIE7 marriages 1989-2025 and VIE1 mean age at first marriage
+  url: https://www.statbank.dk/VIE7
+  outcome: found
+- date: 2026-12-24
+  tried: BARNLOS, childless per 1,000 by sex and age
+  url: https://www.statbank.dk/BARNLOS
+  outcome: partial
+  why: 1986-2026, but people born in Denmark only. Used for men.
+- date: 2026-12-24
+  tried: FERT1, total fertility rate by ancestry, 1986-2025
+  url: https://www.statbank.dk/FERT1
+  outcome: found
+- date: 2026-12-24
+  tried: StatBank table list, births by marital status or cohabitation of the parents
+  url: https://api.statbank.dk/v1/tables?lang=en
+  outcome: nothing-found
+  why: No active table in the list has births by marital status; only births by age, order, ancestry,
+    region and day.
+notes: POST to https://api.statbank.dk/v1/data with format CSV and values ["*"]. FODPM takes about 15
+  seconds. TFR matches the Human Fertility Database within 0.01.

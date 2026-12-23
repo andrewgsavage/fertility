@@ -1,0 +1,73 @@
+office: National Center for Health Statistics and Census Bureau
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: 'NCHS, National Vital Statistics Reports, Births: Final Data for [2010](https://www.cdc.gov/nchs/data/nvsr/nvsr61/nvsr61_01.pdf),
+      table 4, 1980–2009, and [2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf), table 2, 2010–2024.
+      2025 is five times the sum of the final rates by age in [Data Brief 571](https://www.cdc.gov/nchs/data/databriefs/db571.pdf).
+      In 2023 the rate is 0.03 above the Human Fertility Database’s (1.62 against 1.59), the only gap over 0.02
+      since 2010; the database makes its own population estimates.'
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: 'NCHS, National Vital Statistics Reports, Births: Final Data for [2010](https://www.cdc.gov/nchs/data/nvsr/nvsr61/nvsr61_01.pdf),
+      table 4, 1980–2009, and [2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf), table 2, 2010–2024;
+      [Data Brief 571](https://www.cdc.gov/nchs/data/databriefs/db571.pdf), final data for 2025.'
+  mab1:
+    tab: Age at first birth
+    title: Mean age at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: 'NCHS, National Vital Statistics Reports, Births: Final Data for 2010, [internet table I–1](https://www.cdc.gov/nchs/data/nvsr/nvsr61/nvsr61_01_tables.pdf),
+      1980–2009 (every five years before 2000), and [2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf),
+      table 4, 2010–2024. A mean over the births of the year, so it also moves with the age structure.'
+  births_order:
+    tab: Birth rates by order
+    title: Births per 1,000 women aged 15–44 by birth order
+    unit: Births per 1,000 women aged 15–44
+    decimals: 1
+    color: order
+    note: 'NCHS, National Vital Statistics Reports, Births: Final Data for [2015](https://www.cdc.gov/nchs/data/nvsr/nvsr66/nvsr66_01.pdf),
+      table 9, 1980–2015, and the reports for [2016](https://www.cdc.gov/nchs/data/nvsr/nvsr67/nvsr67_01.pdf), [2017](https://www.cdc.gov/nchs/data/nvsr/nvsr67/nvsr67_08-508.pdf),
+      [2018](https://www.cdc.gov/nchs/data/nvsr/nvsr68/nvsr68_13-508.pdf), [2019](https://www.cdc.gov/nchs/data/nvsr/nvsr70/nvsr70-02-508.pdf),
+      [2020](https://www.cdc.gov/nchs/data/nvsr/nvsr70/nvsr70-17.pdf), [2021](https://www.cdc.gov/nchs/data/nvsr/nvsr72/nvsr72-01.pdf),
+      [2022](https://www.cdc.gov/nchs/data/nvsr/nvsr73/nvsr73-02.pdf), [2023](https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-1.pdf);
+      [2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf): the rate at 15–44 split by the births of
+      each order in table 3. Third and later is the total less first and second. Not adjusted for age within 15–44.
+      The 2020 rates are as first published.'
+  marriages:
+    tab: Marriages
+    title: Marriages per 1,000 people
+    unit: Marriages per 1,000 people
+    decimals: 1
+    note: NCHS [marriage rates](https://www.cdc.gov/nchs/nvss/marriage-divorce.htm), 2000–2024, provisional counts
+      from the states. First and later marriages, per 1,000 people of all ages. Excludes Louisiana in 2006 and Georgia
+      in 2013 and 2014.
+  marriage_age:
+    tab: Age at first marriage
+    title: Median age at first marriage
+    unit: Years
+    decimals: 1
+    zero: false
+    color: sex
+    note: Census Bureau [table MS-2](https://www.census.gov/data/tables/time-series/demo/families/marital.html),
+      1980–2026, estimated from the Current Population Survey, so it moves a few tenths of a year with sampling.
+      Same-sex couples are included from 2019. The bureau changed its population estimates in 2025 and 2026, so
+      those years’ changes are partly methodological.
+  unmarried:
+    tab: Unmarried women’s birth rates
+    title: Births per 1,000 unmarried women by age
+    unit: Births per 1,000 unmarried women
+    decimals: 1
+    color: age
+    note: 'NCHS, National Vital Statistics Reports, Births: Final Data for [2010](https://www.cdc.gov/nchs/data/nvsr/nvsr61/nvsr61_01.pdf),
+      table 16, 1985–2009, and [2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf), table 7, 2010–2024.
+      Unmarried includes women living with a partner. 40–44 includes births to women 45 and over.'

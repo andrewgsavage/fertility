@@ -1,0 +1,47 @@
+id: nso-births-fin
+question: 'Finland''s own statistics office series on births for its country page: total fertility rate,
+  birth rates by age, age at first birth, births by order, marriages, and up to three others, from 2000
+  or earlier to the latest year.'
+status: answered
+answer: All wanted series found in StatFin, to 2025.
+countries:
+- FIN
+pages:
+- docs/countries/finland.md
+attempts:
+- date: 2026-12-24
+  tried: 12dt, total fertility rate, 1776-2025
+  url: https://pxdata.stat.fi/PXWeb/api/v1/en/StatFin/synt/12dt.px
+  outcome: found
+- date: 2026-12-24
+  tried: 12ds, fertility rates by 5-year age group, 1990-2025
+  url: https://pxdata.stat.fi/PXWeb/api/v1/en/StatFin/synt/12ds.px
+  outcome: found
+- date: 2026-12-24
+  tried: 14lg, mean age at first birth, 1990-2025
+  url: https://pxdata.stat.fi/PXWeb/api/v1/en/StatFin/synt/14lg.px
+  outcome: found
+- date: 2026-12-24
+  tried: 12dm, births by single year of age and order, over 11s1 mean population
+  url: https://pxdata.stat.fi/PXWeb/api/v1/en/StatFin/synt/12dm.px
+  outcome: found
+- date: 2026-12-24
+  tried: 121u, first-marriage rate by age and sex, 1990-2025
+  url: https://pxdata.stat.fi/PXWeb/api/v1/en/StatFin/ssaaty/121u.px
+  outcome: found
+- date: 2026-12-24
+  tried: 12dk, births outside marriage, yearly from 1970
+  url: https://pxdata.stat.fi/PXWeb/api/v1/en/StatFin/synt/12dk.px
+  outcome: found
+- date: 2026-12-24
+  tried: 13gl, total fertility rate by education
+  url: https://pxdata.stat.fi/PXWeb/api/v1/en/StatFin/synt/13gl.px
+  outcome: partial
+  why: 2006-2025, people born in Finland only.
+- date: 2026-12-24
+  tried: 13zb, total fertility rate by origin, 1990-2025
+  url: https://pxdata.stat.fi/PXWeb/api/v1/en/StatFin/synt/13zb.px
+  outcome: found
+notes: PxWeb POST. A variable left out of the query comes back as its total, so ask for every value with
+  filter "all". TFR is 0.02-0.07 below the Human Fertility Database in 1961-1963 and within 0.02 in other
+  years.

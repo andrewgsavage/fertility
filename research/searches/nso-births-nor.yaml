@@ -1,0 +1,31 @@
+id: nso-births-nor
+question: >-
+  Norway, from Statistics Norway (SSB): total fertility rate, birth rates by age, age at first birth,
+  births by order, first marriages, women in couples, births by cohabitation status and TFR by
+  immigrant background for the country page, from before 2000 to the latest year.
+status: answered
+answer: >-
+  All found through the StatBank PxWeb API, to 2025 (couples to 2026), and written to
+  analysis/NSO/outputs/countries/NOR.csv. The TFR matches HFD to 2024 within 0.01.
+factors: []
+measurables: [tfr, asfr, births, marriage]
+countries: [NOR]
+pages: [docs/countries/norway.md]
+attempts:
+  - date: 2026-12-23
+    tried: StatBank 04232 (TFR), 08555 (rates by age), 07872 (age at first birth), 05736 (first marriage rates), 05525 (births by cohabitation status), 12482 (TFR by immigrant category)
+    url: https://www.ssb.no/en/statbank/table/08555
+    outcome: found
+  - date: 2026-12-23
+    tried: StatBank 05523 (live births by parity)
+    url: https://www.ssb.no/en/statbank/table/05523
+    outcome: partial
+    why: Counts only, no rates by order. 1978-1985 include stillbirths, so used from 1986.
+  - date: 2026-12-23
+    tried: StatBank 06090 (persons in private households by sex, cohabiting arrangement and age)
+    url: https://www.ssb.no/en/statbank/table/06090
+    outcome: partial
+    why: Only 18-29 and 30-44 in the fertile ages, with a break in 2014 when students were moved to their place of study.
+notes: >-
+  The v0 API (POST, json-stat2, https://data.ssb.no/api/v0/en/table/<number>) needs no key. Table footnotes,
+  including breaks, are only in the v2 metadata (https://data.ssb.no/api/pxwebapi/v2/tables/<number>/metadata).

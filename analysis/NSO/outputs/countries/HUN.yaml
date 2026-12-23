@@ -1,0 +1,48 @@
+office: KSH, the Hungarian Central Statistical Office
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Children per woman
+    decimals: 2
+    zero: false
+    note: 'KSH STADAT [22.1.1.6, live births and total fertility rate](https://www.ksh.hu/stadat_files/nep/en/nep0006.html), 2000–2025. Population is based on the 2001 census to 2011, the 2011 census from 2012 and the 2022 census after that, so rates jump between 2011 and 2012: births rose 2.5% that year and the rate 9%. Within 0.02 of the Human Fertility Database in 2000–2020, except 2011 (0.03 lower) and 2020 (0.03 higher), when the two use different population estimates.'
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: KSH STADAT [22.1.1.8, live births per 1,000 females of corresponding age](https://www.ksh.hu/stadat_files/nep/en/nep0008.html), 2001–2025. Population is based on the 2001 census to 2011, the 2011 census from 2012 and the 2022 census after that, so rates jump between 2011 and 2012.
+  mab1:
+    tab: Age at first birth
+    title: Women's mean age at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: KSH STADAT [22.1.1.7, live births by characteristics](https://www.ksh.hu/stadat_files/nep/en/nep0007.html), 2001–2025. Mean weighted by birth rates at each age.
+  marriages:
+    tab: Marriages
+    title: Marriages per 1,000 unmarried women
+    unit: Marriages per 1,000 unmarried women
+    decimals: 1
+    note: KSH STADAT [22.1.1.16, main indicators of marriages](https://www.ksh.hu/stadat_files/nep/en/nep0016.html), 2001–2025. Women aged 15 and over; includes remarriages, which were 30% of marriages in 2025. No series for first marriages alone.
+  age_first_marriage:
+    tab: Age at first marriage
+    title: Women's mean age at first marriage
+    unit: Years
+    decimals: 1
+    zero: false
+    note: KSH STADAT [22.1.1.16, main indicators of marriages](https://www.ksh.hu/stadat_files/nep/en/nep0016.html), 2001–2025.
+  births_marital:
+    tab: Births by marital status
+    title: Births per 1,000 married and unmarried women
+    unit: Births per 1,000 women
+    decimals: 1
+    note: KSH STADAT [22.1.1.7, live births by characteristics](https://www.ksh.hu/stadat_files/nep/en/nep0007.html), 2001–2025. Women aged 15–49. Unmarried women include those cohabiting, and the rates aren't adjusted for age, so a change in who marries moves both lines.
+  outside_marriage:
+    tab: Births outside marriage
+    title: Births outside marriage
+    unit: '% of live births'
+    decimals: 1
+    note: KSH STADAT [22.1.1.7, live births by characteristics](https://www.ksh.hu/stadat_files/nep/en/nep0007.html), 2001–2025. Includes births to cohabiting couples.

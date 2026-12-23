@@ -1,0 +1,33 @@
+id: nso-births-hun
+question: "Hungary, KSH's own series: total fertility rate, birth rates by age, age at first birth, births by birth order, marriages and births by marital status, from 2000 to the latest year."
+status: partial
+answer: >-
+  Everything except births by birth order, from KSH STADAT CSV files (nep0006, nep0007, nep0008, nep0016), 2000 or
+  2001 to 2025, with monthly figures to November 2026 (nep0064). Used on the Hungary page. Births by order are in the
+  Human Fertility Database to 2020 and Eurostat demo_fordagec.
+countries: [HUN]
+pages: [docs/countries/hungary.md]
+attempts:
+  - date: 2026-12-23
+    tried: "KSH STADAT tables 22.1.1.6, 22.1.1.7, 22.1.1.8, 22.1.1.16 (nep0006, nep0007, nep0008, nep0016), CSV"
+    url: https://www.ksh.hu/stadat_files/nep/en/nep0006.html
+    outcome: found
+    why: "Downloads with curl's or Python's default user agent. A request with a browser user agent (Mozilla/5.0) gets a 'Request Rejected' page with HTTP 200. Files are cp1250, semicolon separated."
+  - date: 2026-12-23
+    tried: "KSH STADAT 22.2.1.1, monthly vital events (nep0064)"
+    url: https://www.ksh.hu/stadat_files/nep/en/nep0064.html
+    outcome: found
+    why: "Births, marriages and annualised TFR by month, January 2022 to November 2026, preliminary."
+  - date: 2026-12-23
+    tried: "Births by birth order in STADAT population tables (titles of nep0001 to nep0055, nep0058 to nep0060 and nep0064 to nep0068)"
+    url: https://www.ksh.hu/stadat_eng?lang=en&theme=nep
+    outcome: lacks-it
+    why: "No table of births by order; one web search limited to ksh.hu found none either."
+  - date: 2026-12-23
+    tried: "KSH dissemination database (statinfo.ksh.hu) and publications shop, for births by order"
+    url: https://statinfo.ksh.hu/Statinfo/themeSelector.jsp?lang=en
+    outcome: partial
+    why: "Opens with the default user agent (a browser user agent gets 'Request Rejected'), but queries are built in interactive forms. Only the theme list was read, so whether it has births by order isn't known. The shop page was rejected."
+    retry: "Build the query in a browser and export it."
+next:
+  - "KSH Demographic Yearbook tables, which may have births by order and mother's age."
