@@ -20,10 +20,11 @@ findings:
   verdict: supports
   tick: 'yes'
   direction: +
-  basis: abstract
-  ref: docs/countries/finland.md
-  note: 'FIN, women 20-44, registers: users of the home care allowance had a higher risk of a second and a third birth
-    than non-users, and had the next child sooner; little difference by education. Compares users with non-users, so
-    not causal.'
-notes: Published in Population Research and Policy Review. Read as the abstract on IDEAS only. Findings AI-written, not
-  reviewed.
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'FIN, 10% Finnish Census Panel sample, women 20-44, 1992(3)-2007, discrete-time logit: users of the child
+    home care allowance have a higher risk of a second and a third birth than non-users throughout (Kaplan-Meier,
+    Table 3) and proceed sooner; the second-birth risk rises with education similarly for users and non-users
+    (Fig. 5). The author stresses selection: the comparison is users versus non-users, so not causal.'
+notes: Published in Population Research and Policy Review. Full text read on PMC (PMC5511342). Findings AI-written,
+  not reviewed.

@@ -18,10 +18,15 @@ findings:
   measure: ppr-0-1
   verdict: mixed
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/costs-and-housing.md
-  note: 'Calibrated model on 1990 US Census: ~2.5% of women childless because of poverty, 8.1% because
-    of the opportunity cost of childrearing. Both low and high income matter.'
+  direction: mixed
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'USA, structural model of marriage and fertility identified from the 1990 Census: childlessness
+    is U-shaped in education, with poverty-driven "social sterility" among the least educated (mostly single
+    women) and voluntary childlessness from the opportunity cost of time among the most educated. The published
+    abstract gives ~2.5% childless from poverty and 8.1% from opportunity cost; the 2012 working-paper
+    version read here (IRES DP 2012-13) gives 5.0% and 6.6%, and finds a 5% drop in the Gini cuts social
+    sterility by a fifth. Both low and high income raise childlessness.'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in American Economic Review.
 countries:

@@ -20,8 +20,10 @@ findings:
   tick: 'yes'
   basis: abstract
   ref: research/factor-evidence/social-cultural-and-population.md
-  note: An online education tool raised knowledge and shifted beliefs about ideal timing of parenthood;
-    no birth outcomes.
+  note: 'Pre-post study of 199 childless men and women aged 18-35 (CIHR-funded, Canada), 110 followed up
+    at 6 months: reading 10 online posts raised fertility and ART knowledge and lowered the ideal and latest
+    ages for parenthood, but by 6 months beliefs and knowledge had largely returned to baseline, especially
+    for men. No birth outcomes. Complete structured abstract read on the publisher page; full text paywalled.'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in Human Reproduction.
 countries:

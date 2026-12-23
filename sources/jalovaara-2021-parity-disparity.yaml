@@ -17,13 +17,16 @@ measurables:
 findings:
 - factor: education
   measure: ppr-0-1
-  verdict: mixed
+  verdict: contradicts
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: 'Finland/Sweden cohorts 1940-73/78: childlessness rising among low and medium educated. Gradient
-    is narrowing or reversing.'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Finnish and Swedish registers, cohorts 1940-1973/78: PPR 0->1 fell across cohorts in every
+    education group except highly educated women, whose childlessness stayed stable; in recent cohorts
+    childlessness is highest for the lowest educated, men and women (pp. 11-13, Figs 1-3). Rising
+    childlessness is concentrated among the low and medium educated, so educational expansion does not
+    explain it.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in Population Studies.
 countries:
 - FIN

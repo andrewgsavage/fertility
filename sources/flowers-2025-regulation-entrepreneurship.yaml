@@ -13,13 +13,13 @@ findings:
 - factor: childcare-ratios
   verdict: no-evidence
   tick: '?'
-  basis: abstract
-  ref: research/factor-evidence/policy-and-the-state.md
-  note: Search on staff-child ratio regulation returned childcare availability, child-development and
-    market-regulation papers; none links ratios to fertility. Flowers 2025 ([10.1007/s11138-025-00693-3](https://doi.org/10.1007/s11138-025-00693-3))
-    argues US childcare regulation creates entry barriers, but the abstract has no price or fertility
-    result.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Qualitative argument from the Virginia licensing code and earlier studies: staff-child ratios,
+    staff qualifications and facility rules raise the fixed cost of opening a US childcare centre and
+    deter entry. No new estimate of prices, availability or fertility, so it doesn''t test the
+    fertility link.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in The Review of Austrian Economics.
 countries:
 - USA

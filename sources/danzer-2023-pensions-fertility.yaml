@@ -19,20 +19,16 @@ findings:
   verdict: supports
   direction: '-'
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/issue-34-coverage.md
-  note: 'Brazil, 1991 extension of pensions to rural workers (pension wealth more than tripled),
-    difference-in-differences, IV and event study: childbearing of women of fertile age fell 8% in the
-    short run and completed fertility by 1.3 children within 20 years. Strongest at higher parities and
-    among older women. Middle-income setting with high rural fertility. Abstract from OpenAlex.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Brazil, 1991 extension of old-age pensions to rural workers, rural vs urban difference-in-differences on PNAD 1981-99 (IZA DP 13048, 2020 working-paper version): annual childbearing of women 15-44 fell about 10% and completed fertility at 45 by 1.3 children within 20 years. Table 5: first births rose 8% and second births did not change; the birth probability drops 12% for women with two children, 21% with three and 35% with four, so the response is at third and later births. Childlessness unchanged.'
 - factor: pensions-welfare
   measure: ppr-1-2plus
-  verdict: supports
-  direction: '-'
+  verdict: contradicts
+  direction: '0'
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/issue-34-coverage.md
-  note: 'Same paper: the response is strongest at higher birth parities. Whether it reaches the second birth
-    is not stated in the abstract.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Same paper, Table 5: for women with one child the effect on the next birth is +0.002 (insignificant, +1%), so the pension reform did not deter second births; the fall starts at the third child (-12%). Middle-income setting with high rural fertility.'
 notes: 'Metadata from Crossref/OpenAlex. Found by an OpenAlex search for issue #34 (pensions searches lost
   to HTTP 429).'

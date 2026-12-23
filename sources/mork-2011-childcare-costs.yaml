@@ -17,15 +17,38 @@ findings:
   verdict: supports
   direction: '-'
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/issue-34-coverage.md
-  note: 'Sweden, 2002 maximum-fee reform, register data: a 10,000 euro cut in the present value of future
-    childcare costs raised fertility by about 10%, as summarised by Pronzato 2017 (p. 4), which cites it.
-    The paper itself was not reached (Springer login, SSRN 403, IFAU and IZA links wrong or dead), so the
-    split by parity is unread.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'SWE, registers 1998-2004, 2002 maximum-fee reform (IFN WP 782, 2011 version): the average fee
+    cut (SEK 111,000, about a quarter of a year''s earnings) raised first births of married childless couples
+    9.8%, or 5.7% per USD 10,000 (pp. 23-24, Table 5). Married couples only; two thirds of Swedish first
+    births are to unmarried parents.'
+- factor: childcare-costs
+  measure: ppr-1-2plus
+  verdict: contradicts
+  tick: 'yes'
+  direction: '0'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'SWE, same reform: no significant overall effect on second births; one-child families postponed
+    when the cap was announced and then caught up (p. 5). Families were induced to have a further child
+    slightly earlier, with no effect on total fertility.'
+- factor: childcare-costs
+  measure: cond-asfr-2plus
+  verdict: mixed
+  tick: 'yes'
+  direction: mixed
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'SWE, same reform: higher-order births moved earlier but total fertility did not change; families
+    with two or more children show a weak positive response to the marginal-cost cut and a weak negative
+    income effect from cheaper care for children they already had (p. 5).'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in Journal of Population Economics.
 countries:
 - SWE
+period:
+- 1998
+- 2004
 measurables:
 - childcare-price

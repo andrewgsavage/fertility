@@ -16,13 +16,17 @@ measurables:
 findings:
 - factor: economic-uncertainty
   measure: cond-asfr-2plus
-  verdict: mixed
+  verdict: supports
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/costs-and-housing.md
-  note: '126 countries 1996–2017: higher World Uncertainty Index lowers fertility rate (aggregate, not
-    parity-specific).'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: '126 countries 1996-2017, fixed effects and system GMM: a one-SD rise in the World Uncertainty
+    Index lowers TFR by about 0.33 (Table 4), with larger effects in the 33 OECD countries than the 93
+    others; robust to controls (Tables 5-6). TFR only, not by birth order.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in Journal of Human Capital.
 regions:
 - multi
+period:
+- 1996
+- 2017

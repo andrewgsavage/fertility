@@ -15,11 +15,10 @@ findings:
   measure: share-in-couple
   verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: US; abstract truncated before results. Kuperberg 2021 ([10.1111/soin.12416](https://doi.org/10.1111/soin.12416))
-    find only stated norms (a significant minority say marriage should be delayed).
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'USA, survey of 2,990 students at two universities, spring 2017: over a fifth say marriage and nearly half say childbearing should wait until loans are repaid; many with loans expect them to delay family formation. Borrowers are less likely than non-borrowers to endorse delay (Table 5). Stated norms and expectations only, no observed coupling.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text in 2026-12 (AI-generated, not reviewed).
   Published in Sociological Inquiry.
 countries:
 - USA

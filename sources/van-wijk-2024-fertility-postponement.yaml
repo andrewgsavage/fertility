@@ -27,11 +27,14 @@ findings:
     directly (all countries).'
 - factor: child-costs
   measure: young-first-births
-  verdict: mixed
+  verdict: no-evidence
   tick: 'no'
-  basis: abstract
-  ref: research/factor-evidence/costs-and-housing.md
-  note: Higher prerequisites for parenthood push first births later.
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Seven countries (Comparative Panel File: AUS, DEU, GBR, KOR, RUS, CHE, USA), late 1990s-late 2010s,
+    first conceptions: the income gradient of first births steepened, mainly for women, which the authors
+    read as rising income prerequisites driven by higher perceived costs, practices and norms of childrearing
+    (Discussion). Child costs themselves are not measured.'
 - factor: income
   measure: cond-asfr-1
   verdict: supports
@@ -43,11 +46,17 @@ findings:
     steepened over 1998-2019.'
 - factor: economic-uncertainty
   measure: young-first-births
-  verdict: mixed
+  verdict: contradicts
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/costs-and-housing.md
-  note: Perceived uncertainty not consistently associated with postponement of parenthood.
+  direction: '0'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Seven countries (Comparative Panel File), late 1990s-late 2010s: perceived economic uncertainty
+    did not rise structurally (it follows the business cycle), is unrelated to first births in most
+    country-sex-indicator combinations, goes the wrong way in some (Australian women, Russian men), and
+    its effect did not strengthen over time (Table 2). The authors conclude it contributed little, if at
+    all, to the postponement of parenthood. Job insecurity deters first births mainly in liberal welfare
+    states (AUS, KOR, GBR).'
 - factor: economic-uncertainty
   measure: cond-asfr-1
   verdict: mixed
