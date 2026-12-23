@@ -2,20 +2,7 @@
 
 ```{toctree}
 :maxdepth: 1
+:hidden:
 
-denmark
 finland
-france
-hungary
-iceland
-italy
-japan
-netherlands
-norway
-poland
-south-korea
-spain
-sweden
-united-kingdom
-united-states
 ```

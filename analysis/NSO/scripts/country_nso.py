@@ -1,4 +1,4 @@
-"""Charts of each country's own statistics office data, for its page in docs/countries/.
+"""Charts of each country's own statistics office data, for its page in docs/country-data/.
 
 Reads outputs/countries/<ISO3>.csv (indicator, group, year, value) and <ISO3>.yaml, both written by
 country_data/<iso3>.py, and draws one line chart per indicator to outputs/countries/<ISO3>_<indicator>.html.

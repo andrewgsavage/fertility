@@ -1,0 +1,40 @@
+id: nso-births-kor
+question: >-
+  South Korea's own official series for its country page, yearly from 2000 to the latest year: TFR, birth rates
+  by age, age at first birth, births by birth order, marriages by age, births outside marriage, and time from
+  marriage to first birth.
+status: answered
+answer: >-
+  All from Statistics Korea's yearly birth and marriage releases (Ministry of Data and Statistics, mods.go.kr,
+  since 2025), not KOSIS. The appendix tables of the 2025 releases run from 1981 (births) and 1990 (marriages);
+  the 2010 and 2018 releases extend age at first birth, marital status and marriage duration back to 2000.
+measurables: [births, asfr, tfr, marriage]
+countries: [KOR]
+pages: [docs/country-data/south-korea.md]
+attempts:
+  - date: 2026-12-23
+    tried: KOSIS DT_1B81A21 (TFR and rates by age), statHtml pages by script and in the built-in browser
+    url: https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1B81A21
+    outcome: blocked
+    why: >-
+      The table opens without a login, but after about 40 table numbers were requested in parallel by script,
+      KOSIS answered "Access has been blocked due to abnormal use" and gave kosis01@korea.kr as the contact. No
+      KOSIS data was used, and no more requests were made after that answer.
+    retry: >-
+      Not needed for these series. For other tables, open them by hand in a browser, or email KOSIS to lift the
+      block. Don't script the site or probe table numbers.
+  - date: 2026-12-24
+    tried: Birth Statistics in 2025 and Marriage and Divorce Statistics in 2025, Korean HWPX files (mods.go.kr board 204)
+    url: https://mods.go.kr/board.es?mid=a10301020300&bid=204&act=view&list_no=446625
+    outcome: found
+    why: HWPX is zipped XML, so its tables read exactly. The site can be slow and short timeouts leave truncated files.
+  - date: 2026-12-23
+    tried: Birth Statistics in 2010 (m.korea.kr PDF) and in 2018 (index.go.kr PDF)
+    url: https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1428
+    outcome: found
+    why: Tables 5, 7 and 9 cover 2000-2010 and 2008-2018. The 2015 PDF there is damaged and the 2012 file is in the older HWP format, which wasn't read.
+  - date: 2026-12-24
+    tried: English releases, Birth Statistics in 2025 and Marriage and Divorce Statistics in 2025
+    url: https://mods.go.kr/board.es?mid=a20108110000&bid=11774
+    outcome: partial
+    why: Short summaries; the tables by age and order are only in the Korean files.

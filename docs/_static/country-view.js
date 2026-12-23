@@ -216,7 +216,12 @@
     var gd = document.querySelector('.js-plotly-plot');
     var i = gd.data.findIndex(function (t) { return t.name === boxes[0].value; });
     if (i >= 0) Plotly.restyle(gd, {'line.color': ACCENT, 'marker.color': ACCENT}, [i]);
-    (boxes[0].closest('li') || boxes[0]).scrollIntoView({block: 'nearest'});
+    // Not scrollIntoView(), which would also scroll the page this chart is embedded in.
+    var list = boxes[0].parentElement;
+    while (list && list.scrollHeight <= list.clientHeight + 1) list = list.parentElement;
+    if (list && list !== document.documentElement) {
+      list.scrollTop += boxes[0].getBoundingClientRect().top - list.getBoundingClientRect().top - list.clientHeight / 2;
+    }
   }
 
   // A chart whose own script redraws every line alike, with a threshold that may hide this country's.

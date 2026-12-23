@@ -3,7 +3,7 @@
     ```{country-data} ITA
     ```
 
-in docs/countries/<name>.md is replaced, before the page is parsed, by:
+in docs/country-data/<name>.md is replaced, before the page is parsed, by:
 
 1. "National statistics": the charts in analysis/NSO/outputs/countries/ (ITA.csv, ITA.yaml; drawn by
    analysis/NSO/scripts/country_nso.py).
@@ -43,12 +43,12 @@ LAST = ("research/unused-plots",)
 def page_isos():
     """{docname: ISO3} for the pages with the directive."""
     out = {}
-    for page in sorted((DOCS / "countries").glob("*.md")):
+    for page in sorted((DOCS / "country-data").glob("*.md")):
         m = DIRECTIVE.search(page.read_text(encoding="utf-8"))
         if m:
             if m.group(1) not in COUNTRIES:
                 raise ValueError(f"{page.name}: unknown country {m.group(1)}")
-            out[f"countries/{page.stem}"] = m.group(1)
+            out[f"country-data/{page.stem}"] = m.group(1)
     return out
 
 
@@ -79,7 +79,7 @@ def _pages():
     order = list(dict.fromkeys(_toctree("index")))
     rest = sorted(p.relative_to(DOCS).with_suffix("").as_posix() for p in DOCS.rglob("*.md") if "_build" not in p.parts)
     order += [d for d in rest if d not in order]
-    order = [d for d in order if not d.startswith("countries/")]
+    order = [d for d in order if not d.startswith("country-data/")]
     return [d for d in order if d not in LAST] + [d for d in order if d in LAST]
 
 
@@ -157,7 +157,7 @@ def _read_page(doc):
 # --- writing the country's version --------------------------------------------------------------
 
 def _relink(text, doc, labels):
-    """Links written for docs/<doc>.md, rewritten for a page in docs/countries/."""
+    """Links written for docs/<doc>.md, rewritten for a page in docs/country-data/."""
     def fix(m):
         url = m.group(2)
         if re.match(r"[a-z]+:|/", url) or (url.startswith("#") and url[1:] in labels):
@@ -165,7 +165,7 @@ def _relink(text, doc, labels):
         if url.startswith("#"):
             url = posixpath.basename(doc) + ".md" + url
         path = posixpath.normpath(posixpath.join(posixpath.dirname(doc) or ".", url))
-        return m.group(1) + posixpath.relpath(path, "countries") + m.group(3)
+        return m.group(1) + posixpath.relpath(path, "country-data") + m.group(3)
     return LINK.sub(fix, text)
 
 
@@ -261,7 +261,7 @@ def _unit(unit, doc, title, labels, iso, used):
         tabs.append(("Data", _relink("\n\n".join(data), doc, labels)))
     notes = [_relink(n, doc, labels) for n in dict.fromkeys(unit["notes"])]
     where = "All countries" if set(modes) - {"whole"} else "Findings"
-    notes.append(f"{where}: [{title}]({posixpath.relpath(doc, 'countries')}.md).")
+    notes.append(f"{where}: [{title}]({posixpath.relpath(doc, 'country-data')}.md).")
     tabs.append(("Notes", "\n\n".join(notes)))
     return _tab_set(tabs)
 
@@ -343,7 +343,7 @@ def _library(app):
 
 def _source_read(app, docname, source):
     m = DIRECTIVE.search(source[0])
-    if m and docname.startswith("countries/"):
+    if m and docname.startswith("country-data/"):
         source[0] = DIRECTIVE.sub(lambda m: _library(app).markdown(m.group(1)), source[0])
 
 

@@ -1,0 +1,36 @@
+id: nso-births-jpn
+question: >-
+  Japan's own official series for its country page, yearly from 2000 to the latest year: TFR, birth rates by
+  age, age at first birth, births or TFR by birth order, first marriages, births outside marriage and births
+  by parents' nationality.
+status: answered
+answer: >-
+  All from the MHLW vital statistics final reports, as e-Stat CSV files (no key needed). The 2025 edition has
+  every year for most tables, and 2000, 2005 and 2009-2025 for rates by age and order; the 2008 edition fills
+  2001-2004 and 2006-2008.
+measurables: [births, asfr, tfr]
+countries: [JPN]
+pages: [docs/country-data/japan.md]
+attempts:
+  - date: 2026-12-23
+    tried: e-Stat vital statistics final figures 2025, births (tables 4-1, 4-18, 4-19, 4-29, 4-32) and marriages (table 9-8), CSV
+    url: https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00450011&tstat=000001028897&cycle=7&year=20250&month=0&tclass1=000001053058&tclass2=000001053061&tclass3=000001053064
+    outcome: found
+    why: >-
+      Files download by script from file-download?statInfId=...&fileKind=1. Table 4-18 (rates by order and
+      age) has 2000, 2005 and 2009-2025 only.
+  - date: 2026-12-23
+    tried: e-Stat vital statistics final figures 2008, table 4-18
+    url: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000003070939&fileKind=1
+    outcome: found
+    why: Has 1999-2008 every year, before the 2019 correction of 2004 and 2006 births.
+  - date: 2026-12-23
+    tried: MHLW outline of the 2025 final figures (tables workbook)
+    url: https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/index.html
+    outcome: partial
+    why: Downloaded but not used; the e-Stat tables have longer series.
+  - date: 2026-12-23
+    tried: IPSS Population Statistics 2025, chapter 4 (fertility)
+    url: https://www.ipss.go.jp/syoushika/tohkei/Popular/Popular2025.asp?chap=4
+    outcome: partial
+    why: Index page opens; tables not read because e-Stat has the primary series.

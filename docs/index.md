@@ -11,6 +11,7 @@ comparisons/index
 hfd/index
 uk/index
 countries/index
+country-data/index
 dataisugly/index
 democracy/index
 research/index

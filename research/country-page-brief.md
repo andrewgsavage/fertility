@@ -1,6 +1,6 @@
 # Writing a country page
 
-For agents adding or updating a page in `docs/countries/`. The page has two parts:
+For agents adding or updating a page in `docs/country-data/`. The page has two parts:
 
 - **Generated**: ` ```{country-data} ITA ` fills in every chart, table row and note in the docs that covers the country, plus the "National statistics" section from `analysis/NSO/outputs/countries/ITA.{csv,yaml}`. Never copy a chart, table or note onto the page by hand.
 - **Written**: the findings between the AI warning and the directive.

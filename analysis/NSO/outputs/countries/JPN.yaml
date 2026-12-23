@@ -1,0 +1,64 @@
+office: Ministry of Health, Labour and Welfare
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: '[Vital Statistics, table 4-1](https://www.e-stat.go.jp/en/stat-search/files?page=1&layout=datalist&toukei=00450011&tstat=000001028897&cycle=7&year=20250&month=0&tclass1=000001053058&tclass2=000001053061&tclass3=000001053064),
+      2000–2025, final figures. Births in Japan to Japanese nationals; rates are per Japanese woman. The 2025 rate
+      will be recalculated with the 2025 census population.'
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: '[Vital Statistics, table 4-18](https://www.e-stat.go.jp/en/stat-search/files?page=1&layout=datalist&toukei=00450011&tstat=000001028897&cycle=7&year=20250&month=0&tclass1=000001053058&tclass2=000001053061&tclass3=000001053064),
+      2000–2025, 2001–2004 and 2006–2008 from the 2008 edition. The table sums the rates at the five single ages;
+      they are divided by five here. 15–19 includes births under 15. Births for 2004, 2006 and 2009–2017 include
+      the 2019 correction for late municipal reports.'
+  mab1:
+    tab: Age at first birth
+    title: Mean age of mothers at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: '[Vital Statistics, table 4-19](https://www.e-stat.go.jp/en/stat-search/files?page=1&layout=datalist&toukei=00450011&tstat=000001028897&cycle=7&year=20250&month=0&tclass1=000001053058&tclass2=000001053061&tclass3=000001053064),
+      2000–2025. Average over the births of the year, so it also moves with the age structure of women. Order counts
+      all of the mother''s live births.'
+  births_order:
+    tab: TFR by birth order
+    title: TFR by birth order
+    unit: Births per woman
+    decimals: 2
+    color: order
+    note: '[Vital Statistics, table 4-18](https://www.e-stat.go.jp/en/stat-search/files?page=1&layout=datalist&toukei=00450011&tstat=000001028897&cycle=7&year=20250&month=0&tclass1=000001053058&tclass2=000001053061&tclass3=000001053064),
+      2000–2025, 2001–2004 and 2006–2008 from the 2008 edition. Per woman whatever her number of children. The three
+      orders sum to the TFR. Births for 2004, 2006 and 2009–2017 include the 2019 correction for late municipal
+      reports.'
+  marriages:
+    tab: First marriages by age
+    title: First marriages per 1,000 women by age
+    unit: First marriages per 1,000 women
+    decimals: 1
+    color: age
+    note: '[Vital Statistics, table 9-8](https://www.e-stat.go.jp/en/stat-search/files?page=1&layout=datalist&toukei=00450011&tstat=000001028897&cycle=7&year=20250&month=0&tclass1=000001053058&tclass2=000001053061&tclass3=000001053069),
+      2000–2025. Per 1,000 women of that age, married or not, by age when married life began. Only marriages registered
+      in the year married life began, so the level is lower than for all marriages.'
+  outside_marriage:
+    tab: Births outside marriage
+    title: Births outside marriage
+    unit: '% of births'
+    decimals: 1
+    note: '[Vital Statistics, table 4-29](https://www.e-stat.go.jp/en/stat-search/files?page=1&layout=datalist&toukei=00450011&tstat=000001028897&cycle=7&year=20250&month=0&tclass1=000001053058&tclass2=000001053061&tclass3=000001053064),
+      2000–2025. Births to parents not legally married to each other.'
+  foreign_parent:
+    tab: Births with a foreign parent
+    title: Births with one foreign parent
+    unit: '% of births'
+    decimals: 1
+    note: '[Vital Statistics, table 4-32](https://www.e-stat.go.jp/en/stat-search/files?page=1&layout=datalist&toukei=00450011&tstat=000001028897&cycle=7&year=20250&month=0&tclass1=000001053058&tclass2=000001053061&tclass3=000001053064),
+      2000–2025. One Japanese and one foreign parent. Births to two foreign parents aren''t in these statistics.
+      Births outside marriage to Japanese mothers count as having two Japanese parents.'
