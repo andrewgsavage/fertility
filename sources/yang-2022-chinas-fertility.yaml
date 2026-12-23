@@ -1,0 +1,26 @@
+id: yang-2022-chinas-fertility
+type: paper
+title: 'China''s fertility change: an analysis with multiple measures'
+authors:
+- Yang, S.
+- Jiang, Q.
+- Sánchez-Barricarte, J. J.
+year: 2022
+doi: 10.1186/s12963-022-00290-7
+oa: gold
+oa_url: https://pophealthmetrics.biomedcentral.com/track/pdf/10.1186/s12963-022-00290-7
+countries:
+- CHN
+period:
+- 1982
+- 2021
+measurables:
+- tfr
+- asfr
+- mab1
+- ppr-0-1
+- ppr-1-2plus
+notes: >-
+  Published in Population Health Metrics 20:12. Tables read through the Europe PMC API. Has TFR by birth order and mean
+  age at first birth for census and 1% survey years 1982-2015, tempo-adjusted TFRs, and estimates of the TFR
+  corrected for under-reported births, 1991-2021.

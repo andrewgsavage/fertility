@@ -1,0 +1,19 @@
+id: nbs-china-marriage-registrations
+type: dataset
+title: China Statistical Yearbook 2026, table 22-24, marriages and divorces registered, 1985-2025
+publisher: National Bureau of Statistics of China
+url: https://www.stats.gov.cn/sj/ndsj/2026/html/C22-24.jpg
+oa: gold
+local:
+- data/NSO/chn/
+- research/data/nbs_china_marriages_1985_2025.csv
+countries:
+- CHN
+period:
+- 1985
+- 2025
+measurables:
+- marriage
+- separation
+notes: Annual from 2005, every five years before. First marriages and remarriages counted in persons. No age. Published as an image; the national rows are transcribed in research/data. To 2000 the first marriages and remarriages cover mainland couples only, from 2005 all couples.
+accessed: 2026-12-23
