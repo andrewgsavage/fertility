@@ -1,0 +1,70 @@
+office: Statistics Netherlands (CBS)
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Children per woman
+    decimals: 2
+    zero: false
+    note: CBS StatLine [85722NED](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85722NED/table), 1990–2025.
+      All figures are final. Residents of the Netherlands, excluding the Caribbean Netherlands.
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: CBS StatLine [37744ned](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37744ned/table), 1990–2025.
+      Age is the mother's age on 31 December of the year of birth. 15–19 includes the few births to younger girls.
+  mab1:
+    tab: Age at first birth
+    title: Mean age at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: CBS StatLine [85722NED](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85722NED/table), 1990–2025.
+      Mean age of the mothers who had a first birth that year, so it also depends on how many women there are at
+      each age.
+  births_order:
+    tab: Births by order
+    title: Total fertility rate by birth order
+    unit: Children per woman
+    decimals: 2
+    color: order
+    note: CBS StatLine [85722NED](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85722NED/table), 1990–2025.
+      Birth order counts the mother's live births. Third and later births is the sum of the CBS rates for third
+      and for fourth and later births.
+  marriages:
+    tab: Marriages
+    title: Marriages and registered partnerships per 1,000 people
+    unit: Per 1,000 people
+    decimals: 1
+    note: CBS StatLine [37772ned](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37772ned/table), 1990–2025.
+      Includes same-sex marriages (from April 2001) and remarriages. Registered partnerships began in 1998. From
+      2001 to 2009 they include marriages converted into partnerships.
+  childless:
+    tab: Childless by age
+    title: Women with no children, by age reached that year
+    unit: '% of women'
+    decimals: 1
+    color: none
+    note: Computed from first-birth rates by birth cohort in CBS StatLine [86488NED](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/86488NED/table),
+      women reaching each age in 1990–2025. The share is 1 minus the cohort's first births per woman up to that
+      age. It uses rates among women resident in each year, so it is not a count of childless residents. Projected
+      rates in the table are left out.
+  asfr_first:
+    tab: First births by age
+    title: First births per 1,000 women by age
+    unit: First births per 1,000 women
+    decimals: 1
+    color: age
+    note: CBS StatLine [37744ned](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37744ned/table), 1990–2025.
+      The denominator is all women of that age, including mothers. Age on 31 December.
+  outside_marriage:
+    tab: Births outside marriage
+    title: Births outside marriage
+    unit: '% of births'
+    decimals: 1
+    note: CBS StatLine [85722NED](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85722NED/table), 1990–2025,
+      unmarried mothers' births divided by all births. From 2010 mothers in a registered partnership count as married;
+      from 1998 to 2009 they don't. The fall in 2010 is this change.

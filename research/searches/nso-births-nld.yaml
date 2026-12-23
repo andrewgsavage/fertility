@@ -1,0 +1,41 @@
+id: nso-births-nld
+question: >-
+  Netherlands, from Statistics Netherlands (CBS): total fertility rate, birth rates by age and birth
+  order, mean age at first birth, childlessness by age, marriages and partnerships, and births
+  outside marriage for the country page, from 1990 to the latest year.
+status: answered
+answer: >-
+  All found through the CBS StatLine OData API, 1990-2025 and final, and written to
+  analysis/NSO/outputs/countries/NLD.csv. The TFR matches HFD to 2023 within 0.001.
+factors: []
+measurables: [tfr, asfr, childlessness, births, marriage]
+countries: [NLD]
+pages: [docs/country-data/netherlands.md]
+attempts:
+  - date: 2026-12-23
+    tried: CBS StatLine 85722NED (births, key figures)
+    url: https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85722NED/table
+    outcome: partial
+    why: >-
+      Has TFR by order, mean age by order and mother's marital status from 1950. Births by mother's
+      country of birth start in 2021, too short a series to use.
+  - date: 2026-12-23
+    tried: CBS StatLine 37744ned (births by mother's age and birth order)
+    url: https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37744ned/table
+    outcome: found
+  - date: 2026-12-23
+    tried: CBS StatLine 37772ned (marriages and registered partnerships)
+    url: https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37772ned/table
+    outcome: found
+  - date: 2026-12-23
+    tried: CBS StatLine 86488NED (birth rates by cohort, age and order, observed and projected)
+    url: https://opendata.cbs.nl/statline/#/CBS/nl/dataset/86488NED/table
+    outcome: found
+  - date: 2026-12-23
+    tried: CBS StatLine 86485NED (childless women and family size by cohort)
+    url: https://opendata.cbs.nl/statline/#/CBS/nl/dataset/86485NED/table
+    outcome: partial
+    why: Final family size only, and partly projected for cohorts born after 1975. No share childless by age.
+notes: >-
+  The API takes $filter on dimension keys, which keeps the age-by-order tables small.
+  Marital status breaks in 2010, when registered partnerships start to count as marriage.

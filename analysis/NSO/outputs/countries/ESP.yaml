@@ -1,0 +1,56 @@
+office: INE
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: INE, Basic demographic indicators, [total fertility rate by birth order and nationality](https://www.ine.es/jaxiT3/Tabla.htm?t=1407), 1975–2025. Residents of Spain. Within 0.01 of the Human Fertility Database in every year.
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: INE, Basic demographic indicators, [fertility rates by five-year age group of the mother](https://www.ine.es/jaxiT3/Tabla.htm?t=29293), 1975–2025. All nationalities.
+  mab1:
+    tab: Age at first birth
+    title: Mean age at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: INE, Basic demographic indicators, [mean age at motherhood by birth order](https://www.ine.es/jaxiT3/Tabla.htm?t=48879), 1975–2025. Computed from fertility rates, so not affected by the age structure of women.
+  births_order:
+    tab: Births by order
+    title: Total fertility rate by birth order
+    unit: Births per woman
+    decimals: 2
+    color: order
+    note: INE, Basic demographic indicators, [total fertility rate by birth order and nationality](https://www.ine.es/jaxiT3/Tabla.htm?t=1407), 1975–2025. Third and later is the sum of the published third and fourth-and-later rates. Rates are published to two decimals. They are per woman of any parity.
+  marriages:
+    tab: First marriages
+    title: First marriages per person (total first marriage rate)
+    unit: First marriages per person
+    decimals: 2
+    color: sex
+    note: 'INE, Basic demographic indicators, [total first marriage rate by sex and nationality](https://www.ine.es/jaxiT3/Tabla.htm?t=1379), 1976–2025. Sum of first-marriage rates by age in the year: the share who would ever marry at that year''s rates. It falls while marriage is being postponed.'
+  outside_marriage:
+    tab: Births outside marriage
+    title: Births to unmarried mothers
+    unit: '% of births'
+    decimals: 1
+    note: INE, Basic demographic indicators, [share of births to unmarried mothers](https://www.ine.es/jaxiT3/Tabla.htm?t=1410), 1975–2025. Includes mothers living with a partner.
+  tfr_nationality:
+    tab: By nationality
+    title: Total fertility rate by nationality of mother
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: INE, Basic demographic indicators, [total fertility rate by birth order and nationality](https://www.ine.es/jaxiT3/Tabla.htm?t=1407), 2002–2025. Nationality, not country of birth, so naturalised mothers count as Spanish.
+  foreign_mothers:
+    tab: Births to foreign mothers
+    title: Births to mothers of foreign nationality
+    unit: '% of births'
+    decimals: 1
+    note: INE, Basic demographic indicators, [births by nationality of the mother and birth order](https://www.ine.es/jaxiT3/Tabla.htm?t=2776), 2002–2025. Nationality, not country of birth.

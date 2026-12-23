@@ -1,0 +1,65 @@
+office: Statistics Korea (Ministry of Data and Statistics)
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: '[Birth Statistics in 2025](https://mods.go.kr/board.es?mid=a10301020300&bid=204&act=view&list_no=446625),
+      table 2 of the appendix, 2000–2025, final. Births registered by Korean nationals.'
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: '[Birth Statistics in 2025](https://mods.go.kr/board.es?mid=a10301020300&bid=204&act=view&list_no=446625),
+      table 2 of the appendix, 2000–2025, five-year groups as published. Births registered by Korean nationals.'
+  mab1:
+    tab: Age at first birth
+    title: Mean age of mothers at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: '[Birth Statistics in 2025](https://mods.go.kr/board.es?mid=a10301020300&bid=204&act=view&list_no=446625),
+      table 5, 2015–2025. 2000–2010 from the [2010 release](https://m.korea.kr/expertWeb/resources/files/data/document_file/2011/2010%EB%85%84%20%EC%B6%9C%EC%83%9D%ED%86%B5%EA%B3%84%28%ED%99%95%EC%A0%95%29.pdf),
+      2011–2014 from the [2018 release](https://www.index.go.kr/unity/potal/FileDown.do?seq=20&id=1428&div=1). Average
+      over the births of the year, so it also moves with the age structure of women.'
+  births_order:
+    tab: Births by order
+    title: Births by birth order
+    unit: Live births
+    decimals: 0
+    color: order
+    note: '[Birth Statistics in 2025](https://mods.go.kr/board.es?mid=a10301020300&bid=204&act=view&list_no=446625),
+      table 3 of the appendix, 2000–2025. Counts, not rates. Births of unknown order, under 1% every year, are left
+      out.'
+  marriages:
+    tab: Marriages by age
+    title: Marriages per 1,000 women by age
+    unit: Marriages per 1,000 women
+    decimals: 1
+    color: age
+    note: '[Marriage and Divorce Statistics in 2025](https://mods.go.kr/board.es?mid=a10301020300&bid=204&act=view&list_no=444103),
+      appendix, 2000–2025. All marriages registered in the year, first and later, per 1,000 women of that age, married
+      or not.'
+  within_2_years:
+    tab: First births soon after marriage
+    title: First births within two years of marriage
+    unit: '% of first births'
+    decimals: 1
+    zero: false
+    note: '[Birth Statistics in 2025](https://mods.go.kr/board.es?mid=a10301020300&bid=204&act=view&list_no=446625),
+      table 9, 2015–2025. 2000–2010 from the [2010 release](https://m.korea.kr/expertWeb/resources/files/data/document_file/2011/2010%EB%85%84%20%EC%B6%9C%EC%83%9D%ED%86%B5%EA%B3%84%28%ED%99%95%EC%A0%95%29.pdf),
+      2011–2014 from the [2018 release](https://www.index.go.kr/unity/potal/FileDown.do?seq=20&id=1428&div=1). From
+      the start of married life, registered or not. Covers only couples who had a first birth that year.'
+  outside_marriage:
+    tab: Births outside marriage
+    title: Births outside marriage
+    unit: '% of births'
+    decimals: 1
+    note: '[Birth Statistics in 2025](https://mods.go.kr/board.es?mid=a10301020300&bid=204&act=view&list_no=446625),
+      table 10, 2015–2025. 2000–2010 from the [2010 release](https://m.korea.kr/expertWeb/resources/files/data/document_file/2011/2010%EB%85%84%20%EC%B6%9C%EC%83%9D%ED%86%B5%EA%B3%84%28%ED%99%95%EC%A0%95%29.pdf),
+      2011–2014 from the [2018 release](https://www.index.go.kr/unity/potal/FileDown.do?seq=20&id=1428&div=1). By
+      legal marital status, leaving out births where it is unknown.'

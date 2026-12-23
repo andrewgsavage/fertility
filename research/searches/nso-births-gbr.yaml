@@ -1,0 +1,50 @@
+id: nso-births-gbr
+question: 'The United Kingdom''s own statistics office series on births for its country page: total fertility
+  rate, birth rates by age, age at first birth, births by order, marriages, and up to three others, from
+  2000 or earlier to the latest year.'
+status: partial
+answer: Everything found for England and Wales, to 2025 (marriages to 2023, birth order from 2013). TFR
+  also for Scotland to 2024 and Northern Ireland to 2025. No UK-wide TFR on revised populations.
+countries:
+- GBR
+pages:
+- docs/country-data/united-kingdom.md
+attempts:
+- date: 2026-12-24
+  tried: ONS birth registrations 2025 edition, tables 1, 6, 7, 10, 11
+  url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations
+  outcome: found
+- date: 2026-12-24
+  tried: ONS birth summary tables 2022, refreshed populations
+  url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsummarytables
+  outcome: found
+- date: 2026-12-24
+  tried: ONS births by parents' characteristics, editions 2014 to 2022, births by order and age
+  url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsbyparentscharacteristics
+  outcome: partial
+  why: 2013 on only; birth order was recorded for married women only before mid-2012.
+- date: 2026-12-24
+  tried: ONS parents' country of birth, 2025 edition
+  url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/parentscountryofbirth
+  outcome: partial
+  why: Counts from 2008; TFR by country of birth for census years only.
+- date: 2026-12-24
+  tried: ONS Marriages in England and Wales 2023, tables 5a and 10a
+  url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/marriagecohabitationandcivilpartnerships/datasets/marriagesinenglandandwales2013
+  outcome: found
+- date: 2026-12-24
+  tried: ONS Vital statistics in the UK, annual reference tables 2021, UK TFR
+  url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/vitalstatisticspopulationandhealthreferencetables
+  outcome: unreliable
+  why: 'Ends in 2021 and uses populations from before the 2021 census: 1.63 for 2019 against 1.59 in the
+    Human Fertility Database.'
+- date: 2026-12-24
+  tried: NRS births time series 2024, table BT.08
+  url: https://www.nrscotland.gov.uk/publications/vital-events-reference-tables-2024/
+  outcome: found
+- date: 2026-12-24
+  tried: NISRA Registrar General Annual Report 2025, births, table 3.14
+  url: https://www.nisra.gov.uk/publications/registrar-general-annual-report-2025-births
+  outcome: found
+notes: ONS returns HTTP 429 to parallel downloads; fetch one at a time. All three TFR series are within
+  0.02 of the Human Fertility Database to 2022.

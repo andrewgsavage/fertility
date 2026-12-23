@@ -1,0 +1,73 @@
+office: Insee
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Children per woman
+    decimals: 2
+    zero: false
+    note: Insee [NAIS3](https://www.insee.fr/fr/statistiques/8999017), 1990–2025. Metropolitan France, as in the
+      Human Fertility Database. 2023–2025 are provisional. Including the overseas departments, the rate was 2.03
+      in 2010 and 1.56 in 2025.
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: Insee [NAIS2](https://www.insee.fr/fr/statistiques/8999017), 1990–2025. Metropolitan France. Age is the
+      age the mother reaches during the year of birth. 2023–2025 are provisional.
+  mab1:
+    tab: Age at first birth
+    title: Mean age at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: Insee [NAIS9](https://www.insee.fr/fr/statistiques/8999017), 1998, 2006, 2010 and 2013–2024; no other
+      years since 1990 are published. Mean age at the year's first-birth rates, so it doesn't depend on how many
+      women there are at each age. Metropolitan France in 1998, France without Mayotte in 2006–2013, France with
+      Mayotte from 2014. Birth order comes from the census, because Insee finds birth certificates unreliable for
+      it.
+  births_order:
+    tab: Births by order
+    title: Total fertility rate by birth order
+    unit: Children per woman
+    decimals: 2
+    color: order
+    note: 'Computed from Insee [NAIS10](https://www.insee.fr/fr/statistiques/8999017) (births by order and mother''s
+      age) and NAIS2 (birth rates by single year of age), 2014–2024: the birth rate at each age is split by that
+      age''s share of births of each order. France including the overseas departments and Mayotte. Insee takes birth
+      order from the census, because birth certificates are unreliable for it, and publishes no earlier years. Birth
+      rates for 2023 and 2024 are provisional.'
+  marriages:
+    tab: Marriages and PACS
+    title: Marriages and civil partnerships (PACS)
+    unit: Thousand
+    decimals: 0
+    note: Insee [marriages and PACS](https://www.insee.fr/fr/statistiques/8721187), marriages 1990–2025 (2025 provisional),
+      PACS 2000–2024. France including the overseas departments, with Mayotte from 2014. Both include same-sex couples
+      (marriages from 2013). PACS have a slight series break in 2007.
+  children_by_age:
+    tab: Children by age
+    title: Children per woman by age reached that year
+    unit: Children per woman
+    decimals: 2
+    note: Insee [NAIS4](https://www.insee.fr/fr/statistiques/8999017) (children born to each birth cohort by the
+      end of the year it reaches an age), women reaching each age in 1990–2025. Metropolitan France. Years that
+      use birth rates for 2023–2025 are provisional.
+  outside_marriage:
+    tab: Births outside marriage
+    title: Births outside marriage
+    unit: '% of births'
+    decimals: 1
+    note: Insee [T47](https://www.insee.fr/fr/statistiques/9000179), 1990–2025. Metropolitan France. Parents in
+      a PACS count as unmarried. The 2023 birth form asks about marriage directly and finds more married parents,
+      which causes the drop that year.
+  mothers_abroad:
+    tab: Mothers born abroad
+    title: Births to mothers born abroad
+    unit: '% of births'
+    decimals: 1
+    note: Insee [T37TER](https://www.insee.fr/fr/statistiques/9000183), 1998–2025. Metropolitan France. Mothers
+      born in the overseas departments and collectivities count as born in France. Slight series breaks in 2010
+      and 2011.

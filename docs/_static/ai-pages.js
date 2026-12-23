@@ -34,9 +34,7 @@
   link.addEventListener("click", (e) => {
     e.preventDefault();
     const show = html.classList.toggle("show-ai");
-    try {
-      localStorage.setItem("showAI", show ? "1" : "0");
-    } catch (err) {}
+    window.saveShowAI(show ? "1" : "0"); // set in <head> by ai_pages.py
     label();
   });
   label();

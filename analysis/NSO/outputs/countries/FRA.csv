@@ -1,0 +1,606 @@
+indicator,group,year,value
+tfr,,1990,1.78
+tfr,,1991,1.77
+tfr,,1992,1.73
+tfr,,1993,1.66
+tfr,,1994,1.66
+tfr,,1995,1.71
+tfr,,1996,1.73
+tfr,,1997,1.73
+tfr,,1998,1.76
+tfr,,1999,1.79
+tfr,,2000,1.87
+tfr,,2001,1.88
+tfr,,2002,1.86
+tfr,,2003,1.87
+tfr,,2004,1.9
+tfr,,2005,1.92
+tfr,,2006,1.98
+tfr,,2007,1.96
+tfr,,2008,1.99
+tfr,,2009,1.99
+tfr,,2010,2.02
+tfr,,2011,2.0
+tfr,,2012,1.99
+tfr,,2013,1.97
+tfr,,2014,1.97
+tfr,,2015,1.93
+tfr,,2016,1.89
+tfr,,2017,1.86
+tfr,,2018,1.84
+tfr,,2019,1.83
+tfr,,2020,1.78
+tfr,,2021,1.79
+tfr,,2022,1.74
+tfr,,2023,1.62
+tfr,,2024,1.58
+tfr,,2025,1.53
+asfr,15–19,1990,9.2
+asfr,15–19,1991,9.3
+asfr,15–19,1992,8.8
+asfr,15–19,1993,8.2
+asfr,15–19,1994,7.3
+asfr,15–19,1995,6.9
+asfr,15–19,1996,6.9
+asfr,15–19,1997,6.9
+asfr,15–19,1998,7.0
+asfr,15–19,1999,7.6
+asfr,15–19,2000,8.2
+asfr,15–19,2001,8.4
+asfr,15–19,2002,8.0
+asfr,15–19,2003,7.7
+asfr,15–19,2004,7.8
+asfr,15–19,2005,7.6
+asfr,15–19,2006,7.5
+asfr,15–19,2007,7.4
+asfr,15–19,2008,7.4
+asfr,15–19,2009,7.3
+asfr,15–19,2010,7.2
+asfr,15–19,2011,7.0
+asfr,15–19,2012,7.0
+asfr,15–19,2013,6.6
+asfr,15–19,2014,6.2
+asfr,15–19,2015,5.6
+asfr,15–19,2016,5.0
+asfr,15–19,2017,4.7
+asfr,15–19,2018,4.5
+asfr,15–19,2019,4.5
+asfr,15–19,2020,4.2
+asfr,15–19,2021,3.7
+asfr,15–19,2022,3.7
+asfr,15–19,2023,3.5
+asfr,15–19,2024,3.3
+asfr,15–19,2025,3.1
+asfr,20–24,1990,74.5
+asfr,20–24,1991,71.4
+asfr,20–24,1992,66.6
+asfr,20–24,1993,60.7
+asfr,20–24,1994,58.0
+asfr,20–24,1995,56.9
+asfr,20–24,1996,55.6
+asfr,20–24,1997,54.0
+asfr,20–24,1998,53.0
+asfr,20–24,1999,53.5
+asfr,20–24,2000,55.5
+asfr,20–24,2001,56.7
+asfr,20–24,2002,55.2
+asfr,20–24,2003,54.9
+asfr,20–24,2004,55.6
+asfr,20–24,2005,54.9
+asfr,20–24,2006,55.7
+asfr,20–24,2007,53.9
+asfr,20–24,2008,55.0
+asfr,20–24,2009,54.1
+asfr,20–24,2010,54.4
+asfr,20–24,2011,52.5
+asfr,20–24,2012,51.8
+asfr,20–24,2013,50.0
+asfr,20–24,2014,48.3
+asfr,20–24,2015,45.5
+asfr,20–24,2016,43.4
+asfr,20–24,2017,41.6
+asfr,20–24,2018,39.9
+asfr,20–24,2019,39.5
+asfr,20–24,2020,37.2
+asfr,20–24,2021,34.4
+asfr,20–24,2022,34.1
+asfr,20–24,2023,32.4
+asfr,20–24,2024,31.5
+asfr,20–24,2025,29.6
+asfr,25–29,1990,138.2
+asfr,25–29,1991,137.6
+asfr,25–29,1992,134.3
+asfr,25–29,1993,128.7
+asfr,25–29,1994,128.8
+asfr,25–29,1995,131.6
+asfr,25–29,1996,130.9
+asfr,25–29,1997,128.1
+asfr,25–29,1998,129.3
+asfr,25–29,1999,129.3
+asfr,25–29,2000,134.0
+asfr,25–29,2001,131.8
+asfr,25–29,2002,130.1
+asfr,25–29,2003,129.0
+asfr,25–29,2004,128.9
+asfr,25–29,2005,127.6
+asfr,25–29,2006,130.4
+asfr,25–29,2007,127.8
+asfr,25–29,2008,129.0
+asfr,25–29,2009,128.4
+asfr,25–29,2010,128.7
+asfr,25–29,2011,126.7
+asfr,25–29,2012,125.1
+asfr,25–29,2013,123.4
+asfr,25–29,2014,122.0
+asfr,25–29,2015,117.8
+asfr,25–29,2016,114.2
+asfr,25–29,2017,110.8
+asfr,25–29,2018,108.2
+asfr,25–29,2019,106.5
+asfr,25–29,2020,102.8
+asfr,25–29,2021,100.3
+asfr,25–29,2022,97.2
+asfr,25–29,2023,88.5
+asfr,25–29,2024,85.0
+asfr,25–29,2025,80.2
+asfr,30–34,1990,90.9
+asfr,30–34,1991,91.5
+asfr,30–34,1992,92.0
+asfr,30–34,1993,90.4
+asfr,30–34,1994,93.4
+asfr,30–34,1995,99.9
+asfr,30–34,1996,103.6
+asfr,30–34,1997,104.3
+asfr,30–34,1998,108.2
+asfr,30–34,1999,110.8
+asfr,30–34,2000,116.5
+asfr,30–34,2001,116.7
+asfr,30–34,2002,116.5
+asfr,30–34,2003,118.7
+asfr,30–34,2004,120.4
+asfr,30–34,2005,122.9
+asfr,30–34,2006,127.1
+asfr,30–34,2007,126.6
+asfr,30–34,2008,129.6
+asfr,30–34,2009,130.7
+asfr,30–34,2010,133.3
+asfr,30–34,2011,131.6
+asfr,30–34,2012,131.7
+asfr,30–34,2013,130.2
+asfr,30–34,2014,131.1
+asfr,30–34,2015,129.1
+asfr,30–34,2016,128.4
+asfr,30–34,2017,127.1
+asfr,30–34,2018,126.4
+asfr,30–34,2019,125.8
+asfr,30–34,2020,123.5
+asfr,30–34,2021,126.9
+asfr,30–34,2022,122.0
+asfr,30–34,2023,112.4
+asfr,30–34,2024,110.2
+asfr,30–34,2025,108.2
+asfr,35–39,1990,35.8
+asfr,35–39,1991,36.6
+asfr,35–39,1992,37.1
+asfr,35–39,1993,36.1
+asfr,35–39,1994,37.6
+asfr,35–39,1995,39.8
+asfr,35–39,1996,41.8
+asfr,35–39,1997,42.8
+asfr,35–39,1998,45.3
+asfr,35–39,1999,47.1
+asfr,35–39,2000,49.9
+asfr,35–39,2001,50.9
+asfr,35–39,2002,51.3
+asfr,35–39,2003,52.2
+asfr,35–39,2004,53.8
+asfr,35–39,2005,56.0
+asfr,35–39,2006,59.7
+asfr,35–39,2007,60.2
+asfr,35–39,2008,61.7
+asfr,35–39,2009,62.3
+asfr,35–39,2010,63.4
+asfr,35–39,2011,64.0
+asfr,35–39,2012,65.5
+asfr,35–39,2013,67.0
+asfr,35–39,2014,69.0
+asfr,35–39,2015,69.4
+asfr,35–39,2016,69.0
+asfr,35–39,2017,68.7
+asfr,35–39,2018,68.6
+asfr,35–39,2019,68.8
+asfr,35–39,2020,68.4
+asfr,35–39,2021,71.4
+asfr,35–39,2022,70.2
+asfr,35–39,2023,66.5
+asfr,35–39,2024,66.0
+asfr,35–39,2025,65.8
+asfr,40–44,1990,7.3
+asfr,40–44,1991,7.3
+asfr,40–44,1992,7.6
+asfr,40–44,1993,7.6
+asfr,40–44,1994,7.8
+asfr,40–44,1995,8.2
+asfr,40–44,1996,8.6
+asfr,40–44,1997,9.0
+asfr,40–44,1998,9.5
+asfr,40–44,1999,9.9
+asfr,40–44,2000,10.8
+asfr,40–44,2001,11.1
+asfr,40–44,2002,11.3
+asfr,40–44,2003,11.7
+asfr,40–44,2004,12.2
+asfr,40–44,2005,12.8
+asfr,40–44,2006,13.4
+asfr,40–44,2007,13.7
+asfr,40–44,2008,14.2
+asfr,40–44,2009,14.4
+asfr,40–44,2010,15.1
+asfr,40–44,2011,15.7
+asfr,40–44,2012,15.9
+asfr,40–44,2013,16.3
+asfr,40–44,2014,16.8
+asfr,40–44,2015,16.6
+asfr,40–44,2016,16.9
+asfr,40–44,2017,17.6
+asfr,40–44,2018,18.1
+asfr,40–44,2019,18.8
+asfr,40–44,2020,18.9
+asfr,40–44,2021,19.1
+asfr,40–44,2022,19.4
+asfr,40–44,2023,18.0
+asfr,40–44,2024,18.0
+asfr,40–44,2025,17.9
+mab1,,1998,27.3
+mab1,,2006,27.8
+mab1,,2010,28.0
+mab1,,2013,28.2
+mab1,,2014,28.3
+mab1,,2015,28.5
+mab1,,2016,28.6
+mab1,,2017,28.6
+mab1,,2018,28.7
+mab1,,2019,28.8
+mab1,,2020,28.9
+mab1,,2021,29.1
+mab1,,2022,29.1
+mab1,,2023,29.1
+mab1,,2024,29.3
+births_order,First births,2014,0.86
+births_order,First births,2015,0.8366
+births_order,First births,2016,0.8239
+births_order,First births,2017,0.811
+births_order,First births,2018,0.7908
+births_order,First births,2019,0.7987
+births_order,First births,2020,0.775
+births_order,First births,2021,0.7679
+births_order,First births,2022,0.7691
+births_order,First births,2023,0.7249
+births_order,First births,2024,0.7176
+births_order,Second births,2014,0.6907
+births_order,Second births,2015,0.6774
+births_order,Second births,2016,0.6669
+births_order,Second births,2017,0.6689
+births_order,Second births,2018,0.6623
+births_order,Second births,2019,0.6445
+births_order,Second births,2020,0.6299
+births_order,Second births,2021,0.6449
+births_order,Second births,2022,0.613
+births_order,Second births,2023,0.5638
+births_order,Second births,2024,0.5419
+births_order,Third and later births,2014,0.4481
+births_order,Third and later births,2015,0.4414
+births_order,Third and later births,2016,0.433
+births_order,Third and later births,2017,0.413
+births_order,Third and later births,2018,0.417
+births_order,Third and later births,2019,0.4194
+births_order,Third and later births,2020,0.4118
+births_order,Third and later births,2021,0.4118
+births_order,Third and later births,2022,0.3955
+births_order,Third and later births,2023,0.3654
+births_order,Third and later births,2024,0.3486
+marriages,Marriages,1990,294.69
+marriages,Marriages,1991,287.897
+marriages,Marriages,1992,279.338
+marriages,Marriages,1993,262.696
+marriages,Marriages,1994,260.866
+marriages,Marriages,1995,261.813
+marriages,Marriages,1996,287.144
+marriages,Marriages,1997,291.163
+marriages,Marriages,1998,278.525
+marriages,Marriages,1999,293.544
+marriages,Marriages,2000,305.234
+marriages,Marriages,2001,295.72
+marriages,Marriages,2002,286.169
+marriages,Marriages,2003,282.756
+marriages,Marriages,2004,278.439
+marriages,Marriages,2005,283.036
+marriages,Marriages,2006,273.914
+marriages,Marriages,2007,273.669
+marriages,Marriages,2008,265.404
+marriages,Marriages,2009,251.478
+marriages,Marriages,2010,251.654
+marriages,Marriages,2011,236.826
+marriages,Marriages,2012,245.93
+marriages,Marriages,2013,238.592
+marriages,Marriages,2014,241.292
+marriages,Marriages,2015,236.316
+marriages,Marriages,2016,232.725
+marriages,Marriages,2017,233.915
+marriages,Marriages,2018,234.735
+marriages,Marriages,2019,224.74
+marriages,Marriages,2020,154.581
+marriages,Marriages,2021,218.819
+marriages,Marriages,2022,241.71
+marriages,Marriages,2023,241.08
+marriages,Marriages,2024,248.174
+marriages,Marriages,2025,251.0
+marriages,PACS,2000,22.271
+marriages,PACS,2001,19.629
+marriages,PACS,2002,25.305
+marriages,PACS,2003,31.57
+marriages,PACS,2004,40.08
+marriages,PACS,2005,60.462
+marriages,PACS,2006,77.347
+marriages,PACS,2007,101.978
+marriages,PACS,2008,145.96
+marriages,PACS,2009,174.629
+marriages,PACS,2010,205.55
+marriages,PACS,2011,152.213
+marriages,PACS,2012,160.69
+marriages,PACS,2013,168.692
+marriages,PACS,2014,173.731
+marriages,PACS,2015,188.947
+marriages,PACS,2016,191.537
+marriages,PACS,2017,195.633
+marriages,PACS,2018,209.349
+marriages,PACS,2019,196.37
+marriages,PACS,2020,173.894
+marriages,PACS,2021,209.461
+marriages,PACS,2022,202.566
+marriages,PACS,2023,196.132
+marriages,PACS,2024,197.176
+children_by_age,By 25,1990,0.625
+children_by_age,By 25,1991,0.591
+children_by_age,By 25,1992,0.563
+children_by_age,By 25,1993,0.536
+children_by_age,By 25,1994,0.504
+children_by_age,By 25,1995,0.478
+children_by_age,By 25,1996,0.453
+children_by_age,By 25,1997,0.431
+children_by_age,By 25,1998,0.42
+children_by_age,By 25,1999,0.41
+children_by_age,By 25,2000,0.409
+children_by_age,By 25,2001,0.407
+children_by_age,By 25,2002,0.407
+children_by_age,By 25,2003,0.407
+children_by_age,By 25,2004,0.414
+children_by_age,By 25,2005,0.411
+children_by_age,By 25,2006,0.418
+children_by_age,By 25,2007,0.416
+children_by_age,By 25,2008,0.414
+children_by_age,By 25,2009,0.416
+children_by_age,By 25,2010,0.412
+children_by_age,By 25,2011,0.414
+children_by_age,By 25,2012,0.408
+children_by_age,By 25,2013,0.397
+children_by_age,By 25,2014,0.388
+children_by_age,By 25,2015,0.374
+children_by_age,By 25,2016,0.361
+children_by_age,By 25,2017,0.349
+children_by_age,By 25,2018,0.337
+children_by_age,By 25,2019,0.328
+children_by_age,By 25,2020,0.316
+children_by_age,By 25,2021,0.303
+children_by_age,By 25,2022,0.29
+children_by_age,By 25,2023,0.27
+children_by_age,By 25,2024,0.261
+children_by_age,By 25,2025,0.244
+children_by_age,By 30,1990,1.505
+children_by_age,By 30,1991,1.467
+children_by_age,By 30,1992,1.432
+children_by_age,By 30,1993,1.387
+children_by_age,By 30,1994,1.339
+children_by_age,By 30,1995,1.304
+children_by_age,By 30,1996,1.272
+children_by_age,By 30,1997,1.243
+children_by_age,By 30,1998,1.224
+children_by_age,By 30,1999,1.192
+children_by_age,By 30,2000,1.173
+children_by_age,By 30,2001,1.147
+children_by_age,By 30,2002,1.123
+children_by_age,By 30,2003,1.116
+children_by_age,By 30,2004,1.109
+children_by_age,By 30,2005,1.108
+children_by_age,By 30,2006,1.099
+children_by_age,By 30,2007,1.105
+children_by_age,By 30,2008,1.104
+children_by_age,By 30,2009,1.114
+children_by_age,By 30,2010,1.104
+children_by_age,By 30,2011,1.11
+children_by_age,By 30,2012,1.106
+children_by_age,By 30,2013,1.097
+children_by_age,By 30,2014,1.094
+children_by_age,By 30,2015,1.086
+children_by_age,By 30,2016,1.075
+children_by_age,By 30,2017,1.055
+children_by_age,By 30,2018,1.03
+children_by_age,By 30,2019,1.003
+children_by_age,By 30,2020,0.975
+children_by_age,By 30,2021,0.949
+children_by_age,By 30,2022,0.92
+children_by_age,By 30,2023,0.886
+children_by_age,By 30,2024,0.854
+children_by_age,By 30,2025,0.821
+children_by_age,By 35,1990,1.958
+children_by_age,By 35,1991,1.962
+children_by_age,By 35,1992,1.951
+children_by_age,By 35,1993,1.942
+children_by_age,By 35,1994,1.916
+children_by_age,By 35,1995,1.904
+children_by_age,By 35,1996,1.872
+children_by_age,By 35,1997,1.851
+children_by_age,By 35,1998,1.826
+children_by_age,By 35,1999,1.797
+children_by_age,By 35,2000,1.778
+children_by_age,By 35,2001,1.759
+children_by_age,By 35,2002,1.745
+children_by_age,By 35,2003,1.733
+children_by_age,By 35,2004,1.712
+children_by_age,By 35,2005,1.703
+children_by_age,By 35,2006,1.689
+children_by_age,By 35,2007,1.679
+children_by_age,By 35,2008,1.684
+children_by_age,By 35,2009,1.689
+children_by_age,By 35,2010,1.698
+children_by_age,By 35,2011,1.695
+children_by_age,By 35,2012,1.709
+children_by_age,By 35,2013,1.712
+children_by_age,By 35,2014,1.723
+children_by_age,By 35,2015,1.705
+children_by_age,By 35,2016,1.71
+children_by_age,By 35,2017,1.707
+children_by_age,By 35,2018,1.699
+children_by_age,By 35,2019,1.694
+children_by_age,By 35,2020,1.677
+children_by_age,By 35,2021,1.667
+children_by_age,By 35,2022,1.646
+children_by_age,By 35,2023,1.618
+children_by_age,By 35,2024,1.58
+children_by_age,By 35,2025,1.535
+children_by_age,By 40,1990,2.091
+children_by_age,By 40,1991,2.088
+children_by_age,By 40,1992,2.096
+children_by_age,By 40,1993,2.093
+children_by_age,By 40,1994,2.096
+children_by_age,By 40,1995,2.102
+children_by_age,By 40,1996,2.11
+children_by_age,By 40,1997,2.102
+children_by_age,By 40,1998,2.1
+children_by_age,By 40,1999,2.084
+children_by_age,By 40,2000,2.079
+children_by_age,By 40,2001,2.054
+children_by_age,By 40,2002,2.041
+children_by_age,By 40,2003,2.025
+children_by_age,By 40,2004,2.001
+children_by_age,By 40,2005,1.988
+children_by_age,By 40,2006,1.972
+children_by_age,By 40,2007,1.967
+children_by_age,By 40,2008,1.962
+children_by_age,By 40,2009,1.949
+children_by_age,By 40,2010,1.949
+children_by_age,By 40,2011,1.938
+children_by_age,By 40,2012,1.935
+children_by_age,By 40,2013,1.944
+children_by_age,By 40,2014,1.957
+children_by_age,By 40,2015,1.969
+children_by_age,By 40,2016,1.973
+children_by_age,By 40,2017,1.992
+children_by_age,By 40,2018,1.995
+children_by_age,By 40,2019,2.007
+children_by_age,By 40,2020,1.987
+children_by_age,By 40,2021,1.991
+children_by_age,By 40,2022,1.992
+children_by_age,By 40,2023,1.986
+children_by_age,By 40,2024,1.981
+children_by_age,By 40,2025,1.961
+children_by_age,By 45,1990,2.226
+children_by_age,By 45,1991,2.173
+children_by_age,By 45,1992,2.134
+children_by_age,By 45,1993,2.118
+children_by_age,By 45,1994,2.106
+children_by_age,By 45,1995,2.116
+children_by_age,By 45,1996,2.112
+children_by_age,By 45,1997,2.121
+children_by_age,By 45,1998,2.119
+children_by_age,By 45,1999,2.123
+children_by_age,By 45,2000,2.131
+children_by_age,By 45,2001,2.14
+children_by_age,By 45,2002,2.134
+children_by_age,By 45,2003,2.133
+children_by_age,By 45,2004,2.119
+children_by_age,By 45,2005,2.116
+children_by_age,By 45,2006,2.091
+children_by_age,By 45,2007,2.08
+children_by_age,By 45,2008,2.065
+children_by_age,By 45,2009,2.043
+children_by_age,By 45,2010,2.033
+children_by_age,By 45,2011,2.019
+children_by_age,By 45,2012,2.015
+children_by_age,By 45,2013,2.01
+children_by_age,By 45,2014,2.0
+children_by_age,By 45,2015,2.001
+children_by_age,By 45,2016,1.991
+children_by_age,By 45,2017,1.989
+children_by_age,By 45,2018,2.0
+children_by_age,By 45,2019,2.015
+children_by_age,By 45,2020,2.028
+children_by_age,By 45,2021,2.034
+children_by_age,By 45,2022,2.054
+children_by_age,By 45,2023,2.058
+children_by_age,By 45,2024,2.07
+children_by_age,By 45,2025,2.049
+outside_marriage,,1990,30.0505
+outside_marriage,,1991,31.8327
+outside_marriage,,1992,33.1963
+outside_marriage,,1993,34.8971
+outside_marriage,,1994,36.0978
+outside_marriage,,1995,37.5831
+outside_marriage,,1996,38.8805
+outside_marriage,,1997,40.0194
+outside_marriage,,1998,40.72
+outside_marriage,,1999,41.7414
+outside_marriage,,2000,42.6075
+outside_marriage,,2001,43.7135
+outside_marriage,,2002,44.2632
+outside_marriage,,2003,45.2048
+outside_marriage,,2004,46.4077
+outside_marriage,,2005,47.3677
+outside_marriage,,2006,49.5106
+outside_marriage,,2007,50.7361
+outside_marriage,,2008,51.6366
+outside_marriage,,2009,52.86
+outside_marriage,,2010,54.1197
+outside_marriage,,2011,54.981
+outside_marriage,,2012,55.8129
+outside_marriage,,2013,56.3596
+outside_marriage,,2014,57.4062
+outside_marriage,,2015,57.932
+outside_marriage,,2016,58.5064
+outside_marriage,,2017,58.6786
+outside_marriage,,2018,59.0635
+outside_marriage,,2019,59.7213
+outside_marriage,,2020,60.9607
+outside_marriage,,2021,62.2177
+outside_marriage,,2022,63.9103
+outside_marriage,,2023,56.8713
+outside_marriage,,2024,58.2364
+outside_marriage,,2025,58.3496
+mothers_abroad,,1998,15.3842
+mothers_abroad,,1999,14.9826
+mothers_abroad,,2000,14.8225
+mothers_abroad,,2001,15.1441
+mothers_abroad,,2002,15.9138
+mothers_abroad,,2003,16.3169
+mothers_abroad,,2004,16.9408
+mothers_abroad,,2005,17.2857
+mothers_abroad,,2006,17.4919
+mothers_abroad,,2007,17.7683
+mothers_abroad,,2008,17.9245
+mothers_abroad,,2009,18.3358
+mothers_abroad,,2010,18.2738
+mothers_abroad,,2011,18.7483
+mothers_abroad,,2012,19.2046
+mothers_abroad,,2013,20.147
+mothers_abroad,,2014,20.921
+mothers_abroad,,2015,21.5141
+mothers_abroad,,2016,22.2406
+mothers_abroad,,2017,22.7948
+mothers_abroad,,2018,23.2357
+mothers_abroad,,2019,23.9111
+mothers_abroad,,2020,23.5416
+mothers_abroad,,2021,22.6915
+mothers_abroad,,2022,23.681
+mothers_abroad,,2023,25.0067
+mothers_abroad,,2024,25.6935
+mothers_abroad,,2025,26.0152

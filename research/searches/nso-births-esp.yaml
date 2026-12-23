@@ -1,0 +1,22 @@
+id: nso-births-esp
+question: >-
+  Spain, from INE: total fertility rate, birth rates by age, mean age at first birth, TFR by birth
+  order, marriages, and other birth series for the country page, from 2000 or earlier to the latest year.
+status: answered
+answer: >-
+  All found in INE's basic demographic indicators to 2025, most from 1975, and written to
+  analysis/NSO/outputs/countries/ESP.csv. TFR is within 0.01 of HFD in every year.
+measurables: [tfr, asfr, births, marriage]
+countries: [ESP]
+pages: [docs/country-data/spain.md]
+attempts:
+  - date: 2026-12-23
+    tried: >-
+      INE JSON API, operation IDB (basic demographic indicators), tables 1407 (TFR by order and
+      nationality), 29293 (rates by age), 48879 (mean age by order), 1379 (first marriage rate),
+      1410 (births to unmarried mothers) and 2776 (births by nationality)
+    url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IDB
+    outcome: found
+notes: >-
+  DATOS_TABLA requests redirect to servicios.ine.es/wstempus/jsCache/. Table 1406 has rates by single
+  year of age and birth order from 1975, not used. Nationality series start in 2002 in most tables.

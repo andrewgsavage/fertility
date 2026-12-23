@@ -1,0 +1,66 @@
+office: Statistics Finland
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: Statistics Finland [12dt](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__synt/12dt.px/), 1960–2025;
+      the table starts in 1776. 1961–1963 are 0.02–0.07 below the [Human Fertility Database](https://www.humanfertility.org/);
+      other years agree within 0.02.
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: Statistics Finland [12ds](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__synt/12ds.px/), 1990–2025.
+  mab1:
+    tab: Age at first birth
+    title: Mean age of women at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: Statistics Finland [14lg](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__synt/14lg.px/), 1990–2025.
+      Biological mothers.
+  births_order:
+    tab: Births by order
+    title: Total fertility rate by birth order
+    unit: Births per woman
+    decimals: 2
+    color: order
+    note: Statistics Finland [12dm](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__synt/12dm.px/), births
+      by mother's age and birth order, 1990–2025, over mean population of women by single year of age ([11s1](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__vaerak/11s1.px/)).
+      Ages 15–49. The three lines add up to the total fertility rate.
+  marriages:
+    tab: First marriages
+    title: First marriages per 1,000 never-married women by age
+    unit: Per 1,000 never-married women
+    decimals: 1
+    color: age
+    note: Statistics Finland [121u](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ssaaty/121u.px/), 1990–2025.
+      Opposite-sex marriages only. Statistics Finland changed its concept of marriage in 2017.
+  outside_marriage:
+    tab: Births outside marriage
+    title: Births outside marriage
+    unit: '% of births'
+    decimals: 1
+    note: Statistics Finland [12dk](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__synt/12dk.px/), 1970–2025.
+      Includes births to cohabiting parents.
+  tfr_education:
+    tab: Fertility by education
+    title: Total fertility rate by level of education
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: Statistics Finland [13gl](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__synt/13gl.px/), 2006–2025.
+      Women born in Finland. Women still studying count at the highest level they have completed.
+  tfr_origin:
+    tab: Fertility by origin
+    title: Total fertility rate by origin
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: Statistics Finland [13zb](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__synt/13zb.px/), 1990–2025.
+      Foreign background means that both parents, or the only known parent, were born abroad.

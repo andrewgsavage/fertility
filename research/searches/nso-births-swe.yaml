@@ -1,0 +1,46 @@
+id: nso-births-swe
+question: >-
+  Sweden, from Statistics Sweden (SCB): total fertility rate, birth rates by age, age at first birth,
+  births by order, marriages and TFR by mother's region of birth for the country page, from before
+  2000 to the latest year.
+status: partial
+answer: >-
+  TFR 1970-2025, age at first birth, birth counts, births to mothers under 20 and 40 and over, marriages,
+  age at first marriage and TFR by region of birth, all from archived copies of SCB web pages, in
+  analysis/NSO/outputs/countries/SWE.csv. The TFR is within 0.021 of HFD. Birth rates by age and births by
+  order not obtained.
+factors: []
+measurables: [tfr, asfr, births, marriage]
+countries: [SWE]
+pages: [docs/country-data/sweden.md]
+attempts:
+  - date: 2026-12-24
+    tried: SCB statistics database, PxWeb API v1 (BE0101H) and v2 table search, and www.scb.se
+    url: https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101H
+    outcome: blocked
+    why: Every scb.se host refused connections on 23 and 24 December, from curl, Python and WebFetch. Other Swedish sites opened.
+    retry: Try again later; the API needs no key. Table FruktsamhetSum has the TFR, and BE0101H holds births by mother's age and order.
+  - date: 2026-12-24
+    tried: Wayback Machine copies of the SCB API and of saved queries sq/149373, sq/171027, sq/171052 and sq/130526
+    outcome: lacks-it
+    why: Not archived.
+  - date: 2026-12-24
+    tried: SCB report Sveriges framtida befolkning 2026-2070, archived 2026-10-26
+    url: https://web.archive.org/web/20261026041904/https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/befolkningens-sammansattning-och-utveckling/befolkningsframskrivningar/produktrelaterat/rapporter/sveriges-framtida-befolkning-2026-2070/
+    outcome: partial
+    why: Observed TFR 1970-2025, total and by mother's region of birth. No birth rates by age or order.
+  - date: 2026-12-24
+    tried: SCB pages Föräldrars ålder, Födda and Gifta i Sverige, archived 2025-2026
+    url: https://web.archive.org/web/20261023133039/https://www.scb.se/hitta-statistik/sverige-i-siffror/manniskorna-i-sverige/foraldrars-alder-i-sverige/
+    outcome: partial
+    why: Age at first birth 2000-2025, births by year, births to mothers under 20 and 40 and over, age at first marriage to 2024. No other ages, no birth order.
+  - date: 2026-12-24
+    tried: SCB table Befolkningsutveckling 1749-2024, archived 2025-02-28
+    url: https://web.archive.org/web/20250228013104/https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/befolkningens-sammansattning-och-utveckling/befolkningsstatistik/pong/tabell-och-diagram/befolkningsstatistik-i-sammandrag/befolkningsutveckling--fodda-doda-in--och-utvandring-samt-giftermal-och-skilsmassor-17492024/
+    outcome: found
+  - date: 2026-12-24
+    tried: SCB summary table Sveriges befolkning i sammandrag 1960-2025
+    outcome: partial
+    why: Every fifth year only, TFR 1.42 for 2025. The archived copy predates a correction of 2026-06-18.
+next:
+  - Birth rates by age and births by order from the database once it answers, then add asfr and births_order.

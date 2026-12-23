@@ -1,0 +1,73 @@
+office: Statistics Iceland
+indicators:
+  tfr:
+    tab: Total fertility rate
+    title: Total fertility rate
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: Statistics Iceland [MAN05202](https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__Faeddirdanir__faeddir__faedingar/MAN05202.px),
+      1960–2025; the table starts in 1853. 2010 and 2011 are 0.04 and 0.08 below the [Human Fertility Database](https://www.humanfertility.org/),
+      at least partly because the published rates for those years imply 2–3% more women aged 15–44 than Statistics
+      Iceland's current mean population ([MAN08213](https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__fjolsk__Fjolskyldan/MAN08213.px)),
+      so the dip in 2011 is overstated. A few years in the 1960s are also 0.02–0.04 below.
+  asfr:
+    tab: Birth rates by age
+    title: Births per 1,000 women by age
+    unit: Births per 1,000 women
+    decimals: 1
+    color: age
+    note: Statistics Iceland [MAN05201](https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__Faeddirdanir__faeddir__faedingar/MAN05201.px),
+      1960–2025; the table starts in 1853.
+  mab1:
+    tab: Age at first birth
+    title: Mean age of women at first birth
+    unit: Years
+    decimals: 1
+    zero: false
+    note: Statistics Iceland [MAN05103](https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__Faeddirdanir__faeddir__faedingar/MAN05103.px),
+      1961–2025.
+  births_order:
+    tab: Births by order
+    title: Births per 1,000 women aged 15–44 by birth order
+    unit: Births per 1,000 women aged 15–44
+    decimals: 1
+    color: order
+    note: Statistics Iceland [MAN05104](https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__Faeddirdanir__faeddir__faedingar/MAN05104.px),
+      births by order, 1980–2025. Order isn't published by mother's age, so the published rate for all women aged
+      15–44 ([MAN05201](https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__Faeddirdanir__faeddir__faedingar/MAN05201.px))
+      is split by each order's share of births. Unlike the total fertility rate, it also moves with the age mix
+      of women. Births of undisclosed order are left out of the shares.
+  marriages:
+    tab: Marriages
+    title: Marriages per 1,000 people
+    unit: Marriages per 1,000 people
+    decimals: 1
+    note: Statistics Iceland [MAN06100](https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__fjolsk__giftingarogskilnadir__giftingarogskilnadir/MAN06100.px),
+      1971–2020, the last year published. All marriages, including remarriages.
+  coupled:
+    tab: Living with a partner
+    title: Women living with a partner by age
+    unit: '% of women'
+    decimals: 1
+    color: age
+    note: Statistics Iceland [MAN08213](https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__fjolsk__Fjolskyldan/MAN08213.px),
+      mean population, 1998–2025. Married women living with their spouse and women in a registered consensual union,
+      over women of known marital status. Unknown status rose from 7% of women aged 25–29 in 2010 to 16% in 2025,
+      so the later shares cover fewer women; counting them in the base would show a larger fall. Couples who live
+      together without registering it are counted as single.
+  parents:
+    tab: Parents' union
+    title: Births by parents' union
+    unit: '% of births'
+    decimals: 1
+    note: Statistics Iceland [MAN05104](https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__Faeddirdanir__faeddir__faedingar/MAN05104.px),
+      1980–2025.
+  tfr_citizenship:
+    tab: Fertility by citizenship
+    title: Total fertility rate by mother's citizenship
+    unit: Births per woman
+    decimals: 2
+    zero: false
+    note: Statistics Iceland [MAN05303](https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__Faeddirdanir__faeddir__faedingar/MAN05303.px),
+      1998–2025.

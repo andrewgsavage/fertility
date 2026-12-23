@@ -1,0 +1,62 @@
+id: nso-births-usa
+question: 'The United States'' own statistics office series on births for its country page: total fertility
+  rate, birth rates by age, age at first birth, births by order, marriages, and up to three others, from
+  2000 or earlier to the latest year.'
+status: partial
+answer: All wanted series found from NCHS and the Census Bureau, to 2024 or 2025. No age at first birth
+  or birth order for 2025 yet.
+countries:
+- USA
+pages:
+- docs/country-data/united-states.md
+attempts:
+- date: 2026-12-24
+  tried: 'data.cdc.gov (Socrata): yt7u-eiyg birth rates by age 1940-2018, daba-4vfq birth rates by age
+    2016-2024, 6tkz-y37d unmarried rates to 2015'
+  url: https://data.cdc.gov/
+  outcome: partial
+  why: No age at first birth or birth order in any of the birth datasets the catalogue search returned.
+- date: 2026-12-24
+  tried: cdc.gov report PDFs by script (curl)
+  url: https://www.cdc.gov/nchs/products/nvsr.htm
+  outcome: blocked
+  why: HTTP 403 to scripts.
+  retry: Save the PDFs from a browser or a web-fetch tool; pypdf then reads the tables.
+- date: 2026-12-24
+  tried: 'Births: Final Data for 2010, tables 4, 9, 16 and internet table I-1'
+  url: https://www.cdc.gov/nchs/data/nvsr/nvsr61/nvsr61_01.pdf
+  outcome: found
+- date: 2026-12-24
+  tried: 'Births: Final Data for 2015, table 9, birth rates by birth order 1980-2015'
+  url: https://www.cdc.gov/nchs/data/nvsr/nvsr66/nvsr66_01.pdf
+  outcome: found
+- date: 2026-12-24
+  tried: 'Births: Final Data for 2016 to 2023, rates by age and birth order, one report a year'
+  url: https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-1.pdf
+  outcome: found
+- date: 2026-12-24
+  tried: 'Births: Final Data for 2024, tables 2, 4 and 7 (2010-2024)'
+  url: https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf
+  outcome: partial
+  why: Has births by order but not rates; those moved to the natality file User Guide, not tried.
+- date: 2026-12-24
+  tried: Data Brief 571, final 2025 births
+  url: https://www.cdc.gov/nchs/data/databriefs/db571.pdf
+  outcome: partial
+  why: Rates by age only; no TFR, birth order or age at first birth.
+- date: 2026-12-24
+  tried: National marriage rates 2000-2024
+  url: https://www.cdc.gov/nchs/data/dvs/marriage-divorce/national-marriage-divorce-rates-00-24.xlsx
+  outcome: partial
+  why: Per 1,000 people of all ages; no first marriages and no ages.
+- date: 2026-12-24
+  tried: Census Bureau table MS-2, median age at first marriage
+  url: https://www2.census.gov/programs-surveys/demo/tables/families/time-series/marital/ms2.xls
+  outcome: found
+- date: 2026-12-24
+  tried: Census Bureau historical table 1, percent childless by age, 1976-2024
+  url: https://www2.census.gov/programs-surveys/demo/tables/fertility/time-series/his-cps/h1.xlsx
+  outcome: found
+notes: The CPS childlessness table was left off the page, which already has childlessness by age from
+  the Human Fertility Database. Its processing changed in 2012. TFR is within 0.02 of the Human Fertility
+  Database except 2023 (1.621 against 1.595).
