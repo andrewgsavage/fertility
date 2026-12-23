@@ -24,7 +24,7 @@ from pathlib import Path
 import yaml
 
 from common.check import CHART_RE, blocks
-from common.countries import COUNTRIES, leading, name
+from common.countries import COUNTRIES, find, leading, name
 from common.country_views import views
 
 REPO = Path(__file__).resolve().parents[2]
@@ -204,7 +204,7 @@ def _tables(body, iso, whole):
         elif cols and others:
             keep = [k for k in range(len(header)) if k not in others]
             part = ["| " + " | ".join(c[k] for k in keep if k < len(c)) + " |" for c in map(_split_row, rows)]
-        elif whole and not named and not others:
+        elif not named and not others and (find(label) == {iso} or whole and not find(label) - {iso}):
             part = rows
         else:
             continue
@@ -253,7 +253,10 @@ def _unit(unit, doc, title, labels, iso, used):
             tabs.append((tab, _raw("\n".join(frames))))
     if not tabs:
         return ""
-    data = [t for body in unit["data"] for t in _tables(body, iso, all(m == "whole" for m in modes))]
+    # A table that names no country belongs here only if every chart beside it is this country's.
+    every = [views(p).get(iso, {}).get("m") for _, charts in unit["charts"] for folder, file, _ in charts
+             if (p := chart_path(folder, file))]
+    data = [t for body in unit["data"] for t in _tables(body, iso, all(m == "whole" for m in every))]
     if data:
         tabs.append(("Data", _relink("\n\n".join(data), doc, labels)))
     notes = [_relink(n, doc, labels) for n in dict.fromkeys(unit["notes"])]

@@ -40,7 +40,7 @@ def chart(iso, key, ind, df):
         d = df[df["group"] == group].sort_values("year")
         # Leave a gap where years are missing instead of drawing through it.
         d = d.set_index("year").reindex(range(d["year"].min(), d["year"].max() + 1)).reset_index()
-        sparse = d["value"].isna().mean() > 0.3
+        sparse = bool(d["value"].isna().mean() > 0.3)
         color = COLORS[ind["color"]](group) if ind.get("color", "none") in COLORS else PLAIN[i % len(PLAIN)]
         fig.add_trace(go.Scatter(
             x=d["year"], y=d["value"], name=group or ind["title"], mode="lines+markers" if sparse else "lines",
