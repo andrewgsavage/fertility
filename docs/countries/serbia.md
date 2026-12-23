@@ -25,6 +25,8 @@ The main tool is the parental allowance, a payment for each birth up to the four
 Amounts are in nominal dinars and were indexed to prices between the changes shown, so later rises are smaller in real terms. The 2018 amounts were about €846, €2,029, €12,175 and €18,263. The strategy itself and the text of the law were not read; the target and amounts are as reported by the sources linked. The strategy was published in Official Gazette 25/2018.
 
 Spending on the parental allowance was under RSD 15 billion a year up to 2021 and about RSD 44 billion in 2025 ([Biznis.rs 2026](https://biznis.rs/vesti/srbija/roditeljski-dodatak-rekordan-ali-povecanja-nataliteta-zasad-nema/)).
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 The home grant is too small to have moved national births: by March 2026 just over [1,300](https://biznis.rs/vesti/srbija/roditeljski-dodatak-rekordan-ali-povecanja-nataliteta-zasad-nema/) had been paid (see [Housing](../factors/housing.md)), against about 60,000 births a year.

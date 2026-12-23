@@ -25,6 +25,8 @@ The main measure is maternity capital, a voucher that can be spent on housing, a
 
 ```{note}
 Amounts are nominal roubles. The voucher was not raised for inflation for some years from 2016.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 Targets have since been lowered or put back. The [Demography national project](https://legalacts.ru/doc/pasport-natsionalnogo-proekta-demografija-utv-prezidiumom-soveta-pri-prezidente/) aimed for 1.7 by 2024, when the TFR was 1.40. A [2024 decree](https://legalacts.ru/doc/ukaz-prezidenta-rf-ot-07052024-n-309-o-natsionalnykh/) now asks for 1.6 by 2030 and 1.8 by 2036. [Zakharov (2026)](https://doi.org/10.31063/AlterEconomics/2026.23-2.10) estimates that public spending on family and demographic policy has roughly tripled in twenty years, to more than 2.5% of GDP.

@@ -7,7 +7,7 @@ averaged over all other countries in the same calendar years. Averaged over chan
 separately.
 
 Rates: ASFR 20-24 and 25-29, all births and first births, from country_timelines (Eurostat,
-HFD, HFC, Uruguay). A change is used for a rate only if that rate exists for t = -1 and t = 0.
+HFD, HFC, Uruguay, SingStat; not China or Iran, whose only rates are UN estimates). A change is used for a rate only if that rate exists for t = -1 and t = 0.
 
 Outputs (analysis/eurostat/outputs/): policy_event_study_<domain>.html; policy_event_study.csv (one row
 per change, rate and t); policy_event_study_summary.csv (change in trend, slope over t = -1..4 minus
@@ -20,8 +20,8 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.plotting import write_html
-from country_timelines import ROWS, load_events, load_first
-from smartphone_milestones import COUNTRIES, FALL, HFD_CODES, RISE, load_asfr
+from country_timelines import ALL, ROWS, load_events, load_first, singapore_asfr
+from smartphone_milestones import FALL, HFD_CODES, RISE, load_asfr
 from young_fertility import OUTDIR
 
 DOMAINS = {"cash": "Cash benefits", "leave": "Parental leave", "childcare": "Childcare", "housing": "Housing"}
@@ -34,6 +34,7 @@ def rate_table():
     """DataFrame indexed by year, columns (kind, age, iso3), log rate."""
     asfr = load_asfr()
     eurostat_isos = [c for c in asfr if c not in HFD_CODES and c not in ("AUS", "NZL", "URY")]
+    asfr["SGP"] = singapore_asfr()
     src = {"all": asfr, "first": load_first(eurostat_isos)}
     cols = {(k, a, c): np.log(s) for k, d in src.items() for c, v in d.items() for a, s in v.items()}
     return pd.DataFrame(cols).sort_index()
@@ -59,7 +60,7 @@ def relative_paths(events, logs):
                 others = (block.loc[y] - block.loc[base]).drop(e.iso3).dropna()
                 if pd.isna(own) or others.empty:
                     continue
-                rows.append(dict(iso3=e.iso3, country=COUNTRIES[e.iso3][0], year=e.year, domain=e.domain,
+                rows.append(dict(iso3=e.iso3, country=ALL[e.iso3][0], year=e.year, domain=e.domain,
                                  direction=e.direction, description=e.description, row=name, t=t,
                                  diff=100 * (np.exp(own - others.mean()) - 1)))
     return pd.DataFrame(rows)
@@ -77,7 +78,7 @@ def domain_chart(d, domain):
                 g = g.sort_values("t")
                 fig.add_trace(go.Scatter(
                     x=g.t, y=g["diff"], mode="lines", line=dict(color=COLOR[direction], width=1), opacity=0.18,
-                    hovertext=[f"{COUNTRIES[iso][0]} {yr}: {g.description.iloc[0]}<br>t={t:+d}: {v:+.1f}%"
+                    hovertext=[f"{ALL[iso][0]} {yr}: {g.description.iloc[0]}<br>t={t:+d}: {v:+.1f}%"
                                for t, v in zip(g.t, g["diff"])],
                     hoverinfo="text", showlegend=False), row=1, col=j)
             m = x.groupby("t")["diff"].agg(["mean", "count"]).reset_index()

@@ -24,6 +24,8 @@ The broader goal appears in the [*Population Policy Principles 2035*](https://si
 
 ```{note}
 The large-family allowance is paid on top of ordinary child benefit and required at least three children under 19 when introduced. Public spending on family benefits was 3.1% of GDP in 2018, and benefits for large families cost about 0.4% of GDP a year in 2018–2023 (Paas et al. 2026).
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 ## Effect on births

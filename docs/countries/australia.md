@@ -25,6 +25,8 @@ The payment was cut back from 2009 and abolished in 2014. Paid Parental Leave, w
 
 ```{note}
 Budgeted cost of the 2004 payment: A$3.5bn over four years, or about A$2.5bn after savings from the schemes it replaced. It was part of a A$19.2bn [family package](https://reference-budget.tspace.gov.au/2004-05/speech/html/speech.htm) over five years. The table leaves out changes to Family Tax Benefit, child care subsidies and partner pay. The 2002 refund applied to births from July 2001. Sources give the 2009 limit either as A$75,000 in the six months after the birth or as A$150,000 a year.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 ## Effect on births

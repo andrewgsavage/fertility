@@ -27,6 +27,8 @@ Payments at first favoured second and third children. They were extended to firs
 
 ```{note}
 Year is when the measure took effect. Baby Bonus cash is for citizen children of married parents. Amounts are nominal Singapore dollars and exclude matched savings, tax rebates and childcare subsidies unless stated. The S$16,000 is a S$5,000 medical savings grant, S$5,000 more in the child's savings account and S$1,000 a year from age 1 to 6; the last two end in 2027. The start date and S$62,000 total of the 2027 package come from a press report; the government page gives the components and a total of about S$70,000 including medical savings and school grants.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 ## Effect on births

@@ -1,0 +1,44 @@
+iso3,country,year,policy,conditional,basis,url,first,second,third
+AUS,Australia,2013,Baby Bonus cut for later children,,"A$5,000 to A$3,000",https://population.gov.au/sites/population.gov.au/files/2022-03/ANU_Impacts-of-Policies-on-Fertility-Rates-Full-report.pdf,0.0,-1328.0,-1328.0
+AUS,Australia,2014,Baby Bonus abolished,,"A$5,000 (later children A$3,000) replaced by A$2,000 (A$1,000)",https://formerministers.dss.gov.au/13091/a-more-sustainable-family-payments-system/,-1993.0,-1328.0,-1328.0
+BLR,Belarus,2015,Family capital,,"22,500 roubles (2020 amount; USD 10,000 in 2015), mostly locked until age 18",https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2014/december/7412/,0.0,0.0,25793.0
+CHN,China,2025,National childcare subsidy,,"3,600 yuan x 3 years",https://en.nhc.gov.cn/2025-09/12/c_86524.htm,3037.0,3037.0,3037.0
+EST,Estonia,2015,Child allowance raised,,EUR 25.82 x 216 months,https://news.err.ee/114534/sports,8076.0,8076.0,0.0
+EST,Estonia,2017,Large-family allowance,,EUR 300 x 168 months,https://euromod-web.jrc.ec.europa.eu/sites/default/files/2024-01/Y14_CR_EE_final.pdf,0.0,0.0,72987.0
+EST,Estonia,2023,Child and large-family allowances raised,,EUR 20 x 216 months; third child EUR 350 x 168 months,https://euromod-web.jrc.ec.europa.eu/sites/default/files/2024-01/Y14_CR_EE_final.pdf,6256.0,6256.0,85152.0
+EST,Estonia,2024,Large-family allowance cut,,EUR 200 x 168 months,https://news.err.ee/1609007345/riigikogu-passes-amendments-reducing-benefits-for-large-families,0.0,0.0,-48658.0
+FIN,Finland,2024,Child benefit raised under 3,,EUR 26 x 36 months,https://pam.fi/en/stories/in-2024-the-government-will-cut-social-security-and-try-to-push-through-cuts-to-employment-conditions-see-the-list-of-changes,1135.0,1135.0,1135.0
+GRC,Greece,2020,Birth allowance,,one payment,https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2020/Koslowski_et_al_Leave_Policies_2020.pdf,3354.0,3354.0,3354.0
+GRC,Greece,2023,Birth allowance raised,,"EUR 2,400, 2,700 and 3,000, from 2,000",https://ot.gr/2024/01/22/english-edition/support-measures-for-young-families-announced-on-monday,671.0,1174.0,1677.0
+HUN,Hungary,2011,Family tax allowance,tax,"HUF 10,000 a month with one child, 20,000 each with two and 33,000 each with three; x 216 months",https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-04-14/hungarys-ongoing-demographic-decline-increase-birth-rates-only,10273.0,30819.0,60610.0
+HUN,Hungary,2016,"Home grant (CSOK), third child",home,HUF 10m grant,https://dailynewshungary.com/government-offers-eur-32000-for-third-child/,0.0,0.0,47559.0
+HUN,Hungary,2019,Baby-expecting loan written off,loan,"30% of a HUF 10m loan at a second child, the rest at a third",https://2015-2019.kormany.hu/en/ministry-of-human-resources/news/family-protection-action-plan-to-launch-on-1-july,0.0,14268.0,33292.0
+HUN,Hungary,2025,Family tax allowance raised by half,tax,half of the 2011 amounts,https://www.hungarianconservative.com/articles/current/hungary-family-tax-allowance-increase-support/,5136.0,15409.0,30305.0
+ITA,Italy,2022,Assegno unico,,"EUR 6bn a year of extra spending, net of the benefits replaced, / children under 18, x 18 years",https://blogs.lse.ac.uk/socialpolicy/2022/04/08/a-historical-act-the-single-universal-allowance-in-italy,17882.0,17882.0,17882.0
+ITA,Italy,2023,Assegno unico raised in first year,,half of the average EUR 173 a month x 12,https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-12-29;230~art4,1566.0,1566.0,1566.0
+ITA,Italy,2025,Birth bonus,,one payment,https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2025/Dobrotic_et_al__LPRN_2025.pdf,1509.0,1509.0,1509.0
+JPN,Japan,2010,Child allowance (kodomo teate),,"JPY 13,000 x 180 months, less JPY 10,000 to age 3 and 5,000 to age 12 (third child 10,000 to 12)",https://ja.wikipedia.org/wiki/児童手当,13556.0,13556.0,8472.0
+JPN,Japan,2012,Child allowance cut,,"JPY 15,000 to age 3, 10,000 to age 15 (third child 15,000 to 12), less the 2010 amount",https://ja.wikipedia.org/wiki/児童手当,-3389.0,-3389.0,1694.0
+JPN,Japan,2024,Child allowance expanded,,"paid to 18; third child JPY 30,000 x 216 months",https://www.pref.kagawa.lg.jp/kosodate/jidoteate/seidokaisei.html,3389.0,3389.0,37278.0
+KOR,South Korea,2018,Child allowance,,"KRW 100,000 x 84 months",https://www.koreatimes.co.kr/southkorea/health/20190101/govt-to-expand-monthly-allowance-for-children,9284.0,9284.0,9284.0
+KOR,South Korea,2022,First Meeting Voucher and infant allowance,,"KRW 2m + KRW 300,000 x 24 months",https://view.asiae.co.kr/en/article/2021120312131259663,10169.0,10169.0,10169.0
+KOR,South Korea,2023,Parents' benefit,,"KRW 700,000 and 350,000 x 12 months, less the 2022 infant allowance",https://view.asiae.co.kr/en/article/2023010310031334005,5969.0,5969.0,5969.0
+KOR,South Korea,2024,Parents' benefit raised,,"KRW 1m and 500,000 x 12 months, less the 2023 amounts",https://view.asiae.co.kr/en/article/2024011109331307656,5969.0,5969.0,5969.0
+POL,Poland,2016,Family 500+,,PLN 500 x 216 months,https://www.gov.pl/web/family/3-years-of-family-500,0.0,50922.0,50922.0
+POL,Poland,2019,500+ extended to first children,,PLN 500 x 216 months,https://www.gov.pl/web/family/as-of-1-july-2019-the-family-500-programme-without-the-income-criterion,50922.0,0.0,0.0
+POL,Poland,2022,Family care capital,,"PLN 12,000",https://www.gov.pl/web/rodzina/wiecej-o-rodzinnym-kapitale-opiekunczym,0.0,5658.0,5658.0
+POL,Poland,2024,500+ raised to 800+,,PLN 300 x 216 months,https://www.gov.pl/web/family/family-800,30553.0,30553.0,30553.0
+POL,Poland,2024,Active Parent,work,"PLN 1,500 x 24 months, less the care capital it replaced",https://www.gov.pl/web/premier/rusza-program-aktywny-rodzic-czyli-tzw-babciowe,16974.0,11316.0,11316.0
+RUS,Russia,2020,Maternity capital extended to first births,,"voucher at its 2025 rate (RUB 466,617 and 150,000 in 2020)",https://sfr.gov.ru/grazhdanam/semyam_s_detmi/materinskij_kapital/razmer/chto_nuzh_znat,21835.0,7019.0,0.0
+SRB,Serbia,2018,Parental allowance raised,,"RSD 100,000, 240,000 and 1.44m, less 39,898, 156,024 and 280,824",https://ideas.repec.org/a/beo/ekidpr/y2019i34p61-71.html,1105.0,1543.0,21304.0
+SRB,Serbia,2022,First-child allowance raised; one-off for others,,"RSD 100,000 to 300,000; RSD 100,000",https://www.novosti.rs/drustvo/vesti/1155978/prvo-dete-321-900-dinara-svakih-6-meseci-uvecava-pomoc-drzave-namenjena-prosirenju-porodice,3676.0,1838.0,1838.0
+SRB,Serbia,2024,Parental allowance raised,,"RSD 500,000, 600,000 and 2.28m, less the late-2022 amounts",https://www.021.rs/info/srbija/389023/usvojen-rebalans-budzeta-i-povecan-roditeljski-dodatak,3273.0,3807.0,8444.0
+SGP,Singapore,2013,Baby Bonus raised,,"S$4,000 to S$6,000 (third child S$6,000 to S$8,000)",https://www.population.gov.sg/media-centre/speeches/speech-by-minister-grace-fu-at-the-2013-marriage-and-parenthood-package-press-conference/,1900.0,1900.0,1900.0
+SGP,Singapore,2015,Baby Bonus raised,,"to S$8,000 (third child S$10,000)",https://www.population.gov.sg/media-centre/press-releases/jubilee-marriage-and-parenthood-package-to-better-support-families/,1900.0,1900.0,1900.0
+SGP,Singapore,2023,Baby Bonus raised,,"to S$11,000 (third child S$13,000)",https://www.msf.gov.sg/article/programmes/Baby-Bonus-Scheme,2850.0,2850.0,2850.0
+SGP,Singapore,2025,Large Families Scheme,,"S$16,000",https://www.msf.gov.sg/what-we-do/support-families-and-parents/article/programmes/large-families-scheme,0.0,0.0,15203.0
+TWN,Taiwan,2018,Childcare allowance opened to working parents,,"NT$2,500 x 24 months",https://mohw.gov.tw/cp-4344-46545-2.html,4274.0,4274.0,4274.0
+TWN,Taiwan,2019,Childcare allowance to age 5,,"NT$2,500 x 36 months",https://www.sw.ntpc.gov.tw/userfiles/1102400/files/%E6%88%91%E5%9C%8B%E5%B0%91%E5%AD%90%E5%A5%B3%E5%8C%96%E5%B0%8D%E7%AD%96%E8%A8%88%E7%95%AB%28107%E5%B9%B4-113%E5%B9%B4%29.pdf,6412.0,6412.0,6412.0
+TWN,Taiwan,2022,Childcare allowance raised (2021 and 2022),,"NT$5,000, 6,000 and 7,000 x 60 months, less NT$2,500",https://www.sw.ntpc.gov.tw/userfiles/1102400/files/%E6%88%91%E5%9C%8B%E5%B0%91%E5%AD%90%E5%A5%B3%E5%8C%96%E5%B0%8D%E7%AD%96%E8%A8%88%E7%95%AB%28107%E5%B9%B4-113%E5%B9%B4%29.pdf,10686.0,14960.0,19235.0
+TUR,Türkiye,2015,Birth payment,,one payment,https://www.dailysabah.com/business/2015/06/21/100000-mothers-applied-for-birth-allowance-in-may,16.0,22.0,33.0
+TUR,Türkiye,2025,Birth support,,"TL 5,000 once; TL 1,500 or 5,000 x 60 months; less the 2015 payment",https://aile.gov.tr/sss/sosyal-yardimlar-genel-mudurlugu/yeni-dogum-yardimi/,258.0,4912.0,16414.0

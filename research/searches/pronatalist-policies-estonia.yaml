@@ -48,7 +48,7 @@ attempts:
     retry: "Another day."
   - date: 2026-12-23
     tried: "Leave Network annual review 2006, URL in policy_events.csv"
-    url: https://www.leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2000-2007/2006_annual_review.pdf
+    url: https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2000-2007/2006_annual_review.pdf
     outcome: blocked
     why: "HTTP 404."
     retry: "Find the new address from the annual reviews page."

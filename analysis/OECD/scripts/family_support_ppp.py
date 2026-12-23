@@ -1,0 +1,325 @@
+"""What family support is worth per child, in constant 2024 international dollars (PPP).
+
+1. Public spending on families per child from birth to 18, i.e. 18 times one year's spending per child
+   under 18: OECD Family Database PF1.1 (cash, services
+   and tax breaks, % of GDP) x World Bank GDP per head (PPP) / the share of people under 18
+   (UN WPP 2024).
+2. Value to a family of each change in cash support since 2010, by birth order
+   (research/data/policy_value_per_child.csv): the change in what is paid from birth to 18, not
+   discounted, for a child born in 2025, so every amount is converted at the 2025 PPP rate for household
+   consumption (World Bank; Taiwan: IMF GDP rate) and moved to 2024 dollars with the US GDP deflator.
+   An amount fixed years ago and not raised since therefore counts at what it buys now. Rows marked home or loan are paid
+   only to families who buy a home or take the loan, and are kept out of the totals.
+3. Cost to the state of one extra birth, from published studies.
+4. The spending of 1. by type and year (SOCX programmes, which add up to PF1.1's cash and services).
+
+Inputs: data/OECD/PF1_1_public_spending.xlsx (webfs.oecd.org/els-com/Family_Database/PF1_1_Public_spending_on_family_benefits.xlsx);
+data/OECD/socx_pub_fam.csv (sdmx.oecd.org, OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_FAM,1.0);
+data/WB/<indicator>.json (api.worldbank.org/v2/country/all/indicator/<indicator>?format=json&date=2000:2025&per_page=20000)
+and imf_ppp_twn.json (www.imf.org/external/datamapper/api/v1/PPPEX/TWN); data/UN WPP 2024. Outputs (analysis/OECD/outputs/): family_spending_per_child.html and .csv,
+cash_value_per_child.html and .csv, spending_vs_fertility.html, spending_by_type.html and .csv; prints the tables.
+"""
+
+import csv
+import json
+
+import numpy as np
+import openpyxl
+import pandas as pd
+import plotly.graph_objects as go
+from plotly.subplots import make_subplots
+
+from common.paths import REPO, data_dir, outputs_dir
+from common.plotting import write_html
+
+WB = data_dir("WB")
+OUT = outputs_dir("OECD")
+VALUES = REPO / "research" / "data" / "policy_value_per_child.csv"
+BASE = 2024
+YEARS = 18  # childhood, birth to 18
+NAMES = {"AUS": "Australia", "BLR": "Belarus", "CHN": "China", "EST": "Estonia", "FIN": "Finland", "FRA": "France",
+         "GRC": "Greece", "HUN": "Hungary", "ITA": "Italy", "JPN": "Japan", "KOR": "South Korea", "POL": "Poland",
+         "RUS": "Russia", "SRB": "Serbia", "SGP": "Singapore", "TWN": "Taiwan", "TUR": "Türkiye"}
+ORDERS = ["first", "second", "third"]
+COLOR = {"first": "#2a78d6", "second": "#e8a33d", "third": "#3b9c6e"}
+APART = ("home", "loan")  # paid only on a home purchase or loan
+# study: (country, estimate, currency, year, amount)
+EXTRA_BIRTH = [("AUS", "Baby Bonus 2004", 50000, 2004, "lcu"),
+               ("RUS", "Maternity capital 2007", 50000, 2007, "usd"),
+               ("POL", "Family 500+ 2016", 389000, 2016, "usd")]
+
+
+def wb(name):
+    rows = json.loads((WB / f"{name}.json").read_text(encoding="utf-8"))[1]
+    return {(r["countryiso3code"], int(r["date"])): r["value"] for r in rows if r["value"] is not None}
+
+
+def us_prices():
+    """{("USA", year): consumer price index}; 2025, not yet published, from the GDP deflator."""
+    cpi = {k: v for k, v in wb("FP.CPI.TOTL").items() if k[0] == "USA"}
+    cpi["USA", 2025] = cpi["USA", 2024] * 122.36 / 119.03  # World Bank NY.GDP.DEFL.ZS
+    return cpi
+
+
+def ppp_rates():
+    rate = wb("PA.NUS.PRVT.PP")
+    twn = json.loads((WB / "imf_ppp_twn.json").read_text(encoding="utf-8"))["values"]["PPPEX"]["TWN"]
+    rate.update({("TWN", int(y)): v for y, v in twn.items()})
+    return rate
+
+
+def under_18():
+    """{(ISO3, year): (children under 18, share of the population)}, WPP 2024."""
+    d = pd.read_csv(data_dir("UN") / "WPP2024_PopulationBySingleAgeSex_Medium_1950-2023.csv.gz",
+                    usecols=["ISO3_code", "Time", "AgeGrpStart", "PopTotal"], low_memory=False)
+    d = d[(d.Time >= 2000) & d.ISO3_code.notna()]
+    tot = d.groupby(["ISO3_code", "Time"]).PopTotal.sum()
+    kids = d[d.AgeGrpStart < 18].groupby(["ISO3_code", "Time"]).PopTotal.sum()
+    return pd.DataFrame({"kids": kids * 1000, "share": kids / tot})
+
+
+# ---------- 1. spending per child ----------
+
+def fill_tax(s):
+    """Tax breaks with gaps filled between the years either side. The file writes some unreported years
+    as 0 (every other year before 2009; the Netherlands and Japan in 2010), so a 0 between two years with
+    tax breaks counts as a gap."""
+    s = s.astype(float)
+    pos = s[s > 0]
+    if pos.empty:
+        return s
+    inside = (s.index > pos.index[0]) & (s.index < pos.index[-1])
+    filled = s.mask(inside & (s == 0)).interpolate(method="index", limit_area="inside")
+    return s.where(~inside, filled)
+
+
+def oecd_share(start=2005):
+    """iso3, name, year, total % of GDP (cash + services + tax breaks, gaps filled)."""
+    ws = openpyxl.load_workbook(data_dir("OECD") / "PF1_1_public_spending.xlsx", data_only=True)["Time-series"]
+    rows = list(ws.iter_rows(values_only=True))
+    years = {i: int(v) for i, v in enumerate(rows[3]) if v is not None and str(v).isdigit()}
+    part, names, cur = {}, {}, None
+    for r in rows[4:]:
+        if not r[1] or not r[0]:
+            continue
+        kind = str(r[0])[len(str(r[1])):].lstrip("-").lower()
+        if kind == "total":
+            names[r[1]] = str(r[2]).replace("Korea", "South Korea").replace("Slovak Republic", "Slovakia")
+            continue
+        kind = "tax" if kind.startswith("tax") else kind
+        part[r[1], kind] = pd.Series({y: r[i] for i, y in years.items() if isinstance(r[i], (int, float))})
+    out = []
+    for c, n in names.items():
+        s = pd.DataFrame({k: part.get((c, k), pd.Series(dtype=float)) for k in ("cash", "services", "tax")})
+        s = s.sort_index()
+        s["tax"] = fill_tax(s.tax)
+        s = s[s.index >= start]
+        out.append(s.assign(iso3=c, name=n).rename_axis("year").reset_index())
+    return pd.concat(out)
+
+
+def leave_share():
+    """{(ISO3, year): public spending on maternity and parental leave, % of GDP}: SOCX programme 5.1.2,
+    part of PF1.1's cash."""
+    d = pd.read_csv(data_dir("OECD") / "socx_pub_fam.csv", low_memory=False)
+    d = d[(d.UNIT_MEASURE == "PT_B1GQ") & (d.PROGRAMME_TYPE == "TP512")]
+    return d.dropna(subset=["OBS_VALUE"]).set_index(["REF_AREA", "TIME_PERIOD"]).OBS_VALUE.to_dict()
+
+
+def spending():
+    d = oecd_share()
+    leave = leave_share()
+    d["leave"] = [leave.get((c, y), np.nan) for c, y in zip(d.iso3, d.year)]
+    gdp, kids = wb("NY.GDP.PCAP.PP.KD"), under_18()
+    cpi = us_prices()
+    to_base = cpi["USA", BASE] / cpi["USA", 2021]  # the World Bank series is in 2021 dollars
+    d["gdp"] = [gdp.get((c, y), np.nan) for c, y in zip(d.iso3, d.year)]
+    d["share"] = [kids.share.get((c, y), np.nan) for c, y in zip(d.iso3, d.year)]
+    for k in ("cash", "services", "tax", "leave"):
+        d[k + "_child"] = YEARS * d[k] / 100 * d.gdp / d["share"] * to_base
+    d["per_child"] = d.cash_child + d.services_child + d.tax_child
+    d["pct_gdp"] = d.cash + d.services + d.tax
+    return d.dropna(subset=["per_child"])
+
+
+def spending_chart(d):
+    a, b = (d[d.year == y].set_index("name").per_child for y in (2010, 2019))
+    x = pd.DataFrame({"a": a, "b": b}).dropna().sort_values("b")
+    fig = go.Figure()
+    for n, r in x.iterrows():
+        fig.add_trace(go.Scatter(x=[r.a, r.b], y=[n, n], mode="lines", line=dict(color="#c9c8c4", width=2),
+                                 hoverinfo="skip", showlegend=False))
+    for col, year, color in (("a", 2010, "#9a9995"), ("b", 2019, "#2a78d6")):
+        fig.add_trace(go.Scatter(x=x[col], y=x.index, mode="markers", name=str(year), marker=dict(size=9, color=color),
+                                 hovertemplate="%{y}, " + str(year) + ": $%{x:,.0f}<extra></extra>"))
+    fig.update_layout(template="plotly_white", height=20 * len(x) + 110, margin=dict(t=40, l=120, r=20, b=50),
+                      legend=dict(orientation="h", y=1.0, yanchor="bottom", x=0))
+    fig.update_xaxes(title="Public spending on families per child, birth to 18, 2024 PPP $", tickprefix="$",
+                     tickformat=",", rangemode="tozero", gridcolor="#ecebe8")
+    fig.update_yaxes(dtick=1)
+    return fig, x
+
+
+# type: (label, SOCX programmes, colour); tax breaks come from PF1.1
+TYPES = {"benefits": ("Child benefits", ["TP511"], "#257de0"),
+         "leave": ("Leave pay", ["TP512"], "#f2a600"),
+         "childcare": ("Childcare and early education", ["TP521"], "#008a17"),
+         "tax": ("Tax breaks", None, "#ec4647"),
+         "other": ("Other cash and services", ["TP513", "TP522", "TP523"], "#8f8e8a")}
+NOT_IN_PF = {"BGR": "Bulgaria", "HRV": "Croatia", "ROU": "Romania"}  # in SOCX, without tax breaks
+TOP = 150_000  # shared y axis; Luxembourg (up to $307,000) is left out, Chile's 2020-21 payments run off it
+
+
+def by_type():
+    """name, year and each of TYPES, $ per child from birth to 18."""
+    d = pd.read_csv(data_dir("OECD") / "socx_pub_fam.csv", low_memory=False)
+    d = d[d.UNIT_MEASURE == "PT_B1GQ"]
+    p = d.pivot_table(index=["REF_AREA", "TIME_PERIOD"], columns="PROGRAMME_TYPE", values="OBS_VALUE")
+    pf = oecd_share(2000)
+    tax, names = pf.set_index(["iso3", "year"]).tax, {**dict(zip(pf.iso3, pf.name)), **NOT_IN_PF}
+    gdp, kids, cpi = wb("NY.GDP.PCAP.PP.KD"), under_18(), us_prices()
+    out = []
+    for (c, y), r in p.iterrows():
+        if c not in names or (c, y) not in kids.index:
+            continue
+        k = YEARS / 100 * gdp[c, y] / kids.share[c, y] * cpi["USA", BASE] / cpi["USA", 2021]
+        row = {t: k * r[codes].sum(min_count=1) for t, (_, codes, _) in TYPES.items() if codes}
+        out.append({"iso3": c, "name": names[c], "year": y, **row, "tax": k * tax.get((c, y), np.nan)})
+    d = pd.DataFrame(out)
+    # a type a country never reports or always reports as nothing gets no line
+    for t in TYPES:
+        d.loc[~(d.groupby("iso3")[t].transform("max") > 0), t] = np.nan
+    return d[["iso3", "name", "year", *TYPES]].sort_values(["name", "year"])
+
+
+def by_type_chart(d, cols=4):
+    d = d[d.iso3 != "LUX"]
+    names = sorted(d.name.unique())
+    rows = -(-len(names) // cols)
+    height = 160 * rows + 90
+    fig = make_subplots(rows=rows, cols=cols, shared_xaxes="all", shared_yaxes="all", subplot_titles=names,
+                        horizontal_spacing=0.025, vertical_spacing=42 / (height - 90))
+    for i, n in enumerate(names):
+        g = d[d.name == n].set_index("year").reindex(range(2000, d.year.max() + 1))
+        for t, (label, _, color) in TYPES.items():
+            if g[t].notna().any():
+                fig.add_trace(go.Scatter(x=g.index, y=g[t], mode="lines", name=label, legendgroup=t, showlegend=False,
+                                         line=dict(color=color, width=2),
+                                         hovertemplate=n + ", %{x}<br>" + label + ": $%{y:,.0f}<extra></extra>"),
+                              row=i // cols + 1, col=i % cols + 1)
+    for t, (label, _, color) in TYPES.items():
+        fig.add_trace(go.Scatter(x=[None], y=[None], mode="lines", name=label, legendgroup=t,
+                                 line=dict(color=color, width=2)), row=1, col=1)
+    fig.update_xaxes(range=[2000, d.year.max()], tickvals=[2000, 2010, 2020], gridcolor="#ecebe8", tickfont_size=10,
+                     showticklabels=True)
+    fig.update_yaxes(range=[0, TOP], dtick=50_000, tickprefix="$", tickformat="~s", gridcolor="#ecebe8",
+                     tickfont_size=10)
+    fig.update_annotations(font_size=12)
+    fig.add_annotation(text="Public spending per child, birth to 18, 2024 PPP $", textangle=-90, xref="paper",
+                       yref="paper", x=0, xshift=-58, y=0.5, showarrow=False, font_size=12)
+    fig.update_layout(template="plotly_white", height=height, margin=dict(t=60, l=72, r=14, b=30),
+                      legend=dict(orientation="h", y=1, yanchor="bottom", yref="paper", x=0, itemwidth=30))
+    fig.update_layout(legend_y=1 + 24 / (height - 90))
+    return fig
+
+
+# ---------- 2. cash changes ----------
+
+def cash_values():
+    rate, cpi, kids = ppp_rates(), us_prices(), under_18().kids
+    out = []
+    for r in csv.DictReader(VALUES.open(encoding="utf-8")):
+        c, y = r["iso3"], int(r["year"])
+        row = dict(iso3=c, country=NAMES[c], year=y, policy=r["policy"], conditional=r["conditional"], basis=r["basis"],
+                   url=r["url"])
+        for k in ORDERS:
+            v = r[k]
+            v = float(v[6:]) / kids[c, y] * 18 if v.startswith("child:") else float(v)  # national total -> per child
+            row[k] = v / rate[c, 2025] * cpi["USA", BASE] / cpi["USA", 2025]
+        out.append(row)
+    return pd.DataFrame(out)
+
+
+def cash_chart(t):
+    t = t.sort_values("third")
+    fig = go.Figure()
+    for k in ORDERS[::-1]:
+        fig.add_trace(go.Bar(y=t.index, x=t[k], orientation="h", name=f"{k.capitalize()} child", marker_color=COLOR[k],
+                             hovertemplate="%{y}, " + k + " child: $%{x:,.0f}<extra></extra>"))
+    fig.update_layout(template="plotly_white", barmode="group", height=38 * len(t) + 110, bargap=0.25,
+                      margin=dict(t=40, l=110, r=20, b=50),
+                      legend=dict(orientation="h", y=1.0, yanchor="bottom", x=0, traceorder="reversed"))
+    fig.update_xaxes(title="Change in cash support from birth to 18, policies since 2010, 2024 PPP $", tickprefix="$",
+                     tickformat=",", gridcolor="#ecebe8", zeroline=True, zerolinecolor="#9a9995")
+    return fig
+
+
+# ---------- spending against fertility ----------
+
+def tfr():
+    d = pd.read_csv(data_dir("UN") / "WPP2024_Demographic_Indicators_Medium.csv.gz",
+                    usecols=["ISO3_code", "Time", "TFR"], low_memory=False)
+    return d.dropna().set_index(["ISO3_code", "Time"]).TFR
+
+
+def versus_chart(d, x0=2010, x1=2019):
+    f = tfr()
+    p = d.pivot(index="iso3", columns="year", values="per_child")
+    n = d.drop_duplicates("iso3").set_index("iso3").name
+    t = pd.DataFrame({"level": p[x0], "change": 100 * (p[x1] / p[x0] - 1)}).dropna()
+    t["tfr"] = [100 * (f[c, x1] / f[c, x0] - 1) for c in t.index]
+    t["name"] = n.reindex(t.index)
+    fig = make_subplots(rows=1, cols=2, shared_yaxes=True, horizontal_spacing=0.04)
+    for i, (k, title) in enumerate((("level", f"Spending per child, birth to 18, in {x0}, 2024 PPP $"),
+                                    ("change", f"Change in spending per child, {x0}–{x1}")), start=1):
+        fig.add_trace(go.Scatter(x=t[k], y=t.tfr, mode="markers+text", text=t.index, textposition="top center",
+                                 textfont=dict(size=9, color="#6b6b68"), marker=dict(size=8, color="#2a78d6"),
+                                 hovertext=t.name, hovertemplate="%{hovertext}: %{x:,.0f}, TFR %{y:+.0f}%<extra></extra>",
+                                 showlegend=False), row=1, col=i)
+        fig.update_xaxes(title=title, row=1, col=i, gridcolor="#ecebe8")
+    fig.update_xaxes(tickprefix="$", tickformat=",", row=1, col=1)
+    fig.update_xaxes(ticksuffix="%", row=1, col=2)
+    fig.update_yaxes(title=f"Change in TFR, {x0}–{x1}", ticksuffix="%", row=1, col=1)
+    fig.update_yaxes(gridcolor="#ecebe8", zerolinecolor="#9a9995")
+    fig.update_layout(template="plotly_white", height=460, margin=dict(t=20, l=70, r=20, b=50))
+    return fig, t
+
+
+def main():
+    d = spending()
+    d.round(3).to_csv(OUT / "family_spending_per_child.csv", index=False)
+    fig, x = spending_chart(d)
+    write_html(fig, OUT / "family_spending_per_child.html", height=f"{fig.layout.height}px")
+    print(fig.layout.height, "px")
+    print(x.round(-2).astype(int).to_string())
+    fig, t = versus_chart(d)
+    write_html(fig, OUT / "spending_vs_fertility.html")
+    print(t.round(1).to_string())
+    g = wb("NY.GDP.PCAP.PP.KD")
+    t["gdp"] = [100 * (g[c, 2019] / g[c, 2010] - 1) for c in t.index]
+    print("Spearman", t[["level", "change", "tfr", "gdp"]].corr("spearman").round(2).to_string())
+    y = by_type()
+    y.round(0).to_csv(OUT / "spending_by_type.csv", index=False)
+    fig = by_type_chart(y)
+    write_html(fig, OUT / "spending_by_type.html", height=f"{fig.layout.height}px")
+    print(fig.layout.height, "px")
+    v = cash_values()
+    v.round(0).to_csv(OUT / "cash_value_per_child.csv", index=False)
+    tot = v[~v.conditional.isin(APART)].groupby("country")[ORDERS].sum()
+    fig = cash_chart(tot)
+    write_html(fig, OUT / "cash_value_per_child.html", height=f"{fig.layout.height}px")
+    print(fig.layout.height, "px")
+    print(v[["country", "year", "policy", *ORDERS, "conditional"]].to_string(float_format="{:,.0f}".format))
+    print(tot.round(-2).sort_values("third").to_string())
+    f = tfr()
+    iso = v.drop_duplicates("country").set_index("country").iso3
+    chk = tot.assign(tfr=[100 * (f[iso[c], 2023] / f[iso[c], 2010] - 1) for c in tot.index])
+    print(chk.tfr.round(0).to_dict(), chk.corr("spearman").tfr.round(2).to_dict())
+    rate, fx, cpi = ppp_rates(), wb("PA.NUS.FCRF"), us_prices()
+    for c, name, amount, y, unit in EXTRA_BIRTH:
+        lcu = amount * (fx[c, y] if unit == "usd" else 1)
+        print(c, name, round(lcu), "lcu ->", round(lcu / rate[c, y] * cpi["USA", BASE] / cpi["USA", y], -3))
+
+
+if __name__ == "__main__":
+    main()

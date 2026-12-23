@@ -27,6 +27,8 @@ The [2021 decision](https://interpret.csis.org/translations/decision-by-the-cent
 
 ```{note}
 The sources are news reports and one translation, not the legal texts. Only the free part of the Caixin article was read. The VAT change is widely reported as a measure to raise births, but the Euronews report quotes no official giving that reason. The local schemes are examples, not a full list.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 ## Effect on births

@@ -24,6 +24,8 @@ President Macron returned to the older aim in January 2024, saying France would 
 
 ```{note}
 HCSP is the Haut-commissariat à la Stratégie et au Plan, a government advisory body; its *Note d'analyse* 160 (May 2026) is also the source for the 1939 and 1945 measures. It puts family, childcare and maternity benefits at €45bn in 2024, and public spending on families at 2.7% of GDP in 2021 against an OECD average of 2.35%. Légifiscal reported the €1,500 cap when it was announced in June 2013; the Senate report confirms two reductions, in 2013 and 2014. Amounts are those at introduction.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 The state has not restricted abortion as part of this effort: France wrote the freedom to have one into its constitution in March 2024 (see [Abortion](../factors/abortion.md)).
