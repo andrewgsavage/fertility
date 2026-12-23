@@ -21,12 +21,12 @@ Expanding childcare was followed by no change in fertility at 20–24 and a smal
 |---|---|--:|--:|--:|--:|
 | Cut | 1st birth 20–24 | -3.3 | -2.4 | 3 | 0% |
 | Cut | 1st birth 25–29 | -1.3 | -2.0 | 3 | 30% |
-| Cut | 20–24 | -2.1 | -1.9 | 3 | 0% |
+| Cut | 20–24 | -2.2 | -1.9 | 3 | 0% |
 | Cut | 25–29 | -1.0 | -1.2 | 3 | 30% |
-| Expansion | 1st birth 20–24 | -0.0 | -0.5 | 31 | 50% |
-| Expansion | 1st birth 25–29 | +1.3 | +0.9 | 31 | 60% |
-| Expansion | 20–24 | +0.1 | -0.4 | 36 | 40% |
-| Expansion | 25–29 | +0.7 | +0.4 | 36 | 60% |
+| Expansion | 1st birth 20–24 | +0.0 | -0.1 | 32 | 50% |
+| Expansion | 1st birth 25–29 | +1.2 | +0.8 | 32 | 60% |
+| Expansion | 20–24 | +0.2 | -0.3 | 37 | 50% |
+| Expansion | 25–29 | +0.7 | +0.3 | 37 | 60% |
 
 **Changes**
 
@@ -37,14 +37,16 @@ Expanding childcare was followed by no change in fertility at 20–24 and a smal
 | Bulgaria | 2023 | Preschool education compulsory from age 4 | Expansion |  | [Leave network review 2021](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2021/002_Koslowski_et_al_Leave_Review_2021_full.pdf) |
 | Canada | 2022 | Canada-wide child care: regulated fees cut by at least 50%, towards C$10 a day | Expansion | C$27bn+ over 5 years | [ESDC backgrounder 2025](https://www.canada.ca/en/employment-social-development/news/2025/03/toward-10-a-day-an-early-learning-and-child-care-backgrounder0.html) |
 | Chile | 2009 | Chile Crece Contigo: free nursery and kindergarten for vulnerable working families | Expansion | poorest 40% (60% from 2011) | [Ley 20.379 text (BCN via FAOLEX)](https://faolex.fao.org/docs/pdf/chi172534.pdf) |
+| China | 2025 | Final preschool year free in public kindergartens, fees cut by the same amount in private ones | Expansion |  | [State Council](https://english.www.gov.cn/policies/latestreleases/202508/05/content_WS6891ce94c6d0868f4e8f4a7f.html) |
 | Cyprus | 2023 | Free compulsory pre-primary age lowered from 4y8m to 4y, phased to 2025 | Expansion |  | [Leave network annual review 2023](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2023/Blum_etal_LPRN_full_report_2023.pdf) |
 | Czechia | 2018 | Legal priority right to a municipal kindergarten place extended to 3-year-olds | Expansion | age 4 (2017) to age 3 | [Czech Public Defender of Rights 2017 report](https://ochrance.cz/fileadmin/user_upload/ESO/25-2017-DIS-JMK_Recommendations_of_the_Public_Defender_of_Rightson_equal_access_to_preschool_education.pdf) |
 | Denmark | 2004 | Childcare guarantee: right to a full-time place from 26 weeks, regardless of parents' work | Expansion |  | [Scottish Government review of Danish child policy](https://www.gov.scot/publications/international-review-approaches-tackling-child-poverty-denmark/pages/4/) |
-| Finland | 2016 | Right to early childhood education cut to 20 hours a week where a parent is at home | Cut |  | [Northeastern CGLJ note on CUCW v Finland](https://cgljresourcehub.law.northeastern.edu/2020/02/12/european-rights-committee-finds-finlands-current-childcare-coverage-scheme-discriminatory/) |
+| Finland | 2016 | Municipalities may limit early childhood education to 20 hours a week where a parent is at home | Cut |  | [Northeastern CGLJ note on CUCW v Finland](https://cgljresourcehub.law.northeastern.edu/2020/02/12/european-rights-committee-finds-finlands-current-childcare-coverage-scheme-discriminatory/) |
 | Finland | 2020 | Full-time right to early childhood education restored | Expansion |  | [Eurochild](https://eurochild.org/news/early-childhood-education-law-proposed-in-finland/) |
+| Finland | 2023 | Childcare fees cut: income limits for fees raised by 33% | Expansion | about 30,000 more households pay nothing | [Eurofound EU PolicyWatch](https://static.eurofound.europa.eu/covid19db/cases/FI-2023-9_3135.html) |
 | Germany | 2013 | Legal entitlement to a childcare place from age 1 | Expansion |  | [Leave network annual review 2014](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2014/2014_annual_review_korr.pdf) |
 | Greece | 2018 | Compulsory preschool extended from one to two years (from age 4), phased in | Expansion |  | [Leave network review 2018](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2018/Leave_Review_2018.pdf) |
-| Hungary | 2015 | Kindergarten attendance compulsory (place guaranteed) from age 3 | Expansion | from age 5 to age 3 | [Leave network annual review 2017 (Hungary)](https://www.leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2017/Leave_Review_2017_final2.pdf) |
+| Hungary | 2015 | Kindergarten attendance compulsory (place guaranteed) from age 3 | Expansion | from age 5 to age 3 | [Leave network annual review 2017 (Hungary)](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2017/Leave_Review_2017_final2.pdf) |
 | Ireland | 2010 | Free preschool year (ECCE) for children aged about 3-4 | Expansion |  | [Comptroller and Auditor General 2010 report ch. 49](https://www.audit.gov.ie/en/find-report/publications/2011/2010-annual-report-chapter-49-childcare-facilities.pdf) |
 | Ireland | 2016 | Free preschool (ECCE) extended from one year to up to two, from age 3 | Expansion | average 38 to 61 weeks | [Eurydice Ireland: organisation of ECEC](https://eurydice.eacea.ec.europa.eu/eurypedia/ireland/organisation-early-childhood-education-and-care) |
 | Italy | 2017 | Nursery bonus: €1,000 a year towards nursery fees for under-3s | Expansion | €1,000 a year | [Leave network review 2017](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2017/Leave_Review_2017_final2.pdf) |
@@ -61,9 +63,9 @@ Expanding childcare was followed by no change in fertility at 20–24 and a smal
 | Norway | 2009 | Legal right to a kindergarten place from age one | Expansion |  | [Eurydice Norway: access](https://eurydice.eacea.ec.europa.eu/eurypedia/norway/access) |
 | Norway | 2024 | Maximum kindergarten fee cut from NOK 3,000 to 2,000 a month | Expansion | -33% | [Eurydice Norway: access](https://eurydice.eacea.ec.europa.eu/eurypedia/norway/access) |
 | Norway | 2025 | Maximum kindergarten fee cut from NOK 2,000 to 1,200 a month | Expansion | -40% | [Eurydice Norway: access](https://eurydice.eacea.ec.europa.eu/eurypedia/norway/access) |
-| Poland | 2017 | Legal entitlement to an ECEC place for 3-year-olds | Expansion |  | [Leave network annual review 2018 (Poland)](https://www.leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2018/Leave_Review_2018.pdf) |
+| Poland | 2017 | Legal entitlement to an ECEC place for 3-year-olds | Expansion |  | [Leave network annual review 2018 (Poland)](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2018/Leave_Review_2018.pdf) |
 | Portugal | 2022 | Free crèche (Creche Feliz) for children born from Sept 2021, phased in | Expansion |  | [Leave network review 2023](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2023/Blum_etal_LPRN_full_report_2023.pdf) |
-| Slovakia | 2025 | Guaranteed kindergarten place from age 3 (age 4 from September 2024) | Expansion |  | [Leave network annual review 2024 (Slovak Republic)](https://www.leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2024/Dobrotic_et_al_LPR_2024_full__002_.pdf) |
+| Slovakia | 2025 | Guaranteed kindergarten place from age 3 (age 4 from September 2024) | Expansion |  | [Leave network annual review 2024 (Slovak Republic)](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2024/Dobrotic_et_al_LPR_2024_full__002_.pdf) |
 | Slovenia | 2008 | Free kindergarten for second child when two siblings attend | Expansion |  | [ESPN Flash Report 2019/07 (Slovenia)](https://ec.europa.eu/social/BlobServlet?docId=20697&langId=en) |
 | Slovenia | 2012 | Free kindergarten for second child replaced by 70% fee subsidy | Cut |  | [ESPN Flash Report 2019/07 (Slovenia)](https://ec.europa.eu/social/BlobServlet?docId=20697&langId=en) |
 | Slovenia | 2021 | Kindergarten free again for the younger child when siblings attend | Expansion |  | [Eurydice Slovenia ECEC funding](https://eurydice.eacea.ec.europa.eu/eurypedia/slovenia/early-childhood-and-school-education-funding) |
@@ -79,9 +81,9 @@ Expanding childcare was followed by no change in fertility at 20–24 and a smal
 
 :::{tab-item} Notes
 ```{note}
-Changes: found by the same search for 48 countries; sources and the rule for 'major' are on [Country timelines](country-timelines.md). Rates: ASFR at 20–24 and 25–29 and first-birth rates from Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) and [demo_fordagec](https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table), the [Human Fertility Database](https://www.humanfertility.org), the [Human Fertility Collection](https://www.fertilitydata.org/) and Uruguay's MSP, 2005–2024. Values are the % difference from the year before the change, minus the same difference averaged over all other countries in those years. Change in trend: the slope over the year before to 4 years after, minus the slope over 4 years before to the year before, in points a year; a change needs 3 or more years on each side. Changes in one country a year or two apart share years, so they are not independent. Governments often act after births have fallen, so a later rise can be a rebound rather than an effect.
+Changes: found for 51 countries, 18 of them searched in more depth; sources and the rule for 'major' are on [Country timelines](country-timelines.md). Rates: ASFR at 20–24 and 25–29 and first-birth rates from Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) and [demo_fordagec](https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table), the [Human Fertility Database](https://www.humanfertility.org), the [Human Fertility Collection](https://www.fertilitydata.org/) Uruguay's MSP and [Singapore's Department of Statistics](https://tablebuilder.singstat.gov.sg/table/TS/M810091), 2005–2024. China is listed but not averaged, as its yearly rates by age were not available. Values are the % difference from the year before the change, minus the same difference averaged over all other countries in those years. Change in trend: the slope over the year before to 4 years after, minus the slope over 4 years before to the year before, in points a year; a change needs 3 or more years on each side. Changes in one country a year or two apart share years, so they are not independent. Governments often act after births have fallen, so a later rise can be a rebound rather than an effect.
 
-National changes to legal entitlements, free hours and fee caps, 2004–2025, 48 countries. First births at 25–29: +1.3 points a year on average across 31 expansions, less than twice its standard error. Cuts: Finland 2016, the Netherlands 2012, Slovenia 2012.
+National changes to legal entitlements, free hours and fee caps, 2004–2025. First births at 25–29: +1.2 points a year on average across 32 expansions, less than twice its standard error. Cuts: Finland 2016, the Netherlands 2012, Slovenia 2012.
 ```
 :::
 

@@ -25,6 +25,8 @@ Earlier efforts were short-lived or relied on persuasion. The 2003 bonus covered
 
 ```{note}
 ISEE is an income and wealth indicator adjusted for household size. Assegno unico amounts are those in the 2021 decree, which are uprated each year. The average payment in 2025 was €173 a month per child ([government report, 2026](https://famiglia.governo.it/media/22fijmv1/relazione-quinta-auu_def_vistata.pdf)). The table leaves out smaller and regional schemes, and the first phase of the *bonus bebè*, which is listed on [Child benefits](../factors/child-benefits.md). Wider context: [Parental leave](../factors/parental-leave.md), [Childcare provision](../factors/childcare-provision.md).
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 Real spending on the five main birth-related measures rose from about €11 billion in 2021 to €19 billion in 2024, according to the [CPI Observatory](https://osservatoriocpi.unicatt.it/ocpi-pubblicazioni-la-spesa-pubblica-per-la-natalita-resta-bassa) at the Catholic University in Milan. Over 90% of it is cash. The target for new nursery places under the EU-funded recovery plan was meanwhile cut from 264,000 to 150,000.

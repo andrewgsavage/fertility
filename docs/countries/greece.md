@@ -25,6 +25,8 @@ The present programme began with the birth allowance of 2020, introduced [for de
 
 ```{note}
 The table lists the main measures, not all of them. The birth allowance was expected to cost about €180 million a year, 0.1% of GDP ([Proto Thema 2020](https://en.protothema.gr/2020/02/05/its-national-preservation-greece-offers-baby-bonus-to-boost-birthrate/)). Spending on all pro-child measures was put at about €1 billion a year in 2024 ([Reuters, via the Express Tribune](https://tribune.com.pk/story/2495668/entertainment)). The €1.6 billion cost of the [2025 tax package](https://en.protothema.gr/2025/09/06/mitsotakis-tax-revolution-major-tax-cuts-for-young-people-families-and-property-see-rates-and-examples/) includes cuts for people without children. Amounts from 2023 on, except the maternity benefit, are from press reports, not the laws. Related tables: [child benefits](../factors/child-benefits.md), [parental leave](../factors/parental-leave.md), [childcare](../factors/childcare-provision.md).
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 ## Effect on births

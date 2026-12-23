@@ -24,6 +24,8 @@ Most of the support goes to people who work, marry or buy a home, and it rises s
 
 ```{note}
 Target and 2017 plan: [Portfolio](https://www.portfolio.hu/en/economy/20170526/orban-dreams-of-making-hungarys-population-great-again-383191), 26 May 2017; the quote is the newspaper's wording. The 2027 changes were passed in November 2026 under the government of Péter Magyar. Several amounts are from press reports, not the legal texts. The table leaves out smaller measures, [parental leave](../factors/parental-leave.md) and [childcare](../factors/childcare-provision.md). Spending: officials have cited 5–6% of GDP; the OECD figure for 2019 is about 3.1%, including 0.7% in tax relief, as reported by [OSW](https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-04-14/hungarys-ongoing-demographic-decline-increase-birth-rates-only).
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 A 2022 decree also requires doctors to show women seeking an [abortion](../factors/abortion-by-age.md) signs of the foetus's vital functions. [Critics](https://cz.boell.org/en/2022/10/19/heartbeat-decree-hungary) asked whether it was meant to raise births, but no official statement giving that reason was found.

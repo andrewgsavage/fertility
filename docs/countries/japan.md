@@ -26,6 +26,8 @@ That changed under Prime Minister Abe, whose government adopted a "desired ferti
 
 ```{note}
 The history and the 1.8 goal are from Matsuura (2026), [*Looking Back on 30 Years of Measures to Address the Declining Birthrate*](https://www.jil.go.jp/english/jli/documents/2026/058-01.pdf), Japan Labor Issues 10(58). The ¥3.6 trillion figure is from [International IDEA](https://www.idea.int/democracytracker/report/japan/december-2023). The quotation is from the English version of the Cabinet's 2023 Basic Policies. The table lists the main measures, not all of them. Allowance for first and second children after 2024: ¥15,000 a month under age 3, then ¥10,000.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 ## Effect on births

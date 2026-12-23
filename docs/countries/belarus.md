@@ -23,6 +23,8 @@ Support came as long paid leave, cash and housing, and leaned increasingly towar
 
 ```{note}
 Targets are from a table compiled from the programme texts by [Rebenok (2017)](https://elib.bsu.by/bitstream/123456789/181015/1/%d0%a0%d0%b5%d0%b1%d0%b5%d0%bd%d0%be%d0%ba.pdf), a student conference paper; the programmes themselves were not read. The decree's wording is translated from Russian and is from its consolidated text, with amendments to 2024. No reliable total for spending was found.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 Family capital is a deposit, not cash in hand. Families can generally use it only once the child turns 18, with earlier use allowed for purposes such as housing, education and some medical services. This makes it worth less to parents deciding on a birth now than its headline amount suggests.

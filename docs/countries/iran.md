@@ -27,6 +27,8 @@ The Youthful Population and Protection of the Family law followed in November 20
 
 ```{note}
 The official text of the 2021 law was not read. Its provisions are taken from Human Rights Watch (written before the law took effect) and Femena, a women's rights group, both critics of the law. The table shows what was enacted, not what was delivered. Loan amounts and a reliable total for spending were not found.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 ## Effect on births

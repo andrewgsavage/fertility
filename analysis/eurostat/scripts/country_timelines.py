@@ -10,6 +10,8 @@ smartphone_milestones.py; a button switches to each year's % change from the yea
   (mean of 1 January this year and next), averaged over the five ages, for the countries whose
   all-births rates come from Eurostat (France from 2013, a series break); HFD asfrRRbo ASFR1 for
   the HFD countries. None for Australia, New Zealand and Uruguay.
+- Countries on this page only (EXTRA): Singapore, SingStat M810091 rates by age (all births);
+  China and Iran, total fertility rate from UN WPP 2024 estimates, in place of rates by age.
 - Smartphones: first year mobile internet use among 16-24s passes 60% (Eurostat I_IUMP);
   elsewhere the Google Trends app-store search take-off year + 3, the median gap between the
   two where both exist.
@@ -20,6 +22,7 @@ Outputs (analysis/eurostat/outputs/): country_timelines_<region>.html, one per r
 events as a Markdown table and each chart's height.
 """
 
+import json
 import re
 
 import numpy as np
@@ -30,7 +33,7 @@ from plotly.subplots import make_subplots
 from common.paths import REPO, data_dir
 from common.plotting import write_html
 from smartphone_milestones import (COUNTRIES, FALL, HFD_CODES, LAST_YEAR, LIMIT, MID, PEAK_FROM, REGIONS,
-                                   RISE, SHORT, group_means, load_asfr, milestones, slope_breaks, year_of)
+                                   RISE, SHORT, TAKEOFF, group_means, load_asfr, milestones, slope_breaks, year_of)
 from young_fertility import DATA, NAMES, OUTDIR
 
 HFD_BO = data_dir("HFD") / "HFD" / "asfrRRbo.txt"
@@ -38,12 +41,21 @@ ORDER_FROM = {"FRA": 2013}
 SEARCH_LAG = 3  # median years from app-store search take-off to mobile internet >60%
 ROWS = [("all", "20-24", "20–24"), ("all", "25-29", "25–29"),
         ("first", "20-24", "1st birth 20–24"), ("first", "25-29", "1st birth 25–29")]
+TFR_ROWS = [("tfr", "all", "TFR")]
+# Countries with policies but no place in smartphone_milestones: ISO3 -> (name, region).
+EXTRA = {"CHN": ("China", "East Asia"), "IRN": ("Iran", "East Asia"), "SGP": ("Singapore", "East Asia")}
+ALL = {**COUNTRIES, **EXTRA}
+UN_TFR = ("CHN", "IRN")
+REGION_NAME = {"East Asia": "Asia"}
+SGP_JSON = data_dir("NSO") / "asia" / "sgp_M810091.json"
+WPP = data_dir("UN") / "WPP2024_Demographic_Indicators_Medium.csv.gz"
 PER_COUNTRY = 78  # px per country: five rows plus the gap
 GAP = 10  # px between countries
 SHOCKS = {2008: "2008 crash", 2020: "COVID-19"}
-SYMBOL = {"phone": "📱", "cash": "💶", "leave": "🍼", "childcare": "🧸", "housing": "🏠", "abortion": "⚖️"}
+SYMBOL = {"phone": "📱", "cash": "💶", "leave": "🍼", "childcare": "🧸", "housing": "🏠", "abortion": "⚖️",
+          "births": "👶"}
 KIND_NAME = {"phone": "Smartphones", "cash": "Cash benefit", "leave": "Parental leave", "childcare": "Childcare",
-             "housing": "Housing aid", "abortion": "Abortion law"}
+             "housing": "Housing aid", "abortion": "Abortion law", "births": "Limits on births"}
 # Ring round a policy icon: blue for an expansion or liberalisation, red for a cut or restriction.
 RING = {"pro": RISE, "lib": RISE, "cut": FALL, "restrict": FALL}
 POLICIES = REPO / "research" / "data" / "policy_events.csv"
@@ -95,6 +107,33 @@ def load_first(eurostat_isos):
     return {c: {a: s[s.index <= LAST_YEAR] for a, s in v.items()} for c, v in out.items()}
 
 
+def singapore_asfr():
+    """{"20-24": Series, "25-29": Series}, births per 1,000 resident women."""
+    d = json.loads(SGP_JSON.read_text(encoding="utf-8"))["Data"]["row"]
+    out = {}
+    for r in d:
+        age = r["rowText"].replace(" Years", "").replace(" ", "")
+        if age in ("20-24", "25-29"):
+            s = pd.Series({int(c["key"]): pd.to_numeric(c["value"], errors="coerce") for c in r["columns"]}).dropna()
+            out[age] = s[s.index <= LAST_YEAR]
+    return out
+
+
+def un_tfr():
+    """{ISO3: Series} of WPP estimates (to 2023) for UN_TFR."""
+    d = pd.read_csv(WPP, usecols=["ISO3_code", "Time", "TFR"], low_memory=False)
+    d = d[d.ISO3_code.isin(UN_TFR) & (d.Time <= 2023)]
+    return {c: g.set_index("Time").TFR.sort_index() for c, g in d.groupby("ISO3_code")}
+
+
+def extra_milestones():
+    """The entries country_events and region_chart need, for EXTRA. No smartphone year for China,
+    where Google is blocked and its search data can't date take-off."""
+    take = pd.read_csv(TAKEOFF).set_index("country").search_takeoff
+    return {c: dict(name=n, region=r, mobile=None, search=int(take[n]) if n in take.index and c != "CHN" else None)
+            for c, (n, r) in EXTRA.items()}
+
+
 # ---------- events ----------
 
 def country_events(c, m):
@@ -122,15 +161,16 @@ def yearly_changes(s):
 
 def region_chart(region, countries, ms, fits, series):
     n = len(countries)
-    label = lambda c: SHORT.get(COUNTRIES[c][0], COUNTRIES[c][0])
+    label = lambda c: SHORT.get(ALL[c][0], ALL[c][0])
     plot_h = PER_COUNTRY * n
     fig = make_subplots(rows=n, cols=1, shared_xaxes=True, vertical_spacing=GAP / plot_h)
     scale = [[0, FALL], [0.5, MID], [1, RISE]]
     for i, c in enumerate(countries, start=1):
         head = f"<b>{label(c)}</b>"
-        cats = [head] + [r[2] for r in ROWS]
+        rows = TFR_ROWS if c in UN_TFR else ROWS
+        cats = [head] + [r[2] for r in rows]
         ys, base, length, val, text = [], [], [], [], []
-        for kind, age, name in ROWS:
+        for kind, age, name in rows:
             res = fits[c].get((kind, age))
             if res is None:
                 continue
@@ -146,7 +186,7 @@ def region_chart(region, countries, ms, fits, series):
                                                         y=1, yanchor="top", thickness=12)),
             hovertext=text, hoverinfo="text", showlegend=False), row=i, col=1)
         ys, base, val, text = [], [], [], []
-        for kind, age, name in ROWS:
+        for kind, age, name in rows:
             s = series[c].get((kind, age))
             if s is None or fits[c].get((kind, age)) is None:
                 continue
@@ -214,14 +254,20 @@ def main():
                 s = src.get(c, {}).get(age)
                 series[c][(kind, age)] = s
                 fits[c][(kind, age)] = None if s is None else slope_breaks(s)
+    extra = {"SGP": {("all", a): s for a, s in singapore_asfr().items()},
+             **{c: {("tfr", "all"): s} for c, s in un_tfr().items()}}
+    ms.update(extra_milestones())
+    for c, d in extra.items():
+        series[c] = d
+        fits[c] = {k: slope_breaks(s) for k, s in d.items()}
     for region in REGIONS:
-        countries = sorted((c for c in ms if ms[c]["region"] == region), key=lambda c: COUNTRIES[c][0])
+        countries = sorted((c for c in ms if ms[c]["region"] == region), key=lambda c: ALL[c][0])
         fig, height = region_chart(region, countries, ms, fits, series)
-        name = f"country_timelines_{slug(region)}.html"
+        name = f"country_timelines_{slug(REGION_NAME.get(region, region))}.html"
         write_html(fig, OUTDIR / name)
         print(f"{name}: {height}px")
     print("\n| Country | Year | Change | Size | Source |\n|---|--:|---|---|---|")
-    ev = load_events().assign(country=lambda d: d.iso3.map(lambda c: COUNTRIES[c][0])).sort_values(["country", "year"])
+    ev = load_events().assign(country=lambda d: d.iso3.map(lambda c: ALL[c][0])).sort_values(["country", "year"])
     for e in ev.itertuples():
         size = "" if pd.isna(e.size) else e.size
         print(f"| {e.country} | {e.year} | {SYMBOL[e.domain]} { {"cut": "Cut: ", "restrict": "Restricted: "}.get(e.direction, "")}{e.description} | {size} "

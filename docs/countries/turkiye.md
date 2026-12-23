@@ -22,6 +22,8 @@ Formal policy followed slowly. The development plan for 2014–2018 was the firs
 
 ```{note}
 The table covers the main national measures, not every family benefit. Amounts are in current lira and are not adjusted for inflation. The 2015 amounts are those the ministry deducts from the new support for families already paid under the old rules. The earlier laws, plan aims and loan launch dates are as described in the vision document (Ministry of Family and Social Services). The loan terms are from a newspaper report of August 2026, which also says each child defers repayment by up to 12 months. No reliable total for spending was found.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 ### Abortion

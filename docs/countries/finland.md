@@ -28,6 +28,8 @@ Most of what has been enacted had other aims, such as sharing care between paren
 The table covers the largest national changes found, not every benefit. Aims for the leave reform and fertility treatment are as described by the working group; those for the 2020 childcare change are the arguments of the Central Union for Child Welfare, which campaigned for it. Eurochild describes the 2020 law as a proposal; the working group confirms that children now have a full-time entitlement. Kela, the social insurance institution, last reimbursed private fertility treatment in 2022.
 
 The working group's report (Publications of the Finnish Government 2025:35, in Finnish) is also the source for the wording of the 2023 government programme. Ministry press pages could not be opened, so the table may miss proposals adopted since March 2025.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 ## Effect on births

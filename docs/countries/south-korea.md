@@ -23,6 +23,8 @@ A 2005 framework act on low birth rates set up a presidential committee and [fiv
 
 ```{note}
 Main national measures and the local bonuses; not a complete list. KRW 1m was about USD 725 in June 2024. The leave study gives amounts in US dollars. The 2024 mortgage terms are those at launch.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 The government reports very large spending on the plans: [KRW 380 trillion from 2006 to 2020](https://view.asiae.co.kr/en/article/2021081313594120510). That total includes ageing measures as well as births. Housing support, much of it loans, made up [nearly half of the 2022 low-birth-rate budget](https://www.kedglobal.com/newsView/ked202304260005). Spending on families was about 1.6% of GDP, against an OECD average of 2.3%, so the headline figure overstates how much reached parents.

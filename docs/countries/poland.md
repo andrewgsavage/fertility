@@ -24,6 +24,8 @@ The programme cost about 1.2% of GDP in its first year and took Poland from amon
 
 ```{note}
 The table covers the largest measures, not every family benefit. The 2023 leave change mainly implemented an EU directive, and Active Parent mainly aims to return mothers to work, so neither is purely a births policy. The Strategy's text could not be opened: its goal is taken from press coverage on the day of the cabinet meeting, and its adoption from a [parliamentary question](https://api.sejm.gov.pl/sejm/term10/interpellations/9107/body).
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 ## Effect on births

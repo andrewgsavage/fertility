@@ -27,6 +27,8 @@ The [2018 plan](https://www.sw.ntpc.gov.tw/userfiles/1102400/files/%E6%88%91%E5%
 
 ```{note}
 The 2018 plan is the Executive Yuan's Countermeasures for the Low Birth Rate (2018–2024), first approved in July 2018 and read here in the version revised in January 2021. Its planned budget rises from NT$26.8bn in 2018 to NT$94.8bn in 2024, counting central, fund, special and local budgets. These are plans, not outturns. The allowance amounts from 2018 are the standard rates. Low-income families got more at first, and families taxed at 20% or above were excluded under the plan. Local grants vary with birth order and residence, and Pingtung pays less than the range shown.
+
+Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
 ```
 
 Larger payments are planned. The Cabinet has [budgeted](https://focustaiwan.tw/politics/202608170023) for NT$5,000 a month for every child up to 18 from 2027. An opposition law creating state savings accounts for children [passed in July 2026](https://www.taipeitimes.com/News/front/archives/2026/07/25/2003861340), but the premier declined to countersign it.

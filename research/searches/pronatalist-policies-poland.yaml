@@ -51,7 +51,7 @@ attempts:
     retry: "Read from offset 100000."
   - date: 2026-12-24
     tried: "Leave Network annual reviews 2013 and 2025, Poland notes"
-    url: https://www.leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2025/Dobrotic_et_al__LPRN_2025.pdf
+    url: https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2025/Dobrotic_et_al__LPRN_2025.pdf
     outcome: blocked
     why: "HTTP 404 at both addresses used in policy_events.csv. Used Kurowska 2019 (publisher's page) and a King's College London review that cites the 2025 Poland note."
     retry: "Find the new addresses from https://www.leavenetwork.org/annual-review-reports."
