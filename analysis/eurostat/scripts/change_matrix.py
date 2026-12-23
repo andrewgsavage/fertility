@@ -27,6 +27,9 @@ Outcomes:
 - The Philippines, the Dominican Republic, Cuba, Puerto Rico, Tunisia, Algeria and Human Fertility Collection countries: TFR and births per woman by
   5-year group (group_outcomes; analysis/NSO/scripts/more_births_by_age.py). The Philippines, Cuba and Puerto Rico also have rates by
   birth order, so first births per woman summed over the groups before give % with a child by 25-40.
+- China: TFR, births per woman and first births from census and survey tables, and % of women married at the 2010 and
+  2020 censuses (group_outcomes, china_couples; analysis/NSO/scripts/china_births_by_age.py). Its cells are indicative:
+  births were under-counted in 2010.
 - Türkiye: Eurostat TFR and births per woman only; its births by order start in 2018.
 - Mauritius (not in HFD): TFR, all-birth rates and with a child by age from Human Fertility
   Collection order-specific rates, 2005 onward (mauritius_outcomes; analysis/HFC/outputs from
@@ -104,6 +107,7 @@ COUNTRIES = {
     "ARG": (None, "Argentina"),  # not in HFD, no birth order: see group_outcomes()
     "THA": (None, "Thailand"), "MYS": (None, "Malaysia"), "SGP": (None, "Singapore"),
     "HKG": (None, "Hong Kong"),  # no birth order: see group_outcomes()
+    "CHN": (None, "China"),  # census and survey tables: see group_outcomes() and INDICATIVE
     "TUR": ("TR", "Türkiye"),  # Eurostat births by order only from 2018
     "MUS": (None, "Mauritius"),  # not in HFD: see mauritius_outcomes()
     # Births per woman by 5-year group only, or by order in groups (Cuba, Puerto Rico): see group_outcomes()
@@ -119,7 +123,7 @@ REGION_MEMBERS = {
     "Southern Europe": ("CYP", "ESP", "GRC", "ITA", "MLT", "PRT"),
     "Central & Eastern Europe": ("BGR", "CZE", "EST", "HRV", "HUN", "LTU", "LVA", "MNE", "POL", "ROU", "SRB", "SVK", "SVN"),
     "English-speaking": ("AUS", "CAN", "NZL", "USA"),
-    "East Asia": ("HKG", "JPN", "KOR", "MNG", "TWN"),
+    "East Asia": ("CHN", "HKG", "JPN", "KOR", "MNG", "TWN"),
     "Southeast Asia": ("MYS", "PHL", "SGP", "THA"),
     "South & Central Asia": ("BGD", "IND", "KAZ"),
     "Latin America": ("ARG", "BRA", "CHL", "COL", "MEX", "URY"),
@@ -129,6 +133,9 @@ REGION_MEMBERS = {
 }
 REGIONS = {iso: r for r, members in REGION_MEMBERS.items() for iso in members}
 assert set(REGIONS) == set(COUNTRIES), set(COUNTRIES) ^ set(REGIONS)
+# Countries whose birth and couple cells are faded and left out of medians, counts and fits, with the reason shown.
+INDICATIVE = {"CHN": "Indicative: births were under-counted in 2010 and better counted in 2020, so falls are understated and rises "
+                     "overstated. Couples are married women only."}
 HFD_TFR_CODES = {"GBRTENW": "GBR", "DEUTNP": "DEU", "FRATNP": "FRA"}
 # % with a child by 30 where HFD has no birth-order table for 2010-2019: first-birth rates summed to age 29.
 # France's birth-order series breaks between 2006 and 2013, so only 2013 onward is used.
@@ -185,7 +192,8 @@ CENSUS_COUPLE_ROWS = {"couple_census_20_24": ("Y20-24",), "couple_census_25_29":
 # Lets 2005 reach the 2001 round. New Zealand's nearest censuses are 2013 and 2018.
 CENSUS_COUPLE_TOL = {**{c: 4 for c in COUNTRIES}, "NZL": 3}
 CENSUS_COUPLE_SOURCES = {"AUS": "ABS census", "CAN": "Statistics Canada census", "NZL": "Stats NZ census",
-                         "GBR": "ONS census, England and Wales", "JPN": "Japan census", "KOR": "Korea census"}
+                         "GBR": "ONS census, England and Wales", "JPN": "Japan census", "KOR": "Korea census",
+                         "CHN": "China census, married women only"}
 # Women with a spouse by actual status, registered or not, and women of stated status.
 # Japan: Statistics Bureau census via IPSS Population Statistics table 6-22, unknown status excluded
 # (not the 2015-20 imputed values, which IPSS table 6-24 uses). Korea: KOSIS census tables
@@ -244,6 +252,7 @@ M30_ESTIMATES = {**{c: "estimate, Human Fertility Collection first-birth rates" 
                  "MUS": "estimate, Human Fertility Collection first-birth rates",
                  "CUB": "estimate, first births per woman by 5-year group (HFC to 2013, then ONEI rates × UN DYB order shares)",
                  "PRI": "estimate, NCHS first births by 5-year group over Census women",
+                 "CHN": "estimate, census first births by single year of age; 2020 for 2019, births under-counted in 2010",
                  "PHL": "estimate, PSA registered first births by 5-year group over UN WPP women; 2009 for 2010"}
 EU2ISO = {v[0]: k for k, v in COUNTRIES.items() if v[0]}
 EUROSTAT_COUPLE_BREAKS = ("DNK", "SWE")  # jumps of 15-25 points between years
@@ -349,6 +358,15 @@ def canada_couples():
     return out
 
 
+def china_couples():
+    """{year: {age: (married, total)}}, women, census table 5-3 (analysis/NSO/scripts/china_births_by_age.py)."""
+    d = pd.read_csv(ROOT / "analysis" / "NSO" / "outputs" / "married_chn.csv")
+    out = {}
+    for r in d.itertuples():
+        out.setdefault(int(r.year), {})[f"Y{r.group}"] = (r.married, r.women)
+    return out
+
+
 def load_ess_couples():
     """% of women 25-34 living with a partner, pooled ESS rounds: ({iso: {year: %}}, {iso: {year: standard error}})."""
     geo = {**EU2ISO, "GB": "GBR", "GR": "GRC"}
@@ -392,7 +410,7 @@ def load_census_couples():
               2021: (census_couple_table("cens_21fe_r2", "&unit=NR&isced11=TOTAL"), ("CPL",))}
     national = {"AUS": australia_couples(), "CAN": canada_couples(),
                 "NZL": {y: {a: (c, c + n) for a, (c, n) in v.items()} for y, v in NZ_COUPLES.items()},
-                "GBR": EW_COUPLES, "JPN": JP_COUPLES, "KOR": KR_COUPLES}
+                "GBR": EW_COUPLES, "JPN": JP_COUPLES, "KOR": KR_COUPLES, "CHN": china_couples()}
     rows = {k: {} for k in CENSUS_COUPLE_ROWS}
     sources = {k: {} for k in CENSUS_COUPLE_ROWS}
     for key, ages in CENSUS_COUPLE_ROWS.items():
@@ -712,12 +730,13 @@ def nso_outcomes(iso):
 # Countries with births per woman by 5-year age group only (no birth order): source label for the ASFR rows.
 GROUP_SOURCE = {"ARG": "DEIS births ÷ UN WPP women", "THA": "Ministry of Public Health births ÷ UN WPP women",
                 "MYS": "DOSM", "SGP": "SingStat (residents)", "HKG": "Human Fertility Collection",
+                "CHN": "NBS census (surveys between censuses)",
                 "CUB": "ONEI / Human Fertility Collection", "PHL": "PSA registered births ÷ UN WPP women", "DOM": "ONE births ÷ UN WPP women", "PRI": "NCHS births ÷ Census women", "TUN": "INS",
                 "DZA": "ONS (births split by age from labour force surveys)",
                 **{c: "Human Fertility Collection (official)" for c in
                    ("ARM", "AZE", "BGD", "BHR", "GEO", "IND", "ISR", "KAZ", "LUX", "MNE", "MNG", "SRB")}}
-# Of those, countries with rates by birth order in 5-year groups (analysis/NSO/outputs/asfr_more.csv).
-GROUP_ORDER = ("CUB", "PRI", "PHL")
+# Of those, countries with rates by birth order in 5-year groups (analysis/NSO/outputs/asfr_more.csv, asfr_chn.csv).
+GROUP_ORDER = ("CUB", "PRI", "PHL", "CHN")
 _GROUP = {}
 
 
@@ -725,12 +744,12 @@ def group_outcomes(iso):
     """{"tfr": {year: TFR}, "asfr": DataFrame(year, group, asfr)} for a country with births by 5-year age group
     but no birth order: Argentina (analysis/NSO/scripts/argentina_births_by_age.py); Thailand, Malaysia, Singapore and
     Hong Kong (analysis/NSO/scripts/asia_births_by_age.py); Cuba, Puerto Rico, Tunisia, Algeria and HFC countries
-    (analysis/NSO/scripts/more_births_by_age.py). For GROUP_ORDER countries, also age: {year: % with a child}, from
+    (analysis/NSO/scripts/more_births_by_age.py); China (analysis/NSO/scripts/china_births_by_age.py). For GROUP_ORDER countries, also age: {year: % with a child}, from
     first births per woman summed over the 5-year groups before that age."""
     if not _GROUP:
-        more = pd.read_csv(NSO_OUT / "asfr_more.csv")
+        more = pd.concat([pd.read_csv(NSO_OUT / "asfr_more.csv"), pd.read_csv(NSO_OUT / "asfr_chn.csv")])
         t = pd.concat([pd.read_csv(NSO_OUT / "tfr_arg.csv").assign(iso="ARG"), pd.read_csv(NSO_OUT / "tfr_asia.csv"),
-                       pd.read_csv(NSO_OUT / "tfr_more.csv")])
+                       pd.read_csv(NSO_OUT / "tfr_more.csv"), pd.read_csv(NSO_OUT / "tfr_chn.csv")])
         a = pd.concat([pd.read_csv(NSO_OUT / "asfr_arg.csv").assign(iso="ARG"), pd.read_csv(NSO_OUT / "asfr_asia.csv"),
                        more[more.order == "total"]])
         for c in GROUP_SOURCE:
@@ -1487,12 +1506,13 @@ def build(reference=None, own_target=False):
         falling_set = {c for c in order if d_tfr[c] < -0.1}
 
     rows = []
+    counted = [c for c in order if c not in INDICATIVE]
     for age in CHILD_AGES:
         key = f"mothers_by_{age}"
         cells = {c: child_change(parity[key].get(c), c) for c in order}
-        before = [-v for c in order if (v := change(parity[key].get(c), 2001, BASE)) is not None]
+        before = [-v for c in counted if (v := change(parity[key].get(c), 2001, BASE)) is not None]
         rows.append(dict(key=key, label=f"With a child by {age}", group="Women with a child", kind="outcome", unit="%", direction=-1,
-                         cells=cells, before=median(before), after=median([-v for v in cells.values() if v is not None]),
+                         cells=cells, before=median(before), after=median([-v for c in counted if (v := cells[c]) is not None]),
                          sources={**m30_sources, **CENSUS_SOURCES}))
     for key, label, group, *_ in RATE_ROWS:
         cells = {c: pct_change(rates[key].get(c)) for c in order}
@@ -1502,9 +1522,9 @@ def build(reference=None, own_target=False):
                          before=median(before), after=median(after)))
     for key, label, _ in ASFR_ROWS:
         cells = {c: pct_change(asfr[key].get(c)) for c in order}
-        before = [-v for c in order if (v := pct_change(asfr[key].get(c), 2001, BASE)) is not None]
+        before = [-v for c in counted if (v := pct_change(asfr[key].get(c), 2001, BASE)) is not None]
         rows.append(dict(key=key, label=label, group=ASFR_GROUP, kind="outcome", unit="%", pct=True, direction=-1,
-                         cells=cells, before=median(before), after=median([-v for v in cells.values() if v is not None]),
+                         cells=cells, before=median(before), after=median([-v for c in counted if (v := cells[c]) is not None]),
                          sources=asfr_sources[key]))
     for key, label, direction, page, group in FACTORS:
         s = factors[key]
@@ -1579,10 +1599,16 @@ def build(reference=None, own_target=False):
         if r["group"] in GROUP_NOTES:
             r["group_note"] = GROUP_NOTES[r["group"]]
 
+    for r in rows:  # indicative countries: faded in every birth and couple row
+        for c, note in INDICATIVE.items():
+            if r["cells"].get(c) is not None and (r["kind"] in ("outcome", "ratio") or r["group"] == COUPLE_GROUP):
+                r["low_confidence"] = {**r.get("low_confidence", {}), c: True}
+                r["low_note"] = {**r.get("low_note", {}), c: note}
+
     for r in rows:
         low = r.get("low_confidence", {})
         pairs = [(r["direction"] * v, -target[c]) for c, v in r["cells"].items()
-                 if v is not None and target[c] is not None and not low.get(c)]
+                 if v is not None and target[c] is not None and not low.get(c) and c not in INDICATIVE]
         r["n"] = len(pairs)  # countries in the fit
         r["fit"] = corr([p[0] for p in pairs], [p[1] for p in pairs]) if r["kind"] == "factor" and len(pairs) >= MIN_FIT_N else None
         vals = sorted(abs(v) for v in r["cells"].values() if v is not None)
@@ -1620,7 +1646,7 @@ def scatters(countries, rows):
         if r["kind"] != "factor":
             continue
         pts = [(c, v, d_m30[c]) for c, v in r["cells"].items()
-               if v is not None and d_m30[c] is not None and not r.get("low_confidence", {}).get(c)]
+               if v is not None and d_m30[c] is not None and not r.get("low_confidence", {}).get(c) and c not in INDICATIVE]
         fig = go.Figure(go.Scatter(
             x=[p[1] for p in pts], y=[p[2] for p in pts], mode="markers+text", text=[p[0] for p in pts],
             textposition="top center", textfont=dict(size=10, color="#6b7280"),

@@ -12,6 +12,8 @@ countries:
 period:
 - 2000
 - 2020
+scripts:
+- analysis/NSO/scripts/china_births_by_age.py
 measurables:
 - asfr
 - tfr

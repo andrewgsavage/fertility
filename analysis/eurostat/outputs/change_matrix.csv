@@ -17,6 +17,7 @@ mothers_by_25,CUB,-7.507
 mothers_by_25,GRC,-7.007
 mothers_by_25,GBR,-11.383
 mothers_by_25,NLD,-6.355
+mothers_by_25,CHN,-11.889
 mothers_by_25,HRV,-7.018
 mothers_by_25,ITA,-5.621
 mothers_by_25,CAN,-7.927
@@ -84,6 +85,7 @@ mothers_by_30,CUB,-12.323
 mothers_by_30,GRC,-11.726
 mothers_by_30,GBR,-11.704
 mothers_by_30,NLD,-11.05
+mothers_by_30,CHN,-10.923
 mothers_by_30,HRV,-10.884
 mothers_by_30,ITA,-10.765
 mothers_by_30,CAN,-10.616
@@ -151,6 +153,7 @@ mothers_by_35,CUB,-12.102
 mothers_by_35,GRC,-11.566
 mothers_by_35,GBR,-7.293
 mothers_by_35,NLD,-7.813
+mothers_by_35,CHN,-9.131
 mothers_by_35,HRV,-6.262
 mothers_by_35,ITA,-13.241
 mothers_by_35,CAN,-8.575
@@ -218,6 +221,7 @@ mothers_by_40,CUB,-11.756
 mothers_by_40,GRC,-9.618
 mothers_by_40,GBR,-3.888
 mothers_by_40,NLD,-4.766
+mothers_by_40,CHN,-8.889
 mothers_by_40,HRV,-2.535
 mothers_by_40,ITA,-13.369
 mothers_by_40,CAN,-6.636
@@ -285,6 +289,7 @@ first_20_24,CUB,
 first_20_24,GRC,-46.408
 first_20_24,GBR,
 first_20_24,NLD,-39.827
+first_20_24,CHN,
 first_20_24,HRV,-31.068
 first_20_24,ITA,
 first_20_24,CAN,-37.8
@@ -352,6 +357,7 @@ first_25_29,CUB,
 first_25_29,GRC,-27.818
 first_25_29,GBR,-21.587
 first_25_29,NLD,-25.271
+first_25_29,CHN,
 first_25_29,HRV,-24.624
 first_25_29,ITA,
 first_25_29,CAN,-21.802
@@ -419,6 +425,7 @@ first_30_34,CUB,
 first_30_34,GRC,-6.184
 first_30_34,GBR,-7.804
 first_30_34,NLD,-11.069
+first_30_34,CHN,
 first_30_34,HRV,-0.169
 first_30_34,ITA,
 first_30_34,CAN,-11.476
@@ -486,6 +493,7 @@ first_35_39,CUB,
 first_35_39,GRC,16.781
 first_35_39,GBR,14.332
 first_35_39,NLD,9.895
+first_35_39,CHN,
 first_35_39,HRV,35.673
 first_35_39,ITA,
 first_35_39,CAN,-2.546
@@ -553,6 +561,7 @@ second_20_24,CUB,
 second_20_24,GRC,15.603
 second_20_24,GBR,
 second_20_24,NLD,8.991
+second_20_24,CHN,
 second_20_24,HRV,3.294
 second_20_24,ITA,
 second_20_24,CAN,3.227
@@ -620,6 +629,7 @@ second_25_29,CUB,
 second_25_29,GRC,-12.903
 second_25_29,GBR,12.771
 second_25_29,NLD,-6.4
+second_25_29,CHN,
 second_25_29,HRV,-4.77
 second_25_29,ITA,
 second_25_29,CAN,-2.199
@@ -687,6 +697,7 @@ second_30_34,CUB,
 second_30_34,GRC,-13.818
 second_30_34,GBR,15.563
 second_30_34,NLD,-8.277
+second_30_34,CHN,
 second_30_34,HRV,4.981
 second_30_34,ITA,
 second_30_34,CAN,0.906
@@ -754,6 +765,7 @@ second_35_39,CUB,
 second_35_39,GRC,-2.583
 second_35_39,GBR,13.745
 second_35_39,NLD,3.222
+second_35_39,CHN,
 second_35_39,HRV,15.672
 second_35_39,ITA,
 second_35_39,CAN,12.334
@@ -821,6 +833,7 @@ asfr_15_19,CUB,-1.059
 asfr_15_19,GRC,-22.488
 asfr_15_19,GBR,-52.598
 asfr_15_19,NLD,-52.242
+asfr_15_19,CHN,15.593
 asfr_15_19,HRV,-26.49
 asfr_15_19,ITA,-44.756
 asfr_15_19,CAN,-53.729
@@ -888,6 +901,7 @@ asfr_20_24,CUB,-12.725
 asfr_20_24,GRC,-39.232
 asfr_20_24,GBR,-36.214
 asfr_20_24,NLD,-36.405
+asfr_20_24,CHN,-22.837
 asfr_20_24,HRV,-26.491
 asfr_20_24,ITA,-32.481
 asfr_20_24,CAN,-34.401
@@ -955,6 +969,7 @@ asfr_25_29,CUB,-13.616
 asfr_25_29,GRC,-24.915
 asfr_25_29,GBR,-17.946
 asfr_25_29,NLD,-20.089
+asfr_25_29,CHN,17.985
 asfr_25_29,HRV,-14.322
 asfr_25_29,ITA,-19.799
 asfr_25_29,CAN,-17.199
@@ -1022,6 +1037,7 @@ asfr_30_34,CUB,2.461
 asfr_30_34,GRC,-3.003
 asfr_30_34,GBR,-10.632
 asfr_30_34,NLD,-7.067
+asfr_30_34,CHN,39.588
 asfr_30_34,HRV,12.809
 asfr_30_34,ITA,-8.668
 asfr_30_34,CAN,-2.268
@@ -1089,6 +1105,7 @@ asfr_35_39,CUB,6.18
 asfr_35_39,GRC,14.123
 asfr_35_39,GBR,-1.228
 asfr_35_39,NLD,5.668
+asfr_35_39,CHN,40.976
 asfr_35_39,HRV,37.702
 asfr_35_39,ITA,-0.909
 asfr_35_39,CAN,10.077
@@ -1156,6 +1173,7 @@ sum_couple_20_24,CUB,
 sum_couple_20_24,GRC,-3.991
 sum_couple_20_24,GBR,-3.449
 sum_couple_20_24,NLD,-5.557
+sum_couple_20_24,CHN,-12.856
 sum_couple_20_24,HRV,-6.369
 sum_couple_20_24,ITA,-2.41
 sum_couple_20_24,CAN,-4.513
@@ -1223,6 +1241,7 @@ sum_couple_25_29,CUB,
 sum_couple_25_29,GRC,-18.664
 sum_couple_25_29,GBR,
 sum_couple_25_29,NLD,-5.548
+sum_couple_25_29,CHN,-11.955
 sum_couple_25_29,HRV,-10.851
 sum_couple_25_29,ITA,-11.364
 sum_couple_25_29,CAN,-6.007
@@ -1290,6 +1309,7 @@ sum_couple_30_34,CUB,
 sum_couple_30_34,GRC,-16.997
 sum_couple_30_34,GBR,0.97
 sum_couple_30_34,NLD,-3.242
+sum_couple_30_34,CHN,-4.72
 sum_couple_30_34,HRV,-6.764
 sum_couple_30_34,ITA,-11.308
 sum_couple_30_34,CAN,-2.323
@@ -1357,6 +1377,7 @@ sum_couple_35_39,CUB,
 sum_couple_35_39,GRC,-12.769
 sum_couple_35_39,GBR,4.73
 sum_couple_35_39,NLD,-2.898
+sum_couple_35_39,CHN,-3.513
 sum_couple_35_39,HRV,-4.718
 sum_couple_35_39,ITA,-8.121
 sum_couple_35_39,CAN,-0.746
@@ -1424,6 +1445,7 @@ couple_18_24,CUB,
 couple_18_24,GRC,-3.991
 couple_18_24,GBR,-3.449
 couple_18_24,NLD,-7.74
+couple_18_24,CHN,
 couple_18_24,HRV,
 couple_18_24,ITA,-2.41
 couple_18_24,CAN,
@@ -1491,6 +1513,7 @@ couple_under_25,CUB,
 couple_under_25,GRC,
 couple_under_25,GBR,
 couple_under_25,NLD,-5.557
+couple_under_25,CHN,
 couple_under_25,HRV,
 couple_under_25,ITA,
 couple_under_25,CAN,-2.63
@@ -1558,6 +1581,7 @@ couple_25_34,CUB,
 couple_25_34,GRC,
 couple_25_34,GBR,-4.795
 couple_25_34,NLD,-4.554
+couple_25_34,CHN,
 couple_25_34,HRV,
 couple_25_34,ITA,
 couple_25_34,CAN,-2.69
@@ -1625,6 +1649,7 @@ couple_25_29,CUB,
 couple_25_29,GRC,
 couple_25_29,GBR,
 couple_25_29,NLD,-5.548
+couple_25_29,CHN,
 couple_25_29,HRV,
 couple_25_29,ITA,
 couple_25_29,CAN,
@@ -1692,6 +1717,7 @@ couple_30_34,CUB,
 couple_30_34,GRC,
 couple_30_34,GBR,0.97
 couple_30_34,NLD,-3.242
+couple_30_34,CHN,
 couple_30_34,HRV,
 couple_30_34,ITA,
 couple_30_34,CAN,
@@ -1759,6 +1785,7 @@ couple_35_39,CUB,
 couple_35_39,GRC,
 couple_35_39,GBR,4.73
 couple_35_39,NLD,-2.898
+couple_35_39,CHN,
 couple_35_39,HRV,
 couple_35_39,ITA,
 couple_35_39,CAN,
@@ -1826,6 +1853,7 @@ couple_census_20_24,CUB,
 couple_census_20_24,GRC,-12.181
 couple_census_20_24,GBR,-3.252
 couple_census_20_24,NLD,-6.916
+couple_census_20_24,CHN,-12.856
 couple_census_20_24,HRV,-6.369
 couple_census_20_24,ITA,-5.861
 couple_census_20_24,CAN,-4.513
@@ -1893,6 +1921,7 @@ couple_census_25_29,CUB,
 couple_census_25_29,GRC,-18.664
 couple_census_25_29,GBR,
 couple_census_25_29,NLD,-5.355
+couple_census_25_29,CHN,-11.955
 couple_census_25_29,HRV,-10.851
 couple_census_25_29,ITA,-11.364
 couple_census_25_29,CAN,-6.007
@@ -1960,6 +1989,7 @@ couple_census_30_34,CUB,
 couple_census_30_34,GRC,-16.997
 couple_census_30_34,GBR,
 couple_census_30_34,NLD,-3.739
+couple_census_30_34,CHN,-4.72
 couple_census_30_34,HRV,-6.764
 couple_census_30_34,ITA,-11.308
 couple_census_30_34,CAN,-2.323
@@ -2027,6 +2057,7 @@ couple_census_25_34,CUB,
 couple_census_25_34,GRC,-18.38
 couple_census_25_34,GBR,-2.737
 couple_census_25_34,NLD,-4.584
+couple_census_25_34,CHN,-6.255
 couple_census_25_34,HRV,-8.474
 couple_census_25_34,ITA,-11.702
 couple_census_25_34,CAN,-3.916
@@ -2094,6 +2125,7 @@ couple_census_35_39,CUB,
 couple_census_35_39,GRC,-12.769
 couple_census_35_39,GBR,0.289
 couple_census_35_39,NLD,-3.351
+couple_census_35_39,CHN,-3.513
 couple_census_35_39,HRV,-4.718
 couple_census_35_39,ITA,-8.121
 couple_census_35_39,CAN,-0.746
@@ -2161,6 +2193,7 @@ couple_ess_25_34,CUB,
 couple_ess_25_34,GRC,
 couple_ess_25_34,GBR,-3.633
 couple_ess_25_34,NLD,-7.883
+couple_ess_25_34,CHN,
 couple_ess_25_34,HRV,
 couple_ess_25_34,ITA,
 couple_ess_25_34,CAN,
@@ -2228,6 +2261,7 @@ sum_ratio_20_24,CUB,
 sum_ratio_20_24,GRC,0.358
 sum_ratio_20_24,GBR,-0.369
 sum_ratio_20_24,NLD,-0.137
+sum_ratio_20_24,CHN,0.059
 sum_ratio_20_24,HRV,0.066
 sum_ratio_20_24,ITA,0.006
 sum_ratio_20_24,CAN,-0.271
@@ -2295,6 +2329,7 @@ sum_ratio_25_29,CUB,
 sum_ratio_25_29,GRC,0.163
 sum_ratio_25_29,GBR,
 sum_ratio_25_29,NLD,-0.121
+sum_ratio_25_29,CHN,-0.028
 sum_ratio_25_29,HRV,0.085
 sum_ratio_25_29,ITA,-0.025
 sum_ratio_25_29,CAN,-0.159
@@ -2362,6 +2397,7 @@ sum_ratio_30_34,CUB,
 sum_ratio_30_34,GRC,0.091
 sum_ratio_30_34,GBR,-0.111
 sum_ratio_30_34,NLD,-0.064
+sum_ratio_30_34,CHN,-0.065
 sum_ratio_30_34,HRV,0.046
 sum_ratio_30_34,ITA,-0.06
 sum_ratio_30_34,CAN,-0.107
@@ -2429,6 +2465,7 @@ sum_ratio_35_39,CUB,
 sum_ratio_35_39,GRC,0.073
 sum_ratio_35_39,GBR,-0.116
 sum_ratio_35_39,NLD,-0.023
+sum_ratio_35_39,CHN,-0.068
 sum_ratio_35_39,HRV,0.058
 sum_ratio_35_39,ITA,-0.098
 sum_ratio_35_39,CAN,-0.094
@@ -2496,6 +2533,7 @@ ratio_15_24,CUB,
 ratio_15_24,GRC,
 ratio_15_24,GBR,
 ratio_15_24,NLD,-0.062
+ratio_15_24,CHN,
 ratio_15_24,HRV,
 ratio_15_24,ITA,
 ratio_15_24,CAN,-0.175
@@ -2563,6 +2601,7 @@ ratio_25_29,CUB,
 ratio_25_29,GRC,
 ratio_25_29,GBR,
 ratio_25_29,NLD,-0.078
+ratio_25_29,CHN,
 ratio_25_29,HRV,
 ratio_25_29,ITA,
 ratio_25_29,CAN,
@@ -2630,6 +2669,7 @@ ratio_25_34,CUB,
 ratio_25_34,GRC,
 ratio_25_34,GBR,0.005
 ratio_25_34,NLD,-0.02
+ratio_25_34,CHN,
 ratio_25_34,HRV,
 ratio_25_34,ITA,
 ratio_25_34,CAN,-0.091
@@ -2697,6 +2737,7 @@ ratio_30_34,CUB,
 ratio_30_34,GRC,
 ratio_30_34,GBR,-0.025
 ratio_30_34,NLD,0.005
+ratio_30_34,CHN,
 ratio_30_34,HRV,
 ratio_30_34,ITA,
 ratio_30_34,CAN,
@@ -2764,6 +2805,7 @@ ratio_35_39,CUB,
 ratio_35_39,GRC,
 ratio_35_39,GBR,-0.026
 ratio_35_39,NLD,0.056
+ratio_35_39,CHN,
 ratio_35_39,HRV,
 ratio_35_39,ITA,
 ratio_35_39,CAN,
@@ -2831,6 +2873,7 @@ ratio_census_20_24,CUB,
 ratio_census_20_24,GRC,0.462
 ratio_census_20_24,GBR,-0.483
 ratio_census_20_24,NLD,-0.134
+ratio_census_20_24,CHN,0.059
 ratio_census_20_24,HRV,0.066
 ratio_census_20_24,ITA,0.194
 ratio_census_20_24,CAN,-0.271
@@ -2898,6 +2941,7 @@ ratio_census_25_34,CUB,
 ratio_census_25_34,GRC,0.025
 ratio_census_25_34,GBR,-0.206
 ratio_census_25_34,NLD,-0.126
+ratio_census_25_34,CHN,-0.084
 ratio_census_25_34,HRV,-0.016
 ratio_census_25_34,ITA,-0.095
 ratio_census_25_34,CAN,-0.168
@@ -2965,6 +3009,7 @@ ratio_census_35_39,CUB,
 ratio_census_35_39,GRC,0.007
 ratio_census_35_39,GBR,-0.156
 ratio_census_35_39,NLD,-0.05
+ratio_census_35_39,CHN,-0.072
 ratio_census_35_39,HRV,0.004
 ratio_census_35_39,ITA,-0.121
 ratio_census_35_39,CAN,-0.12
@@ -3032,6 +3077,7 @@ ratio_ess_25_34,CUB,
 ratio_ess_25_34,GRC,
 ratio_ess_25_34,GBR,-0.105
 ratio_ess_25_34,NLD,-0.039
+ratio_ess_25_34,CHN,
 ratio_ess_25_34,HRV,
 ratio_ess_25_34,ITA,
 ratio_ess_25_34,CAN,
@@ -3099,6 +3145,7 @@ abortion_rate_under_20,CUB,
 abortion_rate_under_20,GRC,
 abortion_rate_under_20,GBR,-7.646
 abortion_rate_under_20,NLD,
+abortion_rate_under_20,CHN,
 abortion_rate_under_20,HRV,-0.931
 abortion_rate_under_20,ITA,-2.66
 abortion_rate_under_20,CAN,
@@ -3166,6 +3213,7 @@ abortion_rate_20_24,CUB,
 abortion_rate_20_24,GRC,
 abortion_rate_20_24,GBR,-0.672
 abortion_rate_20_24,NLD,
+abortion_rate_20_24,CHN,
 abortion_rate_20_24,HRV,-0.202
 abortion_rate_20_24,ITA,-4.324
 abortion_rate_20_24,CAN,
@@ -3233,6 +3281,7 @@ abortion_rate_25_29,CUB,
 abortion_rate_25_29,GRC,
 abortion_rate_25_29,GBR,4.123
 abortion_rate_25_29,NLD,
+abortion_rate_25_29,CHN,
 abortion_rate_25_29,HRV,-0.613
 abortion_rate_25_29,ITA,-3.625
 abortion_rate_25_29,CAN,
@@ -3300,6 +3349,7 @@ abortion_rate_30_34,CUB,
 abortion_rate_30_34,GRC,
 abortion_rate_30_34,GBR,4.261
 abortion_rate_30_34,NLD,
+abortion_rate_30_34,CHN,
 abortion_rate_30_34,HRV,-1.138
 abortion_rate_30_34,ITA,-2.164
 abortion_rate_30_34,CAN,
@@ -3367,6 +3417,7 @@ abortion_rate_35,CUB,
 abortion_rate_35,GRC,
 abortion_rate_35,GBR,2.677
 abortion_rate_35,NLD,
+abortion_rate_35,CHN,
 abortion_rate_35,HRV,-0.687
 abortion_rate_35,ITA,-1.083
 abortion_rate_35,CAN,
@@ -3434,6 +3485,7 @@ abort_first_20_24,CUB,
 abort_first_20_24,GRC,
 abort_first_20_24,GBR,3.0
 abort_first_20_24,NLD,
+abort_first_20_24,CHN,
 abort_first_20_24,HRV,
 abort_first_20_24,ITA,2.1
 abort_first_20_24,CAN,
@@ -3501,6 +3553,7 @@ abort_first_25_29,CUB,
 abort_first_25_29,GRC,
 abort_first_25_29,GBR,3.0
 abort_first_25_29,NLD,
+abort_first_25_29,CHN,
 abort_first_25_29,HRV,
 abort_first_25_29,ITA,-0.4
 abort_first_25_29,CAN,
@@ -3568,6 +3621,7 @@ abort_first_30_34,CUB,
 abort_first_30_34,GRC,
 abort_first_30_34,GBR,3.0
 abort_first_30_34,NLD,
+abort_first_30_34,CHN,
 abort_first_30_34,HRV,
 abort_first_30_34,ITA,-0.3
 abort_first_30_34,CAN,
@@ -3635,6 +3689,7 @@ abort_first_35,CUB,
 abort_first_35,GRC,
 abort_first_35,GBR,-0.1
 abort_first_35,NLD,
+abort_first_35,CHN,
 abort_first_35,HRV,
 abort_first_35,ITA,-0.8
 abort_first_35,CAN,
@@ -3702,6 +3757,7 @@ abort_later_20_24,CUB,
 abort_later_20_24,GRC,
 abort_later_20_24,GBR,9.7
 abort_later_20_24,NLD,
+abort_later_20_24,CHN,
 abort_later_20_24,HRV,
 abort_later_20_24,ITA,-5.7
 abort_later_20_24,CAN,
@@ -3769,6 +3825,7 @@ abort_later_25_29,CUB,
 abort_later_25_29,GRC,
 abort_later_25_29,GBR,9.7
 abort_later_25_29,NLD,
+abort_later_25_29,CHN,
 abort_later_25_29,HRV,
 abort_later_25_29,ITA,-5.0
 abort_later_25_29,CAN,
@@ -3836,6 +3893,7 @@ abort_later_30_34,CUB,
 abort_later_30_34,GRC,
 abort_later_30_34,GBR,9.7
 abort_later_30_34,NLD,
+abort_later_30_34,CHN,
 abort_later_30_34,HRV,
 abort_later_30_34,ITA,-3.1
 abort_later_30_34,CAN,
@@ -3903,6 +3961,7 @@ abort_later_35,CUB,
 abort_later_35,GRC,
 abort_later_35,GBR,7.1
 abort_later_35,NLD,
+abort_later_35,CHN,
 abort_later_35,HRV,
 abort_later_35,ITA,-4.3
 abort_later_35,CAN,
@@ -3970,6 +4029,7 @@ parents_20_24,CUB,
 parents_20_24,GRC,18.1
 parents_20_24,GBR,-0.3
 parents_20_24,NLD,4.0
+parents_20_24,CHN,
 parents_20_24,HRV,15.3
 parents_20_24,ITA,9.2
 parents_20_24,CAN,
@@ -4037,6 +4097,7 @@ parents_25_29,CUB,
 parents_25_29,GRC,11.4
 parents_25_29,GBR,4.6
 parents_25_29,NLD,5.6
+parents_25_29,CHN,
 parents_25_29,HRV,13.1
 parents_25_29,ITA,13.3
 parents_25_29,CAN,
@@ -4104,6 +4165,7 @@ parents_25_34,CUB,
 parents_25_34,GRC,8.6
 parents_25_34,GBR,1.4
 parents_25_34,NLD,4.1
+parents_25_34,CHN,
 parents_25_34,HRV,6.0
 parents_25_34,ITA,9.7
 parents_25_34,CAN,
@@ -4171,6 +4233,7 @@ alone_18_24,CUB,
 alone_18_24,GRC,4.019
 alone_18_24,GBR,0.999
 alone_18_24,NLD,2.602
+alone_18_24,CHN,
 alone_18_24,HRV,
 alone_18_24,ITA,-0.864
 alone_18_24,CAN,
@@ -4238,6 +4301,7 @@ alone_25_34,CUB,
 alone_25_34,GRC,
 alone_25_34,GBR,
 alone_25_34,NLD,1.296
+alone_25_34,CHN,
 alone_25_34,HRV,
 alone_25_34,ITA,
 alone_25_34,CAN,
@@ -4305,6 +4369,7 @@ ideal_young,CUB,
 ideal_young,GRC,
 ideal_young,GBR,0.03
 ideal_young,NLD,-0.28
+ideal_young,CHN,
 ideal_young,HRV,
 ideal_young,ITA,
 ideal_young,CAN,
@@ -4372,6 +4437,7 @@ ideal_30s,CUB,
 ideal_30s,GRC,
 ideal_30s,GBR,-0.07
 ideal_30s,NLD,-0.04
+ideal_30s,CHN,
 ideal_30s,HRV,
 ideal_30s,ITA,
 ideal_30s,CAN,
@@ -4439,6 +4505,7 @@ intended_young,CUB,
 intended_young,GRC,
 intended_young,GBR,-0.17
 intended_young,NLD,-0.36
+intended_young,CHN,
 intended_young,HRV,
 intended_young,ITA,
 intended_young,CAN,
@@ -4506,6 +4573,7 @@ intended_30s,CUB,
 intended_30s,GRC,
 intended_30s,GBR,-0.25
 intended_30s,NLD,-0.1
+intended_30s,CHN,
 intended_30s,HRV,
 intended_30s,ITA,
 intended_30s,CAN,
@@ -4573,6 +4641,7 @@ leaving_home,CUB,
 leaving_home,GRC,0.9
 leaving_home,GBR,0.9
 leaving_home,NLD,0.6
+leaving_home,CHN,
 leaving_home,HRV,0.6
 leaving_home,ITA,0.6
 leaving_home,CAN,
@@ -4640,6 +4709,7 @@ tertiary_women,CUB,
 tertiary_women,GRC,14.2
 tertiary_women,GBR,8.9
 tertiary_women,NLD,10.5
+tertiary_women,CHN,
 tertiary_women,HRV,14.5
 tertiary_women,ITA,8.9
 tertiary_women,CAN,
@@ -4707,6 +4777,7 @@ youth_unemployment,CUB,-1.777
 youth_unemployment,GRC,1.749
 youth_unemployment,GBR,-9.64
 youth_unemployment,NLD,-4.159
+youth_unemployment,CHN,0.858
 youth_unemployment,HRV,-15.645
 youth_unemployment,ITA,1.192
 youth_unemployment,CAN,-3.831
@@ -4774,6 +4845,7 @@ temp_contracts,CUB,
 temp_contracts,GRC,0.8
 temp_contracts,GBR,-1.2
 temp_contracts,NLD,3.1
+temp_contracts,CHN,
 temp_contracts,HRV,13.3
 temp_contracts,ITA,15.0
 temp_contracts,CAN,
@@ -4841,6 +4913,7 @@ neet_men,CUB,
 neet_men,GRC,2.3
 neet_men,GBR,
 neet_men,NLD,0.3
+neet_men,CHN,
 neet_men,HRV,-4.9
 neet_men,ITA,0.9
 neet_men,CAN,
@@ -4908,6 +4981,7 @@ price_to_income,CUB,
 price_to_income,GRC,-22.226
 price_to_income,GBR,5.501
 price_to_income,NLD,-4.163
+price_to_income,CHN,
 price_to_income,HRV,-13.909
 price_to_income,ITA,-26.791
 price_to_income,CAN,28.329
@@ -4975,6 +5049,7 @@ overcrowded_25_29,CUB,
 overcrowded_25_29,GRC,2.5
 overcrowded_25_29,GBR,-1.5
 overcrowded_25_29,NLD,5.3
+overcrowded_25_29,CHN,
 overcrowded_25_29,HRV,-7.7
 overcrowded_25_29,ITA,6.2
 overcrowded_25_29,CAN,
@@ -5042,6 +5117,7 @@ overburden_25_29,CUB,
 overburden_25_29,GRC,20.1
 overburden_25_29,GBR,-4.0
 overburden_25_29,NLD,0.4
+overburden_25_29,CHN,
 overburden_25_29,HRV,-4.1
 overburden_25_29,ITA,0.7
 overburden_25_29,CAN,
@@ -5109,6 +5185,7 @@ childcare,CUB,
 childcare,GRC,24.3
 childcare,GBR,4.3
 childcare,NLD,14.4
+childcare,CHN,
 childcare,HRV,
 childcare,ITA,5.7
 childcare,CAN,
@@ -5176,6 +5253,7 @@ mobile_internet,CUB,
 mobile_internet,GRC,72.17
 mobile_internet,GBR,29.74
 mobile_internet,NLD,27.23
+mobile_internet,CHN,
 mobile_internet,HRV,52.4
 mobile_internet,ITA,55.38
 mobile_internet,CAN,
