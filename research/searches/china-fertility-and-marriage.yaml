@@ -5,7 +5,7 @@ question: >-
   cohabitation, at ages 20-40.
 status: partial
 answer: >-
-  National Bureau of Statistics (NBS) tables open to scripts and are in data/NSO/chn/, not yet used on a page.
+  National Bureau of Statistics (NBS) tables open to scripts and are in data/NSO/chn/, used on the country comparison matrix.
   Rates by single year of age and birth order (1, 2, 3+): survey years 2003-2009 and 2011-2015, censuses 2000, 2010
   and 2020. Summing the single-year rates gives TFR 1.19 in 2010 (first births 0.73, second 0.38, third+ 0.08)
   and 1.30 in 2020 (0.63, 0.54, 0.14), so first births fell while the total rose. First-birth TFR in the
@@ -15,6 +15,7 @@ answer: >-
 factors: [partnership-formation, education]
 measurables: [asfr, tfr, births, childlessness, marriage]
 countries: [CHN]
+pages: [docs/factors/country-comparison.md, docs/factors/country-comparison-first-births.md]
 sources: [nbs-china-fertility-age-order, nbs-china-census-5-3, nbs-china-marriage-registrations, yang-2022-chinas-fertility]
 attempts:
   - date: 2026-12-23

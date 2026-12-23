@@ -12,6 +12,7 @@ period:
 - 2010
 - 2020
 scripts:
+- analysis/NSO/scripts/china_births_by_age.py
 - analysis/NSO/scripts/marriage_by_education_asia.py
 measurables:
 - marriage
