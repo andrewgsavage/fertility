@@ -1,0 +1,21 @@
+id: li-2026-one-child-relaxations
+type: report
+title: 'When the Last Big Arrow Was Loosed: How the One-Child Policy relaxations reshaped fertility trends in China'
+authors:
+- Li, A.
+- Maruyama, S.
+- Zhang, Y.
+year: 2026
+url: https://www.rieti.go.jp/en/publications/summary/26010001.html
+oa: gold
+oa_url: https://www.rieti.go.jp/jp/publications/dp/26e001.pdf
+countries:
+- CHN
+measurables:
+- cond-asfr-2plus
+- tfr
+notes: 'RIETI Discussion Paper 26-E-001, not known to be peer reviewed. Abstract page only; the PDF was too large
+  for the fetch tool. China Family Panel Studies with province-year exemption histories: second-child eligibility raised
+  the probability of a second birth by 7.1 pp, lasting at least a decade. Simulations: higher level, downward trend
+  largely unchanged. No factor in the vocabulary covers birth limits, so no findings are recorded.'
+accessed: 2026-12-23

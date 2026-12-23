@@ -1,0 +1,27 @@
+id: lee-2019-baby-bonus-taiwan
+type: paper
+title: 'The effects of baby bonus on fertility: An Examination of the increase of Labor Insurance maternity benefits'
+authors:
+- Lee, L.-E.
+year: 2019
+doi: 10.6342/NTU201900677
+oa: green
+oa_url: https://tdr.lib.ntu.edu.tw/bitstream/123456789/806/1/ntu-108-1.pdf
+countries:
+- TWN
+period:
+- 2012
+- 2017
+factors:
+- child-benefits
+measurables:
+- births
+findings:
+- factor: child-benefits
+  verdict: contradicts
+  tick: 'yes'
+  direction: '0'
+  basis: fulltext
+  ref: docs/countries/taiwan.md
+  note: 'Doubling the Labor Insurance birth benefit in 2014 changed the probability of a birth among married couples by -1.5 pp (SE 2.2) against public-sector couples; base 17%. All birth orders. Imprecise.'
+notes: 'Master thesis, National Taiwan University, in Chinese with an English abstract.'

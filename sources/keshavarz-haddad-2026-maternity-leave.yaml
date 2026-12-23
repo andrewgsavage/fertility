@@ -1,0 +1,28 @@
+id: keshavarz-haddad-2026-maternity-leave
+type: paper
+title: 'Encouraging Babies with Time Off: The Impact of Maternity Leaves Extensions on Fertility Decisions in Iran'
+authors:
+- Keshavarz Haddad, G.
+- Djalali, M.
+year: 2026
+url: https://erf.org.eg/app/uploads/2026/05/1781592462_411_779029_erf32ac_lb25_haddad_djalali.pdf
+factors:
+- parental-leave
+measurables:
+- births
+countries:
+- IRN
+period:
+- 2010
+- 2017
+findings:
+- factor: parental-leave
+  verdict: mixed
+  direction: mixed
+  basis: fulltext
+  ref: docs/countries/iran.md
+  note: 'IRN, 2013 extension from six to nine months: share of married employed women with a child under one, eligible
+    vs ineligible, unchanged at 20-34 (-0.1 pp, s.e. 1.4) and 20-45 (+0.4, 0.8); +1.9 pp (0.6) at 35-45, but
+    +1.1 (0.7) without controls. Births of all orders.'
+notes: Economic Research Forum 32nd annual conference paper, not peer reviewed. Difference-in-differences on the
+  Labour Force Survey, 2013 excluded.

@@ -1,0 +1,31 @@
+id: vikat-2004-labor-force-childbearing
+type: paper
+title: Women's labor force attachment and childbearing in Finland
+authors:
+- Vikat, A.
+year: 2004
+url: https://www.demogr.mpg.de/papers/working/wp-2004-001.pdf
+oa: green
+oa_url: https://www.demogr.mpg.de/papers/working/wp-2004-001.pdf
+countries:
+- FIN
+period:
+- 1988
+- 2000
+factors:
+- child-benefits
+- income
+measurables:
+- cond-asfr-2plus
+findings:
+- factor: child-benefits
+  measure: cond-asfr-2plus
+  verdict: mixed
+  tick: 'yes'
+  direction: mixed
+  basis: fulltext
+  ref: docs/countries/finland.md
+  note: 'FIN: women who had received home care allowance in the preceding year had an 18% higher risk of a third birth,
+    appearing when the second child was about two and a half; no difference in second-birth risk. Compares users with
+    non-users, so not causal.'
+notes: MPIDR Working Paper WP 2004-001, 10% register sample. Findings AI-written, not reviewed.

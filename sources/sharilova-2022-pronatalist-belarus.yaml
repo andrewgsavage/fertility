@@ -1,0 +1,24 @@
+id: sharilova-2022-pronatalist-belarus
+type: paper
+title: The Pronatalist Policy in the Republic of Belarus Against the Background of Global Trends of Declining Fertility
+authors:
+- Sharilova, E.
+- Bandarenka, A.
+year: 2022
+doi: 10.19253/reme.2022.02.003
+oa_url: https://journal.mostwiedzy.pl/reme/article/download/2772/2504/3832
+countries:
+- BLR
+factors:
+- child-benefits
+measurables:
+- tfr
+findings:
+- factor: child-benefits
+  measure: cond-asfr-2plus
+  verdict: no-evidence
+  tick: 'yes'
+  basis: fulltext
+  ref: docs/countries/belarus.md
+  note: 'Belarus, family capital of 2015: credits it with 11% more third births and 13% more fourth births in 2016, fading from 2018. Before/after counts with no counterfactual.'
+notes: The abstract and the section on Belarusian policy were read.

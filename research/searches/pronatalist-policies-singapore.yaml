@@ -1,0 +1,92 @@
+id: pronatalist-policies-singapore
+question: What has Singapore's government done with the stated aim of raising births since 1987 (Baby Bonus, leave, housing), and is there causal evidence of an effect on births by age or birth order?
+status: partial
+answer: >-
+  Measures and amounts for 2008-2027 come from government releases. No causal study of the Baby Bonus was
+  found. Chen, Yip and Yap (2018) give parity-specific marital fertility for 2000-2010 without testing policy.
+  Used in docs/countries/singapore.md.
+factors: [child-benefits, parental-leave, house-prices]
+measurables: [tfr, asfr]
+countries: [SGP]
+pages:
+- docs/countries/singapore.md
+sources: [chen-2018-singapore-influential-groups, saguin-2021-no-flat-no-child]
+attempts:
+- date: 2026-12-23
+  tried: 'Web searches: Baby Bonus evaluation, difference-in-differences, synthetic control, parity progression, HDB waiting time'
+  outcome: nothing-found
+  why: No causal or quasi-experimental study of the 2001, 2004, 2008, 2013 or later changes; only elasticity, survey and time-series work.
+- date: 2026-12-23
+  tried: Chen, Yip and Yap 2018, Journal of Social Policy
+  url: https://doi.org/10.1017/S0047279417000241
+  outcome: partial
+  why: Parity-specific changes 2000-2010 and policy history, but no test of policy effects; the table of 2001 and 2004 amounts did not come through.
+- date: 2026-12-23
+  tried: Saguin 2021, ADBI Working Paper 1231
+  url: https://www.adb.org/publications/no-flat-no-child-singapore-analysis-housing-income-fertility
+  outcome: partial
+  why: Abstract page only; data years not given there.
+- date: 2026-12-23
+  tried: Government releases for the 2008, 2013 and 2015 packages and 2025-26 leave (population.gov.sg), and MSF pages for the 2023 Baby Bonus and Large Families Scheme
+  url: https://www.population.gov.sg/media-centre/press-releases/enhanced-marriage-parenthood-package-in-support-of-a-profamily-environment-in-singapore/
+  outcome: found
+- date: 2026-12-23
+  tried: National Day Rally 2008 speech
+  url: https://www.population.gov.sg/media-centre/speeches/national-day-rally-2008-speech-by-prime-minister/
+  outcome: found
+- date: 2026-12-23
+  tried: Government comparison table of the 2001, 2004 and 2008 packages (PDF)
+  url: https://www.population.gov.sg/images/speeches/cos-2011-comparison-marriage-and-parenthood-packages-2001-2004-2008.pdf
+  outcome: blocked
+  why: HTTP 404 to the fetcher, though search engines index it.
+  retry: Open in a browser; it should give the 2001 and 2004 cash amounts.
+- date: 2026-12-24
+  tried: National Archives press release on the 2004 package
+  url: https://nas.gov.sg/archivesonline/data/pdfdoc/2004082502.htm
+  outcome: blocked
+  why: Fetcher received an empty page.
+  retry: Open in a browser.
+- date: 2026-12-23
+  tried: Budget 2023 and 2025 annexes (mof.gov.sg)
+  url: https://www.mof.gov.sg/docs/librariesprovider3/budget2025/download/pdf/annexf1.pdf
+  outcome: blocked
+  why: HTTP 404 to the fetcher.
+  retry: Open in a browser. MSF pages were used instead.
+- date: 2026-12-24
+  tried: Chia and Chia, NUS regression study of the Baby Bonus and TFR (2018 summary)
+  url: https://fass.nus.edu.sg/srn/2018/10/03/lowering-long-term-costs-of-raising-children-has-more-significant-effects-on-fertility-rates/
+  outcome: blocked
+  why: Fetcher received an empty page. Search results say it finds little or no effect of the one-off bonus; not cited because unread.
+  retry: Open in a browser.
+- date: 2026-12-23
+  tried: UN expert group policy brief No. 15 on Singapore
+  url: https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undp_egm_201511_policy_brief_no._15.pdf
+  outcome: blocked
+  why: HTTP 403 to the fetcher.
+  retry: Open in a browser.
+- date: 2026-12-23
+  tried: 2023 Journal of Population Research survey of perceptions of Singapore's policies
+  url: https://doi.org/10.1007/s12546-023-09309-8
+  outcome: blocked
+  why: Redirects to a publisher sign-in cookie page. A perceptions survey, so it would not give effects on births.
+  retry: Open in a browser.
+- date: 2026-12-23
+  tried: Singh, Fong and Ratnam 1991, Reversal of fertility trends in Singapore, Journal of Biosocial Science
+  url: https://doi.org/10.1017/S002193200001909X
+  outcome: blocked
+  why: Paywalled; the summary does not report the effect of the 1987 policy.
+  retry: Library access.
+- date: 2026-12-24
+  tried: Agarwal, Qian, Sing and Tan 2021, zodiac timing of births (Population Studies), via university repository and commentary pages
+  url: https://doi.org/10.1080/00324728.2020.1864458
+  outcome: blocked
+  why: Repository did not resolve and the commentary pages came back empty. Search results give a 9.3% rise in Chinese births in Dragon years.
+  retry: Open in a browser.
+- date: 2026-12-24
+  tried: Tan 2020, Finance & Development (IMF)
+  url: https://www.imf.org/en/publications/fandd/issues/2020/03/lessons-from-singapore-on-raising-fertility-rates-tan
+  outcome: lacks-it
+  why: Commentary; no estimate of policy effects and no Baby Bonus amounts.
+next:
+- Marriage and Parenthood Reset Workgroup final report, due early 2027.
+- SingStat or ICA births by birth order, to test whether third births moved after 2001, 2004 or 2025.

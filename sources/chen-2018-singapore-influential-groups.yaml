@@ -1,0 +1,37 @@
+id: chen-2018-singapore-influential-groups
+type: paper
+title: Identifying the most Influential Groups in Determining Singapore's Fertility
+authors:
+- Chen, M.
+- Yip, P. S. F.
+- Yap, M. T.
+year: 2018
+doi: 10.1017/S0047279417000241
+countries:
+- SGP
+period:
+- 2000
+- 2010
+factors:
+- child-benefits
+- partnership-formation
+measurables:
+- tfr
+- marriage
+findings:
+- factor: child-benefits
+  verdict: no-evidence
+  basis: fulltext
+  ref: docs/countries/singapore.md
+  note: 'Elasticity model, not a policy evaluation. Marital second-birth rates fell 22-35% at ages 20-34 from
+    2000 to 2010 although second children were eligible from 2001; first-birth rates partly recovered after
+    2005, after first children became eligible in 2004.'
+- factor: partnership-formation
+  verdict: supports
+  direction: +
+  basis: fulltext
+  ref: docs/countries/singapore.md
+  note: 'TFR in 2010 was most sensitive to the marriage rate at ages 25-29 (elasticity 0.296); elasticities for
+    third births were very small.'
+notes: Most of the full text was read on the publisher's site (the last 7% was not); its tables did not come through.
+  Compares 2000, a Dragon year, with 2010, mostly a Tiger year.

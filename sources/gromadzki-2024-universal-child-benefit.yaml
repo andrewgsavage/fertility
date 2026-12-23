@@ -1,0 +1,26 @@
+id: gromadzki-2024-universal-child-benefit
+type: paper
+title: 'Universal Child Benefit and Child Poverty: The Role of Fertility Adjustments'
+authors:
+- Gromadzki, J.
+year: 2024
+url: https://docs.iza.org/dp17456.pdf
+oa: green
+factors:
+- child-benefits
+measurables:
+- births
+findings:
+- factor: child-benefits
+  direction: +
+  basis: fulltext
+  ref: docs/countries/poland.md
+  note: 'POL, Family 500+: regression discontinuity in time, births +6% (5-7% by bandwidth) nine months after the
+    announcement; USD 389,000 per extra birth. Share of births to couples in the bottom half of incomes rose from 51%
+    to 58%, persistently (not cleanly causal).'
+notes: IZA Discussion Paper 17456. All families were treated at once, so the long-run effect is not identified.
+countries:
+- POL
+period:
+- 2010
+- 2021

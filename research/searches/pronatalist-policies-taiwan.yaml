@@ -1,0 +1,119 @@
+id: pronatalist-policies-taiwan
+question: >-
+  What has Taiwan done since 2000 with the stated aim of raising births (amounts, dates, targets),
+  and is there causal evidence that births responded, by age and birth order?
+status: partial
+answer: >-
+  Policy aims, amounts and dates found. Causal studies find no effect of the 2014 birth benefit rise,
+  and mixed effects of local grants, partly from migration between counties. No accessible evaluation of
+  the 2009 leave allowance or of the 2018-2024 plan. Used on the Taiwan page.
+factors: [child-benefits, parental-leave, childcare-provision]
+measurables: [tfr, births]
+countries: [TWN]
+pages: [docs/countries/taiwan.md]
+sources: [lee-2019-baby-bonus-taiwan, lai-2024-local-baby-bonus, tsai-2022-maternity-pension-taiwan, keng-2011-education-subsidy, tan-2025-increasing-importance]
+attempts:
+  - date: 2026-12-23
+    tried: 'Executive Yuan Countermeasures for the Low Birth Rate 2018-2024, revised January 2021 (New Taipei copy)'
+    url: 'https://www.sw.ntpc.gov.tw/userfiles/1102400/files/%E6%88%91%E5%9C%8B%E5%B0%91%E5%AD%90%E5%A5%B3%E5%8C%96%E5%B0%8D%E7%AD%96%E8%A8%88%E7%95%AB%28107%E5%B9%B4-113%E5%B9%B4%29.pdf'
+    outcome: found
+    why: 'Target, allowances by birth order, planned budget by year. PDF read with pdftotext.'
+  - date: 2026-12-23
+    tried: 'Ministry of the Interior population policy compendium, 2019 (evolution of population policy)'
+    url: 'https://www.ris.gov.tw/documents/data/5/2/3/108_PopulationPolicy_20.pdf'
+    outcome: found
+    why: 'White Paper dates 10 March 2008 and 12 July 2013. No TFR target in it.'
+  - date: 2026-12-23
+    tried: 'Lee 2019, NTU master thesis, 2014 Labor Insurance birth benefit'
+    url: 'https://tdr.lib.ntu.edu.tw/bitstream/123456789/806/1/ntu-108-1.pdf'
+    outcome: found
+    why: 'Full text; difference-in-differences and a table of local grants.'
+  - date: 2026-12-23
+    tried: 'Tsai 2022, NCCU master thesis, local grants 1999-2019'
+    url: 'https://thesis.lib.nccu.edu.tw/thesis/detail/fd021ec030653041a450af1994a785b2'
+    outcome: partial
+    why: 'Abstract only.'
+    retry: 'Full text is embargoed until 2027-07-05.'
+  - date: 2026-12-24
+    tried: 'Hsu 2021, NCCU master thesis, two-way fixed effects 2011-2019'
+    url: 'https://thesis.lib.nccu.edu.tw/thesis/detail/4a5546583d06b7d3f8753e29fcb73685'
+    outcome: partial
+    why: 'Abstract gives only the sign of the grant coefficient (positive), no size.'
+  - date: 2026-12-24
+    tried: 'Lai 2024, Taiwan Economic Review 52(2), Taoyuan and Changhua synthetic control'
+    url: 'https://www.airitilibrary.com/Article/Detail/10183833-N202404260009-00003'
+    outcome: partial
+    why: 'Abstract only. Timed out on 2026-12-23, opened the next day.'
+    retry: 'Full text through Airiti Library.'
+  - date: 2026-12-23
+    tried: 'Keng and Sheu 2011, education subsidy for government employees'
+    url: 'https://ideas.repec.org/a/taf/jdevst/v47y2011i11p1677-1698.html'
+    outcome: partial
+    why: 'Abstract only.'
+    retry: 'Journal full text is paywalled.'
+  - date: 2026-12-23
+    tried: 'Chen et al. 2025, Human Reproduction, 2021 IVF subsidy'
+    url: 'https://academic.oup.com/humrep/article/40/2/328/7923678'
+    outcome: partial
+    why: '11,636 births under the subsidy in 16 months; no causal estimate, no births by age.'
+  - date: 2026-12-24
+    tried: 'Tan, Cui and Uchikoshi 2025, accepted manuscript'
+    url: 'https://researchonline.lse.ac.uk/id/eprint/127749'
+    outcome: found
+    why: 'Taiwan decomposition by decade to 2020.'
+  - date: 2026-12-24
+    tried: 'Thomas 2021, University of Liverpool PhD thesis, effect of the 2009 parental leave allowance'
+    url: 'https://livrepository.liverpool.ac.uk/3134818/'
+    outcome: blocked
+    why: 'Connection timed out three times. Search snippet only says limited impact; not cited.'
+    retry: 'Open in a browser.'
+  - date: 2026-12-23
+    tried: 'NTHU thesis on parental leave or birth grants'
+    url: 'https://etd.lib.nthu.edu.tw/detail/0e249124268d043fd49e9a8e5cb2da8f'
+    outcome: blocked
+    why: 'HTTP 403.'
+    retry: 'Open in a browser.'
+  - date: 2026-12-23
+    tried: 'Airiti articles 1018161x-N202312260010-00003 and 05469600-N202402200002-00003 (local grants)'
+    url: 'https://www.airitilibrary.com/Article/Detail/1018161x-N202312260010-00003'
+    outcome: blocked
+    why: 'Tool rate limit, connection timeout, then usage limit; not retried.'
+    retry: 'Retry; the host opened on 2026-12-24.'
+  - date: 2026-12-23
+    tried: 'Taiwan News report of 2025 TFR'
+    url: 'https://www.taiwannews.com.tw/en/news/6322100'
+    outcome: blocked
+    why: 'HTTP 403. Taipei Times used instead.'
+  - date: 2026-12-24
+    tried: 'Taipei Times, 2025 TFR and marriages'
+    url: 'https://www.taipeitimes.com/News/taiwan/archives/2026/04/06/2003855103'
+    outcome: found
+    why: 'TFR 0.695 in 2025, 0.885 in 2024 (Ministry of the Interior).'
+  - date: 2026-12-24
+    tried: 'Focus Taiwan, births January to November 2026'
+    url: 'https://focustaiwan.tw/society/202612100012'
+    outcome: found
+    why: '85,404 births; no comparison with the same months of 2025.'
+  - date: 2026-12-24
+    tried: 'Focus Taiwan, May 2026 18-point plan'
+    url: 'https://focustaiwan.tw/politics/202605270016'
+    outcome: blocked
+    why: 'Paywall after the first paragraph.'
+    retry: 'Presidential Office or Executive Yuan release.'
+  - date: 2026-12-24
+    tried: 'Focus Taiwan and Taipei Times on the child savings account law, July to August 2026'
+    url: 'https://focustaiwan.tw/politics/202608170023'
+    outcome: found
+    why: 'Premier declined to countersign; NT$5,000 allowance budgeted for 2027.'
+  - date: 2026-12-23
+    tried: 'Taipei Times on the 2026 birth payment and IVF subsidies'
+    url: 'https://www.taipeitimes.com/News/front/archives/2026/01/02/2003849909'
+    outcome: found
+    why: 'Amounts and start dates; further IVF rise in the 2026-09-01 article.'
+  - date: 2026-12-24
+    tried: 'Web search for peer-reviewed work on zodiac birth timing in Taiwan, 2010-2024'
+    outcome: nothing-found
+    why: 'News reports and a US working paper only.'
+next:
+  - Thomas 2021 (Liverpool) for the causal estimate of the 2009 parental leave allowance.
+  - Ministry of the Interior births by month and birth order for 2025 and 2026.

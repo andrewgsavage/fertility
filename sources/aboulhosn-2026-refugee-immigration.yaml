@@ -1,0 +1,24 @@
+id: aboulhosn-2026-refugee-immigration
+type: paper
+title: "Refugee Immigration and Natives' Fertility"
+authors:
+- Aboulhosn, A.
+- Aksoy, C. G.
+- Ozcan, B.
+year: 2026
+url: https://docs.iza.org/dp18858.pdf
+oa: green
+measurables:
+- tfr
+- cond-asfr-1
+- cond-asfr-2plus
+- mab1
+notes: 'IZA Discussion Paper 18858. Introduction and main results read in full text. Türkiye, Syrian refugees,
+  instrumental variables: 10 pp more refugees raises children per native woman by 0.101 (95% CI 0.039 to 0.163) and the
+  annual first-birth probability by 1.6 pp; no change in second or later births; mean age at first birth down 0.115
+  years. No factor tag for immigration.'
+countries:
+- TUR
+period:
+- 2009
+- 2018

@@ -1,0 +1,24 @@
+id: kluesener-2019-retraditionalization
+type: report
+title: Retraditionalization as a Pathway to Escape Lowest-Low Fertility? Characteristics and Prospects of the Eastern European “Baby Boom”
+authors:
+- Klüsener, S.
+- Jasilioniene, A.
+- Yuodeshko, V.
+year: 2019
+publisher: Max Planck Institute for Demographic Research
+url: https://www.demogr.mpg.de/papers/working/wp-2019-014.pdf
+countries:
+- BLR
+factors:
+- child-benefits
+measurables:
+- tfr
+findings:
+- factor: child-benefits
+  verdict: no-evidence
+  tick: '?'
+  basis: fulltext
+  ref: docs/countries/belarus.md
+  note: 'Belarus, 2017 GGS: the fertility rise came from recuperation of postponed births and higher fertility among 1980s cohorts (17% of women born 1980-84 had three or more children by 37). The authors say policy effects are hard to separate from the economic recovery.'
+notes: MPIDR Working Paper WP 2019-014. The policy history and the results on births by cohort were read; the gender-attitude results were not.

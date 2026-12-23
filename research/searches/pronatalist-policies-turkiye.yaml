@@ -1,0 +1,104 @@
+id: pronatalist-policies-turkiye
+question: "What Türkiye's government has done since 2000 with the stated aim of raising births (aims, amounts, dates, spending), and whether births responded, by age and birth order."
+status: partial
+answer: >-
+  Call for three children in 2008, TFR aims in the 2014-2018 and 2024-2028 development plans, small one-off birth grant
+  in 2015, monthly support and marriage loans from 2025, longer leave in 2026. One synthetic control study finds no
+  robust effect of the 2008 call. Used on docs/countries/turkiye.md. No evaluation found of the 2015 grant, the 2025
+  support or the loans, and no spending total.
+factors: [child-benefits, parental-leave, abortion, contraception]
+measurables: [tfr, asfr, births, abortions]
+countries: [TUR]
+pages: [docs/countries/turkiye.md]
+sources: [attar-2024-pronatalist-rhetoric, koksal-2025-anti-abortion-politics, aboulhosn-2026-refugee-immigration, cesur-2019-socialized-healthcare]
+attempts:
+  - date: 2026-12-23
+    tried: "Web search: causal evaluation of the 2015 birth grant"
+    outcome: nothing-found
+    why: "No study of the grant itself. Found Attar 2024 on the 2008 rhetoric (read in full text)."
+  - date: 2026-12-23
+    tried: "Ministry of Family FAQ on the 2025 birth support"
+    url: https://aile.gov.tr/sss/sosyal-yardimlar-genel-mudurlugu/yeni-dogum-yardimi/
+    outcome: found
+  - date: 2026-12-24
+    tried: "Decade of Family and Population 2026-2035 vision document (PDF, English)"
+    url: https://www.aile.tr/media/329671/the-decade-of-family-and-population-2026-2035-vision-document.pdf
+    outcome: partial
+    why: "Has history, plan aims and loan launch dates. No figure for a TFR target found in the text; amounts not given."
+  - date: 2026-12-24
+    tried: "TRT Haber report of TurkStat Birth Statistics 2025"
+    url: https://www.trthaber.com/haber/turkiye/turkiyede-dogurganlik-hizi-142ye-dustu-945832.html
+    outcome: partial
+    why: "TFR and births for 2025, and shares by birth order for 2015 and 2025. No rates by order. TurkStat bulletin not opened."
+  - date: 2026-12-24
+    tried: "Köksal, Billari and Aksoy 2025 on abortion access and reporting"
+    url: https://journalhosting.ucalgary.ca/index.php/jcph/article/download/79997/58641?inline=1
+    outcome: found
+  - date: 2026-12-24
+    tried: "O'Neil, availability of abortion at state hospitals (Kadir Has repository)"
+    url: https://academicrepository.khas.edu.tr/xmlui/handle/20.500.12469/368
+    outcome: blocked
+    why: "HTTP 403. Figures taken from Köksal et al. 2025 instead."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "PMC6927387, article on abortion in Turkey"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6927387
+    outcome: blocked
+    why: "Bot check instead of the article."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "Cesur et al., Family Medicine Program and fertility, NBER w25605"
+    url: https://www.nber.org/papers/w25605
+    outcome: blocked
+    why: "HTTP 403. Abstract read on the IZA page for DP 12186; effect sizes not read."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "Marriage loan terms: Dünya, NTV and Daily Sabah"
+    url: https://www.dailysabah.com/turkiye/turkiye-increases-support-for-young-couples-starting-families/news
+    outcome: blocked
+    why: "HTTP 403 at all three. Terms taken from Yeni Asır, 18 August 2026."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "Family and Youth Fund official site"
+    url: https://ailegenclikfonu.aile.gov.tr/
+    outcome: blocked
+    why: "Connection timed out."
+    retry: "Open in a browser; would confirm the loan amounts and debt cancellation."
+  - date: 2026-12-24
+    tried: "2015 birth grant amounts: Daily Sabah (21 June 2015)"
+    url: https://www.dailysabah.com/business/2015/06/21/100000-mothers-applied-for-birth-allowance-in-may
+    outcome: blocked
+    why: "HTTP 403. Amounts confirmed from the offsets in the ministry FAQ."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "2015 birth grant law: CottGroup overview"
+    url: https://www.cottgroup.com/en/legislation/item/overview-of-the-law-no-6337-government-benefits
+    outcome: blocked
+    why: "Page returned a database error."
+    retry: "Try another day."
+  - date: 2026-12-24
+    tried: "2026 leave extension: PwC Türkiye bulletin 2026/19"
+    url: https://www.pwc.com.tr/tr/hizmetlerimiz/insan-yonetimi-ve-organizasyon-danismanligi/sosyal-guvenlik-hizmetleri/bultenler/2026/7578-sayili-kanunla-dogum-ve-babalik-izni-konusunda-yapilan-degisiklikler.html
+    outcome: blocked
+    why: "HTTP 403. Ius Laboris used instead."
+    retry: "Open in a browser; gives the law number and date."
+  - date: 2026-12-24
+    tried: "Half-time work after birth by birth order (2016): Mondaq"
+    url: https://www.mondaq.com/turkey/employee-rights-labour-relations/1474126/4857-numbered-labor-law-in-terms-of-maternity-leave-of-workers
+    outcome: blocked
+    why: "Redirects to a general Legal 500 index page. Measure left off the page."
+    retry: "Leave Network annual review, Türkiye chapter, or the text of Law 6663."
+  - date: 2026-12-24
+    tried: "OECD Economic Survey of Türkiye 2025, chapter on women's employment"
+    url: https://www.oecd.org/en/publications/oecd-economic-surveys-turkiye-2025_d01c660f-en/full-report/removing-the-barriers-to-female-labour-market-participation_e6095292.html
+    outcome: blocked
+    why: "HTTP 403."
+    retry: "Open in a browser; would give childcare coverage."
+  - date: 2026-12-24
+    tried: "Population Planning Law 2827 (Ministry of Health PDF)"
+    url: https://hsgm.saglik.gov.tr/depo/Mevzuat/Kanunlar/Nufus_Planlamasi_Hakkinda_Kanun_2827.pdf
+    outcome: blocked
+    why: "Connection timed out. Contents taken from the vision document and Köksal et al. 2025."
+    retry: "Open in a browser."
+next:
+  - "2012 caesarean rules: no source read, so not mentioned on the page."

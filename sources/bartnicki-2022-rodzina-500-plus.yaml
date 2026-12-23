@@ -1,0 +1,27 @@
+id: bartnicki-2022-rodzina-500-plus
+type: paper
+title: 'W poszukiwaniu demograficznych efektów rządowego programu „Rodzina 500 Plus”'
+authors:
+- Bartnicki, S.
+- Alimowski, M.
+year: 2022
+doi: 10.24425/sts.2022.140601
+oa_url: https://journals.pan.pl/Content/122796/PDF/Studia_Socjologiczne_2022_nr1_s.193_219.pdf
+factors:
+- child-benefits
+measurables:
+- births
+findings:
+- factor: child-benefits
+  direction: +
+  basis: fulltext
+  ref: docs/countries/poland.md
+  note: 'POL, Family 500+ (Bayesian structural time series): monthly births +4.5% to the end of 2017, no detectable
+    effect by mid-2019 (+1.9%, interval -0.6 to 4.2). First births no effect; second +9.2%, third +16%, fourth +14%,
+    fifth +25%.'
+notes: In Polish, with an English abstract. Birth counts by order, not rates; no comparison group.
+countries:
+- POL
+period:
+- 2011
+- 2019

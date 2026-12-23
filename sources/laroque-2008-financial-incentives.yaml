@@ -1,0 +1,26 @@
+id: laroque-2008-financial-incentives
+type: report
+title: Does Fertility Respond to Financial Incentives?
+authors:
+- Laroque, G.
+- Salanié, B.
+year: 2008
+url: https://docs.iza.org/dp3575.pdf
+factors:
+- child-benefits
+measurables:
+- tfr
+countries:
+- FRA
+findings:
+- factor: child-benefits
+  measure: tfr
+  verdict: supports
+  tick: 'yes'
+  direction: +
+  basis: fulltext
+  ref: docs/countries/france.md
+  note: 'France, structural model on Labour Force Survey data: an unconditional EUR 150 a month per child (0.3%
+    of GDP) is simulated to raise total fertility by about 0.3, mainly first and third births. Identified from
+    wage differences between households, not from a reform.'
+notes: IZA Discussion Paper 3575. A later version was published in the Journal of Applied Econometrics 29(2), 2014.

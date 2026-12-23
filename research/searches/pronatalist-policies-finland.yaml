@@ -1,0 +1,139 @@
+id: pronatalist-policies-finland
+question: Has the Finnish state had an official aim of raising births, what has it enacted since about 2000, and did births respond (causal or careful evaluations by age and birth order)?
+status: partial
+answer: >-
+  Official aim weak and late: openly pronatalist 1930s-1950s, no significant response in the 2010s, then a 2021 Prime
+  Minister's Office report, a 2023 government programme commitment and a 2025 ministry working group with nearly 50
+  proposals and no target. Enacted measures mostly had other aims. No causal study of a national measure on births found;
+  two register studies compare home care allowance users with non-users.
+factors:
+- child-benefits
+- parental-leave
+- childcare-provision
+countries:
+- FIN
+pages:
+- docs/countries/finland.md
+sources:
+- sorsa-2020-population-policy
+- vikat-2004-labor-force-childbearing
+- erlandsson-2017-home-care-allowance
+attempts:
+- date: 2026-12-24
+  tried: Working group report, Publications of the Finnish Government 2025:35
+  url: https://api.hankeikkuna.fi/asiakirjat/ea883be3-2cc1-4e9b-84fa-0b13e526082e/3e895a07-efa6-4b8a-a06d-f554d44412c0/JULKAISU_20250331134007.PDF
+  outcome: found
+- date: 2026-12-24
+  tried: Ministry of Social Affairs and Health press releases on the working group and on Rotkirch's 2024 report
+  url: https://stm.fi/en/-/working-group-on-population-policy-submits-its-proposal-for-boosting-birth-rate
+  outcome: blocked
+  why: HTTP 403 to automated fetches on stm.fi.
+  retry: Open in a browser by hand.
+- date: 2026-12-24
+  tried: Government release on raising egg donors' compensation (proposals adopted after March 2025)
+  url: https://valtioneuvosto.fi/-/1271139/hallitus-aikoo-korottaa-munasolujen-luovuttajalle-maksettavaa-haittakorvausta-lapsitoiveiden-tukemiseksi
+  outcome: blocked
+  why: HTTP 403 to automated fetches on valtioneuvosto.fi.
+  retry: Open in a browser by hand.
+- date: 2026-12-24
+  tried: Rotkirch 2021 report for the Prime Minister's Office (2021:2)
+  url: https://core.ac.uk/download/395750876.pdf
+  outcome: blocked
+  why: HTTP 403 from core.ac.uk. Whether the report sets a TFR target was not established.
+  retry: Open in a browser by hand.
+- date: 2026-12-24
+  tried: Statistics Finland article on the history of births and concern about births
+  url: https://stat.fi/tietotrendit/artikkelit/2022/lapsia-yhteiskunnan-talkoisiin-syntyvyyden-ja-syntyvyyshuolen-historiaa-suomessa
+  outcome: found
+- date: 2026-12-24
+  tried: Statistics Finland, Births 2025
+  url: https://stat.fi/en/publication/cmfkupzc2jvng07w0rtr0p5xb
+  outcome: partial
+  why: TFR and change by birth order; the text has no rates by age.
+- date: 2026-12-24
+  tried: Vikat 2004, MPIDR WP 2004-001 (home care allowance and childbearing)
+  url: https://www.demogr.mpg.de/papers/working/wp-2004-001.pdf
+  outcome: found
+- date: 2026-12-24
+  tried: Erlandsson 2017 full text (home care allowance, second and third births)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5511342
+  outcome: blocked
+  why: Bot check (reCAPTCHA). Only the abstract on IDEAS was read.
+  retry: Open in a browser by hand.
+- date: 2026-12-24
+  tried: Erlandsson 2017 abstract on IDEAS
+  url: https://ideas.repec.org/a/kap/poprpr/v36y2017i4d10.1007_s11113-017-9437-1.html
+  outcome: partial
+  why: Abstract only, no effect sizes.
+- date: 2026-12-24
+  tried: Simanainen 2025, basic income experiment and childbearing (European Journal of Population)
+  url: https://link.springer.com/article/10.1007/s10680-025-09735-9
+  outcome: blocked
+  why: Redirects to a Springer sign-in host; the Kela record page (tietotarjotin.fi) came back empty and utupub.fi gave 403. Not cited.
+  retry: Open in a browser by hand. The only randomised Finnish evidence found on cash and births.
+- date: 2026-12-24
+  tried: Turku University publication record 174739224
+  url: https://research.utu.fi/converis/portal/detail/Publication/174739224?lang=en_GB
+  outcome: blocked
+  why: Connection timed out.
+  retry: Try again later.
+- date: 2026-12-24
+  tried: Gruber et al., NBER w30931 (home care allowance; outcomes are employment and child development)
+  url: https://www.nber.org/system/files/working_papers/w30931/w30931.pdf
+  outcome: blocked
+  why: HTTP 403.
+  retry: Open in a browser by hand.
+- date: 2026-12-24
+  tried: 'Search: fertility effect of the home care allowance using municipal supplements (Österbacka and Räsänen)'
+  outcome: nothing-found
+  why: Municipal-supplement studies found cover employment and length of home care, not births.
+- date: 2026-12-24
+  tried: Association of Finnish Municipalities, survey of municipal baby bonuses 2025
+  url: https://www.kuntaliitto.fi/sites/default/files/media/file/Vauvaraha-raportti_Kuntaliitto_2025_0.pdf
+  outcome: partial
+  why: Counts, amounts and municipalities' own views; no evaluation of births.
+- date: 2026-12-24
+  tried: 'Search: causal evaluation of municipal baby bonuses (Lestijärvi)'
+  outcome: nothing-found
+  why: News coverage and before/after counts only.
+- date: 2026-12-24
+  tried: Väestöliitto working paper 12/2026 (Vauvasampo)
+  url: https://www.vaestoliitto.fi/uploads/sites/1/2026/06/8410a274-vauvasampo_working-paper.pdf
+  outcome: lacks-it
+  why: Simulates an NGO proposal; does not evaluate Finnish municipal bonuses or list enacted measures.
+- date: 2026-12-24
+  tried: Kela, benefit changes in 2024
+  url: https://www.kela.fi/news/changes-to-kela-benefits-in-2024
+  outcome: found
+- date: 2026-12-24
+  tried: Kela, fertility treatment reimbursed from May 2025
+  url: https://www.kela.fi/ajankohtaista/hedelmoityshoidoista-saa-jatkossa-kela-korvauksen
+  outcome: found
+- date: 2026-12-24
+  tried: Kela, child home care allowance amounts
+  url: https://kela.fi/child-home-care-allowance
+  outcome: found
+- date: 2026-12-24
+  tried: Kela family brochure (parental leave days)
+  url: https://kela.fi/documents/d/guest/brochure-families
+  outcome: blocked
+  why: HTTP 404.
+  retry: Find the current brochure address on kela.fi.
+- date: 2026-12-24
+  tried: Nordic Council of Ministers, parental leave in Finland (TemaNord 2025:547)
+  url: https://pub.norden.org/temanord2025-547/parental-leave-in-finland.html
+  outcome: blocked
+  why: HTTP 403.
+  retry: Open in a browser by hand.
+- date: 2026-12-24
+  tried: Eurochild on the childcare entitlement cut and its restoration
+  url: https://eurochild.org/news/early-childhood-education-law-proposed-in-finland/
+  outcome: partial
+  why: Written before the 2020 law took effect.
+- date: 2026-12-24
+  tried: Eurofound on the March 2023 childcare fee cut
+  url: https://static.eurofound.europa.eu/covid19db/cases/FI-2023-9_3135.html
+  outcome: found
+next:
+- Which of the working group's proposals were adopted after March 2025 (government releases, 2026 budget).
+- Childcare fee cut of August 2021, seen only in search results.

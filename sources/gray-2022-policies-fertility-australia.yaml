@@ -1,0 +1,40 @@
+id: gray-2022-policies-fertility-australia
+type: report
+title: Impacts of policies on fertility rates
+authors:
+- Gray, E.
+- Reimondos, A.
+- Lazzari, E.
+- Breunig, R.
+- Steinhauser, R.
+- Zhang, J.
+- Biddle, N.
+- Gray, M.
+year: 2022
+url: https://population.gov.au/sites/population.gov.au/files/2022-03/ANU_Impacts-of-Policies-on-Fertility-Rates-Full-report.pdf
+publisher: Australian National University
+factors:
+- child-benefits
+- parental-leave
+measurables:
+- births
+- fertility-intentions
+findings:
+- factor: child-benefits
+  direction: mixed
+  basis: fulltext
+  ref: docs/countries/australia.md
+  note: 'AUS, HILDA 2001-13, difference in differences (women 18-24 against 40-44): Baby Bonus raised births by under 2%,
+    first births by about 3%, second births not significantly; not robust to an alternative comparison group.'
+- factor: parental-leave
+  direction: mixed
+  basis: fulltext
+  ref: docs/countries/australia.md
+  note: 'AUS, 2011 Paid Parental Leave: 5% gap between eligible and ineligible women, but from a fall among the
+    ineligible rather than a rise among the eligible.'
+notes: The authors call the results inconclusive on whether the policies affected fertility. Policy sections read, not the whole report.
+countries:
+- AUS
+period:
+- 2001
+- 2013

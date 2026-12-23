@@ -1,0 +1,27 @@
+id: hosseini-chavoshi-2024-iran-marriage-economy
+type: paper
+title: 'Explaining recent fertility trends in Iran: the predominance of marriage and the economy'
+authors:
+- Hosseini-Chavoshi, M.
+- McDonald, P.
+- Abbasi-Shavazi, M. J.
+year: 2024
+doi: 10.1080/17441730.2024.2437354
+oa: closed
+factors:
+- partnership-formation
+- economic-uncertainty
+measurables:
+- tfr
+- marriage
+countries:
+- IRN
+findings:
+- factor: economic-uncertainty
+  verdict: supports
+  direction: '-'
+  basis: abstract
+  ref: docs/countries/iran.md
+  note: 'IRN: the 2019 economic downturn is given as one reason for the recent fall in fertility. Marriage loans raised
+    marriages but delayed first births.'
+notes: Published in Asian Population Studies. Abstract read on the ANU repository; full text restricted.

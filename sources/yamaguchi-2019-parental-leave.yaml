@@ -1,0 +1,27 @@
+id: yamaguchi-2019-parental-leave
+type: paper
+title: "Effects of parental leave policies on female career and fertility choices"
+authors:
+- Yamaguchi, S.
+year: 2019
+doi: 10.3982/QE965
+oa: gold
+countries:
+- JPN
+period:
+- 1993
+- 2011
+factors:
+- parental-leave
+measurables:
+- cond-asfr-2plus
+findings:
+- factor: parental-leave
+  measure: cond-asfr-2plus
+  verdict: contradicts
+  tick: 'yes'
+  direction: '0'
+  basis: fulltext
+  ref: docs/countries/japan.md
+  note: 'JPN: structural model of married women; leave policies have little effect on the number of children. A simulated birth payment of 5 million yen raises it from 2.18 to 2.46. Simulation, not an observed reform.'
+notes: Published in Quantitative Economics 10. Read in part (introduction, data, counterfactuals).

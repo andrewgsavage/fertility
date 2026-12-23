@@ -1,0 +1,31 @@
+id: dachille-2025-minimum-income-fertility
+type: paper
+title: Guaranteed Minimum Income and Fertility
+authors:
+- Dachille, G. P.
+- De Paola, M.
+- Nisticò, R.
+year: 2025
+url: https://docs.iza.org/dp18105.pdf
+oa: green
+factors:
+- income
+measurables:
+- births
+- household-income
+countries:
+- ITA
+period:
+- 2019
+- 2021
+findings:
+- factor: income
+  measure: births
+  verdict: mixed
+  direction: +
+  basis: fulltext
+  ref: docs/countries/italy.md
+  note: 'Italy, Reddito di Cittadinanza (2019), fuzzy regression discontinuity on women applicants aged 16-45:
+    no effect overall or in the Centre-North; +1.5 pp (18%) in the probability of a birth over two years in the
+    South, from women over 32 and those with a child already (childless +0.5 pp, not significant).'
+notes: IZA Discussion Paper 18105. An anti-poverty measure, not a pronatalist one.

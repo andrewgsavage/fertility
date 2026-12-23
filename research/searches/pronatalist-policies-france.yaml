@@ -1,0 +1,135 @@
+id: pronatalist-policies-france
+question: >-
+  France's pronatalist policies since 1939 (stated aim, amounts, dates, cuts) and evaluations of their
+  effect on births, by age and birth order.
+status: partial
+answer: >-
+  Aim: Macron's speech of 16 January 2024, no numerical target. Measures: PAJE 2004, cuts 2013-2015,
+  paternity leave 2021, fertility plan and birth leave 2026. Evaluations mostly find small effects
+  (Piketty 2003, Landais 2003, Perivier and Verdugo 2023); the Laroque and Salanie simulation finds
+  larger ones. No study found of the effect of the 2013-2015 tax and allowance cuts on births.
+factors: [child-benefits, parental-leave, tax-system]
+measurables: [tfr, births, asfr]
+countries: [FRA]
+pages: [docs/countries/france.md]
+sources: [laroque-2008-financial-incentives, landais-2003-quotient-familial, piketty-2003-parental-leave, perivier-2023-earmarked-leave]
+attempts:
+  - date: 2026-12-24
+    tried: elysee.fr transcript of the press conference of 16 January 2024
+    url: https://www.elysee.fr/emmanuel-macron/2024/01/16/conference-de-presse-du-president-emmanuel-macron
+    outcome: found
+  - date: 2026-12-23
+    tried: Public Senat and LCP coverage of the January 2024 press conference
+    url: https://www.publicsenat.fr/actualites/societe/mal-choisi-reactionnaire-fascisant-le-rearmement-demographique-de-macron-passe-mal
+    outcome: partial
+    why: Quotes on birth leave and infertility; LCP only paraphrases. The Elysee transcript has the full text.
+  - date: 2026-12-24
+    tried: Haut-commissariat a la Strategie et au Plan, Note d'analyse 160 (May 2026)
+    url: https://www.strategie-plan.gouv.fr/en/publications/rates-versus-rights-addressing-declining-fertility-without-imposing-norms
+    outcome: found
+  - date: 2026-12-23
+    tried: Service-Public page on the additional birth leave
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A18939
+    outcome: found
+  - date: 2026-12-23
+    tried: info.gouv.fr pages on the birth leave and the fertility plan
+    url: https://www.info.gouv.fr/actualite/conge-de-naissance-montant-duree-et-conditions
+    outcome: blocked
+    why: HTTP 403 to WebFetch on both pages.
+    retry: Open in a browser. Service-Public and the steering committee report cover the same facts.
+  - date: 2026-12-24
+    tried: Fertility plan steering committee report (3 November 2026) and Service-Public page A19138
+    url: https://sante.gouv.fr/sites/sante-gouv/files/files-spip/pdf/rapport_copil.plan-fertilite.pdf
+    outcome: found
+  - date: 2026-12-24
+    tried: vie-publique.fr chronology of family policy since 1932
+    url: https://www.vie-publique.fr/eclairage/20144-la-politique-de-la-famille-depuis-1932-chronologie
+    outcome: blocked
+    why: The site returns a page that requires JavaScript and cookies.
+    retry: Open in a browser.
+  - date: 2026-12-24
+    tried: CNAF l'e-ssentiel 31 (2004) on the PAJE
+    url: https://www.caf.fr/sites/default/files/medias/cnaf/Nous_connaitre/Recherche_et_statistiques/Essentiel/31_2004_ESSENTIEL_Montee_en_charge_de_la_PAJE_CNAF.pdf
+    outcome: found
+  - date: 2026-12-24
+    tried: Senate report on the 2018 social security budget, section on family policy cuts since 2012
+    url: https://www.senat.fr/rap/l17-077-1/l17-077-128.html
+    outcome: partial
+    why: Savings by measure and year and the reasons given; no estimate of the effect on births.
+  - date: 2026-12-24
+    tried: Legifiscal (2013) and La finance pour tous (2015) on the tax cap and allowance cuts
+    url: https://www.legifiscal.fr/actualites-fiscales/172-le-gouvernement-annonce-une-baisse-du-plafond-du-quotient-familial.html
+    outcome: partial
+    why: Legifiscal dates from the announcement, before the vote on the 1,500 euro cap.
+  - date: 2026-12-24
+    tried: Eurofound article on the 2003 family policy reform announcement
+    url: https://www.eurofound.europa.eu/en/publications/all/government-announces-family-policy-reforms
+    outcome: blocked
+    why: HTTP 429.
+    retry: Open in a browser.
+  - date: 2026-12-24
+    tried: French Treasury note on the fall in births (3 December 2026)
+    url: https://www.tresor.economie.gouv.fr/Articles/2026/12/03/la-baisse-de-la-natalite-et-ses-implications
+    outcome: blocked
+    why: HTTP 403.
+    retry: Open in a browser.
+  - date: 2026-12-24
+    tried: INED interview on why fertility is falling, and Breton et al. 2019 (Population)
+    url: https://www.ined.fr/en/all-about-population/interviews/why-fertility-decreasing-france
+    outcome: blocked
+    why: ined.fr returns HTTP 503, as on earlier dates.
+    retry: Retry when the site is back; Population is also on Cairn.
+  - date: 2026-12-23
+    tried: National Assembly inquiry on falling births (February 2026), press pack and Localtis summary
+    url: https://localtis.banquedesterritoires.fr/bibliotheque-des-actualites/mission-dinformation-sur-la-baisse-de-la-natalite-un-appel-refonder-la-politique-familiale
+    outcome: partial
+    why: Findings and 250 euro a month proposal; the full report was not read.
+  - date: 2026-12-23
+    tried: Laroque and Salanie, IZA DP 3575 (2008)
+    url: https://docs.iza.org/dp3575.pdf
+    outcome: found
+  - date: 2026-12-23
+    tried: Landais, Le quotient familial a-t-il stimule la natalite francaise? (econ.lse.ac.uk PDF)
+    url: https://econ.lse.ac.uk/staff/clandais/cgi-bin/Articles/QF.pdf
+    outcome: blocked
+    why: Connection timed out. The abstract was read on OpenEdition (10.4000/economiepublique.279).
+    retry: The OpenEdition page links a facsimile PDF.
+  - date: 2026-12-24
+    tried: Piketty 2003, CEPREMAP working paper 2003-09, on the 1994 leave extension
+    url: https://cepremap.fr/depot/couv_orange/co0309.pdf
+    outcome: found
+  - date: 2026-12-24
+    tried: Perivier and Verdugo, OFCE working papers 06/2021 and 08/2023, on the 2015 leave cut
+    url: https://www.ofce.sciences-po.fr/pdf/dtravail/OFCEWP2023-08.pdf
+    outcome: found
+  - date: 2026-12-24
+    tried: Chen 2011, French tax incentives and fertility 1929-1981
+    url: https://users.nber.org/~dlchen/papers/Can_Countries_Reverse_Fertility_Decline_IntlTaxPF.pdf
+    outcome: found
+  - date: 2026-12-24
+    tried: Canaan 2019 (IZA DP 12420) on the 1994 leave extension
+    url: https://docs.iza.org/dp12420.pdf
+    outcome: partial
+    why: A footnote reports no significant effect on number of children or birth spacing; results are not shown.
+  - date: 2026-12-24
+    tried: Givord and Marbot, Insee working paper G2013/04, on the 2004 PAJE childcare subsidies
+    url: https://www.insee.fr/en/statistiques/fichier/1380941/G2013-04bis.pdf
+    outcome: lacks-it
+    why: Estimates mothers' employment. Leaves the effect on fertility for later work.
+  - date: 2026-12-24
+    tried: Rodrigues and Vergnat, BETA working paper 2016-48
+    url: https://beta.u-strasbg.fr/WP/2016/2016-48.pdf
+    outcome: lacks-it
+    why: Estimates the effect of births on wages and hours, not of policy on births.
+  - date: 2026-12-23
+    tried: Web searches for a causal study of the 2014-2015 tax and family allowance cuts and births
+    outcome: nothing-found
+    why: Results cover redistribution and before/after trends only.
+  - date: 2026-12-24
+    tried: Eurostat demo_fordagec, France, births by order
+    url: https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table
+    outcome: partial
+    why: No data for 2007-2012 and a break in order coding across the gap, so only 2013-2024 is comparable.
+next:
+  - Outputs of the CASD MOGASAF project, which lists fertility among the outcomes of the 2015 leave reform.
+  - Full report of the National Assembly inquiry, for its analysis of the 2013-2015 cuts.

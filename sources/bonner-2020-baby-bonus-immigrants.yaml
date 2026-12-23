@@ -1,0 +1,24 @@
+id: bonner-2020-baby-bonus-immigrants
+type: paper
+title: 'Who responds to fertility-boosting incentives? Evidence from pro-natal policies in Australia'
+authors:
+- Bonner, S.
+- Sarkar, D.
+year: 2020
+doi: 10.4054/DemRes.2020.42.18
+oa: gold
+oa_url: https://www.demographic-research.org/volumes/vol42/18/42-18.pdf
+factors:
+- child-benefits
+measurables:
+- births
+findings:
+- factor: child-benefits
+  direction: mixed
+  basis: fulltext
+  ref: docs/countries/australia.md
+  note: 'AUS, HILDA survey, triple difference: Baby Bonus raised births among young immigrant women with less than
+    high-school education; no similar effect among Australian-born women.'
+notes: The immigrant result is no longer significant when limited to citizens and permanent residents.
+countries:
+- AUS

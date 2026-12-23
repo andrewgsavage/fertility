@@ -1,0 +1,95 @@
+id: pronatalist-policies-australia
+question: "What Australia's government has done since 2000 with the stated aim of raising births (aims, amounts, dates, spending), and whether births responded, by age and birth order."
+status: partial
+answer: >-
+  Baby Bonus (2004-2014): pronatalist rhetoric and a 2005 UN report of a policy to raise fertility, but no target found.
+  Estimates run from no effect to about 7%; whether it was timing or number is unsettled. Paid Parental Leave has no
+  births aim. Used on docs/countries/australia.md. Missing: national rates by birth order and a causal study of abolition.
+factors: [child-benefits, parental-leave]
+measurables: [tfr, asfr, births, completed-fertility]
+countries: [AUS]
+pages: [docs/countries/australia.md]
+sources: [akyol-2025-baby-bonus, parr-2011-family-benefits-australia, gray-2022-policies-fertility-australia, bonner-2020-baby-bonus-immigrants]
+attempts:
+  - date: 2026-12-23
+    tried: "Web search: Baby Bonus evaluations (Drago, Sinclair, Parr and Guest, Bonner and Sarkar)"
+    outcome: found
+    why: "Read in full text or main sections: Parr and Guest 2011, Bonner and Sarkar 2020, Sinclair 2010 (MPRA 27580), Reich 2024 (thesis summary), ANU 2022."
+  - date: 2026-12-23
+    tried: "Budget 2004-05 speech and Budget Paper 2"
+    url: https://reference-budget.tspace.gov.au/2004-05/bp2/html/revenue-02.htm
+    outcome: found
+  - date: 2026-12-23
+    tried: "Costello budget lock-up press conference, 11 May 2004, on his own site"
+    url: https://petercostello.com.au/budget-budget-lock-up-press-conference-parliament-house-canberra/
+    outcome: found
+    why: "Transcript wording is 'one for your husband and one for your wife and one for the country'; 'one for mum, one for dad' is a later wording."
+  - date: 2026-12-23
+    tried: "ministers.treasury.gov.au transcripts and media releases (Costello)"
+    url: https://ministers.treasury.gov.au/ministers/peter-costello-1996/media-releases/record-births-welcomed
+    outcome: blocked
+    why: "HTTP 403."
+    retry: "Open in a browser."
+  - date: 2026-12-23
+    tried: "Parliamentary Library budget review 2013-14, Baby Bonus"
+    url: https://aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/pubs/rp/BudgetReview201314/BabyBonus
+    outcome: blocked
+    why: "HTTP 403."
+    retry: "Open in a browser."
+  - date: 2026-12-23
+    tried: "DSS Family Assistance Guide 3.6.4, historical rates of the maternity payment"
+    url: https://guides.dss.gov.au/family-assistance-guide/3/6/4
+    outcome: blocked
+    why: "HTTP 403. Rates taken from the budget papers and the ANU timeline, which cites DSS."
+    retry: "Open in a browser."
+  - date: 2026-12-23
+    tried: "Services Australia and Fair Work pages on the 2026 Paid Parental Leave extension"
+    url: https://www.servicesaustralia.gov.au/more-parental-leave-pay-days-from-1-july-2026
+    outcome: blocked
+    why: "HTTP 403 on both. Used the Prime Minister's release of 24 June 2026 and the minister's release of 2 July 2024."
+    retry: "Open in a browser."
+  - date: 2026-12-23
+    tried: "Drago et al. 2009, Melbourne Institute working paper 1/09"
+    url: https://melbourneinstitute.unimelb.edu.au/downloads/working-paper-series/wp2009n01.pdf
+    outcome: blocked
+    why: "HTTP 403. Not cited on the page."
+    retry: "Open in a browser; published as 10.1007/s11113-010-9193-y."
+  - date: 2026-12-23
+    tried: "Gans and Leigh 2009, Born on the First of July"
+    url: https://ideas.repec.org/p/auu/dpaper/529.html
+    outcome: partial
+    why: "Abstract only."
+    retry: "Full working paper."
+  - date: 2026-12-24
+    tried: "e61 research note (7 October 2025) and policy report (13 October 2025)"
+    url: https://e61.in/wp-content/uploads/2025/09/RN_BabyBonus.pdf
+    outcome: found
+    why: "Open on the publisher's own site. The apo.org.au copies returned HTTP 403 and the Medianet release timed out twice."
+  - date: 2026-12-24
+    tried: "State studies: Lain 2009 (New South Wales) and Einarsdottir 2012 (Western Australia)"
+    url: https://www.mja.com.au/journal/2009/190/5/impact-baby-bonus-payment-new-south-wales-who-having-one-country
+    outcome: found
+    why: "Read through a page summary. Both extrapolate a pre-2004 trend, so they are before/after comparisons."
+  - date: 2026-12-24
+    tried: "Web search: effect of the 2013 cut and 2014 abolition on births"
+    outcome: partial
+    why: "Only the e61 policy report, which finds no measurable short-run change and gives no estimate by birth order."
+  - date: 2026-12-24
+    tried: "ABS Births, Australia 2025"
+    url: https://www.abs.gov.au/statistics/people/population/births-australia/latest-release
+    outcome: found
+  - date: 2026-12-24
+    tried: "Canberra Times on the current Treasurer ruling out a baby bonus"
+    url: https://www.canberratimes.com.au/story/9354717/baby-bonus-not-on-the-cards-to-halt-fertility-freefall/
+    outcome: blocked
+    why: "HTTP 403. Not used."
+    retry: "Open in a browser."
+  - date: 2026-12-23
+    tried: "Productivity Commission 2009 inquiry on paid parental leave, report page"
+    url: https://www.pc.gov.au/inquiries/completed/parental-support/report
+    outcome: blocked
+    why: "HTTP 404; its view of fertility aims is known only as cited by Parr and Guest and e61."
+    retry: "https://www.pc.gov.au/inquiries/completed/parental-support/report/parental-support.pdf"
+next:
+  - "Rawlings et al. 2016 and Risse 2010, summarised in the ANU report but not read."
+  - "Bassford and Fisher 2020 (10.1111/1475-4932.12561) on Paid Parental Leave and fertility intentions."

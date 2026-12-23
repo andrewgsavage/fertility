@@ -1,0 +1,106 @@
+id: pronatalist-policies-serbia
+question: >-
+  Serbia: stated pronatalist aim and target, measures and amounts since 2000, and evaluations of their
+  effect on births by order and age.
+status: partial
+answer: >-
+  Strategy aim (completed fertility of 1.85 in 10-15 years) and allowance amounts for 2002, 2006, 2018,
+  2022 and 2024 found in secondary sources. No causal evaluation of any Serbian measure found; births
+  by order from Eurostat used instead.
+factors: [child-benefits, house-prices]
+measurables: [tfr, births]
+countries: [SRB]
+pages: [docs/countries/serbia.md]
+attempts:
+  - date: 2026-12-23
+    tried: "Anic and Zarkovic Rakic 2019, critical comment on the 2018 law (Ekonomske ideje i praksa 34)"
+    url: http://www.ekof.bg.ac.rs/wp-content/uploads/2014/10/Rad-52.pdf
+    outcome: partial
+    why: Amounts 2002-2018 and the 1.85 target. States that no analysis of the law's fertility effect exists; no estimate of its own.
+  - date: 2026-12-23
+    tried: "Kovacek Stanic, Demographic Challenges in Central Europe ch. 16"
+    url: https://real.mtak.hu/209701/1/Barzo_Demographic%20Challenges_CH16_Kovacek-Stanic.pdf
+    outcome: partial
+    why: Strategy's long-term goal, allowance rules and other family law. No evaluation.
+  - date: 2026-12-23
+    tried: Text of the 2018 Strategy for Encouraging Births (pescanik.net copy)
+    url: https://pescanik.net/wp-content/uploads/2018/03/Strategija-podsticanja-radjanja.pdf
+    outcome: blocked
+    why: HTTP 403.
+    retry: Open in a browser, or Official Gazette 25/2018.
+  - date: 2026-12-24
+    tried: Consolidated Law on Financial Support to Families with Children (ivanjica.gov.rs copy)
+    url: https://media.ivanjica.gov.rs/2024/11/zakon-o-finansijskoj-podrsci-porodici-sa-decom.pdf
+    outcome: blocked
+    why: HTTP 403.
+    retry: Open in a browser.
+  - date: 2026-12-24
+    tried: N1 article on the backdated 2024 allowance
+    url: https://n1info.rs/biznis/kada-ce-mame-dobiti-novac-razliku-do-uvecanog-roditeljskog-dodatka/
+    outcome: blocked
+    why: HTTP 403.
+    retry: Not needed; 021.rs and Kurir have the amounts.
+  - date: 2026-12-24
+    tried: 021.rs, 30 September 2024, and Kurir, 2 October 2024, on the amended law
+    url: https://www.021.rs/info/srbija/389023/usvojen-rebalans-budzeta-i-povecan-roditeljski-dodatak
+    outcome: found
+  - date: 2026-12-24
+    tried: Novosti 2022 on the first-child allowance of RSD 300,000 from January 2022
+    url: https://www.novosti.rs/drustvo/vesti/1155978/prvo-dete-321-900-dinara-svakih-6-meseci-uvecava-pomoc-drzave-namenjena-prosirenju-porodice
+    outcome: found
+  - date: 2026-12-24
+    tried: Kurir, July 2024, on indexed allowance amounts
+    url: https://biznis.kurir.rs/novcanik/4415724/povecan-roditeljski-dodatak-od-1-jula-vaze-novi-iznosi-a-na-jesen-jos-jedno-povecanje
+    outcome: partial
+    why: Only the indexed amounts from 1 July 2024, before the law changed.
+  - date: 2026-12-23
+    tried: Biznis.rs, March 2026, on allowance spending and home grants
+    url: https://biznis.rs/vesti/srbija/roditeljski-dodatak-rekordan-ali-povecanja-nataliteta-zasad-nema/
+    outcome: partial
+    why: Spending by year and home-grant totals. Its view that births have not risen is the journalist's, not an evaluation.
+  - date: 2026-12-24
+    tried: Radio Free Europe 2019, how Serbia encourages births
+    url: https://www.slobodnaevropa.org/a/kako-srbija-podstice-radjanje/30227710.html
+    outcome: partial
+    why: Policies, target and opinions, including about 1.2 billion dinars of local grants. No evaluation.
+  - date: 2026-12-24
+    tried: "Magdalenic 2024 dissertation, gender framework of fertility and population policy in Serbia"
+    url: https://gef.bg.ac.rs/wp-content/uploads/2024/07/Ivana-Magdalenic_disertacija.pdf
+    outcome: lacks-it
+    why: Searched for the allowance and third births. Describes the measures and focus-group views; no effect estimates.
+  - date: 2026-12-24
+    tried: "Rasevic 2009, population policy in Serbia (Stanovnistvo 47(2)), DOAJ record"
+    url: https://doaj.org/article/f4828262b7c44b23be830c2676133095
+    outcome: blocked
+    why: HTTP 403. Would cover the 2008 strategy.
+    retry: Open the journal site (stnv.idn.org.rs) in a browser.
+  - date: 2026-12-23
+    tried: "Web searches: evaluation of the parental allowance by birth order, 2002 and 2018 reforms, English and Serbian"
+    outcome: nothing-found
+    why: >-
+      A search summary attributed Demographic Research 55(25) to Serbia; the paper is about Estonia's 2017
+      child benefit. Nothing causal for Serbia.
+  - date: 2026-12-23
+    tried: Djercan et al. 2022, tax allowances and economic assistance as population policy (Srem region)
+    url: https://scindeks-clanci.ceon.rs/data/pdf/1452-0133/2022/1452-01332251111Q.pdf
+    outcome: lacks-it
+    why: Survey of women's attitudes in seven municipalities; abstract and introduction read. Not an evaluation.
+  - date: 2026-12-23
+    tried: Statistical Office of Serbia, births 2025 release
+    url: https://publikacije.stat.gov.rs/G2026/HtmlE/G20261177.html
+    outcome: partial
+    why: Births 2016-2025 and TFR 2025. Doesn't say whether 2012-2021 rates were revised after the 2022 census.
+  - date: 2026-12-23
+    tried: Statistical Office of Serbia PDFs G202422004 and G20254005
+    url: https://publikacije.stat.gov.rs/G2025/pdf/G20254005.pdf
+    outcome: blocked
+    why: HTTP 403 to a script.
+    retry: Open in a browser.
+  - date: 2026-12-23
+    tried: Eurostat demo_fordagec and demo_pjan for Serbia
+    url: https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table
+    outcome: found
+    why: Births by order and age 2000-2024. The female population has a break flag at 1 January 2023, where cohorts aged 25-39 drop by about 6%.
+next:
+  - Statistical Office of Serbia methodology notes on revising 2012-2021 population estimates.
+  - Third births before and after July 2018 by region or month, as a test of the 2018 law.

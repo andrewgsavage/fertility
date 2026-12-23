@@ -1,0 +1,27 @@
+id: landais-2003-quotient-familial
+type: paper
+title: Le quotient familial a-t-il stimulé la natalité française ?
+authors:
+- Landais, C.
+year: 2003
+doi: 10.4000/economiepublique.279
+oa_url: https://journals.openedition.org/economiepublique/279
+factors:
+- tax-system
+measurables:
+- births
+countries:
+- FRA
+period:
+- 1915
+- 1998
+findings:
+- factor: tax-system
+  measure: cond-asfr-2plus
+  verdict: mixed
+  tick: 'yes'
+  direction: +
+  basis: abstract
+  ref: docs/countries/france.md
+  note: 'France, tax return tabulations, 1980 extra half-share for the third child and 1981 cap: effect on
+    fertility positive but extremely weak, taking 5 to 10 years to spread; somewhat clearer for third children.'

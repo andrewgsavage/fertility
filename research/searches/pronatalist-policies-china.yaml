@@ -1,0 +1,154 @@
+id: pronatalist-policies-china
+question: >-
+  What has China's government done with the stated aim of raising births (birth-limit relaxations, cash, leave,
+  childcare, tax), and did births respond, by age and birth order?
+status: partial
+answer: >-
+  Measures 2013-2026 with amounts are in the table on docs/countries/china.md. Two working papers find that
+  second-child eligibility raised second births; one also finds fewer first births in the short term. No causal
+  evaluation of local or national cash subsidies found.
+factors: [child-benefits, parental-leave, childcare-provision]
+measurables: [tfr, births]
+countries: [CHN]
+pages: [docs/countries/china.md]
+sources: [li-2026-one-child-relaxations, jin-2024-birth-quotas]
+attempts:
+  - date: 2026-12-23
+    tried: "Web search, causal evaluations of the two-child policy by parity and age"
+    outcome: found
+    why: "Led to the RIETI, Jin et al. and BMJ papers."
+  - date: 2026-12-23
+    tried: "RIETI Discussion Paper 26-E-001 (Li, Maruyama, Zhang), abstract page"
+    url: "https://www.rieti.go.jp/en/publications/summary/26010001.html"
+    outcome: partial
+    why: "Main estimate and conclusion only; no age or subgroup results."
+    retry: "Read the full PDF."
+  - date: 2026-12-23
+    tried: "RIETI Discussion Paper 26-E-001, PDF"
+    url: "https://www.rieti.go.jp/jp/publications/dp/26e001.pdf"
+    outcome: blocked
+    why: "13.9 MB, over the fetch tool's 10 MB limit."
+    retry: "Manual browser download."
+  - date: 2026-12-23
+    tried: "Jin, Pan and Zheng 2024, AEA conference paper"
+    url: "https://www.aeaweb.org/conference/2025/program/paper/neeSZNdE"
+    outcome: found
+    why: "Effects on first, second and total births; heterogeneity by age, education and tenure. An earlier version is on conference.nber.org."
+  - date: 2026-12-23
+    tried: "BMJ 2019 study of births and maternal age after the universal two-child policy (hospital records)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6699592"
+    outcome: blocked
+    why: "PMC bot check; Europe PMC API timed out; bmj.com returned 403."
+    retry: "Open in a browser."
+  - date: 2026-12-23
+    tried: "PLOS One provincial difference-in-differences study, 2005-2021 (PMC12445481)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12445481"
+    outcome: blocked
+    why: "PMC bot check; Europe PMC API timed out."
+    retry: "Open in a browser."
+  - date: 2026-12-23
+    tried: "TFR by birth order from the 2017 China Fertility Survey (PMC7980662)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7980662"
+    outcome: blocked
+    why: "PMC bot check. A search summary says first-birth TFR fell and second-birth TFR rose from 2011 to 2016; not read, so not cited."
+    retry: "Open in a browser; the best lead for rates by order."
+  - date: 2026-12-23
+    tried: "Li et al. 2024, Scientific Reports, reassessment of TFR 2000-2020 from the 2020 census"
+    url: "https://www.nature.com/articles/s41598-024-59177-2"
+    outcome: blocked
+    why: "Cookie redirect loop. A News-Medical summary was read instead."
+    retry: "Open in a browser."
+  - date: 2026-12-23
+    tried: "China Population and Development Studies articles on order-specific TFR (10.1007/s42379-019-00022-9, 10.1007/s42379-024-00169-0)"
+    url: "https://link.springer.com/article/10.1007/s42379-024-00169-0"
+    outcome: blocked
+    why: "Cookie redirect loop on link.springer.com."
+    retry: "Open in a browser."
+  - date: 2026-12-23
+    tried: "2021 decision of the Central Committee and State Council, CSIS translation"
+    url: "https://interpret.csis.org/translations/decision-by-the-central-committee-of-the-chinese-communist-party-and-the-state-council-on-improving-birth-policies-to-promote-long-term-and-balanced-population-development/"
+    outcome: found
+    why: "Aim, three-child policy and abolition of the fee. No numerical fertility target."
+  - date: 2026-12-23
+    tried: "State Council English site, October 2024 birth-support directive"
+    url: "https://english.www.gov.cn/policies/latestreleases/202410/28/content_WS671f6db9c6d0868f4e8ec5dc.html"
+    outcome: found
+    why: "News summary of the 13 measures, not the full text."
+  - date: 2026-12-23
+    tried: "National Health Commission English site, national childcare subsidy"
+    url: "https://en.nhc.gov.cn/2025-09/12/c_86524.htm"
+    outcome: partial
+    why: "Amount and start date; no budget."
+  - date: 2026-12-23
+    tried: "State Council English site, free preschool year"
+    url: "https://english.www.gov.cn/policies/latestreleases/202508/05/content_WS6891ce94c6d0868f4e8f4a7f.html"
+    outcome: found
+  - date: 2026-12-23
+    tried: "National Bureau of Statistics 2025 communique"
+    url: "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+    outcome: partial
+    why: "Births in 2025. No TFR, births by order or marriages."
+  - date: 2026-12-23
+    tried: "Caixin, local child subsidies including Panzhihua"
+    url: "https://www.caixinglobal.com/2024-12-05/in-depth-why-chinas-piecemeal-child-subsidy-policy-failed-to-deliver-102264773.html"
+    outcome: partial
+    why: "Partly paywalled; the free part gives amounts, spread and a small take-up survey."
+  - date: 2026-12-24
+    tried: "The Star, Tianmen subsidies and 2024 births"
+    url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/01/24/cash-subsidies-boost-births-for-one-chinese-city-but-will-it-reverse-long-term-decline"
+    outcome: found
+    why: "Before and after only; no comparison group."
+  - date: 2026-12-24
+    tried: "Xinhua, Hohhot subsidies"
+    url: "https://en.people.cn/n3/2025/0314/c90000-20289349.html"
+    outcome: partial
+    why: "Amounts only; no birth outcome."
+  - date: 2026-12-24
+    tried: "Yicai, childcare subsidy budget 2026"
+    url: "https://www.yicaiglobal.com/news/china-raises-childcare-subsidies-by-nearly-11-as-concerns-mount-over-falling-birth-rate"
+    outcome: found
+  - date: 2026-12-23
+    tried: "Dawn, VAT on contraceptives"
+    url: "https://www.dawn.com/news/1964645"
+    outcome: blocked
+    why: "HTTP 403. Euronews used instead."
+  - date: 2026-12-24
+    tried: "Euronews, VAT on condoms and childcare"
+    url: "https://www.euronews.com/2025/12/02/china-to-tax-condoms-for-first-time-in-30-years-as-demographic-crisis-deepens"
+    outcome: found
+    why: "No official reason quoted."
+  - date: 2026-12-24
+    tried: "State Council English site, provincial leave extensions 2021"
+    url: "https://english.www.gov.cn/policies/policywatch/202111/30/content_WS61a579dfc6d0df57f98e5c30.html"
+    outcome: partial
+    why: "Four provinces and cities only; no national list."
+  - date: 2026-12-24
+    tried: "Marriage registrations 2025 (youth.cn; Jiemian)"
+    url: "https://en-cyd.youth.cn/society/202602/t20260212_808448.htm"
+    outcome: found
+    why: "2025 total and growth; Jiemian gives reasons for the rebound. No long series."
+  - date: 2026-12-24
+    tried: "Web search, causal studies of local childbirth subsidies"
+    outcome: nothing-found
+    why: "Only intentions surveys and birth-limit studies."
+    retry: "Search in Chinese."
+  - date: 2026-12-24
+    tried: "East Asia Forum, November 2026 article on subsidies"
+    url: "https://eastasiaforum.org/2026/11/15/subsidies-alone-wont-raise-birth-rates-in-east-asia/"
+    outcome: blocked
+    why: "HTTP 403."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "Global Times 2021 on the census TFR (globalsecurity.org copy) and Dialogue Earth on TFR estimates"
+    url: "https://dialogue.earth/en/?p=29705"
+    outcome: blocked
+    why: "HTTP 403 on both."
+    retry: "Open in a browser."
+  - date: 2026-12-24
+    tried: "News-Medical summary of Li et al. 2024"
+    url: "https://www.news-medical.net/news/20240416/China-faces-continuing-fertility-drop-across-all-regions-new-study-finds.aspx"
+    outcome: partial
+    why: "Direction of the gap from official figures; no national TFR values."
+next:
+  - "TFR by birth order from the 2017 China Fertility Survey (PMC7980662), to test the first- and second-birth findings"
+  - "Chinese-language evaluations of the Panzhihua and Tianmen subsidies"

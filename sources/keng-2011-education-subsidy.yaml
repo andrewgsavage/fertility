@@ -1,0 +1,24 @@
+id: keng-2011-education-subsidy
+type: paper
+title: 'Can Education Subsidy Reverse Falling Fertility? The Case of Taiwan'
+authors:
+- Keng, S.-H.
+- Sheu, S.-J.
+year: 2011
+doi: 10.1080/00220388.2011.609585
+oa: closed
+countries:
+- TWN
+factors:
+- child-benefits
+measurables:
+- births
+findings:
+- factor: child-benefits
+  verdict: supports
+  tick: 'yes'
+  direction: '+'
+  basis: abstract
+  ref: docs/countries/taiwan.md
+  note: 'When the education subsidy for government employees stopped being indexed in 1996, the fertility probability of public-sector households fell by 17%, apparently permanently. All birth orders.'
+notes: 'Journal of Development Studies 47(11), 1677-1698. Abstract only.'
