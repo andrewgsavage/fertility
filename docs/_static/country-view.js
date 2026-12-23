@@ -207,15 +207,30 @@
     return start;
   }
 
-  // A chart with a checklist of countries: tick this one, if none of its lines is ticked.
+  // A chart with a checklist of countries: tick this one only.
   function tick(names) {
     var boxes = Array.from(document.querySelectorAll('input[type=checkbox]')).filter(function (b) { return names.indexOf(b.value) >= 0; });
-    if (!boxes.length || boxes.some(function (b) { return b.checked; })) return;
-    boxes[0].click();
+    if (!boxes.length) return;
+    Array.from(document.querySelectorAll('input[type=checkbox]:checked')).forEach(function (b) { if (names.indexOf(b.value) < 0) b.click(); });
+    if (!boxes.some(function (b) { return b.checked; })) boxes[0].click();
     var gd = document.querySelector('.js-plotly-plot');
     var i = gd.data.findIndex(function (t) { return t.name === boxes[0].value; });
     if (i >= 0) Plotly.restyle(gd, {'line.color': ACCENT, 'marker.color': ACCENT}, [i]);
     (boxes[0].closest('li') || boxes[0]).scrollIntoView({block: 'nearest'});
+  }
+
+  // A menu (such as age groups) can start on a choice this country has no data for: use the nearest it has.
+  function hasData(v) { return !!v && (Array.isArray(v) ? v.some(function (x) { return x !== null; }) : !!v.bdata); }
+  function nearest(data, layout) {
+    var own = view.own, m = (layout.updatemenus || [])[0];
+    if (!m || !own.length || own.some(function (i) { return hasData(data[i].y); })) return null;
+    var at = m.active || 0, best = null;
+    (m.buttons || []).forEach(function (b, j) {
+      var y = b.args && b.args[0] && b.args[0].y;
+      if (!Array.isArray(y) || y.length !== data.length || !own.some(function (i) { return hasData(y[i]); })) return;
+      if (best === null || Math.abs(j - at) < Math.abs(best - at)) best = j;
+    });
+    return best;
   }
 
   window.countryPlot = function (gd, data, layout, config) {
@@ -230,7 +245,12 @@
       if (view.m === 'mark') {
         var names = view.own.map(function (i) { return data[i].name; });
         window.addEventListener('load', function () { setTimeout(function () { tick(names); }, 0); });
-        return plot(mark(data, layout));
+        var near = nearest(data, layout);
+        return plot(mark(data, layout)).then(function (el) {
+          if (near === null) return el;
+          var b = layout.updatemenus[0].buttons[near], args = clone(b.args);
+          return Plotly.update(el, args[0], Object.assign({}, args[1], {'updatemenus[0].active': near}));
+        });
       }
       if (view.m === 'menu') {
         var start = menu(layout);

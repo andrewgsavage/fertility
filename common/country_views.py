@@ -184,18 +184,38 @@ def _panel_owners(data, layout):
     return owners, subs
 
 
+def _packed(boxes):
+    """{panel box: its box once the other countries' panels are gone}, filling the figure."""
+    xs, ys = sorted({b[:2] for b in boxes}), sorted({b[2:] for b in boxes}, reverse=True)
+    apart = (any(b[0] - a[1] > a[1] - a[0] for a, b in zip(xs, xs[1:]))
+             or any(a[0] - b[1] > a[1] - a[0] for a, b in zip(ys, ys[1:])))
+    if not apart:  # neighbours: stretch them, keeping the spacing
+        x0, x1 = xs[0][0], max(b[1] for b in xs)
+        y0, y1 = min(b[0] for b in ys), max(b[1] for b in ys)
+        sx, sy = (x1 - x0) or 1, (y1 - y0) or 1
+        return {b: ((b[0] - x0) / sx, (b[1] - x0) / sx, (b[2] - y0) / sy, (b[3] - y0) / sy) for b in boxes}
+    if len(boxes) == len(xs) * len(ys):
+        cells = {b: (ys.index(b[2:]), xs.index(b[:2])) for b in boxes}
+    else:
+        order = sorted(boxes, key=lambda b: (-b[3], b[0]))
+        across = 2 if len(boxes) in (2, 4) else 3
+        cells = {b: divmod(i, across) for i, b in enumerate(order)}
+    rows, cols = (max(c[k] for c in cells.values()) + 1 for k in (0, 1))
+    w, h = 1 / (cols + 0.18 * (cols - 1)), 1 / (rows + 0.35 * (rows - 1))
+    return {b: (c * w * 1.18, c * w * 1.18 + w, 1 - r * h * 1.35 - h, 1 - r * h * 1.35) for b, (r, c) in cells.items()}
+
+
 def _panels_view(iso, data, layout, owners, subs):
     keep = {k: subs[k] for k, (own, _) in owners.items() if own == iso}
     if not keep:
         return None
-    bx0, bx1 = min(b[0] for b in keep.values()), max(b[1] for b in keep.values())
-    by0, by1 = min(b[2] for b in keep.values()), max(b[3] for b in keep.values())
-    sx, sy = 1 / ((bx1 - bx0) or 1), 1 / ((by1 - by0) or 1)
+    by1 = max(b[3] for b in keep.values())
+    place = _packed(set(keep.values()))
     axes, domains = set(), {}
-    for (x, y), (x0, x1, y0, y1) in keep.items():
+    for (x, y), box in keep.items():
         axes |= {x, y}
-        domains[x] = [round((x0 - bx0) * sx, 4), round((x1 - bx0) * sx, 4)]
-        domains[y] = [round((y0 - by0) * sy, 4), round((y1 - by0) * sy, 4)]
+        x0, x1, y0, y1 = place[box]
+        domains[x], domains[y] = [round(x0, 4), round(x1, 4)], [round(y0, 4), round(y1, 4)]
     traces = [i for i, t in enumerate(data)
               if (_axis(t.get("xaxis"), "x"), _axis(t.get("yaxis"), "y")) in keep]
     # Legend-only stubs drawn on a panel that goes.
@@ -239,7 +259,7 @@ def _panels_view(iso, data, layout, owners, subs):
         if (e["x"], e["y"]) not in seen:
             seen.add((e["x"], e["y"]))
             uniq.append(e)
-    rows = len({(b[2], b[3]) for b in keep.values()})
+    rows = len({b[2:] for b in place.values()})
     short = layout.get(next(iter(keep))[1], {}).get("categoryarray")
     unit = 260 if short else PAGE_HEIGHT if rows == 1 else 300
     return {"m": "panels", "tr": traces, "stubs": stubs, "dom": domains, "ann": kept_ann, "extra": uniq,
