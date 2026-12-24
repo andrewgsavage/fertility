@@ -14,13 +14,15 @@ measurables:
 - tfr
 findings:
 - factor: house-prices
-  verdict: supports
-  direction: '-'
+  verdict: mixed
+  direction: mixed
   basis: fulltext
   ref: research/factor-evidence/fulltext-recheck.md
-  note: 'SGP, annual series 1990-2019, cointegration and error-correction model: a one-point rise in the
-    HDB resale price index lowers the TFR by 0.0036 in the long run (significant at 1%); income also
-    lowers the TFR; resale prices and the TFR Granger-cause each other in both directions, and the TFR
-    corrects about half of a disequilibrium (ADBI working paper, abstract and Conclusion). Aggregate
-    time series of 30 points, all birth orders.'
+  note: 'SGP annual series 1990-2019, cointegration model: resale prices Granger-cause the TFR in the short
+    run (not the reverse, Table 5). The author reads the long-run coefficient (-0.0036 per index point,
+    Table 4) as negative, but it is printed in cointegrating-equation form normalised on the TFR, which
+    would normally imply a positive relation. 30 observations, all birth orders.'
 notes: ADBI Working Paper 1231. Full text read 2026-12-24.
+period:
+- 1990
+- 2019

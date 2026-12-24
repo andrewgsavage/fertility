@@ -96,7 +96,7 @@ Reviewed with the user. Most contradicted cells were already `?` in the factor t
 
 # December 2026: abstract-only sources (issue #50)
 
-Scope: the 83 sources whose findings all or partly rested on `basis: abstract`. Texts came from `sources-fetch`, from HTML article pages read in Claude in Chrome, and from open PDFs found there and fetched outside it (see `research/searches/abstract-only-fulltexts.yaml`). 48 sources reached a full text, or for a few a complete publisher abstract; 54 findings moved to `basis: fulltext`, 2 were added, and 29 verdicts changed. 35 sources still rest on abstracts, listed in `$PAPERS_DIR/_missing.md`. Some texts read in Chrome were saved only as the passages relied on.
+Scope: the 83 sources whose findings all or partly rested on `basis: abstract`. Texts came from `sources-fetch`, from HTML article pages read in Claude in Chrome, and from open PDFs found there and fetched outside it (see `research/searches/abstract-only-fulltexts.yaml`). 54 sources reached a full text (six of them saved by hand), or for a few a complete publisher abstract; 54 findings moved to `basis: fulltext`, 2 were added, and 29 verdicts changed. 29 sources still rest on abstracts, listed in `$PAPERS_DIR/_missing.md`. Some texts read in Chrome were saved only as the passages relied on.
 
 ## Factor-table marks changed
 
@@ -147,3 +147,16 @@ Weakened but unchanged: child benefits × first births (Sandner 2023 covers wome
 | `white-2008-urbanization-fertility` | urbanisation | cond-asfr-1 | ? | (new) → supports | fulltext | Same survey: urban residence is strongly and significantly predictive at parity 0; urban women's first births occur with about 22% lower odds, net of controls including union status (Table 4, conclusion). Ghana, high-fertility setting. |
 | `yu-2007-births-debts` | student-debt | cond-asfr-1 | yes | no-evidence → contradicts | fulltext | AUS, HILDA waves 1-2 (2001-02), multiple regression of expected lifetime fertility, plus aggregate fertility trends since HECS began in 1989: a HECS (income-contingent student loan) debt shows no link with expected or actual fertility once education is controlled; education, not the debt, goes with fewer children. Expectations, not completed births; the authors note the effect of HECS is hard to separate from education. |
 | `zinaman-2000-semen-quality` | sperm-counts | cond-asfr-1 | yes | (new) → mixed | fulltext | USA, 210 couples without known infertility followed up to 12 cycles: sperm concentration, total and normal-morphology sperm predict the 12-cycle pregnancy rate, which falls below thresholds (e.g. under about 4 million normal sperm); beyond parity, prior contraception and total sperm count, other semen measures add little. Couple-level fecundity, not a trend in counts or births. |
+
+## Manual downloads, 2026-12-24
+
+Six PDFs saved by hand from open repository copies. Tanturri 2008 and Lovenheim 2013 stay on abstracts: no open or licensed copy was found (the Purdue working-paper link is a 404).
+
+| id | factor | measure | tick | verdict | basis | note |
+|---|---|---|:-:|---|---|---|
+| `hansen-2017-fertility-decline` | income | cond-asfr-2plus | yes | no-evidence → no-evidence | fulltext | US 48-state census-cohort panel 1850–1980: the negative income coefficient is not robust (positive, insignificant in system GMM, Tables 4–5); schooling explains about 60% of the decline. Children ever born, no birth-order split. |
+| `landais-2003-quotient-familial` | tax-system | cond-asfr-2plus | yes | mixed → mixed | fulltext | France, top-decile tax tabulations: the 1981 cap barely changed fertility (Table 1); the third-child half-share has small effects of changing sign by lag (Tables 2–4). Children per tax household, not age-specific rates. |
+| `boulicault-2021-future-sperm` | sperm-counts | ppr-0-1 | yes | no-evidence → no-evidence | fulltext | Critique of the Levine et al. sperm-count meta-regression: count alone doesn't predict infertility; insufficient evidence of rising male subfertility. No birth data. |
+| `saguin-2021-no-flat-no-child` | house-prices | — | — | supports → mixed | fulltext | Singapore 1990–2019: resale prices Granger-cause the TFR in the short run (Table 5). The author reads the long-run coefficient as negative, but with TFR normalised to 1 in the cointegrating equation (Table 4, `1.00 –0.0036`) it implies a positive long-run relation. 30 annual observations. |
+| `abendroth-2014-parity-penalty` | motherhood-penalty | cond-asfr-2plus | yes | no-evidence → no-evidence | fulltext | ECHP, 13 European countries 1994–2001: each birth lowers occupational status about 0.4–0.6 ISEI points (Table 2). No fertility outcome. |
+| `donohue-2009-legalized-abortion` | abortion | young-first-births | yes | supports → mixed | fulltext | US state-by-age panel 1982–2002: in-utero exposure to legal abortion cuts unmarried births at 15–19 about 6%, but all births at 15–19 fall insignificantly and married births at 20–24 rise (Table 2, 2009 manuscript). All birth orders. |

@@ -2,8 +2,8 @@ id: abstract-only-fulltexts
 question: Full texts for the 83 sources in sources/ whose findings rested on abstracts only (issue #50), to re-check those findings; which hosts let a script or Claude in Chrome read the text.
 status: partial
 answer: >-
-  48 of 83 sources reached a full text or a complete enough publisher abstract, and their findings were re-checked
-  (research/factor-evidence/fulltext-recheck.md, December 2026 section). 35 still rest on abstracts. Per-paper failures
+  54 of 83 sources reached a full text or a complete enough publisher abstract, and their findings were re-checked
+  (research/factor-evidence/fulltext-recheck.md, December 2026 section). 29 still rest on abstracts. Per-paper failures
   are in $PAPERS_DIR/_missing.md; this entry records the routes by host.
 factors: []
 pages: [research/factor-evidence/fulltext-recheck.md]
@@ -31,7 +31,16 @@ attempts:
     tried: "academia.edu and ResearchGate copies (schellekens, lebano, wang, blau)"
     outcome: blocked
     why: "Login required."
+  - date: 2026-12-24
+    tried: "Manual browser saves by the user: Yale OpenYLS, eScholarship, ADB, MIT DSpace, OpenEdition facsimile, SDU portal"
+    outcome: found
+    why: "Six PDFs saved and re-checked: donohue, abendroth, saguin, boulicault, landais, hansen."
+  - date: 2026-12-24
+    tried: "Purdue working-paper PDF for lovenheim-2013 (business.purdue.edu/faculty/kjmumfor/papers/wealth-and-fertility-2013.pdf)"
+    outcome: blocked
+    why: "HTTP 404 in Chrome: the file has been removed."
+    retry: "Find another working-paper copy (the authors' current pages or a working-paper series), or a library login."
 next:
-  - "Manual browser downloads for the PDF-only papers listed in $PAPERS_DIR/_missing.md: tanturri (Wiley pdfdirect), lovenheim (Purdue), donohue (Yale OpenYLS), abendroth (eScholarship), saguin (ADB), boulicault (MIT DSpace), landais (OpenEdition facsimile), hansen (SDU portal)."
+  - "tanturri-2008: Wiley shows only an abstract without a library login."
   - "tsai-2022 thesis embargoed until 2027-07-05."
 notes: "Chrome-read texts were saved as $PAPERS_DIR/<id>.txt with a '# source: <url>' first line; some hold only the passages relied on."
