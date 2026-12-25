@@ -15,13 +15,19 @@ measurables:
 findings:
 - factor: female-employment
   measure: cond-asfr-2plus
-  verdict: mixed
+  verdict: supports
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: Cross-country association in developed countries turned positive in the mid-1980s; whether it
-    is spurious is the debate. Abstracts truncated, conclusions not read.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: '21 OECD countries 1960-2000, pooled panel with country effects: the within-country time-series
+    association between TFR and female labour-force participation stays negative after 1985 and does
+    not change sign; it is weaker and less significant after 1985 outside the Mediterranean and
+    Scandinavia (Tables 3-4, conclusion p. 13). The positive cross-country correlation comes from
+    country effects and heterogeneity. TFR only, not by birth order.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in Journal of Population Economics.
 regions:
 - oecd
+period:
+- 1960
+- 2000

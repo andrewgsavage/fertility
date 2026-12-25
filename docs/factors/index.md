@@ -92,7 +92,7 @@ A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the 
 | Falling sperm counts | Reported declines in semen quality may lower conception rates at all ages | ✗ | ? | ? | ? ? | ? | ? |
 | **Education and work** | | | | | | | |
 | [Education](../background/education-age-curves.md) | Longer schooling delays family formation; graduates have higher childlessness (coupling: delays marriage rather than preventing it) | ✓ | ✓ | ? | ✓ ✗ | ✗ | ✗ |
-| [Student debt](student-debt.md) | Repayments reduce disposable income during prime childbearing years | ✓ | ✓ | ✓ | ✓ ✗ | ✗ | ✗ |
+| [Student debt](student-debt.md) | Repayments reduce disposable income during prime childbearing years | ✓ | ✓ | ✓ | ? ✗ | ✗ | ✗ |
 | Female employment | More women in paid work raises the cost of time out of work for children | ✗ | ? | ? | ? ✗ | ? | ? |
 | Motherhood earnings penalty | Mothers' lasting loss of earnings after a birth raises the price of each child | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
 | Long working hours | Little time left for children, especially a second | ✗ | ? | ? | ? ? | ✓ | ✓ |
@@ -102,16 +102,16 @@ A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the 
 | [House prices and home ownership](housing.md) | Delayed home ownership postpones partnership and family formation | ✓ | ✓ | ✓ | ✓ ✗ | ? | ? |
 | [Rents](housing.md) | High rents cut disposable income and keep young adults living with parents or sharing | ✓ | ? | ? | ? ✗ | ✗ | ✗ |
 | [Home size](housing.md) | Too few bedrooms for another child | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
-| Childcare costs | Expensive formal childcare raises the cost of combining work and children | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
+| Childcare costs | Expensive formal childcare raises the cost of combining work and children | ✗ | ✓ | ✓ | ✓ ✓ | ? | ? |
 | Cost of raising children | Rising spending per child (education, activities, "intensive parenting") | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
 | Income level | Higher income makes children more affordable but also raises the cost of time spent on them | ✗ | ✓ | ✓ | ✓ ✓ | ? | ? |
-| Economic uncertainty | Recessions and insecure prospects lead couples to postpone births | ✗ | ? | ? | ✓ ? | ✓ | ✓ |
+| Economic uncertainty | Recessions and insecure prospects lead couples to postpone births | ✗ | ? | ? | ? ? | ✓ | ✓ |
 | **Policy and the state** | | | | | | | |
 | [Parental leave](parental-leave.md) | Length and pay of leave around a birth | ✗ | ? | ? | ? ? | ? | ✓ |
 | [Child benefits and tax credits](child-benefits.md) | Cash support per child lowers the net cost of each child | ✗ | ✓ | ✓ | ? ✓ | ✓ | ✓ |
 | [Childcare provision](childcare-provision.md) | Availability of childcare places, separate from their price | ✗ | ✓ | ✓ | ? ? | ? | ? |
 | Tax system | Individual vs household taxation, marginal rates on second earners | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
-| Pensions and welfare state | State old-age support removes children's role as old-age security | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
+| Pensions and welfare state | State old-age support removes children's role as old-age security | ✗ | ✗ | ✗ | ✗ ✗ | ? | ✓ |
 | Car-seat rules | Mandatory child seats mean a third child often needs a bigger car | ✗ | ✗ | ✗ | ✗ ✗ | ✗ | ✓ |
 | Childcare staff ratios | Strict staff-to-child ratios raise the cost of formal childcare | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
 | Planning rules | Restricting housing supply raises house prices and rents | ✓ | ✓ | ✓ | ✓ ✗ | ? | ? |
@@ -123,7 +123,7 @@ A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the 
 | Secularisation | Decline in religious practice, which is associated with marriage and larger families | ✓ | ✓ | ✓ | ? ✗ | ✓ | ✓ |
 | Gender equality at home | Women carrying most housework and childcare after a first birth deters a second | ✗ | ? | ? | ? ? | ✓ | ✓ |
 | [Ideal family size](ideal-family-size.md) | Smaller desired family size; children as one life option among many | ✗ | ? | ? | ? ? | ? | ? |
-| Intensive parenting norms | Higher expected time and money per child raise the cost of each extra child | ✗ | ? | ? | ? ? | ✓ | ✓ |
+| Intensive parenting norms | Higher expected time and money per child raise the cost of each extra child | ✗ | ? | ? | ? ? | ? | ? |
 | [Smartphones](smartphones.md) | Screen time displaces in-person socialising, so young adults meet fewer potential partners | ? | ✗ | ? | ? ✗ | ✗ | ✗ |
 | [Dating apps](dating-apps.md) | Abundant choice and swipe markets delay commitment and concentrate attention on a minority of profiles | ? | ✗ | ? | ? ✗ | ✗ | ✗ |
 | [Social media](social-media.md) | Online comparison and curated lives shift expectations of partners and of parenthood | ? | ? | ? | ? ✗ | ✗ | ✗ |

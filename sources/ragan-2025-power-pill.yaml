@@ -17,18 +17,17 @@ findings:
   measure: cond-asfr-1
   verdict: supports
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: 'Sweden: pill sales respond to teens'' pharmacy access, and teen fertility responds strongly to
-    pill sales.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'SWE, 70 drug markets 1961-74, pill sales instrumented by teen pharmacy access in 1965: pill sales cut teen births enough to explain their halving from about 40 to 21 per 1,000 within a decade of the 1964 approval (Table 1). Teen births are not split by parity, though most were first births; abortion was banned until 1975.'
 - factor: contraception
   measure: young-first-births
   verdict: supports
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: Teen fertility falls with pill access (Sweden). Abstract not parity-specific.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'As above: teens in high-pill-sales markets had 2.8 fewer births per 1,000 than in low-sales markets in the decade after the pill, with parallel pre-trends. Historical (1960s-70s) setting.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text in 2026-12 (AI-generated, not reviewed).
   Published in The Economic Journal.
 countries:
 - SWE

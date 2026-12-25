@@ -22,25 +22,22 @@ findings:
   verdict: supports
   direction: '-'
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/issue-34-coverage.md
-  note: 'US state car-seat mandates: women with two children below the mandate age have a 0.73 point lower
-    annual probability of a birth. About 8,000 fewer births in 2017 and 145,000 since 1980. Read from the
-    RePEc abstract (journal and SSRN return 403).'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'US state car-seat mandates 1977-2017, ACS/census panel (2020 working-paper version): a woman with two children both below the mandate age has a 0.73-point lower annual probability of a birth (t = -5.7), robust to county-by-year fixed effects. About 8,000 fewer births in 2017 and 145,000 since 1980.'
 - factor: car-seat-rules
   measure: ppr-1-2plus
   verdict: contradicts
   direction: '0'
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/issue-34-coverage.md
-  note: 'Same paper: the effect is limited to third children (and to households with a car and a man
-    present), so the mandates do not deter second births.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Same paper: one child of car-seat age (coefficient -0.14, t = -0.61) or two children with only one bound show no effect; the cost bites only at a third car seat, so the mandates do not deter second births.'
 - factor: car-seat-rules
   measure: cond-asfr-1
   verdict: supports
   direction: '0'
   tick: 'no'
-  basis: abstract
-  ref: research/factor-evidence/issue-34-coverage.md
-  note: 'Same paper: no effect outside third births, consistent with the ✗ on first-birth columns.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Same paper: the effect is limited to third births, consistent with the blank first-birth cells.'

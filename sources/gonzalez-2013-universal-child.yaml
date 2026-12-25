@@ -18,10 +18,8 @@ notes: 'Metadata from Crossref/OpenAlex. Spain''s 2,500 euro birth payment, July
 findings:
 - factor: child-benefits
   verdict: supports
-  direction: +
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/issue-34-coverage.md
-  note: 'Spain, unanticipated 2,500 euro payment per birth from July 2007, regression discontinuity: it
-    raised fertility, partly through fewer abortions; mothers stayed out of work longer. Read from the AEA
-    abstract only (paper paywalled, the UPF working paper did not load); size, parity and age not read.'
+  direction: '+'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'ESP, unanticipated 2,500 euro payment per birth from July 2007, regression discontinuity on month of conception 2000-09: conceptions up 5-8.5%, abortions down about 5% once calendar-month effects are included (12-23% without), births up about 6%. Eligible mothers 2-4 pp less likely to work a year after the birth. Not split by parity or age. Read from IZA DP 5994 (2011), the working-paper version.'

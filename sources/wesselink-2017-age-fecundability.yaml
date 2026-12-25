@@ -17,13 +17,17 @@ factors:
 findings:
 - factor: female-infertility
   measure: ppr-0-1
-  verdict: no-evidence
+  verdict: supports
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: Cohort fecundability studies; abstracts were empty, results not read.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
-  Published in American Journal of Obstetrics and Gynecology.
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'PRESTO preconception cohort, US and Canada 2013-17, 2,962 couples with no known infertility: adjusted
+    per-cycle conception falls almost linearly with female age, to 0.82 of the 21-24 rate at 34-36, 0.60 at
+    37-39 and 0.40 at 40-45 (Table 2). The fall is steeper for women never pregnant (0.51 at 37-39, Table 3),
+    so later first attempts mean fewer first births within a year. Male age has no association once female
+    age is adjusted. Fecundability, not birth rates.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text (AI-generated, not
+  reviewed). Published in American Journal of Obstetrics and Gynecology.
 countries:
 - USA
 - CAN

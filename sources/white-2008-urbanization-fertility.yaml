@@ -15,17 +15,32 @@ oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2834382/
 factors:
 - urbanisation
 measurables:
+- cond-asfr-1
 - cond-asfr-2plus
 findings:
 - factor: urbanisation
   measure: cond-asfr-2plus
-  verdict: supports
+  verdict: mixed
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: Notes urbanisation is generally associated with lower fertility in developing countries; its own
-    result is truncated.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
-  Published in Demography.
+  direction: '-'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Ghana, coastal Central Region, 2002 life-history calendar survey of women 15-49, discrete-time
+    event history: with controls for age, cohort, education, SES, work and union, urban residence lowers
+    the annual odds of a birth about 11% overall, but at parity 1 and above the effect is negative and
+    not significant (Table 4). Rural-to-urban movers look selected for lower fertility. High-fertility
+    setting (TFR 4-5).'
+- factor: urbanisation
+  measure: cond-asfr-1
+  verdict: supports
+  tick: '?'
+  direction: '-'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Same survey: urban residence is strongly and significantly predictive at parity 0; urban women''s
+    first births occur with about 22% lower odds, net of controls including union status (Table 4, conclusion).
+    Ghana, high-fertility setting.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text (PMC). AI-generated,
+  not reviewed. Published in Demography.
 countries:
 - GHA

@@ -18,10 +18,12 @@ findings:
   measure: share-in-couple
   verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: docs/factors/political-divide-between-young-men-and-women.md
-  note: 'Korea, young men, n=1,061: perceived victimhood goes with lower, and male superiority with higher, desire
-    to marry. Intentions of men only; not coupling.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'KOR, KWDI Survey on Gender Ideals among Young Men, October 2015, online, nationally representative
+    men 15-34, unmarried n=1,061, cross-section: perceived male victimhood by feminism (widespread) predicts
+    less desire to marry net of socioeconomic and attitude controls; support for male superiority (a minority
+    view) predicts more. Men''s attitudes only; no measure of coupling or births.'
 notes: 'Young Korean men, n=1,061. Perceived male victimhood predicts less favourable attitudes to marriage and
   lower intention to marry; support for male superiority predicts more favourable attitudes. Men only, intention
   not marriage. Abstract read; publisher and DOAJ pages returned 403. Published in Socius: Sociological Research

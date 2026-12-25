@@ -17,10 +17,11 @@ findings:
   measure: cond-asfr-2plus
   verdict: supports
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: 'Global country panel: women''s wage employment negatively correlated with TFR in every region,
-    holds for nonagricultural employment only. Aggregate, not parity-specific.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Country panel 1960-2015, country fixed effects: women''s employment is negatively associated
+    with TFR in every region, least in Europe and North America, and only for nonagricultural
+    employment. Associations only, TFR not split by birth order.'
 - factor: female-employment
   measure: tfr
   direction: '-'
@@ -37,7 +38,7 @@ findings:
   note: 'pooled: Agricultural employment is positively associated with TFR; only nonagricultural employment
     is negatively associated, so the headline association depends on job type. Not all regional coefficients
     significant at p<0.05.'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in Demographic Research.
 countries:
 - all

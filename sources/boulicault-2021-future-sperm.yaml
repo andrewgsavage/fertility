@@ -20,13 +20,17 @@ findings:
   measure: ppr-0-1
   verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: Discusses Levine et al. 2017 meta-regression (reported 59.3% fall in sperm concentration among
-    Western men since 1973) and critiques assumptions behind it; no link to births.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Critique of Levine et al.''s 1973-2011 meta-regression of sperm counts: argues sperm count alone
+    does not predict infertility and finds insufficient evidence of rising male subfertility (p. 891).
+    No births or parity data.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in Human Fertility.
 countries:
-- unknown
+- all
 measurables:
 - semen-quality
+period:
+- 1973
+- 2011

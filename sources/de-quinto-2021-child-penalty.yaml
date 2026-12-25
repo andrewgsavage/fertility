@@ -16,11 +16,13 @@ findings:
   measure: ppr-1-2plus
   verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: 'Spain: mothers'' annual earnings drop 11% in year after first birth, long-run penalty 28%. Penalty
-    measured, fertility response not tested.'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Spain, Social Security records, event study around the first birth: mothers'' earnings fall
+    11% the year after and the long-run penalty is 28%, between the Nordic countries and the US and
+    below Germany and Austria (Table 2). Fertility response not tested; Table 2 also shows Spain with
+    the latest first births and fewest children of the countries compared.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in SERIEs.
 countries:
 - ESP

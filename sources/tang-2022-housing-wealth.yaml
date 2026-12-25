@@ -14,11 +14,11 @@ findings:
 - factor: planning-rules
   verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/policy-and-the-state.md
-  note: 'Nothing links land-use or planning rules directly to fertility or partnership. Related housing-wealth
-    result: Tang & Coulson 2022 ([10.53383/100334](https://doi.org/10.53383/100334)), China, house-price
-    wealth gains do not raise urban fertility. See the Costs and housing note for house-price evidence.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'CHN, CFPS 2010-16: tests wealth gains to existing owners from rising house prices, not planning
+    or land-supply rules; land prices enter only as an instrument. Urban owners'' births do not rise with
+    housing wealth (rural +1.78% of base rate before 2015). Says nothing on planning rules.'
 - factor: house-prices
   measure: cond-asfr-1
   verdict: no-evidence

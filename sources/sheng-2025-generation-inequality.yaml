@@ -15,12 +15,14 @@ measurables:
 findings:
 - factor: population-ageing
   measure: cond-asfr-2plus
-  verdict: mixed
+  verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: Japan local governments prioritise elderly policies over youth investment; ageing electorates
-    favour pensions. Policy bias shown, effect on births not tested.
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'JPN, 47 prefectures 2009-2019 (e-Stat), panel regressions: a larger share of young people goes
+    with worse current local political performance, measured as tax ranking minus GDP ranking, so short-term
+    local governments have an incentive to favour the elderly; the effect flips by regional well-being
+    (Table 11). No fertility outcome is analysed; births appear only in the background.'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Evidence file cites it as 2026; OpenAlex gives 2025. Published in Social Policy &amp; Administration.
 countries:

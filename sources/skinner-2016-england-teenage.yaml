@@ -15,12 +15,12 @@ measurables:
 findings:
 - factor: sex-education
   measure: young-first-births
-  verdict: mixed
+  verdict: supports
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: Commentary; abstract gives no result.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Commentary on Wellings et al. 2016 (England 2000-13, area data plus Natsal): the under-18 conception rate halved, with the maternity rate falling fastest from 2007; each 100 pounds per head of strategy spending cut conceptions by 8-12 per 1,000 women aged 15-17. The authors find the attribution to the Teenage Pregnancy Strategy convincing; funding ended in 2010. Observational; Baxter 2021 finds England fell no faster than comparators.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text in 2026-12 (AI-generated, not reviewed).
   Published in The Lancet.
 countries:
 - GBRTENW

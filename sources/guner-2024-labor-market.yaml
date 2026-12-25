@@ -18,11 +18,17 @@ findings:
   measure: cond-asfr-1
   verdict: supports
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: 'Spain admin data: temporary contracts correlate with lower first-birth rates; model says reform
-    of duality raises fertility.'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Spain, Social Security records (MCVL, 1996-2010), married college-educated women: a temporary
+    contract in the previous year cuts the quarterly odds of a first birth by about 28% (odds ratio
+    0.72, all controls, Table 1); women mostly on temporary contracts have 1.27 children by 44 against
+    1.53 (Table 2), so births are lost, not only delayed. Model: removing contract duality raises
+    completed fertility of the college-educated from 1.54 to about 1.7.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in International Economic Review.
 countries:
 - ESP
+period:
+- 1996
+- 2010

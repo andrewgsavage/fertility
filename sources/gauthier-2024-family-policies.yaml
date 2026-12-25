@@ -17,11 +17,15 @@ findings:
   measure: cond-asfr-2plus
   verdict: mixed
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/policy-and-the-state.md
-  note: Review of the policy-fertility literature; the abstract frames policy impact on fertility as limited
-    but states no leave-specific result. Also covers cash benefits and childcare rows below.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
-  Published in Population and Development Review.
-countries:
-- unknown
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Review, mostly European studies (Table 1): two systematic reviews (Bergsvik 2021, Thomas 2022) and
+    most other studies find leave length and pay raise fertility, but only when generous (Adserà 2004: doubling
+    the leave index adds 0.15 to the TFR). No clear result by parity: some studies put the effect mainly on
+    first births (Kalwij 2010, Brini 2020), so the second+ cell is not supported. Overall policy effects are
+    judged modest and mostly on timing.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text (AI-generated, not
+  reviewed). Published in Population and Development Review.
+regions:
+- europe
+- oecd

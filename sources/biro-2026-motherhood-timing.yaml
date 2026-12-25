@@ -16,11 +16,13 @@ findings:
   measure: cond-asfr-1
   verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: 'Austria admin data: delaying motherhood has small to moderate effects on earnings, small relative
-    to age effects. So postponement buys little.'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Austrian Social Security records 1972-2017, with PSID estimates for the US: delaying the first
+    birth has small to moderate effects on mothers'' earnings, employment and firm attachment, small
+    next to age effects; most of the career return to later motherhood comes from postponing the
+    penalty rather than shrinking it. No fertility outcome.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in Journal of Population Economics.
 countries:
 - AUT

@@ -2,7 +2,7 @@ id: rosenfield-2017-marriage-choice
 type: paper
 title: Marriage, Choice, and Couplehood in the Age of the Internet
 authors:
-- Rosenfield, M.
+- Rosenfeld, M. J.
 year: 2017
 doi: 10.15195/v4.a20
 oa: gold
@@ -14,11 +14,11 @@ findings:
   measure: share-in-couple
   verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: 'US longitudinal data: meeting online does not predict breakup and predicts faster transitions
-    to marriage for heterosexual couples. Conditional on forming a couple; says nothing about how many
-    form.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'USA, HCMST 2009-15: follows 2,669 people already partnered at wave 1 (p. 496); couples who met
+    online marry faster and break up no more often. Every subject is in a couple, so it cannot test whether
+    apps change how many people form one.'
 - factor: dating-apps
   measure: marriage
   direction: +

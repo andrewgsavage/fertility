@@ -20,10 +20,9 @@ findings:
   measure: share-in-couple
   verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: docs/factors/political-divide-between-young-men-and-women.md
-  note: 'US experiment, ages 20-33, N=1,097: less romantic interest in out-party profiles, most among Democratic
-    women. Interest in profiles, not coupling.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'USA, online dating-profile experiment, partisans aged 20-33, N=1,097: out-party profiles get moderately less romantic interest, co-party profiles slightly more. Over 85% of the out-party penalty runs through perceived similarity, quality and expected approval; Democratic women''s penalty is about twice Democratic men''s. Interest in profiles, not coupling.'
 notes: Dating-profile experiment, partisans and leaners aged 20-33, N=1,097. Out-party rejection outweighs in-party
   preference and is strongest among Democratic women. Romantic interest only, so no coupling finding is recorded.
-  Abstract and news coverage read. Published in European Sociological Review.
+  Full text read 2026-12 (open access). Published in European Sociological Review.

@@ -14,14 +14,20 @@ factors:
 findings:
 - factor: smartphones
   measure: cond-asfr-1
-  verdict: no-evidence
+  verdict: mixed
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: 'Adjacent evidence only (broadband, not smartphones): German panel IV design finds positive effects
-    of broadband availability on fertility of the highly educated (rest truncated).'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'German SOEP 2008-2012, DSL availability instrumented by distance to the telephone exchange:
+    broadband raises the probability of a birth for women 25-45 by about 9 points (10% level, Table 2),
+    driven by high-educated women (Table 3) and mostly by progression to second or later children;
+    effects under 25 and for the low educated are negative but not significant. Broadband, not
+    smartphones.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in Population Studies.
 countries:
 - DEU
+period:
+- 2008
+- 2012
 no_measurable: Source is about smartphones; no measurable in the vocabulary fits what it reports.
