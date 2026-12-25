@@ -1,0 +1,29 @@
+id: ivf-cover-and-delay
+question: Does paying for fertility treatment (free IVF, insurance mandates) lead women to have children later, and does it raise completed fertility?
+status: partial
+answer: >-
+  Yes to delay in Israel (free IVF, 1994) and the US (state insurance mandates); no rise in completed fertility in the US.
+  Used in docs/research/targeting-births-policy.md. Abstracts only, so effect sizes are not cited.
+factors: [female-infertility]
+measurables: [art-use, completed-fertility, mab1, marriage]
+countries: [ISR, USA]
+pages: [docs/research/targeting-births-policy.md]
+sources: [machado-2015-infertility-coverage, gershoni-2021-older-yet-fairer, leridon-2004-can-assisted]
+attempts:
+- date: 2026-12-25
+  tried: Machado and Sanz-de-Galdeano 2015, SERIEs
+  url: https://link.springer.com/article/10.1007/s13209-015-0135-0
+  outcome: blocked
+  why: HTTP 503 twice on the article page; abstract read through OpenAlex.
+  retry: The paper is open access, so pixi run sources-fetch may get the PDF.
+- date: 2026-12-25
+  tried: Gershoni and Low 2021, AEJ Applied (Crossref abstract and AEA research highlight)
+  url: https://www.aeaweb.org/research/ivf-marriage-market-israel
+  outcome: partial
+  why: No result for completed fertility in the abstract or the highlight.
+- date: 2026-12-25
+  tried: Abramowitz, assisted reproduction and the timing of marriage and childbearing in the US
+  outcome: nothing-found
+  why: Web search did not return the paper, only a citation of it in Machado and Sanz-de-Galdeano.
+next:
+- Full text of Machado and Sanz-de-Galdeano 2015 for the size of the delay and the precision of the null on completed fertility.

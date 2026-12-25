@@ -1,0 +1,28 @@
+id: policy-assessment-and-targeting
+question: Reviews of how far birth policies change completed fertility rather than timing, and studies of how much support goes to births that would have happened anyway.
+status: partial
+answer: >-
+  Bergsvik et al. 2021 (abstract) and Lutz, Sobotka and Zeman 2024 cover timing against number. No paper found that models
+  targeting directly, so the shares on docs/research/targeting-births-policy.md are worked out from published effect sizes.
+factors: [child-benefits, parental-leave, childcare-provision]
+measurables: [tfr, completed-fertility, births]
+countries: [all]
+pages: [docs/research/assessing-policy-interventions.md, docs/research/targeting-births-policy.md]
+sources: [bergsvik-2021-policies-fertility-fall, gauthier-2024-family-policies]
+attempts:
+- date: 2026-12-25
+  tried: "Web search: Bergsvik, Fauske and Hart systematic review; abstract from OpenAlex"
+  url: https://doi.org/10.1111/padr.12431
+  outcome: partial
+  why: Abstract read; full text not downloaded.
+- date: 2026-12-25
+  tried: Lutz, Sobotka and Zeman 2024 on N-IUSSP
+  url: https://www.niussp.org/fertility-and-reproduction/evaluating-pronatalist-policies-with-tfr-brings-misleading-conclusions-examples-fromhungary/
+  outcome: found
+- date: 2026-12-25
+  tried: "Web search: cost per additional birth, inframarginal births, targeting of cash transfers"
+  outcome: partial
+  why: Cost per extra birth for Australia, Poland and Flint, Michigan (US$107,000, 7.5% rise, Hoover working paper); none models targeting. Flint and the May 2025 IFS brief were seen as search summaries only and are not cited.
+next:
+- Full text of Bergsvik et al. 2021 for which studies measure completed fertility.
+- Hoover working paper 26111 (Hartley and Jaros) on the Flint baby bonus.
