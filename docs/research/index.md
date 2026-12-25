@@ -2,18 +2,50 @@
 
 Research notes not yet worked into a factor or country page, and charts taken off their pages.
 
+## Policy
+
 ```{toctree}
 :maxdepth: 1
 
-assortative-mating-and-fertility
-births-by-intention-philippines-colombia-turkey
-couples-and-singles-sex
+assessing-policy-interventions
+targeting-births-policy
+```
+
+## Couples and sex
+
+```{toctree}
+:maxdepth: 1
+
 coupling-trends
-education-sorting
-ft-birth-rates-everywhere
-ideal-family-size-over-35
-one-and-done
+couples-and-singles-sex
 sexual-inactivity-and-births
-unused-plots
+education-sorting
+assortative-mating-and-fertility
+```
+
+## Family size and intentions
+
+```{toctree}
+:maxdepth: 1
+
+one-and-done
+ideal-family-size-over-35
 us-births-by-intention-since-1992
+births-by-intention-philippines-colombia-turkey
+```
+
+## Reports tested
+
+```{toctree}
+:maxdepth: 1
+
+ft-birth-rates-everywhere
+```
+
+## Charts taken off pages
+
+```{toctree}
+:maxdepth: 1
+
+unused-plots
 ```

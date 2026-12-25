@@ -1,0 +1,23 @@
+id: bergsvik-2021-policies-fertility-fall
+type: paper
+title: Can Policies Stall the Fertility Fall? A Systematic Review of the (Quasi-) Experimental Literature
+authors:
+- Bergsvik, J.
+- Fauske, A.
+- Hart, R. K.
+year: 2021
+doi: 10.1111/padr.12431
+oa: hybrid
+oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/padr.12431
+regions:
+- multi
+factors:
+- child-benefits
+- parental-leave
+- childcare-provision
+measurables:
+- completed-fertility
+- births
+notes: Abstract only. Systematic review of 35 (quasi-)experimental studies since 1970 in Europe, the US, Canada and
+  Australia. Childcare expansions raise completed fertility, cash transfers have temporary effects, parental leave
+  effects larger than previously established, subsidised assisted reproduction promising for women over 35.
