@@ -6,6 +6,7 @@ Living with a partner, who pairs with whom, and sexual inactivity.
 :maxdepth: 1
 
 ../coupling-trends
+../couples-and-mothers-registers
 ../couples-and-singles-sex
 ../sexual-inactivity-and-births
 ../education-sorting
