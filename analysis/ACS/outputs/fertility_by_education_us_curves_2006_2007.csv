@@ -1,0 +1,217 @@
+year,education,age,rate
+2006,Bachelor's or more,18,46.8
+2006,Bachelor's or more,19,45.8
+2006,Bachelor's or more,20,74.0
+2006,Bachelor's or more,21,27.1
+2006,Bachelor's or more,22,29.5
+2006,Bachelor's or more,23,34.7
+2006,Bachelor's or more,24,44.4
+2006,Bachelor's or more,25,65.5
+2006,Bachelor's or more,26,88.8
+2006,Bachelor's or more,27,115.1
+2006,Bachelor's or more,28,131.5
+2006,Bachelor's or more,29,137.4
+2006,Bachelor's or more,30,143.2
+2006,Bachelor's or more,31,145.5
+2006,Bachelor's or more,32,147.5
+2006,Bachelor's or more,33,141.5
+2006,Bachelor's or more,34,127.3
+2006,Bachelor's or more,35,112.6
+2006,Bachelor's or more,36,96.1
+2006,Bachelor's or more,37,82.1
+2006,Bachelor's or more,38,67.6
+2006,Bachelor's or more,39,52.7
+2006,Bachelor's or more,40,39.3
+2006,Bachelor's or more,41,28.2
+2006,Bachelor's or more,42,19.6
+2006,Bachelor's or more,43,13.6
+2006,Bachelor's or more,44,9.9
+2006,High school,18,108.7
+2006,High school,19,122.4
+2006,High school,20,146.7
+2006,High school,21,155.8
+2006,High school,22,159.2
+2006,High school,23,155.4
+2006,High school,24,149.7
+2006,High school,25,143.9
+2006,High school,26,135.4
+2006,High school,27,124.4
+2006,High school,28,117.0
+2006,High school,29,105.3
+2006,High school,30,101.6
+2006,High school,31,88.1
+2006,High school,32,82.9
+2006,High school,33,74.1
+2006,High school,34,66.5
+2006,High school,35,58.3
+2006,High school,36,47.7
+2006,High school,37,42.1
+2006,High school,38,33.7
+2006,High school,39,25.6
+2006,High school,40,18.5
+2006,High school,41,12.0
+2006,High school,42,9.3
+2006,High school,43,6.9
+2006,High school,44,6.7
+2006,Less than high school,18,187.6
+2006,Less than high school,19,212.9
+2006,Less than high school,20,234.0
+2006,Less than high school,21,229.3
+2006,Less than high school,22,214.9
+2006,Less than high school,23,195.0
+2006,Less than high school,24,182.0
+2006,Less than high school,25,173.5
+2006,Less than high school,26,158.5
+2006,Less than high school,27,145.2
+2006,Less than high school,28,131.8
+2006,Less than high school,29,122.5
+2006,Less than high school,30,108.6
+2006,Less than high school,31,100.1
+2006,Less than high school,32,91.6
+2006,Less than high school,33,79.3
+2006,Less than high school,34,69.0
+2006,Less than high school,35,60.1
+2006,Less than high school,36,63.3
+2006,Less than high school,37,53.7
+2006,Less than high school,38,45.6
+2006,Less than high school,39,31.7
+2006,Less than high school,40,27.5
+2006,Less than high school,41,21.5
+2006,Less than high school,42,16.6
+2006,Less than high school,43,11.7
+2006,Less than high school,44,8.8
+2006,Some college,18,89.1
+2006,Some college,19,104.9
+2006,Some college,20,116.0
+2006,Some college,21,121.2
+2006,Some college,22,131.2
+2006,Some college,23,138.3
+2006,Some college,24,148.0
+2006,Some college,25,149.5
+2006,Some college,26,146.6
+2006,Some college,27,142.4
+2006,Some college,28,134.2
+2006,Some college,29,129.0
+2006,Some college,30,119.2
+2006,Some college,31,114.6
+2006,Some college,32,102.3
+2006,Some college,33,89.4
+2006,Some college,34,75.8
+2006,Some college,35,66.0
+2006,Some college,36,55.2
+2006,Some college,37,46.6
+2006,Some college,38,37.4
+2006,Some college,39,30.8
+2006,Some college,40,22.6
+2006,Some college,41,17.0
+2006,Some college,42,12.6
+2006,Some college,43,9.6
+2006,Some college,44,7.1
+2007,Bachelor's or more,18,0.0
+2007,Bachelor's or more,19,22.2
+2007,Bachelor's or more,20,26.3
+2007,Bachelor's or more,21,25.7
+2007,Bachelor's or more,22,22.6
+2007,Bachelor's or more,23,31.9
+2007,Bachelor's or more,24,48.1
+2007,Bachelor's or more,25,66.3
+2007,Bachelor's or more,26,87.8
+2007,Bachelor's or more,27,104.3
+2007,Bachelor's or more,28,124.3
+2007,Bachelor's or more,29,136.3
+2007,Bachelor's or more,30,146.7
+2007,Bachelor's or more,31,144.1
+2007,Bachelor's or more,32,142.2
+2007,Bachelor's or more,33,133.3
+2007,Bachelor's or more,34,124.4
+2007,Bachelor's or more,35,112.0
+2007,Bachelor's or more,36,97.9
+2007,Bachelor's or more,37,83.0
+2007,Bachelor's or more,38,65.0
+2007,Bachelor's or more,39,51.0
+2007,Bachelor's or more,40,39.6
+2007,Bachelor's or more,41,30.5
+2007,Bachelor's or more,42,20.9
+2007,Bachelor's or more,43,14.2
+2007,Bachelor's or more,44,8.5
+2007,High school,18,110.8
+2007,High school,19,128.4
+2007,High school,20,145.5
+2007,High school,21,153.7
+2007,High school,22,153.7
+2007,High school,23,158.7
+2007,High school,24,152.7
+2007,High school,25,151.0
+2007,High school,26,135.5
+2007,High school,27,132.8
+2007,High school,28,119.9
+2007,High school,29,110.1
+2007,High school,30,94.3
+2007,High school,31,84.1
+2007,High school,32,73.8
+2007,High school,33,67.4
+2007,High school,34,57.1
+2007,High school,35,52.9
+2007,High school,36,43.0
+2007,High school,37,36.8
+2007,High school,38,28.9
+2007,High school,39,24.1
+2007,High school,40,19.1
+2007,High school,41,14.3
+2007,High school,42,10.5
+2007,High school,43,8.8
+2007,High school,44,6.3
+2007,Less than high school,18,178.9
+2007,Less than high school,19,198.5
+2007,Less than high school,20,214.9
+2007,Less than high school,21,215.6
+2007,Less than high school,22,211.0
+2007,Less than high school,23,207.1
+2007,Less than high school,24,189.3
+2007,Less than high school,25,179.1
+2007,Less than high school,26,161.5
+2007,Less than high school,27,158.6
+2007,Less than high school,28,143.7
+2007,Less than high school,29,130.8
+2007,Less than high school,30,111.5
+2007,Less than high school,31,101.4
+2007,Less than high school,32,98.1
+2007,Less than high school,33,92.0
+2007,Less than high school,34,83.0
+2007,Less than high school,35,70.8
+2007,Less than high school,36,60.9
+2007,Less than high school,37,52.0
+2007,Less than high school,38,43.3
+2007,Less than high school,39,35.8
+2007,Less than high school,40,29.7
+2007,Less than high school,41,20.1
+2007,Less than high school,42,13.1
+2007,Less than high school,43,9.3
+2007,Less than high school,44,9.4
+2007,Some college,18,90.9
+2007,Some college,19,99.9
+2007,Some college,20,109.5
+2007,Some college,21,121.4
+2007,Some college,22,131.6
+2007,Some college,23,137.2
+2007,Some college,24,144.7
+2007,Some college,25,148.5
+2007,Some college,26,150.4
+2007,Some college,27,141.6
+2007,Some college,28,135.2
+2007,Some college,29,127.5
+2007,Some college,30,118.7
+2007,Some college,31,106.7
+2007,Some college,32,98.2
+2007,Some college,33,92.6
+2007,Some college,34,81.7
+2007,Some college,35,69.4
+2007,Some college,36,57.8
+2007,Some college,37,47.5
+2007,Some college,38,37.9
+2007,Some college,39,28.6
+2007,Some college,40,23.3
+2007,Some college,41,17.5
+2007,Some college,42,13.3
+2007,Some college,43,9.2
+2007,Some college,44,6.2

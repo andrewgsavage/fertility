@@ -60,10 +60,8 @@ pixi run python analysis/time_use/scripts/mtf_yearly_percentages.py C:/Users/A/m
 ```
 
 It prints which variable it used in each file and writes `mtf_yearly_percentages.csv` into that folder: one row
-per measure, grade and year, with the weighted percentage and the number of students. To check it against the
-1976–2017 values, add `--compare` with the paths of `twenge_2019_figures.csv` and `mtf_dating_and_later.csv`. Both
-are in `analysis/time_use/intermediate/`, and are used without `--compare` once the in-person socialising page is
-merged.
+per measure, grade and year, with the weighted percentage and the number of students. It checks the result against the
+1976–2017 values in `twenge_2019_figures.csv` and `mtf_dating_and_later.csv` (in `analysis/time_use/intermediate/`).
 
 It also writes `mtf_yearly_breakdowns.csv`: the same percentages by region of the school (four), metropolitan area or
 not, sex, race (Black, White, Hispanic) and whether either parent completed college. Groups under 100 students are
@@ -165,6 +163,6 @@ of the published ones, as were the 20 for 12th grade added with 2010–2014. The
 social media figures have not been checked against published ones. The table is `analysis/time_use/intermediate/mtf_yearly_percentages.csv`: the weighted
 percentage, students with a valid answer (`n`), students given the question (`asked`) and questionnaire forms.
 
-Still to do, once the in-person socialising page is merged: add the later years to its birth-year and survey-year
+Still to do, on the in-person socialising page (`docs/factors/in-person-socialising.md`): add the later years to its birth-year and survey-year
 charts, and cite each study used in its note. Once the page is published, send ICPSR the citation. After a new year's
 files are run, copy the new CSV over the old one.

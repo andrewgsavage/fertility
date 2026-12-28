@@ -4,6 +4,8 @@ Measure changes from 2010, but keep data before 2010 in charts and tables for co
 
 Before searching the web, a statistics portal or the literature for data or papers, check the search log: `pixi run searches-check <term>` (a factor tag, country code, dataset code or publisher). Don't repeat an attempt it records as `lacks-it` or `unreliable`; retry a `blocked` one only by the route in its `retry`. After searching, record every place tried, including failures, with the `log-search` skill.
 
+When searching for evidence on a factor, split its mechanism into steps and search each one separately, without fertility terms for the early steps. "Screen time displaces in-person socialising, so young adults meet fewer partners" needs a search for phones and time with friends, one for time with friends and partnering, and one for phones and births. Searching only for the factor and births missed Twenge, Spitzberg and Campbell 2019, the best-known paper on the first step. For each step, look at the most cited papers, and follow the citations of the best match both ways (what it cites, what cites it). Before recording "no evidence" or `nothing-found`, try at least two other wordings, including the terms the field itself uses, and list the wordings tried. A failed request or irrelevant results are not evidence of absence.
+
 When an agent writes a new docs page (`docs/**/*.md`), put this warning directly under the page title:
 
 ````

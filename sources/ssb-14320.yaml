@@ -1,0 +1,18 @@
+id: ssb-14320
+type: dataset
+title: Time spent on different activities an average day, by sex and age (table 14320)
+publisher: Statistics Norway
+url: https://www.ssb.no/en/statbank/table/14320
+oa: gold
+countries:
+- NOR
+period:
+- 1970
+- 2022
+factors:
+- smartphones
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+scripts:
+- analysis/time_use/scripts/fetch_socialising.py
+notes: Six surveys. Social media use is a separate activity in 2022.
+accessed: '2026-12-28'

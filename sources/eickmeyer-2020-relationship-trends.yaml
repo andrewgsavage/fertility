@@ -1,0 +1,27 @@
+id: eickmeyer-2020-relationship-trends
+type: report
+title: 'Trends in Relationship Formation and Stability in the United States: Dating, Cohabitation, Marriage,
+  and Divorce'
+authors:
+- Eickmeyer, K.
+- Hemez, P.
+- Manning, W. D.
+- Brown, S. L.
+- Guzzo, K. B.
+year: 2020
+publisher: MAST Center
+url: https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf
+oa: gold
+period:
+- 1976
+- 2017
+notes: 'Figure 1: teens who report dating by grade, Monitoring the Future through Child Trends. Dating
+  section (pages 3-4) read.'
+countries:
+- USA
+factors:
+- smartphones
+no_measurable: Reports dating or going out among teenagers; no measurable in the vocabulary fits.
+scripts:
+- analysis/time_use/scripts/digitise_dating.py
+accessed: '2026-12-28'

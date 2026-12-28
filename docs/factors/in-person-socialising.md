@@ -1,0 +1,518 @@
+# In-person socialising
+
+```{warning}
+This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
+```
+
+Young people see their friends in person much less than they did. If phones and screens replace time together, fewer people meet a partner, and births fall. The first step is well supported: socialising has fallen in almost every country with data. However, in several countries it was already falling before smartphones arrived, so phones look like something that sped up the decline, not what began it.
+
+## By generation or by year?
+
+[Twenge, Spitzberg and Campbell](https://doi.org/10.1177/0265407519836170) found that US teenagers in the 2010s spent less time with friends than earlier generations did at the same age. They read this as a change between generations. Setting age against year tests that. With survey year along the bottom, if each generation kept its own habits, the change would run along the diagonals, starting with the youngest and reaching older teenagers a few years later. If something changed for everyone at once, it would run straight up through all ages in the same year. With birth year along the bottom, the two patterns swap.
+
+::::{tab-set}
+
+:::{tab-item} Lexis by year: change
+```{raw} html
+<iframe src="../_static/time_use/twenge_lexis_change.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lexis by birth year: change
+```{raw} html
+<iframe src="../_static/time_use/twenge_lexis_birth_change.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lexis by year: level
+```{raw} html
+<iframe src="../_static/time_use/twenge_lexis.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lexis by birth year: level
+```{raw} html
+<iframe src="../_static/time_use/twenge_lexis_birth.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lines by birth year
+```{raw} html
+<iframe src="../_static/time_use/twenge_by_birth_year.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lines by year
+```{raw} html
+<iframe src="../_static/time_use/twenge_by_survey_year.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**By birth year (% of students)**
+
+| Birth year | Friends: 8th | 10th | 12th | Parties: 8th | 10th | 12th | Going out: 8th | 10th | 12th | Dating: 8th | 10th | 12th |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| 1960 | – | – | 52 | – | – | 73 | – | – | 81 | – | – | 86 |
+| 1970 | – | – | 51 | – | – | 76 | – | – | 80 | – | – | 86 |
+| 1980 | 49 | 49 | 46 | 74 | 79 | 72 | 63 | 70 | 77 | 48 | 69 | 80 |
+| 1985 | 46 | 46 | 44 | 76 | 77 | 70 | 63 | 67 | 76 | 52 | 67 | 75 |
+| 1990 | 45 | 44 | 43 | 71 | 74 | 68 | 59 | 64 | 75 | 49 | 65 | 72 |
+| 1993 | 43 | 40 | 39 | 71 | 72 | 64 | 59 | 63 | 70 | 50 | 64 | 66 |
+| 1995 | 42 | 36 | 35 | 70 | 70 | 59 | 59 | 60 | 68 | 50 | 62 | 62 |
+| 1997 | 37 | 31 | 32 | 69 | 65 | 55 | 56 | 54 | 64 | 47 | 56 | 56 |
+| 1999 | 33 | 27 | 28 | 65 | 59 | 52 | 52 | 49 | 62 | 40 | 49 | 52 |
+| 2001 | 30 | 26 | – | 63 | 58 | – | 50 | 49 | 59 | 35 | 46 | 49 |
+| 2003 | 26 | – | – | 60 | – | – | 45 | – | 54 | 30 | – | 42 |
+| 2005 | – | – | – | – | – | – | – | – | – | – | – | 44 |
+| 2007 | – | – | – | – | – | – | – | – | – | – | – | 46 |
+
+**By survey year (% of students)**
+
+| Survey year | Friends: 8th | 10th | 12th | Parties: 8th | 10th | 12th | Going out: 8th | 10th | 12th | Dating: 8th | 10th | 12th |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| 1976 | – | – | 52 | – | – | 71 | – | – | 80 | – | – | 85 |
+| 1985 | – | – | 47 | – | – | 74 | – | – | 79 | – | – | 88 |
+| 1991 | 53 | 52 | 47 | 75 | 79 | 71 | 63 | 68 | 78 | 52 | 72 | 86 |
+| 1995 | 49 | 47 | 46 | 75 | 78 | 70 | 64 | 69 | 78 | 50 | 71 | 83 |
+| 2000 | 46 | 47 | 46 | 76 | 79 | 71 | 63 | 66 | 77 | 52 | 68 | 79 |
+| 2005 | 44 | 43 | 43 | 71 | 73 | 70 | 59 | 63 | 75 | 48 | 63 | 73 |
+| 2010 | 41 | 38 | 43 | 70 | 72 | 66 | 58 | 62 | 74 | 48 | 64 | 70 |
+| 2013 | 33 | 31 | 35 | 65 | 65 | 59 | 52 | 54 | 68 | 40 | 56 | 62 |
+| 2017 | 26 | 26 | 28 | 60 | 58 | 52 | 45 | 49 | 62 | 30 | 46 | 52 |
+| 2019 | – | – | – | – | – | – | – | – | 59 | – | – | 49 |
+| 2021 | – | – | – | – | – | – | – | – | 54 | – | – | 42 |
+| 2023 | – | – | – | – | – | – | – | – | – | – | – | 44 |
+| 2025 | – | – | – | – | – | – | – | – | – | – | – | 46 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Monitoring the Future, 1976–2017 (8th and 10th grades from 1991), as charted in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170), figures reproduced by [Alice Evans](https://www.ggd.world/p/the-global-collapse-of-coupling-and). The yearly values were read off the images, so they are accurate to a few tenths of a point. The article is paywalled; its abstract, table 1 and supplementary tables were read.
+
+Dating: students who go out with a date at all, from a question on how often they do so now, not whether they ever have. As charted from Child Trends' tables in a [2020 MAST Center brief](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf). Its 12th-grade line before 1991 looks drawn through only a few years.
+
+After 2017 there is 12th grade only, from two blog charts of the same survey: dating to 2025 from [The Nuance Pill](https://nuancepill.substack.com/p/teen-data-and-the-sex-recession) (mean of boys and girls) and going out to 2021 from [Ryan Burge](https://www.graphsaboutreligion.com/p/high-school-students-are-growing). In the years they share with the earlier series, 1995–2017, they differ by at most 0.7 points for dating and 1.6 for going out. The 2020 and 2021 surveys fell in the pandemic.
+
+Friends: gets together with friends almost every day. Parties: once a month or more. Going out: twice a week or more. Birth year is survey year minus 14, 16 or 18, which is right to within about a year.
+
+Fit was tested by regressing each activity on grade plus either survey year or birth year, 1991–2017, using years and birth years with at least two grades (77 values each). Typical error by survey year and by birth year: friends 1.3 and 1.5 points, parties 1.2 and 2.3, going out 1.3 and 1.8, dating 2.5 and 3.8. Age, year and birth year can't be fully separated, because any two fix the third.
+
+The Lexis charts start in 1991, when all three grades are covered. Each band is one grade, drawn two years tall.
+
+Friends, parties and the younger grades stop in 2017 because later microdata need a login.
+```
+:::
+
+::::
+
+Since 2010 the change runs mostly straight up by survey year, and slants along the diagonals by birth year. In all three grades and all four activities, the fall was under way by 2012 and large by 2014, although the 18-year-olds were born four years before the 14-year-olds. Parties, going out and dating clearly fit the survey year better than the birth year. For seeing friends almost daily, the two fit about equally well, because before 2010 it had already been slipping among the younger grades while 12th graders changed little.
+
+Dating lost the most percentage points, and it matters most for births because it is the step towards forming a couple. The share of 12th graders who ever go on dates went from 86% in 1991 to 70% in 2010 and 52% in 2017. It has been about 45% since 2022, so the fall has stopped but not reversed. Among 12th graders it was already falling in the 1990s, before smartphones, and fell nearly three times as fast from 2010 to 2017. Some of it may be a change of words, because the [brief that charts it](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf) notes that newer generations may use different terms for dating.
+
+The same people also changed as they aged. Of those born in 1995, 42% saw friends almost daily in 8th grade but only 35% did by 12th, while those born in 1985 barely changed between the same grades. This suggests that something changed for all teenagers in the early 2010s, more than that one generation behaved differently from the last. The timing fits smartphones, but would fit anything else that reached teenagers in those years.
+
+## How often teenagers date and go out
+
+::::{tab-set}
+
+:::{tab-item} By survey year
+```{raw} html
+<iframe src="../_static/time_use/twenge_how_often.html" style="width: 100%; height: 1170px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By birth year
+```{raw} html
+<iframe src="../_static/time_use/twenge_how_often_birth.html" style="width: 100%; height: 1170px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Activity | Grade | 1980–1984 | 1990–1994 | 2000–2004 | 2010 | 2013 | 2017 |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Go on dates, times a week | 8th | – | 0.43 | 0.43 | 0.43 | 0.31 | 0.20 |
+| Go on dates, times a week | 10th | – | 0.76 | 0.66 | 0.61 | 0.47 | 0.37 |
+| Go on dates, times a week | 12th | 1.28 | 1.28 | 1.10 | 0.89 | 0.72 | 0.66 |
+| Get together with friends, times a year | 8th | – | 180 | 165 | 154 | 133 | 112 |
+| Get together with friends, times a year | 10th | – | 179 | 166 | 150 | 130 | 114 |
+| Get together with friends, times a year | 12th | 178 | 174 | 169 | 163 | 142 | 120 |
+| Go to parties, times a year | 8th | – | 45 | 46 | 44 | 39 | 34 |
+| Go to parties, times a year | 10th | – | 49 | 49 | 44 | 37 | 31 |
+| Go to parties, times a year | 12th | 44 | 43 | 44 | 41 | 35 | 28 |
+| Go out, times a week | 8th | – | 2.45 | 2.38 | 2.25 | 2.02 | 1.72 |
+| Go out, times a week | 10th | – | 2.45 | 2.38 | 2.26 | 1.95 | 1.74 |
+| Go out, times a week | 12th | 2.67 | 2.69 | 2.73 | 2.62 | 2.38 | 2.13 |
+| Ride in a car for fun, times a year | 8th | – | 112 | 111 | 97 | 90 | 80 |
+| Ride in a car for fun, times a year | 10th | – | 133 | 133 | 110 | 96 | 94 |
+| Ride in a car for fun, times a year | 12th | 126 | 123 | 128 | 115 | 99 | 101 |
+| Go to the movies, times a year | 8th | – | 27 | 29 | 23 | 20 | 18 |
+| Go to the movies, times a year | 10th | – | 20 | 21 | 18 | 16 | 14 |
+| Go to the movies, times a year | 12th | 20 | 19 | 20 | 17 | 15 | 16 |
+| Go to a shopping mall, times a year | 8th | – | 62 | 53 | 38 | 36 | 32 |
+| Go to a shopping mall, times a year | 10th | – | 51 | 44 | 31 | 28 | 27 |
+| Go to bars, times a year | 12th | 23 | 17 | 19 | 17 | 12 | 9 |
+| Go to parties, hours a week | Entering college | – | 5.0 | 4.4 | 3.2 | 2.4 | 2.1 (2016) |
+| Socialize with friends, hours a week | Entering college | – | 12.9 | 12.8 | 10.9 | 9.7 | 9.1 (2016) |
+:::
+
+:::{tab-item} Notes
+```{note}
+Table 1 of [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170): means from Monitoring the Future, 1976–2017 (8th and 10th grades from 1991), and from a survey of students entering college, who report on their last year in high school, 1985–2016. Years before 2010 are averages over several years, plotted at the middle of the period. For 8th and 10th grade the first average covers 1991–1994. Birth year is survey year minus the usual age in each grade (14, 16 and 18, and 18 for students entering college), so it can be a year out.
+
+The authors estimated the means from answers given in ranges, so the levels are approximate and the trends are more reliable.
+```
+:::
+
+::::
+
+Dating less is part of doing less of everything in person. Since 2010 every activity in the table has fallen in every grade, including ones that have little to do with partners, such as drives and films. This suggests a general retreat from time together, with dating caught up in it.
+
+Dating stands out among the younger grades. Eighth graders dated as often in 2010 as in the early 1990s, then about half as often by 2017, a bigger drop than for any of their other activities. In 12th grade dating had been falling since the late 1990s, long before smartphones, and the drop since 2010 is about the same size as for seeing friends. Fewer teenagers now date in their last year at school, but the share living with a partner in their early twenties has not fallen further for these generations, as the next section shows.
+
+## Do the generations that dated less have fewer births?
+
+```{warning}
+The share of students who go on dates should rise between 16 and 18, but for people born from about 1993 to 1997 it is almost the same at both ages. Among those born around 1980 it rose by about 11 points. The survey asks how often students go out with a date now, not whether they ever have, and it asks different students at each age. When these generations were surveyed, dating was falling by 2 to 3 points a year at both ages, and the gap between 10th and 12th graders in the same year had halved to about 6 points. Together these cancel out the usual rise with age. Don't read these lines as the share who have ever dated by each age.
+```
+
+::::{tab-set}
+
+:::{tab-item} Lines, all women
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lines_all_women.html" style="width: 100%; height: 1155px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lines, all women (log)
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lines_all_women_log.html" style="width: 100%; height: 924px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lines, high school
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lines_high_school.html" style="width: 100%; height: 1155px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lines, high school (log)
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lines_high_school_log.html" style="width: 100%; height: 924px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lines, some college
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lines_some_college.html" style="width: 100%; height: 1434px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lines, some college (log)
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lines_some_college_log.html" style="width: 100%; height: 1272px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lines, couples
+```{raw} html
+<iframe src="../_static/time_use/couples_by_birth_year_us.html" style="width: 100%; height: 1072px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} High school
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lexis_high_school.html" style="width: 100%; height: 734px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} High school, dating 5 years earlier
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lexis_high_school_shift5.html" style="width: 100%; height: 652px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Some college
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lexis_some_college.html" style="width: 100%; height: 734px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Some college, dating 5 years earlier
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lexis_some_college_shift5.html" style="width: 100%; height: 652px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} High school, stacked
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lexis_stacked_high_school.html" style="width: 100%; height: 853px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Some college, stacked
+```{raw} html
+<iframe src="../_static/time_use/births_dating_lexis_stacked_some_college.html" style="width: 100%; height: 981px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**By birth year**
+
+| Birth year | Go on dates, 12th grade (%) | High school: births per 1,000 at 20–22 | at 26–28 | Some college: at 20–22 | at 26–28 | Students entering college: hours a week at parties |
+|---|--:|--:|--:|--:|--:|--:|
+| 1986 | 73 | 155 | 117 | 127 | 125 | 4.4 |
+| 1988 | 73 | 156 | 113 | 121 | 126 | 3.7 |
+| 1990 | 72 | 134 | 112 | 111 | 122 | 3.7 |
+| 1992 | 70 | 121 | 113 | 110 | 115 | 3.2 |
+| 1994 | 64 | 115 | 111 | 97 | 118 | 2.7 |
+| 1996 | 58 | 110 | 111 | 85 | 120 | 2.2 |
+| 1998 | 54 | 99 | – | 76 | – | 2.1 |
+| 2000 | 50 | 88 | – | 66 | – | – |
+| 2002 | 47 | 77 | – | 57 | – | – |
+
+**Women aged 20–22, by survey year**
+
+| | 2008 | 2015 | 2024 |
+|---|--:|--:|--:|
+| High school: % living with a partner | 28 | 21 | 21 |
+| High school: births per 1,000, living with a partner | 282 | 227 | 174 |
+| High school: births per 1,000, not living with a partner | 121 | 88 | 49 |
+| Some college: % living with a partner | 30 | 24 | 24 |
+| Some college: births per 1,000, living with a partner | 238 | 196 | 130 |
+| Some college: births per 1,000, not living with a partner | 90 | 66 | 33 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Births: US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), ten survey years from 2006 to 2024, women not enrolled in school, 3-year moving averages across age. Years between surveys are interpolated. The education question was reworded in 2008, when about 3% of women appear to move from high school to some college; birth rates show no jump. Education is at the survey, so women can move to a higher group as they age.
+
+All women: births and couples for 2006 to 2024, every year, including women in school.
+
+Couples: the same survey, women living with a husband, or with an unmarried partner where one of the two is the household's reference person. Couples living in someone else's home, such as with parents, are missed, so the shares are too low: the Current Population Survey ([Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html)), which counts them, has 20% of women aged 18–24 in a couple in 2023 against 15% here, and 59% against 54% at 25–34. From 2019 to 2021 the share here rose by 1 to 3 points at 18–34, which the Current Population Survey does not show; the relationship question changed in 2019, and response was low in 2020. By education, the survey years and women covered are the same as for births. 2020 is the Census Bureau's [experimental release](https://www.census.gov/programs-surveys/acs/data/experimental-data/2020-1-year-pums.html).
+
+Dating: Monitoring the Future, as in the first charts on this page. It covers boys and girls together, and all students whatever education they went on to, so the high school and some college charts carry the same dating lines.
+
+College hours: students entering college, reporting on their last year in high school, 1995–2016 (from 2000 in the line charts), from table 1 of [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170). That survey has no dating question in the table. Years before 2010 are five-year averages, drawn at the middle of each period. Birth year is survey year minus age, so it can be a year out.
+
+The charts start with people born in 1980. In each log chart equal slopes are equal percentage changes, in every panel. The college hours panel covers a wider ratio, so it is taller. In the "5 years earlier" charts, dating at 13–19 is drawn at 18–24 for the same birth year. Births are smoothed over neighbouring ages and years, and dating over neighbouring years within each grade. Dating between ages 14, 16 and 18 is interpolated, and after 2017 covers 12th grade only. The Data tab gives values without this smoothing.
+```
+:::
+
+::::
+
+They have fewer births in their early 20s, but so far not in their late 20s. Between women born in 1990 and in 2002, the share of 12th graders who go on dates fell by about a third. Births at 20–22 fell by more than 40% among women with a high school diploma, and by about half among those with some college. At 26–28, however, births barely changed between women born in 1990 and in 1996, although dating had already fallen by then.
+
+So far this looks more like women having children later than having fewer. The generations that dated least, born after 2000, have not reached their late 20s yet. Both trends run downwards over the same years, so the match alone does not show that less dating caused fewer births.
+
+Births also started falling first. Among women with a high school diploma, births at 20–22 fell by about a fifth between those born in 1988 and in 1992, while dating barely changed. The fall began at about the same time, around 2008, at each age from 20 to 25, which points to something that happened then, such as the recession, more than to a change in how one generation grew up. Less dating may have added to the fall later, but it cannot explain how it began.
+
+Dating less at school has not led to fewer couples in the early 20s. The share of women living with a partner at 20–22 fell for those born up to about 1993, but has been level since, even though dating dropped most after that. A second US survey agrees that it stopped falling around 2016, but shows no rise since, so the small rise at 25 in the charts is probably not real. From 2015 to 2024, about two-thirds to three-quarters of the fall in births at 20–22 was among women not living with a partner, whose birth rate roughly halved. In percentage terms, births at 20 fell faster than dating did: by about a half among women with some college and two-fifths among those with a high school diploma between those born in 1993 and in 2003, against about a third for dating at 14 or 18. Births to women not living with a partner are where less dating would be expected to show, because they come from relationships that have not become a shared home. Birth rates fell among women living with a partner too, which less dating at school does not explain.
+
+## Other countries and later years
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/time_use/socialising_by_country.html" style="width: 100%; height: 660px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Canada**
+
+| Series | Age | 1986 | 1992 | 1998 | 2005 | 2010 | 2015 | 2022 |
+|---|---|--:|--:|--:|--:|--:|--:|--:|
+| Canada, % who saw friends that day | 15–24 | 72 | 73 | 68 | 62 | 59 | 45 | 41 |
+| Canada, % who saw friends that day | 25–64 | 42 | 40 | 32 | 25 | 25 | 22 | 14 |
+
+**Norway**
+
+| Series | Age | 1970 | 1980 | 1990 | 2000 | 2010 | 2022 |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Norway, minutes a day | 16–24 | 122 | 147 | 137 | 114 | 90 | 61 |
+| Norway, minutes a day | 25–44 | 109 | 117 | 120 | 105 | 77 | 60 |
+
+**United States, Netherlands and Sweden**
+
+| Series | Age | 2003 | 2009 | 2011 | 2013 | 2015 | 2017 | 2020 | 2022 | 2025 |
+|---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| United States, minutes a day | 15–24 | 53 | 44 | 48 | 47 | 41 | 43 | – | 33 | 33 |
+| United States, minutes a day | 25–34 | 40 | 38 | 36 | 41 | 38 | 37 | – | 29 | 32 |
+| United States, minutes a day | 35–44 | 35 | 34 | 33 | 36 | 30 | 31 | – | 34 | 31 |
+| Netherlands, % in daily contact | 15–24 | – | – | – | 74 | 73 | 72 | 70 | 68 | 70 |
+| Netherlands, % in daily contact | 25–34 | – | – | – | 40 | 44 | 43 | 41 | 43 | 44 |
+| Sweden, % who see friends weekly | 16–24 | – | 90 | 89 | 88 | – | 86 | 83 | – | – |
+| Sweden, % who see friends weekly | 25–34 | – | 77 | 78 | 78 | – | 73 | 69 | – | – |
+:::
+
+:::{tab-item} Notes
+```{note}
+Canada: Statistics Canada [Time Use Survey](https://www150.statcan.gc.ca/n1/daily-quotidien/250617/dq250617d-eng.htm), 1986–2022; the last survey ran from July 2022 to July 2023. Norway: Statistics Norway [table 14320](https://www.ssb.no/en/statbank/table/14320), 1970–2022; the 2022 survey lists social media use as a separate activity. United States: Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/), 2003–2025, socialising and communicating as a main activity, without social events; no 2020 figure. South Korea: Korean Time Use Survey, 1999–2024, as smoothed in the [FT's chart data](../research/ft-birth-rates-everywhere.md). Sweden: Statistics Sweden [living conditions survey](https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__LE__LE0101__LE0101R/LE01012021SR02/), 2008–2020, where the question ends; two-year periods are plotted at their second year. Netherlands: CBS [table 85541NED](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85541NED/table), 2012–2025.
+
+The measures differ, so levels can't be compared between countries. The Dutch series counts messages and calls as well as meeting. Surveys from 2020 to 2022 may still reflect the pandemic.
+```
+:::
+
+::::
+
+- The fall is widespread and carries on past 2017. Among people aged about 15–24, socialising has dropped by roughly a third since 2010 in Canada, Norway and the US.
+- It is not only a teenage trend, but it came later for US adults. At 25–34, American socialising slipped only slightly until 2019, dropped with the pandemic and has not fully recovered. [Kannan and Veazie](https://doi.org/10.1016/j.ssmph.2022.101331) find the same split up to 2019: time with friends fell by about an hour a day at 15–24 and by about five minutes at 25–34.
+- It started before smartphones in the longest series. Socialising has been falling in Norway since around 1990 and in Canada since the 1990s.
+- Contact of any kind has fallen much less. In the Netherlands, where the question includes messages, daily contact with friends slipped slightly at 15–24 and did not fall at 25–34. This suggests friendships partly moved online.
+
+## Time alone in the United States
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/time_use/us_alone_gaming.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Series | Age | 2003 | 2010 | 2013 | 2016 | 2019 | 2021 | 2023 | 2025 |
+|---|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| Minutes a day alone | 15–19 | – | 216 | 218 | 221 | 257 | 314 | 350 | 310 |
+| Minutes a day alone | 20–24 | – | 253 | 266 | 305 | 323 | 404 | 355 | 329 |
+| Minutes a day alone | 25–34 | – | 264 | 252 | 270 | 284 | 358 | 354 | 382 |
+| Minutes a day playing games | 15–24 | 23 | 31 | 31 | 34 | 39 | 53 | 58 | 53 |
+| Minutes a day playing games | 25–34 | 7 | 10 | 13 | 17 | 20 | 25 | 24 | 36 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/). Time alone 2010–2025, excluding sleep and personal care; games 2003–2025, as a main activity. No 2020 figures.
+```
+:::
+
+::::
+
+Young Americans now spend between an hour and a quarter and two hours more a day alone than in 2010, far more than the time lost from socialising itself. Most of the rise at 25–34 came after 2019, so remote work and the pandemic probably matter more than phones at that age. At 20–24, time alone has been coming back down since 2021. Gaming has risen, but by less than half an hour a day.
+
+## Europe
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/time_use/europe_daily_friends.html" style="width: 100%; height: 1000px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Country | 16–24: 2006 | 2015 | 2022 | 25–34: 2006 | 2015 | 2022 |
+|---|--:|--:|--:|--:|--:|--:|
+| Greece | 77 | 77 | 61 | 54 | 52 | 40 |
+| Cyprus | 87 | 72 | 54 | 56 | 37 | 30 |
+| Croatia | – | 72 | 62 | – | 51 | 43 |
+| Portugal | 71 | 70 | 57 | 50 | 40 | 26 |
+| North Macedonia | – | 66 | – | – | 56 | – |
+| Montenegro | – | 59 | 42 | – | 42 | 30 |
+| Ireland | 50 | 59 | 33 | 13 | 12 | 8 |
+| Spain | 59 | 58 | 35 | 28 | 30 | 14 |
+| Serbia | – | 56 | 62 | – | 39 | 42 |
+| Slovakia | 51 | 54 | 49 | 26 | 32 | 23 |
+| Luxembourg | 71 | 53 | 32 | 29 | 18 | 4 |
+| Belgium | 51 | 53 | 39 | 14 | 14 | 7 |
+| Hungary | 52 | 52 | 36 | 24 | 24 | 12 |
+| Bulgaria | 67 | 51 | 65 | 44 | 36 | 44 |
+| Finland | 62 | 48 | 26 | 31 | 15 | 5 |
+| Malta | 52 | 46 | 19 | 32 | 21 | 8 |
+| Italy | 57 | 43 | 39 | 27 | 24 | 20 |
+| Czechia | 53 | 43 | 38 | 19 | 14 | 10 |
+| France | 39 | 43 | 45 | 9 | 11 | 9 |
+| Norway | 62 | 42 | 37 | 21 | 17 | 9 |
+| Germany | 58 | 42 | – | 18 | 13 | – |
+| Sweden | 45 | 41 | 22 | 12 | 12 | 5 |
+| Slovenia | 51 | 40 | 35 | 20 | 18 | 9 |
+| Estonia | 49 | 38 | 52 | 15 | 9 | 37 |
+| Switzerland | – | 32 | 19 | – | 8 | 5 |
+| Lithuania | 66 | 30 | 31 | 21 | 8 | 4 |
+| Romania | – | 30 | 30 | – | 16 | 9 |
+| Netherlands | 39 | 30 | 22 | 11 | 8 | 5 |
+| Denmark | 41 | 27 | 20 | 13 | 6 | 5 |
+| Latvia | 41 | 26 | 22 | 11 | 7 | 3 |
+| Austria | 32 | 25 | 24 | 14 | 8 | 6 |
+| United Kingdom | 52 | 24 | – | 22 | 10 | – |
+| Iceland | 56 | 19 | – | 17 | 5 | – |
+| Poland | 37 | 17 | 24 | 12 | 4 | 5 |
+| Albania | – | – | 31 | – | – | 23 |
+| Turkey | 52 | – | 25 | 39 | – | 16 |
+:::
+
+:::{tab-item} Notes
+```{note}
+EU Statistics on Income and Living Conditions: Eurostat [hlth_ds020](https://ec.europa.eu/eurostat/databrowser/view/hlth_ds020/default/table) (2006) and [ilc_scp09](https://ec.europa.eu/eurostat/databrowser/view/ilc_scp09/default/table) (2015, 2022), share getting together with friends every day in a usual year. The 2006 figures cover people without an activity limitation, which slightly raises them against later years. Averages quoted are unweighted, over the 25 countries with all three years. Albania and Turkey have no 2015 figure and are in the table only.
+
+Estonia's jump in 2022 (9% to 37% at 25–34) is too large to be believable and is probably a change in coding or method. The 2022 survey followed the pandemic.
+```
+:::
+
+::::
+
+Across Europe, daily meeting has fallen at both ages in almost every country. The average fell from 55% to 37% at 16–24 and from 24% to 14% at 25–34, so in relative terms the fall was at least as large among people in their late twenties and early thirties, the ages when most couples form. About half of it came before 2015. The OECD, using the same survey, [reports a similar fall](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf) at 16–24, the steepest of any age group.
+
+## Is it linked to phones, and to births?
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/time_use/friends_vs_births.html" style="width: 100%; height: 580px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Country | Change in daily meeting, 16–24 (points) | Births per woman at 20–29: 2006 | 2022 |
+|---|--:|--:|--:|
+| Austria | −9 | 0.72 | 0.57 |
+| Belgium | −12 | 0.95 | 0.62 |
+| Bulgaria | −2 | 0.87 | 0.90 |
+| Cyprus | −32 | 0.79 | 0.55 |
+| Czechia | −15 | 0.74 | 0.74 |
+| Denmark | −21 | 0.85 | 0.58 |
+| Estonia | +4 | 0.89 | 0.61 |
+| Finland | −36 | 0.87 | 0.50 |
+| France | +6 | 1.00 | 0.74 |
+| Greece | −16 | 0.63 | 0.41 |
+| Hungary | −16 | 0.69 | 0.69 |
+| Ireland | −17 | 0.64 | 0.40 |
+| Italy | −18 | 0.55 | 0.38 |
+| Latvia | −19 | 0.85 | 0.68 |
+| Lithuania | −35 | 0.81 | 0.59 |
+| Luxembourg | −39 | 0.76 | 0.40 |
+| Malta | −33 | 0.69 | 0.37 |
+| Netherlands | −17 | 0.73 | 0.51 |
+| Norway | −24 | 0.94 | 0.53 |
+| Poland | −13 | 0.74 | 0.63 |
+| Portugal | −14 | 0.64 | 0.46 |
+| Slovakia | −2 | 0.71 | 0.76 |
+| Slovenia | −16 | 0.69 | 0.72 |
+| Spain | −24 | 0.48 | 0.32 |
+| Sweden | −23 | 0.81 | 0.58 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Daily meeting: as in the Europe chart. Births per woman at 20–29: sum of single-year rates from Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table). 25 countries. The correlation is 0.52, or 0.60 without Estonia. It is 0.4 or lower at 25–34, and about zero at 16–24 for 2006–2015 alone.
+```
+:::
+
+::::
+
+Countries where young people stopped meeting daily also tended to have larger falls in births at 20–29. The link is moderate and depends on the years chosen: it is absent for 2006–2015. It cannot show which caused which, because couples and parents also see friends less.
+
+The evidence that technology caused the fall in socialising is mixed:
+
+- **For:** [Hudson and Moscoso Boedo](https://papers.ssrn.com/abstract=6676839) report that where broadband spread faster in Norway, 13–16-year-olds met friends less often. In US counties, faster broadband lowered teen births, with no response at 25–34.
+- **For, on births only:** [Myers and Hooper](https://doi.org/10.3386/w35310) compare areas by AT&T coverage while it was the only US network selling the iPhone. Access cut births by 2–9% at 15–19 and 1.5–7% at 20–24, with no negative effect at 25–29 but falls again at 30–44. Their link to in-person contact rests on national trends.
+- **Against:** [de Looze and colleagues](https://doi.org/10.1007/s00038-018-1182-7) studied adolescents in 26 mostly European countries from 2002 to 2010. Evenings out with friends fell in most of them, but not more where online contact grew most. They suggest stricter parents may be part of the reason.
+
+```{note}
+Hudson and Moscoso Boedo: taken from notes on the abstract and introduction of the October 2026 version, made for the [FT page](../research/ft-birth-rates-everywhere.md); the paper could not be reopened. Myers and Hooper: abstract only, because the paper could not be opened. De Looze and colleagues: results and discussion read.
+```
+
+Taken together, less time with friends is a plausible part of the fall in births among teenagers and people in their early twenties, where the evidence is strongest. It is weaker for the late twenties, because neither study of births finds an effect at 25–29. The fall in meeting friends at those ages is real, but it may come from the same changes that reduced births and not be a cause of them.
