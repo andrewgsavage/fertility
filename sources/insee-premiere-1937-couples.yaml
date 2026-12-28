@@ -1,0 +1,20 @@
+id: insee-premiere-1937-couples
+type: dataset
+title: Insee Première 1937, people living in a couple by age, sex and diploma, censuses 1990-2019
+publisher: INSEE
+url: https://www.insee.fr/fr/statistiques/6799089
+oa: gold
+local:
+- data/NSO/coupling_by_income/
+countries:
+- FRATNP
+period:
+- 1990
+- 2019
+scripts:
+- analysis/NSO/scripts/coupling_by_income.py
+measurables:
+- share-in-couple
+- educational-attainment
+notes: In French. Author Fabienne Daguet, 2023. By diploma at 30-39 for 1990 and 2019 (everyone), and for 2009 and 2019 by immigrant status.
+accessed: 2026-12-28

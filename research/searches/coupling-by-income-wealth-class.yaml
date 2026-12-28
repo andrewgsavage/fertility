@@ -1,0 +1,109 @@
+id: coupling-by-income-wealth-class
+question: >-
+  Share in a couple (or married) by age and income, earnings, wealth, housing tenure, occupational class
+  or parental background, over time (ideally from before 2010 to now), any high-income country.
+status: partial
+answer: >-
+  Best series: Japan, share of men and women married by own income band and 5-year age, Employment Status
+  Survey, tabulated by JILPT (men 30-34 for 2002, 2007, 2012, 2017 and 2022). US by parental income tercile, cohorts 1970-1990
+  (Bloome and Ang 2020). France by education (1990, 1999, 2019) and occupational class (1990-2008/9). US own
+  earnings are already charted from ACS. No trend by wealth or housing tenure found. France also by education for non-immigrants, 2009 and 2019.
+factors: [partnership-formation]
+measurables: [share-in-couple]
+pages: [docs/factors/coupling-by-income.md]
+sources: [jilpt-employment-status-marriage-by-income, insee-premiere-1937-couples, bloome-2020-marriage-union-formation]
+countries: [JPN, USA, FRATNP, FIN, SWE, GBR, KOR]
+attempts:
+  - date: 2026-12-28
+    tried: Population Europe, Why the Relationship Recession Affects our Well-Being in Europe (Rotkirch)
+    url: https://population-europe.eu/research/policy-insights/why-relationship-recession-affects-our-well-being-europe
+    outcome: partial
+    why: Single by education and sex in Finland, 2024 Family Barometer, ages 18-45 together. No trend, no income or wealth. Read by a subagent.
+  - date: 2026-12-28
+    tried: JILPT Research Material 296 (2022 survey), table 1-3-1
+    url: https://www.jil.go.jp/institute/siryo/2025/documents/0296_01.pdf
+    outcome: found
+    why: Share married by own income band, employment status, sex and 5-year age, 2022. Legal marriage; nominal yen bands; excludes students.
+  - date: 2026-12-28
+    tried: JILPT Research Material 217 (2017 survey), table 1-5 and appendix table 1-1
+    url: https://www.jil.go.jp/institute/siryo/2019/documents/217.pdf
+    outcome: found
+    why: Appendix table 1-1 has men 30-34 for 2002, 2007, 2012 and 2017; table 1-5 has both sexes by age for 2017.
+  - date: 2026-12-28
+    tried: JILPT Research Material 144 (2012 survey), table 1-5
+    url: https://www.jil.go.jp/institute/siryo/2014/documents/0144.pdf
+    outcome: found
+    why: Same table for 2012, both sexes, ages 15-44.
+  - date: 2026-12-28
+    tried: e-Stat Employment Status Survey tables (0004008500, 0004008144, 0004008103)
+    url: https://www.e-stat.go.jp/en/dbview?sid=0004008500
+    outcome: blocked
+    why: The dbview pages return no table text to curl. Titles in search results cross marital status, income and age.
+    retry: e-Stat API with an application id, or a browser download.
+  - date: 2026-12-28
+    tried: Bloome and Ang 2020, Demography 57(5) (10.1007/s13524-020-00910-7)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7907839/
+    outcome: found
+    why: Projected share ever married by 40 by parental income tercile, PSID. Black and White people only; projections, not observed shares.
+  - date: 2026-12-28
+    tried: Reeves and Pulliam 2020, Brookings
+    url: https://www.brookings.edu/articles/middle-class-marriage-is-declining-and-likely-deepening-inequality/
+    outcome: unreliable
+    why: Married at 33-44 by family income quintile, 1979-2018. Family income pools two earners, so couples rank higher by construction, and cohabitation is not counted. Read by a subagent.
+  - date: 2026-12-28
+    tried: Pew 2021, Rising share of U.S. adults living without a spouse or partner
+    url: https://www.pewresearch.org/social-trends/2021/10/05/rising-share-of-u-s-adults-are-living-without-a-spouse-or-partner/
+    outcome: partial
+    why: Median earnings of partnered and unpartnered people, 1990 and 2019, ages 25-54 in one band. Not the share partnered by earnings.
+  - date: 2026-12-28
+    tried: Insee Premiere 1937 (2023), figures 3a and 3c
+    url: https://www.insee.fr/fr/statistiques/6799089
+    outcome: found
+    why: In a couple by education at 30-39, census 1990, 1999 and 2019, age-standardised; 2009 and 2019 by immigrant status. The page links an xlsx.
+  - date: 2026-12-28
+    tried: Insee, France portrait social 2012 (FPORSOC12b), figures 2 and 3
+    url: https://www.insee.fr/fr/statistiques/fichier/1374039/FPORSOC12b_VE1_demo.pdf
+    outcome: partial
+    why: In a couple by occupational class, 1990 to 2008/2009, ages 30-59, women in their thirties in text only. Stops before the 2010s.
+  - date: 2026-12-28
+    tried: Hellstrand 2022, Finland, income quartile appendix (10.1007/s10680-022-09605-8)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9127029/
+    outcome: partial
+    why: Union transitions of childless people by income quartile at 25 and 35, 2001-2018, in appendix charts only. Charts not read.
+  - date: 2026-12-28
+    tried: IZA DP 18973, marriage premium in Sweden 1947-2022
+    url: https://docs.iza.org/dp18973.pdf
+    outcome: partial
+    why: Earnings gap by marital status for men, not the share partnered by earnings.
+  - date: 2026-12-28
+    tried: Intergenerational Foundation, The cost of loving crisis (2026)
+    url: https://if.org.uk/wp-content/uploads/2026/09/The_cost_of_loving_crisis_report_final.pdf
+    outcome: lacks-it
+    why: UKHLS singlehood by age only. Its 67% at 25-29 without a spouse or partner in 2023 is well above other UK sources.
+  - date: 2026-12-28
+    tried: Centre for Social Justice, The Relationship Recession (2026)
+    url: https://www.centreforsocialjustice.org.uk/wp-content/uploads/2026/11/CSJ-Relationship_Recession.pdf
+    outcome: lacks-it
+    why: Text search for education, income and class terms found no coupling breakdown.
+  - date: 2026-12-28
+    tried: Web searches, Korea marriage by income decile
+    outcome: partial
+    why: News reports only; marriage within three years by above or below average income for unmarried 32-year-olds. No trend by income seen.
+  - date: 2026-12-28
+    tried: Wealth and union formation, Germany (10.1007/s10680-022-09640-5, 10.1007/s10680-025-09738-6)
+    outcome: blocked
+    why: Springer returned a stub page to curl. Search snippets only.
+    retry: PMC copy, a browser, or pixi run sources-fetch.
+  - date: 2026-12-28
+    tried: Web searches, partnership by housing tenure or wealth over time (UK, Europe, Australia, US)
+    outcome: nothing-found
+    why: Results cover entry to homeownership, or wealth after marriage, not the share partnered by wealth or tenure over time.
+  - date: 2026-12-28
+    tried: Web searches, partnership by earnings quartile over time (Nordic registers, SOEP, HILDA, UKHLS, Netherlands)
+    outcome: nothing-found
+    why: Only education-based or single-cohort studies.
+next:
+  - US by wealth or housing tenure - Survey of Consumer Finances or PSID; ACS tenure is the household's, so it follows from living as a couple.
+  - UKHLS, HILDA, SOEP or EU-SILC microdata by own earnings (registration needed).
+  - Korea, Population Dynamics Panel release (Ministry of Data and Statistics), by income.
+  - Statistics Norway, Sweden and Denmark tables by income, not queried for income.
