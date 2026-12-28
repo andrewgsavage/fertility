@@ -124,31 +124,44 @@ On the breakdowns:
 - **Marriage and children** have about 150 students a region each year from 2021. Pool years, weighting by `n`.
 - **Race** leaves out students of other or several races. **Parents' education** leaves out students who know neither
   parent's.
-- **Metropolitan area** isn't in the 8th and 10th grade files, or in the 2024 12th-grade ones.
+- **Metropolitan area** isn't in the 8th and 10th grade files, or in the 12th-grade ones for 2010, 2011 and 2024.
 - **Sex** gained the answers "Other" and "Prefer not to answer" by 2023, which are left out, so who counts as male or
   female may have shifted slightly.
 - The 8th and 10th grade codes for these come from the 2002 8th-grade codebook, except race, whose codes
   (the same as 12th grade) come from other researchers' public code.
 
-What the 2015–2024 breakdowns show, comparing 2015–2017 with 2022–2024 pooled:
+What the 12th-grade series shows since 2010, pooling years:
 
-- **Young women's expectations fell much more than young men's.** 12th-grade girls expecting to marry fell from 79% to
-  67%, boys from 74% to 72%. Girls wanting no children rose from 7% to 15%, boys from 5% to 8%. Wanting children very
-  likely fell 11 points for girls and 4 for boys, a difference only just larger than chance.
-- **Going out and dating fell more among boys**, in all three grades.
-- **Dating among 12th graders fell most for Black students** (52% to 36%), then Hispanic (54% to 43%) and White (56% to
-  49%). In 8th grade it also fell less for White students, but in 10th grade the three fell alike. Going out fell by
-  similar amounts for all three in every grade.
-- **The West doesn't stand out**, although its teen birth rate fell most. Its fall in going out was the largest of the
-  regions in 8th grade but the smallest in 10th and 12th, and its fall in dating wasn't the largest in 10th or 12th.
+| 12th graders | 2010–12 | 2013–15 | 2016–19 | 2022–24 |
+|---|--:|--:|--:|--:|
+| Expect to marry, girls | 84% | 81% | 78% | 67% |
+| Expect to marry, boys | 77% | 77% | 75% | 72% |
+| Want children very likely, girls | 66% | 63% | 57% | 48% |
+| Want children very likely, boys | 61% | 60% | 53% | 53% |
+| Want no children, girls | 3% | 5% | 7% | 15% |
+| Want no children, boys | 4% | 4% | 5% | 8% |
+
+- **Girls' expectations of marriage were falling before the pandemic**, and fell faster after 2019. Boys' barely moved.
+  Girls used to expect marriage more than boys did, and no longer do.
+- **Wanting children fell for both until 2019**, then only for girls.
+- **Dating fell first and furthest**: 70% of 12th graders in 2010, 52% in 2017, 46% in 2024. It fell alike for girls and
+  boys. By race, 2010–12 to 2022–24, it fell 25 points for Black and Hispanic students and 20 for White students.
+- **Going out** fell more among boys (75% to 57%) than girls (68% to 55%), which closed most of the gap.
+- **Loneliness** was already rising before the unexplained 2017 jump, from 27% in 2010–2012 to 34% in 2015.
+
+What the 2015–2024 breakdowns show for the younger grades and regions:
+
+- **Going out and dating fell more among boys** in 8th and 10th grades.
+- **The West doesn't stand out**, although its teen birth rate fell most. From 2015–2017 to 2022–2024 its fall in going
+  out was the largest of the regions in 8th grade but the smallest in 10th and 12th.
 - Falls in going out and dating appear in every region, race, sex and parents' education group.
 
 The cut-offs aren't stated in any text of Twenge, Spitzberg and Campbell 2019 that could be opened, but they
 reproduce its figures: the 2002 8th-grade codebook gives 44% for friends, 72% for parties and 60% for going out on
 one of the four forms, against 44%, 73% and 61% read off the paper.
 
-The runs on 2026-12-28 covered all 20 studies, 2015–2024. The 47 values that could be compared were within 1.8 points
-of the published ones. They are all friends, parties, going out and dating: the marriage, children, loneliness and
+The runs on 2026-12-28 covered 20 studies for 2015–2024 and 12th grade for 2010–2014. The 47 values that could be compared were within 1.8 points
+of the published ones, as were the 20 for 12th grade added with 2010–2014. They are all friends, parties, going out and dating: the marriage, children, loneliness and
 social media figures have not been checked against published ones. The table is `analysis/time_use/intermediate/mtf_yearly_percentages.csv`: the weighted
 percentage, students with a valid answer (`n`), students given the question (`asked`) and questionnaire forms.
 

@@ -208,7 +208,7 @@ def percentage(measure, answers, min_n=MIN_N):
         return None
     share = valid.weight[valid.code.isin(MEASURES[measure][2])].sum() / valid.weight.sum()
     forms = "+".join(str(int(f)) for f in sorted(valid.form.dropna().unique()))
-    return {"percent": round(100 * share, 1), "n": len(valid), "asked": len(asked), "forms": forms}
+    return {"percent": round(100 * float(share), 1), "n": len(valid), "asked": len(asked), "forms": forms}
 
 
 def files_to_use(parts):

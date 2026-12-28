@@ -219,6 +219,67 @@ dating,10,2024,race,Hispanic,41.6,1659,1740,1+2+3+4
 dating,10,2024,race,White,43.2,3782,3869,1+2+3+4
 dating,10,2024,parents_education,Degree,42.4,5035,5149,1+2+3+4
 dating,10,2024,parents_education,No degree,41.8,2954,3059,1+2+3+4
+dating,12,2010,region,Midwest,70.6,3479,3709,1+2+3+4+5+6
+dating,12,2010,region,Northeast,68.2,2729,3225,1+2+3+4+5+6
+dating,12,2010,region,South,70.2,4566,5057,1+2+3+4+5+6
+dating,12,2010,region,West,68.5,2889,3136,1+2+3+4+5+6
+dating,12,2010,sex,Female,69.0,6747,7171,1+2+3+4+5+6
+dating,12,2010,sex,Male,70.2,6438,6895,1+2+3+4+5+6
+dating,12,2010,race,Black,62.1,1798,1992,1+2+3+4+5+6
+dating,12,2010,race,Hispanic,70.1,1984,2173,1+2+3+4+5+6
+dating,12,2010,race,White,72.0,7854,8233,1+2+3+4+5+6
+dating,12,2010,parents_education,Degree,70.4,6751,7082,1+2+3+4+5+6
+dating,12,2010,parents_education,No degree,69.5,6416,6822,1+2+3+4+5+6
+dating,12,2011,region,Midwest,66.9,3621,3846,1+2+3+4+5+6
+dating,12,2011,region,Northeast,64.5,2383,2803,1+2+3+4+5+6
+dating,12,2011,region,South,67.2,4346,4840,1+2+3+4+5+6
+dating,12,2011,region,West,63.9,3169,3366,1+2+3+4+5+6
+dating,12,2011,sex,Female,66.0,6586,6922,1+2+3+4+5+6
+dating,12,2011,sex,Male,65.7,6453,6922,1+2+3+4+5+6
+dating,12,2011,race,Black,60.3,1802,2015,1+2+3+4+5+6
+dating,12,2011,race,Hispanic,68.9,1817,1940,1+2+3+4+5+6
+dating,12,2011,race,White,68.0,7613,7960,1+2+3+4+5+6
+dating,12,2011,parents_education,Degree,65.4,6905,7209,1+2+3+4+5+6
+dating,12,2011,parents_education,No degree,66.8,6124,6496,1+2+3+4+5+6
+dating,12,2012,region,Midwest,65.7,3111,3326,1+2+3+4+5+6
+dating,12,2012,region,Northeast,61.6,2394,2651,1+2+3+4+5+6
+dating,12,2012,region,South,66.0,4141,4541,1+2+3+4+5+6
+dating,12,2012,region,West,63.1,3623,3825,1+2+3+4+5+6
+dating,12,2012,area,Metropolitan,62.9,10569,11504,1+2+3+4+5+6
+dating,12,2012,area,Not metropolitan,70.4,2700,2839,1+2+3+4+5+6
+dating,12,2012,sex,Female,63.2,6429,6727,1+2+3+4+5+6
+dating,12,2012,sex,Male,66.0,6387,6761,1+2+3+4+5+6
+dating,12,2012,race,Black,58.8,1245,1408,1+2+3+4+5+6
+dating,12,2012,race,Hispanic,64.0,1779,1913,1+2+3+4+5+6
+dating,12,2012,race,White,67.3,8058,8354,1+2+3+4+5+6
+dating,12,2012,parents_education,Degree,64.4,7182,7486,1+2+3+4+5+6
+dating,12,2012,parents_education,No degree,65.2,5688,5960,1+2+3+4+5+6
+dating,12,2013,region,Midwest,63.4,3013,3210,1+2+3+4+5+6
+dating,12,2013,region,Northeast,61.7,2402,2660,1+2+3+4+5+6
+dating,12,2013,region,South,63.3,3911,4249,1+2+3+4+5+6
+dating,12,2013,region,West,58.1,2743,3061,1+2+3+4+5+6
+dating,12,2013,area,Metropolitan,60.6,9808,10760,1+2+3+4+5+6
+dating,12,2013,area,Not metropolitan,66.5,2261,2420,1+2+3+4+5+6
+dating,12,2013,sex,Female,60.2,5878,6153,1+2+3+4+5+6
+dating,12,2013,sex,Male,63.7,5711,6104,1+2+3+4+5+6
+dating,12,2013,race,Black,56.4,1267,1414,1+2+3+4+5+6
+dating,12,2013,race,Hispanic,61.6,1868,2017,1+2+3+4+5+6
+dating,12,2013,race,White,64.7,7117,7396,1+2+3+4+5+6
+dating,12,2013,parents_education,Degree,61.8,6211,6462,1+2+3+4+5+6
+dating,12,2013,parents_education,No degree,62.8,5444,5766,1+2+3+4+5+6
+dating,12,2014,region,Midwest,60.4,2883,3146,1+2+3+4+5+6
+dating,12,2014,region,Northeast,55.4,2332,2718,1+2+3+4+5+6
+dating,12,2014,region,South,59.4,4185,4533,1+2+3+4+5+6
+dating,12,2014,region,West,57.0,2434,2618,1+2+3+4+5+6
+dating,12,2014,area,Metropolitan,57.0,9285,10274,1+2+3+4+5+6
+dating,12,2014,area,Not metropolitan,62.9,2549,2741,1+2+3+4+5+6
+dating,12,2014,sex,Female,57.4,5916,6233,1+2+3+4+5+6
+dating,12,2014,sex,Male,59.3,5409,5804,1+2+3+4+5+6
+dating,12,2014,race,Black,48.7,1354,1524,1+2+3+4+5+6
+dating,12,2014,race,Hispanic,57.1,2159,2313,1+2+3+4+5+6
+dating,12,2014,race,White,62.5,6336,6628,1+2+3+4+5+6
+dating,12,2014,parents_education,Degree,58.4,5959,6227,1+2+3+4+5+6
+dating,12,2014,parents_education,No degree,58.9,5346,5665,1+2+3+4+5+6
 dating,12,2015,region,Midwest,54.0,2694,2952,1+2+3+4+5+6
 dating,12,2015,region,Northeast,55.6,2429,2699,1+2+3+4+5+6
 dating,12,2015,region,South,58.0,5074,5594,1+2+3+4+5+6
@@ -347,6 +408,67 @@ dating,12,2024,race,Hispanic,44.8,1224,1271,1+2+3+4+5+6
 dating,12,2024,race,White,49.2,3122,3216,1+2+3+4+5+6
 dating,12,2024,parents_education,Degree,46.9,3626,3717,1+2+3+4+5+6
 dating,12,2024,parents_education,No degree,45.8,2431,2505,1+2+3+4+5+6
+expect_not_to_marry,12,2010,region,Midwest,3.6,589,621,2
+expect_not_to_marry,12,2010,region,Northeast,5.1,519,545,2
+expect_not_to_marry,12,2010,region,South,4.8,798,847,2
+expect_not_to_marry,12,2010,region,West,4.9,507,523,2
+expect_not_to_marry,12,2010,sex,Female,4.7,1183,1239,2
+expect_not_to_marry,12,2010,sex,Male,4.4,1079,1124,2
+expect_not_to_marry,12,2010,race,Black,7.0,321,343,2
+expect_not_to_marry,12,2010,race,Hispanic,5.1,360,372,2
+expect_not_to_marry,12,2010,race,White,3.5,1333,1393,2
+expect_not_to_marry,12,2010,parents_education,Degree,4.1,1139,1193,2
+expect_not_to_marry,12,2010,parents_education,No degree,4.8,1106,1154,2
+expect_not_to_marry,12,2011,region,Midwest,2.2,604,639,2
+expect_not_to_marry,12,2011,region,Northeast,4.5,450,478,2
+expect_not_to_marry,12,2011,region,South,5.0,751,795,2
+expect_not_to_marry,12,2011,region,West,4.3,522,553,2
+expect_not_to_marry,12,2011,sex,Female,3.7,1083,1126,2
+expect_not_to_marry,12,2011,sex,Male,4.3,1097,1176,2
+expect_not_to_marry,12,2011,race,Black,7.7,320,345,2
+expect_not_to_marry,12,2011,race,Hispanic,4.1,312,330,2
+expect_not_to_marry,12,2011,race,White,2.7,1288,1352,2
+expect_not_to_marry,12,2011,parents_education,Degree,3.0,1126,1189,2
+expect_not_to_marry,12,2011,parents_education,No degree,5.2,1065,1126,2
+expect_not_to_marry,12,2012,region,Midwest,4.3,523,558,2
+expect_not_to_marry,12,2012,region,Northeast,6.3,414,439,2
+expect_not_to_marry,12,2012,region,South,3.6,718,758,2
+expect_not_to_marry,12,2012,region,West,4.0,612,635,2
+expect_not_to_marry,12,2012,area,Metropolitan,4.9,1815,1913,2
+expect_not_to_marry,12,2012,area,Not metropolitan,2.0,452,477,2
+expect_not_to_marry,12,2012,sex,Female,3.2,1060,1112,2
+expect_not_to_marry,12,2012,sex,Male,5.3,1080,1127,2
+expect_not_to_marry,12,2012,race,Black,5.6,229,243,2
+expect_not_to_marry,12,2012,race,Hispanic,6.7,309,319,2
+expect_not_to_marry,12,2012,race,White,3.6,1338,1398,2
+expect_not_to_marry,12,2012,parents_education,Degree,3.8,1173,1225,2
+expect_not_to_marry,12,2012,parents_education,No degree,4.5,992,1035,2
+expect_not_to_marry,12,2013,region,Midwest,6.1,513,540,2
+expect_not_to_marry,12,2013,region,Northeast,4.0,426,447,2
+expect_not_to_marry,12,2013,region,South,4.3,668,709,2
+expect_not_to_marry,12,2013,region,West,3.9,482,508,2
+expect_not_to_marry,12,2013,area,Metropolitan,5.1,1686,1790,2
+expect_not_to_marry,12,2013,area,Not metropolitan,2.7,403,414,2
+expect_not_to_marry,12,2013,sex,Female,4.1,944,989,2
+expect_not_to_marry,12,2013,sex,Male,4.8,998,1048,2
+expect_not_to_marry,12,2013,race,Black,4.6,222,235,2
+expect_not_to_marry,12,2013,race,Hispanic,3.8,321,344,2
+expect_not_to_marry,12,2013,race,White,4.5,1196,1247,2
+expect_not_to_marry,12,2013,parents_education,Degree,4.9,1052,1100,2
+expect_not_to_marry,12,2013,parents_education,No degree,4.1,924,978,2
+expect_not_to_marry,12,2014,region,Midwest,2.9,493,529,2
+expect_not_to_marry,12,2014,region,Northeast,3.5,424,451,2
+expect_not_to_marry,12,2014,region,South,5.4,719,754,2
+expect_not_to_marry,12,2014,region,West,5.8,419,436,2
+expect_not_to_marry,12,2014,area,Metropolitan,4.6,1616,1715,2
+expect_not_to_marry,12,2014,area,Not metropolitan,4.6,439,455,2
+expect_not_to_marry,12,2014,sex,Female,4.2,1005,1053,2
+expect_not_to_marry,12,2014,sex,Male,4.4,894,942,2
+expect_not_to_marry,12,2014,race,Black,5.5,229,248,2
+expect_not_to_marry,12,2014,race,Hispanic,5.7,356,379,2
+expect_not_to_marry,12,2014,race,White,2.8,1079,1125,2
+expect_not_to_marry,12,2014,parents_education,Degree,3.9,988,1041,2
+expect_not_to_marry,12,2014,parents_education,No degree,4.8,913,959,2
 expect_not_to_marry,12,2015,region,Midwest,3.5,465,490,2
 expect_not_to_marry,12,2015,region,Northeast,5.7,422,449,2
 expect_not_to_marry,12,2015,region,South,4.1,886,939,2
@@ -466,6 +588,67 @@ expect_not_to_marry,12,2024,race,Hispanic,6.1,102,108,2
 expect_not_to_marry,12,2024,race,White,5.6,231,258,2
 expect_not_to_marry,12,2024,parents_education,Degree,5.4,285,318,2
 expect_not_to_marry,12,2024,parents_education,No degree,10.0,178,190,2
+expect_to_marry,12,2010,region,Midwest,83.0,589,621,2
+expect_to_marry,12,2010,region,Northeast,78.2,519,545,2
+expect_to_marry,12,2010,region,South,77.4,798,847,2
+expect_to_marry,12,2010,region,West,78.0,507,523,2
+expect_to_marry,12,2010,sex,Female,82.6,1183,1239,2
+expect_to_marry,12,2010,sex,Male,76.3,1079,1124,2
+expect_to_marry,12,2010,race,Black,70.7,321,343,2
+expect_to_marry,12,2010,race,Hispanic,76.8,360,372,2
+expect_to_marry,12,2010,race,White,83.2,1333,1393,2
+expect_to_marry,12,2010,parents_education,Degree,83.1,1139,1193,2
+expect_to_marry,12,2010,parents_education,No degree,77.7,1106,1154,2
+expect_to_marry,12,2011,region,Midwest,83.7,604,639,2
+expect_to_marry,12,2011,region,Northeast,77.9,450,478,2
+expect_to_marry,12,2011,region,South,77.3,751,795,2
+expect_to_marry,12,2011,region,West,76.5,522,553,2
+expect_to_marry,12,2011,sex,Female,82.8,1083,1126,2
+expect_to_marry,12,2011,sex,Male,75.5,1097,1176,2
+expect_to_marry,12,2011,race,Black,70.7,320,345,2
+expect_to_marry,12,2011,race,Hispanic,75.7,312,330,2
+expect_to_marry,12,2011,race,White,82.8,1288,1352,2
+expect_to_marry,12,2011,parents_education,Degree,83.4,1126,1189,2
+expect_to_marry,12,2011,parents_education,No degree,75.4,1065,1126,2
+expect_to_marry,12,2012,region,Midwest,86.2,523,558,2
+expect_to_marry,12,2012,region,Northeast,79.1,414,439,2
+expect_to_marry,12,2012,region,South,79.7,718,758,2
+expect_to_marry,12,2012,region,West,81.8,612,635,2
+expect_to_marry,12,2012,area,Metropolitan,81.4,1815,1913,2
+expect_to_marry,12,2012,area,Not metropolitan,83.6,452,477,2
+expect_to_marry,12,2012,sex,Female,86.6,1060,1112,2
+expect_to_marry,12,2012,sex,Male,78.3,1080,1127,2
+expect_to_marry,12,2012,race,Black,75.5,229,243,2
+expect_to_marry,12,2012,race,Hispanic,75.6,309,319,2
+expect_to_marry,12,2012,race,White,84.7,1338,1398,2
+expect_to_marry,12,2012,parents_education,Degree,85.6,1173,1225,2
+expect_to_marry,12,2012,parents_education,No degree,79.0,992,1035,2
+expect_to_marry,12,2013,region,Midwest,81.2,513,540,2
+expect_to_marry,12,2013,region,Northeast,80.8,426,447,2
+expect_to_marry,12,2013,region,South,77.2,668,709,2
+expect_to_marry,12,2013,region,West,79.1,482,508,2
+expect_to_marry,12,2013,area,Metropolitan,79.3,1686,1790,2
+expect_to_marry,12,2013,area,Not metropolitan,78.9,403,414,2
+expect_to_marry,12,2013,sex,Female,81.3,944,989,2
+expect_to_marry,12,2013,sex,Male,77.0,998,1048,2
+expect_to_marry,12,2013,race,Black,65.6,222,235,2
+expect_to_marry,12,2013,race,Hispanic,74.7,321,344,2
+expect_to_marry,12,2013,race,White,84.1,1196,1247,2
+expect_to_marry,12,2013,parents_education,Degree,82.9,1052,1100,2
+expect_to_marry,12,2013,parents_education,No degree,77.4,924,978,2
+expect_to_marry,12,2014,region,Midwest,83.3,493,529,2
+expect_to_marry,12,2014,region,Northeast,75.3,424,451,2
+expect_to_marry,12,2014,region,South,80.4,719,754,2
+expect_to_marry,12,2014,region,West,77.5,419,436,2
+expect_to_marry,12,2014,area,Metropolitan,78.5,1616,1715,2
+expect_to_marry,12,2014,area,Not metropolitan,82.8,439,455,2
+expect_to_marry,12,2014,sex,Female,81.3,1005,1053,2
+expect_to_marry,12,2014,sex,Male,78.6,894,942,2
+expect_to_marry,12,2014,race,Black,72.6,229,248,2
+expect_to_marry,12,2014,race,Hispanic,71.6,356,379,2
+expect_to_marry,12,2014,race,White,85.0,1079,1125,2
+expect_to_marry,12,2014,parents_education,Degree,82.9,988,1041,2
+expect_to_marry,12,2014,parents_education,No degree,77.8,913,959,2
 expect_to_marry,12,2015,region,Midwest,78.9,465,490,2
 expect_to_marry,12,2015,region,Northeast,76.4,422,449,2
 expect_to_marry,12,2015,region,South,76.9,886,939,2
@@ -805,6 +988,67 @@ friends,10,2024,race,Hispanic,29.6,1730,1740,1+2+3+4
 friends,10,2024,race,White,33.3,3859,3869,1+2+3+4
 friends,10,2024,parents_education,Degree,30.6,5138,5149,1+2+3+4
 friends,10,2024,parents_education,No degree,31.3,3041,3059,1+2+3+4
+friends,12,2010,region,Midwest,42.3,1235,1240,2+6
+friends,12,2010,region,Northeast,44.9,1074,1084,2+6
+friends,12,2010,region,South,44.1,1667,1686,2+6
+friends,12,2010,region,West,42.6,1044,1053,2+6
+friends,12,2010,sex,Female,40.9,2427,2447,2+6
+friends,12,2010,sex,Male,46.1,2281,2289,2+6
+friends,12,2010,race,Black,43.9,696,704,2+6
+friends,12,2010,race,Hispanic,40.0,732,736,2+6
+friends,12,2010,race,White,44.6,2741,2758,2+6
+friends,12,2010,parents_education,Degree,43.8,2361,2371,2+6
+friends,12,2010,parents_education,No degree,42.1,2329,2349,2+6
+friends,12,2011,region,Midwest,33.6,1280,1289,2+6
+friends,12,2011,region,Northeast,38.3,930,936,2+6
+friends,12,2011,region,South,41.1,1593,1610,2+6
+friends,12,2011,region,West,39.0,1111,1116,2+6
+friends,12,2011,sex,Female,36.3,2260,2273,2+6
+friends,12,2011,sex,Male,40.6,2368,2375,2+6
+friends,12,2011,race,Black,39.9,682,689,2+6
+friends,12,2011,race,Hispanic,39.0,652,657,2+6
+friends,12,2011,race,White,38.0,2703,2711,2+6
+friends,12,2011,parents_education,Degree,39.1,2417,2426,2+6
+friends,12,2011,parents_education,No degree,37.8,2196,2208,2+6
+friends,12,2012,region,Midwest,36.8,1092,1111,2+6
+friends,12,2012,region,Northeast,44.1,878,886,2+6
+friends,12,2012,region,South,37.6,1499,1512,2+6
+friends,12,2012,region,West,40.9,1266,1273,2+6
+friends,12,2012,area,Metropolitan,39.8,3789,3830,2+6
+friends,12,2012,area,Not metropolitan,37.4,946,952,2+6
+friends,12,2012,sex,Female,35.2,2218,2226,2+6
+friends,12,2012,sex,Male,43.1,2267,2281,2+6
+friends,12,2012,race,Black,40.2,475,476,2+6
+friends,12,2012,race,Hispanic,33.9,631,634,2+6
+friends,12,2012,race,White,40.1,2820,2830,2+6
+friends,12,2012,parents_education,Degree,40.5,2471,2480,2+6
+friends,12,2012,parents_education,No degree,37.9,2022,2032,2+6
+friends,12,2013,region,Midwest,35.2,1062,1074,2+6
+friends,12,2013,region,Northeast,37.4,884,889,2+6
+friends,12,2013,region,South,34.6,1401,1414,2+6
+friends,12,2013,region,West,35.7,1008,1016,2+6
+friends,12,2013,area,Metropolitan,35.1,3549,3583,2+6
+friends,12,2013,area,Not metropolitan,37.1,806,810,2+6
+friends,12,2013,sex,Female,32.5,1996,2002,2+6
+friends,12,2013,sex,Male,37.8,2084,2092,2+6
+friends,12,2013,race,Black,41.9,466,471,2+6
+friends,12,2013,race,Hispanic,30.4,665,669,2+6
+friends,12,2013,race,White,35.1,2498,2507,2+6
+friends,12,2013,parents_education,Degree,35.9,2157,2164,2+6
+friends,12,2013,parents_education,No degree,35.2,1948,1961,2+6
+friends,12,2014,region,Midwest,32.4,1049,1062,2+6
+friends,12,2014,region,Northeast,32.0,895,905,2+6
+friends,12,2014,region,South,33.6,1504,1513,2+6
+friends,12,2014,region,West,33.5,872,878,2+6
+friends,12,2014,area,Metropolitan,32.3,3416,3446,2+6
+friends,12,2014,area,Not metropolitan,36.1,904,912,2+6
+friends,12,2014,sex,Female,30.2,2075,2084,2+6
+friends,12,2014,sex,Male,35.9,1966,1982,2+6
+friends,12,2014,race,Black,38.9,524,533,2+6
+friends,12,2014,race,Hispanic,30.0,766,770,2+6
+friends,12,2014,race,White,34.2,2237,2248,2+6
+friends,12,2014,parents_education,Degree,31.9,2086,2094,2+6
+friends,12,2014,parents_education,No degree,34.1,1936,1947,2+6
 friends,12,2015,region,Midwest,29.5,983,989,2+6
 friends,12,2015,region,Northeast,36.5,888,901,2+6
 friends,12,2015,region,South,32.1,1844,1861,2+6
@@ -1153,6 +1397,67 @@ going_out,10,2024,race,Hispanic,37.0,1651,1740,1+2+3+4
 going_out,10,2024,race,White,44.2,3793,3869,1+2+3+4
 going_out,10,2024,parents_education,Degree,41.1,5050,5149,1+2+3+4
 going_out,10,2024,parents_education,No degree,39.9,2959,3059,1+2+3+4
+going_out,12,2010,region,Midwest,75.9,3519,3709,1+2+3+4+5+6
+going_out,12,2010,region,Northeast,79.6,2774,3225,1+2+3+4+5+6
+going_out,12,2010,region,South,70.2,4588,5057,1+2+3+4+5+6
+going_out,12,2010,region,West,70.6,2923,3136,1+2+3+4+5+6
+going_out,12,2010,sex,Female,70.4,6829,7171,1+2+3+4+5+6
+going_out,12,2010,sex,Male,76.6,6496,6895,1+2+3+4+5+6
+going_out,12,2010,race,Black,65.7,1823,1992,1+2+3+4+5+6
+going_out,12,2010,race,Hispanic,71.1,2011,2173,1+2+3+4+5+6
+going_out,12,2010,race,White,76.1,7913,8233,1+2+3+4+5+6
+going_out,12,2010,parents_education,Degree,76.0,6833,7082,1+2+3+4+5+6
+going_out,12,2010,parents_education,No degree,71.2,6466,6822,1+2+3+4+5+6
+going_out,12,2011,region,Midwest,71.0,3633,3846,1+2+3+4+5+6
+going_out,12,2011,region,Northeast,73.5,2432,2803,1+2+3+4+5+6
+going_out,12,2011,region,South,68.0,4395,4840,1+2+3+4+5+6
+going_out,12,2011,region,West,70.1,3196,3366,1+2+3+4+5+6
+going_out,12,2011,sex,Female,66.7,6653,6922,1+2+3+4+5+6
+going_out,12,2011,sex,Male,73.9,6515,6922,1+2+3+4+5+6
+going_out,12,2011,race,Black,61.0,1835,2015,1+2+3+4+5+6
+going_out,12,2011,race,Hispanic,69.9,1829,1940,1+2+3+4+5+6
+going_out,12,2011,race,White,73.2,7673,7960,1+2+3+4+5+6
+going_out,12,2011,parents_education,Degree,72.8,6974,7209,1+2+3+4+5+6
+going_out,12,2011,parents_education,No degree,67.5,6180,6496,1+2+3+4+5+6
+going_out,12,2012,region,Midwest,72.6,3146,3326,1+2+3+4+5+6
+going_out,12,2012,region,Northeast,73.1,2426,2651,1+2+3+4+5+6
+going_out,12,2012,region,South,67.3,4163,4541,1+2+3+4+5+6
+going_out,12,2012,region,West,71.9,3672,3825,1+2+3+4+5+6
+going_out,12,2012,area,Metropolitan,71.4,10694,11504,1+2+3+4+5+6
+going_out,12,2012,area,Not metropolitan,68.5,2713,2839,1+2+3+4+5+6
+going_out,12,2012,sex,Female,67.1,6519,6727,1+2+3+4+5+6
+going_out,12,2012,sex,Male,74.9,6437,6761,1+2+3+4+5+6
+going_out,12,2012,race,Black,64.4,1260,1408,1+2+3+4+5+6
+going_out,12,2012,race,Hispanic,69.5,1818,1913,1+2+3+4+5+6
+going_out,12,2012,race,White,72.7,8121,8354,1+2+3+4+5+6
+going_out,12,2012,parents_education,Degree,72.2,7278,7486,1+2+3+4+5+6
+going_out,12,2012,parents_education,No degree,69.5,5730,5960,1+2+3+4+5+6
+going_out,12,2013,region,Midwest,69.5,3026,3210,1+2+3+4+5+6
+going_out,12,2013,region,Northeast,70.8,2437,2660,1+2+3+4+5+6
+going_out,12,2013,region,South,65.5,3961,4249,1+2+3+4+5+6
+going_out,12,2013,region,West,67.1,2783,3061,1+2+3+4+5+6
+going_out,12,2013,area,Metropolitan,68.7,9925,10760,1+2+3+4+5+6
+going_out,12,2013,area,Not metropolitan,64.3,2282,2420,1+2+3+4+5+6
+going_out,12,2013,sex,Female,64.2,5950,6153,1+2+3+4+5+6
+going_out,12,2013,sex,Male,71.4,5777,6104,1+2+3+4+5+6
+going_out,12,2013,race,Black,60.8,1295,1414,1+2+3+4+5+6
+going_out,12,2013,race,Hispanic,65.4,1883,2017,1+2+3+4+5+6
+going_out,12,2013,race,White,70.7,7185,7396,1+2+3+4+5+6
+going_out,12,2013,parents_education,Degree,70.2,6278,6462,1+2+3+4+5+6
+going_out,12,2013,parents_education,No degree,66.1,5505,5766,1+2+3+4+5+6
+going_out,12,2014,region,Midwest,67.5,2908,3146,1+2+3+4+5+6
+going_out,12,2014,region,Northeast,69.7,2372,2718,1+2+3+4+5+6
+going_out,12,2014,region,South,63.0,4220,4533,1+2+3+4+5+6
+going_out,12,2014,region,West,62.1,2474,2618,1+2+3+4+5+6
+going_out,12,2014,area,Metropolitan,64.6,9403,10274,1+2+3+4+5+6
+going_out,12,2014,area,Not metropolitan,66.3,2571,2741,1+2+3+4+5+6
+going_out,12,2014,sex,Female,61.1,5997,6233,1+2+3+4+5+6
+going_out,12,2014,sex,Male,69.4,5464,5804,1+2+3+4+5+6
+going_out,12,2014,race,Black,59.8,1370,1524,1+2+3+4+5+6
+going_out,12,2014,race,Hispanic,60.9,2188,2313,1+2+3+4+5+6
+going_out,12,2014,race,White,68.9,6408,6628,1+2+3+4+5+6
+going_out,12,2014,parents_education,Degree,67.7,6025,6227,1+2+3+4+5+6
+going_out,12,2014,parents_education,No degree,62.4,5419,5665,1+2+3+4+5+6
 going_out,12,2015,region,Midwest,64.5,2697,2952,1+2+3+4+5+6
 going_out,12,2015,region,Northeast,70.3,2428,2699,1+2+3+4+5+6
 going_out,12,2015,region,South,61.3,5084,5594,1+2+3+4+5+6
@@ -1281,6 +1586,67 @@ going_out,12,2024,race,Hispanic,54.0,1229,1271,1+2+3+4+5+6
 going_out,12,2024,race,White,55.6,3142,3216,1+2+3+4+5+6
 going_out,12,2024,parents_education,Degree,57.0,3652,3717,1+2+3+4+5+6
 going_out,12,2024,parents_education,No degree,50.7,2447,2505,1+2+3+4+5+6
+likely_want_children,12,2010,region,Midwest,82.8,584,621,2
+likely_want_children,12,2010,region,Northeast,81.5,494,545,2
+likely_want_children,12,2010,region,South,80.4,784,847,2
+likely_want_children,12,2010,region,West,81.5,491,523,2
+likely_want_children,12,2010,sex,Female,80.0,1153,1239,2
+likely_want_children,12,2010,sex,Male,83.9,1053,1124,2
+likely_want_children,12,2010,race,Black,77.8,322,343,2
+likely_want_children,12,2010,race,Hispanic,78.3,342,372,2
+likely_want_children,12,2010,race,White,83.5,1305,1393,2
+likely_want_children,12,2010,parents_education,Degree,85.3,1114,1193,2
+likely_want_children,12,2010,parents_education,No degree,78.2,1083,1154,2
+likely_want_children,12,2011,region,Midwest,84.0,596,639,2
+likely_want_children,12,2011,region,Northeast,83.6,426,478,2
+likely_want_children,12,2011,region,South,81.1,740,795,2
+likely_want_children,12,2011,region,West,79.1,520,553,2
+likely_want_children,12,2011,sex,Female,82.7,1055,1126,2
+likely_want_children,12,2011,sex,Male,81.4,1096,1176,2
+likely_want_children,12,2011,race,Black,76.5,322,345,2
+likely_want_children,12,2011,race,Hispanic,85.6,303,330,2
+likely_want_children,12,2011,race,White,82.9,1271,1352,2
+likely_want_children,12,2011,parents_education,Degree,85.1,1120,1189,2
+likely_want_children,12,2011,parents_education,No degree,79.5,1042,1126,2
+likely_want_children,12,2012,region,Midwest,83.9,521,558,2
+likely_want_children,12,2012,region,Northeast,83.7,396,439,2
+likely_want_children,12,2012,region,South,81.9,703,758,2
+likely_want_children,12,2012,region,West,83.1,600,635,2
+likely_want_children,12,2012,area,Metropolitan,82.7,1774,1913,2
+likely_want_children,12,2012,area,Not metropolitan,84.2,446,477,2
+likely_want_children,12,2012,sex,Female,83.3,1031,1112,2
+likely_want_children,12,2012,sex,Male,83.2,1068,1127,2
+likely_want_children,12,2012,race,Black,84.1,226,243,2
+likely_want_children,12,2012,race,Hispanic,82.7,295,319,2
+likely_want_children,12,2012,race,White,83.1,1326,1398,2
+likely_want_children,12,2012,parents_education,Degree,84.7,1151,1225,2
+likely_want_children,12,2012,parents_education,No degree,82.2,968,1035,2
+likely_want_children,12,2013,region,Midwest,82.1,512,540,2
+likely_want_children,12,2013,region,Northeast,83.4,413,447,2
+likely_want_children,12,2013,region,South,79.4,655,709,2
+likely_want_children,12,2013,region,West,82.9,479,508,2
+likely_want_children,12,2013,area,Metropolitan,82.0,1672,1790,2
+likely_want_children,12,2013,area,Not metropolitan,79.8,387,414,2
+likely_want_children,12,2013,sex,Female,79.2,929,989,2
+likely_want_children,12,2013,sex,Male,84.1,989,1048,2
+likely_want_children,12,2013,race,Black,79.0,212,235,2
+likely_want_children,12,2013,race,Hispanic,82.2,317,344,2
+likely_want_children,12,2013,race,White,82.0,1193,1247,2
+likely_want_children,12,2013,parents_education,Degree,82.7,1041,1100,2
+likely_want_children,12,2013,parents_education,No degree,80.9,916,978,2
+likely_want_children,12,2014,region,Midwest,83.7,488,529,2
+likely_want_children,12,2014,region,Northeast,79.5,415,451,2
+likely_want_children,12,2014,region,South,83.8,703,754,2
+likely_want_children,12,2014,region,West,79.2,409,436,2
+likely_want_children,12,2014,area,Metropolitan,80.8,1597,1715,2
+likely_want_children,12,2014,area,Not metropolitan,86.3,418,455,2
+likely_want_children,12,2014,sex,Female,82.2,982,1053,2
+likely_want_children,12,2014,sex,Male,81.7,882,942,2
+likely_want_children,12,2014,race,Black,81.6,229,248,2
+likely_want_children,12,2014,race,Hispanic,79.8,357,379,2
+likely_want_children,12,2014,race,White,83.9,1052,1125,2
+likely_want_children,12,2014,parents_education,Degree,81.7,973,1041,2
+likely_want_children,12,2014,parents_education,No degree,83.1,896,959,2
 likely_want_children,12,2015,region,Midwest,78.0,458,490,2
 likely_want_children,12,2015,region,Northeast,78.6,413,449,2
 likely_want_children,12,2015,region,South,79.3,886,939,2
@@ -1613,6 +1979,67 @@ often_lonely,10,2024,race,Hispanic,36.1,276,313,3
 often_lonely,10,2024,race,White,31.4,594,656,3
 often_lonely,10,2024,parents_education,Degree,32.6,754,860,3
 often_lonely,10,2024,parents_education,No degree,36.0,444,510,3
+often_lonely,12,2010,region,Midwest,25.3,584,620,5
+often_lonely,12,2010,region,Northeast,24.1,431,536,5
+often_lonely,12,2010,region,South,30.1,752,842,5
+often_lonely,12,2010,region,West,24.9,473,521,5
+often_lonely,12,2010,sex,Female,30.4,1104,1193,5
+often_lonely,12,2010,sex,Male,23.2,1092,1196,5
+often_lonely,12,2010,race,Black,29.3,299,335,5
+often_lonely,12,2010,race,Hispanic,26.1,312,359,5
+often_lonely,12,2010,race,White,25.2,1300,1388,5
+often_lonely,12,2010,parents_education,Degree,25.4,1121,1196,5
+often_lonely,12,2010,parents_education,No degree,28.6,1048,1149,5
+often_lonely,12,2011,region,Midwest,25.6,610,649,5
+often_lonely,12,2011,region,Northeast,27.4,401,474,5
+often_lonely,12,2011,region,South,27.4,726,811,5
+often_lonely,12,2011,region,West,26.6,529,559,5
+often_lonely,12,2011,sex,Female,28.6,1128,1179,5
+often_lonely,12,2011,sex,Male,25.5,1089,1199,5
+often_lonely,12,2011,race,Black,24.6,287,337,5
+often_lonely,12,2011,race,Hispanic,30.1,304,328,5
+often_lonely,12,2011,race,White,23.6,1298,1360,5
+often_lonely,12,2011,parents_education,Degree,24.7,1179,1239,5
+often_lonely,12,2011,parents_education,No degree,29.1,1012,1085,5
+often_lonely,12,2012,region,Midwest,23.9,525,558,5
+often_lonely,12,2012,region,Northeast,29.1,394,450,5
+often_lonely,12,2012,region,South,28.4,689,753,5
+often_lonely,12,2012,region,West,28.1,613,640,5
+often_lonely,12,2012,area,Metropolitan,27.7,1776,1936,5
+often_lonely,12,2012,area,Not metropolitan,25.3,445,465,5
+often_lonely,12,2012,sex,Female,29.4,1084,1142,5
+often_lonely,12,2012,sex,Male,24.8,1092,1164,5
+often_lonely,12,2012,race,Black,34.5,194,233,5
+often_lonely,12,2012,race,Hispanic,27.5,289,310,5
+often_lonely,12,2012,race,White,24.2,1364,1412,5
+often_lonely,12,2012,parents_education,Degree,26.1,1220,1285,5
+often_lonely,12,2012,parents_education,No degree,27.3,929,987,5
+often_lonely,12,2013,region,Midwest,29.2,503,536,5
+often_lonely,12,2013,region,Northeast,32.3,389,438,5
+often_lonely,12,2013,region,South,30.4,659,704,5
+often_lonely,12,2013,region,West,35.9,456,508,5
+often_lonely,12,2013,area,Metropolitan,32.7,1626,1787,5
+often_lonely,12,2013,area,Not metropolitan,27.9,381,399,5
+often_lonely,12,2013,sex,Female,35.5,1002,1048,5
+often_lonely,12,2013,sex,Male,27.6,949,1017,5
+often_lonely,12,2013,race,Black,36.8,220,239,5
+often_lonely,12,2013,race,Hispanic,32.3,300,322,5
+often_lonely,12,2013,race,White,28.3,1206,1257,5
+often_lonely,12,2013,parents_education,Degree,30.5,1056,1097,5
+often_lonely,12,2013,parents_education,No degree,33.5,888,948,5
+often_lonely,12,2014,region,Midwest,34.0,469,516,5
+often_lonely,12,2014,region,Northeast,32.3,390,456,5
+often_lonely,12,2014,region,South,35.4,692,751,5
+often_lonely,12,2014,region,West,29.2,408,434,5
+often_lonely,12,2014,area,Metropolitan,33.3,1535,1694,5
+often_lonely,12,2014,area,Not metropolitan,32.5,424,463,5
+often_lonely,12,2014,sex,Female,38.6,994,1063,5
+often_lonely,12,2014,sex,Male,27.7,914,992,5
+often_lonely,12,2014,race,Black,37.3,214,249,5
+often_lonely,12,2014,race,Hispanic,31.9,360,392,5
+often_lonely,12,2014,race,White,32.4,1073,1126,5
+often_lonely,12,2014,parents_education,Degree,32.5,990,1047,5
+often_lonely,12,2014,parents_education,No degree,34.5,887,951,5
 often_lonely,12,2015,region,Midwest,29.8,444,495,5
 often_lonely,12,2015,region,Northeast,34.4,401,450,5
 often_lonely,12,2015,region,South,36.6,819,936,5
@@ -1958,6 +2385,67 @@ parties,10,2024,race,Hispanic,62.5,1733,1740,1+2+3+4
 parties,10,2024,race,White,54.7,3856,3869,1+2+3+4
 parties,10,2024,parents_education,Degree,55.1,5139,5149,1+2+3+4
 parties,10,2024,parents_education,No degree,54.1,3040,3059,1+2+3+4
+parties,12,2010,region,Midwest,66.6,1237,1240,2+6
+parties,12,2010,region,Northeast,69.9,1075,1084,2+6
+parties,12,2010,region,South,61.5,1671,1686,2+6
+parties,12,2010,region,West,66.3,1050,1053,2+6
+parties,12,2010,sex,Female,62.2,2439,2447,2+6
+parties,12,2010,sex,Male,68.4,2279,2289,2+6
+parties,12,2010,race,Black,59.5,698,704,2+6
+parties,12,2010,race,Hispanic,68.8,733,736,2+6
+parties,12,2010,race,White,66.9,2749,2758,2+6
+parties,12,2010,parents_education,Degree,67.7,2365,2371,2+6
+parties,12,2010,parents_education,No degree,62.9,2338,2349,2+6
+parties,12,2011,region,Midwest,63.1,1282,1289,2+6
+parties,12,2011,region,Northeast,65.2,929,936,2+6
+parties,12,2011,region,South,63.2,1591,1610,2+6
+parties,12,2011,region,West,61.2,1114,1116,2+6
+parties,12,2011,sex,Female,62.2,2266,2273,2+6
+parties,12,2011,sex,Male,63.6,2372,2375,2+6
+parties,12,2011,race,Black,60.8,684,689,2+6
+parties,12,2011,race,Hispanic,67.6,654,657,2+6
+parties,12,2011,race,White,62.9,2707,2711,2+6
+parties,12,2011,parents_education,Degree,65.6,2418,2426,2+6
+parties,12,2011,parents_education,No degree,61.1,2202,2208,2+6
+parties,12,2012,region,Midwest,65.6,1092,1111,2+6
+parties,12,2012,region,Northeast,65.6,877,886,2+6
+parties,12,2012,region,South,58.7,1498,1512,2+6
+parties,12,2012,region,West,64.5,1268,1273,2+6
+parties,12,2012,area,Metropolitan,64.3,3790,3830,2+6
+parties,12,2012,area,Not metropolitan,58.1,945,952,2+6
+parties,12,2012,sex,Female,58.9,2221,2226,2+6
+parties,12,2012,sex,Male,67.0,2267,2281,2+6
+parties,12,2012,race,Black,57.0,473,476,2+6
+parties,12,2012,race,Hispanic,68.4,630,634,2+6
+parties,12,2012,race,White,63.4,2821,2830,2+6
+parties,12,2012,parents_education,Degree,64.5,2472,2480,2+6
+parties,12,2012,parents_education,No degree,62.5,2021,2032,2+6
+parties,12,2013,region,Midwest,59.9,1062,1074,2+6
+parties,12,2013,region,Northeast,61.5,884,889,2+6
+parties,12,2013,region,South,55.1,1401,1414,2+6
+parties,12,2013,region,West,61.3,1009,1016,2+6
+parties,12,2013,area,Metropolitan,59.5,3550,3583,2+6
+parties,12,2013,area,Not metropolitan,56.3,806,810,2+6
+parties,12,2013,sex,Female,53.2,1995,2002,2+6
+parties,12,2013,sex,Male,63.1,2084,2092,2+6
+parties,12,2013,race,Black,57.8,468,471,2+6
+parties,12,2013,race,Hispanic,61.0,665,669,2+6
+parties,12,2013,race,White,59.1,2496,2507,2+6
+parties,12,2013,parents_education,Degree,60.5,2157,2164,2+6
+parties,12,2013,parents_education,No degree,57.5,1950,1961,2+6
+parties,12,2014,region,Midwest,62.8,1053,1062,2+6
+parties,12,2014,region,Northeast,58.2,896,905,2+6
+parties,12,2014,region,South,51.9,1505,1513,2+6
+parties,12,2014,region,West,52.2,876,878,2+6
+parties,12,2014,area,Metropolitan,56.4,3421,3446,2+6
+parties,12,2014,area,Not metropolitan,51.4,909,912,2+6
+parties,12,2014,sex,Female,51.7,2076,2084,2+6
+parties,12,2014,sex,Male,58.6,1975,1982,2+6
+parties,12,2014,race,Black,55.1,528,533,2+6
+parties,12,2014,race,Hispanic,58.5,769,770,2+6
+parties,12,2014,race,White,56.9,2242,2248,2+6
+parties,12,2014,parents_education,Degree,56.9,2087,2094,2+6
+parties,12,2014,parents_education,No degree,53.9,1943,1947,2+6
 parties,12,2015,region,Midwest,49.9,979,989,2+6
 parties,12,2015,region,Northeast,57.4,887,901,2+6
 parties,12,2015,region,South,56.8,1847,1861,2+6
@@ -2325,6 +2813,67 @@ social_media_3h_a_day,12,2024,race,Hispanic,65.1,195,208,3
 social_media_3h_a_day,12,2024,race,White,57.1,501,527,3
 social_media_3h_a_day,12,2024,parents_education,Degree,63.8,585,610,3
 social_media_3h_a_day,12,2024,parents_education,No degree,63.8,413,443,3
+very_likely_want_children,12,2010,region,Midwest,63.1,584,621,2
+very_likely_want_children,12,2010,region,Northeast,62.6,494,545,2
+very_likely_want_children,12,2010,region,South,60.0,784,847,2
+very_likely_want_children,12,2010,region,West,56.7,491,523,2
+very_likely_want_children,12,2010,sex,Female,63.4,1153,1239,2
+very_likely_want_children,12,2010,sex,Male,58.8,1053,1124,2
+very_likely_want_children,12,2010,race,Black,57.5,322,343,2
+very_likely_want_children,12,2010,race,Hispanic,56.3,342,372,2
+very_likely_want_children,12,2010,race,White,64.2,1305,1393,2
+very_likely_want_children,12,2010,parents_education,Degree,63.1,1114,1193,2
+very_likely_want_children,12,2010,parents_education,No degree,59.0,1083,1154,2
+very_likely_want_children,12,2011,region,Midwest,66.7,596,639,2
+very_likely_want_children,12,2011,region,Northeast,64.0,426,478,2
+very_likely_want_children,12,2011,region,South,63.1,740,795,2
+very_likely_want_children,12,2011,region,West,58.8,520,553,2
+very_likely_want_children,12,2011,sex,Female,66.8,1055,1126,2
+very_likely_want_children,12,2011,sex,Male,59.7,1096,1176,2
+very_likely_want_children,12,2011,race,Black,56.1,322,345,2
+very_likely_want_children,12,2011,race,Hispanic,63.8,303,330,2
+very_likely_want_children,12,2011,race,White,65.5,1271,1352,2
+very_likely_want_children,12,2011,parents_education,Degree,67.6,1120,1189,2
+very_likely_want_children,12,2011,parents_education,No degree,59.3,1042,1126,2
+very_likely_want_children,12,2012,region,Midwest,68.3,521,558,2
+very_likely_want_children,12,2012,region,Northeast,65.5,396,439,2
+very_likely_want_children,12,2012,region,South,64.2,703,758,2
+very_likely_want_children,12,2012,region,West,62.0,600,635,2
+very_likely_want_children,12,2012,area,Metropolitan,64.1,1774,1913,2
+very_likely_want_children,12,2012,area,Not metropolitan,68.5,446,477,2
+very_likely_want_children,12,2012,sex,Female,66.4,1031,1112,2
+very_likely_want_children,12,2012,sex,Male,64.3,1068,1127,2
+very_likely_want_children,12,2012,race,Black,66.0,226,243,2
+very_likely_want_children,12,2012,race,Hispanic,63.5,295,319,2
+very_likely_want_children,12,2012,race,White,65.0,1326,1398,2
+very_likely_want_children,12,2012,parents_education,Degree,65.7,1151,1225,2
+very_likely_want_children,12,2012,parents_education,No degree,65.0,968,1035,2
+very_likely_want_children,12,2013,region,Midwest,65.9,512,540,2
+very_likely_want_children,12,2013,region,Northeast,61.9,413,447,2
+very_likely_want_children,12,2013,region,South,59.7,655,709,2
+very_likely_want_children,12,2013,region,West,62.0,479,508,2
+very_likely_want_children,12,2013,area,Metropolitan,62.5,1672,1790,2
+very_likely_want_children,12,2013,area,Not metropolitan,60.6,387,414,2
+very_likely_want_children,12,2013,sex,Female,62.0,929,989,2
+very_likely_want_children,12,2013,sex,Male,61.9,989,1048,2
+very_likely_want_children,12,2013,race,Black,60.0,212,235,2
+very_likely_want_children,12,2013,race,Hispanic,63.9,317,344,2
+very_likely_want_children,12,2013,race,White,62.9,1193,1247,2
+very_likely_want_children,12,2013,parents_education,Degree,65.6,1041,1100,2
+very_likely_want_children,12,2013,parents_education,No degree,60.2,916,978,2
+very_likely_want_children,12,2014,region,Midwest,62.0,488,529,2
+very_likely_want_children,12,2014,region,Northeast,58.3,415,451,2
+very_likely_want_children,12,2014,region,South,64.2,703,754,2
+very_likely_want_children,12,2014,region,West,58.3,409,436,2
+very_likely_want_children,12,2014,area,Metropolitan,59.5,1597,1715,2
+very_likely_want_children,12,2014,area,Not metropolitan,68.4,418,455,2
+very_likely_want_children,12,2014,sex,Female,65.1,982,1053,2
+very_likely_want_children,12,2014,sex,Male,57.4,882,942,2
+very_likely_want_children,12,2014,race,Black,60.3,229,248,2
+very_likely_want_children,12,2014,race,Hispanic,61.9,357,379,2
+very_likely_want_children,12,2014,race,White,63.7,1052,1125,2
+very_likely_want_children,12,2014,parents_education,Degree,61.6,973,1041,2
+very_likely_want_children,12,2014,parents_education,No degree,62.2,896,959,2
 very_likely_want_children,12,2015,region,Midwest,59.3,458,490,2
 very_likely_want_children,12,2015,region,Northeast,60.6,413,449,2
 very_likely_want_children,12,2015,region,South,58.3,886,939,2
@@ -2444,6 +2993,67 @@ very_likely_want_children,12,2024,race,Hispanic,47.9,105,108,2
 very_likely_want_children,12,2024,race,White,53.0,256,258,2
 very_likely_want_children,12,2024,parents_education,Degree,55.5,309,318,2
 very_likely_want_children,12,2024,parents_education,No degree,47.3,185,190,2
+want_0_children,12,2010,region,Midwest,3.9,610,618,3
+want_0_children,12,2010,region,Northeast,4.6,519,533,3
+want_0_children,12,2010,region,South,3.0,815,845,3
+want_0_children,12,2010,region,West,2.3,508,527,3
+want_0_children,12,2010,sex,Female,3.4,1176,1197,3
+want_0_children,12,2010,sex,Male,3.3,1136,1161,3
+want_0_children,12,2010,race,Black,3.1,312,319,3
+want_0_children,12,2010,race,Hispanic,2.7,381,389,3
+want_0_children,12,2010,race,White,3.2,1352,1376,3
+want_0_children,12,2010,parents_education,Degree,3.2,1123,1142,3
+want_0_children,12,2010,parents_education,No degree,3.5,1148,1169,3
+want_0_children,12,2011,region,Midwest,3.7,611,634,3
+want_0_children,12,2011,region,Northeast,3.7,453,466,3
+want_0_children,12,2011,region,South,3.8,785,807,3
+want_0_children,12,2011,region,West,3.3,545,563,3
+want_0_children,12,2011,sex,Female,3.5,1124,1154,3
+want_0_children,12,2011,sex,Male,4.0,1118,1142,3
+want_0_children,12,2011,race,Black,4.0,335,340,3
+want_0_children,12,2011,race,Hispanic,1.7,317,329,3
+want_0_children,12,2011,race,White,3.9,1273,1300,3
+want_0_children,12,2011,parents_education,Degree,3.6,1185,1206,3
+want_0_children,12,2011,parents_education,No degree,3.8,1051,1083,3
+want_0_children,12,2012,region,Midwest,3.2,532,550,3
+want_0_children,12,2012,region,Northeast,2.9,435,441,3
+want_0_children,12,2012,region,South,4.3,733,758,3
+want_0_children,12,2012,region,West,3.8,617,636,3
+want_0_children,12,2012,area,Metropolitan,3.8,1865,1916,3
+want_0_children,12,2012,area,Not metropolitan,2.9,452,469,3
+want_0_children,12,2012,sex,Female,3.0,1109,1127,3
+want_0_children,12,2012,sex,Male,4.0,1090,1111,3
+want_0_children,12,2012,race,Black,5.8,229,233,3
+want_0_children,12,2012,race,Hispanic,5.0,335,342,3
+want_0_children,12,2012,race,White,2.8,1334,1359,3
+want_0_children,12,2012,parents_education,Degree,3.8,1244,1268,3
+want_0_children,12,2012,parents_education,No degree,2.7,965,983,3
+want_0_children,12,2013,region,Midwest,2.3,513,531,3
+want_0_children,12,2013,region,Northeast,6.2,445,451,3
+want_0_children,12,2013,region,South,3.8,697,713,3
+want_0_children,12,2013,region,West,3.2,492,507,3
+want_0_children,12,2013,area,Metropolitan,3.8,1746,1795,3
+want_0_children,12,2013,area,Not metropolitan,3.4,401,407,3
+want_0_children,12,2013,sex,Female,4.4,1033,1051,3
+want_0_children,12,2013,sex,Male,3.3,999,1018,3
+want_0_children,12,2013,race,Black,4.4,217,221,3
+want_0_children,12,2013,race,Hispanic,3.1,352,358,3
+want_0_children,12,2013,race,White,4.1,1206,1227,3
+want_0_children,12,2013,parents_education,Degree,3.5,1048,1062,3
+want_0_children,12,2013,parents_education,No degree,4.0,962,984,3
+want_0_children,12,2014,region,Midwest,4.0,502,519,3
+want_0_children,12,2014,region,Northeast,4.3,433,455,3
+want_0_children,12,2014,region,South,4.9,734,759,3
+want_0_children,12,2014,region,West,3.9,427,436,3
+want_0_children,12,2014,area,Metropolitan,4.3,1656,1713,3
+want_0_children,12,2014,area,Not metropolitan,4.5,440,456,3
+want_0_children,12,2014,sex,Female,4.7,1023,1049,3
+want_0_children,12,2014,sex,Male,3.8,929,949,3
+want_0_children,12,2014,race,Black,4.8,239,250,3
+want_0_children,12,2014,race,Hispanic,3.9,366,375,3
+want_0_children,12,2014,race,White,4.5,1076,1093,3
+want_0_children,12,2014,parents_education,Degree,5.9,1040,1066,3
+want_0_children,12,2014,parents_education,No degree,3.0,920,937,3
 want_0_children,12,2015,region,Midwest,5.5,464,483,3
 want_0_children,12,2015,region,Northeast,4.9,428,445,3
 want_0_children,12,2015,region,South,4.4,906,935,3
@@ -2563,6 +3173,67 @@ want_0_children,12,2024,race,Hispanic,10.5,105,105,3
 want_0_children,12,2024,race,White,11.5,273,273,3
 want_0_children,12,2024,parents_education,Degree,11.6,314,314,3
 want_0_children,12,2024,parents_education,No degree,11.1,211,211,3
+want_1_child,12,2010,region,Midwest,5.8,610,618,3
+want_1_child,12,2010,region,Northeast,6.8,519,533,3
+want_1_child,12,2010,region,South,6.7,815,845,3
+want_1_child,12,2010,region,West,7.2,508,527,3
+want_1_child,12,2010,sex,Female,7.0,1176,1197,3
+want_1_child,12,2010,sex,Male,6.4,1136,1161,3
+want_1_child,12,2010,race,Black,12.6,312,319,3
+want_1_child,12,2010,race,Hispanic,5.3,381,389,3
+want_1_child,12,2010,race,White,6.7,1352,1376,3
+want_1_child,12,2010,parents_education,Degree,6.5,1123,1142,3
+want_1_child,12,2010,parents_education,No degree,6.7,1148,1169,3
+want_1_child,12,2011,region,Midwest,4.6,611,634,3
+want_1_child,12,2011,region,Northeast,6.3,453,466,3
+want_1_child,12,2011,region,South,7.5,785,807,3
+want_1_child,12,2011,region,West,5.4,545,563,3
+want_1_child,12,2011,sex,Female,5.8,1124,1154,3
+want_1_child,12,2011,sex,Male,6.1,1118,1142,3
+want_1_child,12,2011,race,Black,11.3,335,340,3
+want_1_child,12,2011,race,Hispanic,3.2,317,329,3
+want_1_child,12,2011,race,White,5.9,1273,1300,3
+want_1_child,12,2011,parents_education,Degree,5.7,1185,1206,3
+want_1_child,12,2011,parents_education,No degree,6.1,1051,1083,3
+want_1_child,12,2012,region,Midwest,6.5,532,550,3
+want_1_child,12,2012,region,Northeast,4.8,435,441,3
+want_1_child,12,2012,region,South,6.8,733,758,3
+want_1_child,12,2012,region,West,3.8,617,636,3
+want_1_child,12,2012,area,Metropolitan,5.1,1865,1916,3
+want_1_child,12,2012,area,Not metropolitan,7.8,452,469,3
+want_1_child,12,2012,sex,Female,5.5,1109,1127,3
+want_1_child,12,2012,sex,Male,5.7,1090,1111,3
+want_1_child,12,2012,race,Black,11.6,229,233,3
+want_1_child,12,2012,race,Hispanic,3.1,335,342,3
+want_1_child,12,2012,race,White,5.3,1334,1359,3
+want_1_child,12,2012,parents_education,Degree,5.8,1244,1268,3
+want_1_child,12,2012,parents_education,No degree,5.4,965,983,3
+want_1_child,12,2013,region,Midwest,5.4,513,531,3
+want_1_child,12,2013,region,Northeast,4.6,445,451,3
+want_1_child,12,2013,region,South,6.5,697,713,3
+want_1_child,12,2013,region,West,3.7,492,507,3
+want_1_child,12,2013,area,Metropolitan,4.6,1746,1795,3
+want_1_child,12,2013,area,Not metropolitan,7.7,401,407,3
+want_1_child,12,2013,sex,Female,5.8,1033,1051,3
+want_1_child,12,2013,sex,Male,4.6,999,1018,3
+want_1_child,12,2013,race,Black,7.7,217,221,3
+want_1_child,12,2013,race,Hispanic,3.2,352,358,3
+want_1_child,12,2013,race,White,5.2,1206,1227,3
+want_1_child,12,2013,parents_education,Degree,5.0,1048,1062,3
+want_1_child,12,2013,parents_education,No degree,5.6,962,984,3
+want_1_child,12,2014,region,Midwest,4.5,502,519,3
+want_1_child,12,2014,region,Northeast,6.7,433,455,3
+want_1_child,12,2014,region,South,5.7,734,759,3
+want_1_child,12,2014,region,West,3.8,427,436,3
+want_1_child,12,2014,area,Metropolitan,4.9,1656,1713,3
+want_1_child,12,2014,area,Not metropolitan,6.6,440,456,3
+want_1_child,12,2014,sex,Female,5.8,1023,1049,3
+want_1_child,12,2014,sex,Male,4.2,929,949,3
+want_1_child,12,2014,race,Black,6.6,239,250,3
+want_1_child,12,2014,race,Hispanic,2.4,366,375,3
+want_1_child,12,2014,race,White,5.5,1076,1093,3
+want_1_child,12,2014,parents_education,Degree,5.7,1040,1066,3
+want_1_child,12,2014,parents_education,No degree,4.8,920,937,3
 want_1_child,12,2015,region,Midwest,7.7,464,483,3
 want_1_child,12,2015,region,Northeast,3.8,428,445,3
 want_1_child,12,2015,region,South,8.5,906,935,3
@@ -2682,6 +3353,67 @@ want_1_child,12,2024,race,Hispanic,5.7,105,105,3
 want_1_child,12,2024,race,White,4.4,273,273,3
 want_1_child,12,2024,parents_education,Degree,5.6,314,314,3
 want_1_child,12,2024,parents_education,No degree,4.3,211,211,3
+want_2_children,12,2010,region,Midwest,37.0,610,618,3
+want_2_children,12,2010,region,Northeast,41.0,519,533,3
+want_2_children,12,2010,region,South,42.2,815,845,3
+want_2_children,12,2010,region,West,31.0,508,527,3
+want_2_children,12,2010,sex,Female,33.6,1176,1197,3
+want_2_children,12,2010,sex,Male,43.1,1136,1161,3
+want_2_children,12,2010,race,Black,36.8,312,319,3
+want_2_children,12,2010,race,Hispanic,34.5,381,389,3
+want_2_children,12,2010,race,White,40.6,1352,1376,3
+want_2_children,12,2010,parents_education,Degree,36.3,1123,1142,3
+want_2_children,12,2010,parents_education,No degree,39.9,1148,1169,3
+want_2_children,12,2011,region,Midwest,39.3,611,634,3
+want_2_children,12,2011,region,Northeast,44.9,453,466,3
+want_2_children,12,2011,region,South,45.4,785,807,3
+want_2_children,12,2011,region,West,40.3,545,563,3
+want_2_children,12,2011,sex,Female,40.7,1124,1154,3
+want_2_children,12,2011,sex,Male,44.8,1118,1142,3
+want_2_children,12,2011,race,Black,43.6,335,340,3
+want_2_children,12,2011,race,Hispanic,39.5,317,329,3
+want_2_children,12,2011,race,White,43.7,1273,1300,3
+want_2_children,12,2011,parents_education,Degree,40.9,1185,1206,3
+want_2_children,12,2011,parents_education,No degree,44.5,1051,1083,3
+want_2_children,12,2012,region,Midwest,37.9,532,550,3
+want_2_children,12,2012,region,Northeast,42.4,435,441,3
+want_2_children,12,2012,region,South,42.6,733,758,3
+want_2_children,12,2012,region,West,38.0,617,636,3
+want_2_children,12,2012,area,Metropolitan,39.2,1865,1916,3
+want_2_children,12,2012,area,Not metropolitan,44.6,452,469,3
+want_2_children,12,2012,sex,Female,37.3,1109,1127,3
+want_2_children,12,2012,sex,Male,42.8,1090,1111,3
+want_2_children,12,2012,race,Black,34.7,229,233,3
+want_2_children,12,2012,race,Hispanic,32.4,335,342,3
+want_2_children,12,2012,race,White,42.9,1334,1359,3
+want_2_children,12,2012,parents_education,Degree,38.1,1244,1268,3
+want_2_children,12,2012,parents_education,No degree,43.6,965,983,3
+want_2_children,12,2013,region,Midwest,38.7,513,531,3
+want_2_children,12,2013,region,Northeast,43.7,445,451,3
+want_2_children,12,2013,region,South,42.1,697,713,3
+want_2_children,12,2013,region,West,38.3,492,507,3
+want_2_children,12,2013,area,Metropolitan,40.8,1746,1795,3
+want_2_children,12,2013,area,Not metropolitan,40.5,401,407,3
+want_2_children,12,2013,sex,Female,36.1,1033,1051,3
+want_2_children,12,2013,sex,Male,43.9,999,1018,3
+want_2_children,12,2013,race,Black,45.9,217,221,3
+want_2_children,12,2013,race,Hispanic,39.6,352,358,3
+want_2_children,12,2013,race,White,40.0,1206,1227,3
+want_2_children,12,2013,parents_education,Degree,39.1,1048,1062,3
+want_2_children,12,2013,parents_education,No degree,42.1,962,984,3
+want_2_children,12,2014,region,Midwest,39.1,502,519,3
+want_2_children,12,2014,region,Northeast,41.1,433,455,3
+want_2_children,12,2014,region,South,46.5,734,759,3
+want_2_children,12,2014,region,West,40.0,427,436,3
+want_2_children,12,2014,area,Metropolitan,42.1,1656,1713,3
+want_2_children,12,2014,area,Not metropolitan,43.8,440,456,3
+want_2_children,12,2014,sex,Female,38.3,1023,1049,3
+want_2_children,12,2014,sex,Male,46.7,929,949,3
+want_2_children,12,2014,race,Black,41.0,239,250,3
+want_2_children,12,2014,race,Hispanic,43.7,366,375,3
+want_2_children,12,2014,race,White,40.8,1076,1093,3
+want_2_children,12,2014,parents_education,Degree,40.3,1040,1066,3
+want_2_children,12,2014,parents_education,No degree,44.0,920,937,3
 want_2_children,12,2015,region,Midwest,34.0,464,483,3
 want_2_children,12,2015,region,Northeast,41.2,428,445,3
 want_2_children,12,2015,region,South,45.5,906,935,3
@@ -2801,6 +3533,67 @@ want_2_children,12,2024,race,Hispanic,51.1,105,105,3
 want_2_children,12,2024,race,White,43.8,273,273,3
 want_2_children,12,2024,parents_education,Degree,41.3,314,314,3
 want_2_children,12,2024,parents_education,No degree,43.9,211,211,3
+want_3_children,12,2010,region,Midwest,25.7,610,618,3
+want_3_children,12,2010,region,Northeast,24.5,519,533,3
+want_3_children,12,2010,region,South,24.6,815,845,3
+want_3_children,12,2010,region,West,25.0,508,527,3
+want_3_children,12,2010,sex,Female,26.3,1176,1197,3
+want_3_children,12,2010,sex,Male,23.8,1136,1161,3
+want_3_children,12,2010,race,Black,23.9,312,319,3
+want_3_children,12,2010,race,Hispanic,28.6,381,389,3
+want_3_children,12,2010,race,White,24.2,1352,1376,3
+want_3_children,12,2010,parents_education,Degree,27.7,1123,1142,3
+want_3_children,12,2010,parents_education,No degree,24.1,1148,1169,3
+want_3_children,12,2011,region,Midwest,27.5,611,634,3
+want_3_children,12,2011,region,Northeast,20.1,453,466,3
+want_3_children,12,2011,region,South,22.4,785,807,3
+want_3_children,12,2011,region,West,23.4,545,563,3
+want_3_children,12,2011,sex,Female,25.3,1124,1154,3
+want_3_children,12,2011,sex,Male,22.1,1118,1142,3
+want_3_children,12,2011,race,Black,18.7,335,340,3
+want_3_children,12,2011,race,Hispanic,25.4,317,329,3
+want_3_children,12,2011,race,White,24.7,1273,1300,3
+want_3_children,12,2011,parents_education,Degree,26.2,1185,1206,3
+want_3_children,12,2011,parents_education,No degree,21.1,1051,1083,3
+want_3_children,12,2012,region,Midwest,28.5,532,550,3
+want_3_children,12,2012,region,Northeast,28.1,435,441,3
+want_3_children,12,2012,region,South,23.8,733,758,3
+want_3_children,12,2012,region,West,25.0,617,636,3
+want_3_children,12,2012,area,Metropolitan,26.6,1865,1916,3
+want_3_children,12,2012,area,Not metropolitan,23.5,452,469,3
+want_3_children,12,2012,sex,Female,28.2,1109,1127,3
+want_3_children,12,2012,sex,Male,25.1,1090,1111,3
+want_3_children,12,2012,race,Black,23.2,229,233,3
+want_3_children,12,2012,race,Hispanic,28.0,335,342,3
+want_3_children,12,2012,race,White,26.0,1334,1359,3
+want_3_children,12,2012,parents_education,Degree,28.0,1244,1268,3
+want_3_children,12,2012,parents_education,No degree,24.6,965,983,3
+want_3_children,12,2013,region,Midwest,25.2,513,531,3
+want_3_children,12,2013,region,Northeast,24.3,445,451,3
+want_3_children,12,2013,region,South,24.6,697,713,3
+want_3_children,12,2013,region,West,30.5,492,507,3
+want_3_children,12,2013,area,Metropolitan,26.4,1746,1795,3
+want_3_children,12,2013,area,Not metropolitan,24.6,401,407,3
+want_3_children,12,2013,sex,Female,28.8,1033,1051,3
+want_3_children,12,2013,sex,Male,24.2,999,1018,3
+want_3_children,12,2013,race,Black,17.5,217,221,3
+want_3_children,12,2013,race,Hispanic,30.7,352,358,3
+want_3_children,12,2013,race,White,27.3,1206,1227,3
+want_3_children,12,2013,parents_education,Degree,27.1,1048,1062,3
+want_3_children,12,2013,parents_education,No degree,26.0,962,984,3
+want_3_children,12,2014,region,Midwest,27.4,502,519,3
+want_3_children,12,2014,region,Northeast,20.9,433,455,3
+want_3_children,12,2014,region,South,24.7,734,759,3
+want_3_children,12,2014,region,West,27.1,427,436,3
+want_3_children,12,2014,area,Metropolitan,24.3,1656,1713,3
+want_3_children,12,2014,area,Not metropolitan,27.8,440,456,3
+want_3_children,12,2014,sex,Female,26.6,1023,1049,3
+want_3_children,12,2014,sex,Male,24.4,929,949,3
+want_3_children,12,2014,race,Black,25.2,239,250,3
+want_3_children,12,2014,race,Hispanic,24.7,366,375,3
+want_3_children,12,2014,race,White,26.9,1076,1093,3
+want_3_children,12,2014,parents_education,Degree,24.7,1040,1066,3
+want_3_children,12,2014,parents_education,No degree,26.8,920,937,3
 want_3_children,12,2015,region,Midwest,23.7,464,483,3
 want_3_children,12,2015,region,Northeast,23.6,428,445,3
 want_3_children,12,2015,region,South,20.9,906,935,3
@@ -2920,6 +3713,67 @@ want_3_children,12,2024,race,Hispanic,17.9,105,105,3
 want_3_children,12,2024,race,White,19.6,273,273,3
 want_3_children,12,2024,parents_education,Degree,19.8,314,314,3
 want_3_children,12,2024,parents_education,No degree,20.2,211,211,3
+want_4_or_more_children,12,2010,region,Midwest,19.8,610,618,3
+want_4_or_more_children,12,2010,region,Northeast,11.2,519,533,3
+want_4_or_more_children,12,2010,region,South,16.2,815,845,3
+want_4_or_more_children,12,2010,region,West,22.2,508,527,3
+want_4_or_more_children,12,2010,sex,Female,20.9,1176,1197,3
+want_4_or_more_children,12,2010,sex,Male,14.2,1136,1161,3
+want_4_or_more_children,12,2010,race,Black,18.9,312,319,3
+want_4_or_more_children,12,2010,race,Hispanic,20.6,381,389,3
+want_4_or_more_children,12,2010,race,White,15.9,1352,1376,3
+want_4_or_more_children,12,2010,parents_education,Degree,18.0,1123,1142,3
+want_4_or_more_children,12,2010,parents_education,No degree,17.4,1148,1169,3
+want_4_or_more_children,12,2011,region,Midwest,16.1,611,634,3
+want_4_or_more_children,12,2011,region,Northeast,16.4,453,466,3
+want_4_or_more_children,12,2011,region,South,13.9,785,807,3
+want_4_or_more_children,12,2011,region,West,16.8,545,563,3
+want_4_or_more_children,12,2011,sex,Female,18.8,1124,1154,3
+want_4_or_more_children,12,2011,sex,Male,11.8,1118,1142,3
+want_4_or_more_children,12,2011,race,Black,17.7,335,340,3
+want_4_or_more_children,12,2011,race,Hispanic,23.7,317,329,3
+want_4_or_more_children,12,2011,race,White,12.6,1273,1300,3
+want_4_or_more_children,12,2011,parents_education,Degree,14.5,1185,1206,3
+want_4_or_more_children,12,2011,parents_education,No degree,16.6,1051,1083,3
+want_4_or_more_children,12,2012,region,Midwest,17.2,532,550,3
+want_4_or_more_children,12,2012,region,Northeast,11.9,435,441,3
+want_4_or_more_children,12,2012,region,South,14.7,733,758,3
+want_4_or_more_children,12,2012,region,West,20.1,617,636,3
+want_4_or_more_children,12,2012,area,Metropolitan,17.1,1865,1916,3
+want_4_or_more_children,12,2012,area,Not metropolitan,12.6,452,469,3
+want_4_or_more_children,12,2012,sex,Female,19.8,1109,1127,3
+want_4_or_more_children,12,2012,sex,Male,12.0,1090,1111,3
+want_4_or_more_children,12,2012,race,Black,17.3,229,233,3
+want_4_or_more_children,12,2012,race,Hispanic,21.8,335,342,3
+want_4_or_more_children,12,2012,race,White,14.9,1334,1359,3
+want_4_or_more_children,12,2012,parents_education,Degree,16.5,1244,1268,3
+want_4_or_more_children,12,2012,parents_education,No degree,15.3,965,983,3
+want_4_or_more_children,12,2013,region,Midwest,19.6,513,531,3
+want_4_or_more_children,12,2013,region,Northeast,12.9,445,451,3
+want_4_or_more_children,12,2013,region,South,13.2,697,713,3
+want_4_or_more_children,12,2013,region,West,14.2,492,507,3
+want_4_or_more_children,12,2013,area,Metropolitan,15.0,1746,1795,3
+want_4_or_more_children,12,2013,area,Not metropolitan,14.5,401,407,3
+want_4_or_more_children,12,2013,sex,Female,18.1,1033,1051,3
+want_4_or_more_children,12,2013,sex,Male,11.9,999,1018,3
+want_4_or_more_children,12,2013,race,Black,17.1,217,221,3
+want_4_or_more_children,12,2013,race,Hispanic,16.5,352,358,3
+want_4_or_more_children,12,2013,race,White,13.4,1206,1227,3
+want_4_or_more_children,12,2013,parents_education,Degree,15.8,1048,1062,3
+want_4_or_more_children,12,2013,parents_education,No degree,14.1,962,984,3
+want_4_or_more_children,12,2014,region,Midwest,17.0,502,519,3
+want_4_or_more_children,12,2014,region,Northeast,17.1,433,455,3
+want_4_or_more_children,12,2014,region,South,11.9,734,759,3
+want_4_or_more_children,12,2014,region,West,14.9,427,436,3
+want_4_or_more_children,12,2014,area,Metropolitan,15.7,1656,1713,3
+want_4_or_more_children,12,2014,area,Not metropolitan,10.4,440,456,3
+want_4_or_more_children,12,2014,sex,Female,18.0,1023,1049,3
+want_4_or_more_children,12,2014,sex,Male,10.6,929,949,3
+want_4_or_more_children,12,2014,race,Black,15.7,239,250,3
+want_4_or_more_children,12,2014,race,Hispanic,16.7,366,375,3
+want_4_or_more_children,12,2014,race,White,13.6,1076,1093,3
+want_4_or_more_children,12,2014,parents_education,Degree,14.7,1040,1066,3
+want_4_or_more_children,12,2014,parents_education,No degree,14.3,920,937,3
 want_4_or_more_children,12,2015,region,Midwest,21.3,464,483,3
 want_4_or_more_children,12,2015,region,Northeast,15.4,428,445,3
 want_4_or_more_children,12,2015,region,South,12.8,906,935,3
@@ -3039,6 +3893,67 @@ want_4_or_more_children,12,2024,race,Hispanic,5.8,105,105,3
 want_4_or_more_children,12,2024,race,White,9.7,273,273,3
 want_4_or_more_children,12,2024,parents_education,Degree,12.7,314,314,3
 want_4_or_more_children,12,2024,parents_education,No degree,8.6,211,211,3
+want_children_dont_know,12,2010,region,Midwest,7.8,610,618,3
+want_children_dont_know,12,2010,region,Northeast,11.9,519,533,3
+want_children_dont_know,12,2010,region,South,7.3,815,845,3
+want_children_dont_know,12,2010,region,West,12.3,508,527,3
+want_children_dont_know,12,2010,sex,Female,8.7,1176,1197,3
+want_children_dont_know,12,2010,sex,Male,9.2,1136,1161,3
+want_children_dont_know,12,2010,race,Black,4.7,312,319,3
+want_children_dont_know,12,2010,race,Hispanic,8.3,381,389,3
+want_children_dont_know,12,2010,race,White,9.4,1352,1376,3
+want_children_dont_know,12,2010,parents_education,Degree,8.3,1123,1142,3
+want_children_dont_know,12,2010,parents_education,No degree,8.4,1148,1169,3
+want_children_dont_know,12,2011,region,Midwest,8.7,611,634,3
+want_children_dont_know,12,2011,region,Northeast,8.5,453,466,3
+want_children_dont_know,12,2011,region,South,7.0,785,807,3
+want_children_dont_know,12,2011,region,West,10.8,545,563,3
+want_children_dont_know,12,2011,sex,Female,6.0,1124,1154,3
+want_children_dont_know,12,2011,sex,Male,11.1,1118,1142,3
+want_children_dont_know,12,2011,race,Black,4.7,335,340,3
+want_children_dont_know,12,2011,race,Hispanic,6.4,317,329,3
+want_children_dont_know,12,2011,race,White,9.2,1273,1300,3
+want_children_dont_know,12,2011,parents_education,Degree,9.1,1185,1206,3
+want_children_dont_know,12,2011,parents_education,No degree,7.9,1051,1083,3
+want_children_dont_know,12,2012,region,Midwest,6.8,532,550,3
+want_children_dont_know,12,2012,region,Northeast,9.8,435,441,3
+want_children_dont_know,12,2012,region,South,7.7,733,758,3
+want_children_dont_know,12,2012,region,West,9.4,617,636,3
+want_children_dont_know,12,2012,area,Metropolitan,8.2,1865,1916,3
+want_children_dont_know,12,2012,area,Not metropolitan,8.5,452,469,3
+want_children_dont_know,12,2012,sex,Female,6.2,1109,1127,3
+want_children_dont_know,12,2012,sex,Male,10.5,1090,1111,3
+want_children_dont_know,12,2012,race,Black,7.4,229,233,3
+want_children_dont_know,12,2012,race,Hispanic,9.7,335,342,3
+want_children_dont_know,12,2012,race,White,8.1,1334,1359,3
+want_children_dont_know,12,2012,parents_education,Degree,7.8,1244,1268,3
+want_children_dont_know,12,2012,parents_education,No degree,8.4,965,983,3
+want_children_dont_know,12,2013,region,Midwest,8.8,513,531,3
+want_children_dont_know,12,2013,region,Northeast,8.3,445,451,3
+want_children_dont_know,12,2013,region,South,9.8,697,713,3
+want_children_dont_know,12,2013,region,West,10.0,492,507,3
+want_children_dont_know,12,2013,area,Metropolitan,9.4,1746,1795,3
+want_children_dont_know,12,2013,area,Not metropolitan,9.3,401,407,3
+want_children_dont_know,12,2013,sex,Female,6.7,1033,1051,3
+want_children_dont_know,12,2013,sex,Male,12.1,999,1018,3
+want_children_dont_know,12,2013,race,Black,7.4,217,221,3
+want_children_dont_know,12,2013,race,Hispanic,7.0,352,358,3
+want_children_dont_know,12,2013,race,White,10.0,1206,1227,3
+want_children_dont_know,12,2013,parents_education,Degree,9.4,1048,1062,3
+want_children_dont_know,12,2013,parents_education,No degree,8.1,962,984,3
+want_children_dont_know,12,2014,region,Midwest,8.0,502,519,3
+want_children_dont_know,12,2014,region,Northeast,9.8,433,455,3
+want_children_dont_know,12,2014,region,South,6.3,734,759,3
+want_children_dont_know,12,2014,region,West,10.3,427,436,3
+want_children_dont_know,12,2014,area,Metropolitan,8.6,1656,1713,3
+want_children_dont_know,12,2014,area,Not metropolitan,6.8,440,456,3
+want_children_dont_know,12,2014,sex,Female,6.6,1023,1049,3
+want_children_dont_know,12,2014,sex,Male,10.3,929,949,3
+want_children_dont_know,12,2014,race,Black,6.7,239,250,3
+want_children_dont_know,12,2014,race,Hispanic,8.6,366,375,3
+want_children_dont_know,12,2014,race,White,8.7,1076,1093,3
+want_children_dont_know,12,2014,parents_education,Degree,8.6,1040,1066,3
+want_children_dont_know,12,2014,parents_education,No degree,7.0,920,937,3
 want_children_dont_know,12,2015,region,Midwest,7.9,464,483,3
 want_children_dont_know,12,2015,region,Northeast,11.0,428,445,3
 want_children_dont_know,12,2015,region,South,7.9,906,935,3
