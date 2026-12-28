@@ -1,0 +1,18 @@
+id: bls-atus
+type: dataset
+title: American Time Use Survey
+publisher: US Bureau of Labor Statistics
+url: https://www.bls.gov/tus/
+oa: gold
+countries:
+- USA
+period:
+- 2003
+- 2025
+factors:
+- smartphones
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+scripts:
+- analysis/time_use/scripts/fetch_socialising.py
+notes: Read through the BLS public API; bls.gov refuses scripts. No 2020 annual figures.
+accessed: '2026-12-28'

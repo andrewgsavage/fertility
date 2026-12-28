@@ -1,0 +1,22 @@
+id: burge-2025-antisocial
+type: web
+title: High School Students Are Growing Incredibly Anti-Social
+authors:
+- Burge, R.
+year: 2025
+publisher: Graphs about Religion
+url: https://www.graphsaboutreligion.com/p/high-school-students-are-growing
+oa: gold
+period:
+- 1995
+- 2021
+notes: 'Blog charts of Monitoring the Future 12th graders: going out once a week or less, dates once a
+  month or less.'
+countries:
+- USA
+factors:
+- smartphones
+no_measurable: Reports dating or going out among teenagers; no measurable in the vocabulary fits.
+scripts:
+- analysis/time_use/scripts/digitise_dating.py
+accessed: '2026-12-28'

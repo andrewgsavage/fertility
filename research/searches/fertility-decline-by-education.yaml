@@ -277,6 +277,14 @@ attempts:
       2000 records per page, ~117 pages a year; data.gov.tw has file downloads from 2015 (ROC 104).
       Women by age and education from the same register: 32944 files 2015-2018, 117988 zips
       2019-2025. No key. Not downloaded. Births are by registration date, not occurrence.
+  - date: 2026-12-28
+    tried: US Census ACS 1-year PUMS person files (FER by SCHL), 2006 and 2007
+    url: https://www2.census.gov/programs-surveys/acs/data/pums/2006/csv_pus.zip
+    outcome: found
+    why: Extends births by education back from 2008. SCHL has 16 codes before 2008, and about 3% of women move from high
+      school to some college in 2008; rates do not jump. 2007 is under 2007/1-Year/. No 2025 dataset on api.census.gov
+      yet (404), and that API now needs a key for data. For couples, unmarried partner is REL 10 in
+      2006-2007 but 13 from 2008.
 next:
   - UK: 2011 census safeguarded microdata (UKDS) for the 2021 cross; Scotland's census 2011/2022 tables.
   - Taiwan: pre-2016 births by mother's education from the MOI statistical yearbook.

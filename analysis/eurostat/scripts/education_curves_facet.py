@@ -26,6 +26,7 @@ Writes to analysis/eurostat/outputs/:
                                       the NSO outputs and analysis/ACS/outputs/acs_births_by_education.csv (US:
                                       women not enrolled in school)
   education_curves_us.html            the US age curves, four education panels
+  education_lexis_us_birth.html       the US rates by birth year and age (Lexis), four education panels
 """
 
 import math
@@ -365,6 +366,57 @@ def year_facet(rows, per_row=GROUPS_PER_ROW, row_height=ROW_HEIGHT, log=False, g
     return fig
 
 
+def us_lexis(us):
+    """US birth rate by birth year (x) and age (y), a panel per education level, on equal axis scales so
+    survey years run down 45-degree diagonals. Years between surveys are interpolated at each age."""
+    _, _, levels, d = us
+    step, top = 25, 250
+    n = top // step
+    cols = pc.sample_colorscale("Viridis", [i / (n - 1) for i in range(n)])
+    scale = [[v, c] for i, c in enumerate(cols) for v in (i / n, (i + 1) / n)]  # flat steps, edges as contours
+    key_row = len(levels) + 1
+    fig = make_subplots(rows=key_row, cols=1, row_heights=[1] * len(levels) + [0.06], vertical_spacing=0.05)
+    surveys = sorted(d.year.unique())
+    years = range(surveys[0], surveys[-1] + 1)
+    ages = (int(d.x.min()), int(d.x.max()))
+    x_range = [years[0] - ages[1] - 0.5, years[-1] - ages[0] + 0.5]
+    y_range = [ages[0] - 0.5, ages[1] + 0.5]
+    for i, lv in enumerate(levels):
+        row, col, k = i + 1, 1, i + 1 if i else ""
+        g = d[d.level == lv].pivot(index="x", columns="year", values="rate").reindex(columns=years)
+        g = g.interpolate(axis=1, limit_area="inside").rename_axis(columns="year")
+        g = g.stack().rename("rate").reset_index().assign(born=lambda t: t.year - t.x)
+        z = g.pivot(index="x", columns="born", values="rate")
+        text = [[f"{b + a}" + ("" if b + a in surveys else " (between surveys)") for b in z.columns] for a in z.index]
+        fig.add_trace(go.Heatmap(
+            x=list(z.columns), y=list(z.index), z=z.round(1).astype(object).where(z.notna(), None).values.tolist(),
+            customdata=text, hoverongaps=False, coloraxis="coloraxis",
+            hovertemplate=f"{US_FULL[lv]}<br>Born about %{{x}}, age %{{y}}, in %{{customdata}}"
+                          "<br>%{z:.0f} per 1,000<extra></extra>"), row=row, col=col)
+        for y in (2010, 2015, 2020):
+            fig.add_trace(go.Scatter(x=[y - v for v in y_range], y=y_range, mode="lines", showlegend=False,
+                                     hoverinfo="skip", line=dict(color="#777777", width=1.2, dash="dot")),
+                          row=row, col=col)
+            fig.add_annotation(x=y - y_range[1], y=y_range[1], text=str(y), showarrow=False, yanchor="bottom",
+                               font=dict(size=11), row=row, col=col)
+        fig.add_annotation(xref=f"x{k} domain", yref=f"y{k} domain", x=0, y=1, text=US_FULL[lv], showarrow=False,
+                           xanchor="left", yanchor="bottom", yshift=14, font=dict(LABEL_FONT, size=12))
+        fig.update_xaxes(range=x_range, dtick=10, tick0=0, constrain="domain", showgrid=False,
+                         title_text="Birth year" if row == len(levels) else None, row=row, col=col)
+        fig.update_yaxes(range=y_range, dtick=10, tick0=0, constrain="domain", showgrid=False, scaleanchor=f"x{k}",
+                         title_text="Age", row=row, col=col)
+    # The key is a heatmap, not a colorbar, so dark-mode browser extensions treat both alike.
+    fig.add_trace(go.Heatmap(x=[step * (i + 0.5) for i in range(n)], y=[0], z=[[step * (i + 0.5) for i in range(n)]],
+                             coloraxis="coloraxis", hoverinfo="skip"), row=key_row, col=1)
+    fig.update_xaxes(range=[0, top], dtick=step, title_text="Births per 1,000 women", row=key_row, col=1)
+    fig.update_yaxes(visible=False, row=key_row, col=1)
+    fig.update_layout(template="plotly_white", height=1400, hovermode="closest",
+                      coloraxis=dict(colorscale=scale, cmin=0, cmax=top, showscale=False),
+                      title="Birth rate by birth year, age and education,<br>United States, women not in school",
+                      margin=dict(l=50, r=15, t=110, b=50))
+    return fig
+
+
 def main():
     rows = load()
     shares = load_shares()
@@ -376,6 +428,7 @@ def main():
         "education_curves_us.html": facet([us], per_row=1, row_height=300,
                                           title=f"Birth rate by age and education, {us_title}"),
     }
+    figs["education_lexis_us_birth.html"] = us_lexis(us)
     # by year: a chart per set of groups
     for suffix, groups in [("", GROUPS[:1]), ("_latam", GROUPS[1:2]), ("_other", GROUPS[2:])]:
         figs[f"education_by_year_facet{suffix}.html"] = year_facet(rows, groups=groups)

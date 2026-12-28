@@ -1,0 +1,191 @@
+id: in-person-socialising-trends
+question: Studies like Twenge, Spitzberg and Campbell 2019 (10.1177/0265407519836170) - trends in in-person time
+  with friends, going out, dating or time alone among teenagers and young adults, any country, and tests of whether
+  phones or internet caused them.
+status: partial
+answer: Series by age built for the US, Canada, Norway, Sweden, the Netherlands and 36 European countries, and the
+  Twenge 2019 figures read off and redrawn by birth year; used on docs/factors/in-person-socialising.md. Causal
+  evidence covers births more than socialising. Dating added for 1976-2017 by grade. After 2017 only 12th-grade
+  dating (to 2025) and going out (to 2021) could be extended, from blog charts.
+factors:
+- smartphones
+- social-media
+countries: all
+attempts:
+- date: 2026-12-28
+  tried: ggd.world, The global collapse of coupling and fertility (Alice Evans)
+  url: https://www.ggd.world/p/the-global-collapse-of-coupling-and
+  outcome: lacks-it
+  why: Its only study on socialising is Twenge 2019 itself (three figures reproduced); the coupling charts are the
+    FT's. No dataset to download.
+- date: 2026-12-28
+  tried: OECD 2025, Social Connections and Loneliness in OECD Countries
+  url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf
+  outcome: found
+  why: Passages on ages 16-24 read in the PDF. 2006, 2015 and 2022 only; chapter 4 has the trends.
+- date: 2026-12-28
+  tried: US papers - Twenge and Park 2019 (10.1111/cdev.12930), Kannan and Veazie 2022 (10.1016/j.ssmph.2022.101331),
+    Sharkey 2024 (10.15195/v11.a20)
+  outcome: found
+  why: Abstracts only.
+- date: 2026-12-28
+  tried: Borodovsky 2021, unstructured in-person socialising and substance use, US (10.1016/j.jadohealth.2020.12.144)
+  outcome: partial
+  why: Title only; OpenAlex and Crossref have no abstract.
+  retry: Open the PDF at jahonline.org, listed as open access.
+- date: 2026-12-28
+  tried: European papers - Mullan 2018, UK (10.1111/1468-4446.12369), Anttila 2020, Finland (10.1007/s11205-020-02304-z),
+    de Looze 2018, HBSC (10.1007/s00038-018-1182-7), Nordbakke 2018, Norway (10.1080/14733285.2018.1510114), Ball
+    2022, review (10.1016/j.socscimed.2022.115616)
+  outcome: partial
+  why: Abstracts only. Mullan is ages 8-16 and Nordbakke 6-12; Anttila ends in 2010; HBSC ends in 2014.
+- date: 2026-12-28
+  tried: School loneliness in PISA - Twenge 2021 (10.1016/j.adolescence.2021.06.006), Hosozawa 2026 (10.1017/s0033291726105510)
+  outcome: partial
+  why: Loneliness at school at age 15, not time with friends. Abstracts only.
+- date: 2026-12-28
+  tried: Amendola and von Wyl 2024, loneliness in 17 European countries, ESS 2006-2015 (10.1177/13591053241278473)
+  outcome: partial
+  why: Loneliness, not socialising, and it ends in 2015. It fell from 30% to 27%, including among the young. Abstract
+    only.
+- date: 2026-12-28
+  tried: Myers and Hooper 2026, Is the iPhone Birth Control?, NBER 35310 (10.3386/w35310)
+  outcome: partial
+  why: Causal design on US births 2007-2011; the link to in-person time is from national trends only. Abstract only.
+- date: 2026-12-28
+  tried: Sironi and Kashyap 2021, internet access and partnership formation, US (10.1080/00324728.2021.1999485)
+  outcome: partial
+  why: Association with being in a partnership, not socialising. Abstract only.
+- date: 2026-12-28
+  tried: Hudson and Moscoso Boedo, Wide and Shallow
+  url: https://homepages.uc.edu/~moscoshn/Personal_webpage/papers/Wide_Shallow_web.pdf
+  outcome: blocked
+  why: No response to a scripted download.
+  retry: Open the URL in a browser.
+- date: 2026-12-28
+  tried: OpenAlex and web searches for Japan, Korea, China, Canada and Australia
+  outcome: nothing-found
+  why: Only news reports and private polls. OpenAlex top 10-12 hits per query.
+- date: 2026-12-28
+  tried: Statistics Canada 17 June 2025, SSB 14320, CBS 85541NED, SCB LE01012021SR02, Eurostat hlth_ds020 and ilc_scp09
+  outcome: found
+  why: All open by script. Eurostat 2006 is split by activity limitation; Germany, Iceland and the UK have no 2022
+    value.
+- date: 2026-12-28
+  tried: BLS American Time Use Survey
+  outcome: found
+  why: bls.gov and download.bls.gov return 403 to scripts but open in a browser; the public API works by script.
+    Series ids are in fetch_socialising.py. No published series for time with friends by age.
+- date: 2026-12-28
+  tried: Monitoring the Future 2018-2024, ICPSR variable pages
+  url: https://www.icpsr.umich.edu/web/NAHDAP/studies/39444
+  outcome: blocked
+  why: Cloudflare block for scripts; in a browser the study page timed out, then the site rate-limited the address
+    (error 1015).
+  retry: The user logs in to ICPSR and downloads the public-use files. ICPSR's AI policy (approved 11 December 2024)
+    bars giving its data to a model that retains user data and says to contact ICPSR before using one that doesn't,
+    so an agent should not open the files without ICPSR's permission; the user can run a script on them and share
+    only the yearly percentages.
+- date: 2026-12-28
+  tried: Monitoring the Future reference volumes (yearly answer tables)
+  url: https://monitoringthefuture.org/
+  outcome: partial
+  why: Site search shows volumes only up to 2014.
+- date: 2026-12-28
+  tried: Press and blog figures for 12th graders after 2017 (32% in 2022, 30% in 2023, 27% in 2024)
+  outcome: unreliable
+  why: Second-hand, and 2022 is above the 27.7% that Twenge 2019 shows for 2017, so the definitions may differ.
+- date: 2026-12-28
+  tried: Twenge 2019 supplementary PDF
+  outcome: partial
+  why: Five-year and single-year means on a 1-5 scale, not yearly percentages.
+- date: 2026-12-28
+  tried: DCMS Community Life Survey, meeting up in person weekly
+  outcome: unreliable
+  why: Combines family and friends, and questions changed in 2023/24.
+- date: 2026-12-28
+  tried: Statistics Bureau of Japan, Survey on Time Use and Leisure Activities, social life by age
+  url: https://www.stat.go.jp/english/info/news/1949.htm
+  outcome: partial
+  why: The 2011 release says the fall was largest at 20-24 but its table is an image; the 2021 summary PDF text
+    could not be searched.
+  retry: e-Stat tables for 2001-2021 by age.
+- date: &id001 2026-12-28
+  tried: Teen dating by grade, 1976-2017 (MAST Center brief, figure 1)
+  url: https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf
+  outcome: found
+  why: Vector chart of the Child Trends series; values read off at 400 dpi.
+- date: *id001
+  tried: Child Trends dating indicator (yearly tables)
+  url: https://www.childtrends.org/indicators/dating
+  outcome: blocked
+  why: Bot check (HTTP 429) to scripts.
+  retry: Open in a browser by hand.
+- date: *id001
+  tried: 'The Nuance Pill, November 2026: 12th graders who never date or do not go out, 1995-2025'
+  url: https://nuancepill.substack.com/p/teen-data-and-the-sex-recession
+  outcome: found
+  why: Chart only, by sex; matches the earlier dating series.
+- date: *id001
+  tried: 'Ryan Burge, April 2025: 12th graders going out once a week or less, 1995-2021'
+  url: https://www.graphsaboutreligion.com/p/high-school-students-are-growing
+  outcome: found
+  why: Chart only; matches Twenge 2019 within 1.6 points. Also has dates once a month or less, not used.
+- date: *id001
+  tried: Twenge Senate testimony, January 2026
+  url: https://www.commerce.senate.gov/wp-content/uploads/media/doc/ScreensKidsSenateTestimonyTwenge1-12-26%20PDF.pdf
+  outcome: blocked
+  why: HTTP 403 to scripts; may chart later years.
+  retry: Open in a browser.
+- date: 2026-12-28
+  tried: Papers citing Twenge 2019 with data after 2017 (Semantic Scholar, OpenCitations, Europe PMC; 594 screened)
+  outcome: nothing-found
+  why: None found giving yearly shares seeing friends, at parties, going out or dating after 2017. About 125 had no
+    abstract. Wordings included in-person, face-to-face, unstructured socializing, get together with friends
+    informally, dating frequency, parties, and Monitoring the Future with each.
+- date: 2026-12-28
+  tried: Papers citing Twenge 2019, OpenAlex list (811 citing works)
+  url: https://api.openalex.org/works?filter=cites:W2923808644
+  outcome: blocked
+  why: 429, daily list budget used up. Up to about 220 works not in the other indexes may be unscreened.
+  retry: Rerun after 02:30 UTC, when the daily budget resets.
+- date: 2026-12-28
+  tried: Twenge 2026, Increasing Boredom Among U.S. Adolescents and Links to Time Use, 2008-2024 (10.1016/j.jadohealth.2026.10.005)
+  outcome: blocked
+  why: Closest citing paper. Paywalled; the abstract has friend time only as a correlate, with no yearly values.
+  retry: Open the full text in a browser with library access.
+- date: 2026-12-28
+  tried: Kreski et al. 2022, Monitoring the Future 1991-2019, 21 time-use items (10.1016/j.ssmph.2022.101181)
+  outcome: lacks-it
+  why: Yearly shares are for six groups of teenagers, not for each activity. The online tables were not checked.
+- date: 2026-12-28
+  tried: Institute for Family Studies charts, Monitoring the Future 12th grade to 2024 (dating yearly; parties and friends 2024)
+  url: https://ifstudies.org/insights?id=3925
+  outcome: partial
+  why: Parties monthly 44% in 2024. Friends is weekly (69%), not almost daily, so it does not join the 2017 series.
+    Yearly dating 1976-2024 (insights?id=3851) matches ours in 2010 and 2017. 12th grade only.
+- date: 2026-12-28
+  tried: Public Google Sheet of the Twenge 2019 friends series by sex and grade
+  url: https://docs.google.com/spreadsheets/d/1O8jIUBdp_B-hHf9261WwsLd4lfHokohb6z7VsJxUgsU/edit
+  outcome: unreliable
+  why: 8th and 10th grade are identical in every year 2012-2017, probably a copy error. They differ in the published
+    figure and table 1.
+next: Japan by age from e-Stat; ESS meet-socially item by age (login); Monitoring the Future after 2017 (ICPSR login).
+pages:
+- docs/factors/in-person-socialising.md
+sources:
+- twenge-2019-in-person
+- kannan-2022-social-isolation
+- de-looze-2018-substance-use
+- myers-2026-iphone-birth-control
+- statcan-time-with-friends
+- ssb-14320
+- scb-le01012021sr02
+- cbs-85541ned
+- bls-atus
+- eurostat-ilc-scp09
+- oecd-2025-social-connections
+- hudson-2026-collapse-teen
+- eickmeyer-2020-relationship-trends
+- nuance-pill-2026-teen-trends
+- burge-2025-antisocial

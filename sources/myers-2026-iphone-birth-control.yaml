@@ -1,0 +1,33 @@
+id: myers-2026-iphone-birth-control
+type: paper
+title: Is the iPhone Birth Control? Causal Evidence from AT&T’s 2007–2011 Carrier Monopoly
+authors:
+- Myers, C.
+- Hooper, E.
+year: 2026
+doi: 10.3386/w35310
+oa: green
+oa_url: https://doi.org/10.3386/w35310
+countries:
+- USA
+period:
+- 2007
+- 2011
+factors:
+- smartphones
+measurables:
+- young-first-births
+- screen-time
+findings:
+- factor: smartphones
+  measure: young-first-births
+  verdict: supports
+  tick: '?'
+  direction: '-'
+  basis: abstract
+  ref: docs/factors/in-person-socialising.md
+  note: 'AT&T-only iPhone years, June 2007 to February 2011: access cut births by 2.0-9.0% at 15-19 and
+    1.5-7.2% at 20-24; no negative effect at 25-29; falls again at 30-44. All births, not first births
+    only. Accounts for 12-53% of the 2007-2011 fall in the US general fertility rate.'
+notes: Abstract only; nber.org refused scripted access.
+accessed: '2026-12-28'
