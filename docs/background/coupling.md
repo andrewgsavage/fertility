@@ -81,7 +81,7 @@ If fewer couples were the only cause of fewer mothers, the share of women with a
 
 The dashed lines through the origin each mark a constant ratio of mothers to coupled women. An arrow running along one means fewer couples with the same number of mothers per couple; an arrow crossing them downward means mothers per couple fell as well, and one crossing them upward means it rose. This is the simplest reading, as shares of all women do not say whether the mothers are the women in couples.
 
-It takes couples 2–5 years to have a first child ([Couple to first birth](../factors/union-to-first-birth.md)), so many women in couples near the top of an age range have their first child after it. The **+0** tabs compare the share of women in a couple with the share of the same women who have a child in the same year; the **+2** tabs follow the same women two years on, which covers most of that gap.
+It takes couples 2–5 years to have a first child ([Couple to first birth](../factors/union-to-first-birth.md)), so many women in couples near the top of an age range have their first child after it. The **+2** tabs compare the share of women in a couple with the share of the same women who have a child two years on, which covers most of that gap; the **+0** tabs compare the two in the same year.
 
 Mothers per coupled woman over time is in the **Ratio** tabs. A flat line means fewer couples explain the fall in mothers, and a falling line means they do not explain all of it. Mothers outside a couple raise the ratio, so it can exceed 1.
 
@@ -90,17 +90,9 @@ Mothers per coupled woman over time is in the **Ratio** tabs. A flat line means 
 (with-child-eurostat-18-24)=
 ### Eurostat and US, 18–24
 
-Eurostat's 25–49 group is too wide to be useful, as it mixes the ages where the decline is with ages where it is not.
+The general trend is **there's fewer young couples forming, and an even larger reduction in women with children.**
 
 ::::{tab-set}
-
-:::{tab-item} +0
-
-```{raw} html
-<iframe src="../_static/eurostat/coupling_vs_cond_asfr_eurostat_default.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-
-:::
 
 :::{tab-item} +2
 
@@ -110,10 +102,10 @@ Eurostat's 25–49 group is too wide to be useful, as it mixes the ages where th
 
 :::
 
-:::{tab-item} Ratio, +0
+:::{tab-item} +0
 
 ```{raw} html
-<iframe src="../_static/eurostat/coupling_vs_cond_asfr_eurostat_ratio.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/eurostat/coupling_vs_cond_asfr_eurostat_default.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
 :::
@@ -122,6 +114,14 @@ Eurostat's 25–49 group is too wide to be useful, as it mixes the ages where th
 
 ```{raw} html
 <iframe src="../_static/eurostat/coupling_vs_cond_asfr_eurostat_ratio_lead.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+
+:::
+
+:::{tab-item} Ratio, +0
+
+```{raw} html
+<iframe src="../_static/eurostat/coupling_vs_cond_asfr_eurostat_ratio.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
 :::
@@ -143,14 +143,6 @@ Eurostat [household composition table](https://ec.europa.eu/eurostat/databrowser
 
 ::::{tab-set}
 
-:::{tab-item} +0
-
-```{raw} html
-<iframe src="../_static/ilo/coupling_vs_mothers_one_2000.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-
-:::
-
 :::{tab-item} +2
 
 ```{raw} html
@@ -159,10 +151,10 @@ Eurostat [household composition table](https://ec.europa.eu/eurostat/databrowser
 
 :::
 
-:::{tab-item} Ratio, +0
+:::{tab-item} +0
 
 ```{raw} html
-<iframe src="../_static/ilo/coupling_vs_mothers_grid_2000_ratio.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/ilo/coupling_vs_mothers_one_2000.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
 :::
@@ -171,6 +163,14 @@ Eurostat [household composition table](https://ec.europa.eu/eurostat/databrowser
 
 ```{raw} html
 <iframe src="../_static/ilo/coupling_vs_mothers_grid_2000_lead_ratio.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+
+:::
+
+:::{tab-item} Ratio, +0
+
+```{raw} html
+<iframe src="../_static/ilo/coupling_vs_mothers_grid_2000_ratio.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
 :::
@@ -195,61 +195,9 @@ First births per childless woman from the [Human Fertility Database](https://www
 
 ### National registers
 
-Denmark, Finland and the Netherlands provide data unaggregated by each age. This allows us to confirm the patterns seen in younger age buckets (<25) continue into later ages.
+Denmark, Finland and the Netherlands provide data unaggregated by each age. These show the trends in coupling can also be seen in motherhood rates. This data also shows that **the decline in coupling is larger at younger ages.**
 
 ::::{tab-set}
-
-:::{tab-item} +0
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_trends_2000.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} +2
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_trends_2000_lead.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Ratio, +0
-
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_trends_2000_ratio.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-
-:::
-
-:::{tab-item} Ratio, +2
-
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_trends_2000_lead_ratio.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-
-:::
-
-:::{tab-item} Notes
-
-```{note}
-Couples: women living with a spouse or partner (married, registered or cohabiting) over all women of that age, from national registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) (Netherlands), Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) over [BEFOLK1](https://www.statbank.dk/BEFOLK1), Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/). % with a child: 100 minus childless women's share of all women at that age and year, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`). The US 18–24 is on the [Eurostat chart](#with-child-eurostat-18-24), and England and Wales on [Coupling over time](#coupling-ew-mothers). More by age and year on [Coupling over time](../research/coupling-trends.md). The +2 tabs pair the couple share at each age with the same cohort's % with a child two years older, two years later, plotted at the couple year, so the last two years have no value. Years before 2000 are left out; all years are on [Unused plots](#coupling-over-30).
-```
-
-:::
-
-::::
-
-::::{tab-set}
-
-:::{tab-item} Age
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_ages_cohort_grid.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} % in a couple, with a child
-```{raw} html
-<iframe src="../_static/nso/coupling_share_cohort_grid.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
 
 :::{tab-item} Contours
 ```{raw} html
@@ -257,28 +205,10 @@ Couples: women living with a spouse or partner (married, registered or cohabitin
 ```
 :::
 
-:::{tab-item} Contours, child 5 years later
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_contour_shift5.html" style="width: 100%; height: 760px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Flows
-```{raw} html
-<iframe src="../_static/nso/coupling_flow_contour.html" style="width: 100%; height: 760px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Flows, births 5 years later
-```{raw} html
-<iframe src="../_static/nso/coupling_flow_contour_shift5.html" style="width: 100%; height: 760px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
 :::{tab-item} Notes
 
 ```{note}
-Same register and HFD sources as above. Birth cohort is calendar year minus age, so a cohort's line follows the same women as they age. Dotted lines are calendar years: on the Age tab, age = year − cohort; on the % tab, they join the couple shares observed in the same year. The Contours tab colours % in a couple and draws % with a child as lines, every 10 points, over single ages 18–45; age and cohort are on the same scale, so calendar years run at 45°. The child 5 years later tab draws the share with a child at each age plus 5 at that age, for the same cohort, so a line on the band of its own level means women reach that share with a child 5 years after reaching it in a couple. The Flows tabs colour the yearly change in % of women in a couple along each cohort (half the change from one age below to one age above, in percentage points) and draw first births per 100 women from the HFD [order-specific fertility rates](https://www.humanfertility.org/) (`asfrRRbo`, ASFR1, not conditional on parity) as lines, so both are % of women a year; first-birth rates rise and then fall with age, so most levels appear as two lines. Negative changes are couples splitting up faster than they form. A cohort's quantile age needs the share below the level at its youngest observed age and above it later, so the youngest cohorts are cut off. Cohorts born before 1980 are left out.
+Couples: women living with a spouse or partner (married, registered or cohabiting) over all women of that age, from national registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) (Netherlands), Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) over [BEFOLK1](https://www.statbank.dk/BEFOLK1), Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/). % with a child: 100 minus childless women's share of all women at that age and year, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`). Colour is % in a couple and lines are % with a child at the same age, every 10 points, over single ages 18–45. Birth cohort is calendar year minus age; age and cohort are on the same scale, so calendar years run at 45°. Cohorts born before 1980 are left out. Charts by age and with a lag are on [Couples and mothers in national registers](../research/couples-and-mothers-registers.md).
 ```
 
 :::
