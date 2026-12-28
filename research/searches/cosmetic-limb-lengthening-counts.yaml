@@ -1,0 +1,182 @@
+id: cosmetic-limb-lengthening-counts
+question: Number of people having cosmetic limb-lengthening (height or stature) surgery, per year, by country or worldwide, ideally by age and sex.
+status: partial
+answer: >-
+  No registry, national or worldwide annual series found. Best hard count is 56 short-stature
+  patients among 2,563 lengthening inpatients in seven US states, 2005-2015 (HCUP). Otherwise there
+  are one clinic's own figures (Paley, Florida, about 10 a year before 2011, 57 Stryde patients May 2018 to October 2019, about 100 a year in 2023, 155 in 2025), one Korean clinic's (1,022 height patients, January 2002 to August 2012), BBC per-clinic ranges for 2020 and 795 patients pooled across
+  published case series to 2019. Used on the height-surgery page.
+countries: [USA, KOR, JPN]
+pages: [docs/factors/height-surgery.md]
+attempts:
+  - date: 2026-12-28
+    tried: Mittal et al. 2023, Trends and Practices in Limb Lengthening, an 11-year US database study (HCUP)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10682549/
+    outcome: partial
+    why: Seven states, inpatients only, 2005-2015. Short stature is 56 of 2,563 patients by first diagnosis, which is not the same as cosmetic. No counts by year, age or sex.
+  - date: 2026-12-28
+    tried: Marwan et al. 2020, Cosmetic stature lengthening, systematic review
+    url: https://boneandjoint.org.uk/Article/10.1302/2046-3758.97.BJR-2019-0379.R1
+    outcome: partial
+    why: Pools 795 patients from 11 case series (mean age 26, male to female 1.6 to 1). Sample sizes, not incidence.
+  - date: 2026-12-28
+    tried: The National, June 2023, interviews with Paley and Assayag
+    url: https://thenationalnews.com/world/us-news/2023/06/07/leg-lengthening-grows-in-international-popularity-as-a-cosmetic-surgery
+    outcome: partial
+    why: One clinic's own statement, about 100 stature lengthenings a year; Assayag gives inquiries, not operations.
+  - date: 2026-12-28
+    tried: Interesting Engineering, February 2022, counts by country
+    url: https://interestingengineering.com/health/limb-lengthening-surgery
+    outcome: unreliable
+    why: Gives 100-200 a year for the US, Germany and South Korea and 20-40 for Spain, Turkey, India and Italy with no source. Other coverage attributes 100-200 to leading centres, citing the BBC, so it may be per clinic.
+  - date: 2026-12-28
+    tried: BBC News 2020 article on leg-lengthening
+    url: https://www.bbc.co.uk/news/world-55146906
+    outcome: partial
+    why: >-
+      Read in Chrome. Clinics' own figures, 2020. Leading centres in the US, Germany and South Korea
+      100-200 a year; Spain, India, Turkey and Italy 20-40; UK about 15. Hundreds of people a year
+      worldwide. Almost every clinic saw a yearly increase. Origin of the figures others quote as national.
+  - date: 2026-12-28
+    tried: LiveLifeTaller clinic page, 2,000-5,000 worldwide a year
+    url: https://www.livelifetaller.com/how-many-people-get-limb-lengthening-surgery/
+    outcome: unreliable
+    why: Clinic marketing; no source or derivation, and covers all limb lengthening rather than cosmetic only.
+  - date: 2026-12-28
+    tried: ABC Australia, November 2025, Background Briefing
+    url: https://www.abc.net.au/news/2025-11-22/behind-the-testimonials-selling-leg-lengthening-surgery/105941950
+    outcome: lacks-it
+    why: Says it is unclear how many Australians have the surgery.
+  - date: 2026-12-28
+    tried: Korean web search for annual limb-lengthening counts (HIRA, NHIS)
+    outcome: nothing-found
+    why: Only general surgery yearbooks and files for other procedure codes came up.
+    retry: Find the HIRA procedure code for limb lengthening and query opendata.hira.or.kr; self-pay cosmetic cases would probably be missing.
+  - date: 2026-12-28
+    tried: ClinicalTrials.gov NCT07832786, Google Trends study protocol
+    url: https://cdn.clinicaltrials.gov/large-docs/86/NCT07832786/Prot_SAP_000.pdf
+    outcome: lacks-it
+    why: Protocol only, no results. Search interest in US, UK, Canada and Australia, January 2015 to July 2025, not operations.
+  - date: 2026-12-28
+    tried: Google Trends, height surgery and limb lengthening terms, monthly 2004-2026, worldwide and six countries, with rhinoplasty for comparison
+    url: https://trends.google.com/
+    outcome: partial
+    why: >-
+      Searches, not operations. Flat 2011-2018, about double by late 2026. Values from August 2025
+      to September 2026 look inflated worldwide (rhinoplasty jumps and drops back at the same time).
+      Script analysis/google_trends/scripts/height_surgery.py.
+  - date: 2026-12-28
+    tried: ISAPS Global Survey 2024, full report PDF
+    url: https://www.isaps.org/media/lcvdjt1f/isaps-global-survey_2024.pdf
+    outcome: lacks-it
+    why: >-
+      Plastic surgeons only; limb lengthening is not among its procedures. Does give rhinoplasty by
+      sex, 287,398 men of 1,083,631 procedures (27%).
+  - date: 2026-12-28
+    tried: Paley 2020, Stryde Weight-bearing Internal Lengthening Nail (Techniques in Orthopaedics)
+    url: https://paleyinstitute.org/wp-content/uploads/2024/03/Stryde-Weight-bearing-Internal-Lengthening-Nail.pdf
+    outcome: partial
+    why: 57 cosmetic stature patients (45 men, 12 women) May 2018 to October 2019; one clinic, one nail type, completed cases only.
+  - date: 2026-12-28
+    tried: New York Times, February 2026, Can Height Surgery Make Them Happy?
+    url: https://www.nytimes.com/2026/02/17/us/height-surgery-limb-lengthening-men-health.html
+    outcome: partial
+    why: >-
+      Read in full from a copy the user saved. Paley about 10 a year before 2011 and 155 in 2025;
+      Assayag about 45 patients a year; Rozbruch dates a boom from 2011. Clinics' own figures.
+      Says patient numbers are difficult to track.
+  - date: 2026-12-28
+    tried: Korean clinic totals, Newbon Orthopedics (Lim Chang-moo), Korea Daily December 2024
+    url: https://www.koreadaily.com/article/20241208193003315
+    outcome: unreliable
+    why: >-
+      Promotional; over 4,900 cases in 24 years with medical and height cases not separated. See the clinic's 2012 count below.
+  - date: 2026-12-28
+    tried: Chinese press investigations (Jiemian 2026, The Paper 2024, Red Star News December 2026)
+    url: https://m.jiemian.com/article/14568461.html
+    outcome: lacks-it
+    why: Cosmetic lengthening has been banned since 2006; only brokers' unverified claims, no totals. A broker says patients are mostly women.
+  - date: 2026-12-28
+    tried: Destatis DRG statistics, operations by OPS code, report 5231401 (2025) and sample of 5231402 (2022)
+    url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Krankenhauser/Publikationen/Downloads-Krankenhaeuser/operationen-prozeduren-endpunkt-leseprobe-5231402.html
+    outcome: blocked
+    why: >-
+      The free report stops at 5-781, all osteotomies (31,868 in 2025). Lengthening (5-781.4) is only in
+      the full-code product 5231402, which is sold; the free sample doesn't include it.
+    retry: The user orders 5231402 from Destatis by email. It would still mix medical and cosmetic cases.
+  - date: 2026-12-28
+    tried: MHLW NDB Open Data, releases 1-11, K surgery by sex and age, K058 bone lengthening except fingers and toes (150031610)
+    url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177182.html
+    outcome: partial
+    why: >-
+      Insured claims only, so cosmetic operations are missing. By fiscal year from 2014 - 495, 411, 365,
+      416, 353, 368, 372, 368, 285, 308, 305. Ages 5-19 are 68% (2014) to 86% (2024); nearly every adult
+      five-year band is under 10 and hidden. Files in data/MHLW/ndb_surgery. Release 12 (2025) is monthly zips, not opened.
+  - date: 2026-12-28
+    tried: Medlife Crisis video, Breaking Your Legs To Get More Dates (October 2023), full transcript
+    url: https://www.youtube.com/watch?v=QBbsbJZQd9w
+    outcome: partial
+    why: >-
+      One count, a California surgeon at 50 in the last year against 20 three years earlier; no source
+      named on screen or in the description. Matches NBC News, which says 50 was expected, not done.
+  - date: 2026-12-28
+    tried: NBC News, April 2023, leg-lengthening surgery gains popularity
+    url: https://www.nbcnews.com/health/mens-health/leg-lengthening-surgery-gains-popularity-men-seeking-taller-rcna79819
+    outcome: partial
+    why: Mahboubian (Burbank) expected 50 stature operations in 2023, 20 three years earlier. One surgeon's own figures.
+  - date: 2026-12-28
+    tried: Havitcioglu et al. 2020, cosmetic bilateral leg lengthening, 9 cases (cited by the video)
+    url: https://pubmed.ncbi.nlm.nih.gov/32055149/
+    outcome: lacks-it
+    why: 9 patients at one Turkish hospital, 2011-2018 (6 men, 3 women). A case series, abstract only read.
+  - date: 2026-12-28
+    tried: Watts 2004, China's cosmetic surgery craze, Lancet 363:958 (cited by the video)
+    url: https://doi.org/10.1016/s0140-6736(04)15832-7
+    outcome: partial
+    why: >-
+      Read from page images the user supplied (a reprint in a textbook). One Beijing clinic does 150
+      leg-lengthenings a year, medical and cosmetic together, increasingly cosmetic. No national total,
+      so it doesn't confirm that China did the most.
+  - date: 2026-12-28
+    tried: GQ, leg lengthening surgery (the video's main source)
+    url: https://www.gq-magazine.co.uk/lifestyle/article/leg-lengthening-surgery-men
+    outcome: partial
+    why: >-
+      Read in Chrome (September 2022). Debiparshad, Las Vegas, says twice the usual patients since the
+      pandemic, sometimes 50 new people a month; patients, not operations. Cites the BBC as hundreds of
+      men in the US, but the BBC said hundreds of people worldwide.
+  - date: 2026-12-28
+    tried: South China Morning Post, April 2007, Guangzhou clinic closed over height-gain surgery
+    url: https://www.scmp.com/article/587558/clinic-closed-over-height-gain-surgery
+    outcome: partial
+    why: One clinic, more than 100 operations since 2004. Only the opening paragraphs loaded in Chrome.
+  - date: 2026-12-28
+    tried: NPR, October 2006, Chinese government warns against height surgery
+    url: https://www.npr.org/2006/10/12/6252472/chinese-government-warns-against-height-surgery
+    outcome: lacks-it
+    why: Ten people disfigured; no count of operations.
+  - date: 2026-12-28
+    tried: El Ciudadano, December 2022, retelling BBC Mundo
+    url: https://www.elciudadano.com/en/the-unimaginable-cosmetic-surgery-in-men-that-goes-viral-and-causes-controversy/12/01/
+    outcome: unreliable
+    why: Second-hand. Gives Debiparshad as up to 50 surgeries a month, where GQ has up to 50 new people a month.
+  - date: 2026-12-28
+    tried: Namuwiki, limb lengthening (Korean)
+    url: https://namu.wiki/w/%EC%82%AC%EC%A7%80%EC%97%B0%EC%9E%A5%EC%88%A0
+    outcome: lacks-it
+    why: Read in Chrome. Says cosmetic cases are rising sharply, with no figure or source.
+  - date: 2026-12-28
+    tried: Hankyung, January 2019 (Korean), search snippet gave about 100 a year
+    url: https://www.hankyung.com/article/2019012935287
+    outcome: blocked
+    why: Shows a check that the visitor is human, in Chrome too.
+    retry: The user completes the check in Chrome.
+  - date: 2026-12-28
+    tried: Newbon Orthopedics count, eduyonhap.com, October 2012 (Korean)
+    url: https://www.eduyonhap.com/news/view.php?no=10436
+    outcome: partial
+    why: >-
+      Read in Chrome. 1,022 height patients of 1,439 lengthening patients, January 2002 to August 2012.
+      One clinic's own figure in a promotional article; no split by year, age or sex.
+next:
+  - Clinic or surgeon-society surveys (LLRS, ILLRS) with yearly stature cases.

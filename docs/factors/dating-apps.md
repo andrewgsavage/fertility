@@ -137,6 +137,10 @@ No sex: men 16.2% (2009–12) to 21.0% (2021–24), women 12.7% to 22.3%. Groups
 
 More young US adults had no sex in the past year in 2021–24 than in 2009–12, especially women. This doesn't isolate apps from other causes.
 
+### Pressure over height
+
+Searches for [height surgery](height-surgery.md) have about doubled since the 2010s. However, almost all of the rise came after 2019, so it does not follow the arrival of the apps.
+
 ## Causal evidence
 
 From the [causal analysis](causal-analysis.md), graded by research design (A quasi-experiment, B panel or register, C correlation or simulation, T theory):
@@ -162,4 +166,10 @@ Each row is one source's verdict on one cell of the [factor table](index.md), ag
 
 ```{sources}
 :factor: dating-apps
+```
+
+```{toctree}
+:hidden:
+
+height-surgery
 ```

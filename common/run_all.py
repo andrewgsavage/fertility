@@ -33,6 +33,7 @@ NOT_ENTRY_POINTS = {
     "analysis/NSO/scripts/download.py",  # downloads data; not part of regenerating outputs
     "analysis/NSO/scripts/births_by_order_download.py",  # downloads data; not part of regenerating outputs
     "analysis/FT/scripts/google_trends_app_stores.py",  # downloads data; not part of regenerating outputs
+    "analysis/google_trends/scripts/height_surgery.py",  # downloads data; not part of regenerating outputs
 }
 
 # Scripts whose outputs other scripts read, in the order they must run. Everything
