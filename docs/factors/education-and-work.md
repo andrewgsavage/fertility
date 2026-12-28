@@ -12,6 +12,7 @@ student-debt
 job-insecurity
 left-behind-young-men
 coupling-by-employment
+coupling-by-income
 sex-and-coupling-by-education
 partner-matching
 ```

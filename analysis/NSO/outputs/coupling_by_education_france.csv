@@ -1,0 +1,49 @@
+who,year,sex,edu,pct
+Everyone,1990,Women,No diploma,77.0
+Everyone,1990,Women,Lower secondary,83.4
+Everyone,1990,Women,Vocational,82.8
+Everyone,1990,Women,Baccalauréat,79.5
+Everyone,1990,Women,2 years higher,77.2
+Everyone,1990,Women,3+ years higher,72.4
+Everyone,2019,Women,No diploma,61.7
+Everyone,2019,Women,Lower secondary,65.4
+Everyone,2019,Women,Vocational,67.6
+Everyone,2019,Women,Baccalauréat,71.1
+Everyone,2019,Women,2 years higher,75.1
+Everyone,2019,Women,3+ years higher,74.1
+Everyone,1990,Men,No diploma,66.2
+Everyone,1990,Men,Lower secondary,78.0
+Everyone,1990,Men,Vocational,82.5
+Everyone,1990,Men,Baccalauréat,80.5
+Everyone,1990,Men,2 years higher,81.0
+Everyone,1990,Men,3+ years higher,78.6
+Everyone,2019,Men,No diploma,56.2
+Everyone,2019,Men,Lower secondary,60.0
+Everyone,2019,Men,Vocational,66.3
+Everyone,2019,Men,Baccalauréat,67.8
+Everyone,2019,Men,2 years higher,70.9
+Everyone,2019,Men,3+ years higher,70.9
+Not immigrants,2009,Women,No diploma,60.1
+Not immigrants,2009,Women,Lower secondary,71.3
+Not immigrants,2009,Women,Vocational,72.1
+Not immigrants,2009,Women,Baccalauréat,73.3
+Not immigrants,2009,Women,2 years higher,76.4
+Not immigrants,2009,Women,3+ years higher,74.2
+Not immigrants,2019,Women,No diploma,52.5
+Not immigrants,2019,Women,Lower secondary,62.6
+Not immigrants,2019,Women,Vocational,67.2
+Not immigrants,2019,Women,Baccalauréat,70.7
+Not immigrants,2019,Women,2 years higher,75.2
+Not immigrants,2019,Women,3+ years higher,73.9
+Not immigrants,2009,Men,No diploma,56.9
+Not immigrants,2009,Men,Lower secondary,61.8
+Not immigrants,2009,Men,Vocational,69.7
+Not immigrants,2009,Men,Baccalauréat,69.9
+Not immigrants,2009,Men,2 years higher,72.8
+Not immigrants,2009,Men,3+ years higher,72.3
+Not immigrants,2019,Men,No diploma,51.0
+Not immigrants,2019,Men,Lower secondary,58.2
+Not immigrants,2019,Men,Vocational,66.0
+Not immigrants,2019,Men,Baccalauréat,67.7
+Not immigrants,2019,Men,2 years higher,71.0
+Not immigrants,2019,Men,3+ years higher,71.7
