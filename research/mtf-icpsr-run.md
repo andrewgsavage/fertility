@@ -59,10 +59,9 @@ per measure, grade and year, with the weighted percentage and the number of stud
 are in `analysis/time_use/intermediate/`, and are used without `--compare` once the in-person socialising page is
 merged.
 
-A line starting "NOTE CHECK" means a form is missing from friends or parties, so don't use that year yet. The
-item's label may have changed. Each file's line lists similar labels for the items it lacks (most 12th-grade files
-lack friends and parties, which is normal). Labels are documentation, not data, and are what is needed to fix the
-pattern at the top of the script.
+A line starting "NOTE CHECK" means a questionnaire form is missing from a measure, so don't use that year yet. The
+item's label may have changed: each file's line ends with any similar labels that weren't used. Labels are
+documentation, not data, and are what is needed to fix the pattern at the top of the script.
 
 ## 4. Before using the numbers
 
@@ -72,6 +71,11 @@ pattern at the top of the script.
 | Parties | Go to parties or other social affairs once or twice a month or more | 12th: Forms 2 and 6 |
 | Going out | Two or more evenings out in a typical week | 12th: all forms |
 | Dating | Ever go out with a date | 12th: all forms |
+| Expect to marry, or not to | "Getting married", or "Not getting married", as most likely in the long run; the rest have no idea. Already married left out | 12th: Form 2 |
+| Likely to want children | Fairly or very likely, and very likely alone, to want children if married. Already a parent left out | 12th: Form 2 |
+| Number of children wanted | 0, 1, 2, 3, 4 or more, or don't know, if you could have exactly the number you want | 12th: Form 3 |
+| Often lonely | Agree or mostly agree that "A lot of times I feel lonely" | 12th: Form 5 |
+| Social media | Three hours or more on an average day, from 2018 | 12th: Form 3 |
 
 - **Friends from 2018 can't be joined to earlier years.** An answer "Every day" was added above "Almost every day" in
   12th grade that year. The script counts both, but the share jumps by 9 to 10 points between 2017 and 2018 in all
@@ -82,6 +86,9 @@ pattern at the top of the script.
 - **2021** is low on almost every measure, and it was a pandemic year. In 12th grade it also lost most friends and
   parties answers on Form 2 and most parties answers on Form 6 to a "screen break" in the web questionnaire. The
   script prints how many students answered. Whether the loss was random is not known.
+- **Marriage and children** questions went to a random half of their form from 2021, so there are roughly 600 students
+  a year. A change of a few points between two years can be chance.
+- **Social media** was asked in hours a week before 2018, with different bands, so earlier years aren't comparable.
 - **Paper became tablet and then web** between 2019 and 2021.
 - **Dating** in 12th grade counts going out with a spouse, reworded to "spouse/partner" in 2015.
 - **8th and 10th graders** are told not to count evenings out with their parents, so their going-out share isn't

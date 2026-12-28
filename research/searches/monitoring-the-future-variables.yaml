@@ -76,5 +76,13 @@ attempts:
       going out V7239, dating V7240. 47 percentages are within 1.8 points of the values read off
       published charts. Friends jumps 9 to 10 points in 2018 in every grade, when the "Every day" answer was added, so
       it can't be joined to earlier years.
+  - date: 2026-12-28
+    tried: The same 12th-grade codebooks, for marriage, children wanted, loneliness and social media
+    outcome: found
+    why: >-
+      Expect to marry V2239, likely to want children V2241 (Form 2), number of children wanted V3252, hours a day on
+      social networks V3624 from 2018 (Form 3), often lonely V5313 (Form 5). Scales don't change between the
+      codebooks read, which cover Forms 3 and 5 only from 2017. Marriage and children went to a random half of the
+      form from 2021. Loneliness is also in the 2002 8th grade codebook; later years were not checked.
 next: >-
   12th-grade names before 2000; the 2025 files.
