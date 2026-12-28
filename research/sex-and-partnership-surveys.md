@@ -33,7 +33,7 @@ report tables only, no microdata found yet.
 |---|---|---|---|---|
 | **NSFG** (National Survey of Family Growth), CDC/NCHS. [cdc.gov/nchs/nsfg](https://www.cdc.gov/nchs/nsfg/) | 1973, 1976, 1982, 1988, 1995, 2002, 2006–10, 2011–13, 2013–15, 2015–17, 2017–19, 2022–23 | Women 15–44 (men from 2002); 15–49 from 2015 | Age at first sex, ever had sex, partners in the past year and lifetime, cohabitation and marriage histories, pregnancy and birth histories, times had sex in the past 4 weeks (agent-checked) | open (public-use files and Key Statistics tables). Already cited via Bailey 2026 in `motherhood-after-childless-at-30` |
 | **GSS** (General Social Survey), NORC | 1972–, sex questions from 1988 | 18+ | Frequency of sex in the past year (`sexfreq`, from 1989), partners (from 1988), marital status, living apart together (`posslqy`, half sample, 2012+). In 2012 people with no partner have no `sexfreq` | open. Already in the repo (`GSS/`) |
-| NHSLS (National Health and Social Life Survey, Laumann) | 1992 | 18–59 | Frequency, partners, first sex | reg (ICPSR) |
+| NHSLS (National Health and Social Life Survey, Laumann) | 1992 | 18–59 | Frequency, partners, first sex. Not needed: one wave, before 2010, and GSS, NSFG and NHANES cover the same measures | reg (ICPSR) |
 | NSSHB (National Survey of Sexual Health and Behavior), Indiana University | 2009, 2012–2016 rounds, 2018, 2022 (publications listed) | 14–94 | Behaviours in the past month and year | report; microdata on request |
 | YRBSS (Youth Risk Behavior Survey), CDC | biennial since 1991 | high-school grades 9–12 | Ever had sex, sex before 13, partners, currently sexually active | open |
 | NHANES sexual behaviour module | Public files 1999–2016; later and under-18 files at the NCHS Research Data Center | 20–59, 18+ from 2009 in the extract | Ever had sex, age at first sex, partners | open |
@@ -41,7 +41,7 @@ report tables only, no microdata found yet.
 | NLSY97 | annual or biennial since 1997 | cohort born 1980–84 | First sex, cohabitation and marriage histories | open (NLS Investigator) |
 | HCMST (How Couples Meet and Stay Together) | 2009–2017 panel, 2017 new sample | 18+ | How partners met, partnered or single | open. Already in the repo (`HCMST/`) |
 | CPS and ACS | annual | all | Living with a spouse or unmarried partner, single-year ages | open (IPUMS reg). Already in the repo (`CPS/`, `ACS/`) |
-| NSHAP | 2005–06, 2010–11, 2015–16 | 57–85 | Sexual activity of older adults | reg (ICPSR) |
+| NSHAP | 2005–06, 2010–11, 2015–16; a fourth round was planned for 2021–22 | Born 1920–47 (57–85 in 2005); born 1948–65 (50–67 in 2015) added in 2015–16 | Sexual activity of older adults. Not needed: nobody sampled was under 50 | reg (ICPSR) |
 
 ## Norway
 

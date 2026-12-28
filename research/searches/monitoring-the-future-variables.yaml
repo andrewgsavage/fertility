@@ -1,0 +1,110 @@
+id: monitoring-the-future-variables
+question: >-
+  Variable names, answer codes, forms and weights in the public-use Monitoring the Future files (US 8th, 10th and
+  12th grades, 1976 to 2024) for seeing friends, parties, going out and dating, and ICPSR's terms for using them,
+  without opening the data.
+status: answered
+answer: >-
+  Enough to write analysis/time_use/scripts/mtf_yearly_percentages.py, which a person runs on the files
+  (research/mtf-icpsr-run.md). 12th grade is documented for 2000-2023. 8th and 10th grade names were
+  confirmed from the 2015-2024 files' labels. The script finds items by label.
+factors: [smartphones, social-media]
+countries: [USA]
+attempts:
+  - date: 2026-12-28
+    tried: ICPSR 12th-grade codebooks 2000-2023, copies in a public GitHub repo (documentation only; the repo also holds data)
+    url: https://github.com/pxyi0126/398_mtf
+    outcome: found
+    why: >-
+      Friends V2219 and V6214, parties V2224 and V6220 (Forms 2 and 6); going out V194 then V2194, dating V195 then
+      V2195 in the core file, repeated in the form files. Weight V5 to 2011, ARCHIVE_WT from 2012. A sixth answer,
+      "Every day", appears for friends and parties from 2018. Percentages printed in them are unweighted.
+  - date: 2026-12-28
+    tried: ICPSR 3752 codebooks (8th and 10th grades, 2002) and index of variables 1991-2002, Stanford copy
+    url: https://web.stanford.edu/group/ssds/dewidocs/icpsr3752/ug3752.all.pdf
+    outcome: found
+    why: >-
+      Names, codes and weighted percentages for all four items. curl fails the certificate check; WebFetch works.
+      Form 1 gives 44% friends, 72% parties and 60% going out, close to the Twenge 2019 figures.
+  - date: 2026-12-28
+    tried: Public code that reads the 8th and 10th grade files (dawaldron/boys-gender-equality, AllenDowney/MonitoringTheFuture, umsn-abl)
+    url: https://github.com/AllenDowney/MonitoringTheFuture
+    outcome: partial
+    why: >-
+      Study numbers 1991-2023, weight V5, grade V501 from 2012, friends V7378 and dating V7240 in 2012-2023. No
+      names for parties or going out from 2012.
+    retry: The 8th and 10th grade codebooks from 2012 on ICPSR, opened in a browser by the user.
+  - date: 2026-12-28
+    tried: Twenge 2019 supplement on figshare (7868141), for how the paper cut the answers
+    outcome: blocked
+    why: HTTP 403 on the SAGE page, an empty reply from figshare.com and 404 from its API.
+    retry: Open in a browser.
+  - date: 2026-12-28
+    tried: monitoringthefuture.org occasional paper 64 and data access pages
+    url: https://monitoringthefuture.org/results/data-access/
+    outcome: blocked
+    why: HTTP 403 to scripts.
+    retry: Open in a browser.
+  - date: 2026-12-28
+    tried: ICPSR Policy on the Use of Large Language Models
+    url: https://wpvip.icpsr.umich.edu/icpsr/wp-content/uploads/sites/11/2025/06/ICPSR-Policy-on-the-Use-of-Large-Language-Models.pdf
+    outcome: found
+    why: >-
+      Bars giving data to a model that retains it; public-use data in one that doesn't may be permitted, after
+      contacting ICPSR. Doesn't mention code, codebooks or summary figures.
+  - date: 2026-12-28
+    tried: ICPSR terms of use, as printed in the codebooks of studies 4360 (2005) and 4717 (2007)
+    url: https://ojjdp.ojp.gov/ojstatbb/ezacjrp/pdf/cb04717.pdf
+    outcome: partial
+    why: Allows reporting of aggregated information and bars redistribution, but it is an old version.
+  - date: 2026-12-28
+    tried: ICPSR terms of use shown at download for Monitoring the Future, pasted by the user
+    outcome: found
+    why: >-
+      Research or statistical use only, no redistribution of data or other materials, cite each study and send ICPSR
+      the citation. Summary figures and AI tools are not mentioned.
+  - date: 2026-12-28
+    tried: ICPSR study pages for the 2015-2024 files, both grade groups, opened in the user's Chrome
+    url: https://www.icpsr.umich.edu/web/NAHDAP/studies/37416
+    outcome: found
+    why: All 20 study numbers match their titles. Opened a few at a time with no rate limit.
+  - date: 2026-12-28
+    tried: Script run by the user on the 2015-2024 public-use files (20 studies), variable labels and yearly percentages only
+    outcome: found
+    why: >-
+      8th and 10th grades, 2015-2024 - friends V7378 (labelled DALY VIS FRDS FR, not DALY VIST W/FRDS), parties V7319,
+      going out V7239, dating V7240. 47 percentages are within 1.8 points of the values read off
+      published charts. Friends jumps 9 to 10 points in 2018 in every grade, when the "Every day" answer was added, so
+      it can't be joined to earlier years.
+  - date: 2026-12-28
+    tried: The same 12th-grade codebooks, for marriage, children wanted, loneliness and social media
+    outcome: found
+    why: >-
+      Expect to marry V2239, likely to want children V2241 (Form 2), number of children wanted V3252, hours a day on
+      social networks V3624 from 2018 (Form 3), often lonely V5313 (Form 5). Scales don't change between the
+      codebooks read, which cover Forms 3 and 5 only from 2017. Marriage and children went to a random half of the
+      form from 2021. In 8th and 10th grades loneliness is V7501 and social media V7685 (labels from the user's run).
+      The 1976-2023 question index lists a 2016 change to the loneliness item but not what changed.
+  - date: 2026-12-28
+    tried: Web search for the 2024 change to the social media question
+    url: https://www.generationtechblog.com/p/the-mind-blowing-amount-of-time-teens
+    outcome: found
+    why: >-
+      Second-hand. Twenge quotes the old wording (Facebook, Twitter, Instagram) and the 2024 one (TikTok, YouTube,
+      Snapchat, Facebook, Instagram, X). The 2024 codebook was not opened.
+  - date: 2026-12-28
+    tried: The same codebooks, for region, metropolitan area, sex, race and parents' education
+    outcome: found
+    why: >-
+      12th grade - region V13 (four Census regions), metropolitan V17, sex Vf150, race Vf151, father's and mother's
+      education Vf163 and Vf164, where f is the form (the core file uses V2). 8th and 10th grades, 2015-2024 -
+      region V507, sex V7202, race V1070, parents' education V7215 and V7216; metropolitan area isn't in them. State isn't in the public codebooks.
+  - date: 2026-12-28
+    tried: CDC teen birth rates by state, 1990-2019 (data.cdc.gov y268-sna3), to compare timing between regions
+    url: https://data.cdc.gov/resource/y268-sna3.csv
+    outcome: found
+    why: >-
+      Downloads by script. Births and rates at 15-17, 18-19 and 15-19 by state. Stops at 2019. Rates fell from about
+      2007 in all four regions, so region can't separate timings.
+next: >-
+  12th-grade names before 2000; the 2025 files; what changed in the 12th-grade loneliness item in 2016.
