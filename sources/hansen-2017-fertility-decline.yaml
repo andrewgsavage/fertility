@@ -16,14 +16,19 @@ findings:
   measure: cond-asfr-2plus
   verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/costs-and-housing.md
-  note: 'US 1850–2000: no robust relation between income per capita and fertility; schooling explains
-    ~60% of the decline.'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'US, 48-state panel of census cohorts 1850-1980: the negative fixed-effects income coefficient is
+    not robust, turning positive and insignificant in system GMM (Tables 4-5), while schooling explains
+    about 60% of the decline. Outcome is children ever born to married white women aged 35-44, with no
+    birth-order split.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in Macroeconomic Dynamics.
 countries:
 - USA
 measurables:
 - educational-attainment
 - household-income
+period:
+- 1850
+- 1980

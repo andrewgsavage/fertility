@@ -16,12 +16,14 @@ measurables:
 findings:
 - factor: child-benefits
   measure: cond-asfr-1
-  verdict: supports
+  verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/policy-and-the-state.md
-  note: 'Germany: reform cutting household income of welfare families by 18% in year 1 after a birth lowered
-    fertility 6.8% (social-security data, 460,000+ women). Not parity-specific in the abstract.'
+  direction: '0'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'DEUTE, IAB welfare records 2005-16: the sample is restricted to women with a child before 2010
+    (p. 9), because a first birth is often what starts welfare receipt, so the main estimate (-6.8%) covers
+    second and later births only. First-birth results are only suggestive, in an online appendix not read.'
 - factor: child-benefits
   measure: cond-asfr-2plus
   verdict: supports

@@ -17,10 +17,14 @@ findings:
   measure: cond-asfr-1
   verdict: mixed
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: 'English regions: promotion of long-acting contraception has a negative but generally small and
-    insignificant effect on teen pregnancy.'
+  direction: '-'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'England, local-area panel of under-18 conception, birth and abortion rates 2004-2012, fixed effects:
+    promotion of long-acting reversible contraception has small, marginally significant negative effects,
+    smaller still after 2008 when conceptions fell fastest, slightly larger for births and in areas with
+    poor schooling; too small to explain much of the decline. Better educational performance is strongly associated
+    with fewer teen pregnancies, especially births (author accepted manuscript, Conclusions).'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in Social Science &amp; Medicine.
 countries:

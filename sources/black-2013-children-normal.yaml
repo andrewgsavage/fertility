@@ -12,6 +12,9 @@ oa: green
 oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4507829/
 countries:
 - USA
+period:
+- 1969
+- 1990
 measurables:
 - household-income
 - births
@@ -24,9 +27,10 @@ findings:
   verdict: contradicts
   direction: +
   tick: '?'
-  basis: abstract
-  ref: research/factor-evidence/issue-34-coverage.md
-  note: 'US: in the 1990 Census, completed fertility of white married women 40-50 rises with husband''s
-    income once housing costs are held fixed; the 1970s Appalachian coal boom raised county birth rates,
-    higher-order births included. Read from the PMC abstract; table coefficients came from a summary and
-    were not checked. Men''s income raises births, against a cost-of-time effect.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'US: in the 1990 Census, children ever born to white married women rise with husband''s income
+    within cities of similar housing cost (elasticity about 0.3-0.4 above high school, Table 3).
+    Appalachian coal boom, county marital birth rates 1969-88 (KY, PA, WV), IV on coal reserves: a 10%
+    rise in earnings raises birth rates 7%, and higher-order births by about 4.6% (IV 0.46, SE 0.22,
+    Table 5). Men''s income raises births, including higher-order ones.'

@@ -8,19 +8,25 @@ authors:
 - Chapman, B.
 year: 2007
 doi: 10.1007/bf03031879
-oa: closed
+oa: green
+oa_url: https://openresearch-repository.anu.edu.au/bitstreams/734529fc-0724-4449-9cf2-b44208efc806/download
 factors:
 - student-debt
 findings:
 - factor: student-debt
   measure: cond-asfr-1
-  verdict: no-evidence
+  verdict: contradicts
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: Australia/US; abstracts were empty.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
-  Published in Journal of Population Research.
+  direction: '0'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'AUS, HILDA waves 1-2 (2001-02), multiple regression of expected lifetime fertility, plus aggregate
+    fertility trends since HECS began in 1989: a HECS (income-contingent student loan) debt shows no link
+    with expected or actual fertility once education is controlled; education, not the debt, goes with
+    fewer children. Expectations, not completed births; the authors note the effect of HECS is hard to
+    separate from education.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text (ANU repository).
+  AI-generated, not reviewed. Published in Journal of Population Research.
 countries:
 - AUS
 measurables:

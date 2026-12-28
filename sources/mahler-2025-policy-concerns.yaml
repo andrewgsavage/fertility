@@ -7,7 +7,8 @@ authors:
 - Yum, M.
 year: 2025
 doi: 10.1353/eca.2025.a994511
-oa: closed
+oa: green
+oa_url: https://www.brookings.edu/wp-content/uploads/2025/09/5_Mahler_Tertilt_Yum_17465-JHUP_BPEA-Fall-2025-WEB-1.pdf
 factors:
 - intensive-parenting
 measurables:
@@ -17,10 +18,19 @@ findings:
   measure: cond-asfr-2plus
   verdict: supports
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: 'Theory: strong comparison motives raise parental investment and lower fertility.'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
-  Published in Brookings Papers on Economic Activity.
+  direction: '-'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Model: when parents care about their children''s education relative to others'', investment in
+    time and money per child rises and fertility falls, and comparison amplifies declines from other causes.
+    Suggestive cross-sections only: across high-income countries the share of parents valuing hard work
+    (WVS) goes with lower TFR, also with country and year fixed effects, and more out-of-school lessons
+    (PISA 2012) go with larger TFR falls 2012-2022 though not with levels (Table 1); across US counties
+    a one-SD higher economic connectedness goes with about 4 fewer births per 1,000 women in 2022 (Table 2).
+    TFR and birth rates, not parity-specific; the authors disclaim causal identification.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text (Brookings final
+  paper). AI-generated, not reviewed. Published in Brookings Papers on Economic Activity.
 countries:
-- unknown
+- USA
+regions:
+- multi

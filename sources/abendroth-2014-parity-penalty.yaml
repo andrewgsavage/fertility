@@ -16,12 +16,30 @@ findings:
   measure: cond-asfr-2plus
   verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: '13 European countries: occupational status penalty by parity; abstract truncated; no fertility
-    response.'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'ECHP panel, 13 European countries 1994-2001, partnered women aged 18-40: first, second and third
+    births each lower occupational status by about 0.4-0.6 ISEI points, and only the first-birth penalty
+    grows over time (Table 2). No fertility outcome.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in American Sociological Review.
 regions:
 - europe
 no_measurable: Source is about motherhood-penalty; no measurable in the vocabulary fits what it reports.
+countries:
+- AUT
+- BEL
+- DNK
+- FIN
+- FRATNP
+- DEUTNP
+- GRC
+- IRL
+- ITA
+- NLD
+- PRT
+- ESP
+- GBR_NP
+period:
+- 1994
+- 2001

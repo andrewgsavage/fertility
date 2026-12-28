@@ -21,7 +21,10 @@ findings:
   verdict: mixed
   tick: 'yes'
   direction: +
-  basis: abstract
-  ref: docs/countries/france.md
-  note: 'France, tax return tabulations, 1980 extra half-share for the third child and 1981 cap: effect on
-    fertility positive but extremely weak, taking 5 to 10 years to spread; somewhat clearer for third children.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'France, top-decile income-tax tabulations: the 1981 cap barely changed fertility (Wald estimate
+    0.006, Table 1); the third-child half-share gives a negative estimate at short lags that turns
+    slightly positive at long ones (Tables 2-3), and under 0.05% more three-child households per 1% rise
+    in relative incentive in the top percentile (1974-1993, Table 4). Household child counts, not
+    age-specific rates.'

@@ -15,13 +15,12 @@ factors:
 findings:
 - factor: sperm-counts
   measure: cond-asfr-1
+  verdict: mixed
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: Declines reported in some places (Spanish students) and contested elsewhere (geographic variation).
-    No fertility-rate link in abstracts. Zinaman 2000 ([10.1002/j.1939-4640.2000.tb03284.x](https://doi.org/10.1002/j.1939-4640.2000.tb03284.x))
-    tests semen quality vs fertility in 210 couples; abstract truncated before result.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'USA, 210 couples without known infertility followed up to 12 cycles: sperm concentration, total and normal-morphology sperm predict the 12-cycle pregnancy rate, which falls below thresholds (e.g. under about 4 million normal sperm); beyond parity, prior contraception and total sperm count, other semen measures add little. Couple-level fecundity, not a trend in counts or births.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text in 2026-12 (AI-generated, not reviewed).
   Published in Journal of Andrology.
 countries:
 - USA

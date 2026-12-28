@@ -17,10 +17,9 @@ findings:
 - factor: contraception
   measure: asfr
   direction: '-'
-  basis: abstract
-  ref: docs/countries/turkiye.md
-  note: 'TUR, Family Medicine Program from 2005, difference-in-differences on staggered provincial rollout: less
-    childbearing among teenagers (at once) and women 20-29 (gradually), attributed to cheaper family planning.'
-notes: IZA Discussion Paper 12186; later published in the Journal of Human Resources 58(3), 2023. Effect sizes not read.
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'TUR, 81 provinces 2001-17, difference-in-differences on the staggered rollout of the 2005 Family Medicine Program (free primary care incl. family planning): teen birth rate down 1.6 per 1,000 (5%) on average, rising to 3.4 per 1,000 (10%) four or more years after rollout. Ages 20-29: no significant average effect, but down 4.2 per 1,000 (3.5%) from the fourth year (Tables 3-4). Not parity-specific.'
+notes: IZA Discussion Paper 12186; later published in the Journal of Human Resources 58(3), 2023. Effect sizes read from the IZA paper.
 countries:
 - TUR

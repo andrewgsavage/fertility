@@ -16,13 +16,16 @@ measurables:
 findings:
 - factor: left-behind-young-men
   measure: cond-asfr-1
-  verdict: supports
+  verdict: mixed
   tick: 'yes'
   basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: 'Finland: stable employment promotes entry into parenthood for both sexes, stronger for men; long-term
-    unemployment link intensified in recent cohorts. Title argues weaker labour status is unlikely to
-    drive the cohort decline.'
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'FIN, total-population registers, cohorts born in the 1970s, 1980s and early 1990s, event history
+    of first births: stable employment promotes entry into parenthood for both sexes, more for men, and
+    the penalty of longer-term unemployment appears to have grown. But unemployment episodes among the
+    childless did not increase across cohorts, and first births were delayed or forgone regardless of labour
+    status, so the authors conclude weak labour-market status is unlikely to be a major driver of the cohort
+    decline. Complete abstract read on the publisher page; full text paywalled.'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in Acta Sociologica.
 countries:

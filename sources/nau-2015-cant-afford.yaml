@@ -14,15 +14,20 @@ factors:
 findings:
 - factor: student-debt
   measure: cond-asfr-1
-  verdict: no-evidence
+  verdict: supports
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: Australia/US; abstracts were empty.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
-  Published in Research in Social Stratification and Mobility.
+  direction: '-'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'USA, NLSY97 (born 1980-84, followed from age 16 into their late twenties), discrete-time event history of first births:
+    women with student loans have a lower annual chance of becoming a mother, net of education, income,
+    marriage and class background; each extra $1,000 among debtors cuts it about 1.2%, and at $60,000
+    the predicted chance is 42% below no debt (Table 2, Fig. 2). Mortgages and credit-card debt go with
+    earlier parenthood, mostly through marriage. Results for men are weaker and less reliable (men underreport
+    births).'
+notes: Imported from research/factor-evidence; findings re-checked against the full text (PMC). AI-generated,
+  not reviewed. Published in Research in Social Stratification and Mobility.
 countries:
-- AUS
 - USA
 measurables:
 - student-loan-debt

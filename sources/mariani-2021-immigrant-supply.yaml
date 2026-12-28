@@ -13,14 +13,19 @@ factors:
 findings:
 - factor: childcare-provision
   measure: cond-asfr-2plus
+  verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/policy-and-the-state.md
-  note: 'Italy: positive short-term effects on parity progression, limited. Another Italian study, Mariani
-    & Rosati 2021 ([10.2139/ssrn.4114276](https://doi.org/10.2139/ssrn.4114276)), finds immigrant child-care
-    supply raised native births 2–4% (all births).'
+  direction: +
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'ITA, local labour markets 2005-10, difference in differences on the 2007 Romanian inflow: areas
+    with more new immigrant care workers had 2.1-3.4% more native births (Table 3, p. 18; IV about 1.6%).
+    Counts all births with no split by birth order, so it does not test second and later births.'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in SSRN Electronic Journal.
 countries:
 - ITA
+period:
+- 2005
+- 2010
 no_measurable: Source is about childcare-provision; no measurable in the vocabulary fits what it reports.

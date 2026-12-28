@@ -25,14 +25,15 @@ measurables:
 findings:
 - factor: sperm-counts
   measure: cond-asfr-1
-  verdict: mixed
+  verdict: no-evidence
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/life-course-and-education-work.md
-  note: Declines reported in some places (Spanish students) and contested elsewhere (geographic variation).
-    No fertility-rate link in abstracts. Zinaman 2000 ([10.1002/j.1939-4640.2000.tb03284.x](https://doi.org/10.1002/j.1939-4640.2000.tb03284.x))
-    tests semen quality vs fertility in 210 couples; abstract truncated before result.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
-  Published in Andrology.
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'Two student samples in adjacent provinces of southern Spain (Almeria 2001-02, n=273; Murcia 2010-11,
+    n=215): median total sperm count fell from 149 to 121 million, about 1.9% a year by year of birth (Table
+    2), and 40-45% of both samples were below the 40 million/mL subfecundity cut-off. The authors cannot rule
+    out a regional rather than temporal difference. Semen quality only; no fertility or birth outcome.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text (AI-generated, not
+  reviewed). Published in Andrology.
 countries:
 - ESP

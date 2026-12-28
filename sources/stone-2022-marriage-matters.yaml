@@ -15,13 +15,15 @@ findings:
   verdict: supports
   tick: 'yes'
   direction: +
-  basis: abstract
-  ref: sources/stone-2022-marriage-matters.yaml
-  note: 'US cohorts (NSFG): the odds of a birth rise on marriage and the odds of marriage rise on a birth;
-    across OECD countries later marriage goes with lower fertility, and nonmarital births do not make up the
-    difference; in Asia marital fertility is also unusually low, so nonmarital stigma alone does not explain
-    low fertility. Causation runs both ways. Read from the authors'' summary post, not the full report; not
-    parity-specific.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'USA, 15 NSFG and precursor waves 1955-2019, discrete-time event history with individual fixed effects:
+    a childless woman''s annual chance of a first birth rises sharply on first marriage in every decade;
+    marriage roughly tripled it even in the 1980s, and since then marital first-birth rates held steady
+    while premarital ones fell, so marriage became more predictive (Fig. 2). Births also raise the odds
+    of marriage (Fig. 3), so causation runs both ways. Across OECD countries later marriage goes with
+    lower TFR and nonmarital births do not make up the gap; in East Asia marital fertility is also unusually
+    low. Think-tank report, not peer reviewed.'
 notes: 'Cited in stone-2023-not-having-baby (Cardus) for: marriage is correlated with higher fertility. Cited
   in an endnote only, not in the report''s bibliography.'
 countries:

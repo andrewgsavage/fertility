@@ -16,13 +16,18 @@ measurables:
 findings:
 - factor: abortion
   measure: young-first-births
-  verdict: supports
+  verdict: mixed
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: 'US: exposure to legalised abortion in utero for the cohort that became teenagers in the 1990s
-    is one factor in the decline in out-of-wedlock teen childbearing.'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'US state-by-age panel 1982-2002: in utero exposure to legal abortion lowers unmarried births at
+    15-19 by about 6%, but the fall in all births at 15-19 is not significant and married births at
+    20-24 rise (Table 2, May 2009 manuscript). A next-generation composition effect, not current access;
+    no birth-order split.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in American Law and Economics Review.
 countries:
 - USA
+period:
+- 1982
+- 2002

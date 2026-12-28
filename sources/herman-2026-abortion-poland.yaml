@@ -14,9 +14,16 @@ measurables:
 findings:
 - factor: abortion
   direction: +
-  basis: abstract
-  ref: docs/countries/poland.md
-  note: 'POL 2020 ruling, augmented synthetic control on 32 European countries: restricting abortion lowered fertility,
-    most at ages 15-19, among married women and in urban areas. Direction is for access to abortion.'
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'POL 2020 Constitutional Tribunal ruling, augmented synthetic control on 32 European countries (pre-period
+    from 1950, RMSPE 2% of the mean): the TFR was below synthetic Poland by 0.25 (19%) in 2021, 0.07 (6%)
+    in 2022 and 0.18 (15%) in 2023; placebo tests in time and space hold. The gap was largest at ages 15-19,
+    among married women and in cities. The author attributes it to fear for maternal health and to forced
+    continuation of pregnancies with fetal defects. Direction is for access to abortion. Three post years
+    overlap the COVID period.'
+period:
+- 1950
+- 2023
 countries:
 - POL

@@ -19,19 +19,23 @@ findings:
   tick: 'no'
   basis: abstract
   ref: research/factor-evidence/social-cultural-and-population.md
-  note: 'Germany panel: transition to a first birth is negatively influenced by fatherhood norms among
-    the childless.'
+  note: 'DEU, panel Concepts of Family in Germany: among the childless, fatherhood norms lower the transition
+    to a first birth, but the author calls the impact small. Read from the complete abstract on the publisher
+    page; full text paywalled.'
 - factor: intensive-parenting
   measure: ppr-1-2plus
-  verdict: supports
+  verdict: mixed
   tick: 'yes'
+  direction: '-'
   basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: 'Germany: financial norms (and, per truncated abstract, child-centred norms) lower transitions
-    to further births among parents of one or two. Intentions/decisions in a panel, not completed parity.'
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'DEU, panel Concepts of Family in Germany: financial-investment norms (parents of one or two) and
+    child-centredness norms (parents of two) lower transitions to a further birth, but the impact is small;
+    the author reads the non-significant norms as nest-building before parenthood. Complete abstract read
+    on the publisher page; full text paywalled.'
 - factor: intensive-parenting
   measure: cond-asfr-2plus
-  verdict: supports
+  verdict: mixed
   tick: 'yes'
   basis: abstract
   ref: research/factor-evidence/social-cultural-and-population.md

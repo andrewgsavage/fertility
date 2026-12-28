@@ -17,11 +17,14 @@ findings:
   measure: cond-asfr-2plus
   verdict: mixed
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/costs-and-housing.md
-  note: 'US metro areas: structural labour-market polarisation prolongs financial uncertainty and fertility
-    decline beyond the cycle.'
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
-  Published in Demography.
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'US metropolitan areas 2006-14 (restricted vital statistics, TFR by race and ethnicity, MSA and year
+    fixed effects): the fall in the share of goods-producing businesses accounts for 26-46% of the TFR decline
+    by group, and outlasts the recovery in unemployment, which loses most of its effect once industry mix is
+    controlled. Supports economic uncertainty for overall TFR; no split by birth order, so the second+ cell
+    is not tested directly.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text (AI-generated, not
+  reviewed). Published in Demography.
 countries:
 - USA

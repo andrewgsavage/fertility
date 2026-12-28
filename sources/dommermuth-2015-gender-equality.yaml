@@ -29,8 +29,10 @@ findings:
   tick: 'yes'
   basis: abstract
   ref: research/factor-evidence/social-cultural-and-population.md
-  note: Unequal housework lowers chances of second and third births; childcare matters when the respondent
-    is satisfied with the division (rest truncated).
+  note: 'NOR, GGS 2007 linked to register births in the next 3 years: an unequal division of housework lowers
+    the chance of second and third births as well as first; one-child couples where the respondent is
+    dissatisfied with the division of childcare are less likely to have a second child. Complete abstract
+    read on the publisher page; full text paywalled and the SSB repository copy no longer resolves.'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in Journal of Family Issues.
 countries:

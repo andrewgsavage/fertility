@@ -1,0 +1,46 @@
+id: abstract-only-fulltexts
+question: Full texts for the 83 sources in sources/ whose findings rested on abstracts only (issue #50), to re-check those findings; which hosts let a script or Claude in Chrome read the text.
+status: partial
+answer: >-
+  54 of 83 sources reached a full text or a complete enough publisher abstract, and their findings were re-checked
+  (research/factor-evidence/fulltext-recheck.md, December 2026 section). 29 still rest on abstracts. Per-paper failures
+  are in $PAPERS_DIR/_missing.md; this entry records the routes by host.
+factors: []
+pages: [research/factor-evidence/fulltext-recheck.md]
+attempts:
+  - date: 2026-12-24
+    tried: "pixi run sources-fetch (OpenAlex open-access locations, then DOI landing-page citation_pdf_url), all 83"
+    outcome: partial
+    why: "11 already local, 5 more fetched. The rest failed (19), were closed (22) or had no DOI (7). pypdf crashed on AES-encrypted PDFs until the cryptography package was added."
+  - date: 2026-12-24
+    tried: "Claude in Chrome, get_page_text on HTML article pages (PMC, Wiley /doi/full/, OpenEdition, journal sites)"
+    outcome: partial
+    why: "Works for HTML full texts: PMC and Wiley /doi/full/ for open or free-access articles. get_page_text returns nothing for PDFs in Chrome's viewer, and caps at about 64 KB of page text."
+    retry: "For PDFs, find the URL in Chrome and fetch it with curl or sources-fetch instead."
+  - date: 2026-12-24
+    tried: "Claude in Chrome on sciencedirect.com, tandfonline.com, read.dukeupress.edu, HAL (lilloa.hal.science)"
+    outcome: blocked
+    why: "ScienceDirect CAPTCHA; Taylor & Francis bot check; Duke University Press Cloudflare check; HAL bot check then 504. Not attempted past the checks."
+    retry: "A manual download by the user."
+  - date: 2026-12-24
+    tried: "curl with the sources-fetch User-Agent on PDF URLs found in Chrome"
+    outcome: partial
+    why: "IZA (docs.iza.org), assets.super.so and a University of Cincinnati home page served PDFs. Wiley pdfdirect, Purdue, Yale OpenYLS, eScholarship, ScienceDirect /pdf, OUP article-pdf and ADB returned HTML or 403."
+    retry: "Open those PDF URLs in a browser and save the file to $PAPERS_DIR/<id>.pdf, then rerun sources-fetch."
+  - date: 2026-12-24
+    tried: "academia.edu and ResearchGate copies (schellekens, lebano, wang, blau)"
+    outcome: blocked
+    why: "Login required."
+  - date: 2026-12-24
+    tried: "Manual browser saves by the user: Yale OpenYLS, eScholarship, ADB, MIT DSpace, OpenEdition facsimile, SDU portal"
+    outcome: found
+    why: "Six PDFs saved and re-checked: donohue, abendroth, saguin, boulicault, landais, hansen."
+  - date: 2026-12-24
+    tried: "Purdue working-paper PDF for lovenheim-2013 (business.purdue.edu/faculty/kjmumfor/papers/wealth-and-fertility-2013.pdf)"
+    outcome: blocked
+    why: "HTTP 404 in Chrome: the file has been removed."
+    retry: "Find another working-paper copy (the authors' current pages or a working-paper series), or a library login."
+next:
+  - "tanturri-2008: Wiley shows only an abstract without a library login."
+  - "tsai-2022 thesis embargoed until 2027-07-05."
+notes: "Chrome-read texts were saved as $PAPERS_DIR/<id>.txt with a '# source: <url>' first line; some hold only the passages relied on."

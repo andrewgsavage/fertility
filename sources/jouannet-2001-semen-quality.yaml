@@ -23,9 +23,7 @@ findings:
   tick: 'yes'
   basis: abstract
   ref: research/factor-evidence/life-course-and-education-work.md
-  note: Declines reported in some places (Spanish students) and contested elsewhere (geographic variation).
-    No fertility-rate link in abstracts. Zinaman 2000 ([10.1002/j.1939-4640.2000.tb03284.x](https://doi.org/10.1002/j.1939-4640.2000.tb03284.x))
-    tests semen quality vs fertility in 210 couples; abstract truncated before result.
+  note: 'Review: Carlsen 1992 found a 1% a year fall in mean sperm count over 50 years; later retrospective series disagree, while geographic variation is less disputed. Says sperm concentration may not be the best marker of fertility. No link to birth rates. Full abstract read; paper paywalled.'
 notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
   Published in APMIS.
 countries:

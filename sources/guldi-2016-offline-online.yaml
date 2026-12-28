@@ -13,13 +13,19 @@ factors:
 findings:
 - factor: smartphones
   measure: young-first-births
-  verdict: no-evidence
+  verdict: supports
   tick: 'yes'
-  basis: abstract
-  ref: research/factor-evidence/social-cultural-and-population.md
-  note: Abstract empty; title only. Broadband, not smartphones.
-notes: Imported from research/factor-evidence; findings are from abstracts only (AI-generated, not reviewed).
+  basis: fulltext
+  ref: research/factor-evidence/fulltext-recheck.md
+  note: 'US state panel 1999-2007: broadband rollout explains at least 13% of the fall in the teen
+    birth rate (15-19), driven by metropolitan areas; signs (not significant) point to more
+    contraception and less sexual activity, with no effect on abortion (pp. 6-7). Broadband before
+    smartphones, teen births of all orders.'
+notes: Imported from research/factor-evidence; findings re-checked against the full text, 2026-12 (AI-generated, not reviewed).
   Published in Journal of Population Economics.
 countries:
-- unknown
+- USA
+period:
+- 1999
+- 2007
 no_measurable: Source is about smartphones; no measurable in the vocabulary fits what it reports.
