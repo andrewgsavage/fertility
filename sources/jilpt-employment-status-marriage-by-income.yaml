@@ -1,0 +1,22 @@
+id: jilpt-employment-status-marriage-by-income
+type: dataset
+title: Share married by own annual income, employment status, sex and age, Employment Status Survey 2002-2022 (Research Material Series 144, 217 and 296)
+publisher: Japan Institute for Labour Policy and Training
+url: https://www.jil.go.jp/institute/siryo/2025/296.html
+oa: gold
+local:
+- data/NSO/coupling_by_income/
+countries:
+- JPN
+period:
+- 2002
+- 2022
+scripts:
+- analysis/NSO/scripts/coupling_by_income.py
+factors:
+- income
+measurables:
+- marriage
+- male-earnings
+notes: In Japanese. 2002 and 2007 are for men 30-34 only. No sample sizes. Earlier reports - https://www.jil.go.jp/institute/siryo/2014/documents/0144.pdf and https://www.jil.go.jp/institute/siryo/2019/documents/217.pdf.
+accessed: 2026-12-28
