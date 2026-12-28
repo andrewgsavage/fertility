@@ -1,0 +1,45 @@
+id: cosmetic-surgery-motives-dating
+question: Share of cosmetic surgery patients who give dating or finding a partner as a reason, by operation and sex.
+status: partial
+answer: >-
+  No patient survey found that offers dating or finding a partner as an answer. Closest is the ISHRS
+  2025 census of hair transplant surgeons (90% name attractiveness among common reasons, 36% spouse
+  wanted it, 25% divorce), and a US survey of 511 mostly female, minimally invasive patients that
+  doesn't ask about dating. Nothing with percentages for height surgery.
+pages: [docs/factors/height-surgery.md]
+attempts:
+  - date: 2026-12-28
+    tried: ISHRS 2025 Practice Census, full report PDF, page 18, reasons for hair transplantation
+    url: https://ishrs.org/wp-content/uploads/2025/05/report-2025-ishrs-practice-census_05-12-25-final.pdf
+    outcome: partial
+    why: >-
+      Asks surgeons (n=169, select all that apply) which reasons patients most commonly gave, so not a
+      share of patients. Attractive 90.0, younger for work 62.7, event photos 59.2, spouse wanted patient
+      to appear younger 36.1, getting divorced 24.9, sun damage 12.4. Dating was not an option.
+      Surgical patients 84.7% male.
+  - date: 2026-12-28
+    tried: Maisel et al. 2018, Self-reported Patient Motivations for Seeking Cosmetic Procedures, JAMA Dermatology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6233736
+    outcome: partial
+    why: >-
+      511 US patients, 86% women, minimally invasive procedures. Look better for self 88.5%, for others
+      64.4%, self-confidence 69.5%; idea came from spouse or partner 2.3%. No dating item seen; tables
+      were partly cut off.
+  - date: 2026-12-28
+    tried: Burkhardt, Mingoia and Conboy 2025, dating app use and cosmetic surgery (EurekAlert and PsyPost coverage)
+    url: https://www.eurekalert.org/news-releases/1074476
+    outcome: partial
+    why: >-
+      308 women in Australia. App users more accepting of surgery and more likely to have had a
+      procedure, mostly injectables; correlation only, no split percentages in the coverage. Paper not opened.
+  - date: 2026-12-28
+    tried: Furnham and Levitas 2012, Factors that motivate people to undergo cosmetic surgery
+    url: https://www.pulsus.com/scholarly-articles/factors-that-motivate-people-to-undergo-cosmetic-surgery.pdf
+    outcome: lacks-it
+    why: Attitudes of 204 British participants, not patients' reasons.
+  - date: 2026-12-28
+    tried: Web searches for cosmetic limb lengthening motives, and for AAFPRS surveys mentioning dating
+    outcome: nothing-found
+    why: Limb-lengthening papers describe motives in words, without percentages. AAFPRS coverage reports selfies, not dating.
+next:
+  - Full text of Burkhardt et al. 2025 for procedure rates by app use.
