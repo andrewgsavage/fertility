@@ -4,6 +4,9 @@ import os
 import pathlib
 import shutil
 import sys
+import types
+
+import sphinx.util.osutil
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "_ext"))
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
@@ -68,14 +71,17 @@ _DARK_READER_STYLE = (
 
 def _static_bytes(path, script=None, isos=()):
     """A file's bytes as served from _static: chart pages get _DARK_READER_STYLE, and ones that
-    cover a country with a page (isos) can show it alone (docs/_static/country-view.js at script)."""
+    cover a country with a page (isos) can show it alone (docs/_static/country-view.js at script).
+
+    The bytes must be the same on every run (hence sort_keys: views() builds dicts from sets), or
+    _sync_dir rewrites every such chart on every build."""
     data = path.read_bytes()
     if path.suffix != ".html":
         return data
     head = _DARK_READER_STYLE if b"plotly" in data else ""
     mine = {iso: v for iso, v in views(path).items() if iso in isos and v["m"] != "whole"} if isos else {}
     if mine:
-        head += (f"<script>window.COUNTRY_VIEWS={json.dumps(mine, separators=(',', ':'))}</script>"
+        head += (f"<script>window.COUNTRY_VIEWS={json.dumps(mine, separators=(',', ':'), sort_keys=True)}</script>"
                  f'<script src="{script}"></script>')
         data = data.replace(b"Plotly.newPlot(", b"countryPlot(", 1)
         # The two kinds of chart that draw from one JSON object instead (see country_views.py).
@@ -89,6 +95,13 @@ def _static_bytes(path, script=None, isos=()):
     if head:
         data = data.replace(b"<head>", b"<head>\n" + head.encode(), 1)
     return data
+
+
+# Sphinx compares the contents of every static file with its built copy on every build. Windows Defender
+# scans each .html as it is opened, so over 500 charts that took most of a one-page rebuild. Copies keep
+# the source's modification time, so compare size and time first and read only files where they differ.
+sphinx.util.osutil.filecmp = types.SimpleNamespace(
+    cmp=lambda a, b, shallow=True: filecmp.cmp(a, b, shallow=True))
 
 
 def _sync_dir(src, dest):
