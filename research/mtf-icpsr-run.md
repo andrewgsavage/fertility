@@ -28,6 +28,11 @@ some questionnaire forms only, and in 12th grade those are separate datasets.
 
 | Year | 12th grade | 8th and 10th grades |
 |---|--:|--:|
+| 2010 | 30985 | 30984 |
+| 2011 | 34409 | 33902 |
+| 2012 | 34861 | 34574 |
+| 2013 | 35218 | 35166 |
+| 2014 | 36263 | 36149 |
 | 2015 | 36408 | 36407 |
 | 2016 | 36798 | 36799 |
 | 2017 | 37182 | 37183 |
@@ -40,8 +45,9 @@ some questionnaire forms only, and in 12th grade those are separate datasets.
 | 2024 | 39444 | 39445 |
 
 The page for study NNNNN is `https://www.icpsr.umich.edu/web/NAHDAP/studies/NNNNN`. The 2015–2017 files are for
-checking against the values already read off published charts. Each number was checked against the title
-of its study page on 2026-12-28. A 2025 file
+checking against the values already read off published charts. Each number from 2015 was checked
+against the title of its study page on 2026-12-28, as were 12th grade 2010–2013. For 2010–2014 the script was checked
+only against 12th-grade codebooks. A 2025 file
 for 8th and 10th grades may be study 39886, which was seen only in a search result.
 
 Unzip everything into one folder outside the repo, keeping each study's `NNNNN-manifest.txt`, which tells the

@@ -58,7 +58,7 @@ BREAKDOWNS = {
     "region": (r"SCHOOL REGION|SCHL? (?:REG|RGN)", {1: "Northeast", 2: "Midwest", 3: "South", 4: "West"}),
     "area": (r"SMSA(?: ?= ?1)? ?/ ?NON", {0: "Not metropolitan", 1: "Metropolitan"}),
     "sex": (r"\bR'?S SEX(?: F[\d!]+)? ?$", {1: "Male", 2: "Female"}),
-    "race": (r"\bR'?S RACE(?: B/W/H)? ?$|RACE--B/W/H", {1: "Black", 2: "White", 3: "Hispanic"}),
+    "race": (r"\bR'?S RACE(?: ?B/W/H)? ?$|RACE--B/W/H", {1: "Black", 2: "White", 3: "Hispanic"}),
 }
 # The better educated parent, from those whose education is known: 5 completed college, 6 graduate school, 7 don't know.
 PARENTS = r"(?:FATHR|MOTHR) EDUC LEV"
