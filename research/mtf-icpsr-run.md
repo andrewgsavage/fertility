@@ -130,6 +130,9 @@ What the 2015–2024 breakdowns show, comparing 2015–2017 with 2022–2024 poo
   67%, boys from 74% to 72%. Girls wanting no children rose from 7% to 15%, boys from 5% to 8%. Wanting children very
   likely fell 11 points for girls and 4 for boys, a difference only just larger than chance.
 - **Going out and dating fell more among boys**, in all three grades.
+- **Dating among 12th graders fell most for Black students** (52% to 36%), then Hispanic (54% to 43%) and White (56% to
+  49%). In 8th grade it also fell less for White students, but in 10th grade the three fell alike. Going out fell by
+  similar amounts for all three in every grade.
 - **The West doesn't stand out**, although its teen birth rate fell most. Its fall in going out was the largest of the
   regions in 8th grade but the smallest in 10th and 12th, and its fall in dating wasn't the largest in 10th or 12th.
 - Falls in going out and dating appear in every region, race, sex and parents' education group.
