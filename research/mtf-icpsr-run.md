@@ -1,0 +1,101 @@
+# Extending Monitoring the Future past 2017
+
+Steps for [issue 178](https://github.com/andrewgsavage/fertility/issues/178). A person has to download the
+files and run the script. ICPSR's [AI policy](https://wpvip.icpsr.umich.edu/icpsr/wp-content/uploads/sites/11/2025/06/ICPSR-Policy-on-the-Use-of-Large-Language-Models.pdf)
+(approved 11 December 2024) bars giving its data to a model that retains it, and says to contact ICPSR before
+using one that doesn't. **Agents: don't open the files, run the script on them or read its output folder.** Work
+only from the finished yearly table once a person has put it in the repo.
+
+## 1. Terms
+
+The terms shown at download on 2026-12-28:
+
+- Use is "solely for research or statistical purposes", with no attempt to identify anyone. If someone is
+  identified by accident, make no use of it and tell ICPSR (icpsr-help@umich.edu).
+- "Data or other materials" can't be redistributed without ICPSR's written agreement, so don't commit the files or
+  the codebooks that come with them.
+- Publications must cite each study with ICPSR's recommended citation, and authors are "required to send citations
+  of their published works to ICPSR" (icpsrbibliography@umich.edu).
+
+They don't mention summary figures or AI tools. Publishing yearly percentages looks like the statistical use they
+allow, but that is a reading of the terms, not something they state. The AI policy above counts giving data to a
+model that retains it as redistribution.
+
+## 2. Download
+
+Take the **Stata** version of every dataset in each study, not only the first: friends and parties are asked on
+some questionnaire forms only, and in 12th grade those are separate datasets.
+
+| Year | 12th grade | 8th and 10th grades |
+|---|--:|--:|
+| 2015 | 36408 | 36407 |
+| 2016 | 36798 | 36799 |
+| 2017 | 37182 | 37183 |
+| 2018 | 37416 | 37415 |
+| 2019 | 37841 | 37842 |
+| 2020 | 38156 | 38189 |
+| 2021 | 38503 | 38502 |
+| 2022 | 38882 | 38883 |
+| 2023 | 39172 | 39171 |
+| 2024 | 39444 | 39445 |
+
+The page for study NNNNN is `https://www.icpsr.umich.edu/web/NAHDAP/studies/NNNNN`. The 2015–2017 files are for
+checking against the values already read off published charts. Each number was checked against the title
+of its study page on 2026-12-28. A 2025 file
+for 8th and 10th grades may be study 39886, which was seen only in a search result.
+
+Unzip everything into one folder outside the repo, keeping each study's `NNNNN-manifest.txt`, which tells the
+script the year and grade.
+
+## 3. Run
+
+```powershell
+pixi run python analysis/time_use/scripts/mtf_yearly_percentages.py C:/Users/A/mtf
+```
+
+It prints which variable it used in each file and writes `mtf_yearly_percentages.csv` into that folder: one row
+per measure, grade and year, with the weighted percentage and the number of students. To check it against the
+1976–2017 values, add `--compare` with the paths of `twenge_2019_figures.csv` and `mtf_dating_and_later.csv`. Both
+are in `analysis/time_use/intermediate/`, and are used without `--compare` once the in-person socialising page is
+merged.
+
+A line starting "NOTE CHECK" means a form is missing from friends or parties, so don't use that year yet. The
+item's label may have changed. Each file's line lists similar labels for the items it lacks (most 12th-grade files
+lack friends and parties, which is normal). Labels are documentation, not data, and are what is needed to fix the
+pattern at the top of the script.
+
+## 4. Before using the numbers
+
+| Measure | Counted as | Asked on |
+|---|---|---|
+| Friends | Get together with friends informally almost every day or every day | 12th: Forms 2 and 6 |
+| Parties | Go to parties or other social affairs once or twice a month or more | 12th: Forms 2 and 6 |
+| Going out | Two or more evenings out in a typical week | 12th: all forms |
+| Dating | Ever go out with a date | 12th: all forms |
+
+- **Friends from 2018 can't be joined to earlier years.** An answer "Every day" was added above "Almost every day" in
+  12th grade that year. The script counts both, but the share jumps by 9 to 10 points between 2017 and 2018 in all
+  three grades, after falling every year from 2015. No other measure jumps, so this looks like the new answer and not
+  behaviour, and 8th and 10th grades appear to have changed in the same year. Show it as a separate series from 2018.
+- **Parties** has the same new answer but no jump, because its cut-off is well below the top of the scale.
+- **2020** fieldwork stopped on 15 March, with 3,770 12th graders, about a quarter of the usual number.
+- **2021** is low on almost every measure, and it was a pandemic year. In 12th grade it also lost most friends and
+  parties answers on Form 2 and most parties answers on Form 6 to a "screen break" in the web questionnaire. The
+  script prints how many students answered. Whether the loss was random is not known.
+- **Paper became tablet and then web** between 2019 and 2021.
+- **Dating** in 12th grade counts going out with a spouse, reworded to "spouse/partner" in 2015.
+- **8th and 10th graders** are told not to count evenings out with their parents, so their going-out share isn't
+  strictly comparable with 12th grade.
+- **Weights** are `V5` to 2011 and `ARCHIVE_WT` from 2012 in 12th grade, and `V5` in 8th and 10th grades.
+
+The cut-offs aren't stated in any text of Twenge, Spitzberg and Campbell 2019 that could be opened, but they
+reproduce its figures: the 2002 8th-grade codebook gives 44% for friends, 72% for parties and 60% for going out on
+one of the four forms, against 44%, 73% and 61% read off the paper.
+
+The run on 2026-12-28 covered all 20 studies, 2015–2024. The 47 values that could be compared were within 1.8 points
+of the published ones. The table is `analysis/time_use/intermediate/mtf_yearly_percentages.csv`: the weighted
+percentage, students with a valid answer (`n`), students given the question (`asked`) and questionnaire forms.
+
+Still to do, once the in-person socialising page is merged: add the later years to its birth-year and survey-year
+charts, and cite each study used in its note. Once the page is published, send ICPSR the citation. After a new year's
+files are run, copy the new CSV over the old one.
