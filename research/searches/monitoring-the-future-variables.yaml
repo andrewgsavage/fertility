@@ -97,8 +97,8 @@ attempts:
     outcome: found
     why: >-
       12th grade - region V13 (four Census regions), metropolitan V17, sex Vf150, race Vf151, father's and mother's
-      education Vf163 and Vf164, where f is the form (the core file uses V2). 2002 8th grade - region V507,
-      metropolitan V509. State isn't in the public codebooks.
+      education Vf163 and Vf164, where f is the form (the core file uses V2). 8th and 10th grades, 2015-2024 -
+      region V507, sex V7202, race V1070, parents' education V7215 and V7216; metropolitan area isn't in them. State isn't in the public codebooks.
   - date: 2026-12-28
     tried: CDC teen birth rates by state, 1990-2019 (data.cdc.gov y268-sna3), to compare timing between regions
     url: https://data.cdc.gov/resource/y268-sna3.csv

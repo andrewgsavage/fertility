@@ -118,8 +118,21 @@ On the breakdowns:
 - **Marriage and children** have about 150 students a region each year from 2021. Pool years, weighting by `n`.
 - **Race** leaves out students of other or several races. **Parents' education** leaves out students who know neither
   parent's.
-- The 8th and 10th grade codes for these come from the 2002 8th-grade codebook, except race, which is assumed to use the
-  12th-grade codes where the label says B/W/H.
+- **Metropolitan area** isn't in the 8th and 10th grade files, or in the 2024 12th-grade ones.
+- **Sex** gained the answers "Other" and "Prefer not to answer" by 2023, which are left out, so who counts as male or
+  female may have shifted slightly.
+- The 8th and 10th grade codes for these come from the 2002 8th-grade codebook, except race, whose codes
+  (the same as 12th grade) come from other researchers' public code.
+
+What the 2015–2024 breakdowns show, comparing 2015–2017 with 2022–2024 pooled:
+
+- **Young women's expectations fell much more than young men's.** 12th-grade girls expecting to marry fell from 79% to
+  67%, boys from 74% to 72%. Girls wanting no children rose from 7% to 15%, boys from 5% to 8%. Wanting children very
+  likely fell 11 points for girls and 4 for boys, a difference only just larger than chance.
+- **Going out and dating fell more among boys**, in all three grades.
+- **The West doesn't stand out**, although its teen birth rate fell most. Its fall in going out was the largest of the
+  regions in 8th grade but the smallest in 10th and 12th, and its fall in dating wasn't the largest in 10th or 12th.
+- Falls in going out and dating appear in every region, race, sex and parents' education group.
 
 The cut-offs aren't stated in any text of Twenge, Spitzberg and Campbell 2019 that could be opened, but they
 reproduce its figures: the 2002 8th-grade codebook gives 44% for friends, 72% for parties and 60% for going out on

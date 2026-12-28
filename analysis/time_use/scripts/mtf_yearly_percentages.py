@@ -51,13 +51,14 @@ NOT_ASKED = -8  # the half of a form that was randomly not given the question, f
 # Labels to list when an item isn't found, so its wording in that year can be added above.
 NEARBY = r"FRD|FRIEND|PARTY|GO OUT|W/O PRNT|DATE|WILL MARR|KIDS|CHLDN|LONE|HRS?/.*SOC"
 NOT_NEARBY = r"ALL FRD|FRD DAP|FRD NCG|VAPE|@PARTY|#X USE|FROM FR|BY FR|N-SMKR|COVID|WHN|\bUPDATE"  # drugs and the like
-# breakdown: (variable label, group for each code). Groups with other codes are left out. Before 2005 race was coded
-# differently and its label had no B/W/H; that isn't handled.
+# breakdown: (variable label, group for each code). Groups with other codes are left out. Race had other
+# codes before RACE_FROM. Metropolitan area isn't in the 8th and 10th grade files, or in any for 2024.
+RACE_FROM = 2005
 BREAKDOWNS = {
     "region": (r"SCHOOL REGION|SCHL? (?:REG|RGN)", {1: "Northeast", 2: "Midwest", 3: "South", 4: "West"}),
     "area": (r"SMSA(?: ?= ?1)? ?/ ?NON", {0: "Not metropolitan", 1: "Metropolitan"}),
     "sex": (r"\bR'?S SEX(?: F[\d!]+)? ?$", {1: "Male", 2: "Female"}),
-    "race": (r"\bR'?S RACE B/W/H", {1: "Black", 2: "White", 3: "Hispanic"}),
+    "race": (r"\bR'?S RACE(?: B/W/H)? ?$|RACE--B/W/H", {1: "Black", 2: "White", 3: "Hispanic"}),
 }
 # The better educated parent, from those whose education is known: 5 completed college, 6 graduate school, 7 don't know.
 PARENTS = r"(?:FATHR|MOTHR) EDUC LEV"
@@ -108,13 +109,18 @@ def read(path, columns=None):
     return df.rename(columns=str.upper)
 
 
-def find_groups(labels):
+def find_groups(labels, year):
     """({breakdown: variables}, messages) for the breakdowns whose variable is unambiguous."""
     found, messages = {}, []
     for b, (pattern, _) in BREAKDOWNS.items():
         found[b] = [n for n, label in labels.items() if re.search(pattern, label)]
     found["parents_education"] = [n for n, label in labels.items() if re.search(PARENTS, label)]
+    if year < RACE_FROM:
+        found["race"] = []
     for b, names in list(found.items()):
+        if b == "area" and not names:
+            del found[b]
+            continue
         if len(names) != (2 if b == "parents_education" else 1):
             near = [f"{n} [{label}]" for n, label in labels.items() if re.search(NEARBY_GROUPS, label)]
             messages.append(f"CHECK no {b} breakdown, {len(names)} variables match; similar: {'; '.join(near[:12]) or 'none'}")
@@ -164,7 +170,7 @@ def load(path):
     if grade is None and "V501" not in names:
         raise Problem("can't tell the grade: no V501, and the manifest doesn't give one grade for this dataset")
     design = [c for c in (weight, "V3", "V501") if c in names]
-    by, group_messages = find_groups(labels)
+    by, group_messages = find_groups(labels, year)
     df = read(path, sorted({*(names[c] for c in design), *used, *(n for ns in by.values() for n in ns)}))
     if "V501" in df and grade is None:
         df = df[df.V501.isin([8, 10])]
