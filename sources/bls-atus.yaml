@@ -14,5 +14,7 @@ factors:
 no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
 scripts:
 - analysis/time_use/scripts/fetch_socialising.py
-notes: Read through the BLS public API; bls.gov refuses scripts. No 2020 annual figures.
+- analysis/time_use/scripts/atus_who.py
+notes: Read through the BLS public API; bls.gov refuses scripts, so the 2003-2025 microdata zips in
+  data/ATUS were downloaded by hand. No 2020 annual figures.
 accessed: '2026-12-28'

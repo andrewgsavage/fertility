@@ -1,0 +1,3433 @@
+sex,living,age,TUYEAR,measure,value,se,n
+All,All,15–19,2003,friends,140.73,6.28,1418
+All,All,15–19,2003,partner,5.17,1.25,1418
+All,All,15–19,2003,alone,200.02,5.4,1418
+All,All,15–19,2003,saw_friends,51.38,1.58,1418
+All,All,15–19,2004,friends,135.33,8.17,942
+All,All,15–19,2004,partner,8.55,2.78,942
+All,All,15–19,2004,alone,207.66,7.7,942
+All,All,15–19,2004,saw_friends,48.56,2.01,942
+All,All,15–19,2005,friends,135.4,7.91,897
+All,All,15–19,2005,partner,2.36,0.96,897
+All,All,15–19,2005,alone,194.32,6.77,897
+All,All,15–19,2005,saw_friends,50.85,2.02,897
+All,All,15–19,2006,friends,122.73,6.76,1010
+All,All,15–19,2006,partner,4.53,1.79,1010
+All,All,15–19,2006,alone,191.63,7.27,1010
+All,All,15–19,2006,saw_friends,52.3,1.95,1010
+All,All,15–19,2007,friends,120.59,7.13,865
+All,All,15–19,2007,partner,5.74,4.23,865
+All,All,15–19,2007,alone,209.86,7.19,865
+All,All,15–19,2007,saw_friends,50.4,2.17,865
+All,All,15–19,2008,friends,126.03,7.15,861
+All,All,15–19,2008,partner,2.73,1.23,861
+All,All,15–19,2008,alone,201.79,6.9,861
+All,All,15–19,2008,saw_friends,51.52,2.09,861
+All,All,15–19,2009,friends,119.06,7.57,793
+All,All,15–19,2009,partner,1.68,0.78,793
+All,All,15–19,2009,alone,203.27,7.23,793
+All,All,15–19,2009,saw_friends,50.16,2.13,793
+All,All,15–19,2010,friends,149.07,8.12,838
+All,All,15–19,2010,partner,3.69,1.36,838
+All,All,15–19,2010,alone,206.02,7.57,838
+All,All,15–19,2010,saw_friends,55.69,2.04,838
+All,All,15–19,2011,friends,150.48,9.45,745
+All,All,15–19,2011,partner,13.25,6.76,745
+All,All,15–19,2011,alone,194.61,7.08,745
+All,All,15–19,2011,saw_friends,55.56,2.17,745
+All,All,15–19,2012,friends,127.17,8.72,686
+All,All,15–19,2012,partner,2.45,1.49,686
+All,All,15–19,2012,alone,200.7,8.34,686
+All,All,15–19,2012,saw_friends,49.9,2.36,686
+All,All,15–19,2013,friends,130.35,9.85,630
+All,All,15–19,2013,partner,2.95,1.54,630
+All,All,15–19,2013,alone,211.7,8.55,630
+All,All,15–19,2013,saw_friends,53.95,2.51,630
+All,All,15–19,2014,friends,103.64,8.39,594
+All,All,15–19,2014,partner,2.27,1.25,594
+All,All,15–19,2014,alone,220.41,8.58,594
+All,All,15–19,2014,saw_friends,46.48,2.51,594
+All,All,15–19,2015,friends,115.78,9.17,541
+All,All,15–19,2015,partner,3.53,2.16,541
+All,All,15–19,2015,alone,233.48,10.58,541
+All,All,15–19,2015,saw_friends,49.86,2.56,541
+All,All,15–19,2016,friends,103.35,8.45,529
+All,All,15–19,2016,partner,1.7,0.94,529
+All,All,15–19,2016,alone,211.51,8.31,529
+All,All,15–19,2016,saw_friends,49.13,2.62,529
+All,All,15–19,2017,friends,85.84,8.05,472
+All,All,15–19,2017,partner,7.78,4.98,472
+All,All,15–19,2017,alone,223.8,10.79,472
+All,All,15–19,2017,saw_friends,41.07,2.68,472
+All,All,15–19,2018,friends,94.23,10.75,412
+All,All,15–19,2018,partner,4.02,1.98,412
+All,All,15–19,2018,alone,229.79,12.77,412
+All,All,15–19,2018,saw_friends,40.98,2.94,412
+All,All,15–19,2019,friends,77.21,8.54,368
+All,All,15–19,2019,partner,4.02,2.74,368
+All,All,15–19,2019,alone,250.33,13.61,368
+All,All,15–19,2019,saw_friends,42.78,3.27,368
+All,All,15–19,2021,friends,52.32,7.37,348
+All,All,15–19,2021,partner,1.45,0.86,348
+All,All,15–19,2021,alone,306.01,14.05,348
+All,All,15–19,2021,saw_friends,23.84,2.92,348
+All,All,15–19,2022,friends,58.93,10.99,253
+All,All,15–19,2022,partner,4.48,2.51,253
+All,All,15–19,2022,alone,284.3,16.25,253
+All,All,15–19,2022,saw_friends,21.64,3.15,253
+All,All,15–19,2023,friends,55.5,8.74,268
+All,All,15–19,2023,partner,3.73,2.09,268
+All,All,15–19,2023,alone,322.45,18.96,268
+All,All,15–19,2023,saw_friends,26.72,3.26,268
+All,All,15–19,2024,friends,43.21,6.47,244
+All,All,15–19,2024,partner,3.47,2.51,244
+All,All,15–19,2024,alone,297.05,19.96,244
+All,All,15–19,2024,saw_friends,26.39,3.39,244
+All,All,15–19,2025,friends,72.75,15.05,188
+All,All,15–19,2025,partner,0.45,0.45,188
+All,All,15–19,2025,alone,290.11,19.86,188
+All,All,15–19,2025,saw_friends,33.7,4.61,188
+All,All,20–24,2003,friends,107.08,6.9,1046
+All,All,20–24,2003,partner,72.67,5.25,1046
+All,All,20–24,2003,alone,217.31,7.65,1046
+All,All,20–24,2003,saw_friends,38.89,1.92,1046
+All,All,20–24,2004,friends,106.07,8.3,653
+All,All,20–24,2004,partner,68.41,7.11,653
+All,All,20–24,2004,alone,231.16,10.7,653
+All,All,20–24,2004,saw_friends,37.64,2.42,653
+All,All,20–24,2005,friends,112.54,10.7,632
+All,All,20–24,2005,partner,79.39,7.65,632
+All,All,20–24,2005,alone,200.92,9.33,632
+All,All,20–24,2005,saw_friends,39.0,2.58,632
+All,All,20–24,2006,friends,114.16,11.25,583
+All,All,20–24,2006,partner,74.23,8.66,583
+All,All,20–24,2006,alone,208.23,10.53,583
+All,All,20–24,2006,saw_friends,36.09,2.83,583
+All,All,20–24,2007,friends,99.0,10.79,566
+All,All,20–24,2007,partner,64.71,7.1,566
+All,All,20–24,2007,alone,221.09,11.31,566
+All,All,20–24,2007,saw_friends,35.06,2.82,566
+All,All,20–24,2008,friends,94.89,10.45,536
+All,All,20–24,2008,partner,68.45,8.14,536
+All,All,20–24,2008,alone,218.7,10.5,536
+All,All,20–24,2008,saw_friends,30.91,2.64,536
+All,All,20–24,2009,friends,95.18,9.11,579
+All,All,20–24,2009,partner,71.19,7.67,579
+All,All,20–24,2009,alone,233.01,10.2,579
+All,All,20–24,2009,saw_friends,36.62,2.61,579
+All,All,20–24,2010,friends,111.92,10.37,594
+All,All,20–24,2010,partner,66.05,7.37,594
+All,All,20–24,2010,alone,224.07,11.44,594
+All,All,20–24,2010,saw_friends,36.71,2.64,594
+All,All,20–24,2011,friends,97.42,10.09,575
+All,All,20–24,2011,partner,68.82,8.84,575
+All,All,20–24,2011,alone,225.75,9.41,575
+All,All,20–24,2011,saw_friends,33.42,2.54,575
+All,All,20–24,2012,friends,116.79,12.79,513
+All,All,20–24,2012,partner,61.79,7.79,513
+All,All,20–24,2012,alone,225.94,12.63,513
+All,All,20–24,2012,saw_friends,37.27,2.99,513
+All,All,20–24,2013,friends,112.38,10.74,469
+All,All,20–24,2013,partner,60.43,8.52,469
+All,All,20–24,2013,alone,232.52,11.8,469
+All,All,20–24,2013,saw_friends,42.27,3.09,469
+All,All,20–24,2014,friends,97.07,10.3,481
+All,All,20–24,2014,partner,70.09,9.5,481
+All,All,20–24,2014,alone,231.56,12.79,481
+All,All,20–24,2014,saw_friends,34.75,2.87,481
+All,All,20–24,2015,friends,86.99,9.0,433
+All,All,20–24,2015,partner,66.83,10.79,433
+All,All,20–24,2015,alone,234.26,11.59,433
+All,All,20–24,2015,saw_friends,33.48,2.86,433
+All,All,20–24,2016,friends,82.4,11.37,410
+All,All,20–24,2016,partner,49.25,7.31,410
+All,All,20–24,2016,alone,274.71,13.44,410
+All,All,20–24,2016,saw_friends,26.54,3.05,410
+All,All,20–24,2017,friends,87.43,13.2,359
+All,All,20–24,2017,partner,75.01,12.54,359
+All,All,20–24,2017,alone,241.7,16.38,359
+All,All,20–24,2017,saw_friends,28.44,3.16,359
+All,All,20–24,2018,friends,78.49,9.86,345
+All,All,20–24,2018,partner,50.61,7.99,345
+All,All,20–24,2018,alone,271.14,14.34,345
+All,All,20–24,2018,saw_friends,31.26,3.31,345
+All,All,20–24,2019,friends,53.15,9.7,351
+All,All,20–24,2019,partner,61.07,8.53,351
+All,All,20–24,2019,alone,283.63,15.67,351
+All,All,20–24,2019,saw_friends,19.08,2.4,351
+All,All,20–24,2021,friends,45.29,8.17,357
+All,All,20–24,2021,partner,46.43,7.62,357
+All,All,20–24,2021,alone,319.28,14.59,357
+All,All,20–24,2021,saw_friends,14.78,2.36,357
+All,All,20–24,2022,friends,42.14,8.0,290
+All,All,20–24,2022,partner,61.37,10.08,290
+All,All,20–24,2022,alone,312.9,17.43,290
+All,All,20–24,2022,saw_friends,18.6,2.93,290
+All,All,20–24,2023,friends,54.58,10.23,312
+All,All,20–24,2023,partner,36.92,6.55,312
+All,All,20–24,2023,alone,300.77,19.22,312
+All,All,20–24,2023,saw_friends,16.83,2.54,312
+All,All,20–24,2024,friends,49.02,10.46,288
+All,All,20–24,2024,partner,67.26,10.83,288
+All,All,20–24,2024,alone,285.65,15.72,288
+All,All,20–24,2024,saw_friends,15.04,2.6,288
+All,All,20–24,2025,friends,31.04,7.24,252
+All,All,20–24,2025,partner,46.69,7.92,252
+All,All,20–24,2025,alone,288.23,15.81,252
+All,All,20–24,2025,saw_friends,14.51,2.51,252
+All,All,25–29,2003,friends,64.8,5.6,1398
+All,All,25–29,2003,partner,158.93,6.69,1398
+All,All,25–29,2003,alone,203.44,6.21,1398
+All,All,25–29,2003,saw_friends,23.33,1.42,1398
+All,All,25–29,2004,friends,60.97,6.08,981
+All,All,25–29,2004,partner,169.33,7.84,981
+All,All,25–29,2004,alone,186.39,7.16,981
+All,All,25–29,2004,saw_friends,24.36,1.78,981
+All,All,25–29,2005,friends,45.1,4.66,960
+All,All,25–29,2005,partner,166.08,8.43,960
+All,All,25–29,2005,alone,201.28,8.41,960
+All,All,25–29,2005,saw_friends,20.89,1.79,960
+All,All,25–29,2006,friends,45.34,4.36,888
+All,All,25–29,2006,partner,152.21,8.65,888
+All,All,25–29,2006,alone,195.32,8.03,888
+All,All,25–29,2006,saw_friends,19.81,1.61,888
+All,All,25–29,2007,friends,59.32,5.84,858
+All,All,25–29,2007,partner,155.25,8.55,858
+All,All,25–29,2007,alone,202.16,9.49,858
+All,All,25–29,2007,saw_friends,23.99,1.92,858
+All,All,25–29,2008,friends,48.5,5.37,942
+All,All,25–29,2008,partner,152.57,8.58,942
+All,All,25–29,2008,alone,210.48,9.77,942
+All,All,25–29,2008,saw_friends,18.96,1.57,942
+All,All,25–29,2009,friends,61.07,7.25,941
+All,All,25–29,2009,partner,161.59,9.55,941
+All,All,25–29,2009,alone,205.6,9.21,941
+All,All,25–29,2009,saw_friends,20.16,1.84,941
+All,All,25–29,2010,friends,73.05,7.11,959
+All,All,25–29,2010,partner,149.88,9.63,959
+All,All,25–29,2010,alone,223.72,9.5,959
+All,All,25–29,2010,saw_friends,28.74,2.05,959
+All,All,25–29,2011,friends,66.27,6.96,886
+All,All,25–29,2011,partner,134.86,8.95,886
+All,All,25–29,2011,alone,216.53,9.24,886
+All,All,25–29,2011,saw_friends,26.26,2.11,886
+All,All,25–29,2012,friends,65.39,7.04,864
+All,All,25–29,2012,partner,147.4,9.25,864
+All,All,25–29,2012,alone,212.34,8.66,864
+All,All,25–29,2012,saw_friends,24.16,1.96,864
+All,All,25–29,2013,friends,58.92,7.74,758
+All,All,25–29,2013,partner,142.9,10.18,758
+All,All,25–29,2013,alone,204.03,9.07,758
+All,All,25–29,2013,saw_friends,24.61,2.25,758
+All,All,25–29,2014,friends,55.39,5.71,774
+All,All,25–29,2014,partner,162.56,9.56,774
+All,All,25–29,2014,alone,200.12,8.72,774
+All,All,25–29,2014,saw_friends,21.45,1.81,774
+All,All,25–29,2015,friends,56.91,6.46,733
+All,All,25–29,2015,partner,157.26,11.03,733
+All,All,25–29,2015,alone,221.42,9.43,733
+All,All,25–29,2015,saw_friends,23.76,2.06,733
+All,All,25–29,2016,friends,50.23,6.01,667
+All,All,25–29,2016,partner,140.27,10.02,667
+All,All,25–29,2016,alone,222.49,10.01,667
+All,All,25–29,2016,saw_friends,21.24,2.1,667
+All,All,25–29,2017,friends,48.0,6.16,653
+All,All,25–29,2017,partner,148.8,10.88,653
+All,All,25–29,2017,alone,216.0,9.3,653
+All,All,25–29,2017,saw_friends,18.23,1.85,653
+All,All,25–29,2018,friends,43.94,5.84,570
+All,All,25–29,2018,partner,147.3,11.17,570
+All,All,25–29,2018,alone,232.42,10.77,570
+All,All,25–29,2018,saw_friends,17.14,1.89,570
+All,All,25–29,2019,friends,41.74,6.96,572
+All,All,25–29,2019,partner,149.4,11.72,572
+All,All,25–29,2019,alone,239.69,10.74,572
+All,All,25–29,2019,saw_friends,18.43,2.02,572
+All,All,25–29,2021,friends,29.13,4.31,549
+All,All,25–29,2021,partner,143.17,10.83,549
+All,All,25–29,2021,alone,266.16,11.16,549
+All,All,25–29,2021,saw_friends,12.27,1.8,549
+All,All,25–29,2022,friends,29.53,4.31,476
+All,All,25–29,2022,partner,150.46,10.78,476
+All,All,25–29,2022,alone,236.25,10.82,476
+All,All,25–29,2022,saw_friends,14.47,2.14,476
+All,All,25–29,2023,friends,35.1,4.96,467
+All,All,25–29,2023,partner,141.5,11.9,467
+All,All,25–29,2023,alone,256.56,13.99,467
+All,All,25–29,2023,saw_friends,14.26,1.76,467
+All,All,25–29,2024,friends,34.06,5.67,432
+All,All,25–29,2024,partner,134.19,11.15,432
+All,All,25–29,2024,alone,255.9,13.85,432
+All,All,25–29,2024,saw_friends,13.78,2.01,432
+All,All,25–29,2025,friends,29.2,7.37,324
+All,All,25–29,2025,partner,105.08,11.15,324
+All,All,25–29,2025,alone,293.49,15.6,324
+All,All,25–29,2025,saw_friends,11.92,2.16,324
+All,All,30–34,2003,friends,47.13,3.46,2088
+All,All,30–34,2003,partner,187.16,5.48,2088
+All,All,30–34,2003,alone,201.77,5.13,2088
+All,All,30–34,2003,saw_friends,20.86,1.16,2088
+All,All,30–34,2004,friends,44.81,3.57,1309
+All,All,30–34,2004,partner,194.58,7.38,1309
+All,All,30–34,2004,alone,200.52,6.47,1309
+All,All,30–34,2004,saw_friends,20.0,1.4,1309
+All,All,30–34,2005,friends,38.35,3.88,1239
+All,All,30–34,2005,partner,185.86,8.54,1239
+All,All,30–34,2005,alone,195.98,7.12,1239
+All,All,30–34,2005,saw_friends,18.32,1.53,1239
+All,All,30–34,2006,friends,41.48,4.29,1210
+All,All,30–34,2006,partner,190.65,8.34,1210
+All,All,30–34,2006,alone,215.22,10.74,1210
+All,All,30–34,2006,saw_friends,20.04,1.72,1210
+All,All,30–34,2007,friends,37.95,3.99,1155
+All,All,30–34,2007,partner,181.97,8.13,1155
+All,All,30–34,2007,alone,209.59,9.83,1155
+All,All,30–34,2007,saw_friends,18.4,1.58,1155
+All,All,30–34,2008,friends,37.67,4.87,1147
+All,All,30–34,2008,partner,190.33,8.4,1147
+All,All,30–34,2008,alone,194.63,7.49,1147
+All,All,30–34,2008,saw_friends,15.37,1.43,1147
+All,All,30–34,2009,friends,40.95,3.54,1239
+All,All,30–34,2009,partner,209.81,8.78,1239
+All,All,30–34,2009,alone,197.81,7.46,1239
+All,All,30–34,2009,saw_friends,18.9,1.39,1239
+All,All,30–34,2010,friends,45.4,4.09,1241
+All,All,30–34,2010,partner,185.38,7.69,1241
+All,All,30–34,2010,alone,190.38,6.86,1241
+All,All,30–34,2010,saw_friends,19.69,1.52,1241
+All,All,30–34,2011,friends,41.76,4.22,1121
+All,All,30–34,2011,partner,196.29,8.35,1121
+All,All,30–34,2011,alone,199.42,9.02,1121
+All,All,30–34,2011,saw_friends,18.77,1.54,1121
+All,All,30–34,2012,friends,49.87,5.21,1156
+All,All,30–34,2012,partner,185.47,8.22,1156
+All,All,30–34,2012,alone,197.65,7.81,1156
+All,All,30–34,2012,saw_friends,19.79,1.53,1156
+All,All,30–34,2013,friends,42.65,4.77,1067
+All,All,30–34,2013,partner,193.78,8.28,1067
+All,All,30–34,2013,alone,202.54,7.88,1067
+All,All,30–34,2013,saw_friends,17.44,1.35,1067
+All,All,30–34,2014,friends,51.84,5.8,1028
+All,All,30–34,2014,partner,188.36,8.12,1028
+All,All,30–34,2014,alone,193.44,7.59,1028
+All,All,30–34,2014,saw_friends,20.34,1.65,1028
+All,All,30–34,2015,friends,34.7,3.34,955
+All,All,30–34,2015,partner,204.14,9.24,955
+All,All,30–34,2015,alone,195.25,7.87,955
+All,All,30–34,2015,saw_friends,17.79,1.5,955
+All,All,30–34,2016,friends,45.17,4.8,895
+All,All,30–34,2016,partner,181.79,9.16,895
+All,All,30–34,2016,alone,203.62,7.78,895
+All,All,30–34,2016,saw_friends,21.4,1.8,895
+All,All,30–34,2017,friends,40.04,4.99,879
+All,All,30–34,2017,partner,178.61,8.1,879
+All,All,30–34,2017,alone,196.87,7.65,879
+All,All,30–34,2017,saw_friends,17.17,1.75,879
+All,All,30–34,2018,friends,37.12,5.02,827
+All,All,30–34,2018,partner,172.93,8.73,827
+All,All,30–34,2018,alone,206.22,8.59,827
+All,All,30–34,2018,saw_friends,14.02,1.48,827
+All,All,30–34,2019,friends,34.93,4.59,765
+All,All,30–34,2019,partner,202.15,11.02,765
+All,All,30–34,2019,alone,198.17,8.84,765
+All,All,30–34,2019,saw_friends,14.72,1.55,765
+All,All,30–34,2021,friends,21.23,3.72,761
+All,All,30–34,2021,partner,203.86,9.49,761
+All,All,30–34,2021,alone,240.3,11.06,761
+All,All,30–34,2021,saw_friends,9.06,1.22,761
+All,All,30–34,2022,friends,21.52,3.13,651
+All,All,30–34,2022,partner,203.57,10.58,651
+All,All,30–34,2022,alone,228.32,9.84,651
+All,All,30–34,2022,saw_friends,8.41,1.1,651
+All,All,30–34,2023,friends,20.96,3.65,590
+All,All,30–34,2023,partner,203.06,10.91,590
+All,All,30–34,2023,alone,221.11,9.25,590
+All,All,30–34,2023,saw_friends,11.09,1.56,590
+All,All,30–34,2024,friends,27.74,4.97,582
+All,All,30–34,2024,partner,177.4,10.91,582
+All,All,30–34,2024,alone,250.88,11.81,582
+All,All,30–34,2024,saw_friends,12.11,1.85,582
+All,All,30–34,2025,friends,36.03,8.68,453
+All,All,30–34,2025,partner,173.15,12.15,453
+All,All,30–34,2025,alone,264.46,12.65,453
+All,All,30–34,2025,saw_friends,12.66,2.3,453
+All,All,35–39,2003,friends,32.26,2.41,2238
+All,All,35–39,2003,partner,198.91,5.61,2238
+All,All,35–39,2003,alone,214.45,5.18,2238
+All,All,35–39,2003,saw_friends,17.45,0.97,2238
+All,All,35–39,2004,friends,38.78,3.63,1443
+All,All,35–39,2004,partner,175.34,6.54,1443
+All,All,35–39,2004,alone,225.63,6.72,1443
+All,All,35–39,2004,saw_friends,17.72,1.28,1443
+All,All,35–39,2005,friends,40.07,3.77,1464
+All,All,35–39,2005,partner,189.55,7.2,1464
+All,All,35–39,2005,alone,226.57,6.64,1464
+All,All,35–39,2005,saw_friends,19.43,1.37,1464
+All,All,35–39,2006,friends,35.37,3.36,1415
+All,All,35–39,2006,partner,179.68,6.68,1415
+All,All,35–39,2006,alone,210.46,6.74,1415
+All,All,35–39,2006,saw_friends,16.49,1.16,1415
+All,All,35–39,2007,friends,30.0,3.61,1267
+All,All,35–39,2007,partner,194.51,7.0,1267
+All,All,35–39,2007,alone,199.79,6.87,1267
+All,All,35–39,2007,saw_friends,14.92,1.22,1267
+All,All,35–39,2008,friends,33.25,3.2,1397
+All,All,35–39,2008,partner,199.6,7.37,1397
+All,All,35–39,2008,alone,213.6,6.9,1397
+All,All,35–39,2008,saw_friends,17.24,1.34,1397
+All,All,35–39,2009,friends,34.02,3.12,1345
+All,All,35–39,2009,partner,211.84,7.72,1345
+All,All,35–39,2009,alone,215.29,7.04,1345
+All,All,35–39,2009,saw_friends,16.32,1.24,1345
+All,All,35–39,2010,friends,39.49,4.21,1340
+All,All,35–39,2010,partner,191.93,7.55,1340
+All,All,35–39,2010,alone,220.14,7.48,1340
+All,All,35–39,2010,saw_friends,17.16,1.26,1340
+All,All,35–39,2011,friends,42.3,4.33,1199
+All,All,35–39,2011,partner,199.68,8.53,1199
+All,All,35–39,2011,alone,210.48,7.7,1199
+All,All,35–39,2011,saw_friends,19.34,1.47,1199
+All,All,35–39,2012,friends,36.32,3.34,1225
+All,All,35–39,2012,partner,209.26,8.33,1225
+All,All,35–39,2012,alone,197.52,6.78,1225
+All,All,35–39,2012,saw_friends,17.03,1.33,1225
+All,All,35–39,2013,friends,35.44,3.4,1068
+All,All,35–39,2013,partner,202.51,7.76,1068
+All,All,35–39,2013,alone,202.22,6.97,1068
+All,All,35–39,2013,saw_friends,17.17,1.32,1068
+All,All,35–39,2014,friends,39.27,4.73,1053
+All,All,35–39,2014,partner,186.51,8.37,1053
+All,All,35–39,2014,alone,206.9,7.41,1053
+All,All,35–39,2014,saw_friends,16.78,1.46,1053
+All,All,35–39,2015,friends,43.67,5.39,984
+All,All,35–39,2015,partner,197.45,8.57,984
+All,All,35–39,2015,alone,193.38,6.87,984
+All,All,35–39,2015,saw_friends,20.1,1.75,984
+All,All,35–39,2016,friends,38.9,4.17,999
+All,All,35–39,2016,partner,197.74,8.76,999
+All,All,35–39,2016,alone,197.7,7.65,999
+All,All,35–39,2016,saw_friends,17.84,1.46,999
+All,All,35–39,2017,friends,31.98,3.76,1001
+All,All,35–39,2017,partner,198.13,8.42,1001
+All,All,35–39,2017,alone,194.22,7.26,1001
+All,All,35–39,2017,saw_friends,16.92,1.51,1001
+All,All,35–39,2018,friends,27.71,3.51,886
+All,All,35–39,2018,partner,184.32,9.16,886
+All,All,35–39,2018,alone,220.57,9.56,886
+All,All,35–39,2018,saw_friends,13.56,1.36,886
+All,All,35–39,2019,friends,21.74,2.81,842
+All,All,35–39,2019,partner,198.44,10.15,842
+All,All,35–39,2019,alone,226.69,8.86,842
+All,All,35–39,2019,saw_friends,10.4,1.09,842
+All,All,35–39,2021,friends,14.79,2.02,835
+All,All,35–39,2021,partner,206.48,8.79,835
+All,All,35–39,2021,alone,203.57,7.94,835
+All,All,35–39,2021,saw_friends,8.07,1.04,835
+All,All,35–39,2022,friends,14.28,2.67,679
+All,All,35–39,2022,partner,195.45,10.52,679
+All,All,35–39,2022,alone,226.86,11.07,679
+All,All,35–39,2022,saw_friends,6.8,1.03,679
+All,All,35–39,2023,friends,23.07,4.28,683
+All,All,35–39,2023,partner,198.79,9.76,683
+All,All,35–39,2023,alone,217.34,8.58,683
+All,All,35–39,2023,saw_friends,10.91,1.47,683
+All,All,35–39,2024,friends,21.17,3.47,651
+All,All,35–39,2024,partner,199.82,11.61,651
+All,All,35–39,2024,alone,227.22,9.58,651
+All,All,35–39,2024,saw_friends,9.02,1.28,651
+All,All,35–39,2025,friends,22.47,5.1,513
+All,All,35–39,2025,partner,188.34,12.52,513
+All,All,35–39,2025,alone,222.3,9.45,513
+All,All,35–39,2025,saw_friends,10.37,1.59,513
+All,With a partner,20–24,2003,friends,39.07,8.35,332
+All,With a partner,20–24,2003,partner,278.86,13.82,332
+All,With a partner,20–24,2003,alone,145.95,10.34,332
+All,With a partner,20–24,2003,saw_friends,18.03,2.67,332
+All,With a partner,20–24,2004,friends,45.61,8.48,200
+All,With a partner,20–24,2004,partner,274.65,20.89,200
+All,With a partner,20–24,2004,alone,150.95,15.34,200
+All,With a partner,20–24,2004,saw_friends,19.92,3.25,200
+All,With a partner,20–24,2005,friends,27.05,7.8,200
+All,With a partner,20–24,2005,partner,298.93,19.04,200
+All,With a partner,20–24,2005,alone,139.14,14.42,200
+All,With a partner,20–24,2005,saw_friends,15.19,3.05,200
+All,With a partner,20–24,2006,friends,47.39,15.6,185
+All,With a partner,20–24,2006,partner,294.03,22.12,185
+All,With a partner,20–24,2006,alone,124.77,13.15,185
+All,With a partner,20–24,2006,saw_friends,21.36,4.88,185
+All,With a partner,20–24,2007,friends,25.76,9.3,168
+All,With a partner,20–24,2007,partner,274.79,22.74,168
+All,With a partner,20–24,2007,alone,142.71,14.89,168
+All,With a partner,20–24,2007,saw_friends,13.73,3.66,168
+All,With a partner,20–24,2008,friends,11.64,3.68,143
+All,With a partner,20–24,2008,partner,271.63,23.85,143
+All,With a partner,20–24,2008,alone,142.46,16.68,143
+All,With a partner,20–24,2008,saw_friends,9.36,3.14,143
+All,With a partner,20–24,2009,friends,28.84,7.11,150
+All,With a partner,20–24,2009,partner,312.84,21.24,150
+All,With a partner,20–24,2009,alone,140.03,18.2,150
+All,With a partner,20–24,2009,saw_friends,16.87,3.6,150
+All,With a partner,20–24,2010,friends,50.18,14.2,166
+All,With a partner,20–24,2010,partner,305.21,22.08,166
+All,With a partner,20–24,2010,alone,162.89,19.06,166
+All,With a partner,20–24,2010,saw_friends,21.49,4.14,166
+All,With a partner,20–24,2011,friends,28.3,8.07,148
+All,With a partner,20–24,2011,partner,294.38,28.02,148
+All,With a partner,20–24,2011,alone,153.68,15.86,148
+All,With a partner,20–24,2011,saw_friends,11.92,2.89,148
+All,With a partner,20–24,2012,friends,50.1,19.22,116
+All,With a partner,20–24,2012,partner,308.18,24.99,116
+All,With a partner,20–24,2012,alone,109.53,15.75,116
+All,With a partner,20–24,2012,saw_friends,18.58,4.82,116
+All,With a partner,20–24,2013,friends,63.92,17.28,118
+All,With a partner,20–24,2013,partner,286.09,28.62,118
+All,With a partner,20–24,2013,alone,156.83,18.97,118
+All,With a partner,20–24,2013,saw_friends,27.3,5.5,118
+All,With a partner,20–24,2014,friends,34.25,8.65,120
+All,With a partner,20–24,2014,partner,329.8,29.14,120
+All,With a partner,20–24,2014,alone,120.17,12.94,120
+All,With a partner,20–24,2014,saw_friends,16.48,3.7,120
+All,With a partner,20–24,2015,friends,22.52,7.06,106
+All,With a partner,20–24,2015,partner,303.47,31.57,106
+All,With a partner,20–24,2015,alone,155.32,19.21,106
+All,With a partner,20–24,2015,saw_friends,10.93,2.98,106
+All,With a partner,25–29,2003,friends,42.78,5.14,832
+All,With a partner,25–29,2003,partner,267.22,9.09,832
+All,With a partner,25–29,2003,alone,158.65,7.06,832
+All,With a partner,25–29,2003,saw_friends,18.93,1.64,832
+All,With a partner,25–29,2004,friends,36.12,6.86,598
+All,With a partner,25–29,2004,partner,267.56,10.0,598
+All,With a partner,25–29,2004,alone,150.88,8.26,598
+All,With a partner,25–29,2004,saw_friends,15.84,1.92,598
+All,With a partner,25–29,2005,friends,26.09,4.37,553
+All,With a partner,25–29,2005,partner,274.37,11.21,553
+All,With a partner,25–29,2005,alone,160.02,10.42,553
+All,With a partner,25–29,2005,saw_friends,15.33,2.2,553
+All,With a partner,25–29,2006,friends,26.17,4.31,510
+All,With a partner,25–29,2006,partner,267.18,12.15,510
+All,With a partner,25–29,2006,alone,139.2,8.82,510
+All,With a partner,25–29,2006,saw_friends,14.5,1.89,510
+All,With a partner,25–29,2007,friends,30.95,4.43,489
+All,With a partner,25–29,2007,partner,283.86,12.24,489
+All,With a partner,25–29,2007,alone,157.65,11.77,489
+All,With a partner,25–29,2007,saw_friends,16.47,2.09,489
+All,With a partner,25–29,2008,friends,22.57,3.59,513
+All,With a partner,25–29,2008,partner,270.51,12.45,513
+All,With a partner,25–29,2008,alone,144.32,7.89,513
+All,With a partner,25–29,2008,saw_friends,10.87,1.57,513
+All,With a partner,25–29,2009,friends,45.75,8.56,516
+All,With a partner,25–29,2009,partner,296.04,13.64,516
+All,With a partner,25–29,2009,alone,149.99,8.46,516
+All,With a partner,25–29,2009,saw_friends,15.08,2.27,516
+All,With a partner,25–29,2010,friends,45.56,7.95,483
+All,With a partner,25–29,2010,partner,319.66,15.01,483
+All,With a partner,25–29,2010,alone,153.68,9.82,483
+All,With a partner,25–29,2010,saw_friends,19.83,2.3,483
+All,With a partner,25–29,2011,friends,43.45,7.38,434
+All,With a partner,25–29,2011,partner,286.54,13.96,434
+All,With a partner,25–29,2011,alone,159.16,8.93,434
+All,With a partner,25–29,2011,saw_friends,17.44,2.19,434
+All,With a partner,25–29,2012,friends,27.46,5.11,436
+All,With a partner,25–29,2012,partner,301.23,13.87,436
+All,With a partner,25–29,2012,alone,158.71,10.58,436
+All,With a partner,25–29,2012,saw_friends,14.91,2.15,436
+All,With a partner,25–29,2013,friends,34.65,5.91,383
+All,With a partner,25–29,2013,partner,286.04,16.03,383
+All,With a partner,25–29,2013,alone,148.13,10.41,383
+All,With a partner,25–29,2013,saw_friends,16.92,2.55,383
+All,With a partner,25–29,2014,friends,44.93,7.37,418
+All,With a partner,25–29,2014,partner,286.77,13.12,418
+All,With a partner,25–29,2014,alone,152.4,9.76,418
+All,With a partner,25–29,2014,saw_friends,17.77,2.29,418
+All,With a partner,25–29,2015,friends,42.76,9.81,367
+All,With a partner,25–29,2015,partner,313.4,16.36,367
+All,With a partner,25–29,2015,alone,164.31,11.64,367
+All,With a partner,25–29,2015,saw_friends,16.21,2.23,367
+All,With a partner,25–29,2016,friends,25.41,5.05,326
+All,With a partner,25–29,2016,partner,298.52,14.7,326
+All,With a partner,25–29,2016,alone,145.82,9.47,326
+All,With a partner,25–29,2016,saw_friends,14.73,2.6,326
+All,With a partner,25–29,2017,friends,25.14,5.48,336
+All,With a partner,25–29,2017,partner,297.22,14.91,336
+All,With a partner,25–29,2017,alone,164.53,10.0,336
+All,With a partner,25–29,2017,saw_friends,12.06,1.92,336
+All,With a partner,25–29,2018,friends,32.72,6.83,283
+All,With a partner,25–29,2018,partner,301.85,16.92,283
+All,With a partner,25–29,2018,alone,160.71,12.36,283
+All,With a partner,25–29,2018,saw_friends,12.93,2.24,283
+All,With a partner,25–29,2019,friends,23.74,4.93,289
+All,With a partner,25–29,2019,partner,307.06,18.27,289
+All,With a partner,25–29,2019,alone,174.06,11.67,289
+All,With a partner,25–29,2019,saw_friends,14.47,2.41,289
+All,With a partner,25–29,2021,friends,10.72,2.97,271
+All,With a partner,25–29,2021,partner,288.75,17.67,271
+All,With a partner,25–29,2021,alone,186.02,12.94,271
+All,With a partner,25–29,2021,saw_friends,5.89,1.51,271
+All,With a partner,25–29,2022,friends,14.91,3.98,260
+All,With a partner,25–29,2022,partner,287.16,15.58,260
+All,With a partner,25–29,2022,alone,165.47,12.28,260
+All,With a partner,25–29,2022,saw_friends,9.92,2.81,260
+All,With a partner,25–29,2023,friends,25.35,5.67,223
+All,With a partner,25–29,2023,partner,300.13,19.06,223
+All,With a partner,25–29,2023,alone,169.45,11.77,223
+All,With a partner,25–29,2023,saw_friends,11.78,2.44,223
+All,With a partner,25–29,2024,friends,21.9,5.93,225
+All,With a partner,25–29,2024,partner,275.91,16.53,225
+All,With a partner,25–29,2024,alone,190.1,15.24,225
+All,With a partner,25–29,2024,saw_friends,8.35,2.04,225
+All,With a partner,25–29,2025,friends,11.24,4.11,151
+All,With a partner,25–29,2025,partner,272.67,19.81,151
+All,With a partner,25–29,2025,alone,192.1,16.03,151
+All,With a partner,25–29,2025,saw_friends,7.46,2.54,151
+All,With a partner,30–34,2003,friends,34.71,2.97,1488
+All,With a partner,30–34,2003,partner,258.87,6.56,1488
+All,With a partner,30–34,2003,alone,165.87,5.09,1488
+All,With a partner,30–34,2003,saw_friends,18.01,1.23,1488
+All,With a partner,30–34,2004,friends,30.31,3.22,931
+All,With a partner,30–34,2004,partner,271.52,8.67,931
+All,With a partner,30–34,2004,alone,167.17,6.07,931
+All,With a partner,30–34,2004,saw_friends,16.65,1.51,931
+All,With a partner,30–34,2005,friends,24.16,2.94,876
+All,With a partner,30–34,2005,partner,262.83,10.51,876
+All,With a partner,30–34,2005,alone,158.36,6.87,876
+All,With a partner,30–34,2005,saw_friends,15.1,1.68,876
+All,With a partner,30–34,2006,friends,30.59,4.54,862
+All,With a partner,30–34,2006,partner,268.71,9.93,862
+All,With a partner,30–34,2006,alone,170.7,10.63,862
+All,With a partner,30–34,2006,saw_friends,16.53,1.85,862
+All,With a partner,30–34,2007,friends,24.77,4.14,778
+All,With a partner,30–34,2007,partner,271.58,9.59,778
+All,With a partner,30–34,2007,alone,161.49,7.39,778
+All,With a partner,30–34,2007,saw_friends,13.12,1.64,778
+All,With a partner,30–34,2008,friends,28.78,5.43,787
+All,With a partner,30–34,2008,partner,277.01,10.26,787
+All,With a partner,30–34,2008,alone,153.0,7.77,787
+All,With a partner,30–34,2008,saw_friends,12.33,1.48,787
+All,With a partner,30–34,2009,friends,29.6,3.35,838
+All,With a partner,30–34,2009,partner,303.23,10.33,838
+All,With a partner,30–34,2009,alone,153.12,7.07,838
+All,With a partner,30–34,2009,saw_friends,16.13,1.57,838
+All,With a partner,30–34,2010,friends,29.05,3.86,826
+All,With a partner,30–34,2010,partner,268.39,9.34,826
+All,With a partner,30–34,2010,alone,160.16,8.15,826
+All,With a partner,30–34,2010,saw_friends,14.53,1.57,826
+All,With a partner,30–34,2011,friends,29.32,4.32,725
+All,With a partner,30–34,2011,partner,285.96,9.72,725
+All,With a partner,30–34,2011,alone,150.84,7.43,725
+All,With a partner,30–34,2011,saw_friends,14.66,1.54,725
+All,With a partner,30–34,2012,friends,32.19,4.17,722
+All,With a partner,30–34,2012,partner,289.29,10.01,722
+All,With a partner,30–34,2012,alone,149.33,7.18,722
+All,With a partner,30–34,2012,saw_friends,16.0,1.8,722
+All,With a partner,30–34,2013,friends,26.28,3.66,686
+All,With a partner,30–34,2013,partner,287.4,9.87,686
+All,With a partner,30–34,2013,alone,152.81,6.73,686
+All,With a partner,30–34,2013,saw_friends,13.45,1.48,686
+All,With a partner,30–34,2014,friends,37.6,5.39,714
+All,With a partner,30–34,2014,partner,271.91,9.44,714
+All,With a partner,30–34,2014,alone,150.27,6.17,714
+All,With a partner,30–34,2014,saw_friends,17.6,1.84,714
+All,With a partner,30–34,2015,friends,23.46,3.29,632
+All,With a partner,30–34,2015,partner,286.71,11.25,632
+All,With a partner,30–34,2015,alone,157.13,8.96,632
+All,With a partner,30–34,2015,saw_friends,14.07,1.67,632
+All,With a partner,30–34,2016,friends,28.15,3.87,585
+All,With a partner,30–34,2016,partner,269.82,11.29,585
+All,With a partner,30–34,2016,alone,164.24,8.19,585
+All,With a partner,30–34,2016,saw_friends,15.84,1.84,585
+All,With a partner,30–34,2017,friends,25.51,3.6,595
+All,With a partner,30–34,2017,partner,255.82,9.91,595
+All,With a partner,30–34,2017,alone,161.57,8.23,595
+All,With a partner,30–34,2017,saw_friends,13.76,1.85,595
+All,With a partner,30–34,2018,friends,29.37,6.27,543
+All,With a partner,30–34,2018,partner,264.23,10.97,543
+All,With a partner,30–34,2018,alone,156.41,8.26,543
+All,With a partner,30–34,2018,saw_friends,12.43,1.85,543
+All,With a partner,30–34,2019,friends,25.12,3.76,523
+All,With a partner,30–34,2019,partner,293.76,13.43,523
+All,With a partner,30–34,2019,alone,144.45,7.41,523
+All,With a partner,30–34,2019,saw_friends,13.53,1.81,523
+All,With a partner,30–34,2021,friends,16.57,4.57,515
+All,With a partner,30–34,2021,partner,290.39,11.22,515
+All,With a partner,30–34,2021,alone,182.24,12.55,515
+All,With a partner,30–34,2021,saw_friends,7.37,1.39,515
+All,With a partner,30–34,2022,friends,18.53,3.4,445
+All,With a partner,30–34,2022,partner,305.3,13.06,445
+All,With a partner,30–34,2022,alone,168.67,9.5,445
+All,With a partner,30–34,2022,saw_friends,7.85,1.26,445
+All,With a partner,30–34,2023,friends,16.7,3.16,409
+All,With a partner,30–34,2023,partner,296.21,13.59,409
+All,With a partner,30–34,2023,alone,169.24,8.98,409
+All,With a partner,30–34,2023,saw_friends,9.08,1.58,409
+All,With a partner,30–34,2024,friends,20.63,4.73,371
+All,With a partner,30–34,2024,partner,287.32,14.35,371
+All,With a partner,30–34,2024,alone,189.97,13.28,371
+All,With a partner,30–34,2024,saw_friends,8.09,1.63,371
+All,With a partner,30–34,2025,friends,17.47,8.33,282
+All,With a partner,30–34,2025,partner,289.67,15.93,282
+All,With a partner,30–34,2025,alone,185.13,11.08,282
+All,With a partner,30–34,2025,saw_friends,7.07,2.0,282
+All,With a partner,35–39,2003,friends,24.06,2.16,1633
+All,With a partner,35–39,2003,partner,264.88,6.52,1633
+All,With a partner,35–39,2003,alone,181.28,5.25,1633
+All,With a partner,35–39,2003,saw_friends,15.77,1.1,1633
+All,With a partner,35–39,2004,friends,28.85,3.42,1057
+All,With a partner,35–39,2004,partner,237.56,7.64,1057
+All,With a partner,35–39,2004,alone,198.02,7.27,1057
+All,With a partner,35–39,2004,saw_friends,15.23,1.41,1057
+All,With a partner,35–39,2005,friends,33.23,4.28,1038
+All,With a partner,35–39,2005,partner,261.37,8.56,1038
+All,With a partner,35–39,2005,alone,192.85,7.14,1038
+All,With a partner,35–39,2005,saw_friends,16.03,1.48,1038
+All,With a partner,35–39,2006,friends,25.52,3.08,1020
+All,With a partner,35–39,2006,partner,252.17,7.64,1020
+All,With a partner,35–39,2006,alone,176.33,6.95,1020
+All,With a partner,35–39,2006,saw_friends,13.73,1.21,1020
+All,With a partner,35–39,2007,friends,21.92,2.53,957
+All,With a partner,35–39,2007,partner,257.83,7.88,957
+All,With a partner,35–39,2007,alone,172.38,7.2,957
+All,With a partner,35–39,2007,saw_friends,13.15,1.26,957
+All,With a partner,35–39,2008,friends,23.9,2.96,996
+All,With a partner,35–39,2008,partner,268.11,8.71,996
+All,With a partner,35–39,2008,alone,180.12,7.71,996
+All,With a partner,35–39,2008,saw_friends,14.07,1.34,996
+All,With a partner,35–39,2009,friends,26.56,3.06,970
+All,With a partner,35–39,2009,partner,284.77,8.88,970
+All,With a partner,35–39,2009,alone,170.63,6.19,970
+All,With a partner,35–39,2009,saw_friends,14.35,1.4,970
+All,With a partner,35–39,2010,friends,30.68,3.82,936
+All,With a partner,35–39,2010,partner,266.44,9.03,936
+All,With a partner,35–39,2010,alone,183.64,7.85,936
+All,With a partner,35–39,2010,saw_friends,15.07,1.41,936
+All,With a partner,35–39,2011,friends,35.49,5.16,849
+All,With a partner,35–39,2011,partner,269.98,9.98,849
+All,With a partner,35–39,2011,alone,169.41,7.07,849
+All,With a partner,35–39,2011,saw_friends,16.92,1.7,849
+All,With a partner,35–39,2012,friends,28.23,3.38,859
+All,With a partner,35–39,2012,partner,290.32,9.48,859
+All,With a partner,35–39,2012,alone,158.6,5.79,859
+All,With a partner,35–39,2012,saw_friends,14.25,1.39,859
+All,With a partner,35–39,2013,friends,26.57,3.29,749
+All,With a partner,35–39,2013,partner,272.05,8.94,749
+All,With a partner,35–39,2013,alone,167.1,6.71,749
+All,With a partner,35–39,2013,saw_friends,14.7,1.46,749
+All,With a partner,35–39,2014,friends,27.26,3.82,733
+All,With a partner,35–39,2014,partner,258.59,10.1,733
+All,With a partner,35–39,2014,alone,171.76,7.45,733
+All,With a partner,35–39,2014,saw_friends,13.92,1.52,733
+All,With a partner,35–39,2015,friends,25.64,3.56,710
+All,With a partner,35–39,2015,partner,271.66,9.93,710
+All,With a partner,35–39,2015,alone,168.7,7.53,710
+All,With a partner,35–39,2015,saw_friends,14.49,1.59,710
+All,With a partner,35–39,2016,friends,25.83,3.31,698
+All,With a partner,35–39,2016,partner,274.76,10.68,698
+All,With a partner,35–39,2016,alone,161.74,7.08,698
+All,With a partner,35–39,2016,saw_friends,14.84,1.55,698
+All,With a partner,35–39,2017,friends,25.27,3.26,710
+All,With a partner,35–39,2017,partner,272.5,10.2,710
+All,With a partner,35–39,2017,alone,156.75,7.04,710
+All,With a partner,35–39,2017,saw_friends,15.34,1.69,710
+All,With a partner,35–39,2018,friends,22.62,3.92,610
+All,With a partner,35–39,2018,partner,262.17,10.88,610
+All,With a partner,35–39,2018,alone,167.02,6.96,610
+All,With a partner,35–39,2018,saw_friends,10.44,1.43,610
+All,With a partner,35–39,2019,friends,16.05,2.32,601
+All,With a partner,35–39,2019,partner,273.74,12.66,601
+All,With a partner,35–39,2019,alone,183.83,9.51,601
+All,With a partner,35–39,2019,saw_friends,8.9,1.19,601
+All,With a partner,35–39,2021,friends,11.69,2.14,598
+All,With a partner,35–39,2021,partner,275.44,10.18,598
+All,With a partner,35–39,2021,alone,165.72,8.48,598
+All,With a partner,35–39,2021,saw_friends,6.59,1.07,598
+All,With a partner,35–39,2022,friends,8.14,1.77,488
+All,With a partner,35–39,2022,partner,269.56,12.27,488
+All,With a partner,35–39,2022,alone,176.64,10.42,488
+All,With a partner,35–39,2022,saw_friends,5.07,0.99,488
+All,With a partner,35–39,2023,friends,15.19,3.3,482
+All,With a partner,35–39,2023,partner,275.19,11.99,482
+All,With a partner,35–39,2023,alone,181.96,9.5,482
+All,With a partner,35–39,2023,saw_friends,7.98,1.36,482
+All,With a partner,35–39,2024,friends,13.6,2.65,451
+All,With a partner,35–39,2024,partner,282.02,13.68,451
+All,With a partner,35–39,2024,alone,171.99,8.75,451
+All,With a partner,35–39,2024,saw_friends,6.75,1.18,451
+All,With a partner,35–39,2025,friends,13.33,3.13,353
+All,With a partner,35–39,2025,partner,279.31,15.45,353
+All,With a partner,35–39,2025,alone,169.01,8.64,353
+All,With a partner,35–39,2025,saw_friends,7.85,1.63,353
+All,Without a partner,15–19,2003,friends,141.52,6.32,1390
+All,Without a partner,15–19,2003,partner,0.0,0.0,1390
+All,Without a partner,15–19,2003,alone,201.39,5.44,1390
+All,Without a partner,15–19,2003,saw_friends,51.81,1.59,1390
+All,Without a partner,15–19,2004,friends,139.06,8.37,916
+All,Without a partner,15–19,2004,partner,0.0,0.0,916
+All,Without a partner,15–19,2004,alone,210.58,7.86,916
+All,Without a partner,15–19,2004,saw_friends,49.23,2.04,916
+All,Without a partner,15–19,2005,friends,135.71,7.97,884
+All,Without a partner,15–19,2005,partner,0.0,0.0,884
+All,Without a partner,15–19,2005,alone,195.33,6.81,884
+All,Without a partner,15–19,2005,saw_friends,50.93,2.04,884
+All,Without a partner,15–19,2006,friends,123.83,6.85,996
+All,Without a partner,15–19,2006,partner,0.0,0.0,996
+All,Without a partner,15–19,2006,alone,192.87,7.35,996
+All,Without a partner,15–19,2006,saw_friends,52.42,1.96,996
+All,Without a partner,15–19,2007,friends,120.93,7.18,856
+All,Without a partner,15–19,2007,partner,0.0,0.0,856
+All,Without a partner,15–19,2007,alone,212.09,7.16,856
+All,Without a partner,15–19,2007,saw_friends,50.02,2.16,856
+All,Without a partner,15–19,2008,friends,126.71,7.18,855
+All,Without a partner,15–19,2008,partner,0.0,0.0,855
+All,Without a partner,15–19,2008,alone,202.55,6.92,855
+All,Without a partner,15–19,2008,saw_friends,51.8,2.1,855
+All,Without a partner,15–19,2009,friends,119.38,7.6,787
+All,Without a partner,15–19,2009,partner,0.0,0.0,787
+All,Without a partner,15–19,2009,alone,203.87,7.25,787
+All,Without a partner,15–19,2009,saw_friends,50.33,2.14,787
+All,Without a partner,15–19,2010,friends,150.4,8.2,825
+All,Without a partner,15–19,2010,partner,0.0,0.0,825
+All,Without a partner,15–19,2010,alone,206.49,7.62,825
+All,Without a partner,15–19,2010,saw_friends,56.01,2.06,825
+All,Without a partner,15–19,2011,friends,154.1,9.6,729
+All,Without a partner,15–19,2011,partner,0.0,0.0,729
+All,Without a partner,15–19,2011,alone,196.0,7.09,729
+All,Without a partner,15–19,2011,saw_friends,56.78,2.16,729
+All,Without a partner,15–19,2012,friends,128.09,8.79,681
+All,Without a partner,15–19,2012,partner,0.0,0.0,681
+All,Without a partner,15–19,2012,alone,201.87,8.38,681
+All,Without a partner,15–19,2012,saw_friends,49.8,2.36,681
+All,Without a partner,15–19,2013,friends,131.71,9.93,624
+All,Without a partner,15–19,2013,partner,0.0,0.0,624
+All,Without a partner,15–19,2013,alone,213.23,8.6,624
+All,Without a partner,15–19,2013,saw_friends,54.51,2.52,624
+All,Without a partner,15–19,2014,friends,104.34,8.46,587
+All,Without a partner,15–19,2014,partner,0.0,0.0,587
+All,Without a partner,15–19,2014,alone,219.24,8.62,587
+All,Without a partner,15–19,2014,saw_friends,46.95,2.52,587
+All,Without a partner,15–19,2015,friends,116.66,9.3,532
+All,Without a partner,15–19,2015,partner,0.0,0.0,532
+All,Without a partner,15–19,2015,alone,235.26,10.65,532
+All,Without a partner,15–19,2015,saw_friends,49.83,2.58,532
+All,Without a partner,15–19,2016,friends,103.93,8.5,524
+All,Without a partner,15–19,2016,partner,0.0,0.0,524
+All,Without a partner,15–19,2016,alone,212.54,8.36,524
+All,Without a partner,15–19,2016,saw_friends,49.3,2.63,524
+All,Without a partner,15–19,2017,friends,85.06,8.07,466
+All,Without a partner,15–19,2017,partner,0.0,0.0,466
+All,Without a partner,15–19,2017,alone,224.7,10.84,466
+All,Without a partner,15–19,2017,saw_friends,41.11,2.7,466
+All,Without a partner,15–19,2018,friends,95.04,10.88,406
+All,Without a partner,15–19,2018,partner,0.0,0.0,406
+All,Without a partner,15–19,2018,alone,230.97,12.9,406
+All,Without a partner,15–19,2018,saw_friends,41.19,2.97,406
+All,Without a partner,15–19,2019,friends,78.14,8.64,364
+All,Without a partner,15–19,2019,partner,0.0,0.0,364
+All,Without a partner,15–19,2019,alone,251.0,13.74,364
+All,Without a partner,15–19,2019,saw_friends,43.3,3.3,364
+All,Without a partner,15–19,2021,friends,52.56,7.41,344
+All,Without a partner,15–19,2021,partner,0.0,0.0,344
+All,Without a partner,15–19,2021,alone,307.1,14.12,344
+All,Without a partner,15–19,2021,saw_friends,23.93,2.93,344
+All,Without a partner,15–19,2022,friends,59.5,11.09,249
+All,Without a partner,15–19,2022,partner,0.0,0.0,249
+All,Without a partner,15–19,2022,alone,284.82,16.38,249
+All,Without a partner,15–19,2022,saw_friends,21.85,3.18,249
+All,Without a partner,15–19,2023,friends,56.27,8.86,264
+All,Without a partner,15–19,2023,partner,0.0,0.0,264
+All,Without a partner,15–19,2023,alone,322.4,19.2,264
+All,Without a partner,15–19,2023,saw_friends,27.09,3.3,264
+All,Without a partner,15–19,2024,friends,43.74,6.54,241
+All,Without a partner,15–19,2024,partner,0.0,0.0,241
+All,Without a partner,15–19,2024,alone,299.08,20.15,241
+All,Without a partner,15–19,2024,saw_friends,26.71,3.42,241
+All,Without a partner,15–19,2025,friends,72.96,15.09,187
+All,Without a partner,15–19,2025,partner,0.0,0.0,187
+All,Without a partner,15–19,2025,alone,290.37,19.92,187
+All,Without a partner,15–19,2025,saw_friends,33.8,4.62,187
+All,Without a partner,20–24,2003,friends,131.05,8.68,714
+All,Without a partner,20–24,2003,partner,0.0,0.0,714
+All,Without a partner,20–24,2003,alone,242.45,9.55,714
+All,Without a partner,20–24,2003,saw_friends,46.24,2.34,714
+All,Without a partner,20–24,2004,friends,126.12,10.42,453
+All,Without a partner,20–24,2004,partner,0.0,0.0,453
+All,Without a partner,20–24,2004,alone,257.76,13.12,453
+All,Without a partner,20–24,2004,saw_friends,43.51,2.93,453
+All,Without a partner,20–24,2005,friends,143.44,13.77,432
+All,Without a partner,20–24,2005,partner,0.0,0.0,432
+All,Without a partner,20–24,2005,alone,223.26,11.48,432
+All,Without a partner,20–24,2005,saw_friends,47.61,3.15,432
+All,Without a partner,20–24,2006,friends,136.71,14.12,398
+All,Without a partner,20–24,2006,partner,0.0,0.0,398
+All,Without a partner,20–24,2006,alone,236.42,12.87,398
+All,Without a partner,20–24,2006,saw_friends,41.06,3.4,398
+All,Without a partner,20–24,2007,friends,121.56,13.49,398
+All,Without a partner,20–24,2007,partner,0.0,0.0,398
+All,Without a partner,20–24,2007,alone,245.23,13.87,398
+All,Without a partner,20–24,2007,saw_friends,41.63,3.39,398
+All,Without a partner,20–24,2008,friends,122.93,13.5,393
+All,Without a partner,20–24,2008,partner,0.0,0.0,393
+All,Without a partner,20–24,2008,alone,244.39,12.42,393
+All,Without a partner,20–24,2008,saw_friends,38.17,3.23,393
+All,Without a partner,20–24,2009,friends,114.73,11.35,429
+All,Without a partner,20–24,2009,partner,0.0,0.0,429
+All,Without a partner,20–24,2009,alone,260.4,11.47,429
+All,Without a partner,20–24,2009,saw_friends,42.43,3.1,429
+All,Without a partner,20–24,2010,friends,128.98,12.57,428
+All,Without a partner,20–24,2010,partner,0.0,0.0,428
+All,Without a partner,20–24,2010,alone,240.96,13.54,428
+All,Without a partner,20–24,2010,saw_friends,40.91,3.14,428
+All,Without a partner,20–24,2011,friends,118.51,12.61,427
+All,Without a partner,20–24,2011,partner,0.0,0.0,427
+All,Without a partner,20–24,2011,alone,247.74,10.96,427
+All,Without a partner,20–24,2011,saw_friends,39.97,3.06,427
+All,Without a partner,20–24,2012,friends,133.52,15.19,397
+All,Without a partner,20–24,2012,partner,0.0,0.0,397
+All,Without a partner,20–24,2012,alone,255.14,14.67,397
+All,Without a partner,20–24,2012,saw_friends,41.95,3.5,397
+All,Without a partner,20–24,2013,friends,125.35,12.74,351
+All,Without a partner,20–24,2013,partner,0.0,0.0,351
+All,Without a partner,20–24,2013,alone,252.79,14.02,351
+All,Without a partner,20–24,2013,saw_friends,46.27,3.6,351
+All,Without a partner,20–24,2014,friends,114.02,12.73,361
+All,Without a partner,20–24,2014,partner,0.0,0.0,361
+All,Without a partner,20–24,2014,alone,261.63,15.43,361
+All,Without a partner,20–24,2014,saw_friends,39.69,3.44,361
+All,Without a partner,20–24,2015,friends,105.19,11.12,327
+All,Without a partner,20–24,2015,partner,0.0,0.0,327
+All,Without a partner,20–24,2015,alone,256.55,13.65,327
+All,Without a partner,20–24,2015,saw_friends,39.85,3.44,327
+All,Without a partner,20–24,2016,friends,96.88,13.71,312
+All,Without a partner,20–24,2016,partner,0.0,0.0,312
+All,Without a partner,20–24,2016,alone,288.86,14.98,312
+All,Without a partner,20–24,2016,saw_friends,30.67,3.65,312
+All,Without a partner,20–24,2017,friends,92.13,16.18,263
+All,Without a partner,20–24,2017,partner,0.0,0.0,263
+All,Without a partner,20–24,2017,alone,270.71,19.86,263
+All,Without a partner,20–24,2017,saw_friends,28.44,3.67,263
+All,Without a partner,20–24,2018,friends,85.14,11.35,274
+All,Without a partner,20–24,2018,partner,0.0,0.0,274
+All,Without a partner,20–24,2018,alone,292.77,16.45,274
+All,Without a partner,20–24,2018,saw_friends,33.97,3.79,274
+All,Without a partner,20–24,2019,friends,61.51,12.18,260
+All,Without a partner,20–24,2019,partner,0.0,0.0,260
+All,Without a partner,20–24,2019,alone,311.27,18.54,260
+All,Without a partner,20–24,2019,saw_friends,20.91,2.9,260
+All,Without a partner,20–24,2021,friends,50.49,9.55,284
+All,Without a partner,20–24,2021,partner,0.0,0.0,284
+All,Without a partner,20–24,2021,alone,338.62,16.39,284
+All,Without a partner,20–24,2021,saw_friends,15.84,2.71,284
+All,Without a partner,20–24,2022,friends,46.7,9.6,221
+All,Without a partner,20–24,2022,partner,0.0,0.0,221
+All,Without a partner,20–24,2022,alone,339.2,20.02,221
+All,Without a partner,20–24,2022,saw_friends,19.91,3.4,221
+All,Without a partner,20–24,2023,friends,61.13,12.03,244
+All,Without a partner,20–24,2023,partner,0.0,0.0,244
+All,Without a partner,20–24,2023,alone,320.16,22.04,244
+All,Without a partner,20–24,2023,saw_friends,18.03,2.92,244
+All,Without a partner,20–24,2024,friends,57.98,13.22,206
+All,Without a partner,20–24,2024,partner,0.0,0.0,206
+All,Without a partner,20–24,2024,alone,318.81,18.59,206
+All,Without a partner,20–24,2024,saw_friends,18.26,3.31,206
+All,Without a partner,20–24,2025,friends,38.1,9.27,186
+All,Without a partner,20–24,2025,partner,0.0,0.0,186
+All,Without a partner,20–24,2025,alone,320.89,18.69,186
+All,Without a partner,20–24,2025,saw_friends,17.79,3.11,186
+All,Without a partner,25–29,2003,friends,97.12,11.34,566
+All,Without a partner,25–29,2003,partner,0.0,0.0,566
+All,Without a partner,25–29,2003,alone,269.19,10.51,566
+All,Without a partner,25–29,2003,saw_friends,29.8,2.49,566
+All,Without a partner,25–29,2004,friends,103.81,11.38,383
+All,Without a partner,25–29,2004,partner,0.0,0.0,383
+All,Without a partner,25–29,2004,alone,247.6,12.46,383
+All,Without a partner,25–29,2004,saw_friends,39.05,3.35,383
+All,Without a partner,25–29,2005,friends,74.25,9.62,407
+All,Without a partner,25–29,2005,partner,0.0,0.0,407
+All,Without a partner,25–29,2005,alone,264.57,12.98,407
+All,Without a partner,25–29,2005,saw_friends,29.42,3.03,407
+All,Without a partner,25–29,2006,friends,70.73,8.35,378
+All,Without a partner,25–29,2006,partner,0.0,0.0,378
+All,Without a partner,25–29,2006,alone,269.63,12.97,378
+All,Without a partner,25–29,2006,saw_friends,26.85,2.8,378
+All,Without a partner,25–29,2007,friends,93.56,11.52,369
+All,Without a partner,25–29,2007,partner,0.0,0.0,369
+All,Without a partner,25–29,2007,alone,255.9,14.7,369
+All,Without a partner,25–29,2007,saw_friends,33.08,3.33,369
+All,Without a partner,25–29,2008,friends,82.04,11.14,429
+All,Without a partner,25–29,2008,partner,0.0,0.0,429
+All,Without a partner,25–29,2008,alone,296.06,18.17,429
+All,Without a partner,25–29,2008,saw_friends,29.41,2.89,429
+All,Without a partner,25–29,2009,friends,79.48,12.24,425
+All,Without a partner,25–29,2009,partner,0.0,0.0,425
+All,Without a partner,25–29,2009,alone,272.44,16.33,425
+All,Without a partner,25–29,2009,saw_friends,26.25,3.04,425
+All,Without a partner,25–29,2010,friends,97.31,11.27,476
+All,Without a partner,25–29,2010,partner,0.0,0.0,476
+All,Without a partner,25–29,2010,alone,285.55,14.63,476
+All,Without a partner,25–29,2010,saw_friends,36.61,3.2,476
+All,Without a partner,25–29,2011,friends,86.55,11.23,452
+All,Without a partner,25–29,2011,partner,0.0,0.0,452
+All,Without a partner,25–29,2011,alone,267.53,14.55,452
+All,Without a partner,25–29,2011,saw_friends,34.1,3.36,452
+All,Without a partner,25–29,2012,friends,101.73,12.52,428
+All,Without a partner,25–29,2012,partner,0.0,0.0,428
+All,Without a partner,25–29,2012,alone,263.74,13.36,428
+All,Without a partner,25–29,2012,saw_friends,33.03,3.17,428
+All,Without a partner,25–29,2013,friends,83.14,14.15,375
+All,Without a partner,25–29,2013,partner,0.0,0.0,375
+All,Without a partner,25–29,2013,alone,259.84,14.74,375
+All,Without a partner,25–29,2013,saw_friends,32.28,3.62,375
+All,Without a partner,25–29,2014,friends,69.07,9.0,356
+All,Without a partner,25–29,2014,partner,0.0,0.0,356
+All,Without a partner,25–29,2014,alone,262.57,14.99,356
+All,Without a partner,25–29,2014,saw_friends,26.27,2.92,356
+All,Without a partner,25–29,2015,friends,71.16,8.31,366
+All,Without a partner,25–29,2015,partner,0.0,0.0,366
+All,Without a partner,25–29,2015,alone,278.95,14.39,366
+All,Without a partner,25–29,2015,saw_friends,31.37,3.33,366
+All,Without a partner,25–29,2016,friends,72.23,10.34,341
+All,Without a partner,25–29,2016,partner,0.0,0.0,341
+All,Without a partner,25–29,2016,alone,290.46,15.57,341
+All,Without a partner,25–29,2016,saw_friends,27.0,3.22,341
+All,Without a partner,25–29,2017,friends,70.92,10.78,317
+All,Without a partner,25–29,2017,partner,0.0,0.0,317
+All,Without a partner,25–29,2017,alone,267.6,14.91,317
+All,Without a partner,25–29,2017,saw_friends,24.42,3.08,317
+All,Without a partner,25–29,2018,friends,54.64,9.37,287
+All,Without a partner,25–29,2018,partner,0.0,0.0,287
+All,Without a partner,25–29,2018,alone,300.76,16.2,287
+All,Without a partner,25–29,2018,saw_friends,21.16,3.0,287
+All,Without a partner,25–29,2019,friends,58.79,12.55,283
+All,Without a partner,25–29,2019,partner,0.0,0.0,283
+All,Without a partner,25–29,2019,alone,301.89,16.38,283
+All,Without a partner,25–29,2019,saw_friends,22.18,3.16,283
+All,Without a partner,25–29,2021,friends,47.23,7.87,278
+All,Without a partner,25–29,2021,partner,0.0,0.0,278
+All,Without a partner,25–29,2021,alone,344.97,16.15,278
+All,Without a partner,25–29,2021,saw_friends,18.55,3.13,278
+All,Without a partner,25–29,2022,friends,45.62,7.87,216
+All,Without a partner,25–29,2022,partner,0.0,0.0,216
+All,Without a partner,25–29,2022,alone,314.15,16.18,216
+All,Without a partner,25–29,2022,saw_friends,19.47,3.29,216
+All,Without a partner,25–29,2023,friends,43.79,7.92,244
+All,Without a partner,25–29,2023,partner,0.0,0.0,244
+All,Without a partner,25–29,2023,alone,334.26,22.05,244
+All,Without a partner,25–29,2023,saw_friends,16.47,2.55,244
+All,Without a partner,25–29,2024,friends,45.58,9.55,207
+All,Without a partner,25–29,2024,partner,0.0,0.0,207
+All,Without a partner,25–29,2024,alone,318.2,22.94,207
+All,Without a partner,25–29,2024,saw_friends,18.92,3.38,207
+All,Without a partner,25–29,2025,friends,40.47,11.71,173
+All,Without a partner,25–29,2025,partner,0.0,0.0,173
+All,Without a partner,25–29,2025,alone,357.07,22.21,173
+All,Without a partner,25–29,2025,saw_friends,14.72,3.14,173
+All,Without a partner,30–34,2003,friends,79.52,9.41,600
+All,Without a partner,30–34,2003,partner,0.0,0.0,600
+All,Without a partner,30–34,2003,alone,295.47,11.77,600
+All,Without a partner,30–34,2003,saw_friends,28.31,2.61,600
+All,Without a partner,30–34,2004,friends,81.5,9.47,378
+All,Without a partner,30–34,2004,partner,0.0,0.0,378
+All,Without a partner,30–34,2004,alone,284.87,15.69,378
+All,Without a partner,30–34,2004,saw_friends,28.47,3.08,378
+All,Without a partner,30–34,2005,friends,72.6,10.88,363
+All,Without a partner,30–34,2005,partner,0.0,0.0,363
+All,Without a partner,30–34,2005,alone,286.83,16.86,363
+All,Without a partner,30–34,2005,saw_friends,26.11,3.29,363
+All,Without a partner,30–34,2006,friends,68.09,9.53,348
+All,Without a partner,30–34,2006,partner,0.0,0.0,348
+All,Without a partner,30–34,2006,alone,323.97,23.59,348
+All,Without a partner,30–34,2006,saw_friends,28.61,3.72,348
+All,Without a partner,30–34,2007,friends,64.73,8.76,377
+All,Without a partner,30–34,2007,partner,0.0,0.0,377
+All,Without a partner,30–34,2007,alone,307.26,22.99,377
+All,Without a partner,30–34,2007,saw_friends,29.12,3.44,377
+All,Without a partner,30–34,2008,friends,57.2,9.98,360
+All,Without a partner,30–34,2008,partner,0.0,0.0,360
+All,Without a partner,30–34,2008,alone,286.03,14.35,360
+All,Without a partner,30–34,2008,saw_friends,22.02,3.16,360
+All,Without a partner,30–34,2009,friends,66.42,8.67,401
+All,Without a partner,30–34,2009,partner,0.0,0.0,401
+All,Without a partner,30–34,2009,alone,298.17,16.52,401
+All,Without a partner,30–34,2009,saw_friends,25.13,2.83,401
+All,Without a partner,30–34,2010,friends,81.92,9.77,415
+All,Without a partner,30–34,2010,partner,0.0,0.0,415
+All,Without a partner,30–34,2010,alone,257.87,12.13,415
+All,Without a partner,30–34,2010,saw_friends,31.21,3.26,415
+All,Without a partner,30–34,2011,friends,68.99,9.27,396
+All,Without a partner,30–34,2011,partner,0.0,0.0,396
+All,Without a partner,30–34,2011,alone,305.76,20.58,396
+All,Without a partner,30–34,2011,saw_friends,27.78,3.42,396
+All,Without a partner,30–34,2012,friends,81.46,12.33,434
+All,Without a partner,30–34,2012,partner,0.0,0.0,434
+All,Without a partner,30–34,2012,alone,283.98,15.77,434
+All,Without a partner,30–34,2012,saw_friends,26.57,2.82,434
+All,Without a partner,30–34,2013,friends,76.52,12.37,381
+All,Without a partner,30–34,2013,partner,0.0,0.0,381
+All,Without a partner,30–34,2013,alone,305.48,16.93,381
+All,Without a partner,30–34,2013,saw_friends,25.71,2.8,381
+All,Without a partner,30–34,2014,friends,83.94,14.39,314
+All,Without a partner,30–34,2014,partner,0.0,0.0,314
+All,Without a partner,30–34,2014,alone,290.76,16.78,314
+All,Without a partner,30–34,2014,saw_friends,26.52,3.39,314
+All,Without a partner,30–34,2015,friends,62.48,8.06,323
+All,Without a partner,30–34,2015,partner,0.0,0.0,323
+All,Without a partner,30–34,2015,alone,289.49,13.88,323
+All,Without a partner,30–34,2015,saw_friends,27.01,3.09,323
+All,Without a partner,30–34,2016,friends,80.31,12.01,310
+All,Without a partner,30–34,2016,partner,0.0,0.0,310
+All,Without a partner,30–34,2016,alone,284.94,14.98,310
+All,Without a partner,30–34,2016,saw_friends,32.88,3.85,310
+All,Without a partner,30–34,2017,friends,73.64,13.62,284
+All,Without a partner,30–34,2017,partner,0.0,0.0,284
+All,Without a partner,30–34,2017,alone,278.54,16.53,284
+All,Without a partner,30–34,2017,saw_friends,25.04,3.78,284
+All,Without a partner,30–34,2018,friends,51.79,8.66,284
+All,Without a partner,30–34,2018,partner,0.0,0.0,284
+All,Without a partner,30–34,2018,alone,300.57,17.11,284
+All,Without a partner,30–34,2018,saw_friends,17.05,2.51,284
+All,Without a partner,30–34,2019,friends,56.56,12.03,242
+All,Without a partner,30–34,2019,partner,0.0,0.0,242
+All,Without a partner,30–34,2019,alone,316.7,20.32,242
+All,Without a partner,30–34,2019,saw_friends,17.34,2.95,242
+All,Without a partner,30–34,2021,friends,32.21,6.39,246
+All,Without a partner,30–34,2021,partner,0.0,0.0,246
+All,Without a partner,30–34,2021,alone,377.1,18.58,246
+All,Without a partner,30–34,2021,saw_friends,13.04,2.45,246
+All,Without a partner,30–34,2022,friends,27.51,6.51,206
+All,Without a partner,30–34,2022,partner,0.0,0.0,206
+All,Without a partner,30–34,2022,alone,347.68,18.98,206
+All,Without a partner,30–34,2022,saw_friends,9.53,2.13,206
+All,Without a partner,30–34,2023,friends,30.24,9.34,181
+All,Without a partner,30–34,2023,partner,0.0,0.0,181
+All,Without a partner,30–34,2023,alone,334.17,19.9,181
+All,Without a partner,30–34,2023,saw_friends,15.47,3.52,181
+All,Without a partner,30–34,2024,friends,39.22,10.28,211
+All,Without a partner,30–34,2024,partner,0.0,0.0,211
+All,Without a partner,30–34,2024,alone,349.17,21.39,211
+All,Without a partner,30–34,2024,saw_friends,18.6,3.92,211
+All,Without a partner,30–34,2025,friends,63.61,17.14,171
+All,Without a partner,30–34,2025,partner,0.0,0.0,171
+All,Without a partner,30–34,2025,alone,382.36,23.83,171
+All,Without a partner,30–34,2025,saw_friends,20.97,4.64,171
+All,Without a partner,35–39,2003,friends,56.99,7.06,605
+All,Without a partner,35–39,2003,partner,0.0,0.0,605
+All,Without a partner,35–39,2003,alone,314.44,11.83,605
+All,Without a partner,35–39,2003,saw_friends,22.52,2.04,605
+All,Without a partner,35–39,2004,friends,66.77,9.86,386
+All,Without a partner,35–39,2004,partner,0.0,0.0,386
+All,Without a partner,35–39,2004,alone,303.42,14.3,386
+All,Without a partner,35–39,2004,saw_friends,24.73,2.88,386
+All,Without a partner,35–39,2005,friends,58.13,7.72,426
+All,Without a partner,35–39,2005,partner,0.0,0.0,426
+All,Without a partner,35–39,2005,alone,315.58,14.17,426
+All,Without a partner,35–39,2005,saw_friends,28.41,2.99,426
+All,Without a partner,35–39,2006,friends,59.8,8.84,395
+All,Without a partner,35–39,2006,partner,0.0,0.0,395
+All,Without a partner,35–39,2006,alone,295.06,14.55,395
+All,Without a partner,35–39,2006,saw_friends,23.35,2.71,395
+All,Without a partner,35–39,2007,friends,54.81,12.15,310
+All,Without a partner,35–39,2007,partner,0.0,0.0,310
+All,Without a partner,35–39,2007,alone,283.96,16.95,310
+All,Without a partner,35–39,2007,saw_friends,20.34,3.09,310
+All,Without a partner,35–39,2008,friends,60.49,8.65,401
+All,Without a partner,35–39,2008,partner,0.0,0.0,401
+All,Without a partner,35–39,2008,alone,311.14,15.02,401
+All,Without a partner,35–39,2008,saw_friends,26.46,3.31,401
+All,Without a partner,35–39,2009,friends,55.68,8.44,375
+All,Without a partner,35–39,2009,partner,0.0,0.0,375
+All,Without a partner,35–39,2009,alone,345.03,17.16,375
+All,Without a partner,35–39,2009,saw_friends,22.03,2.67,375
+All,Without a partner,35–39,2010,friends,62.19,11.29,404
+All,Without a partner,35–39,2010,partner,0.0,0.0,404
+All,Without a partner,35–39,2010,alone,314.16,16.27,404
+All,Without a partner,35–39,2010,saw_friends,22.56,2.64,404
+All,Without a partner,35–39,2011,friends,61.65,8.15,350
+All,Without a partner,35–39,2011,partner,0.0,0.0,350
+All,Without a partner,35–39,2011,alone,327.18,18.12,350
+All,Without a partner,35–39,2011,saw_friends,26.21,3.02,350
+All,Without a partner,35–39,2012,friends,57.21,8.22,366
+All,Without a partner,35–39,2012,partner,0.0,0.0,366
+All,Without a partner,35–39,2012,alone,298.01,17.44,366
+All,Without a partner,35–39,2012,saw_friends,24.22,3.07,366
+All,Without a partner,35–39,2013,friends,61.26,9.1,319
+All,Without a partner,35–39,2013,partner,0.0,0.0,319
+All,Without a partner,35–39,2013,alone,304.5,16.91,319
+All,Without a partner,35–39,2013,saw_friends,24.36,2.88,319
+All,Without a partner,35–39,2014,friends,70.36,13.45,320
+All,Without a partner,35–39,2014,partner,0.0,0.0,320
+All,Without a partner,35–39,2014,alone,297.84,17.4,320
+All,Without a partner,35–39,2014,saw_friends,24.18,3.37,320
+All,Without a partner,35–39,2015,friends,91.65,15.93,274
+All,Without a partner,35–39,2015,partner,0.0,0.0,274
+All,Without a partner,35–39,2015,alone,259.07,15.85,274
+All,Without a partner,35–39,2015,saw_friends,35.02,4.29,274
+All,Without a partner,35–39,2016,friends,72.47,11.77,301
+All,Without a partner,35–39,2016,partner,0.0,0.0,301
+All,Without a partner,35–39,2016,alone,290.04,18.51,301
+All,Without a partner,35–39,2016,saw_friends,25.55,3.29,301
+All,Without a partner,35–39,2017,friends,49.85,10.62,291
+All,Without a partner,35–39,2017,partner,0.0,0.0,291
+All,Without a partner,35–39,2017,alone,294.06,16.97,291
+All,Without a partner,35–39,2017,saw_friends,21.14,3.17,291
+All,Without a partner,35–39,2018,friends,39.74,7.36,276
+All,Without a partner,35–39,2018,partner,0.0,0.0,276
+All,Without a partner,35–39,2018,alone,347.34,22.56,276
+All,Without a partner,35–39,2018,saw_friends,20.95,3.09,276
+All,Without a partner,35–39,2019,friends,36.73,8.15,241
+All,Without a partner,35–39,2019,partner,0.0,0.0,241
+All,Without a partner,35–39,2019,alone,339.64,17.39,241
+All,Without a partner,35–39,2019,saw_friends,14.34,2.41,241
+All,Without a partner,35–39,2021,friends,24.09,4.92,237
+All,Without a partner,35–39,2021,partner,0.0,0.0,237
+All,Without a partner,35–39,2021,alone,316.89,17.46,237
+All,Without a partner,35–39,2021,saw_friends,12.5,2.61,237
+All,Without a partner,35–39,2022,friends,30.46,8.56,191
+All,Without a partner,35–39,2022,partner,0.0,0.0,191
+All,Without a partner,35–39,2022,alone,359.29,28.26,191
+All,Without a partner,35–39,2022,saw_friends,11.36,2.68,191
+All,Without a partner,35–39,2023,friends,43.58,12.47,201
+All,Without a partner,35–39,2023,partner,0.0,0.0,201
+All,Without a partner,35–39,2023,alone,309.38,17.79,201
+All,Without a partner,35–39,2023,saw_friends,18.54,3.75,201
+All,Without a partner,35–39,2024,friends,39.57,9.88,200
+All,Without a partner,35–39,2024,partner,0.0,0.0,200
+All,Without a partner,35–39,2024,alone,361.47,17.31,200
+All,Without a partner,35–39,2024,saw_friends,14.52,3.28,200
+All,Without a partner,35–39,2025,friends,41.41,13.98,160
+All,Without a partner,35–39,2025,partner,0.0,0.0,160
+All,Without a partner,35–39,2025,alone,332.64,20.54,160
+All,Without a partner,35–39,2025,saw_friends,15.6,3.48,160
+Men,All,15–19,2003,friends,156.3,9.54,720
+Men,All,15–19,2003,partner,4.22,1.67,720
+Men,All,15–19,2003,alone,201.16,7.67,720
+Men,All,15–19,2003,saw_friends,53.78,2.25,720
+Men,All,15–19,2004,friends,140.85,10.97,498
+Men,All,15–19,2004,partner,2.12,0.91,498
+Men,All,15–19,2004,alone,219.3,11.46,498
+Men,All,15–19,2004,saw_friends,49.12,2.75,498
+Men,All,15–19,2005,friends,142.55,11.58,444
+Men,All,15–19,2005,partner,1.22,0.79,444
+Men,All,15–19,2005,alone,206.58,10.71,444
+Men,All,15–19,2005,saw_friends,49.39,2.86,444
+Men,All,15–19,2006,friends,117.78,9.59,494
+Men,All,15–19,2006,partner,2.89,2.88,494
+Men,All,15–19,2006,alone,212.28,11.46,494
+Men,All,15–19,2006,saw_friends,51.14,2.79,494
+Men,All,15–19,2007,friends,115.38,9.46,438
+Men,All,15–19,2007,partner,9.15,8.16,438
+Men,All,15–19,2007,alone,235.3,10.81,438
+Men,All,15–19,2007,saw_friends,49.73,3.07,438
+Men,All,15–19,2008,friends,132.64,10.23,436
+Men,All,15–19,2008,partner,0.6,0.6,436
+Men,All,15–19,2008,alone,213.16,10.1,436
+Men,All,15–19,2008,saw_friends,55.28,2.97,436
+Men,All,15–19,2009,friends,123.26,11.24,409
+Men,All,15–19,2009,partner,0.34,0.34,409
+Men,All,15–19,2009,alone,219.5,9.99,409
+Men,All,15–19,2009,saw_friends,51.51,2.98,409
+Men,All,15–19,2010,friends,160.04,11.56,432
+Men,All,15–19,2010,partner,3.43,1.69,432
+Men,All,15–19,2010,alone,224.17,11.89,432
+Men,All,15–19,2010,saw_friends,58.7,2.77,432
+Men,All,15–19,2011,friends,157.79,13.15,379
+Men,All,15–19,2011,partner,14.63,12.57,379
+Men,All,15–19,2011,alone,214.52,10.29,379
+Men,All,15–19,2011,saw_friends,58.33,3.04,379
+Men,All,15–19,2012,friends,128.57,11.4,365
+Men,All,15–19,2012,partner,2.61,2.59,365
+Men,All,15–19,2012,alone,237.09,12.78,365
+Men,All,15–19,2012,saw_friends,54.91,3.28,365
+Men,All,15–19,2013,friends,128.86,14.25,317
+Men,All,15–19,2013,partner,1.43,1.38,317
+Men,All,15–19,2013,alone,240.07,12.73,317
+Men,All,15–19,2013,saw_friends,53.5,3.61,317
+Men,All,15–19,2014,friends,109.36,11.7,319
+Men,All,15–19,2014,partner,0.0,0.0,319
+Men,All,15–19,2014,alone,218.32,11.6,319
+Men,All,15–19,2014,saw_friends,52.31,3.38,319
+Men,All,15–19,2015,friends,119.7,12.61,273
+Men,All,15–19,2015,partner,4.53,4.03,273
+Men,All,15–19,2015,alone,250.09,16.84,273
+Men,All,15–19,2015,saw_friends,54.13,3.59,273
+Men,All,15–19,2016,friends,112.65,12.84,271
+Men,All,15–19,2016,partner,0.02,0.02,271
+Men,All,15–19,2016,alone,228.11,12.02,271
+Men,All,15–19,2016,saw_friends,49.8,3.67,271
+Men,All,15–19,2017,friends,96.17,11.73,235
+Men,All,15–19,2017,partner,0.2,0.16,235
+Men,All,15–19,2017,alone,249.19,16.13,235
+Men,All,15–19,2017,saw_friends,43.34,3.83,235
+Men,All,15–19,2018,friends,77.25,10.99,211
+Men,All,15–19,2018,partner,6.09,3.61,211
+Men,All,15–19,2018,alone,263.74,19.12,211
+Men,All,15–19,2018,saw_friends,41.17,4.16,211
+Men,All,15–19,2019,friends,85.32,11.48,201
+Men,All,15–19,2019,partner,3.14,2.55,201
+Men,All,15–19,2019,alone,266.21,19.2,201
+Men,All,15–19,2019,saw_friends,43.11,4.43,201
+Men,All,15–19,2021,friends,52.16,10.3,173
+Men,All,15–19,2021,partner,0.78,0.65,173
+Men,All,15–19,2021,alone,329.05,19.59,173
+Men,All,15–19,2021,saw_friends,25.52,4.43,173
+Men,All,15–19,2022,friends,62.82,15.3,135
+Men,All,15–19,2022,partner,8.72,4.89,135
+Men,All,15–19,2022,alone,317.88,25.29,135
+Men,All,15–19,2022,saw_friends,24.0,4.52,135
+Men,All,15–19,2023,friends,53.25,12.19,133
+Men,All,15–19,2023,partner,0.92,0.92,133
+Men,All,15–19,2023,alone,378.02,29.85,133
+Men,All,15–19,2023,saw_friends,29.04,4.89,133
+Men,All,15–19,2024,friends,48.98,9.31,126
+Men,All,15–19,2024,partner,5.07,4.58,126
+Men,All,15–19,2024,alone,310.71,24.97,126
+Men,All,15–19,2024,saw_friends,29.71,4.94,126
+Men,All,15–19,2025,friends,114.22,25.7,104
+Men,All,15–19,2025,partner,0.0,0.0,104
+Men,All,15–19,2025,alone,306.94,26.06,104
+Men,All,15–19,2025,saw_friends,45.32,6.56,104
+Men,All,20–24,2003,friends,116.06,11.18,437
+Men,All,20–24,2003,partner,55.48,7.15,437
+Men,All,20–24,2003,alone,243.38,12.31,437
+Men,All,20–24,2003,saw_friends,39.67,2.92,437
+Men,All,20–24,2004,friends,121.51,13.08,265
+Men,All,20–24,2004,partner,49.67,7.62,265
+Men,All,20–24,2004,alone,252.46,17.94,265
+Men,All,20–24,2004,saw_friends,42.55,3.65,265
+Men,All,20–24,2005,friends,139.47,17.32,273
+Men,All,20–24,2005,partner,54.34,8.6,273
+Men,All,20–24,2005,alone,214.67,14.58,273
+Men,All,20–24,2005,saw_friends,45.1,3.9,273
+Men,All,20–24,2006,friends,144.72,18.28,239
+Men,All,20–24,2006,partner,55.31,13.58,239
+Men,All,20–24,2006,alone,230.47,18.03,239
+Men,All,20–24,2006,saw_friends,42.74,4.42,239
+Men,All,20–24,2007,friends,112.98,17.41,238
+Men,All,20–24,2007,partner,46.93,8.8,238
+Men,All,20–24,2007,alone,250.12,19.07,238
+Men,All,20–24,2007,saw_friends,36.74,4.17,238
+Men,All,20–24,2008,friends,101.21,15.05,247
+Men,All,20–24,2008,partner,60.32,10.01,247
+Men,All,20–24,2008,alone,219.89,12.91,247
+Men,All,20–24,2008,saw_friends,31.27,3.7,247
+Men,All,20–24,2009,friends,98.66,12.27,261
+Men,All,20–24,2009,partner,60.15,10.25,261
+Men,All,20–24,2009,alone,250.9,15.26,261
+Men,All,20–24,2009,saw_friends,36.18,3.77,261
+Men,All,20–24,2010,friends,128.24,16.99,276
+Men,All,20–24,2010,partner,36.86,7.38,276
+Men,All,20–24,2010,alone,264.36,18.59,276
+Men,All,20–24,2010,saw_friends,37.25,3.83,276
+Men,All,20–24,2011,friends,120.55,15.69,247
+Men,All,20–24,2011,partner,60.53,11.62,247
+Men,All,20–24,2011,alone,238.16,13.83,247
+Men,All,20–24,2011,saw_friends,37.86,3.7,247
+Men,All,20–24,2012,friends,138.37,20.62,243
+Men,All,20–24,2012,partner,67.72,12.16,243
+Men,All,20–24,2012,alone,254.44,20.31,243
+Men,All,20–24,2012,saw_friends,41.71,4.49,243
+Men,All,20–24,2013,friends,119.3,15.22,225
+Men,All,20–24,2013,partner,34.7,7.34,225
+Men,All,20–24,2013,alone,280.35,18.47,225
+Men,All,20–24,2013,saw_friends,42.95,4.43,225
+Men,All,20–24,2014,friends,120.96,17.89,214
+Men,All,20–24,2014,partner,55.59,11.53,214
+Men,All,20–24,2014,alone,257.48,21.3,214
+Men,All,20–24,2014,saw_friends,36.18,4.32,214
+Men,All,20–24,2015,friends,97.0,13.65,208
+Men,All,20–24,2015,partner,64.32,18.14,208
+Men,All,20–24,2015,alone,263.49,17.96,208
+Men,All,20–24,2015,saw_friends,34.18,4.19,208
+Men,All,20–24,2016,friends,97.87,18.78,195
+Men,All,20–24,2016,partner,27.83,6.87,195
+Men,All,20–24,2016,alone,286.26,19.88,195
+Men,All,20–24,2016,saw_friends,27.0,4.1,195
+Men,All,20–24,2017,friends,98.62,18.64,161
+Men,All,20–24,2017,partner,49.65,12.4,161
+Men,All,20–24,2017,alone,266.89,24.75,161
+Men,All,20–24,2017,saw_friends,28.16,4.44,161
+Men,All,20–24,2018,friends,74.79,12.87,167
+Men,All,20–24,2018,partner,32.76,8.69,167
+Men,All,20–24,2018,alone,309.52,20.87,167
+Men,All,20–24,2018,saw_friends,32.24,4.53,167
+Men,All,20–24,2019,friends,67.47,16.78,160
+Men,All,20–24,2019,partner,67.4,13.4,160
+Men,All,20–24,2019,alone,318.97,24.73,160
+Men,All,20–24,2019,saw_friends,22.55,3.82,160
+Men,All,20–24,2021,friends,40.62,11.46,181
+Men,All,20–24,2021,partner,40.47,11.03,181
+Men,All,20–24,2021,alone,327.61,20.62,181
+Men,All,20–24,2021,saw_friends,13.06,2.85,181
+Men,All,20–24,2022,friends,58.41,14.28,142
+Men,All,20–24,2022,partner,47.12,12.11,142
+Men,All,20–24,2022,alone,342.54,24.76,142
+Men,All,20–24,2022,saw_friends,24.11,4.88,142
+Men,All,20–24,2023,friends,61.97,16.15,148
+Men,All,20–24,2023,partner,32.49,10.01,148
+Men,All,20–24,2023,alone,357.63,29.84,148
+Men,All,20–24,2023,saw_friends,17.48,3.57,148
+Men,All,20–24,2024,friends,68.37,18.83,147
+Men,All,20–24,2024,partner,52.9,16.39,147
+Men,All,20–24,2024,alone,315.94,23.23,147
+Men,All,20–24,2024,saw_friends,18.44,3.82,147
+Men,All,20–24,2025,friends,32.95,10.73,125
+Men,All,20–24,2025,partner,38.56,9.93,125
+Men,All,20–24,2025,alone,297.7,20.27,125
+Men,All,20–24,2025,saw_friends,15.97,3.49,125
+Men,All,25–29,2003,friends,71.6,9.02,574
+Men,All,25–29,2003,partner,149.5,10.52,574
+Men,All,25–29,2003,alone,217.23,10.12,574
+Men,All,25–29,2003,saw_friends,23.67,2.16,574
+Men,All,25–29,2004,friends,75.74,10.78,397
+Men,All,25–29,2004,partner,164.39,12.02,397
+Men,All,25–29,2004,alone,195.31,11.19,397
+Men,All,25–29,2004,saw_friends,26.95,2.82,397
+Men,All,25–29,2005,friends,54.62,7.41,383
+Men,All,25–29,2005,partner,172.06,13.28,383
+Men,All,25–29,2005,alone,217.89,14.36,383
+Men,All,25–29,2005,saw_friends,24.51,2.93,383
+Men,All,25–29,2006,friends,49.63,6.84,369
+Men,All,25–29,2006,partner,139.98,12.46,369
+Men,All,25–29,2006,alone,217.83,12.21,369
+Men,All,25–29,2006,saw_friends,20.88,2.51,369
+Men,All,25–29,2007,friends,67.86,9.99,377
+Men,All,25–29,2007,partner,143.93,12.25,377
+Men,All,25–29,2007,alone,222.85,16.12,377
+Men,All,25–29,2007,saw_friends,23.47,2.84,377
+Men,All,25–29,2008,friends,49.22,7.89,393
+Men,All,25–29,2008,partner,139.37,13.14,393
+Men,All,25–29,2008,alone,219.14,12.66,393
+Men,All,25–29,2008,saw_friends,18.52,2.32,393
+Men,All,25–29,2009,friends,64.94,10.76,362
+Men,All,25–29,2009,partner,155.38,14.85,362
+Men,All,25–29,2009,alone,224.13,15.64,362
+Men,All,25–29,2009,saw_friends,21.98,2.91,362
+Men,All,25–29,2010,friends,88.15,11.54,386
+Men,All,25–29,2010,partner,142.54,14.17,386
+Men,All,25–29,2010,alone,240.48,14.74,386
+Men,All,25–29,2010,saw_friends,32.97,3.24,386
+Men,All,25–29,2011,friends,71.61,9.65,343
+Men,All,25–29,2011,partner,115.15,12.72,343
+Men,All,25–29,2011,alone,233.94,14.93,343
+Men,All,25–29,2011,saw_friends,27.43,3.31,343
+Men,All,25–29,2012,friends,83.5,11.38,361
+Men,All,25–29,2012,partner,129.75,13.93,361
+Men,All,25–29,2012,alone,243.14,13.55,361
+Men,All,25–29,2012,saw_friends,28.33,3.03,361
+Men,All,25–29,2013,friends,73.06,14.38,295
+Men,All,25–29,2013,partner,148.56,17.25,295
+Men,All,25–29,2013,alone,220.82,14.68,295
+Men,All,25–29,2013,saw_friends,27.1,3.49,295
+Men,All,25–29,2014,friends,68.02,9.88,326
+Men,All,25–29,2014,partner,149.98,13.79,326
+Men,All,25–29,2014,alone,224.04,13.85,326
+Men,All,25–29,2014,saw_friends,23.47,2.81,326
+Men,All,25–29,2015,friends,59.5,8.33,289
+Men,All,25–29,2015,partner,142.09,16.16,289
+Men,All,25–29,2015,alone,246.08,13.8,289
+Men,All,25–29,2015,saw_friends,26.18,3.24,289
+Men,All,25–29,2016,friends,61.57,9.91,297
+Men,All,25–29,2016,partner,136.72,15.07,297
+Men,All,25–29,2016,alone,251.97,16.4,297
+Men,All,25–29,2016,saw_friends,22.58,3.15,297
+Men,All,25–29,2017,friends,60.42,9.91,290
+Men,All,25–29,2017,partner,128.38,15.45,290
+Men,All,25–29,2017,alone,248.5,15.18,290
+Men,All,25–29,2017,saw_friends,21.33,2.99,290
+Men,All,25–29,2018,friends,49.27,9.11,248
+Men,All,25–29,2018,partner,136.21,15.81,248
+Men,All,25–29,2018,alone,259.08,16.88,248
+Men,All,25–29,2018,saw_friends,18.15,2.92,248
+Men,All,25–29,2019,friends,39.44,7.96,288
+Men,All,25–29,2019,partner,139.69,14.41,288
+Men,All,25–29,2019,alone,275.8,17.8,288
+Men,All,25–29,2019,saw_friends,17.93,2.71,288
+Men,All,25–29,2021,friends,29.19,6.31,257
+Men,All,25–29,2021,partner,120.56,14.74,257
+Men,All,25–29,2021,alone,294.83,16.68,257
+Men,All,25–29,2021,saw_friends,11.43,2.51,257
+Men,All,25–29,2022,friends,23.17,5.43,233
+Men,All,25–29,2022,partner,136.22,15.18,233
+Men,All,25–29,2022,alone,262.83,14.82,233
+Men,All,25–29,2022,saw_friends,10.09,2.22,233
+Men,All,25–29,2023,friends,33.95,7.07,236
+Men,All,25–29,2023,partner,130.79,16.32,236
+Men,All,25–29,2023,alone,266.62,16.55,236
+Men,All,25–29,2023,saw_friends,13.83,2.59,236
+Men,All,25–29,2024,friends,39.83,9.13,216
+Men,All,25–29,2024,partner,149.39,16.1,216
+Men,All,25–29,2024,alone,281.39,16.91,216
+Men,All,25–29,2024,saw_friends,14.35,2.62,216
+Men,All,25–29,2025,friends,27.6,12.65,163
+Men,All,25–29,2025,partner,98.85,15.34,163
+Men,All,25–29,2025,alone,341.57,24.39,163
+Men,All,25–29,2025,saw_friends,10.3,2.89,163
+Men,All,30–34,2003,friends,56.84,5.99,864
+Men,All,30–34,2003,partner,188.82,8.54,864
+Men,All,30–34,2003,alone,207.25,7.93,864
+Men,All,30–34,2003,saw_friends,21.9,1.84,864
+Men,All,30–34,2004,friends,54.32,5.98,583
+Men,All,30–34,2004,partner,190.44,10.38,583
+Men,All,30–34,2004,alone,203.63,9.01,583
+Men,All,30–34,2004,saw_friends,23.16,2.27,583
+Men,All,30–34,2005,friends,43.37,6.52,507
+Men,All,30–34,2005,partner,187.98,13.83,507
+Men,All,30–34,2005,alone,214.51,11.64,507
+Men,All,30–34,2005,saw_friends,19.92,2.48,507
+Men,All,30–34,2006,friends,42.51,5.85,483
+Men,All,30–34,2006,partner,194.55,12.67,483
+Men,All,30–34,2006,alone,232.08,18.19,483
+Men,All,30–34,2006,saw_friends,20.01,2.65,483
+Men,All,30–34,2007,friends,52.72,7.35,450
+Men,All,30–34,2007,partner,181.55,13.26,450
+Men,All,30–34,2007,alone,218.11,17.1,450
+Men,All,30–34,2007,saw_friends,22.52,2.7,450
+Men,All,30–34,2008,friends,42.59,8.34,489
+Men,All,30–34,2008,partner,193.74,12.61,489
+Men,All,30–34,2008,alone,193.31,10.79,489
+Men,All,30–34,2008,saw_friends,15.34,2.16,489
+Men,All,30–34,2009,friends,43.21,5.37,515
+Men,All,30–34,2009,partner,214.74,14.61,515
+Men,All,30–34,2009,alone,216.4,12.49,515
+Men,All,30–34,2009,saw_friends,19.31,2.12,515
+Men,All,30–34,2010,friends,51.63,6.37,503
+Men,All,30–34,2010,partner,189.88,11.67,503
+Men,All,30–34,2010,alone,210.89,11.82,503
+Men,All,30–34,2010,saw_friends,20.52,2.29,503
+Men,All,30–34,2011,friends,40.87,5.91,456
+Men,All,30–34,2011,partner,193.98,12.85,456
+Men,All,30–34,2011,alone,220.45,16.06,456
+Men,All,30–34,2011,saw_friends,17.86,2.32,456
+Men,All,30–34,2012,friends,52.07,6.8,498
+Men,All,30–34,2012,partner,191.08,12.04,498
+Men,All,30–34,2012,alone,200.39,11.31,498
+Men,All,30–34,2012,saw_friends,19.8,2.31,498
+Men,All,30–34,2013,friends,55.63,8.6,476
+Men,All,30–34,2013,partner,201.15,12.97,476
+Men,All,30–34,2013,alone,212.9,12.99,476
+Men,All,30–34,2013,saw_friends,20.53,2.17,476
+Men,All,30–34,2014,friends,58.84,8.7,465
+Men,All,30–34,2014,partner,197.07,11.56,465
+Men,All,30–34,2014,alone,198.02,9.86,465
+Men,All,30–34,2014,saw_friends,21.25,2.46,465
+Men,All,30–34,2015,friends,39.32,5.26,404
+Men,All,30–34,2015,partner,210.96,14.38,404
+Men,All,30–34,2015,alone,199.36,12.88,404
+Men,All,30–34,2015,saw_friends,18.02,2.27,404
+Men,All,30–34,2016,friends,43.13,7.31,384
+Men,All,30–34,2016,partner,183.25,13.76,384
+Men,All,30–34,2016,alone,223.82,11.61,384
+Men,All,30–34,2016,saw_friends,19.53,2.63,384
+Men,All,30–34,2017,friends,52.95,8.89,386
+Men,All,30–34,2017,partner,178.8,11.67,386
+Men,All,30–34,2017,alone,210.74,12.31,386
+Men,All,30–34,2017,saw_friends,20.28,2.87,386
+Men,All,30–34,2018,friends,38.98,8.37,353
+Men,All,30–34,2018,partner,163.81,13.9,353
+Men,All,30–34,2018,alone,246.39,14.66,353
+Men,All,30–34,2018,saw_friends,14.38,2.43,353
+Men,All,30–34,2019,friends,41.93,7.79,360
+Men,All,30–34,2019,partner,199.89,14.64,360
+Men,All,30–34,2019,alone,222.27,13.96,360
+Men,All,30–34,2019,saw_friends,16.77,2.5,360
+Men,All,30–34,2021,friends,18.28,3.77,339
+Men,All,30–34,2021,partner,204.58,14.82,339
+Men,All,30–34,2021,alone,252.88,14.95,339
+Men,All,30–34,2021,saw_friends,7.82,1.46,339
+Men,All,30–34,2022,friends,19.98,4.38,312
+Men,All,30–34,2022,partner,195.63,15.56,312
+Men,All,30–34,2022,alone,261.53,15.12,312
+Men,All,30–34,2022,saw_friends,7.66,1.46,312
+Men,All,30–34,2023,friends,20.14,4.33,275
+Men,All,30–34,2023,partner,189.6,15.97,275
+Men,All,30–34,2023,alone,236.09,14.07,275
+Men,All,30–34,2023,saw_friends,11.72,2.37,275
+Men,All,30–34,2024,friends,37.15,8.61,293
+Men,All,30–34,2024,partner,185.83,17.05,293
+Men,All,30–34,2024,alone,283.43,17.58,293
+Men,All,30–34,2024,saw_friends,15.94,3.0,293
+Men,All,30–34,2025,friends,26.37,7.99,230
+Men,All,30–34,2025,partner,163.42,15.89,230
+Men,All,30–34,2025,alone,285.73,18.18,230
+Men,All,30–34,2025,saw_friends,10.26,2.41,230
+Men,All,35–39,2003,friends,29.5,3.26,1009
+Men,All,35–39,2003,partner,213.03,8.72,1009
+Men,All,35–39,2003,alone,214.14,8.06,1009
+Men,All,35–39,2003,saw_friends,14.47,1.24,1009
+Men,All,35–39,2004,friends,39.95,5.64,623
+Men,All,35–39,2004,partner,189.82,10.77,623
+Men,All,35–39,2004,alone,222.44,10.31,623
+Men,All,35–39,2004,saw_friends,17.04,2.05,623
+Men,All,35–39,2005,friends,41.52,5.66,652
+Men,All,35–39,2005,partner,203.78,11.47,652
+Men,All,35–39,2005,alone,231.04,9.88,652
+Men,All,35–39,2005,saw_friends,18.61,2.08,652
+Men,All,35–39,2006,friends,30.85,4.6,599
+Men,All,35–39,2006,partner,182.83,9.85,599
+Men,All,35–39,2006,alone,206.5,9.84,599
+Men,All,35–39,2006,saw_friends,13.69,1.55,599
+Men,All,35–39,2007,friends,34.27,6.47,574
+Men,All,35–39,2007,partner,186.93,10.54,574
+Men,All,35–39,2007,alone,213.98,11.84,574
+Men,All,35–39,2007,saw_friends,14.32,1.82,574
+Men,All,35–39,2008,friends,40.22,5.47,619
+Men,All,35–39,2008,partner,203.77,10.73,619
+Men,All,35–39,2008,alone,210.74,10.96,619
+Men,All,35–39,2008,saw_friends,17.32,1.97,619
+Men,All,35–39,2009,friends,33.89,5.2,608
+Men,All,35–39,2009,partner,222.21,11.56,608
+Men,All,35–39,2009,alone,220.92,11.59,608
+Men,All,35–39,2009,saw_friends,13.52,1.68,608
+Men,All,35–39,2010,friends,43.58,7.56,573
+Men,All,35–39,2010,partner,203.3,10.9,573
+Men,All,35–39,2010,alone,223.98,11.82,573
+Men,All,35–39,2010,saw_friends,16.63,1.92,573
+Men,All,35–39,2011,friends,49.66,7.39,547
+Men,All,35–39,2011,partner,195.3,12.31,547
+Men,All,35–39,2011,alone,218.74,12.27,547
+Men,All,35–39,2011,saw_friends,19.62,2.23,547
+Men,All,35–39,2012,friends,38.67,5.05,543
+Men,All,35–39,2012,partner,208.86,11.64,543
+Men,All,35–39,2012,alone,210.99,10.25,543
+Men,All,35–39,2012,saw_friends,15.93,1.83,543
+Men,All,35–39,2013,friends,40.38,5.55,468
+Men,All,35–39,2013,partner,209.94,12.11,468
+Men,All,35–39,2013,alone,205.9,10.67,468
+Men,All,35–39,2013,saw_friends,17.14,1.9,468
+Men,All,35–39,2014,friends,42.52,7.92,459
+Men,All,35–39,2014,partner,190.42,12.72,459
+Men,All,35–39,2014,alone,214.32,11.84,459
+Men,All,35–39,2014,saw_friends,17.03,2.27,459
+Men,All,35–39,2015,friends,49.53,8.84,431
+Men,All,35–39,2015,partner,210.65,13.7,431
+Men,All,35–39,2015,alone,183.69,10.24,431
+Men,All,35–39,2015,saw_friends,21.41,2.82,431
+Men,All,35–39,2016,friends,39.2,6.41,447
+Men,All,35–39,2016,partner,207.45,12.9,447
+Men,All,35–39,2016,alone,195.11,12.93,447
+Men,All,35–39,2016,saw_friends,15.5,2.08,447
+Men,All,35–39,2017,friends,36.57,6.57,471
+Men,All,35–39,2017,partner,210.28,12.75,471
+Men,All,35–39,2017,alone,193.22,11.41,471
+Men,All,35–39,2017,saw_friends,16.2,2.02,471
+Men,All,35–39,2018,friends,31.44,5.88,403
+Men,All,35–39,2018,partner,180.93,12.52,403
+Men,All,35–39,2018,alone,248.56,16.32,403
+Men,All,35–39,2018,saw_friends,12.18,1.82,403
+Men,All,35–39,2019,friends,20.65,4.37,402
+Men,All,35–39,2019,partner,202.6,14.74,402
+Men,All,35–39,2019,alone,232.17,11.53,402
+Men,All,35–39,2019,saw_friends,9.79,1.5,402
+Men,All,35–39,2021,friends,14.75,3.01,390
+Men,All,35–39,2021,partner,230.87,13.92,390
+Men,All,35–39,2021,alone,218.4,12.72,390
+Men,All,35–39,2021,saw_friends,7.6,1.49,390
+Men,All,35–39,2022,friends,21.05,4.93,317
+Men,All,35–39,2022,partner,209.32,14.9,317
+Men,All,35–39,2022,alone,249.55,17.56,317
+Men,All,35–39,2022,saw_friends,8.61,1.71,317
+Men,All,35–39,2023,friends,32.62,7.98,329
+Men,All,35–39,2023,partner,220.06,15.46,329
+Men,All,35–39,2023,alone,216.25,11.74,329
+Men,All,35–39,2023,saw_friends,12.21,2.12,329
+Men,All,35–39,2024,friends,22.57,5.24,314
+Men,All,35–39,2024,partner,216.12,18.17,314
+Men,All,35–39,2024,alone,240.99,15.23,314
+Men,All,35–39,2024,saw_friends,9.13,1.98,314
+Men,All,35–39,2025,friends,17.44,3.97,240
+Men,All,35–39,2025,partner,214.79,19.15,240
+Men,All,35–39,2025,alone,228.32,14.51,240
+Men,All,35–39,2025,saw_friends,10.7,2.18,240
+Men,With a partner,20–24,2003,friends,55.49,19.75,107
+Men,With a partner,20–24,2003,partner,284.68,26.1,107
+Men,With a partner,20–24,2003,alone,144.92,19.29,107
+Men,With a partner,20–24,2003,saw_friends,21.56,5.08,107
+Men,With a partner,25–29,2003,friends,34.22,5.65,339
+Men,With a partner,25–29,2003,partner,268.8,15.37,339
+Men,With a partner,25–29,2003,alone,166.52,12.55,339
+Men,With a partner,25–29,2003,saw_friends,17.32,2.45,339
+Men,With a partner,25–29,2004,friends,46.89,13.11,241
+Men,With a partner,25–29,2004,partner,272.42,16.03,241
+Men,With a partner,25–29,2004,alone,144.72,12.93,241
+Men,With a partner,25–29,2004,saw_friends,16.25,2.99,241
+Men,With a partner,25–29,2005,friends,35.12,7.91,220
+Men,With a partner,25–29,2005,partner,297.18,18.28,220
+Men,With a partner,25–29,2005,alone,168.18,19.26,220
+Men,With a partner,25–29,2005,saw_friends,19.39,3.8,220
+Men,With a partner,25–29,2006,friends,20.97,5.41,198
+Men,With a partner,25–29,2006,partner,266.36,18.33,198
+Men,With a partner,25–29,2006,alone,140.44,13.26,198
+Men,With a partner,25–29,2006,saw_friends,13.94,3.02,198
+Men,With a partner,25–29,2007,friends,24.62,6.54,201
+Men,With a partner,25–29,2007,partner,293.49,19.33,201
+Men,With a partner,25–29,2007,alone,170.2,22.62,201
+Men,With a partner,25–29,2007,saw_friends,11.35,2.78,201
+Men,With a partner,25–29,2008,friends,17.65,4.45,203
+Men,With a partner,25–29,2008,partner,267.54,21.54,203
+Men,With a partner,25–29,2008,alone,143.26,12.77,203
+Men,With a partner,25–29,2008,saw_friends,8.0,1.91,203
+Men,With a partner,25–29,2009,friends,49.94,14.14,199
+Men,With a partner,25–29,2009,partner,306.42,23.14,199
+Men,With a partner,25–29,2009,alone,152.58,13.71,199
+Men,With a partner,25–29,2009,saw_friends,16.06,3.8,199
+Men,With a partner,25–29,2010,friends,39.74,8.62,180
+Men,With a partner,25–29,2010,partner,341.6,24.02,180
+Men,With a partner,25–29,2010,alone,153.59,14.98,180
+Men,With a partner,25–29,2010,saw_friends,17.45,3.13,180
+Men,With a partner,25–29,2011,friends,58.12,15.01,162
+Men,With a partner,25–29,2011,partner,290.05,21.79,162
+Men,With a partner,25–29,2011,alone,145.29,14.33,162
+Men,With a partner,25–29,2011,saw_friends,17.6,3.56,162
+Men,With a partner,25–29,2012,friends,39.92,10.35,159
+Men,With a partner,25–29,2012,partner,324.87,23.95,159
+Men,With a partner,25–29,2012,alone,145.73,15.17,159
+Men,With a partner,25–29,2012,saw_friends,18.4,3.91,159
+Men,With a partner,25–29,2013,friends,37.34,9.98,147
+Men,With a partner,25–29,2013,partner,320.02,28.23,147
+Men,With a partner,25–29,2013,alone,149.06,17.0,147
+Men,With a partner,25–29,2013,saw_friends,17.56,3.86,147
+Men,With a partner,25–29,2014,friends,53.33,13.01,171
+Men,With a partner,25–29,2014,partner,276.52,19.89,171
+Men,With a partner,25–29,2014,alone,162.92,14.91,171
+Men,With a partner,25–29,2014,saw_friends,18.16,3.53,171
+Men,With a partner,25–29,2015,friends,41.06,10.05,130
+Men,With a partner,25–29,2015,partner,312.07,24.16,130
+Men,With a partner,25–29,2015,alone,179.14,20.49,130
+Men,With a partner,25–29,2015,saw_friends,17.25,3.65,130
+Men,With a partner,25–29,2016,friends,23.43,7.85,139
+Men,With a partner,25–29,2016,partner,326.42,22.45,139
+Men,With a partner,25–29,2016,alone,151.07,14.6,139
+Men,With a partner,25–29,2016,saw_friends,12.16,3.26,139
+Men,With a partner,25–29,2017,friends,32.81,11.5,125
+Men,With a partner,25–29,2017,partner,304.99,21.89,125
+Men,With a partner,25–29,2017,alone,190.24,18.86,125
+Men,With a partner,25–29,2017,saw_friends,11.32,2.92,125
+Men,With a partner,25–29,2018,friends,46.7,12.5,118
+Men,With a partner,25–29,2018,partner,301.26,25.74,118
+Men,With a partner,25–29,2018,alone,165.92,17.77,118
+Men,With a partner,25–29,2018,saw_friends,17.75,4.01,118
+Men,With a partner,25–29,2019,friends,28.21,7.32,140
+Men,With a partner,25–29,2019,partner,301.98,22.36,140
+Men,With a partner,25–29,2019,alone,180.45,18.17,140
+Men,With a partner,25–29,2019,saw_friends,16.08,3.7,140
+Men,With a partner,25–29,2021,friends,11.63,4.93,108
+Men,With a partner,25–29,2021,partner,288.88,29.21,108
+Men,With a partner,25–29,2021,alone,177.98,19.03,108
+Men,With a partner,25–29,2021,saw_friends,5.88,2.35,108
+Men,With a partner,25–29,2022,friends,7.39,3.21,117
+Men,With a partner,25–29,2022,partner,301.04,24.08,117
+Men,With a partner,25–29,2022,alone,169.14,15.96,117
+Men,With a partner,25–29,2022,saw_friends,4.76,2.02,117
+Men,With a partner,25–29,2023,friends,24.89,8.94,104
+Men,With a partner,25–29,2023,partner,303.99,26.67,104
+Men,With a partner,25–29,2023,alone,155.37,18.38,104
+Men,With a partner,25–29,2023,saw_friends,12.12,4.01,104
+Men,With a partner,25–29,2024,friends,25.94,8.96,113
+Men,With a partner,25–29,2024,partner,297.6,24.02,113
+Men,With a partner,25–29,2024,alone,173.72,18.87,113
+Men,With a partner,25–29,2024,saw_friends,9.99,3.05,113
+Men,With a partner,30–34,2003,friends,36.83,4.98,625
+Men,With a partner,30–34,2003,partner,265.24,10.19,625
+Men,With a partner,30–34,2003,alone,162.25,7.41,625
+Men,With a partner,30–34,2003,saw_friends,16.63,1.84,625
+Men,With a partner,30–34,2004,friends,32.95,5.18,416
+Men,With a partner,30–34,2004,partner,278.26,13.15,416
+Men,With a partner,30–34,2004,alone,156.11,8.99,416
+Men,With a partner,30–34,2004,saw_friends,17.86,2.44,416
+Men,With a partner,30–34,2005,friends,25.02,4.64,368
+Men,With a partner,30–34,2005,partner,278.65,17.59,368
+Men,With a partner,30–34,2005,alone,158.1,9.7,368
+Men,With a partner,30–34,2005,saw_friends,16.64,2.83,368
+Men,With a partner,30–34,2006,friends,28.29,5.65,354
+Men,With a partner,30–34,2006,partner,274.65,15.08,354
+Men,With a partner,30–34,2006,alone,176.2,18.85,354
+Men,With a partner,30–34,2006,saw_friends,15.23,2.83,354
+Men,With a partner,30–34,2007,friends,35.46,8.01,312
+Men,With a partner,30–34,2007,partner,277.83,16.24,312
+Men,With a partner,30–34,2007,alone,154.54,10.37,312
+Men,With a partner,30–34,2007,saw_friends,16.24,2.89,312
+Men,With a partner,30–34,2008,friends,31.3,9.47,347
+Men,With a partner,30–34,2008,partner,285.44,15.88,347
+Men,With a partner,30–34,2008,alone,138.22,9.07,347
+Men,With a partner,30–34,2008,saw_friends,12.11,2.29,347
+Men,With a partner,30–34,2009,friends,32.96,5.32,356
+Men,With a partner,30–34,2009,partner,327.86,17.75,356
+Men,With a partner,30–34,2009,alone,161.23,11.71,356
+Men,With a partner,30–34,2009,saw_friends,16.54,2.44,356
+Men,With a partner,30–34,2010,friends,29.66,5.69,340
+Men,With a partner,30–34,2010,partner,274.34,14.26,340
+Men,With a partner,30–34,2010,alone,174.12,14.37,340
+Men,With a partner,30–34,2010,saw_friends,14.07,2.35,340
+Men,With a partner,30–34,2011,friends,26.77,5.58,306
+Men,With a partner,30–34,2011,partner,287.9,14.89,306
+Men,With a partner,30–34,2011,alone,145.89,11.57,306
+Men,With a partner,30–34,2011,saw_friends,12.76,2.16,306
+Men,With a partner,30–34,2012,friends,31.34,5.54,324
+Men,With a partner,30–34,2012,partner,301.75,13.99,324
+Men,With a partner,30–34,2012,alone,138.25,8.9,324
+Men,With a partner,30–34,2012,saw_friends,14.91,2.75,324
+Men,With a partner,30–34,2013,friends,32.18,5.56,317
+Men,With a partner,30–34,2013,partner,303.33,15.25,317
+Men,With a partner,30–34,2013,alone,147.73,9.97,317
+Men,With a partner,30–34,2013,saw_friends,16.17,2.38,317
+Men,With a partner,30–34,2014,friends,41.97,9.11,342
+Men,With a partner,30–34,2014,partner,267.63,13.39,342
+Men,With a partner,30–34,2014,alone,153.63,8.7,342
+Men,With a partner,30–34,2014,saw_friends,16.95,2.78,342
+Men,With a partner,30–34,2015,friends,24.43,5.04,270
+Men,With a partner,30–34,2015,partner,301.47,17.46,270
+Men,With a partner,30–34,2015,alone,147.71,14.56,270
+Men,With a partner,30–34,2015,saw_friends,12.47,2.29,270
+Men,With a partner,30–34,2016,friends,27.67,6.02,251
+Men,With a partner,30–34,2016,partner,288.99,16.69,251
+Men,With a partner,30–34,2016,alone,159.16,10.83,251
+Men,With a partner,30–34,2016,saw_friends,14.31,2.66,251
+Men,With a partner,30–34,2017,friends,25.12,5.05,260
+Men,With a partner,30–34,2017,partner,254.17,14.16,260
+Men,With a partner,30–34,2017,alone,162.34,13.08,260
+Men,With a partner,30–34,2017,saw_friends,13.58,2.78,260
+Men,With a partner,30–34,2018,friends,32.28,11.96,218
+Men,With a partner,30–34,2018,partner,277.61,19.15,218
+Men,With a partner,30–34,2018,alone,168.79,14.34,218
+Men,With a partner,30–34,2018,saw_friends,12.79,3.37,218
+Men,With a partner,30–34,2019,friends,25.08,5.38,236
+Men,With a partner,30–34,2019,partner,306.5,18.29,236
+Men,With a partner,30–34,2019,alone,144.46,10.17,236
+Men,With a partner,30–34,2019,saw_friends,15.95,3.11,236
+Men,With a partner,30–34,2021,friends,9.05,2.84,228
+Men,With a partner,30–34,2021,partner,305.2,17.56,228
+Men,With a partner,30–34,2021,alone,166.44,11.56,228
+Men,With a partner,30–34,2021,saw_friends,4.84,1.27,228
+Men,With a partner,30–34,2022,friends,13.59,3.98,198
+Men,With a partner,30–34,2022,partner,320.08,20.41,198
+Men,With a partner,30–34,2022,alone,176.37,12.82,198
+Men,With a partner,30–34,2022,saw_friends,6.07,1.64,198
+Men,With a partner,30–34,2023,friends,17.74,4.62,177
+Men,With a partner,30–34,2023,partner,301.95,21.24,177
+Men,With a partner,30–34,2023,alone,157.8,11.8,177
+Men,With a partner,30–34,2023,saw_friends,9.43,2.26,177
+Men,With a partner,30–34,2024,friends,23.92,7.95,172
+Men,With a partner,30–34,2024,partner,338.8,23.14,172
+Men,With a partner,30–34,2024,alone,193.88,20.44,172
+Men,With a partner,30–34,2024,saw_friends,8.05,1.95,172
+Men,With a partner,30–34,2025,friends,5.55,2.2,133
+Men,With a partner,30–34,2025,partner,292.71,21.94,133
+Men,With a partner,30–34,2025,alone,183.51,15.16,133
+Men,With a partner,30–34,2025,saw_friends,3.61,1.41,133
+Men,With a partner,35–39,2003,friends,18.64,2.21,772
+Men,With a partner,35–39,2003,partner,275.75,9.96,772
+Men,With a partner,35–39,2003,alone,173.99,7.89,772
+Men,With a partner,35–39,2003,saw_friends,12.27,1.32,772
+Men,With a partner,35–39,2004,friends,29.19,5.59,472
+Men,With a partner,35–39,2004,partner,256.41,12.29,472
+Men,With a partner,35–39,2004,alone,190.24,11.41,472
+Men,With a partner,35–39,2004,saw_friends,14.31,2.29,472
+Men,With a partner,35–39,2005,friends,36.14,6.98,485
+Men,With a partner,35–39,2005,partner,282.5,13.2,485
+Men,With a partner,35–39,2005,alone,194.27,10.14,485
+Men,With a partner,35–39,2005,saw_friends,14.11,2.12,485
+Men,With a partner,35–39,2006,friends,18.84,4.46,435
+Men,With a partner,35–39,2006,partner,262.52,11.31,435
+Men,With a partner,35–39,2006,alone,158.77,8.51,435
+Men,With a partner,35–39,2006,saw_friends,10.33,1.61,435
+Men,With a partner,35–39,2007,friends,22.44,3.78,426
+Men,With a partner,35–39,2007,partner,266.57,12.36,426
+Men,With a partner,35–39,2007,alone,178.77,13.4,426
+Men,With a partner,35–39,2007,saw_friends,11.67,1.69,426
+Men,With a partner,35–39,2008,friends,27.86,5.16,447
+Men,With a partner,35–39,2008,partner,274.85,12.82,447
+Men,With a partner,35–39,2008,alone,176.42,12.78,447
+Men,With a partner,35–39,2008,saw_friends,12.5,1.89,447
+Men,With a partner,35–39,2009,friends,23.1,4.76,455
+Men,With a partner,35–39,2009,partner,302.32,12.78,455
+Men,With a partner,35–39,2009,alone,162.12,9.12,455
+Men,With a partner,35–39,2009,saw_friends,9.91,1.63,455
+Men,With a partner,35–39,2010,friends,30.27,6.05,437
+Men,With a partner,35–39,2010,partner,265.45,12.53,437
+Men,With a partner,35–39,2010,alone,192.57,12.52,437
+Men,With a partner,35–39,2010,saw_friends,13.22,2.0,437
+Men,With a partner,35–39,2011,friends,40.67,8.79,400
+Men,With a partner,35–39,2011,partner,266.01,14.18,400
+Men,With a partner,35–39,2011,alone,171.28,11.42,400
+Men,With a partner,35–39,2011,saw_friends,16.93,2.59,400
+Men,With a partner,35–39,2012,friends,31.02,5.58,387
+Men,With a partner,35–39,2012,partner,294.1,13.04,387
+Men,With a partner,35–39,2012,alone,159.84,8.36,387
+Men,With a partner,35–39,2012,saw_friends,12.88,2.01,387
+Men,With a partner,35–39,2013,friends,26.0,4.88,335
+Men,With a partner,35–39,2013,partner,280.84,13.83,335
+Men,With a partner,35–39,2013,alone,157.38,9.19,335
+Men,With a partner,35–39,2013,saw_friends,13.57,2.03,335
+Men,With a partner,35–39,2014,friends,28.82,6.34,322
+Men,With a partner,35–39,2014,partner,263.76,15.5,322
+Men,With a partner,35–39,2014,alone,163.65,11.23,322
+Men,With a partner,35–39,2014,saw_friends,13.54,2.3,322
+Men,With a partner,35–39,2015,friends,22.5,4.49,318
+Men,With a partner,35–39,2015,partner,293.49,15.72,318
+Men,With a partner,35–39,2015,alone,150.51,10.57,318
+Men,With a partner,35–39,2015,saw_friends,13.36,2.35,318
+Men,With a partner,35–39,2016,friends,24.33,4.68,334
+Men,With a partner,35–39,2016,partner,276.52,15.4,334
+Men,With a partner,35–39,2016,alone,153.31,10.63,334
+Men,With a partner,35–39,2016,saw_friends,11.36,1.86,334
+Men,With a partner,35–39,2017,friends,22.77,4.46,338
+Men,With a partner,35–39,2017,partner,285.17,15.38,338
+Men,With a partner,35–39,2017,alone,144.31,9.37,338
+Men,With a partner,35–39,2017,saw_friends,13.11,2.13,338
+Men,With a partner,35–39,2018,friends,25.38,6.36,284
+Men,With a partner,35–39,2018,partner,267.41,14.54,284
+Men,With a partner,35–39,2018,alone,162.33,10.96,284
+Men,With a partner,35–39,2018,saw_friends,10.26,1.97,284
+Men,With a partner,35–39,2019,friends,16.05,3.45,296
+Men,With a partner,35–39,2019,partner,281.93,17.89,296
+Men,With a partner,35–39,2019,alone,184.01,11.88,296
+Men,With a partner,35–39,2019,saw_friends,8.17,1.58,296
+Men,With a partner,35–39,2021,friends,11.75,3.17,291
+Men,With a partner,35–39,2021,partner,299.14,15.83,291
+Men,With a partner,35–39,2021,alone,170.28,13.65,291
+Men,With a partner,35–39,2021,saw_friends,6.8,1.67,291
+Men,With a partner,35–39,2022,friends,8.55,2.67,224
+Men,With a partner,35–39,2022,partner,294.32,18.06,224
+Men,With a partner,35–39,2022,alone,178.06,14.04,224
+Men,With a partner,35–39,2022,saw_friends,4.91,1.47,224
+Men,With a partner,35–39,2023,friends,20.37,5.9,242
+Men,With a partner,35–39,2023,partner,300.1,19.0,242
+Men,With a partner,35–39,2023,alone,177.82,13.07,242
+Men,With a partner,35–39,2023,saw_friends,8.83,2.0,242
+Men,With a partner,35–39,2024,friends,15.57,3.94,217
+Men,With a partner,35–39,2024,partner,318.53,20.33,217
+Men,With a partner,35–39,2024,alone,158.24,11.15,217
+Men,With a partner,35–39,2024,saw_friends,7.39,1.76,217
+Men,With a partner,35–39,2025,friends,10.53,3.3,168
+Men,With a partner,35–39,2025,partner,308.97,23.42,168
+Men,With a partner,35–39,2025,alone,163.04,11.72,168
+Men,With a partner,35–39,2025,saw_friends,8.83,2.55,168
+Men,Without a partner,15–19,2003,friends,156.1,9.56,710
+Men,Without a partner,15–19,2003,partner,0.0,0.0,710
+Men,Without a partner,15–19,2003,alone,202.39,7.7,710
+Men,Without a partner,15–19,2003,saw_friends,54.07,2.26,710
+Men,Without a partner,15–19,2004,friends,142.93,11.14,489
+Men,Without a partner,15–19,2004,partner,0.0,0.0,489
+Men,Without a partner,15–19,2004,alone,220.68,11.61,489
+Men,Without a partner,15–19,2004,saw_friends,49.27,2.78,489
+Men,Without a partner,15–19,2005,friends,142.97,11.65,441
+Men,Without a partner,15–19,2005,partner,0.0,0.0,441
+Men,Without a partner,15–19,2005,alone,207.58,10.76,441
+Men,Without a partner,15–19,2005,saw_friends,49.47,2.88,441
+Men,Without a partner,15–19,2006,friends,117.59,9.64,492
+Men,Without a partner,15–19,2006,partner,0.0,0.0,492
+Men,Without a partner,15–19,2006,alone,212.82,11.53,492
+Men,Without a partner,15–19,2006,saw_friends,50.97,2.8,492
+Men,Without a partner,15–19,2007,friends,115.73,9.53,435
+Men,Without a partner,15–19,2007,partner,0.0,0.0,435
+Men,Without a partner,15–19,2007,alone,238.88,10.57,435
+Men,Without a partner,15–19,2007,saw_friends,48.83,3.02,435
+Men,Without a partner,15–19,2008,friends,132.96,10.25,435
+Men,Without a partner,15–19,2008,partner,0.0,0.0,435
+Men,Without a partner,15–19,2008,alone,213.51,10.12,435
+Men,Without a partner,15–19,2008,saw_friends,55.41,2.97,435
+Men,Without a partner,15–19,2009,friends,123.45,11.26,408
+Men,Without a partner,15–19,2009,partner,0.0,0.0,408
+Men,Without a partner,15–19,2009,alone,219.83,10.0,408
+Men,Without a partner,15–19,2009,saw_friends,51.59,2.99,408
+Men,Without a partner,15–19,2010,friends,161.97,11.69,425
+Men,Without a partner,15–19,2010,partner,0.0,0.0,425
+Men,Without a partner,15–19,2010,alone,224.35,11.98,425
+Men,Without a partner,15–19,2010,saw_friends,59.21,2.79,425
+Men,Without a partner,15–19,2011,friends,160.91,13.19,377
+Men,Without a partner,15–19,2011,partner,0.0,0.0,377
+Men,Without a partner,15–19,2011,alone,217.14,10.07,377
+Men,Without a partner,15–19,2011,saw_friends,59.48,2.96,377
+Men,Without a partner,15–19,2012,friends,129.34,11.48,364
+Men,Without a partner,15–19,2012,partner,0.0,0.0,364
+Men,Without a partner,15–19,2012,alone,238.93,12.75,364
+Men,Without a partner,15–19,2012,saw_friends,54.51,3.29,364
+Men,Without a partner,15–19,2013,friends,129.58,14.32,315
+Men,Without a partner,15–19,2013,partner,0.0,0.0,315
+Men,Without a partner,15–19,2013,alone,241.01,12.78,315
+Men,Without a partner,15–19,2013,saw_friends,53.79,3.63,315
+Men,Without a partner,15–19,2014,friends,109.36,11.7,319
+Men,Without a partner,15–19,2014,partner,0.0,0.0,319
+Men,Without a partner,15–19,2014,alone,218.32,11.6,319
+Men,Without a partner,15–19,2014,saw_friends,52.31,3.38,319
+Men,Without a partner,15–19,2015,friends,120.41,12.74,270
+Men,Without a partner,15–19,2015,partner,0.0,0.0,270
+Men,Without a partner,15–19,2015,alone,250.8,16.98,270
+Men,Without a partner,15–19,2015,saw_friends,54.13,3.61,270
+Men,Without a partner,15–19,2016,friends,112.78,12.88,270
+Men,Without a partner,15–19,2016,partner,0.0,0.0,270
+Men,Without a partner,15–19,2016,alone,228.73,12.05,270
+Men,Without a partner,15–19,2016,saw_friends,49.63,3.68,270
+Men,Without a partner,15–19,2017,friends,97.01,11.83,233
+Men,Without a partner,15–19,2017,partner,0.0,0.0,233
+Men,Without a partner,15–19,2017,alone,247.28,16.18,233
+Men,Without a partner,15–19,2017,saw_friends,43.72,3.86,233
+Men,Without a partner,15–19,2018,friends,78.23,11.18,207
+Men,Without a partner,15–19,2018,partner,0.0,0.0,207
+Men,Without a partner,15–19,2018,alone,267.11,19.4,207
+Men,Without a partner,15–19,2018,saw_friends,41.67,4.22,207
+Men,Without a partner,15–19,2019,friends,86.3,11.6,199
+Men,Without a partner,15–19,2019,partner,0.0,0.0,199
+Men,Without a partner,15–19,2019,alone,268.56,19.34,199
+Men,Without a partner,15–19,2019,saw_friends,43.6,4.46,199
+Men,Without a partner,15–19,2021,friends,52.17,10.32,171
+Men,Without a partner,15–19,2021,partner,0.0,0.0,171
+Men,Without a partner,15–19,2021,alone,329.63,19.63,171
+Men,Without a partner,15–19,2021,saw_friends,25.49,4.43,171
+Men,Without a partner,15–19,2022,friends,64.02,15.58,131
+Men,Without a partner,15–19,2022,partner,0.0,0.0,131
+Men,Without a partner,15–19,2022,alone,319.53,25.71,131
+Men,Without a partner,15–19,2022,saw_friends,24.46,4.6,131
+Men,Without a partner,15–19,2023,friends,53.54,12.25,132
+Men,Without a partner,15–19,2023,partner,0.0,0.0,132
+Men,Without a partner,15–19,2023,alone,377.59,30.01,132
+Men,Without a partner,15–19,2023,saw_friends,29.21,4.91,132
+Men,Without a partner,15–19,2024,friends,49.89,9.47,124
+Men,Without a partner,15–19,2024,partner,0.0,0.0,124
+Men,Without a partner,15–19,2024,alone,313.48,25.32,124
+Men,Without a partner,15–19,2024,saw_friends,30.26,5.02,124
+Men,Without a partner,15–19,2025,friends,114.22,25.7,104
+Men,Without a partner,15–19,2025,partner,0.0,0.0,104
+Men,Without a partner,15–19,2025,alone,306.94,26.06,104
+Men,Without a partner,15–19,2025,saw_friends,45.32,6.56,104
+Men,Without a partner,20–24,2003,friends,130.72,12.97,330
+Men,Without a partner,20–24,2003,partner,0.0,0.0,330
+Men,Without a partner,20–24,2003,alone,267.21,14.28,330
+Men,Without a partner,20–24,2003,saw_friends,44.06,3.36,330
+Men,Without a partner,20–24,2004,friends,134.77,15.37,194
+Men,Without a partner,20–24,2004,partner,0.0,0.0,194
+Men,Without a partner,20–24,2004,alone,278.81,21.21,194
+Men,Without a partner,20–24,2004,saw_friends,47.21,4.22,194
+Men,Without a partner,20–24,2005,friends,163.06,20.61,205
+Men,Without a partner,20–24,2005,partner,0.0,0.0,205
+Men,Without a partner,20–24,2005,alone,230.77,16.77,205
+Men,Without a partner,20–24,2005,saw_friends,51.92,4.46,205
+Men,Without a partner,20–24,2006,friends,160.43,21.0,187
+Men,Without a partner,20–24,2006,partner,0.0,0.0,187
+Men,Without a partner,20–24,2006,alone,261.77,20.34,187
+Men,Without a partner,20–24,2006,saw_friends,45.39,4.89,187
+Men,Without a partner,20–24,2007,friends,127.82,20.45,190
+Men,Without a partner,20–24,2007,partner,0.0,0.0,190
+Men,Without a partner,20–24,2007,alone,276.56,22.13,190
+Men,Without a partner,20–24,2007,saw_friends,40.39,4.72,190
+Men,Without a partner,20–24,2008,friends,130.29,19.16,188
+Men,Without a partner,20–24,2008,partner,0.0,0.0,188
+Men,Without a partner,20–24,2008,alone,240.19,14.28,188
+Men,Without a partner,20–24,2008,saw_friends,38.73,4.51,188
+Men,Without a partner,20–24,2009,friends,114.2,14.56,204
+Men,Without a partner,20–24,2009,partner,0.0,0.0,204
+Men,Without a partner,20–24,2009,alone,283.18,16.68,204
+Men,Without a partner,20–24,2009,saw_friends,41.65,4.36,204
+Men,Without a partner,20–24,2010,friends,138.84,19.29,221
+Men,Without a partner,20–24,2010,partner,0.0,0.0,221
+Men,Without a partner,20–24,2010,alone,285.58,20.7,221
+Men,Without a partner,20–24,2010,saw_friends,38.92,4.29,221
+Men,Without a partner,20–24,2011,friends,140.62,18.49,199
+Men,Without a partner,20–24,2011,partner,0.0,0.0,199
+Men,Without a partner,20–24,2011,alone,254.99,15.1,199
+Men,Without a partner,20–24,2011,saw_friends,43.05,4.19,199
+Men,Without a partner,20–24,2012,friends,159.14,24.48,186
+Men,Without a partner,20–24,2012,partner,0.0,0.0,186
+Men,Without a partner,20–24,2012,alone,294.82,23.33,186
+Men,Without a partner,20–24,2012,saw_friends,47.76,5.18,186
+Men,Without a partner,20–24,2013,friends,125.1,16.61,178
+Men,Without a partner,20–24,2013,partner,0.0,0.0,178
+Men,Without a partner,20–24,2013,alone,303.79,20.79,178
+Men,Without a partner,20–24,2013,saw_friends,45.73,4.96,178
+Men,Without a partner,20–24,2014,friends,134.19,20.7,168
+Men,Without a partner,20–24,2014,partner,0.0,0.0,168
+Men,Without a partner,20–24,2014,alone,286.64,24.5,168
+Men,Without a partner,20–24,2014,saw_friends,39.31,4.94,168
+Men,Without a partner,20–24,2015,friends,113.27,15.86,172
+Men,Without a partner,20–24,2015,partner,0.0,0.0,172
+Men,Without a partner,20–24,2015,alone,291.23,20.1,172
+Men,Without a partner,20–24,2015,saw_friends,39.45,4.78,172
+Men,Without a partner,20–24,2016,friends,109.83,21.03,169
+Men,Without a partner,20–24,2016,partner,0.0,0.0,169
+Men,Without a partner,20–24,2016,alone,292.04,20.96,169
+Men,Without a partner,20–24,2016,saw_friends,30.01,4.59,169
+Men,Without a partner,20–24,2017,friends,103.71,21.29,129
+Men,Without a partner,20–24,2017,partner,0.0,0.0,129
+Men,Without a partner,20–24,2017,alone,292.83,28.47,129
+Men,Without a partner,20–24,2017,saw_friends,28.44,5.0,129
+Men,Without a partner,20–24,2018,friends,78.32,14.07,145
+Men,Without a partner,20–24,2018,partner,0.0,0.0,145
+Men,Without a partner,20–24,2018,alone,329.78,22.61,145
+Men,Without a partner,20–24,2018,saw_friends,34.45,4.94,145
+Men,Without a partner,20–24,2019,friends,77.03,20.9,119
+Men,Without a partner,20–24,2019,partner,0.0,0.0,119
+Men,Without a partner,20–24,2019,alone,352.51,28.91,119
+Men,Without a partner,20–24,2019,saw_friends,24.07,4.57,119
+Men,Without a partner,20–24,2021,friends,42.08,12.78,155
+Men,Without a partner,20–24,2021,partner,0.0,0.0,155
+Men,Without a partner,20–24,2021,alone,349.37,22.29,155
+Men,Without a partner,20–24,2021,saw_friends,12.74,2.99,155
+Men,Without a partner,20–24,2022,friends,65.41,16.63,112
+Men,Without a partner,20–24,2022,partner,0.0,0.0,112
+Men,Without a partner,20–24,2022,alone,367.21,28.16,112
+Men,Without a partner,20–24,2022,saw_friends,26.88,5.6,112
+Men,Without a partner,20–24,2023,friends,66.02,18.22,123
+Men,Without a partner,20–24,2023,partner,0.0,0.0,123
+Men,Without a partner,20–24,2023,alone,379.56,32.59,123
+Men,Without a partner,20–24,2023,saw_friends,17.94,3.92,123
+Men,Without a partner,20–24,2024,friends,82.44,23.4,114
+Men,Without a partner,20–24,2024,partner,0.0,0.0,114
+Men,Without a partner,20–24,2024,alone,348.46,26.69,114
+Men,Without a partner,20–24,2024,saw_friends,22.86,4.75,114
+Men,Without a partner,20–24,2025,friends,42.31,13.61,100
+Men,Without a partner,20–24,2025,partner,0.0,0.0,100
+Men,Without a partner,20–24,2025,alone,329.97,23.2,100
+Men,Without a partner,20–24,2025,saw_friends,20.5,4.41,100
+Men,Without a partner,25–29,2003,friends,118.45,18.32,235
+Men,Without a partner,25–29,2003,partner,0.0,0.0,235
+Men,Without a partner,25–29,2003,alone,280.78,15.6,235
+Men,Without a partner,25–29,2003,saw_friends,31.63,3.7,235
+Men,Without a partner,25–29,2004,friends,119.65,18.31,156
+Men,Without a partner,25–29,2004,partner,0.0,0.0,156
+Men,Without a partner,25–29,2004,alone,272.29,18.65,156
+Men,Without a partner,25–29,2004,saw_friends,43.22,5.09,156
+Men,Without a partner,25–29,2005,friends,81.44,13.76,163
+Men,Without a partner,25–29,2005,partner,0.0,0.0,163
+Men,Without a partner,25–29,2005,alone,286.27,20.0,163
+Men,Without a partner,25–29,2005,saw_friends,31.55,4.67,163
+Men,Without a partner,25–29,2006,friends,81.38,12.99,171
+Men,Without a partner,25–29,2006,partner,0.0,0.0,171
+Men,Without a partner,25–29,2006,alone,303.56,17.21,171
+Men,Without a partner,25–29,2006,saw_friends,28.58,4.09,171
+Men,Without a partner,25–29,2007,friends,109.46,18.25,176
+Men,Without a partner,25–29,2007,partner,0.0,0.0,176
+Men,Without a partner,25–29,2007,alone,273.52,22.51,176
+Men,Without a partner,25–29,2007,saw_friends,35.14,4.71,176
+Men,Without a partner,25–29,2008,friends,83.54,15.29,190
+Men,Without a partner,25–29,2008,partner,0.0,0.0,190
+Men,Without a partner,25–29,2008,alone,301.65,20.73,190
+Men,Without a partner,25–29,2008,saw_friends,29.95,4.17,190
+Men,Without a partner,25–29,2009,friends,80.36,16.53,163
+Men,Without a partner,25–29,2009,partner,0.0,0.0,163
+Men,Without a partner,25–29,2009,alone,297.74,26.8,163
+Men,Without a partner,25–29,2009,saw_friends,28.07,4.53,163
+Men,Without a partner,25–29,2010,friends,122.81,18.33,206
+Men,Without a partner,25–29,2010,partner,0.0,0.0,206
+Men,Without a partner,25–29,2010,alone,302.69,21.56,206
+Men,Without a partner,25–29,2010,saw_friends,44.08,4.8,206
+Men,Without a partner,25–29,2011,friends,80.49,12.63,181
+Men,Without a partner,25–29,2011,partner,0.0,0.0,181
+Men,Without a partner,25–29,2011,alone,292.29,21.11,181
+Men,Without a partner,25–29,2011,saw_friends,33.91,4.88,181
+Men,Without a partner,25–29,2012,friends,112.47,17.47,202
+Men,Without a partner,25–29,2012,partner,0.0,0.0,202
+Men,Without a partner,25–29,2012,alone,307.91,18.81,202
+Men,Without a partner,25–29,2012,saw_friends,34.93,4.32,202
+Men,Without a partner,25–29,2013,friends,104.01,25.2,148
+Men,Without a partner,25–29,2013,partner,0.0,0.0,148
+Men,Without a partner,25–29,2013,alone,282.99,23.15,148
+Men,Without a partner,25–29,2013,saw_friends,35.36,5.5,148
+Men,Without a partner,25–29,2014,friends,85.42,15.05,155
+Men,Without a partner,25–29,2014,partner,0.0,0.0,155
+Men,Without a partner,25–29,2014,alone,296.49,23.74,155
+Men,Without a partner,25–29,2014,saw_friends,29.76,4.43,155
+Men,Without a partner,25–29,2015,friends,74.91,12.47,159
+Men,Without a partner,25–29,2015,partner,0.0,0.0,159
+Men,Without a partner,25–29,2015,alone,302.04,19.11,159
+Men,Without a partner,25–29,2015,saw_friends,33.64,4.85,159
+Men,Without a partner,25–29,2016,friends,89.06,15.92,158
+Men,Without a partner,25–29,2016,partner,0.0,0.0,158
+Men,Without a partner,25–29,2016,alone,324.69,24.42,158
+Men,Without a partner,25–29,2016,saw_friends,30.1,4.82,158
+Men,Without a partner,25–29,2017,friends,80.49,14.43,165
+Men,Without a partner,25–29,2017,partner,0.0,0.0,165
+Men,Without a partner,25–29,2017,alone,290.85,21.16,165
+Men,Without a partner,25–29,2017,saw_friends,28.6,4.45,165
+Men,Without a partner,25–29,2018,friends,51.38,13.05,130
+Men,Without a partner,25–29,2018,partner,0.0,0.0,130
+Men,Without a partner,25–29,2018,alone,335.97,24.56,130
+Men,Without a partner,25–29,2018,saw_friends,18.48,4.17,130
+Men,Without a partner,25–29,2019,friends,49.12,13.37,148
+Men,Without a partner,25–29,2019,partner,0.0,0.0,148
+Men,Without a partner,25–29,2019,alone,357.89,26.4,148
+Men,Without a partner,25–29,2019,saw_friends,19.51,3.9,148
+Men,Without a partner,25–29,2021,friends,41.76,10.12,149
+Men,Without a partner,25–29,2021,partner,0.0,0.0,149
+Men,Without a partner,25–29,2021,alone,378.53,21.24,149
+Men,Without a partner,25–29,2021,saw_friends,15.41,3.88,149
+Men,Without a partner,25–29,2022,friends,36.21,9.55,116
+Men,Without a partner,25–29,2022,partner,0.0,0.0,116
+Men,Without a partner,25–29,2022,alone,340.26,21.6,116
+Men,Without a partner,25–29,2022,saw_friends,14.5,3.69,116
+Men,Without a partner,25–29,2023,friends,40.8,10.42,132
+Men,Without a partner,25–29,2023,partner,0.0,0.0,132
+Men,Without a partner,25–29,2023,alone,350.63,22.23,132
+Men,Without a partner,25–29,2023,saw_friends,15.12,3.42,132
+Men,Without a partner,25–29,2024,friends,53.83,15.96,103
+Men,Without a partner,25–29,2024,partner,0.0,0.0,103
+Men,Without a partner,25–29,2024,alone,389.92,22.58,103
+Men,Without a partner,25–29,2024,saw_friends,18.74,4.26,103
+Men,Without a partner,30–34,2003,friends,106.29,15.71,239
+Men,Without a partner,30–34,2003,partner,0.0,0.0,239
+Men,Without a partner,30–34,2003,alone,318.44,18.46,239
+Men,Without a partner,30–34,2003,saw_friends,34.93,4.18,239
+Men,Without a partner,30–34,2004,friends,100.65,14.83,167
+Men,Without a partner,30–34,2004,partner,0.0,0.0,167
+Men,Without a partner,30–34,2004,alone,306.69,19.62,167
+Men,Without a partner,30–34,2004,saw_friends,34.66,4.76,167
+Men,Without a partner,30–34,2005,friends,81.42,17.33,139
+Men,Without a partner,30–34,2005,partner,0.0,0.0,139
+Men,Without a partner,30–34,2005,alone,331.47,28.51,139
+Men,Without a partner,30–34,2005,saw_friends,26.74,4.92,139
+Men,Without a partner,30–34,2006,friends,77.03,14.39,129
+Men,Without a partner,30–34,2006,partner,0.0,0.0,129
+Men,Without a partner,30–34,2006,alone,367.82,38.87,129
+Men,Without a partner,30–34,2006,saw_friends,31.62,5.74,129
+Men,Without a partner,30–34,2007,friends,85.26,15.12,138
+Men,Without a partner,30–34,2007,partner,0.0,0.0,138
+Men,Without a partner,30–34,2007,alone,337.98,38.92,138
+Men,Without a partner,30–34,2007,saw_friends,34.37,5.54,138
+Men,Without a partner,30–34,2008,friends,66.44,16.66,142
+Men,Without a partner,30–34,2008,partner,0.0,0.0,142
+Men,Without a partner,30–34,2008,alone,309.71,22.39,142
+Men,Without a partner,30–34,2008,saw_friends,22.16,4.63,142
+Men,Without a partner,30–34,2009,friends,62.68,11.98,159
+Men,Without a partner,30–34,2009,partner,0.0,0.0,159
+Men,Without a partner,30–34,2009,alone,321.14,26.62,159
+Men,Without a partner,30–34,2009,saw_friends,24.59,4.09,159
+Men,Without a partner,30–34,2010,friends,101.02,16.24,163
+Men,Without a partner,30–34,2010,partner,0.0,0.0,163
+Men,Without a partner,30–34,2010,alone,293.55,19.35,163
+Men,Without a partner,30–34,2010,saw_friends,35.03,4.96,163
+Men,Without a partner,30–34,2011,friends,69.98,13.46,150
+Men,Without a partner,30–34,2011,partner,0.0,0.0,150
+Men,Without a partner,30–34,2011,alone,374.45,34.69,150
+Men,Without a partner,30–34,2011,saw_friends,28.39,5.28,150
+Men,Without a partner,30–34,2012,friends,87.86,15.75,174
+Men,Without a partner,30–34,2012,partner,0.0,0.0,174
+Men,Without a partner,30–34,2012,alone,307.7,22.96,174
+Men,Without a partner,30–34,2012,saw_friends,28.25,4.22,174
+Men,Without a partner,30–34,2013,friends,101.8,22.8,159
+Men,Without a partner,30–34,2013,partner,0.0,0.0,159
+Men,Without a partner,30–34,2013,alone,341.2,27.35,159
+Men,Without a partner,30–34,2013,saw_friends,29.11,4.46,159
+Men,Without a partner,30–34,2014,friends,105.96,21.19,123
+Men,Without a partner,30–34,2014,partner,0.0,0.0,123
+Men,Without a partner,30–34,2014,alone,322.02,23.92,123
+Men,Without a partner,30–34,2014,saw_friends,33.27,5.16,123
+Men,Without a partner,30–34,2015,friends,74.0,12.42,134
+Men,Without a partner,30–34,2015,partner,0.0,0.0,134
+Men,Without a partner,30–34,2015,alone,319.72,22.5,134
+Men,Without a partner,30–34,2015,saw_friends,30.95,5.05,134
+Men,Without a partner,30–34,2016,friends,69.94,16.88,133
+Men,Without a partner,30–34,2016,partner,0.0,0.0,133
+Men,Without a partner,30–34,2016,alone,335.87,21.65,133
+Men,Without a partner,30–34,2016,saw_friends,28.57,5.39,133
+Men,Without a partner,30–34,2017,friends,118.97,24.53,126
+Men,Without a partner,30–34,2017,partner,0.0,0.0,126
+Men,Without a partner,30–34,2017,alone,325.54,27.89,126
+Men,Without a partner,30–34,2017,saw_friends,36.19,6.33,126
+Men,Without a partner,30–34,2018,friends,48.63,11.41,135
+Men,Without a partner,30–34,2018,partner,0.0,0.0,135
+Men,Without a partner,30–34,2018,alone,358.1,25.1,135
+Men,Without a partner,30–34,2018,saw_friends,16.68,3.49,135
+Men,Without a partner,30–34,2019,friends,73.52,19.7,124
+Men,Without a partner,30–34,2019,partner,0.0,0.0,124
+Men,Without a partner,30–34,2019,alone,368.16,28.95,124
+Men,Without a partner,30–34,2019,saw_friends,18.33,4.2,124
+Men,Without a partner,30–34,2021,friends,37.05,9.9,111
+Men,Without a partner,30–34,2021,partner,0.0,0.0,111
+Men,Without a partner,30–34,2021,alone,428.63,27.4,111
+Men,Without a partner,30–34,2021,saw_friends,13.87,3.57,111
+Men,Without a partner,30–34,2022,friends,30.01,9.42,114
+Men,Without a partner,30–34,2022,partner,0.0,0.0,114
+Men,Without a partner,30–34,2022,alone,395.42,28.64,114
+Men,Without a partner,30–34,2022,saw_friends,10.17,2.75,114
+Men,Without a partner,30–34,2024,friends,53.23,15.8,121
+Men,Without a partner,30–34,2024,partner,0.0,0.0,121
+Men,Without a partner,30–34,2024,alone,392.21,27.13,121
+Men,Without a partner,30–34,2024,saw_friends,25.53,5.76,121
+Men,Without a partner,35–39,2003,friends,66.38,11.86,237
+Men,Without a partner,35–39,2003,partner,0.0,0.0,237
+Men,Without a partner,35–39,2003,alone,350.49,19.17,237
+Men,Without a partner,35–39,2003,saw_friends,21.94,3.06,237
+Men,Without a partner,35–39,2004,friends,70.64,14.99,151
+Men,Without a partner,35–39,2004,partner,0.0,0.0,151
+Men,Without a partner,35–39,2004,alone,314.2,21.34,151
+Men,Without a partner,35–39,2004,saw_friends,24.83,4.5,151
+Men,Without a partner,35–39,2005,friends,55.44,9.29,167
+Men,Without a partner,35–39,2005,partner,0.0,0.0,167
+Men,Without a partner,35–39,2005,alone,326.22,22.26,167
+Men,Without a partner,35–39,2005,saw_friends,30.25,4.84,167
+Men,Without a partner,35–39,2006,friends,58.39,11.23,164
+Men,Without a partner,35–39,2006,partner,0.0,0.0,164
+Men,Without a partner,35–39,2006,alone,316.0,22.43,164
+Men,Without a partner,35–39,2006,saw_friends,21.41,3.57,164
+Men,Without a partner,35–39,2007,friends,62.05,19.2,148
+Men,Without a partner,35–39,2007,partner,0.0,0.0,148
+Men,Without a partner,35–39,2007,alone,296.64,24.94,148
+Men,Without a partner,35–39,2007,saw_friends,20.54,4.5,148
+Men,Without a partner,35–39,2008,friends,75.65,14.28,172
+Men,Without a partner,35–39,2008,partner,0.0,0.0,172
+Men,Without a partner,35–39,2008,alone,309.11,22.73,172
+Men,Without a partner,35–39,2008,saw_friends,31.13,4.87,172
+Men,Without a partner,35–39,2009,friends,63.84,14.67,153
+Men,Without a partner,35–39,2009,partner,0.0,0.0,153
+Men,Without a partner,35–39,2009,alone,384.03,28.46,153
+Men,Without a partner,35–39,2009,saw_friends,23.54,4.37,153
+Men,Without a partner,35–39,2010,friends,87.1,24.77,136
+Men,Without a partner,35–39,2010,partner,0.0,0.0,136
+Men,Without a partner,35–39,2010,alone,326.71,28.31,136
+Men,Without a partner,35–39,2010,saw_friends,27.8,4.85,136
+Men,Without a partner,35–39,2011,friends,74.47,14.05,147
+Men,Without a partner,35–39,2011,partner,0.0,0.0,147
+Men,Without a partner,35–39,2011,alone,349.84,27.86,147
+Men,Without a partner,35–39,2011,saw_friends,27.06,4.6,147
+Men,Without a partner,35–39,2012,friends,57.41,10.98,156
+Men,Without a partner,35–39,2012,partner,0.0,0.0,156
+Men,Without a partner,35–39,2012,alone,336.28,25.02,156
+Men,Without a partner,35–39,2012,saw_friends,23.42,4.0,156
+Men,Without a partner,35–39,2013,friends,82.95,16.36,133
+Men,Without a partner,35–39,2013,partner,0.0,0.0,133
+Men,Without a partner,35–39,2013,alone,349.61,26.3,133
+Men,Without a partner,35–39,2013,saw_friends,27.73,4.49,133
+Men,Without a partner,35–39,2014,friends,78.09,22.63,137
+Men,Without a partner,35–39,2014,partner,0.0,0.0,137
+Men,Without a partner,35–39,2014,alone,345.89,29.69,137
+Men,Without a partner,35–39,2014,saw_friends,26.07,5.34,137
+Men,Without a partner,35–39,2015,friends,118.28,25.24,113
+Men,Without a partner,35–39,2015,partner,0.0,0.0,113
+Men,Without a partner,35–39,2015,alone,268.09,25.27,113
+Men,Without a partner,35–39,2015,saw_friends,41.87,6.68,113
+Men,Without a partner,35–39,2016,friends,83.85,20.0,113
+Men,Without a partner,35–39,2016,partner,0.0,0.0,113
+Men,Without a partner,35–39,2016,alone,320.65,35.68,113
+Men,Without a partner,35–39,2016,saw_friends,27.95,5.74,113
+Men,Without a partner,35–39,2017,friends,75.32,21.28,133
+Men,Without a partner,35–39,2017,partner,0.0,0.0,133
+Men,Without a partner,35–39,2017,alone,330.57,26.98,133
+Men,Without a partner,35–39,2017,saw_friends,24.87,4.75,133
+Men,Without a partner,35–39,2018,friends,44.11,12.52,119
+Men,Without a partner,35–39,2018,partner,0.0,0.0,119
+Men,Without a partner,35–39,2018,alone,428.93,30.96,119
+Men,Without a partner,35–39,2018,saw_friends,16.2,3.92,119
+Men,Without a partner,35–39,2019,friends,32.41,12.78,106
+Men,Without a partner,35–39,2019,partner,0.0,0.0,106
+Men,Without a partner,35–39,2019,alone,355.17,24.31,106
+Men,Without a partner,35–39,2019,saw_friends,13.93,3.51,106
+Women,All,15–19,2003,friends,124.6,8.05,698
+Women,All,15–19,2003,partner,6.14,1.88,698
+Women,All,15–19,2003,alone,198.84,7.59,698
+Women,All,15–19,2003,saw_friends,48.9,2.21,698
+Women,All,15–19,2004,friends,129.65,12.17,444
+Women,All,15–19,2004,partner,15.17,5.52,444
+Women,All,15–19,2004,alone,195.68,10.21,444
+Women,All,15–19,2004,saw_friends,47.98,2.94,444
+Women,All,15–19,2005,friends,127.96,10.73,453
+Women,All,15–19,2005,partner,3.55,1.79,453
+Women,All,15–19,2005,alone,181.56,8.09,453
+Women,All,15–19,2005,saw_friends,52.38,2.86,453
+Women,All,15–19,2006,friends,127.89,9.49,516
+Women,All,15–19,2006,partner,6.23,2.09,516
+Women,All,15–19,2006,alone,170.11,8.28,516
+Women,All,15–19,2006,saw_friends,53.5,2.7,516
+Women,All,15–19,2007,friends,125.97,10.69,427
+Women,All,15–19,2007,partner,2.23,1.4,427
+Women,All,15–19,2007,alone,183.6,9.11,427
+Women,All,15–19,2007,saw_friends,51.1,3.06,427
+Women,All,15–19,2008,friends,119.22,9.97,425
+Women,All,15–19,2008,partner,4.93,2.43,425
+Women,All,15–19,2008,alone,190.09,9.26,425
+Women,All,15–19,2008,saw_friends,47.65,2.93,425
+Women,All,15–19,2009,friends,114.71,10.03,384
+Women,All,15–19,2009,partner,3.05,1.55,384
+Women,All,15–19,2009,alone,186.49,10.46,384
+Women,All,15–19,2009,saw_friends,48.77,3.04,384
+Women,All,15–19,2010,friends,137.82,11.4,406
+Women,All,15–19,2010,partner,3.95,2.13,406
+Women,All,15–19,2010,alone,187.43,9.0,406
+Women,All,15–19,2010,saw_friends,52.6,3.0,406
+Women,All,15–19,2011,friends,142.79,13.55,366
+Women,All,15–19,2011,partner,11.79,4.11,366
+Women,All,15–19,2011,alone,173.67,9.62,366
+Women,All,15–19,2011,saw_friends,52.65,3.08,366
+Women,All,15–19,2012,friends,125.7,13.27,321
+Women,All,15–19,2012,partner,2.27,1.39,321
+Women,All,15–19,2012,alone,162.64,9.78,321
+Women,All,15–19,2012,saw_friends,44.65,3.33,321
+Women,All,15–19,2013,friends,131.9,13.56,313
+Women,All,15–19,2013,partner,4.52,2.79,313
+Women,All,15–19,2013,alone,182.33,10.84,313
+Women,All,15–19,2013,saw_friends,54.41,3.48,313
+Women,All,15–19,2014,friends,97.74,12.01,275
+Women,All,15–19,2014,partner,4.6,2.54,275
+Women,All,15–19,2014,alone,222.56,12.65,275
+Women,All,15–19,2014,saw_friends,40.46,3.65,275
+Women,All,15–19,2015,friends,111.73,13.33,268
+Women,All,15–19,2015,partner,2.51,1.37,268
+Women,All,15–19,2015,alone,216.34,12.48,268
+Women,All,15–19,2015,saw_friends,45.47,3.61,268
+Women,All,15–19,2016,friends,93.78,10.85,258
+Women,All,15–19,2016,partner,3.43,1.92,258
+Women,All,15–19,2016,alone,194.42,11.25,258
+Women,All,15–19,2016,saw_friends,48.45,3.73,258
+Women,All,15–19,2017,friends,75.2,11.07,237
+Women,All,15–19,2017,partner,15.57,10.05,237
+Women,All,15–19,2017,alone,197.66,13.86,237
+Women,All,15–19,2017,saw_friends,38.73,3.74,237
+Women,All,15–19,2018,friends,111.7,18.44,201
+Women,All,15–19,2018,partner,1.88,1.55,201
+Women,All,15–19,2018,alone,194.87,16.19,201
+Women,All,15–19,2018,saw_friends,40.78,4.17,201
+Women,All,15–19,2019,friends,68.9,12.68,167
+Women,All,15–19,2019,partner,4.93,4.9,167
+Women,All,15–19,2019,alone,234.06,19.24,167
+Women,All,15–19,2019,saw_friends,42.45,4.83,167
+Women,All,15–19,2021,friends,52.48,10.54,175
+Women,All,15–19,2021,partner,2.14,1.61,175
+Women,All,15–19,2021,alone,281.82,19.97,175
+Women,All,15–19,2021,saw_friends,22.08,3.74,175
+Women,All,15–19,2022,friends,54.8,15.79,118
+Women,All,15–19,2022,partner,0.0,0.0,118
+Women,All,15–19,2022,alone,248.76,19.03,118
+Women,All,15–19,2022,saw_friends,19.15,4.37,118
+Women,All,15–19,2023,friends,57.84,12.58,135
+Women,All,15–19,2023,partner,6.66,4.14,135
+Women,All,15–19,2023,alone,264.69,22.1,135
+Women,All,15–19,2023,saw_friends,24.3,4.23,135
+Women,All,15–19,2024,friends,37.23,9.02,118
+Women,All,15–19,2024,partner,1.82,1.82,118
+Women,All,15–19,2024,alone,282.88,31.4,118
+Women,All,15–19,2024,saw_friends,22.95,4.63,118
+Women,All,20–24,2003,friends,98.09,8.04,609
+Women,All,20–24,2003,partner,89.89,7.57,609
+Women,All,20–24,2003,alone,191.18,8.99,609
+Women,All,20–24,2003,saw_friends,38.11,2.51,609
+Women,All,20–24,2004,friends,90.54,10.1,388
+Women,All,20–24,2004,partner,87.25,11.73,388
+Women,All,20–24,2004,alone,209.74,11.39,388
+Women,All,20–24,2004,saw_friends,32.7,3.12,388
+Women,All,20–24,2005,friends,85.37,12.28,359
+Women,All,20–24,2005,partner,104.64,12.35,359
+Women,All,20–24,2005,alone,187.05,11.57,359
+Women,All,20–24,2005,saw_friends,32.84,3.3,359
+Women,All,20–24,2006,friends,83.25,12.25,344
+Women,All,20–24,2006,partner,93.37,10.75,344
+Women,All,20–24,2006,alone,185.73,10.84,344
+Women,All,20–24,2006,saw_friends,29.35,3.36,344
+Women,All,20–24,2007,friends,84.79,12.7,328
+Women,All,20–24,2007,partner,82.79,11.08,328
+Women,All,20–24,2007,alone,191.57,11.53,328
+Women,All,20–24,2007,saw_friends,33.35,3.8,328
+Women,All,20–24,2008,friends,88.46,14.58,289
+Women,All,20–24,2008,partner,76.71,12.86,289
+Women,All,20–24,2008,alone,217.5,16.64,289
+Women,All,20–24,2008,saw_friends,30.54,3.78,289
+Women,All,20–24,2009,friends,91.69,13.5,318
+Women,All,20–24,2009,partner,82.28,11.41,318
+Women,All,20–24,2009,alone,215.05,13.52,318
+Women,All,20–24,2009,saw_friends,37.05,3.6,318
+Women,All,20–24,2010,friends,95.53,11.66,318
+Women,All,20–24,2010,partner,95.39,12.5,318
+Women,All,20–24,2010,alone,183.57,12.83,318
+Women,All,20–24,2010,saw_friends,36.15,3.63,318
+Women,All,20–24,2011,friends,73.72,12.41,328
+Women,All,20–24,2011,partner,77.32,13.34,328
+Women,All,20–24,2011,alone,213.03,12.66,328
+Women,All,20–24,2011,saw_friends,28.85,3.48,328
+Women,All,20–24,2012,friends,95.34,14.58,270
+Women,All,20–24,2012,partner,55.9,9.79,270
+Women,All,20–24,2012,alone,197.6,14.29,270
+Women,All,20–24,2012,saw_friends,32.84,3.84,270
+Women,All,20–24,2013,friends,105.44,15.16,244
+Women,All,20–24,2013,partner,86.22,15.12,244
+Women,All,20–24,2013,alone,184.58,13.08,244
+Women,All,20–24,2013,saw_friends,41.59,4.33,244
+Women,All,20–24,2014,friends,73.07,10.08,267
+Women,All,20–24,2014,partner,84.66,14.88,267
+Women,All,20–24,2014,alone,205.52,14.07,267
+Women,All,20–24,2014,saw_friends,33.32,3.79,267
+Women,All,20–24,2015,friends,76.92,11.75,225
+Women,All,20–24,2015,partner,69.35,11.68,225
+Women,All,20–24,2015,alone,204.89,14.29,225
+Women,All,20–24,2015,saw_friends,32.77,3.91,225
+Women,All,20–24,2016,friends,66.79,12.86,215
+Women,All,20–24,2016,partner,70.88,12.83,215
+Women,All,20–24,2016,alone,263.05,18.4,215
+Women,All,20–24,2016,saw_friends,26.08,4.54,215
+Women,All,20–24,2017,friends,76.18,18.77,198
+Women,All,20–24,2017,partner,100.51,21.5,198
+Women,All,20–24,2017,alone,216.37,22.6,198
+Women,All,20–24,2017,saw_friends,28.72,4.48,198
+Women,All,20–24,2018,friends,82.2,14.9,178
+Women,All,20–24,2018,partner,68.52,13.53,178
+Women,All,20–24,2018,alone,232.61,18.97,178
+Women,All,20–24,2018,saw_friends,30.27,4.83,178
+Women,All,20–24,2019,friends,38.62,9.43,191
+Women,All,20–24,2019,partner,54.66,10.52,191
+Women,All,20–24,2019,alone,247.78,18.05,191
+Women,All,20–24,2019,saw_friends,15.56,2.87,191
+Women,All,20–24,2021,friends,50.07,11.61,176
+Women,All,20–24,2021,partner,52.51,10.51,176
+Women,All,20–24,2021,alone,310.77,20.71,176
+Women,All,20–24,2021,saw_friends,16.52,3.77,176
+Women,All,20–24,2022,friends,25.83,6.4,148
+Women,All,20–24,2022,partner,75.64,16.09,148
+Women,All,20–24,2022,alone,283.21,24.45,148
+Women,All,20–24,2022,saw_friends,13.07,2.99,148
+Women,All,20–24,2023,friends,47.05,12.45,164
+Women,All,20–24,2023,partner,41.43,8.44,164
+Women,All,20–24,2023,alone,242.86,20.88,164
+Women,All,20–24,2023,saw_friends,16.17,3.61,164
+Women,All,20–24,2024,friends,29.54,8.52,141
+Women,All,20–24,2024,partner,81.72,14.49,141
+Women,All,20–24,2024,alone,255.15,20.71,141
+Women,All,20–24,2024,saw_friends,11.61,3.52,141
+Women,All,20–24,2025,friends,29.12,9.7,127
+Women,All,20–24,2025,partner,54.87,12.46,127
+Women,All,20–24,2025,alone,278.69,24.32,127
+Women,All,20–24,2025,saw_friends,13.04,3.59,127
+Women,All,25–29,2003,friends,58.09,6.67,824
+Women,All,25–29,2003,partner,168.24,8.23,824
+Women,All,25–29,2003,alone,189.85,7.17,824
+Women,All,25–29,2003,saw_friends,23.0,1.83,824
+Women,All,25–29,2004,friends,46.25,5.57,584
+Women,All,25–29,2004,partner,174.25,10.03,584
+Women,All,25–29,2004,alone,177.49,8.94,584
+Women,All,25–29,2004,saw_friends,21.78,2.17,584
+Women,All,25–29,2005,friends,35.58,5.62,577
+Women,All,25–29,2005,partner,160.11,10.43,577
+Women,All,25–29,2005,alone,184.68,8.73,577
+Women,All,25–29,2005,saw_friends,17.27,2.01,577
+Women,All,25–29,2006,friends,41.02,5.37,519
+Women,All,25–29,2006,partner,164.53,11.98,519
+Women,All,25–29,2006,alone,172.63,10.3,519
+Women,All,25–29,2006,saw_friends,18.74,2.02,519
+Women,All,25–29,2007,friends,50.7,6.05,481
+Women,All,25–29,2007,partner,166.68,11.79,481
+Women,All,25–29,2007,alone,181.28,9.49,481
+Women,All,25–29,2007,saw_friends,24.52,2.59,481
+Women,All,25–29,2008,friends,47.78,7.27,549
+Women,All,25–29,2008,partner,165.89,10.87,549
+Women,All,25–29,2008,alone,201.74,14.97,549
+Women,All,25–29,2008,saw_friends,19.4,2.12,549
+Women,All,25–29,2009,friends,57.16,9.76,579
+Women,All,25–29,2009,partner,167.86,11.84,579
+Women,All,25–29,2009,alone,186.87,9.46,579
+Women,All,25–29,2009,saw_friends,18.31,2.27,579
+Women,All,25–29,2010,friends,57.79,8.22,573
+Women,All,25–29,2010,partner,157.29,12.95,573
+Women,All,25–29,2010,alone,206.79,11.83,573
+Women,All,25–29,2010,saw_friends,24.47,2.45,573
+Women,All,25–29,2011,friends,60.81,10.1,543
+Women,All,25–29,2011,partner,154.97,12.19,543
+Women,All,25–29,2011,alone,198.76,10.47,543
+Women,All,25–29,2011,saw_friends,25.06,2.6,543
+Women,All,25–29,2012,friends,47.49,8.31,503
+Women,All,25–29,2012,partner,164.85,12.08,503
+Women,All,25–29,2012,alone,181.9,10.41,503
+Women,All,25–29,2012,saw_friends,20.04,2.5,503
+Women,All,25–29,2013,friends,45.03,5.78,463
+Women,All,25–29,2013,partner,137.34,11.03,463
+Women,All,25–29,2013,alone,187.56,10.7,463
+Women,All,25–29,2013,saw_friends,22.16,2.86,463
+Women,All,25–29,2014,friends,42.95,5.76,448
+Women,All,25–29,2014,partner,174.95,13.22,448
+Women,All,25–29,2014,alone,176.56,10.47,448
+Women,All,25–29,2014,saw_friends,19.46,2.31,448
+Women,All,25–29,2015,friends,54.37,9.86,444
+Women,All,25–29,2015,partner,172.13,15.13,444
+Women,All,25–29,2015,alone,197.27,12.6,444
+Women,All,25–29,2015,saw_friends,21.4,2.55,444
+Women,All,25–29,2016,friends,39.02,6.84,370
+Women,All,25–29,2016,partner,143.78,13.19,370
+Women,All,25–29,2016,alone,193.36,11.09,370
+Women,All,25–29,2016,saw_friends,19.9,2.79,370
+Women,All,25–29,2017,friends,35.62,7.29,363
+Women,All,25–29,2017,partner,169.15,15.44,363
+Women,All,25–29,2017,alone,183.62,11.09,363
+Women,All,25–29,2017,saw_friends,15.15,2.16,363
+Women,All,25–29,2018,friends,38.62,7.35,322
+Women,All,25–29,2018,partner,158.39,15.69,322
+Women,All,25–29,2018,alone,205.73,12.68,322
+Women,All,25–29,2018,saw_friends,16.14,2.41,322
+Women,All,25–29,2019,friends,44.04,11.4,284
+Women,All,25–29,2019,partner,159.14,18.46,284
+Women,All,25–29,2019,alone,203.43,11.1,284
+Women,All,25–29,2019,saw_friends,18.93,2.98,284
+Women,All,25–29,2021,friends,29.07,5.87,292
+Women,All,25–29,2021,partner,165.88,15.53,292
+Women,All,25–29,2021,alone,237.36,14.47,292
+Women,All,25–29,2021,saw_friends,13.12,2.58,292
+Women,All,25–29,2022,friends,35.83,6.61,243
+Women,All,25–29,2022,partner,164.57,15.1,243
+Women,All,25–29,2022,alone,209.9,15.31,243
+Women,All,25–29,2022,saw_friends,18.8,3.55,243
+Women,All,25–29,2023,friends,36.25,6.96,231
+Women,All,25–29,2023,partner,152.3,17.35,231
+Women,All,25–29,2023,alone,246.41,22.77,231
+Women,All,25–29,2023,saw_friends,14.69,2.39,231
+Women,All,25–29,2024,friends,28.35,6.72,216
+Women,All,25–29,2024,partner,119.12,15.24,216
+Women,All,25–29,2024,alone,230.62,21.38,216
+Women,All,25–29,2024,saw_friends,13.22,3.04,216
+Women,All,25–29,2025,friends,30.81,7.55,161
+Women,All,25–29,2025,partner,111.33,16.11,161
+Women,All,25–29,2025,alone,245.29,17.14,161
+Women,All,25–29,2025,saw_friends,13.55,3.19,161
+Women,All,30–34,2003,friends,37.62,3.48,1224
+Women,All,30–34,2003,partner,185.53,6.9,1224
+Women,All,30–34,2003,alone,196.41,6.56,1224
+Women,All,30–34,2003,saw_friends,19.85,1.42,1224
+Women,All,30–34,2004,friends,35.45,3.87,726
+Women,All,30–34,2004,partner,198.67,10.43,726
+Women,All,30–34,2004,alone,197.46,9.28,726
+Women,All,30–34,2004,saw_friends,16.88,1.6,726
+Women,All,30–34,2005,friends,33.41,4.22,732
+Women,All,30–34,2005,partner,183.77,10.12,732
+Women,All,30–34,2005,alone,177.78,8.23,732
+Women,All,30–34,2005,saw_friends,16.75,1.8,732
+Women,All,30–34,2006,friends,40.47,6.29,727
+Women,All,30–34,2006,partner,186.78,10.9,727
+Women,All,30–34,2006,alone,198.51,11.3,727
+Women,All,30–34,2006,saw_friends,20.07,2.22,727
+Women,All,30–34,2007,friends,23.26,2.89,705
+Women,All,30–34,2007,partner,182.39,9.45,705
+Women,All,30–34,2007,alone,201.1,9.54,705
+Women,All,30–34,2007,saw_friends,14.29,1.61,705
+Women,All,30–34,2008,friends,32.79,5.02,658
+Women,All,30–34,2008,partner,186.94,11.15,658
+Women,All,30–34,2008,alone,195.94,10.37,658
+Women,All,30–34,2008,saw_friends,15.39,1.88,658
+Women,All,30–34,2009,friends,38.71,4.64,724
+Women,All,30–34,2009,partner,204.94,9.87,724
+Women,All,30–34,2009,alone,179.49,8.07,724
+Women,All,30–34,2009,saw_friends,18.5,1.81,724
+Women,All,30–34,2010,friends,39.23,5.15,738
+Women,All,30–34,2010,partner,180.92,10.06,738
+Women,All,30–34,2010,alone,170.03,6.66,738
+Women,All,30–34,2010,saw_friends,18.87,1.99,738
+Women,All,30–34,2011,friends,42.65,6.0,665
+Women,All,30–34,2011,partner,198.57,10.68,665
+Women,All,30–34,2011,alone,178.7,7.9,665
+Women,All,30–34,2011,saw_friends,19.67,2.03,665
+Women,All,30–34,2012,friends,47.74,7.87,658
+Women,All,30–34,2012,partner,180.04,11.19,658
+Women,All,30–34,2012,alone,195.0,10.79,658
+Women,All,30–34,2012,saw_friends,19.79,2.01,658
+Women,All,30–34,2013,friends,30.01,4.16,591
+Women,All,30–34,2013,partner,186.61,10.42,591
+Women,All,30–34,2013,alone,192.46,8.89,591
+Women,All,30–34,2013,saw_friends,14.44,1.61,591
+Women,All,30–34,2014,friends,45.05,7.66,563
+Women,All,30–34,2014,partner,179.94,11.31,563
+Women,All,30–34,2014,alone,189.01,11.56,563
+Women,All,30–34,2014,saw_friends,19.46,2.2,563
+Women,All,30–34,2015,friends,30.24,4.18,551
+Women,All,30–34,2015,partner,197.56,11.74,551
+Women,All,30–34,2015,alone,191.28,9.2,551
+Women,All,30–34,2015,saw_friends,17.58,1.98,551
+Women,All,30–34,2016,friends,47.12,6.26,511
+Women,All,30–34,2016,partner,180.4,12.16,511
+Women,All,30–34,2016,alone,184.24,10.21,511
+Women,All,30–34,2016,saw_friends,23.2,2.46,511
+Women,All,30–34,2017,friends,27.36,4.32,493
+Women,All,30–34,2017,partner,178.44,11.24,493
+Women,All,30–34,2017,alone,183.25,9.13,493
+Women,All,30–34,2017,saw_friends,14.1,1.96,493
+Women,All,30–34,2018,friends,35.29,5.6,474
+Women,All,30–34,2018,partner,181.92,10.47,474
+Women,All,30–34,2018,alone,166.66,8.26,474
+Women,All,30–34,2018,saw_friends,13.67,1.71,474
+Women,All,30–34,2019,friends,28.01,4.8,405
+Women,All,30–34,2019,partner,204.39,16.44,405
+Women,All,30–34,2019,alone,174.35,10.52,405
+Women,All,30–34,2019,saw_friends,12.68,1.81,405
+Women,All,30–34,2021,friends,24.16,6.37,422
+Women,All,30–34,2021,partner,203.15,11.9,422
+Women,All,30–34,2021,alone,227.82,16.31,422
+Women,All,30–34,2021,saw_friends,10.29,1.94,422
+Women,All,30–34,2022,friends,23.06,4.47,339
+Women,All,30–34,2022,partner,211.45,14.28,339
+Women,All,30–34,2022,alone,195.32,12.09,339
+Women,All,30–34,2022,saw_friends,9.16,1.64,339
+Women,All,30–34,2023,friends,21.78,5.89,315
+Women,All,30–34,2023,partner,216.54,14.77,315
+Women,All,30–34,2023,alone,206.08,12.01,315
+Women,All,30–34,2023,saw_friends,10.45,2.04,315
+Women,All,30–34,2024,friends,18.41,4.69,289
+Women,All,30–34,2024,partner,169.05,13.56,289
+Women,All,30–34,2024,alone,218.61,15.02,289
+Women,All,30–34,2024,saw_friends,8.31,2.09,289
+Women,All,30–34,2025,friends,45.61,15.17,223
+Women,All,30–34,2025,partner,182.81,18.33,223
+Women,All,30–34,2025,alone,243.35,17.29,223
+Women,All,30–34,2025,saw_friends,15.04,3.85,223
+Women,All,35–39,2003,friends,34.93,3.52,1229
+Women,All,35–39,2003,partner,185.29,7.07,1229
+Women,All,35–39,2003,alone,214.74,6.56,1229
+Women,All,35–39,2003,saw_friends,20.32,1.46,1229
+Women,All,35–39,2004,friends,37.64,4.59,820
+Women,All,35–39,2004,partner,161.28,7.55,820
+Women,All,35–39,2004,alone,228.72,8.65,820
+Women,All,35–39,2004,saw_friends,18.38,1.57,820
+Women,All,35–39,2005,friends,38.66,4.99,812
+Women,All,35–39,2005,partner,175.74,8.8,812
+Women,All,35–39,2005,alone,222.24,8.9,812
+Women,All,35–39,2005,saw_friends,20.23,1.78,812
+Women,All,35–39,2006,friends,39.82,4.87,816
+Women,All,35–39,2006,partner,176.59,9.03,816
+Women,All,35–39,2006,alone,214.35,9.19,816
+Women,All,35–39,2006,saw_friends,19.24,1.71,816
+Women,All,35–39,2007,friends,25.85,3.28,693
+Women,All,35–39,2007,partner,201.88,9.16,693
+Women,All,35–39,2007,alone,185.98,6.91,693
+Women,All,35–39,2007,saw_friends,15.49,1.63,693
+Women,All,35–39,2008,friends,26.45,3.33,778
+Women,All,35–39,2008,partner,195.52,10.15,778
+Women,All,35–39,2008,alone,216.4,8.47,778
+Women,All,35–39,2008,saw_friends,17.16,1.82,778
+Women,All,35–39,2009,friends,34.15,3.51,737
+Women,All,35–39,2009,partner,201.72,10.33,737
+Women,All,35–39,2009,alone,209.81,8.06,737
+Women,All,35–39,2009,saw_friends,19.05,1.82,737
+Women,All,35–39,2010,friends,35.5,3.81,767
+Women,All,35–39,2010,partner,180.82,10.53,767
+Women,All,35–39,2010,alone,216.38,9.22,767
+Women,All,35–39,2010,saw_friends,17.68,1.63,767
+Women,All,35–39,2011,friends,35.15,4.63,652
+Women,All,35–39,2011,partner,203.95,11.8,652
+Women,All,35–39,2011,alone,202.46,9.35,652
+Women,All,35–39,2011,saw_friends,19.07,1.94,652
+Women,All,35–39,2012,friends,34.07,4.41,682
+Women,All,35–39,2012,partner,209.65,11.9,682
+Women,All,35–39,2012,alone,184.63,8.88,682
+Women,All,35–39,2012,saw_friends,18.08,1.92,682
+Women,All,35–39,2013,friends,30.69,4.0,600
+Women,All,35–39,2013,partner,195.37,9.79,600
+Women,All,35–39,2013,alone,198.68,9.03,600
+Women,All,35–39,2013,saw_friends,17.2,1.82,600
+Women,All,35–39,2014,friends,36.14,5.29,594
+Women,All,35–39,2014,partner,182.76,10.98,594
+Women,All,35–39,2014,alone,199.76,9.1,594
+Women,All,35–39,2014,saw_friends,16.55,1.85,594
+Women,All,35–39,2015,friends,38.03,6.21,553
+Women,All,35–39,2015,partner,184.74,10.51,553
+Women,All,35–39,2015,alone,202.71,9.13,553
+Women,All,35–39,2015,saw_friends,18.84,2.07,553
+Women,All,35–39,2016,friends,38.61,5.37,552
+Women,All,35–39,2016,partner,188.33,11.96,552
+Women,All,35–39,2016,alone,200.21,8.36,552
+Women,All,35–39,2016,saw_friends,20.12,2.05,552
+Women,All,35–39,2017,friends,27.59,3.82,530
+Women,All,35–39,2017,partner,186.51,11.15,530
+Women,All,35–39,2017,alone,195.18,9.1,530
+Women,All,35–39,2017,saw_friends,17.61,2.21,530
+Women,All,35–39,2018,friends,24.09,3.91,483
+Women,All,35–39,2018,partner,187.61,13.26,483
+Women,All,35–39,2018,alone,193.41,9.0,483
+Women,All,35–39,2018,saw_friends,14.9,2.02,483
+Women,All,35–39,2019,friends,22.8,3.56,440
+Women,All,35–39,2019,partner,194.39,13.99,440
+Women,All,35–39,2019,alone,221.37,13.4,440
+Women,All,35–39,2019,saw_friends,10.98,1.58,440
+Women,All,35–39,2021,friends,14.84,2.71,445
+Women,All,35–39,2021,partner,182.61,10.63,445
+Women,All,35–39,2021,alone,189.06,9.42,445
+Women,All,35–39,2021,saw_friends,8.53,1.46,445
+Women,All,35–39,2022,friends,7.56,2.05,362
+Women,All,35–39,2022,partner,181.69,14.77,362
+Women,All,35–39,2022,alone,204.35,13.11,362
+Women,All,35–39,2022,saw_friends,5.0,1.14,362
+Women,All,35–39,2023,friends,13.5,2.91,354
+Women,All,35–39,2023,partner,177.45,11.9,354
+Women,All,35–39,2023,alone,218.43,12.5,354
+Women,All,35–39,2023,saw_friends,9.61,2.04,354
+Women,All,35–39,2024,friends,19.8,4.55,337
+Women,All,35–39,2024,partner,183.77,14.66,337
+Women,All,35–39,2024,alone,213.65,11.33,337
+Women,All,35–39,2024,saw_friends,8.91,1.62,337
+Women,All,35–39,2025,friends,27.47,9.31,273
+Women,All,35–39,2025,partner,162.07,15.67,273
+Women,All,35–39,2025,alone,216.32,12.15,273
+Women,All,35–39,2025,saw_friends,10.05,2.3,273
+Women,With a partner,20–24,2003,friends,29.25,5.72,225
+Women,With a partner,20–24,2003,partner,275.38,15.67,225
+Women,With a partner,20–24,2003,alone,146.56,11.81,225
+Women,With a partner,20–24,2003,saw_friends,15.92,2.96,225
+Women,With a partner,20–24,2004,friends,36.09,9.0,129
+Women,With a partner,20–24,2004,partner,275.9,27.99,129
+Women,With a partner,20–24,2004,alone,160.62,22.15,129
+Women,With a partner,20–24,2004,saw_friends,18.93,4.17,129
+Women,With a partner,20–24,2005,friends,20.23,6.02,132
+Women,With a partner,20–24,2005,partner,306.56,25.37,132
+Women,With a partner,20–24,2005,alone,135.15,16.8,132
+Women,With a partner,20–24,2005,saw_friends,14.67,3.5,132
+Women,With a partner,20–24,2006,friends,32.45,8.43,133
+Women,With a partner,20–24,2006,partner,287.79,21.0,133
+Women,With a partner,20–24,2006,alone,144.91,16.78,133
+Women,With a partner,20–24,2006,saw_friends,16.01,3.82,133
+Women,With a partner,20–24,2007,friends,12.66,4.54,120
+Women,With a partner,20–24,2007,partner,285.62,26.68,120
+Women,With a partner,20–24,2007,alone,150.01,19.55,120
+Women,With a partner,20–24,2007,saw_friends,9.52,3.41,120
+Women,With a partner,20–24,2010,friends,44.07,18.15,111
+Women,With a partner,20–24,2010,partner,325.04,28.71,111
+Women,With a partner,20–24,2010,alone,176.85,23.63,111
+Women,With a partner,20–24,2010,saw_friends,18.86,5.21,111
+Women,With a partner,20–24,2011,friends,25.75,10.2,100
+Women,With a partner,20–24,2011,partner,272.47,34.24,100
+Women,With a partner,20–24,2011,alone,146.77,15.97,100
+Women,With a partner,20–24,2011,saw_friends,9.83,3.15,100
+Women,With a partner,25–29,2003,friends,50.21,8.18,493
+Women,With a partner,25–29,2003,partner,265.85,10.52,493
+Women,With a partner,25–29,2003,alone,151.83,7.36,493
+Women,With a partner,25–29,2003,saw_friends,20.33,2.2,493
+Women,With a partner,25–29,2004,friends,26.35,5.31,357
+Women,With a partner,25–29,2004,partner,263.14,12.38,357
+Women,With a partner,25–29,2004,alone,156.48,10.52,357
+Women,With a partner,25–29,2004,saw_friends,15.46,2.44,357
+Women,With a partner,25–29,2005,friends,17.82,4.05,333
+Women,With a partner,25–29,2005,partner,253.48,13.61,333
+Women,With a partner,25–29,2005,alone,152.54,9.32,333
+Women,With a partner,25–29,2005,saw_friends,11.61,2.3,333
+Women,With a partner,25–29,2006,friends,30.66,6.53,312
+Women,With a partner,25–29,2006,partner,267.88,16.18,312
+Women,With a partner,25–29,2006,alone,138.13,11.81,312
+Women,With a partner,25–29,2006,saw_friends,14.98,2.35,312
+Women,With a partner,25–29,2007,friends,36.14,5.96,288
+Women,With a partner,25–29,2007,partner,275.96,15.74,288
+Women,With a partner,25–29,2007,alone,147.35,10.34,288
+Women,With a partner,25–29,2007,saw_friends,20.66,2.98,288
+Women,With a partner,25–29,2008,friends,26.83,5.43,310
+Women,With a partner,25–29,2008,partner,273.07,13.8,310
+Women,With a partner,25–29,2008,alone,145.24,9.73,310
+Women,With a partner,25–29,2008,saw_friends,13.36,2.37,310
+Women,With a partner,25–29,2009,friends,42.07,10.22,317
+Women,With a partner,25–29,2009,partner,286.95,15.8,317
+Women,With a partner,25–29,2009,alone,147.71,10.35,317
+Women,With a partner,25–29,2009,saw_friends,14.22,2.64,317
+Women,With a partner,25–29,2010,friends,50.27,12.5,303
+Women,With a partner,25–29,2010,partner,301.91,19.06,303
+Women,With a partner,25–29,2010,alone,153.75,12.98,303
+Women,With a partner,25–29,2010,saw_friends,21.74,3.27,303
+Women,With a partner,25–29,2011,friends,32.57,6.22,272
+Women,With a partner,25–29,2011,partner,283.94,18.15,272
+Women,With a partner,25–29,2011,alone,169.45,11.25,272
+Women,With a partner,25–29,2011,saw_friends,17.32,2.76,272
+Women,With a partner,25–29,2012,friends,18.96,4.74,277
+Women,With a partner,25–29,2012,partner,285.08,16.45,277
+Women,With a partner,25–29,2012,alone,167.57,14.35,277
+Women,With a partner,25–29,2012,saw_friends,12.52,2.43,277
+Women,With a partner,25–29,2013,friends,32.36,6.88,236
+Women,With a partner,25–29,2013,partner,257.06,16.88,236
+Women,With a partner,25–29,2013,alone,147.34,12.71,236
+Women,With a partner,25–29,2013,saw_friends,16.38,3.39,236
+Women,With a partner,25–29,2014,friends,37.34,7.66,247
+Women,With a partner,25–29,2014,partner,296.04,17.23,247
+Women,With a partner,25–29,2014,alone,142.9,12.64,247
+Women,With a partner,25–29,2014,saw_friends,17.42,2.98,247
+Women,With a partner,25–29,2015,friends,44.14,15.78,237
+Women,With a partner,25–29,2015,partner,314.49,22.24,237
+Women,With a partner,25–29,2015,alone,152.23,12.27,237
+Women,With a partner,25–29,2015,saw_friends,15.37,2.75,237
+Women,With a partner,25–29,2016,friends,26.98,6.56,187
+Women,With a partner,25–29,2016,partner,276.32,19.14,187
+Women,With a partner,25–29,2016,alone,141.64,12.4,187
+Women,With a partner,25–29,2016,saw_friends,16.78,3.83,187
+Women,With a partner,25–29,2017,friends,19.59,4.56,211
+Women,With a partner,25–29,2017,partner,291.61,20.19,211
+Women,With a partner,25–29,2017,alone,145.94,10.91,211
+Women,With a partner,25–29,2017,saw_friends,12.6,2.54,211
+Women,With a partner,25–29,2018,friends,20.64,6.65,165
+Women,With a partner,25–29,2018,partner,302.36,22.36,165
+Women,With a partner,25–29,2018,alone,156.21,17.11,165
+Women,With a partner,25–29,2018,saw_friends,8.77,2.28,165
+Women,With a partner,25–29,2019,friends,19.68,6.65,149
+Women,With a partner,25–29,2019,partner,311.68,28.31,149
+Women,With a partner,25–29,2019,alone,168.24,14.87,149
+Women,With a partner,25–29,2019,saw_friends,13.0,3.12,149
+Women,With a partner,25–29,2021,friends,10.05,3.67,163
+Women,With a partner,25–29,2021,partner,288.66,21.91,163
+Women,With a partner,25–29,2021,alone,191.88,17.5,163
+Women,With a partner,25–29,2021,saw_friends,5.89,1.97,163
+Women,With a partner,25–29,2022,friends,20.59,6.47,143
+Women,With a partner,25–29,2022,partner,276.7,20.28,143
+Women,With a partner,25–29,2022,alone,162.7,17.84,143
+Women,With a partner,25–29,2022,saw_friends,13.81,4.57,143
+Women,With a partner,25–29,2023,friends,25.73,7.24,119
+Women,With a partner,25–29,2023,partner,296.87,26.96,119
+Women,With a partner,25–29,2023,alone,181.36,14.89,119
+Women,With a partner,25–29,2023,saw_friends,11.5,2.97,119
+Women,With a partner,25–29,2024,friends,17.63,7.7,112
+Women,With a partner,25–29,2024,partner,252.98,22.63,112
+Women,With a partner,25–29,2024,alone,207.42,23.82,112
+Women,With a partner,25–29,2024,saw_friends,6.63,2.67,112
+Women,With a partner,30–34,2003,friends,32.71,3.34,863
+Women,With a partner,30–34,2003,partner,252.82,8.36,863
+Women,With a partner,30–34,2003,alone,169.3,6.97,863
+Women,With a partner,30–34,2003,saw_friends,19.32,1.65,863
+Women,With a partner,30–34,2004,friends,27.92,3.95,515
+Women,With a partner,30–34,2004,partner,265.46,11.61,515
+Women,With a partner,30–34,2004,alone,177.13,8.27,515
+Women,With a partner,30–34,2004,saw_friends,15.56,1.84,515
+Women,With a partner,30–34,2005,friends,23.39,3.71,508
+Women,With a partner,30–34,2005,partner,248.64,12.26,508
+Women,With a partner,30–34,2005,alone,158.59,9.7,508
+Women,With a partner,30–34,2005,saw_friends,13.72,1.91,508
+Women,With a partner,30–34,2006,friends,32.86,7.07,508
+Women,With a partner,30–34,2006,partner,262.84,13.0,508
+Women,With a partner,30–34,2006,alone,165.26,9.86,508
+Women,With a partner,30–34,2006,saw_friends,17.82,2.4,508
+Women,With a partner,30–34,2007,friends,14.64,2.45,466
+Women,With a partner,30–34,2007,partner,265.66,10.62,466
+Women,With a partner,30–34,2007,alone,168.06,10.5,466
+Women,With a partner,30–34,2007,saw_friends,10.16,1.56,466
+Women,With a partner,30–34,2008,friends,26.34,5.45,440
+Women,With a partner,30–34,2008,partner,268.84,13.21,440
+Women,With a partner,30–34,2008,alone,167.33,12.23,440
+Women,With a partner,30–34,2008,saw_friends,12.55,1.9,440
+Women,With a partner,30–34,2009,friends,26.63,4.23,482
+Women,With a partner,30–34,2009,partner,281.4,11.38,482
+Women,With a partner,30–34,2009,alone,145.94,8.31,482
+Women,With a partner,30–34,2009,saw_friends,15.77,2.02,482
+Women,With a partner,30–34,2010,friends,28.45,5.23,486
+Women,With a partner,30–34,2010,partner,262.47,12.11,486
+Women,With a partner,30–34,2010,alone,146.25,7.45,486
+Women,With a partner,30–34,2010,saw_friends,14.99,2.09,486
+Women,With a partner,30–34,2011,friends,31.75,6.52,419
+Women,With a partner,30–34,2011,partner,284.12,12.63,419
+Women,With a partner,30–34,2011,alone,155.54,9.42,419
+Women,With a partner,30–34,2011,saw_friends,16.46,2.18,419
+Women,With a partner,30–34,2012,friends,32.98,6.2,398
+Women,With a partner,30–34,2012,partner,277.53,14.2,398
+Women,With a partner,30–34,2012,alone,159.79,10.99,398
+Women,With a partner,30–34,2012,saw_friends,17.04,2.34,398
+Women,With a partner,30–34,2013,friends,20.72,4.78,369
+Women,With a partner,30–34,2013,partner,272.39,12.61,369
+Women,With a partner,30–34,2013,alone,157.6,9.1,369
+Women,With a partner,30–34,2013,saw_friends,10.89,1.77,369
+Women,With a partner,30–34,2014,friends,32.8,5.19,372
+Women,With a partner,30–34,2014,partner,276.61,13.26,372
+Women,With a partner,30–34,2014,alone,146.6,8.77,372
+Women,With a partner,30–34,2014,saw_friends,18.32,2.39,372
+Women,With a partner,30–34,2015,friends,22.55,4.29,362
+Women,With a partner,30–34,2015,partner,272.92,14.44,362
+Women,With a partner,30–34,2015,alone,165.93,10.71,362
+Women,With a partner,30–34,2015,saw_friends,15.56,2.41,362
+Women,With a partner,30–34,2016,friends,28.56,5.0,334
+Women,With a partner,30–34,2016,partner,253.44,15.26,334
+Women,With a partner,30–34,2016,alone,168.58,12.04,334
+Women,With a partner,30–34,2016,saw_friends,17.16,2.55,334
+Women,With a partner,30–34,2017,friends,25.9,5.13,335
+Women,With a partner,30–34,2017,partner,257.47,13.85,335
+Women,With a partner,30–34,2017,alone,160.79,10.0,335
+Women,With a partner,30–34,2017,saw_friends,13.94,2.44,335
+Women,With a partner,30–34,2018,friends,27.02,5.83,325
+Women,With a partner,30–34,2018,partner,253.41,12.49,325
+Women,With a partner,30–34,2018,alone,146.39,9.4,325
+Women,With a partner,30–34,2018,saw_friends,12.14,1.95,325
+Women,With a partner,30–34,2019,friends,25.16,5.26,287
+Women,With a partner,30–34,2019,partner,282.42,19.58,287
+Women,With a partner,30–34,2019,alone,144.45,10.69,287
+Women,With a partner,30–34,2019,saw_friends,11.38,1.97,287
+Women,With a partner,30–34,2021,friends,23.39,8.24,287
+Women,With a partner,30–34,2021,partner,276.95,14.19,287
+Women,With a partner,30–34,2021,alone,196.57,21.19,287
+Women,With a partner,30–34,2021,saw_friends,9.67,2.36,287
+Women,With a partner,30–34,2022,friends,22.69,5.27,247
+Women,With a partner,30–34,2022,partner,292.88,16.83,247
+Women,With a partner,30–34,2022,alone,162.19,13.72,247
+Women,With a partner,30–34,2022,saw_friends,9.35,1.86,247
+Women,With a partner,30–34,2023,friends,15.83,4.34,232
+Women,With a partner,30–34,2023,partner,291.35,17.51,232
+Women,With a partner,30–34,2023,alone,178.92,13.13,232
+Women,With a partner,30–34,2023,saw_friends,8.77,2.2,232
+Women,With a partner,30–34,2024,friends,18.02,5.66,199
+Women,With a partner,30–34,2024,partner,246.51,16.68,199
+Women,With a partner,30–34,2024,alone,186.88,17.41,199
+Women,With a partner,30–34,2024,saw_friends,8.11,2.49,199
+Women,With a partner,30–34,2025,friends,27.83,15.2,149
+Women,With a partner,30–34,2025,partner,287.02,22.88,149
+Women,With a partner,30–34,2025,alone,186.54,15.99,149
+Women,With a partner,30–34,2025,saw_friends,10.08,3.47,149
+Women,With a partner,35–39,2003,friends,29.59,3.7,861
+Women,With a partner,35–39,2003,partner,253.79,8.36,861
+Women,With a partner,35–39,2003,alone,188.71,6.87,861
+Women,With a partner,35–39,2003,saw_friends,19.34,1.73,861
+Women,With a partner,35–39,2004,friends,28.52,3.98,585
+Women,With a partner,35–39,2004,partner,219.15,9.07,585
+Women,With a partner,35–39,2004,alone,205.62,9.06,585
+Women,With a partner,35–39,2004,saw_friends,16.14,1.65,585
+Women,With a partner,35–39,2005,friends,30.43,5.06,553
+Women,With a partner,35–39,2005,partner,241.09,10.83,553
+Women,With a partner,35–39,2005,alone,191.48,10.06,553
+Women,With a partner,35–39,2005,saw_friends,17.87,2.07,553
+Women,With a partner,35–39,2006,friends,31.79,4.22,585
+Women,With a partner,35–39,2006,partner,242.45,10.32,585
+Women,With a partner,35–39,2006,alone,192.81,10.62,585
+Women,With a partner,35–39,2006,saw_friends,16.92,1.79,585
+Women,With a partner,35–39,2007,friends,21.49,3.41,531
+Women,With a partner,35–39,2007,partner,250.44,10.17,531
+Women,With a partner,35–39,2007,alone,166.98,6.78,531
+Women,With a partner,35–39,2007,saw_friends,14.4,1.82,531
+Women,With a partner,35–39,2008,friends,20.06,2.95,549
+Women,With a partner,35–39,2008,partner,261.59,11.85,549
+Women,With a partner,35–39,2008,alone,183.71,8.82,549
+Women,With a partner,35–39,2008,saw_friends,15.59,1.89,549
+Women,With a partner,35–39,2009,friends,29.86,3.89,515
+Women,With a partner,35–39,2009,partner,268.04,12.3,515
+Women,With a partner,35–39,2009,alone,178.75,8.4,515
+Women,With a partner,35–39,2009,saw_friends,18.59,2.21,515
+Women,With a partner,35–39,2010,friends,31.14,4.46,499
+Women,With a partner,35–39,2010,partner,267.54,12.99,499
+Women,With a partner,35–39,2010,alone,173.75,8.84,499
+Women,With a partner,35–39,2010,saw_friends,17.12,1.97,499
+Women,With a partner,35–39,2011,friends,30.52,5.57,449
+Women,With a partner,35–39,2011,partner,273.78,14.03,449
+Women,With a partner,35–39,2011,alone,167.61,8.47,449
+Women,With a partner,35–39,2011,saw_friends,16.92,2.22,449
+Women,With a partner,35–39,2012,friends,25.63,3.93,472
+Women,With a partner,35–39,2012,partner,286.8,13.72,472
+Women,With a partner,35–39,2012,alone,157.44,8.02,472
+Women,With a partner,35–39,2012,saw_friends,15.52,1.93,472
+Women,With a partner,35–39,2013,friends,27.13,4.42,414
+Women,With a partner,35–39,2013,partner,263.53,11.36,414
+Women,With a partner,35–39,2013,alone,176.52,9.65,414
+Women,With a partner,35–39,2013,saw_friends,15.8,2.09,414
+Women,With a partner,35–39,2014,friends,25.75,4.35,411
+Women,With a partner,35–39,2014,partner,253.6,13.1,411
+Women,With a partner,35–39,2014,alone,179.57,9.77,411
+Women,With a partner,35–39,2014,saw_friends,14.29,1.99,411
+Women,With a partner,35–39,2015,friends,28.6,5.45,392
+Women,With a partner,35–39,2015,partner,251.15,12.31,392
+Women,With a partner,35–39,2015,alone,185.79,10.55,392
+Women,With a partner,35–39,2015,saw_friends,15.55,2.16,392
+Women,With a partner,35–39,2016,friends,27.41,4.68,364
+Women,With a partner,35–39,2016,partner,272.9,14.78,364
+Women,With a partner,35–39,2016,alone,170.63,9.19,364
+Women,With a partner,35–39,2016,saw_friends,18.52,2.46,364
+Women,With a partner,35–39,2017,friends,27.72,4.74,372
+Women,With a partner,35–39,2017,partner,260.05,13.53,372
+Women,With a partner,35–39,2017,alone,168.97,10.22,372
+Women,With a partner,35–39,2017,saw_friends,17.52,2.58,372
+Women,With a partner,35–39,2018,friends,20.14,4.75,326
+Women,With a partner,35–39,2018,partner,257.45,16.04,326
+Women,With a partner,35–39,2018,alone,171.25,8.84,326
+Women,With a partner,35–39,2018,saw_friends,10.6,2.07,326
+Women,With a partner,35–39,2019,friends,16.05,3.13,305
+Women,With a partner,35–39,2019,partner,265.9,17.85,305
+Women,With a partner,35–39,2019,alone,183.67,14.73,305
+Women,With a partner,35–39,2019,saw_friends,9.6,1.78,305
+Women,With a partner,35–39,2021,friends,11.63,2.86,307
+Women,With a partner,35–39,2021,partner,250.86,12.48,307
+Women,With a partner,35–39,2021,alone,161.0,9.84,307
+Women,With a partner,35–39,2021,saw_friends,6.38,1.33,307
+Women,With a partner,35–39,2022,friends,7.76,2.33,264
+Women,With a partner,35–39,2022,partner,245.91,16.74,264
+Women,With a partner,35–39,2022,alone,175.29,15.34,264
+Women,With a partner,35–39,2022,saw_friends,5.22,1.33,264
+Women,With a partner,35–39,2023,friends,9.84,2.75,240
+Women,With a partner,35–39,2023,partner,249.43,14.46,240
+Women,With a partner,35–39,2023,alone,186.23,13.85,240
+Women,With a partner,35–39,2023,saw_friends,7.1,1.83,240
+Women,With a partner,35–39,2024,friends,11.82,3.58,234
+Women,With a partner,35–39,2024,partner,248.96,17.98,234
+Women,With a partner,35–39,2024,alone,184.45,13.15,234
+Women,With a partner,35–39,2024,saw_friends,6.18,1.58,234
+Women,With a partner,35–39,2025,friends,16.28,5.41,185
+Women,With a partner,35–39,2025,partner,247.97,19.53,185
+Women,With a partner,35–39,2025,alone,175.32,12.7,185
+Women,With a partner,35–39,2025,saw_friends,6.81,1.97,185
+Women,Without a partner,15–19,2003,friends,126.42,8.17,680
+Women,Without a partner,15–19,2003,partner,0.0,0.0,680
+Women,Without a partner,15–19,2003,alone,200.35,7.68,680
+Women,Without a partner,15–19,2003,saw_friends,49.46,2.24,680
+Women,Without a partner,15–19,2004,friends,134.99,12.57,427
+Women,Without a partner,15–19,2004,partner,0.0,0.0,427
+Women,Without a partner,15–19,2004,alone,199.93,10.49,427
+Women,Without a partner,15–19,2004,saw_friends,49.19,2.99,427
+Women,Without a partner,15–19,2005,friends,128.1,10.85,443
+Women,Without a partner,15–19,2005,partner,0.0,0.0,443
+Women,Without a partner,15–19,2005,alone,182.49,8.16,443
+Women,Without a partner,15–19,2005,saw_friends,52.45,2.88,443
+Women,Without a partner,15–19,2006,friends,130.44,9.68,504
+Women,Without a partner,15–19,2006,partner,0.0,0.0,504
+Women,Without a partner,15–19,2006,alone,171.71,8.43,504
+Women,Without a partner,15–19,2006,saw_friends,53.97,2.72,504
+Women,Without a partner,15–19,2007,friends,126.25,10.76,421
+Women,Without a partner,15–19,2007,partner,0.0,0.0,421
+Women,Without a partner,15–19,2007,alone,184.75,9.17,421
+Women,Without a partner,15–19,2007,saw_friends,51.23,3.08,421
+Women,Without a partner,15–19,2008,friends,120.23,10.05,420
+Women,Without a partner,15–19,2008,partner,0.0,0.0,420
+Women,Without a partner,15–19,2008,alone,191.19,9.32,420
+Women,Without a partner,15–19,2008,saw_friends,48.06,2.95,420
+Women,Without a partner,15–19,2009,friends,115.15,10.1,379
+Women,Without a partner,15–19,2009,partner,0.0,0.0,379
+Women,Without a partner,15–19,2009,alone,187.28,10.52,379
+Women,Without a partner,15–19,2009,saw_friends,49.02,3.05,379
+Women,Without a partner,15–19,2010,friends,138.61,11.49,400
+Women,Without a partner,15–19,2010,partner,0.0,0.0,400
+Women,Without a partner,15–19,2010,alone,188.29,9.07,400
+Women,Without a partner,15–19,2010,saw_friends,52.75,3.02,400
+Women,Without a partner,15–19,2011,friends,146.82,13.94,352
+Women,Without a partner,15–19,2011,partner,0.0,0.0,352
+Women,Without a partner,15–19,2011,alone,173.41,9.82,352
+Women,Without a partner,15–19,2011,saw_friends,53.9,3.13,352
+Women,Without a partner,15–19,2012,friends,126.78,13.39,317
+Women,Without a partner,15–19,2012,partner,0.0,0.0,317
+Women,Without a partner,15–19,2012,alone,162.98,9.89,317
+Women,Without a partner,15–19,2012,saw_friends,44.85,3.35,317
+Women,Without a partner,15–19,2013,friends,133.94,13.72,309
+Women,Without a partner,15–19,2013,partner,0.0,0.0,309
+Women,Without a partner,15–19,2013,alone,184.16,10.93,309
+Women,Without a partner,15–19,2013,saw_friends,55.26,3.49,309
+Women,Without a partner,15–19,2014,friends,99.02,12.23,268
+Women,Without a partner,15–19,2014,partner,0.0,0.0,268
+Women,Without a partner,15–19,2014,alone,220.22,12.81,268
+Women,Without a partner,15–19,2014,saw_friends,41.29,3.71,268
+Women,Without a partner,15–19,2015,friends,112.77,13.55,262
+Women,Without a partner,15–19,2015,partner,0.0,0.0,262
+Women,Without a partner,15–19,2015,alone,219.15,12.53,262
+Women,Without a partner,15–19,2015,saw_friends,45.37,3.64,262
+Women,Without a partner,15–19,2016,friends,94.76,10.96,254
+Women,Without a partner,15–19,2016,partner,0.0,0.0,254
+Women,Without a partner,15–19,2016,alone,195.74,11.34,254
+Women,Without a partner,15–19,2016,saw_friends,48.96,3.76,254
+Women,Without a partner,15–19,2017,friends,72.6,10.98,233
+Women,Without a partner,15–19,2017,partner,0.0,0.0,233
+Women,Without a partner,15–19,2017,alone,201.17,14.01,233
+Women,Without a partner,15–19,2017,saw_friends,38.38,3.76,233
+Women,Without a partner,15–19,2018,friends,112.1,18.54,199
+Women,Without a partner,15–19,2018,partner,0.0,0.0,199
+Women,Without a partner,15–19,2018,alone,194.3,16.25,199
+Women,Without a partner,15–19,2018,saw_friends,40.69,4.18,199
+Women,Without a partner,15–19,2019,friends,69.77,12.83,165
+Women,Without a partner,15–19,2019,partner,0.0,0.0,165
+Women,Without a partner,15–19,2019,alone,232.98,19.47,165
+Women,Without a partner,15–19,2019,saw_friends,42.99,4.87,165
+Women,Without a partner,15–19,2021,friends,52.96,10.64,173
+Women,Without a partner,15–19,2021,partner,0.0,0.0,173
+Women,Without a partner,15–19,2021,alone,283.28,20.12,173
+Women,Without a partner,15–19,2021,saw_friends,22.28,3.77,173
+Women,Without a partner,15–19,2022,friends,54.8,15.79,118
+Women,Without a partner,15–19,2022,partner,0.0,0.0,118
+Women,Without a partner,15–19,2022,alone,248.76,19.03,118
+Women,Without a partner,15–19,2022,saw_friends,19.15,4.37,118
+Women,Without a partner,15–19,2023,friends,59.16,12.85,132
+Women,Without a partner,15–19,2023,partner,0.0,0.0,132
+Women,Without a partner,15–19,2023,alone,264.06,22.48,132
+Women,Without a partner,15–19,2023,saw_friends,24.86,4.32,132
+Women,Without a partner,15–19,2024,friends,37.44,9.06,117
+Women,Without a partner,15–19,2024,partner,0.0,0.0,117
+Women,Without a partner,15–19,2024,alone,284.34,31.52,117
+Women,Without a partner,15–19,2024,saw_friends,23.07,4.65,117
+Women,Without a partner,20–24,2003,friends,131.44,11.06,384
+Women,Without a partner,20–24,2003,partner,0.0,0.0,384
+Women,Without a partner,20–24,2003,alone,212.8,11.99,384
+Women,Without a partner,20–24,2003,saw_friends,48.86,3.2,384
+Women,Without a partner,20–24,2004,friends,115.72,13.58,259
+Women,Without a partner,20–24,2004,partner,0.0,0.0,259
+Women,Without a partner,20–24,2004,alone,232.46,13.21,259
+Women,Without a partner,20–24,2004,saw_friends,39.07,3.96,259
+Women,Without a partner,20–24,2005,friends,119.13,17.27,227
+Women,Without a partner,20–24,2005,partner,0.0,0.0,227
+Women,Without a partner,20–24,2005,alone,213.95,15.13,227
+Women,Without a partner,20–24,2005,saw_friends,42.26,4.35,227
+Women,Without a partner,20–24,2006,friends,107.64,17.45,211
+Women,Without a partner,20–24,2006,partner,0.0,0.0,211
+Women,Without a partner,20–24,2006,alone,205.33,13.78,211
+Women,Without a partner,20–24,2006,saw_friends,35.76,4.52,211
+Women,Without a partner,20–24,2007,friends,114.23,16.9,208
+Women,Without a partner,20–24,2007,partner,0.0,0.0,208
+Women,Without a partner,20–24,2007,alone,208.53,14.27,208
+Women,Without a partner,20–24,2007,saw_friends,43.08,4.85,208
+Women,Without a partner,20–24,2008,friends,115.09,19.13,205
+Women,Without a partner,20–24,2008,partner,0.0,0.0,205
+Women,Without a partner,20–24,2008,alone,248.86,20.5,205
+Women,Without a partner,20–24,2008,saw_friends,37.58,4.64,205
+Women,Without a partner,20–24,2009,friends,115.31,17.62,225
+Women,Without a partner,20–24,2009,partner,0.0,0.0,225
+Women,Without a partner,20–24,2009,alone,235.55,15.46,225
+Women,Without a partner,20–24,2009,saw_friends,43.28,4.41,225
+Women,Without a partner,20–24,2010,friends,116.9,14.76,207
+Women,Without a partner,20–24,2010,partner,0.0,0.0,207
+Women,Without a partner,20–24,2010,alone,186.36,15.3,207
+Women,Without a partner,20–24,2010,saw_friends,43.34,4.59,207
+Women,Without a partner,20–24,2011,friends,92.72,16.49,228
+Women,Without a partner,20–24,2011,partner,0.0,0.0,228
+Women,Without a partner,20–24,2011,alone,239.28,15.87,228
+Women,Without a partner,20–24,2011,saw_friends,36.39,4.48,228
+Women,Without a partner,20–24,2012,friends,107.92,17.1,211
+Women,Without a partner,20–24,2012,partner,0.0,0.0,211
+Women,Without a partner,20–24,2012,alone,215.49,16.37,211
+Women,Without a partner,20–24,2012,saw_friends,36.15,4.48,211
+Women,Without a partner,20–24,2013,friends,125.64,19.62,173
+Women,Without a partner,20–24,2013,partner,0.0,0.0,173
+Women,Without a partner,20–24,2013,alone,194.54,15.6,173
+Women,Without a partner,20–24,2013,saw_friends,46.9,5.21,173
+Women,Without a partner,20–24,2014,friends,90.07,13.11,193
+Women,Without a partner,20–24,2014,partner,0.0,0.0,193
+Women,Without a partner,20–24,2014,alone,231.91,17.42,193
+Women,Without a partner,20–24,2014,saw_friends,40.14,4.7,193
+Women,Without a partner,20–24,2015,friends,95.8,15.46,155
+Women,Without a partner,20–24,2015,partner,0.0,0.0,155
+Women,Without a partner,20–24,2015,alone,216.22,16.98,155
+Women,Without a partner,20–24,2015,saw_friends,40.3,4.95,155
+Women,Without a partner,20–24,2016,friends,81.13,16.56,143
+Women,Without a partner,20–24,2016,partner,0.0,0.0,143
+Women,Without a partner,20–24,2016,alone,285.0,21.44,143
+Women,Without a partner,20–24,2016,saw_friends,31.46,5.82,143
+Women,Without a partner,20–24,2017,friends,78.28,24.83,134
+Women,Without a partner,20–24,2017,partner,0.0,0.0,134
+Women,Without a partner,20–24,2017,alone,244.26,29.0,134
+Women,Without a partner,20–24,2017,saw_friends,28.43,5.39,134
+Women,Without a partner,20–24,2018,friends,92.87,18.15,129
+Women,Without a partner,20–24,2018,partner,0.0,0.0,129
+Women,Without a partner,20–24,2018,alone,250.77,23.1,129
+Women,Without a partner,20–24,2018,saw_friends,33.43,5.83,129
+Women,Without a partner,20–24,2019,friends,45.55,11.98,141
+Women,Without a partner,20–24,2019,partner,0.0,0.0,141
+Women,Without a partner,20–24,2019,alone,268.89,21.33,141
+Women,Without a partner,20–24,2019,saw_friends,17.66,3.55,141
+Women,Without a partner,20–24,2021,friends,59.87,14.21,129
+Women,Without a partner,20–24,2021,partner,0.0,0.0,129
+Women,Without a partner,20–24,2021,alone,326.65,24.2,129
+Women,Without a partner,20–24,2021,saw_friends,19.3,4.59,129
+Women,Without a partner,20–24,2022,friends,26.8,7.57,109
+Women,Without a partner,20–24,2022,partner,0.0,0.0,109
+Women,Without a partner,20–24,2022,alone,309.41,28.51,109
+Women,Without a partner,20–24,2022,saw_friends,12.49,3.16,109
+Women,Without a partner,20–24,2023,friends,55.74,15.32,121
+Women,Without a partner,20–24,2023,partner,0.0,0.0,121
+Women,Without a partner,20–24,2023,alone,254.6,24.97,121
+Women,Without a partner,20–24,2023,saw_friends,18.13,4.36,121
+Women,Without a partner,25–29,2003,friends,71.68,11.5,331
+Women,Without a partner,25–29,2003,partner,0.0,0.0,331
+Women,Without a partner,25–29,2003,alone,255.36,13.57,331
+Women,Without a partner,25–29,2003,saw_friends,27.61,3.22,331
+Women,Without a partner,25–29,2004,friends,85.26,12.35,227
+Women,Without a partner,25–29,2004,partner,0.0,0.0,227
+Women,Without a partner,25–29,2004,alone,218.69,15.92,227
+Women,Without a partner,25–29,2004,saw_friends,34.17,4.13,227
+Women,Without a partner,25–29,2005,friends,66.03,13.36,244
+Women,Without a partner,25–29,2005,partner,0.0,0.0,244
+Women,Without a partner,25–29,2005,alone,239.78,16.0,244
+Women,Without a partner,25–29,2005,saw_friends,26.98,3.72,244
+Women,Without a partner,25–29,2006,friends,57.51,9.4,207
+Women,Without a partner,25–29,2006,partner,0.0,0.0,207
+Women,Without a partner,25–29,2006,alone,227.55,18.48,207
+Women,Without a partner,25–29,2006,saw_friends,24.71,3.69,207
+Women,Without a partner,25–29,2007,friends,72.91,12.05,193
+Women,Without a partner,25–29,2007,partner,0.0,0.0,193
+Women,Without a partner,25–29,2007,alone,233.01,16.56,193
+Women,Without a partner,25–29,2007,saw_friends,30.41,4.62,193
+Women,Without a partner,25–29,2008,friends,80.19,16.23,239
+Women,Without a partner,25–29,2008,partner,0.0,0.0,239
+Women,Without a partner,25–29,2008,alone,289.18,31.67,239
+Women,Without a partner,25–29,2008,saw_friends,28.75,3.9,239
+Women,Without a partner,25–29,2009,friends,78.42,18.25,262
+Women,Without a partner,25–29,2009,partner,0.0,0.0,262
+Women,Without a partner,25–29,2009,alone,242.08,15.94,262
+Women,Without a partner,25–29,2009,saw_friends,24.07,3.95,262
+Women,Without a partner,25–29,2010,friends,65.96,10.57,270
+Women,Without a partner,25–29,2010,partner,0.0,0.0,270
+Women,Without a partner,25–29,2010,alone,264.48,18.97,270
+Women,Without a partner,25–29,2010,saw_friends,27.44,3.72,270
+Women,Without a partner,25–29,2011,friends,94.76,19.88,271
+Women,Without a partner,25–29,2011,partner,0.0,0.0,271
+Women,Without a partner,25–29,2011,alone,233.99,18.19,271
+Women,Without a partner,25–29,2011,saw_friends,34.36,4.34,271
+Women,Without a partner,25–29,2012,friends,86.6,17.61,226
+Women,Without a partner,25–29,2012,partner,0.0,0.0,226
+Women,Without a partner,25–29,2012,alone,201.54,15.53,226
+Women,Without a partner,25–29,2012,saw_friends,30.35,4.66,226
+Women,Without a partner,25–29,2013,friends,59.58,9.5,227
+Women,Without a partner,25–29,2013,partner,0.0,0.0,227
+Women,Without a partner,25–29,2013,alone,233.7,17.67,227
+Women,Without a partner,25–29,2013,saw_friends,28.8,4.63,227
+Women,Without a partner,25–29,2014,friends,51.07,8.84,201
+Women,Without a partner,25–29,2014,partner,0.0,0.0,201
+Women,Without a partner,25–29,2014,alone,225.2,17.2,201
+Women,Without a partner,25–29,2014,saw_friends,22.42,3.69,201
+Women,Without a partner,25–29,2015,friends,66.73,10.58,207
+Women,Without a partner,25–29,2015,partner,0.0,0.0,207
+Women,Without a partner,25–29,2015,alone,251.73,22.0,207
+Women,Without a partner,25–29,2015,saw_friends,28.69,4.42,207
+Women,Without a partner,25–29,2016,friends,52.08,12.37,183
+Women,Without a partner,25–29,2016,partner,0.0,0.0,183
+Women,Without a partner,25–29,2016,alone,249.46,17.26,183
+Women,Without a partner,25–29,2016,saw_friends,23.29,4.09,183
+Women,Without a partner,25–29,2017,friends,57.78,16.02,152
+Women,Without a partner,25–29,2017,partner,0.0,0.0,152
+Women,Without a partner,25–29,2017,alone,235.66,20.44,152
+Women,Without a partner,25–29,2017,saw_friends,18.67,3.79,152
+Women,Without a partner,25–29,2018,friends,58.4,13.38,157
+Women,Without a partner,25–29,2018,partner,0.0,0.0,157
+Women,Without a partner,25–29,2018,alone,260.2,18.33,157
+Women,Without a partner,25–29,2018,saw_friends,24.24,4.31,157
+Women,Without a partner,25–29,2019,friends,69.46,21.7,135
+Women,Without a partner,25–29,2019,partner,0.0,0.0,135
+Women,Without a partner,25–29,2019,alone,240.15,15.36,135
+Women,Without a partner,25–29,2019,saw_friends,25.11,5.0,135
+Women,Without a partner,25–29,2021,friends,54.77,12.34,129
+Women,Without a partner,25–29,2021,partner,0.0,0.0,129
+Women,Without a partner,25–29,2021,alone,298.79,23.5,129
+Women,Without a partner,25–29,2021,saw_friends,22.88,5.09,129
+Women,Without a partner,25–29,2022,friends,58.21,12.89,100
+Women,Without a partner,25–29,2022,partner,0.0,0.0,100
+Women,Without a partner,25–29,2022,alone,279.18,24.24,100
+Women,Without a partner,25–29,2022,saw_friends,26.14,5.66,100
+Women,Without a partner,25–29,2023,friends,47.33,12.11,112
+Women,Without a partner,25–29,2023,partner,0.0,0.0,112
+Women,Without a partner,25–29,2023,alone,314.94,40.89,112
+Women,Without a partner,25–29,2023,saw_friends,18.06,3.82,112
+Women,Without a partner,25–29,2024,friends,37.88,10.8,104
+Women,Without a partner,25–29,2024,partner,0.0,0.0,104
+Women,Without a partner,25–29,2024,alone,251.25,35.05,104
+Women,Without a partner,25–29,2024,saw_friends,19.09,5.18,104
+Women,Without a partner,30–34,2003,friends,51.17,9.17,361
+Women,Without a partner,30–34,2003,partner,0.0,0.0,361
+Women,Without a partner,30–34,2003,alone,271.13,14.43,361
+Women,Without a partner,30–34,2003,saw_friends,21.29,2.8,361
+Women,Without a partner,30–34,2004,friends,57.84,10.13,211
+Women,Without a partner,30–34,2004,partner,0.0,0.0,211
+Women,Without a partner,30–34,2004,alone,257.92,25.82,211
+Women,Without a partner,30–34,2004,saw_friends,20.83,3.26,211
+Women,Without a partner,30–34,2005,friends,61.8,11.79,224
+Women,Without a partner,30–34,2005,partner,0.0,0.0,224
+Women,Without a partner,30–34,2005,alone,232.15,14.9,224
+Women,Without a partner,30–34,2005,saw_friends,25.34,4.15,224
+Women,Without a partner,30–34,2006,friends,59.15,12.71,219
+Women,Without a partner,30–34,2006,partner,0.0,0.0,219
+Women,Without a partner,30–34,2006,alone,280.16,26.82,219
+Women,Without a partner,30–34,2006,saw_friends,25.61,4.78,219
+Women,Without a partner,30–34,2007,friends,42.14,7.67,239
+Women,Without a partner,30–34,2007,partner,0.0,0.0,239
+Women,Without a partner,30–34,2007,alone,273.47,19.25,239
+Women,Without a partner,30–34,2007,saw_friends,23.34,3.81,239
+Women,Without a partner,30–34,2008,friends,47.52,10.69,218
+Women,Without a partner,30–34,2008,partner,0.0,0.0,218
+Women,Without a partner,30–34,2008,alone,261.23,17.83,218
+Women,Without a partner,30–34,2008,saw_friends,21.88,4.27,218
+Women,Without a partner,30–34,2009,friends,71.1,12.34,242
+Women,Without a partner,30–34,2009,partner,0.0,0.0,242
+Women,Without a partner,30–34,2009,alone,269.44,16.74,242
+Women,Without a partner,30–34,2009,saw_friends,25.81,3.77,242
+Women,Without a partner,30–34,2010,friends,63.14,11.41,252
+Women,Without a partner,30–34,2010,partner,0.0,0.0,252
+Women,Without a partner,30–34,2010,alone,222.8,13.46,252
+Women,Without a partner,30–34,2010,saw_friends,27.46,4.26,252
+Women,Without a partner,30–34,2011,friends,67.95,12.69,246
+Women,Without a partner,30–34,2011,partner,0.0,0.0,246
+Women,Without a partner,30–34,2011,alone,232.48,14.16,246
+Women,Without a partner,30–34,2011,saw_friends,27.12,4.27,246
+Women,Without a partner,30–34,2012,friends,74.99,19.05,260
+Women,Without a partner,30–34,2012,partner,0.0,0.0,260
+Women,Without a partner,30–34,2012,alone,260.04,21.6,260
+Women,Without a partner,30–34,2012,saw_friends,24.86,3.74,260
+Women,Without a partner,30–34,2013,friends,50.21,8.15,222
+Women,Without a partner,30–34,2013,partner,0.0,0.0,222
+Women,Without a partner,30–34,2013,alone,268.3,18.09,222
+Women,Without a partner,30–34,2013,saw_friends,22.18,3.33,222
+Women,Without a partner,30–34,2014,friends,67.86,19.47,191
+Women,Without a partner,30–34,2014,partner,0.0,0.0,191
+Women,Without a partner,30–34,2014,alone,267.94,24.02,191
+Women,Without a partner,30–34,2014,saw_friends,21.59,4.44,191
+Women,Without a partner,30–34,2015,friends,50.39,10.17,189
+Women,Without a partner,30–34,2015,partner,0.0,0.0,189
+Women,Without a partner,30–34,2015,alone,257.74,16.07,189
+Women,Without a partner,30–34,2015,saw_friends,22.86,3.43,189
+Women,Without a partner,30–34,2016,friends,92.94,16.54,177
+Women,Without a partner,30–34,2016,partner,0.0,0.0,177
+Women,Without a partner,30–34,2016,alone,222.91,18.81,177
+Women,Without a partner,30–34,2016,saw_friends,38.13,5.25,177
+Women,Without a partner,30–34,2017,friends,30.67,8.0,158
+Women,Without a partner,30–34,2017,partner,0.0,0.0,158
+Women,Without a partner,30–34,2017,alone,233.97,18.9,158
+Women,Without a partner,30–34,2017,saw_friends,14.47,3.25,158
+Women,Without a partner,30–34,2018,friends,56.33,13.17,149
+Women,Without a partner,30–34,2018,partner,0.0,0.0,149
+Women,Without a partner,30–34,2018,alone,218.25,16.72,149
+Women,Without a partner,30–34,2018,saw_friends,17.59,3.47,149
+Women,Without a partner,30–34,2019,friends,35.46,10.6,118
+Women,Without a partner,30–34,2019,partner,0.0,0.0,118
+Women,Without a partner,30–34,2019,alone,252.66,24.45,118
+Women,Without a partner,30–34,2019,saw_friends,16.11,4.03,118
+Women,Without a partner,30–34,2021,friends,26.26,7.58,135
+Women,Without a partner,30–34,2021,partner,0.0,0.0,135
+Women,Without a partner,30–34,2021,alone,313.82,20.72,135
+Women,Without a partner,30–34,2021,saw_friends,12.01,3.27,135
+Women,Without a partner,35–39,2003,friends,49.36,8.4,368
+Women,Without a partner,35–39,2003,partner,0.0,0.0,368
+Women,Without a partner,35–39,2003,alone,285.14,14.45,368
+Women,Without a partner,35–39,2003,saw_friends,22.99,2.73,368
+Women,Without a partner,35–39,2004,friends,63.07,12.99,235
+Women,Without a partner,35–39,2004,partner,0.0,0.0,235
+Women,Without a partner,35–39,2004,alone,293.13,19.38,235
+Women,Without a partner,35–39,2004,saw_friends,24.64,3.64,235
+Women,Without a partner,35–39,2005,friends,60.81,12.3,259
+Women,Without a partner,35–39,2005,partner,0.0,0.0,259
+Women,Without a partner,35–39,2005,alone,304.98,17.61,259
+Women,Without a partner,35–39,2005,saw_friends,26.57,3.49,259
+Women,Without a partner,35–39,2006,friends,61.35,13.84,231
+Women,Without a partner,35–39,2006,partner,0.0,0.0,231
+Women,Without a partner,35–39,2006,alone,272.07,17.76,231
+Women,Without a partner,35–39,2006,saw_friends,25.47,4.1,231
+Women,Without a partner,35–39,2007,friends,43.97,9.22,162
+Women,Without a partner,35–39,2007,partner,0.0,0.0,162
+Women,Without a partner,35–39,2007,alone,264.97,20.28,162
+Women,Without a partner,35–39,2007,saw_friends,20.05,3.75,162
+Women,Without a partner,35–39,2008,friends,45.35,9.46,229
+Women,Without a partner,35–39,2008,partner,0.0,0.0,229
+Women,Without a partner,35–39,2008,alone,313.17,19.62,229
+Women,Without a partner,35–39,2008,saw_friends,21.79,4.42,229
+Women,Without a partner,35–39,2009,friends,47.17,8.02,222
+Women,Without a partner,35–39,2009,partner,0.0,0.0,222
+Women,Without a partner,35–39,2009,alone,304.28,17.38,222
+Women,Without a partner,35–39,2009,saw_friends,20.45,2.98,222
+Women,Without a partner,35–39,2010,friends,44.6,7.26,268
+Women,Without a partner,35–39,2010,partner,0.0,0.0,268
+Women,Without a partner,35–39,2010,alone,305.29,19.31,268
+Women,Without a partner,35–39,2010,saw_friends,18.85,2.89,268
+Women,Without a partner,35–39,2011,friends,48.67,8.39,203
+Women,Without a partner,35–39,2011,partner,0.0,0.0,203
+Women,Without a partner,35–39,2011,alone,304.25,22.93,203
+Women,Without a partner,35–39,2011,saw_friends,25.36,3.93,203
+Women,Without a partner,35–39,2012,friends,57.0,12.27,210
+Women,Without a partner,35–39,2012,partner,0.0,0.0,210
+Women,Without a partner,35–39,2012,alone,258.49,23.71,210
+Women,Without a partner,35–39,2012,saw_friends,25.05,4.65,210
+Women,Without a partner,35–39,2013,friends,40.91,8.84,186
+Women,Without a partner,35–39,2013,partner,0.0,0.0,186
+Women,Without a partner,35–39,2013,alone,262.2,20.58,186
+Women,Without a partner,35–39,2013,saw_friends,21.21,3.7,186
+Women,Without a partner,35–39,2014,friends,62.96,14.93,183
+Women,Without a partner,35–39,2014,partner,0.0,0.0,183
+Women,Without a partner,35–39,2014,alone,251.84,19.86,183
+Women,Without a partner,35–39,2014,saw_friends,22.37,4.13,183
+Women,Without a partner,35–39,2015,friends,64.27,17.58,161
+Women,Without a partner,35–39,2015,partner,0.0,0.0,161
+Women,Without a partner,35–39,2015,alone,249.8,19.14,161
+Women,Without a partner,35–39,2015,saw_friends,27.99,4.83,161
+Women,Without a partner,35–39,2016,friends,63.56,13.74,188
+Women,Without a partner,35–39,2016,partner,0.0,0.0,188
+Women,Without a partner,35–39,2016,alone,266.09,16.65,188
+Women,Without a partner,35–39,2016,saw_friends,23.67,3.73,188
+Women,Without a partner,35–39,2017,friends,27.25,6.18,158
+Women,Without a partner,35–39,2017,partner,0.0,0.0,158
+Women,Without a partner,35–39,2017,alone,261.66,19.74,158
+Women,Without a partner,35–39,2017,saw_friends,17.83,4.3,158
+Women,Without a partner,35–39,2018,friends,34.69,6.66,157
+Women,Without a partner,35–39,2018,partner,0.0,0.0,157
+Women,Without a partner,35–39,2018,alone,252.94,23.06,157
+Women,Without a partner,35–39,2018,saw_friends,26.45,4.61,157
+Women,Without a partner,35–39,2019,friends,41.14,10.06,135
+Women,Without a partner,35–39,2019,partner,0.0,0.0,135
+Women,Without a partner,35–39,2019,alone,323.84,25.26,135
+Women,Without a partner,35–39,2019,saw_friends,14.76,3.29,135
+Women,Without a partner,35–39,2021,friends,23.42,6.31,138
+Women,Without a partner,35–39,2021,partner,0.0,0.0,138
+Women,Without a partner,35–39,2021,alone,264.16,22.05,138
+Women,Without a partner,35–39,2021,saw_friends,14.28,3.9,138
+Women,Without a partner,35–39,2023,friends,22.54,7.31,114
+Women,Without a partner,35–39,2023,partner,0.0,0.0,114
+Women,Without a partner,35–39,2023,alone,297.79,23.99,114
+Women,Without a partner,35–39,2023,saw_friends,15.8,5.21,114
+Women,Without a partner,35–39,2024,friends,42.28,13.89,103
+Women,Without a partner,35–39,2024,partner,0.0,0.0,103
+Women,Without a partner,35–39,2024,alone,295.96,19.43,103
+Women,Without a partner,35–39,2024,saw_friends,16.59,4.2,103

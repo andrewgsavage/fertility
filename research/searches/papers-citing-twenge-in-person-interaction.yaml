@@ -1,0 +1,39 @@
+id: papers-citing-twenge-in-person-interaction
+question: Which papers citing Twenge, Spitzberg and Campbell 2019 (less in-person interaction among US adolescents, 10.1177/0265407519836170) with more than 10 citations bear on births, sex, coupling or young people's time together?
+status: partial
+answer: >-
+  258 of 775 citing works have more than 10 citations; about 20 are relevant, tabled in the page below. One measures
+  births (Hudson and Moscoso Boedo 2026, already in the registry) and none measures couple formation. Most of the
+  rest show falling in-person time in the American Time Use Survey, or test whether phones displace it.
+factors: [smartphones, social-media, dating-apps]
+countries: [all]
+pages: [research/factor-evidence/in-person-time-citing-papers.md]
+sources: [hudson-2026-collapse-teen]
+attempts:
+  - date: 2026-12-28
+    tried: "OpenAlex works, filter cites:W2923808644"
+    url: https://api.openalex.org/works?filter=cites:W2923808644
+    outcome: found
+    why: "737 works. Cursor paging now returns HTTP 401 without an API key; page=1, 2, 3 works without one."
+  - date: 2026-12-28
+    tried: "Semantic Scholar citations endpoint for the same DOI"
+    url: https://api.semanticscholar.org/graph/v1/paper/DOI:10.1177/0265407519836170/citations
+    outcome: found
+    why: "514 works, 38 not matched to an OpenAlex record."
+  - date: 2026-12-28
+    tried: "Crossref and Europe PMC for the 25 abstracts missing from both"
+    outcome: partial
+    why: "Six found, including Hudson 2026. Crossref returned HTTP 429 on nine of the 25 at five requests at once."
+    retry: "Send Crossref one request at a time."
+  - date: 2026-12-28
+    tried: "Springer pages for Atalay 2024, Twenge 2023 (LGB identification) and Frazis 2023 (time alone)"
+    url: https://link.springer.com/article/10.1007/s00148-024-00978-0
+    outcome: blocked
+    why: "HTTP 503 twice. Atalay's abstract was read from the 2022 Philadelphia Fed working paper on OpenAlex; the other two are unread."
+    retry: "Open in a browser. Frazis has a free BLS version: https://www.bls.gov/osmr/research-papers/2022/pdf/ec220140.pdf"
+next: >-
+  Full texts of Arenas-Arroyo 2025
+  (Spain, fibre) and the 2022 review of adolescent risk behaviours.
+notes: >-
+  Merged records with abstracts are in data/twenge_citations. Semantic Scholar wrongly links one item titled
+  "Manuscript" with 2,056 citations.

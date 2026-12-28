@@ -1,0 +1,24 @@
+id: us-time-with-friends-by-age
+question: Minutes a day spent with friends and with a partner, by narrow age band from 15 to 40 and by sex, United States, every year from 2003.
+status: answered
+answer: >-
+  Calculated from American Time Use Survey microdata, 2003-2025 without 2020, for six age bands from 15 to 39, by sex
+  and by whether people live with a partner. Partners who live elsewhere can't be told apart.
+factors: [smartphones, social-media]
+countries: [USA]
+pages: [docs/factors/in-person-socialising.md]
+sources: [bls-atus]
+attempts:
+  - date: 2026-12-28
+    tried: "American Time Use Survey multi-year microdata pages and zips"
+    url: https://www.bls.gov/tus/data.htm
+    outcome: blocked
+    why: "HTTP 403 to scripts. The error page says automated retrieval outside BLS usage policy is prohibited."
+    retry: "The user downloads the multi-year respondent, roster, activity and who files by hand in a browser into data/ATUS."
+  - date: 2026-12-28
+    tried: "Same files, 2003-2025, downloaded by the user into data/ATUS"
+    outcome: found
+    why: "Respondent, roster, activity and who files. Who was present at work is only asked from 2010. The final weight is TUFNWGTP."
+notes: >-
+  Published series for socialising, time alone and gaming by age are already used; see in-person-socialising-trends,
+  which found no published series for time with friends by age.

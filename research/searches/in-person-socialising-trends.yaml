@@ -170,6 +170,12 @@ attempts:
   outcome: unreliable
   why: 8th and 10th grade are identical in every year 2012-2017, probably a copy error. They differ in the published
     figure and table 1.
+- date: 2026-12-28
+  tried: Papers citing Twenge 2019, OpenAlex list, second try
+  url: https://api.openalex.org/works?filter=cites:W2923808644
+  outcome: found
+  why: All 737 listed works fetched with page=1, 2, 3 and no key. Screened for relevance to births, coupling and
+    social time in papers-citing-twenge-in-person-interaction, not for yearly shares after 2017.
 next: Japan by age from e-Stat; ESS meet-socially item by age (login); Monitoring the Future after 2017 (ICPSR login).
 pages:
 - docs/factors/in-person-socialising.md
