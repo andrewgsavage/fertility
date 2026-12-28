@@ -74,12 +74,12 @@ documentation, not data, and are what is needed to fix the pattern at the top of
 | Expect to marry, or not to | "Getting married", or "Not getting married", as most likely in the long run; the rest have no idea. Already married left out | 12th: Form 2 |
 | Likely to want children | Fairly or very likely, and very likely alone, to want children if married. Already a parent left out | 12th: Form 2 |
 | Number of children wanted | 0, 1, 2, 3, 4 or more, or don't know, if you could have exactly the number you want | 12th: Form 3 |
-| Often lonely | Agree or mostly agree that "A lot of times I feel lonely" | 12th: Form 5 |
-| Social media | Three hours or more on an average day, from 2018 | 12th: Form 3 |
+| Often lonely | Agree or mostly agree that "A lot of times I feel lonely" | 12th: Form 5. 8th and 10th: Form 3 |
+| Social media | Three hours or more on an average day, from 2018 | 12th: Form 3. 8th and 10th: all forms |
 
 - **Friends from 2018 can't be joined to earlier years.** An answer "Every day" was added above "Almost every day" in
   12th grade that year. The script counts both, but the share jumps by 9 to 10 points between 2017 and 2018 in all
-  three grades, after falling every year from 2015. No other measure jumps, so this looks like the new answer and not
+  three grades, after falling every year from 2015. Parties, going out and dating don't jump, so this looks like the new answer and not
   behaviour, and 8th and 10th grades appear to have changed in the same year. Show it as a separate series from 2018.
 - **Parties** has the same new answer but no jump, because its cut-off is well below the top of the scale.
 - **2020** fieldwork stopped on 15 March, with 3,770 12th graders, about a quarter of the usual number.
@@ -89,6 +89,14 @@ documentation, not data, and are what is needed to fix the pattern at the top of
 - **Marriage and children** questions went to a random half of their form from 2021, so there are roughly 600 students
   a year. A change of a few points between two years can be chance.
 - **Social media** was asked in hours a week before 2018, with different bands, so earlier years aren't comparable.
+- **Social media in 2024 can't be joined to 2018–2023.** The share jumps 14 to 21 points in one year in all three
+  grades. [Twenge](https://www.generationtechblog.com/p/the-mind-blowing-amount-of-time-teens) quotes the question as
+  naming "Facebook, Twitter, Instagram" until 2023, and TikTok, YouTube, Snapchat, Facebook, Instagram and X in 2024.
+  The 2023 codebook confirms the old wording; the 2024 wording was not checked in ICPSR's documentation.
+- **Loneliness in 12th grade** jumps 7 points between 2016 and 2017, too much for chance, and not in 8th or 10th
+  grade. The survey's question index lists a change to the item in 2016 without saying what it was, so the cause isn't
+  known. Don't present 2015–2024 as one trend: from 2017 to 2024 it rises to 46% in 2020–2021 and returns to 39%.
+- **Loneliness in 8th and 10th grades** uses the answer codes in the 2002 8th-grade codebook, the only one read.
 - **Paper became tablet and then web** between 2019 and 2021.
 - **Dating** in 12th grade counts going out with a spouse, reworded to "spouse/partner" in 2015.
 - **8th and 10th graders** are told not to count evenings out with their parents, so their going-out share isn't
@@ -99,8 +107,9 @@ The cut-offs aren't stated in any text of Twenge, Spitzberg and Campbell 2019 th
 reproduce its figures: the 2002 8th-grade codebook gives 44% for friends, 72% for parties and 60% for going out on
 one of the four forms, against 44%, 73% and 61% read off the paper.
 
-The run on 2026-12-28 covered all 20 studies, 2015–2024. The 47 values that could be compared were within 1.8 points
-of the published ones. The table is `analysis/time_use/intermediate/mtf_yearly_percentages.csv`: the weighted
+The runs on 2026-12-28 covered all 20 studies, 2015–2024. The 47 values that could be compared were within 1.8 points
+of the published ones. They are all friends, parties, going out and dating: the marriage, children, loneliness and
+social media figures have not been checked against published ones. The table is `analysis/time_use/intermediate/mtf_yearly_percentages.csv`: the weighted
 percentage, students with a valid answer (`n`), students given the question (`asked`) and questionnaire forms.
 
 Still to do, once the in-person socialising page is merged: add the later years to its birth-year and survey-year

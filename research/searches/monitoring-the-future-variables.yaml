@@ -83,6 +83,14 @@ attempts:
       Expect to marry V2239, likely to want children V2241 (Form 2), number of children wanted V3252, hours a day on
       social networks V3624 from 2018 (Form 3), often lonely V5313 (Form 5). Scales don't change between the
       codebooks read, which cover Forms 3 and 5 only from 2017. Marriage and children went to a random half of the
-      form from 2021. Loneliness is also in the 2002 8th grade codebook; later years were not checked.
+      form from 2021. In 8th and 10th grades loneliness is V7501 and social media V7685 (labels from the user's run).
+      The 1976-2023 question index lists a 2016 change to the loneliness item but not what changed.
+  - date: 2026-12-28
+    tried: Web search for the 2024 change to the social media question
+    url: https://www.generationtechblog.com/p/the-mind-blowing-amount-of-time-teens
+    outcome: found
+    why: >-
+      Second-hand. Twenge quotes the old wording (Facebook, Twitter, Instagram) and the 2024 one (TikTok, YouTube,
+      Snapchat, Facebook, Instagram, X). The 2024 codebook was not opened.
 next: >-
-  12th-grade names before 2000; the 2025 files.
+  12th-grade names before 2000; the 2025 files; what changed in the 12th-grade loneliness item in 2016.

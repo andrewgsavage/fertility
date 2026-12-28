@@ -21,7 +21,8 @@ import pandas as pd
 from common.paths import DATA_ROOT, REPO, intermediate_dir
 
 # measure: (variable label without its changing prefix, valid codes, codes that count, 12th-grade forms).
-# Some years cut labels short, so the patterns stop early. Codes are the same in every codebook read (Form 2 and 6 2000-2023, the rest 2017-2023),
+# Some years cut labels short, so the patterns stop early. Codes are the same in every codebook read (Forms 2 and 6
+# 2000-2023, the rest 2017-2023),
 # except that friends and parties had codes 1-5 before 2018, when 6 "Every day" was added above 5 "Almost every day".
 KIDS = r"CHLDN WANT"  # number of children you would choose to have: 1 none ... 7 six or more, 8 don't know
 MEASURES = {
@@ -42,7 +43,7 @@ MEASURES = {
     "want_4_or_more_children": (KIDS, range(1, 9), {5, 6, 7}, "3"),
     "want_children_dont_know": (KIDS, range(1, 9), {8}, "3"),
     "often_lonely": (r"OFTN FEEL LONE", range(1, 6), {4, 5}, "5"),  # mostly agree or agree
-    "social_media_3h_a_day": (r"HRS/DAY SOCIAL", range(1, 8), {4, 5, 6, 7}, "3"),  # asked per week before 2018
+    "social_media_3h_a_day": (r"HRS/DAY SOCIAL", range(1, 8), {4, 5, 6, 7}, "3"),  # per week before 2018; reworded 2024
 }
 CORE_MEASURES = ("friends", "parties", "going_out", "dating")  # expected in every grade
 NOT_ASKED = -8  # the half of a form that was randomly not given the question, from 2021
