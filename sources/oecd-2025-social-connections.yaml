@@ -1,0 +1,19 @@
+id: oecd-2025-social-connections
+type: report
+title: Social Connections and Loneliness in OECD Countries
+authors:
+- OECD
+year: 2025
+publisher: OECD
+url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf
+oa: gold
+regions:
+- oecd
+period:
+- 2006
+- 2022
+factors:
+- smartphones
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+notes: Passages on ages 16-24 read in the PDF.
+accessed: '2026-12-28'

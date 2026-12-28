@@ -1,0 +1,563 @@
+year,age,education,enrolled,women,births
+2006,15,High school,False,3930,0
+2006,15,High school,True,11155,189
+2006,15,Less than high school,False,40613,1528
+2006,15,Less than high school,True,2054280,9236
+2006,15,Some college,False,744,85
+2006,15,Some college,True,2259,0
+2006,16,High school,False,6138,571
+2006,16,High school,True,14130,243
+2006,16,Less than high school,False,65979,5328
+2006,16,Less than high school,True,2053809,20905
+2006,16,Some college,False,3181,71
+2006,16,Some college,True,13327,84
+2006,17,High school,False,34220,3256
+2006,17,High school,True,127858,2727
+2006,17,Less than high school,False,102659,14588
+2006,17,Less than high school,True,1749819,28871
+2006,17,Some college,False,3252,227
+2006,17,Some college,True,33386,229
+2006,18,Bachelor's or more,True,473,82
+2006,18,High school,False,239697,19023
+2006,18,High school,True,737791,10163
+2006,18,Less than high school,False,148144,26344
+2006,18,Less than high school,True,618413,20628
+2006,18,Some college,False,19662,1409
+2006,18,Some college,True,460129,3348
+2006,19,Bachelor's or more,False,2264,106
+2006,19,Bachelor's or more,True,2987,17
+2006,19,High school,False,378454,48636
+2006,19,High school,True,362766,10398
+2006,19,Less than high school,False,160841,36311
+2006,19,Less than high school,True,100613,6970
+2006,19,Some college,False,90538,8467
+2006,19,Some college,True,939951,9828
+2006,20,Bachelor's or more,False,5984,272
+2006,20,Bachelor's or more,True,10605,107
+2006,20,High school,False,446967,62699
+2006,20,High school,True,198318,7409
+2006,20,Less than high school,False,187906,43132
+2006,20,Less than high school,True,53475,4675
+2006,20,Some college,False,205357,23215
+2006,20,Some college,True,1036800,19102
+2006,21,Bachelor's or more,False,17936,1559
+2006,21,Bachelor's or more,True,61869,820
+2006,21,High school,False,482574,80545
+2006,21,High school,True,139055,8508
+2006,21,Less than high school,False,191634,46988
+2006,21,Less than high school,True,28163,2652
+2006,21,Some college,False,276488,34727
+2006,21,Some college,True,892503,19386
+2006,22,Bachelor's or more,False,137749,2554
+2006,22,Bachelor's or more,True,185792,2085
+2006,22,High school,False,456665,72689
+2006,22,High school,True,80811,5516
+2006,22,Less than high school,False,204040,43684
+2006,22,Less than high school,True,19798,1987
+2006,22,Some college,False,314292,38546
+2006,22,Some college,True,554983,17464
+2006,23,Bachelor's or more,False,327604,10145
+2006,23,Bachelor's or more,True,191310,3274
+2006,23,High school,False,445271,67224
+2006,23,High school,True,53883,4448
+2006,23,Less than high school,False,197585,36810
+2006,23,Less than high school,True,15364,2540
+2006,23,Some college,False,379496,54044
+2006,23,Some college,True,348987,15276
+2006,24,Bachelor's or more,False,388131,16940
+2006,24,Bachelor's or more,True,184245,5051
+2006,24,High school,False,454416,70799
+2006,24,High school,True,41049,4186
+2006,24,Less than high school,False,202281,37290
+2006,24,Less than high school,True,12467,1194
+2006,24,Some college,False,398477,58423
+2006,24,Some college,True,249638,14567
+2006,25,Bachelor's or more,False,457393,24944
+2006,25,Bachelor's or more,True,167860,3070
+2006,25,High school,False,510640,73136
+2006,25,High school,True,35439,4502
+2006,25,Less than high school,False,239274,42254
+2006,25,Less than high school,True,12185,1037
+2006,25,Some college,False,428209,66079
+2006,25,Some college,True,226699,15680
+2006,26,Bachelor's or more,False,477546,44724
+2006,26,Bachelor's or more,True,158584,8336
+2006,26,High school,False,503782,67377
+2006,26,High school,True,36018,3576
+2006,26,Less than high school,False,233209,37512
+2006,26,Less than high school,True,11005,1609
+2006,26,Some college,False,475400,70126
+2006,26,Some college,True,203675,15507
+2006,27,Bachelor's or more,False,466217,54772
+2006,27,Bachelor's or more,True,129647,5649
+2006,27,High school,False,469713,60450
+2006,27,High school,True,25756,2749
+2006,27,Less than high school,False,238173,32860
+2006,27,Less than high school,True,10771,1025
+2006,27,Some college,False,488634,67964
+2006,27,Some college,True,151974,9803
+2006,28,Bachelor's or more,False,508778,67668
+2006,28,Bachelor's or more,True,114282,5682
+2006,28,High school,False,464422,51042
+2006,28,High school,True,26065,1830
+2006,28,Less than high school,False,223010,30479
+2006,28,Less than high school,True,8073,398
+2006,28,Some college,False,473358,66557
+2006,28,Some college,True,133779,9929
+2006,29,Bachelor's or more,False,494468,70757
+2006,29,Bachelor's or more,True,94912,6454
+2006,29,High school,False,462002,51864
+2006,29,High school,True,20062,467
+2006,29,Less than high school,False,214277,25658
+2006,29,Less than high school,True,9758,0
+2006,29,Some college,False,461520,56448
+2006,29,Some college,True,130177,8760
+2006,30,Bachelor's or more,False,601966,82078
+2006,30,Bachelor's or more,True,89078,6374
+2006,30,High school,False,429181,39817
+2006,30,High school,True,24079,1119
+2006,30,Less than high school,False,209087,23015
+2006,30,Less than high school,True,8294,631
+2006,30,Some college,False,478433,59342
+2006,30,Some college,True,119220,6628
+2006,31,Bachelor's or more,False,550148,82953
+2006,31,Bachelor's or more,True,79950,7118
+2006,31,High school,False,409786,40512
+2006,31,High school,True,18554,1749
+2006,31,Less than high school,False,193864,18330
+2006,31,Less than high school,True,5551,170
+2006,31,Some college,False,451583,50069
+2006,31,Some college,True,103075,7868
+2006,32,Bachelor's or more,False,547035,82243
+2006,32,Bachelor's or more,True,69523,4232
+2006,32,High school,False,424817,30968
+2006,32,High school,True,18106,959
+2006,32,Less than high school,False,206484,19669
+2006,32,Less than high school,True,7974,431
+2006,32,Some college,False,471426,51187
+2006,32,Some college,True,100033,3831
+2006,33,Bachelor's or more,False,558630,78977
+2006,33,Bachelor's or more,True,70861,5467
+2006,33,High school,False,451297,35092
+2006,33,High school,True,17260,861
+2006,33,Less than high school,False,222427,19054
+2006,33,Less than high school,True,8024,248
+2006,33,Some college,False,491011,43440
+2006,33,Some college,True,98608,3360
+2006,34,Bachelor's or more,False,603869,80706
+2006,34,Bachelor's or more,True,65826,3575
+2006,34,High school,False,486973,34953
+2006,34,High school,True,19015,154
+2006,34,Less than high school,False,238425,14174
+2006,34,Less than high school,True,7123,292
+2006,34,Some college,False,529464,38810
+2006,34,Some college,True,97734,3010
+2006,35,Bachelor's or more,False,685900,75553
+2006,35,Bachelor's or more,True,63884,3700
+2006,35,High school,False,530783,27632
+2006,35,High school,True,18438,333
+2006,35,Less than high school,False,255386,16220
+2006,35,Less than high school,True,9935,799
+2006,35,Some college,False,595792,40284
+2006,35,Some college,True,94595,3193
+2006,36,Bachelor's or more,False,671015,64513
+2006,36,Bachelor's or more,True,63884,3160
+2006,36,High school,False,516683,26927
+2006,36,High school,True,16521,279
+2006,36,Less than high school,False,233745,13311
+2006,36,Less than high school,True,8381,94
+2006,36,Some college,False,570443,32770
+2006,36,Some college,True,82248,2067
+2006,37,Bachelor's or more,False,617701,49668
+2006,37,Bachelor's or more,True,53112,2718
+2006,37,High school,False,506680,19557
+2006,37,High school,True,16578,707
+2006,37,Less than high school,False,220376,15387
+2006,37,Less than high school,True,6758,137
+2006,37,Some college,False,550020,21722
+2006,37,Some college,True,81008,1306
+2006,38,Bachelor's or more,False,609062,41593
+2006,38,Bachelor's or more,True,50756,1438
+2006,38,High school,False,535824,19230
+2006,38,High school,True,14080,260
+2006,38,Less than high school,False,229043,7976
+2006,38,Less than high school,True,10543,172
+2006,38,Some college,False,550428,23454
+2006,38,Some college,True,72193,1775
+2006,39,Bachelor's or more,False,587643,31419
+2006,39,Bachelor's or more,True,46248,1266
+2006,39,High school,False,561052,15249
+2006,39,High school,True,14168,72
+2006,39,Less than high school,False,240891,8095
+2006,39,Less than high school,True,7519,90
+2006,39,Some college,False,567225,17246
+2006,39,Some college,True,74654,1835
+2006,40,Bachelor's or more,False,632924,23372
+2006,40,Bachelor's or more,True,48403,495
+2006,40,High school,False,629132,9702
+2006,40,High school,True,14882,370
+2006,40,Less than high school,False,257854,6982
+2006,40,Less than high school,True,9270,114
+2006,40,Some college,False,642637,13549
+2006,40,Some college,True,69182,1242
+2006,41,Bachelor's or more,False,601981,16759
+2006,41,Bachelor's or more,True,47022,1086
+2006,41,High school,False,598191,8150
+2006,41,High school,True,10608,146
+2006,41,Less than high school,False,237242,5175
+2006,41,Less than high school,True,6986,0
+2006,41,Some college,False,607842,10285
+2006,41,Some college,True,62125,901
+2006,42,Bachelor's or more,False,627337,12362
+2006,42,Bachelor's or more,True,45257,283
+2006,42,High school,False,657921,4830
+2006,42,High school,True,10562,176
+2006,42,Less than high school,False,256918,4033
+2006,42,Less than high school,True,7134,61
+2006,42,Some college,False,671173,8835
+2006,42,Some college,True,64643,231
+2006,43,Bachelor's or more,False,620250,7208
+2006,43,Bachelor's or more,True,45395,89
+2006,43,High school,False,647700,4641
+2006,43,High school,True,12207,258
+2006,43,Less than high school,False,260034,3310
+2006,43,Less than high school,True,7976,0
+2006,43,Some college,False,674833,5538
+2006,43,Some college,True,68884,429
+2006,44,Bachelor's or more,False,599828,5610
+2006,44,Bachelor's or more,True,47188,311
+2006,44,High school,False,656055,4067
+2006,44,High school,True,11547,246
+2006,44,Less than high school,False,238545,1522
+2006,44,Less than high school,True,6749,0
+2006,44,Some college,False,669315,4939
+2006,44,Some college,True,57704,146
+2006,45,Bachelor's or more,False,621504,5401
+2006,45,Bachelor's or more,True,43512,508
+2006,45,High school,False,703530,4670
+2006,45,High school,True,8695,0
+2006,45,Less than high school,False,260968,1820
+2006,45,Less than high school,True,5800,0
+2006,45,Some college,False,692448,3891
+2006,45,Some college,True,60174,187
+2006,46,Bachelor's or more,False,585993,2987
+2006,46,Bachelor's or more,True,43902,149
+2006,46,High school,False,683389,2544
+2006,46,High school,True,10931,0
+2006,46,Less than high school,False,248555,1402
+2006,46,Less than high school,True,4761,0
+2006,46,Some college,False,665843,3026
+2006,46,Some college,True,57522,59
+2006,47,Bachelor's or more,False,578541,1267
+2006,47,Bachelor's or more,True,46182,137
+2006,47,High school,False,667969,2679
+2006,47,High school,True,10324,127
+2006,47,Less than high school,False,250830,1134
+2006,47,Less than high school,True,6329,0
+2006,47,Some college,False,673822,1302
+2006,47,Some college,True,50292,171
+2006,48,Bachelor's or more,False,571423,2432
+2006,48,Bachelor's or more,True,41032,99
+2006,48,High school,False,691086,2370
+2006,48,High school,True,9235,110
+2006,48,Less than high school,False,247783,1381
+2006,48,Less than high school,True,4821,67
+2006,48,Some college,False,681403,1533
+2006,48,Some college,True,51047,73
+2006,49,Bachelor's or more,False,588151,1523
+2006,49,Bachelor's or more,True,38939,229
+2006,49,High school,False,649223,1532
+2006,49,High school,True,8902,78
+2006,49,Less than high school,False,249869,605
+2006,49,Less than high school,True,5526,0
+2006,49,Some college,False,668617,1698
+2006,49,Some college,True,39907,106
+2006,50,Bachelor's or more,False,606698,1367
+2006,50,Bachelor's or more,True,39055,80
+2006,50,High school,False,708466,2208
+2006,50,High school,True,6418,0
+2006,50,Less than high school,False,265808,1366
+2006,50,Less than high school,True,4871,52
+2006,50,Some college,False,673635,1498
+2006,50,Some college,True,41030,220
+2007,15,High school,False,3488,148
+2007,15,High school,True,10882,17
+2007,15,Less than high school,False,46006,2240
+2007,15,Less than high school,True,2023910,10344
+2007,15,Some college,False,1246,42
+2007,15,Some college,True,2666,0
+2007,16,High school,False,7569,408
+2007,16,High school,True,10982,189
+2007,16,Less than high school,False,68015,7043
+2007,16,Less than high school,True,2016700,20858
+2007,16,Some college,False,2371,0
+2007,16,Some college,True,14219,282
+2007,17,High school,False,35444,3337
+2007,17,High school,True,142956,2812
+2007,17,Less than high school,False,97620,13790
+2007,17,Less than high school,True,1783469,32646
+2007,17,Some college,False,4509,426
+2007,17,Some college,True,43716,360
+2007,18,Bachelor's or more,True,60,0
+2007,18,High school,False,255208,23244
+2007,18,High school,True,730510,12215
+2007,18,Less than high school,False,151158,25009
+2007,18,Less than high school,True,599027,16539
+2007,18,Some college,False,22367,2269
+2007,18,Some college,True,496084,4277
+2007,19,Bachelor's or more,False,1003,0
+2007,19,Bachelor's or more,True,2594,0
+2007,19,High school,False,377365,47457
+2007,19,High school,True,348329,8348
+2007,19,Less than high school,False,168345,35821
+2007,19,Less than high school,True,86878,7009
+2007,19,Some college,False,82065,7206
+2007,19,Some college,True,980417,12514
+2007,20,Bachelor's or more,False,5975,155
+2007,20,Bachelor's or more,True,15571,398
+2007,20,High school,False,435394,66417
+2007,20,High school,True,201102,8025
+2007,20,Less than high school,False,189056,40106
+2007,20,Less than high school,True,50830,5565
+2007,20,Some college,False,178788,18810
+2007,20,Some college,True,1090860,22040
+2007,21,Bachelor's or more,False,20264,561
+2007,21,Bachelor's or more,True,62267,576
+2007,21,High school,False,457641,70931
+2007,21,High school,True,132450,5947
+2007,21,Less than high school,False,180362,39644
+2007,21,Less than high school,True,27100,2563
+2007,21,Some college,False,274713,32644
+2007,21,Some college,True,913425,22678
+2007,22,Bachelor's or more,False,166778,4239
+2007,22,Bachelor's or more,True,187443,2329
+2007,22,High school,False,464582,71371
+2007,22,High school,True,80666,4132
+2007,22,Less than high school,False,189529,40761
+2007,22,Less than high school,True,15367,2102
+2007,22,Some college,False,340637,44958
+2007,22,Some college,True,583226,17332
+2007,23,Bachelor's or more,False,322334,6699
+2007,23,Bachelor's or more,True,187753,2109
+2007,23,High school,False,432845,65986
+2007,23,High school,True,50133,2543
+2007,23,Less than high school,False,186826,37035
+2007,23,Less than high school,True,10089,588
+2007,23,Some college,False,376671,52959
+2007,23,Some college,True,340432,16344
+2007,24,Bachelor's or more,False,385719,16992
+2007,24,Bachelor's or more,True,180041,3462
+2007,24,High school,False,448111,76178
+2007,24,High school,True,31794,2703
+2007,24,Less than high school,False,191285,39780
+2007,24,Less than high school,True,12994,1528
+2007,24,Some college,False,399229,55307
+2007,24,Some college,True,253472,17922
+2007,25,Bachelor's or more,False,457841,32384
+2007,25,Bachelor's or more,True,183967,4939
+2007,25,High school,False,510423,70291
+2007,25,High school,True,37197,3980
+2007,25,Less than high school,False,224158,37198
+2007,25,Less than high school,True,13178,1162
+2007,25,Some college,False,465117,71314
+2007,25,Some college,True,225442,12500
+2007,26,Bachelor's or more,False,482048,38531
+2007,26,Bachelor's or more,True,159895,6135
+2007,26,High school,False,504874,74526
+2007,26,High school,True,30158,2888
+2007,26,Less than high school,False,225001,37755
+2007,26,Less than high school,True,10861,1015
+2007,26,Some college,False,476428,72489
+2007,26,Some college,True,197056,13350
+2007,27,Bachelor's or more,False,527404,57942
+2007,27,Bachelor's or more,True,134668,6683
+2007,27,High school,False,503586,60934
+2007,27,High school,True,25433,2891
+2007,27,Less than high school,False,237251,35917
+2007,27,Less than high school,True,10903,2111
+2007,27,Some college,False,489718,71405
+2007,27,Some college,True,176701,11740
+2007,28,Bachelor's or more,False,506767,61721
+2007,28,Bachelor's or more,True,111964,7607
+2007,28,High school,False,446535,57830
+2007,28,High school,True,23884,1564
+2007,28,Less than high school,False,212714,33352
+2007,28,Less than high school,True,7090,516
+2007,28,Some college,False,476475,60394
+2007,28,Some college,True,141759,9286
+2007,29,Bachelor's or more,False,522831,73829
+2007,29,Bachelor's or more,True,94979,8051
+2007,29,High school,False,447806,48834
+2007,29,High school,True,20711,917
+2007,29,Less than high school,False,203797,24681
+2007,29,Less than high school,True,9318,719
+2007,29,Some college,False,458170,60825
+2007,29,Some college,True,128573,10684
+2007,30,Bachelor's or more,False,578595,83619
+2007,30,Bachelor's or more,True,95931,5592
+2007,30,High school,False,457517,42183
+2007,30,High school,True,15315,1220
+2007,30,Less than high school,False,218155,24991
+2007,30,Less than high school,True,8457,891
+2007,30,Some college,False,476061,58712
+2007,30,Some college,True,114194,5615
+2007,31,Bachelor's or more,False,549724,84703
+2007,31,Bachelor's or more,True,84396,5377
+2007,31,High school,False,418358,33858
+2007,31,High school,True,18308,1113
+2007,31,Less than high school,False,188309,18358
+2007,31,Less than high school,True,7795,901
+2007,31,Some college,False,454374,45333
+2007,31,Some college,True,93588,4695
+2007,32,Bachelor's or more,False,573000,76766
+2007,32,Bachelor's or more,True,74618,5430
+2007,32,High school,False,429080,33644
+2007,32,High school,True,14659,978
+2007,32,Less than high school,False,201900,18318
+2007,32,Less than high school,True,8195,1061
+2007,32,Some college,False,480208,46403
+2007,32,Some college,True,91392,6101
+2007,33,Bachelor's or more,False,580215,80677
+2007,33,Bachelor's or more,True,63774,6159
+2007,33,High school,False,415133,25629
+2007,33,High school,True,15628,877
+2007,33,Less than high school,False,212039,22379
+2007,33,Less than high school,True,7218,720
+2007,33,Some college,False,468836,46148
+2007,33,Some college,True,85766,3389
+2007,34,Bachelor's or more,False,594604,75518
+2007,34,Bachelor's or more,True,62818,3539
+2007,34,High school,False,472571,29474
+2007,34,High school,True,12626,362
+2007,34,Less than high school,False,225374,18109
+2007,34,Less than high school,True,6462,80
+2007,34,Some college,False,510060,42508
+2007,34,Some college,True,84536,2173
+2007,35,Bachelor's or more,False,658107,71909
+2007,35,Bachelor's or more,True,69708,3894
+2007,35,High school,False,514130,24949
+2007,35,High school,True,19072,912
+2007,35,Less than high school,False,252503,16756
+2007,35,Less than high school,True,6131,281
+2007,35,Some college,False,564096,37351
+2007,35,Some college,True,93982,3056
+2007,36,Bachelor's or more,False,698847,71245
+2007,36,Bachelor's or more,True,61193,2806
+2007,36,High school,False,524314,25576
+2007,36,High school,True,17250,679
+2007,36,Less than high school,False,243954,16227
+2007,36,Less than high school,True,8254,508
+2007,36,Some college,False,569865,34181
+2007,36,Some college,True,88855,2674
+2007,37,Bachelor's or more,False,659154,54132
+2007,37,Bachelor's or more,True,64231,3153
+2007,37,High school,False,528483,16925
+2007,37,High school,True,13671,183
+2007,37,Less than high school,False,234455,11514
+2007,37,Less than high school,True,6034,336
+2007,37,Some college,False,591119,28183
+2007,37,Some college,True,81177,2554
+2007,38,Bachelor's or more,False,653413,41639
+2007,38,Bachelor's or more,True,59983,2129
+2007,38,High school,False,509323,14948
+2007,38,High school,True,14750,302
+2007,38,Less than high school,False,224548,8818
+2007,38,Less than high school,True,7862,60
+2007,38,Some college,False,541722,18478
+2007,38,Some college,True,71208,1864
+2007,39,Bachelor's or more,False,597751,28441
+2007,39,Bachelor's or more,True,49357,1333
+2007,39,High school,False,521337,13199
+2007,39,High school,True,12353,156
+2007,39,Less than high school,False,214310,8794
+2007,39,Less than high school,True,5690,167
+2007,39,Some college,False,540403,16806
+2007,39,Some college,True,74232,2541
+2007,40,Bachelor's or more,False,645413,26595
+2007,40,Bachelor's or more,True,50338,732
+2007,40,High school,False,603288,11242
+2007,40,High school,True,11055,427
+2007,40,Less than high school,False,256584,7258
+2007,40,Less than high school,True,4987,69
+2007,40,Some college,False,604782,12971
+2007,40,Some college,True,74470,1268
+2007,41,Bachelor's or more,False,581752,17147
+2007,41,Bachelor's or more,True,45136,784
+2007,41,High school,False,547204,7411
+2007,41,High school,True,12038,125
+2007,41,Less than high school,False,224960,4624
+2007,41,Less than high school,True,5589,280
+2007,41,Some college,False,590164,10614
+2007,41,Some college,True,63592,437
+2007,42,Bachelor's or more,False,622878,12698
+2007,42,Bachelor's or more,True,43144,987
+2007,42,High school,False,632092,6832
+2007,42,High school,True,12404,233
+2007,42,Less than high school,False,248404,2790
+2007,42,Less than high school,True,5869,207
+2007,42,Some college,False,635491,8415
+2007,42,Some college,True,62276,766
+2007,43,Bachelor's or more,False,625341,8481
+2007,43,Bachelor's or more,True,50088,256
+2007,43,High school,False,629951,4685
+2007,43,High school,True,10578,52
+2007,43,Less than high school,False,246909,2052
+2007,43,Less than high school,True,5777,0
+2007,43,Some college,False,649609,5922
+2007,43,Some college,True,59196,579
+2007,44,Bachelor's or more,False,617619,5232
+2007,44,Bachelor's or more,True,49454,314
+2007,44,High school,False,635977,5165
+2007,44,High school,True,13175,0
+2007,44,Less than high school,False,246786,2094
+2007,44,Less than high school,True,5079,0
+2007,44,Some college,False,666978,3562
+2007,44,Some college,True,59225,251
+2007,45,Bachelor's or more,False,619306,2037
+2007,45,Bachelor's or more,True,41948,79
+2007,45,High school,False,681371,2454
+2007,45,High school,True,10437,0
+2007,45,Less than high school,False,261827,2934
+2007,45,Less than high school,True,5173,281
+2007,45,Some college,False,663916,2822
+2007,45,Some college,True,52809,63
+2007,46,Bachelor's or more,False,615203,3059
+2007,46,Bachelor's or more,True,44156,145
+2007,46,High school,False,679312,2975
+2007,46,High school,True,10657,61
+2007,46,Less than high school,False,252779,1093
+2007,46,Less than high school,True,4244,0
+2007,46,Some college,False,663462,2014
+2007,46,Some college,True,50223,553
+2007,47,Bachelor's or more,False,595384,946
+2007,47,Bachelor's or more,True,45408,163
+2007,47,High school,False,699218,840
+2007,47,High school,True,9962,130
+2007,47,Less than high school,False,258903,1470
+2007,47,Less than high school,True,4864,124
+2007,47,Some college,False,681081,3262
+2007,47,Some college,True,55457,635
+2007,48,Bachelor's or more,False,614674,2032
+2007,48,Bachelor's or more,True,36506,236
+2007,48,High school,False,661517,1573
+2007,48,High school,True,7049,36
+2007,48,Less than high school,False,239666,1490
+2007,48,Less than high school,True,3192,0
+2007,48,Some college,False,666565,3198
+2007,48,Some college,True,45008,105
+2007,49,Bachelor's or more,False,590205,1565
+2007,49,Bachelor's or more,True,36633,0
+2007,49,High school,False,679598,2293
+2007,49,High school,True,7907,111
+2007,49,Less than high school,False,247730,1071
+2007,49,Less than high school,True,4613,174
+2007,49,Some college,False,680931,2061
+2007,49,Some college,True,43534,88
+2007,50,Bachelor's or more,False,626483,1489
+2007,50,Bachelor's or more,True,40952,0
+2007,50,High school,False,722437,2023
+2007,50,High school,True,8055,158
+2007,50,Less than high school,False,256831,771
+2007,50,Less than high school,True,4034,147
+2007,50,Some college,False,703135,1937
+2007,50,Some college,True,37609,66

@@ -1,0 +1,18 @@
+id: cbs-85541ned
+type: dataset
+title: Sociale contacten en maatschappelijke participatie (85541NED)
+publisher: Statistics Netherlands (CBS)
+url: https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85541NED/table
+oa: gold
+countries:
+- NLD
+period:
+- 2012
+- 2025
+factors:
+- smartphones
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+scripts:
+- analysis/time_use/scripts/fetch_socialising.py
+notes: Contact includes phone and online, not only meeting.
+accessed: '2026-12-28'

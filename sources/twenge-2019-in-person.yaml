@@ -1,0 +1,24 @@
+id: twenge-2019-in-person
+type: paper
+title: Less in-person social interaction with peers among U.S. adolescents in the 21st century and links
+  to loneliness
+authors:
+- Twenge, J. M.
+- Spitzberg, B. H.
+- Campbell, W. K.
+year: 2019
+doi: 10.1177/0265407519836170
+oa: closed
+countries:
+- USA
+period:
+- 1976
+- 2017
+factors:
+- smartphones
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+scripts:
+- analysis/time_use/scripts/digitise_twenge.py
+notes: Abstract, table 1 and supplementary tables read; article paywalled. Yearly values read off figures
+  1-3 in analysis/time_use/intermediate/twenge_2019_figures.csv. Table 1 means are in analysis/time_use/intermediate/twenge_2019_table1.csv.
+accessed: '2026-12-28'

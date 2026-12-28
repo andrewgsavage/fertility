@@ -1,0 +1,22 @@
+id: nuance-pill-2026-teen-trends
+type: web
+title: 'New teen data: is the ''sex recession'' just a social recession?'
+authors:
+- Maximus (The Nuance Pill)
+year: 2026
+publisher: Substack
+url: https://nuancepill.substack.com/p/teen-data-and-the-sex-recession
+oa: gold
+period:
+- 1995
+- 2025
+notes: Pseudonymous blog. Its chart of 12th graders who never date matches the Child Trends series within
+  0.7 points, 1995-2017. Free part of the post read.
+countries:
+- USA
+factors:
+- smartphones
+no_measurable: Reports dating or going out among teenagers; no measurable in the vocabulary fits.
+scripts:
+- analysis/time_use/scripts/digitise_dating.py
+accessed: '2026-12-28'

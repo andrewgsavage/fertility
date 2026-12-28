@@ -16,23 +16,27 @@ Read it before writing an entry. Run commands from the repo root.
    `unreliable`, and retry a `blocked` one only by the route in its `retry`. Done when you know
    which places are left to try.
 
+2. **List the steps to search.** For a factor, write out each step of its mechanism and search each
+   one separately, as `AGENTS.md` describes. Done when every step has its own query.
+
 ## After searching
 
-2. **Find or start the entry.** If a file asks the same question, add to it. If yours is narrower or
+3. **Find or start the entry.** If a file asks the same question, add to it. If yours is narrower or
    wider (different ages, countries or measure), start a new file and mention the other in `notes`.
    Done when you know which file you are writing.
 
-3. **Add one attempt per place tried**, with today's date, including those that worked. `tried`
+4. **Add one attempt per place tried**, with today's date, including those that worked. `tried`
    names the dataset code, table, paper or search query. `why` says what was wrong specifically
    enough for a later agent to judge whether it still holds ("16-29 is one band", not "no good").
    For `blocked`, say how (HTTP 403 to scripts, paywall, login, registration) and put in `retry`
-   what would get past it. Done when every place you looked at is listed.
+   what would get past it. For `nothing-found`, list the
+   wordings tried and the mechanism step they were for. Done when every place you looked at is listed.
 
-4. **Update the summary fields**: `status`, `answer`, `pages`, `sources` (ids of the `sources/`
+5. **Update the summary fields**: `status`, `answer`, `pages`, `sources` (ids of the `sources/`
    entries you added with the `add-source` skill) and `next` for leads you didn't get to. Done when
    `status` matches the attempts.
 
-5. **Check**: `pixi run searches-check`. Done when it reports no errors.
+6. **Check**: `pixi run searches-check`. Done when it reports no errors.
 
 Papers that `sources-fetch` couldn't download are already in `$PAPERS_DIR/_missing.md`; don't copy
 them here.

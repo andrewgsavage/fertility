@@ -1,0 +1,429 @@
+country,measure,age,year,value
+United States,alone,15–19,2010,216.0
+United States,alone,15–19,2011,201.6
+United States,alone,15–19,2012,210.0
+United States,alone,15–19,2013,218.4
+United States,alone,15–19,2014,226.2
+United States,alone,15–19,2015,241.2
+United States,alone,15–19,2016,221.4
+United States,alone,15–19,2017,235.8
+United States,alone,15–19,2018,237.0
+United States,alone,15–19,2019,256.8
+United States,alone,15–19,2021,313.8
+United States,alone,15–19,2022,303.6
+United States,alone,15–19,2023,350.4
+United States,alone,15–19,2024,310.8
+United States,alone,15–19,2025,309.6
+United States,alone,20–24,2010,252.6
+United States,alone,20–24,2011,253.8
+United States,alone,20–24,2012,261.0
+United States,alone,20–24,2013,265.8
+United States,alone,20–24,2014,255.0
+United States,alone,20–24,2015,270.6
+United States,alone,20–24,2016,304.8
+United States,alone,20–24,2017,271.2
+United States,alone,20–24,2018,305.4
+United States,alone,20–24,2019,322.8
+United States,alone,20–24,2021,404.4
+United States,alone,20–24,2022,370.2
+United States,alone,20–24,2023,354.6
+United States,alone,20–24,2024,343.8
+United States,alone,20–24,2025,329.4
+United States,alone,25–34,2010,264.0
+United States,alone,25–34,2011,267.6
+United States,alone,25–34,2012,252.0
+United States,alone,25–34,2013,252.0
+United States,alone,25–34,2014,247.8
+United States,alone,25–34,2015,255.6
+United States,alone,25–34,2016,270.0
+United States,alone,25–34,2017,268.8
+United States,alone,25–34,2018,282.6
+United States,alone,25–34,2019,283.8
+United States,alone,25–34,2021,357.6
+United States,alone,25–34,2022,339.6
+United States,alone,25–34,2023,354.0
+United States,alone,25–34,2024,350.4
+United States,alone,25–34,2025,382.2
+Netherlands,daily_contact,15–24,2012,78.0
+Netherlands,daily_contact,15–24,2013,73.7
+Netherlands,daily_contact,15–24,2014,75.4
+Netherlands,daily_contact,15–24,2015,73.0
+Netherlands,daily_contact,15–24,2016,75.2
+Netherlands,daily_contact,15–24,2017,71.9
+Netherlands,daily_contact,15–24,2018,72.2
+Netherlands,daily_contact,15–24,2019,71.8
+Netherlands,daily_contact,15–24,2020,70.0
+Netherlands,daily_contact,15–24,2021,68.3
+Netherlands,daily_contact,15–24,2022,67.5
+Netherlands,daily_contact,15–24,2023,68.5
+Netherlands,daily_contact,15–24,2024,66.7
+Netherlands,daily_contact,15–24,2025,70.2
+Netherlands,daily_contact,25–34,2012,42.2
+Netherlands,daily_contact,25–34,2013,39.8
+Netherlands,daily_contact,25–34,2014,40.4
+Netherlands,daily_contact,25–34,2015,43.8
+Netherlands,daily_contact,25–34,2016,41.0
+Netherlands,daily_contact,25–34,2017,43.1
+Netherlands,daily_contact,25–34,2018,41.4
+Netherlands,daily_contact,25–34,2019,43.3
+Netherlands,daily_contact,25–34,2020,41.3
+Netherlands,daily_contact,25–34,2021,42.9
+Netherlands,daily_contact,25–34,2022,42.9
+Netherlands,daily_contact,25–34,2023,46.5
+Netherlands,daily_contact,25–34,2024,46.0
+Netherlands,daily_contact,25–34,2025,44.0
+Albania,daily_friends,16–24,2022,30.8
+Albania,daily_friends,25–34,2022,22.8
+Austria,daily_friends,16–24,2006,32.4
+Austria,daily_friends,16–24,2015,25.0
+Austria,daily_friends,16–24,2022,23.8
+Austria,daily_friends,25–34,2006,14.1
+Austria,daily_friends,25–34,2015,7.5
+Austria,daily_friends,25–34,2022,5.8
+Belgium,daily_friends,16–24,2006,51.1
+Belgium,daily_friends,16–24,2015,52.8
+Belgium,daily_friends,16–24,2022,39.1
+Belgium,daily_friends,25–34,2006,13.5
+Belgium,daily_friends,25–34,2015,14.2
+Belgium,daily_friends,25–34,2022,7.2
+Bulgaria,daily_friends,16–24,2006,67.2
+Bulgaria,daily_friends,16–24,2015,51.3
+Bulgaria,daily_friends,16–24,2022,65.1
+Bulgaria,daily_friends,25–34,2006,44.1
+Bulgaria,daily_friends,25–34,2015,36.1
+Bulgaria,daily_friends,25–34,2022,44.5
+Croatia,daily_friends,16–24,2015,71.6
+Croatia,daily_friends,16–24,2022,62.1
+Croatia,daily_friends,25–34,2015,51.0
+Croatia,daily_friends,25–34,2022,43.3
+Cyprus,daily_friends,16–24,2006,86.7
+Cyprus,daily_friends,16–24,2015,71.8
+Cyprus,daily_friends,16–24,2022,54.4
+Cyprus,daily_friends,25–34,2006,56.4
+Cyprus,daily_friends,25–34,2015,36.8
+Cyprus,daily_friends,25–34,2022,29.6
+Czechia,daily_friends,16–24,2006,53.3
+Czechia,daily_friends,16–24,2015,43.0
+Czechia,daily_friends,16–24,2022,38.4
+Czechia,daily_friends,25–34,2006,18.6
+Czechia,daily_friends,25–34,2015,14.0
+Czechia,daily_friends,25–34,2022,10.2
+Denmark,daily_friends,16–24,2006,41.3
+Denmark,daily_friends,16–24,2015,27.3
+Denmark,daily_friends,16–24,2022,20.2
+Denmark,daily_friends,25–34,2006,12.7
+Denmark,daily_friends,25–34,2015,6.4
+Denmark,daily_friends,25–34,2022,5.2
+Estonia,daily_friends,16–24,2006,48.8
+Estonia,daily_friends,16–24,2015,37.5
+Estonia,daily_friends,16–24,2022,52.3
+Estonia,daily_friends,25–34,2006,15.1
+Estonia,daily_friends,25–34,2015,8.6
+Estonia,daily_friends,25–34,2022,37.4
+Finland,daily_friends,16–24,2006,61.6
+Finland,daily_friends,16–24,2015,48.2
+Finland,daily_friends,16–24,2022,25.5
+Finland,daily_friends,25–34,2006,30.8
+Finland,daily_friends,25–34,2015,15.4
+Finland,daily_friends,25–34,2022,5.2
+France,daily_friends,16–24,2006,39.0
+France,daily_friends,16–24,2015,42.8
+France,daily_friends,16–24,2022,45.0
+France,daily_friends,25–34,2006,8.8
+France,daily_friends,25–34,2015,11.1
+France,daily_friends,25–34,2022,9.3
+Germany,daily_friends,16–24,2006,57.9
+Germany,daily_friends,16–24,2015,42.2
+Germany,daily_friends,25–34,2006,18.2
+Germany,daily_friends,25–34,2015,13.2
+Greece,daily_friends,16–24,2006,77.2
+Greece,daily_friends,16–24,2015,77.4
+Greece,daily_friends,16–24,2022,61.0
+Greece,daily_friends,25–34,2006,54.5
+Greece,daily_friends,25–34,2015,52.1
+Greece,daily_friends,25–34,2022,39.7
+Hungary,daily_friends,16–24,2006,51.7
+Hungary,daily_friends,16–24,2015,52.3
+Hungary,daily_friends,16–24,2022,36.1
+Hungary,daily_friends,25–34,2006,24.1
+Hungary,daily_friends,25–34,2015,23.8
+Hungary,daily_friends,25–34,2022,12.0
+Iceland,daily_friends,16–24,2006,55.8
+Iceland,daily_friends,16–24,2015,18.6
+Iceland,daily_friends,25–34,2006,17.1
+Iceland,daily_friends,25–34,2015,4.8
+Ireland,daily_friends,16–24,2006,50.5
+Ireland,daily_friends,16–24,2015,58.6
+Ireland,daily_friends,16–24,2022,33.3
+Ireland,daily_friends,25–34,2006,13.3
+Ireland,daily_friends,25–34,2015,12.4
+Ireland,daily_friends,25–34,2022,8.0
+Italy,daily_friends,16–24,2006,57.1
+Italy,daily_friends,16–24,2015,43.1
+Italy,daily_friends,16–24,2022,38.7
+Italy,daily_friends,25–34,2006,27.0
+Italy,daily_friends,25–34,2015,23.8
+Italy,daily_friends,25–34,2022,20.2
+Latvia,daily_friends,16–24,2006,40.9
+Latvia,daily_friends,16–24,2015,26.2
+Latvia,daily_friends,16–24,2022,21.7
+Latvia,daily_friends,25–34,2006,11.2
+Latvia,daily_friends,25–34,2015,7.3
+Latvia,daily_friends,25–34,2022,2.6
+Lithuania,daily_friends,16–24,2006,65.9
+Lithuania,daily_friends,16–24,2015,30.4
+Lithuania,daily_friends,16–24,2022,30.8
+Lithuania,daily_friends,25–34,2006,21.4
+Lithuania,daily_friends,25–34,2015,8.3
+Lithuania,daily_friends,25–34,2022,3.7
+Luxembourg,daily_friends,16–24,2006,70.9
+Luxembourg,daily_friends,16–24,2015,52.9
+Luxembourg,daily_friends,16–24,2022,31.7
+Luxembourg,daily_friends,25–34,2006,29.0
+Luxembourg,daily_friends,25–34,2015,17.7
+Luxembourg,daily_friends,25–34,2022,4.0
+Malta,daily_friends,16–24,2006,51.6
+Malta,daily_friends,16–24,2015,45.5
+Malta,daily_friends,16–24,2022,18.7
+Malta,daily_friends,25–34,2006,31.7
+Malta,daily_friends,25–34,2015,21.1
+Malta,daily_friends,25–34,2022,7.9
+Montenegro,daily_friends,16–24,2015,59.1
+Montenegro,daily_friends,16–24,2022,42.0
+Montenegro,daily_friends,25–34,2015,42.4
+Montenegro,daily_friends,25–34,2022,30.3
+Netherlands,daily_friends,16–24,2006,39.0
+Netherlands,daily_friends,16–24,2015,29.5
+Netherlands,daily_friends,16–24,2022,22.1
+Netherlands,daily_friends,25–34,2006,11.2
+Netherlands,daily_friends,25–34,2015,7.5
+Netherlands,daily_friends,25–34,2022,5.1
+North Macedonia,daily_friends,16–24,2015,66.3
+North Macedonia,daily_friends,25–34,2015,56.0
+Norway,daily_friends,16–24,2006,61.5
+Norway,daily_friends,16–24,2015,42.4
+Norway,daily_friends,16–24,2022,37.0
+Norway,daily_friends,25–34,2006,21.3
+Norway,daily_friends,25–34,2015,16.9
+Norway,daily_friends,25–34,2022,9.4
+Poland,daily_friends,16–24,2006,37.3
+Poland,daily_friends,16–24,2015,17.4
+Poland,daily_friends,16–24,2022,24.2
+Poland,daily_friends,25–34,2006,11.8
+Poland,daily_friends,25–34,2015,4.1
+Poland,daily_friends,25–34,2022,5.1
+Portugal,daily_friends,16–24,2006,71.1
+Portugal,daily_friends,16–24,2015,69.9
+Portugal,daily_friends,16–24,2022,56.9
+Portugal,daily_friends,25–34,2006,50.4
+Portugal,daily_friends,25–34,2015,39.6
+Portugal,daily_friends,25–34,2022,26.3
+Romania,daily_friends,16–24,2015,30.0
+Romania,daily_friends,16–24,2022,30.2
+Romania,daily_friends,25–34,2015,15.6
+Romania,daily_friends,25–34,2022,9.2
+Serbia,daily_friends,16–24,2015,56.1
+Serbia,daily_friends,16–24,2022,61.7
+Serbia,daily_friends,25–34,2015,38.6
+Serbia,daily_friends,25–34,2022,42.2
+Slovakia,daily_friends,16–24,2006,51.0
+Slovakia,daily_friends,16–24,2015,53.9
+Slovakia,daily_friends,16–24,2022,49.1
+Slovakia,daily_friends,25–34,2006,25.5
+Slovakia,daily_friends,25–34,2015,32.5
+Slovakia,daily_friends,25–34,2022,23.1
+Slovenia,daily_friends,16–24,2006,50.6
+Slovenia,daily_friends,16–24,2015,39.8
+Slovenia,daily_friends,16–24,2022,34.9
+Slovenia,daily_friends,25–34,2006,20.3
+Slovenia,daily_friends,25–34,2015,18.2
+Slovenia,daily_friends,25–34,2022,9.1
+Spain,daily_friends,16–24,2006,58.9
+Spain,daily_friends,16–24,2015,58.2
+Spain,daily_friends,16–24,2022,35.4
+Spain,daily_friends,25–34,2006,27.8
+Spain,daily_friends,25–34,2015,30.0
+Spain,daily_friends,25–34,2022,14.4
+Sweden,daily_friends,16–24,2006,45.4
+Sweden,daily_friends,16–24,2015,40.7
+Sweden,daily_friends,16–24,2022,22.3
+Sweden,daily_friends,25–34,2006,12.4
+Sweden,daily_friends,25–34,2015,11.8
+Sweden,daily_friends,25–34,2022,5.2
+Switzerland,daily_friends,16–24,2015,31.8
+Switzerland,daily_friends,16–24,2022,18.7
+Switzerland,daily_friends,25–34,2015,8.1
+Switzerland,daily_friends,25–34,2022,5.3
+Turkey,daily_friends,16–24,2006,52.1
+Turkey,daily_friends,16–24,2022,25.4
+Turkey,daily_friends,25–34,2006,39.1
+Turkey,daily_friends,25–34,2022,16.3
+United Kingdom,daily_friends,16–24,2006,51.9
+United Kingdom,daily_friends,16–24,2015,24.4
+United Kingdom,daily_friends,25–34,2006,21.9
+United Kingdom,daily_friends,25–34,2015,9.9
+United States,gaming,15–24,2003,22.8
+United States,gaming,15–24,2004,24.6
+United States,gaming,15–24,2005,21.6
+United States,gaming,15–24,2006,21.6
+United States,gaming,15–24,2007,23.4
+United States,gaming,15–24,2008,24.6
+United States,gaming,15–24,2009,25.8
+United States,gaming,15–24,2010,30.6
+United States,gaming,15–24,2011,34.8
+United States,gaming,15–24,2012,29.4
+United States,gaming,15–24,2013,30.6
+United States,gaming,15–24,2014,30.6
+United States,gaming,15–24,2015,34.8
+United States,gaming,15–24,2016,33.6
+United States,gaming,15–24,2017,48.0
+United States,gaming,15–24,2018,43.8
+United States,gaming,15–24,2019,39.0
+United States,gaming,15–24,2021,52.8
+United States,gaming,15–24,2022,69.0
+United States,gaming,15–24,2023,57.6
+United States,gaming,15–24,2024,51.6
+United States,gaming,15–24,2025,53.4
+United States,gaming,25–34,2003,7.2
+United States,gaming,25–34,2004,9.0
+United States,gaming,25–34,2005,11.4
+United States,gaming,25–34,2006,11.4
+United States,gaming,25–34,2007,10.8
+United States,gaming,25–34,2008,11.4
+United States,gaming,25–34,2009,13.8
+United States,gaming,25–34,2010,10.2
+United States,gaming,25–34,2011,12.0
+United States,gaming,25–34,2012,13.8
+United States,gaming,25–34,2013,13.2
+United States,gaming,25–34,2014,13.8
+United States,gaming,25–34,2015,12.6
+United States,gaming,25–34,2016,16.8
+United States,gaming,25–34,2017,16.8
+United States,gaming,25–34,2018,21.6
+United States,gaming,25–34,2019,19.8
+United States,gaming,25–34,2021,25.2
+United States,gaming,25–34,2022,24.6
+United States,gaming,25–34,2023,24.0
+United States,gaming,25–34,2024,32.4
+United States,gaming,25–34,2025,36.0
+Canada,saw_friends,15–24,1986,72.4
+Canada,saw_friends,15–24,1992,72.7
+Canada,saw_friends,15–24,1998,68.5
+Canada,saw_friends,15–24,2005,61.7
+Canada,saw_friends,15–24,2010,59.2
+Canada,saw_friends,15–24,2015,45.3
+Canada,saw_friends,15–24,2022,40.8
+Canada,saw_friends,25–64,1986,42.3
+Canada,saw_friends,25–64,1992,39.9
+Canada,saw_friends,25–64,1998,31.9
+Canada,saw_friends,25–64,2005,25.3
+Canada,saw_friends,25–64,2010,25.3
+Canada,saw_friends,25–64,2015,22.4
+Canada,saw_friends,25–64,2022,13.9
+Canada,saw_friends,65+,1986,35.7
+Canada,saw_friends,65+,1992,37.4
+Canada,saw_friends,65+,1998,29.0
+Canada,saw_friends,65+,2005,26.6
+Canada,saw_friends,65+,2010,27.4
+Canada,saw_friends,65+,2015,26.6
+Canada,saw_friends,65+,2022,21.2
+Norway,socialised,16–24,1970,71.0
+Norway,socialised,16–24,1980,82.0
+Norway,socialised,16–24,1990,82.0
+Norway,socialised,16–24,2000,81.0
+Norway,socialised,16–24,2010,65.0
+Norway,socialised,16–24,2022,33.8
+Norway,socialised,25–44,1970,73.0
+Norway,socialised,25–44,1980,81.0
+Norway,socialised,25–44,1990,83.0
+Norway,socialised,25–44,2000,82.0
+Norway,socialised,25–44,2010,68.0
+Norway,socialised,25–44,2022,37.4
+Norway,socialising,16–24,1970,122.0
+Norway,socialising,16–24,1980,147.0
+Norway,socialising,16–24,1990,137.0
+Norway,socialising,16–24,2000,114.0
+Norway,socialising,16–24,2010,90.0
+Norway,socialising,16–24,2022,61.0
+Norway,socialising,25–44,1970,109.0
+Norway,socialising,25–44,1980,117.0
+Norway,socialising,25–44,1990,120.0
+Norway,socialising,25–44,2000,105.0
+Norway,socialising,25–44,2010,77.0
+Norway,socialising,25–44,2022,60.0
+United States,socialising,15–24,2003,52.8
+United States,socialising,15–24,2004,51.0
+United States,socialising,15–24,2005,51.0
+United States,socialising,15–24,2006,48.0
+United States,socialising,15–24,2007,46.2
+United States,socialising,15–24,2008,49.2
+United States,socialising,15–24,2009,44.4
+United States,socialising,15–24,2010,49.2
+United States,socialising,15–24,2011,48.0
+United States,socialising,15–24,2012,54.0
+United States,socialising,15–24,2013,47.4
+United States,socialising,15–24,2014,46.2
+United States,socialising,15–24,2015,41.4
+United States,socialising,15–24,2016,39.6
+United States,socialising,15–24,2017,43.2
+United States,socialising,15–24,2018,40.8
+United States,socialising,15–24,2019,33.6
+United States,socialising,15–24,2021,37.2
+United States,socialising,15–24,2022,33.0
+United States,socialising,15–24,2023,32.4
+United States,socialising,15–24,2024,34.8
+United States,socialising,15–24,2025,33.0
+United States,socialising,25–34,2003,39.6
+United States,socialising,25–34,2004,41.4
+United States,socialising,25–34,2005,37.8
+United States,socialising,25–34,2006,40.2
+United States,socialising,25–34,2007,38.4
+United States,socialising,25–34,2008,39.6
+United States,socialising,25–34,2009,37.8
+United States,socialising,25–34,2010,40.8
+United States,socialising,25–34,2011,36.0
+United States,socialising,25–34,2012,34.8
+United States,socialising,25–34,2013,40.8
+United States,socialising,25–34,2014,42.0
+United States,socialising,25–34,2015,38.4
+United States,socialising,25–34,2016,35.4
+United States,socialising,25–34,2017,36.6
+United States,socialising,25–34,2018,35.4
+United States,socialising,25–34,2019,36.0
+United States,socialising,25–34,2021,30.0
+United States,socialising,25–34,2022,28.8
+United States,socialising,25–34,2023,32.4
+United States,socialising,25–34,2024,31.2
+United States,socialising,25–34,2025,31.8
+United States,socialising,35–44,2003,34.8
+United States,socialising,35–44,2004,33.6
+United States,socialising,35–44,2005,37.2
+United States,socialising,35–44,2006,33.0
+United States,socialising,35–44,2007,35.4
+United States,socialising,35–44,2008,33.6
+United States,socialising,35–44,2009,33.6
+United States,socialising,35–44,2010,31.2
+United States,socialising,35–44,2011,33.0
+United States,socialising,35–44,2012,34.8
+United States,socialising,35–44,2013,36.0
+United States,socialising,35–44,2014,33.6
+United States,socialising,35–44,2015,30.0
+United States,socialising,35–44,2016,32.4
+United States,socialising,35–44,2017,31.2
+United States,socialising,35–44,2018,33.6
+United States,socialising,35–44,2019,31.2
+United States,socialising,35–44,2021,30.0
+United States,socialising,35–44,2022,33.6
+United States,socialising,35–44,2023,30.6
+United States,socialising,35–44,2024,28.8
+United States,socialising,35–44,2025,30.6
+Sweden,weekly_friends,16–24,2009,90.3
+Sweden,weekly_friends,16–24,2011,89.2
+Sweden,weekly_friends,16–24,2013,88.5
+Sweden,weekly_friends,16–24,2017,86.4
+Sweden,weekly_friends,16–24,2020,82.9
+Sweden,weekly_friends,25–34,2009,77.0
+Sweden,weekly_friends,25–34,2011,78.4
+Sweden,weekly_friends,25–34,2013,78.1
+Sweden,weekly_friends,25–34,2017,72.6
+Sweden,weekly_friends,25–34,2020,68.7

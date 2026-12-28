@@ -1,0 +1,18 @@
+id: scb-le01012021sr02
+type: dataset
+title: Social relations by indicator, study domain and sex (LE01012021SR02)
+publisher: Statistics Sweden
+url: https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__LE__LE0101__LE0101R/LE01012021SR02/
+oa: gold
+countries:
+- SWE
+period:
+- 2008
+- 2025
+factors:
+- smartphones
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+scripts:
+- analysis/time_use/scripts/fetch_socialising.py
+notes: Weekly socialising with friends (R960) ends in 2020.
+accessed: '2026-12-28'

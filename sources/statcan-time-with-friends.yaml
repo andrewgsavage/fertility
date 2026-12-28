@@ -1,0 +1,18 @@
+id: statcan-time-with-friends
+type: dataset
+title: Time pressure and time spent with friends over the last 30 years (chart 4)
+publisher: Statistics Canada
+url: https://www150.statcan.gc.ca/n1/daily-quotidien/250617/dq250617d-eng.htm
+oa: gold
+countries:
+- CAN
+period:
+- 1986
+- 2022
+factors:
+- smartphones
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+scripts:
+- analysis/time_use/scripts/fetch_socialising.py
+notes: Time Use Survey diaries; share who saw friends on the diary day, by age.
+accessed: '2026-12-28'
