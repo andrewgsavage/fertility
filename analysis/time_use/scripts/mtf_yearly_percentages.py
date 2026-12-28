@@ -7,7 +7,8 @@ this on them. research/mtf-icpsr-run.md has the steps. Written from published co
 The folder must be outside the repo and hold unzipped Stata downloads (ICPSR_NNNNN/DS0001/NNNNN-0001-Data.dta
 and the ICPSR_NNNNN/NNNNN-manifest.txt beside them). Writes mtf_yearly_percentages.csv into that folder, with
 one row per measure, grade and year: weighted percent, students with a valid answer (n), all students given
-the question (asked) and the questionnaire forms. Nothing else about the data is written or printed.
+the question (asked) and the questionnaire forms. mtf_yearly_breakdowns.csv has the same by region, metropolitan
+area, sex, race and parents' education. Nothing else about the data is written or printed.
 """
 
 import argparse
@@ -50,6 +51,19 @@ NOT_ASKED = -8  # the half of a form that was randomly not given the question, f
 # Labels to list when an item isn't found, so its wording in that year can be added above.
 NEARBY = r"FRD|FRIEND|PARTY|GO OUT|W/O PRNT|DATE|WILL MARR|KIDS|CHLDN|LONE|HRS?/.*SOC"
 NOT_NEARBY = r"ALL FRD|FRD DAP|FRD NCG|VAPE|@PARTY|#X USE|FROM FR|BY FR|N-SMKR|COVID|WHN|\bUPDATE"  # drugs and the like
+# breakdown: (variable label, group for each code). Groups with other codes are left out. Before 2005 race was coded
+# differently and its label had no B/W/H; that isn't handled.
+BREAKDOWNS = {
+    "region": (r"SCHOOL REGION|SCHL? (?:REG|RGN)", {1: "Northeast", 2: "Midwest", 3: "South", 4: "West"}),
+    "area": (r"SMSA(?: ?= ?1)? ?/ ?NON", {0: "Not metropolitan", 1: "Metropolitan"}),
+    "sex": (r"\bR'?S SEX(?: F[\d!]+)? ?$", {1: "Male", 2: "Female"}),
+    "race": (r"\bR'?S RACE B/W/H", {1: "Black", 2: "White", 3: "Hispanic"}),
+}
+# The better educated parent, from those whose education is known: 5 completed college, 6 graduate school, 7 don't know.
+PARENTS = r"(?:FATHR|MOTHR) EDUC LEV"
+GROUP_COLUMNS = [*BREAKDOWNS, "parents_education"]
+NEARBY_GROUPS = r"REGION|RGN|SMSA|SEX|RACE|EDUC LEV"
+MIN_GROUP_N = 100  # don't report a percentage of fewer students in a group
 MIN_N = 50  # don't report a percentage of fewer students
 
 # Used when there's no manifest. 12th grade from the published codebooks, 2024 and 8th/10th from public code.
@@ -94,8 +108,35 @@ def read(path, columns=None):
     return df.rename(columns=str.upper)
 
 
+def find_groups(labels):
+    """({breakdown: variables}, messages) for the breakdowns whose variable is unambiguous."""
+    found, messages = {}, []
+    for b, (pattern, _) in BREAKDOWNS.items():
+        found[b] = [n for n, label in labels.items() if re.search(pattern, label)]
+    found["parents_education"] = [n for n, label in labels.items() if re.search(PARENTS, label)]
+    for b, names in list(found.items()):
+        if len(names) != (2 if b == "parents_education" else 1):
+            near = [f"{n} [{label}]" for n, label in labels.items() if re.search(NEARBY_GROUPS, label)]
+            messages.append(f"CHECK no {b} breakdown, {len(names)} variables match; similar: {'; '.join(near[:12]) or 'none'}")
+            del found[b]
+    return found, messages
+
+
+def add_groups(df, found):
+    """The group each student is in, one column per breakdown."""
+    groups = pd.DataFrame(index=df.index, columns=GROUP_COLUMNS, dtype=object)
+    for b, names in found.items():
+        if b == "parents_education":
+            level = df[[n.upper() for n in names]]
+            level = level.where(level.isin(range(1, 7))).max(axis=1)
+            groups[b] = (level >= 5).map({True: "Degree", False: "No degree"}).where(level.notna())
+        else:
+            groups[b] = df[names[0].upper()].map(BREAKDOWNS[b][1])
+    return groups
+
+
 def load(path):
-    """(year, [(grade, measure, core?, answers)], messages) for one dataset. answers has form, code and weight."""
+    """(year, [(grade, measure, core?, answers)], messages) for one dataset. answers has form, code, weight and groups."""
     study, dataset = map(int, re.fullmatch(r"(\d+)-(\d+)-Data", path.stem, re.I).groups())
     manifests = [m for d in (path.parent, path.parent.parent) for m in d.glob(f"{study:05d}-manifest.txt")]
     manifest = manifests[0].read_text(encoding="utf-8", errors="replace") if manifests else ""
@@ -123,7 +164,8 @@ def load(path):
     if grade is None and "V501" not in names:
         raise Problem("can't tell the grade: no V501, and the manifest doesn't give one grade for this dataset")
     design = [c for c in (weight, "V3", "V501") if c in names]
-    df = read(path, [names[c] for c in design] + sorted(used))
+    by, group_messages = find_groups(labels)
+    df = read(path, sorted({*(names[c] for c in design), *used, *(n for ns in by.values() for n in ns)}))
     if "V501" in df and grade is None:
         df = df[df.V501.isin([8, 10])]
         grades = df.V501.astype(int)
@@ -135,6 +177,7 @@ def load(path):
     # The 12th-grade core file and the 8th/10th file from 2012 hold every form together.
     # A few stray form codes don't make a form file a core file.
     core = form.nunique() > 1 and form.value_counts(normalize=True).iloc[0] < 0.9
+    groups = add_groups(df, by)
     parts = []
     for measure, found in items.items():
         if not found:
@@ -144,20 +187,50 @@ def load(path):
         codes = codes.where(codes.isin(MEASURES[measure][1]))
         if (codes.notna().sum(axis=1) > 1).any():
             raise Problem(f"{measure}: {', '.join(found)} are both answered by the same students")
-        answers = pd.DataFrame({"form": form, "code": codes.bfill(axis=1).iloc[:, 0], "weight": df[weight]})[~not_asked]
+        answers = pd.DataFrame({"form": form, "code": codes.bfill(axis=1).iloc[:, 0], "weight": df[weight]})
+        answers = answers.join(groups)[~not_asked]
         parts += [(int(g), measure, core, a) for g, a in answers.groupby(grades[answers.index])]
-    return year, parts, [*messages, f"weight {weight}"]
+    by_text = ", ".join("+".join(ns) for ns in by.values())
+    return year, parts, [*messages, f"weight {weight}", f"broken down by {by_text or 'nothing'}", *group_messages]
 
 
-def percentage(measure, answers):
+def percentage(measure, answers, min_n=MIN_N):
     answers = answers[answers.weight > 0]
     asked = answers[answers.form.isin(answers.form[answers.code.notna()])] if answers.form.notna().all() else answers
     valid = answers[answers.code.notna()]
-    if len(valid) < MIN_N:
+    if len(valid) < min_n:
         return None
     share = valid.weight[valid.code.isin(MEASURES[measure][2])].sum() / valid.weight.sum()
     forms = "+".join(str(int(f)) for f in sorted(valid.form.dropna().unique()))
     return {"percent": round(100 * share, 1), "n": len(valid), "asked": len(asked), "forms": forms}
+
+
+def files_to_use(parts):
+    """Form files repeat the students in a core file, so pool them only when no core file has the item."""
+    core = sorted((p for p in parts if p[1]), key=lambda p: p[2].code.notna().sum(), reverse=True)
+    return core[:1] or parts
+
+
+def break_down(loaded):
+    """One row per measure, grade, year and group."""
+    rows = []
+    for (measure, grade, year), parts in sorted(loaded.items()):
+        answers = pd.concat([p[2] for p in files_to_use(parts)])
+        for b in GROUP_COLUMNS:
+            for group, members in answers.groupby(b):
+                row = percentage(measure, members, MIN_GROUP_N)
+                if row:
+                    rows.append({"measure": measure, "grade": grade, "year": year, "breakdown": b, "group": group, **row})
+    return pd.DataFrame(rows, columns=["measure", "grade", "year", "breakdown", "group", "percent", "n", "asked", "forms"])
+
+
+def summarise(result, breakdowns):
+    """Print, for each breakdown, how many rows it has and the share of valid answers its groups cover."""
+    print("\nBreakdowns: rows, and % of valid answers in a reported group (lowest and highest year)")
+    for (b, grade), d in breakdowns.groupby(["breakdown", "grade"]):
+        cover = d.groupby(["measure", "grade", "year"]).n.sum() / result.set_index(["measure", "grade", "year"]).n
+        cover = 100 * cover.dropna()
+        print(f"  {b}, grade {grade}: {len(d)} rows, {cover.min():.0f}-{cover.max():.0f}%")
 
 
 def combine(loaded):
@@ -166,12 +239,9 @@ def combine(loaded):
     for (measure, grade, year), parts in sorted(loaded.items()):
         core = [p for p in parts if p[1]]
         if len(core) > 1:
-            core.sort(key=lambda p: p[2].code.notna().sum(), reverse=True)
-            notes.append(f"{measure}, grade {grade}, {year}: {len(core)} files hold every form; used {core[0][0]} only. "
+            notes.append(f"{measure}, grade {grade}, {year}: {len(core)} files hold every form; used {files_to_use(parts)[0][0]} only. "
                          f"Valid answers: {', '.join(f'{p[0]} {p[2].code.notna().sum()}' for p in core)}")
-        # Form files repeat the students in a core file, so pool them only when no core file has the item.
-        use = core[:1] or parts
-        row = percentage(measure, pd.concat([p[2] for p in use]))
+        row = percentage(measure, pd.concat([p[2] for p in files_to_use(parts)]))
         if row is None:
             notes.append(f"{measure}, grade {grade}, {year}: under {MIN_N} valid answers, left out")
         else:
@@ -261,12 +331,17 @@ def main():
         compare(result, files)
     else:
         print("\nNot checked against published values: pass them with --compare.")
+    breakdowns = break_down(loaded)
+    if len(breakdowns):
+        summarise(result, breakdowns)
     out = folder / "mtf_yearly_percentages.csv"
-    try:
-        result.to_csv(out, index=False)
-    except OSError as e:
-        sys.exit(f"Couldn't write {out} ({type(e).__name__}). Close it if it's open, and run this again.")
-    print(f"\nWrote {out}" + (f"; {failed} file(s) skipped, listed above" if failed else ""))
+    out_groups = folder / "mtf_yearly_breakdowns.csv"
+    for table, file in ((result, out), (breakdowns, out_groups)):
+        try:
+            table.to_csv(file, index=False)
+        except OSError as e:
+            sys.exit(f"Couldn't write {file} ({type(e).__name__}). Close it if it's open, and run this again.")
+    print(f"\nWrote {out}\nWrote {out_groups}" + (f"; {failed} file(s) skipped, listed above" if failed else ""))
 
 
 if __name__ == "__main__":

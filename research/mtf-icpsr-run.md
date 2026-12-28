@@ -59,6 +59,10 @@ per measure, grade and year, with the weighted percentage and the number of stud
 are in `analysis/time_use/intermediate/`, and are used without `--compare` once the in-person socialising page is
 merged.
 
+It also writes `mtf_yearly_breakdowns.csv`: the same percentages by region of the school (four), metropolitan area or
+not, sex, race (Black, White, Hispanic) and whether either parent completed college. Groups under 100 students are
+left out. "CHECK no ... breakdown" on a file's line means its variable wasn't found, and lists similar labels.
+
 A line starting "NOTE CHECK" means a questionnaire form is missing from a measure, so don't use that year yet. The
 item's label may have changed: each file's line ends with any similar labels that weren't used. Labels are
 documentation, not data, and are what is needed to fix the pattern at the top of the script.
@@ -102,6 +106,20 @@ documentation, not data, and are what is needed to fix the pattern at the top of
 - **8th and 10th graders** are told not to count evenings out with their parents, so their going-out share isn't
   strictly comparable with 12th grade.
 - **Weights** are `V5` to 2011 and `ARCHIVE_WT` from 2012 in 12th grade, and `V5` in 8th and 10th grades.
+
+On the breakdowns:
+
+- **Region can't test timing against birth rates.** CDC
+  [teen birth rates by state](https://data.cdc.gov/resource/y268-sna3.csv), added up to the four regions, fell from
+  about 2007 in every region at ages 15–19. The size differs a little: from 2007 to 2019 they fell 67% in the West and
+  57–59% elsewhere. States range from 45% to 69%, but these files don't identify states.
+- **Compare birth cohorts**, not the same calendar year: students are 13–18 and most births come later.
+- **Some questions are blank for the West**, so a measure can have three regions.
+- **Marriage and children** have about 150 students a region each year from 2021. Pool years, weighting by `n`.
+- **Race** leaves out students of other or several races. **Parents' education** leaves out students who know neither
+  parent's.
+- The 8th and 10th grade codes for these come from the 2002 8th-grade codebook, except race, which is assumed to use the
+  12th-grade codes where the label says B/W/H.
 
 The cut-offs aren't stated in any text of Twenge, Spitzberg and Campbell 2019 that could be opened, but they
 reproduce its figures: the 2002 8th-grade codebook gives 44% for friends, 72% for parties and 60% for going out on
