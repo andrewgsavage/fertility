@@ -31,7 +31,7 @@ findings:
   tick: '?'
   direction: mixed
   basis: fulltext
-  ref: docs/factors/education-childlessness.md
+  ref: docs/detail/education-childlessness.md
   note: 'NOR (registers, women born 1964-2002, forecast from age 30): ultimate childlessness about 10% for 1964-73
     cohorts, predicted nearly 19% for 1988. Educational expansion would have raised it across the 1964-74 cohorts;
     from the 1975 cohort the rise comes from falling first-birth rates, most among the primary and secondary educated.

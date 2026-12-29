@@ -20,7 +20,7 @@ The TFR adds up one year's birth rates at each age. It allows for the number of 
 
 :::{tab-item} Notes
 ```{note}
-[Human Fertility Database](https://www.humanfertility.org/), downloaded 2026-07-13. The adjusted rate is HFD's Bongaarts-Feeney tempo-adjusted TFR, as a centred three-year mean; it can swing when birth timing changes quickly, and years without three values in a row are blank. Completed children per woman are placed at the year each cohort reached its mean age at childbearing. Only the largest policies are marked; others are on [Country timelines](../factors/country-timelines.md).
+[Human Fertility Database](https://www.humanfertility.org/), downloaded 2026-07-13. The adjusted rate is HFD's Bongaarts-Feeney tempo-adjusted TFR, as a centred three-year mean; it can swing when birth timing changes quickly, and years without three values in a row are blank. Completed children per woman are placed at the year each cohort reached its mean age at childbearing. Only the largest policies are marked; others are on [Country timelines](../detail/country-timelines.md).
 ```
 :::
 

@@ -20,7 +20,7 @@ Outputs: analysis/NSO/outputs/coupling_mothers_ages_<country>.html (by year),
 coupling_mothers_ages_cohort_<country>.html (by birth cohort), coupling_mothers_ages_cohort_grid.html and
 coupling_share_cohort_grid.html (the three countries by cohort), coupling_mothers_trends.html,
 coupling_mothers_trends_us.html (trend arrows), and coupling_mothers_trends_ew.html with its ratio
-(England and Wales, for docs/research/coupling-trends.md).
+(England and Wales, for docs/detail/coupling-trends.md).
 """
 
 import math
@@ -161,7 +161,7 @@ def ages_chart(name, cp, mo, xlab="Year"):
     return fig
 
 
-FIRST_COHORT = 1980  # docs/background/coupling.md, docs/research/couples-and-mothers-registers.md: 1980 onward
+FIRST_COHORT = 1980  # docs/background/coupling.md, docs/detail/couples-and-mothers-registers.md: 1980 onward
 
 
 def cohort_ages_grid(grids):
@@ -509,7 +509,7 @@ if __name__ == "__main__":
                                 for q in QUANTILES})
         y0, y1 = cp.columns[0], cp.columns[-1]
         print(name, y0, y1, {q: (age_at(cp[[y0, y1]], q), age_at(mo.reindex(columns=[y0, y1]), q)) for q in QUANTILES})
-    # docs/research/couples-and-mothers-registers.md (contour, no shift: docs/background/coupling.md):
+    # docs/detail/couples-and-mothers-registers.md (contour, no shift: docs/background/coupling.md):
     # the three countries side by side, by birth cohort.
     write_html(cohort_ages_grid(cohort_grids), OUTDIR / "coupling_mothers_ages_cohort_grid.html")
     write_html(cohort_share_grid(couple_grids), OUTDIR / "coupling_share_cohort_grid.html")
@@ -549,10 +549,10 @@ if __name__ == "__main__":
         + [{"x": "couple", "y": "mother", "title": f"US, aged {b}", "series": [s for s in us_arrows if s["age"] == b]}
            for b in US_BANDS],
         title="% of women with a child ÷ % in a couple, by year", cols=3, height=750)
-    # England and Wales: its own chart, on docs/research/coupling-trends.md. The US 18-24 is on
+    # England and Wales: its own chart, on docs/detail/coupling-trends.md. The US 18-24 is on
     # the Eurostat chart (analysis/eurostat/scripts/coupling_vs_cond_asfr_eurostat.py).
     ew = ew_series()
-    # docs/research/couples-and-mothers-registers.md: ages 25, 30 and 35, 2000 onward; with a child at the same age,
+    # docs/detail/couples-and-mothers-registers.md: ages 25, 30 and 35, 2000 onward; with a child at the same age,
     # and 2 years later (the same women at age + 2, two years on).
     for series_, suffix, y_title, ratio_title in [
             (arrows, "", "% of women with a child", "% of women with a child ÷ % in a couple, by year"),

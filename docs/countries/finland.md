@@ -29,7 +29,7 @@ The table covers the largest national changes found, not every benefit. Aims for
 
 The working group's report (Publications of the Finnish Government 2025:35, in Finnish) is also the source for the wording of the 2023 government programme. Ministry press pages could not be opened, so the table may miss proposals adopted since March 2025.
 
-Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
+Major changes since 2004 set against birth rates: [Country timelines](../detail/country-timelines.md).
 ```
 
 ## Effect on births

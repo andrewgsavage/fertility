@@ -73,7 +73,7 @@ attempts:
     url: https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/
     outcome: partial
     why: >-
-      1995 and 2002 analysed (docs/research/us-births-by-intention-since-1992.md); NHSR 55 calls the
+      1995 and 2002 analysed (docs/detail/us-births-by-intention-since-1992.md); NHSR 55 calls the
       1995 intention answers unreliable, so births 1992-94 use 2002 histories. 2002 and 1995 respondent files have OUTCOMnn, DATENDnn,
       AGEPRGnn, WANTRPnn and CONSTAT1 (other method codes before 2006); sex in 3 months is SEX3MO in 2002, SEXP3MO in
       1995. 1982 and 1988 have CONSTAT and SEXL3MO but respondent recodes give intention only for

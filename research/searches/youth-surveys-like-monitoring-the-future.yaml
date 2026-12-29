@@ -11,7 +11,7 @@ answer: >-
   (2008-2023). All seven are charted on the page below. Germany (2021-2024) and Sweden (standardised only) are not.
 factors: [smartphones, social-media, partnership-formation]
 countries: all
-pages: [docs/factors/teenagers-going-out-and-dating.md]
+pages: [docs/detail/teenagers-going-out-and-dating.md]
 sources: [ungdata-2025-evenings, hbsc-ireland-trends-1998-2022, ungt-folk-2020, fpahk-youth-sexuality-study,
   jase-youth-survey-dating, seoul-youth-sexual-culture-2021, bc-adolescent-health-survey, ball-2019-teen-trends]
 attempts:
@@ -197,4 +197,4 @@ next: >-
 notes: >-
   Related: in-person-socialising-trends. The Norwegian school figures do not match a steady fall: evenings out fell among
   13-16-year-olds until about 2016-18 and then partly recovered, and did not fall among upper-secondary students from 2014-16.
-  docs/factors/in-person-socialising.md uses the Norwegian time use survey, which shows a fall to 2022 at 16-24.
+  docs/detail/in-person-socialising.md uses the Norwegian time use survey, which shows a fall to 2022 at 16-24.

@@ -14,7 +14,7 @@ answer: >-
 factors: [partnership-formation, education]
 measurables: [sexual-inactivity, share-in-couple, educational-attainment]
 countries: [USA, FIN, SWE, DEUTW, GBR, JPN, TWN, CHN, BRA, NOR, NLD, all]
-pages: [docs/factors/sex-and-coupling-by-education.md]
+pages: [docs/detail/sex-and-coupling-by-education.md]
 sources: [hudde-2023-family-inequality, sturm-2024-left-behind, ueda-2019-sexual-inactivity, ueda-2020-trends-frequency, ghaznavi-2019-heterosexual-inexperience, virtanen-2024-family-formation, nsfg, census-acs-pums, ess-integrated, thl-school-health-survey, resolution-foundation-2026-bye-bye-baby, eurostat-lfst-hhinded, ons-census-2021-custom-qualification-living, jalovaara-2023-register-based, estat-jp-census-marital-education, nbs-china-census-5-3, moi-taiwan-marital-education, ibge-sidra-3105-10184]
 attempts:
   - date: 2026-12-01

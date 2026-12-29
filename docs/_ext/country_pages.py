@@ -37,7 +37,7 @@ HEADING = re.compile(r"^(#{1,6})\s+(.*?)\s*$")
 LINK = re.compile(r"(\]\()([^)\s]+)(\))")
 TABLE_ROW = re.compile(r"^\s*\|.*\|\s*$")
 # Pages whose charts are repeats or leftovers come last, so another page's copy is used first.
-LAST = ("research/unused-plots",)
+LAST = ("detail/more-coupling-charts", "detail/more-education-charts")
 
 
 def page_isos():

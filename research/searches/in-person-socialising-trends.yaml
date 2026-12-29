@@ -4,7 +4,7 @@ question: Studies like Twenge, Spitzberg and Campbell 2019 (10.1177/026540751983
   phones or internet caused them.
 status: partial
 answer: Series by age built for the US, Canada, Norway, Sweden, the Netherlands and 36 European countries, and the
-  Twenge 2019 figures read off and redrawn by birth year; used on docs/factors/in-person-socialising.md. Causal
+  Twenge 2019 figures read off and redrawn by birth year; used on docs/detail/in-person-socialising.md. Causal
   evidence covers births more than socialising. Dating added for 1976-2017 by grade. After 2017 only 12th-grade
   dating (to 2025) and going out (to 2021) could be extended, from blog charts.
 factors:
@@ -178,7 +178,7 @@ attempts:
     social time in papers-citing-twenge-in-person-interaction, not for yearly shares after 2017.
 next: Japan by age from e-Stat; ESS meet-socially item by age (login); Monitoring the Future after 2017 (ICPSR login).
 pages:
-- docs/factors/in-person-socialising.md
+- docs/detail/in-person-socialising.md
 sources:
 - twenge-2019-in-person
 - kannan-2022-social-isolation

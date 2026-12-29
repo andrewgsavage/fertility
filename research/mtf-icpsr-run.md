@@ -165,8 +165,8 @@ figures have not been checked against published ones. Marriage and children were
 girls and boys expecting to marry are the same, and all students are within 2 points on both questions. The table is `analysis/time_use/intermediate/mtf_yearly_percentages.csv`: the weighted
 percentage, students with a valid answer (`n`), students given the question (`asked`) and questionnaire forms.
 
-The in-person socialising page (`docs/factors/in-person-socialising.md`) uses the yearly table, through
-`analysis/time_use/scripts/mtf_series.py`, and lists the 25 studies. `docs/factors/marriage-and-children-expectations.md`
+The in-person socialising page (`docs/detail/in-person-socialising.md`) uses the yearly table, through
+`analysis/time_use/scripts/mtf_series.py`, and lists the 25 studies. `docs/detail/marriage-and-children-expectations.md`
 uses the breakdowns by sex and links to that list. Still to do once it is published: send ICPSR the
 citation (icpsrbibliography@umich.edu). After a new year's files are run, copy the new CSVs over the old ones, rerun the
 chart scripts and add the new studies to the page's list.

@@ -8,7 +8,7 @@ Young fertility does not turn downward when smartphones spread. In the West it t
 
 ## Proposed mechanism
 
-Screen time displaces in-person socialising, so young adults meet fewer potential partners. [In-person socialising](in-person-socialising.md) has fallen in almost every country with data, although in several it was falling before smartphones.
+Screen time displaces in-person socialising, so young adults meet fewer potential partners. [In-person socialising](../detail/in-person-socialising.md) has fallen in almost every country with data, although in several it was falling before smartphones.
 
 ## Where it acts
 
@@ -22,38 +22,7 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 If smartphones cut young fertility, the fall should start or steepen as adoption passes a threshold.
 
-::::{tab-set}
-
-:::{tab-item} Chart
-```{raw} html
-<iframe src="../_static/eurostat/smartphone_adoption_timeline.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-| Country | Mobile internet use, 16–24: 2011 | 2013 | 2015 | 2019 | First year ≥50% | Births per woman at 20–29: 2011 | 2019 | Peak year (1985 on) |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Germany | 30% | 74% | 89% | 95% | 2012 | 0.59 | 0.58 | 2001 |
-| France | 42% | 74% | 86% | 94% | 2012 | 0.97 | 0.81 | 2001 |
-| Spain | 38% | 81% | 91% | 98% | 2012 | 0.45 | 0.37 | ≤1985 |
-| Italy | 24% | 46% | 66% | 80% | 2014 | 0.54 | 0.42 | ≤1985 |
-| Sweden | 56% | 84% | 89% | 97% | ≤2011 | 0.80 | 0.69 | 1990 |
-| Netherlands | 69% | 89% | 90% | 97% | ≤2011 | 0.72 | 0.57 | ≤1985 |
-| Poland | 24% | 47% | 76% | 93% | 2014 | 0.72 | 0.72 | 1991 |
-| Hungary | 21% | 47% | 80% | 92% | 2014 | 0.54 | 0.67 | 1990 |
-| Czechia | 17% | 49% | 77% | 97% | 2014 | 0.68 | 0.79 | ≤1985 |
-| Romania | 6% | 22% | 62% | 92% | 2015 | 0.81 | 0.91 | 1986 |
-:::
-
-:::{tab-item} Notes
-```{note}
-Eurostat [isoc_ci_im_i](https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_im_i/default/table) (mobile internet use away from home or work, ages 16–24, 2011–2019) and [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) (fertility rates by age; the UK ends in 2018). The series measures mobile internet use, not smartphone ownership. Births per woman at 20–29 is 5 × (ASFR 20–24 + ASFR 25–29); peak year is the maximum of the 3-year average from 1985.
-```
-:::
-
-::::
-
-Adoption was fast and nearly universal within a decade. Fertility at 20–29 had peaked before 2000 in all countries with data back to 1985, so the fall predates smartphones.
+[Adoption](../detail/young-peoples-internet-use.md) was fast and nearly universal within a decade. Fertility at 20–29 had peaked before 2000 in all countries with data back to 1985, so the fall predates smartphones.
 
 ::::{tab-set}
 
@@ -156,22 +125,7 @@ This timing suggests smartphones joined a decline that had already started. They
 
 ## Causal evidence
 
-Two US working papers use the staggered arrival of the technology, and both find fewer births to teenagers but not to women aged 25–29. [Myers and Hooper](https://doi.org/10.3386/w35310) compare areas by AT&T coverage while it was the only network selling the iPhone, and also find falls at 20–24 and 30–44. [Hudson and Moscoso Boedo](https://papers.ssrn.com/abstract=6676839) use the arrival of faster home broadband, not phones. See [in-person socialising](in-person-socialising.md#did-phones-cause-it) and the [causal analysis](causal-analysis.md).
-
-## Studies found
-
-Studies found by searching OpenAlex, read from abstracts only. The verdict says whether the study supports the tick in that column.
-
-| Column | Verdict | Study | Finding |
-|---|---|---|---|
-| First-birth cond. ASFR | no evidence found | Billari et al. 2019, *Does broadband Internet affect fertility?*, [10.1080/00324728.2019.1584327](https://doi.org/10.1080/00324728.2019.1584327) | Adjacent evidence only (broadband, not smartphones): German panel IV design finds positive effects of broadband availability on fertility of the highly educated (rest truncated). |
-| Young first births | no evidence found | Guldi & Herbst 2016, *impact of broadband diffusion on teen fertility decisions*, [10.1007/s00148-016-0605-0](https://doi.org/10.1007/s00148-016-0605-0) | Abstract empty; title only. Broadband, not smartphones. |
-| PPR 1→2+ | no evidence found | Kalabikhina 2020, [10.38050/01300105202065](https://doi.org/10.38050/01300105202065) | Adjacent: Russia RLMS 2014-18, broadband use raises fertility of women 25-49 and second+ births are more affected. |
-| Second+ cond. ASFR | no evidence found | Kalabikhina 2020 (above) | As above. |
-
-No study found for: Coupling, PPR 0→1.
-
-Source: [`research/factor-evidence/social-cultural-and-population.md`](https://github.com/andrewgsavage/fertility/blob/main/research/factor-evidence/social-cultural-and-population.md).
+Two US working papers use the staggered arrival of the technology, and both find fewer births to teenagers but not to women aged 25–29. [Myers and Hooper](https://doi.org/10.3386/w35310) compare areas by AT&T coverage while it was the only network selling the iPhone, and also find falls at 20–24 and 30–44. [Hudson and Moscoso Boedo](https://papers.ssrn.com/abstract=6676839) use the arrival of faster home broadband, not phones. See [in-person socialising](../detail/in-person-socialising.md#did-phones-cause-it) and the [causal analysis](causal-analysis.md).
 
 ## Findings in the source registry
 

@@ -38,7 +38,7 @@ findings:
   tick: 'yes'
   direction: +
   basis: fulltext
-  ref: docs/factors/education-childlessness.md
+  ref: docs/detail/education-childlessness.md
   note: 'DNK, FIN, NOR, SWE (registers, native-born women, relative to 2008): first-birth risks fell to a similar
     extent at each level to 2013-14 (somewhat more for the less educated in Norway and Sweden), then faster for
     the primary educated. 2017, primary against tertiary: Finland 0.60 and 0.76, Denmark 0.68 and 0.92; 15 points

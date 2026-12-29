@@ -5,6 +5,7 @@
 :hidden:
 
 background/index
+detail/index
 theory/index
 factors/index
 comparisons/index

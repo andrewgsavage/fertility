@@ -26,7 +26,7 @@ Amounts are in nominal dinars and were indexed to prices between the changes sho
 
 Spending on the parental allowance was under RSD 15 billion a year up to 2021 and about RSD 44 billion in 2025 ([Biznis.rs 2026](https://biznis.rs/vesti/srbija/roditeljski-dodatak-rekordan-ali-povecanja-nataliteta-zasad-nema/)).
 
-Major changes since 2004 set against birth rates: [Country timelines](../factors/country-timelines.md).
+Major changes since 2004 set against birth rates: [Country timelines](../detail/country-timelines.md).
 ```
 
 The home grant is too small to have moved national births: by March 2026 just over [1,300](https://biznis.rs/vesti/srbija/roditeljski-dodatak-rekordan-ali-povecanja-nataliteta-zasad-nema/) had been paid (see [Housing](../factors/housing.md)), against about 60,000 births a year.

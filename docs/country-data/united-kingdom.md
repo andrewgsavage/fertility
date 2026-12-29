@@ -8,7 +8,7 @@ Fertility rose across the UK during the 2000s and has fallen by more than a fift
 
 About half of the fall since 2010 is at ages under 25 and most of the rest is at 25–34. Rates at 35–39 are also lower than in 2010, so older mothers have not offset the decline as in the [US](united-states.md). Rates at 30–39 have edged up since 2023, but those under 30 are still falling.
 
-- Second and later births have fallen much more than first births: since 2013, second births per woman are down by more than a quarter and third and later births by over 40%, against 6% for first births. Third births were already falling before the [two-child benefit limit](../factors/country-timelines.md) of 2017, and at a similar pace.
+- Second and later births have fallen much more than first births: since 2013, second births per woman are down by more than a quarter and third and later births by over 40%, against 6% for first births. Third births were already falling before the [two-child benefit limit](../detail/country-timelines.md) of 2017, and at a similar pace.
 - [Fewer births per couple](../factors/couples-vs-births-per-couple.md) account for about three quarters of the fall to 2024, and fewer couples for about a tenth. Some of this may be later coupling, which leaves couples of a given age with less time together.
 - More pregnancies end in abortion. At 20–24 the [share rose from 29% to 51%](../factors/young-pregnancies.md) between 2011 and 2023, which explains over half of the fall in births at that age.
 - Births to UK-born mothers fell by 29% between 2010 and 2025, while births to mothers born abroad rose by 11%.
