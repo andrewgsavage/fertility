@@ -1,0 +1,46 @@
+id: dating-coupling-births-by-area
+question: Dating, time with friends and coupling by small area or state, joinable to census cohabitation and education and to birth rates by mother's age, UK and US, since 2010.
+status: partial
+answer: >-
+  Coupling joins to birth rates by local authority in England and Wales (done, docs/uk/coupling-by-area.md) and by US
+  state (docs/research/coupling-by-us-state.md). Time with friends has a US state code but few respondents per state at ages 20-24. No area-level dating
+  series was confirmed.
+factors: [smartphones, social-media]
+countries: [USA, GBR]
+pages: [docs/research/coupling-by-us-state.md, docs/uk/coupling-by-area.md, docs/factors/in-person-socialising.md]
+sources: [census-acs-pums, nchs-birth-rates-by-state, bls-atus, nomis-birth-rates, ons-census-living-arrangements-lad]
+attempts:
+  - date: 2026-12-29
+    tried: "Web search: Community Life Survey 2023/24, local authority estimates of meeting friends or family in person"
+    url: https://www.gov.uk/government/statistics/community-life-survey-202324-annual-publication
+    outcome: partial
+    why: "Search results only; tables not opened. Local authority estimates exist from 2023/24 (England), so no change since 2010. A Salford council page says there is no age split by local authority."
+  - date: 2026-12-29
+    tried: "Web search: ATUS-CPS file, state code"
+    url: https://www.bls.gov/tus/dictionaries/atuscpscodebk0325.pdf
+    outcome: partial
+    why: "Search results only. The dictionary lists GESTFIPS (state). The file is not in data/ATUS. Respondents aged 20-24 in the files held: 2,632 in 2010-2014 and 1,898 in 2015-2019, about 52 and 37 per state on average."
+    retry: "The user downloads the multi-year ATUS-CPS file (2003-2025) by hand in a browser into data/ATUS."
+  - date: 2026-12-29
+    tried: "Web search: CDC WONDER natality, births by state and county"
+    url: https://wonder.cdc.gov/wonder/help/natality.html
+    outcome: partial
+    why: "Search results only; no query run. Births by state and county of residence, mother's age, marital status and education."
+  - date: 2026-12-29
+    tried: "Web search: Youth Risk Behavior Survey combined state datasets, and Monitoring the Future state identifiers"
+    url: https://cdc.gov/yrbs/media/pdf/2023/2023-YRBS-SADC-Documentation.pdf
+    outcome: partial
+    why: "Search results only. YRBS has combined state files for 1991-2023, but states take part in different years. Nothing found on restricted Monitoring the Future state codes."
+  - date: 2026-12-29
+    tried: "Births: Final Data yearly reports 2009-2024, birth rates by age of mother for each state"
+    url: https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf
+    outcome: found
+    why: "PDFs download by script; table 12, 8 or 6. No education by state."
+  - date: 2026-12-29
+    tried: "ACS 1-year PUMS 2008-2024, women by state, age, education and couple"
+    url: https://www2.census.gov/programs-surveys/acs/data/pums/
+    outcome: found
+    why: "State is ST, or STATE from 2023. Counted into analysis/ACS/outputs/coupling_by_state_us.csv; the zips were not kept."
+next:
+  - Whether the YRBS dating-violence questions, which may let students answer that they did not date, give a dating share by state.
+  - England and Wales local authority table of living arrangements by qualification and age from the Census 2021 custom dataset API.

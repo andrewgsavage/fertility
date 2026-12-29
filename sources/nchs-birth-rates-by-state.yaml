@@ -1,0 +1,18 @@
+id: nchs-birth-rates-by-state
+type: dataset
+title: "Births: Final Data, birth rates by age of mother, United States, each state and territory (yearly reports)"
+publisher: National Center for Health Statistics
+url: https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf
+local:
+- data/NCHS/nvsr/
+countries:
+- USA
+period:
+- 2009
+- 2024
+scripts:
+- analysis/NCHS/scripts/birth_rates_by_state_us.py
+measurables:
+- asfr
+notes: "Table 12 (2009-2015), 8 (2016-2023) or 6 (2024) of each year's report, by place of residence. PDFs download by script. Rates for 2011-2019 use population estimates made before the 2020 census."
+accessed: 2026-12-29
