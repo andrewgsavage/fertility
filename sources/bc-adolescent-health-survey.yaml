@@ -1,0 +1,18 @@
+id: bc-adolescent-health-survey
+type: survey
+title: "British Columbia Adolescent Health Survey, provincial reports 2013, 2018 and 2023"
+publisher: "McCreary Centre Society"
+url: https://mcs.bc.ca/pdf/2023_bcahs_the_big_picture.pdf
+oa: gold
+countries:
+- CAN
+period:
+- 2008
+- 2023
+factors:
+- smartphones
+no_measurable: "Reports evenings out, time with friends or dating among pupils; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+notes: "Dating relationship in the past year, grades 7-12, from the text of the three reports."
+accessed: '2026-12-29'

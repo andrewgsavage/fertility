@@ -1,0 +1,18 @@
+id: jase-youth-survey-dating
+type: survey
+title: "Youth sexual behaviour survey: dating experience, table reproduced by the Ministry of Justice"
+publisher: "Japanese Association for Sex Education"
+url: https://www.moj.go.jp/content/001144893.pdf
+oa: gold
+countries:
+- JPN
+period:
+- 1974
+- 2017
+factors:
+- smartphones
+no_measurable: "Reports evenings out, time with friends or dating among pupils; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+notes: "Table to 2011 repeats male values for some female cells; those and 2017 read off a chart at president.jp/articles/-/59430."
+accessed: '2026-12-29'

@@ -1,0 +1,184 @@
+id: youth-surveys-like-monitoring-the-future
+question: >-
+  Repeated school or youth surveys outside the US that, like Monitoring the Future, ask teenagers how often
+  they see friends, go out, go to parties or date, with a trend across 2010. Any country.
+status: partial
+answer: >-
+  ESPAD is the direct equivalent: 15-16-year-olds, 49 European countries, eight waves 1995-2024, with going out in
+  the evening (all waves) and going around with friends (from 2007), adapted from Monitoring the Future. No ESPAD
+  percentages read yet. Evenings-out trends read for Norway (2010-12 to 2023-25), Ireland (1998-2022) and Iceland
+  (2000-2018); dating trends for Hong Kong (1981-2021), Japan (1974-2017), Seoul (2004-2021) and British Columbia
+  (2008-2023). All seven are charted on the page below. Germany (2021-2024) and Sweden (standardised only) are not.
+factors: [smartphones, social-media, partnership-formation]
+countries: all
+pages: [docs/factors/teenagers-going-out-and-dating.md]
+sources: [ungdata-2025-evenings, hbsc-ireland-trends-1998-2022, ungt-folk-2018, fpahk-youth-sexuality-study,
+  jase-youth-survey-dating, seoul-youth-sexual-culture-2021, bc-adolescent-health-survey, ball-2019-teen-trends]
+attempts:
+  - date: 2026-12-29
+    tried: ESPAD Trend DB codebook 1995-2024, question C03
+    url: https://iris.cnr.it/retrieve/46210cb4-278c-4d84-a6ae-00cac8c138b3/ESPAD_Codebook_1995-2024.pdf
+    outcome: found
+    why: >-
+      403 to scripts, opens in a browser. Page 14: C03d go out in the evening (disco, bar, party), 1995-2024; C03f go
+      around with friends to shopping centres, streets, parks just for fun, 2007-2024; never to almost every day.
+      Source given as Monitoring the Future. The activity question has no dating item.
+  - date: 2026-12-29
+    tried: ESPAD data portal
+    url: https://data.espad.org/
+    outcome: blocked
+    why: >-
+      Opens in a browser. The public charts cover substances, gambling and well-being. Advanced search and table
+      downloads need a free account; it was not checked that they include C03d and C03f. Microdata by application
+      (data.espad.org/research-submission-form).
+    retry: The user registers, then looks up variables C03d and C03f.
+  - date: 2026-12-29
+    tried: espad.org reports and 2019 questionnaire
+    url: https://espad.org/sites/default/files/espad-2019-Student-Master-Questionnaire.pdf
+    outcome: blocked
+    why: 403 to scripts; in a browser, a notice says the site is down for maintenance from 23 December 2026 to 4 January 2027.
+    retry: After 4 January 2027, in a browser. Check the report tables for leisure activities.
+  - date: 2026-12-28
+    tried: Ungdata 2025 national report, page 14 (Norway)
+    url: https://kudos.dfo.no/dokument/468b9766-a8fd-4c22-a6ea-1465a866004b/filer/f2fb4c50-a075-4701-a17e-2bdd4f379d61.pdf
+    outcome: found
+    why: >-
+      Out with friends most of the evening at least twice in the last week, by sex. Lower secondary boys 40% in 2010-12,
+      30% in 2016-18, 35% in 2023-25 (girls 41, 29, 34). Upper secondary boys 41% in 2014-16, 43% in 2023-25 (girls 39, 41).
+      No dating or party trend found in it.
+  - date: 2026-12-28
+    tried: Young in Oslo 2015 and 2018, Froyland, Bakken and von Soest 2020
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7538446/
+    outcome: partial
+    why: Same evenings-out item, means only (0.99 to 1.04 on a 0-3 scale). Two waves. Read through a page fetch.
+  - date: 2026-12-29
+    tried: HBSC Ireland trends report 1998-2022, figure 27 and table A27
+    url: https://www.drugsandalcohol.ie/43330/1/HBSC_Ireland_Trends_Report_1998-2022.pdf
+    outcome: found
+    why: >-
+      Four or more evenings a week out with friends, ages 10-17, seven waves, by sex, age and class. Ages 15-17: 39.5% in
+      2006, 33.9% in 2010, 24.2% in 2022. States that no internationally comparable data were available.
+  - date: 2026-12-28
+    tried: HBSC across countries, de Looze 2019 (PMC6439251) and Kuntsche 2009 (PMC2646163)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6439251/
+    outcome: partial
+    why: >-
+      Evenings out with friends by country, 2002 to 2010. The question changed in 2014, so the authors did not join 2014 to
+      the trend. Read through a page fetch, not the tables themselves.
+  - date: 2026-12-28
+    tried: HBSC data browser and Bergen data centre, for time with friends
+    url: https://data-browser.hbsc.org/
+    outcome: lacks-it
+    why: 2014, 2018 and 2022 only, and no item on meeting friends in person. The Bergen page limits the archive to HBSC members.
+  - date: 2026-12-28
+    tried: Family Planning Association of Hong Kong, Youth Sexuality Study 2011, 2016 and 2021
+    url: https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf
+    outcome: found
+    why: >-
+      Ever dated, by sex, every five years, from 1981 in the 2016 report. Form 3-6 girls 55% in 1991, 63% in 2006, 52% in 2011, 37% in 2021; boys 54, 60, 50,
+      33. Form 1-2 from 1996: girls 30, 48, 28, 19; boys 30, 50, 27, 15. Slide 26 of the 2021 briefing. The 2021 survey followed
+      school closures.
+  - date: 2026-12-29
+    tried: JASE youth survey (Japan), dating experience 1974-2017
+    url: https://www.moj.go.jp/content/001144893.pdf
+    outcome: found
+    why: >-
+      403 to scripts, opens in a browser. Ever been on a date by sex and school level, 1974-2011. It repeats the male values for
+      high school girls in 2005 and 2011 and apparently university women in 2011. A chart to 2017 is at president.jp/articles/-/59430.
+      Dating for 2023 was not found; it is in the 2025 book.
+  - date: 2026-12-28
+    tried: Svensson and Oberwittler 2021, Swedish national school survey, grade 9, 1999-2017 (10.1111/1745-9125.12273)
+    url: https://pure.mpg.de/rest/items/item_3323238_7/component/file_3323239/content
+    outcome: partial
+    why: >-
+      Evenings a week with friends, eight waves. Figure 2b gives standardised means only: flat to 2008, then down by about
+      0.35 standard deviations by 2017. Some questions were reworded from 2015.
+  - date: 2026-12-29
+    tried: Bra School Survey on Crime 2023, English summary
+    url: https://bra.se/english/publications/archive/2024-11-01-school-survey-on-crime-2023
+    outcome: lacks-it
+    why: No evenings-with-friends table in the English PDF. It says 2023 is not fully comparable with earlier years.
+    retry: Swedish full report 2024:10 and its table appendix.
+  - date: 2026-12-28
+    tried: JIM-Studie 2024 (Germany, ages 12-19, yearly since 1998)
+    url: https://mpfs.de/app/uploads/2024/11/JIM_2024_PDF_barrierearm.pdf
+    outcome: partial
+    why: >-
+      Meets friends daily or several times a week: 63% in 2021, 73% in 2022, 70% in 2023, 65% in 2024 (page 10). Also parties at
+      least monthly. Earlier years are in each year's report, not read. A general sample, not a school survey.
+    retry: The 1998-2020 and 2025-2026 reports, listed at mpfs.de/studien/jim-studie/.
+  - date: 2026-12-28
+    tried: Finnish Self-Report Delinquency Study, grade 9, ten datasets 1995-2024 (Finnish Social Science Data Archive)
+    url: https://services.fsd.tuni.fi/catalogue/series/11?lang=en
+    outcome: partial
+    why: >-
+      1995 has a girlfriend/boyfriend item and no frequency-of-friends item. Variable lists for later years were not read.
+      Restricted to research use; 2024 needs the depositor's permission.
+    retry: Read the 1996-2024 variable lists, then a research application.
+  - date: 2026-12-28
+    tried: Schools Health Education Unit (UK), leisure trends 1983-2005 and Young People into 2011
+    url: https://www.sheu.org.uk/content/page/trends-leisure
+    outcome: partial
+    why: Says little change in the numbers meeting friends after school, 1983-2005, with no percentages. The 2011 report was only keyword-searched.
+  - date: 2026-12-28
+    tried: Seks onder je 25e (Netherlands) 2023 summary
+    url: https://rutgers.nl/wp-content/uploads/2024/01/samenvatting-conclusie-onderzoek-seks-onder-je-25e.pdf
+    outcome: partial
+    why: Keyword search only. Text on falling in love, relationships, kissing and dating apps, no trend table extracted.
+    retry: Full 2023 book, rutgers.nl/wp-content/uploads/2024/01/Boek-S25-2023-incl-cover.pdf.
+  - date: 2026-12-29
+    tried: Ungt folk 2012, 2014 and 2018 (Iceland, grades 8-10)
+    url: https://www.rannsoknir.is/wp-content/uploads/2020/04/Ungt-f%C3%B3lk-2018-8.-10.-bekkur.pdf
+    outcome: found
+    why: >-
+      Grades 9-10 out after 10 pm three or more times in the last week: boys 53% in 2000, 29% in 2012, 23% in 2018; girls 48, 24,
+      20. Weekly parties 11% in 1997, 3% in 2018. The 2021 upper-secondary report has no evening item by keyword.
+    retry: The 2020, 2021 and 2022 reports for grades 8-10, listed at rannsoknir.is/skyrslur/; not read. 2022 is over 10 MB.
+  - date: 2026-12-29
+    tried: Ontario OSDUHS mental health reports 2017 and 2023
+    url: https://www.camh.ca/-/media/research-files/osduhs-mental-health-and-wellbeing-report_2023.pdf
+    outcome: lacks-it
+    why: >-
+      Searched both for dating, with friends, go out, hang out, in person and face-to-face; only screening and gambling items matched.
+      The questionnaires themselves were not found, nor the drug use reports read.
+  - date: 2026-12-29
+    tried: British Columbia Adolescent Health Survey reports 2013, 2018 and 2023
+    url: https://mcs.bc.ca/pdf/2023_bcahs_the_big_picture.pdf
+    outcome: found
+    why: >-
+      In a dating or romantic relationship in the past year, grades 7-12: 57% in 2008, 39% in 2013, 43% in 2018, 42% in 2023. On friends,
+      only whether they have enough time with them.
+    retry: The 2003 and 2008 provincial reports, for earlier years and breakdown by sex.
+  - date: 2026-12-29
+    tried: Fifth Seoul survey of youth sexual culture, 2021 (Korea)
+    url: https://ahacenter.kr/wp-content/uploads/2023/06/2021-%EC%B2%AD%EC%86%8C%EB%85%84-%EC%84%B1%EB%AC%B8%ED%99%94-%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC-.pdf
+    outcome: found
+    why: >-
+      Ever dated, high school pupils, five rounds 2004-2021 (table 3-2-2-6). Boys 57, 55, 58, 46, 50; girls 61, 56, 63, 46, 62. Seoul only;
+      answer options changed in 2013; 441 pupils in 2021.
+  - date: 2026-12-29
+    tried: Korean children's rights survey 2024 (NYPI), and web searches in Korean for a national trend in dating or time with friends
+    url: https://www.nypi.re.kr/repository/bitstream/2022.oak/6403/1/24-%EC%9D%BC%EB%B0%9801.pdf
+    outcome: partial
+    why: File over the 10 MB fetch limit, not read. Searches found no national trend. The 2021 youth statistics release covers dating only as a worry.
+    retry: Download the PDF; also the Korean Children and Youth Panel, which asks about time playing with friends.
+  - date: 2026-12-29
+    tried: New Zealand Youth2000, Fleming et al. 2022 and Ball's 2019 thesis
+    url: https://hdl.handle.net/10523/9603
+    outcome: partial
+    why: >-
+      Hours a day hanging out with friends fell from 2007 to 2012 (thesis figure 50, page 207, bars without percentages); not asked in 2001.
+      Fleming et al. (PMC11485765) say face-to-face time appears to have declined, with no figures. The Auckland prevalence PDFs return 404.
+    retry: Ask the Youth2000 group for the 2007, 2012 and 2019 percentages. 2019 covers only northern regions.
+  - date: 2026-12-28
+    tried: One web search for the Swedish CAN school survey
+    outcome: nothing-found
+    why: One wording only, so not evidence that it lacks the item. No questionnaire was read.
+    retry: Read the questionnaire, and search in Swedish.
+next: >-
+  ESPAD C03d and C03f by country and wave (free account, or application for microdata); Iceland 2020-2022; Japan 2023 from the
+  2025 book; JIM yearly reports; Bra Swedish report; New Zealand percentages from the Youth2000 group.
+notes: >-
+  Related: in-person-socialising-trends. The Norwegian school figures do not match a steady fall: evenings out fell among
+  13-16-year-olds until about 2016-18 and then partly recovered, and did not fall among upper-secondary students from 2014-16.
+  docs/factors/in-person-socialising.md uses the Norwegian time use survey, which shows a fall to 2022 at 16-24.
