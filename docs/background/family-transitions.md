@@ -147,9 +147,79 @@ Census Bureau [American Community Survey](https://www.census.gov/programs-survey
 
 ::::
 
+### Adult desires
+
+More women in their early 20s want no children than women of that age did around 2010, in all four countries with data. The rise is less consistent at older ages, and in Austria the share fell at 25–29.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+:file: ../../analysis/HFD/outputs/family_transitions_childless_desires.svg
+```
+:::
+
+:::{tab-item} Data
+**United States, % of childless women who intend to have none**
+
+| Age | 2006–10 | 2011–13 | 2013–15 | 2015–17 | 2017–19 | 2022–23 | 2024–25 |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| 20–24 | 12.6 | 10.1 | 12.9 | 13.9 | 19.8 | 40.4 | 34.8 |
+| 25–29 | 15.9 | 19.6 | 18.8 | 17.2 | 24.6 | 35.3 | 41.5 |
+| 30–34 | 24.6 | 35.3 | 26.0 | 29.7 | 40.7 | 49.0 | 45.7 |
+
+**Austria, % of childless women who want none**
+
+| Age | 2012 | 2016 | 2021 |
+|---|--:|--:|--:|
+| 20–24 | 15.0 | 14.9 | 23.6 |
+| 25–29 | 19.5 | 15.6 | 16.1 |
+| 30–34 | 20.6 | 18.1 | 26.2 |
+
+**Mexico, % of childless women whose ideal number is zero**
+
+| Age | 2009 | 2014 | 2018 | 2023 |
+|---|--:|--:|--:|--:|
+| 20–24 | 6.0 | 7.4 | 11.7 | 17.3 |
+| 25–29 | 7.7 | 8.4 | 13.9 | 20.0 |
+| 30–34 | 12.9 | 15.6 | 20.0 | 25.2 |
+
+**Peru, % of all women whose ideal number is zero**
+
+| Age | 2010 | 2014 | 2019 | 2024 |
+|---|--:|--:|--:|--:|
+| 20–24 | 1.7 | 2.4 | 4.5 | 7.7 |
+| 25–29 | 1.9 | 2.3 | 4.4 | 7.6 |
+| 30–34 | 2.8 | 2.1 | 4.9 | 5.2 |
+:::
+
+:::{tab-item} Notes
+```{note}
+United States: CDC [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/index.htm), public-use files, weighted; childless women who do not intend to have any children. 2017–19 has 598, 490 and 306 childless women in the three age groups. The 2022–23 and 2024–25 rounds are mostly online with a new sample design, so they are in the Data tab only.
+
+Austria: Statistik Austria, Mikrozensus, [2012](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2012.ods), [2016](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2016.ods) and [2021](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2021.ods). The published share is of all women, so it is divided here by the share who are childless in the Human Fertility Database. No margins of error are published, and the 2021 round was during the pandemic.
+
+Mexico: INEGI, [ENADID](https://www.inegi.org.mx/programas/enadid/2023/) 2009, 2014, 2018 and 2023, women with no children. Peru: INEI, [ENDES](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip) 2010–2024, weighted, 3,300–5,600 women per age group in 2010 and 2024. Peru's row covers all women, because the files used do not give the number of children born; mothers are asked to imagine having none yet. An ideal of zero is not the same as an intention to have none, so compare changes between countries, not levels.
+
+First-birth rates: [Human Fertility Database](https://www.humanfertility.org/) (`mi`, `exposRRpa`), over the same years as each survey, standardised within each age group to the earlier ages of childless women. It has none for Mexico or Peru.
+
+Other countries and men are on [Ideal family size of young adults](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children).
+```
+:::
+
+::::
+
+This is too small to explain most of the fall in first births in the early 20s. If every extra woman wanting none meant one fewer potential mother, it would account for about a fifth of the fall at 20–24 in the US and under a third in Austria. The timing doesn't fit in the US either: at 20–24 the share hardly changed until 2015–17, when first-birth rates had already fallen by almost a third.
+
+At 30–34 lower desire could matter more in the US, where the share not ruling out children fell by more than the first-birth rate. In Austria, however, first-birth rates at that age rose although more childless women wanted none. The answers may also partly be a result of not having had children, because women who wanted them may already have become mothers, and others may have changed their minds.
+
 ## Teenage desires, dating and socialising
 
 Fewer couples and births could start at school age, with teenagers wanting them less, dating less or spending less time together. In the US all three fell. Elsewhere teenagers also go out less in the places with long enough surveys, but dating and the desire to marry fell in some places and not others.
+
+The falls above compare people of the same age at two dates. This section instead follows birth cohorts, to test whether those now having fewer births already wanted or did less as teenagers. Women aged 20–24 in 2024, for example, were in their last year of school in about 2018–2022, so their figure is what pupils said in those years, relative to an earlier group of pupils. Different pupils are asked each year, so this shows how cohorts differ, not whether individuals changed their minds.
+
+For dating and socialising, the earlier group is people who were the same age in 2010, born 14 years before. Most surveys of the desire for marriage or children don't go back that far, so there the earlier group is mostly pupils asked around 2010–12. That gap is shorter, about nine years for those now aged 20–24 and four for those aged 25–29 in the US, so a small change at 25–29 partly reflects how little time had passed.
 
 ### To a couple
 
@@ -201,7 +271,7 @@ This suggests that, in the US and Hong Kong, young people are missing the steps 
 ```{note}
 Surveys as in the notes to [To a couple](#to-a-couple). Desire for children, United States: girls very likely to want children if married, 66% in 2010–2012, 61% in 2013–2017 and 54% in 2018–2022. Hong Kong: girls planning to marry and have children, 79% in 2011, 74% in 2016 and 54% in 2021. At 30 and over there is no earlier survey to compare with in the United States, and in Hong Kong only 2006, when the share was lower (61%). Japan's survey splits the wish for children only at 18–34 ([Ideal family size](../detail/ideal-family-size-young-adults.md#japan)).
 
-Want no children, United States: the number girls would choose if they could have exactly the number they wanted, with "don't know" in the base, pooled by number of answers: 3% in 2010–2012, 6% in 2013–2017 and 7% in 2018–2022. Hong Kong: girls planning to marry without children or to do neither, 20% in 2011, 24% in 2016 and 44% in 2021, so nearly the reverse of the desire for children. Mexico: INEGI, [ENADID](https://www.inegi.org.mx/programas/enadid/2023/) 2009, 2014, 2018 and 2023, women aged 15–19 with no live birth, in or out of school, whose ideal number of children is zero: 5%, 7%, 10% and 15%, interpolated between surveys, with 2011 as the base. It has no matching row for the desire for children because the wording of that question changed in 2023.
+Want no children, United States: the number girls would choose if they could have exactly the number they wanted, with "don't know" in the base, pooled by number of answers: 3% in 2010–2012, 6% in 2013–2017 and 7% in 2018–2022. Hong Kong: girls planning to marry without children or to do neither, 20% in 2011, 24% in 2016 and 44% in 2021, so nearly the reverse of the desire for children. Mexico: INEGI, [ENADID](https://www.inegi.org.mx/programas/enadid/2023/) 2009, 2014, 2018 and 2023, women aged 15–19 with no live birth, in or out of school, whose ideal number of children is zero: 5%, 7%, 10% and 15%, interpolated between surveys, with 2011 as the base. It has no matching row for the desire for children because the wording of that question changed in 2023. Peru: INEI, [ENDES](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip), yearly, all women aged 15–19, in or out of school, whose ideal number of children is zero: 3% in 2010–2012, the base, and 10% in 2024. It includes mothers, who are asked to imagine having none yet. 2020 and 2021 are interpolated, because 2020 was partly by telephone and many gave no answer in 2021.
 
 Dating and socialising are shown only on the way to a couple, because they would be the same figures here.
 ```
@@ -211,7 +281,7 @@ Dating and socialising are shown only on the way to a couple, because they would
 
 The desire for children also fell most among those now in their early 20s, as births did, but by far less than the near-halving of the US birth rate at 20–24. Lower desire is therefore unlikely to explain most of the fall in births at young ages, although it could matter more as girls who left school since 2022, who [want marriage and children less still](../detail/marriage-and-children-expectations.md), reach their 20s.
 
-The share of girls wanting no children rose much faster in relative terms. Among those now in their early 20s it was about double the 2010–12 level in the US and Mexico, and about 70% higher in Hong Kong. However, it started low in the US and Mexico, so it is still a small minority there: in the US it went from 3% to 7%, while the share very likely to want children fell by about 11 points. Most of the change among American girls was therefore towards being less sure, not towards ruling children out. Some appear to decide later: the share of childless American women in their early 20s who [intend to have none](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children) rose from about one in eight around 2010 to one in five by 2017–19. In the latest surveys of school-age girls the share is higher again, 15% in the US and Mexico and 44% in Hong Kong, so wanting no children could lower first births more in the coming decade than it has so far.
+The share of girls wanting no children rose much faster in relative terms. Among those now in their early 20s it was about double the 2010–12 level in the US and Mexico, two and a half times in Peru, and about 70% higher in Hong Kong. However, it started low everywhere except Hong Kong, so it is still a small minority there: in the US it went from 3% to 7%, while the share very likely to want children fell by about 11 points. Most of the change among American girls was therefore towards being less sure, not towards ruling children out. Some appear to decide later: the share of childless American women in their early 20s who [intend to have none](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children) rose from about one in eight around 2010 to one in five by 2017–19. In the latest surveys of school-age girls the share is higher again, 10% in Peru, 15% in the US and Mexico and 44% in Hong Kong, so wanting no children could lower first births more in the coming decade than it has so far.
 
 ## Critique
 
