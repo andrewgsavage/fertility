@@ -473,9 +473,11 @@ Statistik Austria, [childbearing preferences](https://www.statistik.at/en/statis
 
 ### Spain
 
-In Spain the rise is among women in their thirties rather than the youngest. The share of childless women aged 35–39 who say they don't want, or didn't want, children went from about a quarter in 2018 to more than two-fifths in 2025. It rose less at 30–34, while the small changes below 30 are within or close to the margin of error.
+Many Spanish women who say they don't want children also say they intend to have some: about two-thirds of those aged 18–24 who said no in 1999, and a fifth in 2025. The answer alone therefore overstates how many reject having children, most of all among the young and in the past. Counting only women who neither want nor intend children gives a firmer measure.
 
-More women in their thirties were also childless by 2025, and nearly all of that increase is among those who say they want none. The share who are childless but would like children hardly changed. This suggests that wanting no children, rather than being unable to have wanted ones, accounts for most of the recent rise in childlessness at these ages. The answers may partly follow from the outcome, however, because women who reach their late thirties without a child may come to say they didn't want one. About half of the rise at 35–39 was already present when the same generation was around 30 in 2018, and the rest appeared since.
+On that measure, wanting none has become more common among childless women at every age under 40, but not at the same time. Under 25 the share doubled between 1999 and 2018, to almost a fifth, and has barely moved since. Among those in their thirties it hardly rose, or fell, until 2018 and then jumped, reaching two-fifths at 35–39 by 2025. With no survey in between, the earlier rise can't be placed before or after 2010.
+
+More women in their thirties were also childless by 2025, and most of that increase is among those who neither want nor intend children. The share who would like them hardly changed. This suggests that recent childlessness at these ages comes more from not wanting children than from being unable to have wanted ones, although women who reach their late thirties without a child may come to say they didn't want one.
 
 ::::{tab-set}
 
@@ -492,19 +494,37 @@ More women in their thirties were also childless by 2025, and nearly all of that
 :::
 
 :::{tab-item} Data
-**Childless women, % who want no children**
+**Childless women, % who want and intend no children**
 
 | Survey | 18–24 | 25–29 | 30–34 | 35–39 | 40–44 |
 |---|--:|--:|--:|--:|--:|
+| 1999 | 9.7 | 9.2 | 15.7 | 28.1 | 49.0 |
+| 2018 | 18.5 | 14.1 | 16.7 | 23.1 | 41.1 |
+| 2025 | 19.8 | 17.9 | 24.6 | 39.5 | 44.4 |
+
+**All women, % who have no children and want and intend none**
+
+| Survey | 18–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| 1999 | 9.2 | 6.1 | 3.8 | 3.4 | 4.5 |
+| 2018 | 17.5 | 11.0 | 8.1 | 6.2 | 7.7 |
+| 2025 | 18.9 | 14.4 | 14.0 | 15.0 | 10.4 |
+
+**Childless women, % who want no children, whatever they intend**
+
+| Survey | 18–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| 1999 | 27.2 | 22.5 | 22.1 | 31.3 | 49.3 |
 | 2018 | 28.3 | 21.5 | 22.4 | 26.3 | 41.1 |
 | 2025 | 25.3 | 25.9 | 29.4 | 43.5 | 46.8 |
 
-**All women, % who have no children and want none**
+**Childless women who want none, % who intend children**
 
 | Survey | 18–24 | 25–29 | 30–34 | 35–39 | 40–44 |
 |---|--:|--:|--:|--:|--:|
-| 2018 | 26.8 | 16.7 | 10.9 | 7.0 | 7.7 |
-| 2025 | 24.2 | 20.8 | 16.7 | 16.5 | 11.0 |
+| 1999 | 64.2 | 59.3 | 29.0 | 10.2 | 0.6 |
+| 2018 | 34.7 | 34.3 | 25.6 | 12.2 | 0.1 |
+| 2025 | 21.6 | 30.7 | 16.2 | 9.2 | 5.0 |
 
 **All women, % who have no children and would like some**
 
@@ -520,12 +540,12 @@ More women in their thirties were also childless by 2025, and nearly all of that
 | 2018 | 96.4 | 80.8 | 54.8 | 31.8 | 24.1 |
 | 2025 | 96.2 | 83.5 | 61.5 | 42.7 | 27.1 |
 
-**Same generation seven years apart, % of all women who have no children and want none**
+**Same generation seven years apart, % of all women who have no children and want and intend none**
 
 | Age in 2025 | 2018 | 2025 |
 |---|--:|--:|
-| 30–34 | 20.4 (at 23–27) | 16.7 |
-| 35–39 | 11.8 (at 28–32) | 16.5 |
+| 30–34 | 12.5 (at 23–27) | 14.0 |
+| 35–39 | 8.4 (at 28–32) | 15.0 |
 
 **All women, average desired number of children**
 
@@ -537,7 +557,11 @@ More women in their thirties were also childless by 2025, and nearly all of that
 
 :::{tab-item} Notes
 ```{note}
-INE, [Encuesta de Fecundidad](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177006&menu=resultados&idp=1254735573002), 2018 and 2025, open microdata, weighted; 14,556 and 12,506 women aged 18–55. The published shares of all women wanting none, 12.3% and 15.5%, are reproduced. Women with no children were asked, in the same words in both rounds, whether they would like or would have liked to have children. Pregnant women and those with only a partner's children weren't asked, so the two groups of childless women add up to slightly less than all childless women. Margins of error, not counting the clustered sample, are about 2 points at 18–24, 3–4 at 25–34 and 4–6 at 35–44 for childless women, and about 1–3 points for all women. Both rounds combined web, telephone and face-to-face interviews. The same-generation comparison is affected by immigration between the rounds. Samples of men are too small to compare by age.
+INE, Encuesta de Fecundidad, open microdata, weighted: [1999](https://www.ine.es/ftp/microdatos/fecun/datos_fecun_99.zip), 7,749 women aged 15–49, and [2018 and 2025](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177006&menu=resultados&idp=1254735573002), 14,556 and 12,506 women aged 18–55. The published 2018 and 2025 shares of all women wanting none, 12.3% and 15.5%, are reproduced; they count everyone who says no, whatever they intend.
+
+Women with no children were asked whether they would like or would have liked to have children, in 1999 and 2018 with the two halves in a different order. The 2025 file describes the question in the same way as 2018. The intention question changed: any time in the future in 1999, within three years or later in 2018, and the same two periods with four answers in 2025, where "probably" counts as intending. The 1999 form told women who said no to skip it, but almost all have an answer. The rise on the firmer measure therefore depends partly on these changes.
+
+Pregnant women and those with only a partner's children weren't asked in 2018 and 2025, so the groups of childless women add up to slightly less than all childless women. Margins of error for childless women, not counting the clustered sample, are about 2 points at 18–24, 2–4 at 25–34 and 4–7 at 35–39. The 2018 and 2025 rounds combined web, telephone and face-to-face interviews. The same-generation comparison is affected by immigration between the rounds. Samples of men are too small to compare by age.
 ```
 :::
 
