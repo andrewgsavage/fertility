@@ -159,10 +159,14 @@ reproduce its figures: the 2002 8th-grade codebook gives 44% for friends, 72% fo
 one of the four forms, against 44%, 73% and 61% read off the paper.
 
 The runs on 2026-12-28 covered 20 studies for 2015–2024 and 12th grade for 2010–2014. The 47 values that could be compared were within 1.8 points
-of the published ones, as were the 20 for 12th grade added with 2010–2014. They are all friends, parties, going out and dating: the marriage, children, loneliness and
-social media figures have not been checked against published ones. The table is `analysis/time_use/intermediate/mtf_yearly_percentages.csv`: the weighted
+of the published ones, as were the 20 for 12th grade added with 2010–2014. They are all friends, parties, going out and dating: the loneliness and social media
+figures have not been checked against published ones. Marriage and children were checked for 2023 only, against
+[Pew](https://www.pewresearch.org/short-reads/2025/11/14/12th-grade-girls-are-less-likely-than-boys-to-say-they-want-to-get-married-someday/):
+girls and boys expecting to marry are the same, and all students are within 2 points on both questions. The table is `analysis/time_use/intermediate/mtf_yearly_percentages.csv`: the weighted
 percentage, students with a valid answer (`n`), students given the question (`asked`) and questionnaire forms.
 
-Still to do, on the in-person socialising page (`docs/factors/in-person-socialising.md`): add the later years to its birth-year and survey-year
-charts, and cite each study used in its note. Once the page is published, send ICPSR the citation. After a new year's
-files are run, copy the new CSV over the old one.
+The in-person socialising page (`docs/factors/in-person-socialising.md`) uses the yearly table, through
+`analysis/time_use/scripts/mtf_series.py`, and lists the 25 studies. `docs/factors/marriage-and-children-expectations.md`
+uses the breakdowns by sex and links to that list. Still to do once it is published: send ICPSR the
+citation (icpsrbibliography@umich.edu). After a new year's files are run, copy the new CSVs over the old ones, rerun the
+chart scripts and add the new studies to the page's list.
