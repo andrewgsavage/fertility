@@ -10,7 +10,7 @@ Adults born since about 1990 still give an average ideal family size above two i
 
 Smaller desired family size; children as one life option among many.
 
-What young adults want in each country is on [Ideal family size of young adults](../detail/ideal-family-size-young-adults.md), and older people's ideals are on [Ideal Family Size of People Over 35](../detail/ideal-family-size-over-35.md).
+What young adults want in each country is on [Family size ideals and intentions of young adults](../detail/ideal-family-size-young-adults.md), and older people's ideals are on [Family size ideals of people over 35](../detail/ideal-family-size-over-35.md).
 
 ## Across 25 high-income countries
 

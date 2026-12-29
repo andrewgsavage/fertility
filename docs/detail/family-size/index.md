@@ -1,4 +1,4 @@
-# Family size wanted
+# Family size ideals and intentions
 
 How many children people want.
 

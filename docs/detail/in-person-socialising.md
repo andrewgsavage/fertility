@@ -739,7 +739,7 @@ Daily meeting: as in the Europe chart. Births per woman at 20–29: sum of singl
 
 Across Europe, countries where young people stopped meeting daily also tended to have larger falls in births at 20–29. The link is moderate and depends on the years chosen: it is absent for 2006–2015. It cannot show which caused which, because couples and parents also see friends less.
 
-The test is still to come. If the generations born after 2000 reach their late twenties with fewer couples and do not catch up on births, the collapse in teenagers' social lives will have mattered far more than it appears to now. As dating fell, fewer 12th graders also came to [expect marriage and children](marriage-and-children-expectations.md), girls especially.
+The test is still to come. If the generations born after 2000 reach their late twenties with fewer couples and do not catch up on births, the collapse in teenagers' social lives will have mattered far more than it appears to now. As dating fell, fewer 12th graders also came to [expect marriage and children](wanting-to-marry.md#us-teenagers-marriage-and-children), girls especially.
 
 ## Monitoring the Future studies
 
