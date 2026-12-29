@@ -51,10 +51,10 @@ Having children can be drawn as a chain of transitions: single to couple, couple
 
 ## By age
 
-The share of women in a couple fell at every age, most at 18–24.
+In Denmark, Finland and the Netherlands the share of women in a couple fell at every age, most at 18–24.
 
 ```{raw} html
-<svg viewBox="0 0 760 245" role="img" aria-label="Block diagram from single to in a couple. Under the arrow, the median share of women in a couple relative to 2009 to 2011 by age: 18 to 24, 0.69; 25 to 29, 0.86; 30 to 34, 0.93; 35 to 39, 0.94." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
+<svg viewBox="0 0 760 298" role="img" aria-label="Block diagram from single to in a couple, with the share of women in a couple relative to 2009 to 2011 by age. Denmark: 18 to 24 0.69, 25 to 29 0.89, 30 to 34 0.94, 35 to 39 0.97; Finland: 18 to 24 0.72, 25 to 29 0.84, 30 to 34 0.89, 35 to 39 0.92; Netherlands: 18 to 24 0.62, 25 to 29 0.86, 30 to 34 0.93, 35 to 39 0.94." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
 <defs>
 <marker id="ft-arrow-4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
 </defs>
@@ -63,26 +63,49 @@ The share of women in a couple fell at every age, most at 18–24.
 <rect x="490" y="10" width="140" height="60" rx="6"/>
 </g>
 <line x1="272" y1="40" x2="488" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-4)"/>
-<line x1="380" y1="44" x2="380" y2="108" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/>
+<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
+<line x1="380" y1="44" x2="380" y2="114"/>
+</g>
 <g fill="currentColor" font-size="14" text-anchor="middle">
 <text x="200" y="45">Single</text>
 <text x="560" y="36">Couple,</text>
 <text x="560" y="54">cohabiting</text>
 </g>
-<text x="380" y="126" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">Share of women in a couple</text>
+<g fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">
+<text x="380" y="131">Share of women in a couple</text>
+</g>
 <g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="290" y="150">18–24</text><text x="350" y="150">25–29</text><text x="410" y="150">30–34</text><text x="470" y="150">35–39</text>
+<text x="290" y="154">18–24</text><text x="350" y="154">25–29</text><text x="410" y="154">30–34</text><text x="470" y="154">35–39</text>
+</g>
+<g fill="currentColor" font-size="12" text-anchor="end">
+<text x="250" y="182">Denmark</text>
+<text x="250" y="212">Finland</text>
+<text x="250" y="242">Netherlands</text>
 </g>
 <g stroke="#ffffff" stroke-width="1.5">
-<rect x="260" y="158" width="60" height="46" fill="#efb595"/>
-<rect x="320" y="158" width="60" height="46" fill="#f8dfd0"/>
-<rect x="380" y="158" width="60" height="46" fill="#fbece3"/>
-<rect x="440" y="158" width="60" height="46" fill="#fbece3"/>
+<rect x="260" y="162" width="60" height="30" fill="#efb595"/>
+<rect x="320" y="162" width="60" height="30" fill="#f8dfd0"/>
+<rect x="380" y="162" width="60" height="30" fill="#fbece3"/>
+<rect x="440" y="162" width="60" height="30" fill="#ececec"/>
+<rect x="260" y="192" width="60" height="30" fill="#efb595"/>
+<rect x="320" y="192" width="60" height="30" fill="#f8dfd0"/>
+<rect x="380" y="192" width="60" height="30" fill="#f8dfd0"/>
+<rect x="440" y="192" width="60" height="30" fill="#fbece3"/>
+<rect x="260" y="222" width="60" height="30" fill="#efb595"/>
+<rect x="320" y="222" width="60" height="30" fill="#f8dfd0"/>
+<rect x="380" y="222" width="60" height="30" fill="#fbece3"/>
+<rect x="440" y="222" width="60" height="30" fill="#fbece3"/>
 </g>
-<g fill="#1a1a1a" font-size="14" text-anchor="middle">
-<text x="290" y="186">0.69</text><text x="350" y="186">0.86</text><text x="410" y="186">0.93</text><text x="470" y="186">0.94</text>
+<g fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3">
 </g>
-<text x="380" y="232" fill="currentColor" font-size="12" text-anchor="middle">Median of Denmark, Finland and the Netherlands; 1.00 = 2009–11 share at that age</text>
+<g font-size="13" text-anchor="middle">
+<text x="290" y="182" fill="#1a1a1a">0.69</text><text x="350" y="182" fill="#1a1a1a">0.89</text><text x="410" y="182" fill="#1a1a1a">0.94</text><text x="470" y="182" fill="#1a1a1a">0.97</text>
+<text x="290" y="212" fill="#1a1a1a">0.72</text><text x="350" y="212" fill="#1a1a1a">0.84</text><text x="410" y="212" fill="#1a1a1a">0.89</text><text x="470" y="212" fill="#1a1a1a">0.92</text>
+<text x="290" y="242" fill="#1a1a1a">0.62</text><text x="350" y="242" fill="#1a1a1a">0.86</text><text x="410" y="242" fill="#1a1a1a">0.93</text><text x="470" y="242" fill="#1a1a1a">0.94</text>
+</g>
+<g fill="currentColor" font-size="12" text-anchor="middle">
+<text x="380" y="276">1.00 = 2009–11 share at that age</text>
+</g>
 </svg>
 ```
 
@@ -90,10 +113,10 @@ The share of women in a couple fell at every age, most at 18–24.
 National registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table), Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) over [BEFOLK1](https://www.statbank.dk/BEFOLK1), Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/). Women living with a spouse or partner. Mean share over the latest three years (to 2025 or 2026) ÷ 2009–2011 mean, unweighted across single ages. This is a share of all women, not a rate per single woman, so it also reflects separation. [ILOSTAT](https://ilostat.ilo.org/data/) medians for 31 countries, in wider bands, are similar: 0.71 at 15–24, 0.92 at 25–34 and 0.96 at 35–44.
 ```
 
-Mothers per woman in a couple fell most at 18–24 and were unchanged by 35–39. Fewer women of 35–39 have a child in Denmark and Finland, in step with fewer being in a couple.
+Mothers per woman in a couple fell most at 18–24 in all three countries and had changed little by 35–39. Fewer women of 35–39 have a child in Denmark and Finland, in step with fewer being in a couple.
 
 ```{raw} html
-<svg viewBox="0 0 760 245" role="img" aria-label="Block diagram from couple to first birth. Under the arrow, the median ratio of mothers to women in a couple relative to 2009 to 2011 by age: 18 to 24, 0.66; 25 to 29, 0.76; 30 to 34, 0.92; 35 to 39, 1.01." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
+<svg viewBox="0 0 760 298" role="img" aria-label="Block diagram from couple to first birth, with the ratio of mothers to women in a couple relative to 2009 to 2011 by age. Denmark: 18 to 24 0.52, 25 to 29 0.76, 30 to 34 0.92, 35 to 39 0.97; Finland: 18 to 24 0.66, 25 to 29 0.76, 30 to 34 0.91, 35 to 39 1.01; Netherlands: 18 to 24 0.73, 25 to 29 0.78, 30 to 34 0.96, 35 to 39 1.05." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
 <defs>
 <marker id="ft-arrow-5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
 </defs>
@@ -102,26 +125,49 @@ Mothers per woman in a couple fell most at 18–24 and were unchanged by 35–39
 <rect x="490" y="10" width="140" height="60" rx="6"/>
 </g>
 <line x1="272" y1="40" x2="488" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-5)"/>
-<line x1="380" y1="44" x2="380" y2="108" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/>
+<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
+<line x1="380" y1="44" x2="380" y2="114"/>
+</g>
 <g fill="currentColor" font-size="14" text-anchor="middle">
 <text x="200" y="36">Couple,</text>
 <text x="200" y="54">cohabiting</text>
 <text x="560" y="45">First birth</text>
 </g>
-<text x="380" y="126" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">% with a child ÷ % in a couple</text>
+<g fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">
+<text x="380" y="131">% with a child ÷ % in a couple</text>
+</g>
 <g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="290" y="150">18–24</text><text x="350" y="150">25–29</text><text x="410" y="150">30–34</text><text x="470" y="150">35–39</text>
+<text x="290" y="154">18–24</text><text x="350" y="154">25–29</text><text x="410" y="154">30–34</text><text x="470" y="154">35–39</text>
+</g>
+<g fill="currentColor" font-size="12" text-anchor="end">
+<text x="250" y="182">Denmark</text>
+<text x="250" y="212">Finland</text>
+<text x="250" y="242">Netherlands</text>
 </g>
 <g stroke="#ffffff" stroke-width="1.5">
-<rect x="260" y="158" width="60" height="46" fill="#efb595"/>
-<rect x="320" y="158" width="60" height="46" fill="#efb595"/>
-<rect x="380" y="158" width="60" height="46" fill="#fbece3"/>
-<rect x="440" y="158" width="60" height="46" fill="#ececec"/>
+<rect x="260" y="162" width="60" height="30" fill="#e08a5b"/>
+<rect x="320" y="162" width="60" height="30" fill="#efb595"/>
+<rect x="380" y="162" width="60" height="30" fill="#fbece3"/>
+<rect x="440" y="162" width="60" height="30" fill="#ececec"/>
+<rect x="260" y="192" width="60" height="30" fill="#efb595"/>
+<rect x="320" y="192" width="60" height="30" fill="#efb595"/>
+<rect x="380" y="192" width="60" height="30" fill="#fbece3"/>
+<rect x="440" y="192" width="60" height="30" fill="#ececec"/>
+<rect x="260" y="222" width="60" height="30" fill="#efb595"/>
+<rect x="320" y="222" width="60" height="30" fill="#efb595"/>
+<rect x="380" y="222" width="60" height="30" fill="#ececec"/>
+<rect x="440" y="222" width="60" height="30" fill="#ececec"/>
 </g>
-<g fill="#1a1a1a" font-size="14" text-anchor="middle">
-<text x="290" y="186">0.66</text><text x="350" y="186">0.76</text><text x="410" y="186">0.92</text><text x="470" y="186">1.01</text>
+<g fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3">
 </g>
-<text x="380" y="232" fill="currentColor" font-size="12" text-anchor="middle">Median of Denmark, Finland and the Netherlands; 1.00 = 2009–11 ratio at that age</text>
+<g font-size="13" text-anchor="middle">
+<text x="290" y="182" fill="#1a1a1a">0.52</text><text x="350" y="182" fill="#1a1a1a">0.76</text><text x="410" y="182" fill="#1a1a1a">0.92</text><text x="470" y="182" fill="#1a1a1a">0.97</text>
+<text x="290" y="212" fill="#1a1a1a">0.66</text><text x="350" y="212" fill="#1a1a1a">0.76</text><text x="410" y="212" fill="#1a1a1a">0.91</text><text x="470" y="212" fill="#1a1a1a">1.01</text>
+<text x="290" y="242" fill="#1a1a1a">0.73</text><text x="350" y="242" fill="#1a1a1a">0.78</text><text x="410" y="242" fill="#1a1a1a">0.96</text><text x="470" y="242" fill="#1a1a1a">1.05</text>
+</g>
+<g fill="currentColor" font-size="12" text-anchor="middle">
+<text x="380" y="276">1.00 = 2009–11 ratio at that age</text>
+</g>
 </svg>
 ```
 
@@ -259,17 +305,229 @@ In the US, birth rates under 25 fell by a third or more at every education level
 Census Bureau [American Community Survey](https://www.census.gov/programs-surveys/acs/microdata.html) 1-year public-use microdata, weighted: women not enrolled in school, births in the last 12 months (FER) by education (SCHL) and single year of age. Rates by single age are averaged unweighted within each band. 2022 and 2024 ÷ the mean of 2008, 2010 and 2012, the years tabulated. All births, not first births: the ACS does not record birth order. At 20–24 many women with less than a degree are still to finish their education, so these groups are not fixed over time.
 ```
 
+## Teenage desires, dating and socialising
+
+Fewer couples and births could start at school age, with teenagers wanting them less, dating less or spending less time together. In the US all three fell. Elsewhere teenagers also go out less in the places with long enough surveys, but dating and the desire to marry fell in some places and not others.
+
+### To a couple
+
+```{raw} html
+<svg viewBox="0 0 760 562" role="img" aria-label="Block diagram from childless student to couple, with boxes by age in 2024 for desire to marry, dating and socialising at school age or as young adults, relative to an earlier generation. United States, desire to marry: 20 to 24 0.89, 25 to 29 0.95; United States, dating: 20 to 24 0.64, 25 to 29 0.72, 30 to 34 0.84, 35 to 39 0.86; United States, socialising: 20 to 24 0.75, 25 to 29 0.84, 30 to 34 0.94, 35 to 39 0.97; US, parties, socialising: 20 to 24 0.68, 25 to 29 0.75, 30 to 34 0.91, 35 to 39 0.95; US, seeing friends, socialising: 25 to 29 0.70, 30 to 34 0.87, 35 to 39 0.92; Hong Kong, desire to marry: 20 to 24 0.91, 25 to 29 0.99; Hong Kong, dating: 20 to 24 0.71, 25 to 29 0.92, 30 to 34 1.09, 35 to 39 1.19; Japan, desire to marry: 20 to 24 0.99, 25 to 29 1.04, 30 to 34 1.03, 35 to 39 1.00; Japan, dating: 20 to 24 0.97, 25 to 29 1.07, 30 to 34 1.19, 35 to 39 1.22; South Korea, Seoul, dating: 20 to 24 0.96; Ireland, socialising: 20 to 24 0.68, 25 to 29 0.85; Iceland, socialising: 20 to 24 0.46; Canada, ages 15–24, socialising: 20 to 24 0.68, 25 to 29 0.69, 30 to 34 0.80, 35 to 39 0.85; Norway, ages 16–24, socialising: 20 to 24 0.66, 25 to 29 0.68, 30 to 34 0.72, 35 to 39 0.75." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
+<defs>
+<marker id="ft-arrow-7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+</defs>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="190" y="10" width="140" height="60" rx="6"/>
+<rect x="550" y="10" width="140" height="60" rx="6"/>
+</g>
+<line x1="332" y1="40" x2="548" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-7)"/>
+<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
+<line x1="440" y1="44" x2="440" y2="92"/>
+<line x1="222" y1="92" x2="658" y2="92"/>
+<line x1="222" y1="92" x2="222" y2="114"/>
+<line x1="440" y1="92" x2="440" y2="114"/>
+<line x1="658" y1="92" x2="658" y2="114"/>
+</g>
+<g fill="currentColor" font-size="14" text-anchor="middle">
+<text x="260" y="36">Childless student</text>
+<text x="260" y="54" font-size="12">at school</text>
+<text x="620" y="45">Couple</text>
+</g>
+<g fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">
+<text x="222" y="131">Desire to marry</text>
+<text x="440" y="131">Dating</text>
+<text x="658" y="131">Socialising</text>
+</g>
+<g fill="currentColor" font-size="12" text-anchor="middle">
+<text x="151.5" y="154">20–24</text><text x="198.5" y="154">25–29</text><text x="245.5" y="154">30–34</text><text x="292.5" y="154">35–39</text>
+<text x="369.5" y="154">20–24</text><text x="416.5" y="154">25–29</text><text x="463.5" y="154">30–34</text><text x="510.5" y="154">35–39</text>
+<text x="587.5" y="154">20–24</text><text x="634.5" y="154">25–29</text><text x="681.5" y="154">30–34</text><text x="728.5" y="154">35–39</text>
+</g>
+<g fill="currentColor" font-size="12" text-anchor="end">
+<text x="120" y="182">United States</text>
+<text x="120" y="212">US, parties</text>
+<text x="120" y="242">US, seeing friends</text>
+<text x="120" y="272">Hong Kong</text>
+<text x="120" y="302">Japan</text>
+<text x="120" y="332">South Korea, Seoul</text>
+<text x="120" y="362">Ireland</text>
+<text x="120" y="392">Iceland</text>
+<text x="120" y="422">Canada, ages 15–24</text>
+<text x="120" y="452">Norway, ages 16–24</text>
+</g>
+<g stroke="#ffffff" stroke-width="1.5">
+<rect x="128" y="162" width="47" height="30" fill="#f8dfd0"/>
+<rect x="175" y="162" width="47" height="30" fill="#ececec"/>
+<rect x="346" y="162" width="47" height="30" fill="#efb595"/>
+<rect x="393" y="162" width="47" height="30" fill="#efb595"/>
+<rect x="440" y="162" width="47" height="30" fill="#f8dfd0"/>
+<rect x="487" y="162" width="47" height="30" fill="#f8dfd0"/>
+<rect x="564" y="162" width="47" height="30" fill="#efb595"/>
+<rect x="611" y="162" width="47" height="30" fill="#f8dfd0"/>
+<rect x="658" y="162" width="47" height="30" fill="#fbece3"/>
+<rect x="705" y="162" width="47" height="30" fill="#ececec"/>
+<rect x="564" y="192" width="47" height="30" fill="#efb595"/>
+<rect x="611" y="192" width="47" height="30" fill="#efb595"/>
+<rect x="658" y="192" width="47" height="30" fill="#fbece3"/>
+<rect x="705" y="192" width="47" height="30" fill="#ececec"/>
+<rect x="611" y="222" width="47" height="30" fill="#efb595"/>
+<rect x="658" y="222" width="47" height="30" fill="#f8dfd0"/>
+<rect x="705" y="222" width="47" height="30" fill="#fbece3"/>
+<rect x="128" y="252" width="47" height="30" fill="#fbece3"/>
+<rect x="175" y="252" width="47" height="30" fill="#ececec"/>
+<rect x="346" y="252" width="47" height="30" fill="#efb595"/>
+<rect x="393" y="252" width="47" height="30" fill="#fbece3"/>
+<rect x="440" y="252" width="47" height="30" fill="#b5d2ea"/>
+<rect x="487" y="252" width="47" height="30" fill="#b5d2ea"/>
+<rect x="128" y="282" width="47" height="30" fill="#ececec"/>
+<rect x="175" y="282" width="47" height="30" fill="#ececec"/>
+<rect x="222" y="282" width="47" height="30" fill="#ececec"/>
+<rect x="269" y="282" width="47" height="30" fill="#ececec"/>
+<rect x="346" y="282" width="47" height="30" fill="#ececec"/>
+<rect x="393" y="282" width="47" height="30" fill="#b5d2ea"/>
+<rect x="440" y="282" width="47" height="30" fill="#b5d2ea"/>
+<rect x="487" y="282" width="47" height="30" fill="#b5d2ea"/>
+<rect x="346" y="312" width="47" height="30" fill="#ececec"/>
+<rect x="564" y="342" width="47" height="30" fill="#efb595"/>
+<rect x="611" y="342" width="47" height="30" fill="#f8dfd0"/>
+<rect x="564" y="372" width="47" height="30" fill="#e08a5b"/>
+<rect x="564" y="402" width="47" height="30" fill="#efb595"/>
+<rect x="611" y="402" width="47" height="30" fill="#efb595"/>
+<rect x="658" y="402" width="47" height="30" fill="#efb595"/>
+<rect x="705" y="402" width="47" height="30" fill="#f8dfd0"/>
+<rect x="564" y="432" width="47" height="30" fill="#efb595"/>
+<rect x="611" y="432" width="47" height="30" fill="#efb595"/>
+<rect x="658" y="432" width="47" height="30" fill="#efb595"/>
+<rect x="705" y="432" width="47" height="30" fill="#efb595"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3">
+<rect x="223" y="163" width="45" height="28"/>
+<rect x="270" y="163" width="45" height="28"/>
+<rect x="565" y="223" width="45" height="28"/>
+<rect x="223" y="253" width="45" height="28"/>
+<rect x="270" y="253" width="45" height="28"/>
+<rect x="394" y="313" width="45" height="28"/>
+<rect x="441" y="313" width="45" height="28"/>
+<rect x="488" y="313" width="45" height="28"/>
+<rect x="659" y="343" width="45" height="28"/>
+<rect x="706" y="343" width="45" height="28"/>
+<rect x="612" y="373" width="45" height="28"/>
+<rect x="659" y="373" width="45" height="28"/>
+<rect x="706" y="373" width="45" height="28"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<text x="151.5" y="182" fill="#1a1a1a">0.89</text><text x="198.5" y="182" fill="#1a1a1a">0.95</text><text x="245.5" y="182" fill="currentColor">–</text><text x="292.5" y="182" fill="currentColor">–</text><text x="369.5" y="182" fill="#1a1a1a">0.64</text><text x="416.5" y="182" fill="#1a1a1a">0.72</text><text x="463.5" y="182" fill="#1a1a1a">0.84</text><text x="510.5" y="182" fill="#1a1a1a">0.86</text><text x="587.5" y="182" fill="#1a1a1a">0.75</text><text x="634.5" y="182" fill="#1a1a1a">0.84</text><text x="681.5" y="182" fill="#1a1a1a">0.94</text><text x="728.5" y="182" fill="#1a1a1a">0.97</text>
+<text x="587.5" y="212" fill="#1a1a1a">0.68</text><text x="634.5" y="212" fill="#1a1a1a">0.75</text><text x="681.5" y="212" fill="#1a1a1a">0.91</text><text x="728.5" y="212" fill="#1a1a1a">0.95</text>
+<text x="587.5" y="242" fill="currentColor">–</text><text x="634.5" y="242" fill="#1a1a1a">0.70</text><text x="681.5" y="242" fill="#1a1a1a">0.87</text><text x="728.5" y="242" fill="#1a1a1a">0.92</text>
+<text x="151.5" y="272" fill="#1a1a1a">0.91</text><text x="198.5" y="272" fill="#1a1a1a">0.99</text><text x="245.5" y="272" fill="currentColor">–</text><text x="292.5" y="272" fill="currentColor">–</text><text x="369.5" y="272" fill="#1a1a1a">0.71</text><text x="416.5" y="272" fill="#1a1a1a">0.92</text><text x="463.5" y="272" fill="#1a1a1a">1.09</text><text x="510.5" y="272" fill="#1a1a1a">1.19</text>
+<text x="151.5" y="302" fill="#1a1a1a">0.99</text><text x="198.5" y="302" fill="#1a1a1a">1.04</text><text x="245.5" y="302" fill="#1a1a1a">1.03</text><text x="292.5" y="302" fill="#1a1a1a">1.00</text><text x="369.5" y="302" fill="#1a1a1a">0.97</text><text x="416.5" y="302" fill="#1a1a1a">1.07</text><text x="463.5" y="302" fill="#1a1a1a">1.19</text><text x="510.5" y="302" fill="#1a1a1a">1.22</text>
+<text x="369.5" y="332" fill="#1a1a1a">0.96</text><text x="416.5" y="332" fill="currentColor">–</text><text x="463.5" y="332" fill="currentColor">–</text><text x="510.5" y="332" fill="currentColor">–</text>
+<text x="587.5" y="362" fill="#1a1a1a">0.68</text><text x="634.5" y="362" fill="#1a1a1a">0.85</text><text x="681.5" y="362" fill="currentColor">–</text><text x="728.5" y="362" fill="currentColor">–</text>
+<text x="587.5" y="392" fill="#1a1a1a">0.46</text><text x="634.5" y="392" fill="currentColor">–</text><text x="681.5" y="392" fill="currentColor">–</text><text x="728.5" y="392" fill="currentColor">–</text>
+<text x="587.5" y="422" fill="#1a1a1a">0.68</text><text x="634.5" y="422" fill="#1a1a1a">0.69</text><text x="681.5" y="422" fill="#1a1a1a">0.80</text><text x="728.5" y="422" fill="#1a1a1a">0.85</text>
+<text x="587.5" y="452" fill="#1a1a1a">0.66</text><text x="634.5" y="452" fill="#1a1a1a">0.68</text><text x="681.5" y="452" fill="#1a1a1a">0.72</text><text x="728.5" y="452" fill="#1a1a1a">0.75</text>
+</g>
+<g fill="currentColor" font-size="12" text-anchor="middle">
+<text x="380" y="486">By age in 2024, from answers given at about 15–19, or at the ages labelled</text>
+<text x="380" y="504">1.00 = people who were that age in 2010, when they were asked at the same ages</text>
+<text x="380" y="522">Desire to marry in the United States and Hong Kong: 1.00 = pupils in 2010–12</text>
+<text x="380" y="540">Socialising is evenings out unless labelled; for Canada seeing friends that day, for Norway minutes socialising</text>
+</g>
+</svg>
+```
+
+- Socialising fell in all five countries with boxes, by about a quarter to a half for those now in their early 20s. In Canada and Norway it had already fallen for people now in their 30s, so it began before smartphones there. In Norway, however, evenings out among [older school pupils](../factors/teenagers-going-out-and-dating.md) have not fallen since 2014–16. In the US, parties and seeing friends fell about as much as dating did.
+- Dating fell most in the US and, for those now in their early 20s, in Hong Kong. In Japan and among girls in Seoul it hardly changed for that age group, and in Hong Kong and Japan women now in their 30s had dated more than the women before them.
+- The desire to marry changed little, by about a tenth at most. Where dating fell, it fell further.
+
+This suggests that, in the US and Hong Kong, young people are missing the steps towards a couple more than they have stopped wanting one. It does not fit Japan, where neither changed much among teenagers although fewer couples form.
+
+```{note}
+Different pupils are asked each year, so these are birth cohorts, not the same people followed. Where surveys are several years apart, values between them are interpolated in a straight line. A dash marks an age with no survey early enough, and an empty space a measure with no data. Questions differ between places, so compare changes, not levels.
+
+United States: Monitoring the Future [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35), 12th grade, weighted ([studies used](../factors/in-person-socialising.md#monitoring-the-future-studies)); values before 2010 are read from published charts. Students are taken as 18, so 20–24 were asked in 2018–2022 and compared with 2004–2008, and so on. Expect to marry: girls, 84% in 2010–2012, 80% in 2013–2017 and 75% in 2018–2022; answers before 2010 have not been tabulated, so the base is 2010–2012. Dating (go out with a date at all), evenings out (two or more a week), parties (monthly or more) and seeing friends (almost daily): both sexes. Seeing friends stops at 2017 because an answer was added in 2018. Against 2010–2012, as for marriage, dating is 0.70 at 20–24 and 0.84 at 25–29. The 2020 and 2021 surveys were small.
+
+Hong Kong: Family Planning Association, [Youth Sexuality Study 2016](https://www.famplan.org.hk/fpahk/Research/YSS2016Report.pdf) and [2021 briefing](https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf), girls, every five years, taken as 16.5. Plan to marry, with or without children: 94% in 2011, 92% in 2016, 80% in 2021; the base is 2011. The 2021 slide gives its base as Forms 1–6, but its earlier values match the Form 3–6 tables, so 2021 may include younger pupils. Dating: ever dated, Form 3 and above. The 2021 survey followed school closures and weighs most at 20–24.
+
+Japan: intend to marry some day, never-married women aged 18–19 whether or not still in education, National Institute of Population and Social Security Research, [Japanese National Fertility Survey](https://www.ipss.go.jp/ps-doukou/j/doukou16/doukou16_gaiyo.asp), 1982–2021, count tables on [e-Stat](https://www.e-stat.go.jp/), unweighted; 89% in 2010 and 88% in 2021, from 530 and 322 women. Ever dated: high school girls, Japanese Association for Sex Education, from a [Ministry of Justice table](https://www.moj.go.jp/content/001144893.pdf) to 1999 and a [published chart](https://president.jp/articles/-/59430) for 2005, 2011 and 2017; 20–24 uses 2017 throughout.
+
+South Korea, Seoul: Aha Center, [fifth Seoul survey](https://ahacenter.kr/wp-content/uploads/2023/06/2021-%EC%B2%AD%EC%86%8C%EB%85%84-%EC%84%B1%EB%AC%B8%ED%99%94-%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC-.pdf), high school girls who have ever dated, 2004–2021; answers changed in 2013. Boys are 0.86.
+
+Canada: Statistics Canada [Time Use Survey](https://www150.statcan.gc.ca/n1/daily-quotidien/250617/dq250617d-eng.htm), share of people aged 15–24 who saw friends that day, 1986–2022. Norway: Statistics Norway [table 14320](https://www.ssb.no/en/statbank/table/14320), minutes a day socialising at ages 16–24, 1970–2022; the 2022 survey lists social media use separately. Both cover both sexes, in and out of education. Each survey averages about ten birth years, taken at the middle of the age band, so the boxes for neighbouring ages overlap.
+
+Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBSC_Ireland_Trends_Report_1998-2022.pdf), girls aged 15–17, four or more evenings a week out with friends, 1998–2022. Iceland: [Ungt fólk 2018](https://www.rannsoknir.is/wp-content/uploads/2020/04/Ungt-f%C3%B3lk-2018-8.-10.-bekkur.pdf), girls aged 14–16, out after 10 pm three or more times in the last week, 2000–2018. Boys are similar in both.
+```
+
+### To a first birth
+
+```{raw} html
+<svg viewBox="0 0 760 286" role="img" aria-label="Block diagram from childless student to first birth, with boxes by age in 2024 for desire for children at school age, relative to pupils in 2010 to 2012. United States, desire for children: 20 to 24 0.83, 25 to 29 0.93; Hong Kong, desire for children: 20 to 24 0.81, 25 to 29 0.97." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
+<defs>
+<marker id="ft-arrow-8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+</defs>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="130" y="10" width="140" height="60" rx="6"/>
+<rect x="490" y="10" width="140" height="60" rx="6"/>
+</g>
+<line x1="272" y1="40" x2="488" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-8)"/>
+<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
+<line x1="380" y1="44" x2="380" y2="114"/>
+</g>
+<g fill="currentColor" font-size="14" text-anchor="middle">
+<text x="200" y="36">Childless student</text>
+<text x="200" y="54" font-size="12">at school</text>
+<text x="560" y="45">First birth</text>
+</g>
+<g fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">
+<text x="380" y="131">Desire for children</text>
+</g>
+<g fill="currentColor" font-size="12" text-anchor="middle">
+<text x="290" y="154">20–24</text><text x="350" y="154">25–29</text><text x="410" y="154">30–34</text><text x="470" y="154">35–39</text>
+</g>
+<g fill="currentColor" font-size="12" text-anchor="end">
+<text x="250" y="182">United States</text>
+<text x="250" y="212">Hong Kong</text>
+</g>
+<g stroke="#ffffff" stroke-width="1.5">
+<rect x="260" y="162" width="60" height="30" fill="#f8dfd0"/>
+<rect x="320" y="162" width="60" height="30" fill="#fbece3"/>
+<rect x="260" y="192" width="60" height="30" fill="#f8dfd0"/>
+<rect x="320" y="192" width="60" height="30" fill="#ececec"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3">
+<rect x="381" y="163" width="58" height="28"/>
+<rect x="441" y="163" width="58" height="28"/>
+<rect x="381" y="193" width="58" height="28"/>
+<rect x="441" y="193" width="58" height="28"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<text x="290" y="182" fill="#1a1a1a">0.83</text><text x="350" y="182" fill="#1a1a1a">0.93</text><text x="410" y="182" fill="currentColor">–</text><text x="470" y="182" fill="currentColor">–</text>
+<text x="290" y="212" fill="#1a1a1a">0.81</text><text x="350" y="212" fill="#1a1a1a">0.97</text><text x="410" y="212" fill="currentColor">–</text><text x="470" y="212" fill="currentColor">–</text>
+</g>
+<g fill="currentColor" font-size="12" text-anchor="middle">
+<text x="380" y="246">Girls, by age in 2024, from answers given at about 15–18</text>
+<text x="380" y="264">1.00 = pupils in 2010–12, now aged about 28–32</text>
+</g>
+</svg>
+```
+
+The desire for children also fell most among those now in their early 20s, as births did, but by far less than the near-halving of the US birth rate at 20–24. Lower desire is therefore unlikely to explain most of the fall in births at young ages, although it could matter more as girls who left school since 2022, who [want marriage and children less still](../factors/marriage-and-children-expectations.md), reach their 20s.
+
+```{note}
+Surveys as above. United States: girls very likely to want children if married, 66% in 2010–2012, 61% in 2013–2017 and 54% in 2018–2022. Hong Kong: girls planning to marry and have children, 79% in 2011, 74% in 2016 and 54% in 2021. At 30 and over there is no earlier survey to compare with in the United States, and in Hong Kong only 2006, when the share was lower (61%). Japan's survey splits the wish for children only at 18–34 ([Ideal family size](../factors/ideal-family-size.md#japan)). Dating and socialising are shown only on the way to a couple, because they would be the same figures here.
+```
+
 ## Critique
 
 | Claim | Verdict | Evidence | Main weakness |
 |---|---|---|---|
-| Single → couple has fallen | Holds at every age in the registers | 0.69 at 18–24, rising to 0.94 at 35–39 | A share of all women, not a rate; flat or up at 30–44 in England and Wales |
-| Couple → first birth varies | Varies mainly by age | 0.66 at 18–24, rising to 1.01 at 35–39 | A ratio of two stocks, age-matched in three countries only |
+| Single → couple has fallen | Holds at every age in the registers | Median 0.69 at 18–24, rising to 0.94 at 35–39 | A share of all women, not a rate; flat or up at 30–44 in England and Wales |
+| Couple → first birth varies | Varies mainly by age | Median 0.66 at 18–24, rising to 1.01 at 35–39 | A ratio of two stocks, age-matched in three countries only |
 | First → subsequent is static | Holds in most countries | Second-birth rate 1.02 against first-birth rate 0.75 | Rates do not control for time since first birth |
 
 ### The links are not measured the same way
 
-The size of a change can't be compared between links. Single to couple is a share of all women, couple to first birth is a ratio of two shares, and only the birth rates are true transition rates. For example, a value of 0.69 for coupling and 0.52 for first births does not mean first births fell further than coupling.
+The size of a change can't be compared between links. Single to couple is a share of all women, couple to first birth is a ratio of two shares, and only the birth rates are true transition rates. For example, a median of 0.69 for coupling and 0.52 for first births does not mean first births fell further than coupling.
 
 ### How much of the fall in mothers is fewer couples?
 

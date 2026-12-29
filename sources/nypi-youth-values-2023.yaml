@@ -1,0 +1,18 @@
+id: nypi-youth-values-2023
+type: web
+title: "Only 3 in 10 teenagers think marriage is necessary"
+authors:
+- Jung, D.
+year: 2024
+publisher: The Korea Times
+url: https://www.koreatimes.co.kr/southkorea/society/20240214/only-3-in-10-teenagers-think-marriage-is-necessary
+countries:
+- KOR
+period:
+- 2012
+- 2023
+factors:
+- partnership-formation
+no_measurable: "Reports whether pupils think marriage is necessary; no measurable in the vocabulary fits."
+notes: "News report of the National Youth Policy Institute's 2023 youth values survey; the survey report (text held in data_dir('SURVEYS')/desire-blocked-retry) gives the same totals and the 2023 split by sex, but not 2012 by sex."
+accessed: '2026-12-29'
