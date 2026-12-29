@@ -54,59 +54,7 @@ Having children can be drawn as a chain of transitions: single to couple, couple
 In Denmark, Finland and the Netherlands the share of women in a couple fell at every age, most at 18–24.
 
 ```{raw} html
-<svg viewBox="0 0 760 298" role="img" aria-label="Block diagram from single to in a couple, with the share of women in a couple relative to 2009 to 2011 by age. Denmark: 18 to 24 0.69, 25 to 29 0.89, 30 to 34 0.94, 35 to 39 0.97; Finland: 18 to 24 0.72, 25 to 29 0.84, 30 to 34 0.89, 35 to 39 0.92; Netherlands: 18 to 24 0.62, 25 to 29 0.86, 30 to 34 0.93, 35 to 39 0.94." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
-<defs>
-<marker id="ft-arrow-4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
-</defs>
-<g fill="none" stroke="currentColor" stroke-width="1.5">
-<rect x="130" y="10" width="140" height="60" rx="6"/>
-<rect x="490" y="10" width="140" height="60" rx="6"/>
-</g>
-<line x1="272" y1="40" x2="488" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-4)"/>
-<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
-<line x1="380" y1="44" x2="380" y2="114"/>
-</g>
-<g fill="currentColor" font-size="14" text-anchor="middle">
-<text x="200" y="45">Single</text>
-<text x="560" y="36">Couple,</text>
-<text x="560" y="54">cohabiting</text>
-</g>
-<g fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">
-<text x="380" y="131">Share of women in a couple</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="290" y="154">18–24</text><text x="350" y="154">25–29</text><text x="410" y="154">30–34</text><text x="470" y="154">35–39</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="end">
-<text x="250" y="182">Denmark</text>
-<text x="250" y="212">Finland</text>
-<text x="250" y="242">Netherlands</text>
-</g>
-<g stroke="#ffffff" stroke-width="1.5">
-<rect x="260" y="162" width="60" height="30" fill="#efb595"/>
-<rect x="320" y="162" width="60" height="30" fill="#f8dfd0"/>
-<rect x="380" y="162" width="60" height="30" fill="#fbece3"/>
-<rect x="440" y="162" width="60" height="30" fill="#ececec"/>
-<rect x="260" y="192" width="60" height="30" fill="#efb595"/>
-<rect x="320" y="192" width="60" height="30" fill="#f8dfd0"/>
-<rect x="380" y="192" width="60" height="30" fill="#f8dfd0"/>
-<rect x="440" y="192" width="60" height="30" fill="#fbece3"/>
-<rect x="260" y="222" width="60" height="30" fill="#efb595"/>
-<rect x="320" y="222" width="60" height="30" fill="#f8dfd0"/>
-<rect x="380" y="222" width="60" height="30" fill="#fbece3"/>
-<rect x="440" y="222" width="60" height="30" fill="#fbece3"/>
-</g>
-<g fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3">
-</g>
-<g font-size="13" text-anchor="middle">
-<text x="290" y="182" fill="#1a1a1a">0.69</text><text x="350" y="182" fill="#1a1a1a">0.89</text><text x="410" y="182" fill="#1a1a1a">0.94</text><text x="470" y="182" fill="#1a1a1a">0.97</text>
-<text x="290" y="212" fill="#1a1a1a">0.72</text><text x="350" y="212" fill="#1a1a1a">0.84</text><text x="410" y="212" fill="#1a1a1a">0.89</text><text x="470" y="212" fill="#1a1a1a">0.92</text>
-<text x="290" y="242" fill="#1a1a1a">0.62</text><text x="350" y="242" fill="#1a1a1a">0.86</text><text x="410" y="242" fill="#1a1a1a">0.93</text><text x="470" y="242" fill="#1a1a1a">0.94</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="380" y="276">1.00 = 2009–11 share at that age</text>
-</g>
-</svg>
+:file: ../../analysis/HFD/outputs/family_transitions_couple.svg
 ```
 
 ```{note}
@@ -116,59 +64,7 @@ National registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/
 Mothers per woman in a couple fell most at 18–24 in all three countries and had changed little by 35–39. Fewer women of 35–39 have a child in Denmark and Finland, in step with fewer being in a couple.
 
 ```{raw} html
-<svg viewBox="0 0 760 298" role="img" aria-label="Block diagram from couple to first birth, with the ratio of mothers to women in a couple relative to 2009 to 2011 by age. Denmark: 18 to 24 0.52, 25 to 29 0.76, 30 to 34 0.92, 35 to 39 0.97; Finland: 18 to 24 0.66, 25 to 29 0.76, 30 to 34 0.91, 35 to 39 1.01; Netherlands: 18 to 24 0.73, 25 to 29 0.78, 30 to 34 0.96, 35 to 39 1.05." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
-<defs>
-<marker id="ft-arrow-5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
-</defs>
-<g fill="none" stroke="currentColor" stroke-width="1.5">
-<rect x="130" y="10" width="140" height="60" rx="6"/>
-<rect x="490" y="10" width="140" height="60" rx="6"/>
-</g>
-<line x1="272" y1="40" x2="488" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-5)"/>
-<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
-<line x1="380" y1="44" x2="380" y2="114"/>
-</g>
-<g fill="currentColor" font-size="14" text-anchor="middle">
-<text x="200" y="36">Couple,</text>
-<text x="200" y="54">cohabiting</text>
-<text x="560" y="45">First birth</text>
-</g>
-<g fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">
-<text x="380" y="131">% with a child ÷ % in a couple</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="290" y="154">18–24</text><text x="350" y="154">25–29</text><text x="410" y="154">30–34</text><text x="470" y="154">35–39</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="end">
-<text x="250" y="182">Denmark</text>
-<text x="250" y="212">Finland</text>
-<text x="250" y="242">Netherlands</text>
-</g>
-<g stroke="#ffffff" stroke-width="1.5">
-<rect x="260" y="162" width="60" height="30" fill="#e08a5b"/>
-<rect x="320" y="162" width="60" height="30" fill="#efb595"/>
-<rect x="380" y="162" width="60" height="30" fill="#fbece3"/>
-<rect x="440" y="162" width="60" height="30" fill="#ececec"/>
-<rect x="260" y="192" width="60" height="30" fill="#efb595"/>
-<rect x="320" y="192" width="60" height="30" fill="#efb595"/>
-<rect x="380" y="192" width="60" height="30" fill="#fbece3"/>
-<rect x="440" y="192" width="60" height="30" fill="#ececec"/>
-<rect x="260" y="222" width="60" height="30" fill="#efb595"/>
-<rect x="320" y="222" width="60" height="30" fill="#efb595"/>
-<rect x="380" y="222" width="60" height="30" fill="#ececec"/>
-<rect x="440" y="222" width="60" height="30" fill="#ececec"/>
-</g>
-<g fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3">
-</g>
-<g font-size="13" text-anchor="middle">
-<text x="290" y="182" fill="#1a1a1a">0.52</text><text x="350" y="182" fill="#1a1a1a">0.76</text><text x="410" y="182" fill="#1a1a1a">0.92</text><text x="470" y="182" fill="#1a1a1a">0.97</text>
-<text x="290" y="212" fill="#1a1a1a">0.66</text><text x="350" y="212" fill="#1a1a1a">0.76</text><text x="410" y="212" fill="#1a1a1a">0.91</text><text x="470" y="212" fill="#1a1a1a">1.01</text>
-<text x="290" y="242" fill="#1a1a1a">0.73</text><text x="350" y="242" fill="#1a1a1a">0.78</text><text x="410" y="242" fill="#1a1a1a">0.96</text><text x="470" y="242" fill="#1a1a1a">1.05</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="380" y="276">1.00 = 2009–11 ratio at that age</text>
-</g>
-</svg>
+:file: ../../analysis/HFD/outputs/family_transitions_first_birth.svg
 ```
 
 ```{note}
@@ -178,56 +74,7 @@ Women. \% with a child from the [Human Fertility Database](https://www.humanfert
 First-birth rates fell most among the youngest women and were back at their 2009–11 level by 35–39. Second-birth rates held or rose at every age.
 
 ```{raw} html
-<svg viewBox="0 0 760 300" role="img" aria-label="Block diagram from childless women to first birth to second birth. Under each arrow, the median conditional birth rate relative to 2009 to 2011 by age. First birth: under 25, 0.52; 25 to 29, 0.70; 30 to 34, 0.84; 35 to 39, 1.03. Second birth: under 25, 1.10; 25 to 29, 1.04; 30 to 34, 1.01; 35 to 39, 1.16." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
-<defs>
-<marker id="ft-arrow-3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
-</defs>
-<g fill="none" stroke="currentColor" stroke-width="1.5">
-<rect x="5" y="10" width="140" height="60" rx="6"/>
-<rect x="310" y="10" width="140" height="60" rx="6"/>
-<rect x="615" y="10" width="140" height="60" rx="6"/>
-</g>
-<g stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-3)">
-<line x1="147" y1="40" x2="308" y2="40"/>
-<line x1="452" y1="40" x2="613" y2="40"/>
-</g>
-<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
-<line x1="228" y1="44" x2="228" y2="108"/>
-<line x1="533" y1="44" x2="533" y2="108"/>
-</g>
-<g fill="currentColor" font-size="14" text-anchor="middle">
-<text x="75" y="36">Childless</text>
-<text x="75" y="54" font-size="12">single or in a couple</text>
-<text x="380" y="45">First birth</text>
-<text x="685" y="45">Second birth</text>
-</g>
-<g fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">
-<text x="228" y="126">First-birth rate</text>
-<text x="533" y="126">Second-birth rate</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="138" y="150">&lt;25</text><text x="198" y="150">25–29</text><text x="258" y="150">30–34</text><text x="318" y="150">35–39</text><text x="443" y="150">&lt;25</text><text x="503" y="150">25–29</text><text x="563" y="150">30–34</text><text x="623" y="150">35–39</text>
-</g>
-<g stroke="#ffffff" stroke-width="1.5">
-<rect x="108" y="158" width="60" height="46" fill="#e08a5b"/>
-<rect x="168" y="158" width="60" height="46" fill="#efb595"/>
-<rect x="228" y="158" width="60" height="46" fill="#f8dfd0"/>
-<rect x="288" y="158" width="60" height="46" fill="#ececec"/>
-<rect x="413" y="158" width="60" height="46" fill="#b5d2ea"/>
-<rect x="473" y="158" width="60" height="46" fill="#ececec"/>
-<rect x="533" y="158" width="60" height="46" fill="#ececec"/>
-<rect x="593" y="158" width="60" height="46" fill="#b5d2ea"/>
-</g>
-<g fill="#1a1a1a" font-size="14" text-anchor="middle">
-<text x="138" y="186">0.52</text><text x="198" y="186">0.70</text><text x="258" y="186">0.84</text><text x="318" y="186">1.03</text><text x="443" y="186">1.10</text><text x="503" y="186">1.04</text><text x="563" y="186">1.01</text><text x="623" y="186">1.16</text>
-</g>
-<g font-size="12" fill="currentColor">
-<rect x="205" y="240" width="16" height="16" fill="#e08a5b"/><text x="227" y="253">below 2009–11</text>
-<rect x="335" y="240" width="16" height="16" fill="#ececec"/><text x="357" y="253">within 5%</text>
-<rect x="435" y="240" width="16" height="16" fill="#b5d2ea"/><text x="457" y="253">above 2009–11</text>
-<text x="380" y="282" text-anchor="middle">Median across 26 countries; 1.00 = 2009–11 rate at that age</text>
-</g>
-</svg>
+:file: ../../analysis/HFD/outputs/family_transitions_birth_rates.svg
 ```
 
 ```{note}
@@ -237,68 +84,7 @@ First-birth rates fell most among the youngest women and were back at their 2009
 In the US, birth rates under 25 fell by a third or more at every education level. From 25 to 34 they fell most for graduates, and from 35 they rose for all levels but least for graduates. The fall at 20–24 is larger for all women than in any education group, because more young women now have degrees and those women have fewer births. See [Education: evidence by country](../factors/education.md).
 
 ```{raw} html
-<svg viewBox="0 0 760 420" role="img" aria-label="Block diagram from women not in school to a birth. Under the arrow, the US birth rate in 2022 and 2024 relative to 2008 to 2012, by education and age. Less than high school: 20 to 24 0.61, 25 to 29 0.90, 30 to 34 1.05, 35 to 39 1.20, 40 to 44 1.71; High school: 20 to 24 0.60, 25 to 29 0.87, 30 to 34 1.10, 35 to 39 1.32, 40 to 44 1.69; Some college: 20 to 24 0.56, 25 to 29 0.87, 30 to 34 1.02, 35 to 39 1.22, 40 to 44 1.50; Bachelor's or more: 20 to 24 0.68, 25 to 29 0.73, 30 to 34 0.87, 35 to 39 1.05, 40 to 44 1.16; All women: 20 to 24 0.54, 25 to 29 0.79, 30 to 34 0.99, 35 to 39 1.20, 40 to 44 1.43." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
-<defs>
-<marker id="ft-arrow-6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
-</defs>
-<g fill="none" stroke="currentColor" stroke-width="1.5">
-<rect x="130" y="10" width="140" height="60" rx="6"/>
-<rect x="490" y="10" width="140" height="60" rx="6"/>
-</g>
-<line x1="272" y1="40" x2="488" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-6)"/>
-<line x1="380" y1="44" x2="380" y2="108" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/>
-<g fill="currentColor" font-size="14" text-anchor="middle">
-<text x="200" y="36">Women</text>
-<text x="200" y="54">not in school</text>
-<text x="560" y="45">Birth</text>
-</g>
-<text x="380" y="126" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">Birth rate, US, by education</text>
-<g transform="translate(-40 0)">
-<g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="362" y="150">20–24</text><text x="426" y="150">25–29</text><text x="490" y="150">30–34</text><text x="554" y="150">35–39</text><text x="618" y="150">40–44</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="end">
-<text x="322" y="180">Less than high school</text><text x="322" y="214">High school</text><text x="322" y="248">Some college</text><text x="322" y="282">Bachelor&#8217;s or more</text><text x="322" y="322" font-weight="bold">All women</text>
-</g>
-<g stroke="#ffffff" stroke-width="1.5">
-<rect x="330" y="158" width="64" height="34" fill="#efb595"/>
-<rect x="394" y="158" width="64" height="34" fill="#f8dfd0"/>
-<rect x="458" y="158" width="64" height="34" fill="#ececec"/>
-<rect x="522" y="158" width="64" height="34" fill="#b5d2ea"/>
-<rect x="586" y="158" width="64" height="34" fill="#7fb0db"/>
-<rect x="330" y="192" width="64" height="34" fill="#e08a5b"/>
-<rect x="394" y="192" width="64" height="34" fill="#f8dfd0"/>
-<rect x="458" y="192" width="64" height="34" fill="#b5d2ea"/>
-<rect x="522" y="192" width="64" height="34" fill="#7fb0db"/>
-<rect x="586" y="192" width="64" height="34" fill="#7fb0db"/>
-<rect x="330" y="226" width="64" height="34" fill="#e08a5b"/>
-<rect x="394" y="226" width="64" height="34" fill="#f8dfd0"/>
-<rect x="458" y="226" width="64" height="34" fill="#ececec"/>
-<rect x="522" y="226" width="64" height="34" fill="#b5d2ea"/>
-<rect x="586" y="226" width="64" height="34" fill="#7fb0db"/>
-<rect x="330" y="260" width="64" height="34" fill="#efb595"/>
-<rect x="394" y="260" width="64" height="34" fill="#efb595"/>
-<rect x="458" y="260" width="64" height="34" fill="#f8dfd0"/>
-<rect x="522" y="260" width="64" height="34" fill="#b5d2ea"/>
-<rect x="586" y="260" width="64" height="34" fill="#b5d2ea"/>
-<rect x="330" y="300" width="64" height="34" fill="#e08a5b"/>
-<rect x="394" y="300" width="64" height="34" fill="#efb595"/>
-<rect x="458" y="300" width="64" height="34" fill="#ececec"/>
-<rect x="522" y="300" width="64" height="34" fill="#b5d2ea"/>
-<rect x="586" y="300" width="64" height="34" fill="#7fb0db"/>
-</g>
-<g fill="#1a1a1a" font-size="14" text-anchor="middle">
-<text x="362" y="180">0.61</text><text x="426" y="180">0.90</text><text x="490" y="180">1.05</text><text x="554" y="180">1.20</text><text x="618" y="180">1.71</text><text x="362" y="214">0.60</text><text x="426" y="214">0.87</text><text x="490" y="214">1.10</text><text x="554" y="214">1.32</text><text x="618" y="214">1.69</text><text x="362" y="248">0.56</text><text x="426" y="248">0.87</text><text x="490" y="248">1.02</text><text x="554" y="248">1.22</text><text x="618" y="248">1.50</text><text x="362" y="282">0.68</text><text x="426" y="282">0.73</text><text x="490" y="282">0.87</text><text x="554" y="282">1.05</text><text x="618" y="282">1.16</text><text x="362" y="322">0.54</text><text x="426" y="322">0.79</text><text x="490" y="322">0.99</text><text x="554" y="322">1.20</text><text x="618" y="322">1.43</text>
-</g>
-</g>
-<g font-size="12" fill="currentColor">
-<rect x="150" y="358" width="16" height="16" fill="#e08a5b"/><text x="172" y="371">below 2008–12</text>
-<rect x="285" y="358" width="16" height="16" fill="#ececec"/><text x="307" y="371">within 5%</text>
-<rect x="385" y="358" width="16" height="16" fill="#b5d2ea"/><text x="407" y="371">above</text>
-<rect x="460" y="358" width="16" height="16" fill="#7fb0db"/><text x="482" y="371">25%+ above 2008–12</text>
-<text x="380" y="400" text-anchor="middle">American Community Survey, 2022 and 2024 ÷ 2008–12; 1.00 = 2008–12 rate at that age</text>
-</g>
-</svg>
+:file: ../../analysis/HFD/outputs/family_transitions_us_education.svg
 ```
 
 ```{note}
@@ -312,128 +98,7 @@ Fewer couples and births could start at school age, with teenagers wanting them 
 ### To a couple
 
 ```{raw} html
-<svg viewBox="0 0 760 562" role="img" aria-label="Block diagram from childless student to couple, with boxes by age in 2024 for desire to marry, dating and socialising at school age or as young adults, relative to an earlier generation. United States, desire to marry: 20 to 24 0.89, 25 to 29 0.95; United States, dating: 20 to 24 0.64, 25 to 29 0.72, 30 to 34 0.84, 35 to 39 0.86; United States, socialising: 20 to 24 0.75, 25 to 29 0.84, 30 to 34 0.94, 35 to 39 0.97; US, parties, socialising: 20 to 24 0.68, 25 to 29 0.75, 30 to 34 0.91, 35 to 39 0.95; US, seeing friends, socialising: 25 to 29 0.70, 30 to 34 0.87, 35 to 39 0.92; Hong Kong, desire to marry: 20 to 24 0.91, 25 to 29 0.99; Hong Kong, dating: 20 to 24 0.71, 25 to 29 0.92, 30 to 34 1.09, 35 to 39 1.19; Japan, desire to marry: 20 to 24 0.99, 25 to 29 1.04, 30 to 34 1.03, 35 to 39 1.00; Japan, dating: 20 to 24 0.97, 25 to 29 1.07, 30 to 34 1.19, 35 to 39 1.22; South Korea, Seoul, dating: 20 to 24 0.96; Ireland, socialising: 20 to 24 0.68, 25 to 29 0.85; Iceland, socialising: 20 to 24 0.46; Canada, ages 15–24, socialising: 20 to 24 0.68, 25 to 29 0.69, 30 to 34 0.80, 35 to 39 0.85; Norway, ages 16–24, socialising: 20 to 24 0.66, 25 to 29 0.68, 30 to 34 0.72, 35 to 39 0.75." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
-<defs>
-<marker id="ft-arrow-7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
-</defs>
-<g fill="none" stroke="currentColor" stroke-width="1.5">
-<rect x="190" y="10" width="140" height="60" rx="6"/>
-<rect x="550" y="10" width="140" height="60" rx="6"/>
-</g>
-<line x1="332" y1="40" x2="548" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-7)"/>
-<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
-<line x1="440" y1="44" x2="440" y2="92"/>
-<line x1="222" y1="92" x2="658" y2="92"/>
-<line x1="222" y1="92" x2="222" y2="114"/>
-<line x1="440" y1="92" x2="440" y2="114"/>
-<line x1="658" y1="92" x2="658" y2="114"/>
-</g>
-<g fill="currentColor" font-size="14" text-anchor="middle">
-<text x="260" y="36">Childless student</text>
-<text x="260" y="54" font-size="12">at school</text>
-<text x="620" y="45">Couple</text>
-</g>
-<g fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">
-<text x="222" y="131">Desire to marry</text>
-<text x="440" y="131">Dating</text>
-<text x="658" y="131">Socialising</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="151.5" y="154">20–24</text><text x="198.5" y="154">25–29</text><text x="245.5" y="154">30–34</text><text x="292.5" y="154">35–39</text>
-<text x="369.5" y="154">20–24</text><text x="416.5" y="154">25–29</text><text x="463.5" y="154">30–34</text><text x="510.5" y="154">35–39</text>
-<text x="587.5" y="154">20–24</text><text x="634.5" y="154">25–29</text><text x="681.5" y="154">30–34</text><text x="728.5" y="154">35–39</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="end">
-<text x="120" y="182">United States</text>
-<text x="120" y="212">US, parties</text>
-<text x="120" y="242">US, seeing friends</text>
-<text x="120" y="272">Hong Kong</text>
-<text x="120" y="302">Japan</text>
-<text x="120" y="332">South Korea, Seoul</text>
-<text x="120" y="362">Ireland</text>
-<text x="120" y="392">Iceland</text>
-<text x="120" y="422">Canada, ages 15–24</text>
-<text x="120" y="452">Norway, ages 16–24</text>
-</g>
-<g stroke="#ffffff" stroke-width="1.5">
-<rect x="128" y="162" width="47" height="30" fill="#f8dfd0"/>
-<rect x="175" y="162" width="47" height="30" fill="#ececec"/>
-<rect x="346" y="162" width="47" height="30" fill="#efb595"/>
-<rect x="393" y="162" width="47" height="30" fill="#efb595"/>
-<rect x="440" y="162" width="47" height="30" fill="#f8dfd0"/>
-<rect x="487" y="162" width="47" height="30" fill="#f8dfd0"/>
-<rect x="564" y="162" width="47" height="30" fill="#efb595"/>
-<rect x="611" y="162" width="47" height="30" fill="#f8dfd0"/>
-<rect x="658" y="162" width="47" height="30" fill="#fbece3"/>
-<rect x="705" y="162" width="47" height="30" fill="#ececec"/>
-<rect x="564" y="192" width="47" height="30" fill="#efb595"/>
-<rect x="611" y="192" width="47" height="30" fill="#efb595"/>
-<rect x="658" y="192" width="47" height="30" fill="#fbece3"/>
-<rect x="705" y="192" width="47" height="30" fill="#ececec"/>
-<rect x="611" y="222" width="47" height="30" fill="#efb595"/>
-<rect x="658" y="222" width="47" height="30" fill="#f8dfd0"/>
-<rect x="705" y="222" width="47" height="30" fill="#fbece3"/>
-<rect x="128" y="252" width="47" height="30" fill="#fbece3"/>
-<rect x="175" y="252" width="47" height="30" fill="#ececec"/>
-<rect x="346" y="252" width="47" height="30" fill="#efb595"/>
-<rect x="393" y="252" width="47" height="30" fill="#fbece3"/>
-<rect x="440" y="252" width="47" height="30" fill="#b5d2ea"/>
-<rect x="487" y="252" width="47" height="30" fill="#b5d2ea"/>
-<rect x="128" y="282" width="47" height="30" fill="#ececec"/>
-<rect x="175" y="282" width="47" height="30" fill="#ececec"/>
-<rect x="222" y="282" width="47" height="30" fill="#ececec"/>
-<rect x="269" y="282" width="47" height="30" fill="#ececec"/>
-<rect x="346" y="282" width="47" height="30" fill="#ececec"/>
-<rect x="393" y="282" width="47" height="30" fill="#b5d2ea"/>
-<rect x="440" y="282" width="47" height="30" fill="#b5d2ea"/>
-<rect x="487" y="282" width="47" height="30" fill="#b5d2ea"/>
-<rect x="346" y="312" width="47" height="30" fill="#ececec"/>
-<rect x="564" y="342" width="47" height="30" fill="#efb595"/>
-<rect x="611" y="342" width="47" height="30" fill="#f8dfd0"/>
-<rect x="564" y="372" width="47" height="30" fill="#e08a5b"/>
-<rect x="564" y="402" width="47" height="30" fill="#efb595"/>
-<rect x="611" y="402" width="47" height="30" fill="#efb595"/>
-<rect x="658" y="402" width="47" height="30" fill="#efb595"/>
-<rect x="705" y="402" width="47" height="30" fill="#f8dfd0"/>
-<rect x="564" y="432" width="47" height="30" fill="#efb595"/>
-<rect x="611" y="432" width="47" height="30" fill="#efb595"/>
-<rect x="658" y="432" width="47" height="30" fill="#efb595"/>
-<rect x="705" y="432" width="47" height="30" fill="#efb595"/>
-</g>
-<g fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3">
-<rect x="223" y="163" width="45" height="28"/>
-<rect x="270" y="163" width="45" height="28"/>
-<rect x="565" y="223" width="45" height="28"/>
-<rect x="223" y="253" width="45" height="28"/>
-<rect x="270" y="253" width="45" height="28"/>
-<rect x="394" y="313" width="45" height="28"/>
-<rect x="441" y="313" width="45" height="28"/>
-<rect x="488" y="313" width="45" height="28"/>
-<rect x="659" y="343" width="45" height="28"/>
-<rect x="706" y="343" width="45" height="28"/>
-<rect x="612" y="373" width="45" height="28"/>
-<rect x="659" y="373" width="45" height="28"/>
-<rect x="706" y="373" width="45" height="28"/>
-</g>
-<g font-size="13" text-anchor="middle">
-<text x="151.5" y="182" fill="#1a1a1a">0.89</text><text x="198.5" y="182" fill="#1a1a1a">0.95</text><text x="245.5" y="182" fill="currentColor">–</text><text x="292.5" y="182" fill="currentColor">–</text><text x="369.5" y="182" fill="#1a1a1a">0.64</text><text x="416.5" y="182" fill="#1a1a1a">0.72</text><text x="463.5" y="182" fill="#1a1a1a">0.84</text><text x="510.5" y="182" fill="#1a1a1a">0.86</text><text x="587.5" y="182" fill="#1a1a1a">0.75</text><text x="634.5" y="182" fill="#1a1a1a">0.84</text><text x="681.5" y="182" fill="#1a1a1a">0.94</text><text x="728.5" y="182" fill="#1a1a1a">0.97</text>
-<text x="587.5" y="212" fill="#1a1a1a">0.68</text><text x="634.5" y="212" fill="#1a1a1a">0.75</text><text x="681.5" y="212" fill="#1a1a1a">0.91</text><text x="728.5" y="212" fill="#1a1a1a">0.95</text>
-<text x="587.5" y="242" fill="currentColor">–</text><text x="634.5" y="242" fill="#1a1a1a">0.70</text><text x="681.5" y="242" fill="#1a1a1a">0.87</text><text x="728.5" y="242" fill="#1a1a1a">0.92</text>
-<text x="151.5" y="272" fill="#1a1a1a">0.91</text><text x="198.5" y="272" fill="#1a1a1a">0.99</text><text x="245.5" y="272" fill="currentColor">–</text><text x="292.5" y="272" fill="currentColor">–</text><text x="369.5" y="272" fill="#1a1a1a">0.71</text><text x="416.5" y="272" fill="#1a1a1a">0.92</text><text x="463.5" y="272" fill="#1a1a1a">1.09</text><text x="510.5" y="272" fill="#1a1a1a">1.19</text>
-<text x="151.5" y="302" fill="#1a1a1a">0.99</text><text x="198.5" y="302" fill="#1a1a1a">1.04</text><text x="245.5" y="302" fill="#1a1a1a">1.03</text><text x="292.5" y="302" fill="#1a1a1a">1.00</text><text x="369.5" y="302" fill="#1a1a1a">0.97</text><text x="416.5" y="302" fill="#1a1a1a">1.07</text><text x="463.5" y="302" fill="#1a1a1a">1.19</text><text x="510.5" y="302" fill="#1a1a1a">1.22</text>
-<text x="369.5" y="332" fill="#1a1a1a">0.96</text><text x="416.5" y="332" fill="currentColor">–</text><text x="463.5" y="332" fill="currentColor">–</text><text x="510.5" y="332" fill="currentColor">–</text>
-<text x="587.5" y="362" fill="#1a1a1a">0.68</text><text x="634.5" y="362" fill="#1a1a1a">0.85</text><text x="681.5" y="362" fill="currentColor">–</text><text x="728.5" y="362" fill="currentColor">–</text>
-<text x="587.5" y="392" fill="#1a1a1a">0.46</text><text x="634.5" y="392" fill="currentColor">–</text><text x="681.5" y="392" fill="currentColor">–</text><text x="728.5" y="392" fill="currentColor">–</text>
-<text x="587.5" y="422" fill="#1a1a1a">0.68</text><text x="634.5" y="422" fill="#1a1a1a">0.69</text><text x="681.5" y="422" fill="#1a1a1a">0.80</text><text x="728.5" y="422" fill="#1a1a1a">0.85</text>
-<text x="587.5" y="452" fill="#1a1a1a">0.66</text><text x="634.5" y="452" fill="#1a1a1a">0.68</text><text x="681.5" y="452" fill="#1a1a1a">0.72</text><text x="728.5" y="452" fill="#1a1a1a">0.75</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="380" y="486">By age in 2024, from answers given at about 15–19, or at the ages labelled</text>
-<text x="380" y="504">1.00 = people who were that age in 2010, when they were asked at the same ages</text>
-<text x="380" y="522">Desire to marry in the United States and Hong Kong: 1.00 = pupils in 2010–12</text>
-<text x="380" y="540">Socialising is evenings out unless labelled; for Canada seeing friends that day, for Norway minutes socialising</text>
-</g>
-</svg>
+:file: ../../analysis/HFD/outputs/family_transitions_school_to_couple.svg
 ```
 
 - Socialising fell in all five countries with boxes, by about a quarter to a half for those now in their early 20s. In Canada and Norway it had already fallen for people now in their 30s, so it began before smartphones there. In Norway, however, evenings out among [older school pupils](../factors/teenagers-going-out-and-dating.md) have not fallen since 2014–16. In the US, parties and seeing friends fell about as much as dating did.
@@ -461,54 +126,7 @@ Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBS
 ### To a first birth
 
 ```{raw} html
-<svg viewBox="0 0 760 286" role="img" aria-label="Block diagram from childless student to first birth, with boxes by age in 2024 for desire for children at school age, relative to pupils in 2010 to 2012. United States, desire for children: 20 to 24 0.83, 25 to 29 0.93; Hong Kong, desire for children: 20 to 24 0.81, 25 to 29 0.97." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
-<defs>
-<marker id="ft-arrow-8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
-</defs>
-<g fill="none" stroke="currentColor" stroke-width="1.5">
-<rect x="130" y="10" width="140" height="60" rx="6"/>
-<rect x="490" y="10" width="140" height="60" rx="6"/>
-</g>
-<line x1="272" y1="40" x2="488" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-8)"/>
-<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
-<line x1="380" y1="44" x2="380" y2="114"/>
-</g>
-<g fill="currentColor" font-size="14" text-anchor="middle">
-<text x="200" y="36">Childless student</text>
-<text x="200" y="54" font-size="12">at school</text>
-<text x="560" y="45">First birth</text>
-</g>
-<g fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">
-<text x="380" y="131">Desire for children</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="290" y="154">20–24</text><text x="350" y="154">25–29</text><text x="410" y="154">30–34</text><text x="470" y="154">35–39</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="end">
-<text x="250" y="182">United States</text>
-<text x="250" y="212">Hong Kong</text>
-</g>
-<g stroke="#ffffff" stroke-width="1.5">
-<rect x="260" y="162" width="60" height="30" fill="#f8dfd0"/>
-<rect x="320" y="162" width="60" height="30" fill="#fbece3"/>
-<rect x="260" y="192" width="60" height="30" fill="#f8dfd0"/>
-<rect x="320" y="192" width="60" height="30" fill="#ececec"/>
-</g>
-<g fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3">
-<rect x="381" y="163" width="58" height="28"/>
-<rect x="441" y="163" width="58" height="28"/>
-<rect x="381" y="193" width="58" height="28"/>
-<rect x="441" y="193" width="58" height="28"/>
-</g>
-<g font-size="13" text-anchor="middle">
-<text x="290" y="182" fill="#1a1a1a">0.83</text><text x="350" y="182" fill="#1a1a1a">0.93</text><text x="410" y="182" fill="currentColor">–</text><text x="470" y="182" fill="currentColor">–</text>
-<text x="290" y="212" fill="#1a1a1a">0.81</text><text x="350" y="212" fill="#1a1a1a">0.97</text><text x="410" y="212" fill="currentColor">–</text><text x="470" y="212" fill="currentColor">–</text>
-</g>
-<g fill="currentColor" font-size="12" text-anchor="middle">
-<text x="380" y="246">Girls, by age in 2024, from answers given at about 15–18</text>
-<text x="380" y="264">1.00 = pupils in 2010–12, now aged about 28–32</text>
-</g>
-</svg>
+:file: ../../analysis/HFD/outputs/family_transitions_school_to_birth.svg
 ```
 
 The desire for children also fell most among those now in their early 20s, as births did, but by far less than the near-halving of the US birth rate at 20–24. Lower desire is therefore unlikely to explain most of the fall in births at young ages, although it could matter more as girls who left school since 2022, who [want marriage and children less still](../factors/marriage-and-children-expectations.md), reach their 20s.

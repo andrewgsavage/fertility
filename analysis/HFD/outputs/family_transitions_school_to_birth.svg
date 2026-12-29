@@ -1,0 +1,42 @@
+<svg viewBox="0 0 760 286" role="img" aria-label="Block diagram from childless student to first birth, with boxes by age in 2024 for desire for children at school age, relative to pupils in 2010 to 2012. United States: 20 to 24 0.83, 25 to 29 0.93; Hong Kong: 20 to 24 0.81, 25 to 29 0.97." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
+<defs>
+<marker id="ft-arrow-school_to_birth" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+</defs>
+<rect x="130" y="10" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="200" y="36" fill="currentColor" font-size="14" text-anchor="middle">Childless student</text>
+<text x="200" y="54" fill="currentColor" font-size="12" text-anchor="middle">at school</text>
+<rect x="490" y="10" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="560" y="45" fill="currentColor" font-size="14" text-anchor="middle">First birth</text>
+<line x1="272" y1="40" x2="488" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-school_to_birth)"/>
+<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
+<line x1="380" y1="44" x2="380" y2="114"/>
+</g>
+<text x="380" y="131" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">Desire for children</text>
+<text x="290" y="154" fill="currentColor" font-size="12" text-anchor="middle">20–24</text><text x="350" y="154" fill="currentColor" font-size="12" text-anchor="middle">25–29</text><text x="410" y="154" fill="currentColor" font-size="12" text-anchor="middle">30–34</text><text x="470" y="154" fill="currentColor" font-size="12" text-anchor="middle">35–39</text>
+<text x="250" y="182" fill="currentColor" font-size="12" text-anchor="end">United States</text>
+<g><title>United States, 12th-grade girls, very likely to want children
+Aged 20–24 in 2024, asked at about 18 in 2018–2022: 54.4% of 3,125 girls
+Pupils in 2010–2012: 65.5% of 3,239 girls
+54.4 ÷ 65.5 = 0.83</title><rect x="260" y="162" width="60" height="30" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="290" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.83</text></g>
+<g><title>United States, 12th-grade girls, very likely to want children
+Aged 25–29 in 2024, asked at about 18 in 2013–2017: 60.7% of 4,795 girls
+Pupils in 2010–2012: 65.5% of 3,239 girls
+60.7 ÷ 65.5 = 0.93</title><rect x="320" y="162" width="60" height="30" fill="#fbece3" stroke="#ffffff" stroke-width="1.5"/><text x="350" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.93</text></g>
+<g><rect x="381" y="163" width="58" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="410" y="182" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><rect x="441" y="163" width="58" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="470" y="182" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<text x="250" y="212" fill="currentColor" font-size="12" text-anchor="end">Hong Kong</text>
+<g><title>Hong Kong, girls, plan to marry and have children
+Aged 20–24 in 2024, asked at about 16.5 in 2016.5–2020.5: 64.0%
+   from surveys 2016: 74%, 2021: 54%
+Pupils in 2011: 79%
+64.0 ÷ 79 = 0.81</title><rect x="260" y="192" width="60" height="30" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="290" y="212" font-size="13" text-anchor="middle" fill="#1a1a1a">0.81</text></g>
+<g><title>Hong Kong, girls, plan to marry and have children
+Aged 25–29 in 2024, asked at about 16.5 in 2011.5–2015.5: 76.5%
+   from surveys 2011: 79%, 2016: 74%
+Pupils in 2011: 79%
+76.5 ÷ 79 = 0.97</title><rect x="320" y="192" width="60" height="30" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="350" y="212" font-size="13" text-anchor="middle" fill="#1a1a1a">0.97</text></g>
+<g><rect x="381" y="193" width="58" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="410" y="212" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><rect x="441" y="193" width="58" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="470" y="212" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<text x="380" y="246" fill="currentColor" font-size="12" text-anchor="middle">Girls, by age in 2024, from answers given at about 15–18</text>
+<text x="380" y="264" fill="currentColor" font-size="12" text-anchor="middle">1.00 = pupils in 2010–12, now aged about 28–32</text>
+</svg>
