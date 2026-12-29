@@ -1,0 +1,40 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+INE ENDSA/EDSA,BOL,2008,female,15,19,ideal number of children,all,2.0,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2008,female,20,24,ideal number of children,all,2.1,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2008,female,25,29,ideal number of children,all,2.2,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2008,female,30,34,ideal number of children,all,2.5,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2008,female,35,39,ideal number of children,all,2.5,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2008,female,40,44,ideal number of children,all,2.9,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2008,female,45,49,ideal number of children,all,2.9,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2008,female,15,49,ideal is no children,no living children,9.0,percent,,yes,https://anda.ine.gob.bo/index.php/catalog/28/download/252,table 52
+INE ENDSA/EDSA,BOL,2016,female,15,19,ideal number of children,all,1.6,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2016,female,20,24,ideal number of children,all,1.8,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2016,female,25,29,ideal number of children,all,2.0,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2016,female,30,34,ideal number of children,all,2.2,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2016,female,35,39,ideal number of children,all,2.3,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2016,female,40,44,ideal number of children,all,2.5,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2016,female,45,49,ideal number of children,all,2.8,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2016,female,15,49,ideal is no children,no living children,21.1,percent,,yes,https://anda.ine.gob.bo/index.php/catalog/28/download/252,table 53
+INE ENDSA/EDSA,BOL,2023,female,15,19,ideal number of children,all,1.3,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2023,female,20,24,ideal number of children,all,1.5,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2023,female,25,29,ideal number of children,all,1.8,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2023,female,30,34,ideal number of children,all,1.9,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2023,female,35,39,ideal number of children,all,2.2,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2023,female,40,44,ideal number of children,all,2.4,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2023,female,45,49,ideal number of children,all,2.4,children,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 19
+INE ENDSA/EDSA,BOL,2023,female,15,49,ideal is no children,no living children,31.1,percent,,yes,https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf,chart 18
+Bicentenario UC,CHL,2009,both,18,24,number wanted,all,2.21,children,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 71
+Bicentenario UC,CHL,2009,both,25,34,number wanted,all,2.47,children,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 71
+Bicentenario UC,CHL,2009,both,35,44,number wanted,all,2.76,children,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 71
+Bicentenario UC,CHL,2009,both,45,54,number wanted,all,3.2,children,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 71
+Bicentenario UC,CHL,2009,both,55,99,number wanted,all,3.84,children,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 71
+Bicentenario UC,CHL,2024,both,18,24,number wanted,all,1.43,children,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 71
+Bicentenario UC,CHL,2024,both,25,34,number wanted,all,1.74,children,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 71
+Bicentenario UC,CHL,2024,both,35,44,number wanted,all,2.27,children,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 71
+Bicentenario UC,CHL,2024,both,45,54,number wanted,all,2.78,children,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 71
+Bicentenario UC,CHL,2024,both,55,99,number wanted,all,3.21,children,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 71
+Bicentenario UC,CHL,2024,both,18,24,wants no children,all,22.0,percent,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 72
+Bicentenario UC,CHL,2024,both,25,34,wants no children,all,19.0,percent,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 72
+Bicentenario UC,CHL,2024,both,35,44,wants no children,all,10.0,percent,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 72
+Bicentenario UC,CHL,2024,both,45,54,wants no children,all,6.0,percent,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 72
+Bicentenario UC,CHL,2024,both,55,99,wants no children,all,3.0,percent,,yes,https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf,slide 72

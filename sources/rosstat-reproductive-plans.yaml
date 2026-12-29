@@ -1,0 +1,19 @@
+id: rosstat-reproductive-plans
+type: dataset
+title: Sample survey of the population's reproductive plans (RPN), 2012, 2017 and 2022
+publisher: Rosstat
+url: https://web.archive.org/web/2024id_/https://rosstat.gov.ru/free_doc/new_site/RPN22/PublishData/Reports/Files/tab-34.pdf
+oa: gold
+countries:
+- RUS
+period:
+- 2012
+- 2022
+scripts:
+- analysis/SURVEYS/scripts/russia_desired_children.py
+factors:
+- ideal-family-size
+measurables:
+- fertility-intentions
+notes: Average desired and expected number of children by sex and age. 2012 is second-hand from Gudkova 2019 (doi 10.17323/demreview.v6i4.10428). Wanting none is published for all ages only.
+accessed: 2026-12-29

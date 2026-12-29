@@ -1,0 +1,19 @@
+id: tartu-womens-health-survey
+type: dataset
+title: Estonian Women's Health survey, 2004 and 2014
+publisher: University of Tartu
+url: https://digar.ee/arhiiv/en/download/227888
+oa: gold
+countries:
+- EST
+period:
+- 2004
+- 2014
+scripts:
+- analysis/SURVEYS/scripts/estonia_wanting_children.py
+factors:
+- ideal-family-size
+measurables:
+- fertility-intentions
+notes: Number of children women want for themselves, by age, 2004 table 95 and 2014 table 72. The 2024 round asked it but has no table.
+accessed: 2026-12-29

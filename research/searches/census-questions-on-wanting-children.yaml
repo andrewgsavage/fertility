@@ -1,0 +1,1004 @@
+id: census-questions-on-wanting-children
+question: >-
+  Which national censuses, or microcensuses run by the statistics office, ask how many children people
+  want, plan or expect to have (not children already born), by age, and which give a trend from 2010?
+status: partial
+answer: >-
+  Three sources have rounds since 2010 with figures by age. South Korea's census sample form asks
+  planned additional children: expected children per married woman 15-49 were 1.96 (2010), 1.83 (2015)
+  and 1.68 (2020), then 1.61 for 19-49 in 2025, when the question was widened to everyone aged 19-49.
+  Austria's Mikrozensus has 2012, 2016 and 2021 tables. Taiwan's labour force survey supplement asked
+  married or cohabiting women how many more children they want in 2010, 2013 and 2016, replaced by a
+  health ministry survey of all women in 2019 and 2024. Bulgaria's census sample survey has desired
+  number for 2001, 2011 and 2021, by age only for 2021. Asked once since 2010: Belarus 2019, Kazakhstan
+  2021, Russia's 2015 microcensus (comparable expected number in 1994), Poland's 2011 census sample
+  (also 2002, no results found) and China's 2016 annual sample survey (form only). Indonesia's SUPAS
+  2015 gives only totals for ever-married women. Spain's Fertility Survey (2018 and
+  2025, same question, microdata) and Italy's household survey (2003 and 2024, intentions) also give a
+  trend by age. Peru's yearly ENDES has the ideal number by age for
+  all women from open microdata: an ideal of none rose from 2.4% (2010) to 9.9% (2024) at 15-19 and 1.7 to
+  7.7% at 20-24. Portugal (2013, 2019) and the Netherlands (2008, 2013) have intending or expecting none
+  by age. Peru is on the page
+  (research/data/survey_peru_ideal_children.csv); values for the others are in more/more_values.csv in that shared folder. Russia's reproductive plans survey has women's
+  mean desired number by age in 2012, 2017 and 2022, falling at every age (18-24: 2.21, 2.03, 1.89), but wanting none
+  only for all ages; it is on the page (research/data/survey_russia_desired_children.csv). Estonia is on the page too
+  (research/data/survey_estonia_wanting_children.csv). The DHS API (no login) has the mean ideal by age for about 50 countries with
+  two or more rounds since 2005, but ideal none only by number of children. Bolivia (2008, 2016, 2023) has falling means by age
+  for all women, and Chile (2009, 2024) for both sexes; both are on the page
+  (research/data/survey_bolivia_chile_wanted_children.csv) and the rest are in round3/round3_values.csv. Of the countries in the search before that, only Estonia (2004, 2014) and Czechia (2005, 2020-22) have two
+  rounds by age, with changes in mode or in who is counted; values in gaps/gaps_values.csv there. Most censuses ask only children ever born. Korean, Austrian
+  and Taiwanese (2019, 2024) figures by age are in research/data/survey_census_wanting_children.csv; those for Taiwan's older survey, Russia,
+  Bulgaria and the US in microcensus_wanting_children.csv with the raw files, in
+  data_dir("SURVEYS")/census-wanting-children. The page uses Korea, Austria,
+  Taiwan's 2019 and 2024 rounds, Spain and Italy (research/data/survey_esp_ita_wanting_children.csv).
+factors: [ideal-family-size]
+measurables: [fertility-intentions]
+countries: [KOR, BLR, KAZ, AUT, RUS, HUN, TWN, BGR, POL, CHN, IDN, VNM, DEU, FRA, HRV, USA, CHE, TJK, UZB, ESP, ITA, JPN, IND, TUR, PER, URY, BRA, COL, PRT, NLD, PHL, HKG, ARM, EST, CZE, BEL, GEO, UKR, LVA, LTU, DNK, NOR, IRL, GRC, SVK, SVN, ROU, SRB, MYS, SGP, IRN, ISR, THA, NZL, BOL, CHL, CRI, MNG, SWE, CAN, ECU, ARG, BGD, KHM, EGY, JOR, NPL]
+pages: [docs/factors/ideal-family-size.md]
+sources: [kostat-census-child-plans, mohw-taiwan-women-survey, statistik-austria-kinderwunsch, ine-encuesta-fecundidad, istat-intenzioni-fecondita, inei-endes-ideal-children, rosstat-reproductive-plans, tartu-womens-health-survey, epsu-ideal-children, ine-bolivia-edsa-ideal-children, uc-chile-encuesta-bicentenario]
+attempts:
+  - date: 2026-12-29
+    tried: "South Korea 2025 census sample results, official briefing transcript (24 Nov 2026)"
+    url: "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156790558"
+    outcome: found
+    why: "Married women 19-49: 1.38 born + 0.23 planned = 1.61 expected (19-29 1.41, 30s 1.56, 40s 1.65); 17.8% plan another. Until 2020 asked only of married women 15+; in 2025 everyone 19-49, of whom 35.4% have a plan or intention, higher for men than women and for never-married than married. A question on intending to marry was new in 2025. Age base changed, so 2025 is not directly comparable with 2020. Never-married by age not in the transcript."
+  - date: 2026-12-29
+    tried: "South Korea 2020 census sample release (PDF copy at KIRI), tables 6 and 7"
+    url: "https://kiri.or.kr/PDF/weeklytrend/20211206/trend20211206_8.pdf"
+    outcome: found
+    why: "Born, planned and expected children of ever-married women by five-year age, 2015 and 2020, and by number of children. Childless ever-married women 15-49 planning none: 37.2% (2015), 52.8% (2020). pdftotext lacks the Korean fonts; pypdf in layout mode reads it."
+  - date: 2026-12-29
+    tried: "South Korea 2025 census sample release (PDF), tables 6, 10, 11 and annex tables 4 to 6"
+    url: "https://mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=8"
+    outcome: found
+    why: "Counts by sex, ten-year age and marital status (annex 4) and ever-married women by five-year age (annex 5, 6); own calculation from the counts matches the published 1.56 (30s) and 1.65 (40s). Childless ever-married women 19-49 planning none 55.9%. Women with two or more children, and women 45-49, report more plans than in 2020 (45-49 planning none 97.2% against 99.4%), so the reworded plan-or-intention item may count more people."
+  - date: 2026-12-29
+    tried: "South Korea 2010 census sample results by age"
+    url: "https://www.korea.kr/news/policyNewsView.do?newsId=148720159"
+    outcome: partial
+    why: "Official news item has only totals for ever-married women 15-49: planned 0.17 (2005), 0.22 (2010); expected 1.91 (2005), 1.96 (2010); childless women planned 1.17 (2010). No age split found."
+    retry: "KOSIS 2010 census sample tables, in a browser."
+  - date: 2026-12-29
+    tried: "Kazakhstan 2021 census, Marriage and Family volume, p. 144, as excerpted by Demoscope"
+    url: "https://www.demoscope.ru/weekly/2023/01013/biblio04.php"
+    outcome: partial
+    why: "Women planning children, by number planned and age: 1,024,911 in all, 22.6% of women 15-49 according to iaer.kz. Highest at 35-39 (33.4%) and low at 15-24, an implausible age pattern, so non-response may be counted as no plan. Questionnaire wording not seen, nor whether the number includes children already born. One census."
+    retry: "Full PDF on stat.gov.kz returned 404 or timed out; find the volume and the questionnaire on the site in a browser."
+  - date: 2026-12-29
+    tried: "Belarus 2019 census volume 2, table 4.2, women 18-49 by childbearing plans, age and marital status"
+    url: "https://www.belstat.gov.by/upload/iblock/48a/twytvykdto5c4e7tzsjdc60ak8p7vyn6.pdf"
+    outcome: blocked
+    why: "belstat.gov.by timed out. Table title confirmed from the contents list on Demoscope, and that only women 18-49 were asked from pravo.by. Search-engine summary only: 30.8% plan children, 57.5% do not; question new in 2019."
+    retry: "Open the PDF in a browser."
+  - date: 2026-12-29
+    tried: "Austria Mikrozensus voluntary questions on wanting children (Statistik Austria)"
+    url: "https://www.statistik.at/en/statistics/population-and-society/population/further-population-statistics/childbearing-preferences"
+    outcome: found
+    why: "Quarterly sample survey, not a full census. Women 20-44 in 2021: 1.10 born, 1.93 born plus still wanted. Tables for 2012, 2016 and 2021 at /fileadmin/pages/438/Kinderwunsch_YYYY.ods, read. Women 20-24 with no child and wanting none 13.2% (2012), 13.4% (2016), 21.7% (2021); 25-29 12.8, 10.6, 11.5; men in 2021 only. Fieldwork moved from Q4 to Q3 in 2021. No standard errors. A search summary of doi 10.1007/s11614-024-00578-y says the module ran about every five years from 1986."
+  - date: 2026-12-29
+    tried: "Russia 2015 microcensus, Demoscope summary"
+    url: "https://www.demoscope.ru/weekly/2016/0705/nauka02.php"
+    outcome: partial
+    why: "About 1.5% sample. Given all the necessary conditions, 47% of women and 44% of men would like two children, 27% one, 17% and 14% three. No age split on the page. A search summary of Zakharov 2017 says expected number was lower in 2015 than in 1994 at almost all ages."
+    retry: "Rosstat 2015 microcensus tables; rosstat.gov.ru fails on its certificate and eurasia.hse.ru does not resolve, so use a browser."
+  - date: 2026-12-29
+    tried: "Hungary 2016 microcensus personal questionnaire"
+    url: "https://www.ksh.hu/mikrocenzus2016/kerdoivek/microcensus2016_personal_questionnaire.pdf"
+    outcome: lacks-it
+    why: "Question 16 asks only children born alive and their birth dates."
+  - date: 2026-12-29
+    tried: "Web searches for other censuses with the question"
+    outcome: nothing-found
+    why: "Wordings: desired number of children census questionnaire; fertility intentions census microdata; additional children intended, wanted or expected (Japan, Indonesia, Vietnam, Taiwan); plan to have children (Kyrgyzstan, Tajikistan, Uzbekistan, Ukraine, Moldova, Turkmenistan); IPUMS International children desired. Questionnaires for these countries were not opened, so this does not show the question is absent."
+  - date: 2026-12-29
+    tried: "Taiwan DGBAS Women's Marriage, Fertility and Employment Survey 2016 (supplement to the monthly Manpower Survey), table 15 and questionnaire"
+    url: "https://ws.dgbas.gov.tw/public/data/771217174890v10w9i.pdf"
+    outcome: found
+    why: "Married or cohabiting women 15-49 are asked how many more children they, and their husband, hope to have (xiwang (zai) sheng ji ge zinü), or none. By five-year age: children born and further children wanted among mothers, and childless women who want or don't want a birth. About 20,500 sample households. 18th round."
+  - date: 2026-12-29
+    tried: "Taiwan DGBAS same survey, 2013 and 2010 reports, table 16"
+    url: "https://ws.dgbas.gov.tw/public/data/74211514462fzjeagl.pdf"
+    outcome: found
+    why: "Same table by age. Scanned pages with no text layer, read by eye. Further children wanted by mothers: 25-29 0.49 (2010), 0.50 (2013), 0.53 (2016); 30-34 0.26, 0.32, 0.26. Childless and wanting none, own calculation from rounded thousands: 28, 33, 36% at 15-49, but no rise at 25-34 (30-34 16, 13, 11%), so the total follows the older mix of childless wives. 2010 report is public/data/331316433029.pdf. Report index: stat.gov.tw/News.aspx?n=2805&sms=11094."
+  - date: 2026-12-29
+    tried: "Taiwan MOHW Survey of Women aged 15-64, 2019 and 2024"
+    url: "https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html"
+    outcome: found
+    why: "Replaced the DGBAS survey from 2019; run by the health ministry, so not a statistics office supplement. All women, any marital status. Want no children, 2019 to 2024: 15-24 31.3 to 45.9%, 25-34 27.3 to 37.4, 35-44 18.1 to 25.9. Mean ideal among those wanting any 2.11 to 2.01. Ten-year ages. 2019 is dl-70424. Not comparable with DGBAS figures."
+  - date: 2026-12-29
+    tried: "Bulgaria NSI sample survey 'Fertility and reproductive behaviour' accompanying Census 2021"
+    url: "https://www.nsi.bg/en/file/24117/Census2021_Fertility_SampleSurvey_en.pdf"
+    outcome: found
+    why: "Women 15-49 and men 15-59, 4,368 answered. 'How many children do you want/wanted to have in your lifetime?' and ideal number for a family. Totals for 2001, 2011 and 2021 (want two 60.7, 66.2, 61.9%; undecided 4.5, 4.9, 7.9; none 1.8, 0.6, 1.0). Age (15-29, 30-44, 45+) only for 2021, partly in the text. Small sample for a census supplement."
+  - date: 2026-12-29
+    tried: "Bulgaria 2001 and 2011 rounds of the same survey, by age"
+    outcome: nothing-found
+    why: "Wordings: in Bulgarian, reproductive behaviour sample survey Census 2011; reproductive attitudes, reproductive ideals; Fertility and reproductive behaviour census 2011. nsi.bg/census2011/index.php returned 404 and Census_Family-2011.pdf has no hits."
+    retry: "Ask NSI, or browse its archived 2011 census pages."
+  - date: 2026-12-29
+    tried: "Poland NSP 2011 census sample questionnaire, module 7 (fertility, procreation plans) (GUS)"
+    url: "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultstronaopisowa/5781/1/1/nsp_2011_badanie_reprez_ludnosc_wykaz_pytan.pdf"
+    outcome: found
+    why: "Women 16-49 in the sample part of the census: 'Do you intend to have (more) children?' (Czy zamierza Pani (jeszcze) rodzic dzieci), yes with number, no, don't know, refuse. Questionnaire only."
+  - date: 2026-12-29
+    tried: "Poland NSP 2002 fertility questionnaire D (UNSD copy) and enumerator instructions (IPUMS)"
+    url: "https://unstats.un.org/unsd/demographic/sources/census/quest/POL2002enFertility.pdf"
+    outcome: found
+    why: "Voluntary survey with the census; each woman represents about 50. Question 14, women 16-49: 'Are you going to give birth to a child or to more children?', with how many. Questionnaire only."
+  - date: 2026-12-29
+    tried: "Poland 2011 and 2002 results on planned children, by age"
+    outcome: nothing-found
+    why: "Wordings: plany prokreacyjne, zamierzenia prokreacyjne, planowane dzieci with NSP 2011; procreation plans 2011 census. No mention in the GUS 2011 population volumes (LUD_ludnosc_stan_str, lud_raport), the 2012 demographic situation report or 'Malzenstwa i dzietnosc w Polsce' (2016). The IPUMS list for the 2011 sample shows no such variable."
+    retry: "Ask GUS for a tabulation, or find the 2002 publication on women's fertility."
+  - date: 2026-12-29
+    tried: "Poland NSP 2021 questions"
+    url: "https://spis.gov.pl/lista-pytan-w-nsp-2021/"
+    outcome: blocked
+    why: "The spis.gov.pl self-enumeration PDF did not open and the question list and Wroclaw pages gave no readable list, so whether 2021 asked plans is unknown."
+    retry: "Open the question list in a browser."
+  - date: 2026-12-29
+    tried: "Russia 1994 and 2015 microcensuses, Naselenie Rossii 2016, section 7.6.4 (HSE), tables 7.10 and 7.12"
+    url: "https://publications.hse.ru/pubs/share/direct/240617275.pdf"
+    outcome: found
+    why: "Expected number asked almost identically ('How many children in all, including those you have, do you intend to have?'). Mean for women, 1994 to 2015: 20-24 1.47 to 1.47, 25-29 1.66 to 1.61, 30-34 1.85 to 1.72, 35-39 1.95 to 1.74, 18-44 1.77 to 1.64. Desired 18-29 1.78 to 1.90, but the 2015 wording added 'given all necessary conditions'. Unweighted. One round since 2010."
+  - date: 2026-12-29
+    tried: "Russia 2015 microcensus Rosstat tables 5.1-5.9 (Wayback Machine)"
+    url: "https://web.archive.org/web/20190104190401/http://www.gks.ru/free_doc/new_site/population/demo/micro-perepis/finish/vol5.html"
+    outcome: blocked
+    why: "Index page vol5.html is archived and lists table 5.2, population by age, number of expected and desired children, but no copy of 05/05-02 was found under gks.ru or rosstat.gov.ru. The archive returned 429 after quick requests; wait two minutes. rosstat.gov.ru still fails on its certificate and regional rosstat.gov.ru hosts time out."
+    retry: "Open https://rosstat.gov.ru/free_doc/new_site/population/demo/micro-perepis/finish/05/05-02_(%D0%BE%D1%82%D0%BD).xlsx in a browser."
+  - date: 2026-12-29
+    tried: "Russia 2015 microcensus, Rosstat report and Bashkortostan report (Wayback Machine)"
+    url: "https://web.archive.org/web/20170821225906/http://www.gks.ru:80/free_doc/new_site/population/demo/micro-perepis/finish/doklad.pdf"
+    outcome: partial
+    why: "Asked of women 18-44 and men 18-59; 2.2 million people, 1.5% of the population. National distribution of desired and expected number by sex; expected number by age only for Bashkortostan. finish/doklad.pdf and 02.rosstat.gov.ru (the MPN reproductive plans PDF)."
+  - date: 2026-12-29
+    tried: "Russia, next microcensus"
+    url: "https://www.pnp.ru/social/v-rosstate-obyasnili-pochemu-nuzhno-perenesti-mikroperepis-naseleniya.html"
+    outcome: partial
+    why: "Parliament's newspaper, September 2024: planned to move from 2026 to 2028. Not checked whether the move became law or what it will ask. Rosstat's separate reproductive plans survey (2012, 2017, 2022) is a dedicated survey; its table 34 gives desired and expected number by age."
+  - date: 2026-12-29
+    tried: "Belarus 1999 census form and instructions, IPUMS variable CHPLAN"
+    url: "https://international.ipums.org/international-action/variables/CHPLAN"
+    outcome: found
+    why: "Married women 15-49: how many children she plans to have, including those surviving. In the IPUMS 10% sample (free registration), the only sample with CHPLAN. No published table by age found. Base differs from 2019 (all women 18-49)."
+  - date: 2026-12-29
+    tried: "Belarus 2009 census form (IPUMS)"
+    url: "https://international.ipums.org/international-action/source_documents/enum_form_by2009a_tag.xml"
+    outcome: lacks-it
+    why: "Question 19 asks only children born."
+  - date: 2026-12-29
+    tried: "Belarus 2019 table 4.2, second try"
+    url: "https://www.belstat.gov.by/upload/iblock/48a/twytvykdto5c4e7tzsjdc60ak8p7vyn6.pdf"
+    outcome: blocked
+    why: "Connection reset. pravo.by confirms the 2019 form added questions on planned births."
+    retry: "Open the PDF in a browser."
+  - date: 2026-12-29
+    tried: "China 2016 population change sample survey, NBS scheme and form (Beijing copy)"
+    url: "https://tjj.beijing.gov.cn/zwgkai/tjzd_31386/cgdczd/2016nb2017db_31529/jctjbbzd_31530/qt_31533/202002/P020220425606387941983.pdf"
+    outcome: found
+    why: "Annual NBS sample survey. Married women 15-50: ideal number of children regardless of policy (R25), whether they plan a second child (R30, only those with fewer than two), when, and why not. Form only; no published results found."
+  - date: 2026-12-29
+    tried: "China 1% sample surveys 2015 and 2025, and other years of the annual survey"
+    outcome: nothing-found
+    why: "Wordings: in Chinese, fertility desire (shengyu yiyuan), plan to have (another) child (dasuan shengyu), ideal number of children (lixiang zinü shu), with 1% population sample survey or population change sample survey. Only notices listing 'fertility' as a topic; no form seen. Shanghai's copy of the 2023 annual scheme returned 404."
+    retry: "NBS survey scheme pages (stats.gov.cn, tongji diaocha zhidu) for each year."
+  - date: 2026-12-29
+    tried: "Indonesia SUPAS 2015 profile, section 4.2.2 'Keinginan Mempunyai Anak' (Wanting children)"
+    url: "https://www.bps.go.id/en/publication/2016/11/30/63daa471092bb2cb7c1fada6/profil-penduduk-indonesia-hasil-supas-2015.html"
+    outcome: blocked
+    why: "Section title seen only in search results. bps.go.id gives scripts a 403 with a browser check, and the kemdikbud copy's host did not resolve. Question wording and tables unread."
+    retry: "Download the PDF in a browser."
+  - date: 2026-12-29
+    tried: "Indonesia SUPAS 1976, 1985, 1995 and 2005 forms (IPUMS)"
+    url: "https://international.ipums.org/international/enum_materials.shtml"
+    outcome: partial
+    why: "1976: married women under 50, 'Do you still want an additional child?' yes or no. 2005 has only 'wants as many children as possible' as a reason for not using contraception. 1985 and 1995 no hit."
+  - date: 2026-12-29
+    tried: "Indonesia SUPAS 2025"
+    outcome: nothing-found
+    why: "Wordings: keinginan punya anak, kuesioner SUPAS 2025 fertilitas. Results published June 2026 on bps.go.id, not readable by script."
+    retry: "Open the June 2026 publication and questionnaire in a browser."
+  - date: 2026-12-29
+    tried: "IPUMS International, all 425 census and survey forms and 365 instruction files, searched for wanting, planning, intending or ideal with children"
+    url: "https://international.ipums.org/international/enum_materials.shtml"
+    outcome: found
+    why: "Hits only for Belarus 1999, Poland 2002 and 2011, Indonesia 1976. Keyword search of English translations, so an odd wording could be missed. From 2005 covers 79 countries, including Mexico 2005-2020 and 2015 intercensal, Brazil 2010, Mongolia 2010 and 2020, Kyrgyzstan 2009, Iran 2006 and 2011, Vietnam 2009 and 2019, Italy 2011 and 2020, Portugal 2011, Romania 2011, Slovakia 2011."
+  - date: 2026-12-29
+    tried: "UN Statistics Division census questionnaires, 708 files for 2000-2015"
+    url: "https://unstats.un.org/unsd/demographic/sources/census/censusquest.htm"
+    outcome: partial
+    why: "Keyword search in English, Russian, Spanish, French, Polish, Portuguese and Romanian. Hits only for South Korea 2005 and Poland 2011. 268 files are scans with no text and were not read, except Poland 2002 and Tajikistan 2010. Nothing after 2015."
+  - date: 2026-12-29
+    tried: "Tajikistan 2010 census form"
+    url: "https://unstats.un.org/unsd/demographic/sources/census/quest/TJK2010ruIn.pdf"
+    outcome: lacks-it
+    why: "Questions 21-23 ask children born, surviving and recent child deaths only."
+  - date: 2026-12-29
+    tried: "Vietnam 2024 intercensal survey handbooks and 2023 population change survey report"
+    url: "https://www.nso.gov.vn/wp-content/uploads/2024/03/So-tay_HDNV_DT-DSGK_-PN_2024.pdf"
+    outcome: lacks-it
+    why: "2024 handbooks (full and women's forms) have no question on wanting more children. The 2023 report has only 'wants a child' as a reason for not using contraception, and preferred sex before the birth."
+  - date: 2026-12-29
+    tried: "Germany Mikrozensus sample questionnaires 2020, 2022 and 2026 (Bavaria)"
+    url: "https://www.statistik.bayern.de/mam/statistik/gebiet_bevoelkerung/mikrozensus/musterfragebogen_mikrozensus_2022_-_kernprogramm__deutsch_.pdf"
+    outcome: lacks-it
+    why: "Core forms have no Kinderwunsch question; 2022 and 2026 ask only children born. Other years not opened."
+  - date: 2026-12-29
+    tried: "France Enquête Familles 2025, attached to the census, women's questionnaire"
+    url: "https://www.insee.fr/fr/information/6659341"
+    outcome: lacks-it
+    why: "No question on wishes or intentions. The 2011 questionnaire was not opened."
+  - date: 2026-12-29
+    tried: "Croatia 2021 census questionnaire"
+    url: "https://dzs.gov.hr/UserDocsImages/Popis%202021/PDF/Census%20Questionnaire%202021.pdf"
+    outcome: lacks-it
+    why: "Only number of liveborn children."
+  - date: 2026-12-29
+    tried: "Hungary 2016 microcensus volume 3 and earlier microcensuses"
+    url: "https://www.ksh.hu/docs/hun/xftp/idoszaki/mikrocenzus2016/mikrocenzus_2016_3.pdf"
+    outcome: partial
+    why: "Volume 3 (demography) has no planned or desired number. ksh.hu rejects scripts; WebFetch saved the volume. For 1984, 1996 and 2005 and the 2016 supplementary modules, searches (tervezett gyermekek szama, kivant gyermekszam, gyermekvallalasi tervek) found nothing; forms not opened."
+    retry: "Open the older questionnaires in a browser."
+  - date: 2026-12-29
+    tried: "Austria Mikrozensus before 2012"
+    url: "https://www.landesentwicklung.steiermark.at/cms/dokumente/12658765_141979497/cadcf93d/Heft%206_2003.pdf"
+    outcome: partial
+    why: "Statistik Austria's page has no tables before 2012 and says the last round was Q3 2021. A Styrian report on the September 2001 programme (Heft 6/2003) tabulates further wish for a child by age. A VID poster confirms modules since 1986 (women 20-45, men 20-50 in 2021). Search summaries of Sobotka 2009 say 1976 and 1981 covered married women only and 2006 opened with a leading statement."
+  - date: 2026-12-29
+    tried: "Austria papers: doi 10.1007/s11614-024-00578-y and Sobotka 2009, doi 10.1007/s10680-009-9183-0"
+    url: "https://link.springer.com/article/10.1007/s11614-024-00578-y"
+    outcome: blocked
+    why: "link.springer.com returned 503 on every try; the SSOAR copy of Sobotka is behind a bot check."
+    retry: "Open in a browser, or try Springer again later."
+  - date: 2026-12-29
+    tried: "US Current Population Survey June supplement, table H8, lifetime births expected"
+    url: "https://www.webharvest.gov/peth04/20041031045406/http://www.census.gov/population/socdemo/fertility/tabH8.pdf"
+    outcome: found
+    why: "Selected years 1976-1998 by age (18-24, 25-29, 30-34); 1998: 1.94, 2.08, 2.13. Published 2001 with 1998 the latest year. The 2018 technical document has no expectations item; supplements from 2000 to 2016 were not opened. No trend since 2010."
+  - date: 2026-12-29
+    tried: "Switzerland, structural survey documents (IPUMS 2011 instructions)"
+    url: "https://international.ipums.org/international/enum_materials.shtml"
+    outcome: lacks-it
+    why: "Desired number is a topic of the separate Families and Generations Survey, not the structural survey; its 2013, 2018 and 2023 figures are in marriage-children-desire-europe.yaml."
+  - date: 2026-12-29
+    tried: "Uzbekistan 2026 census instructions"
+    url: "https://aholi.stat.uz/images/news/savolnomalar/instruktsiya-na-russ-1-5-poslednij-3_p22420.pdf"
+    outcome: blocked
+    why: "aholi.stat.uz fails on its certificate. Search summaries mention no such question."
+    retry: "Open in a browser."
+  - date: 2026-12-29
+    tried: "Web searches, recent censuses of Moldova, Georgia, Armenia, Azerbaijan, Kyrgyzstan, Mongolia, Turkmenistan, Serbia, Slovenia, Czechia, Slovakia, Romania and the Baltics"
+    outcome: nothing-found
+    why: "Wordings: intend to have children, planned number, fertility intentions with census; in Russian, plan or intend to have children and reproductive plans with census; zeljeni broj dece; microcensus or sample survey with desired number. Forms after 2015 were not opened, so absence is not shown."
+  - date: 2026-12-29
+    tried: "Spain INE Encuesta de Fecundidad 2018 and 2025, women's and men's microdata"
+    url: "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177006&menu=resultados&idp=1254735573002"
+    outcome: found
+    why: "Same question in both rounds, 'Le hubiera gustado o le gustaría tener hijos?' (DESEOHIJOS), asked of people with no children and not pregnant. Weighted microdata reproduce the published 12.3 and 15.5% of women 18-55 wanting none. Childless women wanting none, 2018 to 2025: 18-24 28.3 to 25.3%, 25-29 21.5 to 25.9, 30-34 22.4 to 29.4, 35-39 26.3 to 43.5, 40-44 41.1 to 46.8. As a share of all women: 26.8 to 24.2, 16.7 to 20.8, 10.9 to 16.7, 7.0 to 16.5, 7.7 to 11.0. Mean desired number (NDESEOHIJO) fell from 1.84 to 1.68 at 25-29 and 1.93 to 1.73 at 30-34. Approximate margins 2 to 5 points without the design effect. Men's samples are small, 120 to 380 per band. Both rounds used web, telephone and face to face. Files in data_dir(SURVEYS)/ine_ef2025. 1985 and 1999 microdata exist on the same page, not read."
+  - date: 2026-12-29
+    tried: "Italy Istat Famiglie e soggetti sociali 2003 and 2024, tables 1.1, 2.1 and 3.1"
+    url: "https://www.istat.it/comunicato-stampa/intenzioni-di-fecondita/"
+    outcome: found
+    why: "Intentions, not wishes. Women 18-24 not intending a child within three years who say probably or certainly not later: 10.6% (2003), 23.1% (2024), all of it from 'probably not' (3.5 to 18.2). As a share of all women 18-24, own calculation, about 8 to 19%. At 25-34, 48.7 to 59.4% of those not intending within three years, and that includes mothers. Number wanted compared only for 2016 and 2024, among those intending any. Workbook already in data_dir(SURVEYS)/marriage-children-desire-europe."
+  - date: 2026-12-29
+    tried: "Japan MHLW Longitudinal Survey of Adults in the 21st Century, second rounds of the 2002 and 2012 cohorts, table 2"
+    url: "https://www.mhlw.go.jp/toukei/saikin/hw/judan/seinen15/dl/gaikyou.pdf"
+    outcome: found
+    why: "Unmarried people aged 20-29 at the first round who want no children in all, 2003 to 2013: women 7.2 to 11.6%, men 8.6 to 15.8%. No change among the married. Not stated for 13.0 and 22.5% of men. Later summaries (to round 11, 2022) follow the same people and give no new cohort; the 2012 cohort survey ended in 2024. Read with pypdf."
+  - date: 2026-12-29
+    tried: "India, Turkey, Indonesia, Colombia, Peru, Dominican Republic, Honduras, Guatemala, Bolivia: DHS StatCompiler API, PR_IDLC_W_ID0 and PR_IDLC_W_MNA"
+    url: "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_ID0"
+    outcome: partial
+    why: "Not census or statistics office microcensus. Ideal of no children, all women asked, totals only, no age breakdown in the API: India 1.3 (2006), 5.2 (2015), 4.6% (2020); Turkey 2.4 (2008), 1.3 (2013); Indonesia 0.1 (2007), 0.6 (2017); Colombia 4.4 (2010), 5.8 (2015); Dominican Republic 2.2 (2007), 3.3 (2013). Indonesia and Turkey samples differ by marital status between rounds, not checked."
+    retry: "Age tables are in each final report or the recode files (registration)."
+  - date: 2026-12-29
+    tried: "India census, National Sample Survey and Sample Registration System, by web search"
+    outcome: nothing-found
+    why: "Wording: desired number of children, additional children wanted, ideal number with census, NSS and SRS. Only the National Family Health Survey came up. Census forms were not opened."
+  - date: 2026-12-29
+    tried: "Turkey TUIK Family Structure Survey 2006 to 2021 and TDHS 2018, by web search"
+    url: "https://www.alomaliye.com/2017/01/18/2016-yili-aile-yasam-deger-yargilari/"
+    outcome: partial
+    why: "Snippets only: the 2016 family survey asked how many children people would want in suitable conditions, 0.3% none, 31.4% three. No age table or 2021 figure found. TDHS 2018 mean ideal 2.8, not by age. Wordings: istenen, ideal cocuk sayisi, cocuk istemiyor, by yas grubu."
+    retry: "TUIK tables for 2016 and 2021, and the TDHS 2018 main report from hips.hacettepe.edu.tr."
+  - date: 2026-12-29
+    tried: "Peru INEI ENDES 2013 chapter 6 and 2025 main report"
+    url: "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib2089/libro.pdf"
+    outcome: partial
+    why: "Yearly statistics office survey. Mean ideal number, women 15-49, fell from 2.3 (2010) to 2.1 (2025); none 2.3% (2010), 2.5% (2013). Tables 6.8 to 6.11 have the ideal by age each year, but in the 2025 report they have no text layer and were not read. Git Bash curl fails; Windows curl.exe works."
+    retry: "Read annex tables 6.8, 6.10 and 6.11 of the 2025 report by eye, or use the open ENDES microdata."
+  - date: 2026-12-29
+    tried: "Uruguay ENCoR 2015 report (INE)"
+    url: "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/PDF/ENCUESTAS%20Especiales/ENCOR/Encor%202015.pdf"
+    outcome: partial
+    why: "Opens in Chrome but not to scripts. One round, so no trend; tables not read."
+  - date: 2026-12-29
+    tried: "Brazil IBGE and PNDS, by web search"
+    outcome: nothing-found
+    why: "Snippets only: PNDS 2006 has wanting more children by age, and the 2023 round asks the ideal number, with no results by age found. Wordings: nao quer ter filhos, numero ideal de filhos."
+  - date: 2026-12-29
+    tried: "Latin American census questionnaires asking how many more children are wanted, by web search"
+    outcome: nothing-found
+    why: "Wordings: desea tener mas hijos, le gustaria tener, fecundidad deseada with censo, INDEC, DANE, INEI, INEC and ONE. Only surveys came up. Forms were not opened, so absence is not shown."
+  - date: 2026-12-29
+    tried: "Indonesia BPS SUPAS 2015 publication page, in Chrome"
+    url: "https://www.bps.go.id/en/publication/2016/11/30/63daa471092bb2cb7c1fada6/profil-penduduk-indonesia-hasil-supas-2015.html"
+    outcome: blocked
+    why: "A bot check appears in Chrome as well and was not passed."
+    retry: "A person needs to open the page and download the PDF."
+  - date: 2026-12-29
+    tried: "Indonesia SUPAS 2015 report, section 4.2.2 and figure 4.5, copy on Neliti"
+    url: "https://www.neliti.com/publications/48298/profile-of-the-people-of-indonesia-supas-result-2015"
+    outcome: partial
+    why: "Read. Ever-married women: 45.8% want no more children, 31.5% want one after more than 24 months, 18.5% soon, 4.2% other. By age only in words: most at 15-34 want to wait, most at 35-49 want no more. No split of childless women, no age table, one round. Neliti opens in Chrome only; the PDF is in data_dir(SURVEYS)/census-wanting-children/id. A copy on lmsspada.kemdiktisaintek.go.id needs a login."
+  - date: 2026-12-29
+    tried: "Peru INEI ENDES open microdata, 2010, 2011, 2013, 2015, 2017, 2019, 2021-2024"
+    url: "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip"
+    outcome: found
+    why: "Open SPSS files, no registration. Ideal number (V613) for all women 15-49, weighted by V005 from REC0111; reproduces the published 2.3% none and mean 2.3 (2010), 2.5% (2013) and the 2013 means by age. Ideal of none, 2010 to 2024: 15-19 2.4 to 9.9%, 20-24 1.7 to 7.8, 25-29 1.9 to 7.6, 30-34 2.8 to 5.2, 35-39 2.4 to 8.1. Mean 2.06 to 1.70, 2.19 to 1.85, 2.24 to 1.94, 2.34 to 2.10, 2.47 to 2.22. Same wording in the 2010 and 2024 forms (question 614). 2021 has 8% without an answer, against under 0.5% in other years. Codes: 260 (2010), 290, 407, 504, 605, 691 with Modulo66 and 71; 760, 786, 910, 968 (2024) with Modulo1631 and 1635."
+  - date: 2026-12-29
+    tried: "Peru INEI ENDES 2025 report, annex tables 6.8 to 6.11"
+    url: "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib2089/libro.pdf"
+    outcome: lacks-it
+    why: "The 391-page PDF only lists the annex tables (p. 375); the tables themselves are not in it, so there is nothing to read by eye. The indicator table on p. 28 gives the mean ideal for 15-49 each year 2009-2025 (2.3 to 2.1). Guessed addresses for a separate chapter 6 file returned 404."
+    retry: "INEI's page for the 2025 report may have the annex as separate files; or the 2025 microdata, whose survey code was not found."
+  - date: 2026-12-29
+    tried: "Peru INEI ENDES chapter 6, 2013 to 2016"
+    url: "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1356/pdf/cap006.pdf"
+    outcome: found
+    why: "Mean ideal by five-year age (table 6.10) and share none for all women (table 6.8: 2.6 in 2014 and 2015, 3.4 in 2016). Share none is never tabulated by age. The 2017 and 2018 chapters leave the tables out."
+  - date: 2026-12-29
+    tried: "Portugal INE Inquérito à Fecundidade 2013 (figures 2.9, 2.42, 2.43) and 2019 (figure 4)"
+    url: "https://popdesenvolvimento.org/images/noticias/2021/inquerito-fecundidade-2019.pdf"
+    outcome: found
+    why: "Women with no children and not intending any, 2013 to 2019: 18-29 6.0 to 8.0%, 30-39 5.1 to 6.4, 40-49 10.7 to 10.1; men 18-29 8.9 to 5.9, 30-39 5.4 to 9.9. The 2019 report gives 7.7% of women for 2013 where the 2013 report has 7.3, so the base differs slightly; 2013 has a separate do-not-know group (1.9% at 18-29). 2013 face to face. Copy of the INE report also at ine.pt. 2013 report: dspace.uevora.pt/rdpc/bitstream/10174/14270/1/IF2013.pdf."
+  - date: 2026-12-29
+    tried: "Portugal 2019 desired and expected number by age"
+    url: "https://www.ine.pt/xurl/pub/6358344"
+    outcome: partial
+    why: "Not in the 2019 volume; totals only (women expected 1.75, desired 2.19; 2013 1.80 and 2.29). Madeira's statistics office has it by age for Madeira only."
+    retry: "Results tables attached to INE's December 2020 press release, in a browser, or INE microdata."
+  - date: 2026-12-29
+    tried: "Netherlands CBS Onderzoek Gezinsvorming 2008 and 2013, by age, in NIDI Demos 31(3)"
+    url: "https://publ.nidi.nl/demos/2015/demos-31-03-beets.pdf"
+    outcome: found
+    why: "Table 1. Women expecting no children, 2008 to 2013: 18-24 13 to 14%, 25-29 12 to 11, 30-34 19 to 13, 35-39 16 to 15. Expected number 18-24 2.01 to 1.87. About 400-600 women per group. The table's source line names another survey, apparently a slip; the text says OG."
+  - date: 2026-12-29
+    tried: "Netherlands, rounds after 2013 (CBS OG 2018, GGS 2022-23)"
+    url: "https://nidi.nl/wp-content/uploads/2025/10/demos-41-09.pdf"
+    outcome: partial
+    why: "The 2022-23 round is the online GGS-II run by NIDI, not CBS. Ages 18-29, both sexes: 12% plan none, but 33% did not know or say, so not comparable with 2013. No table for an OG 2018 found. Wordings: verwacht kindertal, verwacht kinderloos, kinderwens, Onderzoek Gezinsvorming 2018 and 2023. cbs.nl fails the TLS handshake with curl."
+    retry: "GGS-II microdata (registration), recoded like 2013."
+  - date: 2026-12-29
+    tried: "Russia Rosstat reproductive plans survey 2012 and 2017, Gudkova 2019, Demographic Review 6(4)"
+    url: "https://demreview.hse.ru/article/download/10428/11755"
+    outcome: found
+    why: "Table 1, own calculations from Rosstat microdata. Women's desired number, 2012 to 2017: under 25 2.21 to 2.03, 25-29 2.30 to 2.17, 30-34 2.34 to 2.29, all 18-44 2.28 to 2.15. Expected number hardly changed (1.92 to 1.90; under 25 1.93 to 2.00). Men in table 2. No share wanting none."
+  - date: 2026-12-29
+    tried: "Russia Rosstat reproductive plans survey 2022, by age"
+    url: "https://www.demoscope.ru/weekly/2025/01061/Zolotareva.pdf"
+    outcome: nothing-found
+    why: "Slides cover the 2022 round without number wanted by age. Wordings: желаемое and ожидаемое число детей with возраст, РПН-2022, не хотят иметь детей. Also opened repec.ranepa.ru w202305, mirros.hse.ru 27715, demreview 11143: no 2022 figures by age. 33.rosstat.gov.ru did not connect."
+    retry: "Rosstat's 2022 tables from a network where the site opens. A search summary says the next round is in 2027."
+  - date: 2026-12-29
+    tried: "Russia Rosstat reproductive plans tables in the Wayback Machine"
+    url: "https://web.archive.org/"
+    outcome: blocked
+    why: "Returned 503, temporarily offline."
+    retry: "Try again later: gks.ru and rosstat.gov.ru free_doc/new_site/RPN pages."
+  - date: 2026-12-29
+    tried: "Hong Kong FPA KAP surveys 2007, 2012, 2017 and 2022"
+    url: "https://www.famplan.org.hk/fpahk/Research/KAP2022Chi.pdf"
+    outcome: partial
+    why: "Not a statistics office; married or cohabiting women 15-49. Ideal of no children 12.5, 7.1, 8.2, 22.7%; mean 1.59, 1.67, 1.59, 1.47. Ideal number is not tabulated by age. The 2017 report has the share wanting no (more) children by age, which mixes mothers and childless women. Base changes between rounds."
+    retry: "Buy the printed 2022 report, or ask the association for a table by age."
+  - date: 2026-12-29
+    tried: "Philippines NDHS 2008, 2013 and 2022 (statistics authority)"
+    url: "https://dhsprogram.com/pubs/pdf/FR381/FR381.pdf"
+    outcome: found
+    why: "Mean ideal number for all women by five-year age, 2008, 2013, 2022: 15-19 2.4, 2.4, 2.1; 20-24 2.5, 2.5, 2.4; 25-29 2.7, 2.6, 2.6; 30-34 3.0, 2.8, 2.8. Share none by number of children only (3.5% in 2022; 7.4% of childless)."
+    retry: "Recode files (registration) for share none by age."
+  - date: 2026-12-29
+    tried: "Turkey TDHS 2008, 2013, 2018, mean ideal number by age"
+    url: "https://turkiye.unfpa.org/sites/default/files/pub-pdf/ureme_sagligi_konusunda_tematik_analizler_1993-2018.pdf"
+    outcome: found
+    why: "Table 1.6, currently married women: rose at every age, 20-24 2.41, 2.85, 2.99; 25-29 2.40, 2.72, 2.89. All women by age only for 2018 (FR372 table 6.4). Share none 3.3% in 2018 (5.5% of women without children), not by age. University survey, not TUIK."
+  - date: 2026-12-29
+    tried: "Turkey Family Structure Survey 2016, table 83"
+    url: "https://www.aile.gov.tr/media/35811/taya-2016.pdf"
+    outcome: found
+    why: "Number wanted if conditions were suitable, by age, both sexes: none 0.4% at 18-24, 0.3% at 25-34. The question is about ideal conditions, so it hardly picks up wanting none."
+  - date: 2026-12-29
+    tried: "Turkey Family Structure Survey 2006, 2011 and 2021, number wanted by age"
+    url: "https://www.aile.gov.tr/media/50219/taya2013trk.pdf"
+    outcome: nothing-found
+    why: "The file opened is a findings and recommendations volume without the table. Wordings: istenen çocuk sayısı, ideal çocuk sayısı, çocuk istemeyen, yaş grubu."
+    retry: "The 2011 and 2021 main reports from aile.gov.tr."
+  - date: 2026-12-29
+    tried: "India NFHS-4 (2015-16) and NFHS-5 (2019-21), ideal number by age"
+    url: "https://dhsprogram.com/pubs/pdf/FR375/FR375.pdf"
+    outcome: partial
+    why: "Mean ideal sons, daughters and either sex by ten-year age; sums of rounded parts 15-19 1.9 and 1.8, 20-29 2.0 and 2.0. Share none by number of children only."
+    retry: "Recode files (registration) for share none by age."
+  - date: 2026-12-29
+    tried: "Colombia ENDS 2010, table 8.6.1, and ENDS 2015"
+    url: "https://dhsprogram.com/pubs/pdf/FR246/FR246.pdf"
+    outcome: partial
+    why: "Mean ideal for all women by age, 2005 and 2010: 1.9 to 2.4 from 15-19 to 35-39, no change. The 2015 file on the DHS site (FR334) has only the total by area (2.2); its preferences chapter was not in it."
+    retry: "ENDS 2015 second volume from the health ministry."
+  - date: 2026-12-29
+    tried: "Colombia ENDS 2025, table 6.7"
+    url: "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/ED/GCFI/publicacion-anticoncepcion-preferencias-fecundidad-ends-2025.pdf"
+    outcome: partial
+    why: "Mean ideal by age for people in a union only (women 20-24 1.6, 25-29 1.8), so not comparable with the 2010 table for all women."
+  - date: 2026-12-29
+    tried: "Armenia DHS 2010 and 2015-16, table 6.4"
+    url: "https://dhsprogram.com/pubs/pdf/FR325/FR325.pdf"
+    outcome: found
+    why: "Mean ideal for all women by age, 2010 to 2015-16: 20-24 2.4 to 2.5, 25-29 2.4 to 2.6. Slightly up. 2010 is FR252."
+  - date: 2026-12-29
+    tried: "Brazil PNDS 2023, ideal number by age"
+    url: "https://agenciadenoticias.ibge.gov.br/"
+    outcome: nothing-found
+    why: "Wordings: número ideal de filhos, não querem ter filhos, PNDS 2023 resultados. Search summary only: the survey asks the ideal number and results were not out when a Rebep article was written."
+    retry: "When results are released."
+  - date: 2026-12-29
+    tried: "UK, Understanding Society and ONS fertility intentions by age"
+    url: "https://eprints.soton.ac.uk/497235/"
+    outcome: blocked
+    why: "CPC working paper 109 on intentions to remain childless gave 403 to scripts. Search summaries only; no ONS series after the General Household Survey found."
+    retry: "Open the working paper in a browser."
+  - date: 2026-12-29
+    tried: "Hungary KSH and Turning Points of the Life Course, planned number by age"
+    url: "https://www.ksh.hu/"
+    outcome: nothing-found
+    why: "One wording only: tervezett gyermekszám with korcsoport and Életünk fordulópontjai. No table by age and round in the results; pages not opened."
+    retry: "Search kívánt gyermekszám and gyermekvállalási tervek at demografia.hu."
+  - date: 2026-12-29
+    tried: "Thailand NSO Reproductive Health Survey"
+    url: "https://www.nso.go.th/"
+    outcome: nothing-found
+    why: "One wording in Thai and English (desired number of children, wanting a child). A 2023 NSO file was downloaded but its text could not be searched. No results by age."
+    retry: "Read the 2009 and later survey reports."
+  - date: 2026-12-29
+    tried: "Israel CBS Social Survey, desired or ideal number by age"
+    url: "https://www.cbs.gov.il/"
+    outcome: nothing-found
+    why: "One wording in Hebrew and English. A news item says a 2018 CBS report has the ideal number for people aged 20 and over; not opened."
+    retry: "CBS Social Survey table generator."
+  - date: 2026-12-29
+    tried: "Norway SSB, Estonia and Hungary, intended number by age, one combined search"
+    url: "https://www.ssb.no/"
+    outcome: nothing-found
+    why: "One combined wording. Only the Norwegian 1977-2020 study already logged in marriage-children-desire-life-course came up."
+    retry: "Search each office in its own language."
+  - date: 2026-12-29
+    tried: "Estonia Women's Health survey 2004 (University of Tartu), table 95"
+    url: "https://sisu.ut.ee/wp-content/uploads/sites/4/2004_raport.pdf"
+    outcome: found
+    why: "Women 16-44, n=2672, postal paper form, response 53.8%. 'How many children would you yourself like to have?' Zero: 1.0% at 16-17, 18-24 and 25-34; 1.6% at 35-44. Table is headed 'ideal maximum number', but the English form asks the plain question. Unknown is in the base."
+  - date: 2026-12-29
+    tried: "Estonia Women's Health survey 2014, tables 72 and 74"
+    url: "https://digar.ee/arhiiv/en/download/227888"
+    outcome: found
+    why: "Women 16-44, n=2413, postal with online option, response 47.0%. 'Mitu last kokku Te endale sooviksite?' Zero: 3.4% (16-17), 3.1% (18-24), 1.6% (25-34), 0.4% (35-44). 3+ rose from 31.9 to 41.8% since 2004. No (more) children intended: 3.7% at 18-24, 11.1% at 25-34, 51.6% at 35-44."
+  - date: 2026-12-29
+    tried: "Estonia Women's Health survey 2024, tables 79 and 80"
+    url: "https://sisu.ut.ee/wp-content/uploads/sites/4/uurimus-1.pdf"
+    outcome: partial
+    why: "Women 16-59, n=5443, online only, response 43.7%. The desired-number question was asked again (I2, now 'like to have / have had') but the report has no table of it. No (more) children intended: 13.9% at 20-29, 28.8% at 30-39, 73.3% at 40-49. Among childless women, 17.6% (20-29) and 19.7% (30-39) tick 'do not wish to have children at all'; that option was not in the 2004 form. Bands differ from 2014."
+    retry: "Ask the University of Tartu women's clinic for I2 (desired number) and I5 by the 2014 age bands."
+  - date: 2026-12-29
+    tried: "Estonia Family and Fertility Survey 2021-22, open tables EPSU1501 and EPSU1506"
+    url: "https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1501.px"
+    outcome: found
+    why: "Women and men by birth cohort: born plus intended, and personal ideal. Women's zero 8.3% for births 1996-2002, 3.6-4.5% for 1976-95; unknown 20-26% below about 41. One round in the database; the 2024-25 wave has no number-of-children table yet."
+  - date: 2026-12-29
+    tried: "Estonia Family and Fertility Survey 1994-97 and 2004, standard table books"
+    url: "https://www.digar.ee/arhiiv/et/raamatud/118104"
+    outcome: blocked
+    why: "Catalogue pages open; the book is only in an online viewer and the guessed download addresses returned an empty file. Tables not seen."
+    retry: "Open the Digar viewer (books 118104, 118105, 118106) in a browser and look for intended number by cohort."
+  - date: 2026-12-29
+    tried: "Estonia Ministry of Social Affairs analysis of having and supporting children, 2025"
+    url: "https://sm.ee/sites/default/files/documents/2025-08/Laste%20saamise%20ja%20toetamise_anal%C3%BC%C3%BCs%20ja%20ettepanekud_0.pdf"
+    outcome: partial
+    why: "Says desired number has fallen, to 1.99 for women and men born 1991-95, through more wanted childlessness and fewer wanting 3+; almost a quarter in their 20s gave no answer. No table by age or round."
+  - date: 2026-12-29
+    tried: "Czechia GGS 2005, Stastna 2007, Table 1"
+    url: "https://esreview.soc.cas.cz/pdfs/csr/2007/04/04.pdf"
+    outcome: found
+    why: "Women 18-49, weighted, n=2764: children born plus further wanted. Zero 6.2% at 20-24, 3.3% at 25-29, 3.0% at 30-34. No don't-know category in the table."
+  - date: 2026-12-29
+    tried: "Czechia GGP 'Contemporary Czech Family' 2020-22, in the labour ministry's Report on the Family 2026, Graf 13.1, 13.4 and 13.5"
+    url: "https://mpsv.gov.cz/cms/documents/6cfcfeb9-c2bf-cf3b-74d4-8e1ef5afb8d7/Zpráva o rodině 2026.pdf"
+    outcome: found
+    why: "Same construction as GGS 2005, women 18-49, n about 1,814. Zero 13% to age 24, 3% at 25-29, 8% at 30-34, with don't know and refusals (up to 19%) in the base, unlike 2005. Mode of either round not checked."
+  - date: 2026-12-29
+    tried: "Czechia SYRI report on postponed childbearing"
+    url: "https://natur.cuni.cz/data/web/sekce/03_geografie/katedry/demografie_a_geodemografie/V%C3%BDstupy%20projekt%C5%AF/SYRI_odklad_reprodukce_final.pdf"
+    outcome: partial
+    why: "Same 2020-22 data in images. Agreement that a woman needs children to be fulfilled fell from 73 to 41% from 2005. No extra age table of planned number."
+  - date: 2026-12-29
+    tried: "Russia Rosstat reproductive plans survey 2022, tables 33 and 34"
+    url: "https://web.archive.org/web/2024id_/https://rosstat.gov.ru/free_doc/new_site/RPN22/PublishData/Reports/Files/tab-34.pdf"
+    outcome: found
+    why: "Fills an earlier nothing-found. Women 18-44, men 18-60, about 15,000 households. Mean desired and expected number by age; zero only for all ages (women desired 2.41%, expected 3.73%). rosstat.gov.ru fails certificate checks; the archived copy opens."
+  - date: 2026-12-29
+    tried: "Russia Rosstat reproductive plans survey 2017, tables 33 and 34"
+    url: "https://web.archive.org/web/2019id_/http://www.gks.ru/free_doc/new_site/RPN17/PublishData/Reports/Files/tab-34.pdf"
+    outcome: found
+    why: "Same tables as 2022. Women's mean desired fell at every age by 2022, most below 35 (2.03 to 1.89 under 25). Zero only for all ages (women 2.0 and 3.4%)."
+  - date: 2026-12-29
+    tried: "Hungary KSH NKI Demographic Portrait 2024, chapter 3, figure 10"
+    url: "https://real-j.mtak.hu/29330/1/demografiai_portre_2024.pdf"
+    outcome: partial
+    why: "Women 18-40 as one band: born plus planned zero about 4% (2001), 7% (2012), 15% (2021), measured from the bars. 2001 and 2012 are Turning Points of the Life Course waves 1 and 4 (a panel), 2021 is Hungarostudy. No narrower ages."
+    retry: "Ask KSH NKI for the figure's data by age."
+  - date: 2026-12-29
+    tried: "Hungary Hungarostudy 2021, Aranypajzs 2022/1, tables 4 and 5"
+    url: "https://real.mtak.hu/154311/1/web_aranypajzs_2022_01_gyemekvallalasi_tervek.pdf"
+    outcome: partial
+    why: "Childless, both sexes: 15.5% (18-29) and 24.1% (30-39) plan none. One round."
+  - date: 2026-12-29
+    tried: "Belgium, Flanders: Kinderwens in Vlaanderen 2019/3 (SCV survey 2018), figure 2b"
+    url: "https://publicaties.vlaanderen.be/view-file/32181"
+    outcome: partial
+    why: "Face-to-face, 1,316 respondents 18-85; module 18-50. Women desiring none: 8% (18-30), 5% (31-40), 7% (41-50). The module also ran in 2008, 2010, 2014 and 2016 but only means and a sentence on childlessness (8-9%) are published. Small samples."
+    retry: "Request the SCV microdata from Statistiek Vlaanderen."
+  - date: 2026-12-29
+    tried: "Latvia reproductive health surveys 2003, 2011 and 2023, 2023 report figure 3.1.2.2.1"
+    url: "https://ppdb.mk.gov.lv/wp-content/uploads/2023/11/Petijuma-gala-zinojums.pdf"
+    outcome: partial
+    why: "Ages 15-49 only: women wanting none 2, 3 and 4.0%; men 4, 4 and 6.0%. Fewer don't know in 2023, which the report warns about. n 2452, 2617, 2403."
+    retry: "Ask the Latvian Health Ministry or SPKC for the question by age."
+  - date: 2026-12-29
+    tried: "Latvia reproductive health report 2011, figure 1.6"
+    url: "https://www.rsu.lv/sites/default/files/imce/Dokumenti/311_papardeszieds_web_compressed.pdf"
+    outcome: partial
+    why: "Text gives 3+ wanted by age, but not none."
+  - date: 2026-12-29
+    tried: "Georgia MICS 2018, table TM.13.3CS"
+    url: "https://www.geostat.ge/media/29405/SFR---2018-Georgia-MICS---Eng.pdf"
+    outcome: found
+    why: "All women 15-49, n=6,812, whole-life desired number. Zero 3.9% at 15-19, 0.7% at 20-24, 0.2-0.5% at 25-39. Mothers were asked as if before their first child. One round."
+  - date: 2026-12-29
+    tried: "Georgia Reproductive Health Survey 2010, table 4.7.1"
+    url: "https://georgia.unfpa.org/sites/default/files/pub-pdf/GERHS_2010_%20Report%20%20ENGL_0.pdf"
+    outcome: partial
+    why: "Married women 15-44 wanting no (more) children, 7.4% at 15-19 to 72.6% at 40-44; 0.8% of childless wives. Mostly stopping, not comparable with MICS 2018. Its ideal question is about a young family in Georgia."
+  - date: 2026-12-29
+    tried: "Georgia Reproductive Health Survey 2005 report and questionnaire"
+    url: "https://stacks.cdc.gov/view/cdc/8275/cdc_8275_DS1.pdf"
+    outcome: partial
+    why: "Question 110 asks the whole-life desired number, as in MICS 2018. A text search of the report found no table of it by age."
+    retry: "Request the RHS 2005 microdata and tabulate question 110."
+  - date: 2026-12-29
+    tried: "Ukraine Family and Children survey 2008, monograph table 3.3.2"
+    url: "https://www.idss.org.ua/monografii/Book-Shlub-web.pdf"
+    outcome: partial
+    why: "Women 15-49, mean ideal, desired and planned by five-year age; planned 1.79 to 1.91 below 30. Desired zero 1.7%, not by age. One round."
+  - date: 2026-12-29
+    tried: "Ukraine later rounds of a desired or planned number question"
+    outcome: nothing-found
+    why: "Wordings: Ukrainian, desired and planned number of children by age group, MDOZ 2013, 2017 and 2021. Only a 2018 hygiene-journal article giving means at 20-29, seen in a snippet."
+  - date: 2026-12-29
+    tried: "Kazakhstan GGS 2018, UNFPA report"
+    url: "https://kazakhstan.unfpa.org/sites/default/files/pub-pdf/%D0%9F%D0%BE%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%20%D0%B3%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%20%D0%B0%D0%BD%D0%B3%D0%BB__06-2020.pdf"
+    outcome: partial
+    why: "Three-year intention by age (24.4% at 18-29, 21.3% at 30-39). No share wanting none and no second round. English, Russian and Kazakh-context searches found nothing later."
+  - date: 2026-12-29
+    tried: "Germany desired number 1988-2005, Bosch Foundation and BiB 2006"
+    url: "https://www.bosch-stiftung.de/sites/default/files/publications/pdf_import/BuG_Familie_Studie_Kinderwunsch.pdf"
+    outcome: partial
+    why: "Women 20-39: mean 1.75 (1992), 1.74 (2003), 1.75 (GGS 2005); none 15% in 2003. Childless women wanting to stay childless in 2005: 33% at 20-29. All before 2010; no matching recent figure found."
+    retry: "Compare GGS 2005 with FReDA through registered microdata."
+  - date: 2026-12-29
+    tried: "Germany DJI AID:A rounds 2009-2023 on wanting children"
+    url: "https://www.dji.de/fileadmin/user_upload/aida/2023/infas_8112_AIDA_Infografik_20250829.pdf"
+    outcome: partial
+    why: "The infographic has no such item. A DJI slide deck, seen in a snippet, cites Schueller et al. 2026 with rounds 2009, 2014, 2019 and 2023."
+    retry: "Find Schueller et al. 2026 or ask DJI."
+  - date: 2026-12-29
+    tried: "Germany BiB.Aktuell 2/2026"
+    url: "https://epflicht-hessen.hebis.de/hlbrm/download/pdf/8636094"
+    outcome: lacks-it
+    why: "About infertility, not wanted number."
+  - date: 2026-12-29
+    tried: "Lithuania, STEPP article citing Stankuniene et al. 2013"
+    url: "https://www.redalyc.org/journal/6928/692874992006/692874992006.pdf"
+    outcome: partial
+    why: "Second-hand: women 20-39 childless and not wanting children 6% (2006) and 10% (2009). No recent round; Lithuanian and English searches found none."
+    retry: "Open Stankuniene et al. 2013 in a library."
+  - date: 2026-12-29
+    tried: "Croatia GGP 2023, Medimurec slides"
+    url: "https://roda.hr/media/attachments/udruga/projekti/moderni%20izazovi%20roditeljstva%20-%20tematska/Zonar_03122024_Petra%20Medimurec%20-%20EFZG.pdf"
+    outcome: partial
+    why: "Online, ages 18-54, one round. Intended and ideal at 18-29, 30-39 and 40+ charted without numbers. Croatian and English searches found no comparable earlier probability survey."
+    retry: "Ask the authors for the chart data."
+  - date: 2026-12-29
+    tried: "Singapore Marriage and Parenthood Survey 2012-2021 annexes"
+    url: "https://www.population.gov.sg/files/media-centre/press-releases/mp_survey_2016_annex_b.pdf"
+    outcome: blocked
+    why: "The addresses return a 'page not found' web page. Snippets only: married respondents intending none 3% in 2012 and 2016."
+    retry: "Find the 2012, 2016 and 2021 annexes on population.gov.sg in a browser."
+  - date: 2026-12-29
+    tried: "Slovakia, ISA 2026 'Bociany v krize' and IVPR 2023 family needs"
+    url: "https://isa.gov.sk/wp-content/uploads/2026/05/Bociany-v-krize.-Ako-zvysit-porodnost-na-Slovensku.pdf"
+    outcome: blocked
+    why: "ISA returned a maintenance page and IVPR timed out. Two Slovak wordings found nothing by age elsewhere."
+    retry: "Retry both in a browser: also https://ivpr.gov.sk/wp-content/uploads/2024/10/Potreby-rodin_IVPR_2023.pdf"
+  - date: 2026-12-29
+    tried: "Romania, wanted or intended number by age"
+    outcome: nothing-found
+    why: "Two Romanian wordings. Reproductive health surveys 2004 and 2016 exist but no table was opened; GGS 2005 appears only in papers on determinants."
+    retry: "Open the 2004 and 2016 survey reports."
+  - date: 2026-12-29
+    tried: "Serbia, wanted or intended number by age"
+    outcome: nothing-found
+    why: "One Serbian and one English wording. UNFPA 2025 is an online survey; MICS tables on wanting another child are not by age. A statistics office publication returned a web page."
+    retry: "Tabulate MICS 2010, 2014 and 2019 microdata (UNICEF registration)."
+  - date: 2026-12-29
+    tried: "Slovenia, wanted or intended number by age"
+    outcome: nothing-found
+    why: "One Slovene and one English wording. Only Stropnik 2007 on a 2000 survey (PPAS, ages 20-64), snippet, by education."
+  - date: 2026-12-29
+    tried: "Greece, wanted or intended number by age"
+    outcome: nothing-found
+    why: "Greek and English wordings. Only online convenience samples of 2020 and 2025, snippets."
+  - date: 2026-12-29
+    tried: "Ireland Crisis Pregnancy surveys ICCP 2003 and 2010"
+    url: "https://www.ucd.ie/t4cms/ICCP-2010_REPORT.pdf"
+    outcome: blocked
+    why: "HTTP 403. Telephone, ages 18-45; contents not seen. Two other searches found only a 2025 newspaper poll."
+    retry: "Open the report in a browser."
+  - date: 2026-12-29
+    tried: "Denmark, wanted or intended number by age"
+    url: "https://www.demogr.mpg.de/papers/working/wp-2024-004.pdf"
+    outcome: nothing-found
+    why: "Two Danish and one English wording. MPIDR working paper 2024-004 on GGS 2021 has three-year intentions by attitude class, no age table."
+    retry: "GGP registration for the 2021 microdata."
+  - date: 2026-12-29
+    tried: "Norway, second wording"
+    outcome: nothing-found
+    why: "Two Norwegian wordings; nothing beyond Dommermuth et al. 2025, already logged. The government statistics booklet has no wishes."
+  - date: 2026-12-29
+    tried: "Thailand NSO Reproductive Health Survey 2009"
+    url: "https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230505113549_57281.pdf"
+    outcome: blocked
+    why: "NSO's firewall returned a block page for the report and two tables. Two Thai wordings; snippet only: 20.8% of ever-married women want (more) children."
+    retry: "Open the report in a browser."
+  - date: 2026-12-29
+    tried: "Israel CBS Social Survey 2009 and 2018"
+    outcome: partial
+    why: "Asks the number of children desirable for a family, a norm. Read only in a press article: no age and no zero. Hebrew and English searches."
+    retry: "Use the CBS Social Survey table generator, 2009 and 2018, by age."
+  - date: 2026-12-29
+    tried: "Vietnam population change survey 2021, family planning results"
+    url: "https://www.nso.gov.vn/wp-content/uploads/2022/12/Ket-qua-chu-yeu-Dan-so-ke-hoach-hoa-gia-dinh-2021.pdf"
+    outcome: blocked
+    why: "Host did not resolve. One Vietnamese and one English wording found no age table; a 2024-25 VASS survey gives a mean of 2.35 (snippet)."
+    retry: "Open the report in a browser."
+  - date: 2026-12-29
+    tried: "Malaysia Population and Family Survey 2014, Mahpul paper"
+    url: "https://asianpa.org/images/2021/conference/Pre-recorded-sessions-5th-files/1-Fertility-and-Reproductive-Health-I/e_404_Irwan_Nadzif_Mahpul.pdf"
+    outcome: blocked
+    why: "Download stopped at 1.4 of 3.0 MB and the file is unreadable. Two searches; the 2024 round only in the press."
+    retry: "Open the paper in a browser, and the LPPKN key findings reports for 2004, 2014 and 2024."
+  - date: 2026-12-29
+    tried: "Iran, wanted or intended number by age"
+    outcome: nothing-found
+    why: "Two Persian and one English wording. Only a married-couples survey (snippet), local studies and a paper on a 2018-19 national survey whose PDF has no usable text."
+  - date: 2026-12-29
+    tried: "New Zealand, wanted or intended number by age"
+    outcome: nothing-found
+    why: "One new wording; only a 2001 Waikato survey in a snippet."
+  - date: 2026-12-29
+    tried: "Moldova GGS 2020, 'Explaining fertility intentions'"
+    url: "https://moldova.un.org/en/download/111104/189796"
+    outcome: lacks-it
+    why: "Regression effects by age, no table of wanted number by age found in a text search."
+  - date: 2026-12-29
+    tried: "GGS round 1 against round 2 across countries"
+    outcome: nothing-found
+    why: "Wordings: intended childlessness round 1 and round 2; Beaujouan and Sobotka intentions over time. No published table by age. Only Czechia found country by country."
+    retry: "Register at ggp-i.org for both rounds' microdata."
+  - date: 2026-12-29
+    tried: "Thailand NSO Reproductive Health Survey 2009, in Chrome"
+    url: "https://www.nso.go.th/nsoweb/storage/survey_detail/2023/20230505113549_57281.pdf"
+    outcome: found
+    why: "Opens in Chrome. Ever-married women, desired number (living children plus further wanted), table 4: 1.21 at 15-19, 1.55 at 20-24, 1.69 at 25-29, 1.88 at 30-34, 2.04 at 35-39, all 1.93. Want more: 49.5% at 20-24, 38.3% at 25-29, 23.7% at 30-34. Ever-married only and 2009 only, no share wanting none; compares other topics with 2006."
+  - date: 2026-12-29
+    tried: "Vietnam population change survey 2021, in Chrome"
+    url: "https://www.nso.gov.vn/wp-content/uploads/2022/12/Ket-qua-chu-yeu-Dan-so-ke-hoach-hoa-gia-dinh-2021.pdf"
+    outcome: lacks-it
+    why: "Opens in Chrome. No section or table title in the contents (tables 1-19) covers number wanted; family planning tables are contraceptive use and abortion. Questionnaire (annex 1, p. 269) not read."
+  - date: 2026-12-29
+    tried: "Malaysia Population and Family Survey 2014, Ismail and Mahpul poster, in Chrome"
+    url: "https://asianpa.org/images/2021/conference/Pre-recorded-sessions-5th-files/1-Fertility-and-Reproductive-Health-I/e_404_Irwan_Nadzif_Mahpul.pdf"
+    outcome: lacks-it
+    why: "Opens in Chrome. Only whether women who want no more children reached their desired number, by age, 2014. No desired number or share wanting none."
+  - date: 2026-12-29
+    tried: "UK intentions to remain childless, CPC working paper 109, in Chrome"
+    url: "https://eprints.soton.ac.uk/497235/"
+    outcome: partial
+    why: "Record page opens. Abstract: among childless people under 30 about half are unsure or intend to stay childless, a significant increase on earlier cohorts at the same age. Paper itself not read."
+    retry: "Open the PDF from the record page for the comparison with earlier cohorts by age."
+  - date: 2026-12-29
+    tried: "Ireland, Singapore, Slovakia, Belarus and Russia 2015 blocked links, in Chrome"
+    url: "https://www.ucd.ie/t4cms/ICCP-2010_REPORT.pdf"
+    outcome: blocked
+    why: "Ireland ICCP 2010 and Singapore 2016 annex B: page not found. Slovakia: ISA maintenance page, IVPR protocol error. Belarus: did not load. Rosstat 2015 table 5.2: certificate warning, not bypassed."
+    retry: "Look for moved copies of the Irish (HSE, Lenus) and Singapore reports; try ISA again later."
+  - date: 2026-12-29
+    tried: "Estonia Family and Fertility Survey second round, Digar record, in Chrome"
+    url: "https://www.digar.ee/arhiiv/et/raamatud/118104"
+    outcome: blocked
+    why: "The record page opens and marks the book public domain; the book itself was not opened, so tables are unseen."
+    retry: "Use the View button on the record page."
+  - date: 2026-12-29
+    tried: "Russia RPN 2022 individual questionnaire (Wayback Machine)"
+    url: "https://web.archive.org/web/2024id_/https://rosstat.gov.ru/free_doc/new_site/RPN22/questionaries.html"
+    outcome: found
+    why: "Question 24, number wanted given all necessary conditions; question 25, number intended. The 2017 form is listed but not archived. Gudkova 2019's women's expected column for 2012 equals Rosstat's published 2017 figures, so her columns look swapped."
+  - date: 2026-12-29
+    tried: "Estonia Family and Fertility Survey second round (2004-05), standard tables book, tables 48 and 148"
+    url: "https://www.digar.ee/arhiiv/et/raamatud/118104"
+    outcome: found
+    why: "Book saved by hand as gaps/est_ffs2004_book.pdf (scan, read from page images 138 and 334). Ideal number by birth cohort. Women's zero: 0.2% for births 1979-83 and 0.0% for 1974-78, mean 2.38 and 2.43; men's 0.0% and 0.7%, mean 2.27 and 2.32. Against EPSU1506 (2021-22) at similar ages: women born 1996-2002 8.6% and 2.14, 1991-95 5.2% and 2.18; men 8.8% and 2.09, 5.3% and 2.18. The 2004 table also allows ranges such as 'one or two'. Question wording and mode not compared; first-round book not seen."
+    retry: "Compare the 2004 and 2021 questionnaires: whether both ask a personal ideal, and the interview mode."
+  - date: 2026-12-29
+    tried: "UK CPC working paper 109, full text (gaps/gbr_wp109.pdf)"
+    url: "https://eprints.soton.ac.uk/497235/"
+    outcome: partial
+    why: "UK GGS 2022-23, 2,130 childless aged 18-44, push-to-web, 14% response. Definitely or probably not intending: 20-25% at 18-29. The rise on earlier cohorts is only a citation of Ni Bhrolchain et al. 2010 and Berrington et al. 2023, with no comparison table."
+    retry: "Ni Bhrolchain et al. 2010, Population Trends 141 (General Household Survey 1991-2007), for the earlier figures by age."
+  - date: 2026-12-29
+    tried: "Estonia Family and Fertility Survey questionnaires, 2004 (Wayback Machine) and 2021"
+    url: "https://ggp2020eesti.ee/kusitlusinstrumentaariumid/"
+    outcome: partial
+    why: "2021 form asks both a general ideal (FER16c) and a personal one (FER16b, 0-10), online; the published table is the personal one. The 2004 interview form (face to face, English version, ggp-i.org copy of 2017) has no ideal question: it was in a separate form posted back, not published. So the 2004-05 zeros may be a general ideal. Also opened Katus et al. 2007 (popest.ee B58) and the 2008 ministry report: no wording."
+    retry: "Ask the Institute for Population Studies at Tallinn University for the 2004 posted form."
+  - date: 2026-12-29
+    tried: "DHS Program API, mean ideal number by five-year age, all surveys (PR_MIDL_W_MNA)"
+    url: "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_MIDL_W_MNA&breakdown=all&f=json&perpage=5000"
+    outcome: found
+    why: "No login. PR_MIDL_W_MNA is broken down by five-year age, unlike the PR_IDLC shares. Means to 0.1, women giving a number only. Ever-married base in Bangladesh, Egypt, Jordan, Pakistan, Turkey 2008 and Indonesia 2007. Pull and summary in round3/dhs_api and round3/dhs_mean_ideal_by_age.csv."
+  - date: 2026-12-29
+    tried: "DHS Program API, share with ideal number 0 (PR_IDLC_W_ID0)"
+    url: "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_ID0&breakdown=all&f=json&perpage=5000"
+    outcome: partial
+    why: "Only for all women and by number of living children, not by age. Childless women, first to last round: Colombia 6.4% (2010) to 9.6 (2015), India 2.3 (2005-06) to 8.5 (2019-21), Philippines 2.2 (2008) to 7.4 (2022), Cambodia 3.8 (2010) to 8.5 (2021-22). Timor-Leste jumps from 3.7 to 24.0 between 2009-10 and 2016, unexplained."
+    retry: "DHS recode files by age (free registration and project request), variable V613."
+  - date: 2026-12-29
+    tried: "Turkey DHS 2018 report FR372, table 6.4"
+    url: "https://dhsprogram.com/pubs/pdf/FR372/FR372.pdf"
+    outcome: found
+    why: "Mean ideal by age, all women; checked on the page image. 2013 also all women, 2008 ever-married only."
+  - date: 2026-12-29
+    tried: "Turkey 2023-24 TNSA, ideal number by age"
+    url: "WebSearch"
+    outcome: nothing-found
+    why: "Turkish wording; no published table found."
+  - date: 2026-12-29
+    tried: "Bolivia INE, Fecundidad y maternidad, EDSA 2023, graficos 18 and 19"
+    url: "https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf"
+    outcome: found
+    why: "Mean ideal by age for 2008, 2016 and 2023: 15-19 2.0, 1.6, 1.3; 20-24 2.1, 1.8, 1.5. Childless with ideal none 2023: women 31.1%, men 28.3%, all ages. Checked on the page image. The 2016 and 2023 questionnaires ask the same question (mothers: as if back before having children)."
+  - date: 2026-12-29
+    tried: "Bolivia INE thematic fertility study, DHS 2008 and EDSA 2016, cuadros 52 to 54"
+    url: "https://anda.ine.gob.bo/index.php/catalog/28/download/252"
+    outcome: found
+    why: "Ideal none rose from 7.8 to 16.5% of women and 9.0 to 21.1% of women with no living children. Not by age. Means by age match the 2023 report."
+  - date: 2026-12-29
+    tried: "Bolivia EDSA 2016 and 2023 microdata, ideal none by age"
+    url: "https://anda.ine.gob.bo/index.php/catalog/119"
+    outcome: blocked
+    why: "Data files need an account on INE's catalogue."
+    retry: "A person registers at anda.ine.gob.bo and downloads the women's files for catalogues 28 and 119."
+  - date: 2026-12-29
+    tried: "Chile Encuesta Nacional Bicentenario UC 2024, family slides 64 and 71 to 73"
+    url: "https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf"
+    outcome: found
+    why: "Mean number wanted by age, 2009 and 2024, both sexes: 18-24 2.21 to 1.43, 25-34 2.47 to 1.74, 35-44 2.76 to 2.27. Wanting none by age for 2024 only: 22, 19, 10%. University survey, probability sample, face to face, urban adults, n=1,638, so few per age group. Women by age only as an unlabelled line for 2024."
+  - date: 2026-12-29
+    tried: "Chile Encuesta Nacional Bicentenario UC 2009, family slide 22"
+    url: "https://encuestabicentenario.uc.cl/content/uploads/2024/06/Resultados-Encuesta-Bicentenario-Familia-2009.pdf"
+    outcome: found
+    why: "Women by age, mean number wanted: 18-24 2.4, 25-29 2.3, 30-34 2.6. No share wanting none."
+  - date: 2026-12-29
+    tried: "Chile Bicentenario 2009, share wanting none by age"
+    url: "https://encuestabicentenario.uc.cl/content/uploads/2024/06/Resultados-Encuesta-Bicentenario-Familia-2009.pdf"
+    outcome: lacks-it
+    why: "The slides give means only. The 2024 release compares years only for the mean."
+  - date: 2026-12-29
+    tried: "Poland CBOS 2012-13, 2017 and 2022, plans for children by age, women 18-45"
+    url: "https://www.cbos.pl/SPISKOM.POL/2023/K_003_23.PDF"
+    outcome: found
+    why: "Not planning a (further) child, mothers included: 18-24 12, 16, 29%; 25-29 30, 30, 45. In 2022 the category includes do not know, which was separate (9 to 15%) in 2012-13. About 100-200 women per age group. 2012-13 is in K_029_13. The autumn 2024 round, already logged, falls back to 17 and 30%, so there is no clear trend at 18-29."
+  - date: 2026-12-29
+    tried: "Poland CBOS 2010 report (data from autumn 2007), plans by age"
+    url: "https://www.cbos.pl/SPISKOM.POL/2010/K_004_10.PDF"
+    outcome: partial
+    why: "Plans by age are charted for a large sample (n=38,866 adults), but values were not extracted."
+    retry: "Read the charts on the page images."
+  - date: 2026-12-29
+    tried: "Poland census 2021, planned children"
+    url: "https://eli.gov.pl/api/acts/DU/2021/1143/text/U/D20211143Lj.pdf"
+    outcome: lacks-it
+    why: "The annex listing what the 2021 census collects has no item on children born or planned."
+  - date: 2026-12-29
+    tried: "Poland census 2002 and 2011, planned number of children by age, results"
+    url: "WebSearch"
+    outcome: nothing-found
+    why: "Second Polish wording; no published results found."
+  - date: 2026-12-29
+    tried: "Costa Rica reproductive health survey 2015 (CCP-UCR), cuadro 3.4"
+    url: "https://ccp.ucr.ac.cr/documentos/portal/Informe-2daEncuesta-2015.pdf"
+    outcome: found
+    why: "Women in union, mean desired number by age, 1992-93 to 2015: 20-24 2.2 (2010) to 2.1 (2015), 30-34 2.3 to 2.2. Base leaves out women not in a union. No share wanting none. Site returned 500; read from the Wayback copy. 2010 report cuadro 6.4 checked on the page image."
+  - date: 2026-12-29
+    tried: "Uruguay ENCoR 2015 report"
+    url: "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/PDF/ENCUESTAS%20Especiales/ENCOR/Encor%202015.pdf"
+    outcome: partial
+    why: "One round. Childless women not wanting children: 15-24 5.6%, 25-34 8.3, 35-44 27.4 (chart segments, order confirmed from the text)."
+    retry: "A second ENCoR round, when published."
+  - date: 2026-12-29
+    tried: "Ecuador ENSANUT 2012 and 2018, ideal number by age"
+    url: "WebSearch"
+    outcome: nothing-found
+    why: "Three Spanish wordings; no table by age seen. The 2018 sexual health report and ENDEMAIN 2004 (stacks.cdc.gov cdc_8247) were not opened."
+    retry: "INEC's ENSANUT microdata, published openly."
+  - date: 2026-12-29
+    tried: "Argentina ENSSyR 2013 report, wish for another child"
+    url: "https://archivos.formosa.gob.ar/media/uploads/documentos/documento_1402020431.pdf"
+    outcome: lacks-it
+    why: "Names the wish for another child as a survey aim but has no table of it or of an ideal number by age."
+  - date: 2026-12-29
+    tried: "Argentina ideal number by age, two rounds"
+    url: "https://aacademica.org/ixjornadasaepa/3.pdf"
+    outcome: nothing-found
+    why: "Two Spanish wordings. This conference paper on ideal and actual number appeared in results and was not opened."
+  - date: 2026-12-29
+    tried: "Brazil PNDS 2023, ideal number by age"
+    url: "WebSearch"
+    outcome: nothing-found
+    why: "Two Portuguese wordings. The questionnaire covers the ideal number; no results found published."
+    retry: "IBGE's release of PNDS 2023, then compare with PNDS 2006."
+  - date: 2026-12-29
+    tried: "Great Britain General Household Survey, Population Trends 141, figure 3a"
+    url: "https://eprints.soton.ac.uk/187557/1/05-poptrends141-bhrolchain.pdf"
+    outcome: partial
+    why: "Childless women answering no to having any children, 1991-92 and 2005-07, chart only. By eye 2005-07: 18-21 about 6.5%, 22-25 about 5.5, 26-29 about 4, 30-33 about 13. Site gave 401; read from the public Wayback copy."
+    retry: "GHS microdata at the UK Data Service (free registration)."
+  - date: 2026-12-29
+    tried: "UK GGS 2022-23, CPC policy briefing 72 and working paper 109"
+    url: "https://www.cpc.ac.uk/docs/PB72_Intending_to__remain_childless_are_concerns_about_climate_change_and_overpopulation_the_cause.pdf"
+    outcome: partial
+    why: "Childless of both sexes: 15% definitely not at 18-25, 14% at 26-35. Not a clean pair with the GHS: online with a 14% response, intention scale of a different form, both sexes, UK not GB."
+    retry: "UK GGS-II microdata (registration), women by age, recoded like the GHS."
+  - date: 2026-12-29
+    tried: "Great Britain, Vienna Yearbook 2011 paper on GHS intentions"
+    url: "https://austriaca.at/0xc1aa5576%200x002a70f6.pdf"
+    outcome: lacks-it
+    why: "Uncertainty by age and model results; no share answering no by age."
+  - date: 2026-12-29
+    tried: "China 2017 National Fertility Survey, Zhuang, Jiang and Li 2021"
+    url: "https://rkyj.ruc.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=3675"
+    outcome: partial
+    why: "By birth cohort, not age. Intending none: born 1990 or later 4.9%, 1980s 1.2. Childless women 7.5%. Mean ideal for married women 20-44: 1.76 (2006), 1.98 (2017). Before 2016 the intention question said if policy allowed."
+    retry: "Microdata from the health commission, by application."
+  - date: 2026-12-29
+    tried: "China 2021 fertility survey by cohort, via Yicai"
+    url: "https://www.yicai.com/news/101491854.html"
+    outcome: partial
+    why: "Second-hand. Intended number 1.54 for women born in the 1990s and 1.48 in the 2000s. No table by five-year age."
+    retry: "The Qiushi article or the survey report."
+  - date: 2026-12-29
+    tried: "Mongolia Reproductive Health Survey 2008, table 3.11"
+    url: "https://catalog.ihsn.org/catalog/3635/download/51504"
+    outcome: found
+    why: "Scan. Mean ideal, all women: 15-19 2.7, 20-24 3.0, 25-29 3.2, 30-34 3.4."
+  - date: 2026-12-29
+    tried: "Mongolia Social Indicator Sample Survey 2013, tables FeP.4 and FeP.5"
+    url: "https://mics.ipums.org/mics/resources/enum_materials_pdf/report_mn2013a_eng.pdf"
+    outcome: found
+    why: "15-19 2.56, 20-24 3.00, 25-29 3.21: no change from 2008. Checked on the page image. Ideal none 1.4%, 2.8% of childless women."
+  - date: 2026-12-29
+    tried: "Mongolia MICS 2010 and SISS 2018 reports"
+    url: "https://mics.ipums.org/mics/"
+    outcome: lacks-it
+    why: "No ideal-number table."
+  - date: 2026-12-29
+    tried: "Ukraine MICS 2012, table FP.2"
+    url: "https://mics.ipums.org/mics/resources/enum_materials_pdf/report_ua2012a_eng.pdf"
+    outcome: partial
+    why: "Ideal number by living children only: none 1.8%, mean 1.9. DHS 2007 has it by age."
+    retry: "MICS microdata (UNICEF registration)."
+  - date: 2026-12-29
+    tried: "Serbia MICS 2019, ideal number"
+    url: "https://mics.ipums.org/mics/"
+    outcome: partial
+    why: "The questionnaire asks it (UN5A, UN7A) but the report has no table. Not in the 2014 round."
+    retry: "MICS microdata (UNICEF registration); one round only."
+  - date: 2026-12-29
+    tried: "MICS reports for Kazakhstan 2015 and 2024, Kyrgyzstan 2018 and 2023, Uzbekistan 2021-22, Turkmenistan 2019, Belarus 2012 and 2019, Thailand 2022, Vietnam 2020-21, North Macedonia 2018-19, Montenegro 2018"
+    url: "https://mics.ipums.org/mics/"
+    outcome: lacks-it
+    why: "No ideal or desired number table in any. Read as IPUMS copies because mics.unicef.org gives 403."
+  - date: 2026-12-29
+    tried: "Kazakhstan, second round after 2021"
+    url: "WebSearch"
+    outcome: nothing-found
+    why: "Two Russian wordings over two rounds of searching."
+  - date: 2026-12-29
+    tried: "South Korea census sample 2010, planned children by age"
+    url: "https://lib1.kostat.go.kr/dl_image2/IMG/02/000000005577/SERVICE/000000005577_01.PDF"
+    outcome: blocked
+    why: "Search listed five kostat library PDFs; the host refuses or drops connections from here. KOSIS answers only with a script-driven page."
+    retry: "Open KOSIS in a browser, 2010 census sample, women, planned children by age; export."
+  - date: 2026-12-29
+    tried: "Latvia, desired number by age after 2004"
+    url: "https://www.lm.gov.lv/lv/media/4531/download"
+    outcome: blocked
+    why: "Latvian wording. The welfare ministry report lists a section on existing and desired number; the host timed out twice."
+    retry: "Open the PDF in a browser."
+  - date: 2026-12-29
+    tried: "Romania reproductive health surveys 2004 and 2016, wanted number by age"
+    url: "https://ghdx.healthdata.org/node/511672"
+    outcome: nothing-found
+    why: "Three wordings, two in Romanian. GHDx lists the 2016 survey as tabulations only; the INSMC site search shows no report."
+    retry: "Ask INSMC for the 2016 report."
+  - date: 2026-12-29
+    tried: "New Zealand, wanted or intended number by age"
+    url: "WebSearch"
+    outcome: nothing-found
+    why: "Second wording. Only a 2001 Waikato survey of about 1,000 women, seen in a snippet: 90% in their 20s had or intended children."
+  - date: 2026-12-29
+    tried: "Bulgaria census sample survey 2001 and 2011, desired number by age"
+    url: "https://www.nsi.bg/file/24116/Census2021_Fertility_SampleSurvey.pdf"
+    outcome: nothing-found
+    why: "One Bulgarian wording this time. Results are the 2021 release already logged; no 2011 publication by age."
+  - date: 2026-12-29
+    tried: "Netherlands, CBS Onderzoek Gezinsvorming 2018 or 2023 by age"
+    url: "WebSearch"
+    outcome: nothing-found
+    why: "Third wording. Hits repeat the 2013 article and the NIDI 2022-23 one already logged."
+  - date: 2026-12-29
+    tried: "Sweden SCB Demografiska rapporter 2017:1 (survey 2009), table T9"
+    url: "https://www.scb.se/contentassets/4b33880888364c56b258211e8b27f64b/be0701_2017a01_br_be51br1701.pdf"
+    outcome: partial
+    why: "One round. Childless women answering no: 20-27 1.3%, 28-33 4.1, 34-40 15.4; small groups."
+    retry: "SCB's later survey rounds, if tabulated by age."
+  - date: 2026-12-29
+    tried: "Switzerland EFG 2013, 2018, 2023, finer ages than ten-year"
+    url: "https://www.bfs.admin.ch"
+    outcome: lacks-it
+    why: "Published tables stop at 20-29 and 30-39, already logged."
+  - date: 2026-12-29
+    tried: "France INED Erfi 2005 and Erfi 2 2024, desired number by age"
+    url: "https://www.ined.fr"
+    outcome: blocked
+    why: "ined.fr returned 503 for the page and PDF. Snippets only: under-30s 2.5 to 1.9."
+    retry: "Open the Population et Societes issue in a browser."
+  - date: 2026-12-29
+    tried: "Canada General Social Survey, Laplante and Blouin 2026, values behind the figures"
+    url: "https://www.demographic-research.org/articles/volume/55/12"
+    outcome: lacks-it
+    why: "Predicted probabilities by age are charted only; no replication files on the article page."
+  - date: 2026-12-29
+    tried: "Statistics Canada 89-650-x on fertility intentions"
+    url: "https://www150.statcan.gc.ca/n1/pub/89-650-x/2012001/tbl/tbl01-eng.htm"
+    outcome: blocked
+    why: "403 from a bot check."
+    retry: "Open in a browser."
+next:
+  - "DHS recode files (free registration): ideal none by age, variable V613, for Colombia, India, Philippines, Cambodia and others"
+  - "Bolivia 2016 and 2023 microdata (register at anda.ine.gob.bo, catalogues 28 and 119): ideal none by age"
+  - "Estonia Women's Health survey 2024: ask the University of Tartu women's clinic for I2 and I5 by the 2014 age bands"
+  - "GGS rounds 1 and 2 microdata (registration at ggp-i.org), for a comparison across countries; UK GHS via the UK Data Service"
+  - "In a browser: KOSIS 2010 table by age, Latvia lm.gov.lv media/4531, Statistics Canada 89-650-x, the INED issue on intentions"
+  - "Rosstat 2015 microcensus table 5.2, from a network where the site's certificate is accepted"
+  - "Not reached: Portugal beyond 2013 and 2019, China's annual survey forms, CBOS's 2010 report, Ecuador's 2004 and 2018 reports"
+  - "Peru ENDES 2025 microdata, and childless women separately; Indonesia SUPAS 2025 report"
