@@ -2,13 +2,13 @@
 
 One graph for women with a high school diploma and one for some college (ACS, women not in school, from
 analysis/ACS/outputs/fertility_by_education_us_curves.csv, and _2006_2007.csv for the two years before it). Lines: the
-share of 8th, 10th and 12th graders who ever go on dates (intermediate/mtf_dating_and_later.csv), which is
+share of 8th, 10th and 12th graders who ever go on dates (mtf_series.py), which is
 not split by later education, so both graphs carry the same lines. The _shift5 versions draw dating at age a
 at age a + 5, so dating at 13-19 lies over births at 18-24 of the same birth year.
 
 Births and dating are smoothed (Gaussian: births over age and year, dating over year within each grade,
 then lightly over age) and drawn on a quarter-year grid. Dating between ages 14, 16 and 18 is interpolated
-in a straight line in the years with all three grades; after 2017 only 12th grade is drawn, at 18-19.
+in a straight line in the years with all three grades; after them only 12th grade is drawn, at 18-19.
 
 Also prints the hours a week that students entering college spent at parties in their last school year
 (intermediate/twenge_2019_table1.csv), for the page's Data tab.
@@ -20,6 +20,7 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 from contourpy import contour_generator
+from mtf_series import mtf
 
 from common.paths import intermediate_dir, outputs_dir
 from common.plotting import write_html
@@ -62,7 +63,7 @@ def births(level):
 
 def dating_by_grade():
     """% ever dating, age (14, 16, 18) x survey year, smoothed over years only."""
-    d = pd.read_csv(intermediate_dir("time_use") / "mtf_dating_and_later.csv")
+    d = mtf()
     g = d[d.measure == "dating"].pivot(index="grade", columns="year", values="percent")
     g = pd.DataFrame(smooth(g.values, 1.5, 1), index=g.index + 6, columns=g.columns)
     return g
@@ -138,7 +139,7 @@ def chart(level, path, shift):
                                  line=dict(color="rgba(80,80,80,0.6)", width=1, dash="dot")))
         fig.add_annotation(x=k - a[1], y=a[1], text=str(k), showarrow=False, xanchor="left", xshift=2,
                            bgcolor="rgba(255,255,255,0.6)", font=dict(size=9, color="#444444"))
-    contour_lines(fig, lines, range(35, 86, 10))
+    contour_lines(fig, lines, range(25, 86, 10))
     fig.update_xaxes(range=X, dtick=5, tick0=0, showgrid=False, zeroline=False, constrain="domain",
                      title=dict(text="Birth year", standoff=4))
     fig.update_yaxes(range=ages, dtick=5, tick0=0, showgrid=False, zeroline=False, scaleanchor="x",

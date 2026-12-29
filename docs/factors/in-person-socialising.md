@@ -58,14 +58,16 @@ Young people see their friends in person much less than they did. If phones and 
 | 1980 | 49 | 49 | 46 | 74 | 79 | 72 | 63 | 70 | 77 | 48 | 69 | 80 |
 | 1985 | 46 | 46 | 44 | 76 | 77 | 70 | 63 | 67 | 76 | 52 | 67 | 75 |
 | 1990 | 45 | 44 | 43 | 71 | 74 | 68 | 59 | 64 | 75 | 49 | 65 | 72 |
-| 1993 | 43 | 40 | 39 | 71 | 72 | 64 | 59 | 63 | 70 | 50 | 64 | 66 |
-| 1995 | 42 | 36 | 35 | 70 | 70 | 59 | 59 | 60 | 68 | 50 | 62 | 62 |
+| 1993 | 43 | 40 | 38 | 71 | 72 | 63 | 59 | 63 | 70 | 50 | 64 | 66 |
+| 1995 | 42 | 36 | 36 | 70 | 70 | 59 | 59 | 60 | 68 | 50 | 62 | 62 |
 | 1997 | 37 | 31 | 32 | 69 | 65 | 55 | 56 | 54 | 64 | 47 | 56 | 56 |
-| 1999 | 33 | 27 | 28 | 65 | 59 | 52 | 52 | 49 | 62 | 40 | 49 | 52 |
-| 2001 | 30 | 26 | – | 63 | 58 | – | 50 | 49 | 59 | 35 | 46 | 49 |
-| 2003 | 26 | – | – | 60 | – | – | 45 | – | 54 | 30 | – | 42 |
-| 2005 | – | – | – | – | – | – | – | – | – | – | – | 44 |
-| 2007 | – | – | – | – | – | – | – | – | – | – | – | 46 |
+| 1999 | 33 | 27 | 28 | 65 | 59 | 50 | 52 | 50 | 61 | 40 | 49 | 52 |
+| 2001 | 30 | 26 | *36* | 63 | 57 | 49 | 49 | 48 | 59 | 35 | 45 | 49 |
+| 2003 | 26 | *34* | *30* | 60 | 57 | 40 | 45 | 45 | 54 | 29 | 46 | 42 |
+| 2005 | *34* | *27* | *33* | 60 | 45 | 43 | 43 | 41 | 56 | 30 | 34 | 44 |
+| 2007 | *29* | *30* | – | 46 | 54 | – | 39 | 43 | – | 20 | 41 | 46 |
+| 2009 | *35* | – | – | 58 | – | – | 41 | – | – | 27 | – | – |
+| 2010 | *31* | – | – | 59 | – | – | 39 | – | – | 27 | – | – |
 
 **By survey year (% of students)**
 
@@ -77,30 +79,39 @@ Young people see their friends in person much less than they did. If phones and 
 | 1995 | 49 | 47 | 46 | 75 | 78 | 70 | 64 | 69 | 78 | 50 | 71 | 83 |
 | 2000 | 46 | 47 | 46 | 76 | 79 | 71 | 63 | 66 | 77 | 52 | 68 | 79 |
 | 2005 | 44 | 43 | 43 | 71 | 73 | 70 | 59 | 63 | 75 | 48 | 63 | 73 |
-| 2010 | 41 | 38 | 43 | 70 | 72 | 66 | 58 | 62 | 74 | 48 | 64 | 70 |
-| 2013 | 33 | 31 | 35 | 65 | 65 | 59 | 52 | 54 | 68 | 40 | 56 | 62 |
-| 2017 | 26 | 26 | 28 | 60 | 58 | 52 | 45 | 49 | 62 | 30 | 46 | 52 |
-| 2019 | – | – | – | – | – | – | – | – | 59 | – | – | 49 |
-| 2021 | – | – | – | – | – | – | – | – | 54 | – | – | 42 |
-| 2023 | – | – | – | – | – | – | – | – | – | – | – | 44 |
+| 2010 | 41 | 38 | 44 | 70 | 72 | 65 | 58 | 62 | 73 | 48 | 64 | 70 |
+| 2013 | 33 | 31 | 36 | 65 | 65 | 59 | 52 | 54 | 68 | 40 | 56 | 62 |
+| 2015 | 30 | 27 | 32 | 63 | 59 | 55 | 49 | 50 | 64 | 35 | 49 | 56 |
+| 2017 | 26 | 26 | 28 | 60 | 57 | 50 | 45 | 48 | 61 | 29 | 45 | 52 |
+| 2018 | *35* | *36* | *39* | 59 | 57 | 48 | 41 | 45 | 59 | 27 | 44 | 50 |
+| 2019 | *34* | *34* | *36* | 60 | 57 | 49 | 43 | 45 | 59 | 30 | 46 | 49 |
+| 2020 | *30* | *33* | *35* | 54 | 58 | 50 | 41 | 43 | 54 | 30 | 47 | 47 |
+| 2021 | *29* | *27* | *30* | 46 | 45 | 40 | 39 | 41 | 54 | 20 | 34 | 42 |
+| 2022 | *35* | *33* | *32* | 55 | 55 | 46 | 41 | 44 | 56 | 26 | 40 | 45 |
+| 2023 | *35* | *30* | *33* | 58 | 54 | 43 | 41 | 43 | 56 | 27 | 41 | 44 |
+| 2024 | *31* | *31* | *36* | 59 | 54 | 44 | 39 | 40 | 54 | 27 | 41 | 46 |
 | 2025 | – | – | – | – | – | – | – | – | – | – | – | 46 |
+
+Friends in italics: from 2018, when the answers changed. Don't compare them with earlier years.
 :::
 
 :::{tab-item} Notes
 ```{note}
-Monitoring the Future, 1976–2017 (8th and 10th grades from 1991), as charted in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170), figures reproduced by [Alice Evans](https://www.ggd.world/p/the-global-collapse-of-coupling-and). The yearly values were read off the images, so they are accurate to a few tenths of a point. The article is paywalled; its abstract, table 1 and supplementary tables were read.
+Monitoring the Future, a yearly survey of US students, 1976–2024 (8th and 10th grades from 1991). From 2010 in 12th grade and from 2015 in 8th and 10th, percentages were calculated from the survey's [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35) with its weights; the studies are [listed below](#monitoring-the-future-studies). Earlier values are as charted in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170), figures reproduced by [Alice Evans](https://www.ggd.world/p/the-global-collapse-of-coupling-and). Those were read off the images, so they are accurate to a few tenths of a point. In the years both cover, the two differ by at most 1.8 points, and by under 1 on average. The article is paywalled; its abstract, table 1 and supplementary tables were read.
 
 Dating: students who go out with a date at all, from a question on how often they do so now, not whether they ever have. As charted from Child Trends' tables in a [2020 MAST Center brief](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf). Its 12th-grade line before 1991 looks drawn through only a few years.
 
-After 2017 there is 12th grade only, from two blog charts of the same survey: dating to 2025 from [The Nuance Pill](https://nuancepill.substack.com/p/teen-data-and-the-sex-recession) (mean of boys and girls) and going out to 2021 from [Ryan Burge](https://www.graphsaboutreligion.com/p/high-school-students-are-growing). In the years they share with the earlier series, 1995–2017, they differ by at most 0.7 points for dating and 1.6 for going out. The 2020 and 2021 surveys fell in the pandemic.
+Dating in 12th grade in 2025 is from a chart by [The Nuance Pill](https://nuancepill.substack.com/p/teen-data-and-the-sex-recession) (mean of boys and girls).
+
+Friends from 2018: the answer "Every day" was added above "Almost every day". Both are counted, but the share jumped by 9 to 10 points in every grade that year, so later years are a separate series, left out of the Lexis charts.
+
+The 2020 survey stopped in March, with about a quarter of the usual 12th graders. The 2021 survey fell in the pandemic, and many 12th graders were not shown the friends and parties questions.
 
 Friends: gets together with friends almost every day. Parties: once a month or more. Going out: twice a week or more. Birth year is survey year minus 14, 16 or 18, which is right to within about a year.
 
-Fit was tested by regressing each activity on grade plus either survey year or birth year, 1991–2017, using years and birth years with at least two grades (77 values each). Typical error by survey year and by birth year: friends 1.3 and 1.5 points, parties 1.2 and 2.3, going out 1.3 and 1.8, dating 2.5 and 3.8. Age, year and birth year can't be fully separated, because any two fix the third.
+Fit was tested by regressing each activity on grade plus either survey year or birth year, 1991–2024 (friends to 2017), using years and birth years with at least two grades (98 values each, 77 for friends). Typical error by survey year and by birth year: friends 1.4 and 1.4 points, parties 1.8 and 3.0, going out 1.2 and 1.8, dating 2.6 and 3.9. Age, year and birth year can't be fully separated, because any two fix the third.
 
 The Lexis charts start in 1991, when all three grades are covered. Each band is one grade, drawn two years tall.
-
-Friends, parties and the younger grades stop in 2017 because later microdata need a login.
 ```
 :::
 
@@ -108,9 +119,11 @@ Friends, parties and the younger grades stop in 2017 because later microdata nee
 
 Since 2010 the change runs mostly straight up by survey year, and slants along the diagonals by birth year. In all three grades and all four activities, the fall was under way by 2012 and large by 2014, although the 18-year-olds were born four years before the 14-year-olds. Parties, going out and dating clearly fit the survey year better than the birth year. For seeing friends almost daily, the two fit about equally well, because before 2010 it had already been slipping among the younger grades while 12th graders changed little.
 
+The fall slowed sharply after 2017. Dating had been dropping by nearly 3 points a year since 2010 in every grade, and from 2017 to 2024 it dropped by less than 1. Parties barely changed among 8th graders. Most activities dipped in the pandemic year of 2021 and ended 2024 slightly below 2019, so teenagers have settled at a much lower level than in 2010 instead of returning to it. Seeing friends has also drifted down since 2018.
+
 Dating lost the most percentage points, and it matters most for births because it is the step towards forming a couple. The share of 12th graders who ever go on dates went from 86% in 1991 to 70% in 2010 and 52% in 2017. It has been about 45% since 2022, so the fall has stopped but not reversed. Among 12th graders it was already falling in the 1990s, before smartphones, and fell nearly three times as fast from 2010 to 2017. Some of it may be a change of words, because the [brief that charts it](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf) notes that newer generations may use different terms for dating.
 
-The same people also changed as they aged. Of those born in 1995, 42% saw friends almost daily in 8th grade but only 35% did by 12th, while those born in 1985 barely changed between the same grades. This suggests that something changed for all teenagers in the early 2010s, more than that one generation behaved differently from the last. The timing fits smartphones, but would fit anything else that reached teenagers in those years.
+The same people also changed as they aged. Of those born in 1995, 42% saw friends almost daily in 8th grade but only 36% did by 12th, while those born in 1985 barely changed between the same grades. This suggests that something changed for all teenagers in the early 2010s, more than that one generation behaved differently from the last. The timing fits smartphones, but would fit anything else that reached teenagers in those years.
 
 ## How often teenagers date and go out
 
@@ -291,11 +304,11 @@ All women: births and couples for 2006 to 2024, every year, including women in s
 
 Couples: the same survey, women living with a husband, or with an unmarried partner where one of the two is the household's reference person. Couples living in someone else's home, such as with parents, are missed, so the shares are too low: the Current Population Survey ([Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html)), which counts them, has 20% of women aged 18–24 in a couple in 2023 against 15% here, and 59% against 54% at 25–34. From 2019 to 2021 the share here rose by 1 to 3 points at 18–34, which the Current Population Survey does not show; the relationship question changed in 2019, and response was low in 2020. By education, the survey years and women covered are the same as for births. 2020 is the Census Bureau's [experimental release](https://www.census.gov/programs-surveys/acs/data/experimental-data/2020-1-year-pums.html).
 
-Dating: Monitoring the Future, as in the first charts on this page. It covers boys and girls together, and all students whatever education they went on to, so the high school and some college charts carry the same dating lines.
+Dating: Monitoring the Future, as in the first charts on this page ([studies used](#monitoring-the-future-studies)). It covers boys and girls together, and all students whatever education they went on to, so the high school and some college charts carry the same dating lines.
 
 College hours: students entering college, reporting on their last year in high school, 1995–2016 (from 2000 in the line charts), from table 1 of [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170). That survey has no dating question in the table. Years before 2010 are five-year averages, drawn at the middle of each period. Birth year is survey year minus age, so it can be a year out.
 
-The charts start with people born in 1980. In each log chart equal slopes are equal percentage changes, in every panel. The college hours panel covers a wider ratio, so it is taller. In the "5 years earlier" charts, dating at 13–19 is drawn at 18–24 for the same birth year. Births are smoothed over neighbouring ages and years, and dating over neighbouring years within each grade. Dating between ages 14, 16 and 18 is interpolated, and after 2017 covers 12th grade only. The Data tab gives values without this smoothing.
+The charts start with people born in 1980. In each log chart equal slopes are equal percentage changes, in every panel. The college hours panel covers a wider ratio, so it is taller. In the "5 years earlier" charts, dating at 13–19 is drawn at 18–24 for the same birth year. Births are smoothed over neighbouring ages and years, and dating over neighbouring years within each grade. Dating between ages 14, 16 and 18 is interpolated. The Data tab gives values without this smoothing.
 ```
 :::
 
@@ -308,6 +321,8 @@ So far this looks more like women having children later than having fewer. The g
 Births also started falling first. Among women with a high school diploma, births at 20–22 fell by about a fifth between those born in 1988 and in 1992, while dating barely changed. The fall began at about the same time, around 2008, at each age from 20 to 25, which points to something that happened then, such as the recession, more than to a change in how one generation grew up. Less dating may have added to the fall later, but it cannot explain how it began.
 
 Dating less at school has not led to fewer couples in the early 20s. The share of women living with a partner at 20–22 fell for those born up to about 1993, but has been level since, even though dating dropped most after that. A second US survey agrees that it stopped falling around 2016, but shows no rise since, so the small rise at 25 in the charts is probably not real. From 2015 to 2024, about two-thirds to three-quarters of the fall in births at 20–22 was among women not living with a partner, whose birth rate roughly halved. In percentage terms, births at 20 fell faster than dating did: by about a half among women with some college and two-fifths among those with a high school diploma between those born in 1993 and in 2003, against about a third for dating at 14 or 18. Births to women not living with a partner are where less dating would be expected to show, because they come from relationships that have not become a shared home. Birth rates fell among women living with a partner too, which less dating at school does not explain.
+
+As dating fell, fewer 12th graders also came to expect marriage and children, girls especially. See [teenagers' expectations of marriage and children](marriage-and-children-expectations.md).
 
 ## Other countries and later years
 
@@ -620,3 +635,35 @@ Hudson and Moscoso Boedo: taken from notes on the abstract and introduction of t
 ```
 
 Taken together, less time with friends is a plausible part of the fall in births among teenagers and people in their early twenties, where the evidence is strongest. It is weaker for the late twenties, because neither study of births finds an effect at 25–29. The fall in meeting friends at those ages is real, but it may come from the same changes that reduced births and not be a cause of them.
+
+## Monitoring the Future studies
+
+The survey files used on this page, from the Inter-university Consortium for Political and Social Research (ICPSR).
+
+:::{dropdown} 25 studies
+- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2011). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2010. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR30985.v1](https://doi.org/10.3886/ICPSR30985.v1)
+- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2012). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2011. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR34409.v2](https://doi.org/10.3886/ICPSR34409.v2)
+- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2013). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2012. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR34861.v3](https://doi.org/10.3886/ICPSR34861.v3)
+- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2014). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2013. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR35218.v2](https://doi.org/10.3886/ICPSR35218.v2)
+- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Miech, Richard A. (2015). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2014. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR36263.v3](https://doi.org/10.3886/ICPSR36263.v3)
+- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Miech, Richard A. (2016). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2015. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR36408.v1](https://doi.org/10.3886/ICPSR36408.v1)
+- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Miech, Richard A. (2017). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2016. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR36798.v1](https://doi.org/10.3886/ICPSR36798.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2018). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2017. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37182.v1](https://doi.org/10.3886/ICPSR37182.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2019). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2018. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37416.v1](https://doi.org/10.3886/ICPSR37416.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2020). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2019. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37841.v1](https://doi.org/10.3886/ICPSR37841.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2021). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2020. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38156.v1](https://doi.org/10.3886/ICPSR38156.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2022). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2021. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38503.v1](https://doi.org/10.3886/ICPSR38503.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2023). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2022. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38882.v1](https://doi.org/10.3886/ICPSR38882.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Patrick, Megan E. (2024). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2023. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR39172.v1](https://doi.org/10.3886/ICPSR39172.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Patrick, Megan E.; O'Malley, Patrick M. (2025). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2024. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR39444.v2](https://doi.org/10.3886/ICPSR39444.v2)
+- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Miech, Richard A (2016). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2015. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR36407.v1](https://doi.org/10.3886/ICPSR36407.v1)
+- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Miech, Richard A (2017). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2016. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR36799.v1](https://doi.org/10.3886/ICPSR36799.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2018). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2017. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37183.v1](https://doi.org/10.3886/ICPSR37183.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2019). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2018. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37415.v1](https://doi.org/10.3886/ICPSR37415.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2020). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2019. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37842.v1](https://doi.org/10.3886/ICPSR37842.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2021). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2020. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38189.v1](https://doi.org/10.3886/ICPSR38189.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2022). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2021. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38502.v1](https://doi.org/10.3886/ICPSR38502.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2023). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2022. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38883.v1](https://doi.org/10.3886/ICPSR38883.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Patrick, Megan E. (2024). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2023. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR39171.v1](https://doi.org/10.3886/ICPSR39171.v1)
+- Miech, Richard A.; Johnston, Lloyd D.; Patrick, Megan E.; O'Malley, Patrick M. (2025). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2024. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR39445.v2](https://doi.org/10.3886/ICPSR39445.v2)
+:::
