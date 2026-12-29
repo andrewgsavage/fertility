@@ -1,0 +1,17 @@
+measure,countries,n,r,p
+"ideal is no children, 18-34",all,25,-0.48,0.02
+"ideal is no children, 18-34",outside Eastern Europe,16,-0.05,0.86
+"ideal is no children, 18-34",Eastern Europe,9,-0.63,0.07
+"ideal is no children, 18-34",within groups,25,-0.17,0.41
+"ideal is no children, 50+",all,25,-0.47,0.02
+"ideal is no children, 50+",outside Eastern Europe,16,-0.34,0.2
+"ideal is no children, 50+",Eastern Europe,9,-0.56,0.12
+"ideal is no children, 50+",within groups,25,-0.41,0.04
+"mean ideal, 18-34",all,25,0.16,0.46
+"mean ideal, 18-34",outside Eastern Europe,16,0.36,0.17
+"mean ideal, 18-34",Eastern Europe,9,-0.36,0.34
+"mean ideal, 18-34",within groups,25,0.0,0.99
+"children interfere with parents' freedom, 18-34",all,24,-0.15,0.47
+"children interfere with parents' freedom, 18-34",outside Eastern Europe,15,-0.24,0.38
+"children interfere with parents' freedom, 18-34",Eastern Europe,9,0.07,0.85
+"children interfere with parents' freedom, 18-34",within groups,24,-0.1,0.64

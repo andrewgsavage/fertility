@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Adults born since about 1990 still give an average ideal family size above two in the US and almost all of Europe. Ideals have fallen among young adults in some European countries, most clearly Finland, but not in others such as Germany and Austria. Lower ideals therefore can't be a general explanation for the decline, although they may be in Finland. The share of young women who [want no children at all](#young-women-who-want-no-children) has, however, risen wherever it has been measured since 2010, so preferences may matter more through childlessness than through family size. See the [factors table](index.md).
+Adults born since about 1990 still give an average ideal family size above two in the US and almost all of Europe. Ideals have fallen among young adults in some European countries, most clearly Finland, but not in others such as Germany and Austria. Lower ideals therefore can't be a general explanation for the decline, although they may be in Finland. The share of young women who [want no children at all](#young-women-who-want-no-children) has, however, risen in many countries since 2010, so preferences may matter more through childlessness than through family size, though this does not explain why births fell more in some countries than in others. See the [factors table](index.md).
 
 ## Proposed mechanism
 
@@ -221,9 +221,74 @@ IPSS, [16th Japanese National Fertility Survey report](https://www.ipss.go.jp/ps
 
 ::::
 
+### Across 25 high-income countries
+
+Few young adults say the ideal family has no children, but the share rose between 2012 and 2022, from about 0.5% to 2% on average. It reached about 5% in Finland, France, the Netherlands and Spain, and barely changed in most of Eastern Europe. The average ideal fell by less than a tenth of a child. This question is about families in general, so it probably understates how many want no children themselves.
+
+These shifts do not explain why births fell more in some countries than in others. Births did fall more where the share choosing no children rose more, but that mostly reflects the difference between Eastern Europe, where births mostly held up or rose, and the rest: among the other countries there is no link. The pattern is also as strong for the ideals of people over 50, which cannot be driving today's births. Nor did births fall clearly more where young adults became more likely to say children interfere with their parents' freedom, a view that spread in most countries. A shift shared by all countries could still have contributed to the common decline, which this comparison cannot test.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/issp_ideals_change.html" style="width: 100%; height: 760px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Against births
+```{raw} html
+<iframe src="../_static/surveys/issp_ideals_vs_births.html" style="width: 100%; height: 620px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Ideal is no children (%) and mean ideal number, ages 18–34**
+
+| Country | None, women 2012 | None, women 2022 | None, all 2012 | None, all 2022 | Mean, all 2012 | Mean, all 2022 |
+|---|--:|--:|--:|--:|--:|--:|
+| Australia | 0.0 | 0.6 | 0.6 | 2.5 | 2.50 | 2.27 |
+| Austria | 0.0 | 1.2 | 0.4 | 1.9 | 2.16 | 2.20 |
+| Bulgaria | 0.0 | 0.0 | 0.6 | 0.4 | 2.08 | 1.84 |
+| Croatia | 0.6 | 1.3 | 0.3 | 0.6 | 2.50 | 2.33 |
+| Czech Republic | 0.0 | 1.2 | 1.3 | 0.6 | 1.91 | 1.90 |
+| Denmark | 0.6 | 2.8 | 0.5 | 3.4 | 2.44 | 2.31 |
+| Finland | 0.0 | 6.0 | 1.4 | 5.1 | 2.39 | 2.20 |
+| France | 0.0 | 4.7 | 0.4 | 5.5 | 2.40 | 2.19 |
+| Germany | 0.0 | 3.7 | 0.1 | 2.6 | 2.27 | 2.26 |
+| Hungary | 2.3 | 3.0 | 3.2 | 1.5 | 1.99 | 2.23 |
+| Iceland | 0.0 | 0.0 | 0.0 | 1.8 | 2.77 | 2.67 |
+| India | 0.0 | 0.0 | 0.0 | 0.0 | 2.03 | 2.38 |
+| Israel | 1.1 | 0.0 | 0.6 | 0.2 | 3.54 | 3.67 |
+| Japan | 0.9 | 0.8 | 0.9 | 2.0 | 2.48 | 2.32 |
+| Lithuania | 0.0 | 0.0 | 0.0 | 0.5 | 2.24 | 2.26 |
+| Netherlands | 0.6 | 5.6 | 0.4 | 5.4 | 2.44 | 2.09 |
+| Norway | 0.5 | 2.6 | 0.9 | 1.5 | 2.48 | 2.36 |
+| Philippines | 0.0 | 0.0 | 0.0 | 0.2 | 2.90 | 2.99 |
+| Poland | 0.0 | 0.0 | 0.0 | 0.0 | 2.48 | 2.37 |
+| Russia | 0.0 | 0.9 | 0.0 | 0.7 | 2.12 | 2.35 |
+| Slovakia | 0.0 | 0.0 | 0.0 | 0.0 | 2.17 | 2.05 |
+| Slovenia | 0.9 | 0.0 | 0.5 | 0.0 | 2.38 | 2.32 |
+| South Africa | 0.1 | 0.7 | 0.0 | 0.9 | 3.16 | 3.24 |
+| Spain | 0.0 | 4.3 | 0.2 | 5.4 | 2.27 | 2.09 |
+| Sweden | 0.0 | 0.8 | 0.0 | 1.4 | 2.43 | 2.36 |
+| Switzerland | 0.0 | 2.2 | 0.4 | 2.3 | 2.39 | 2.26 |
+| Taiwan | 0.3 | 3.1 | 0.3 | 2.2 | 2.17 | 2.02 |
+| United States | 0.4 | 1.7 | 0.5 | 1.0 | 2.57 | 2.74 |
+:::
+
+:::{tab-item} Notes
+```{note}
+International Social Survey Programme, [Family and Changing Gender Roles I–V cumulation](https://doi.org/10.4232/1.14750) (GESIS ZA8795), 2012 and 2022 modules, weighted; 2022-module fieldwork ran from 2021 to 2025. "All in all, what do you think is the ideal number of children for a family to have?" ([2022 source questionnaire](https://issp.org/wp-content/uploads/2023/12/ISSP2022_final-source-questionnaire.pdf), item R6, marked as repeated from 2012; the 2012 questionnaire was not read). 7 or more counts as 7, and missing answers are excluded. Samples are mostly 100–300 women and a similar number of men per country and year. Intervals are 95% and allow for weights but not clustering. The average gives 25 countries equal weight, leaving out India, the Philippines and South Africa. Many countries changed survey method between the waves, and the rise in choosing no children is mostly in countries using self-completion in 2022.
+
+Births: change in the total fertility rate 2012–2023, [UN World Population Prospects 2024](https://population.un.org/wpp/downloads). Correlation with the change in the share choosing no children: −0.48 (p = 0.02) in 25 countries, −0.05 in the 16 outside Eastern Europe, −0.47 using ideals at 50 and over. With the change in agreeing that "having children interferes too much with the freedom of parents" (item R4a): −0.15 (p = 0.47, 24 countries). p values are from permutations. With the change in mean ideal: 0.16 (p = 0.46).
+```
+:::
+
+::::
+
 ### Other countries
 
-Surveys elsewhere point the same way, though most have only one or two comparable points. In Finland, as above, the share of 25-year-olds whose ideal is no children rose from almost none to about a fifth. In France, the share of adults aged 18–49 who want no children doubled between 2005 and 2024, to 12%. Pew found a rising share of childless Americans under 50 who expect never to have children. In Korea in 2024, nearly half of women aged 19–49 without a spouse had no plan to have children, with no comparable earlier figure. Across the EU, by contrast, about 4% of women of childbearing age in 2006, and at most 8% of women aged 15–24 in 2011, gave no children as their personal ideal; no later survey has published the same share for young women.
+Surveys elsewhere point the same way, though most have only one or two comparable points. In Finland, as above, the share of 25-year-olds whose ideal is no children rose from almost none to about a fifth. In France, the share of adults aged 18–49 who want no children doubled between 2005 and 2024, to 12%. Pew found a rising share of childless Americans under 50 who expect never to have children. In Korea in 2024, nearly half of women aged 19–49 without a spouse had no plan to have children, with no comparable earlier figure. Across the EU, by contrast, about 4% of women of childbearing age in 2006, and at most 8% of women aged 15–24 in 2011, gave no children as their personal ideal.
 
 | Country | Survey | Group | Earlier | Later |
 |---|---|---|--:|--:|
@@ -238,4 +303,4 @@ Surveys elsewhere point the same way, though most have only one or two comparabl
 Finland: Golovina et al. 2024, as in the Finland note above. US: Pew Research Center, [The experiences of U.S. adults who don't have children](https://www.pewresearch.org/social-trends/2024/07/25/the-experiences-of-u-s-adults-who-dont-have-children/) (2024), and [2021 short read](https://www.pewresearch.org/short-reads/2021/11/19/growing-share-of-childless-adults-in-u-s-dont-expect-to-ever-have-children/) (44% in 2021); "not too" or "not at all likely", both sexes. Korea: KIHASA, [2024 Family and Fertility Survey](https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627), Table 5-25, respondents without a spouse (96% never married); men 30.0%, both sexes at 19–24 26.0%, 25–29 29.3%, 30–34 30.6%; mean planned children of those planning any 1.54. The 2021 survey asked plans only of those ever married. France: Bouchet-Valat & Toulemon 2025, as in the Europe note; women and men together. EU-25 2006: M R Testa, [Childbearing preferences and family issues in Europe](https://www.austriaca.at/0xc1aa5576%200x0017f0e8.pdf), Vienna Yearbook of Population Research 2007 (Special Eurobarometer 253; Austria 11%); the full Eurobarometer report has country values by age but was not reached. Europe 2011: M R Testa, [Family sizes in Europe](https://www.oeaw.ac.at/fileadmin/subsites/Institute/VID/PDF/Publications/EDRP/edrp_2012_02.pdf) (2012), Table A.2.6, read from the page image: Finland 8%, Austria, Germany and the Netherlands 6%, Czechia and the UK 3%, Denmark 2%, Estonia 0%, with 44–97 respondents per country.
 ```
 
-Rising intended childlessness among young women, rather than smaller ideal families, appears to be where changing preferences most plausibly contribute to the decline since 2010.
+Rising intended childlessness among young women, rather than smaller ideal families, appears to be where changing preferences most plausibly contribute to the decline since 2010, but the comparison across countries does not show that it did.
