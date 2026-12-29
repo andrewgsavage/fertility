@@ -35,6 +35,7 @@ NOT_ENTRY_POINTS = {
     "analysis/FT/scripts/google_trends_app_stores.py",  # downloads data; not part of regenerating outputs
     "analysis/google_trends/scripts/height_surgery.py",  # downloads data; not part of regenerating outputs
     "analysis/time_use/scripts/mtf_yearly_percentages.py",  # run by a person, on ICPSR files agents may not open
+    "analysis/time_use/scripts/mtf_series.py",  # imported by the chart scripts
     "analysis/time_use/scripts/fetch_socialising.py",  # downloads data; not part of regenerating outputs
 }
 

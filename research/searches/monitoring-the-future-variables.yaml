@@ -106,5 +106,17 @@ attempts:
     why: >-
       Downloads by script. Births and rates at 15-17, 18-19 and 15-19 by state. Stops at 2019. Rates fell from about
       2007 in all four regions, so region can't separate timings.
+  - date: 2026-12-29
+    tried: Published figures to check the marriage and children percentages against (Pew Research Center, November 2025)
+    url: https://www.pewresearch.org/short-reads/2025/11/14/12th-grade-girls-are-less-likely-than-boys-to-say-they-want-to-get-married-someday/
+    outcome: found
+    why: >-
+      2023 only. Expect to marry, girls 61% and boys 74%, the same as our table; all students 67% against 66%. Very
+      likely to want children 48% against 47%. No sex split for children, and no years between 1993 and 2023.
+  - date: 2026-12-29
+    tried: DataCite API for the ICPSR studies' citation details
+    url: https://api.datacite.org/dois/10.3886/icpsr37416.v1
+    outcome: found
+    why: Authors, title, year and version DOI for all 25 studies, without a request to ICPSR's site.
 next: >-
   12th-grade names before 2000; the 2025 files; what changed in the 12th-grade loneliness item in 2016.

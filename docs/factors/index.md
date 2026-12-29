@@ -104,8 +104,8 @@ A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the 
 | [Home size](housing.md) | Too few bedrooms for another child | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
 | Childcare costs | Expensive formal childcare raises the cost of combining work and children | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
 | Cost of raising children | Rising spending per child (education, activities, "intensive parenting") | ✗ | ✗ | ✗ | ✗ ✗ | ✓ | ✓ |
-| Income level | Higher income makes children more affordable but also raises the cost of time spent on them | ✗ | ✓ | ✓ | ✓ ✓ | ? | ? |
-| Economic uncertainty | Recessions and insecure prospects lead couples to postpone births | ✗ | ? | ? | ✓ ? | ✓ | ✓ |
+| [Income level](income.md) | Higher income makes children more affordable but also raises the cost of time spent on them | ✗ | ✓ | ✓ | ✓ ✓ | ? | ? |
+| [Economic uncertainty](income.md) | Recessions and insecure prospects lead couples to postpone births | ✗ | ? | ? | ✓ ? | ✓ | ✓ |
 | **Policy and the state** | | | | | | | |
 | [Parental leave](parental-leave.md) | Length and pay of leave around a birth | ✗ | ? | ? | ? ? | ? | ✓ |
 | [Child benefits and tax credits](child-benefits.md) | Cash support per child lowers the net cost of each child | ✗ | ✓ | ✓ | ? ✓ | ✓ | ✓ |

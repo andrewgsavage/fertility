@@ -1,0 +1,18 @@
+id: seoul-youth-sexual-culture-2021
+type: survey
+title: "Fifth survey of youth sexual culture, 2021"
+publisher: "Aha Sexuality Education and Counseling Center for Youth"
+url: https://ahacenter.kr/wp-content/uploads/2023/06/2021-%EC%B2%AD%EC%86%8C%EB%85%84-%EC%84%B1%EB%AC%B8%ED%99%94-%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC-.pdf
+oa: gold
+countries:
+- KOR
+period:
+- 2004
+- 2021
+factors:
+- smartphones
+no_measurable: "Reports evenings out, time with friends or dating among pupils; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+notes: "Seoul only; trend table 3-2-2-6 covers high school pupils. Response options changed in 2013."
+accessed: '2026-12-29'

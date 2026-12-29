@@ -180,9 +180,3 @@ Each row is one source's verdict on one cell of the [factor table](index.md), ag
 ```{sources}
 :factor: smartphones
 ```
-
-```{toctree}
-:hidden:
-
-in-person-socialising
-```

@@ -63,7 +63,7 @@ def chart(level, path, college):
                (18, 44), dict(colorscale="RdYlBu", reversescale=True), (25, 150, 25), (25, 75, 125), "",
                "Births per 1,000 women", "%{z:.0f} births per 1,000"),
               ("Go on dates, all school students", dating(), (13, 19), dict(colorscale="YlGn"),
-               (35, 85, 10), (45, 65), "%", "% who go on dates", "%{z:.0f}% go on dates")]
+               (25, 85, 10), (45, 65), "%", "% who go on dates", "%{z:.0f}% go on dates")]
     if college:
         panels.append(("Hours a week at parties, students entering college", college_parties(), (17, 19), None,
                        (1, 6, 1), (), "", "Hours a week at parties", "%{z:.1f} hours a week at parties"))
