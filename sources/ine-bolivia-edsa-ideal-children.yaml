@@ -1,0 +1,19 @@
+id: ine-bolivia-edsa-ideal-children
+type: dataset
+title: Fecundidad y maternidad, una mirada a la transición demográfica en Bolivia, EDSA 2023
+publisher: Instituto Nacional de Estadística, Bolivia
+url: https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf
+oa: gold
+countries:
+- BOL
+period:
+- 2008
+- 2023
+scripts:
+- analysis/SURVEYS/scripts/bolivia_chile_wanted_children.py
+factors:
+- ideal-family-size
+measurables:
+- fertility-intentions
+notes: Average ideal number by five-year age, 2008, 2016 and 2023, all women. Ideal none by number of children only; the microdata needs an account at anda.ine.gob.bo.
+accessed: 2026-12-29

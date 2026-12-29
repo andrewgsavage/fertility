@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Adults born since about 1990 still give an average ideal family size above two in the US and almost all of Europe. Ideals have fallen among young adults in some European countries, most clearly Finland, but not in others such as Germany and Austria. Lower ideals therefore can't be a general explanation for the decline, although they may be in Finland. The share of young women who [want no children at all](#young-women-who-want-no-children) has, however, risen in almost every survey that has measured it since 2010, so preferences may matter more through childlessness than through family size, though this does not explain why births fell more in some countries than in others. See the [factors table](index.md).
+Adults born since about 1990 still give an average ideal family size above two in the US and almost all of Europe. Ideals have fallen among young adults in some European countries, most clearly Finland and Russia, but not in others such as Germany and Austria. Lower ideals therefore can't be a general explanation for the decline, although they may be in Finland. The share of young women who [want no children at all](#young-women-who-want-no-children) has, however, risen in almost every survey that has measured it since 2010, so in the US and most of Europe preferences may matter more through childlessness than through family size. In Russia, Peru, Bolivia and Chile, however, the average number wanted by young adults has fallen too. None of this explains why births fell more in some high-income countries than in others. See the [factors table](index.md).
 
 ## Proposed mechanism
 
@@ -117,6 +117,61 @@ In Finland women's average ideal at age 30 fell in each cohort from those born i
 ```{note}
 2018 by age: V Berg, [Lapsilukuihanteet ... Suomessa 2018](https://www.vaestoliitto.fi/uploads/2020/12/bb15d079-venlaberg_lapsilukuihanteet_160518_julk.pdf), Väestöliitto, n = 2,638 aged 20–59: ages 20–29 1.84, childless 1.70. Cohort figures: K Golovina et al., [Birth cohort changes in fertility ideals](https://doi.org/10.1093/esr/jcad048), European Sociological Review 40(2), 2024, Family Barometers 2007, 2008, 2010, 2014, 2015 and 2018, from the article text. Women's mean ideal at 30: born 1970–74 2.4, 1975–79 2.2, 1980–89 1.9. Ideal of no children at 25: born 1975–79 2% of women and 4% of men, born 1990–94 21% and 26%.
 ```
+
+### Russia
+
+In Russia the number of children women say they want fell at every age between 2012 and 2022, and most among those under 30, where it dropped by about 0.3. The question asks how many they would have if they had all the conditions they need, so the fall suggests that young women want smaller families, not only that they feel less able to afford them. Women under 25 now want slightly fewer than two on average.
+
+Few want none: about 2% in both 2017 and 2022, so the change is mostly towards smaller families: more want one child and fewer want three. Births fell by a similar amount, from about 1.7 to 1.4 per woman, which is consistent with lower preferences contributing. However, births rose until 2015 while desired numbers were already lower by 2017, and a [smaller international survey](#across-25-high-income-countries) that asks about families in general found the ideal of young Russians rising over the same years.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/rus_desired_mean.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Women, average desired number**
+
+| Year | 18–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| 2012 | 2.21 | 2.30 | 2.34 | 2.33 | 2.25 |
+| 2017 | 2.03 | 2.17 | 2.29 | 2.22 | 2.03 |
+| 2022 | 1.89 | 2.03 | 2.15 | 2.14 | 1.98 |
+
+**Women, average expected number**
+
+| Year | 18–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| 2017 | 1.93 | 2.03 | 2.07 | 1.88 | 1.58 |
+| 2022 | 1.80 | 1.95 | 1.99 | 1.91 | 1.64 |
+
+**Men, average desired number**
+
+| Year | 18–24 | 25–29 | 30–34 | 35–39 | 40–60 |
+|---|--:|--:|--:|--:|--:|
+| 2012 | 2.14 | 2.30 | 2.38 | 2.38 | 2.31 |
+| 2017 | 1.94 | 2.13 | 2.25 | 2.25 | 2.15 |
+| 2022 | 1.84 | 1.92 | 2.07 | 2.11 | 2.08 |
+
+**Men, average expected number**
+
+| Year | 18–24 | 25–29 | 30–34 | 35–39 | 40–60 |
+|---|--:|--:|--:|--:|--:|
+| 2012 | 1.93 | 2.02 | 2.08 | 1.99 | 1.82 |
+| 2017 | 1.85 | 1.99 | 2.05 | 2.00 | 1.78 |
+| 2022 | 1.80 | 1.84 | 1.99 | 1.95 | 1.77 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Rosstat, sample survey of reproductive plans (RPN): 2012 from T Gudkova, [Reproductive intentions of Russians](https://doi.org/10.17323/demreview.v6i4.10428), Demographic Review 6(4), 2019, tables 1 and 2 ([PDF](https://demreview.hse.ru/article/download/10428/11755)), and table 34 of the [2017](https://web.archive.org/web/2019id_/http://www.gks.ru/free_doc/new_site/RPN17/PublishData/Reports/Files/tab-34.pdf) and [2022](https://web.archive.org/web/2024id_/https://rosstat.gov.ru/free_doc/new_site/RPN22/PublishData/Reports/Files/tab-34.pdf) results (archived copies). Women aged 18–44 and men aged 18–60, about 10,000 people in 2012 and 15,000 in 2017. The 2022 form asks "how many children in total (including those you have) would you like to have, if you had all the necessary conditions for this?", then how many the person intends to have. Gudkova says the 2012 and 2017 wording is the same; the 2017 form was not read. "Hard to say" was 5% of women in 2017 and 2% in 2022 for the desired number. No figures by age are published for wanting none. Women's expected number in 2012 is left out because the paper's figures for that year equal Rosstat's for 2017, so its columns appear to be swapped. The vertical axis doesn't start at zero. Births per woman: World Bank [SP.DYN.TFRT.IN](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN).
+```
+:::
+
+::::
 
 ## Young women who want no children
 
@@ -261,6 +316,322 @@ IPSS, [16th Japanese National Fertility Survey report](https://www.ipss.go.jp/ps
 
 ::::
 
+### South Korea
+
+South Korea's census asked unmarried people about having children for the first time in 2025. Almost half of never-married women in their twenties had no plan or intention to have a child, and more than half of those in their thirties, against about a third and two-fifths of men. These are plans rather than wishes, so they also reflect whether people expect to marry or can afford a child.
+
+Only married women can be followed over time. The number of children they expected fell at every age between 2015 and 2020, by about a quarter of a child at 25–34. Since then it has hardly changed below 40, because women have had fewer children by each age but plan more. That suggests postponement rather than a lower target, although a wider question in 2025 may explain some of it. The share of childless married women planning none rose from 37% in 2015 to 56% in 2025, but the earlier figures aren't broken down by age, so an older childless group could account for part of the rise.
+
+::::{tab-set}
+
+:::{tab-item} Never married, 2025
+```{raw} html
+<iframe src="../_static/surveys/kor_census_no_plan.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Expected children
+```{raw} html
+<iframe src="../_static/surveys/kor_census_expected_children.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Never married, % with no plan or intention to have children, 2025**
+
+| Sex | 19–29 | 30–39 | 40–49 |
+|---|--:|--:|--:|
+| Women | 46.4 | 54.1 | 96.1 |
+| Men | 35.3 | 39.9 | 86.9 |
+
+**Ever-married women, children born plus planned**
+
+| Year | 25–29 | 30–34 | 35–39 | 40–44 | 45–49 |
+|---|--:|--:|--:|--:|--:|
+| 2015 | 1.72 | 1.76 | 1.82 | 1.83 | 1.89 |
+| 2020 | 1.46 | 1.51 | 1.64 | 1.74 | 1.77 |
+| 2025 | 1.43 | 1.51 | 1.60 | 1.58 | 1.72 |
+
+**Ever-married women, children born**
+
+| Year | 25–29 | 30–34 | 35–39 | 40–44 | 45–49 |
+|---|--:|--:|--:|--:|--:|
+| 2015 | 0.82 | 1.21 | 1.64 | 1.79 | 1.89 |
+| 2020 | 0.72 | 1.03 | 1.47 | 1.70 | 1.77 |
+| 2025 | 0.52 | 0.82 | 1.26 | 1.53 | 1.69 |
+
+**Ever-married women, further children planned**
+
+| Year | 25–29 | 30–34 | 35–39 | 40–44 | 45–49 |
+|---|--:|--:|--:|--:|--:|
+| 2015 | 0.90 | 0.55 | 0.18 | 0.03 | 0.00 |
+| 2020 | 0.73 | 0.47 | 0.17 | 0.05 | 0.01 |
+| 2025 | 0.91 | 0.69 | 0.33 | 0.05 | 0.03 |
+
+**Childless ever-married women, % planning no children**
+
+| Year | Ages | % |
+|---|---|--:|
+| 2015 | 15–49 | 37.2 |
+| 2020 | 15–49 | 52.8 |
+| 2025 | 19–49 | 55.9 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Ministry of Data and Statistics (formerly Statistics Korea), Population and Housing Census sample form, a 20% sample of households: [2025 release](https://mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=8), table 11 and annex tables 4–6, and [2020 release](https://kiri.or.kr/PDF/weeklytrend/20211206/trend20211206_8.pdf), tables 6 and 7, which also gives 2015. 2025 shares and means are calculated from the published counts, with three or more planned children counted as three; they match the published means for women in their 30s and 40s. Ever-married includes divorced and widowed. Until 2020 only ever-married women were asked. In 2025 the item covered plans or intentions of everyone aged 19–49, and even women aged 45–49 reported more plans than in 2020. For all ever-married women aged 15–49, expected children were [1.91 in 2005 and 1.96 in 2010](https://www.korea.kr/news/policyNewsView.do?newsId=148720159), then 1.83 in 2015 and 1.68 in 2020; no age split was found for 2010. The vertical axis of the expected children chart doesn't start at zero.
+```
+:::
+
+::::
+
+### Taiwan
+
+In Taiwan the share of women who don't want children rose at every age between 2019 and 2024, and most among the youngest, from just under a third to almost half of those aged 15–24. The same women account for part of it: those aged 25–34 in 2024 were mostly in their twenties in 2019, when a smaller share of either age group wanted none. So women appear to have changed their minds, rather than only being replaced by a generation with different views. However, the share also rose among women past childbearing age, which suggests that some of the change is in how people see having children in general, or in how the survey was answered.
+
+The survey began in 2019, so it can't show whether such a change contributed to the fall in births during the 2010s. It does point to more childlessness ahead if these women don't change their minds.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/twn_survey_want_none.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Women, % who don't want children**
+
+| Survey | 15–24 | 25–34 | 35–44 | 45–54 | 55–64 |
+|---|--:|--:|--:|--:|--:|
+| 2019 | 31.3 | 27.3 | 18.1 | 14.6 | 8.6 |
+| 2024 | 45.9 | 37.4 | 26.0 | 21.2 | 12.0 |
+
+**Women, % with children**
+
+| Survey | 15–24 | 25–34 | 35–44 | 45–54 | 55–64 |
+|---|--:|--:|--:|--:|--:|
+| 2019 | 2.2 | 30.6 | 73.6 | 84.5 | 91.5 |
+| 2024 | 2.2 | 26.4 | 64.4 | 76.7 | 87.7 |
+
+**Women who want children, average ideal number**
+
+| Survey | 15–24 | 25–34 | 35–44 | 45–54 | 55–64 |
+|---|--:|--:|--:|--:|--:|
+| 2019 | 1.86 | 1.86 | 1.99 | 2.22 | 2.43 |
+| 2024 | 1.75 | 1.82 | 1.89 | 2.05 | 2.28 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Ministry of Health and Welfare, survey of the living conditions of women aged 15–64: [2019](https://www.mohw.gov.tw/dl-70424-2b1fccec-cca9-4201-817a-f4cbee2f6078.html), tables 2-3 and 7, and [2024](https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html), tables 4 and 9; about 15,100 women in each. The question asks for the ideal number of children, with "don't want children" as one answer. The base is all women, including mothers. Both rounds were mainly face to face, with paper forms left for some respondents in 2019 and web forms in 2024. The survey began in 2019. An earlier labour force survey supplement asked only married or cohabiting women, so it can't extend the series back.
+```
+:::
+
+::::
+
+### Austria
+
+In Austria the rise is concentrated among the youngest women. The share of women aged 20–24 who have no child and want none was 13% in 2012 and 2016 and 22% in 2021, while at older ages it changed much less. The average number wanted, counting children already born, also fell only at 20–24. Most Austrian women have their first child later than that, so the change can't explain much of the fall in births up to 2021, but it could lower births later if it lasts. It rests on one survey round, taken during the pandemic.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/aut_microcensus_want_none.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Women, % who have no children and want none**
+
+| Survey | 20–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| 2012 | 13.2 | 12.8 | 8.4 | 11.6 | 15.9 |
+| 2016 | 13.4 | 10.6 | 7.6 | 7.7 | 13.8 |
+| 2021 | 21.7 | 11.5 | 11.5 | 9.5 | 12.8 |
+
+**Women, children born plus further children wanted**
+
+| Survey | 20–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| 2012 | 1.81 | 1.85 | 1.96 | 1.80 | 1.76 |
+| 2016 | 1.83 | 1.87 | 2.05 | 1.89 | 1.78 |
+| 2021 | 1.73 | 2.00 | 2.01 | 2.00 | 1.88 |
+
+**Men, 2021**
+
+| Measure | 20–24 | 25–29 | 30–34 | 35–39 | 40–44 | 45–49 |
+|---|--:|--:|--:|--:|--:|--:|
+| % childless and wanting none | 19.4 | 15.3 | 11.8 | 10.5 | 13.2 | 16.0 |
+| Children born plus wanted | 1.73 | 1.81 | 1.99 | 2.01 | 1.99 | 1.80 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Statistik Austria, [childbearing preferences](https://www.statistik.at/en/statistics/population-and-society/population/further-population-statistics/childbearing-preferences), voluntary questions in the Mikrozensus labour force survey: [2012](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2012.ods), [2016](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2016.ods) and [2021](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2021.ods). The base is all women of each age, including mothers. Fieldwork was in the fourth quarter in 2012 and 2016 and the third in 2021. Men's tables start in 2021. No margins of error are published.
+```
+:::
+
+::::
+
+### Spain
+
+In Spain the rise is among women in their thirties rather than the youngest. The share of childless women aged 35–39 who say they don't want, or didn't want, children went from about a quarter in 2018 to more than two-fifths in 2025. It rose less at 30–34, while the small changes below 30 are within or close to the margin of error.
+
+More women in their thirties were also childless by 2025, and nearly all of that increase is among those who say they want none. The share who are childless but would like children hardly changed. This suggests that wanting no children, rather than being unable to have wanted ones, accounts for most of the recent rise in childlessness at these ages. The answers may partly follow from the outcome, however, because women who reach their late thirties without a child may come to say they didn't want one. About half of the rise at 35–39 was already present when the same generation was around 30 in 2018, and the rest appeared since.
+
+::::{tab-set}
+
+:::{tab-item} Childless women
+```{raw} html
+<iframe src="../_static/surveys/esp_childless_want_none.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} All women
+```{raw} html
+<iframe src="../_static/surveys/esp_all_want_none.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Childless women, % who want no children**
+
+| Survey | 18–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| 2018 | 28.3 | 21.5 | 22.4 | 26.3 | 41.1 |
+| 2025 | 25.3 | 25.9 | 29.4 | 43.5 | 46.8 |
+
+**All women, % who have no children and want none**
+
+| Survey | 18–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| 2018 | 26.8 | 16.7 | 10.9 | 7.0 | 7.7 |
+| 2025 | 24.2 | 20.8 | 16.7 | 16.5 | 11.0 |
+
+**All women, % who have no children and would like some**
+
+| Survey | 18–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| 2018 | 67.8 | 61.0 | 37.8 | 19.7 | 11.0 |
+| 2025 | 71.3 | 59.6 | 40.2 | 21.4 | 12.5 |
+
+**All women, % with no biological or adopted children**
+
+| Survey | 18–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| 2018 | 96.4 | 80.8 | 54.8 | 31.8 | 24.1 |
+| 2025 | 96.2 | 83.5 | 61.5 | 42.7 | 27.1 |
+
+**Same generation seven years apart, % of all women who have no children and want none**
+
+| Age in 2025 | 2018 | 2025 |
+|---|--:|--:|
+| 30–34 | 20.4 (at 23–27) | 16.7 |
+| 35–39 | 11.8 (at 28–32) | 16.5 |
+
+**All women, average desired number of children**
+
+| Survey | 18–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| 2018 | 1.73 | 1.84 | 1.93 | 2.02 | 2.04 |
+| 2025 | 1.70 | 1.68 | 1.73 | 1.80 | 1.96 |
+:::
+
+:::{tab-item} Notes
+```{note}
+INE, [Encuesta de Fecundidad](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177006&menu=resultados&idp=1254735573002), 2018 and 2025, open microdata, weighted; 14,556 and 12,506 women aged 18–55. The published shares of all women wanting none, 12.3% and 15.5%, are reproduced. Women with no children were asked, in the same words in both rounds, whether they would like or would have liked to have children. Pregnant women and those with only a partner's children weren't asked, so the two groups of childless women add up to slightly less than all childless women. Margins of error, not counting the clustered sample, are about 2 points at 18–24, 3–4 at 25–34 and 4–6 at 35–44 for childless women, and about 1–3 points for all women. Both rounds combined web, telephone and face-to-face interviews. The same-generation comparison is affected by immigration between the rounds. Samples of men are too small to compare by age.
+```
+:::
+
+::::
+
+### Italy
+
+Italian women in their late teens and early twenties have also become less sure that they will have children. The share of those aged 18–24 who intend none, either in the next three years or later, more than doubled between 2003 and 2024, to about a fifth. All of the rise is among those who say "probably not"; the share who are certain didn't increase. Men of the same age hardly changed, although both sexes moved the same way at 25–34. This is therefore growing doubt more than firm refusal, and with only two surveys two decades apart it can't be tied to the years since 2010.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/ita_intend_none.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**% who intend no children, or no more, now or later**
+
+| Sex and answer | 18–24, 2003 | 18–24, 2024 | 25–34, 2003 | 25–34, 2024 | 35–44, 2003 | 35–44, 2024 |
+|---|--:|--:|--:|--:|--:|--:|
+| Women, probably or certainly | 8.3 | 19.4 | 23.3 | 32.3 | 74.7 | 75.3 |
+| Women, probably | 2.8 | 15.3 | 10.8 | 18.5 | 20.8 | 24.5 |
+| Women, certainly | 5.5 | 4.2 | 12.5 | 13.8 | 53.9 | 50.8 |
+| Men, probably or certainly | 10.5 | 11.4 | 15.0 | 24.0 | 59.0 | 57.8 |
+| Men, probably | 3.8 | 5.0 | 6.7 | 16.1 | 21.4 | 24.0 |
+| Men, certainly | 6.7 | 6.4 | 8.3 | 7.9 | 37.6 | 33.8 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Istat, [Intenzioni di fecondità](https://www.istat.it/comunicato-stampa/intenzioni-di-fecondita/), Famiglie e soggetti sociali survey, 2003 and 2024, tables 1.2 and 2.2. Shares are calculated from the published counts: people who don't intend a child within three years and probably or certainly don't intend one later, over everyone in the age group, including those who didn't answer. "Probably" and "certainly" refer to the answer about later. Parents are included, so at 25 and over many are people who don't intend another child. These are intentions, not wishes. The 2024 round was answered online or, failing that, in a face-to-face interview. There was a round in 2016, but the published tables don't give this measure for it. No margins of error are published in these tables.
+```
+:::
+
+::::
+
+### Estonia
+
+In Estonia wanting no children was almost unheard of in 2004, when about 1% of women said so at every age. Among women in their late teens and early twenties the share had risen to 3% by 2014, and in a different survey in 2021–22 it was about 9%. The rise gets smaller with age, and there is almost none among women around 40, so the change belongs to younger generations.
+
+Most of the fall in births came later, from about 1.6 per woman in 2021 to 1.2 in 2024. The rise in wanting none therefore came before the steepest part of the decline, which is consistent with it contributing, but at under a tenth of young women it is too small to explain a fall of that size alone.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/est_want_none.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Women's Health survey: number of children women want for themselves**
+
+| Age | None, 2004 (%) | None, 2014 (%) | Average, 2004 | Average, 2014 |
+|---|--:|--:|--:|--:|
+| 16–17 | 1.0 | 3.4 | 2.1 | 2.4 |
+| 18–24 | 1.0 | 3.1 | 2.2 | 2.4 |
+| 25–34 | 1.0 | 1.6 | 2.3 | 2.5 |
+| 35–44 | 1.6 | 0.4 | 2.4 | 2.5 |
+
+**Family and Fertility Survey, 2021–22: personal ideal number**
+
+| Born | Age in 2021 | None, women (%) | None, men (%) | Average, women | Average, men |
+|---|---|--:|--:|--:|--:|
+| 1996–2002 | 19–25 | 8.6 | 8.8 | 2.14 | 2.09 |
+| 1991–1995 | 26–30 | 5.2 | 5.3 | 2.18 | 2.18 |
+| 1986–1990 | 31–35 | 3.7 | 4.7 | 2.34 | 2.26 |
+| 1981–1985 | 36–40 | 2.0 | 3.2 | 2.42 | 2.45 |
+| 1976–1980 | 41–45 | 1.1 | 1.7 | 2.48 | 2.57 |
+| 1971–1975 | 46–50 | 0.6 | 0.2 | 2.51 | 2.63 |
+
+**Family and Fertility Survey, 2004–05: ideal number**
+
+| Born | Age in 2004 | None, women (%) | None, men (%) | Average, women | Average, men |
+|---|---|--:|--:|--:|--:|
+| 1979–1983 | 21–25 | 0.2 | 0.0 | 2.38 | 2.27 |
+| 1974–1978 | 26–30 | 0.0 | 0.7 | 2.43 | 2.32 |
+| 1969–1973 | 31–35 | 0.0 | 0.4 | 2.47 | 2.42 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Solid lines: University of Tartu, Estonian Women's Health survey, [2004](https://sisu.ut.ee/wp-content/uploads/sites/4/2004_raport.pdf) (table 95) and [2014](https://digar.ee/arhiiv/en/download/227888) (table 72), women aged 16–44, about 2,700 and 2,400 answers, unweighted. Both asked how many children the woman would like for herself; the 2014 form added "in total". 2–5% gave no answer and are in the base. It was answered on paper by post in 2004, with an online option in 2014, and 54% and 47% responded. The [2024 round](https://sisu.ut.ee/wp-content/uploads/sites/4/uurimus-1.pdf) asked again, but its report has no table of the answers. Diamonds: Estonian Family and Fertility Survey (Generations and Gender Survey round 2), 2021–22, table [EPSU1506](https://statistika.tai.ee/pxweb/en/Andmebaas/Andmebaas__05Uuringud__11EPSU__14Lastearv/EPSU1506.px/), answered online, by birth cohort. It asks for the number that would be ideal for the person themselves ([questionnaire](https://ggp2020eesti.ee/wp-content/uploads/2021/04/GGP-EE-EST_03.Apr_.2021.pdf), FER16b). The ages next to each line are 19–25, 26–30 and 36–40, so they don't match the 2014 groups exactly, and part of the rise after 2014 may come from the change of survey. The 2004–05 figures are from the same survey's earlier round ([standard tables](https://www.digar.ee/arhiiv/et/raamatud/118104), 48 and 148). They aren't charted because the question was in a separate posted form whose wording isn't published, and it may have asked about families in general; answers such as "one or two" were also allowed. Births per woman: World Bank [SP.DYN.TFRT.IN](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN).
+```
+:::
+
+::::
+
 ### Mexico
 
 The rise isn't confined to rich countries. In Mexico the share of women without children whose ideal is to have none rose at every age between 2009 and 2023, and roughly tripled below 25. The increase was small up to 2014 and faster after.
@@ -287,6 +658,140 @@ The rise isn't confined to rich countries. In Mexico the share of women without 
 :::{tab-item} Notes
 ```{note}
 INEGI, [Encuesta Nacional de la Dinámica Demográfica](https://www.inegi.org.mx/programas/enadid/2023/) (ENADID) 2009, 2014, 2018 and 2023, open microdata, women who have had no live birth, weighted. Ideal number of children (item 6.12 in 2009, 7.10 later); answers that aren't a number are left out. At least 1,250 women per point. The survey also asks directly whether women want children, but the wording changed in 2023, so that item isn't used.
+```
+:::
+
+::::
+
+### Peru
+
+In Peru ideals hardly changed until about 2015, then fell among women in their teens and twenties. The share of those aged 15–24 whose ideal is to have no children went from about 2% in 2010 to between 8% and 10% in 2024, and it has also risen at older ages in the last few years. Most of the fall in the average ideal of women under 30, however, comes from those who still want children but want fewer of them. Smaller families therefore matter here as well as childlessness.
+
+The timing matches births, which were also stable until about 2016. They then fell from about 2.5 to 1.8 per woman by 2024, while the average ideal of women under 30 fell by only about a third of a child. Lower ideals can therefore account for part of the fall at most, and they may partly be a response to seeing smaller families.
+
+::::{tab-set}
+
+:::{tab-item} Ideal of none
+```{raw} html
+<iframe src="../_static/surveys/per_ideal_none.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Average ideal
+```{raw} html
+<iframe src="../_static/surveys/per_ideal_mean.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**All women, % whose ideal is no children**
+
+| Year | 15–19 | 20–24 | 25–29 | 30–34 | 35–39 | 40–44 | 45–49 |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| 2009 | 2.9 | 2.0 | 1.9 | 2.4 | 3.2 | 2.7 | 2.9 |
+| 2010 | 2.4 | 1.7 | 1.9 | 2.8 | 2.4 | 2.4 | 3.0 |
+| 2011 | 3.3 | 2.2 | 2.7 | 2.1 | 2.4 | 3.1 | 3.2 |
+| 2012 | 2.5 | 1.9 | 1.6 | 2.9 | 2.8 | 3.3 | 2.6 |
+| 2013 | 2.3 | 2.2 | 1.8 | 2.4 | 2.9 | 3.1 | 3.0 |
+| 2014 | 3.1 | 2.4 | 2.3 | 2.1 | 2.1 | 3.3 | 2.6 |
+| 2015 | 3.2 | 2.9 | 1.8 | 2.6 | 2.6 | 2.2 | 2.5 |
+| 2016 | 4.2 | 2.7 | 2.8 | 3.4 | 3.8 | 3.2 | 3.8 |
+| 2017 | 4.3 | 4.8 | 3.3 | 3.9 | 3.8 | 4.7 | 3.4 |
+| 2018 | 5.5 | 4.1 | 4.3 | 3.4 | 3.9 | 3.9 | 4.1 |
+| 2019 | 6.9 | 4.5 | 4.4 | 4.9 | 3.8 | 4.8 | 4.4 |
+| 2021 | 9.7 | 6.0 | 4.8 | 4.6 | 3.7 | 3.5 | 4.4 |
+| 2022 | 10.3 | 7.0 | 5.7 | 5.7 | 3.6 | 2.9 | 3.9 |
+| 2023 | 11.5 | 8.0 | 6.4 | 4.7 | 5.8 | 5.9 | 4.7 |
+| 2024 | 9.9 | 7.7 | 7.6 | 5.2 | 8.1 | 6.6 | 4.8 |
+
+**All women, average ideal number of children**
+
+| Year | 15–19 | 20–24 | 25–29 | 30–34 | 35–39 | 40–44 | 45–49 |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| 2009 | 2.07 | 2.15 | 2.24 | 2.32 | 2.44 | 2.68 | 2.77 |
+| 2010 | 2.06 | 2.19 | 2.24 | 2.34 | 2.47 | 2.61 | 2.77 |
+| 2011 | 2.04 | 2.15 | 2.20 | 2.33 | 2.46 | 2.63 | 2.73 |
+| 2012 | 2.08 | 2.16 | 2.26 | 2.32 | 2.44 | 2.60 | 2.75 |
+| 2013 | 2.09 | 2.14 | 2.27 | 2.38 | 2.50 | 2.68 | 2.76 |
+| 2014 | 2.10 | 2.21 | 2.26 | 2.37 | 2.51 | 2.62 | 2.91 |
+| 2015 | 2.09 | 2.19 | 2.26 | 2.37 | 2.55 | 2.76 | 2.88 |
+| 2016 | 2.04 | 2.13 | 2.22 | 2.36 | 2.42 | 2.68 | 2.82 |
+| 2017 | 2.07 | 2.06 | 2.20 | 2.35 | 2.46 | 2.56 | 2.85 |
+| 2018 | 1.98 | 2.10 | 2.13 | 2.28 | 2.41 | 2.57 | 2.73 |
+| 2019 | 1.91 | 2.05 | 2.11 | 2.26 | 2.45 | 2.50 | 2.72 |
+| 2021 | 1.81 | 1.95 | 2.10 | 2.27 | 2.44 | 2.62 | 2.70 |
+| 2022 | 1.78 | 1.94 | 2.07 | 2.21 | 2.36 | 2.56 | 2.82 |
+| 2023 | 1.73 | 1.87 | 2.00 | 2.20 | 2.32 | 2.53 | 2.67 |
+| 2024 | 1.70 | 1.85 | 1.94 | 2.10 | 2.22 | 2.44 | 2.61 |
+:::
+
+:::{tab-item} Notes
+```{note}
+INEI, Encuesta Demográfica y de Salud Familiar (ENDES), 2009–2024, open microdata ([2010](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip), [2024](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip)), weighted, 22,000–36,000 women a year. Women are asked how many children they would choose to have in their whole life; mothers are asked to imagine having none yet. The wording is the same in the forms read (2009, 2010, 2015, 2020 and 2024), apart from "hijas e hijos" replacing "hijos" in the later ones. The published national shares for 2009–2014 are reproduced. 2020 is left out because interviews were partly by telephone and about half of women have no answer. In 2021, 7–9% have no answer, so that year is in the table but not the chart. Averages leave out answers that aren't a number. Standard errors for the share are at most about 0.6 points up to 2015 and 1.1 in 2024, assuming a design effect of 1.5. Births per woman are from the [ENDES 2025 report](https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib2089/libro.pdf), table of main indicators, and refer to the three years before each survey. The vertical axis of the average ideal chart doesn't start at zero.
+```
+:::
+
+::::
+
+### Bolivia
+
+In Bolivia the number of children women consider ideal has fallen at every age since 2008, and by 0.6–0.7 among those under 25, who now want one or two rather than two. Part of this is a growing wish for none: among women without children, the share whose ideal is none rose from under a tenth in 2008 to nearly a third in 2023.
+
+Births fell over the same years, from 2.9 per woman in the 2016 survey to 2.1 in 2023. Women in their early twenties now have an ideal of about 1.5, well below that, which suggests that births may fall further as they replace older women who wanted more.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/bol_ideal_mean.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Average ideal number by age, all women; and ideal of none, women with no living children aged 15–49**
+
+| Year | 15–19 | 20–24 | 25–29 | 30–34 | 35–39 | 40–44 | 45–49 | None, childless (%) |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| 2008 | 2.0 | 2.1 | 2.2 | 2.5 | 2.5 | 2.9 | 2.9 | 9.0 |
+| 2016 | 1.6 | 1.8 | 2.0 | 2.2 | 2.3 | 2.5 | 2.8 | 21.1 |
+| 2023 | 1.3 | 1.5 | 1.8 | 1.9 | 2.2 | 2.4 | 2.4 | 31.1 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Instituto Nacional de Estadística (INE), demographic and health surveys: ENDSA 2008, EDSA 2016 and EDSA 2023. Averages from INE, [Fecundidad y maternidad](https://bolivia.unfpa.org/sites/default/files/pub-pdf/2025-04/EDSA2023_FecundidadMaternidad_0.pdf) (2025), chart 19. Ideal of none from INE's [2008 and 2016 comparison](https://anda.ine.gob.bo/index.php/catalog/28/download/252), tables 52 and 53, and chart 18 of the 2025 report, which shows women without children who want exactly the number they have. It isn't published by age. Women are asked how many children they would choose to have in their whole life; mothers are asked to imagine having none yet ([2016 questionnaire](https://anda.ine.gob.bo/index.php/catalog/28/download/239), question 714). INE treats the 2008 question as the same; that form was not read. Averages are published to one decimal and cover women who gave a number. The surveys' birth rates are used here; World Bank [SP.DYN.TFRT.IN](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN) shows a slower fall, to about 2.5 in 2023. The vertical axis doesn't start at zero.
+```
+:::
+
+::::
+
+### Chile
+
+In Chile the number of children adults want fell at every age between 2009 and 2024, and most among those under 35, by about 0.75. In 2009 young adults wanted a little over two, and now they want about one and a half. About a fifth of those under 35 want none, although there is no earlier figure to compare this with.
+
+Births fell by almost as much, from about 1.9 to 1.1 per woman, so lower wishes could account for much of the decline if people act on them. However, wishes may also have adjusted to a time when having children became harder or less common, and two surveys can't show which came first.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/chl_wanted_mean.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Age | Average wanted, 2009 | Average wanted, 2024 | Want none, 2024 (%) |
+|---|--:|--:|--:|
+| 18–24 | 2.21 | 1.43 | 22 |
+| 25–34 | 2.47 | 1.74 | 19 |
+| 35–44 | 2.76 | 2.27 | 10 |
+| 45–54 | 3.20 | 2.78 | 6 |
+| 55 and over | 3.84 | 3.21 | 3 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Pontificia Universidad Católica de Chile, [Encuesta Nacional Bicentenario UC 2024](https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf), slides 71 and 72: the number of children the person would like, or would have liked, to have. Women and men together. Probability sample of urban adults interviewed face to face, 1,638 people in 2024 with a 52% response rate, so each age group is a few hundred at most and the size of the fall by age is uncertain. The share wanting none in 2009 isn't published. Births per woman: World Bank [SP.DYN.TFRT.IN](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN). The vertical axis doesn't start at zero.
 ```
 :::
 
