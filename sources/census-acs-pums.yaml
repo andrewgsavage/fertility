@@ -16,6 +16,7 @@ scripts:
 - analysis/NSO/scripts/coupling_by_education_us.py
 - analysis/ACS/scripts/acs_births_by_union.py
 - analysis/ACS/scripts/coupling_by_state_us.py
+- analysis/ACS/scripts/coupling_by_state_origin_us.py
 - analysis/NSO/scripts/education_sorting_us_acs.py
 - analysis/NSO/scripts/partner_matching_us.py
 measurables:
