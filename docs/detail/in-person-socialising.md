@@ -215,6 +215,12 @@ Ball and colleagues: abstract only, because the publisher's page could not be op
 ```
 :::
 
+:::{tab-item} Friends, partner, alone (log)
+```{raw} html
+<iframe src="../_static/time_use/atus_who_by_age_log.html" style="width: 100%; height: 540px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} Friends, with or without a partner
 ```{raw} html
 <iframe src="../_static/time_use/atus_friends_by_partner.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
@@ -296,6 +302,8 @@ Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/) 
 Minutes on the diary day when someone was present, during any activity, so time with friends also counts meals, sport or watching television together. One hour can count towards both friends and a partner. Sleep, personal care, paid work and classes are left out: who was present is not asked for the first two, was asked for work only from 2010, and for classes only until 2005. Time alone is therefore lower than in the published figures in the next section, which include work. With classes included, the totals match the survey's own time-with-friends variable for more than 99% of respondents.
 
 A partner is a husband, wife or unmarried partner in the same household. Boyfriends and girlfriends who live elsewhere have no category of their own, and may be recorded as friends.
+
+By age, dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), fitted separately before and after 2020. With only five years after 2020, that part of the line still follows single years closely. On the log scale the line is fitted to the logs, every panel covers the same ratio from bottom to top, and people aged 15–19 are left out of the partner panel because almost none live with one.
 
 Bars are 95% intervals that ignore the survey's design, so the true ones are probably wider. Single years are noisy, above all in recent years, when the samples are smaller. The tables pool several years.
 ```
