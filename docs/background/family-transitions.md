@@ -438,7 +438,7 @@ Fewer couples and births could start at school age, with teenagers wanting them 
 
 - Socialising fell in all five countries with boxes, by about a quarter to a half for those now in their early 20s. In Canada and Norway it had already fallen for people now in their 30s, so it began before smartphones there. In Norway, however, evenings out among [older school pupils](../factors/teenagers-going-out-and-dating.md) have not fallen since 2014–16. In the US, parties and seeing friends fell about as much as dating did.
 - Dating fell most in the US and, for those now in their early 20s, in Hong Kong. In Japan and among girls in Seoul it hardly changed for that age group, and in Hong Kong and Japan women now in their 30s had dated more than the women before them.
-- The desire to marry changed little, by about a tenth at most. Where dating fell, it fell further.
+- The [desire to marry](../factors/wanting-to-marry.md) changed little, by about a tenth at most. Where dating fell, it fell further.
 
 This suggests that, in the US and Hong Kong, young people are missing the steps towards a couple more than they have stopped wanting one. It does not fit Japan, where neither changed much among teenagers although fewer couples form.
 
@@ -455,7 +455,7 @@ South Korea, Seoul: Aha Center, [fifth Seoul survey](https://ahacenter.kr/wp-con
 
 Canada: Statistics Canada [Time Use Survey](https://www150.statcan.gc.ca/n1/daily-quotidien/250617/dq250617d-eng.htm), share of people aged 15–24 who saw friends that day, 1986–2022. Norway: Statistics Norway [table 14320](https://www.ssb.no/en/statbank/table/14320), minutes a day socialising at ages 16–24, 1970–2022; the 2022 survey lists social media use separately. Both cover both sexes, in and out of education. Each survey averages about ten birth years, taken at the middle of the age band, so the boxes for neighbouring ages overlap.
 
-Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBSC_Ireland_Trends_Report_1998-2022.pdf), girls aged 15–17, four or more evenings a week out with friends, 1998–2022. Iceland: [Ungt fólk 2018](https://www.rannsoknir.is/wp-content/uploads/2020/04/Ungt-f%C3%B3lk-2018-8.-10.-bekkur.pdf), girls aged 14–16, out after 10 pm three or more times in the last week, 2000–2018. Boys are similar in both.
+Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBSC_Ireland_Trends_Report_1998-2022.pdf), girls aged 15–17, four or more evenings a week out with friends, 1998–2022. Iceland: [Ungt fólk 2020](https://rannsoknir.is/wp-content/uploads/2020/10/Ungt-folk-8.-10.-bekkur-2020.pdf), girls aged 14–16, out after 10 pm three or more times in the last week, 2000–2020. Boys are similar in both.
 ```
 
 ### To a first birth
