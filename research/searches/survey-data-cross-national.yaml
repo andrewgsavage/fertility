@@ -153,8 +153,13 @@ attempts:
       37 of 38, in research/data/hbsc_vs_teen_births.csv. Nomis has under-20 and under-18 rates for England and Wales
       separately, 2013-2025, with no key. HFC Israel ends in 2021. Moldova's official rates (Eurostat, HFC MDA_06, MDA_12,
       MDA_16) change population base between 2014 and 2022 and weren't used.
+  - date: 2026-12-29
+    tried: ISSP Family and Changing Gender Roles I-V cumulation, GESIS ZA8795 v1.0.0, downloaded by the user (held in data_dir("SURVEYS")/issp)
+    url: https://doi.org/10.4232/1.14750
+    outcome: unreliable
+    why: Has marital status and living with a partner by age, but 100-400 respondents aged 20-34 per country and wave and implausible jumps (never married at 25-34 in Iceland 36% to 75%, 2012-2022). No sexual activity or socialising questions. Used for ideal number of children instead.
 next: >-
-  ESS and ISSP 2022 after a free account (partnership status by age); GGS after registration (LAT and
+  ESS after a free account (partnership status by age); GGS after registration (LAT and
   cohabitation by age); MICS reports by browser; HBSC microdata for n and decimals; CDC RHS country
   reports.
 notes: >-

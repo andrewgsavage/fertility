@@ -13,6 +13,7 @@ period:
 - 2100
 scripts:
 - analysis/NSO/scripts/births_by_order_rates.py
+- analysis/SURVEYS/scripts/issp_ideals_vs_births.py
 measurables:
 - tfr
 notes: >-

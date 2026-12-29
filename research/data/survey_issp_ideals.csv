@@ -1,0 +1,337 @@
+country,year,sex,measure,n,value,low,high
+Australia,2012,both,none,215,0.563,0.091,3.4
+Australia,2012,both,mean,215,2.497,2.383,2.612
+Australia,2022,both,none,111,2.489,0.652,9.026
+Australia,2022,both,mean,111,2.268,2.071,2.466
+Austria,2012,both,none,283,0.444,0.083,2.355
+Austria,2012,both,mean,283,2.159,2.065,2.253
+Austria,2022,both,none,207,1.942,0.524,6.934
+Austria,2022,both,mean,207,2.199,2.064,2.333
+Bulgaria,2012,both,none,194,0.616,0.12,3.097
+Bulgaria,2012,both,mean,194,2.082,1.991,2.172
+Bulgaria,2022,both,none,235,0.384,0.06,2.425
+Bulgaria,2022,both,mean,235,1.84,1.756,1.923
+Taiwan,2012,both,none,651,0.332,0.094,1.165
+Taiwan,2012,both,mean,651,2.172,2.133,2.211
+Taiwan,2022,both,none,298,2.248,1.065,4.683
+Taiwan,2022,both,mean,298,2.016,1.94,2.092
+Croatia,2012,both,none,313,0.308,0.053,1.769
+Croatia,2012,both,mean,313,2.496,2.406,2.586
+Croatia,2022,both,none,282,0.622,0.14,2.723
+Croatia,2022,both,mean,282,2.329,2.233,2.425
+Czech Republic,2012,both,none,431,1.253,0.523,2.97
+Czech Republic,2012,both,mean,431,1.906,1.839,1.972
+Czech Republic,2022,both,none,271,0.577,0.12,2.724
+Czech Republic,2022,both,mean,271,1.904,1.825,1.983
+Denmark,2012,both,none,383,0.522,0.143,1.884
+Denmark,2012,both,mean,383,2.441,2.373,2.509
+Denmark,2022,both,none,256,3.378,1.717,6.539
+Denmark,2022,both,mean,256,2.312,2.198,2.426
+Finland,2012,both,none,260,1.351,0.491,3.663
+Finland,2012,both,mean,260,2.392,2.3,2.484
+Finland,2022,both,none,268,5.11,3.017,8.528
+Finland,2022,both,mean,268,2.199,2.094,2.305
+France,2012,both,none,441,0.364,0.077,1.708
+France,2012,both,mean,441,2.404,2.342,2.466
+France,2022,both,none,435,5.455,3.43,8.57
+France,2022,both,mean,435,2.192,2.103,2.281
+Germany,2012,both,none,412,0.136,0.015,1.252
+Germany,2012,both,mean,412,2.274,2.21,2.338
+Germany,2022,both,none,247,2.566,1.167,5.549
+Germany,2022,both,mean,247,2.262,2.17,2.355
+Hungary,2012,both,none,228,3.217,1.573,6.467
+Hungary,2012,both,mean,228,1.994,1.9,2.087
+Hungary,2022,both,none,159,1.541,0.413,5.575
+Hungary,2022,both,mean,159,2.232,2.071,2.392
+Iceland,2012,both,none,298,0.0,0.0,1.307
+Iceland,2012,both,mean,298,2.77,2.696,2.843
+Iceland,2022,both,none,168,1.786,0.609,5.118
+Iceland,2022,both,mean,168,2.673,2.544,2.801
+India,2012,both,none,655,0.0,0.0,3.086
+India,2012,both,mean,655,2.027,1.903,2.152
+India,2022,both,none,720,0.0,0.0,0.687
+India,2022,both,mean,720,2.382,2.309,2.455
+Israel,2012,both,none,353,0.567,0.156,2.042
+Israel,2012,both,mean,353,3.541,3.417,3.665
+Israel,2022,both,none,417,0.179,0.021,1.519
+Israel,2022,both,mean,417,3.673,3.508,3.837
+Japan,2012,both,none,215,0.93,0.255,3.328
+Japan,2012,both,mean,215,2.484,2.383,2.584
+Japan,2022,both,none,202,1.98,0.773,4.98
+Japan,2022,both,mean,202,2.322,2.205,2.439
+Lithuania,2012,both,none,267,0.0,0.0,1.55
+Lithuania,2012,both,mean,267,2.237,2.16,2.313
+Lithuania,2022,both,none,257,0.526,0.104,2.622
+Lithuania,2022,both,mean,257,2.263,2.154,2.373
+Netherlands,2012,both,none,164,0.359,0.029,4.259
+Netherlands,2012,both,mean,164,2.443,2.3,2.586
+Netherlands,2022,both,none,306,5.354,3.198,8.83
+Netherlands,2022,both,mean,306,2.094,2.005,2.184
+Norway,2012,both,none,344,0.872,0.297,2.532
+Norway,2012,both,mean,344,2.483,2.404,2.561
+Norway,2022,both,none,202,1.485,0.506,4.275
+Norway,2022,both,mean,202,2.356,2.264,2.449
+Philippines,2012,both,none,412,0.0,0.0,1.108
+Philippines,2012,both,mean,412,2.898,2.791,3.006
+Philippines,2022,both,none,530,0.179,0.03,1.071
+Philippines,2022,both,mean,530,2.991,2.908,3.074
+Poland,2012,both,none,305,0.0,0.0,1.361
+Poland,2012,both,mean,305,2.485,2.405,2.564
+Poland,2022,both,none,221,0.0,0.0,2.292
+Poland,2022,both,mean,221,2.371,2.269,2.474
+Russia,2012,both,none,405,0.0,0.0,1.195
+Russia,2012,both,mean,405,2.115,2.041,2.19
+Russia,2022,both,none,420,0.699,0.197,2.45
+Russia,2022,both,mean,420,2.353,2.256,2.449
+Slovakia,2012,both,none,174,0.0,0.0,2.821
+Slovakia,2012,both,mean,174,2.174,2.067,2.28
+Slovakia,2022,both,none,146,0.0,0.0,3.048
+Slovakia,2022,both,mean,146,2.054,1.941,2.168
+Slovenia,2012,both,none,220,0.455,0.08,2.529
+Slovenia,2012,both,mean,220,2.382,2.293,2.471
+Slovenia,2022,both,none,203,0.0,0.0,1.857
+Slovenia,2022,both,mean,203,2.32,2.227,2.413
+South Africa,2012,both,none,864,0.049,0.003,0.88
+South Africa,2012,both,mean,864,3.156,3.05,3.262
+South Africa,2022,both,none,1068,0.856,0.324,2.241
+South Africa,2022,both,mean,1068,3.235,3.116,3.355
+Spain,2012,both,none,590,0.167,0.028,0.978
+Spain,2012,both,mean,590,2.265,2.211,2.319
+Spain,2022,both,none,304,5.378,2.974,9.535
+Spain,2022,both,mean,304,2.095,1.969,2.22
+Sweden,2012,both,none,188,0.0,0.0,2.002
+Sweden,2012,both,mean,188,2.426,2.335,2.516
+Sweden,2022,both,none,220,1.364,0.465,3.932
+Sweden,2022,both,mean,220,2.359,2.25,2.468
+Switzerland,2012,both,none,280,0.357,0.063,1.995
+Switzerland,2012,both,mean,280,2.389,2.318,2.46
+Switzerland,2022,both,none,522,2.299,1.32,3.975
+Switzerland,2022,both,mean,522,2.261,2.2,2.321
+United States,2012,both,none,350,0.492,0.104,2.297
+United States,2012,both,mean,350,2.574,2.478,2.671
+United States,2022,both,none,275,1.048,0.206,5.151
+United States,2022,both,mean,275,2.739,2.528,2.95
+Australia,2012,female,none,137,0.0,0.0,3.642
+Australia,2012,female,mean,137,2.578,2.449,2.707
+Australia,2022,female,none,54,0.604,0.027,11.889
+Australia,2022,female,mean,54,2.281,1.989,2.573
+Austria,2012,female,none,169,0.0,0.0,2.571
+Austria,2012,female,mean,169,2.121,2.008,2.234
+Austria,2022,female,none,136,1.234,0.178,8.048
+Austria,2022,female,mean,136,2.205,2.062,2.349
+Bulgaria,2012,female,none,104,0.0,0.0,3.592
+Bulgaria,2012,female,mean,104,2.056,1.961,2.152
+Bulgaria,2022,female,none,129,0.0,0.0,3.05
+Bulgaria,2022,female,mean,129,1.918,1.814,2.023
+Taiwan,2012,female,none,289,0.322,0.053,1.916
+Taiwan,2012,female,mean,289,2.159,2.104,2.214
+Taiwan,2022,female,none,159,3.059,1.284,7.109
+Taiwan,2022,female,mean,159,1.971,1.877,2.066
+Croatia,2012,female,none,155,0.645,0.114,3.564
+Croatia,2012,female,mean,155,2.477,2.368,2.587
+Croatia,2022,female,none,153,1.348,0.339,5.208
+Croatia,2022,female,mean,153,2.369,2.231,2.507
+Czech Republic,2012,female,none,253,0.0,0.0,1.75
+Czech Republic,2012,female,mean,253,2.01,1.925,2.096
+Czech Republic,2022,female,none,143,1.241,0.277,5.378
+Czech Republic,2022,female,mean,143,1.861,1.75,1.972
+Denmark,2012,female,none,174,0.575,0.102,3.183
+Denmark,2012,female,mean,174,2.437,2.327,2.546
+Denmark,2022,female,none,131,2.771,0.998,7.453
+Denmark,2022,female,mean,131,2.366,2.217,2.515
+Finland,2012,female,none,148,0.0,0.0,2.57
+Finland,2012,female,mean,148,2.437,2.338,2.535
+Finland,2022,female,none,159,6.028,3.24,10.945
+Finland,2022,female,mean,159,2.15,2.008,2.293
+France,2012,female,none,294,0.0,0.0,1.443
+France,2012,female,mean,294,2.422,2.352,2.492
+France,2022,female,none,272,4.736,2.571,8.565
+France,2022,female,mean,272,2.176,2.075,2.278
+Germany,2012,female,none,211,0.0,0.0,1.92
+Germany,2012,female,mean,211,2.284,2.203,2.365
+Germany,2022,female,none,138,3.703,1.553,8.57
+Germany,2022,female,mean,138,2.252,2.119,2.386
+Hungary,2012,female,none,124,2.322,0.765,6.832
+Hungary,2012,female,mean,124,1.985,1.869,2.101
+Hungary,2022,female,none,105,3.007,0.926,9.329
+Hungary,2022,female,mean,105,2.146,1.942,2.35
+Iceland,2012,female,none,149,0.0,0.0,2.611
+Iceland,2012,female,mean,149,2.835,2.727,2.944
+Iceland,2022,female,none,103,0.0,0.0,3.596
+Iceland,2022,female,mean,103,2.738,2.603,2.872
+India,2012,female,none,207,0.0,0.0,8.615
+India,2012,female,mean,207,2.054,1.841,2.266
+India,2022,female,none,318,0.0,0.0,1.535
+India,2022,female,mean,318,2.295,2.192,2.399
+Israel,2012,female,none,175,1.143,0.314,4.071
+Israel,2012,female,mean,175,3.64,3.454,3.826
+Israel,2022,female,none,229,0.0,0.0,2.308
+Israel,2022,female,mean,229,3.674,3.455,3.894
+Japan,2012,female,none,111,0.901,0.159,4.927
+Japan,2012,female,mean,111,2.477,2.339,2.616
+Japan,2022,female,none,120,0.833,0.147,4.57
+Japan,2022,female,mean,120,2.308,2.189,2.428
+Lithuania,2012,female,none,141,0.0,0.0,2.738
+Lithuania,2012,female,mean,141,2.183,2.089,2.277
+Lithuania,2022,female,none,133,0.0,0.0,3.197
+Lithuania,2022,female,mean,133,2.361,2.212,2.509
+Netherlands,2012,female,none,103,0.643,0.061,6.408
+Netherlands,2012,female,mean,103,2.42,2.223,2.617
+Netherlands,2022,female,none,169,5.62,2.894,10.634
+Netherlands,2022,female,mean,169,2.073,1.957,2.19
+Norway,2012,female,none,194,0.515,0.091,2.862
+Norway,2012,female,mean,194,2.515,2.425,2.606
+Norway,2022,female,none,117,2.564,0.876,7.268
+Norway,2022,female,mean,117,2.359,2.224,2.494
+Philippines,2012,female,none,202,0.0,0.0,2.238
+Philippines,2012,female,mean,202,2.832,2.685,2.978
+Philippines,2022,female,none,263,0.0,0.0,1.488
+Philippines,2022,female,mean,263,3.047,2.929,3.165
+Poland,2012,female,none,146,0.0,0.0,2.621
+Poland,2012,female,mean,146,2.482,2.367,2.596
+Poland,2022,female,none,115,0.0,0.0,4.155
+Poland,2022,female,mean,115,2.315,2.184,2.446
+Russia,2012,female,none,231,0.0,0.0,1.967
+Russia,2012,female,mean,231,2.162,2.066,2.258
+Russia,2022,female,none,212,0.948,0.216,4.056
+Russia,2022,female,mean,212,2.299,2.166,2.431
+Slovakia,2012,female,none,103,0.0,0.0,4.675
+Slovakia,2012,female,mean,103,2.161,2.018,2.304
+Slovakia,2022,female,none,64,0.0,0.0,6.691
+Slovakia,2022,female,mean,64,2.056,1.927,2.185
+Slovenia,2012,female,none,115,0.87,0.154,4.762
+Slovenia,2012,female,mean,115,2.435,2.298,2.571
+Slovenia,2022,female,none,101,0.0,0.0,3.664
+Slovenia,2022,female,mean,101,2.347,2.219,2.474
+South Africa,2012,female,none,518,0.092,0.005,1.615
+South Africa,2012,female,mean,518,3.045,2.905,3.185
+South Africa,2022,female,none,639,0.664,0.178,2.442
+South Africa,2022,female,mean,639,3.135,2.995,3.276
+Spain,2012,female,none,298,0.0,0.0,1.336
+Spain,2012,female,mean,298,2.322,2.248,2.395
+Spain,2022,female,none,165,4.302,1.859,9.639
+Spain,2022,female,mean,165,2.011,1.899,2.123
+Sweden,2012,female,none,119,0.0,0.0,3.127
+Sweden,2012,female,mean,119,2.361,2.258,2.465
+Sweden,2022,female,none,126,0.794,0.14,4.359
+Sweden,2022,female,mean,126,2.357,2.224,2.49
+Switzerland,2012,female,none,139,0.0,0.0,2.689
+Switzerland,2012,female,mean,139,2.36,2.264,2.455
+Switzerland,2022,female,none,275,2.182,1.004,4.678
+Switzerland,2022,female,mean,275,2.265,2.187,2.344
+United States,2012,female,none,177,0.398,0.044,3.489
+United States,2012,female,mean,177,2.57,2.432,2.707
+United States,2022,female,none,150,1.695,0.287,9.351
+United States,2022,female,mean,150,2.847,2.514,3.18
+Australia,2012,male,none,78,1.075,0.148,7.381
+Australia,2012,male,mean,78,2.424,2.237,2.611
+Australia,2022,male,none,50,4.241,1.065,15.414
+Australia,2022,male,mean,50,2.262,1.976,2.549
+Austria,2012,male,none,114,0.89,0.148,5.149
+Austria,2012,male,mean,114,2.197,2.045,2.349
+Austria,2022,male,none,71,2.868,0.55,13.622
+Austria,2022,male,mean,71,2.19,1.937,2.443
+Bulgaria,2012,male,none,90,1.194,0.216,6.31
+Bulgaria,2012,male,mean,90,2.105,1.949,2.261
+Bulgaria,2022,male,none,106,0.755,0.108,5.073
+Bulgaria,2022,male,mean,106,1.763,1.635,1.892
+Taiwan,2012,male,none,362,0.341,0.069,1.679
+Taiwan,2012,male,mean,362,2.183,2.129,2.238
+Taiwan,2022,male,none,139,1.385,0.366,5.097
+Taiwan,2022,male,mean,139,2.064,1.944,2.184
+Croatia,2012,male,none,158,0.0,0.0,2.374
+Croatia,2012,male,mean,158,2.513,2.372,2.654
+Croatia,2022,male,none,129,0.0,0.0,3.409
+Croatia,2022,male,mean,129,2.295,2.165,2.425
+Czech Republic,2012,male,none,178,2.728,1.111,6.546
+Czech Republic,2012,male,mean,178,1.782,1.682,1.883
+Czech Republic,2022,male,none,128,0.0,0.0,3.418
+Czech Republic,2022,male,mean,128,1.941,1.829,2.052
+Denmark,2012,male,none,209,0.478,0.085,2.66
+Denmark,2012,male,mean,209,2.445,2.36,2.53
+Denmark,2022,male,none,125,3.956,1.635,9.263
+Denmark,2022,male,mean,125,2.261,2.088,2.433
+Finland,2012,male,none,112,2.797,0.971,7.786
+Finland,2012,male,mean,112,2.344,2.182,2.506
+Finland,2022,male,none,109,4.086,1.658,9.717
+Finland,2022,male,mean,109,2.254,2.099,2.409
+France,2012,male,none,147,0.782,0.137,4.327
+France,2012,male,mean,147,2.384,2.276,2.493
+France,2022,male,none,163,6.437,3.182,12.589
+France,2022,male,mean,163,2.213,2.05,2.376
+Germany,2012,male,none,201,0.282,0.031,2.555
+Germany,2012,male,mean,201,2.263,2.163,2.362
+Germany,2022,male,none,108,1.103,0.206,5.681
+Germany,2022,male,mean,108,2.267,2.143,2.39
+Hungary,2012,male,none,104,4.188,1.676,10.08
+Hungary,2012,male,mean,104,2.003,1.852,2.154
+Hungary,2022,male,none,54,0.0,0.0,7.225
+Hungary,2022,male,mean,54,2.322,2.077,2.566
+Iceland,2012,male,none,149,0.0,0.0,2.547
+Iceland,2012,male,mean,149,2.709,2.61,2.807
+Iceland,2022,male,none,62,3.226,0.889,11.021
+Iceland,2022,male,mean,62,2.629,2.379,2.879
+India,2012,male,none,448,0.0,0.0,3.872
+India,2012,male,mean,448,2.005,1.865,2.145
+India,2022,male,none,402,0.0,0.0,1.227
+India,2022,male,mean,402,2.456,2.355,2.558
+Israel,2012,male,none,178,0.0,0.0,2.113
+Israel,2012,male,mean,178,3.444,3.281,3.606
+Israel,2022,male,none,186,0.41,0.053,3.1
+Israel,2022,male,mean,186,3.685,3.439,3.931
+Japan,2012,male,none,104,0.962,0.17,5.247
+Japan,2012,male,mean,104,2.49,2.344,2.636
+Japan,2022,male,none,82,3.659,1.252,10.213
+Japan,2022,male,mean,82,2.341,2.112,2.571
+Lithuania,2012,male,none,126,0.0,0.0,3.335
+Lithuania,2012,male,mean,126,2.288,2.167,2.409
+Lithuania,2022,male,none,124,1.12,0.224,5.399
+Lithuania,2022,male,mean,124,2.153,1.994,2.312
+Netherlands,2012,male,none,61,0.0,0.0,9.316
+Netherlands,2012,male,mean,61,2.473,2.282,2.663
+Netherlands,2022,male,none,137,4.975,2.23,10.727
+Netherlands,2022,male,mean,137,2.124,1.984,2.265
+Norway,2012,male,none,150,1.333,0.366,4.731
+Norway,2012,male,mean,150,2.44,2.304,2.576
+Norway,2022,male,none,85,0.0,0.0,4.324
+Norway,2022,male,mean,85,2.353,2.237,2.469
+Philippines,2012,male,none,210,0.0,0.0,2.144
+Philippines,2012,male,mean,210,2.966,2.809,3.122
+Philippines,2022,male,none,267,0.356,0.059,2.112
+Philippines,2022,male,mean,267,2.936,2.82,3.051
+Poland,2012,male,none,159,0.0,0.0,2.751
+Poland,2012,male,mean,159,2.488,2.378,2.598
+Poland,2022,male,none,106,0.0,0.0,4.76
+Poland,2022,male,mean,106,2.425,2.269,2.58
+Russia,2012,male,none,174,0.0,0.0,2.708
+Russia,2012,male,mean,174,2.071,1.958,2.184
+Russia,2022,male,none,208,0.37,0.042,3.188
+Russia,2022,male,mean,208,2.424,2.286,2.563
+Slovakia,2012,male,none,71,0.0,0.0,6.503
+Slovakia,2012,male,mean,71,2.188,2.03,2.347
+Slovakia,2022,male,none,82,0.0,0.0,5.248
+Slovakia,2022,male,mean,82,2.053,1.875,2.231
+Slovenia,2012,male,none,105,0.0,0.0,3.53
+Slovenia,2012,male,mean,105,2.324,2.213,2.434
+Slovenia,2022,male,none,102,0.0,0.0,3.63
+Slovenia,2022,male,mean,102,2.294,2.159,2.429
+South Africa,2012,male,none,346,0.0,0.0,1.695
+South Africa,2012,male,mean,346,3.286,3.125,3.447
+South Africa,2022,male,none,427,1.053,0.276,3.924
+South Africa,2022,male,mean,427,3.337,3.141,3.532
+Spain,2012,male,none,292,0.343,0.059,1.96
+Spain,2012,male,mean,292,2.206,2.127,2.284
+Spain,2022,male,none,137,6.458,2.843,14.004
+Spain,2022,male,mean,137,2.181,1.947,2.414
+Sweden,2012,male,none,69,0.0,0.0,5.274
+Sweden,2012,male,mean,69,2.536,2.368,2.705
+Sweden,2022,male,none,94,2.128,0.585,7.429
+Sweden,2022,male,mean,94,2.362,2.18,2.543
+Switzerland,2012,male,none,141,0.709,0.125,3.908
+Switzerland,2012,male,mean,141,2.418,2.314,2.523
+Switzerland,2022,male,none,245,2.449,1.127,5.239
+Switzerland,2022,male,mean,245,2.249,2.157,2.341
+United States,2012,male,none,173,0.583,0.084,3.931
+United States,2012,male,mean,173,2.578,2.443,2.714
+United States,2022,male,none,125,0.28,0.011,6.827
+United States,2022,male,mean,125,2.612,2.366,2.857
