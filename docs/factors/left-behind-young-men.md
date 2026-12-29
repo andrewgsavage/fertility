@@ -24,7 +24,7 @@ More young women than men have degrees in all countries with data, and the gap h
 
 ## Coupling by employment status
 
-Coupling fell among employed and non-employed men alike, and changes in employment explain little of the fall: see [Coupling by employment status](../detail/coupling-by-employment.md).
+Coupling fell among employed and non-employed men alike, and changes in employment explain little of the fall: see [Coupling rates by employment status](../detail/coupling-by-employment.md).
 
 In the US there are fewer single men without a degree for each single graduate woman than in 2008: see [Partner matching by education](../detail/partner-matching.md).
 

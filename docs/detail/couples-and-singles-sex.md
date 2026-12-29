@@ -6,7 +6,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 At young ages the rise in having no sexual partner in the past year comes almost entirely from fewer people living in couples and fewer singles having a partner. Couples having no sex at all adds very little, so the rise is mostly a matter of how many people are in couples and how singles live.
 
-This adds to [Sexual inactivity](sexual-inactivity.md) and [Less sex and births](../background/sex-vs-births.md).
+This adds to [Sexual inactivity rates](sexual-inactivity.md) and [Less sex and births](../background/sex-vs-births.md).
 
 ## Couples and singles
 

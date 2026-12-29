@@ -1,4 +1,4 @@
-"""Charts for docs/detail/in-person-socialising.md, marriage-and-children-expectations.md and
+"""Charts for docs/detail/in-person-socialising.md, wanting-to-marry.md and
 teenagers-going-out-and-dating.md, from fetch_socialising.py, digitise_twenge.py, digitise_dating.py and
 mtf_yearly_percentages.py. intermediate/twenge_2019_table1.csv holds the means of table 1 of Twenge et al. 2019, typed in
 from the article. intermediate/school_surveys.csv holds percentages typed in from the reports of school surveys outside

@@ -1,4 +1,4 @@
-# Ideal family size of young adults
+# Family size ideals and intentions of young adults
 
 ```{warning}
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
@@ -8,7 +8,7 @@ Most young adults in rich countries still want about two children, but a growing
 
 ## Ideals of adults born since about 1990
 
-Older people, and the gap between ideal and actual children, are on [Ideal Family Size of People Over 35](ideal-family-size-over-35.md).
+Older people, and the gap between ideal and actual children, are on [Family size ideals of people over 35](ideal-family-size-over-35.md).
 
 ### United States
 

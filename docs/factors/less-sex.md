@@ -24,4 +24,4 @@ Births and sexual activity both fell faster after 2010, so they tend to move tog
 
 Part of the rise in inactivity is itself fewer couples. In the US and France, couples having no sex at all adds very little to it under 35: it comes from fewer young people living with a partner and fewer singles having one ([Less Sex Among Couples and Singles](../detail/couples-and-singles-sex.md)). So it overlaps with [Partnership formation](partnership-formation.md) and shouldn't be counted as a separate cause of the same births.
 
-The surveys are sporadic and self-reported, so a small effect can't be ruled out. The trends by country are on [Sexual inactivity](../detail/sexual-inactivity.md).
+The surveys are sporadic and self-reported, so a small effect can't be ruled out. The trends by country are on [Sexual inactivity rates](../detail/sexual-inactivity.md).

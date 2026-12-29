@@ -45,7 +45,7 @@ Having children can be drawn as a chain of transitions: single to couple, couple
 </svg>
 ```
 
-- Fewer young adults live with a partner in most countries, especially under 25. Rises are few and small, mainly among women in their 30s and early 40s. See [Coupling over time](../detail/coupling-trends.md).
+- Fewer young adults live with a partner in most countries, especially under 25. Rises are few and small, mainly among women in their 30s and early 40s. See [Coupling rates over time](../detail/coupling-trends.md).
 - Fewer women in couples have a first child at young ages, while by the late 30s there is little change. See [Coupling and motherhood](coupling.md#couples-and-mothers).
 - Second-birth rates among mothers have mostly held or risen, with clear falls in only a few countries such as South Korea and Finland. Second births still fell overall, largely because fewer women become mothers. See [First vs Second Birth](first-vs-second-birth.md).
 
@@ -209,7 +209,7 @@ Dating and socialising are shown only on the way to a couple, because they would
 
 ::::
 
-The desire for children also fell most among those now in their early 20s, as births did, but by far less than the near-halving of the US birth rate at 20–24. Lower desire is therefore unlikely to explain most of the fall in births at young ages, although it could matter more as girls who left school since 2022, who [want marriage and children less still](../detail/marriage-and-children-expectations.md), reach their 20s.
+The desire for children also fell most among those now in their early 20s, as births did, but by far less than the near-halving of the US birth rate at 20–24. Lower desire is therefore unlikely to explain most of the fall in births at young ages, although it could matter more as girls who left school since 2022, who [want marriage and children less still](../detail/wanting-to-marry.md#us-teenagers-marriage-and-children), reach their 20s.
 
 The share of girls wanting no children rose much faster in relative terms. Among those now in their early 20s it was about double the 2010–12 level in the US and Mexico, and about 70% higher in Hong Kong. However, it started low in the US and Mexico, so it is still a small minority there: in the US it went from 3% to 7%, while the share very likely to want children fell by about 11 points. Most of the change among American girls was therefore towards being less sure, not towards ruling children out. Some appear to decide later: the share of childless American women in their early 20s who [intend to have none](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children) rose from about one in eight around 2010 to one in five by 2017–19. In the latest surveys of school-age girls the share is higher again, 15% in the US and Mexico and 44% in Hong Kong, so wanting no children could lower first births more in the coming decade than it has so far.
 
@@ -264,7 +264,7 @@ Coupling was already falling before 2011, but mothers per coupled woman held ste
 
 The share in a couple can fall because people couple later, couple less or separate more. In Finland, fewer marriages explain 19% of the first-birth decline since 2010, more separations 6% and fewer cohabitations 2–4% (Hellstrand et al.).
 
-The fall is not universal. In England and Wales the share of women in a couple at 30–44 is flat or slightly up ([Coupling over time](../detail/coupling-trends.md)), and in Sweden fewer people entered a first marriage but not a cohabitation ([Cantalini, Ohlsson-Wijk & Andersson 2024](https://doi.org/10.1007/s10680-024-09703-9)).
+The fall is not universal. In England and Wales the share of women in a couple at 30–44 is flat or slightly up ([Coupling rates over time](../detail/coupling-trends.md)), and in Sweden fewer people entered a first marriage but not a cohabitation ([Cantalini, Ohlsson-Wijk & Andersson 2024](https://doi.org/10.1007/s10680-024-09703-9)).
 
 ### Couple → first birth
 
@@ -346,7 +346,7 @@ Censuses that split couples by whether they live with children point both ways (
 
 ### The chain is not a single path
 
-Couples separate and repartner, and some women have a first birth without a co-resident partner. In South Africa and Namibia at least 45% of women aged 25–29 are mothers outside a union ([More coupling charts](#with-child-un-dhs)), so the chain describes low-fertility countries better than high-fertility ones.
+Couples separate and repartner, and some women have a first birth without a co-resident partner. In South Africa and Namibia at least 45% of women aged 25–29 are mothers outside a union ([More coupling rate charts](#with-child-un-dhs)), so the chain describes low-fertility countries better than high-fertility ones.
 
 ```{raw} html
 <svg viewBox="0 0 760 210" role="img" aria-label="Block diagram with the extra paths: couples separating back to single, single people having a first birth directly, and parents separating and repartnering" style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
