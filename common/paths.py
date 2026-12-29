@@ -25,8 +25,14 @@ DATA_ROOT = pathlib.Path(os.environ["FERTILITY_DATA"]) if os.environ.get("FERTIL
 
 
 def data_dir(folder):
-    """<main checkout>/data/<folder> (downloaded inputs, not tracked in git)."""
-    return DATA_ROOT / "data" / folder
+    """<main checkout>/data/<folder> (downloaded inputs, not tracked in git).
+
+    The folder may not exist yet: scripts that download create it. But if its files are still in the
+    <folder>/data/ layout from before issue #132, raise, or a new download would split them between the two."""
+    new, old = DATA_ROOT / "data" / folder, DATA_ROOT / folder / "data"
+    if not new.exists() and old.is_dir():
+        raise FileNotFoundError(f"{new} doesn't exist, but {old} does: move it with `pixi run python common/move_data.py --move`")
+    return new
 
 
 def outputs_dir(folder):

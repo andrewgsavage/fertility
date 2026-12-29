@@ -1,0 +1,66 @@
+<svg viewBox="0 0 760 300" role="img" aria-label="Block diagram from childless women to first birth to second birth. Under each arrow, the median conditional birth rate relative to 2009 to 2011 by age. First-birth rate: under 25 0.52, 25 to 29 0.70, 30 to 34 0.84, 35 to 39 1.03. Second-birth rate: under 25 1.10, 25 to 29 1.04, 30 to 34 1.01, 35 to 39 1.16." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
+<defs>
+<marker id="ft-arrow-birth_rates" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+</defs>
+<rect x="5" y="10" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="75" y="36" fill="currentColor" font-size="14" text-anchor="middle">Childless</text>
+<text x="75" y="54" fill="currentColor" font-size="12" text-anchor="middle">single or in a couple</text>
+<rect x="310" y="10" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="380" y="45" fill="currentColor" font-size="14" text-anchor="middle">First birth</text>
+<rect x="615" y="10" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="685" y="45" fill="currentColor" font-size="14" text-anchor="middle">Second birth</text>
+<line x1="147" y1="40" x2="308" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-birth_rates)"/>
+<line x1="452" y1="40" x2="613" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-birth_rates)"/>
+<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
+<line x1="228" y1="44" x2="228" y2="108"/>
+<line x1="533" y1="44" x2="533" y2="108"/>
+</g>
+<text x="228" y="126" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">First-birth rate</text>
+<text x="138" y="150" fill="currentColor" font-size="12" text-anchor="middle">&lt;25</text><text x="198" y="150" fill="currentColor" font-size="12" text-anchor="middle">25–29</text><text x="258" y="150" fill="currentColor" font-size="12" text-anchor="middle">30–34</text><text x="318" y="150" fill="currentColor" font-size="12" text-anchor="middle">35–39</text>
+<g><title>First-birth rate per childless woman, ages 15–24
+Each country: latest three years (ending 2018–2025) ÷ 2009–2011
+26 countries: lowest 0.21, quartiles 0.46 and 0.65, highest 1.13
+Below 1 in 25 countries
+Median = 0.52</title><rect x="108" y="158" width="60" height="46" fill="#e08a5b" stroke="#ffffff" stroke-width="1.5"/><text x="138" y="186" font-size="14" text-anchor="middle" fill="#1a1a1a">0.52</text></g>
+<g><title>First-birth rate per childless woman, ages 25–29
+Each country: latest three years (ending 2018–2025) ÷ 2009–2011
+26 countries: lowest 0.25, quartiles 0.63 and 0.80, highest 1.12
+Below 1 in 25 countries
+Median = 0.70</title><rect x="168" y="158" width="60" height="46" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="198" y="186" font-size="14" text-anchor="middle" fill="#1a1a1a">0.70</text></g>
+<g><title>First-birth rate per childless woman, ages 30–34
+Each country: latest three years (ending 2018–2025) ÷ 2009–2011
+26 countries: lowest 0.53, quartiles 0.74 and 0.95, highest 1.47
+Below 1 in 20 countries
+Median = 0.84</title><rect x="228" y="158" width="60" height="46" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="258" y="186" font-size="14" text-anchor="middle" fill="#1a1a1a">0.84</text></g>
+<g><title>First-birth rate per childless woman, ages 35–39
+Each country: latest three years (ending 2018–2025) ÷ 2009–2011
+26 countries: lowest 0.75, quartiles 0.93 and 1.15, highest 2.15
+Below 1 in 11 countries
+Median = 1.03</title><rect x="288" y="158" width="60" height="46" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="318" y="186" font-size="14" text-anchor="middle" fill="#1a1a1a">1.03</text></g>
+<text x="533" y="126" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">Second-birth rate</text>
+<text x="443" y="150" fill="currentColor" font-size="12" text-anchor="middle">&lt;25</text><text x="503" y="150" fill="currentColor" font-size="12" text-anchor="middle">25–29</text><text x="563" y="150" fill="currentColor" font-size="12" text-anchor="middle">30–34</text><text x="623" y="150" fill="currentColor" font-size="12" text-anchor="middle">35–39</text>
+<g><title>Second-birth rate per mother of one, ages 15–24
+Each country: latest three years (ending 2018–2025) ÷ 2009–2011
+26 countries: lowest 0.78, quartiles 0.98 and 1.18, highest 1.54
+Below 1 in 8 countries
+Median = 1.10</title><rect x="413" y="158" width="60" height="46" fill="#b5d2ea" stroke="#ffffff" stroke-width="1.5"/><text x="443" y="186" font-size="14" text-anchor="middle" fill="#1a1a1a">1.10</text></g>
+<g><title>Second-birth rate per mother of one, ages 25–29
+Each country: latest three years (ending 2018–2025) ÷ 2009–2011
+26 countries: lowest 0.65, quartiles 0.95 and 1.11, highest 1.34
+Below 1 in 10 countries
+Median = 1.04</title><rect x="473" y="158" width="60" height="46" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="503" y="186" font-size="14" text-anchor="middle" fill="#1a1a1a">1.04</text></g>
+<g><title>Second-birth rate per mother of one, ages 30–34
+Each country: latest three years (ending 2018–2025) ÷ 2009–2011
+26 countries: lowest 0.63, quartiles 0.92 and 1.14, highest 1.34
+Below 1 in 13 countries
+Median = 1.01</title><rect x="533" y="158" width="60" height="46" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="563" y="186" font-size="14" text-anchor="middle" fill="#1a1a1a">1.01</text></g>
+<g><title>Second-birth rate per mother of one, ages 35–39
+Each country: latest three years (ending 2018–2025) ÷ 2009–2011
+26 countries: lowest 0.84, quartiles 1.00 and 1.37, highest 1.86
+Below 1 in 6 countries
+Median = 1.16</title><rect x="593" y="158" width="60" height="46" fill="#b5d2ea" stroke="#ffffff" stroke-width="1.5"/><text x="623" y="186" font-size="14" text-anchor="middle" fill="#1a1a1a">1.16</text></g>
+<rect x="205" y="240" width="16" height="16" fill="#e08a5b"/><text x="227" y="253" fill="currentColor" font-size="12">below 2009–11</text>
+<rect x="335" y="240" width="16" height="16" fill="#ececec"/><text x="357" y="253" fill="currentColor" font-size="12">within 5%</text>
+<rect x="435" y="240" width="16" height="16" fill="#b5d2ea"/><text x="457" y="253" fill="currentColor" font-size="12">above 2009–11</text>
+<text x="380" y="282" fill="currentColor" font-size="12" text-anchor="middle">Median across 26 countries; 1.00 = 2009–11 rate at that age</text>
+</svg>

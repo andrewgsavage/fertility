@@ -15,7 +15,7 @@ import subprocess
 import sys
 import time
 
-from common.paths import ANALYSIS, DATA_ROOT, REPO, data_dir
+from common.paths import ANALYSIS, DATA_ROOT, REPO
 
 # Modules other scripts import, or that only print a sample: they write nothing.
 NOT_ENTRY_POINTS = {
@@ -103,8 +103,9 @@ def entry_points(sources=None):
 def own_data_missing(script):
     source = script.split("/")[1]
     text = (REPO / script).read_text(encoding="utf-8")
-    if OWN_DATA_RE.search(text) and not data_dir(source).exists():
-        return data_dir(source).relative_to(DATA_ROOT).as_posix() + "/"
+    folder = DATA_ROOT / "data" / source  # not data_dir(), which raises if the files are in the old layout
+    if OWN_DATA_RE.search(text) and not folder.exists():
+        return folder.relative_to(DATA_ROOT).as_posix() + "/"
     return None
 
 
