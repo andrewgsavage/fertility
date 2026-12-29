@@ -12,7 +12,7 @@ American teenagers [go out and date much less](in-person-socialising.md) than th
 
 :::{tab-item} Evenings out
 ```{raw} html
-<iframe src="../_static/time_use/school_evenings_out.html" style="width: 100%; height: 660px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/time_use/school_evenings_out.html" style="width: 100%; height: 920px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -44,6 +44,11 @@ American teenagers [go out and date much less](in-person-socialising.md) than th
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | Boys | 41 | 41 | 41 | 41 | 41 | 39 | 44 | 43 |
 | Girls | 39 | 38 | 38 | 37 | 38 | 37 | 42 | 41 |
+
+| Spain, ages 14–18 | 2006 | 2008 | 2010 | 2012 | 2014 | 2016 | 2019 | 2021 | 2023 | 2025 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Two or more nights a week | 34 | 39 | 30 | 28 | 27 | 28 | 24 | 28 | 25 | 25 |
+| Never | 12 | 11 | 12 | 7 | 9 | 9 | 10 | 25 | 13 | 13 |
 
 **Have dated (% of students)**
 
@@ -81,7 +86,7 @@ American teenagers [go out and date much less](in-person-socialising.md) than th
 ```{note}
 Questions and age groups differ, so levels can't be compared between countries. All are samples of pupils in school. Surveys from 2021 and 2022 followed or overlapped pandemic closures.
 
-Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBSC_Ireland_Trends_Report_1998-2022.pdf), 1998–2022, table A27. Iceland: Rannsóknir og greining, [Ungt fólk 2020](https://rannsoknir.is/wp-content/uploads/2020/10/Ungt-folk-8.-10.-bekkur-2020.pdf), 2000–2020, figures 30 and 31, from the February 2020 survey, before the pandemic closures, grades 9–10; the question is about being out after 10 pm, not about friends. Norway: [Ungdata 2025](https://kudos.dfo.no/dokument/468b9766-a8fd-4c22-a6ea-1465a866004b/filer/f2fb4c50-a075-4701-a17e-2bdd4f379d61.pdf), page 14, overlapping three-year periods plotted at their middle year; out with friends for most of the evening; the first period covers fewer municipalities, and upper secondary is nationally representative only from 2014–16.
+Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBSC_Ireland_Trends_Report_1998-2022.pdf), 1998–2022, table A27. Iceland: Rannsóknir og greining, [Ungt fólk 2020](https://rannsoknir.is/wp-content/uploads/2020/10/Ungt-folk-8.-10.-bekkur-2020.pdf), 2000–2020, figures 30 and 31, from the February 2020 survey, before the pandemic closures, grades 9–10; the question is about being out after 10 pm, not about friends. Norway: [Ungdata 2025](https://kudos.dfo.no/dokument/468b9766-a8fd-4c22-a6ea-1465a866004b/filer/f2fb4c50-a075-4701-a17e-2bdd4f379d61.pdf), page 14, overlapping three-year periods plotted at their middle year; out with friends for most of the evening; the first period covers fewer municipalities, and upper secondary is nationally representative only from 2014–16. Spain: Ministry of Health, [ESTUDES 2025](https://pnsd.sanidad.gob.es/profesionales/sistemasInformacion/sistemaInformacion/pdf/2025/ESTUDES_2025_Informe_nacional_df.pdf), 2006–2025, table 75, how often pupils went out at night in the last 12 months, boys and girls together; the answers published for 2012 add to 97%.
 
 Hong Kong: Family Planning Association, [Youth Sexuality Study 2016](https://www.famplan.org.hk/fpahk/Research/YSS2016Report.pdf), 1981–2016, and [2021 briefing](https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf); the school structure changed between 2011 and 2016. Japan: Japanese Association for Sex Education youth survey, 1974–2011 from a [Ministry of Justice table](https://www.moj.go.jp/content/001144893.pdf). That table repeats the male figures for high school girls in 2005 and 2011 and apparently for university women in 2011, so these, and all 2017 figures, were read off a [published chart](https://president.jp/articles/-/59430) to within about a point. South Korea: Aha Sexuality Education and Counseling Center for Youth, [fifth Seoul survey](https://ahacenter.kr/wp-content/uploads/2023/06/2021-%EC%B2%AD%EC%86%8C%EB%85%84-%EC%84%B1%EB%AC%B8%ED%99%94-%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC-.pdf), high school pupils, 2004–2021, table 3-2-2-6. From 2013 past and current dating were asked separately and are added here; 2021 has only 441 pupils and leaves out teenagers not in school, whom earlier rounds included. Canada: McCreary Centre Society, British Columbia Adolescent Health Survey, grades 7–12, reports for [2013](https://www.mcs.bc.ca/pdf/From_Hastings_Street_To_Haida_Gwaii.pdf) (with 2008), [2018](https://www.mcs.bc.ca/pdf/balance_and_connection.pdf) and [2023](https://mcs.bc.ca/pdf/2023_bcahs_the_big_picture.pdf); dating or romantic relationship in the past year.
 
@@ -92,6 +97,7 @@ New Zealand is not charted: [Ball's thesis](https://hdl.handle.net/10523/9603) s
 ::::
 
 - Evenings out had mostly been falling since before smartphones. In Iceland the share of pupils often out late roughly halved between 2000 and 2012, and has barely changed since 2016; in Ireland the fall began after 2006.
+- In Spain more than half of the fall came between 2008 and 2010, and there has been little change since 2019. Teenagers there go out less often rather than not at all: the share who never go out at night is about what it was in 2010.
 - The fall is not irreversible. Among Norwegians aged about 13–16, evenings with friends fell until about 2017 and have since recovered around half of the loss. Those aged 16–19 show no fall from 2015.
 - Teenage dating has not declined everywhere as it has in the US. It fell steadily in Hong Kong after 2006 and among Japanese university students. Among Japanese high school pupils it was roughly flat from 2005 to 2017, in British Columbia it dropped before 2013 and then levelled off, and in Seoul it has no clear trend.
 
