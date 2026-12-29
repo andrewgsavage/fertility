@@ -8,7 +8,7 @@ Women in a couple have substantially higher fertility rates: around 2010, young 
 
 ## Fewer Couples, even fewer Children
 
-The Financial Times did [an article](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) relating coupling rates to TFR (charts on [Coupling over time](../detail/coupling-trends.md), TFR split on [Fewer couples or fewer births per couple](../factors/couples-vs-births-per-couple.md)). Let's compare against the reductions in fertility in younger women, where the bulk of fertility decline has occurred, instead of TFRs which include older women.
+The Financial Times did [an article](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) relating coupling rates to TFR (charts on [Coupling over time](../detail/coupling-trends.md), TFR split on [Fewer couples or fewer births per couple](../detail/couples-vs-births-per-couple.md)). Let's compare against the reductions in fertility in younger women, where the bulk of fertility decline has occurred, instead of TFRs which include older women.
 
 ## In a couple since 2000
 
@@ -81,7 +81,7 @@ If fewer couples were the only cause of fewer mothers, the share of women with a
 
 The dashed lines through the origin each mark a constant ratio of mothers to coupled women. An arrow running along one means fewer couples with the same number of mothers per couple; an arrow crossing them downward means mothers per couple fell as well, and one crossing them upward means it rose. This is the simplest reading, as shares of all women do not say whether the mothers are the women in couples.
 
-It takes couples 2–5 years to have a first child ([Couple to first birth](../factors/union-to-first-birth.md)), so many women in couples near the top of an age range have their first child after it. The **+2** tabs compare the share of women in a couple with the share of the same women who have a child two years on, which covers most of that gap; the **+0** tabs compare the two in the same year.
+It takes couples 2–5 years to have a first child ([Couple to first birth](../detail/union-to-first-birth.md)), so many women in couples near the top of an age range have their first child after it. The **+2** tabs compare the share of women in a couple with the share of the same women who have a child two years on, which covers most of that gap; the **+0** tabs compare the two in the same year.
 
 Mothers per coupled woman over time is in the **Ratio** tabs. A flat line means fewer couples explain the fall in mothers, and a falling line means they do not explain all of it. Mothers outside a couple raise the ratio, so it can exceed 1.
 
@@ -225,7 +225,7 @@ In England and Wales it is mainly women in couples having fewer children: their 
 
 In the US, by contrast, most of the fall at 20–24 is in births to women not in a couple, whose birth rate fell by more than a third over the same years.
 
-Births per coupled woman also fall when couples form later, as a woman in a couple at a given age has then been in it for less time, so part of that fall is a coupling effect ([Fewer couples or fewer births per couple](../factors/couples-vs-births-per-couple.md)).
+Births per coupled woman also fall when couples form later, as a woman in a couple at a given age has then been in it for less time, so part of that fall is a coupling effect ([Fewer couples or fewer births per couple](../detail/couples-vs-births-per-couple.md)).
 
 ::::{tab-set}
 

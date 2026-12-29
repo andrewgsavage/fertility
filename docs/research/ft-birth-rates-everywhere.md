@@ -558,7 +558,7 @@ Latest year, coupling and TFR indices: Finland 74 and 73, Mexico 80 and 82, Tür
 
 ::::
 
-Coupling and TFR have fallen by similar proportions in most countries. This doesn't separate fewer couples from fewer births per couple, which is on [couples vs births per couple](../factors/couples-vs-births-per-couple.md).
+Coupling and TFR have fallen by similar proportions in most countries. This doesn't separate fewer couples from fewer births per couple, which is on [couples vs births per couple](../detail/couples-vs-births-per-couple.md).
 
 ### Earnings of young women vs men
 

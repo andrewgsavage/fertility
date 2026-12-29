@@ -87,7 +87,7 @@ More young US adults had [no sex in the past year](../detail/sexual-inactivity-a
 
 ### Pressure over height
 
-Searches for [height surgery](height-surgery.md) have about doubled since the 2010s. However, almost all of the rise came after 2019, so it does not follow the arrival of the apps.
+Searches for [height surgery](../detail/height-surgery.md) have about doubled since the 2010s. However, almost all of the rise came after 2019, so it does not follow the arrival of the apps.
 
 ## Causal evidence
 
@@ -101,10 +101,4 @@ Each row is one source's verdict on one cell of the [factor table](index.md), ag
 
 ```{sources}
 :factor: dating-apps
-```
-
-```{toctree}
-:hidden:
-
-height-surgery
 ```

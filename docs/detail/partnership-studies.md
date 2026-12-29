@@ -4,11 +4,11 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Studies that relate marriage, cohabitation or partnering to fertility, read from abstracts unless noted. They disagree on how much of the fall is fewer couples. In Europe, lower fertility within couples explains more of the recent fall than fewer couples; in East Asia, less marriage is now the main driver (see [Marriage](../factors/marriage.md)). The cross-country studies put the effect of fewer couples at about 0.1–0.3 children per woman.
+Studies that relate marriage, cohabitation or partnering to fertility, read from abstracts unless noted. They disagree on how much of the fall is fewer couples. In Europe, lower fertility within couples explains more of the recent fall than fewer couples; in East Asia, less marriage is now the main driver (see [Marriage](marriage.md)). The cross-country studies put the effect of fewer couples at about 0.1–0.3 children per woman.
 
 ## Decompositions: fewer couples or fewer births per couple
 
-The same split, computed here for the US, England and Wales and the HFD countries with coupling data, is on [Fewer couples or fewer births per couple](../factors/couples-vs-births-per-couple.md).
+The same split, computed here for the US, England and Wales and the HFD countries with coupling data, is on [Fewer couples or fewer births per couple](couples-vs-births-per-couple.md).
 
 | Study | Data | Finding |
 |---|---|---|

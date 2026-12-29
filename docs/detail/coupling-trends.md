@@ -47,7 +47,7 @@ Values read from the chart data of the FT's [The relationship recession is going
 
 The share of 25–34-year-olds in a couple fell after 2010 in all 41 countries with data, with large falls in places as different as South Korea, Jordan, Türkiye and Mexico. In a few, such as Germany, Poland and Pakistan, the falls are small.
 
-The FT also splits the change in the US TFR into fewer couples and fewer births per couple. In 1960–1980 most of the fall was fewer births among couples (−35.7%, against −14.0% from fewer couples). In 2000–2022 it was the reverse, with fewer couples accounting for −14.5% and fewer births among couples −2.5%. [Fewer couples or fewer births per couple](../factors/couples-vs-births-per-couple.md) shows this split depends on how births outside couples are counted.
+The FT also splits the change in the US TFR into fewer couples and fewer births per couple. In 1960–1980 most of the fall was fewer births among couples (−35.7%, against −14.0% from fewer couples). In 2000–2022 it was the reverse, with fewer couples accounting for −14.5% and fewer births among couples −2.5%. [Fewer couples or fewer births per couple](couples-vs-births-per-couple.md) shows this split depends on how births outside couples are counted.
 
 ## Coupling by single-year age, national sources
 

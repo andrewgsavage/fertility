@@ -11,7 +11,7 @@ There's a few difficulties here:
 
 - Studies and articles relating coupling rates and fertility rates often use TFR. TFR is difficult to reason around as it includes second and n-th births, which makes it sensitive to when couples form AND the desire for multiple children. My preference is to use metrics like % with child which does not suffer these issues, however this requires birth order data which is not always available.
 
-Data and studies on marriage alone (age at first marriage, marriage decline in East Asia) are on the [Marriage](marriage.md) subpage, and coupling and birth rates by age and year on [Coupling](../background/coupling.md). This page counts married and cohabiting couples together. The share of women with a child against coupling rates, by age, is on [Coupling and motherhood](../background/coupling.md#couples-and-mothers). The share of people who have never had sex, or had no partner in the past year, is on [Sexual inactivity](sexual-inactivity.md). How long couples take to have a first child is on [Couple to first birth](union-to-first-birth.md).
+Data and studies on marriage alone (age at first marriage, marriage decline in East Asia) are on the [Marriage](../detail/marriage.md) subpage, and coupling and birth rates by age and year on [Coupling](../background/coupling.md). This page counts married and cohabiting couples together. The share of women with a child against coupling rates, by age, is on [Coupling and motherhood](../background/coupling.md#couples-and-mothers). The share of people who have never had sex, or had no partner in the past year, is on [Sexual inactivity](../detail/sexual-inactivity.md). How long couples take to have a first child is on [Couple to first birth](../detail/union-to-first-birth.md).
 
 ## Studies
 
@@ -45,7 +45,7 @@ Change 2010–2019 by country in the share of women in a couple, under 25 and at
 
 See the [country comparison](country-comparison.md) for all factors side by side.
 
-How many couples go on to have a child, and when, is on [Couple to first birth](union-to-first-birth.md), including the share of women in a couple living with a child by age.
+How many couples go on to have a child, and when, is on [Couple to first birth](../detail/union-to-first-birth.md), including the share of women in a couple living with a child by age.
 
 ## Causal evidence
 
@@ -57,14 +57,4 @@ Each row is one source's verdict on one cell of the [factor table](index.md), ag
 
 ```{sources}
 :factor: partnership-formation
-```
-
-```{toctree}
-:hidden:
-
-marriage
-wanting-to-marry
-sexual-inactivity
-union-to-first-birth
-couples-vs-births-per-couple
 ```

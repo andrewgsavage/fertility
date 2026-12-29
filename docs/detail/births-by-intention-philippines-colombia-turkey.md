@@ -17,7 +17,7 @@ Intended means wanted at the time; unintended means wanted later or not at all. 
 | Turkey | 2003 to 2013 | Mostly intended | Unintended | Unintended, with intended births rising |
 
 ```{note}
-Summary of the sections below and of [Were the Lost US Births Wanted?](../factors/us-unintended-births.md). The countries have several Demographic and Health Surveys (DHS). Rich countries other than the US publish no such series by age that a [search](../searches.md) could open.
+Summary of the sections below and of [Were the Lost US Births Wanted?](us-unintended-births.md). The countries have several Demographic and Health Surveys (DHS). Rich countries other than the US publish no such series by age that a [search](../searches.md) could open.
 ```
 
 ## Philippines
