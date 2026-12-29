@@ -189,7 +189,7 @@ Births at 25–44 fell by 10% or more in seven countries; tertiary had the large
 
 ### Nordic countries, register data
 
-Where births and women both come from registers, tertiary-educated women's rate at 25–44 fell about as much as or more than that of the least educated in all four Nordic countries. At 20–24 rates fell by about 40% or more for women without a degree. The least educated started from a higher rate, so they lost the most births in absolute terms. Rates by age are on [Birth rates by age and education](../background/education-age-curves.md).
+Where births and women both come from registers, tertiary-educated women's rate at 25–44 fell about as much as or more than that of the least educated in all four Nordic countries. At 20–24 rates fell by about 40% or more for women without a degree. The least educated started from a higher rate, so they lost the most births in absolute terms. Rates by age are on [Birth rates by age and education](education-age-curves.md).
 
 ::::{tab-set}
 
