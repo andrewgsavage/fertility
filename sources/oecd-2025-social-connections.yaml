@@ -15,5 +15,7 @@ period:
 factors:
 - smartphones
 no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
-notes: Passages on ages 16-24 read in the PDF.
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+notes: Pages 138-140 and the data behind figures 4.5 and 4.6 read; printed page numbers are the PDF page minus 2.
 accessed: '2026-12-28'

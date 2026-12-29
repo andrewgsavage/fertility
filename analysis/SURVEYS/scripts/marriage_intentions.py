@@ -1,4 +1,4 @@
-"""Whether people want, intend or expect to marry: Japan, the US, Korea and Taiwan.
+"""Whether people want, intend or expect to marry, and in Japan want a partner: Japan, the US, Korea and Taiwan.
 
 Computed elsewhere and read from research/data: Japan (survey_jnfs_marriage_intention.csv, jnfs_tables.py) and US adults
 (survey_nsfg_expect_marry.csv). US 12th graders come from the finished yearly table
@@ -11,8 +11,12 @@ Transcribed here:
     https://www.kihasa.re.kr/api/kihasa/file/download?seq=21989
   Taiwan 2024, women without a spouse, MOHW Women's Living Conditions Survey, Table 3 (p. 3).
     https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html
+  Japan 2025, National Fertility Survey round 17 summary, figures 1-1, 1-2 and 2-2 (pp. 25, 26, 38), until the count
+    tables are on e-Stat. Figure 2-2 also gives 2010-2021 on the base of all never-married people.
+    https://www.ipss.go.jp/ps-doukou/j/doukou17/JNFS17gaiyo.pdf
 
-Outputs: research/data/survey_kr_tw_marriage_views.csv and, in analysis/SURVEYS/outputs, marry_japan.html,
+Outputs: research/data/survey_kr_tw_marriage_views.csv, research/data/survey_jnfs_round17.csv and, in
+analysis/SURVEYS/outputs, marry_japan.html, no_partner_wish_japan.html,
 marry_us_teens.html, marry_us_adults.html, marry_korea_attitude.html, marry_by_age.html
 """
 
@@ -45,6 +49,21 @@ KR_NO_SPOUSE = {
 }
 TW_URL = "https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html"
 TW_WOMEN_2024 = {(15, 24): 54.3, (25, 34): 48.9, (35, 44): 24.4, (45, 54): 8.3, (55, 64): 2.6}
+JP_URL = "https://www.ipss.go.jp/ps-doukou/j/doukou17/JNFS17gaiyo.pdf"
+JP_INTEND_2025 = {"male": {(18, 34): 75.1, (20, 24): 79.7, (25, 29): 75.7, (30, 34): 65.2},
+                  "female": {(18, 34): 77.8, (20, 24): 81.0, (25, 29): 77.0, (30, 34): 70.0}}
+JP_WISH_YEARS = [2010, 2015, 2021, 2025]
+# No partner or opposite-sex friend and does not want one; all with no partner. % of all never married.
+JP_WISH = {
+    "male": {(18, 34): ([27.6, 30.2, 33.5, 35.7], [61.4, 69.8, 72.2, 74.0]),
+             (20, 24): ([28.1, 28.9, 30.9, 36.0], [61.9, 67.5, 70.0, 70.6]),
+             (25, 29): ([24.4, 29.6, 29.9, 31.5], [55.9, 68.4, 66.8, 70.1]),
+             (30, 34): ([27.0, 31.1, 40.7, 40.2], [63.4, 69.7, 78.8, 81.7])},
+    "female": {(18, 34): ([22.6, 25.9, 34.1, 35.3], [49.5, 59.1, 64.2, 65.4]),
+               (20, 24): ([22.8, 26.3, 33.5, 33.8], [47.4, 55.3, 61.8, 63.6]),
+               (25, 29): ([17.2, 21.4, 30.6, 32.2], [43.8, 56.1, 60.5, 61.0]),
+               (30, 34): ([21.3, 24.8, 35.8, 39.9], [53.4, 64.8, 68.9, 70.0])},
+}
 LEGEND = dict(orientation="h", x=0, y=-0.18)
 
 
@@ -65,6 +84,21 @@ def transcribed():
                      KR_URL + seq, loc) for sex, b, v in groups]
     rows += [row("Women's Living Conditions Survey", "TWN", 2024, "female", b, "intends to marry",
                  "without a spouse", v, TW_URL, "Table 3, p. 3") for b, v in TW_WOMEN_2024.items()]
+    return pd.DataFrame(rows)
+
+
+def japan_round17():
+    def row(year, sex, band, measure, value, loc):
+        return dict(survey="JNFS", country="JPN", year=year, sex=sex, age_low=band[0], age_high=band[1],
+                    measure=measure, denominator="never married (unknown answers included)", value=value,
+                    unit="percent", n="", weighted="no", source_url=JP_URL, locator=loc)
+    rows = [row(2025, sex, b, "intends_to_marry", v, "Figure 1-1, p. 25" if b == (18, 34) else "Figure 1-2, p. 26")
+            for sex, vals in JP_INTEND_2025.items() for b, v in vals.items()]
+    for sex, bands in JP_WISH.items():
+        for b, (unwanted, single) in bands.items():
+            for y, u, s in zip(JP_WISH_YEARS, unwanted, single):
+                rows.append(row(y, sex, b, "no_partner_does_not_want_one", u, "Figure 2-2, p. 38"))
+                rows.append(row(y, sex, b, "no_partner", s, "Figure 2-2, p. 38"))
     return pd.DataFrame(rows)
 
 
@@ -104,7 +138,17 @@ def main():
     tr = transcribed()
     tr.to_csv(DATA / "survey_kr_tw_marriage_views.csv", index=False, encoding="utf-8", lineterminator="\n")
 
-    jp = pd.read_csv(DATA / "survey_jnfs_marriage_intention.csv")
+    r17 = japan_round17()
+    r17.to_csv(DATA / "survey_jnfs_round17.csv", index=False, encoding="utf-8", lineterminator="\n")
+    wish = r17[r17.measure == "no_partner_does_not_want_one"].assign(x=lambda d: d.year)
+    fig = panels(wish, [(20, 24), (25, 29), (30, 34)],
+                 "Japan: never-married people with no partner who don't want one, by age", "% of never-married",
+                 "Survey year")
+    fig.update_yaxes(range=[0, 50])
+    fig.update_xaxes(tickvals=JP_WISH_YEARS)
+    write_html(fig, OUT / "no_partner_wish_japan.html")
+
+    jp = pd.concat([pd.read_csv(DATA / "survey_jnfs_marriage_intention.csv"), r17])
     jp = jp[jp.measure == "intends_to_marry"].assign(x=lambda d: d.year)
     write_html(panels(jp, [(20, 24), (25, 29), (30, 34), (35, 39), (40, 44)],
                       "Japan: never-married people who intend to marry some day, by age", "% intending to marry",
