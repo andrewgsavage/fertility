@@ -1,0 +1,47 @@
+id: berrington-2024-economic-uncertainty-childless
+type: paper
+title: 'Economic uncertainty and intentions to remain childless: Macro-economic worries or individual-level economic
+  uncertainty?'
+authors:
+- Berrington, A.
+- Kuang, B.
+- Perelli-Harris, B.
+year: 2024
+url: https://www.cpc.ac.uk/res/docs/WP_109_Economic_uncertainty_and_intentions_to_remain_childless.pdf
+countries:
+- GBR_NP
+period:
+- 2022
+- 2023
+scripts:
+- analysis/GGS/scripts/intentions_by_income_uk.py
+factors:
+- income
+- economic-uncertainty
+measurables:
+- fertility-intentions
+- household-income
+findings:
+- factor: income
+  measure: cond-asfr-1
+  verdict: no-evidence
+  tick: 'yes'
+  direction: +
+  basis: fulltext
+  ref: docs/factors/income.md
+  note: 'UK GGS 2022-23, 2,130 childless men and women 18-44: intentions, not births. Under 30 the probability of
+    intending a child rises with household income (about 46% under £20,000 to 73% at £60,000+, Fig 3); at 30-44
+    differences are small and not significant. No difference by gender.'
+- factor: economic-uncertainty
+  measure: cond-asfr-1
+  verdict: no-evidence
+  tick: 'yes'
+  direction: '-'
+  basis: fulltext
+  ref: docs/factors/income.md
+  note: 'UK GGS 2022-23, childless 18-44: intentions, not births. Expecting worse finances in three years (RRR 0.51)
+    or, under 30, feeling worse off than parents (RRR 0.58) lowers intentions; worry about prices and unemployment
+    does not (Table A1). Perceived job insecurity makes no difference (footnotes 1 and 3).'
+notes: CPC Working Paper 109, ESRC Centre for Population Change, November 2024. Cross-sectional; response rate 14%.
+  Probabilities quoted in the text (p. 11) differ from Figures 3 and 4; the figures are used here.
+accessed: 2026-12-29

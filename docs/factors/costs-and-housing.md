@@ -1,9 +1,10 @@
 # Costs and housing
 
-House prices, rents and home size.
+House prices, rents, home size and income.
 
 ```{toctree}
 :maxdepth: 1
 
 housing
+income
 ```

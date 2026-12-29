@@ -1,0 +1,34 @@
+by,ages,group,answer,pct,low,high
+household income,Ages 18–29,<£20k,Intend a child,46,36,56
+household income,Ages 18–29,£20–39k,Intend a child,57,49,65
+household income,Ages 18–29,£40–59k,Intend a child,57,49,64
+household income,Ages 18–29,£60k+,Intend a child,73,67,80
+household income,Ages 18–29,<£20k,Unsure,26,16,35
+household income,Ages 18–29,£20–39k,Unsure,22,16,29
+household income,Ages 18–29,£40–59k,Unsure,20,14,26
+household income,Ages 18–29,£60k+,Unsure,11,7,16
+household income,Ages 18–29,<£20k,Don't intend a child,28,19,37
+household income,Ages 18–29,£20–39k,Don't intend a child,21,14,27
+household income,Ages 18–29,£40–59k,Don't intend a child,23,17,30
+household income,Ages 18–29,£60k+,Don't intend a child,16,11,21
+household income,Ages 30–44,<£20k,Intend a child,19,11,28
+household income,Ages 30–44,£20–39k,Intend a child,31,24,37
+household income,Ages 30–44,£40–59k,Intend a child,30,23,37
+household income,Ages 30–44,£60k+,Intend a child,33,27,39
+household income,Ages 30–44,<£20k,Unsure,28,21,38
+household income,Ages 30–44,£20–39k,Unsure,23,17,28
+household income,Ages 30–44,£40–59k,Unsure,19,14,25
+household income,Ages 30–44,£60k+,Unsure,24,18,29
+household income,Ages 30–44,<£20k,Don't intend a child,53,42,64
+household income,Ages 30–44,£20–39k,Don't intend a child,47,40,53
+household income,Ages 30–44,£40–59k,Don't intend a child,51,44,59
+household income,Ages 30–44,£60k+,Don't intend a child,44,37,51
+finances in 3 years,Ages 18–44,Better,Intend a child,58,54,62
+finances in 3 years,Ages 18–44,The same,Intend a child,36,31,41
+finances in 3 years,Ages 18–44,Worse,Intend a child,34,27,41
+finances in 3 years,Ages 18–44,Better,Unsure,19,16,22
+finances in 3 years,Ages 18–44,The same,Unsure,23,19,28
+finances in 3 years,Ages 18–44,Worse,Unsure,25,19,30
+finances in 3 years,Ages 18–44,Better,Don't intend a child,23,20,26
+finances in 3 years,Ages 18–44,The same,Don't intend a child,40,35,45
+finances in 3 years,Ages 18–44,Worse,Don't intend a child,41,34,48
