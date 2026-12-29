@@ -6,11 +6,12 @@ url: https://www.e-stat.go.jp/
 countries:
 - JPN
 period:
-- 1997
+- 1982
 - 2021
 scripts:
 - analysis/SURVEYS/scripts/sexual_inactivity.py
 measurables:
 - sexual-inactivity
-notes: "Rounds 11-16, e-Stat count tables; sexual experience of the never-married, unweighted."
+- ideal-children
+notes: "Rounds 11-16, e-Stat count tables; sexual experience of the never-married, unweighted. Intention to marry by age, rounds 8-16, in research/data/survey_jnfs_marriage_intention.csv."
 accessed: 2026-11-29
