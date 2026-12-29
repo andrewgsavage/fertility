@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Having children can be drawn as a chain of transitions: single to couple, couple to first birth, and first to subsequent births. Fertility falls if fewer people make any one of them. Since 2010 the falls are mostly in the first two links, at young ages. These falls echo the decline in dating, coupling and desire for marriage or children seen in these cohorts at the end of their schooling.
+Having children can be drawn as a chain of transitions: single to couple, couple to first birth, and first to subsequent births. Fertility falls if fewer people make any one of them. Since 2010 the falls are mostly in the first two links, at young ages. These falls echo declines in dating and in the desire for marriage or children when the same cohorts were teenagers.
 
 ```{raw} html
 <svg viewBox="0 0 760 190" role="img" aria-label="Block diagram: single, to couple or cohabiting (share has fallen), to first birth (fallen in some places, static or rising in others), to subsequent births (broadly static)" style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
