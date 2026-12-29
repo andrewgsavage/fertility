@@ -1,0 +1,89 @@
+item,measure,age_low,age_high,year_from,year_to,mode,percent,ci95,n
+socfrend,weekly or more,20,29,1974,1978,all,37.2,2.4,1417
+socfrend,monthly or more,20,29,1974,1978,all,81.1,2.0,1417
+socfrend,weekly or more,20,29,1982,1986,all,36.4,2.9,1476
+socfrend,monthly or more,20,29,1982,1986,all,83.2,2.3,1476
+socfrend,weekly or more,20,29,1988,1991,all,37.9,3.8,807
+socfrend,monthly or more,20,29,1988,1991,all,82.5,2.5,807
+socfrend,weekly or more,20,29,1993,1996,all,41.6,3.0,888
+socfrend,monthly or more,20,29,1993,1996,all,83.1,2.4,888
+socfrend,weekly or more,20,29,1998,2002,all,41.6,3.4,819
+socfrend,monthly or more,20,29,1998,2002,all,81.6,3.0,819
+socfrend,weekly or more,20,29,2004,2008,all,43.2,3.9,693
+socfrend,monthly or more,20,29,2004,2008,all,84.1,2.7,693
+socfrend,weekly or more,20,29,2010,2014,all,43.4,4.4,672
+socfrend,monthly or more,20,29,2010,2014,all,84.8,3.0,672
+socfrend,weekly or more,20,29,2016,2018,all,33.6,4.5,497
+socfrend,monthly or more,20,29,2016,2018,all,83.9,3.7,497
+socfrend,weekly or more,20,29,2021,2024,all,27.2,4.0,852
+socfrend,monthly or more,20,29,2021,2024,all,70.9,3.8,852
+socfrend,weekly or more,20,29,2021,2024,in person,36.2,7.3,257
+socfrend,monthly or more,20,29,2021,2024,in person,77.6,6.0,257
+socfrend,weekly or more,20,29,2021,2024,web,21.9,4.3,527
+socfrend,monthly or more,20,29,2021,2024,web,67.1,4.8,527
+socfrend,weekly or more,30,39,1974,1978,all,21.6,2.4,1182
+socfrend,monthly or more,30,39,1974,1978,all,67.3,2.8,1182
+socfrend,weekly or more,30,39,1982,1986,all,21.4,2.4,1425
+socfrend,monthly or more,30,39,1982,1986,all,69.6,2.8,1425
+socfrend,weekly or more,30,39,1988,1991,all,21.6,2.6,922
+socfrend,monthly or more,30,39,1988,1991,all,71.8,2.9,922
+socfrend,weekly or more,30,39,1993,1996,all,23.9,2.6,1190
+socfrend,monthly or more,30,39,1993,1996,all,70.7,2.7,1190
+socfrend,weekly or more,30,39,1998,2002,all,19.0,2.1,1066
+socfrend,monthly or more,30,39,1998,2002,all,69.4,2.8,1066
+socfrend,weekly or more,30,39,2004,2008,all,21.7,2.7,840
+socfrend,monthly or more,30,39,2004,2008,all,70.2,2.9,840
+socfrend,weekly or more,30,39,2010,2014,all,21.3,3.0,844
+socfrend,monthly or more,30,39,2010,2014,all,70.9,3.3,844
+socfrend,weekly or more,30,39,2016,2018,all,18.9,3.3,625
+socfrend,monthly or more,30,39,2016,2018,all,67.7,4.0,625
+socfrend,weekly or more,30,39,2021,2024,all,16.1,2.8,1249
+socfrend,monthly or more,30,39,2021,2024,all,57.5,3.6,1249
+socfrend,weekly or more,30,39,2021,2024,in person,19.8,4.7,297
+socfrend,monthly or more,30,39,2021,2024,in person,61.5,6.5,297
+socfrend,weekly or more,30,39,2021,2024,web,14.6,3.2,823
+socfrend,monthly or more,30,39,2021,2024,web,55.6,4.2,823
+socbar,weekly or more,20,29,1974,1978,all,17.0,2.1,1415
+socbar,monthly or more,20,29,1974,1978,all,45.2,2.7,1415
+socbar,weekly or more,20,29,1982,1986,all,21.1,2.4,1472
+socbar,monthly or more,20,29,1982,1986,all,51.8,3.2,1472
+socbar,weekly or more,20,29,1988,1991,all,15.0,3.2,806
+socbar,monthly or more,20,29,1988,1991,all,42.9,3.7,806
+socbar,weekly or more,20,29,1993,1996,all,15.9,2.3,888
+socbar,monthly or more,20,29,1993,1996,all,45.2,3.4,888
+socbar,weekly or more,20,29,1998,2002,all,16.9,2.6,818
+socbar,monthly or more,20,29,1998,2002,all,50.5,3.9,818
+socbar,weekly or more,20,29,2004,2008,all,15.4,3.2,693
+socbar,monthly or more,20,29,2004,2008,all,48.4,3.8,693
+socbar,weekly or more,20,29,2010,2014,all,14.5,3.2,672
+socbar,monthly or more,20,29,2010,2014,all,48.2,4.1,672
+socbar,weekly or more,20,29,2016,2018,all,16.8,3.4,497
+socbar,monthly or more,20,29,2016,2018,all,48.5,4.5,497
+socbar,weekly or more,20,29,2021,2024,all,4.7,1.4,851
+socbar,monthly or more,20,29,2021,2024,all,33.6,4.1,851
+socbar,weekly or more,20,29,2021,2024,in person,3.8,1.1,257
+socbar,monthly or more,20,29,2021,2024,in person,38.7,6.6,257
+socbar,weekly or more,20,29,2021,2024,web,5.1,1.6,526
+socbar,monthly or more,20,29,2021,2024,web,30.8,4.4,526
+socbar,weekly or more,30,39,1974,1978,all,11.3,1.5,1176
+socbar,monthly or more,30,39,1974,1978,all,30.5,2.4,1176
+socbar,weekly or more,30,39,1982,1986,all,11.2,2.0,1423
+socbar,monthly or more,30,39,1982,1986,all,32.3,2.7,1423
+socbar,weekly or more,30,39,1988,1991,all,9.1,1.8,920
+socbar,monthly or more,30,39,1988,1991,all,30.2,2.7,920
+socbar,weekly or more,30,39,1993,1996,all,9.3,1.7,1188
+socbar,monthly or more,30,39,1993,1996,all,32.0,2.8,1188
+socbar,weekly or more,30,39,1998,2002,all,7.8,1.5,1065
+socbar,monthly or more,30,39,1998,2002,all,28.2,2.6,1065
+socbar,weekly or more,30,39,2004,2008,all,6.4,1.6,840
+socbar,monthly or more,30,39,2004,2008,all,28.3,2.9,840
+socbar,weekly or more,30,39,2010,2014,all,6.8,1.7,843
+socbar,monthly or more,30,39,2010,2014,all,35.4,3.4,843
+socbar,weekly or more,30,39,2016,2018,all,4.9,1.6,625
+socbar,monthly or more,30,39,2016,2018,all,33.4,4.4,625
+socbar,weekly or more,30,39,2021,2024,all,4.1,1.4,1249
+socbar,monthly or more,30,39,2021,2024,all,25.5,3.2,1249
+socbar,weekly or more,30,39,2021,2024,in person,4.8,2.8,296
+socbar,monthly or more,30,39,2021,2024,in person,27.1,5.7,296
+socbar,weekly or more,30,39,2021,2024,web,3.9,1.7,824
+socbar,monthly or more,30,39,2021,2024,web,24.5,3.3,824

@@ -1,0 +1,113 @@
+id: socialising-dating-desire-ages-20-39
+question: >-
+  Trends since 2010, by age within 20-39, in seeing friends, in dating or having a partner without living together,
+  and in wanting a partner, for any country. Wanting marriage or children is covered by the marriage-children-desire logs.
+status: partial
+answer: >-
+  Two usable trends by narrow age. US General Social Survey (file already held), evenings with friends once a
+  week or more: ages 20-29 43% in 2010-14, 34% in 2016-18, 27% in 2021-24; ages 30-39 21%, 19%, 16%. Japan's
+  National Fertility Survey, never-married people with no partner who do not want one, as a share of all never-married,
+  2010 to 2025: women 25-29 17% to 32%, women 30-34 21% to 40%, men 25-29 24% to 32%, men 30-34 27% to 40%. Dating
+  at 20-39 elsewhere is single surveys.
+factors: [partnership-formation, smartphones, social-media]
+countries: [USA, JPN, KOR, AUS, DEU]
+pages: [docs/factors/in-person-socialising.md, docs/factors/wanting-to-marry.md]
+sources: [gss, ipss-jnfs]
+attempts:
+  - date: 2026-12-29
+    tried: "General Social Survey 1972-2024 file held in data/GSS, items socfrend and socbar, ages 20-39"
+    outcome: found
+    why: >-
+      Weighted (wtssps), 95% intervals from the design about 4 points at 20-29 and 3 at 30-39. From 2021 many interviews
+      are by web, and web answers are lower (22% against 36% in person at 20-29), so the fall after 2018 is uncertain;
+      the fall from 2010-14 to 2016-18 came before that. Weekly bar visits at 20-29 were flat at
+      15-17% to 2018, then 5%.
+  - date: 2026-12-29
+    tried: "General Social Survey, posslqy (steady partner or not), ages 20-39 by sex, 2012-2024"
+    outcome: partial
+    why: "56 to 130 people per sex and year at 20-29, too few for a yearly trend; pool years."
+  - date: 2026-12-29
+    tried: "17th Japanese National Fertility Survey (June 2025), summary report, figures 2-1, 2-2, 2-3 and 2-5"
+    url: https://www.ipss.go.jp/ps-doukou/j/doukou17/JNFS17gaiyo.pdf
+    outcome: found
+    why: >-
+      Opens by script, unlike in earlier attempts. Has a partner, wants one or not (from 2010), ever dated (2021 and
+      2025) and ever had sex, by sex and age 18-19 to 30-34. Values are the chart labels, checked against the page image;
+      ages 35 and over are not in the figures read.
+  - date: 2026-12-29
+    tried: "Chart data page db_17GaiyoBaseData.html for the same survey"
+    url: https://www.ipss.go.jp/ps-doukou/j/doukou17/db_17/db_17GaiyoBaseData.html
+    outcome: blocked
+    why: "HTTP 404 at this address."
+    retry: "Follow the data link from doukou17_gaiyo.html."
+  - date: 2026-12-29
+    tried: "Recruit Bridal Souken romance and marriage survey 2023, unmarried 20-49, 2017-2023"
+    url: https://souken.zexy.net/data/ra/renaikan2023_release.pdf
+    outcome: found
+    why: >-
+      Online panel, four rounds. Never dated, by sex and ten-year age band: men in their 20s 40% (2017) and 46% (2023),
+      women 26% and 30%. Men fell to 34% in 2021, so it is noisy.
+  - date: 2026-12-29
+    tried: "Japan Survey on Time Use and Leisure Activities 2021, summary, table 4-1, time by who was present"
+    url: https://www.stat.go.jp/data/shakai/2021/pdf/gaiyoua.pdf
+    outcome: partial
+    why: >-
+      Time alone, with family and with school or work people by five-year age, 2016 and 2021. Time alone rose most at
+      25-29 (1 h 21 min). Friends are not shown separately, and October 2021 was just after pandemic limits.
+    retry: "e-Stat tables for social life by age, 2001-2021."
+  - date: 2026-12-29
+    tried: "National Dating Landscape Survey 2025, unmarried 22-35, US (Wheatley Institute and Institute for Family Studies)"
+    url: https://wheatley.byu.edu/the-dating-recession
+    outcome: partial
+    why: "One wave, run by Qualtrics, n 5,275. 31% date monthly or more (men 36%, women 26%); 51% are interested in starting a relationship. The frequency figures appear to be for those who expect to marry."
+  - date: 2026-12-29
+    tried: "American Family Survey 2026, single adults 18-40 (Deseret News article)"
+    url: https://www.deseret.com/special-series/2026/11/19/what-american-family-survey-reveals-about-young-adults-and-dating/
+    outcome: partial
+    why: "One wave, press article only. 17% actively looking to date."
+  - date: 2026-12-29
+    tried: "Pew surveys of single adults 2019 and 2022"
+    url: https://www.pewresearch.org/short-reads/2023/02/08/for-valentines-day-5-facts-about-single-americans/
+    outcome: partial
+    why: "Search results only. Looking for a relationship or dates fell from 49% to 42% of all single adults; no split by age and year found."
+    retry: "Pew datasets for 2019 and 2022 (account needed)."
+  - date: 2026-12-29
+    tried: "Gonzalez Aviles et al. 2024, pairfam singles 2008-11 against 2018-21 (10.1177/01461672241257139), full text at Europe PMC"
+    url: https://europepmc.org/articles/PMC12569122
+    outcome: partial
+    why: "Lower desire for a partner is reported for ages 14-20 only. No difference in singles' satisfaction at 24-30 or 34-40. Values for desire are in the supplement, not opened."
+    retry: "Supplementary file, or pairfam data (GESIS registration)."
+  - date: 2026-12-29
+    tried: "Weekly Kyunghyang five-country survey on dating, ages 18-39 (Korea, US, Spain 2024; Japan, China 2026)"
+    url: https://weekly.khan.co.kr/article/202608030600001
+    outcome: partial
+    why: "One wave, press article. Unmarried, not dating and not interested: Korea 55%, Japan 54%, US 36%, Spain 29%, China 25%. Never dated, unmarried in their 20s: Japan 42%, Korea 28%, China 22%, US 17%, Spain 8%."
+  - date: 2026-12-29
+    tried: "Web search for a Korean series on currently dating, 2012, 2018 and 2024, and for the Korean Time Use Survey by age"
+    outcome: nothing-found
+    why: "Different bases and questions in each survey found. Time use tables by age are on KOSIS, not opened."
+  - date: 2026-12-29
+    tried: "HILDA 2025 statistical report, Australia, social contact by age"
+    url: https://melbourneinstitute.unimelb.edu.au/__data/assets/pdf_file/0010/5387806/2025-HILDA-Statistical-Report.pdf
+    outcome: blocked
+    why: "HTTP 403 to scripts. The news page, read in Chrome, gives all ages only: meeting friends or relatives several times a week or more fell from about 32% (2001) to 20% (2023)."
+    retry: "Open the PDF in a browser and look for a table by age."
+  - date: 2026-12-29
+    tried: "German time use survey 2022, table by age"
+    url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Zeitverwendung/Tabellen/aktivitaeten-alter-zve.html
+    outcome: partial
+    why: "2022 only, bands 18-29 and 30-44, and socialising is combined with entertainment. No 2012/13 table by age found."
+  - date: 2026-12-29
+    tried: "European Social Survey sclmeet (meeting friends, relatives or colleagues), published trend at 20-34"
+    outcome: nothing-found
+    why: "One web search; only OECD and Eurostat work already used. The data file needs a login."
+    retry: "The user downloads the cumulative file, rounds 1-11, from the ESS portal."
+  - date: 2026-12-29
+    tried: "Web search for a repeated measure of sexual desire or interest in sex at 18-39"
+    outcome: nothing-found
+    why: "One wording. Results were on how often people have sex, plus one Swiss wave (2017)."
+    retry: "Other wordings: low sexual desire prevalence, lacked interest in sex (Natsal), hypoactive desire."
+next:
+  - "ESS sclmeet by age, 2002-2023, the widest cross-country trend for meeting people at 20-39 (login)."
+  - "Rounds 14-17 of the Japanese survey for ages 35 and over, when round 17 reaches e-Stat."
+  - "Natsal lacked-interest-in-sex item, 2010-12 against 2022-24."

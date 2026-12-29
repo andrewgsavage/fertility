@@ -2,13 +2,14 @@
 teenagers-going-out-and-dating.md, from fetch_socialising.py, digitise_twenge.py, digitise_dating.py and
 mtf_yearly_percentages.py. intermediate/twenge_2019_table1.csv holds the means of table 1 of Twenge et al. 2019, typed in
 from the article. intermediate/school_surveys.csv holds percentages typed in from the reports of school surveys outside
-the US (sources in the page's note).
+the US (sources in the page's note). intermediate/oecd_2025_friends_by_age.csv holds the values behind figure 4.5,
+panel A, of the OECD's 2025 report (https://stat.link/6enya2), and its 2006 figure from the text on p. 139.
 
 Outputs: twenge_lexis.html, twenge_lexis_change.html, twenge_lexis_birth.html,
 twenge_lexis_birth_change.html, twenge_lexis_change_relative.html, twenge_lexis_birth_change_relative.html,
 twenge_by_birth_year.html, twenge_by_survey_year.html, socialising_by_country.html,
 twenge_how_often.html, twenge_how_often_birth.html, mtf_expectations.html, us_alone_gaming.html, europe_daily_friends.html,
-friends_vs_births.html, school_evenings_out.html, school_dating.html.
+oecd_daily_friends.html, friends_vs_births.html, school_evenings_out.html, school_dating.html.
 """
 
 import math
@@ -245,6 +246,18 @@ def europe(d):
     write_html(fig, OUT / "europe_daily_friends.html", height="980px", full_page=False)
 
 
+def oecd():
+    d = pd.read_csv(intermediate_dir("time_use") / "oecd_2025_friends_by_age.csv")
+    fig = go.Figure()
+    for (age, g), color in zip(d.groupby("age", sort=False), [YOUNG, OLDER, "#9a9a9a", "#4a4a4a"], strict=True):
+        fig.add_trace(go.Scatter(x=g.year, y=g.daily, name=age, mode="lines+markers", line=dict(color=color, width=2.5),
+                                 hovertemplate="%{y:.0f}%"))
+    style(fig, "Meeting friends every day, average of 21 European countries", 460)
+    fig.update_yaxes(title_text="% every day", range=[0, 60], dtick=10)
+    fig.update_xaxes(range=[2004, 2024], tickvals=[2006, 2015, 2022])
+    write_html(fig, OUT / "oecd_daily_friends.html")
+
+
 def births():
     f = pd.read_csv(OUT / "friends_vs_births.csv", index_col=0)
     x = f["friends_16–24_2022"] - f["friends_16–24_2006"]
@@ -302,6 +315,7 @@ def main():
     by_country(d)
     us(d)
     europe(d)
+    oecd()
     births()
     school_surveys("evenings", "Teenagers out in the evening several times a week", [
         ("Ireland", "ages 15–17", "Ireland, 15–17: with friends,<br>4 or more evenings a week"),
