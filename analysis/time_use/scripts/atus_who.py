@@ -1,0 +1,144 @@
+"""Time with friends, with a resident partner and alone, by age and sex, from American Time Use
+Survey microdata. Put the multi-year zips (atusresp, atusrost, atusact, atuswho) in data/ATUS by hand:
+bls.gov refuses scripts. Paid work and classes are left out, because
+who was there was only asked from 2010 for work and until 2005 for classes.
+
+Outputs: atus_who_by_year.csv, atus_who_by_period.csv, atus_who_by_age.html, atus_friends_by_sex.html,
+atus_friends_by_partner.html. Without the zips, only the charts are redrawn, from the csv files.
+"""
+
+import zipfile
+
+import numpy as np
+import pandas as pd
+import plotly.graph_objects as go
+from plotly.subplots import make_subplots
+
+from common.paths import data_dir, outputs_dir
+from common.plotting import write_html
+
+RAW = data_dir("ATUS")
+OUT = outputs_dir("time_use")
+AGES = {"15–19": (15, 19), "20–24": (20, 24), "25–29": (25, 29), "30–34": (30, 34), "35–39": (35, 39)}
+WHO = {"friends": [54], "partner": [20, 21], "alone": [18, 19]}
+PERIODS = {"2003–06": (2003, 2006), "2007–10": (2007, 2010), "2011–14": (2011, 2014), "2015–19": (2015, 2019),
+           "2021–22": (2021, 2022), "2023–25": (2023, 2025)}
+MIN_N = 100  # smallest group shown
+COLORS = dict(zip(AGES, ["#ff7f0e", "#d62728", "#7b3294", "#1f77b4", "#222222"], strict=True))
+
+
+def read(name, cols):
+    path = max(RAW.glob(f"atus{name}-*.zip"))
+    with zipfile.ZipFile(path) as z:
+        member = next(n for n in z.namelist() if n.endswith(".dat"))
+        with z.open(member) as f:
+            return pd.read_csv(f, usecols=cols)
+
+
+def people():
+    """One row per respondent aged 15-39, with minutes a day by who was there."""
+    r = read("resp", ["TUCASEID", "TUYEAR", "TUFNWGTP"])
+    roster = read("rost", ["TUCASEID", "TULINENO", "TERRP", "TEAGE", "TESEX"])
+    me = roster[roster.TULINENO == 1].set_index("TUCASEID")
+    r = r.join(me[["TEAGE", "TESEX"]], on="TUCASEID")
+    r["couple"] = r.TUCASEID.isin(roster[roster.TERRP.isin([20, 21])].TUCASEID)
+    r = r[r.TEAGE.between(15, 39)].copy()
+    act = read("act", ["TUCASEID", "TUACTIVITY_N", "TUACTDUR24", "TRTIER1P", "TRTIER2P"])
+    act = act[act.TUCASEID.isin(r.TUCASEID)]
+    who = read("who", ["TUCASEID", "TUACTIVITY_N", "TUWHO_CODE"])
+    who = who[who.TUCASEID.isin(r.TUCASEID)]
+    key = ["TUCASEID", "TUACTIVITY_N"]
+    for name, codes in WHO.items():
+        flag = who[who.TUWHO_CODE.isin(codes)][key].drop_duplicates().assign(**{name: True})
+        act = act.merge(flag, on=key, how="left")
+        act[name] = act[name].eq(True)
+    free = act[(act.TRTIER1P != 5) & (act.TRTIER2P != 601)]
+    for name in WHO:
+        r[name] = r.TUCASEID.map(free[free[name]].groupby("TUCASEID").TUACTDUR24.sum()).fillna(0)
+    r["saw_friends"] = 100.0 * (r.friends > 0)
+    r["age"] = ""
+    for label, (lo, hi) in AGES.items():
+        r.loc[r.TEAGE.between(lo, hi), "age"] = label
+    return r
+
+
+def summary(d, by, measures):
+    """Weighted mean, standard error (ignoring the survey design) and respondents for each group."""
+    rows = []
+    for k, g in d.groupby(by, observed=True):
+        w = g.TUFNWGTP / g.TUFNWGTP.sum()
+        for m in measures:
+            mean = (w * g[m]).sum()
+            rows.append((*k, m, mean, np.sqrt((w**2 * (g[m] - mean) ** 2).sum()), len(g)))
+    return pd.DataFrame(rows, columns=[*by, "measure", "value", "se", "n"]).round(2)
+
+
+def tables():
+    r = people()
+    r = r[r.TUYEAR != 2020]  # no interviews from mid-March to early May
+    measures = [*WHO, "saw_friends"]
+    everyone = pd.concat([r.assign(sex="All"), r.assign(sex=r.TESEX.map({1: "Men", 2: "Women"}))])
+    groups = pd.concat([everyone.assign(living="All"),
+                        everyone.assign(living=np.where(everyone.couple, "With a partner", "Without a partner"))])
+    for p, (lo, hi) in PERIODS.items():
+        groups.loc[groups.TUYEAR.between(lo, hi), "period"] = p
+    for col, name in (("TUYEAR", "year"), ("period", "period")):
+        d = summary(groups, ["sex", "living", "age", col], measures)
+        d[d.n >= MIN_N].to_csv(OUT / f"atus_who_by_{name}.csv", index=False)
+
+
+def style(fig, title, height):
+    fig.update_layout(title=title, template="plotly_white", height=height, legend=dict(orientation="h", y=-0.12),
+                      margin=dict(l=60, r=20, t=90, b=60))
+    fig.update_xaxes(gridcolor="#eeeeee", range=[2002, 2026], dtick=5, tick0=2005, showticklabels=True)
+    fig.update_yaxes(gridcolor="#e5e5e5", rangemode="tozero")
+
+
+def by_age():
+    d = pd.read_csv(OUT / "atus_who_by_year.csv")
+    d = d[(d.sex == "All") & (d.living == "All")]
+    names = {"friends": "With friends", "partner": "With a partner they live with", "alone": "Alone"}
+    fig = make_subplots(1, 3, subplot_titles=list(names.values()), horizontal_spacing=0.06)
+    for col, m in enumerate(names, 1):
+        for age in AGES:
+            v = d[(d.measure == m) & (d.age == age)].set_index("TUYEAR").value.reindex(range(2003, 2026))
+            fig.add_trace(go.Scatter(x=v.index, y=v.round(0), name=age, legendgroup=age, showlegend=col == 1, mode="lines",
+                                     line=dict(color=COLORS[age], width=2.2)), 1, col)
+    style(fig, "United States: who people spend time with, by age", 520)
+    fig.update_layout(hovermode="x unified")
+    fig.update_yaxes(title_text="Minutes a day", col=1)
+    write_html(fig, OUT / "atus_who_by_age.html")
+
+
+def friends_split(split, colors, ages, title, filename, height):
+    """Minutes a day with friends by period, a panel per age and a line per value of split, with 95% intervals."""
+    d = pd.read_csv(OUT / "atus_who_by_period.csv")
+    d = d[(d.measure == "friends") & (d["living" if split == "sex" else "sex"] == "All")]
+    rows = -(-len(ages) // 3) if len(ages) > 4 else 2
+    cols = -(-len(ages) // rows)
+    fig = make_subplots(rows, cols, subplot_titles=ages, shared_yaxes="rows", horizontal_spacing=0.05, vertical_spacing=0.14)
+    for i, age in enumerate(ages):
+        for name, color in colors.items():
+            v = d[(d.age == age) & (d[split] == name)]
+            fig.add_trace(go.Scatter(x=v.period.map(lambda p: sum(PERIODS[p]) / 2), y=v.value.round(0), customdata=v.period,
+                                     error_y=dict(array=(1.96 * v.se).round(1), thickness=1.2, width=3), name=name,
+                                     legendgroup=name, showlegend=i == 0, mode="lines+markers", marker=dict(size=6),
+                                     line=dict(color=color, width=2.2), hovertemplate="%{customdata}: %{y} minutes"),
+                          i // cols + 1, i % cols + 1)
+    style(fig, title, height)
+    fig.update_yaxes(title_text="Minutes a day", col=1)
+    write_html(fig, OUT / filename)
+
+
+def main():
+    if list(RAW.glob("atusresp-*.zip")):
+        tables()
+    by_age()
+    friends_split("sex", {"Men": "#1f77b4", "Women": "#d62728"}, list(AGES), "United States: time with friends, by sex and age",
+                  "atus_friends_by_sex.html", 680)
+    friends_split("living", {"Without a partner": "#d62728", "With a partner": "#1f77b4"}, list(AGES)[1:],
+                  "United States: time with friends, by whether people live with a partner", "atus_friends_by_partner.html", 680)
+
+
+if __name__ == "__main__":
+    main()

@@ -362,6 +362,110 @@ The measures differ, so levels can't be compared between countries. The Dutch se
 - It started before smartphones in the longest series. Socialising has been falling in Norway since around 1990 and in Canada since the 1990s.
 - Contact of any kind has fallen much less. In the Netherlands, where the question includes messages, daily contact with friends slipped slightly at 15–24 and did not fall at 25–34. This suggests friendships partly moved online.
 
+## Friends and partners in the United States
+
+::::{tab-set}
+
+:::{tab-item} Friends, partner, alone
+```{raw} html
+<iframe src="../_static/time_use/atus_who_by_age.html" style="width: 100%; height: 540px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Friends, with or without a partner
+```{raw} html
+<iframe src="../_static/time_use/atus_friends_by_partner.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Friends, men and women
+```{raw} html
+<iframe src="../_static/time_use/atus_friends_by_sex.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+
+Both men and women lost time with friends at every age.
+:::
+
+:::{tab-item} Data
+**Minutes a day, everyone**
+
+| With | Age | 2003–06 | 2007–10 | 2011–14 | 2015–19 | 2021–22 | 2023–25 |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Friends | 15–19 | 133 | 129 | 128 | 95 | 56 | 57 |
+| Friends | 20–24 | 110 | 100 | 106 | 78 | 44 | 45 |
+| Friends | 25–29 | 54 | 61 | 61 | 48 | 29 | 33 |
+| Friends | 30–34 | 43 | 41 | 47 | 38 | 21 | 28 |
+| Friends | 35–39 | 37 | 34 | 38 | 33 | 15 | 22 |
+| A partner they live with | 15–19 | 5 | 3 | 5 | 4 | 3 | 3 |
+| A partner they live with | 20–24 | 74 | 68 | 65 | 61 | 54 | 50 |
+| A partner they live with | 25–29 | 162 | 155 | 147 | 149 | 147 | 127 |
+| A partner they live with | 30–34 | 190 | 192 | 191 | 188 | 204 | 184 |
+| A partner they live with | 35–39 | 186 | 199 | 199 | 195 | 201 | 196 |
+| Alone | 15–19 | 198 | 205 | 207 | 230 | 295 | 303 |
+| Alone | 20–24 | 214 | 224 | 229 | 261 | 316 | 292 |
+| Alone | 25–29 | 197 | 211 | 208 | 227 | 251 | 269 |
+| Alone | 30–34 | 203 | 198 | 198 | 200 | 234 | 246 |
+| Alone | 35–39 | 219 | 212 | 204 | 207 | 215 | 222 |
+
+**% who spent any time with a friend that day**
+
+| With | Age | 2003–06 | 2007–10 | 2011–14 | 2015–19 | 2021–22 | 2023–25 |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Friends | 15–19 | 51 | 52 | 51 | 45 | 23 | 29 |
+| Friends | 20–24 | 38 | 35 | 37 | 28 | 17 | 15 |
+| Friends | 25–29 | 22 | 23 | 24 | 20 | 13 | 13 |
+| Friends | 30–34 | 20 | 18 | 19 | 17 | 9 | 12 |
+| Friends | 35–39 | 18 | 16 | 18 | 16 | 7 | 10 |
+
+**Minutes a day with friends, by whether people live with a partner**
+
+| Lives | Age | 2003–06 | 2007–10 | 2011–14 | 2015–19 | 2021–22 | 2023–25 |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Without a partner | 20–24 | 134 | 122 | 123 | 88 | 49 | 53 |
+| Without a partner | 25–29 | 86 | 89 | 86 | 65 | 46 | 43 |
+| Without a partner | 30–34 | 75 | 68 | 78 | 65 | 30 | 46 |
+| Without a partner | 35–39 | 60 | 58 | 63 | 57 | 27 | 41 |
+| With a partner | 20–24 | 40 | 29 | 44 | 35 | 21 | 17 |
+| With a partner | 25–29 | 33 | 36 | 38 | 30 | 13 | 20 |
+| With a partner | 30–34 | 30 | 28 | 31 | 26 | 18 | 18 |
+| With a partner | 35–39 | 28 | 26 | 29 | 23 | 10 | 14 |
+
+**Minutes a day with friends, by sex**
+
+| Sex | Age | 2003–06 | 2007–10 | 2011–14 | 2015–19 | 2021–22 | 2023–25 |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Men | 15–19 | 139 | 133 | 131 | 98 | 58 | 72 |
+| Men | 20–24 | 131 | 110 | 125 | 87 | 49 | 54 |
+| Men | 25–29 | 63 | 68 | 74 | 54 | 26 | 34 |
+| Men | 30–34 | 49 | 48 | 52 | 43 | 19 | 28 |
+| Men | 35–39 | 35 | 38 | 43 | 35 | 18 | 24 |
+| Women | 15–19 | 128 | 124 | 125 | 92 | 54 | 41 |
+| Women | 20–24 | 89 | 90 | 87 | 68 | 38 | 35 |
+| Women | 25–29 | 45 | 53 | 49 | 42 | 32 | 32 |
+| Women | 30–34 | 37 | 34 | 41 | 34 | 24 | 29 |
+| Women | 35–39 | 38 | 30 | 34 | 30 | 11 | 20 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/) microdata, 2003–2025, weighted, about 1,700 to 8,200 respondents a year aged 15–39. 2020 is left out because interviewing stopped in the spring.
+
+Minutes on the diary day when someone was present, during any activity, so time with friends also counts meals, sport or watching television together. One hour can count towards both friends and a partner. Sleep, personal care, paid work and classes are left out: who was present is not asked for the first two, was asked for work only from 2010, and for classes only until 2005. Time alone is therefore lower than in the published figures in the next section, which include work. With classes included, the totals match the survey's own time-with-friends variable for more than 99% of respondents.
+
+A partner is a husband, wife or unmarried partner in the same household. Boyfriends and girlfriends who live elsewhere have no category of their own, and may be recorded as friends.
+
+Bars are 95% intervals that ignore the survey's design, so the true ones are probably wider. Single years are noisy, above all in recent years, when the samples are smaller. The tables pool several years.
+```
+:::
+
+::::
+
+Young Americans see friends far less than they did, and the fall began before the pandemic. At 15–24, time with friends held fairly steady until about 2014, dropped by about a quarter by 2015–19, and has since fallen by about two-fifths more. People aged 25–29 followed the same path from a lower level. After 30 the fall before the pandemic was smaller. At no age has the time returned to what it was in 2015–19.
+
+People without a partner lost at least as many minutes as those with one, which matters most for births because they are the ones who could meet someone. At 20–24 they now spend under an hour a day with friends, down from about two. The fall is therefore not a side effect of who is in a couple. Nor did couples take the time instead: from 25 to 39, people living with a partner spend about as long together as before.
+
+This suggests that single people have fewer chances to meet a partner through friends. However, US births were falling from about 2008, several years before time with friends dropped, so this can have added to the decline but did not start it.
+
 ## Time alone in the United States
 
 ::::{tab-set}
