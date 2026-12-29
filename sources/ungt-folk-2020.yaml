@@ -1,18 +1,18 @@
-id: ungt-folk-2018
+id: ungt-folk-2020
 type: survey
-title: "Ungt fólk 2018, grades 8-10"
+title: "Ungt fólk 2020, grades 8-10"
 publisher: "Rannsóknir og greining"
-url: https://www.rannsoknir.is/wp-content/uploads/2020/04/Ungt-f%C3%B3lk-2018-8.-10.-bekkur.pdf
+url: https://rannsoknir.is/wp-content/uploads/2020/10/Ungt-folk-8.-10.-bekkur-2020.pdf
 oa: gold
 countries:
 - ISL
 period:
 - 1997
-- 2018
+- 2020
 factors:
 - smartphones
 no_measurable: "Reports evenings out, time with friends or dating among pupils; no measurable in the vocabulary fits."
 scripts:
 - analysis/time_use/scripts/socialising_charts.py
-notes: "Out after 10 pm three or more times in the last week, 2000-2018 (figures 33-34); weekly parties, 1997-2018 (figure 4)."
+notes: "Out after 10 pm three or more times in the last week, 2000-2020 (figures 30-31); weekly parties, 1997-2020 (figure 4)."
 accessed: '2026-12-29'
