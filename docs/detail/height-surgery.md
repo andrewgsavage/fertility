@@ -56,7 +56,7 @@ The Hinge height filter was read second-hand, in The Week, which cites the BBC.
 
 Interest was flat worldwide from 2010 to 2018, then rose in every place shown. It grew faster than interest in rhinoplasty, so the rise is not only a wider appetite for cosmetic surgery.
 
-The timing of searches gives little support to dating apps as the trigger. [Tinder reached the US and UK](dating-apps.md) in 2012–13, and searches there did not move much for about five years afterwards. A slower effect remains possible as apps let users select on height: Hinge [already lets users filter by it](https://theweek.com/culture-life/does-tinders-new-height-filter-spell-doom-for-short-kings), and Tinder [began testing a height preference](https://techcrunch.com/2025/05/29/tinder-tests-letting-users-set-a-height-preference) in May 2025, after most of the rise.
+The timing of searches gives little support to dating apps as the trigger. [Tinder reached the US and UK](../factors/dating-apps.md) in 2012–13, and searches there did not move much for about five years afterwards. A slower effect remains possible as apps let users select on height: Hinge [already lets users filter by it](https://theweek.com/culture-life/does-tinders-new-height-filter-spell-doom-for-short-kings), and Tinder [began testing a height preference](https://techcrunch.com/2025/05/29/tinder-tests-letting-users-set-a-height-preference) in May 2025, after most of the rise.
 
 ## How many people have it
 

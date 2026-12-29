@@ -27,7 +27,7 @@ In the table:
 - **Two marks** (first-birth cond. ASFR): the factor's effect under 25, then at 35 and over.
 - **↓ ↑ →** (Observed rows): the median change across countries fell, rose, or showed no consistent change, one arrow per age from youngest to oldest.
 
-A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the proposed mechanism implies. Later coupling also lowers Couple → first birth at a given age, because couples have had less time together ([Fewer couples or fewer births per couple](couples-vs-births-per-couple.md)), so a factor marked only under Single → couple can still move it.
+A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the proposed mechanism implies. Later coupling also lowers Couple → first birth at a given age, because couples have had less time together ([Fewer couples or fewer births per couple](../detail/couples-vs-births-per-couple.md)), so a factor marked only under Single → couple can still move it.
 
 ```{raw} html
 <style>
@@ -86,7 +86,7 @@ A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the 
 | [Leaving home](leaving-home.md) | Later departure from the parental home delays partnership and first birth | ✓ | ✗ | ✓ | ✓ ✗ | ✗ | ✗ |
 | [Partnership formation](partnership-formation.md) | Fewer and later partnerships delay or prevent first births | ✓ | ✗ | ✓ | ✓ ✗ | ✗ | ✗ |
 | [Partnership stability](union-stability.md) | Separation and divorce end relationships before later births happen | ✗ | ? | ? | ? ? | ? | ? |
-| [Sexual inactivity](sexual-inactivity.md) | More young adults have no sexual partner, so fewer form couples or become pregnant | ? | ? | ? | ? ✗ | ✗ | ✗ |
+| [Sexual inactivity](less-sex.md) | More young adults have no sexual partner, so fewer form couples or become pregnant | ? | ? | ? | ? ✗ | ✗ | ✗ |
 | Age at first birth | Later first births leave less time for higher-order births | ✗ | ✗ | ✗ | ✗ ✗ | ? | ? |
 | Female age-related infertility | Fecundity falls with age; postponed births are more often not realised | ✗ | ✓ | ✓ | ✗ ✓ | ✓ | ✓ |
 | Falling sperm counts | Reported declines in semen quality may lower conception rates at all ages | ✗ | ? | ? | ? ? | ? | ? |
@@ -216,7 +216,7 @@ Youth unemployment fell in 23 of 34 falling countries, young men's NEET rates in
 - Mobile internet and women's degrees rose in every falling country, but more where fertility fell least.
 - House prices and temporary contracts have a weak relation to the fall across countries, and policy changes were followed by little or no change in [young fertility](policy-and-the-state.md).
 - Births at 20–29 generally fell at every [education level](../background/education-age-curves.md), and men's coupling fell in every [employment group](../detail/coupling-by-employment.md). A factor that acts on one group therefore can't explain most of the fall.
-- Since 2011 fewer pregnancies explain most of the fall at 20–24 in almost all countries. Since 2019 a rising abortion share explains over half of it in several Western European countries ([young pregnancies](young-pregnancies.md)).
+- Since 2011 fewer pregnancies explain most of the fall at 20–24 in almost all countries. Since 2019 a rising abortion share explains over half of it in several Western European countries ([young pregnancies](../detail/young-pregnancies.md)).
 
 ## How factors influence each other
 

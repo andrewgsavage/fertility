@@ -4,11 +4,11 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Studies that relate marriage, cohabitation or partnering to fertility, read from abstracts unless noted. They disagree on how much of the fall is fewer couples. In Europe, lower fertility within couples explains more of the recent fall than fewer couples; in East Asia, less marriage is now the main driver (see [Marriage](../factors/marriage.md)). The cross-country studies put the effect of fewer couples at about 0.1–0.3 children per woman.
+Studies that relate marriage, cohabitation or partnering to fertility, read from abstracts unless noted. They disagree on how much of the fall is fewer couples. In Europe, lower fertility within couples explains more of the recent fall than fewer couples; in East Asia, less marriage is now the main driver (see [Marriage rates and ages](marriage.md)). The cross-country studies put the effect of fewer couples at about 0.1–0.3 children per woman.
 
 ## Decompositions: fewer couples or fewer births per couple
 
-The same split, computed here for the US, England and Wales and the HFD countries with coupling data, is on [Fewer couples or fewer births per couple](../factors/couples-vs-births-per-couple.md).
+The same split, computed here for the US, England and Wales and the HFD countries with coupling data, is on [Fewer couples or fewer births per couple](couples-vs-births-per-couple.md).
 
 | Study | Data | Finding |
 |---|---|---|
@@ -70,7 +70,7 @@ Sources linked from the FT article and the Resolution Foundation report, as they
 | Stone 2025, [How Western dreams became demographic nightmares](https://lymanstone.substack.com/p/how-western-dreams-became-demographic) | Claims fertility below desires is mainly due to delayed marriage and coupling. |
 | Eurostat, [household composition statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Household_composition_statistics) | EU 2025: 20.2% of men and 12.2% of women aged 25–54 living as single adults without children, up from 16.5% and 10.1% in 2016. |
 | [GSMA Mobile Gender Gap](https://www.gsma.com/r/gender-gap/) | Mobile internet use by sex and region; the FT's explanation, not coupling data. See [smartphones](../factors/smartphones.md). |
-| Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) | Figure 7 numbers on [Coupling over time](coupling-trends.md). Also: 6% of non-graduates aged 25–29 living with parents are cohabiting or married, against 68% of private renters and 89% of homeowners; a third of the 1989–90 cohort not trying for children at 32 said they had no suitable partner. |
+| Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) | Figure 7 numbers on [Coupling rates over time](coupling-trends.md). Also: 6% of non-graduates aged 25–29 living with parents are cohabiting or married, against 68% of private renters and 89% of homeowners; a third of the 1989–90 cohort not trying for children at 32 said they had no suitable partner. |
 
 ## Studies by outcome
 

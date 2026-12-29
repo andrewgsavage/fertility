@@ -689,9 +689,9 @@ Births fell mostly for other reasons. From 2015 to 2024, about two-thirds to thr
 
 ## The births that disappeared were mostly unplanned
 
-Among US women under 25, most of the fall in births between 2003–09 and 2012–18 was in [births the mother had not wanted at the time](../factors/us-unintended-births.md). There were fewer unplanned pregnancies, not more abortions. At 25–29 it was births that had been wanted that fell.
+Among US women under 25, most of the fall in births between 2003–09 and 2012–18 was in [births the mother had not wanted at the time](us-unintended-births.md). There were fewer unplanned pregnancies, not more abortions. At 25–29 it was births that had been wanted that fell.
 
-This fits a generation that spends less time together: with fewer dates and short relationships there are fewer chances of an unplanned pregnancy, whatever people want in the long run. The obvious explanations do not account for the fall. Under 25, [fewer women having sex and better contraception](../factors/us-unintended-births.md#does-sex-and-contraception-explain-the-fall-in-unintended-births), as surveys measure them, explain only a small part of it. In many countries births have fallen [much more than the share of young people who are sexually active](../background/sex-vs-births.md). Those comparisons leave out how often people have sex and how many short relationships they have, and both could fall when people meet less. That is an inference, not a finding: no study found here follows the same people from less time with friends to fewer pregnancies.
+This fits a generation that spends less time together: with fewer dates and short relationships there are fewer chances of an unplanned pregnancy, whatever people want in the long run. The obvious explanations do not account for the fall. Under 25, [fewer women having sex and better contraception](us-unintended-births.md#does-sex-and-contraception-explain-the-fall-in-unintended-births), as surveys measure them, explain only a small part of it. In many countries births have fallen [much more than the share of young people who are sexually active](../background/sex-vs-births.md). Those comparisons leave out how often people have sex and how many short relationships they have, and both could fall when people meet less. That is an inference, not a finding: no study found here follows the same people from less time with friends to fewer pregnancies.
 
 ## How much can it explain?
 
@@ -747,7 +747,7 @@ Daily meeting: as in the Europe chart. Births per woman at 20–29: sum of singl
 
 Across Europe, countries where young people stopped meeting daily also tended to have larger falls in births at 20–29. The link is moderate and depends on the years chosen: it is absent for 2006–2015. It cannot show which caused which, because couples and parents also see friends less.
 
-The test is still to come. If the generations born after 2000 reach their late twenties with fewer couples and do not catch up on births, the collapse in teenagers' social lives will have mattered far more than it appears to now. As dating fell, fewer 12th graders also came to [expect marriage and children](marriage-and-children-expectations.md), girls especially.
+The test is still to come. If the generations born after 2000 reach their late twenties with fewer couples and do not catch up on births, the collapse in teenagers' social lives will have mattered far more than it appears to now. As dating fell, fewer 12th graders also came to [expect marriage and children](wanting-to-marry.md#us-teenagers-marriage-and-children), girls especially.
 
 ## Monitoring the Future studies
 

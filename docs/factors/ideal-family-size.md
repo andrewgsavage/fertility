@@ -10,7 +10,7 @@ Adults born since about 1990 still give an average ideal family size above two i
 
 Smaller desired family size; children as one life option among many.
 
-What young adults want in each country is on [Ideal family size of young adults](../detail/ideal-family-size-young-adults.md), and older people's ideals are on [Ideal Family Size of People Over 35](../detail/ideal-family-size-over-35.md).
+What young adults want in each country is on [Family size ideals and intentions of young adults](../detail/ideal-family-size-young-adults.md), and older people's ideals are on [Family size ideals of people over 35](../detail/ideal-family-size-over-35.md).
 
 ## Across 25 high-income countries
 
@@ -77,4 +77,4 @@ Births: change in the total fertility rate 2012–2023, [UN World Population Pro
 
 ::::
 
-Rising intended childlessness among young women, rather than smaller ideal families, appears to be where changing preferences most plausibly contribute to the decline since 2010, but the comparison across countries does not show that it did. Whether young adults still [want to marry](wanting-to-marry.md) has its own page.
+Rising intended childlessness among young women, rather than smaller ideal families, appears to be where changing preferences most plausibly contribute to the decline since 2010, but the comparison across countries does not show that it did. Whether young adults still [want to marry](../detail/wanting-to-marry.md) has its own page.

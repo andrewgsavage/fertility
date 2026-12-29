@@ -6,7 +6,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 The fall in unintended births to US women aged 20–24 began only after 2003–09, whereas intended births were already falling. Since 2018 the order has reversed: most of the fall at 20–24 is in intended births, and more pregnancies end in abortion.
 
-This extends [Were the Lost US Births Wanted?](../factors/us-unintended-births.md) back to births in 1992–94 and on to 2019–24, using other rounds of the National Survey of Family Growth (NSFG).
+This extends [Were the Lost US Births Wanted?](us-unintended-births.md) back to births in 1992–94 and on to 2019–24, using other rounds of the National Survey of Family Growth (NSFG).
 
 ## Births by intention
 
@@ -80,7 +80,7 @@ Births wanted at the time are called intended; births wanted later (mistimed) or
 
 :::{tab-item} Notes
 ```{note}
-[NSFG](https://www.cdc.gov/nchs/nsfg/) public-use files, women interviewed in 1995, 2002–03, 2006–10, 2011–15 and 2015–19, weighted. Births in the three calendar years before the interview year; the 2008–14 births overlap the periods on either side. Each rate is the [Human Fertility Database](https://www.humanfertility.org/) birth rate for the same years, times the share of NSFG births in that group. Intended, mistimed and unwanted are as on the [factor page](../factors/us-unintended-births.md). Intervals are bootstrapped over sampling units.
+[NSFG](https://www.cdc.gov/nchs/nsfg/) public-use files, women interviewed in 1995, 2002–03, 2006–10, 2011–15 and 2015–19, weighted. Births in the three calendar years before the interview year; the 2008–14 births overlap the periods on either side. Each rate is the [Human Fertility Database](https://www.humanfertility.org/) birth rate for the same years, times the share of NSFG births in that group. Intended, mistimed and unwanted are as on the [factor page](us-unintended-births.md). Intervals are bootstrapped over sampling units.
 
 The 1992–94 split is from mothers interviewed in 2002, 8 to 10 years after the birth (286, 456 and 455 births at 15–19, 20–24 and 25–29). [NCHS Report 55](https://www.cdc.gov/nchs/data/nhsr/nhsr055.pdf) finds the 1995 answers unreliable: a programming error meant fewer women than expected were asked one of the questions leading to "unwanted", so too many births count as intended. The 1995 answers are in the Data tab for comparison. Intention recalled after 8 to 10 years may differ from intention reported after one to three; NCHS finds the other rounds agree with each other for births within 10–15 years of the interview.
 
@@ -237,7 +237,7 @@ Under 20, abortions also fell faster than unintended births before 2003–09, an
 ```{note}
 Abortions: Guttmacher, [Pregnancies, Births and Abortions in the United States, 1973–2020](https://www.guttmacher.org/report/pregnancies-births-abortions-in-united-states-1973-2020), appendix tables 3 and 4, for the same years as the births, without sampling intervals. Years without a provider survey are interpolated. All abortions are counted as ending unintended pregnancies; miscarriages are left out. Unintended births are as above.
 
-Predicted risk is the share of women at risk by method, times the failure rates on the [factor page](../factors/us-unintended-births.md) (40% a year with no method), which are for 2006–10 and held fixed at every date.
+Predicted risk is the share of women at risk by method, times the failure rates on the [factor page](us-unintended-births.md) (40% a year with no method), which are for 2006–10 and held fixed at every date.
 
 Abortion share of unintended pregnancies at 20–24: 52% (1992–94), 42% (2003–09), 42% (2012–18).
 ```

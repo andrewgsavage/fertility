@@ -1,5 +1,5 @@
 """Mean age at first marriage against mean age at first birth, by country and year, for
-docs/factors/union-to-first-birth.md: trend arrows (x = age at first marriage, y = age at
+docs/detail/union-to-first-birth.md: trend arrows (x = age at first marriage, y = age at
 first birth, with the line where the two are equal) and the gap over time (first birth
 minus first marriage, years).
 

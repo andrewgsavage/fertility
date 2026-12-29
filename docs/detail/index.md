@@ -7,8 +7,12 @@ Charts and findings by topic. [Background](../background/index.md) draws them to
 
 living-arrangements/index
 coupling/index
+who-couples/index
+marriage-wishes/index
+finding-a-partner/index
 sex-and-socialising/index
 births-by-intention/index
+first-births/index
 family-size/index
 education/index
 housing/index

@@ -8,7 +8,7 @@ If couples at 30–44 split more often, or found new partners less often, second
 
 ## Findings
 
-The trends behind these are on [Divorce, separation and lone parents](../detail/divorce-and-separation.md).
+The trends behind these are on [Divorce, separation and lone parent rates](../detail/divorce-and-separation.md).
 
 - Divorce and separation among women who have ever married fell in most rich countries, including the UK and the US, and divorce rates fell in most of Europe. In Latin America, Asia and Africa separation mostly rose.
 - In England & Wales there are fewer separated women without a partner, because fewer marry and those who do divorce less. Those whose marriage ends are less likely to be cohabiting with a new partner than before.

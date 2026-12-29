@@ -1,4 +1,4 @@
-"""Charts for docs/factors/sexual-inactivity.md, the fall in sexual activity since 2010, and
+"""Charts for docs/detail/sexual-inactivity.md, the fall in sexual activity since 2010, and
 docs/detail/sexual-inactivity-and-births.md, which sets it against births.
 
 Reads the extracts in research/data/survey_*.csv (tracked in git) and writes analysis/SURVEYS/outputs/*.html. Series run

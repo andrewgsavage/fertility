@@ -584,8 +584,8 @@ FACTORS = [
     ("couple_census_25_34", "25–34 · census", -1, "partnership-formation", COUPLE_GROUP),
     ("couple_census_35_39", "35–39 · census", -1, "partnership-formation", COUPLE_GROUP),
     ("couple_ess_25_34", "25–34 · ESS survey", -1, "partnership-formation", COUPLE_GROUP),
-    *[(k, age, +1, "abortion-by-age", ABORTION_RATE_GROUP) for k, age in ABORTION_RATE_ROWS.items()],
-    *[(k, ABORTION_AGES[k.split("_", 2)[2]], +1, "abortion-by-age", ABORTION_GROUPS[k.split("_", 2)[1]])
+    *[(k, age, +1, "../background/abortion-by-age", ABORTION_RATE_GROUP) for k, age in ABORTION_RATE_ROWS.items()],
+    *[(k, ABORTION_AGES[k.split("_", 2)[2]], +1, "../background/abortion-by-age", ABORTION_GROUPS[k.split("_", 2)[1]])
       for k in ABORTION_ROWS],
     ("parents_20_24", "20–24 · EU-SILC", +1, "../detail/living-arrangements", PARENTS_GROUP),
     ("parents_25_29", "25–29 · EU-SILC", +1, "../detail/living-arrangements", PARENTS_GROUP),

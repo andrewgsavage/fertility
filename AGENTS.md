@@ -2,7 +2,7 @@ This repo researches the general decline in fertility worldwide since 2010. Pay 
 
 Measure changes from 2010, but keep data before 2010 in charts and tables for context.
 
-Run arrows and other start-to-end trend marks (slopes, dumbbells) from 2010 to the latest year, or from the first year after 2010 if there is no 2010 value. Draw earlier years as a separate, lighter segment with no arrowhead, and leave them out of the trend's fit. `common/trend_arrows.py` does this by default. Charts meant to show a long-term trend can start earlier, such as the marriage age chart on `docs/factors/union-to-first-birth.md`; say so in the title or note.
+Run arrows and other start-to-end trend marks (slopes, dumbbells) from 2010 to the latest year, or from the first year after 2010 if there is no 2010 value. Draw earlier years as a separate, lighter segment with no arrowhead, and leave them out of the trend's fit. `common/trend_arrows.py` does this by default. Charts meant to show a long-term trend can start earlier, such as the marriage age chart on `docs/detail/union-to-first-birth.md`; say so in the title or note.
 
 Before searching the web, a statistics portal or the literature for data or papers, check the search log: `pixi run searches-check <term>` (a factor tag, country code, dataset code or publisher). Don't repeat an attempt it records as `lacks-it` or `unreliable`; retry a `blocked` one only by the route in its `retry`. After searching, record every place tried, including failures, with the `log-search` skill.
 
