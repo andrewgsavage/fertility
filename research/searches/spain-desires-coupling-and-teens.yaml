@@ -1,0 +1,139 @@
+id: spain-desires-coupling-and-teens
+question: >-
+  For Spain, by age and sex, with a point near or before 2010: the share wanting no children, the share living with a
+  partner, and school-age dating and going out. Is the fall in couples between the 2011 and 2021 censuses real?
+status: partial
+answer: >-
+  INE's 1999 fertility survey asked childless women the same yes/no question as 2018 and 2025. Its raw "no" is unusable
+  alone at young ages: 64% of those aged 18-24 who said no also said they intend children (35% in 2018, 22% in 2025). Wanting none
+  and intending none, of childless women, rose from 9.7 to 18.5 to 19.8% at 18-24 and 9.2 to 14.1 to 17.9% at 25-29. Women living
+  with a partner are in the same survey for 1999, and yearly for 2013-2020 by five-year age in the Encuesta Continua de Hogares:
+  41.1 to 34.4% at 25-29. The census 2021 has 23.5%, so much of the census fall comes from the register-based method. ESTUDES has
+  pupils' nights out 2006-2025: once a week or more fell from 48.8% (2010) to 38.0%. No steady trend found in teenage partnering.
+factors: [ideal-family-size, partnership-formation]
+measurables: [fertility-intentions, share-in-couple]
+countries: [ESP]
+pages: [docs/detail/ideal-family-size-young-adults.md]
+sources: [ine-encuesta-fecundidad, eurostat-lfst-hhindws]
+attempts:
+  - date: 2026-12-29
+    tried: INE Encuesta de Fecundidad 1999 microdata, record design and scanned questionnaire (question 69)
+    url: https://www.ine.es/ftp/microdatos/fecun/datos_fecun_99.zip
+    outcome: found
+    why: >-
+      7,749 women 15-49. The questionnaire routes a "no" past the intention question, but 840 of 844 have an answer to it and 439 say
+      yes. Use "no" with no intention. The intention question differs by round: any time in the future (1999), within three years or
+      later (2018), four-point scale (2025).
+  - date: 2026-12-29
+    tried: INE Encuesta de Fecundidad 1999 annex tables (fecun99def.xls)
+    outcome: lacks-it
+    why: Has intentions for women with a partner exposed to pregnancy, not the wanting-children question by age.
+  - date: 2026-12-29
+    tried: INE Encuesta Continua de Hogares, table 01003, population by sex, age group and living as a couple
+    url: https://www.ine.es/jaxi/Tabla.htm?path=/t20/p274/serie/def/p04/l0/&file=01003.px&L=0
+    outcome: found
+    why: 2014-2020 definitive and 2013 provisional, five-year ages by sex. Starts in 2013, so 2010 is missing.
+  - date: 2026-12-29
+    tried: INE 2021 census methodology, section on finding spouses or partners (pp. 67-69)
+    url: https://ine.es/censos2021/censos2021_meto.pdf
+    outcome: found
+    why: >-
+      Couples come from a shared child, past censuses, marriage, tax and foreigners' records, and a model imputing 7.9%. INE says unmarried
+      couples without shared children are in no register. It counts 20.1 million people living with a partner against 22.7 million in the
+      2020 household survey.
+  - date: 2026-12-29
+    tried: Eurostat lfst_hhindws, women in couples, Spain, 2006-2025
+    url: https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table
+    outcome: partial
+    why: Only 18-24 and 25-49, leaves out couples sharing with others, and has a break in 2021.
+  - date: 2026-12-29
+    tried: INE ECEPOV 2021 tables 59548, 56021, 56497 and 55384
+    url: https://www.ine.es/jaxi/Tabla.htm?tpx=59548
+    outcome: lacks-it
+    why: Counts of couples and households, or care by household position, not the share of people in a couple by age. Microdata not tried.
+  - date: 2026-12-29
+    tried: CIS study 2639 (2006, women 15 and over), published marginals
+    url: https://www.cis.es/estudios/fecundidad-y-valores-en-la-espana-del-siglo-xxi
+    outcome: partial
+    why: Personal ideal number of children, none 2.0%, all ages together. An ideal of none is not the same as wanting none.
+  - date: 2026-12-29
+    tried: CIS study 2639 cross-tabulations and microdata by age
+    outcome: blocked
+    why: Only through the site's interactive tabulation and download forms, which were not used.
+    retry: The user fills in the CIS form.
+  - date: 2026-12-29
+    tried: CIS study 3475 (2024), published marginals
+    url: https://www.cis.es/documents/d/cis/es3475mar-pdf
+    outcome: partial
+    why: Personal ideal number of children, none 1.3% of 5,044, all ages and both sexes.
+  - date: 2026-12-29
+    tried: CIS study 3475 cross-tabulation by sex and age
+    url: https://www.cis.es/documents/d/cis/es3475sdMT_a
+    outcome: blocked
+    why: HTTP 410 on both www.cis.es and cis.es.
+    retry: Find the current link on the study page for 3475 on cis.es.
+  - date: 2026-12-29
+    tried: INJUVE Informe Juventud en España 2024 vol. I, Gráfico 2.22 and tables 2.8-2.10
+    url: https://www.injuve.es/sites/default/files/EJ190/01_INFORME-JUVENTUD-2024_VOLUMEN-I.pdf
+    outcome: unreliable
+    why: >-
+      Wanting none at 15-29, both sexes, 2000-2023, runs 4.8, 15.1, 17.8, 9.1, 9.2, 16.6, 16.5% with "don't know" at 11-23%. The jumps look
+      like changes of question or mode. Steady partner at 15-19 was 29.9% in 2023.
+  - date: 2026-12-29
+    tried: INJUVE Informe 2020 (survey of 2019), Tabla 5.6 and chapter 5
+    url: https://www.injuve.es/sites/default/files/adjuntos/2021/03/informe_juventud_espana_2020.pdf
+    outcome: partial
+    why: Steady partner at 15-19 21.1%. The table prints 20 for ages 20-24 where the text says 40.
+  - date: 2026-12-29
+    tried: INJUVE Juventud en Cifras, Pareja, December 2010 (Informe 2008)
+    url: https://www.injuve.es/sites/default/files/JCifras-Pareja-Dic2010_0.pdf
+    outcome: partial
+    why: >-
+      At 15-19, 2.0% live with a partner and 28.4% have a steady boyfriend or girlfriend, 28.3% never had a relationship (n 1,485). Answer
+      categories differ from 2019 and 2023.
+  - date: 2026-12-29
+    tried: HBSC Spain comparative report 2002-2022
+    url: https://www.sanidad.gob.es/areas/promocionPrevencion/entornosSaludables/escuela/estudioHBSC/edicionesAnteriores/estudiosComparativos/docs/Comparativo2002a2022/HBSC2022_Comparativo2002_2022.pdf
+    outcome: partial
+    why: Has a partner now, ages 15-18, only 2018 (24.9%) and 2022 (25.1%). No evenings-out item found.
+  - date: 2026-12-29
+    tried: ESTUDES 2025 national report, table 75, nights out in the last 12 months, pupils 14-18
+    url: https://pnsd.sanidad.gob.es/profesionales/sistemasInformacion/sistemaInformacion/pdf/2025/ESTUDES_2025_Informe_nacional_df.pdf
+    outcome: found
+    why: >-
+      2006-2025. Row labels shift in extracted text; checked against table 76 and the 2016-2024 reports. The answer options were
+      different in the 2004 questionnaire, and the published 2012 column adds to 96.9%, so don't extend it back or rely on 2012.
+  - date: 2026-12-29
+    tried: Guessed ESTUDES report addresses (ESTUDES_2023_Informe.pdf, 2016_ESTUDES.pdf, ESTUDES_2010_Informe.pdf and others)
+    outcome: nothing-found
+    why: HTTP 404. The working addresses are listed on the encuestas_ESTUDES page.
+  - date: 2026-12-29
+    tried: Centro Reina Sofía, Barómetro Juventud y Género 2025, Gráfico 29
+    url: https://www.centroreinasofia.org/download/13929/
+    outcome: partial
+    why: Doesn't want children, 8.9% at 15-29 and 12.6% at 15-19, 2025 only (n 1,528). The 2023 edition asks how important having children is instead.
+  - date: 2026-12-29
+    tried: Fundación SM Jóvenes Españoles, press dossiers for 2021 and 2026, and one search for 1999-2021 editions
+    url: https://es.fundacion-sm.org/wp-content/uploads/sites/12/2026/04/DOSIER-JE_2026_IMP.pdf
+    outcome: nothing-found
+    why: >-
+      Neither dossier has a wanting-children item. The full reports were not opened. One wording only: "Jóvenes Españoles quieren tener hijos no
+      tener hijos porcentaje 15-24".
+  - date: 2026-12-29
+    tried: Centre d'Estudis Demogràfics, Perspectives Demogràfiques 15 (Esteve and Treviño 2019)
+    url: https://ddd.uab.cat/pub/worpap/2019/204270/perdem_a2019m04n015iENG.pdf
+    outcome: lacks-it
+    why: Uses the 2018 survey only, with no comparison to 1999.
+  - date: 2026-12-29
+    tried: >-
+      Web searches for teenage dating and evenings out: "salir por la noche HBSC dating trend", "tienen pareja noviazgo evolución INJUVE 15-19",
+      "salidas nocturnas ESTUDES frecuencia evolución"
+    outcome: partial
+    why: Led to the INJUVE 2010 and ESTUDES reports. Nothing found on teenagers wanting to marry.
+next: >-
+  INJUVE microdata or the 2012 and 2016 reports for steady partner at 15-19; full Fundación SM reports; ECEPOV 2021 microdata for
+  living with a partner by age, to test the 2021 census in the same year.
+notes: >-
+  Data in research/data/survey_ine_ef_1999_2025.csv, survey_ine_ech_partnership.csv, survey_estudes_nights_out.csv and
+  survey_injuve_children_partner.csv. injuve.es fails TLS in old curl; Python requests with truststore works. Related:
+  census-questions-on-wanting-children, coupling-by-narrow-age, youth-surveys-like-monitoring-the-future.
