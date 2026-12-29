@@ -4,12 +4,12 @@ status: partial
 answer: >-
   OECD PF1.1 gives cash, services and tax breaks as % of GDP to 2021; with World Bank PPP series and WPP children under 18
   it gives spending per child for 35 countries. Cash changes since 2010 are valued by hand for 16 countries in
-  research/data/policy_value_per_child.csv. Used in docs/factors/family-support-value.md.
+  research/data/policy_value_per_child.csv. Used in docs/detail/family-support-value.md.
 factors: [child-benefits]
 measurables: [tfr]
 countries: [AUS, BLR, CHN, EST, FIN, GRC, HUN, ITA, JPN, KOR, POL, RUS, SRB, SGP, TWN, TUR]
 pages:
-- docs/factors/family-support-value.md
+- docs/detail/family-support-value.md
 attempts:
 - date: 2026-12-24
   tried: OECD Family Database PF1.1, time series with tax breaks

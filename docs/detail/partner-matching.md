@@ -6,7 +6,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 If women hold most degrees and still prefer partners with at least their own education, single graduate women and single men without degrees should build up on opposite sides of the market. In the US the opposite has happened: there are fewer single men without a degree for each single graduate woman than in 2008, and the couples that form more often have a more educated woman.
 
-Background is on [Educational sorting of couples](../research/education-sorting.md), [Left-behind young men](left-behind-young-men.md) and the [assortative mating literature](../research/assortative-mating-and-fertility.md).
+Background is on [Educational sorting of couples](education-sorting.md), [Left-behind young men](../factors/left-behind-young-men.md) and the [assortative mating literature](assortative-mating-and-fertility.md).
 
 ## US couples: relative education and age gap
 
@@ -39,7 +39,7 @@ Hypogamous couples per hypergamous couple: 1.6 in 2008, 2.1 in 2024. Cohabiting 
 
 ::::
 
-Couples where the woman is more educated (hypogamy) outnumber those where the man is (hypergamy), and increasingly so. Most of this shift happened before 2008. Couples with the same level of education are slowly becoming more common, which is explained by changes in education alone ([Educational sorting of couples](../research/education-sorting.md)). Cohabiting couples are more often hypogamous than married ones.
+Couples where the woman is more educated (hypogamy) outnumber those where the man is (hypergamy), and increasingly so. Most of this shift happened before 2008. Couples with the same level of education are slowly becoming more common, which is explained by changes in education alone ([Educational sorting of couples](education-sorting.md)). Cohabiting couples are more often hypogamous than married ones.
 
 The age gap between partners is narrowing slowly.
 
@@ -124,4 +124,4 @@ Men with the lowest education rarely outnumber single graduate women. In most co
 
 ## What this does and does not show
 
-There are fewer graduate men than graduate women among singles, so a preference for a partner with a degree could leave some women without one. In the US, though, it does not explain the fall in coupling since 2008. The ratio among singles can't settle this alone, because it depends on who has already paired. But among everyone aged 25–39, in a couple or not, there are as many graduate men for each graduate woman as in 2008, and coupling fell about twice as much among women without a degree, for whom men became more plentiful. The shortage is real and older than 2008, so it may hold coupling down without explaining the change. The European figures are one census year, and counts of singles do not show who is looking for a partner, or matches that did not happen; counterfactual studies are in the [literature review](../research/assortative-mating-and-fertility.md) (section 2).
+There are fewer graduate men than graduate women among singles, so a preference for a partner with a degree could leave some women without one. In the US, though, it does not explain the fall in coupling since 2008. The ratio among singles can't settle this alone, because it depends on who has already paired. But among everyone aged 25–39, in a couple or not, there are as many graduate men for each graduate woman as in 2008, and coupling fell about twice as much among women without a degree, for whom men became more plentiful. The shortage is real and older than 2008, so it may hold coupling down without explaining the change. The European figures are one census year, and counts of singles do not show who is looking for a partner, or matches that did not happen; counterfactual studies are in the [literature review](assortative-mating-and-fertility.md) (section 2).

@@ -7,6 +7,7 @@
 background/index
 theory/index
 factors/index
+detail/index
 comparisons/index
 hfd/index
 uk/index

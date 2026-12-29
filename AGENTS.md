@@ -8,6 +8,15 @@ Before searching the web, a statistics portal or the literature for data or pape
 
 When searching for evidence on a factor, split its mechanism into steps and search each one separately, without fertility terms for the early steps. "Screen time displaces in-person socialising, so young adults meet fewer partners" needs a search for phones and time with friends, one for time with friends and partnering, and one for phones and births. Searching only for the factor and births missed Twenge, Spitzberg and Campbell 2019, the best-known paper on the first step. For each step, look at the most cited papers, and follow the citations of the best match both ways (what it cites, what cites it). Before recording "no evidence" or `nothing-found`, try at least two other wordings, including the terms the field itself uses, and list the wordings tried. A failed request or irrelevant results are not evidence of absence.
 
+Put each docs page in the section whose question it answers:
+
+- `docs/background/`: what happened. The overall argument, drawing on Detail.
+- `docs/factors/`: why it might have happened. One page per row of the table in `docs/factors/index.md`: the mechanism, which outcomes it should affect, whether the evidence supports it, and links to Detail. A chart belongs here only if it tests the factor's link to coupling or births.
+- `docs/detail/`: what the data shows, by topic rather than by factor. Pages sit directly in `docs/detail/`; each topic's `index.md` lists them. Descriptive trends go here.
+- `docs/research/`: unfinished work. Move a page to Detail once it has findings.
+
+A chart that fits no page's argument goes on its topic's `docs/detail/more-<topic>-charts.md`, with its Data and Notes tabs and a line on why it isn't used, not in Research. Add a new page of that kind to `LAST` in `docs/_ext/country_pages.py`. When moving or renaming a page, add its old name to `docs/_ext/redirects.yaml`.
+
 When an agent writes a new docs page (`docs/**/*.md`), put this warning directly under the page title:
 
 ````

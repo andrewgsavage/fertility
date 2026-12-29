@@ -45,7 +45,7 @@ Eurostat [average age of young people leaving the parental household](https://ec
 
 ::::
 
-This is because fertility fell in the early-leaving countries, not because leaving ages converged. Finland, Denmark, France and the Netherlands kept leaving home at 21–23 and lost 0.36–0.62 children per woman. Southern Europe left even later and fell by less, and much of Central and Eastern Europe left earlier, with smaller falls. Late home-leaving still goes with low fertility in Southern Europe, but early home-leaving no longer protects against it. [Living arrangements](living-arrangements.md) shows how living with parents changed alongside coupling.
+This is because fertility fell in the early-leaving countries, not because leaving ages converged. Finland, Denmark, France and the Netherlands kept leaving home at 21–23 and lost 0.36–0.62 children per woman. Southern Europe left even later and fell by less, and much of Central and Eastern Europe left earlier, with smaller falls. Late home-leaving still goes with low fertility in Southern Europe, but early home-leaving no longer protects against it. [Living arrangements](../detail/living-arrangements.md) shows how living with parents changed alongside coupling.
 
 ## Leaving age and age at first birth
 

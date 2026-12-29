@@ -8,7 +8,7 @@ Young fertility does not turn downward when smartphones spread. In the West it t
 
 ## Proposed mechanism
 
-Screen time displaces in-person socialising, so young adults meet fewer potential partners. [In-person socialising](in-person-socialising.md) has fallen in almost every country with data, although in several it was falling before smartphones.
+Screen time displaces in-person socialising, so young adults meet fewer potential partners. [In-person socialising](../detail/in-person-socialising.md) has fallen in almost every country with data, although in several it was falling before smartphones.
 
 ## Where it acts
 
@@ -156,7 +156,7 @@ This timing suggests smartphones joined a decline that had already started. They
 
 ## Causal evidence
 
-Two US working papers use the staggered arrival of the technology, and both find fewer births to teenagers but not to women aged 25–29. [Myers and Hooper](https://doi.org/10.3386/w35310) compare areas by AT&T coverage while it was the only network selling the iPhone, and also find falls at 20–24 and 30–44. [Hudson and Moscoso Boedo](https://papers.ssrn.com/abstract=6676839) use the arrival of faster home broadband, not phones. See [in-person socialising](in-person-socialising.md#did-phones-cause-it) and the [causal analysis](causal-analysis.md).
+Two US working papers use the staggered arrival of the technology, and both find fewer births to teenagers but not to women aged 25–29. [Myers and Hooper](https://doi.org/10.3386/w35310) compare areas by AT&T coverage while it was the only network selling the iPhone, and also find falls at 20–24 and 30–44. [Hudson and Moscoso Boedo](https://papers.ssrn.com/abstract=6676839) use the arrival of faster home broadband, not phones. See [in-person socialising](../detail/in-person-socialising.md#did-phones-cause-it) and the [causal analysis](causal-analysis.md).
 
 ## Studies found
 

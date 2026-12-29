@@ -10,7 +10,7 @@ Unlike in Norway, the decline is not confined to women in their twenties. [More 
 
 Fewer couples do not explain it. Registers show that Swedes [entered cohabitation at a stable rate](https://doi.org/10.1007/s10680-024-09703-9) between 2012 and 2022, while cohabiting couples became less likely to marry or have a child. Marriages per 1,000 people are down by almost a third since 2010, which fits the same pattern of couples forming but not going further.
 
-Nor is the fall a matter of who lives in Sweden. Fertility fell by more than a quarter among women born in Sweden and by at least that much among those born in the other Nordic and EU countries, Asia and Africa. It also fell at [every level of education](../factors/education.md), most in relative terms among graduates.
+Nor is the fall a matter of who lives in Sweden. Fertility fell by more than a quarter among women born in Sweden and by at least that much among those born in the other Nordic and EU countries, Asia and Africa. It also fell at [every level of education](../detail/education-by-country.md), most in relative terms among graduates.
 
 Childlessness at 30 rose from 46% to 56%, but at 45 it has [barely changed](../background/fewer-or-smaller-families.md). Those women were already 31 in 2010, so they cannot show whether today's delayed births will be made up. The lower rates in the thirties suggest that many will not.
 

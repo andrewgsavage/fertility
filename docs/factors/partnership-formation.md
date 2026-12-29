@@ -81,7 +81,7 @@ Sources linked from the FT article and the Resolution Foundation report, as they
 | Stone 2025, [How Western dreams became demographic nightmares](https://lymanstone.substack.com/p/how-western-dreams-became-demographic) | Claims fertility below desires is mainly due to delayed marriage and coupling. |
 | Eurostat, [household composition statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Household_composition_statistics) | EU 2025: 20.2% of men and 12.2% of women aged 25–54 living as single adults without children, up from 16.5% and 10.1% in 2016. |
 | [GSMA Mobile Gender Gap](https://www.gsma.com/r/gender-gap/) | Mobile internet use by sex and region; the FT's explanation, not coupling data. See [smartphones](smartphones.md). |
-| Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) | Figure 7 numbers on [Coupling over time](../research/coupling-trends.md). Also: 6% of non-graduates aged 25–29 living with parents are cohabiting or married, against 68% of private renters and 89% of homeowners; a third of the 1989–90 cohort not trying for children at 32 said they had no suitable partner. |
+| Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) | Figure 7 numbers on [Coupling over time](../detail/coupling-trends.md). Also: 6% of non-graduates aged 25–29 living with parents are cohabiting or married, against 68% of private renters and 89% of homeowners; a third of the 1989–90 cohort not trying for children at 32 said they had no suitable partner. |
 
 ## To do
 
@@ -94,7 +94,7 @@ Coupling sources with finer age detail than ILOSTAT's 10-year bands, not yet add
 | [EU-LFS microdata](https://ec.europa.eu/eurostat/web/microdata/european-union-labour-force-survey) | 5-year | Annual | Yes, via household relationships | Research application to Eurostat |
 | [UK Data Service](https://ukdataservice.ac.uk/): UK Household Longitudinal Study, Family Resources Survey (the FT's UK sources) | Single year | Annual | Yes | Free registration |
 
-UN World Marriage Data is already used on [Unused plots](../research/unused-plots.md) (5-year bands, census and survey years). Census shares by 5-year age for Canada, Japan and South Korea are on [Coupling](../background/coupling.md).
+UN World Marriage Data is already used on [More coupling charts](../detail/more-coupling-charts.md) (5-year bands, census and survey years). Census shares by 5-year age for Canada, Japan and South Korea are on [Coupling](../background/coupling.md).
 
 Sources of % of women with a child by age, for countries with coupling data but no HFD parity data, not yet added:
 

@@ -1,5 +1,5 @@
 """Families with dependent children by number of dependent children, UK, 1996-2025: the BBC's
-"44% of families have one dependent child" (docs/research/one-and-done.md).
+"44% of families have one dependent child" (docs/detail/one-and-done.md).
 
 ONS Families and Households, UK 2025 (Labour Force Survey), Table 3. Download (data/ONS/families/, not tracked in git):
 https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/familiesandhouseholdsfamiliesandhouseholds/current/familiesandhouseholdsuk2025.xlsx

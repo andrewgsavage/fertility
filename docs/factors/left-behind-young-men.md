@@ -65,9 +65,9 @@ Neither measure shows partnership prospects directly. NEET rates are not split b
 
 ## Coupling by employment status
 
-Coupling fell among employed and non-employed men alike, and changes in employment explain little of the fall: see [Coupling by employment status](coupling-by-employment.md).
+Coupling fell among employed and non-employed men alike, and changes in employment explain little of the fall: see [Coupling by employment status](../detail/coupling-by-employment.md).
 
-In the US there are fewer single men without a degree for each single graduate woman than in 2008: see [Partner matching by education](partner-matching.md).
+In the US there are fewer single men without a degree for each single graduate woman than in 2008: see [Partner matching by education](../detail/partner-matching.md).
 
 ## Labour market activity and first births: Sweden
 

@@ -6,7 +6,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 More people now have degrees, so more couples would both have degrees even if nobody changed who they pair with. Beyond this, people are mostly not pairing more with their own education level. Who forms a couple has changed more than who pairs with whom: in the US there are fewer couples without degrees than expected, and same-level couples have not replaced mixed ones.
 
-The measure is the number of mixed-education couples divided by the number there would be if people still paired the way they used to. For example, 0.91 means 9% fewer mixed couples than expected. Related pages are [Partner matching by education](../factors/partner-matching.md) and the [assortative mating literature](assortative-mating-and-fertility.md).
+The measure is the number of mixed-education couples divided by the number there would be if people still paired the way they used to. For example, 0.91 means 9% fewer mixed couples than expected. Related pages are [Partner matching by education](partner-matching.md) and the [assortative mating literature](assortative-mating-and-fertility.md).
 
 | Couples | Education levels | Latest | Change |
 |---|---|--:|---|

@@ -3,11 +3,11 @@ question: Dating, time with friends and coupling by small area or state, joinabl
 status: partial
 answer: >-
   Coupling joins to birth rates by local authority in England and Wales (done, docs/uk/coupling-by-area.md) and by US
-  state (docs/research/coupling-by-us-state.md). Time with friends has a US state code but few respondents per state at ages 20-24. No area-level dating
+  state (docs/detail/coupling-by-us-state.md). Time with friends has a US state code but few respondents per state at ages 20-24. No area-level dating
   series was confirmed.
 factors: [smartphones, social-media]
 countries: [USA, GBR]
-pages: [docs/research/coupling-by-us-state.md, docs/uk/coupling-by-area.md, docs/factors/in-person-socialising.md]
+pages: [docs/detail/coupling-by-us-state.md, docs/uk/coupling-by-area.md, docs/detail/in-person-socialising.md]
 sources: [census-acs-pums, nchs-birth-rates-by-state, bls-atus, nomis-birth-rates, ons-census-living-arrangements-lad]
 attempts:
   - date: 2026-12-29

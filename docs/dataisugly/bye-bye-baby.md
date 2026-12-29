@@ -150,4 +150,4 @@ See [Bye Bye Baby?](../uk/childlessness-by-education) for what the shared-axis d
 
 ## Survey vs population data
 
-Figure 2's "actual births" come from two different surveys, Eurobarometer in 2011 and the Generations and Gender Survey in 2020–2023. Population data from the Human Fertility Database shows almost no change in the number of children of women aged 40–54 over that period (UK 1.91 to 1.90), while the survey figures fall from 2.10 to 1.66. With population data, the gap between ideal and actual children narrows in five of the eight countries. See [Ideal Family Size of People Over 35](../research/ideal-family-size-over-35.md).
+Figure 2's "actual births" come from two different surveys, Eurobarometer in 2011 and the Generations and Gender Survey in 2020–2023. Population data from the Human Fertility Database shows almost no change in the number of children of women aged 40–54 over that period (UK 1.91 to 1.90), while the survey figures fall from 2.10 to 1.66. With population data, the gap between ideal and actual children narrows in five of the eight countries. See [Ideal Family Size of People Over 35](../detail/ideal-family-size-over-35.md).

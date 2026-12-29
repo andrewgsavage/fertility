@@ -61,7 +61,7 @@ Temporary employees (fixed-term or agency contracts) as a share of all employees
 
 The link across countries is moderate. Over time within countries it is weak: Poland's first births moved later as temporary contracts became common, but Spain's temporary share fell sharply while first births kept getting later. The cross-country link may reflect other differences, such as long education or late home-leaving in southern Europe.
 
-Coupling rates by employment are on [Coupling by employment status](coupling-by-employment.md).
+Coupling rates by employment are on [Coupling by employment status](../detail/coupling-by-employment.md).
 
 ## Across countries, 2010–2019
 

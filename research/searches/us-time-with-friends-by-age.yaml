@@ -6,7 +6,7 @@ answer: >-
   and by whether people live with a partner. Partners who live elsewhere can't be told apart.
 factors: [smartphones, social-media]
 countries: [USA]
-pages: [docs/factors/in-person-socialising.md]
+pages: [docs/detail/in-person-socialising.md]
 sources: [bls-atus]
 attempts:
   - date: 2026-12-28

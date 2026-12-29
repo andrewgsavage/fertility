@@ -332,7 +332,7 @@ Older benefits whose value inflation has eroded are not subtracted, so totals ov
 
 ::::
 
-Most of the new money goes to larger families. In nine of the 16 countries a third child gained more than a first, often several times as much, and in Belarus only the third counts. The fall in births, however, has mostly been in [first births](country-comparison-first-births.md), so much of this support reaches people who have already started a family.
+Most of the new money goes to larger families. In nine of the 16 countries a third child gained more than a first, often several times as much, and in Belarus only the third counts. The fall in births, however, has mostly been in [first births](../factors/country-comparison-first-births.md), so much of this support reaches people who have already started a family.
 
 No single type of payment explains the tilt. The extra for a third child comes through child allowances in Estonia and Japan, tax breaks and housing in Hungary, and birth payments in Belarus, Serbia and Singapore. Allowances for the first years of life are the most even, usually paying the same for every child. Only in Russia did a first child gain more than a third.
 
@@ -352,4 +352,4 @@ The cost to the state of each extra birth is much higher than the payment itself
 Converted from national currency at the PPP rate for household consumption in the policy's first year, then to 2024 dollars with US consumer prices. PPP amounts are higher than the published US dollar amounts because prices in Poland and Russia are lower than in the US. The published US dollar figures are taken as market-rate dollars. Methods differ: the Australian and Russian studies estimate larger effects on births than most others, which lowers the cost, and one-off payments are cheaper than 18 years of monthly ones.
 ```
 
-A one-off payment looks far cheaper per extra birth than a monthly benefit, but this rests on three studies with different methods, and some of the extra births may only have come earlier. **Raising births through cash alone therefore appears possible but expensive, and the amounts paid so far have not been enough to offset the decline.** See [Child benefits](child-benefits.md) for births before and after each change.
+A one-off payment looks far cheaper per extra birth than a monthly benefit, but this rests on three studies with different methods, and some of the extra births may only have come earlier. **Raising births through cash alone therefore appears possible but expensive, and the amounts paid so far have not been enough to offset the decline.** See [Child benefits](../factors/child-benefits.md) for births before and after each change.

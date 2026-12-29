@@ -1,13 +1,10 @@
 # Research
 
-Research notes not yet worked into a factor or country page, and charts taken off their pages.
+Work in progress, not yet moved to another section.
 
 ```{toctree}
 :maxdepth: 2
 
 policy/index
-couples-and-sex/index
-family-size/index
 reports-tested/index
-unused/index
 ```

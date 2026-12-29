@@ -1,4 +1,4 @@
-"""Charts and data for docs/research/couples-and-singles-sex.md.
+"""Charts and data for docs/detail/couples-and-singles-sex.md.
 
 How far births would have changed had only the share of women having sex changed, against what births did.
 

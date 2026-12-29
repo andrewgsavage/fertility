@@ -73,7 +73,7 @@ Van Wijk, D. and Billari, F.C. (2024), [Fertility Postponement, Economic Uncerta
 Ohlsson-Wijk, S. and Andersson, G. (2022), [Disentangling the Swedish fertility decline of the 2010s](https://doi.org/10.4054/DemRes.2022.47.12), *Demographic Research* 47(12). Registers, Swedish-born men and women aged 16–45, 1991–2018.
 ```
 
-Related pages cover [coupling by income](coupling-by-income.md), [job insecurity](job-insecurity.md) and [housing](housing.md).
+Related pages cover [coupling by income](../detail/coupling-by-income.md), [job insecurity](job-insecurity.md) and [housing](housing.md).
 
 ## Findings in the source registry
 

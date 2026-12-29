@@ -128,7 +128,7 @@ LINKS = [
     ("social", "ideal", UNTESTED, "", True),
     ("social", "intensive", UNTESTED, "", True),
     ("form", "sexinact", DEFINITION, "Fewer people with a partner means fewer sexually active. The graph shows the other direction, which is the table's mark.", False),
-    ("form", "leavehome", MIXED, "Coupling fell alongside a rise in living with parents in Western and Southern Europe, but not in Finland, and the data can't say which came first ([living arrangements](living-arrangements.md)).", False),
+    ("form", "leavehome", MIXED, "Coupling fell alongside a rise in living with parents in Western and Southern Europe, but not in Finland, and the data can't say which came first ([living arrangements](../detail/living-arrangements.md)).", False),
     ("leavehome", "afb", AGAINST, "Countries where women leave home later don't have later first births: r = 0.01 in 2024 ([leaving home](leaving-home.md)).", False),
     ("form", "afb", MIXED, f"Finland: the link between first partnership and first birth weakened cohort by cohort ({doi('Rahnu 2023', '10.1016/j.alcr.2023.100548')}), and most of the first-birth fall since 2010 is among couples ({doi('Hellstrand 2022', '10.1007/s10680-022-09605-8')}). Both abstracts.", True),
     ("afb", "infert", SUPPORTED, f"US women's monthly chance of conceiving is 14% lower at 34–35 and 53% lower at 40–41 than at 30–31 ({doi('Steiner 2016', '10.1016/j.fertnstert.2016.02.028')}).", True),
