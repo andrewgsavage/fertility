@@ -61,7 +61,7 @@ attempts:
     url: https://www.jase.faje.or.jp/jigyo/youth.html
     outcome: blocked
     why: Host name does not resolve. The Ministry of Justice copy of the round 8 table (moj.go.jp/content/001327167.pdf) returned 403. Round 9 (2023) report is a commercial book (Shogakukan, 2025, from a library catalogue search result).
-    retry: Open the two MOJ PDFs (001327167, 001144893) in a browser for the 1974-2017 table; the 2025 book for 2023.
+    retry: Done 2026-12-29 for dating to 2017, see youth-surveys-like-monitoring-the-future. The 2025 book for 2023.
   - date: 2026-11-29
     tried: JFPA Jex Japan Sex Survey 2020 summary and 2024 page
     url: https://www.jfpa.or.jp/pdf/sexservey2020/summary.pdf

@@ -1,0 +1,18 @@
+id: hbsc-ireland-trends-1998-2022
+type: survey
+title: "HBSC Ireland trends report 1998-2022"
+publisher: "Health Promotion Research Centre, University of Galway"
+url: https://www.drugsandalcohol.ie/43330/1/HBSC_Ireland_Trends_Report_1998-2022.pdf
+oa: gold
+countries:
+- IRL
+period:
+- 1998
+- 2022
+factors:
+- smartphones
+no_measurable: "Reports evenings out, time with friends or dating among pupils; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+notes: "Four or more evenings a week out with friends, ages 10-17, by sex, age and class (table A27)."
+accessed: '2026-12-29'

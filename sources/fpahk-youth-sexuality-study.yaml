@@ -1,0 +1,18 @@
+id: fpahk-youth-sexuality-study
+type: survey
+title: "Youth Sexuality Study 2016 and 2021"
+publisher: "Family Planning Association of Hong Kong"
+url: https://www.famplan.org.hk/fpahk/Research/YSS2016Report.pdf
+oa: gold
+countries:
+- HKG
+period:
+- 1981
+- 2021
+factors:
+- smartphones
+no_measurable: "Reports evenings out, time with friends or dating among pupils; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+notes: "Ever dated, by sex and form (tables 6.5.1 and 6.5.2); 2021 from the briefing slides."
+accessed: '2026-12-29'

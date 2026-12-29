@@ -1,10 +1,12 @@
 """Charts for docs/factors/in-person-socialising.md, from fetch_socialising.py,
 digitise_twenge.py and digitise_dating.py. intermediate/twenge_2019_table1.csv holds the means
-of table 1 of Twenge et al. 2019, typed in from the article.
+of table 1 of Twenge et al. 2019, typed in from the article. intermediate/school_surveys.csv holds
+percentages typed in from the reports of school surveys outside the US (sources in the page's note).
 
 Outputs: twenge_lexis.html, twenge_lexis_change.html, twenge_lexis_birth.html,
 twenge_lexis_birth_change.html, twenge_by_birth_year.html, twenge_by_survey_year.html, socialising_by_country.html,
-twenge_how_often.html, twenge_how_often_birth.html, us_alone_gaming.html, europe_daily_friends.html, friends_vs_births.html.
+twenge_how_often.html, twenge_how_often_birth.html, us_alone_gaming.html, europe_daily_friends.html, friends_vs_births.html,
+school_evenings_out.html, school_dating.html.
 """
 
 import math
@@ -232,6 +234,31 @@ def births():
         print("without", drop, "n", j.sum(), "r", round(x[j].corr(y[j]), 2))
 
 
+def school_surveys(measure, title, panels, cols, xrange, height, path):
+    """Small multiples of school surveys outside the US, boys and girls. panels: (country, group, title)."""
+    d = pd.read_csv(intermediate_dir("time_use") / "school_surveys.csv")
+    rows = math.ceil(len(panels) / cols)
+    fig = make_subplots(rows, cols, subplot_titles=[p[2] for p in panels], shared_yaxes=True,
+                        horizontal_spacing=0.04, vertical_spacing=0.36 / rows)
+    fig.update_annotations(yshift=6)
+    colors, seen = {"Boys": OLDER, "Girls": YOUNG, "All": "#222222"}, set()
+    for i, (country, group, _) in enumerate(panels):
+        s = d[(d.measure == measure) & (d.country == country) & (d.group == group)]
+        for who, g in s.groupby("who"):
+            name = "Boys and girls together" if who == "All" else who
+            fig.add_trace(go.Scatter(x=g.year, y=g.percent, customdata=g.period, name=name, legendgroup=who,
+                                     showlegend=who not in seen, mode="lines+markers", marker=dict(size=5),
+                                     line=dict(color=colors[who], width=2.2), hovertemplate="%{customdata}: %{y:.0f}%"),
+                          i // cols + 1, i % cols + 1)
+            seen.add(who)
+    style(fig, title, height)
+    fig.update_layout(hovermode="closest")
+    fig.update_xaxes(range=xrange, dtick=10, tick0=1980)
+    fig.update_yaxes(range=[0, 90 if measure == "dating" else 60], dtick=20)
+    fig.update_yaxes(title_text="% of students", col=1)
+    write_html(fig, OUT / path)
+
+
 def main():
     d = pd.read_csv(OUT / "socialising.csv")
     twenge(True)
@@ -245,6 +272,20 @@ def main():
     us(d)
     europe(d)
     births()
+    school_surveys("evenings", "Teenagers out in the evening several times a week", [
+        ("Ireland", "ages 15–17", "Ireland, 15–17: with friends,<br>4 or more evenings a week"),
+        ("Iceland", "ages 14–16", "Iceland, about 14–16: after 10 pm,<br>3 or more times in the last week"),
+        ("Norway", "lower secondary", "Norway, about 13–16: with friends,<br>2 or more evenings in the last week"),
+        ("Norway", "upper secondary", "Norway, about 16–19: with friends,<br>2 or more evenings in the last week")],
+        2, [1996, 2026], 640, "school_evenings_out.html")
+    school_surveys("dating", "Students who have dated", [
+        ("Hong Kong", "Form 3 and above", "Hong Kong, about 14 and over:<br>ever dated"),
+        ("Hong Kong", "Forms 1–2", "Hong Kong, about 12–14:<br>ever dated"),
+        ("Japan", "high school", "Japan, high school:<br>ever dated"),
+        ("Japan", "university", "Japan, university:<br>ever dated"),
+        ("South Korea", "Seoul high school", "South Korea, Seoul high schools:<br>ever dated"),
+        ("Canada", "British Columbia", "Canada, British Columbia, about 12–18:<br>dated in the last year")],
+        2, [1972, 2026], 900, "school_dating.html")
 
 
 if __name__ == "__main__":
