@@ -1,18 +1,20 @@
-"""Charts for docs/factors/in-person-socialising.md, from fetch_socialising.py,
-digitise_twenge.py and digitise_dating.py. intermediate/twenge_2019_table1.csv holds the means
-of table 1 of Twenge et al. 2019, typed in from the article. intermediate/school_surveys.csv holds
-percentages typed in from the reports of school surveys outside the US (sources in the page's note).
+"""Charts for docs/factors/in-person-socialising.md, marriage-and-children-expectations.md and
+teenagers-going-out-and-dating.md, from fetch_socialising.py, digitise_twenge.py, digitise_dating.py and
+mtf_yearly_percentages.py. intermediate/twenge_2019_table1.csv holds the means of table 1 of Twenge et al. 2019, typed in
+from the article. intermediate/school_surveys.csv holds percentages typed in from the reports of school surveys outside
+the US (sources in the page's note).
 
 Outputs: twenge_lexis.html, twenge_lexis_change.html, twenge_lexis_birth.html,
 twenge_lexis_birth_change.html, twenge_by_birth_year.html, twenge_by_survey_year.html, socialising_by_country.html,
-twenge_how_often.html, twenge_how_often_birth.html, us_alone_gaming.html, europe_daily_friends.html, friends_vs_births.html,
-school_evenings_out.html, school_dating.html.
+twenge_how_often.html, twenge_how_often_birth.html, mtf_expectations.html, us_alone_gaming.html, europe_daily_friends.html,
+friends_vs_births.html, school_evenings_out.html, school_dating.html.
 """
 
 import math
 
 import pandas as pd
 import plotly.graph_objects as go
+from mtf_series import mtf
 from plotly.subplots import make_subplots
 
 from common.paths import ANALYSIS, intermediate_dir, outputs_dir
@@ -37,22 +39,20 @@ def style(fig, title, height):
     fig.update_annotations(font_size=12)
 
 
-def mtf():
-    """Monitoring the Future values: Twenge et al. 2019 figures, dating, and 12th grade after 2017."""
-    return pd.concat([pd.read_csv(intermediate_dir("time_use") / f"{f}.csv")[["measure", "grade", "year", "percent"]]
-                      for f in ("twenge_2019_figures", "mtf_dating_and_later")], ignore_index=True)
-
-
 def twenge(by_birth):
     d = mtf()
     d["x"] = d.year - (d.grade.map(AGE_AT_GRADE) if by_birth else 0)
-    fig = make_subplots(2, 2, subplot_titles=[t.replace("<br>", " ") for t in MEASURES.values()], horizontal_spacing=0.06,
+    fig = make_subplots(2, 2, subplot_titles=[t.replace("<br>", " ") + (" (dotted:<br>from 2018, answers changed)" if m == "friends" else "")
+                                              for m, t in MEASURES.items()], horizontal_spacing=0.06,
                         vertical_spacing=0.12, shared_yaxes=True, shared_xaxes="all")
     for i, m in enumerate(MEASURES):
         for g in (12, 10, 8):
-            s = d[(d.measure == m) & (d.grade == g)].sort_values("year")
-            fig.add_trace(go.Scatter(x=s.x, y=s.percent, name=GRADE_NAMES[g], legendgroup=str(g), showlegend=i == 0,
-                                     mode="lines", line=dict(color=GRADE_COLORS[g], width=2.2)), i // 2 + 1, i % 2 + 1)
+            for part, dash in ((m, "solid"), (f"{m}_later", "dot")):
+                s = d[(d.measure == part) & (d.grade == g)]
+                if len(s):
+                    fig.add_trace(go.Scatter(x=s.x, y=s.percent, name=GRADE_NAMES[g], legendgroup=str(g),
+                                             showlegend=i == 0 and part == m, mode="lines",
+                                             line=dict(color=GRADE_COLORS[g], width=2.2, dash=dash)), i // 2 + 1, i % 2 + 1)
     style(fig, "US teenagers seeing friends and dating, by " + ("birth year" if by_birth else "survey year"), 680)
     fig.update_yaxes(range=[0, 90], dtick=10)
     fig.update_yaxes(title_text="% of students", col=1)
@@ -66,10 +66,10 @@ def twenge_lexis(change, by_birth=False):
     year against age, survey years on the diagonals. change: points since the same grade's 2010 value. Both axes share one scale, so diagonals run at 45 degrees."""
     d = mtf()
     d = d[d.year >= 1991].assign(age=lambda x: x.grade.map(AGE_AT_GRADE))
-    lo, hi, step = (-28, 28, 2) if change else (20, 90, 2)
+    lo, hi, step = (-32, 32, 2) if change else (20, 90, 2)
     last = len(MEASURES)
     fig = make_subplots(last + 1, 1, row_heights=[1] * last + [0.12], vertical_spacing=0.09)
-    xs = [1972.5, 2007.5] if by_birth else [1990.5, 2025.5]
+    xs = [1972.5, 2010.5] if by_birth else [1990.5, 2025.5]
     for row, m in enumerate(MEASURES, 1):
         g = d[d.measure == m].pivot(index="age", columns="year", values="percent")
         z = g.sub(g[2010], axis=0) if change else g
@@ -92,7 +92,7 @@ def twenge_lexis(change, by_birth=False):
                                yanchor="bottom", font=dict(size=10), row=row, col=1)
         n = row if row > 1 else ""
         fig.update_yaxes(scaleanchor=f"x{n}", row=row, col=1)
-        fig.add_annotation(xref=f"x{n} domain", yref=f"y{n} domain", x=0, y=1, text=MEASURES[m].replace("<br>", " "),
+        fig.add_annotation(xref=f"x{n} domain", yref=f"y{n} domain", x=0, y=1, text=MEASURES[m].replace("<br>", " ") + (" (to 2017)" if m == "friends" else ""),
                            showarrow=False, xanchor="left", yanchor="bottom", yshift=16, font=dict(size=12))
     # The colour key is a heatmap too, not a colorbar: dark-mode browser extensions recolour a
     # colorbar (SVG) but not heatmap cells (an image), so the two would stop matching.
@@ -108,8 +108,27 @@ def twenge_lexis(change, by_birth=False):
              dict(colorscale="Viridis", cmin=lo, cmax=hi, showscale=False))
     fig.update_layout(template="plotly_white", height=880, coloraxis=scale, hovermode="closest",
                       title=f"US teenagers seeing friends and dating,<br>by age and {'birth ' if by_birth else ''}year" + (": change since 2010" if change else ""),
-                      margin=dict(l=50, r=10, t=100, b=50))
+                      margin=dict(l=50, r=10, t=125, b=50))
     write_html(fig, OUT / f"twenge_lexis{'_birth' if by_birth else ''}{'_change' if change else ''}.html")
+
+
+def expectations():
+    """12th graders' expectations of marriage and children, girls and boys."""
+    d = pd.read_csv(intermediate_dir("time_use") / "mtf_yearly_breakdowns.csv")
+    d = d[(d.breakdown == "sex") & (d.grade == 12)]
+    panels = {"expect_to_marry": ("Expect to marry", 100), "very_likely_want_children": ("Very likely to<br>want children", 100),
+              "want_0_children": ("Want no children", 25)}
+    fig = make_subplots(1, 3, subplot_titles=[t for t, _ in panels.values()], horizontal_spacing=0.07)
+    for col, (m, (_, top)) in enumerate(panels.items(), 1):
+        for sex, name, color in (("Female", "Girls", YOUNG), ("Male", "Boys", OLDER)):
+            s = d[(d.measure == m) & (d.group == sex)].sort_values("year")
+            fig.add_trace(go.Scatter(x=s.year, y=s.percent, name=name, legendgroup=name, showlegend=col == 1,
+                                     mode="lines+markers", marker=dict(size=4), line=dict(color=color, width=2.2)), 1, col)
+        fig.update_yaxes(range=[0, top], dtick=top / 5, row=1, col=col)
+    style(fig, "What US 12th graders expect of marriage and children", 460)
+    fig.update_yaxes(title_text="% of students", col=1)
+    fig.update_xaxes(dtick=5, range=[2009, 2025])
+    write_html(fig, OUT / "mtf_expectations.html")
 
 
 def how_often(by_birth=False):
@@ -266,6 +285,7 @@ def main():
     for change in (False, True):
         twenge_lexis(change)
         twenge_lexis(change, by_birth=True)
+    expectations()
     how_often()
     how_often(by_birth=True)
     by_country(d)

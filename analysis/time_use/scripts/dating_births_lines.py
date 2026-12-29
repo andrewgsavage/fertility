@@ -110,7 +110,7 @@ def log_ranges(charts):
 
 
 def main():
-    dating = panel("% of school students who go on dates", dates(), SCHOOL, "% go on dates", (25, 90))
+    dating = panel("% of school students who go on dates", dates(), SCHOOL, "% go on dates", (15, 90))
     couple = {k: couples(k) for k in (*LEVELS, ALL)}
     shared = {k: [panel("% of women living with a spouse or partner", couple[k], OLDER, COUPLED, (0, 55)),
                   panel("Births per 1,000 women", birth_rates(k), OLDER, " births per 1,000",
