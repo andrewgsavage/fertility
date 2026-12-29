@@ -171,6 +171,7 @@ Each row is one source's verdict on one cell of the [factor table](index.md), ag
 :hidden:
 
 marriage
+wanting-to-marry
 sexual-inactivity
 union-to-first-birth
 couples-vs-births-per-couple

@@ -1,0 +1,324 @@
+id: marriage-children-desire-life-course
+question: >-
+  How wanting, intending or expecting marriage and children changes with age for the same people or cohorts,
+  whether it is realised, what single and childless people aged 30-50 and over 45 say, and whether the
+  fertility fall since 2010 came from lower intentions at the same age or a larger shortfall. Any country.
+status: partial
+answer: >-
+  Both happened. Intentions at the same age fell between about 2010 and 2020 in Norway, Sweden, Italy, Canada and
+  (mostly after 2018) the US, but several rises coincide with a change of mode or question. Earlier the shortfall
+  dominated: US NSFG to 2015-19 (Guzzo and Hayford 2023) and Austria, cohorts 1950-79 (Beaujouan 2022). No paper found
+  splits the post-2010 fall in births numerically into the two. Panels show intentions are revised down with age,
+  mostly by postponement. Marriage desire among Japanese singles falls within person after the early 30s; few
+  reject marriage. Hindsight data after 45 are thin (Gallup 2013, US).
+factors: [ideal-family-size, partnership-formation]
+measurables: [fertility-intentions, ideal-children, childlessness, marriage]
+countries: [USA, JPN, KOR, NOR, SWE, DNK, FIN, ITA, CAN, AUT, GBR_NP, DEUTNP, NLD, POL, CHE, SGP]
+sources: [beaujouan-2019-gap-lifetime]
+attempts:
+  - date: 2026-12-29
+    tried: "Guzzo and Hayford 2023, Evolving Fertility Goals and Behaviors in Current U.S. Childbearing Cohorts (NCBI BioC text)"
+    url: https://doi.org/10.1111/padr.12535
+    outcome: found
+    why: "Q5. NSFG synthetic cohorts to 2015-19. Table 2: women's intended parity at 20-24 was 2.32 (born 1980-84) and 2.35 (1985-89); share achieved by 30-34 fell from 69% to 56%. Confidence intervals overlap."
+  - date: 2026-12-29
+    tried: "Hays 2025, Pew short read on planned children, NSFG 2002-2023"
+    url: https://www.pewresearch.org/short-reads/2025/06/18/us-adults-in-their-20s-and-30s-plan-to-have-fewer-children-than-in-the-past/
+    outcome: found
+    why: "Q5. Total planned children 2012 to 2023: women 20-24 2.3 to 1.5, 25-29 2.3 to 1.9, 30-34 2.5 to 1.9; no significant drop at 35-39. 2022-23 NSFG changed design (mostly web), so part may be mode."
+  - date: 2026-12-29
+    tried: "Hartnett and Gemmill 2020, Recent Trends in U.S. Childbearing Intentions"
+    url: https://doi.org/10.1007/s13524-020-00929-w
+    outcome: partial
+    why: "Q5. Abstract only: total intended parity 2.26 (2006-10) to 2.16 (2013-17). OSF preprint zxg2a API request returned no file."
+    retry: "Open osf.io/preprints/socarxiv/zxg2a in a browser."
+  - date: 2026-12-29
+    tried: "Badolato and Hayford 2026, Trends and Levels in Men's and Women's Fertility Goals in the United States (Europe PMC full text)"
+    url: https://doi.org/10.1007/s11113-025-09989-5
+    outcome: found
+    why: "Q5. NSFG 2012 to 2018: ages 15-24 intending a (another) child 91% to 87% (men), 87% to 82% (women); childless 87% to 82% and 81% to 76%."
+  - date: 2026-12-29
+    tried: "Laplante and Blouin 2026, The recent decline in women's fertility intentions in Canada"
+    url: https://doi.org/10.4054/demres.2026.55.12
+    outcome: found
+    why: "Q5. GSS 1990-2017 and CSS 2021. Table 1: childless women 15-49 intending none 30% (2011), 33% (2017), 49% (2021). On the unchanged question, childless women intending a child fell 2011 to 2017 from 88.6% to 79.4% at 20-24, 78.3% to 71.6% at 25-29 and 68.4% to 27.7% at 30-34 (Table A-1; the last fall is suspiciously large). The 2021 survey dropped the yes/no intention question and asked only the total number, so the 2021 jump may be partly wording."
+  - date: 2026-12-29
+    tried: "Dommermuth, Lyngstad and Wiik 2025, Fertility Intentions Across Five Decades in Norway"
+    url: https://doi.org/10.12765/cpos-2025-09
+    outcome: found
+    why: "Q5. Women 18-44, 1977-2020. General intention at 18-24 almost 9 in 10 through 2007, about 75% in 2020 (section 3.1, Figure 3). 2007 telephone with 78% response; 2020 web with 41% and a new five-point scale including unsure."
+  - date: 2026-12-29
+    tried: "Lai, Neyer and Andersson 2026, Not Only Births, But Also Intentions, Sweden 2012-2021"
+    url: https://doi.org/10.12765/cpos-2026-04
+    outcome: found
+    why: "Q5. GGS, ages 20-40. Of those aged 20-30 not planning a child within 3 years, definitely want one ever 63.1% to 35.8% (Table 3). Mean intended children 2.26 to 1.79. Telephone 2012 (54% response) against web 2021 (27%)."
+  - date: 2026-12-29
+    tried: "Luppi et al. 2025, Trends in fertility preferences among Italian young adults (OSF preprint)"
+    url: https://doi.org/10.1080/00324728.2025.2542833
+    outcome: found
+    why: "Q5. Ages 18-34, quota samples, 2012-2022. Desire children 95% to 85%, expect children 92% to 77%. 2012 covered 18-30 only and 2022 had 2,000 respondents; published version not read."
+  - date: 2026-12-29
+    tried: "Savelieva et al. 2021 working paper, birth cohort changes in fertility ideals, Finland (published as Golovina et al. 2023)"
+    url: https://www.demogr.mpg.de/papers/working/wp-2021-010.pdf
+    outcome: partial
+    why: "Q5. Ideal number, not intention. Lower in later cohorts born 1970-94, driven by more people with an ideal of zero. Figures not extracted; Family Barometers already held."
+  - date: 2026-12-29
+    tried: "Fallesen et al. 2026, ideal family size and forecast cohort fertility, Denmark and Norway"
+    url: https://doi.org/10.1553/p-m677-8z27
+    outcome: partial
+    why: "Q5. One wave (GGS 2020), so ideals are not followed over time; the widening gap comes from forecast falls in cohort fertility, by assumption of constant ideals."
+  - date: 2026-12-29
+    tried: "Beaujouan 2022, Late fertility intentions increase over time in Austria (PMC8782643, NCBI BioC text)"
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782643/
+    outcome: found
+    why: "Q5 and Q3. Separates the two before 2010s births: childless and wanting none at 34-36 flat at 7-10% (cohorts 1950-79), while eventual childlessness minus that rose from 4.8% to 11.7%; the shortfall in children rose from 0.14 to 0.24. Women 40-42 wishing for a child 1.3% (1986) to 11.6% (2016)."
+  - date: 2026-12-29
+    tried: "Friedrich et al. 2026, Intended, ideal, and actual fertility in 12 European countries"
+    url: https://doi.org/10.1186/s41118-026-00302-6
+    outcome: blocked
+    why: "Q5. Springer returned HTTP 503 twice; not in Europe PMC."
+    retry: "Open in a browser or retry when Springer is up."
+  - date: 2026-12-29
+    tried: "Neal and Neal 2025, Tracking types of non-parents in the United States"
+    url: https://doi.org/10.1111/jomf.13097
+    outcome: partial
+    why: "Q5. Abstract only: childfree up and not-yet-parents down, 2002 to 2022-23. The 14% to 29% figures are from Michigan State's press release, seen as a search summary."
+    retry: "Open the article in a browser."
+  - date: 2026-12-29
+    tried: "Berrington, Kuang and Perelli-Harris 2024, CPC Policy Briefing 72, UK GGS 2022-23"
+    url: https://www.cpc.ac.uk/docs/PB72_Intending_to__remain_childless_are_concerns_about_climate_change_and_overpopulation_the_cause.pdf
+    outcome: found
+    why: "Q5 and Q3. Childless 18-25: 15% definitely not, against 5-10% at the same age in 2005-07 (General Household Survey, a different survey and mode). Childless 36-41: about a third definitely not, 20% probably not."
+  - date: 2026-12-29
+    tried: "CPC Working Paper 109, Economic uncertainty and intentions to remain childless"
+    url: https://eprints.soton.ac.uk/497235/
+    outcome: blocked
+    why: "Southampton ePrints served a bot check."
+    retry: "Open in a browser."
+  - date: 2026-12-29
+    tried: "McCurdy 2026, Bye bye baby, Resolution Foundation"
+    url: https://www.resolutionfoundation.org/app/uploads/2026/03/Bye-bye-baby.pdf
+    outcome: partial
+    why: "Q3. Next Steps, England, childless at 32: 12% of women and 11% of men intend to stay childless (Figure 11). One cohort only."
+  - date: 2026-12-29
+    tried: "Morgan and Rackin 2010, Correspondence Between Fertility Intentions and Behavior in the United States (NCBI BioC text)"
+    url: https://doi.org/10.1111/j.1728-4457.2010.00319.x
+    outcome: found
+    why: "Q1. NLSY79: women intended 2.22 at about 24 and ended 0.25 short by about 45; men 2.17 and 0.40 short. The question asks expected children."
+  - date: 2026-12-29
+    tried: "Liefbroer 2009, Changes in Family Size Intentions Across Young Adulthood (Europe PMC full text)"
+    url: https://doi.org/10.1007/s10680-008-9173-7
+    outcome: found
+    why: "Q1. Dutch panel: from age 26, 44% of women and 37% of men had fewer children than intended 18 years later; 13% and 15% had more. Childless people in their thirties cut intentions most."
+  - date: 2026-12-29
+    tried: "Gemmill 2019, From Some to None? (NCBI BioC text)"
+    url: https://doi.org/10.1007/s13524-018-0739-7
+    outcome: found
+    why: "Q1. NLSY79, 645 permanently childless women: 24% consistently expected none; 32% switched in the mid to late 20s, 20% in the late 30s, 13% and 11% by decline from other paths."
+  - date: 2026-12-29
+    tried: "Rybinska and Morgan 2019, Childless Expectations and Childlessness Over the Life Course (NCBI BioC text)"
+    url: https://doi.org/10.1093/sf/soy098
+    outcome: found
+    why: "Q1. NLSY79: of childless women, 9.8% expected none at 24, 43.1% at 34 and 92.3% at 46 (Table 4 text). Only 2% of the permanently childless were consistently committed; 46.1% postponed, 51.4% wavered."
+  - date: 2026-12-29
+    tried: "Hayford 2009, The evolution of fertility expectations over the life course"
+    url: https://doi.org/10.1353/dem.0.0073
+    outcome: partial
+    why: "Q1. Abstract only; PMC bot check, and the BioC and Europe PMC services gave no text."
+    retry: "Open PMC2831352 in a browser."
+  - date: 2026-12-29
+    tried: "Quesnel-Vallee and Morgan 2003, Missing the Target?"
+    url: https://doi.org/10.1023/b:popu.0000021074.33415.c1
+    outcome: blocked
+    why: "Q1. Record confirmed in OpenAlex; no abstract or open copy."
+    retry: "Library access."
+  - date: 2026-12-29
+    tried: "Iacovou and Tavares 2011, Yearning, Learning, and Conceding"
+    url: https://doi.org/10.1111/j.1728-4457.2011.00391.x
+    outcome: partial
+    why: "Q1. Abstract only; EconStor served a bot check."
+    retry: "Open the EconStor working paper in a browser."
+  - date: 2026-12-29
+    tried: "Gray, Evans and Reimondos 2013, Childbearing desires of childless men and women"
+    url: https://doi.org/10.1016/j.alcr.2012.09.003
+    outcome: partial
+    why: "Q1. Abstract only: HILDA 2001-2010, desires adjusted mainly with age and relationship formation."
+    retry: "Library access."
+  - date: 2026-12-29
+    tried: "Beaujouan and Berghammer 2019, VID working paper version"
+    url: https://epub.oeaw.ac.at/0xc1aa5576_0x003ccff4.pdf
+    outcome: partial
+    why: "Q1 and Q5. Already in sources/. Cohorts born early 1970s only, so nothing on change since 2010."
+  - date: 2026-12-29
+    tried: "Nitsche and Hayford, VID working paper on early desires, marriage timing and achieved fertility"
+    url: https://epub.oeaw.ac.at/0xc1aa5576_0x003ccd34.pdf
+    outcome: partial
+    why: "Q1. NLSY79; abstract read: marrying after 30 goes with lower parenthood and parity than desired."
+  - date: 2026-12-29
+    tried: "Guzzo 2022, Formation and Realization of Fertility Goals, Add Health (NCBI BioC text)"
+    url: https://doi.org/10.1111/padr.12509
+    outcome: found
+    why: "Q1 and Q5. Post-Recession realisation in one US cohort: of women childless in their late 20s, 60% had fewer children by Wave V than intended. No earlier cohort for comparison."
+  - date: 2026-12-29
+    tried: "Singh 2026, Fluidity in fertility timing intentions, pairfam"
+    url: https://doi.org/10.1553/p-9jb3-a3h3
+    outcome: partial
+    why: "Q1. Abstract read: German childless people rarely plan a first birth after 35 when young; late plans and disengagement follow unmet earlier plans."
+  - date: 2026-12-29
+    tried: "Verweij et al. 2023, Remaining childless, expectation patterns for men"
+    url: https://doi.org/10.1007/s43545-023-00642-6
+    outcome: blocked
+    why: "Q1. Springer returned HTTP 503 twice; not in Europe PMC."
+    retry: "Retry when Springer is up."
+  - date: 2026-12-29
+    tried: "Berrington 2017, Childlessness in the UK"
+    url: https://doi.org/10.1007/978-3-319-44667-7_3
+    outcome: blocked
+    why: "Q3. Springer returned HTTP 503 twice."
+    retry: "Retry when Springer is up."
+  - date: 2026-12-29
+    tried: "Berrington 2004, Perpetual postponers?"
+    outcome: blocked
+    why: "Q1. Found as an OpenAlex record with no DOI or open copy; not in Crossref."
+    retry: "Look for the Population Trends 117 PDF on the ONS web archive."
+  - date: 2026-12-29
+    tried: "Regnier-Loilier and Perron 2016, Intentions de fecondite et arrivee du premier enfant (Erfi 2005-2011)"
+    url: https://doi.org/10.3917/arss.214.0081
+    outcome: partial
+    why: "Q1. Abstract only: compares 2005 intentions with births three and six years later. No change between cohorts."
+    retry: "Free text on Cairn."
+  - date: 2026-12-29
+    tried: "Raymo, Uchikoshi and Yoda 2021, Marriage intentions, desires, and pathways to later and less marriage in Japan"
+    url: https://doi.org/10.4054/demres.2021.44.3
+    outcome: found
+    why: "Q2 and Q3. JLPS 2007. Table 2: definitely want to marry, women 53.1% at 20-24, 41.4% at 30-34, 18.4% at 35-40; do not want to, 2.1% to 5.0%. After nine waves 46% of men and 61% of women who definitely wanted to had married."
+  - date: 2026-12-29
+    tried: "Yu and Hara 2022, Stability and Relevance of Marriage Desires (NCBI BioC text)"
+    url: https://doi.org/10.1111/jomf.12891
+    outcome: found
+    why: "Q2. JLPS 2007-2018 fixed effects: desire falls within person from the mid-30s, most after 40, and rises with chances to meet partners. It predicts marriage in the late 20s and 30s, not at 20-27."
+  - date: 2026-12-29
+    tried: "An, Lee and Woo 2022, Marriage Intention among Korean Young Adults"
+    url: https://doi.org/10.3390/ijerph19148557
+    outcome: found
+    why: "Q2. Unmarried 25-29, positive intention 61% (2010) to 39% (2020), neutral 36% to 53% (abstract). Text says 2018 was the low at 36%. Table 1 percentages are misaligned; use the abstract and Figure 1."
+  - date: 2026-12-29
+    tried: "Lee, Brzozowska and Sobotka 2024, Declining appeal of marriage? South Korea 1991-2018"
+    url: https://doi.org/10.1080/17441730.2024.2428026
+    outcome: blocked
+    why: "Q2. Taylor and Francis bot check; no abstract in Crossref."
+    retry: "Open in a browser (open access)."
+  - date: 2026-12-29
+    tried: "Tan 2022, Heterogeneity among the never married, Singapore"
+    url: https://doi.org/10.4054/demres.2022.47.24
+    outcome: partial
+    why: "Q3. Wants to marry by attitude group, 89% to 36%; one survey, no trend."
+  - date: 2026-12-29
+    tried: "'t Hoen et al. 2025, Who's Waiting Ever After?, pairfam"
+    url: https://doi.org/10.1111/pere.70038
+    outcome: lacks-it
+    why: "Q3. 300 long-term singles, models satisfaction with singlehood; no share wanting a partner by age."
+  - date: 2026-12-29
+    tried: "Pew 2014, Record Share of Americans Have Never Married, chapter 1"
+    url: https://www.pewresearch.org/social-trends/2014/09/24/chapter-1-public-views-on-marriage/
+    outcome: found
+    why: "Q3 and Q4. Never married who would like to marry: 61% (2010), 53% (2014); 66% under 30, 33% at 30 and over. Formerly married wanting to remarry: 15% of women, 29% of men."
+  - date: 2026-12-29
+    tried: "Pew 2017, As U.S. marriage rate hovers at 50%"
+    url: https://www.pewresearch.org/short-reads/2017/09/14/as-u-s-marriage-rate-hovers-at-50-education-gap-in-marital-status-widens/
+    outcome: found
+    why: "Q3 and Q4. Never married who do not want to marry: 32% at 50 and over, 11% under 50. 58% of all never married would like to."
+  - date: 2026-12-29
+    tried: "Sturm et al. 2023, partnership status and fertility intentions of the childless (Europe PMC full text)"
+    url: https://doi.org/10.1007/s10680-023-09664-5
+    outcome: partial
+    why: "Q3. GGS wave 1 only; intentions lower at 34-45 and among singles in most of nine countries. No recent data."
+  - date: 2026-12-29
+    tried: "Gallup 2013, Desire for Children Still Norm in U.S."
+    url: https://news.gallup.com/poll/164618/desire-children-norm.aspx
+    outcome: found
+    why: "Q4. Aged 45 and over: half of the 14% without children would have at least one if they had to do it over again; nine in ten parents would have children again."
+  - date: 2026-12-29
+    tried: "Piotrowski 2021, How many parents regret having children, Poland"
+    url: https://doi.org/10.1371/journal.pone.0254163
+    outcome: partial
+    why: "Q4. 13.6% of parents aged 18-40 would choose no children (Table 3); no one over 40."
+  - date: 2026-12-29
+    tried: "Fritsch and Gilgen 2026, Regretting mother- and fatherhood in Switzerland"
+    url: https://doi.org/10.1111/fare.70088
+    outcome: partial
+    why: "Q4. Abstract only: 29% of mothers and fathers at least sometimes regret parenthood; full text behind a Wiley bot check."
+    retry: "Open in a browser."
+  - date: 2026-12-29
+    tried: "Carr 2004, The desire to date and remarry among older widows and widowers"
+    url: https://doi.org/10.1111/j.0022-2445.2004.00078.x
+    outcome: partial
+    why: "Q4. Abstract only: 210 US widowed people; men more interested than women only when support from friends is low or average."
+    retry: "Library access."
+  - date: 2026-12-29
+    tried: "Casterline and Han 2017, Unrealized fertility at the end of the reproductive career"
+    url: https://doi.org/10.4054/demres.2017.36.14
+    outcome: partial
+    why: "Q4. Women 44-48 in 78 lower-income countries, 1986-2015; abstract read, no high-income countries."
+  - date: 2026-12-29
+    tried: "YouGov US 2022, how often do parents and non-parents regret their choices"
+    url: https://yougov.com/en-us/articles/41943-how-often-do-parents-and-non-parents-regret-choice
+    outcome: lacks-it
+    why: "Q4. Asks how often others regret, not the respondent's own regret."
+  - date: 2026-12-29
+    tried: "OpenAlex and web searches for a split of the post-2010 fall: 'decomposition decline births change in intentions versus realization', 'decline in first births intentions unchanged realisation declined', 'fertility decline intentions unmet fertility shortfall trend cohorts', 'unintended childlessness increase fertility gap cohort intended vs achieved'"
+    outcome: nothing-found
+    why: "Q5. No paper divides the fall in births since 2010 into lower intentions and lower realisation. Guzzo and Hayford 2023 and Beaujouan 2022 are closest."
+  - date: 2026-12-29
+    tried: "OpenAlex and web searches on teenage or young adult marriage expectations and later marriage: 'marriage expectations young adults predict later marriage', 'adolescent marriage expectations actual marriage timing longitudinal', 'ideal age at marriage expectation and transition to marriage panel study'"
+    outcome: partial
+    why: "Q2. Only Plotnick 2007 and Crockett 2012 on adolescents, neither opened; panel evidence on realisation is from Japan."
+  - date: 2026-12-29
+    tried: "OpenAlex and web searches on hindsight after 50: 'regret childless parenthood regret prevalence survey', 'regret not having children childless women older age survey', 'regrets of older adults children marriage national sample life regret'"
+    outcome: partial
+    why: "Q4. Mostly qualitative or small studies; no repeated survey of over-45s found."
+  - date: 2026-12-29
+    tried: Lee, Brzozowska and Sobotka 2024, full text in Chrome
+    url: https://doi.org/10.1080/17441730.2024.2428026
+    outcome: found
+    why: 'Never-married aged 20-29, intend to marry: over 70% in 1991-2015, then 49% of women and 62% of men in 2018.
+      No intention, women 4% (1991), 9% (2015), 24% (2018); men 2, 5, 15 (section 4.1). In 2018, women with a partner
+      74%, without 36%; men 83 and 54. Unweighted; the 1991 question differs, and 2015 under-covers one-person households.'
+  - date: 2026-12-29
+    tried: Friedrich and Bujard 2025, BiB working paper (11 countries), earlier version of the 2026 Genus article
+    url: https://www.bib.bund.de/Publikation/2025/pdf/Intended-ideal-and-actual-fertility-in-11-European-countries-Evidence-on-fertility-gaps-in-different-age-groups-from-the-Generations-and-Gender-Survey.pdf?__blob=publicationFile&v=2
+    outcome: found
+    why: Women 18-49, GGS 2020-2023. Intended children at 18-29 from 1.82 (Finland) to 2.47 (Moldova); at 40-49 ideal
+      exceeds actual by 0.42 to 0.63 (abstract, Table 1). One round, so no trend. Table 1 columns are misaligned in
+      the text layer.
+  - date: 2026-12-29
+    tried: Genus 2026, Verweij 2023 and Berrington 2017 on link.springer.com, scripts and Chrome
+    url: https://link.springer.com/article/10.1186/s41118-026-00302-6
+    outcome: blocked
+    why: Springer returned 503 in Chrome as well as to scripts on 2026-12-29 (a site outage, not a block on scripts).
+    retry: Try again when Springer is up.
+  - date: 2026-12-29
+    tried: CPC Working Paper 109, PDF from cpc.ac.uk
+    url: https://www.cpc.ac.uk/docs/WP_109_Economic_uncertainty_and_intentions_to_remain_childless.pdf
+    outcome: found
+    why: 'UK GGS 2022-23, childless: just over half at 18-29 definitely or probably intend a child, 20-25% unsure,
+      20-25% do not; under a third intend one at 30-44 (section 5.1, Figure 1).'
+  - date: 2026-12-29
+    tried: Berrington 2004, Perpetual postponers?, Southampton ePrints, PDF saved from Chrome by the user
+    url: https://eprints.soton.ac.uk/34148/
+    outcome: found
+    why: 'British Household Panel, 1992. Childless women intending none, of those giving an intention: 6.7% at 18-24,
+      17.0% at 25-29, 37.5% at 30-34, 81.3% at 35-39; a further 13.5, 17.6, 28.5 and 26.9% did not know (Table 1a).
+      Women intending a (further) birth who had one within six years: 36.3, 63.5, 58.5 and 56.0% at the same ages
+      (Table 4, all parities). Under half of childless women aged 30-39 who intended a child had one. Nothing since
+      2010.'
+next:
+  - Compute the split for the US from the NSFG files held, intended parity at 20-24 against births by 30-34, adding 2022-23 with the mode break flagged.
+  - Friedrich et al. 2026 (12 GGS-II countries), Lee et al. 2024 (Korea 1991-2018) and Neal and Neal 2025 full texts in a browser.
+  - Rybinska 2021, Trends in intentions to remain childless in the United States, 10.1007/s11113-020-09604-9, cited by Laplante and Blouin but not opened.
+  - Spéder and Bálint, realisation of short-term intentions in 11 European countries, seen only in search results.
+notes: >-
+  PMC article pages and Europe PMC PDFs show a bot check to scripts. Europe PMC's documented REST service (fullTextXML)
+  and NCBI's BioC service give the text of open-access papers and author manuscripts. Texts read are in
+  data_dir("SURVEYS")/marriage-children-desire-life-course.
+  GGS round 1 to 2 comparisons (Norway, Sweden, UK) all move from interviewer to web, so falls are upper bounds until checked.
