@@ -1,0 +1,85 @@
+id: teenage-marriage-and-children-desires-outside-us
+question: >-
+  Repeated surveys outside the US that ask school-age teenagers whether they expect or want to marry or have
+  children, with a trend across 2010, by sex if possible. For the desires diagrams on the family transitions page.
+status: partial
+answer: >-
+  Hong Kong (2006-2021) and South Korea (2012 and 2023) both show large falls, larger among girls. Germany (ages 12-25)
+  is flat, 69% in 2010 and 68% in 2024. Japan's never-married 18-19-year-olds intended to marry as often in 2021 as in 2010. Hong Kong and Japan are on the family transitions page; South Korea and Germany are not used.
+factors: [partnership-formation]
+countries: [HKG, KOR, DEU, JPN]
+pages: [docs/background/family-transitions.md]
+sources: [ipss-jnfs, fpahk-youth-sexuality-study, nypi-youth-values-2023, shell-jugendstudie-2024]
+attempts:
+  - date: 2026-12-29
+    tried: Family Planning Association of Hong Kong, Youth Sexuality Study 2021 briefing slides, slide 30
+    url: https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf
+    outcome: found
+    why: >-
+      Plans, 2006, 2011, 2016, 2021. Marry and have children - girls 61, 79, 74, 54; boys 68, 83, 78, 69. Marry without
+      children - girls 13, 15, 18, 26; boys 6, 9, 10, 14. Neither - girls 4, 5, 6, 18; boys 3, 8, 8, 15. The slide's base
+      is Forms 1-6, but its 2011 and 2016 values equal the Form 3-6 tables of the 2016 report, so 2021 may include
+      younger pupils than the earlier years.
+  - date: 2026-12-29
+    tried: Family Planning Association of Hong Kong, Youth Sexuality Study 2016 report, table 4.10.1
+    url: https://www.famplan.org.hk/fpahk/Research/YSS2016Report.pdf
+    outcome: found
+    why: >-
+      Forms 1-2 and 3-6 separately, 2011 and 2016, by sex. Forms 1-2 marry and have children - girls 69.4, 69.3; boys
+      80.6, 77.3.
+  - date: 2026-12-29
+    tried: NYPI (Korea) 2023 youth values survey, Korea Times report
+    url: https://www.koreatimes.co.kr/southkorea/society/20240214/only-3-in-10-teenagers-think-marriage-is-necessary
+    outcome: partial
+    why: >-
+      Second-hand, through a page fetch. Marriage is necessary - girls 63.1% in 2012, 18.8% in 2023; boys 82.3, 39.5; all
+      73.2, 29.5. Elementary to high school, 7,718 pupils. An opinion on marriage in general, not own plans. Having
+      children essential 19.8% in 2023, no earlier figure given.
+    retry: The report itself at nypi.re.kr; the koreapro.org copy returned an HTML page to a script.
+  - date: 2026-12-29
+    tried: Statistics Korea Social Survey, ages 13-19, one web search in Korean
+    outcome: partial
+    why: >-
+      Asks every two years whether people should marry and should have children once married. Results gave all ages and
+      the 20s only, not 13-19 by sex.
+    retry: KOSIS tables of the Social Survey by age and sex.
+  - date: 2026-12-29
+    tried: Shell Jugendstudie (Germany, ages 12-25), 2015 summary and Diskurs 2-2011 article
+    url: https://www.bundestag.de/resource/blob/632026/KDrs-19-28-38_Broschuere-Shell-Jugenstudie.pdf
+    outcome: found
+    why: >-
+      Want children - 67% in 2002, 62% in 2006, 69% in 2010 (women 73, men 65), 64% in 2015. The article is
+      budrich-journals.de/index.php/diskurs/article/viewFile/5158/4300. Teenagers are not separate from 20-25.
+  - date: 2026-12-29
+    tried: Shell Jugendstudie 2024 infographic and extract
+    url: https://kja.de/export/sites/kja/.content/.galleries/downloads/_service/infographic-werte-fin.pdf
+    outcome: found
+    why: >-
+      Want children, read from the image - 67, 62, 69, 64, 68, 68% in 2002, 2006, 2010, 2015, 2019, 2024. Not by sex or age.
+      The extract (bpb.de) has the contents list only.
+    retry: Chapter 4.4 of the 2024 book, page 143, for sex and age.
+  - date: 2026-12-29
+    tried: NHK survey of middle and high school students (Japan), 2002, 2012 and 2022, one web search in Japanese
+    outcome: nothing-found
+    why: No marriage or children item in the results; the questionnaire was not read. One wording only.
+    retry: The NHK questionnaire and tables.
+  - date: 2026-12-29
+    tried: Web search for teenagers' marriage and children expectations in Sweden, Norway, the UK, Finland, Australia and Taiwan
+    outcome: nothing-found
+    why: One English wording, only US and adult surveys. Not evidence that none exists.
+    retry: Search by country in its own language.
+  - date: 2026-12-29
+    tried: Japanese National Fertility Survey, rounds 8-16, intention to marry at 18-19 (already in research/data/survey_jnfs_marriage_intention.csv)
+    outcome: found
+    why: Never-married women 89.4% in 2010 and 88.2% in 2021, men 84.1% and 84.4%. The number of children wanted is by 18-34 only.
+  - date: 2026-12-29
+    tried: NYPI (Korea) 2023 youth values survey report (held as data_dir("SURVEYS")/desire-blocked-retry/nypi2023.txt), marriage tables
+    outcome: partial
+    why: >-
+      Confirms 73.2% in 2012 and 29.5% in 2023, and 39.5% of boys and 18.8% of girls in 2023; 72.2% in 2010. 2010 covers
+      middle and high school only, 2012 and 2023 from fifth grade. The 2012 split by sex isn't in it.
+next: >-
+  KOSIS Social Survey, ages 13-19 by sex; the NYPI report; Shell 2024 by sex and age; NHK Japan; own-language searches for
+  the Nordic countries, the UK and Taiwan.
+notes: >-
+  Dating trends are in youth-surveys-like-monitoring-the-future; adults' ideals and intentions are in young-women-intending-no-children.
