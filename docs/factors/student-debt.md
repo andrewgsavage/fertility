@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Student debt rose several-fold in England and the US while fertility fell. This alone is weak evidence, as the data does not compare borrowers with non-borrowers. See the [factors table](index.md).
+Student debt rose several-fold in England and the US while fertility fell. However, the data does not compare borrowers with non-borrowers, so it is weak evidence that debt is a cause.
 
 ## Proposed mechanism
 

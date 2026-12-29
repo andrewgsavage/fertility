@@ -4,11 +4,11 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-In Europe marriage is no longer a precondition for having children, so later marriage does not by itself mean later births. In East Asia less marriage is the main recent driver of falling fertility ([Tan, Cui & Uchikoshi 2025](https://doi.org/10.1080/21620555.2025.2480296)). This page covers legal marriage only; [Partnership formation](../factors/partnership-formation.md) counts married and cohabiting couples together, and [Marriage intentions](wanting-to-marry.md) covers whether unmarried people still intend to.
+In Europe many children are born outside marriage, so later marriage does not by itself mean later births. In East Asia less marriage is the main recent cause of falling fertility ([Tan, Cui & Uchikoshi 2025](https://doi.org/10.1080/21620555.2025.2480296)). This page covers legal marriage only. [Partnership formation](../factors/partnership-formation.md) counts married and cohabiting couples together, and [Marriage intentions](wanting-to-marry.md) covers whether unmarried people still intend to marry.
 
 ## Age at first marriage and first birth
 
-If births waited on marriage, the two ages would rise together. Between 2000 and 2020 women's age at first marriage rose by more than the age at first birth in every country with both series, and marriage now comes after the first birth in most of these countries. In France, Spain and Sweden half or more of births are outside marriage. Poland, where marriage and first birth still coincide, is the closest to the pattern expected if births waited on marriage.
+If couples waited for marriage to have children, the two ages would rise together. Between 2000 and 2020 women's age at first marriage rose by more than the age at first birth in every country with both series, and marriage now comes after the first birth in most of these countries. In France, Spain and Sweden half or more of births are outside marriage. Poland is the exception, as marriage and first birth still happen at similar ages.
 
 ::::{tab-set}
 

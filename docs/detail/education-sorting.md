@@ -4,9 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-More people now have degrees, so more couples would both have degrees even if nobody changed who they pair with. Beyond this, people are mostly not pairing more with their own education level. Who forms a couple has changed more than who pairs with whom: in the US there are fewer couples without degrees than expected, and same-level couples have not replaced mixed ones.
+More people now have degrees, so more couples would both have degrees even if nobody changed who they pair with. Once this is accounted for, people are mostly not pairing more with their own education level. The larger change is in who forms a couple. In the US there are fewer couples without degrees than expected, and same-level couples have not replaced mixed ones.
 
-The measure is the number of mixed-education couples divided by the number there would be if people still paired the way they used to. For example, 0.91 means 9% fewer mixed couples than expected. Related pages are [Partner matching by education](partner-matching.md) and the [assortative mating literature](assortative-mating-and-fertility.md).
+The measure is the number of mixed-education couples divided by the number there would be if people still paired the way they used to. For example, 0.91 means 9% fewer mixed couples than expected.
 
 | Couples | Education levels | Latest | Change |
 |---|---|--:|---|
@@ -37,7 +37,7 @@ More sorting at one level can offset less at another, and the number of levels m
 
 On four levels mixed couples have become slightly less common than expected, nearly all since the 1990s. On the degree line they have not.
 
-The rise in same-level couples is mostly among people who finished high school or have some college. Couples where both are graduates are only slightly above expected, so this is not graduates increasingly marrying each other.
+The rise in same-level couples is mostly among people who finished high school or have some college. Couples where both are graduates are only slightly above expected, so graduates are not increasingly marrying each other.
 
 ::::{tab-set}
 
@@ -89,7 +89,7 @@ Four levels: 1.00 in 1972–78, 0.99 in 1990–98, 0.91 in 2021–24, about 2 po
 
 ## US couples, 2008–2024
 
-Mixed couples are at or slightly above expected since 2008, so sorting has not risen. This depends on leaving out imputed answers, which became far more common over the period and make mixed couples look more common than they are. The size of the change is a few percent either way.
+Mixed couples have been at or slightly above expected since 2008, so sorting has not risen. This depends on leaving out imputed answers, which became far more common over the period and make mixed couples look more common than they are. The size of the change is a few percent either way.
 
 ::::{tab-set}
 
@@ -154,7 +154,7 @@ Without imputed answers, 2024: mixed couples +1.5% on three levels (0.3–2.4%),
 
 ## Including singles: US, 2008 and 2024
 
-Counting people who stay single, there are fewer couples of both kinds than the 2008 pattern would give. The shortfall is largest where neither partner has a degree, while graduate couples are as expected. The fall in coupling is therefore among people without degrees.
+Counting people who stay single, there are fewer same-level and mixed couples than the 2008 trend would give. The shortfall is largest where neither partner has a degree, while graduate couples are as expected. This suggests the decline in coupling is among people without degrees.
 
 Graduate women pairing with men with high school or less are more common than expected, and graduate men pairing with women with some college are less common.
 

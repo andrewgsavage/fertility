@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-The share of pregnancies ending in abortion has risen in some countries where fertility fell, such as England & Wales and Spain, and been flat or falling in others. A falling birth rate therefore doesn't need a rising abortion share. See the [factors table](index.md).
+The share of pregnancies ending in abortion has risen in some countries where fertility fell, such as England & Wales and Spain, and been stable or falling in others. Fertility can therefore fall without more abortions.
 
 ## Proposed mechanism
 
@@ -20,7 +20,7 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 ## Abortion share of pregnancies
 
-A rising abortion share means more pregnancies end in abortion rather than a birth. It doesn't show that access caused fewer births, since the same choice could otherwise have been made through contraception. Since 2010 the share has risen in some countries where fertility fell and been flat or falling in others, while in England & Wales it rose at every age ([Abortion share of pregnancies](../detail/abortion-share.md)).
+A rising [abortion share](../detail/abortion-share.md) means more pregnancies end in abortion rather than a birth. This may not mean that access caused fewer births, since women could have avoided the same births through contraception. Since 2010 the share has risen in some countries where fertility fell and been stable or falling in others, while in England & Wales it rose at every age.
 
 The split between fewer pregnancies and more abortions is on [Fewer Pregnancies or More Abortions](../detail/young-pregnancies.md), and rates by age are on [Abortions and Births by Age](../background/abortion-by-age.md).
 

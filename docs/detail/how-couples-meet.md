@@ -32,4 +32,4 @@ A third of US couples formed in 2015–17 met online, up from almost none in the
 
 ::::
 
-Meeting online replaced meeting through family, work and friends. This shows where couples that did form met, not how many people failed to form one.
+Meeting online has replaced meeting through family, work and friends. This only covers couples that did form, so it can't show whether more people failed to form one.

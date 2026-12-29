@@ -151,4 +151,4 @@ National changes to maternity, paternity and parental leave (length, pay, father
 
 ::::
 
-The few cuts were followed by a slightly worse trend at 25–29, within the noise. Changes to leave therefore do not appear to explain changes in young fertility in either direction.
+The few cuts were followed by a slightly worse trend at 25–29, within the noise. This suggests changes to leave do not explain changes in young fertility in either direction.

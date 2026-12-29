@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-American teenagers [go out and date much less](in-person-socialising.md) than they did in 2010. School surveys elsewhere show that this is common but not universal, and that much of the fall in going out came before most teenagers had smartphones.
+American teenagers [go out and date much less](in-person-socialising.md) than they did in 2010. School surveys in other countries show similar trends in many places but not all, and much of the fall in going out came before most teenagers had smartphones.
 
 ## Evenings out and dating by country
 
@@ -96,9 +96,9 @@ New Zealand is not charted: [Ball's thesis](https://hdl.handle.net/10523/9603) s
 
 ::::
 
-- Evenings out had mostly been falling since before smartphones. In Iceland the share of pupils often out late roughly halved between 2000 and 2012, and has barely changed since 2016; in Ireland the fall began after 2006.
-- In Spain more than half of the fall came between 2008 and 2010, and there has been little change since 2019. Teenagers there go out less often rather than not at all: the share who never go out at night is about what it was in 2010.
-- The fall is not irreversible. Among Norwegians aged about 13–16, evenings with friends fell until about 2017 and have since recovered around half of the loss. Those aged 16–19 show no fall from 2015.
-- Teenage dating has not declined everywhere as it has in the US. It fell steadily in Hong Kong after 2006 and among Japanese university students. Among Japanese high school pupils it was roughly flat from 2005 to 2017, in British Columbia it dropped before 2013 and then levelled off, and in Seoul it has no clear trend.
+- Evenings out had mostly been falling since before smartphones. In Iceland the share of pupils often out late roughly halved between 2000 and 2012, and has barely changed since 2016. In Ireland the fall began after 2006.
+- In Spain more than half of the fall came between 2008 and 2010, and there has been little change since 2019. Teenagers there go out less often, but the share who never go out at night is about what it was in 2010.
+- The trend has reversed in some places. Among Norwegians aged about 13–16, evenings with friends fell until about 2017 and have since recovered around half of the loss. Those aged 16–19 show no fall from 2015.
+- Teenage dating has declined in some countries, but not all. It fell steadily in Hong Kong after 2006 and among Japanese university students. Among Japanese high school pupils it was roughly stable from 2005 to 2017, in British Columbia it dropped before 2013 and then levelled off, and in Seoul it has no clear trend.
 
-The American pattern therefore can't be assumed elsewhere, and local causes appear to matter too. Where dating did fall, as in Hong Kong, fewer teenagers have taken the first step towards forming a couple, which could mean later first births.
+The American trend therefore can't be assumed in other countries, and local causes appear to matter too. Where dating did fall, as in Hong Kong, fewer teenagers have taken the first step towards forming a couple, which could mean later first births.

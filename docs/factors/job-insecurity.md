@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Countries with more young people on temporary contracts have later first births, but changes in contracts over time do not match changes in first births. Studies of individuals do find that insecure work delays first births, so it appears to be one cause of delay but not the main cause of the fall since 2010. See the [factors table](index.md).
+Countries with more young people on temporary contracts have later first births, but changes in contracts over time do not match changes in first births. Studies of individuals do find that insecure work delays first births. This suggests it is one cause of delay but not the main cause of the decline since 2010.
 
 ## Proposed mechanism
 
@@ -52,13 +52,13 @@ Temporary employees (fixed-term or agency contracts) as a share of all employees
 
 ::::
 
-The link across countries is moderate. Over time within countries it is weak: Poland's first births moved later as temporary contracts became common, but Spain's temporary share fell sharply while first births kept getting later. The cross-country link may reflect other differences, such as long education or late home-leaving in southern Europe.
+The correlation across countries is moderate. Over time within countries it is weak. Poland's first births came later as temporary contracts became common, but Spain's temporary share fell sharply while first births kept getting later. The correlation across countries may be a result of other differences, such as long education or late home-leaving in southern Europe.
 
 How the temporary share changed in each country is on [Young people's work and qualifications](../detail/young-peoples-work.md). Coupling rates by employment are on [Coupling rates by employment status](../detail/coupling-by-employment.md).
 
 ## Across countries, 2010–2019
 
-Temporary contracts have a weak relation to the change in women with a child by 30. Youth unemployment fell in most countries where fertility fell, the opposite of what would be expected if it were the cause.
+Temporary contracts have a weak correlation with the change in women with a child by 30. Youth unemployment fell in most countries where fertility fell, which is the opposite of what would be expected if it were the cause.
 
 ::::{tab-set}
 

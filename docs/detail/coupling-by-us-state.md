@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-US states where more women live with a partner have higher birth rates, and at 25–29 the states where coupling fell most since 2010 also had the largest falls in births. But more than half of that link reflects which ethnic and immigrant groups live in each state, and births fell almost as much where coupling did not change. So **fewer couples explain a little of which states fell most, and little of the national fall**.
+US states where more women live with a partner have higher birth rates, and at 25–29 the states where coupling fell most since 2010 also had the largest falls in births. However, more than half of that correlation comes from which ethnic and immigrant groups live in each state, and births fell almost as much where coupling did not change. This means **fewer couples explain a little of which states fell most, and little of the national fall**.
 
 ## Which states have higher birth rates?
 
@@ -37,7 +37,7 @@ With the degree share held constant, each extra point of coupling goes with 0.3 
 ::::
 
 - The link between coupling and births is strongest at 25–29.
-- States with more graduates have fewer births in the twenties, but not in the early thirties. This fits graduates having children later.
+- States with more graduates have fewer births in the twenties, but not in the early thirties. This suggests graduates are having children later.
 - Education explains much of the coupling link at 20–24, because women with degrees are also less likely to have a partner at that age. From 25 the link holds between states with similar shares of graduates.
 
 ## Did births fall more where coupling fell more?
@@ -140,11 +140,11 @@ The survey changed its relationship question in 2019, which affects the national
 
 ::::
 
-At 25–29 births fell further where coupling fell further, and this holds without the largest states and after allowing for changes in education. At 20–24 and 30–34 the link is weak and rests largely on California, where both fell a lot.
+At 25–29 births fell further where coupling fell further. This is seen without the largest states and after allowing for changes in education. At 20–24 and 30–34 the correlation is weak and comes largely from California, where both fell a lot.
 
-Coupling can account for only part of the national fall, and how much depends on the period. From 2010–2012 to 2017–2019 births at 25–29 fell 11%, but about 6% in a state with no change in coupling, so fewer couples could account for about half if nothing else differed between states. The next section shows that something else did. By 2022–2024 coupling had mostly recovered while births had fallen further, which leaves little for coupling to explain. At 20–24 births fell by a third with almost no change in the share living with a partner.
+Fewer couples can account for only part of the national decline, and how much depends on the period. From 2010–2012 to 2017–2019 births at 25–29 fell 11%, but about 6% in a state with no change in coupling. Fewer couples could therefore account for about half if nothing else differed between states, but the next section shows that ethnicity and migration did. By 2022–2024 coupling had mostly recovered while births had fallen further, so fewer couples explain little of the later decline. At 20–24 births fell by a third with almost no change in the share living with a partner.
 
-This differs from [England and Wales](../uk/coupling-by-area.md), where areas that lost more couples did not see larger falls in births. States are larger than local authorities, so moves between areas may matter less, and the US figures cover births and couples over the same years. Even so, this is a link and not proof of cause: couples also move in together because a baby is coming, and the same local conditions can reduce both.
+This trend is not seen in [England and Wales](../uk/coupling-by-area.md), where areas that lost more couples did not see larger falls in births. States are larger than local authorities, so moves between areas may matter less, and the US figures cover births and couples over the same years. The correlation may not be causal, as couples also move in together because a baby is coming, and the same local conditions can reduce both.
 
 ## Is it ethnicity and country of birth?
 
@@ -164,6 +164,6 @@ At 30–34 the link to 2022–2024 falls from 1.7% (0.6) to 0.0% (0.6) with ever
 Among US-born white women 25–29 alone, the correlation between the change in coupling and the change in births is 0.24 to 2017–2019 (95% interval 0.01 to 0.43) and 0.44 to 2022–2024 (0.14 to 0.67). Among other US-born women it is 0.30 (−0.01 to 0.51) and 0.10 (−0.32 to 0.33). Both use births reported in the survey, with coupling taken from one random half of it and births from the other, in states with at least 600 women surveyed in each period.
 ```
 
-With ethnicity and country of birth held constant, the link up to 2017–2019 all but disappears, and the link up to 2022–2024 shrinks by more than half. What remains in the later period is not only a matter of who lives where, because it also appears among US-born white women alone.
+With ethnicity and country of birth held constant, the correlation up to 2017–2019 almost disappears, and the correlation up to 2022–2024 shrinks by more than half. The remaining correlation in the later period is also seen among US-born white women alone, so it isn't only a result of who lives where.
 
-For the fertility decline, this suggests that fewer couples may have lowered births at 25–29 slightly more in some states than in others. Most of the fall was shared by almost all states and has other causes.
+This suggests that fewer couples may have lowered births at 25–29 slightly more in some states than in others. Most of the decline was seen in almost all states and has other causes.

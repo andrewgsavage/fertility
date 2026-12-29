@@ -4,17 +4,17 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-At young ages the rise in having no sexual partner in the past year comes almost entirely from fewer people living in couples and fewer singles having a partner. Couples having no sex at all adds very little, so the rise is mostly a matter of how many people are in couples and how singles live.
+More young people have had no sexual partner in the past year. This is almost entirely because fewer live in couples and fewer singles have a partner. Couples having no sex at all adds very little to the rise.
 
 This adds to [Sexual inactivity rates](sexual-inactivity.md) and [Less sex and births](../background/sex-vs-births.md).
 
 ## Couples and singles
 
-- Under 35, couples added less than a point to the rise in both countries, either way. Over all ages 18–69 in France they added about two points, so older couples are a different story.
-- Singles and the share in couples carry the rest. In the US since 2006–10 the rise is clear only at 25–34, where most of it is singles for both sexes; at 18–24 the share in couples fell, but the total rise is within sampling error. In France, less sex among singles is most of the rise for young men and fewer couples for young women.
-- Couples may still have sex less often. Among US women aged 18–24 in couples the average held near 10 times in four weeks until 2011–15 and then fell to under 8, whereas other ages show no clear fall. The average also fell among partnered French women aged 18–29.
+- Under 35, couples changed the total by less than a point in both countries. Over all ages 18–69 in France they added about two points, so the trend is different among older couples.
+- Singles and the share in couples explain the rest. In the US since 2006–10 the rise is clear only at 25–34, where most of it is singles for both sexes. At 18–24 the share in couples fell, but the total rise is within sampling error. In France most of the rise is less sex among singles for young men and fewer couples for young women.
+- Couples may still be having sex less often. Among US women aged 18–24 in couples the average was stable near 10 times in four weeks until 2011–15 and then fell to under 8, whereas other ages show no clear decline. The average also fell among partnered French women aged 18–29.
 
-**Fewer couples is already counted as part of [coupling](../factors/partnership-formation.md), so only less sex among singles, and less frequent sex in couples, could be separate routes to fewer births.** Less sex among singles could also be a reason fewer people become couples, which this split can't show.
+**Fewer couples is already counted as part of [coupling](../factors/partnership-formation.md), so only less sex among singles, and less frequent sex in couples, could be separate causes of fewer births.** Less sex among singles could also be a reason fewer people become couples.
 
 ::::{tab-set}
 
@@ -131,7 +131,7 @@ The General Social Survey wasn't used: its cohabitation items run on different b
 
 ## Women sexually active and births
 
-Since 2006–10 US births under 25 fell far more than the share of women sexually active, which implies a fall of at most 5% at 15–24 and could be nil. At 25–29 the implied fall is about a third of the fall in births. England and Wales could be different, because the share of young women who have never had sex rose much further there. **Less sex therefore appears a minor part of the US fall under 25, and at most a large minority of the fall in births in England and Wales.**
+Since 2006–10 US births under 25 fell far more than the share of women sexually active. Less sex explains a fall of at most 5% at 15–24, and possibly none. At 25–29 it explains about a third of the fall in births. England and Wales could be different, because the share of young women who have never had sex rose much further there. **Less sex therefore appears to be a minor cause of the US decline under 25, and explains less than half of the fall in births in England and Wales.**
 
 ::::{tab-set}
 

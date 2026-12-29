@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Where the young adults who no longer live with a partner live instead depends on the country. In Finland more live alone, while in the Netherlands and the US more live with their parents. Flatsharing and lone parenthood did not absorb the fall in coupling anywhere.
+Fewer young adults live with a partner, and where they live instead depends on the country. In Finland more live alone, while in the Netherlands and the US more live with their parents. Flatsharing and lone parenthood do not account for the fall in coupling in any of them.
 
 The fall itself is on [Coupling](../background/coupling.md) and home-leaving ages are on [Leaving home](../factors/leaving-home.md).
 
@@ -108,6 +108,6 @@ Change from 2010 to 2019, percentage points:
 | Nordic | FI | −3.8 | +0.4 | +5.7 | −2.3 |
 | Türkiye | TR | −3.4 | +6.7 | +1.2 | −4.5 |
 
-At 18–24 coupling fell in Western and Southern Europe and more young adults stayed with their parents. The rise in living with parents was larger than the fall in coupling, so it is not only the uncoupled who stayed home: some who would otherwise have lived alone or shared also stayed. In Central and Eastern Europe coupling at 18–24 did not fall and fewer lived with their parents.
+At 18–24 coupling fell in Western and Southern Europe and more young adults stayed with their parents. The rise in living with parents was larger than the fall in coupling, so some who would otherwise have lived alone or shared also stayed at home. In contrast, in Central and Eastern Europe coupling at 18–24 did not fall and fewer lived with their parents.
 
-Staying at home suggests a barrier to forming a household, but people may also stay home because they have no partner, or not partner because they stay home. As Finland's young adults lived alone instead, living with parents can't be a general explanation for the fall in coupling.
+Staying at home suggests a barrier to forming a household. However, people may also stay home because they have no partner, or not partner because they stay home. In Finland young adults lived alone instead, so living with parents can't be a general explanation for the fall in coupling.

@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Whether fertility fell because of fewer couples or fewer births per couple depends on how births outside couples are counted. The FT attributes most of the fall in the US since 2000 to fewer couples ([Coupling rates over time](coupling-trends.md)). When births outside couples are counted separately, most of the US fall is among women not in a couple, and fewer couples is a small part.
+Fertility can fall because there are fewer couples or because couples have fewer births. How much each contributes depends on how births outside couples are counted. The FT attributes most of the fall in the US since 2000 to fewer couples ([Coupling rates over time](coupling-trends.md)). When births outside couples are counted separately, most of the US fall is among women not in a couple, and fewer couples explain only a small part.
 
 ```{caution}
 "Births per coupled woman" is a poor measure of whether couples are having fewer children, because it ignores how long the couple has been together. When couples form later, a woman in a couple at a given age has on average been in that couple for fewer years, and first births typically come a few years after a union starts (see [Couple to first birth](union-to-first-birth.md)). So later coupling lowers births per coupled woman at younger ages even if every couple goes on to have the same number of children. The split books that effect as "fewer births per couple" rather than "fewer couples", so the couples part understates the role of partnering and the births-per-couple part overstates a change in couples' fertility. The US age pattern fits this: births per coupled woman fell under 30 and rose at 35 and over. Births per couple by years since the union began, or completed fertility of women who partnered, would separate the two effects; neither is in the published tables used here.
@@ -12,7 +12,7 @@ Whether fertility fell because of fewer couples or fewer births per couple depen
 
 At each age, fertility is the share of women in a couple times births per coupled woman, plus the share not in a couple times births per uncoupled woman. The change splits into fewer couples, births per coupled woman and births per uncoupled woman.
 
-Only the US and England and Wales publish births by whether the mother lives in a couple. Elsewhere every birth has to be counted as a couple's birth. This overstates the "fewer couples" part, because each lost couple is charged a couple's full birth rate instead of the gap between coupled and uncoupled women.
+Only the US and England and Wales publish births by whether the mother lives in a couple. In other countries every birth has to be counted as a couple's birth. This overstates the "fewer couples" part, because each lost couple is counted as losing a couple's full birth rate, when a woman not in a couple still has some births.
 
 ## Results
 
@@ -38,7 +38,7 @@ In England and Wales "same address" on a joint registration stands in for cohabi
 
 - In the US most of the fall since 2008 is fewer births to women not in a couple. Counting every birth as a couple's birth more than doubles the part from fewer couples, to about half of the fall.
 - In England and Wales most of the fall is fewer births per coupled woman, however births are counted.
-- In South Korea, Chile and Japan fewer couples is the larger part, while in Finland, Canada and Denmark it is fewer births per coupled woman. These couples parts are upper bounds.
+- In South Korea, Chile and Japan fewer couples is the larger part, while in Finland, Canada and Denmark it is fewer births per coupled woman. The parts from fewer couples are upper bounds.
 
 ### By age: US and England and Wales
 
@@ -60,9 +60,9 @@ Same data as the chart. US single-year results summed to 5-year groups; base TFR
 US: under 35 −25.7 points, 35 and over +5.8; births per coupled woman at 20–24 0.20 to 0.13 a year, per uncoupled woman 0.062 to 0.026. England and Wales: share in a couple at 35–39 73.6% to 79.4%; births per coupled woman 0.154 to 0.108 at 15–29 and 0.142 to 0.112 at 30–34.
 ```
 
-In the US the fall is all under 35, while rates rose at older ages. Births per coupled woman and births to uncoupled women both fell at young ages. In England and Wales more women of 30–44 are in a couple than before, so fewer couples count only under 30, while births per coupled woman fell at all ages below 40.
+In the US the decline is all under 35, while rates rose at older ages. Births per coupled woman and births to uncoupled women both fell at young ages. In England and Wales more women aged 30–44 are in a couple than before, so fewer couples contribute only under 30, while births per coupled woman fell at all ages below 40.
 
-As the fall is concentrated at young ages in all parts, part of it is births moving later. Later coupling also shortens the time couples have been together at a given age, so part of the fall in births per coupled woman is a coupling effect.
+The decline is strongest at young ages in all parts, so some of it is births happening later. Later coupling also shortens the time couples have been together at a given age, so part of the fall in births per coupled woman is a result of later coupling.
 
 ## Approximations
 

@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Countries where social media use rose most did not see larger falls in young fertility; if anything they saw smaller ones. Most young people already used it by 2011, so the data mostly misses the years of adoption. See the [factors table](index.md).
+Countries where social media use rose most did not see larger declines in young fertility, and may have seen smaller ones. Most young people already used it by 2011, so the data mostly misses the years of adoption.
 
 ## Proposed mechanism
 
@@ -20,7 +20,7 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 ## Social network use and young fertility
 
-By 2011 [use among 16–24s](../detail/young-peoples-internet-use.md) was already a majority in every country and has little room to rise since, so it is difficult to test a threshold. Countries with high and flat use, such as Sweden, Finland and Germany, saw very different fertility paths. In Romania, Czechia and Hungary use and young fertility rose together.
+By 2011 [use among 16–24s](../detail/young-peoples-internet-use.md) was already a majority in every country and has little room to rise since, so it is difficult to test a threshold. Countries with high and stable use, such as Sweden, Finland and Germany, saw very different fertility trends. In Romania, Czechia and Hungary use and young fertility rose together.
 
 ::::{tab-set}
 
@@ -40,7 +40,7 @@ r = 0.27 across 29 countries.
 
 ::::
 
-A larger rise in use between 2011 and 2019 goes with a smaller fall in fertility at 20–29, the opposite of what the mechanism predicts, driven by Central and Eastern Europe. This does not support social media as the cause of the fall, though national averages can't rule out an effect on individuals.
+Countries with a larger rise in use between 2011 and 2019 had smaller declines in fertility at 20–29, mostly because of Central and Eastern Europe. This is the opposite of what the mechanism predicts, so there is no evidence here that social media caused the decline. However, national averages can't rule out an effect on individuals.
 
 ## Causal evidence
 

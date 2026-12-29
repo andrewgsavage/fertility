@@ -4,13 +4,13 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Areas where more women live in a couple generally have higher birth rates, but coupling explains only about a quarter to a third of the difference between areas. Most of the rest is in how many births coupled women have.
+Areas where more women live in a couple generally have higher birth rates, but coupling explains only about a quarter to a third of the difference between areas. Most of the rest comes from how many births coupled women have.
 
-- At 25–29 the link is mostly inner London, which has few couples and few births per couple. Outside London it is weak.
-- At 30–34 the link holds outside London too.
+- At 25–29 the correlation comes mostly from inner London, which has few couples and few births per couple. Outside London it is weak.
+- At 30–34 the correlation is seen outside London too.
 - The share of women in a couple fell in almost all areas between 2011 and 2021, more at 25–29 than at 30–34. Areas where it fell more did not see bigger falls in birth rates.
 
-This suggests coupling helps explain why areas differ in level, but not which areas saw the largest falls in fertility. In the US, [states that lost more couples](../detail/coupling-by-us-state.md) did see larger falls at 25–29, though more than half of that link reflects ethnicity and country of birth. National trends are on [Coupling rates over time](../detail/coupling-trends.md) and [Coupling and motherhood](../background/coupling.md#couples-and-mothers).
+This suggests coupling helps explain why some areas have higher birth rates than others, but not which areas saw the largest declines. In the US, [states that lost more couples](../detail/coupling-by-us-state.md) did see larger falls at 25–29, though more than half of that correlation reflects ethnicity and country of birth.
 
 ## Coupling vs ASFR, 2021
 
@@ -34,7 +34,7 @@ Fertility: ONS [births and fertility rates by local authority](https://www.nomis
 
 ::::
 
-University towns such as Oxford and Cambridge have low coupling and low birth rates at 25–29. They do not drive the link, and are no longer outliers at 30–34. At 30–34 the outliers are all in the commuter belt around London, where birth rates are higher than coupling would suggest.
+University towns such as Oxford and Cambridge have low coupling and low birth rates at 25–29. They do not cause the correlation, and are no longer outliers at 30–34. At 30–34 the outliers are all in the commuter belt around London, where birth rates are higher than coupling would suggest.
 
 ## Births per coupled woman
 
@@ -76,5 +76,5 @@ The share in a couple fell in 297 of 317 LADs at 25–29 (pooled 53.9% to 49.6%)
 
 ::::
 
-Areas mostly kept their place relative to each other, as coupling fell nearly everywhere.
+Coupling fell nearly everywhere, so areas mostly kept their order relative to each other.
 

@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Overcrowding among young adults fell steeply in the post-communist countries and rose in parts of northern Europe, as well as Spain and Germany. Housing cost overburden fell slightly in the typical country, with rises in some such as Greece, Norway and Finland.
+Overcrowding among young adults fell steeply in the post-communist countries and rose in parts of northern Europe, as well as Spain and Germany. Housing cost overburden fell slightly in the typical country, although it rose in some such as Greece, Norway and Finland.
 
 ::::{tab-set}
 

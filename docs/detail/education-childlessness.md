@@ -4,9 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Childlessness at young ages has risen in all countries with data, but who it rises most for depends on the country. In the Nordic countries it rises most among the least educated and is flat among graduates by 40, so their fall in births is so far mostly later births. In the US and Estonia it rises most in the middle of the education range, and in the UK among non-graduates at 25–29.
+Childlessness at young ages has risen in all countries with data, but the education group with the largest rise varies by country. In the Nordic countries childlessness rises most among the least educated. Among graduates it is stable by 40, so their fall in births is so far mostly later births. In the US and Estonia it rises most in the middle of the education range, and in the UK among non-graduates at 25–29.
 
-Women whose births fell after 2010 have mostly not reached 40, so it is too early to tell how much of the rise is delay. Birth rates are on [Birth rates by age and education](birth-rates-by-education.md).
+Women whose births fell after 2010 have mostly not reached 40, so it is too early to tell how much of the rise is delay.
 
 ## Nordic countries
 
@@ -65,7 +65,7 @@ Denmark, basic against higher tertiary: gap of about 4 to 20 points. Women born 
 
 From 2008 to 2014 first-birth risks fell by similar amounts across education levels. After 2014 they fell faster for the least educated, by 15–25 points more than for graduates in Finland, Sweden and Norway ([Comolli et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7676408), native-born women).
 
-In Norway childlessness is predicted to almost double between women born around 1970 and 1988. The rise comes from falling first-birth rates and not from more education, with women without degrees contributing most ([Beck, Hellstrand & Myrskylä 2024](https://www.demogr.mpg.de/papers/working/wp-2024-009.pdf)). Rising education is therefore not the cause in Norway.
+In Norway childlessness is predicted to almost double between women born around 1970 and 1988. The rise comes from falling first-birth rates, with women without degrees contributing most ([Beck, Hellstrand & Myrskylä 2024](https://www.demogr.mpg.de/papers/working/wp-2024-009.pdf)). This means rising education is not the cause in Norway.
 
 ## Estonia, register data
 
@@ -106,9 +106,9 @@ Statistics Estonia, register-based: [RV096](https://andmed.stat.ee/en/stat/RV096
 
 ## United Kingdom
 
-At 25–29 childlessness rose much more for non-graduates in percentage points, but the share with a child fell by a similar proportion in both groups. At 30–34 it rose for non-graduates and barely moved for graduates. [Bye Bye Baby?](../uk/childlessness-by-education.md) describes problems with this data.
+At 25–29 childlessness rose much more for non-graduates in percentage points, but the share with a child fell by a similar proportion in both groups. At 30–34 it rose for non-graduates and barely changed for graduates. However, there are [problems with this data](../uk/childlessness-by-education.md).
 
-At 40 childlessness is highest for the most educated in all three countries, the reverse of the Nordic countries. These women had most of their children before the decline, so this says little about the later fall in first births. In England and Wales first-birth rates at 15–29 have since fallen by about a third for the low-educated and risen for the high-educated ([Kulu et al. 2025](https://doi.org/10.1080/00324728.2025.2491354), on [Education vs Fertility](../uk/education-vs-fertility.md)).
+At 40 childlessness is highest for the most educated in all three countries, which is the opposite of the Nordic countries. These women had most of their children before the decline, so this says little about the later fall in first births. In England and Wales first-birth rates at 15–29 have since fallen by about a third for the low-educated and risen for the high-educated ([Kulu et al. 2025](https://doi.org/10.1080/00324728.2025.2491354), on [Education vs Fertility](../uk/education-vs-fertility.md)).
 
 ::::{tab-set}
 
@@ -156,7 +156,7 @@ Age 40: Kuang, Berrington & Falkingham (2024), [Demographic Research 51(36)](htt
 
 ## United States
 
-Childlessness at 30–39 rose at every level, most for high-school graduates and least for women with no diploma. Children per woman fell by about a tenth in every group. At 40–50 nothing has changed yet, as those women had most of their children before 2010.
+Childlessness at 30–39 rose at every level, most for high-school graduates and least for women with no diploma. Children per woman fell by about a tenth in every group. At 40–50 there is no change yet, as those women had most of their children before 2010.
 
 ::::{tab-set}
 

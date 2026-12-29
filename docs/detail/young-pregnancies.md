@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most of the fall in births at 20–24 since 2011 comes from fewer pregnancies, not more abortions. This is seen in almost all countries with data. Britain is the exception: about half of its fall comes from more pregnancies ending in abortion. See [Abortion](../factors/abortion.md).
+Most of the fall in births at 20–24 since 2011 comes from fewer pregnancies. This is seen in almost all countries with data. Britain is the exception, as about half of its fall comes from more pregnancies ending in [abortion](../factors/abortion.md).
 
 Births under 25 account for half of England & Wales's fall in fertility since 2010 ([The 2010s Drop](../background/explaining-the-2010s-drop.md)). A birth rate falls if fewer women get pregnant, or if more of those who do end the pregnancy. Counting a known pregnancy as a live birth or an induced abortion,
 
@@ -14,11 +14,11 @@ so the fall in births splits into the two parts.
 
 ## Where the fall in young births came from
 
-Since 2019 the pattern has changed in Western Europe. A rising abortion share explains about half or more of the fall in several countries, and in England & Wales all of it, as the pregnancy rate at 20–24 did not fall. In Central and Eastern Europe and the US it is still mostly fewer pregnancies.
+Since 2019 the trend has changed in Western Europe. A rising abortion share explains about half or more of the fall in several countries, and in England & Wales all of it, as the pregnancy rate at 20–24 did not fall. In Central and Eastern Europe and the US it is still mostly fewer pregnancies.
 
-Under 20, abortion takes a bigger part in the Nordics and Britain, but fewer pregnancies are the larger part everywhere births fell.
+Under 20, abortion explains more of the fall in the Nordics and Britain, but fewer pregnancies are the larger part everywhere births fell.
 
-In parts of Central and Eastern Europe a falling abortion share held births up: in Romania, for example, the birth rate fell much less than the pregnancy rate. This continues the shift from abortion to contraception since 1990 ([Abortion](../factors/abortion.md)).
+In parts of Central and Eastern Europe the abortion share fell, which offset some of the fall in pregnancies. In Romania, for example, the birth rate fell much less than the pregnancy rate. This continues the shift from abortion to contraception since 1990.
 
 ::::{tab-set}
 
@@ -232,9 +232,9 @@ Miscarriages and stillbirths aren't counted, nor are abortions abroad or with pi
 
 ## By age
 
-Since 2011 fewer pregnancies are nearly the whole of the fall in births at 20–34 in the typical country. Abortion takes a larger part under 20, and at every age since 2019.
+Since 2011 fewer pregnancies explain nearly all of the fall in births at 20–34 in the typical country. Abortion explains more under 20, and at every age since 2019.
 
-Britain is the exception. There about half or more of the fall in births at 20–34 is a higher share of pregnancies ending in abortion. Elsewhere **whatever lowered births acted mostly before conception.**
+Britain is the exception. About half or more of the fall in births at 20–34 there is due to a higher share of pregnancies ending in abortion. In other countries **the factors that lowered births mostly affected the time before conception.**
 
 | Births at | Since | Countries where births fell | Median part from abortion | Over half from abortion |
 |---|---|--:|--:|---|
@@ -257,6 +257,6 @@ England & Wales, all ages, 2010 to 2022: births 723,165 to 605,479, abortions 18
 
 Fewer pregnancies could come from less sex, fewer couples or better contraception. The share of young women living with a partner fell over the same years ([Partnership formation](../factors/partnership-formation.md)), but this data can't separate these causes.
 
-A rising abortion share suggests more women who conceive are choosing not to have a child then. In England and Wales early medical abortion could be taken at home from 2020, and the share rose fastest in 2022, so easier access may also contribute. The two trends point to different causes, so a single explanation is unlikely to cover both Britain and the rest of Europe.
+A rising abortion share suggests more women who conceive are choosing not to have a child then. In England and Wales early medical abortion could be taken at home from 2020, and the share rose fastest in 2022, so easier access may also contribute. It follows that a single cause is unlikely to explain the decline in both Britain and the rest of Europe.
 
 For the US, [Were the Lost US Births Wanted?](us-unintended-births.md) splits the fall by whether the births were intended, and tests whether sex and contraception account for it.

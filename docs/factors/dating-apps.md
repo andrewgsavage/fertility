@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-A third of US couples formed in 2015–17 met online, up from almost none in the 1980s. However, the share of 25–49-year-olds in couples did not generally fall in Europe over the app era, and meeting online does not predict breaking up. This gives little support to apps as a cause of fewer couples, although these measures could miss young adults who never formed one. See the [factors table](index.md).
+A third of US couples formed in 2015–17 met online, up from almost none in the 1980s. However, the share of 25–49-year-olds in couples did not generally fall in Europe as apps spread, and meeting online does not predict breaking up. There is therefore little evidence that apps cause fewer couples, although these measures could miss young adults who never formed one.
 
 ## Proposed mechanism
 
@@ -43,7 +43,7 @@ Tinder reached most European countries between late 2013 and early 2014, about a
 
 ### How US couples met
 
-Meeting online replaced meeting through family, work and friends ([How couples meet](../detail/how-couples-meet.md)). This shows where couples that did form met, not how many people failed to form one.
+Meeting online has replaced meeting through family, work and friends ([How couples meet](../detail/how-couples-meet.md)). This only covers couples that did form, so it can't show whether more people failed to form one.
 
 ### Couple households and first-birth age, Europe
 
@@ -79,7 +79,7 @@ EU share 50.9% (2012) to 51.2% (2024). It fell in 12 of 30 countries (median cha
 
 ::::
 
-The first-birth age rose in every country shown while the EU share of 25–49-year-olds in couple households was flat, so births came later without a general fall in partnering. The share fell in some countries, such as Spain, France, the Netherlands and Finland, and rose in others. This age group is mostly settled couples, so it could miss a fall among young adults.
+The first-birth age rose in every country shown while the EU share of 25–49-year-olds in couple households was stable. This means births came later without a general fall in partnering. The share fell in some countries, such as Spain, France, the Netherlands and Finland, and rose in others. This age group is mostly settled couples, so it could miss a decline among young adults.
 
 ### US young adults
 
@@ -87,7 +87,7 @@ More young US adults had [no sex in the past year](../detail/sexual-inactivity-a
 
 ### Pressure over height
 
-Searches for [height surgery](../detail/height-surgery.md) have about doubled since the 2010s. However, almost all of the rise came after 2019, so it does not follow the arrival of the apps.
+Searches for [height surgery](../detail/height-surgery.md) have about doubled since the 2010s. However, almost all of the rise came after 2019, several years after the apps arrived.
 
 ## Causal evidence
 

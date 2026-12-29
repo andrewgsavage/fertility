@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most of the links in the <a href="../_static/factor-graph.html">factor influence graph</a> are proposed rather than shown. About a third are supported by a study or hold by definition, and about half have no study in the [source registry](../sources.md), including every link through house prices and rents. A factor's links to coupling and births are its marks in the [factors table](index.md).
+Most of the links in the <a href="../_static/factor-graph.html">factor influence graph</a> are proposed and have not been tested. About a third are supported by a study or hold by definition. About half have no study in the [source registry](../sources.md), including every link through house prices and rents. A factor's links to coupling and births are its marks in the [factors table](index.md).
 
 <!-- links start -->
 

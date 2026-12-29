@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Young men have fallen behind women in education almost everywhere, but fewer of them are out of work and study than in the early 2010s in most countries. Fewer first births are seen among men and women in strong economic positions too, so a growing group of left-behind men does not explain the decline. See the [factors table](index.md).
+Young men have fallen behind women in education almost everywhere, but fewer of them are out of work and study than in the early 2010s in most countries. First births have also fallen among men and women in strong economic positions, so a growing group of left-behind men does not explain the decline.
 
 ## Proposed mechanism
 
@@ -20,13 +20,13 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 ## Young men's education and work
 
-More young women than men have degrees in all countries with data, and the gap has widened since 2000 in most. In contrast, men's NEET rate (not in employment, education or training) is below women's in almost all countries and fell in most ([Young people's work and qualifications](../detail/young-peoples-work.md)). The data supports an education gap in women's favour, not a rising share of young men outside work and study.
+More young women than men have degrees in all countries with data, and the gap has widened since 2000 in most. In contrast, men's NEET rate (not in employment, education or training) is below women's in almost all countries and fell in most ([Young people's work and qualifications](../detail/young-peoples-work.md)). This suggests a growing education gap, but no rise in the share of young men outside work and study.
 
 ## Coupling by employment status
 
-Coupling fell among employed and non-employed men alike, and changes in employment explain little of the fall: see [Coupling rates by employment status](../detail/coupling-by-employment.md).
+Coupling fell among both employed and non-employed men, and changes in employment explain little of the decline ([Coupling rates by employment status](../detail/coupling-by-employment.md)).
 
-In the US there are fewer single men without a degree for each single graduate woman than in 2008: see [Partner matching by education](../detail/partner-matching.md).
+In the US there are fewer single men without a degree for each single graduate woman than in 2008 ([Partner matching by education](../detail/partner-matching.md)).
 
 ## Labour market activity and first births: Sweden
 
@@ -39,13 +39,13 @@ In the US there are fewer single men without a degree for each single graduate w
 | Students | Student grants or loans exceed unemployment benefits, earnings below the second quintile |
 | Low to high earners | Earnings quintiles of all 16–59s in 2000, inflation-adjusted; not sex-specific |
 
-First births declined in the 2010s in every group, including high earners, and men and women follow almost the same pattern. The relative decline was steepest among those outside work and study, the unemployed and the lowest earners, who already had the lowest first-birth rates. So a weak position goes with fewer first births, and that link strengthened.
+First births declined in the 2010s in every group, including high earners, and the trends are almost the same for men and women. In percentage terms the decline was steepest among those outside work and study, the unemployed and the lowest earners, who already had the lowest first-birth rates. This means a weak economic position goes with fewer first births, and this correlation has strengthened.
 
-However, over the 2010s fewer people were unemployed and more were high earners, and first births fell during an economic upturn. A growing left-behind group therefore did not drive the decline in Sweden. The study covers a person's own position, not that of potential partners.
+However, over the 2010s fewer people were unemployed and more were high earners, and first births fell during an economic upturn. A growing left-behind group therefore did not cause the decline in Sweden. The study covers a person's own position, but not that of potential partners.
 
 ## Across countries, 2010–2019
 
-The share of young men not in work or study fell in over half the countries with data where fertility fell, and its change has a weak relation to the change in women with a child by 30.
+The share of young men not in work or study fell in over half the countries with data where fertility fell, and its change has a weak correlation with the change in women with a child by 30.
 
 ::::{tab-set}
 

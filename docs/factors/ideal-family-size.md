@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Adults born since about 1990 still give an average ideal family size above two in the US and almost all of Europe. Ideals have fallen among young adults in some European countries, most clearly Finland and Russia, but not in others such as Germany and Austria. Lower ideals therefore can't be a general explanation for the decline, although they may be in Finland. The share of young women who [want no children at all](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children) has, however, risen in almost every survey that has measured it since 2010, so in the US and most of Europe preferences may matter more through childlessness than through family size. In Russia, Peru, Bolivia and Chile, however, the average number wanted by young adults has fallen too. None of this explains why births fell more in some high-income countries than in others. See the [factors table](index.md).
+Adults born since about 1990 still give an average ideal family size above two in the US and almost all of Europe. Ideals have fallen among young adults in some European countries, most clearly Finland and Russia, but not in others such as Germany and Austria. Lower ideals therefore can't be a general explanation for the decline, although they may explain part of it in Finland. However, the share of young women who [want no children at all](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children) has risen in almost every survey that has measured it since 2010. This suggests that in the US and most of Europe preferences affect childlessness more than family size. In Russia, Peru, Bolivia and Chile the average number wanted by young adults has fallen too. These trends do not explain why births fell more in some high-income countries than in others.
 
 ## Proposed mechanism
 
@@ -16,7 +16,7 @@ What young adults want in each country is on [Family size ideals and intentions 
 
 Few young adults say the ideal family has no children, but the share rose between 2012 and 2022, from about 0.5% to 2% on average. It reached about 5% in Finland, France, the Netherlands and Spain, and barely changed in most of Eastern Europe. The average ideal fell by less than a tenth of a child. This question is about families in general, so it probably understates how many want no children themselves.
 
-These shifts do not explain why births fell more in some countries than in others. Births did fall more where the share choosing no children rose more, but that mostly reflects the difference between Eastern Europe, where births mostly held up or rose, and the rest: among the other countries there is no link. The pattern is also as strong for the ideals of people over 50, which cannot be driving today's births. Nor did births fall clearly more where young adults became more likely to say children interfere with their parents' freedom, a view that spread in most countries. A shift shared by all countries could still have contributed to the common decline, which this comparison cannot test.
+These trends do not explain why births fell more in some countries than in others. Births did fall more where the share choosing no children rose more, but this is mostly a difference between Eastern Europe, where births were mostly stable or rose, and the rest. Among the other countries there is no correlation. The correlation is also as strong for the ideals of people over 50, which cannot be causing today's births. More young adults now say children interfere with their parents' freedom in most countries, but births did not fall clearly more where this view spread. A change shared by all countries could still have contributed to the common decline, which this comparison cannot test.
 
 ::::{tab-set}
 
@@ -77,4 +77,4 @@ Births: change in the total fertility rate 2012–2023, [UN World Population Pro
 
 ::::
 
-Rising intended childlessness among young women, rather than smaller ideal families, appears to be where changing preferences most plausibly contribute to the decline since 2010, but the comparison across countries does not show that it did. Whether young adults still [want to marry](../detail/wanting-to-marry.md) has its own page.
+More young women intending to have no children is the most plausible way that changing preferences contribute to the decline since 2010. However, the comparison across countries does not show that it did. Whether young adults still [want to marry](../detail/wanting-to-marry.md) has its own page.

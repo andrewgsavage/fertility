@@ -4,9 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-The chance that a childless woman goes on to have a child has fallen for women of 25 in most countries since 2005. The falls are largest in East Asia and large in parts of the Nordics and southern Europe: in South Korea it fell from 75% to 54%. In several countries, mostly in central and eastern Europe, it rose.
+The chance that a childless woman of 25 goes on to have a child has fallen in most countries since 2005. The declines are largest in East Asia and large in parts of the Nordics and southern Europe. In South Korea the chance fell from 75% to 54%. In several countries, mostly in central and eastern Europe, it rose.
 
-For childless women of 35 it has risen in almost all countries, as more first births happen in the late 30s. At 30 the change is mixed. This is the pattern expected when first births are delayed, but the fall at 25 already counts births up to 45, so in most countries later births do not make up for all the births lost at younger ages.
+For childless women of 35 the chance has risen in almost all countries, as more first births happen in the late 30s. At 30 there is no common trend. This is expected when first births are delayed. However, the decline at 25 already counts births up to 45, so in most countries later births do not make up for all the births lost at younger ages.
 
 The chance is calculated for a woman who lives through the rest of her childbearing years at one calendar year's [conditional first-birth rates](first-vs-second-birth.md) (first births per childless woman at each age):
 

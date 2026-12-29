@@ -33,11 +33,11 @@ Young women are further left than young men in the US and in just over half of E
 
 ::::
 
-Until 2017–20 the gap between young women and men was small and changed sign several times. In 2021–24 it was clearly wider, as young women's liberal share rose and young men's was flat. The survey can't date the start of the gap more closely than between 2016 and 2022, because few young people were interviewed in 2018 and 2021 was the first year by web. It is far smaller at older ages, so the divergence is recent and specific to the young.
+Until 2017–20 the gap between young women and men was small and changed sign several times. In 2021–24 it was clearly wider, as young women's liberal share rose and young men's was stable. The survey can only date the start of the gap to between 2016 and 2022, because few young people were interviewed in 2018 and 2021 was the first year by web. The gap is far smaller at older ages, so this trend is recent and specific to the young.
 
 ## Europe
 
-The claim that "a new global gender divide" has opened does not hold evenly across Europe. Among people in their twenties, men and women place themselves at almost the same point on the left–right scale in 14 of 32 countries. In 7, mostly in north-western and central Europe, women have been further left since the 1990s, so the gap cannot by itself explain a fall that began around 2010. In the other 11, including the UK, France, Spain and most of the Nordic countries, it has emerged or widened. In Estonia, Finland and Sweden the divergence dates from the 2010s, which fits the timing of the decline better than the US does.
+The claim that "a new global gender divide" has opened is only true in part of Europe. Among people in their twenties, men and women place themselves at almost the same point on the left–right scale in 14 of 32 countries. In 7, mostly in north-western and central Europe, women have been further left since the 1990s, so the gap cannot by itself explain a decline that began around 2010. In the other 11, including the UK, France, Spain and most of the Nordic countries, it has emerged or widened. In Estonia, Finland and Sweden the gap has widened since the 2010s, which is closer to the timing of the fertility decline than in the US.
 
 Among under-30s pooled across countries, the gap grew only among those [without a degree](../research/ft-birth-rates-everywhere.md).
 
@@ -47,4 +47,4 @@ Groups of countries: [Nennstiel & Hudde 2025](https://doi.org/10.1093/esr/jcaf02
 
 ## South Korea
 
-South Korea has one of the widest gaps: in the 2022 election 63% of men and 26% of women aged 19–29 voted for the conservative candidate ([Lee 2024](https://doi.org/10.1093/sp/jxae016)). However, the gap may be partly a result of the marriage squeeze. In a survey experiment, telling unmarried men about it raised their resistance to gender equality ([Mo & You 2025](https://carnegieendowment.org/research/2025/04/the-fight-over-gender-equality-in-south-korea)).
+South Korea has one of the widest gaps. In the 2022 election 63% of men and 26% of women aged 19–29 voted for the conservative candidate ([Lee 2024](https://doi.org/10.1093/sp/jxae016)). However, the gap may be partly a result of the marriage squeeze. In a survey experiment, telling unmarried men about it raised their resistance to gender equality ([Mo & You 2025](https://carnegieendowment.org/research/2025/04/the-fight-over-gender-equality-in-south-korea)).
