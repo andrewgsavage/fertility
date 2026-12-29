@@ -75,7 +75,7 @@ def write_grid(series, grid, suffix="", height=1500):
         OUTDIR / f"coupling_vs_mothers_grid_un{suffix}.html", series,
         {xa: f"% married or in a union, {xa}" for _, _, xa in grid}, GRID_Y,
         title="% of women with a child against % married or in a union, by 5-year age group (UN)",
-        x_suffix="%", y_suffix="%", min_points=MIN_POINTS, equal=True,
+        x_suffix="%", y_suffix="%", min_points=MIN_POINTS, start_year=None, equal=True,
         panels=[p for mid, end, xa in grid for p in (
             {"x": xa, "y": f"mother {mid}", "title": f"Middle of age range: with a child by {mid}"},
             {"x": xa, "y": f"mother {end}", "title": f"End of age range: with a child by {end}"})],
@@ -94,12 +94,13 @@ if __name__ == "__main__":
              **{f"y_{k}": s["y"][k][i] for k in Y_OPTS}}
             for s in series for i, yr in enumerate(s["years"])]
     pd.DataFrame(rows).round(3).to_csv(OUTDIR / "coupling_vs_cond_asfr_un.csv", index=False)
-    # Census and survey years only: 2 points are enough for an arrow.
+    # Census and survey years only: 2 points are enough for an arrow. Most countries have fewer than
+    # 2 from 2010 on, so the arrows here run from the first year (start_year=None).
     write_trend_arrows(
         OUTDIR / "coupling_vs_cond_asfr_un.html", series,
         {a: f"% of women married or in a union, {a}" for a in X_AGES}, Y_OPTS, "25-29", "25-29",
         title="Each country's linear trend, first to latest census or survey year (points: every year)",
-        x_suffix="%", y_suffix="%", min_points=MIN_POINTS)
+        x_suffix="%", y_suffix="%", min_points=MIN_POINTS, start_year=None)
     write_grid(series, GRID, height=1500)
     for s in series:
         print(f"{s['name']:12s}", s["years"])

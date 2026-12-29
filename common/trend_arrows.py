@@ -1,6 +1,9 @@
 """Trend-arrow scatter: every series-year is a faint point, and each series gets one arrow
-along its straight-line trend in both variables (x and y are each regressed on year; the
-arrow joins the fitted values at the first and last fitted year).
+along its straight-line trend in both variables from start_year (2010 by default) to its latest
+year (x and y are each regressed on year; the arrow joins the fitted values at the first and
+last fitted year). Years before start_year are a separate, lighter line with no arrowhead that
+ends at the arrow's tail: the straight line through the tail closest to those years. They play
+no part in the arrow. A series with fewer than min_points years from start_year on has points only.
 
 - legend="group": one legend entry per group (a series' "group", else its name); clicking
   it hides the group's points, arrows and labels together.
@@ -36,6 +39,7 @@ from plotly.subplots import make_subplots
 
 from common.plotting import write_html
 
+START_YEAR = 2010  # arrows run from here (AGENTS.md)
 TREND_ARROWS_JS = """
 var gd = document.getElementById('{plot_id}');
 var P = __PAYLOAD__;
@@ -50,6 +54,13 @@ function line(t, v) {
   for (i = 0; i < n; i++) { sxx += (t[i] - mt) * (t[i] - mt); sxy += (t[i] - mt) * (v[i] - mv); }
   var b = sxy / sxx;
   return function (yr) { return mv + b * (yr - mt); };
+}
+
+// Slope of the least-squares line through the fixed point (t0, v0).
+function through(t, v, t0, v0) {
+  var a = 0, b = 0;
+  for (var i = 0; i < t.length; i++) { a += (t[i] - t0) * (v[i] - v0); b += (t[i] - t0) * (t[i] - t0); }
+  return a / b;
 }
 
 function fmt(v, f) { return v.toFixed(+f.replace(/[^0-9]/g, '') || 0); }
@@ -85,15 +96,17 @@ function build(resetAxes) {
   P.series.forEach(function (s, si) {
     var g = s.group || s.name;
     var v = si in vis ? vis[si] : (s.hidden ? 'legendonly' : true);
-    var early = {x: [], y: [], c: []}, pts = {x: [], y: [], c: []}, flagged = {x: [], y: [], c: []};
+    var early = {x: [], y: [], c: [], o: []}, pts = {x: [], y: [], c: []}, flagged = {x: [], y: [], c: [], o: []};
     var fl = s.flags || {}, fx_ = fl[xk] || [], fy_ = fl[yk] || [];
     s.years.forEach(function (yr, i) {
       var x = s.x[xk][i], y = s.y[yk][i];
       if (x === null || y === null) return;
-      var d = (P.start !== null && yr < P.start) ? early : (fx_[i] || fy_[i]) ? flagged : pts;
+      var isEarly = P.start !== null && yr < P.start;
+      var d = (fx_[i] || fy_[i]) ? flagged : isEarly ? early : pts;
       d.x.push(x); d.y.push(y); d.c.push(yr);
+      if (d.o) d.o.push(isEarly ? 0.15 : 0.35);
     });
-    fitted[pi].push(pts);
+    fitted[pi].push({x: early.x.concat(pts.x), y: early.y.concat(pts.y), n0: early.x.length});
     var hov = '<b>' + s.name + '</b> %{customdata}<br>' + xl + ' %{x:' + P.xfmt + '}' + P.xsuf +
               '<br>' + yl + ' %{y:' + P.yfmt + '}' + P.ysuf + '<extra></extra>';
     traces.push(Object.assign({type: 'scatter', mode: 'markers', x: early.x, y: early.y, customdata: early.c,
@@ -106,7 +119,11 @@ function build(resetAxes) {
     traces.push(Object.assign({type: 'scatter', mode: 'markers', x: flagged.x, y: flagged.y, customdata: flagged.c,
       legendgroup: g, showlegend: false, visible: v, meta: {si: si},
       hovertemplate: hov.replace('<extra>', '<br><i>' + (s.flagNote || 'flagged') + ', not in trend</i><extra>'),
-      marker: {size: 4, color: s.color, opacity: 0.35}}, ax));
+      marker: {size: 4, color: s.color, opacity: flagged.o}}, ax));
+    // Trend before P.start, filled in below: context only, so it is lighter and has no arrowhead.
+    var before = {type: 'scatter', mode: 'lines', x: [], y: [], legendgroup: g, showlegend: false, visible: v,
+      meta: {si: si}, xaxis: p.xr, yaxis: p.yr, opacity: 0.35, line: {color: s.color, width: 1.5}};
+    traces.push(before);
     var perSeries = P.legend === 'series';
     var arrow = {type: 'scatter', mode: 'lines+markers', x: [], y: [], legendgroup: g, xaxis: p.xr, yaxis: p.yr,
       name: perSeries ? s.name : g, showlegend: pi === legendPanel[si] && (perSeries || !(g in shown)), visible: v,
@@ -137,6 +154,17 @@ function build(resetAxes) {
       arrow.hovertemplate = '<b>' + s.name + '</b>, trend ' + y0 + '-' + y1 + '<br>' +
         xl + ' ' + fmt(x0, P.xfmt) + P.xsuf + ' \\u2192 ' + fmt(x1, P.xfmt) + P.xsuf + '<br>' +
         yl + ' ' + fmt(ya, P.yfmt) + P.ysuf + ' \\u2192 ' + fmt(yb, P.yfmt) + P.ysuf + '<extra></extra>';
+      if (early.x.length) {
+        var e0 = early.c[0], ly = function (u) { return P.ylog ? Math.log(u) : u; };
+        var ex = x0 + through(early.c, early.x, y0, x0) * (e0 - y0);
+        var ey = ly(ya) + through(early.c, early.y.map(ly), y0, ly(ya)) * (e0 - y0);
+        for (k = 0; k < n; k++) {
+          t = k / (n - 1);
+          before.x.push(ex + t * (x0 - ex));
+          before.y.push(P.ylog ? Math.exp(ey + t * (ly(ya) - ey)) : ey + t * (ya - ey));
+        }
+        before.hovertemplate = '<b>' + s.name + '</b>, before ' + y0 + ' (from ' + e0 + ')<extra></extra>';
+      }
     }
     traces.push(arrow);
   });
@@ -218,6 +246,7 @@ function drawOne(p, pan, c) {
     var dot = document.createElementNS(NS, 'circle');
     dot.setAttribute('cx', q[0]); dot.setAttribute('cy', q[1]); dot.setAttribute('r', 3.5);
     dot.setAttribute('fill', c);
+    if (i < p.n0) dot.setAttribute('opacity', 0.4);
     hlLayer.appendChild(dot);
   }
   var path = document.createElementNS(NS, 'path');
@@ -339,15 +368,15 @@ def _clean(values):
 
 
 def trend_arrows_fig(series, x_opts, y_opts, x_default=None, y_default=None, *, title,
-                     start_year=None, min_points=3, x_fmt=".1f", y_fmt=".1f", x_suffix="",
+                     start_year=START_YEAR, min_points=3, x_fmt=".1f", y_fmt=".1f", x_suffix="",
                      y_suffix="", legend="group", layout=None, panels=None, cols=2, equal=False,
                      y_log=False, spacing=(0.07, 0.28), ratio_fan=None):
     """(figure, post_script) for a trend-arrow chart; pass both to write_html, or use
     write_trend_arrows.
 
     x_opts / y_opts: {option key: axis title}. x_default / y_default: the starting options
-    (default: the first). start_year: years before it are drawn fainter and not fitted
-    (default: fit every year). min_points: fewest fitted years needed for an arrow.
+    (default: the first). start_year: years before it are drawn fainter, with their own light
+    line, and are not part of the arrow (default 2010, AGENTS.md; None: fit every year). min_points: fewest fitted years needed for an arrow.
     legend: "group" or "series" (see the module docstring).
     layout: extra fig.update_layout arguments (e.g. legend placement).
     panels: instead of dropdowns, a grid of subplots, one per {"x": x key, "y": y key,
