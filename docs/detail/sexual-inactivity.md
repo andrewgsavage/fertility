@@ -1,4 +1,4 @@
-# Sexual inactivity
+# Sexual inactivity rates
 
 Surveys on sex are sporadic. In general they show the following trends since the early 2010s:
 

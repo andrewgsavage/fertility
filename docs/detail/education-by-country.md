@@ -38,7 +38,7 @@ In rich countries, mostly not.
 - Below 25, rates fell sharply among women without a degree, who have most of the births at that age.
 - In Korea, Mexico and Brazil the fall was also largest among graduates, whereas in lower-income countries and Uruguay it was largest among the least educated.
 
-Annual rates and completed family size give different answers. Graduates have their children later, so a delay shows up first as a fall in their annual rates. In the Nordic countries completed family size is falling most among the least educated, because more of them stay childless (see [Nordic register studies](#nordic-register-studies) and [Childlessness by education](education-childlessness.md)).
+Annual rates and completed family size give different answers. Graduates have their children later, so a delay shows up first as a fall in their annual rates. In the Nordic countries completed family size is falling most among the least educated, because more of them stay childless (see [Nordic register studies](#nordic-register-studies) and [Childlessness rates by education](education-childlessness.md)).
 
 ### United States, since 2010
 

@@ -1,11 +1,10 @@
-# Family size
+# Family size ideals and intentions
 
-How many children people have and want.
+How many children people want.
 
 ```{toctree}
 :maxdepth: 1
 
-../one-and-done
 ../ideal-family-size-young-adults
 ../ideal-family-size-over-35
 ```

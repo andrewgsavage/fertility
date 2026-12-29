@@ -13,7 +13,7 @@ Coupling sources with finer age detail than ILOSTAT's 10-year bands, not yet add
 | [EU-LFS microdata](https://ec.europa.eu/eurostat/web/microdata/european-union-labour-force-survey) | 5-year | Annual | Yes, via household relationships | Research application to Eurostat |
 | [UK Data Service](https://ukdataservice.ac.uk/): UK Household Longitudinal Study, Family Resources Survey (the FT's UK sources) | Single year | Annual | Yes | Free registration |
 
-UN World Marriage Data is already used on [More coupling charts](../detail/more-coupling-charts.md) (5-year bands, census and survey years). Census shares by 5-year age for Canada, Japan and South Korea are on [Coupling](../background/coupling.md).
+UN World Marriage Data is already used on [More coupling rate charts](../detail/more-coupling-charts.md) (5-year bands, census and survey years). Census shares by 5-year age for Canada, Japan and South Korea are on [Coupling](../background/coupling.md).
 
 Sources of % of women with a child by age, for countries with coupling data but no HFD parity data, not yet added:
 

@@ -9,7 +9,7 @@ Finland's total fertility rate (TFR) fell from 1.87 in 2010 to 1.35 in 2019, wel
 Birth rates fell most among young women: by more than half at ages 20–24, by about 40% at 25–29 and by a fifth at 30–34, with little change at 35–39. All birth orders fell, and later births fell more than first births. [Second-birth rates among mothers](../background/first-vs-second-birth.md) declined too, which is unusual, so this is not only a matter of fewer women starting a family.
 
 - Delay appears to be turning into childlessness. The share of women [childless at 35](../background/fewer-or-smaller-families.md) rose from 28% to 37%, and the [chance that a childless woman of 25 becomes a mother](../hfd/motherhood-probability.md) fell from 71% in 2005 to 59%.
-- Fewer couples explain up to about 40% of the fall and [fewer births per couple](../factors/couples-vs-births-per-couple.md) the rest. First-marriage rates have roughly halved, but nearly half of births are now outside marriage, so this says less about couples than it once did.
+- Fewer couples explain up to about 40% of the fall and [fewer births per couple](../detail/couples-vs-births-per-couple.md) the rest. First-marriage rates have roughly halved, but nearly half of births are now outside marriage, so this says less about couples than it once did.
 - Until 2019 fertility fell by about a third at every level of education. Since then it has partly recovered among women with a master's degree, to 1.8, and kept falling among those with only basic education, to 0.9.
 
 Finland's decline therefore combines later births, more childlessness and smaller families, and it is now deepest among the least educated.

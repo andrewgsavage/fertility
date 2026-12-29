@@ -1,4 +1,4 @@
-# More coupling charts
+# More coupling rate charts
 
 ```{warning}
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
@@ -66,7 +66,7 @@ From [Partnership formation](../factors/partnership-formation.md).
 :::{tab-item} Notes
 
 ```{note}
-Coupling from UN World Marriage Data 2019 ([Coupling over time](coupling-trends.md), women); first-birth rates from the Human Fertility Database, pooled over the chosen single ages with childless-women exposures as weights. Countries: Austria, Belarus, Bulgaria, Canada, Chile, Czechia, Denmark, Estonia, Hungary, Japan, S Korea, Lithuania, Norway, Poland, Russia, Sweden, Ukraine. Finland, Iceland, Ireland and Taiwan have UN and HFD data but fewer than two years in common.
+Coupling from UN World Marriage Data 2019 ([Coupling rates over time](coupling-trends.md), women); first-birth rates from the Human Fertility Database, pooled over the chosen single ages with childless-women exposures as weights. Countries: Austria, Belarus, Bulgaria, Canada, Chile, Czechia, Denmark, Estonia, Hungary, Japan, S Korea, Lithuania, Norway, Poland, Russia, Sweden, Ukraine. Finland, Iceland, Ireland and Taiwan have UN and HFD data but fewer than two years in common.
 
 Coupling from the UN series, women married or in a union, by 5-year age group, against first births per childless woman. 17 countries; one point per census or survey year, so most lines have 3–6 points. Each arrow is a country's straight-line trend from its first to its latest year, labelled with its country code; faint points are every year. The y dropdown also offers the share of women with a child by 25, 30, 35 or 40.
 ```
@@ -113,7 +113,7 @@ The full versions of the charts on [Coupling](../background/coupling.md), which 
 | UK | FT, both sexes, 25–34; births England and Wales | 1992–2019 |
 
 ```{note}
-First births per childless woman from the [Human Fertility Database](https://www.humanfertility.org/) (conditional fertility rates `mi`, pooled over the chosen ages with childless-women exposures `exposRRpa` as weights; % with a child = 100 minus childless women's share of all female exposure at that age and year, from `exposRRpa`). UK % with a child is England and Wales: ONS [fertility for those born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), table 3 from age 20 and table 2 (to the nearest percentage point) at 16–19, averaged over single ages without population weights. Coupling from ILOSTAT where it records cohabitation, from the national sources on [Coupling over time](coupling-trends.md) for Denmark, Finland, the Netherlands and the US, otherwise from the FT. HFD countries with no coupling series (e.g. France, Germany, Sweden) are left out. % with a child follows the same birth cohorts two years on: women at the coupling ages plus 2, two years after the coupling year (childless and all women's exposures summed over those ages), plotted at the coupling year, so the last two coupling years have no value.
+First births per childless woman from the [Human Fertility Database](https://www.humanfertility.org/) (conditional fertility rates `mi`, pooled over the chosen ages with childless-women exposures `exposRRpa` as weights; % with a child = 100 minus childless women's share of all female exposure at that age and year, from `exposRRpa`). UK % with a child is England and Wales: ONS [fertility for those born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), table 3 from age 20 and table 2 (to the nearest percentage point) at 16–19, averaged over single ages without population weights. Coupling from ILOSTAT where it records cohabitation, from the national sources on [Coupling rates over time](coupling-trends.md) for Denmark, Finland, the Netherlands and the US, otherwise from the FT. HFD countries with no coupling series (e.g. France, Germany, Sweden) are left out. % with a child follows the same birth cohorts two years on: women at the coupling ages plus 2, two years after the coupling year (childless and all women's exposures summed over those ages), plotted at the coupling year, so the last two coupling years have no value.
 ```
 
 :::
@@ -147,7 +147,7 @@ First births per childless woman from the [Human Fertility Database](https://www
 :::{tab-item} Notes
 
 ```{note}
-Couples: women living with a spouse or partner (married, registered or cohabiting) over all women of that age, from national registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) (Netherlands), Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) over [BEFOLK1](https://www.statbank.dk/BEFOLK1), Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/); US Census Bureau [Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html) (CPS ASEC), which gives only 18–24 and 25–34. % with a child: 100 minus childless women's share of all women at that age and year, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`), pooled over the same ages for the US. More by age and year on [Coupling over time](coupling-trends.md).
+Couples: women living with a spouse or partner (married, registered or cohabiting) over all women of that age, from national registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) (Netherlands), Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) over [BEFOLK1](https://www.statbank.dk/BEFOLK1), Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/); US Census Bureau [Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html) (CPS ASEC), which gives only 18–24 and 25–34. % with a child: 100 minus childless women's share of all women at that age and year, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`), pooled over the same ages for the US. More by age and year on [Coupling rates over time](coupling-trends.md).
 ```
 
 :::
@@ -177,7 +177,7 @@ Couples: women living with a spouse or partner (married, registered or cohabitin
 :::{tab-item} Notes
 
 ```{note}
-Coupling from UN World Marriage Data 2019 ([Coupling over time](coupling-trends.md), women married or in a union), one point per census or survey year; the same countries and coupling series as on [Coupling by 5-year age against first-birth rates](#coupling-un-first-birth). % with a child at single ages from the [Human Fertility Database](https://www.humanfertility.org/) (100 minus childless women's share of all female exposure at that age and year, from `exposRRpa`). End-of-range ratios divide % with a child by the end age by the coupling share averaged over the whole age range, youngest ages included, so they run above the middle-of-range ratios even if every mother is in a couple.
+Coupling from UN World Marriage Data 2019 ([Coupling rates over time](coupling-trends.md), women married or in a union), one point per census or survey year; the same countries and coupling series as on [Coupling by 5-year age against first-birth rates](#coupling-un-first-birth). % with a child at single ages from the [Human Fertility Database](https://www.humanfertility.org/) (100 minus childless women's share of all female exposure at that age and year, from `exposRRpa`). End-of-range ratios divide % with a child by the end age by the coupling share averaged over the whole age range, youngest ages included, so they run above the middle-of-range ratios even if every mother is in a couple.
 ```
 
 :::
@@ -207,7 +207,7 @@ Coupling from UN World Marriage Data 2019 ([Coupling over time](coupling-trends.
 :::{tab-item} Notes
 
 ```{note}
-\% with a child from the [DHS Program API](https://api.dhsprogram.com/) (indicator `FE_CEBA_W_CH0`, women with no children ever born, by 5-year age group), DHS surveys of all women only. Coupling from UN World Marriage Data 2019 ([Coupling over time](coupling-trends.md), women married or in a union), one point per survey year, usually from the same DHS survey. 30 countries with at least two such years.
+\% with a child from the [DHS Program API](https://api.dhsprogram.com/) (indicator `FE_CEBA_W_CH0`, women with no children ever born, by 5-year age group), DHS surveys of all women only. Coupling from UN World Marriage Data 2019 ([Coupling rates over time](coupling-trends.md), women married or in a union), one point per survey year, usually from the same DHS survey. 30 countries with at least two such years.
 
 \% with a child from [Demographic and Health Surveys](https://dhsprogram.com/) (DHS), by 5-year age group, for countries not in the Human Fertility Database. Each arrow is a country's straight-line trend from its first to its latest survey year.
 ```
@@ -243,7 +243,7 @@ Coupling from UN World Marriage Data 2019 ([Coupling over time](coupling-trends.
 :::{tab-item} Notes
 
 ```{note}
-\% with a child from the [DHS Program API](https://api.dhsprogram.com/) (indicator `FE_CEBA_W_CH0`, women with no children ever born, by 5-year age group), DHS surveys of all women only; surveys of ever-married women (most of Egypt, Jordan, Pakistan and Bangladesh) are left out. HFD rows: childless women's share of all women in the age group, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`). Coupling from ILOSTAT (women) for 14 DHS countries, FT (both sexes, 25–34) for Angola, Cambodia, Ghana, India, Kenya and Nigeria; UN tab: UN World Marriage Data ([Coupling over time](coupling-trends.md)), 30 DHS countries, one point per survey year, usually from the same DHS survey.
+\% with a child from the [DHS Program API](https://api.dhsprogram.com/) (indicator `FE_CEBA_W_CH0`, women with no children ever born, by 5-year age group), DHS surveys of all women only; surveys of ever-married women (most of Egypt, Jordan, Pakistan and Bangladesh) are left out. HFD rows: childless women's share of all women in the age group, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`). Coupling from ILOSTAT (women) for 14 DHS countries, FT (both sexes, 25–34) for Angola, Cambodia, Ghana, India, Kenya and Nigeria; UN tab: UN World Marriage Data ([Coupling rates over time](coupling-trends.md)), 30 DHS countries, one point per survey year, usually from the same DHS survey.
 ```
 :::
 

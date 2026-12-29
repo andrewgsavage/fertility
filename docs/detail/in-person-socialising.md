@@ -215,6 +215,12 @@ Ball and colleagues: abstract only, because the publisher's page could not be op
 ```
 :::
 
+:::{tab-item} Friends, partner, alone (log)
+```{raw} html
+<iframe src="../_static/time_use/atus_who_by_age_log.html" style="width: 100%; height: 540px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} Friends, with or without a partner
 ```{raw} html
 <iframe src="../_static/time_use/atus_friends_by_partner.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
@@ -296,6 +302,8 @@ Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/) 
 Minutes on the diary day when someone was present, during any activity, so time with friends also counts meals, sport or watching television together. One hour can count towards both friends and a partner. Sleep, personal care, paid work and classes are left out: who was present is not asked for the first two, was asked for work only from 2010, and for classes only until 2005. Time alone is therefore lower than in the published figures in the next section, which include work. With classes included, the totals match the survey's own time-with-friends variable for more than 99% of respondents.
 
 A partner is a husband, wife or unmarried partner in the same household. Boyfriends and girlfriends who live elsewhere have no category of their own, and may be recorded as friends.
+
+By age, dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), fitted separately before and after 2020. With only five years after 2020, that part of the line still follows single years closely. On the log scale the line is fitted to the logs, every panel covers the same ratio from bottom to top, and people aged 15–19 are left out of the partner panel because almost none live with one.
 
 Bars are 95% intervals that ignore the survey's design, so the true ones are probably wider. Single years are noisy, above all in recent years, when the samples are smaller. The tables pool several years.
 ```
@@ -681,9 +689,9 @@ Births fell mostly for other reasons. From 2015 to 2024, about two-thirds to thr
 
 ## The births that disappeared were mostly unplanned
 
-Among US women under 25, most of the fall in births between 2003–09 and 2012–18 was in [births the mother had not wanted at the time](../factors/us-unintended-births.md). There were fewer unplanned pregnancies, not more abortions. At 25–29 it was births that had been wanted that fell.
+Among US women under 25, most of the fall in births between 2003–09 and 2012–18 was in [births the mother had not wanted at the time](us-unintended-births.md). There were fewer unplanned pregnancies, not more abortions. At 25–29 it was births that had been wanted that fell.
 
-This fits a generation that spends less time together: with fewer dates and short relationships there are fewer chances of an unplanned pregnancy, whatever people want in the long run. The obvious explanations do not account for the fall. Under 25, [fewer women having sex and better contraception](../factors/us-unintended-births.md#does-sex-and-contraception-explain-the-fall-in-unintended-births), as surveys measure them, explain only a small part of it. In many countries births have fallen [much more than the share of young people who are sexually active](../background/sex-vs-births.md). Those comparisons leave out how often people have sex and how many short relationships they have, and both could fall when people meet less. That is an inference, not a finding: no study found here follows the same people from less time with friends to fewer pregnancies.
+This fits a generation that spends less time together: with fewer dates and short relationships there are fewer chances of an unplanned pregnancy, whatever people want in the long run. The obvious explanations do not account for the fall. Under 25, [fewer women having sex and better contraception](us-unintended-births.md#does-sex-and-contraception-explain-the-fall-in-unintended-births), as surveys measure them, explain only a small part of it. In many countries births have fallen [much more than the share of young people who are sexually active](../background/sex-vs-births.md). Those comparisons leave out how often people have sex and how many short relationships they have, and both could fall when people meet less. That is an inference, not a finding: no study found here follows the same people from less time with friends to fewer pregnancies.
 
 ## How much can it explain?
 
@@ -739,7 +747,7 @@ Daily meeting: as in the Europe chart. Births per woman at 20–29: sum of singl
 
 Across Europe, countries where young people stopped meeting daily also tended to have larger falls in births at 20–29. The link is moderate and depends on the years chosen: it is absent for 2006–2015. It cannot show which caused which, because couples and parents also see friends less.
 
-The test is still to come. If the generations born after 2000 reach their late twenties with fewer couples and do not catch up on births, the collapse in teenagers' social lives will have mattered far more than it appears to now. As dating fell, fewer 12th graders also came to [expect marriage and children](marriage-and-children-expectations.md), girls especially.
+The test is still to come. If the generations born after 2000 reach their late twenties with fewer couples and do not catch up on births, the collapse in teenagers' social lives will have mattered far more than it appears to now. As dating fell, fewer 12th graders also came to [expect marriage and children](wanting-to-marry.md#us-teenagers-marriage-and-children), girls especially.
 
 ## Monitoring the Future studies
 

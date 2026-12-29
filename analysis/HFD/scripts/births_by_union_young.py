@@ -24,7 +24,7 @@ from common.plotting import write_html
 
 OUT = outputs_dir("HFD")
 COLS = ["women", "coupled", "births_coupled", "births_uncoupled"]
-# Base and end years of the split, as on docs/factors/couples-vs-births-per-couple.md.
+# Base and end years of the split, as on docs/detail/couples-vs-births-per-couple.md.
 SPLIT_YEARS = {"US": (2008, 2024), "England and Wales": (2010, 2024)}
 COLORS = {"US, 20-24": "#7570b3", "US, 25-29": "#1b9e77", "England and Wales, 15-29": "#d95f02"}
 PANELS = [("c", "% of women in a couple"), ("f", "Births per 1,000 women"),

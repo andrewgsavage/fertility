@@ -1,4 +1,4 @@
-# Coupling by employment status
+# Coupling rates by employment status
 
 ```{warning}
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
@@ -117,4 +117,4 @@ Women aged 25–34 saw falls mostly among those not in paid work and those worki
 
 ## What this shows
 
-Coupling fell across the board, so men's weak economic position is not enough to explain the fall. Men out of work or on low earnings have always been much less often in a couple, and in Europe that gap widened. Marriage in Japan also fell on low and middle incomes alike, though furthest on low ones: see [Coupling by income](coupling-by-income.md). It is not clear whether a job makes a man more likely to find a partner or a partner makes him more likely to work.
+Coupling fell across the board, so men's weak economic position is not enough to explain the fall. Men out of work or on low earnings have always been much less often in a couple, and in Europe that gap widened. Marriage in Japan also fell on low and middle incomes alike, though furthest on low ones: see [Coupling rates by income](coupling-by-income.md). It is not clear whether a job makes a man more likely to find a partner or a partner makes him more likely to work.
