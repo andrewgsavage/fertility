@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If women hold most degrees and still prefer partners with at least their own education, single graduate women and single men without degrees should build up on opposite sides of the market. In the US the opposite has happened: there are fewer single men without a degree for each single graduate woman than in 2008, and the couples that form more often have a more educated woman.
+More women than men have degrees. If women still prefer partners with at least their own education, there should be increasing numbers of single graduate women and single men without degrees. In the US the opposite has happened. There are fewer single men without a degree for each single graduate woman than in 2008, and more couples have a more educated woman.
 
 Background is on [Educational sorting of couples](education-sorting.md), [Left-behind young men](../factors/left-behind-young-men.md) and the [assortative mating literature](assortative-mating-and-fertility.md).
 
@@ -81,7 +81,7 @@ Single: not living with a spouse or cohabiting partner, so includes people livin
 
 The number of single graduate women grew much faster than the number of single men without a degree, so the ratio fell. Among graduates, single women slightly outnumber single men, with no trend.
 
-The surplus of single men is among those without a degree, and it is growing because there are fewer single women without a degree for each of them. This suggests a widening shortage of partners for men without degrees, not a growing pool of less educated men for each graduate woman.
+The surplus of single men is among those without a degree, and it is growing because there are fewer single women without a degree for each of them. This suggests a growing shortage of partners for men without degrees.
 
 ## Europe and England & Wales, 2021
 
@@ -124,4 +124,4 @@ Men with the lowest education rarely outnumber single graduate women. In most co
 
 ## What this does and does not show
 
-There are fewer graduate men than graduate women among singles, so a preference for a partner with a degree could leave some women without one. In the US, though, it does not explain the fall in coupling since 2008. The ratio among singles can't settle this alone, because it depends on who has already paired. But among everyone aged 25–39, in a couple or not, there are as many graduate men for each graduate woman as in 2008, and coupling fell about twice as much among women without a degree, for whom men became more plentiful. The shortage is real and older than 2008, so it may hold coupling down without explaining the change. The European figures are one census year, and counts of singles do not show who is looking for a partner, or matches that did not happen; counterfactual studies are in the [literature review](assortative-mating-and-fertility.md) (section 2).
+There are fewer graduate men than graduate women among singles, so a preference for a partner with a degree could leave some women without one. However, this does not explain the fall in coupling in the US since 2008. Among everyone aged 25–39, in a couple or not, there are as many graduate men for each graduate woman as in 2008. Coupling fell about twice as much among women without a degree, for whom men became more plentiful. The shortage existed before 2008, so it may lower coupling without explaining the change. The European figures are one census year, and counts of singles do not show who is looking for a partner, or matches that did not happen. Counterfactual studies are in the [literature review](assortative-mating-and-fertility.md) (section 2).

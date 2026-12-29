@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fertility fell after 2010 in many rich countries at once, and rose in a few. A factor that explains the shared fall should have moved towards fewer births where fewer women were having children, and not where that held or rose. Few do: across 68 countries fewer women formed couples and fewer couples had a child, while economic conditions and childcare mostly improved. Second births and abortions of later pregnancies are on [Second Births by Country](second-births-by-country.md) and the full [country comparison](country-comparison.md).
+Fertility fell after 2010 in many rich countries at once, and rose in a few. A factor that explains the shared decline should have changed in the countries where fewer women were having children, and not where fertility was stable or rose. Few factors did. Across 68 countries fewer women formed couples and fewer couples had a child, while economic conditions and childcare mostly improved. Second births and abortions of later pregnancies are on [Second Births by Country](second-births-by-country.md) and the full [country comparison](country-comparison.md).
 
 ::::{tab-set}
 
@@ -49,18 +49,18 @@ A factor that drives the shared fall would show orange on the left and neutral o
 
 ## What the matrix shows
 
-Fewer women had a child at every age to 40 in the typical country, and the gap is largest at 30. By 40 it is less than half that, so part of the fall is births coming later. First-birth rates fell most at the youngest ages and rose at 35–39. This is seen in almost all countries with data; the exceptions are Czechia, Hungary, Romania and Slovakia, which were recovering from earlier postponement.
+Fewer women had a child at every age to 40 in the typical country, and the fall is largest at 30. By 40 it is less than half that, so part of the decline is births happening later. First-birth rates fell most at the youngest ages and rose at 35–39. This is seen in almost all countries with data. The exceptions are Czechia, Hungary, Romania and Slovakia, which were recovering from earlier postponement.
 
-Two parts of the path to a first birth changed:
+Both coupling and first births among couples declined:
 
-- Fewer young women are in a couple, in almost all countries with data. The fall shrinks with age and is small by the late 30s. It was already under way before 2011.
-- Fewer couples have a child by a given age, in most countries. Before 2011 this ratio did not fall, so it is what changed after 2010.
+- Fewer young women are in a couple, in almost all countries with data. The decline reduces with age and is small by the late 30s. It began before 2011.
+- Fewer couples have a child by a given age, in most countries. Before 2011 this ratio did not fall, so this trend is new since 2010.
 
-More young women lived with their parents where fertility fell, and changed little elsewhere. Whether they stayed home because they had no partner, or did not partner because they stayed home, can't be told from this data. Living alone does not separate falling countries from the rest, and women left home only slightly later.
+More young women lived with their parents where fertility fell, while there was little change in other countries. It is not clear whether they stayed home because they had no partner, or did not partner because they stayed home. Living alone does not follow the same trend as fertility, and women left home only slightly later.
 
-Abortions do not explain the fall in most countries, as abortions and births fell together among young women. A first pregnancy at 25 and over was about as likely to be kept in 2019 as in 2010. At 20–24 abortions per first birth rose in the falling countries with data, so there abortion is part of the fall, although fewer pregnancies are most of it ([Abortions and Births by Age](../background/abortion-by-age.md#what-these-show)). The UK is different, with abortion rates rising at 25 and over and, after 2019, in the early 20s too.
+Abortions do not explain the decline in most countries, as abortions and births fell together among young women. A first pregnancy at 25 and over was about as likely to be kept in 2019 as in 2010. At 20–24 abortions per first birth rose in the countries with data where fertility fell. Abortion therefore explains part of the decline at that age, although fewer pregnancies explain most of it ([Abortions and Births by Age](../background/abortion-by-age.md#what-these-show)). The UK is different, with abortion rates rising at 25 and over and, after 2019, in the early 20s too.
 
-The proposed economic factors mostly moved the wrong way to explain a fall. Youth unemployment fell and childcare expanded in most falling countries, and house prices and temporary contracts have a weak relation to the fall. Mobile internet and degrees rose everywhere, so the timing fits, but they rose more where fertility fell least.
+Economic conditions mostly improved, so they do not explain the decline. Youth unemployment fell and childcare expanded in most countries where fertility fell, and house prices and temporary contracts have a weak correlation with the decline. Mobile internet and degrees rose everywhere, at the same time as fertility fell, but they rose more where fertility fell least.
 
 **Fertility fell through fewer young couples and fewer of them having a first child. Of the factors with data, few besides living with parents moved more in the countries where it fell.**
 

@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-A rising abortion share means more pregnancies end in abortion rather than a birth. It doesn't show that access caused fewer births, since the same choice could otherwise have been made through contraception.
+A rising abortion share means more pregnancies end in abortion rather than a birth. This may not mean that abortion caused fewer births, since women could have avoided the same births through contraception.
 
 ::::{tab-set}
 
@@ -38,7 +38,7 @@ Abortions as a share of births + abortions; miscarriages aren't counted. Eurosta
 
 ::::
 
-Since 2010 the share has risen in England & Wales and Spain, and since 2015 in France, while in Italy, Germany and Finland it has been flat or falling. Fertility fell in all of them. In Central and Eastern Europe it has fallen steeply since 1990 as contraception replaced abortion. Poland records almost no abortions, as it is almost entirely illegal, yet its fertility is now among the lowest in Europe.
+Since 2010 the share has risen in England & Wales and Spain, and since 2015 in France, while in Italy, Germany and Finland it has been stable or falling. Fertility fell in all of these countries, so there is no common trend. In Central and Eastern Europe the share has fallen steeply since 1990 as contraception replaced abortion. Poland records almost no abortions, as it is almost entirely illegal, yet its fertility is now among the lowest in Europe.
 
 ## England & Wales by age
 
@@ -68,6 +68,6 @@ Since 2010 the share has risen in England & Wales and Spain, and since 2015 in F
 
 ::::
 
-The share rose at every age in England & Wales, and by 2022 nearly half of pregnancies at 20–24 ended in abortion. A growing share of abortions are to women who already have a child, so the rise is not only among the childless. This makes abortion an important part of the UK fall ([Fewer Pregnancies or More Abortions](young-pregnancies.md)).
+The share rose at every age in England & Wales, and by 2022 nearly half of pregnancies at 20–24 ended in abortion. A growing share of abortions are to women who already have a child. This makes abortion an important part of the UK decline.
 
 Other countries are on [Abortions and Births by Age](../background/abortion-by-age.md), and the split between fewer pregnancies and more abortions is on [Fewer Pregnancies or More Abortions](young-pregnancies.md).

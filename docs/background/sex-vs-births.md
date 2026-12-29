@@ -4,14 +4,14 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Births fell faster where and when sexual activity fell faster, but generally by more than fewer sexually active people could explain. Since about 2009 the typical fall in births is over twice the fall in the share of young people who are sexually active, and in the US births fell first. Sexual activity itself is on [Sexual inactivity rates](../detail/sexual-inactivity.md).
+Births fell faster where and when sexual activity fell faster. However, births generally fell by more than fewer sexually active people could explain. Since about 2009 the typical fall in births is over twice the fall in the share of young people who are sexually active, and in the US births fell first. Trends in sexual activity itself are on [Sexual inactivity rates](../detail/sexual-inactivity.md).
 
-- Much of the link is shared timing, as both fell faster after 2010.
-- Under 20, countries where fewer girls had sex had larger falls in births up to 2014, but not since, when births fell fastest ([Under 20](#under-20)).
-- Following the same cohorts to 20–24 gives a link in one dataset and not in others.
-- Counting abortions as well as births does not strengthen the link.
+- Much of the correlation is a result of both falling faster after 2010.
+- Under 20, countries where fewer girls had sex had larger falls in births up to 2014. This trend has not continued since, when births fell fastest ([Under 20](#under-20)).
+- Following the same cohorts to 20–24 shows a correlation in one dataset, but not in the others.
+- Counting abortions as well as births does not make the correlation stronger.
 
-**Less sex may have contributed to fewer young births. In age bands reaching 20 and over, the fall in the share active could account for less than half of the fall in births in almost all series. Under 20 no general answer holds, because the most it could account for runs from a tenth of the fall to all of it.** Less frequent sex among those still active isn't counted.
+**Less sex may have contributed to fewer young births. In age bands reaching 20 and over, the fall in the share active could account for less than half of the fall in births in almost all series. Under 20 the most it could account for varies from a tenth of the fall to all of it.** Less frequent sex among those still active isn't counted.
 
 ## Between rounds of the same survey
 
@@ -182,11 +182,11 @@ Correlation of yearly percentage changes 0.55 (95% interval 0.37 to 0.72), 48 st
 
 ::::
 
-A faster fall in sex goes with a faster fall in births between survey rounds, and this holds when any one series is left out. However, both sped up after 2010. With a common trend removed the link is weaker and no longer clear, and births at 30–34 over the same years show a similar link, so some of it is whatever lowered births at all ages. It is not clear which fell first.
+Between survey rounds, births fell faster when sexual activity fell faster, and this is seen when any one series is left out. However, both declined faster after 2010. When a common trend is removed the correlation is weaker and no longer clear. Births at 30–34 over the same years show a similar correlation, which suggests part of it comes from factors that lowered births at all ages. It is not clear which fell first.
 
-Births fell more than the share active in almost every series. If nothing else changed, and those no longer active would have had births at the average rate, less sex would cut births by the fall in the share active, so fewer births per active woman account for the rest. Germany at 17–20 is the only series with a clear fall in births where sex fell further. Among teenagers in the Netherlands, Germany and South Korea, and at 20–24 in Japan, it fell more than half as far as births.
+Births fell more than the share active in almost every series. If nothing else changed, and those no longer active would have had births at the average rate, births would fall by the same percentage as the share active. Fewer births per active woman account for the rest. Germany at 17–20 is the only series with a clear fall in births where sexual activity fell further. Among teenagers in the Netherlands, Germany and South Korea, and at 20–24 in Japan, sexual activity fell more than half as far as births.
 
-Over longer spans sex fell even less relative to births, because births were falling before sex was. For example, French births at 18–29 fell 38% from 1992 to 2023 while the share active fell 5%.
+Over longer periods sexual activity fell even less relative to births, because births were falling before sexual activity was. For example, French births at 18–29 fell 38% from 1992 to 2023 while the share active fell 5%.
 
 ## Under 20
 
@@ -266,9 +266,9 @@ HBSC: 2006–2014, 28 countries, girls' sex by 15 −4.8 points and births −22
 
 ::::
 
-Across countries the link at 15–19 was strong before 2014 and absent since. The fall in births then doubled in speed while the fall in sex halved. Part of the earlier link is a difference between Western countries, where both fell, and Eastern ones, and part is seen in births at 30–34 too, so isn't about teenagers.
+Across countries the correlation at 15–19 was strong before 2014 and has been absent since, as the decline in births doubled in speed while the decline in sexual activity halved. Part of the earlier correlation is a difference between Western countries, where both fell, and Eastern ones. Part of it is also seen in births at 30–34, so isn't specific to teenagers.
 
-National surveys show a link between steps, but little of it remains once shared timing is removed, and the series where sex fell faster aren't the ones where births fell faster. Births under 20 fell about twice as much as the share active in the typical series.
+National surveys show a correlation between survey rounds, but little of it remains once shared timing is removed. The series where sexual activity fell faster aren't the ones where births fell faster. Births under 20 fell about twice as much as the share active in the typical series.
 
 ## Timing
 
@@ -335,7 +335,7 @@ US: levels 0.91, detrended 0.69, changes 0.43 (−0.02 to 0.72); births −8.8% 
 
 ::::
 
-In the US and Finland the series fall together, so they correlate strongly, as any two falling series do. Tests that remove the trend are weaker. US births fell as fast while sex was flat as they did once sex started to fall, so less sex did not speed up the fall. In Finland births fell much faster in the last step, when sex fell too, which fits a link but is a single step.
+In the US and Finland both series fall together, so they correlate strongly, as any two falling series do. The correlation is weaker once the trend is removed. In the US births fell as fast while sexual activity was stable as they did once it started to decline, so less sex did not speed up the decline in births. In Finland births fell much faster in the last step, when sexual activity fell too. This is consistent with a link but is a single step.
 
 ## Following cohorts to 20–24
 
@@ -398,9 +398,9 @@ r 0.46 (0.22 to 0.63) at seven years, −0.04 two years before to 0.48 at eight;
 
 ::::
 
-Births at 20–24 are related to girls' sex by 15 seven years earlier across countries. Births to other girls and at older ages show a weaker version of the same link, so something that moves a whole country's births is part of it. In the West alone the link is weaker, and boys' sex shows little.
+Across countries, births at 20–24 correlate with the share of girls who had sex by 15 seven years earlier. Births to other girls and at older ages show a weaker version of the same correlation, so part of it comes from factors that affect a whole country's births. In Western countries alone the correlation is weaker, and there is little correlation with boys' sexual activity.
 
-At the size of this link, less sex among these cohorts would account for at most about 8 of the 21 points that births at 20–24 fell, and about half that once births at 30–34 are used as a comparison.
+If this correlation is causal, less sex among these cohorts would account for at most about 8 of the 21 points that births at 20–24 fell, and about half that once births at 30–34 are used as a comparison.
 
 ### National school surveys
 
@@ -441,7 +441,7 @@ Detrended: US 0.11, Finnish groups −0.10 to 0.03, Finnish vocational −0.57, 
 
 ::::
 
-National surveys, which compare a country with itself, don't reproduce the link. Once the trend is removed, sex in the teens has little or an opposite relation to births at 20–24. In the US the fall in births came before the fall in sex.
+National surveys, which compare a country with itself, don't show this correlation. Once the trend is removed, sexual activity in the teens has little or an opposite relation to births at 20–24. In the US births fell before sexual activity did.
 
 ### US birth cohorts
 
@@ -480,7 +480,7 @@ US birth cohorts are the exception: the share who had started having sex follows
 
 ## Where abortion matters
 
-Less sex should lower births and abortions together, so births plus abortions should track it more closely than births alone. They don't. Abortions do change the size of the fall in two countries:
+If less sex caused fewer pregnancies, births and abortions should fall together, so births plus abortions should correlate better with sexual activity than births alone. This is not seen in the data. Abortions do change the size of the fall in two countries:
 
 | | Births | Births + abortions | Abortion share of pregnancies | Share active |
 |---|--:|--:|--:|--:|
@@ -493,12 +493,12 @@ Births and abortions: sources as on [Fewer Pregnancies or More Abortions](../det
 Correlation with abortions added 0.27 and without 0.45 on 25 survey steps; HBSC cohorts (20 countries) 0.27 and 0.41; the intervals overlap. England & Wales: less sex alone −23%, abortion share alone −29%, births −51%; births −5.8% a year, births plus abortions −2.9%, sex −2.2%, from two surveys. Goodreau et al.: 496,200 of 615,400 pregnancies averted by later first sex, 40,700 by contraception.
 ```
 
-In England & Wales the higher abortion share alone would have cut births by more than less sex would. In Norway births plus abortions were flat, so the whole fall in births is the abortion share.
+In England & Wales the higher abortion share alone would have reduced births by more than less sex would. In Norway births plus abortions were stable, so the whole fall in births comes from the higher abortion share.
 
 ## What other studies find
 
-Two US studies disagree, partly because of the years they cover. [Lindberg et al. 2016](https://doi.org/10.1016/j.jadohealth.2016.06.024) attribute the whole fall in teenage pregnancy risk in 2007–2012 to better contraception and none to less sex, which agrees with the timing above. [Goodreau et al. 2022](https://doi.org/10.1016/j.jpag.2022.07.008) model later first sex as the largest part in 2007–2017, when sex had begun to fall, although their model did not reproduce the observed fall in births.
+Two US studies disagree, partly because they cover different years. [Lindberg et al. 2016](https://doi.org/10.1016/j.jadohealth.2016.06.024) attribute the whole fall in teenage pregnancy risk in 2007–2012 to better contraception and none to less sex, which agrees with the timing above. [Goodreau et al. 2022](https://doi.org/10.1016/j.jpag.2022.07.008) model later first sex as the largest part in 2007–2017, when sexual activity had begun to fall. However, their model did not reproduce the observed fall in births.
 
 ## How far to trust it
 
-The sex figures are the weak part, as there are few rounds and behaviour is self-reported. Errors in them hide correlations, so a missing correlation says less than the sizes and the timing do. Contraception isn't measured, so fewer births per active woman may be contraception, abortion or less frequent sex.
+The data on sexual activity has few survey rounds and is self-reported. Errors in it hide correlations, so the sizes and timing of the declines are more reliable than a missing correlation. Contraception isn't measured, so fewer births per active woman may be a result of contraception, abortion or less frequent sex.

@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-First birth rates fell at every age in the US between 2016 and 2024. Births from assisted reproductive technology (ART, mainly IVF) rose, but only offset a small part of the fall, and only for women over 30. Without them first birth rates would have fallen further at 35–39 and 40–44. Second birth rates held or rose with or without ART. The fertility decline is therefore in births conceived without treatment, and ART hides some of it at older ages.
+First birth rates fell at every age in the US between 2016 and 2024. Births from assisted reproductive technology (ART, mainly IVF) rose, but only offset a small part of the decline, and only for women over 30. Without them first birth rates would have fallen further at 35–39 and 40–44. Second birth rates were stable or rose with or without ART. The fertility decline is therefore in births conceived without treatment, and ART hides some of it at older ages.
 
 ::::{tab-set}
 

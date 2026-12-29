@@ -8,7 +8,7 @@ In many countries the share of families with an only child is said to have risen
 
 The BBC [reported](https://www.bbc.co.uk/news/articles/cwyv7211jljo) in December 2025 that families with one dependent child "made up 44% of all families in England and Wales". The figure reproduces exactly from the ONS families table, but for the UK, not England and Wales: 44.3% in 2024, up from 41.7% in 2000, with a peak of 47.1% in 2012.
 
-It counts children living at home who are under 16, or 16–18 and in education, so a family counts as one-child before a second birth and after older siblings leave home. On that measure the one-child share has moved within a few points of 45% for three decades and is lower now than in 2012, while families with three or more fell from about 17% to 14%. Children ever born show the change more clearly ([Family size](../background/fewer-or-smaller-families.md)): the share of mothers in England & Wales with one child at 45 rose from 17% in 2010 to 22% in 2025.
+It counts children living at home who are under 16, or 16–18 and in education, so a family counts as one-child before a second birth and after older siblings leave home. On this measure the one-child share has been within a few points of 45% for three decades and is lower now than in 2012, while families with three or more fell from about 17% to 14%. Children ever born show the change more clearly ([Family size](../background/fewer-or-smaller-families.md)). The share of mothers in England & Wales with one child at 45 rose from 17% in 2010 to 22% in 2025.
 
 ::::{tab-set}
 
@@ -41,7 +41,7 @@ ONS [Families and households in the UK: 2025](https://www.ons.gov.uk/peoplepopul
 
 ::::
 
-Across Europe, the share of households with dependent children that have one child has not risen since 2010. It went up in about a third of countries and down in as many, and the EU average stayed near half. The trend is too flat to show smaller families, which suggests the rise in one-child mothers is hidden in this measure by children leaving home and by the gaps between births.
+Across Europe, the share of households with dependent children that have one child has not risen since 2010. It rose in about a third of countries and fell in as many, and the EU average stayed near half. This suggests the measure hides the rise in one-child mothers, because of children leaving home and the gaps between births.
 
 ::::{tab-set}
 

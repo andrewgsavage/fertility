@@ -4,15 +4,15 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Around 2012, American teenagers of every age began to see friends, go to parties and date much less, all at the same time. Most of the generations this happened to are now in their twenties, and they are having far fewer children than people did at that age before them. It is tempting to join the two: less time together, fewer relationships, fewer couples, fewer births.
+Around 2012, American teenagers of every age began to see friends, go to parties and date much less, all at the same time. Most of these generations are now in their twenties, and are having far fewer children than people did at that age before them. Less time together could lead to fewer relationships, fewer couples and fewer births, but each of these steps needs testing.
 
-[Alice Evans](https://www.ggd.world/p/the-global-collapse-of-coupling-and) comes close to this in an essay on falling coupling and fertility. She reproduces the key charts but uses them only to show that teenagers are more isolated, and moves on to Covid and to attitudes about gender. This page follows the chain one link at a time:
+[Alice Evans](https://www.ggd.world/p/the-global-collapse-of-coupling-and) suggests something similar in an essay on falling coupling and fertility. She reproduces the key charts but uses them only to show that teenagers are more isolated, and moves on to Covid and to attitudes about gender. This page tests each step separately:
 
-1. Teenagers stopped meeting, suddenly and at every age. This is well supported.
-2. Adults followed, including those without a partner. This is well supported.
-3. Phones helped to cause it. The evidence is mixed.
-4. Teenagers who don't date form couples later. This is true of individuals, but it hasn't shown up as fewer couples in the early twenties.
-5. The births that disappeared were mostly unplanned. This is well supported for US women under 25, but the tie to socialising is inferred.
+1. Teenagers started meeting less, suddenly and at every age. This is well supported.
+2. Adults also met less, including those without a partner. This is well supported.
+3. Phones helped to cause it. Studies disagree on this.
+4. Teenagers who don't date form couples later. This is true of individuals, but there are not yet fewer couples in the early twenties as a result.
+5. The births that no longer happen were mostly unplanned. This is well supported for US women under 25, but the link to socialising is inferred.
 
 **The collapse in social life probably helped to keep births falling among people under 25, mostly through fewer unplanned pregnancies and not fewer couples living together. It did not start the decline, which began about four years earlier in the US.**
 
@@ -137,9 +137,9 @@ The Lexis charts start in 1991, when all three grades are covered. Each band is 
 
 ::::
 
-[Twenge, Spitzberg and Campbell](https://doi.org/10.1177/0265407519836170) read the fall as a difference between generations. If each generation had kept its own habits, the change would have started with the youngest and reached older teenagers a few years later, along the diagonals of the charts by year. It runs mostly straight up instead. In all three grades and all four activities the fall was under way by 2012 and large by 2014, although the 18-year-olds were born four years before the 14-year-olds. Something changed for all teenagers in those years. Seeing friends almost daily is the least clear case, because it had already been slipping in the younger grades.
+[Twenge, Spitzberg and Campbell](https://doi.org/10.1177/0265407519836170) describe the decline as a difference between generations. If each generation had kept its own habits, the change would have started with the youngest and reached older teenagers a few years later. Instead it started in the same years at all ages. In all three grades and all four activities the decline was under way by 2012 and large by 2014, although the 18-year-olds were born four years before the 14-year-olds. This suggests something changed for all teenagers in those years. The trend is least clear for seeing friends almost daily, because it had already been declining in the younger grades.
 
-The fall was large before the pandemic. By 2017, seeing friends almost daily was down by about a third in every grade. Most activities have since settled at the lower level, so this is a lasting change and not a dip.
+The decline was large before the pandemic. By 2017, seeing friends almost daily was down by about a third in every grade. Most activities have since been stable at the lower level.
 
 Dating matters most for births, because it is the first step towards forming a couple. The share of 12th graders who ever go on dates fell from 70% in 2010 to 52% in 2017, and has been about 45% since 2022. It had been falling slowly since the 1990s, and fell nearly three times as fast after 2010. Among 8th graders it is down by almost half. Some of this may be a change of words, because the [brief that charts it](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf) notes that newer generations may use different terms for dating.
 
@@ -197,9 +197,9 @@ The authors estimated the means from answers given in ranges, so the levels are 
 
 ::::
 
-Every activity in the table has fallen since 2010, including ones that have little to do with partners, such as drives and films. Teenagers did not turn away from dating in particular. They spent less time together, and dating went with it.
+Every activity in the table has declined since 2010, including ones that have little to do with partners, such as drives and films. This suggests less dating is a result of teenagers spending less time together in general.
 
-The same retreat shows in what teenagers get up to when they are together. [Ball and colleagues](https://doi.org/10.1016/j.socscimed.2022.115616) review falls in smoking, drinking, early sex and crime in five rich countries, and name less unstructured time with friends as a common cause. Explanations specific to relationships, such as a growing gap between the views of young men and women, are therefore unlikely to be the main reason teenagers date less.
+Teenagers also do less of what they used to do when together. [Ball and colleagues](https://doi.org/10.1016/j.socscimed.2022.115616) review falls in smoking, drinking, early sex and crime in five rich countries, and name less unstructured time with friends as a common cause. Explanations specific to relationships, such as a growing gap between the views of young men and women, are therefore unlikely to be the main reason teenagers date less.
 
 ```{note}
 Ball and colleagues: abstract only, because the publisher's page could not be opened.
@@ -232,7 +232,7 @@ Ball and colleagues: abstract only, because the publisher's page could not be op
 <iframe src="../_static/time_use/atus_friends_by_sex.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-Both men and women lost time with friends at every age.
+Both men and women spend less time with friends at every age.
 :::
 
 :::{tab-item} Data
@@ -311,9 +311,9 @@ Bars are 95% intervals that ignore the survey's design, so the true ones are pro
 
 ::::
 
-Young adults see friends far less than they did, and the fall began before the pandemic. At 15–24, time with friends held fairly steady until about 2014, dropped by about a quarter by 2015–19, and has since fallen by about two-fifths more. After 30 the fall before the pandemic was smaller.
+Young adults see friends far less than they did, and the decline began before the pandemic. At 15–24, time with friends was fairly stable until about 2014, dropped by about a quarter by 2015–19, and has since fallen by about two-fifths more. After 30 the decline before the pandemic was smaller.
 
-People without a partner lost at least as many minutes as those with one. They are the ones who could meet someone, and at 20–24 they now spend under an hour a day with friends, down from about two. Couples did not take the time instead: from 25 to 39, people living with a partner spend about as long together as before. Single people therefore appear to have fewer chances to meet a partner through friends.
+People without a partner lost at least as many minutes as those with one. At 20–24 they now spend under an hour a day with friends, down from about two. Couples from 25 to 39 spend about as long together as before. Single people therefore appear to have fewer chances to meet a partner through friends.
 
 ### Evenings out in the United States since the 1970s
 
@@ -359,11 +359,11 @@ Interviews were in person or by phone until 2018. From 2021 about two-thirds of 
 
 ::::
 
-The fall among people in their twenties is recent. From the 1970s to the early 2010s about two in five spent an evening with friends at least once a week, with no sign of decline. By 2016–18 only a third did, so this survey and the time diaries agree that the fall began before the pandemic. People in their thirties hardly changed over the same period.
+The decline among people in their twenties is recent. From the 1970s to the early 2010s about two in five spent an evening with friends at least once a week, with no sign of decline. By 2016–18 only a third did, so this survey and the time diaries agree that the decline began before the pandemic. People in their thirties hardly changed over the same period.
 
 Whether it has continued since is less clear. In 2021–24 people in their twenties who were interviewed in person reported about as many evenings with friends as in 2016–18, and the further fall comes from those who answered online. Weekly trips to a bar, however, fell by around two-thirds or more after 2018 in both kinds of interview.
 
-Socialising therefore fell first at the ages when most people look for a first partner, which fits couples forming later.
+Socialising therefore declined first at the ages when most people look for a first partner. This is consistent with couples forming later.
 
 ### Time alone in the United States
 
@@ -443,7 +443,7 @@ The measures differ, so levels can't be compared between countries. The Dutch se
 
 ::::
 
-Among people aged about 15–24, socialising has dropped by roughly a third since 2010 in Canada, Norway and the US. Contact of any kind has fallen much less in the Netherlands, where the question includes messages, which suggests that friendships partly moved online. Teenagers [go out and date less](teenagers-going-out-and-dating.md) in some other countries too, but not in all.
+Among people aged about 15–24, socialising has dropped by roughly a third since 2010 in Canada, Norway and the US. In the Netherlands the question includes messages, and contact of any kind has fallen much less, which suggests that friendships partly moved online. Teenagers [go out and date less](teenagers-going-out-and-dating.md) in some other countries too, but not in all.
 
 ### Europe
 
@@ -529,14 +529,14 @@ Across Europe, daily meeting has fallen at both ages in almost every country. Th
 
 ## Did phones cause it?
 
-The timing among American teenagers fits smartphones, but it would fit anything else that reached them all in those years. Phones also cannot be the whole story, because socialising has been falling in Norway since around 1990 and in Canada since the 1990s. In Finland, [time spent alone](https://doi.org/10.1007/s11205-020-02304-z) rose steadily by about two hours a day between 1987 and 2010. Studies that compare places or people with more and less access to the technology disagree:
+American teenagers started meeting less when smartphones spread, but anything else that reached them all in those years would also explain the timing. Phones can only be part of the cause, because socialising has been falling in Norway since around 1990 and in Canada since the 1990s. In Finland, [time spent alone](https://doi.org/10.1007/s11205-020-02304-z) rose steadily by about two hours a day between 1987 and 2010. Studies that compare places or people with more and less access to the technology disagree:
 
 - **For:** in Spain, [Arenas-Arroyo and colleagues](https://doi.org/10.1016/j.jhealeco.2025.103014) find that where fibre internet spread, more teenage girls said they often preferred going online to spending time with family and friends. They find no clear effect for boys.
 - **For:** [Hudson and Moscoso Boedo](https://papers.ssrn.com/abstract=6676839) report that where broadband spread faster in Norway, 13–16-year-olds met friends less often. In US counties, faster broadband lowered teen births, with no response at 25–34.
 - **For, on births only:** [Myers and Hooper](https://doi.org/10.3386/w35310) compare areas by AT&T coverage while it was the only US network selling the iPhone. Access cut births by 2–9% at 15–19 and 1.5–7% at 20–24, with no negative effect at 25–29 but falls again at 30–44. Their link to in-person contact rests on national trends.
 - **Against:** [de Looze and colleagues](https://doi.org/10.1007/s00038-018-1182-7) studied adolescents in 26 mostly European countries from 2002 to 2010. Evenings out with friends fell in most of them, but not more where online contact grew most. They suggest stricter parents may be part of the reason.
 
-Phones therefore look like something that sped up an existing decline, not what began it.
+This suggests phones sped up an existing decline.
 
 ```{note}
 Arenas-Arroyo and colleagues: read in the [2022 working paper](https://docs.iza.org/dp15728.pdf), whose results on time use come from a school survey of 14–18-year-olds, 2014–2018 only; the authors advise caution about them. The published abstract reports the same effect. Finnish time alone: abstract only; linked by its authors to ageing and people living alone as well as to screens.
@@ -683,21 +683,21 @@ The charts start with people born in 1980. In each log chart equal slopes are eq
 
 ::::
 
-So far they haven't. The share of women living with a partner at 20–22 fell for those born up to about 1993, but has been level since, even though dating dropped most after that. This does not disprove the link. Even if all of it were causal, the fall in dating would lower the share in a couple by only about two points, too little to see clearly in these surveys. It does mean that fewer couples cannot be how less dating lowered births at this age by much. Evans writes that the decline of coupling is now the major factor in falling births, but at 20–22 it accounts for only about an eighth of the fall since 2008.
+This is not seen in the data so far. The share of women living with a partner at 20–22 fell for those born up to about 1993, but has been stable since, even though dating dropped most after that. If all of the link were causal, the fall in dating would lower the share in a couple by only about two points, which is too little to see clearly in these surveys. It follows that fewer couples cannot be how less dating lowered births at this age by much. Evans writes that the decline of coupling is now the major factor in falling births, but at 20–22 it accounts for only about an eighth of the fall since 2008.
 
-Births fell mostly for other reasons. From 2015 to 2024, about two-thirds to three-quarters of the fall at 20–22 was among women not living with a partner, whose birth rate roughly halved. These births come from relationships that have not become a shared home, which is where less dating would be expected to show. Birth rates fell among women living with a partner too, which less dating at school does not explain.
+Most of the fall in births was outside couples. From 2015 to 2024, about two-thirds to three-quarters of the fall at 20–22 was among women not living with a partner, whose birth rate roughly halved. These births come from relationships where the couple don't live together, which less dating would be expected to reduce. Birth rates fell among women living with a partner too, which less dating at school does not explain.
 
 ## The births that disappeared were mostly unplanned
 
-Among US women under 25, most of the fall in births between 2003–09 and 2012–18 was in [births the mother had not wanted at the time](us-unintended-births.md). There were fewer unplanned pregnancies, not more abortions. At 25–29 it was births that had been wanted that fell.
+Among US women under 25, most of the fall in births between 2003–09 and 2012–18 was in [births the mother had not wanted at the time](us-unintended-births.md). This is due to fewer unplanned pregnancies, as abortions did not increase. In contrast, at 25–29 it was births that had been wanted that fell.
 
-This fits a generation that spends less time together: with fewer dates and short relationships there are fewer chances of an unplanned pregnancy, whatever people want in the long run. The obvious explanations do not account for the fall. Under 25, [fewer women having sex and better contraception](us-unintended-births.md#does-sex-and-contraception-explain-the-fall-in-unintended-births), as surveys measure them, explain only a small part of it. In many countries births have fallen [much more than the share of young people who are sexually active](../background/sex-vs-births.md). Those comparisons leave out how often people have sex and how many short relationships they have, and both could fall when people meet less. That is an inference, not a finding: no study found here follows the same people from less time with friends to fewer pregnancies.
+This would be expected if young people spend less time together, as fewer dates and short relationships mean fewer chances of an unplanned pregnancy. Other explanations do not account for the fall. Under 25, [fewer women having sex and better contraception](us-unintended-births.md#does-sex-and-contraception-explain-the-fall-in-unintended-births), as surveys measure them, explain only a small part of it. In many countries births have fallen [much more than the share of young people who are sexually active](../background/sex-vs-births.md). Those comparisons leave out how often people have sex and how many short relationships they have, and both could fall when people meet less. This is an inference, as no study found here follows the same people from less time with friends to fewer pregnancies.
 
 ## How much can it explain?
 
-It explains how births kept falling better than how the fall began. Among women with a high school diploma, births at 20–22 fell by about a fifth between those born in 1988 and in 1992, while dating barely changed. The fall began around 2008 at each age from 20 to 25, four years before teenagers' social lives collapsed, which points to something that happened then, such as the recession.
+Less socialising explains how births kept falling better than how the decline began. Among women with a high school diploma, births at 20–22 fell by about a fifth between those born in 1988 and in 1992, while dating barely changed. The decline began around 2008 at each age from 20 to 25, four years before teenagers started meeting less. This suggests something that happened then, such as the recession, started it.
 
-It also explains the early twenties better than the late twenties. Births at 26–28 barely changed between women born in 1990 and in 1996, although dating had already fallen by then. Neither US study of phones finds fewer births at 25–29. So far this looks more like women having children later than having fewer, but the generations that dated least, born after 2000, have not reached their late twenties yet.
+It also explains the early twenties better than the late twenties. Births at 26–28 barely changed between women born in 1990 and in 1996, although dating had already fallen by then. Neither US study of phones finds fewer births at 25–29. This suggests women are having children later, but the generations that dated least, born after 2000, have not reached their late twenties yet.
 
 ::::{tab-set}
 
@@ -745,9 +745,9 @@ Daily meeting: as in the Europe chart. Births per woman at 20–29: sum of singl
 
 ::::
 
-Across Europe, countries where young people stopped meeting daily also tended to have larger falls in births at 20–29. The link is moderate and depends on the years chosen: it is absent for 2006–2015. It cannot show which caused which, because couples and parents also see friends less.
+Across Europe, countries where young people stopped meeting daily also tended to have larger falls in births at 20–29. The correlation is moderate and depends on the years chosen, as it is absent for 2006–2015. It cannot show which caused which, because couples and parents also see friends less.
 
-The test is still to come. If the generations born after 2000 reach their late twenties with fewer couples and do not catch up on births, the collapse in teenagers' social lives will have mattered far more than it appears to now. As dating fell, fewer 12th graders also came to [expect marriage and children](wanting-to-marry.md#us-teenagers-marriage-and-children), girls especially.
+The generations born after 2000 have not yet reached their late twenties. If they do so with fewer couples and do not catch up on births, the decline in teenagers' social lives will have had a much larger effect than it appears to have now. As dating fell, fewer 12th graders also came to [expect marriage and children](wanting-to-marry.md#us-teenagers-marriage-and-children), girls especially.
 
 ## Monitoring the Future studies
 

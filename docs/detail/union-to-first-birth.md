@@ -12,9 +12,9 @@ Several trends contribute to the changing gap:
 - Fewer births are conceived before marriage, which come soon after the couple moves in. This accounts for some of the rise in Japan.
 - More first births happen within cohabitation. Marriage now often comes after the first birth, so measuring from marriage makes the gap look shorter than it is.
 
-The US also shows a trend the other way: more women become pregnant within the first years of a first premarital cohabitation. This covers cohabitations before marriage only, up to 2006–2010.
+The US also shows an opposite trend. More women become pregnant within the first years of a first premarital cohabitation. This covers cohabitations before marriage only, up to 2006–2010.
 
-With a lag of 2–5 years, a fall in coupling takes years to appear in first births. For [Coupling and motherhood](../background/coupling.md#couples-and-mothers) this means the end-of-range panels are the fairer comparison almost everywhere, and the middle-of-range panels increasingly understate motherhood as the lag grows, which can look like couples having fewer children.
+With a lag of 2–5 years, a fall in coupling takes years to appear in first births. For [Coupling and motherhood](../background/coupling.md#couples-and-mothers) the end-of-range panels are therefore the fairer comparison almost everywhere. The middle-of-range panels increasingly understate motherhood as the lag grows, which can look like couples having fewer children.
 
 ## Time from union to first child, around 1990
 
@@ -114,7 +114,7 @@ Japan, mean time from moving in to a first marital birth: 1.55 years in 1975, 1.
 (couples-living-with-children-by-age)=
 ## Couples living with children, by age
 
-Among women in a couple, the share living with a child fell under 30 in all three countries with data. In Japan it held at 30–34 and rose at 35–39, so couples had children later. In South Korea it fell at those ages too, so fewer couples had a child at all. New Zealand fell slowly in the 30s.
+Among women in a couple, the share living with a child fell under 30 in all three countries with data. In Japan it was stable at 30–34 and rose at 35–39, so couples had children later. In South Korea it fell at those ages too, so fewer couples had a child at all. In New Zealand it fell slowly in the 30s.
 
 | Country | Census | 20–24 | 25–29 | 30–34 | 35–39 |
 |---|---|---|---|---|---|
@@ -161,7 +161,7 @@ Europe: Perelli-Harris, Sigle-Rushton, Kreyenfeld, Lappegård, Berghammer & Keiz
 
 In the 1970s few first births in Europe were within cohabitation. By the early 2000s they were over half in Norway and France, and about a quarter to a third in the UK and the Netherlands, while still rare in Italy. The US rose from 9% before 1985 to about a quarter. Moving in together also leads to marriage less often than it used to in the UK, and most US marriages now follow cohabitation.
 
-Consequently intervals measured from marriage cover a shrinking and more selected share of first births. Marriage remains a reasonable stand-in for coupling where nearly all births are within marriage, such as Japan and South Korea.
+Consequently intervals measured from marriage cover a shrinking and more selected share of first births. Marriage remains a reasonable proxy for coupling where nearly all births are within marriage, such as Japan and South Korea.
 
 ## Age at first cohabitation against age at first birth
 
@@ -197,9 +197,9 @@ Dashed lines are first births 2 and 4 years after first cohabitation. US, median
 
 In the US, the UK and France the start of coupling has moved far less than first births, so the gap has grown to about 4–5.5 years. Age at marriage has risen quickly and now tracks age at first birth, which hides this.
 
-Finland shows the same pattern: half of women born in the 1970s and 1980s had moved in with a partner by 22–23, while fewer became mothers by 30 ([Rahnu & Jalovaara 2023](https://doi.org/10.1016/j.alcr.2023.100548)). In Japan age at marriage and first birth rose together, with little change in the gap between the two.
+Finland saw the same trend. Half of women born in the 1970s and 1980s had moved in with a partner by 22–23, while fewer became mothers by 30 ([Rahnu & Jalovaara 2023](https://doi.org/10.1016/j.alcr.2023.100548)). In Japan age at marriage and first birth rose together, with little change in the gap between the two.
 
-This suggests the delay in first births comes from couples waiting longer within the union as well as from people coupling later.
+This suggests first births are delayed because couples wait longer once together, as well as because people couple later.
 
 ## Age at first marriage against age at first birth
 

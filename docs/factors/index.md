@@ -27,7 +27,7 @@ In the table:
 - **Two marks** (first-birth cond. ASFR): the factor's effect under 25, then at 35 and over.
 - **↓ ↑ →** (Observed rows): the median change across countries fell, rose, or showed no consistent change, one arrow per age from youngest to oldest.
 
-A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the proposed mechanism implies. Later coupling also lowers Couple → first birth at a given age, because couples have had less time together ([Fewer couples or fewer births per couple](../detail/couples-vs-births-per-couple.md)), so a factor marked only under Single → couple can still move it.
+Many cells have no direct study and keep the mark the proposed mechanism implies, so a ✓ or ✗ isn't proof. Later coupling also lowers Couple → first birth at a given age, because couples have had less time together ([Fewer couples or fewer births per couple](../detail/couples-vs-births-per-couple.md)). A factor marked only under Single → couple can therefore still affect it.
 
 ```{raw} html
 <style>
@@ -211,16 +211,16 @@ Youth unemployment fell in 23 of 34 falling countries, young men's NEET rates in
 
 ## What moved with the fall in births
 
-- Coupling fell and more young women lived with their parents in countries where fertility fell ([country comparison](country-comparison.md)). Whether women stayed home because they had no partner, or the reverse, isn't known. Young women intended fewer children in the few falling countries with data.
-- Economic conditions mostly moved towards more births: in most falling countries youth unemployment fell, and childcare expanded.
-- Mobile internet and women's degrees rose in every falling country, but more where fertility fell least.
-- House prices and temporary contracts have a weak relation to the fall across countries, and policy changes were followed by little or no change in [young fertility](policy-and-the-state.md).
-- Births at 20–29 generally fell at every [education level](../background/education-age-curves.md), and men's coupling fell in every [employment group](../detail/coupling-by-employment.md). A factor that acts on one group therefore can't explain most of the fall.
+- Coupling fell and more young women lived with their parents in countries where fertility fell ([country comparison](country-comparison.md)). It is not known whether women stayed home because they had no partner, or the reverse. Young women intended fewer children in the few of these countries with data.
+- Economic conditions mostly improved. In most countries where fertility fell, youth unemployment fell and childcare expanded.
+- Mobile internet and women's degrees rose in every country where fertility fell, but more where it fell least.
+- House prices and temporary contracts have a weak correlation with the decline across countries, and policy changes were followed by little or no change in [young fertility](policy-and-the-state.md).
+- Birth rates at 20–29 generally fell at every [education level](../background/education-age-curves.md), and men's coupling fell in every [employment group](../detail/coupling-by-employment.md). It follows that a factor affecting only one group can't explain most of the decline.
 - Since 2011 fewer pregnancies explain most of the fall at 20–24 in almost all countries. Since 2019 a rising abortion share explains over half of it in several Western European countries ([young pregnancies](../detail/young-pregnancies.md)).
 
 ## How factors influence each other
 
-Factors influence each other as well as births. Education, for example, delays partnership and so raises age at first birth. Low TFR also feeds back: population ageing shifts politics towards pensions and away from family policy, and the low-fertility trap lowers ideal family size in the next generation. Only about a third of the proposed [links between factors](factor-links.md) are supported by a study or hold by definition, and about half have no study in the source registry. Like the table, this is a map of hypotheses, not estimated effects.
+Factors influence each other as well as births. For example, education delays partnership and so raises age at first birth. Low TFR also affects the factors, as population ageing shifts politics towards pensions and away from family policy, and the low-fertility trap lowers ideal family size in the next generation. Only about a third of the proposed [links between factors](factor-links.md) are supported by a study or hold by definition, and about half have no study in the source registry. Like the table, these are hypotheses.
 
 ```{raw} html
 <p><a href="../_static/factor-graph.html">Open the factor influence graph</a></p>

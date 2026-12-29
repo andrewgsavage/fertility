@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Across countries the relationship with the total fertility rate (TFR) held through the 2000s, then disappeared. In 2005 each extra year of women's leaving age went with fewer children; by 2024 there was no relation.
+In the 2000s, countries where women left home later had lower total fertility rates (TFR). In 2005 each extra year of women's leaving age went with fewer children, but by 2024 there was no correlation.
 
 ::::{tab-set}
 
@@ -39,11 +39,11 @@ Eurostat [average age of young people leaving the parental household](https://ec
 
 ::::
 
-This is because fertility fell in the early-leaving countries, not because leaving ages converged. Finland, Denmark, France and the Netherlands kept leaving home at 21–23 and lost 0.36–0.62 children per woman. Southern Europe left even later and fell by less, and much of Central and Eastern Europe left earlier, with smaller falls. Late home-leaving still goes with low fertility in Southern Europe, but early home-leaving no longer protects against it. [Living arrangements](living-arrangements.md) shows how living with parents changed alongside coupling.
+This is because fertility fell in the countries where people leave home early, while leaving ages stayed different. In Finland, Denmark, France and the Netherlands people still leave home at 21–23, and fertility fell by 0.36–0.62 children per woman. In Southern Europe people left even later and fertility fell by less, and in much of Central and Eastern Europe they left earlier, with smaller falls. Countries in Southern Europe where people leave home late still have low fertility, but countries where they leave early no longer have high fertility. [Living arrangements](living-arrangements.md) shows how living with parents changed alongside coupling.
 
 ## Leaving age and age at first birth
 
-If leaving home late delayed families, countries where women leave later would also have later first births. They don't: women's leaving age has almost no relation to mothers' mean age at first birth. Leaving ages differ by 9 years across countries, while age at first birth differs by 5.
+If leaving home late delayed families, countries where women leave later would also have later first births. This is not seen in the data, as women's leaving age has almost no correlation with mothers' mean age at first birth. Leaving ages differ by 9 years across countries, while age at first birth differs by 5.
 
 ::::{tab-set}
 
@@ -80,7 +80,7 @@ Eurostat [average age of young people leaving the parental household](https://ec
 
 ::::
 
-Nordic women leave home almost 9 years before the average first birth, and Southern European women about 2.5 years before. Leaving home late shortens the gap between moving out and having a first child, rather than pushing the first child later.
+Nordic women leave home almost 9 years before the average first birth, and Southern European women about 2.5 years before. This suggests leaving home late shortens the gap between moving out and having a first child, and has little effect on when that child is born.
 
 > The direct effect is not as important as it might seem.
 

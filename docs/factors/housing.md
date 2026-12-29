@@ -4,13 +4,13 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Housing can hold back fertility through its cost (prices, rents, mortgage payments) and through its size (bedrooms and floor space). The evidence is stronger for size than for cost, and cost effects show up within countries more clearly than between them.
+Housing can lower fertility through its cost (prices, rents, mortgage payments) and through its size (bedrooms and floor space). There is more evidence for size than for cost, and the effects of cost are clearer within countries than between them.
 
 ## House prices across countries
 
-House prices do not explain why fertility fell more in some countries than others. Across 40 OECD and EU countries the change in real house prices since 2013 is unrelated to the change in TFR, and rents and price-to-income ratios do little better. The Netherlands is often cited as the case where prices rose and fertility fell, but it is mid-table on both.
+House prices do not explain why fertility fell more in some countries than others. Across 40 OECD and EU countries the change in real house prices since 2013 does not correlate with the change in TFR, and rents and price-to-income ratios correlate only slightly better. The Netherlands is often cited as the case where prices rose and fertility fell, but both changes were close to average.
 
-Some of the largest fertility falls came where real house prices fell, such as Finland, Italy and South Korea. Hungary and Portugal saw two of the largest price rises and are among the few countries where TFR rose.
+Some of the largest declines in fertility were in countries where real house prices fell, such as Finland, Italy and South Korea. Hungary and Portugal saw two of the largest price rises and are among the few countries where TFR rose.
 
 ::::{tab-set}
 
@@ -34,7 +34,7 @@ OECD [analytical house price indicators](https://data-explorer.oecd.org/) (real 
 
 ::::
 
-Within the Netherlands the relationship is clearer. After 2010 fertility fell more in regions where house prices rose more, enough to account for a substantial part of the national decline, while before 2010 the link ran slightly the other way (Van Wijk 2024). Higher prices go with fewer births among renters and more among owners, and part of the effect is that fewer young people in expensive regions own their home (Feijten and van Wijk 2025). UK evidence finds the same split (Washbrook; Buh 2026).
+Within the Netherlands the correlation is clearer. After 2010 fertility fell more in regions where house prices rose more, enough to account for a substantial part of the national decline, while before 2010 there was a slight opposite trend (Van Wijk 2024). Higher prices go with fewer births among renters and more among owners. Part of the effect is that fewer young people in expensive regions own their home (Feijten and van Wijk 2025). This difference between renters and owners is also seen in the UK (Washbrook; Buh 2026).
 
 Cross-country comparisons mix owners and renters, so effects in opposite directions can cancel.
 
@@ -64,9 +64,9 @@ See the [country comparison](country-comparison.md) for all factors side by side
 
 How overcrowding, housing costs and ownership changed is on [Young adults' housing conditions](../detail/housing-conditions.md).
 
-Overcrowding rose where the share of women with a child by 30 fell most. This is an East–West split: overcrowding fell and births held up better in post-communist countries, and within either group there is little relation. Cost overburden gives a similar but weaker picture.
+Overcrowding rose where the share of women with a child by 30 fell most. However, this is mostly a difference between East and West. Overcrowding fell and births declined less in post-communist countries, and within either group there is little correlation. Cost overburden shows a similar but weaker trend.
 
-Neither is related to the change in women living in a couple. First-birth rates at 30–34 fell more where cost overburden rose, while at 25–29 there is no relation. Fertility fell mostly in the 20s, so this suggests housing costs do not explain the main part of the decline, although the number of countries is small.
+Neither correlates with the change in women living in a couple. First-birth rates at 30–34 fell more where cost overburden rose, while at 25–29 there is no correlation. Fertility fell mostly in the 20s, so this suggests housing costs do not explain the main part of the decline, although the number of countries is small.
 
 ::::{tab-set}
 
@@ -100,9 +100,9 @@ Child by 30, 2010–2019: overcrowding r = −0.40 (n = 29; −0.11, n = 18, wit
 
 ## The UK since 2022
 
-UK fertility does not track house prices. TFR rose through the 2000s as prices rose to their 2007 peak, fell from 2013 when real prices were at their post-crisis low, and kept falling as real prices fell after 2022.
+UK fertility does not follow house prices. TFR rose through the 2000s as prices rose to their 2007 peak, fell from 2013 when real prices were at their post-crisis low, and kept falling as real prices fell after 2022.
 
-Falling real prices since 2022 don't mean housing got cheaper to buy or rent. Interest rates rose, so monthly payments on a new loan rose even as prices fell, and rents rose faster than inflation. The UK since 2022 therefore rules out house *prices* as the main driver but not housing *costs*.
+Falling real prices since 2022 don't mean housing got cheaper to buy or rent. Interest rates rose, so monthly payments on a new loan rose even as prices fell, and rents rose faster than inflation. House *prices* are therefore not the main cause of the UK decline since 2022, but housing *costs* could be.
 
 ## House size
 

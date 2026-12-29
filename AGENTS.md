@@ -87,7 +87,33 @@ Before committing, run `pixi run check` and fix what it reports. It tests the ru
 
 ## Writing style
 
-Write findings as an argument, not an inventory of results. Models: the opening and closing of `docs/hfd/first-vs-second-birth.md`, the intro of `docs/hfd/smaller-families.md`, and the bullets in `docs/background/education-age-curves.md`. Copy their structure, not typos or unsupported claims.
+Applies to all text an agent writes or edits in `docs/`, including text already there that was written by AI.
+
+Write findings as an argument, not an inventory of results. Models, written by the user: `docs/hfd/first-vs-second-birth.md`, the intro of `docs/hfd/smaller-families.md`, `docs/background/first-vs-second-birth.md`, `docs/background/explaining-the-2010s-drop.md`, and the tempo, quantum and trends sections of `docs/background/education-age-curves.md`. Reread one before writing. Copy their structure and voice, not typos, comma splices, first-person opinions or unsupported claims.
+
+### Voice
+
+The models read like someone explaining a chart to a colleague. Each paragraph goes: the trend, what it means or why it happens, what follows from it.
+
+> The conditional first birth ASFRs have declined for women below 35 in the countries that have seen large fertility declines since the 2010s. The drop is strongest in younger women and reduces with age. By age 35–39 first birth rates are close to their 2009–11 values in most countries.
+
+- Make the subject the people, rate or trend, and say what it did: "fertility rates have fallen most at lower ages", "women are becoming mothers later". Don't make evidence, links or findings act: "the timing counts against it", "the gain did not hold", "the ratio carries the fall".
+- Say "trend", "decline", "rates" and "in percentage terms" plainly, and repeat the same word for the same thing. Don't swap in synonyms or figures of speech ("an obvious suspect", "the weak part", "the chain bends").
+- Connect sentences by starting the next with "This" and a verb ("This suggests", "This lowers", "This is seen in"), or with "However", "In contrast", "Consequently", "It follows that". Don't leave the reader to work out how two clipped sentences relate.
+- Say what a statistic means in terms of women, couples or births before drawing on it: "gives the probability that a woman will give birth to her next child in a given year".
+- State a conclusion directly when the data supports it: "Second birth rates have remained stable, so the factors causing the decline must affect first births". Give one qualifier, not several.
+- Don't define a finding by what it isn't. Cut "not X" and "rather than X" tails unless a reader would otherwise believe X. Cut sentences saying what a result doesn't show, unless it changes the conclusion.
+- Don't set up a point with a colon, or announce it ("The evidence is mixed", "Two things changed"). Say it.
+- Lead with the finding, then name the study if it matters who found it. Don't summarise studies one after another.
+- Link another page once, where the reader needs it. Don't end paragraphs with "(see X)".
+
+Before: "The age pattern also counts against infertility as a main cause, although Macron named it as one. Between 2010 and 2024 the birth rate fell by over a third at 20–24 and by about a third at 25–29, but rose slightly at 35–44, where infertility matters most."
+
+After: "Macron named infertility as a main cause of the decline. However, birth rates have fallen by about a third among women in their 20s and risen slightly at 35–44, where infertility is most common. This suggests infertility explains little of the decline."
+
+When revising existing text for style, cut, reorder and reword, but don't add claims, and don't change a figure, qualifier or source without checking it again.
+
+### Content
 
 - Open with the general trend or the question, in one to three sentences. No "Part of X" line, list of related pages, or scope and comparability caveats first.
 - Describe patterns across age, education, cohort or groups of countries. Don't go through countries one by one; the chart and Data tab do that.

@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If couples at 30–44 split more often, or found new partners less often, second and later births would fall even with coupling steady. This matters for England & Wales, where over half of the fall in synthetic TFR came from mothers having fewer children while coupling at 30–44 rose ([UK outcome grid](../uk/outcome-grid.md)). Legal-marriage data show the opposite: in rich countries fewer people of this age are divorced or separated than in 2010.
+If couples at 30–44 split more often, or found new partners less often, second and later births would fall even with stable coupling. This matters for England & Wales, where over half of the fall in synthetic TFR came from mothers having fewer children while coupling at 30–44 rose ([UK outcome grid](../uk/outcome-grid.md)). However, legal-marriage data show the opposite trend, as in rich countries fewer people of this age are divorced or separated than in 2010.
 
 ## Findings
 
@@ -13,9 +13,9 @@ The trends behind these are on [Divorce, separation and lone parent rates](../de
 - Divorce and separation among women who have ever married fell in most rich countries, including the UK and the US, and divorce rates fell in most of Europe. In Latin America, Asia and Africa separation mostly rose.
 - In England & Wales there are fewer separated women without a partner, because fewer marry and those who do divorce less. Those whose marriage ends are less likely to be cohabiting with a new partner than before.
 - Lone motherhood rose in most of Europe, although not in the UK.
-- Countries where separation fell most did not see bigger rises in second births, and the change in lone motherhood is unrelated to them.
+- Countries where separation fell most did not see bigger rises in second births, and the change in lone motherhood does not correlate with them.
 
-No public series counts cohabiting couples who split up, as a never-married couple that separates stays "never married". Cohabiting couples are a growing share of parents, and the rise in lone mothers would fit more break-ups among them, although it also counts mothers who never lived with a partner. The available data therefore give no support to less stable unions as a cause of fewer second births.
+No public series counts cohabiting couples who split up, as a never-married couple that separates stays "never married". Cohabiting couples are a growing share of parents. More of them splitting up would explain the rise in lone mothers, although this also counts mothers who never lived with a partner. The available data therefore does not suggest that less stable unions caused fewer second births.
 
 ## Separation against second births
 

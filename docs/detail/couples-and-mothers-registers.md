@@ -4,9 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Registers in Denmark, Finland and the Netherlands give the share of women in a couple at every single age, so they show where in the age range coupling and motherhood have fallen since 2010. Both fell most, in proportion, at the youngest ages: at 20 the share in a couple is down by a third to a half, and at 35 by less than a tenth.
+Registers in Denmark, Finland and the Netherlands give the share of women in a couple at every single age, which shows the ages where coupling and motherhood have fallen since 2010. Both declined most in percentage terms at the youngest ages. At 20 the share in a couple is down by a third to a half, and at 35 by less than a tenth.
 
-Up to the early 30s the share with a child fell by a larger proportion than the share in a couple. At 25 it roughly halved, while the share in a couple fell by about a fifth. This suggests fewer couples are only part of the fall in young mothers, and that women in couples are also having their first child later or not at all. By 40 there is little change in either, although the women now in their 20s have yet to reach that age.
+Up to the early 30s the share with a child fell by a larger proportion than the share in a couple. At 25 it roughly halved, while the share in a couple fell by about a fifth. This suggests fewer couples explain only part of the fall in young mothers, and that women in couples are also having their first child later or not at all. By 40 there is little change in either, although the women now in their 20s have yet to reach that age.
 
 The contours with both shares at the same age are on [Coupling](../background/coupling.md#national-registers).
 

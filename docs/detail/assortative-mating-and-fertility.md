@@ -4,19 +4,19 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Women now have more education than their partners in more couples than the reverse in most Western countries, because women have more degrees. This shift appears to have little effect on births within couples. Any effect on fertility is more likely through who stays single: less educated men, and women without degrees in the US.
+In most Western countries, there are now more couples where the woman has more education than her partner than the reverse, because more women have degrees. This trend appears to have little effect on births within couples. It is more likely to affect fertility through who stays single: less educated men, and women without degrees in the US.
 
-Homogamy means partners have the same education level, hypergamy that the man has more and hypogamy that the woman has more. Shares depend heavily on the number of levels, so compare trends within a study, not levels across studies. Researched 2026-11-19 for Europe, the UK, the US and East Asia.
+Homogamy means partners have the same education level, hypergamy means the man has more and hypogamy means the woman has more. The shares depend heavily on the number of education levels used, so trends should be compared within a study rather than levels across studies. Researched 2026-11-19 for Europe, the UK, the US and East Asia.
 
 ## Bottom line
 
-- The flip from hypergamy to hypogamy follows the gender gap in education in almost all countries. Couples with the same level remain the largest type everywhere.
-- Highly educated women in the West are not partnering less. Less educated men, and in the US women without degrees, are.
+- The change from hypergamy to hypogamy follows the gender gap in education in almost all countries. Couples with the same level remain the largest type everywhere.
+- Highly educated women in the West are partnering as much as before. Fewer less educated men have a partner, and in the US fewer women without degrees do.
 - In Japan and Korea, a shortage of suitable partners explains a minority of the fall in marriage for university women, and more for women with junior-college degrees and less educated Korean men.
 - Couples where both have degrees start later but have the highest second and third birth rates, and couples with a less educated partner the lowest. Which of the two has more education mostly doesn't matter.
 - Hypogamous couples are more often childless in more gender-traditional settings such as Austria and Bulgaria, but not in France.
 
-All evidence on births within couples is descriptive and covers people already in a union. No study splits the fall in fertility into changes in who couples with whom and changes in births for each kind of couple. The only causal evidence on fewer unions is about men's earnings (Autor, Dorn & Hanson 2019), not education.
+All evidence on births within couples is descriptive and covers people already in a union. No study splits the decline in fertility into changes in who couples with whom and changes in births for each kind of couple. The only causal evidence on fewer unions is about men's earnings (Autor, Dorn & Hanson 2019).
 
 ::::{dropdown} Figures
 US: among couples with different education, the hypogamous share went from about 35% (marriages of the early 1950s) to over 60% (2005–09). Europe (27 countries, ESS): 1.5 hypergamous couples per hypogamous one (born before 1955) to 1.6 hypogamous per hypergamous (born 1980+); hypogamy outnumbers hypergamy in 23 of 27 countries, with Germany, Austria, Switzerland and Slovakia the laggards. Japan: hypogamy 20% of couples (wife 30–39) by 2010. Urban China (marriages 2000–08): hypergamy 28%, hypogamy 14%.

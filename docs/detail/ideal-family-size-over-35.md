@@ -12,7 +12,7 @@ People over 35 in 2026 were born before about 1991; [Ideal family size](../facto
 
 The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) finds the gap between ideal and actual children widened in seven of eight countries between 2011 and 2020/23, driven mainly by fewer actual births rather than lower ideals.
 
-This fall in actual births doesn't appear in population data. The mean number of children of women aged 40–54 hardly changed, whereas the report's surveys have it falling from 2.10 to 1.66 in the UK. Measured against population data, the gap narrowed in five of the eight countries, and ideals fell in six. **The widening gap is an artefact of the survey figures.**
+This fall in actual births isn't seen in population data. The mean number of children of women aged 40–54 hardly changed, whereas the report's surveys have it falling from 2.10 to 1.66 in the UK. Measured against population data, the gap narrowed in five of the eight countries, and ideals fell in six. **The widening gap is an artefact of the survey figures.**
 
 ::::{tab-set}
 
@@ -63,7 +63,7 @@ Figure 2 of the report: women aged 40–54, 2011 and 2020/23; its UK gap widened
 
 ## Ideal and actual children in the US
 
-US women's ideal fell from the 1970s to the 1990s and has been steady since. Their actual number of children fell much further, so women who used to have more children than their ideal now have slightly fewer. The gap is small, and is similar in survey and population data.
+US women's ideal fell from the 1970s to the 1990s and has been stable since. Their actual number of children fell much further, so women who used to have more children than their ideal now have slightly fewer. The gap is small, and is similar in survey and population data.
 
 ::::{tab-set}
 
@@ -105,7 +105,7 @@ Women aged 40–54. Ideal 2.9 in 1972–76, 2.3 in 1993–96, then 2.4–2.6. Ac
 
 ## United States by birth cohort
 
-US cohorts born 1975–89 do not give consistently lower ideals than those born 1965–74 at the same age. Ideals move up and down between cohorts, and at 30–34 have stayed between 2.4 and 2.6. [Those born since 1990](ideal-family-size-young-adults.md#united-states) are similar, so lower ideals don't appear to explain the US fall in fertility.
+US cohorts born 1975–89 do not give consistently lower ideals than those born 1965–74 at the same age. Ideals vary between cohorts with no clear trend, and at 30–34 have stayed between 2.4 and 2.6. [Those born since 1990](ideal-family-size-young-adults.md#united-states) are similar, so lower ideals don't appear to explain the US decline in fertility.
 
 ::::{tab-set}
 
@@ -155,7 +155,7 @@ Women at 18–24: born 1965–79 2.56–2.63, 1985–89 2.75, 1990–94 2.96, 19
 
 ## Women in their late 20s and 30s in Europe
 
-Ideals at these ages moved in both directions between 2011 and 2020–23: up in Germany, Austria and the Czech Republic, down in Finland, Denmark and Estonia. There is no general fall, as among [women under 30](ideal-family-size-young-adults.md#europe).
+There is no common trend in ideals at these ages between 2011 and 2020–23. They rose in Germany, Austria and the Czech Republic, and fell in Finland, Denmark and Estonia. This is also seen among [women under 30](ideal-family-size-young-adults.md#europe).
 
 | Country | Ideal 25–39, 2011 | GGS-II years | Ideal 30–39 |
 |---|--:|---|--:|

@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Young women have pulled ahead of young men in degrees almost everywhere, while fewer young men are out of work and study than in the early 2010s in most countries. Temporary contracts have no common trend: they became much more common in some countries and rarer in others.
+More young women than young men now have degrees almost everywhere, while fewer young men are out of work and study than in the early 2010s in most countries. Temporary contracts have no common trend, as they became much more common in some countries and rarer in others.
 
 ## Young men's education and NEET rates
 
@@ -46,7 +46,7 @@ Tertiary-educated share of 25–34s (women minus men); NEET rate of 15–29s by 
 
 ::::
 
-More young women than men have degrees in all countries with data, and the gap has widened since 2000 in most. In contrast, men's NEET rate (not in employment, education or training) is below women's in almost all countries and fell in most. The data supports an education gap in women's favour, not a rising share of young men outside work and study.
+More young women than men have degrees in all countries with data, and the gap has widened since 2000 in most. In contrast, men's NEET rate (not in employment, education or training) is below women's in almost all countries and fell in most. This suggests a growing education gap, but no rise in the share of young men outside work and study.
 
 Neither measure shows partnership prospects directly. NEET rates are not split by education here, so the least educated men may fare worse.
 

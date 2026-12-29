@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If coupling fell because more men are out of work or badly paid, it should have fallen mainly among those men, or because there are more of them. Neither is the main story: coupling fell across employment and earnings groups, and most of the fall comes from men in work. Background is on [Left-behind young men](../factors/left-behind-young-men.md), [Job insecurity](../factors/job-insecurity.md) and [Coupling](../background/coupling.md).
+If coupling fell because more men are out of work or badly paid, it should have fallen mainly among those men, or because there are more of them. Neither is seen in the data. Coupling fell across employment and earnings groups, and most of the fall comes from men in work.
 
 The change is split into two parts: employment mix, from groups growing or shrinking, and within groups, from the couple share of each group changing.
 
@@ -53,9 +53,9 @@ Changes in percentage points; mix and within-group parts add to the change. Shar
 
 ::::
 
-Men's couple share at 25–49 fell in about half of European countries between 2010 and 2025. In those countries the change in employment mix added up to almost nothing, because fewer men were out of work. The fall therefore did not come from more men being out of work.
+Men's couple share at 25–49 fell in about half of European countries between 2010 and 2025. In those countries the change in employment mix added up to almost nothing, because fewer men were out of work. This means unemployment does not explain the decline.
 
-Coupling fell in every employment group, but generally further among men without a job, so the gap with full-time men widened in almost all countries. However, men without a job are a small group, so most of the fall comes from employed men.
+Coupling fell in every employment group. It generally fell further among men without a job, so the gap with full-time men widened in almost all countries. However, men without a job are a small group, so most of the decline comes from employed men.
 
 Women without a job were slightly more likely to be in a couple than full-time women in 2010 and less likely by 2025. The mix contributed little to women's falls either.
 
@@ -111,10 +111,10 @@ Men 25–34: 50.0% in 2008, 43.4% in 2018, 46.0% in 2023; 3.6 of the 4.0-point f
 
 ::::
 
-In the US, the share of men aged 25–34 living with a partner fell between 2008 and 2018, then partly recovered. Almost all of the fall over the whole period is within employment groups. Men outside full-time work are far less often in a couple and saw slightly larger falls, but as most men this age work full-time they carry most of the fall. The highest and lowest earners saw similar falls.
+In the US, the share of men aged 25–34 living with a partner fell between 2008 and 2018, then partly recovered. Almost all of the fall over the whole period is within employment groups. Men outside full-time work are far less often in a couple and saw slightly larger falls. However, most men this age work full-time, so they account for most of the fall. The highest and lowest earners saw similar falls.
 
 Women aged 25–34 saw falls mostly among those not in paid work and those working part-time, while full-time women barely changed. The lowest-earning women were the most often coupled in 2008 and fell furthest.
 
 ## What this shows
 
-Coupling fell across the board, so men's weak economic position is not enough to explain the fall. Men out of work or on low earnings have always been much less often in a couple, and in Europe that gap widened. Marriage in Japan also fell on low and middle incomes alike, though furthest on low ones: see [Coupling rates by income](coupling-by-income.md). It is not clear whether a job makes a man more likely to find a partner or a partner makes him more likely to work.
+Coupling fell in all groups, so men's weak economic position is not enough to explain the decline. Men out of work or on low earnings have always been much less often in a couple, and in Europe that gap widened. Marriage in Japan also fell on both low and middle incomes, though furthest on [low ones](coupling-by-income.md). It is not clear whether a job makes a man more likely to find a partner or a partner makes him more likely to work.

@@ -10,7 +10,7 @@ The fall since 2010 is steepest at the youngest ages. The birth rate at 20–24 
 
 **Fewer women become mothers, but mothers have about as many children as before.** Women with children at 35 or 40 have [as many as in 2010](../background/fewer-or-smaller-families.md), while the share childless at 45 rose from 21% to 27%. First and second births still fell by similar proportions, since fewer first births leave fewer women who could have a second.
 
-Fewer couples can account for [about 70% of the fall](../detail/couples-vs-births-per-couple.md) as an upper bound. Fewer than 3% of births are outside marriage, so a fall in marriage passes almost directly into births. The first marriage rate at 25–29 was fairly steady until 2019, then fell by about 30% by 2023 and has barely recovered. In [South Korea](south-korea.md) marriages and births have both risen since 2023, but Japan has had no such rebound. The evidence suggests Japan's decline comes mainly from fewer couples forming, not from parents stopping at fewer children.
+Fewer couples can account for up to [about 70% of the fall](../detail/couples-vs-births-per-couple.md). Fewer than 3% of births are outside marriage, so a fall in marriage leads almost directly to a fall in births. The first marriage rate at 25–29 was fairly steady until 2019, then fell by about 30% by 2023 and has barely recovered. In [South Korea](south-korea.md) marriages and births have both risen since 2023, but Japan has had no such rebound. This suggests Japan's decline is mainly caused by fewer couples forming.
 
 ```{country-data} JPN
 ```

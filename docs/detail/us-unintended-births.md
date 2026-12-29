@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most of the fall in US births under 25 between 2003–09 and 2012–18 was in births the mother hadn't wanted at the time, and it came from fewer pregnancies rather than more abortions. Measured changes in sex and contraception don't account for it. At 25–29 it was intended births that fell.
+Most of the fall in US births under 25 between 2003–09 and 2012–18 was in births the mother hadn't wanted at the time. This is due to fewer pregnancies, as abortions did not increase. Measured changes in sex and contraception don't account for it. At 25–29 it was intended births that fell.
 
 The National Survey of Family Growth (NSFG) asks mothers whether they wanted each birth when they conceived, and records women's sexual activity and contraception. [US Births by Intention Since 1992](us-births-by-intention-since-1992.md) covers earlier and later births. See [Fewer Pregnancies or More Abortions](young-pregnancies.md).
 
@@ -93,9 +93,9 @@ Unintended births' part of the fall in the birth rate: under 20, 92% (95% interv
 
 ## Did more pregnancies end in abortion?
 
-Births could also fall because more unintended pregnancies were ended. Under 25 this did not happen: abortions fell as fast as unintended births, so the share of unintended pregnancies ending in abortion stayed the same. **The fall in unintended births under 25 comes from fewer unintended pregnancies.** Because abortions are counted from providers rather than the survey, this can't only be mothers describing their births differently.
+Births could also fall because more unintended pregnancies were ended. This is not seen under 25, as abortions fell as fast as unintended births, so the share of unintended pregnancies ending in abortion stayed the same. **The fall in unintended births under 25 comes from fewer unintended pregnancies.** Abortions are counted from providers, so a change in how mothers describe their births can't explain all of this.
 
-At 25–29 abortions fell while unintended births held level, so fewer unintended pregnancies ended in abortion. Without that, unintended births would probably have fallen slightly.
+At 25–29 abortions fell while unintended births were stable, so fewer unintended pregnancies ended in abortion. Without that, unintended births would probably have fallen slightly.
 
 The abortion share at 20–24 has risen since 2016, as abortions rose slightly while births kept falling. The births here stop in 2018, so they cover little of that rise.
 
@@ -147,9 +147,9 @@ Abortions per 100 births and abortions at 20–24: 27.5 (2005), 24.6 (2016), 28.
 
 ## Sex and contraception
 
-Implants and IUDs rose sharply at every age while the pill and condoms fell. At 20–24 this was a shift between methods rather than more women using one, because the share using no method did not fall and withdrawal and other less effective methods rose.
+Implants and IUDs rose sharply at every age while the pill and condoms fell. At 20–24 women changed methods, but no more of them used one, as the share using no method did not fall and withdrawal and other less effective methods rose.
 
-Fewer women had ever had sex, but the change by 2015–19 was small, and among those who had, the share having sex in the past three months barely moved. Women did have sex less often late in the period. That appears in a single round and isn't in the risk calculation below.
+Fewer women had ever had sex, but the change by 2015–19 was small. Among those who had, the share having sex in the past three months barely changed. Women did have sex less often late in the period, but this is seen in a single round and isn't in the risk calculation below.
 
 The share trying to conceive at 20–24 didn't fall, although fewer were in a couple. Overall, sex and contraception changed far less than unintended births did.
 
@@ -194,7 +194,7 @@ Times had sex in four weeks at 20–24: 5.8 (2006–10), 5.4 (2015–17), 4.1 (2
 
 To test this, each woman's risk of an unintended pregnancy is predicted from whether she is having sex and which method she uses, holding each method's failure rate fixed. At 20–24 the predicted risk didn't change measurably while unintended births fell by a third. Under 20 it fell only slightly, against more than half for unintended births. At 25–29 it fell a little, where unintended births did not.
 
-**Measured changes in method and sexual activity don't account for the fall in unintended births under 25.** Less frequent sex, more consistent use of the same methods or lower failure rates could, as none of them is measured here.
+**Measured changes in method and sexual activity don't account for the fall in unintended births under 25.** Less frequent sex, more consistent use of the same methods or lower failure rates could explain it, as none of them is measured here.
 
 ::::{tab-set}
 
@@ -236,4 +236,4 @@ Status and births are measured in different ways, so the gap also reflects repor
 
 ## What this means for the decline
 
-Under 25, the fall came mostly from fewer unintended pregnancies. This suggests that young women became better at avoiding pregnancy, or less exposed to it, more than that they wanted fewer children. At 25–29 intended births fell although the share trying to conceive did not, so the decline there needs a different explanation, such as later or smaller family plans.
+Under 25, the fall came mostly from fewer unintended pregnancies. This suggests that young women became better at avoiding pregnancy, or less exposed to it, and that wanting fewer children was a smaller cause. At 25–29 intended births fell although the share trying to conceive did not, so the decline there needs a different explanation, such as later or smaller family plans.

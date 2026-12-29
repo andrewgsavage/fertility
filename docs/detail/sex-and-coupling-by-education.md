@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If longer education is why young adults have less sex and fewer partners, both should have fallen mainly among graduates, or because there are more of them. Neither is generally the case. Coupling mostly fell at least as much among people without a degree, and the rise in US adults without a sexual partner is clear only among them. The main exceptions are UK men and Chinese women in their late twenties, among whom graduates fell furthest, and Taiwanese men in their thirties. In China the growing number of graduates also explains about half of the fall for those women.
+If longer education is why young adults have less sex and fewer partners, both should have fallen mainly among graduates, or because there are more of them. This is generally not seen in the data. Coupling mostly fell at least as much among people without a degree, and the rise in US adults without a sexual partner is clear only among them. The main exceptions are UK men and Chinese women in their late twenties, among whom graduates fell furthest, and Taiwanese men in their thirties. In China the growing number of graduates also explains about half of the fall for those women.
 
 ## Coupling
 
@@ -75,7 +75,7 @@ US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/
 
 Coupling fell in every education group between 2010 and 2024, but furthest among people with the least education. The gap with graduates is wider than in 2010 at every age except among men at 35–39, by about two to four points. The rising share with a degree pushed coupling up at every age, because graduates couple more, so without it the fall would have been larger. Most of the drop came before 2019, and so did most of the widening. At 25–29 part of the fall has reversed since.
 
-The groups are not the same people over time, and this may account for some of the widening. Fewer people now have high school or less, so those who remain are probably more disadvantaged than in 2010, which would lower that group's couple share without anyone's chances changing. More people have degrees, and if the added graduates couple less than earlier ones did, that would work the other way. These data can't separate either effect from a real change.
+The people in each group have changed over time, which may account for some of the widening. Fewer people now have high school or less, so those who remain are probably more disadvantaged than in 2010. This would lower that group's couple share without anyone's chances changing. More people have degrees, and if the added graduates couple less than earlier ones did, this would have the opposite effect. These data can't separate either effect from a real change.
 
 ### United Kingdom
 
@@ -121,9 +121,9 @@ ONS [Census 2021 custom dataset](https://www.ons.gov.uk/datasets/create), Englan
 
 ::::
 
-The report says coupling has slumped, “especially so for those without a university education”. Its own data show this over the long run but not since 2010. Graduate coupling rose through the 2000s and peaked around 2010. Since then it has fallen more among graduates than others overall, and the difference is all among men: graduate men fell about twice as far as other men, mostly after 2017, while graduate women fell somewhat less than other women. Non-graduate coupling was not flat before 2010 either, as it drifted down over the whole period.
+The report says coupling has slumped, “especially so for those without a university education”. Its own data show this over the long run but not since 2010. Graduate coupling rose through the 2000s and peaked around 2010. Since then it has fallen more among graduates than others overall, and the difference is all among men. Graduate men fell about twice as far as other men, mostly after 2017, while graduate women fell somewhat less than other women. Non-graduate coupling was already declining slowly before 2010.
 
-The levels need care. The 2021 census puts coupling at 25–29 about ten points or more lower for each group, and finds graduates no more likely to be in a couple than others, where the report has graduate women well ahead. Only from 30 are graduates clearly more likely to couple. The census supports a fall since 2011 but cannot show it by education, so whether graduate men really fell furthest rests on this one series.
+Other data shows different levels. The 2021 census puts coupling at 25–29 about ten points or more lower for each group, and finds graduates no more likely to be in a couple than others, where the report has graduate women well ahead. Only from 30 are graduates clearly more likely to couple. The census supports a fall since 2011 but cannot show it by education, so only this one series shows graduate men falling furthest.
 
 ### Europe
 
@@ -179,7 +179,7 @@ EU27: Eurostat [persons by household composition and educational attainment](htt
 
 ::::
 
-In the EU the gap has widened since 2010, because the least educated fell furthest and people with tertiary education roughly held or rose. This happened in most countries and for both sexes. Some of it is probably composition: the least educated are a smaller and more selected group, and tertiary-educated people in this wide age band are older than in 2010. The smaller European Social Survey, at 25–39, points the same way for men but not clearly: men without a degree couple less than in 2010 and graduate men about as much, and the difference between their changes is within the sampling error. Over the longer period since 2002–04 it is not: people without a degree went from coupling more than graduates, or as much, to less, among both sexes at 25–39. Samples are small in each country, and only half to two-thirds show a fall in any group.
+In the EU the gap has widened since 2010, because the least educated fell furthest and people with tertiary education were roughly stable or rose. This is seen in most countries and for both sexes. Some of it is probably because the least educated are a smaller and more selected group, and tertiary-educated people in this wide age band are older than in 2010. The smaller European Social Survey, at 25–39, shows a similar trend for men, but the difference is within the sampling error. Over the longer period since 2002–04 the trend is clear. People without a degree went from coupling more than graduates, or as much, to less, among both sexes at 25–39. Samples are small in each country, and only half to two-thirds show a fall in any group.
 
 National studies find the same shift with better data. In France it shows in the [censuses](coupling-by-income.md) of 1990 to 2019, for both sexes. In Finland, registers show union prevalence by five-year age group falling by [more than 20 points](https://doi.org/10.4054/DemRes.2023.48.14) in some ages among people with only basic education between 1989 and 2019, slightly at medium and not substantially at high education. In West Germany men with the least education are now the [least likely to live with a partner](https://doi.org/10.4054/DemRes.2023.48.20), where in the 1970s better-educated men were only moderately more likely to. Across 28 European countries, less educated women [born 1960–85](https://doi.org/10.4054/DemRes.2024.51.43) in Western and Southern Europe became increasingly likely never to have lived with a partner. Swedish graduates [marry at about twice the rate](https://doi.org/10.1007/s10680-024-09703-9) of the least educated, but the authors describe recent trends as similar across groups. Older UK and US series are on [Coupling rates over time](coupling-trends.md).
 
@@ -326,9 +326,9 @@ Brazil: IBGE census tables [3105](https://sidra.ibge.gov.br/tabela/3105) (2010) 
 
 ::::
 
-In Japan marriage fell mainly among people without a university degree, and graduate women married as much in 2020 as in 2010. Brazil is the same: unions fell furthest among people with the least schooling, while graduates held or rose. China and Taiwan differ. In China marriage fell in every group, but more for graduates among women and more for the least educated among men. In Taiwan graduate women fell no further than others, but graduate men in their thirties did.
+In Japan marriage fell mainly among people without a university degree, and graduate women married as much in 2020 as in 2010. Brazil saw a similar trend, as unions fell furthest among people with the least schooling, while graduates were stable or rose. In China marriage fell in every group, but more for graduates among women and more for the least educated among men. In Taiwan graduate women fell no further than others, but graduate men in their thirties did.
 
-Chinese women in their late twenties are the clearest case where having more graduates matters. Graduates there marry much later and their share more than doubled, which accounts for about half of the fall. Elsewhere the changing mix mostly explains little, apart from Japanese women of the same age. Among men in their late thirties it pushed the share married up, because by then graduates are more likely to be married.
+Having more graduates matters most for Chinese women in their late twenties. Graduates there marry much later and their share more than doubled, which accounts for about half of the fall. In other countries the changing mix mostly explains little, apart from Japanese women of the same age. Among men in their late thirties it raised the share married, because by then graduates are more likely to be married.
 
 ## Sex
 
@@ -393,7 +393,7 @@ The [General Social Survey](https://gss.norc.org/) has too few respondents per g
 
 ::::
 
-At 25–34 graduates are more likely never to have had sex, which fits with longer education delaying it. The increase since 2006–10 is clear only among people without a degree: more have never had sex, and more had no partner in the past year. It is not just that more of them are single, because among singles the share with no partner also rose for those without a degree. This narrows the gap rather than widening it, because graduates started with more inactivity. The difference between the two groups' changes is within the sampling error, and for men it depends on the baseline (see Notes), so this shows the rise isn't confined to graduates rather than that it spared them.
+At 25–34 graduates are more likely never to have had sex, which is expected if longer education delays it. However, the increase since 2006–10 is clear only among people without a degree. More have never had sex, and more had no partner in the past year. Being single more often explains only part of this, because among singles the share with no partner also rose for those without a degree. This narrows the gap, because graduates started with more inactivity. The difference between the two groups' changes is within the sampling error, and for men it depends on the baseline (see Notes), so the rise may be similar among graduates.
 
 ### Finland, upper secondary students
 
@@ -422,7 +422,7 @@ THL [School Health Promotion study](https://sotkanet.fi), Sotkanet indicators 31
 
 ::::
 
-Vocational students are more likely to have had sex than general ones, and the share fell in both tracks: further in points among vocational students, but about the same in proportion among girls. The fall in teenage sex is therefore not a matter of more pupils taking the academic route.
+Vocational students are more likely to have had sex than general ones, and the share fell in both tracks. The fall was larger in percentage points among vocational students, but about the same in percentage terms among girls. This means more pupils taking the academic route does not explain the fall in teenage sex.
 
 ### Other countries
 
@@ -432,10 +432,10 @@ Vocational students are more likely to have had sex than general ones, and the s
 | [Ueda & Mercer 2019](https://doi.org/10.1136/bmjopen-2019-030708), Britain 2010–12, ages 16–74 | Men with qualifications were generally less often sexually inexperienced, or single and inactive. Women with further education were more often inexperienced, but less often single and inactive. The top group includes students. |
 | [Ueda et al. 2020](https://doi.org/10.1001/jamanetworkopen.2020.3833), US 2000–18, ages 18–44 | Education was not associated with sexual inactivity after adjusting for age. Students had two to three times the odds of inactivity. |
 
-Higher education goes with less sexual experience for women but not for men in Japan and Britain, and being a student matters more than having the degree in the US. These are single surveys or pooled years, so none shows how the gap has changed.
+In Japan and Britain, women with higher education have less sexual experience, but men do not. In the US being a student matters more than having the degree. These are single surveys or pooled years, so none shows how the gap has changed.
 
 ## Does education cause it?
 
 [Virtanen et al. 2024](https://www.etla.fi/wp-content/uploads/ETLA-Working-Papers-116.pdf) compare Finnish applicants just above and just below admission cutoffs. Gaining a place in further education raised women's chance of finding a partner or having children, and men's effects were near zero. This suggests graduate men couple more mainly because men who would couple anyway are more likely to get a degree. Enrolment may still delay partnering, but the Finnish result is the opposite of education permanently reducing it. Reforms that keep teenagers in school longer have been studied for births and marriage, and no study of their effect on sex was found.
 
-Longer education is therefore a weak explanation for the fall in sex and coupling since 2010. In the US, Europe, Japan and Brazil the evidence points to something affecting people without degrees at least as much, men especially, such as their [work and earnings](coupling-by-employment.md), or a change common to all groups. Education fits better in China, where it accounts for part of the fall in marriage among women in their twenties. Graduate men in the UK and Taiwan need another explanation, and for the UK that depends on one series.
+Longer education therefore explains little of the fall in sex and coupling since 2010. In the US, Europe, Japan and Brazil the data suggests a cause that affects people without degrees at least as much, men especially, such as their [work and earnings](coupling-by-employment.md), or a change common to all groups. In China education accounts for part of the fall in marriage among women in their twenties. Graduate men in the UK and Taiwan need another explanation, although the UK trend is only seen in one series.

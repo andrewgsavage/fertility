@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Studies that relate marriage, cohabitation or partnering to fertility, read from abstracts unless noted. They disagree on how much of the fall is fewer couples. In Europe, lower fertility within couples explains more of the recent fall than fewer couples; in East Asia, less marriage is now the main driver (see [Marriage rates and ages](marriage.md)). The cross-country studies put the effect of fewer couples at about 0.1–0.3 children per woman.
+Studies disagree on how much of the fall in fertility is due to fewer couples. In Europe, lower fertility within couples explains more of the recent fall than fewer couples. In East Asia, less [marriage](marriage.md) is now the main cause. The cross-country studies put the effect of fewer couples at about 0.1–0.3 children per woman. These are studies that relate marriage, cohabitation or partnering to fertility, read from abstracts unless noted.
 
 ## Decompositions: fewer couples or fewer births per couple
 
@@ -41,7 +41,7 @@ The same split, computed here for the US, England and Wales and the HFD countrie
 
 ## Men's earnings, marriage and births
 
-Natural experiments on whether men's earnings move marriage and fertility together. They test the economic route into coupling, not coupling's effect on births.
+These natural experiments test whether men's earnings change marriage and fertility together. They cover the economic causes of coupling, and can't show coupling's effect on births.
 
 | Study | Design | Finding |
 |---|---|---|

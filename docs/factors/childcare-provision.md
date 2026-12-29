@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Expanding childcare was followed by no change in fertility at 20–24 and a small improvement in first births at 25–29, which is within the noise. Childcare provision does not appear to be a main driver of young fertility.
+Expanding childcare was followed by no change in fertility at 20–24 and a small improvement in first births at 25–29, which is within the noise. This suggests childcare provision is not a main cause of the decline in young fertility.
 
 ::::{tab-set}
 
@@ -89,4 +89,4 @@ National changes to legal entitlements, free hours and fee caps, 2004–2025. Fi
 
 ::::
 
-About 60% of expansions were followed by any improvement in first births at 25–29, so the average is not a consistent effect. Only three cuts could be tested and all were followed by a worse trend at 20–24, too few to say whether cuts matter.
+About 60% of expansions were followed by any improvement in first births at 25–29, so there is no consistent effect. Only three cuts could be tested. All were followed by a worse trend at 20–24, but this is too few to say whether cuts matter.

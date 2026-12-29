@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer young adults live with a partner than in 2010, in almost all countries with data. The fall is largest at the youngest ages and smaller or absent in the 30s in some countries, so it is partly couples forming later. Coupling and births by age and year are on [Coupling](../background/coupling.md). How coupling relates to first births is on [Partnership formation](../factors/partnership-formation.md), and where the uncoupled live instead is on [Living arrangements](living-arrangements.md).
+Fewer young adults live with a partner than in 2010, in almost all countries with data. The decline is strongest at the youngest ages, and in some countries is smaller or absent in the 30s, so part of it is couples forming later. How coupling relates to first births is on [Partnership formation](../factors/partnership-formation.md) and [Coupling](../background/coupling.md), and where people without a partner live instead is on [Living arrangements](living-arrangements.md).
 
 ## Coupling rate at 25–34, by country
 
@@ -290,7 +290,7 @@ Living in a couple: married, civil partnered or cohabiting. Dotted lines are the
 
 ::::
 
-At 30–44 the share in a couple is flat or slightly up, with cohabitation replacing marriage. The FT's UK series (25–34) and the Resolution Foundation's (25–29) both fall, so the UK decline sits below age 30, which ONS publishes only as one 16–29 band.
+At 30–44 the share in a couple is stable or slightly up, with cohabitation replacing marriage. The FT's UK series (25–34) and the Resolution Foundation's (25–29) both fall. This suggests the UK decline is below age 30, which ONS publishes only as one 16–29 band.
 
 (coupling-ew-mothers)=
 ### Couples and mothers under 30, England and Wales
@@ -339,4 +339,4 @@ UK: without a degree 71.1% (1992) to 56.4% (2019), graduates 66.3% to 61.2%. Res
 
 ::::
 
-People without a degree used to couple more than graduates in both countries, and now couple less. The share fell for both groups, but further for those without a degree: in the US from 70% (1980) to 49% (2024), against 67% to 58% for graduates. The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) shows the same crossover for the UK at 25–29, because graduates rose until 2010; since then they have [fallen at least as much](sex-and-coupling-by-education.md).
+People without a degree used to couple more than graduates in both countries, and now couple less. The share fell for both groups, but further for those without a degree. In the US it fell from 70% (1980) to 49% (2024), compared to 67% to 58% for graduates. The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) shows the same trend for the UK at 25–29, because the share of graduates in a couple rose until 2010. Since then it has [fallen at least as much](sex-and-coupling-by-education.md).

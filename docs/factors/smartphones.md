@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Young fertility does not turn downward when smartphones spread. In the West it turned at the 2008 recession, at or before mobile internet passed 60% among young people, and in much of Central and Eastern Europe it rose for several years after phones had spread. See the [factors table](index.md).
+Young fertility did not start declining when smartphones spread. In the West it started declining at the 2008 recession, at or before mobile internet passed 60% among young people, and in much of Central and Eastern Europe it rose for several years after phones had spread.
 
 ## Proposed mechanism
 
@@ -22,7 +22,7 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 If smartphones cut young fertility, the fall should start or steepen as adoption passes a threshold.
 
-[Adoption](../detail/young-peoples-internet-use.md) was fast and nearly universal within a decade. Fertility at 20–29 had peaked before 2000 in all countries with data back to 1985, so the fall predates smartphones.
+[Adoption](../detail/young-peoples-internet-use.md) was fast and nearly universal within a decade. Fertility at 20–29 had peaked before 2000 in all countries with data back to 1985, so the decline began before smartphones.
 
 ::::{tab-set}
 
@@ -42,7 +42,7 @@ Use of a mobile phone or smartphone to access the internet away from home or wor
 
 ::::
 
-In Western and Southern Europe fertility at 20–29 fell while mobile internet use climbed. In Bulgaria, Czechia, Hungary, Latvia, Romania and Slovakia it rose over the same climb, as they were recovering from earlier postponement. The same spread of phones went with falling young fertility in some countries and rising in others.
+In Western and Southern Europe fertility at 20–29 fell while mobile internet use climbed. In contrast, it rose over the same period in Bulgaria, Czechia, Hungary, Latvia, Romania and Slovakia, as they were recovering from earlier postponement. Phones spread in all of these countries, but young fertility fell in only some of them.
 
 ## Turning points in young fertility
 
@@ -117,11 +117,11 @@ Each country's log ASFR from 2005 is fitted with straight segments joined at up 
 
 ::::
 
-Most Western countries turned from flat or rising to falling in 2008–2010, in step with the recession and at or before the spread of phones. Several then fell faster between 2014 and 2021, 3–10 years after phones spread.
+In most Western countries fertility changed from stable or rising to falling in 2008–2010, at the time of the recession and at or before the spread of phones. Several then saw faster declines between 2014 and 2021, 3–10 years after phones spread.
 
-In Central and Eastern Europe rates rose after phones had spread, then fell sharply from around 2019–2021. The breaks closest to the spread of phones mostly go the wrong way for the mechanism, with Germany's rates turning upward. In Taiwan and South Korea rates were already falling quickly before phones, though South Korea's falls later steepened.
+In Central and Eastern Europe rates rose after phones had spread, then fell sharply from around 2019–2021. Most of the changes in trend closest to the spread of phones are the opposite of what the mechanism predicts, as in Germany, where rates started rising. In Taiwan and South Korea rates were already falling quickly before phones, though South Korea's decline later steepened.
 
-This timing suggests smartphones joined a decline that had already started. They could still have contributed to the faster falls that came later, which this can't separate from other changes in those years.
+This suggests the decline had already started when smartphones spread. They could still have contributed to the faster declines that came later, which this data can't separate from other changes in those years.
 
 ## Causal evidence
 

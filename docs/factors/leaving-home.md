@@ -10,15 +10,15 @@ Childbearing almost always happens after young adults leave their parental home,
 
 F.C. Billari and H.-P. Kohler, [*Patterns of Lowest-Low Fertility in Europe*](https://www.demogr.mpg.de/papers/working/wp-2002-040.pdf), MPIDR Working Paper WP-2002-040, 2002, p.26.
 
-Across countries the relationship with the total fertility rate (TFR) held through the 2000s, then disappeared, and leaving age has almost no relation to age at first birth. Both charts are on [Leaving home and fertility over time](../detail/leaving-home-over-time.md).
+In the 2000s, countries where women left home later had lower total fertility rates (TFR), but this correlation has since disappeared. Leaving age has almost no correlation with age at first birth. Both charts are on [Leaving home and fertility over time](../detail/leaving-home-over-time.md).
 
 ## Following cohorts
 
 The TFR adds up births to women born across three decades, most of whom left home long before. Mean age at first birth has the same problem and only counts mothers. Following birth cohorts avoids both.
 
-By cohort the relationship has not broken down. Countries where women left home later have fewer children by 35, and this is as strong for women born in 1988 as in 1979. The disappearance in the TFR chart is therefore a period effect, not a change in how cohorts behave.
+The correlation is still seen by birth cohort. Countries where women left home later have fewer children by 35, and this is as strong for women born in 1988 as in 1979. This suggests it disappeared from the TFR chart because of a period effect, while the trend between cohorts has not changed.
 
-Leaving age is not related to whether women become mothers by 30. Southern Europe leaves late and has the fewest mothers by 30, but Central and Eastern Europe also leaves late and has the most:
+Leaving age does not correlate with whether women become mothers by 30. In Southern Europe women leave late and the fewest are mothers by 30, but in Central and Eastern Europe they also leave late and the most are mothers by 30:
 
 ::::{tab-set}
 
@@ -54,7 +54,7 @@ Eurostat [average age of young people leaving the parental household](https://ec
 
 ::::
 
-The link with children by 35 is therefore mainly Southern Europe, where women both leave late and have few children. Central and Eastern Europe leaves almost as late but has children earlier, reaching similar fertility by 35 to the early-leaving north and west. Late home-leaving alone does not prevent early motherhood.
+The correlation with children by 35 is therefore mainly due to Southern Europe, where women both leave late and have few children. In Central and Eastern Europe women leave almost as late but have children earlier, reaching similar fertility by 35 to the north and west, where they leave early. Late home-leaving alone does not prevent early motherhood.
 
 ## Across countries, 2010–2019
 

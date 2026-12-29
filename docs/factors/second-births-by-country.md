@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If fertility fell after 2010 because people wanted fewer children, mothers would also have become less likely to have a second child. In most countries they did not: first-birth rates fell while second-birth rates, for mothers of one at the same ages, held or rose. This extends [First vs Second Birth](../background/first-vs-second-birth.md) to more countries and to abortions.
+If fertility fell after 2010 because people wanted fewer children, mothers would also have become less likely to have a second child. This is not seen in most countries. First-birth rates fell, while second-birth rates for mothers of one at the same ages were stable or rose. This extends [First vs Second Birth](../background/first-vs-second-birth.md) to more countries and to abortions.
 
 ::::{tab-set}
 
@@ -57,10 +57,10 @@ First- and second-birth rates: [Human Fertility Database](https://www.humanferti
 
 ## What it shows
 
-First-birth rates fell in almost all countries, most in the early 20s, while the typical second-birth rate rose at every age under 35. This gap is new: in 2005–2010 the two moved together at 30 and over, and opened after 2010.
+First-birth rates fell in almost all countries, most in the early 20s, while the typical second-birth rate rose at every age under 35. This difference is new, as in 2005–2010 both rates followed the same trend at 30 and over.
 
-Mothers also became less likely to end a later pregnancy in most countries with data (not Finland or Iceland). Among women with no children, abortions per first birth rose at 20–24 in most countries and barely moved at older ages. So a young woman's first pregnancy became less likely to be kept, and a mother's later pregnancy more likely.
+Mothers also became less likely to end a later pregnancy in most countries with data (not Finland or Iceland). Among women with no children, abortions per first birth rose at 20–24 in most countries and barely changed at older ages. Consequently a young woman's first pregnancy is now less likely to be kept, and a mother's later pregnancy more likely.
 
-A few countries saw second births fall too. South Korea, Finland, Chile and Greece saw large falls relative to first births, and there are smaller falls at 30–34 in much of northern and western Europe. There the decline reaches beyond first births.
+A few countries have seen second births fall too. South Korea, Finland, Chile and Greece saw large falls relative to first births, and there are smaller falls at 30–34 in much of northern and western Europe.
 
-Second-birth rates holding up is consistent with the desire for a second child persisting, although a rate shows behaviour, not desire. Women who have their first child later have less time for a second, so completed second births will fall even if the rate holds ([Smaller Families?](../hfd/smaller-families.md)). The factors behind the decline must mostly act before the first birth.
+Second-birth rates have been stable in most countries, which suggests mothers still want a second child. Women who have their first child later have less time for a second, so completed second births will fall even if the rate is stable ([Smaller Families?](../hfd/smaller-families.md)). It follows that the factors behind the decline must mostly affect the time before the first birth.
