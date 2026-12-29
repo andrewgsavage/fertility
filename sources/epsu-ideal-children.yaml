@@ -1,0 +1,19 @@
+id: epsu-ideal-children
+type: dataset
+title: Estonian Family and Fertility Survey, ideal number of children, 2004-05 and 2021-22
+publisher: Tallinn University and TAI (National Institute for Health Development)
+url: https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px
+oa: gold
+countries:
+- EST
+period:
+- 2004
+- 2022
+scripts:
+- analysis/SURVEYS/scripts/estonia_wanting_children.py
+factors:
+- ideal-family-size
+measurables:
+- fertility-intentions
+notes: EPSU1506 is the personal ideal by sex and birth cohort. The 2004-05 standard tables 48 and 148 are a scan on Digar; that question's wording is unknown.
+accessed: 2026-12-29

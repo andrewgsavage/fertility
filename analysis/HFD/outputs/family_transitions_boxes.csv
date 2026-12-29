@@ -1,4 +1,11 @@
 diagram,row,measure,age,ratio,calculation
+couple_births,United States,Births per woman in a couple,20–24,0.716,"United States, births a year per 1,000 women in a couple, ages 20–24; 2022–2024: 136.2; 2009–2011: 190.2; 136.2 ÷ 190.2 = 0.72"
+couple_births,United States,Births per woman in a couple,25–29,0.895,"United States, births a year per 1,000 women in a couple, ages 25–29; 2022–2024: 145.0; 2009–2011: 162.1; 145.0 ÷ 162.1 = 0.89"
+couple_births,United States,Births per woman in a couple,30–34,1.038,"United States, births a year per 1,000 women in a couple, ages 30–34; 2022–2024: 143.2; 2009–2011: 138.0; 143.2 ÷ 138.0 = 1.04"
+couple_births,United States,Births per woman in a couple,35–39,1.205,"United States, births a year per 1,000 women in a couple, ages 35–39; 2022–2024: 87.8; 2009–2011: 72.9; 87.8 ÷ 72.9 = 1.21"
+couple_births,England and Wales,Births per woman in a couple,15–29,0.711,"England and Wales, births a year per 1,000 women in a couple, ages 15–29; 2022–2024: 108.5; 2009–2011: 152.7; 108.5 ÷ 152.7 = 0.71"
+couple_births,England and Wales,Births per woman in a couple,30–34,0.785,"England and Wales, births a year per 1,000 women in a couple, ages 30–34; 2022–2024: 111.5; 2009–2011: 141.9; 111.5 ÷ 141.9 = 0.79"
+couple_births,England and Wales,Births per woman in a couple,35–39,0.864,"England and Wales, births a year per 1,000 women in a couple, ages 35–39; 2022–2024: 65.3; 2009–2011: 75.6; 65.3 ÷ 75.6 = 0.86"
 couple,Denmark,Share of women in a couple,18–24,0.688,"Denmark, women aged 18–24, % in a couple; 2024–2026: 18.4%; 2009–2011: 26.8%; 18.4 ÷ 26.8 = 0.69"
 couple,Denmark,Share of women in a couple,25–29,0.891,"Denmark, women aged 25–29, % in a couple; 2024–2026: 53.0%; 2009–2011: 59.4%; 53.0 ÷ 59.4 = 0.89"
 couple,Denmark,Share of women in a couple,30–34,0.945,"Denmark, women aged 30–34, % in a couple; 2024–2026: 69.2%; 2009–2011: 73.2%; 69.2 ÷ 73.2 = 0.94"

@@ -6,7 +6,8 @@ the US (sources in the page's note). intermediate/oecd_2025_friends_by_age.csv h
 panel A, of the OECD's 2025 report (https://stat.link/6enya2), and its 2006 figure from the text on p. 139.
 
 Outputs: twenge_lexis.html, twenge_lexis_change.html, twenge_lexis_birth.html,
-twenge_lexis_birth_change.html, twenge_by_birth_year.html, twenge_by_survey_year.html, socialising_by_country.html,
+twenge_lexis_birth_change.html, twenge_lexis_change_relative.html, twenge_lexis_birth_change_relative.html,
+twenge_by_birth_year.html, twenge_by_survey_year.html, socialising_by_country.html,
 twenge_how_often.html, twenge_how_often_birth.html, mtf_expectations.html, us_alone_gaming.html, europe_daily_friends.html,
 oecd_daily_friends.html, friends_vs_births.html, school_evenings_out.html, school_dating.html.
 """
@@ -62,28 +63,33 @@ def twenge(by_birth):
     write_html(fig, OUT / f"twenge_by_{'birth' if by_birth else 'survey'}_year.html")
 
 
-def twenge_lexis(change, by_birth=False):
+def twenge_lexis(change, by_birth=False, relative=False):
     """Survey year against age, one band per grade, birth years on the diagonals; by_birth: birth
-    year against age, survey years on the diagonals. change: points since the same grade's 2010 value. Both axes share one scale, so diagonals run at 45 degrees."""
+    year against age, survey years on the diagonals. change: points since the same grade's 2010 value, or
+    the log of the ratio to it if relative, with the key and hover text in percent. Both axes share one scale, so diagonals run at 45 degrees."""
     d = mtf()
     d = d[d.year >= 1991].assign(age=lambda x: x.grade.map(AGE_AT_GRADE))
-    lo, hi, step = (-32, 32, 2) if change else (20, 90, 2)
+    lo, hi, step = (-0.9, 0.9, 0.075) if relative else (-32, 32, 2) if change else (20, 90, 2)
     last = len(MEASURES)
     fig = make_subplots(last + 1, 1, row_heights=[1] * last + [0.12], vertical_spacing=0.09)
     xs = [1972.5, 2010.5] if by_birth else [1990.5, 2025.5]
     for row, m in enumerate(MEASURES, 1):
         g = d[d.measure == m].pivot(index="age", columns="year", values="percent")
         z = g.sub(g[2010], axis=0) if change else g
+        if relative:
+            z = g.div(g[2010], axis=0).map(math.log)
+        assert z.min().min() >= lo - step / 2 and z.max().max() <= hi + step / 2, f"{m} is outside the colour scale"
         if by_birth:  # shift each grade's row from survey year to birth year
             z = z.stack().rename("v").reset_index()
             z = z.assign(born=z.year - z.age).pivot(index="age", columns="born", values="v")
-        z = z.round(1).astype(object).where(z.notna(), None)
+        z = z.round(4 if relative else 1).astype(object).where(z.notna(), None)
         other = [[x + a if by_birth else x - a for x in z.columns] for a in z.index]
+        percent = [[None if v is None else f"{100 * (math.exp(v) - 1):+.0f}%" for v in r] for r in z.values.tolist()] if relative else None
         where = "Born about %{x}, age %{y}, in %{customdata}" if by_birth else "%{x}, age %{y}, born about %{customdata}"
         fig.add_trace(go.Heatmap(
-            x=list(z.columns), y=list(z.index), z=z.values.tolist(), customdata=other, coloraxis="coloraxis",
+            x=list(z.columns), y=list(z.index), z=z.values.tolist(), customdata=other, text=percent, coloraxis="coloraxis",
             hoverongaps=False,
-            hovertemplate=where + ": %{z:" + ("+.0f} points" if change else ".0f}%") + "<extra></extra>"), row, 1)
+            hovertemplate=where + ": " + ("%{text}" if relative else "%{z:+.0f} points" if change else "%{z:.0f}%") + "<extra></extra>"), row, 1)
         for k in range(1995, 2026, 5) if by_birth else range(1975, 2006, 5):
             a0 = max(13, k - xs[1] if by_birth else xs[0] - k)
             sign = -1 if by_birth else 1
@@ -97,20 +103,23 @@ def twenge_lexis(change, by_birth=False):
                            showarrow=False, xanchor="left", yanchor="bottom", yshift=16, font=dict(size=12))
     # The colour key is a heatmap too, not a colorbar: dark-mode browser extensions recolour a
     # colorbar (SVG) but not heatmap cells (an image), so the two would stop matching.
-    key = list(range(lo, hi + 1, step))
+    key = [lo + i * step for i in range(round((hi - lo) / step) + 1)]
     fig.add_trace(go.Heatmap(x=key, y=[0], z=[key], coloraxis="coloraxis", hoverinfo="skip"), last + 1, 1)
     fig.update_xaxes(range=xs, dtick=5, tick0=0, constrain="domain", showgrid=False, tickfont_size=10)
     fig.update_yaxes(range=[13, 19], tickvals=[14, 16, 18], constrain="domain", showgrid=False, title_text="Age")
     fig.update_xaxes(title_text="Birth year" if by_birth else "Survey year", row=last)
-    fig.update_xaxes(range=[lo - step / 2, hi + step / 2], dtick=4 if change else 10, constrain="range", row=last + 1,
-                     title_text="Change since 2010 (percentage points)" if change else "% of students")
+    fig.update_xaxes(range=[lo - step / 2, hi + step / 2], dtick=4 if change and not relative else 10, constrain="range", row=last + 1,
+                     title_text="Change since 2010 (%, log scale)" if relative else "Change since 2010 (percentage points)" if change else "% of students")
+    if relative:
+        ticks = [-55, -40, -25, -10, 0, 10, 25, 50, 80, 120]
+        fig.update_xaxes(tickvals=[math.log(1 + t / 100) for t in ticks], ticktext=[f"{t:+d}".replace("-", "−") if t else "0" for t in ticks], row=last + 1)
     fig.update_yaxes(range=[-0.5, 0.5], showticklabels=False, title_text="", row=last + 1)
     scale = (dict(colorscale="RdBu", cmin=lo, cmax=hi, showscale=False) if change else
              dict(colorscale="Viridis", cmin=lo, cmax=hi, showscale=False))
     fig.update_layout(template="plotly_white", height=880, coloraxis=scale, hovermode="closest",
-                      title=f"US teenagers seeing friends and dating,<br>by age and {'birth ' if by_birth else ''}year" + (": change since 2010" if change else ""),
+                      title=f"US teenagers seeing friends and dating,<br>by age and {'birth ' if by_birth else ''}year" + (": log change since 2010" if relative else ": change since 2010" if change else ""),
                       margin=dict(l=50, r=10, t=125, b=50))
-    write_html(fig, OUT / f"twenge_lexis{'_birth' if by_birth else ''}{'_change' if change else ''}.html")
+    write_html(fig, OUT / f"twenge_lexis{'_birth' if by_birth else ''}{'_change' if change else ''}{'_relative' if relative else ''}.html")
 
 
 def expectations():
@@ -298,6 +307,8 @@ def main():
     for change in (False, True):
         twenge_lexis(change)
         twenge_lexis(change, by_birth=True)
+    for by_birth in (False, True):
+        twenge_lexis(True, by_birth, relative=True)
     expectations()
     how_often()
     how_often(by_birth=True)

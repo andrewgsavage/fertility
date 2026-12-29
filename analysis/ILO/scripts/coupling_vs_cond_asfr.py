@@ -159,7 +159,7 @@ if __name__ == "__main__":
     write_trend_arrows(
         OUTDIR / "coupling_vs_cond_asfr.html", [s | {"label": s["code"]} for s in series],
         {a: f"% married or cohabiting, {a}" for a in X_AGES}, Y_OPTS, "25-34", "25-29",
-        title="Each country's linear trend, first to latest year (points: every country-year)",
+        title="Each country's linear trend, 2010 to latest year (points: every country-year)",
         x_suffix="%", y_suffix="%")
     write_grid(series, GRID, height=480)
     # docs/background/coupling.md: both rows, 2000 onward.

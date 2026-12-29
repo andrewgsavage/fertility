@@ -1,0 +1,47 @@
+<svg viewBox="0 0 760 274" role="img" aria-label="Block diagram from couple to a birth. Under the arrow, births per woman in a couple relative to 2009 to 2011, by age. United States: 20 to 24 0.72, 25 to 29 0.89, 30 to 34 1.04, 35 to 39 1.21; England and Wales: 15 to 29 0.71, 30 to 34 0.79, 35 to 39 0.86." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
+<defs>
+<marker id="ft-arrow-couple_births" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+</defs>
+<rect x="130" y="10" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="200" y="36" fill="currentColor" font-size="14" text-anchor="middle">Couple,</text>
+<text x="200" y="54" fill="currentColor" font-size="14" text-anchor="middle">cohabiting</text>
+<rect x="490" y="10" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="560" y="45" fill="currentColor" font-size="14" text-anchor="middle">Birth</text>
+<line x1="272" y1="40" x2="488" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-couple_births)"/>
+<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
+<line x1="380" y1="44" x2="380" y2="108"/>
+</g>
+<text x="418" y="126" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">Births per woman in a couple</text>
+<text x="322" y="150" fill="currentColor" font-size="12" text-anchor="middle">20–24</text><text x="386" y="150" fill="currentColor" font-size="12" text-anchor="middle">25–29</text><text x="450" y="150" fill="currentColor" font-size="12" text-anchor="middle">30–34</text><text x="514" y="150" fill="currentColor" font-size="12" text-anchor="middle">35–39</text>
+<text x="282" y="180" fill="currentColor" font-size="12" text-anchor="end">United States</text>
+<g><title>United States, births a year per 1,000 women in a couple, ages 20–24
+2022–2024: 136.2
+2009–2011: 190.2
+136.2 ÷ 190.2 = 0.72</title><rect x="290" y="158" width="64" height="34" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="322" y="180" font-size="14" text-anchor="middle" fill="#1a1a1a">0.72</text></g>
+<g><title>United States, births a year per 1,000 women in a couple, ages 25–29
+2022–2024: 145.0
+2009–2011: 162.1
+145.0 ÷ 162.1 = 0.89</title><rect x="354" y="158" width="64" height="34" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="386" y="180" font-size="14" text-anchor="middle" fill="#1a1a1a">0.89</text></g>
+<g><title>United States, births a year per 1,000 women in a couple, ages 30–34
+2022–2024: 143.2
+2009–2011: 138.0
+143.2 ÷ 138.0 = 1.04</title><rect x="418" y="158" width="64" height="34" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="450" y="180" font-size="14" text-anchor="middle" fill="#1a1a1a">1.04</text></g>
+<g><title>United States, births a year per 1,000 women in a couple, ages 35–39
+2022–2024: 87.8
+2009–2011: 72.9
+87.8 ÷ 72.9 = 1.21</title><rect x="482" y="158" width="64" height="34" fill="#b5d2ea" stroke="#ffffff" stroke-width="1.5"/><text x="514" y="180" font-size="14" text-anchor="middle" fill="#1a1a1a">1.21</text></g>
+<text x="282" y="214" fill="currentColor" font-size="12" text-anchor="end">England and Wales</text>
+<g><title>England and Wales, births a year per 1,000 women in a couple, ages 15–29
+2022–2024: 108.5
+2009–2011: 152.7
+108.5 ÷ 152.7 = 0.71</title><rect x="290" y="192" width="128" height="34" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="354" y="214" font-size="14" text-anchor="middle" fill="#1a1a1a">0.71</text></g>
+<g><title>England and Wales, births a year per 1,000 women in a couple, ages 30–34
+2022–2024: 111.5
+2009–2011: 141.9
+111.5 ÷ 141.9 = 0.79</title><rect x="418" y="192" width="64" height="34" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="450" y="214" font-size="14" text-anchor="middle" fill="#1a1a1a">0.79</text></g>
+<g><title>England and Wales, births a year per 1,000 women in a couple, ages 35–39
+2022–2024: 65.3
+2009–2011: 75.6
+65.3 ÷ 75.6 = 0.86</title><rect x="482" y="192" width="64" height="34" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="514" y="214" font-size="14" text-anchor="middle" fill="#1a1a1a">0.86</text></g>
+<text x="380" y="252" fill="currentColor" font-size="12" text-anchor="middle">1.00 = 2009–11 rate at that age; England and Wales has one group for 15–29</text>
+</svg>

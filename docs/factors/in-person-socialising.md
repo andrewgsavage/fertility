@@ -12,15 +12,27 @@ Young people see their friends in person much less than they did. If phones and 
 
 ::::{tab-set}
 
-:::{tab-item} Lexis by year: change
+:::{tab-item} Lexis by year: change in points
 ```{raw} html
 <iframe src="../_static/time_use/twenge_lexis_change.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
-:::{tab-item} Lexis by birth year: change
+:::{tab-item} Lexis by birth year: change in points
 ```{raw} html
 <iframe src="../_static/time_use/twenge_lexis_birth_change.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lexis by year: log change
+```{raw} html
+<iframe src="../_static/time_use/twenge_lexis_change_relative.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lexis by birth year: log change
+```{raw} html
+<iframe src="../_static/time_use/twenge_lexis_birth_change_relative.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -111,7 +123,7 @@ Friends: gets together with friends almost every day. Parties: once a month or m
 
 Fit was tested by regressing each activity on grade plus either survey year or birth year, 1991–2024 (friends to 2017), using years and birth years with at least two grades (98 values each, 77 for friends). Typical error by survey year and by birth year: friends 1.4 and 1.4 points, parties 1.8 and 3.0, going out 1.2 and 1.8, dating 2.6 and 3.9. Age, year and birth year can't be fully separated, because any two fix the third.
 
-The Lexis charts start in 1991, when all three grades are covered. Each band is one grade, drawn two years tall.
+The Lexis charts start in 1991, when all three grades are covered. Each band is one grade, drawn two years tall. Log change is the logarithm of each value's ratio to the same grade's 2010 value, so a halving and a doubling are the same distance from zero.
 ```
 :::
 
@@ -120,6 +132,8 @@ The Lexis charts start in 1991, when all three grades are covered. Each band is 
 Since 2010 the change runs mostly straight up by survey year, and slants along the diagonals by birth year. In all three grades and all four activities, the fall was under way by 2012 and large by 2014, although the 18-year-olds were born four years before the 14-year-olds. Parties, going out and dating clearly fit the survey year better than the birth year. For seeing friends almost daily, the two fit about equally well, because before 2010 it had already been slipping among the younger grades while 12th graders changed little.
 
 The fall slowed sharply after 2017. Dating had been dropping by nearly 3 points a year since 2010 in every grade, and from 2017 to 2024 it dropped by less than 1. Parties barely changed among 8th graders. Most activities dipped in the pandemic year of 2021 and ended 2024 slightly below 2019, so teenagers have settled at a much lower level than in 2010 instead of returning to it. Seeing friends has also drifted down since 2018.
+
+Relative to where each started, seeing friends almost daily fell by about a third in every grade between 2010 and 2017, as large a loss as dating's. Dating fell furthest among the youngest: the share of 8th graders who date is down by almost half since 2010, against about a third in 12th grade, although the two lost a similar number of points.
 
 Dating lost the most percentage points, and it matters most for births because it is the step towards forming a couple. The share of 12th graders who ever go on dates went from 86% in 1991 to 70% in 2010 and 52% in 2017. It has been about 45% since 2022, so the fall has stopped but not reversed. Among 12th graders it was already falling in the 1990s, before smartphones, and fell nearly three times as fast from 2010 to 2017. Some of it may be a change of words, because the [brief that charts it](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf) notes that newer generations may use different terms for dating.
 

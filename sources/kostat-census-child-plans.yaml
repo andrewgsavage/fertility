@@ -1,0 +1,19 @@
+id: kostat-census-child-plans
+type: dataset
+title: Planned and expected number of children, Population and Housing Census sample form (2015, 2020, 2025)
+publisher: Ministry of Data and Statistics, South Korea (formerly Statistics Korea)
+url: https://mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=8
+oa: gold
+countries:
+- KOR
+period:
+- 2015
+- 2025
+scripts:
+- analysis/SURVEYS/scripts/census_wanting_children.py
+factors:
+- ideal-family-size
+measurables:
+- fertility-intentions
+notes: 2015 and 2020 are from the 2020 release (copy at https://kiri.or.kr/PDF/weeklytrend/20211206/trend20211206_8.pdf). Ever-married women only until 2020; everyone aged 19-49 in 2025.
+accessed: 2026-12-29
