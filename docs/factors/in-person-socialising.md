@@ -376,6 +376,7 @@ The measures differ, so levels can't be compared between countries. The Dutch se
 - It is not only a teenage trend, but it came later for US adults. At 25–34, American socialising slipped only slightly until 2019, dropped with the pandemic and has not fully recovered. [Kannan and Veazie](https://doi.org/10.1016/j.ssmph.2022.101331) find the same split up to 2019: time with friends fell by about an hour a day at 15–24 and by about five minutes at 25–34.
 - It started before smartphones in the longest series. Socialising has been falling in Norway since around 1990 and in Canada since the 1990s.
 - Contact of any kind has fallen much less. In the Netherlands, where the question includes messages, daily contact with friends slipped slightly at 15–24 and did not fall at 25–34. This suggests friendships partly moved online.
+- Teenagers [go out and date less](teenagers-going-out-and-dating.md) in some other countries too, but not in all.
 
 ## Friends and partners in the United States
 

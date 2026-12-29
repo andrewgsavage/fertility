@@ -1,0 +1,145 @@
+country,group,measure,who,year,period,percent
+Ireland,ages 15–17,evenings,Boys,1998,1998,39.3
+Ireland,ages 15–17,evenings,Boys,2002,2002,44.1
+Ireland,ages 15–17,evenings,Boys,2006,2006,44.4
+Ireland,ages 15–17,evenings,Boys,2010,2010,39.5
+Ireland,ages 15–17,evenings,Boys,2014,2014,35.3
+Ireland,ages 15–17,evenings,Boys,2018,2018,28.9
+Ireland,ages 15–17,evenings,Boys,2022,2022,26.7
+Ireland,ages 15–17,evenings,Girls,1998,1998,27.9
+Ireland,ages 15–17,evenings,Girls,2002,2002,31.1
+Ireland,ages 15–17,evenings,Girls,2006,2006,34.5
+Ireland,ages 15–17,evenings,Girls,2010,2010,28.1
+Ireland,ages 15–17,evenings,Girls,2014,2014,24.2
+Ireland,ages 15–17,evenings,Girls,2018,2018,22.2
+Ireland,ages 15–17,evenings,Girls,2022,2022,21.6
+Iceland,ages 14–16,evenings,Boys,2000,2000,53
+Iceland,ages 14–16,evenings,Boys,2006,2006,40
+Iceland,ages 14–16,evenings,Boys,2009,2009,36
+Iceland,ages 14–16,evenings,Boys,2012,2012,29
+Iceland,ages 14–16,evenings,Boys,2014,2014,27
+Iceland,ages 14–16,evenings,Boys,2016,2016,24
+Iceland,ages 14–16,evenings,Boys,2018,2018,23
+Iceland,ages 14–16,evenings,Girls,2000,2000,48
+Iceland,ages 14–16,evenings,Girls,2006,2006,41
+Iceland,ages 14–16,evenings,Girls,2009,2009,31
+Iceland,ages 14–16,evenings,Girls,2012,2012,24
+Iceland,ages 14–16,evenings,Girls,2014,2014,23
+Iceland,ages 14–16,evenings,Girls,2016,2016,20
+Iceland,ages 14–16,evenings,Girls,2018,2018,20
+Norway,lower secondary,evenings,Boys,2011,2010–2012,40
+Norway,lower secondary,evenings,Boys,2012,2011–2013,38
+Norway,lower secondary,evenings,Boys,2013,2012–2014,36
+Norway,lower secondary,evenings,Boys,2014,2013–2015,34
+Norway,lower secondary,evenings,Boys,2015,2014–2016,32
+Norway,lower secondary,evenings,Boys,2016,2015–2017,31
+Norway,lower secondary,evenings,Boys,2017,2016–2018,30
+Norway,lower secondary,evenings,Boys,2018,2017–2019,31
+Norway,lower secondary,evenings,Boys,2019,2018–2020,31
+Norway,lower secondary,evenings,Boys,2021,2021,33
+Norway,lower secondary,evenings,Boys,2023,2022–2024,36
+Norway,lower secondary,evenings,Boys,2024,2023–2025,35
+Norway,lower secondary,evenings,Girls,2011,2010–2012,41
+Norway,lower secondary,evenings,Girls,2012,2011–2013,38
+Norway,lower secondary,evenings,Girls,2013,2012–2014,36
+Norway,lower secondary,evenings,Girls,2014,2013–2015,33
+Norway,lower secondary,evenings,Girls,2015,2014–2016,30
+Norway,lower secondary,evenings,Girls,2016,2015–2017,29
+Norway,lower secondary,evenings,Girls,2017,2016–2018,29
+Norway,lower secondary,evenings,Girls,2018,2017–2019,30
+Norway,lower secondary,evenings,Girls,2019,2018–2020,30
+Norway,lower secondary,evenings,Girls,2021,2021,34
+Norway,lower secondary,evenings,Girls,2023,2022–2024,36
+Norway,lower secondary,evenings,Girls,2024,2023–2025,34
+Norway,upper secondary,evenings,Boys,2015,2014–2016,41
+Norway,upper secondary,evenings,Boys,2016,2015–2017,41
+Norway,upper secondary,evenings,Boys,2017,2016–2018,41
+Norway,upper secondary,evenings,Boys,2018,2017–2019,41
+Norway,upper secondary,evenings,Boys,2019,2018–2020,41
+Norway,upper secondary,evenings,Boys,2021,2021,39
+Norway,upper secondary,evenings,Boys,2023,2022–2024,44
+Norway,upper secondary,evenings,Boys,2024,2023–2025,43
+Norway,upper secondary,evenings,Girls,2015,2014–2016,39
+Norway,upper secondary,evenings,Girls,2016,2015–2017,38
+Norway,upper secondary,evenings,Girls,2017,2016–2018,38
+Norway,upper secondary,evenings,Girls,2018,2017–2019,37
+Norway,upper secondary,evenings,Girls,2019,2018–2020,38
+Norway,upper secondary,evenings,Girls,2021,2021,37
+Norway,upper secondary,evenings,Girls,2023,2022–2024,42
+Norway,upper secondary,evenings,Girls,2024,2023–2025,41
+Hong Kong,Form 3 and above,dating,Boys,1981,1981,43.8
+Hong Kong,Form 3 and above,dating,Boys,1986,1986,42.0
+Hong Kong,Form 3 and above,dating,Boys,1991,1991,54.2
+Hong Kong,Form 3 and above,dating,Boys,1996,1996,51.9
+Hong Kong,Form 3 and above,dating,Boys,2001,2001,57.0
+Hong Kong,Form 3 and above,dating,Boys,2006,2006,59.8
+Hong Kong,Form 3 and above,dating,Boys,2011,2011,49.6
+Hong Kong,Form 3 and above,dating,Boys,2016,2016,43.6
+Hong Kong,Form 3 and above,dating,Boys,2021,2021,33
+Hong Kong,Form 3 and above,dating,Girls,1981,1981,42.0
+Hong Kong,Form 3 and above,dating,Girls,1986,1986,42.5
+Hong Kong,Form 3 and above,dating,Girls,1991,1991,55.0
+Hong Kong,Form 3 and above,dating,Girls,1996,1996,52.0
+Hong Kong,Form 3 and above,dating,Girls,2001,2001,57.4
+Hong Kong,Form 3 and above,dating,Girls,2006,2006,63.4
+Hong Kong,Form 3 and above,dating,Girls,2011,2011,52.3
+Hong Kong,Form 3 and above,dating,Girls,2016,2016,49.9
+Hong Kong,Form 3 and above,dating,Girls,2021,2021,37
+Hong Kong,Forms 1–2,dating,Boys,1996,1996,29.5
+Hong Kong,Forms 1–2,dating,Boys,2001,2001,36.1
+Hong Kong,Forms 1–2,dating,Boys,2006,2006,50.0
+Hong Kong,Forms 1–2,dating,Boys,2011,2011,27.1
+Hong Kong,Forms 1–2,dating,Boys,2016,2016,19.5
+Hong Kong,Forms 1–2,dating,Boys,2021,2021,15
+Hong Kong,Forms 1–2,dating,Girls,1996,1996,29.5
+Hong Kong,Forms 1–2,dating,Girls,2001,2001,30.5
+Hong Kong,Forms 1–2,dating,Girls,2006,2006,47.6
+Hong Kong,Forms 1–2,dating,Girls,2011,2011,28.2
+Hong Kong,Forms 1–2,dating,Girls,2016,2016,24.1
+Hong Kong,Forms 1–2,dating,Girls,2021,2021,19
+Japan,high school,dating,Boys,1974,1974,53.6
+Japan,high school,dating,Boys,1981,1981,47.1
+Japan,high school,dating,Boys,1987,1987,39.7
+Japan,high school,dating,Boys,1993,1993,43.5
+Japan,high school,dating,Boys,1999,1999,50.4
+Japan,high school,dating,Boys,2005,2005,58.8
+Japan,high school,dating,Boys,2011,2011,53.8
+Japan,high school,dating,Boys,2017,2017,55
+Japan,high school,dating,Girls,1974,1974,57.5
+Japan,high school,dating,Girls,1981,1981,51.5
+Japan,high school,dating,Girls,1987,1987,49.7
+Japan,high school,dating,Girls,1993,1993,50.3
+Japan,high school,dating,Girls,1999,1999,55.4
+Japan,high school,dating,Girls,2005,2005,63
+Japan,high school,dating,Girls,2011,2011,60
+Japan,high school,dating,Girls,2017,2017,60
+Japan,university,dating,Boys,1974,1974,73.4
+Japan,university,dating,Boys,1981,1981,77.2
+Japan,university,dating,Boys,1987,1987,77.7
+Japan,university,dating,Boys,1993,1993,81.1
+Japan,university,dating,Boys,1999,1999,81.9
+Japan,university,dating,Boys,2005,2005,79.0
+Japan,university,dating,Boys,2011,2011,77.3
+Japan,university,dating,Boys,2017,2017,72.5
+Japan,university,dating,Girls,1974,1974,74.4
+Japan,university,dating,Girls,1981,1981,78.4
+Japan,university,dating,Girls,1987,1987,78.8
+Japan,university,dating,Girls,1993,1993,81.4
+Japan,university,dating,Girls,1999,1999,81.9
+Japan,university,dating,Girls,2005,2005,81.5
+Japan,university,dating,Girls,2011,2011,75
+Japan,university,dating,Girls,2017,2017,70
+South Korea,Seoul high school,dating,Boys,2004,2004,57.3
+South Korea,Seoul high school,dating,Boys,2007,2007,55.0
+South Korea,Seoul high school,dating,Boys,2010,2010,58.4
+South Korea,Seoul high school,dating,Boys,2013,2013,46.2
+South Korea,Seoul high school,dating,Boys,2021,2021,50.2
+South Korea,Seoul high school,dating,Girls,2004,2004,60.6
+South Korea,Seoul high school,dating,Girls,2007,2007,56.1
+South Korea,Seoul high school,dating,Girls,2010,2010,62.5
+South Korea,Seoul high school,dating,Girls,2013,2013,46.4
+South Korea,Seoul high school,dating,Girls,2021,2021,61.9
+Canada,British Columbia,dating,All,2008,2008,57
+Canada,British Columbia,dating,All,2013,2013,39
+Canada,British Columbia,dating,All,2018,2018,43
+Canada,British Columbia,dating,All,2023,2023,42

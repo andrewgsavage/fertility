@@ -1,0 +1,18 @@
+id: ungdata-2025-evenings
+type: survey
+title: "Ungdata 2025, national results: evenings out with friends"
+publisher: "NOVA, OsloMet"
+url: https://kudos.dfo.no/dokument/468b9766-a8fd-4c22-a6ea-1465a866004b/filer/f2fb4c50-a075-4701-a17e-2bdd4f379d61.pdf
+oa: gold
+countries:
+- NOR
+period:
+- 2010
+- 2025
+factors:
+- smartphones
+no_measurable: "Reports evenings out, time with friends or dating among pupils; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+notes: "Page 14, overlapping three-year periods. Upper secondary only from 2014-16."
+accessed: '2026-12-29'
