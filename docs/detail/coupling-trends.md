@@ -51,7 +51,7 @@ The FT also splits the change in the US TFR into fewer couples and fewer births 
 
 ## Coupling by single-year age, national sources
 
-National sources give single years of age for a few countries, which avoids the 10-year bands that hide when couples form.
+National sources give single years of age for a few countries, and five-year groups for Spain, which avoids the 10-year bands that hide when couples form.
 
 ::::{tab-set}
 
@@ -82,13 +82,25 @@ National sources give single years of age for a few countries, which avoids the 
 | Finland | 63.4% | 53.0% (2023) | 72.6% | 64.6% (2023) |
 | Netherlands | 68.1% | 53.2% (2023) | 78.8% | 69.1% (2023) |
 | Canada | 59.9% | 49.1% (2016) | 71.9% | 67.2% (2016) |
+
+| Spain | 20–24 | 25–29 | 30–34 | 35–39 | 40–44 |
+|---|--:|--:|--:|--:|--:|
+| Women, household survey 2013 | 12.6% | 41.1% | 65.8% | 74.3% | 73.7% |
+| Women, household survey 2020 | 9.7% | 34.4% | 59.4% | 71.9% | 72.9% |
+| Men, household survey 2013 | 5.4% | 24.9% | 51.9% | 67.8% | 71.2% |
+| Men, household survey 2020 | 4.1% | 21.2% | 47.4% | 62.0% | 69.6% |
+| Women, fertility survey 1999 | 7.9% | 42.4% | 79.2% | 87.7% | 86.5% |
+| Women, fertility survey 2018 | 8.0% | 33.4% | 63.6% | 74.4% | 75.8% |
+| Women, fertility survey 2025 | 6.4% | 30.8% | 54.9% | 64.3% | 69.1% |
 :::
 
 :::{tab-item} Notes
 ```{note}
-[CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) (persons in households by position, 1 January 1995–2025; married and unmarried partners over all persons in households); Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) (adults by family type, 1 January 1986–2026; married, registered, consensual-union and cohabiting couples) over [BEFOLK1](https://www.statbank.dk/BEFOLK1) (population); Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/) (population by family status, 31 December 1992–2025; spouses and cohabiting partners over population); US Census Bureau [Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html) (CPS ASEC, living with spouse or with partner, 1967–2023; partners are measured indirectly before 1996 and only where one partner is the householder in 1996–2006); Statistics Canada [17-10-0060](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710006001) (population by marital status including common-law, 1 July 1971–2016). Spain, Poland, France and Germany are still from the FT.
+[CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) (persons in households by position, 1 January 1995–2025; married and unmarried partners over all persons in households); Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) (adults by family type, 1 January 1986–2026; married, registered, consensual-union and cohabiting couples) over [BEFOLK1](https://www.statbank.dk/BEFOLK1) (population); Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/) (population by family status, 31 December 1992–2025; spouses and cohabiting partners over population); US Census Bureau [Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html) (CPS ASEC, living with spouse or with partner, 1967–2023; partners are measured indirectly before 1996 and only where one partner is the householder in 1996–2006); Statistics Canada [17-10-0060](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710006001) (population by marital status including common-law, 1 July 1971–2016); INE [Encuesta Continua de Hogares](https://www.ine.es/jaxi/Tabla.htm?path=/t20/p274/serie/def/p04/l0/&file=01003.px&L=0) (residents by whether they live with a spouse or unmarried partner, 2013–2020, when the survey ended; 2013 is from the provisional series); INE Encuesta de Fecundidad, open microdata, weighted: [1999](https://www.ine.es/ftp/microdatos/fecun/datos_fecun_99.zip) and [2018 and 2025](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177006&menu=resultados&idp=1254735573002) (women living with a husband or partner). Poland, France and Germany are still from the FT, as is Spain before 2013.
 
-Share living with a spouse or cohabiting partner. Registers for Denmark, Finland and the Netherlands and population estimates for Canada give single years of age; the US Census Bureau's CPS tables give 18–24 and 25–34 only. Both sexes is the mean of the women's and men's shares. Denmark and the US match the FT to within 2 points in every year, so those are the FT's sources. Finland's register is a steady 4 points below the FT, the Netherlands 2–9 points below and Canada's estimates about 3 points below in 2010 and 2016, so for those the FT probably used survey data.
+Share living with a spouse or cohabiting partner. Registers for Denmark, Finland and the Netherlands and population estimates for Canada give single years of age; the US Census Bureau's CPS tables give 18–24 and 25–34 only, and Spain's household survey five-year groups. Both sexes is the mean of the women's and men's shares. Denmark and the US match the FT to within 2 points in every year, so those are the FT's sources. Finland's register is a steady 4 points below the FT, the Netherlands 2–9 points below and Canada's estimates about 3 points below in 2010 and 2016, so for those the FT probably used survey data.
+
+Spain's two surveys are within 3 points of each other for women in 2018. The household survey is 1 point below the FT in 2013 and 2 above it in 2020, for both sexes at 25–34. The [2021 census](https://ine.es/censos2021/censos2021_meto.pdf) isn't used: it finds couples in administrative records, which miss unmarried couples without a shared child, and counts 20.1 million people living with a partner against 22.7 million in the 2020 household survey.
 
 Canada's estimates are interpolated between censuses every five years, so they don't show year-to-year changes. They are cut at 2016: the published figures for 2017–2022 hold the 2016 shares almost constant (49.0% of women aged 25–29 in 2021), but the [2021 census](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810012501) shows a fall (50.5% in 2016 to 47.0%). The estimates are 1–2 points below the census because they adjust for people it missed.
 ```
@@ -97,6 +109,8 @@ Canada's estimates are interpolated between censuses every five years, so they d
 ::::
 
 The national sources show the same trends as the FT, although the levels differ in Finland, the Netherlands and Canada. In Canada most of the fall among women in their late 20s came before 2010, and cohabitation grew too slowly to replace the marriages lost.
+
+In Spain coupling fell throughout the 2010s, though less steeply than in the FT's series. By 2025 only just over half of women aged 30–34 lived with a partner, down from almost four-fifths in 1999. The share also fell among women aged 35–39, including after 2018, which suggests that couples are not only forming later. Fewer women have a partner to raise a child with even in their late 30s, whether because more never moved in with one or because more have separated.
 
 ### Women in a couple and with a child, every age and year
 

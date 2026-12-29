@@ -321,8 +321,9 @@ def main():
         ("Ireland", "ages 15–17", "Ireland, 15–17: with friends,<br>4 or more evenings a week"),
         ("Iceland", "ages 14–16", "Iceland, about 14–16: after 10 pm,<br>3 or more times in the last week"),
         ("Norway", "lower secondary", "Norway, about 13–16: with friends,<br>2 or more evenings in the last week"),
-        ("Norway", "upper secondary", "Norway, about 16–19: with friends,<br>2 or more evenings in the last week")],
-        2, [1996, 2026], 640, "school_evenings_out.html")
+        ("Norway", "upper secondary", "Norway, about 16–19: with friends,<br>2 or more evenings in the last week"),
+        ("Spain", "ages 14–18", "Spain, 14–18: out at night,<br>2 or more nights a week in the last year")],
+        2, [1996, 2026], 900, "school_evenings_out.html")
     school_surveys("dating", "Students who have dated", [
         ("Hong Kong", "Form 3 and above", "Hong Kong, about 14 and over:<br>ever dated"),
         ("Hong Kong", "Forms 1–2", "Hong Kong, about 12–14:<br>ever dated"),

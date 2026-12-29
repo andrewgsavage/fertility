@@ -11,11 +11,16 @@ Western coupling series where they are open (see download.py).
                hold the 2016 shares almost constant, while the 2021 census shows a fall.
   US           living with spouse + living with partner, % of age group    Census AD-3 (CPS ASEC)
                - only 18-24 and 25-34. Partner measure changes in 1996 and 2007.
+  Spain        (married + de facto partners, either sex) / population       INE Encuesta Continua de Hogares,
+               table 01003 - five-year ages, 2013 (provisional) and 2014-2020 (definitive).
+  Spain (fertility survey)  women living with a partner / women            INE Encuesta de Fecundidad microdata,
+               1999, 2018 and 2025 - too few women for single years of age.
 
 Outputs: analysis/NSO/outputs/coupling_nso.csv (single ages and bands) and a chart per sex with an
 age dropdown.
 """
 
+import io
 import json
 import pathlib
 import zipfile
@@ -33,7 +38,9 @@ OUTDIR = ROOT / "outputs"
 BANDS = {"18-24": (18, 24), "20-24": (20, 24), "25-29": (25, 29), "30-34": (30, 34), "35-39": (35, 39),
          "40-44": (40, 44), "25-34": (25, 34), "15-24": (15, 24), "35-44": (35, 44)}
 SINGLE = list(range(18, 46))
-COLORS = {"Netherlands": "#ff7f0e", "Denmark": "#d62728", "Finland": "#1f77b4", "US": "#2ca02c", "Canada": "#9467bd"}
+COLORS = {"Netherlands": "#ff7f0e", "Denmark": "#d62728", "Finland": "#1f77b4", "US": "#2ca02c", "Canada": "#9467bd",
+          "Spain": "#8c564b", "Spain (fertility survey)": "#8c564b"}
+POINTS = {"Spain (fertility survey)"}  # a few survey rounds: dashed, with markers
 CANADA_LAST = 2016  # last census behind the 17-10-0060 estimates
 DEFAULT = "25-29"
 
@@ -114,20 +121,64 @@ def us():
     return pd.DataFrame(rows)
 
 
-def to_shares(d):
-    """Single ages -> shares, plus pooled bands."""
-    singles = d.assign(share=100 * d.couple / d["pop"], cohab_share=100 * d.cohab / d["pop"])
-    out = [singles.assign(age=singles.age.astype(int).astype(str))]
-    for name, (lo, hi) in BANDS.items():
-        g = d[d.age.between(lo, hi)].groupby(["country", "sex", "year"])[["couple", "cohab", "pop"]].sum(min_count=1)
+def spain():
+    """Five-year groups, and the bands they add up to."""
+    parts = []
+    for series, first, last in (("prov", 2013, 2013), ("def", 2014, 2020)):
+        d = pd.read_csv(data_dir("SURVEYS") / "spain-2026-12-29" / "ech" / f"{series}_p04_l0_01003.csv_bdsc", sep=";",
+                        dtype=str, encoding="utf-8-sig")
+        d["year"] = d.periodo.astype(int)
+        parts.append(d[d.year.between(first, last)])
+    d = pd.concat(parts)
+    d = d[d.Nacionalidad.str.startswith("Total") & d.Sexo.isin(["Hombre", "Mujer"])]
+    d["age"] = pd.to_numeric(d["Grupo de edad"].str.extract(r"^(\d+)-\d+ años$")[0])
+    d["n"] = pd.to_numeric(d.Total.str.replace(".", "").str.replace(",", "."), errors="coerce").fillna(0)  # ".." is tiny
+    d["sex"] = d.Sexo.map({"Hombre": "Men", "Mujer": "Women"})
+    kind = d["Convivencia en pareja"]
+    d["cohab"] = d.n.where(kind.str.contains("pareja de hecho"), 0)
+    d["couple"] = d.n.where(kind.str.startswith("Conviviendo"), 0)
+    d["pop"] = d.n.where(kind.str.startswith("Total"), 0)
+    d = d.dropna(subset=["age"]).groupby(["sex", "age", "year"])[["couple", "cohab", "pop"]].sum().reset_index()
+    return bands(d.assign(country="Spain"), [b for b in BANDS if b != "18-24"])
+
+
+def spain_fertility():
+    ine = data_dir("SURVEYS")
+    d = pd.read_fwf(ine / "spain-2026-12-29" / "ine1999" / "datos" / "ffecuano.txt", names=["age", "status", "w"],
+                    colspecs=[(24, 27), (184, 185), (925, 936)], encoding="latin1", dtype=str, header=None)
+    d["couple"] = d.status.isin(["1", "2"])  # with husband; with a steady partner in the household
+    d["w"] = d.w.astype(float) / 1e6
+    parts = [d.assign(year=1999)]
+    for year in (2018, 2025):
+        z = zipfile.ZipFile(ine / "ine_ef2025" / str(year) / "Mujeres_Individual.zip")
+        f = next(n for n in z.namelist() if n.endswith((".csv", ".tab")))
+        d = pd.read_csv(io.BytesIO(z.read(f)), sep="\t", dtype=str, encoding="latin1", usecols=["FACTOR", "EDAD", "SITSENTI"])
+        parts.append(pd.DataFrame({"year": year, "age": d.EDAD, "w": d.FACTOR.astype(float), "couple": d.SITSENTI == "2"}))
+    d = pd.concat(parts)
+    d = pd.DataFrame({"country": "Spain (fertility survey)", "sex": "Women", "age": d.age.astype(int), "year": d.year,
+                      "couple": d.couple * d.w, "cohab": float("nan"), "pop": d.w})
+    return bands(d, [b for b in BANDS if b != "15-24"])  # 2018 and 2025 start at 18
+
+
+def bands(d, names):
+    out = []
+    for name in names:
+        g = d[d.age.between(*BANDS[name])].groupby(["country", "sex", "year"])[["couple", "cohab", "pop"]].sum(min_count=1)
         g = g.assign(share=100 * g.couple / g["pop"], cohab_share=100 * g.cohab / g["pop"], age=name)
         out.append(g.reset_index())
     return pd.concat(out)[["country", "sex", "age", "year", "share", "cohab_share"]]
 
 
+def to_shares(d):
+    """Single ages -> shares, plus pooled bands."""
+    singles = d.assign(share=100 * d.couple / d["pop"], cohab_share=100 * d.cohab / d["pop"])
+    out = [singles.assign(age=singles.age.astype(int).astype(str)), bands(d, BANDS)]
+    return pd.concat(out)[["country", "sex", "age", "year", "share", "cohab_share"]]
+
+
 def load():
     d = pd.concat([netherlands(), denmark(), finland(), canada()], ignore_index=True)
-    return pd.concat([to_shares(d), us()], ignore_index=True)
+    return pd.concat([to_shares(d), us(), spain(), spain_fertility()], ignore_index=True)
 
 
 def plot(d, sex):
@@ -137,11 +188,14 @@ def plot(d, sex):
     ys = {a: [] for a in ages}
     for c, col in COLORS.items():
         x = d[d.country == c]
+        if x.empty:
+            continue
         years = sorted(x.year.unique())
         for a in ages:
             v = x[x.age == a].set_index("year").share
             ys[a].append([None if pd.isna(v.get(y)) else float(v.get(y)) for y in years])
-        fig.add_trace(go.Scatter(x=years, y=ys[DEFAULT][-1], mode="lines", name=c, line=dict(color=col, width=2),
+        fig.add_trace(go.Scatter(x=years, y=ys[DEFAULT][-1], mode="lines+markers" if c in POINTS else "lines", name=c,
+                                 line=dict(color=col, width=2, dash="dot" if c in POINTS else "solid"),
                                  hovertemplate=c + " %{x}: %{y:.1f}%<extra></extra>"))
     labels = {a: (f"Aged {a}" if "-" in a else f"Age {a}") for a in ages}
     buttons = [dict(label=labels[a], method="update",
@@ -151,7 +205,7 @@ def plot(d, sex):
         template="plotly_white", title=dict(text=f"{sex} living with a spouse or partner, national statistics", x=0.01),
         updatemenus=[dict(buttons=buttons, active=ages.index(DEFAULT), x=0.0, xanchor="left", y=1.01,
                           yanchor="bottom")],
-        legend=dict(x=1.02, y=1.0, xanchor="left", yanchor="top"), margin=dict(t=110, r=130), hovermode="closest")
+        legend=dict(x=1.02, y=1.0, xanchor="left", yanchor="top"), margin=dict(t=110, r=190), hovermode="closest")
     fig.update_yaxes(title_text=f"% of {sex.lower()} aged {DEFAULT} living with a spouse or partner", ticksuffix="%",
                      range=[0, 100])
     return fig
