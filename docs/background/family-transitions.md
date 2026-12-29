@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Having children can be drawn as a chain of transitions: single to couple, couple to first birth, and first to subsequent births. Fertility falls if fewer people make any one of them. Since 2010 the falls are mostly in the first two links, at young ages.
+Having children can be drawn as a chain of transitions: single to couple, couple to first birth, and first to subsequent births. Fertility falls if fewer people make any one of them. Since 2010 the falls are mostly in the first two links, at young ages. These falls echo the decline in dating, coupling and desire for marriage or children seen in these cohorts at the end of their schooling.
 
 ```{raw} html
 <svg viewBox="0 0 760 190" role="img" aria-label="Block diagram: single, to couple or cohabiting (share has fallen), to first birth (fallen in some places, static or rising in others), to subsequent births (broadly static)" style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
@@ -49,47 +49,79 @@ Having children can be drawn as a chain of transitions: single to couple, couple
 - Fewer women in couples have a first child at young ages, while by the late 30s there is little change. See [Coupling and motherhood](coupling.md#couples-and-mothers).
 - Second-birth rates among mothers have mostly held or risen, with clear falls in only a few countries such as South Korea and Finland. Second births still fell overall, largely because fewer women become mothers. See [First vs Second Birth](first-vs-second-birth.md).
 
-## By age
+## Observed falls
 
 In Denmark, Finland and the Netherlands the share of women in a couple fell at every age, most at 18–24.
 
-```{raw} html
-:file: ../../analysis/HFD/outputs/family_transitions_couple.svg
-```
+::::{tab-set}
 
+:::{tab-item} Chart
+```{raw} html
+:file: ../../analysis/HFD/outputs/family_transitions_couple.html
+```
+:::
+
+:::{tab-item} Notes
 ```{note}
 National registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table), Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) over [BEFOLK1](https://www.statbank.dk/BEFOLK1), Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/). Women living with a spouse or partner. Mean share over the latest three years (to 2025 or 2026) ÷ 2009–2011 mean, unweighted across single ages. This is a share of all women, not a rate per single woman, so it also reflects separation. [ILOSTAT](https://ilostat.ilo.org/data/) medians for 31 countries, in wider bands, are similar: 0.71 at 15–24, 0.92 at 25–34 and 0.96 at 35–44.
 ```
+:::
+
+::::
 
 Mothers per woman in a couple fell most at 18–24 in all three countries and had changed little by 35–39. Fewer women of 35–39 have a child in Denmark and Finland, in step with fewer being in a couple.
 
-```{raw} html
-:file: ../../analysis/HFD/outputs/family_transitions_first_birth.svg
-```
+::::{tab-set}
 
+:::{tab-item} Chart
+```{raw} html
+:file: ../../analysis/HFD/outputs/family_transitions_first_birth.html
+```
+:::
+
+:::{tab-item} Notes
 ```{note}
 Women. \% with a child from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`); \% in a couple from the national registers above. Both are averaged over the same single ages, then divided. Latest three years common to both sources (ending 2023–2025) ÷ 2009–2011. The ratio is not a transition rate: mothers who separate stay in the numerator but leave the denominator, and it does not link individual women.
 ```
+:::
+
+::::
 
 First-birth rates fell most among the youngest women and were back at their 2009–11 level by 35–39. Second-birth rates held or rose at every age.
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
 :file: ../../analysis/HFD/outputs/family_transitions_birth_rates.svg
 ```
+:::
 
+:::{tab-item} Notes
 ```{note}
 [Human Fertility Database](https://www.humanfertility.org/) conditional fertility rates (`mi`) and exposures by parity (`exposRRpa`). Mean rate over each country's latest three years ÷ 2009–2011 mean, standardised within each age band to the 2009–2011 age distribution of women at risk, then the median across 26 countries. First-birth rates are per childless woman, whether single or in a couple, so they combine the first two links of the chain. The UK is not included.
 ```
+:::
+
+::::
 
 In the US, birth rates under 25 fell by a third or more at every education level. From 25 to 34 they fell most for graduates, and from 35 they rose for all levels but least for graduates. The fall at 20–24 is larger for all women than in any education group, because more young women now have degrees and those women have fewer births. See [Education: evidence by country](../factors/education.md).
 
-```{raw} html
-:file: ../../analysis/HFD/outputs/family_transitions_us_education.svg
-```
+::::{tab-set}
 
+:::{tab-item} Chart
+```{raw} html
+:file: ../../analysis/HFD/outputs/family_transitions_us_education.html
+```
+:::
+
+:::{tab-item} Notes
 ```{note}
 Census Bureau [American Community Survey](https://www.census.gov/programs-surveys/acs/microdata.html) 1-year public-use microdata, weighted: women not enrolled in school, births in the last 12 months (FER) by education (SCHL) and single year of age. Rates by single age are averaged unweighted within each band. 2022 and 2024 ÷ the mean of 2008, 2010 and 2012, the years tabulated. All births, not first births: the ACS does not record birth order. At 20–24 many women with less than a degree are still to finish their education, so these groups are not fixed over time.
 ```
+:::
+
+::::
 
 ## Teenage desires, dating and socialising
 
@@ -97,16 +129,15 @@ Fewer couples and births could start at school age, with teenagers wanting them 
 
 ### To a couple
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
-:file: ../../analysis/HFD/outputs/family_transitions_school_to_couple.svg
+:file: ../../analysis/HFD/outputs/family_transitions_school_to_couple.html
 ```
+:::
 
-- Socialising fell in all five countries with boxes, by about a quarter to a half for those now in their early 20s. In Canada and Norway it had already fallen for people now in their 30s, so it began before smartphones there. In Norway, however, evenings out among [older school pupils](../factors/teenagers-going-out-and-dating.md) have not fallen since 2014–16. In the US, parties and seeing friends fell about as much as dating did.
-- Dating fell most in the US and, for those now in their early 20s, in Hong Kong. In Japan and among girls in Seoul it hardly changed for that age group, and in Hong Kong and Japan women now in their 30s had dated more than the women before them.
-- The [desire to marry](../factors/wanting-to-marry.md) changed little, by about a tenth at most. Where dating fell, it fell further.
-
-This suggests that, in the US and Hong Kong, young people are missing the steps towards a couple more than they have stopped wanting one. It does not fit Japan, where neither changed much among teenagers although fewer couples form.
-
+:::{tab-item} Notes
 ```{note}
 Different pupils are asked each year, so these are birth cohorts, not the same people followed. Where surveys are several years apart, values between them are interpolated in a straight line. A dash marks an age with no survey early enough, and an empty space a measure with no data. Questions differ between places, so compare changes, not levels.
 
@@ -122,18 +153,41 @@ Canada: Statistics Canada [Time Use Survey](https://www150.statcan.gc.ca/n1/dail
 
 Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBSC_Ireland_Trends_Report_1998-2022.pdf), girls aged 15–17, four or more evenings a week out with friends, 1998–2022. Iceland: [Ungt fólk 2020](https://rannsoknir.is/wp-content/uploads/2020/10/Ungt-folk-8.-10.-bekkur-2020.pdf), girls aged 14–16, out after 10 pm three or more times in the last week, 2000–2020. Boys are similar in both.
 ```
+:::
+
+::::
+
+- Socialising fell in all five countries with boxes, by about a quarter to a half for those now in their early 20s. In Canada and Norway it had already fallen for people now in their 30s, so it began before smartphones there. In Norway, however, evenings out among [older school pupils](../factors/teenagers-going-out-and-dating.md) have not fallen since 2014–16. In the US, parties and seeing friends fell about as much as dating did.
+- Dating fell most in the US and, for those now in their early 20s, in Hong Kong. In Japan and among girls in Seoul it hardly changed for that age group, and in Hong Kong and Japan women now in their 30s had dated more than the women before them.
+- The [desire to marry](../factors/wanting-to-marry.md) changed little, by about a tenth at most. Where dating fell, it fell further.
+
+This suggests that, in the US and Hong Kong, young people are missing the steps towards a couple more than they have stopped wanting one. It does not fit Japan, where neither changed much among teenagers although fewer couples form.
 
 ### To a first birth
 
+::::{tab-set}
+
+:::{tab-item} Chart
 ```{raw} html
-:file: ../../analysis/HFD/outputs/family_transitions_school_to_birth.svg
+:file: ../../analysis/HFD/outputs/family_transitions_school_to_birth.html
 ```
+:::
+
+:::{tab-item} Notes
+```{note}
+Surveys as in the notes to [To a couple](#to-a-couple). Desire for children, United States: girls very likely to want children if married, 66% in 2010–2012, 61% in 2013–2017 and 54% in 2018–2022. Hong Kong: girls planning to marry and have children, 79% in 2011, 74% in 2016 and 54% in 2021. At 30 and over there is no earlier survey to compare with in the United States, and in Hong Kong only 2006, when the share was lower (61%). Japan's survey splits the wish for children only at 18–34 ([Ideal family size](../factors/ideal-family-size.md#japan)).
+
+Want no children, United States: the number girls would choose if they could have exactly the number they wanted, with "don't know" in the base, pooled by number of answers: 3% in 2010–2012, 6% in 2013–2017 and 7% in 2018–2022. Hong Kong: girls planning to marry without children or to do neither, 20% in 2011, 24% in 2016 and 44% in 2021, so nearly the reverse of the desire for children. Mexico: INEGI, [ENADID](https://www.inegi.org.mx/programas/enadid/2023/) 2009, 2014, 2018 and 2023, women aged 15–19 with no live birth, in or out of school, whose ideal number of children is zero: 5%, 7%, 10% and 15%, interpolated between surveys, with 2011 as the base. It has no matching row for the desire for children because the wording of that question changed in 2023.
+
+Dating and socialising are shown only on the way to a couple, because they would be the same figures here.
+```
+:::
+
+::::
 
 The desire for children also fell most among those now in their early 20s, as births did, but by far less than the near-halving of the US birth rate at 20–24. Lower desire is therefore unlikely to explain most of the fall in births at young ages, although it could matter more as girls who left school since 2022, who [want marriage and children less still](../factors/marriage-and-children-expectations.md), reach their 20s.
 
-```{note}
-Surveys as above. United States: girls very likely to want children if married, 66% in 2010–2012, 61% in 2013–2017 and 54% in 2018–2022. Hong Kong: girls planning to marry and have children, 79% in 2011, 74% in 2016 and 54% in 2021. At 30 and over there is no earlier survey to compare with in the United States, and in Hong Kong only 2006, when the share was lower (61%). Japan's survey splits the wish for children only at 18–34 ([Ideal family size](../factors/ideal-family-size.md#japan)). Dating and socialising are shown only on the way to a couple, because they would be the same figures here.
-```
+The share of girls wanting no children rose much faster in relative terms. Among those now in their early 20s it was about double the 2010–12 level in the US and Mexico, and about 70% higher in Hong Kong. However, it started low in the US and Mexico, so it is still a small minority there: in the US it went from 3% to 7%, while the share very likely to want children fell by about 11 points. Most of the change among American girls was therefore towards being less sure, not towards ruling children out. Some appear to decide later: the share of childless American women in their early 20s who [intend to have none](../factors/ideal-family-size.md#young-women-who-want-no-children) rose from about one in eight around 2010 to one in five by 2017–19. In the latest surveys of school-age girls the share is higher again, 15% in the US and Mexico and 44% in Hong Kong, so wanting no children could lower first births more in the coming decade than it has so far.
 
 ## Critique
 

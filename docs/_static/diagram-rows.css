@@ -1,0 +1,28 @@
+/* Diagrams with a one-row overview and all rows; the checkbox before them switches (docs/background/family-transitions.md). */
+.diagram-rows {
+  position: relative;
+}
+
+.diagram-rows > input {
+  margin: 0 0.4em 0 0;
+  vertical-align: middle;
+}
+
+.diagram-rows > label {
+  cursor: pointer;
+  font-size: 0.875rem;
+  vertical-align: middle;
+}
+
+/* Not display: none, which leaves the boxes without a size, so dark-mode extensions colour them as text. */
+.diagram-rows > .rows-all,
+.diagram-rows > input:checked ~ .rows-overview {
+  position: absolute;
+  visibility: hidden;
+  width: 100%;
+}
+
+.diagram-rows > input:checked ~ .rows-all {
+  position: static;
+  visibility: visible;
+}
