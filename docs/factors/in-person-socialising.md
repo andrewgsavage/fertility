@@ -482,6 +482,56 @@ People without a partner lost at least as many minutes as those with one, which 
 
 This suggests that single people have fewer chances to meet a partner through friends. However, US births were falling from about 2008, several years before time with friends dropped, so this can have added to the decline but did not start it.
 
+## Evenings out in the United States since the 1970s
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/gss/evenings_with_friends_us.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**% of adults who spend an evening this way, United States**
+
+| Activity | How often | Age | 1974–78 | 1982–86 | 1988–91 | 1993–96 | 1998–2002 | 2004–08 | 2010–14 | 2016–18 | 2021–24 |
+|---|---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| With friends | Weekly or more | 20–29 | 37 | 36 | 38 | 42 | 42 | 43 | 43 | 34 | 27 |
+| With friends | Weekly or more | 30–39 | 22 | 21 | 22 | 24 | 19 | 22 | 21 | 19 | 16 |
+| With friends | Monthly or more | 20–29 | 81 | 83 | 83 | 83 | 82 | 84 | 85 | 84 | 71 |
+| With friends | Monthly or more | 30–39 | 67 | 70 | 72 | 71 | 69 | 70 | 71 | 68 | 58 |
+| At a bar | Weekly or more | 20–29 | 17 | 21 | 15 | 16 | 17 | 15 | 15 | 17 | 5 |
+| At a bar | Weekly or more | 30–39 | 11 | 11 | 9 | 9 | 8 | 6 | 7 | 5 | 4 |
+| At a bar | Monthly or more | 20–29 | 45 | 52 | 43 | 45 | 51 | 48 | 48 | 49 | 34 |
+| At a bar | Monthly or more | 30–39 | 31 | 32 | 30 | 32 | 28 | 28 | 35 | 33 | 26 |
+
+**Weekly or more, by how people were interviewed, % (95% interval)**
+
+| Activity | Age | 2016–18, all | 2021–24, all | 2021–24, in person | 2021–24, web |
+|---|---|--:|--:|--:|--:|
+| With friends | 20–29 | 34 (±4) | 27 (±4) | 36 (±7) | 22 (±4) |
+| With friends | 30–39 | 19 (±3) | 16 (±3) | 20 (±5) | 15 (±3) |
+| At a bar | 20–29 | 17 (±3) | 5 (±1) | 4 (±1) | 5 (±2) |
+| At a bar | 30–39 | 5 (±2) | 4 (±1) | 5 (±3) | 4 (±2) |
+:::
+
+:::{tab-item} Notes
+```{note}
+NORC [General Social Survey](https://gss.norc.org/) cumulative file 1972–2024, `socfrend` ("spend a social evening with friends who live outside the neighborhood") and `socbar` ("go to a bar or tavern"), weighted (wtssps), survey years pooled. Weekly or more: "almost daily" or "once or twice a week". Monthly or more adds "several times a month" and "about once a month". Bars are 95% intervals from the survey's design; each point has about 500 to 1,500 people.
+
+Interviews were in person or by phone until 2018. From 2021 about two-thirds of people this age answered on the web. People were not assigned at random to one or the other, so the gap between them mixes who answered with how they answered.
+```
+:::
+
+::::
+
+The fall among people in their twenties is recent. From the 1970s to the early 2010s about two in five spent an evening with friends at least once a week, with no sign of decline. By 2016–18 only a third did, so this survey and the time diaries agree that the fall began before the pandemic. People in their thirties hardly changed over the same period.
+
+Whether it has continued since is less clear. In 2021–24 people in their twenties who were interviewed in person reported about as many evenings with friends as in 2016–18, and the further fall comes from those who answered online. Weekly trips to a bar, however, fell by around two-thirds or more after 2018 in both kinds of interview.
+
+Socialising therefore fell first at the ages when most people look for a first partner, which fits couples forming later.
+
 ## Time alone in the United States
 
 ::::{tab-set}
@@ -516,13 +566,21 @@ Young Americans now spend between an hour and a quarter and two hours more a day
 
 ::::{tab-set}
 
-:::{tab-item} Chart
+:::{tab-item} By country
 ```{raw} html
 <iframe src="../_static/time_use/europe_daily_friends.html" style="width: 100%; height: 1000px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
+:::{tab-item} OECD average by age
+```{raw} html
+<iframe src="../_static/time_use/oecd_daily_friends.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} Data
+**Meet friends every day, by country (%)**
+
 | Country | 16–24: 2006 | 2015 | 2022 | 25–34: 2006 | 2015 | 2022 |
 |---|--:|--:|--:|--:|--:|--:|
 | Greece | 77 | 77 | 61 | 54 | 52 | 40 |
@@ -561,6 +619,15 @@ Young Americans now spend between an hour and a quarter and two hours more a day
 | Poland | 37 | 17 | 24 | 12 | 4 | 5 |
 | Albania | – | – | 31 | – | – | 23 |
 | Turkey | 52 | – | 25 | 39 | – | 16 |
+
+**How often people meet friends, average of 21 European OECD countries (%)**
+
+| Age | Every day: 2006 | 2015 | 2022 | Every week: 2015 | 2022 | Never: 2015 | 2022 |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| 16–24 | 53 | 44 | 36 | 40 | 42 | 1 | 1 |
+| 25–49 | – | 13 | 10 | 41 | 37 | 1 | 3 |
+| 50–64 | – | 10 | 8 | 36 | 33 | 3 | 5 |
+| 65+ | – | 11 | 9 | 34 | 30 | 6 | 11 |
 :::
 
 :::{tab-item} Notes
@@ -568,12 +635,14 @@ Young Americans now spend between an hour and a quarter and two hours more a day
 EU Statistics on Income and Living Conditions: Eurostat [hlth_ds020](https://ec.europa.eu/eurostat/databrowser/view/hlth_ds020/default/table) (2006) and [ilc_scp09](https://ec.europa.eu/eurostat/databrowser/view/ilc_scp09/default/table) (2015, 2022), share getting together with friends every day in a usual year. The 2006 figures cover people without an activity limitation, which slightly raises them against later years. Averages quoted are unweighted, over the 25 countries with all three years. Albania and Turkey have no 2015 figure and are in the table only.
 
 Estonia's jump in 2022 (9% to 37% at 25–34) is too large to be believable and is probably a change in coding or method. The 2022 survey followed the pandemic.
+
+OECD average: OECD, [Social Connections and Loneliness in OECD Countries](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=141) (2025), figure 4.5, panel A, p. 139 ([data](https://stat.link/6enya2)), from the same survey. The 2006 figure is from the text on the same page, which gives it for ages 16–24 only. The 21 countries are Austria, Belgium, Czechia, Denmark, Estonia, Finland, France, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, the Netherlands, Norway, Poland, Portugal, Slovakia, Slovenia and Spain. All changes in daily meeting from 2015 to 2022 are statistically significant.
 ```
 :::
 
 ::::
 
-Across Europe, daily meeting has fallen at both ages in almost every country. The average fell from 55% to 37% at 16–24 and from 24% to 14% at 25–34, so in relative terms the fall was at least as large among people in their late twenties and early thirties, the ages when most couples form. About half of it came before 2015. The OECD, using the same survey, [reports a similar fall](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf) at 16–24, the steepest of any age group.
+Across Europe, daily meeting has fallen at both ages in almost every country. The average fell from 55% to 37% at 16–24 and from 24% to 14% at 25–34, so in relative terms the fall was at least as large among people in their late twenties and early thirties, the ages when most couples form. About half of it came before 2015. The OECD, using the same survey, [reports a similar fall at 16–24](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=140), "the steepest drop observed across all age groups" (p. 138). That is true in percentage points, because young people started from a much higher level. Relative to where each group started, daily meeting fell at least as much at older ages, and most at 25–49, so this is not only a change among the young.
 
 ## Is it linked to phones, and to births?
 

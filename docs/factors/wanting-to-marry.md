@@ -4,17 +4,27 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer young adults marry than in 2010, so do fewer of them want to? In Japan and the US most unmarried people still intended or expected to marry until the late 2010s, although fewer were marrying, so the first part of the decline appears to come mostly from people who wanted to marry and hadn't. Since then the wish itself has weakened, most clearly among American teenage girls, young Hungarians and, up to about 2018, young Koreans.
+Fewer young adults marry than in 2010, so do fewer of them want to? In Japan and the US most unmarried people still intended or expected to marry until the late 2010s, although fewer were marrying, so the first part of the decline appears to come mostly from people who wanted to marry and hadn't. Since then the wish itself has weakened, most clearly among young Japanese, American teenage girls, young Hungarians and, up to about 2018, young Koreans. In Japan more singles also say they don't want a partner at all.
 
 ## Japan
 
-The share of never-married Japanese who intend to marry some day hardly changed between 2002 and 2015, at almost nine in ten of those aged 18–34. Among women aged 30–34 it was higher in 2010 than in 1982, which suggests that staying single to that age had spread to women who did want to marry. Less marriage in those years therefore can't be put down to fewer people wanting it. In 2021 the share fell in every age group, most among men aged 30–34. The survey's authors suggest that conditions at the time, during the pandemic, may have played a part.
+The share of never-married Japanese who intend to marry some day hardly changed between 2002 and 2015, at almost nine in ten of those aged 18–34. Among women aged 30–34 it was higher in 2010 than in 1982, which suggests that staying single to that age had spread to women who did want to marry. Less marriage in those years therefore can't be put down to fewer people wanting it.
+
+That has changed. The share fell in every age group in 2021, when the survey's authors suggested that conditions during the pandemic may have played a part. It fell again at every age under 35 in 2025, to about three in four overall, so the pandemic can't be the whole explanation.
+
+Wanting a partner weakened earlier. Between 2010 and 2025 the share of never-married women aged 25–29 who had no partner and didn't want one nearly doubled, to about a third, and at 30–34 it reached two in five for both sexes. Among women, they account for most of the growth in the share without a partner, while the share who are single and looking has barely changed or fallen. Among men aged 25–29 they account for only about half. Some may have stopped wanting a partner after failing to find one, which the survey can't separate. Even so, the fall in couples in Japan no longer comes only from people who want a partner and haven't met one.
 
 ::::{tab-set}
 
-:::{tab-item} Chart
+:::{tab-item} Intend to marry
 ```{raw} html
 <iframe src="../_static/surveys/marry_japan.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Don't want a partner
+```{raw} html
+<iframe src="../_static/surveys/no_partner_wish_japan.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -32,6 +42,7 @@ The share of never-married Japanese who intend to marry some day hardly changed 
 | 2010 | 89 | 91 | 89 | 85 | 74 | 61 |
 | 2015 | 89 | 91 | 89 | 84 | 72 | 57 |
 | 2021 | 84 | 86 | 84 | 78 | 69 | 57 |
+| 2025 | 78 | 81 | 77 | 70 |  |  |
 
 **Never-married men, % intending to marry some day**
 
@@ -46,11 +57,50 @@ The share of never-married Japanese who intend to marry some day hardly changed 
 | 2010 | 86 | 88 | 88 | 82 | 76 | 71 |
 | 2015 | 86 | 88 | 83 | 83 | 74 | 61 |
 | 2021 | 81 | 85 | 83 | 71 | 68 | 59 |
+| 2025 | 75 | 80 | 76 | 65 |  |  |
+
+**Never-married women, % with no partner who don't want one**
+
+| Age | 2010 | 2015 | 2021 | 2025 |
+|---|--:|--:|--:|--:|
+| 18–34 | 23 | 26 | 34 | 35 |
+| 20–24 | 23 | 26 | 34 | 34 |
+| 25–29 | 17 | 21 | 31 | 32 |
+| 30–34 | 21 | 25 | 36 | 40 |
+
+**Never-married women, % with no partner**
+
+| Age | 2010 | 2015 | 2021 | 2025 |
+|---|--:|--:|--:|--:|
+| 18–34 | 50 | 59 | 64 | 65 |
+| 20–24 | 47 | 55 | 62 | 64 |
+| 25–29 | 44 | 56 | 61 | 61 |
+| 30–34 | 53 | 65 | 69 | 70 |
+
+**Never-married men, % with no partner who don't want one**
+
+| Age | 2010 | 2015 | 2021 | 2025 |
+|---|--:|--:|--:|--:|
+| 18–34 | 28 | 30 | 34 | 36 |
+| 20–24 | 28 | 29 | 31 | 36 |
+| 25–29 | 24 | 30 | 30 | 32 |
+| 30–34 | 27 | 31 | 41 | 40 |
+
+**Never-married men, % with no partner**
+
+| Age | 2010 | 2015 | 2021 | 2025 |
+|---|--:|--:|--:|--:|
+| 18–34 | 61 | 70 | 72 | 74 |
+| 20–24 | 62 | 68 | 70 | 71 |
+| 25–29 | 56 | 68 | 67 | 70 |
+| 30–34 | 63 | 70 | 79 | 82 |
 :::
 
 :::{tab-item} Notes
 ```{note}
-National Institute of Population and Social Security Research, [Japanese National Fertility Survey](https://www.ipss.go.jp/ps-doukou/j/doukou16/doukou16_gaiyo.asp), rounds 8–16 (1982–2021), from the published count tables on [e-Stat](https://www.e-stat.go.jp/). Answer "I intend to marry some day", against "I never intend to marry"; unknown answers stay in the base. Unweighted. Ages 35 and over were not asked before 1992. The 2021 round was moved from 2020 because of the pandemic; the authors' comment on social conditions is in the round 16 report, section 1.1.
+National Institute of Population and Social Security Research, [Japanese National Fertility Survey](https://www.ipss.go.jp/ps-doukou/j/doukou16/doukou16_gaiyo.asp), rounds 8–16 (1982–2021), from the published count tables on [e-Stat](https://www.e-stat.go.jp/), and round 17 (June 2025) from its [summary report](https://www.ipss.go.jp/ps-doukou/j/doukou17/JNFS17gaiyo.pdf), figures 1-1, 1-2 and 2-2, which stop at age 34. Answer "I intend to marry some day", against "I never intend to marry"; unknown answers stay in the base. Unweighted. Ages 35 and over were not asked before 1992. The 2021 round was moved from 2020 because of the pandemic; the authors' comment on social conditions is in the round 16 report, section 1.1.
+
+Don't want a partner: never-married people with no fiancé, boyfriend, girlfriend or friend of the opposite sex they are seeing, who answered that they don't particularly want to go out with anyone of the opposite sex, as a share of all never-married people. The question was first asked in this form in 2010, and covers opposite-sex partners only. Those who gave no answer (1–8% of the never-married) count as having no partner but not as not wanting one. The response rate in 2025 was 43%.
 ```
 :::
 

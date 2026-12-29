@@ -7,11 +7,12 @@ countries:
 - JPN
 period:
 - 1982
-- 2021
+- 2025
 scripts:
 - analysis/SURVEYS/scripts/sexual_inactivity.py
+- analysis/SURVEYS/scripts/marriage_intentions.py
 measurables:
 - sexual-inactivity
 - ideal-children
-notes: "Rounds 11-16, e-Stat count tables; sexual experience of the never-married, unweighted. Intention to marry by age, rounds 8-16, in research/data/survey_jnfs_marriage_intention.csv."
+notes: "Rounds 11-16, e-Stat count tables; sexual experience of the never-married, unweighted. Intention to marry by age, rounds 8-16, in research/data/survey_jnfs_marriage_intention.csv. Round 17 (2025), from the summary report's figures, in research/data/survey_jnfs_round17.csv."
 accessed: 2026-11-29
