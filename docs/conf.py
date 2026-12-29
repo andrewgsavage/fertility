@@ -42,6 +42,7 @@ myst_heading_anchors = 3
 html_theme = "furo"
 html_title = "Fertility"
 html_static_path = ["_static"]
+html_css_files = ["diagram-rows.css"]
 
 # --- Copy generated outputs into _static so pages can reference them ---
 #
