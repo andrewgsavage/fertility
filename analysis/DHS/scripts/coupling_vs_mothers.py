@@ -122,12 +122,13 @@ ISO3 = pd.read_csv(OUTDIR / "dhs_mothers.csv").drop_duplicates("country").set_in
 
 def write_grid(series, ages=GRID_AGES, suffix="", height=850):
     """UN coupling against DHS % with a child, one panel per age group (2 x 2), all panels on
-    one 0-100% range; trend arrows as on docs/background/coupling.md's other grids."""
+    one 0-100% range; trend arrows from the first year (start_year=None), as most countries have
+    fewer than 2 surveys from 2010 on."""
     write_trend_arrows(
         OUTDIR / f"coupling_vs_mothers_un_grid{suffix}.html", series,
         {a: f"% married or in a union, {a}" for a in ages}, GRID_Y,
         title="% of women with a child against % married or in a union, same age group, DHS countries (UN)",
-        x_suffix="%", y_suffix="%", min_points=ilo.UN_MIN_POINTS, equal=True,
+        x_suffix="%", y_suffix="%", min_points=ilo.UN_MIN_POINTS, start_year=None, equal=True,
         panels=[{"x": a, "y": f"mothers {a}", "title": f"Women aged {a}"} for a in ages],
         layout=dict(showlegend=False, height=height,
                     **{f"xaxis{'' if i == 0 else i + 1}": dict(title_text=f"% married or in a union, {a}",

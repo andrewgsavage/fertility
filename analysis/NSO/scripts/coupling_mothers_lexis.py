@@ -533,13 +533,13 @@ if __name__ == "__main__":
     write_trend_arrows(
         OUTDIR / "coupling_mothers_trends.html", arrows,
         {"couple": "% of women in a couple"}, {"mother": "% of women with a child"},
-        title="Each country's linear trend at each age, first to latest year (points: every year)",
+        title="Each country's linear trend at each age, 2010 to latest year (points: every year)",
         **{**kw, "layout": {**kw["layout"], "annotations": age_notes}})
     # US: CPS age groups, not single ages, so a chart of its own.
     write_trend_arrows(
         OUTDIR / "coupling_mothers_trends_us.html", arrow_series("US", uc, um, list(US_BANDS)),
         {"couple": "% of women in a couple"}, {"mother": "% of women with a child"},
-        title="US linear trend by age group, first to latest year (points: every year)", **kw)
+        title="US linear trend by age group, 2010 to latest year (points: every year)", **kw)
     # Ratio over time: one panel per age (Denmark, Finland, Netherlands) and per US age group.
     us_arrows = [a | {"label": "US", "color": COLORS["US"]} for a in arrow_series("US", uc, um, list(US_BANDS))]
     write_ratio_lines(
@@ -568,7 +568,7 @@ if __name__ == "__main__":
         write_trend_arrows(
             OUTDIR / f"coupling_mothers_trends_2000{suffix}.html", p2000,
             {"couple": "% of women in a couple"}, {"mother": y_title},
-            title="Each country's linear trend at each age, first to latest year (points: every year)",
+            title="Each country's linear trend at each age, 2010 to latest year (points: every year)",
             ratio_fan=([0.25, 0.5, 0.75, 1, 1.25], "couples", "mothers"),
             # 0-90% on both axes, so the fan starts at the origin and x does not run below 0.
             **{**kw, "layout": {"xaxis": {**kw["layout"]["xaxis"], "range": [0, 90], "constrain": "domain"},
@@ -582,7 +582,7 @@ if __name__ == "__main__":
     write_trend_arrows(
         OUTDIR / "coupling_mothers_trends_ew.html", ew,
         {"couple": "% of women in a couple"}, {"mother": "% of women with a child"},
-        title="England and Wales linear trend, first to latest year (points: every year)",
+        title="England and Wales linear trend, 2010 to latest year (points: every year)",
         **{**kw, "layout": us_ew_axes(ew)})
     write_ratio_lines(
         OUTDIR / "coupling_mothers_trends_ew_ratio.html", ew,
