@@ -1,0 +1,21 @@
+id: meier-2009-romantic-relationships
+type: paper
+title: "Romantic Relationships from Adolescence to Young Adulthood: Evidence from the National Longitudinal Study of Adolescent Health"
+authors:
+- "Meier, A."
+- "Allen, G."
+year: 2009
+doi: 10.1111/j.1533-8525.2009.01142.x
+oa: green
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4201847/
+countries:
+- USA
+period:
+- 1994
+- 2002
+factors:
+- partnership-formation
+no_measurable: Ever cohabited or married by 18-25; no fertility outcome.
+notes: >-
+  Add Health, three waves. No relationship in adolescence goes with an odds ratio of 0.58 for having cohabited by ages 18-25, and the finding remains with controls. No link with relationship status at the third interview. Results and discussion passages read, not the whole paper.
+accessed: '2026-12-29'
