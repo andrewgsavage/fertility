@@ -1,7 +1,7 @@
 """First-birth conditional ASFR (or % of women with a child) against the share of young adults living in
 a couple, Eurostat EU-LFS, for every European country that also has HFD conditional rates, plus the
 US at 18-24 (Census Table AD-3, CPS ASEC; analysis/NSO/scripts/coupling_nso.py).
-Trend arrows (common/trend_arrows.py), 2006 onward, with separate dropdowns for x (sex x age
+Trend arrows (common/trend_arrows.py) from 2010, with 2006-2009 as context, with separate dropdowns for x (sex x age
 group) and y.
 
 x: persons living in a couple household (married or cohabiting, own household; people living
@@ -138,7 +138,7 @@ if __name__ == "__main__":
     styled = [s | {"label": s["geo"], "group": CODE_REGION[s["geo"]], "color": REGION_COLOR[CODE_REGION[s["geo"]]]}
               for s in by_region] + [s | {"label": "US", "group": US_GROUP, "color": US_COLOR}
                                      for s in series if s["geo"] == "US"]
-    title = "Each country's linear trend, first to latest year (points: every country-year)"
+    title = "Each country's linear trend, 2010 to latest year (points: every country-year)"
     write_trend_arrows(
         OUTDIR / "coupling_vs_cond_asfr_eurostat_trends.html", styled,
         {k: f"% living in a couple, {k}" for k in x_opts}, hfd.Y_OPTS, X_DEFAULT, Y_DEFAULT,
