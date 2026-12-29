@@ -6,4 +6,5 @@ Who young adults live with.
 :maxdepth: 1
 
 ../living-arrangements
+../leaving-home-over-time
 ```

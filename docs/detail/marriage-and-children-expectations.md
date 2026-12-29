@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most American teenagers in their last year at school still expect to marry, and about half say they are very likely to want children. Both shares have fallen since 2010, mainly among girls for marriage, and more teenagers now say they would choose to have no children. The same is true of [young women in other surveys](../factors/ideal-family-size.md#young-women-who-want-no-children).
+Most American teenagers in their last year at school still expect to marry, and about half say they are very likely to want children. Both shares have fallen since 2010, mainly among girls for marriage, and more teenagers now say they would choose to have no children. The same is true of [young women in other surveys](ideal-family-size-young-adults.md#young-women-who-want-no-children).
 
 ## United States
 

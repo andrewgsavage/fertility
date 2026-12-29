@@ -43,33 +43,7 @@ Tinder reached most European countries between late 2013 and early 2014, about a
 
 ### How US couples met
 
-::::{tab-set}
-
-:::{tab-item} Chart
-```{raw} html
-<iframe src="../_static/hcmst/how_couples_meet_us.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-| Met | 1980–89 | 2000–04 | 2010–14 | 2015–17 |
-|---|--:|--:|--:|--:|
-| Online (all kinds) | 0.0% | 11.8% | 21.3% | 34.0% |
-| Dating site or app | 0.0% | 4.7% | 11.5% | 18.7% |
-| Through friends | 26.3% | 28.8% | 25.9% | 20.6% |
-| Work | 24.3% | 16.0% | 12.6% | 10.4% |
-| Through family | 15.6% | 14.1% | 10.8% | 5.6% |
-:::
-
-:::{tab-item} Notes
-```{note}
-[How Couples Meet and Stay Together](https://data.stanford.edu/hcmst2017) 2017 wave (Rosenfeld, Thomas and Hausen; weighted, n = 3,341 couples). Categories overlap. Couples that split before 2017 are missing, which understates short-lived relationships in earlier periods. Met online: 0.0% of couples formed in the 1980s, 2.2% in the 1990s.
-```
-:::
-
-::::
-
-Meeting online replaced meeting through family, work and friends. This shows where couples that did form met, not how many people failed to form one.
+Meeting online replaced meeting through family, work and friends ([How couples meet](../detail/how-couples-meet.md)). This shows where couples that did form met, not how many people failed to form one.
 
 ### Couple households and first-birth age, Europe
 
@@ -109,33 +83,7 @@ The first-birth age rose in every country shown while the EU share of 25–49-ye
 
 ### US young adults
 
-::::{tab-set}
-
-:::{tab-item} Chart
-```{raw} html
-<iframe src="../_static/gss/young_adults_no_sex_us.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-| Pooled years | No sex, 18–29: men | women | Never married, 25–29: men | women |
-|---|--:|--:|--:|--:|
-| 1989–92 | 15.1% | 13.4% | 47.0% | 32.5% |
-| 2009–12 | 16.2% | 12.7% | 72.4% | 49.1% |
-| 2021–24 | 21.0% | 22.3% | 69.2% | 61.8% |
-:::
-
-:::{tab-item} Notes
-```{note}
-[General Social Survey](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip) 1972–2024 file, pooled in four-year windows, weighted. In 2012 the sex-frequency item is coded inapplicable for all 405 respondents (all ages) with no partner in the past year; they are counted here as having had no sex. Groups have 90–716 respondents. From 2021 many interviews are by web.
-
-No sex: men 16.2% (2009–12) to 21.0% (2021–24), women 12.7% to 22.3%. Groups are small, so changes of a few points aren't reliable.
-```
-:::
-
-::::
-
-More young US adults had no sex in the past year in 2021–24 than in 2009–12, especially women. This doesn't isolate apps from other causes.
+More young US adults had [no sex in the past year](../detail/sexual-inactivity-and-births.md#no-sex-in-the-past-year-us) in 2021–24 than in 2009–12, especially women. This doesn't isolate apps from other causes.
 
 ### Pressure over height
 
@@ -146,19 +94,6 @@ Searches for [height surgery](height-surgery.md) have about doubled since the 20
 From the [causal analysis](causal-analysis.md), graded by research design (A quasi-experiment, B panel or register, C correlation or simulation, T theory):
 
 C (−): meeting online does not predict breakup and predicts faster transitions to marriage, but only among couples that form ([Rosenfeld 2017](https://doi.org/10.15195/v4.a20)).
-
-## Studies found
-
-Studies found by searching OpenAlex, read from abstracts only. The verdict says whether the study supports the tick in that column.
-
-| Column | Verdict | Study | Finding |
-|---|---|---|---|
-| Coupling | no evidence found | Rosenfeld 2017, *Marriage, Choice, and Couplehood in the Age of the Internet*, [10.15195/v4.a20](https://doi.org/10.15195/v4.a20) | US longitudinal data: meeting online does not predict breakup and predicts faster transitions to marriage for heterosexual couples. Conditional on forming a couple; says nothing about how many form. |
-| Coupling | no evidence found | Potârcă 2020, *The demography of swiping right*, [10.1371/journal.pone.0243733](https://doi.org/10.1371/journal.pone.0243733) | Swiss 2018 survey profile of couples who met via apps; abstract truncated, no fertility link seen. |
-
-No study found for: PPR 0→1, First-birth cond. ASFR, Young first births, PPR 1→2+, Second+ cond. ASFR.
-
-Source: [`research/factor-evidence/social-cultural-and-population.md`](https://github.com/andrewgsavage/fertility/blob/main/research/factor-evidence/social-cultural-and-population.md).
 
 ## Findings in the source registry
 

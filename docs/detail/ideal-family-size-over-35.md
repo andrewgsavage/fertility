@@ -105,7 +105,7 @@ Women aged 40–54. Ideal 2.9 in 1972–76, 2.3 in 1993–96, then 2.4–2.6. Ac
 
 ## United States by birth cohort
 
-US cohorts born 1975–89 do not give consistently lower ideals than those born 1965–74 at the same age. Ideals move up and down between cohorts, and at 30–34 have stayed between 2.4 and 2.6. [Those born since 1990](../factors/ideal-family-size.md#united-states) are similar, so lower ideals don't appear to explain the US fall in fertility.
+US cohorts born 1975–89 do not give consistently lower ideals than those born 1965–74 at the same age. Ideals move up and down between cohorts, and at 30–34 have stayed between 2.4 and 2.6. [Those born since 1990](ideal-family-size-young-adults.md#united-states) are similar, so lower ideals don't appear to explain the US fall in fertility.
 
 ::::{tab-set}
 
@@ -155,7 +155,7 @@ Women at 18–24: born 1965–79 2.56–2.63, 1985–89 2.75, 1990–94 2.96, 19
 
 ## Women in their late 20s and 30s in Europe
 
-Ideals at these ages moved in both directions between 2011 and 2020–23: up in Germany, Austria and the Czech Republic, down in Finland, Denmark and Estonia. There is no general fall, as among [women under 30](../factors/ideal-family-size.md#europe).
+Ideals at these ages moved in both directions between 2011 and 2020–23: up in Germany, Austria and the Czech Republic, down in Finland, Denmark and Estonia. There is no general fall, as among [women under 30](ideal-family-size-young-adults.md#europe).
 
 | Country | Ideal 25–39, 2011 | GGS-II years | Ideal 30–39 |
 |---|--:|---|--:|
@@ -179,7 +179,7 @@ Women aged 25–39 in 2011 were born about 1972–86; women aged 30–39 in 2020
 
 ## Finland
 
-Finland has the longest series. The ideal number of children fell sharply in the 2010s and partly recovered by 2021–22, and each cohort from those born in the early 1970s to the 1980s gave a lower ideal at age 30. Changing preferences therefore appear to have contributed to the decline. The fall among [younger adults](../factors/ideal-family-size.md#finland) is also marked.
+Finland has the longest series. The ideal number of children fell sharply in the 2010s and partly recovered by 2021–22, and each cohort from those born in the early 1970s to the 1980s gave a lower ideal at age 30. Changing preferences therefore appear to have contributed to the decline. The fall among [younger adults](ideal-family-size-young-adults.md#finland) is also marked.
 
 | Year | 2001 | 2006 | 2007 | 2011 | 2015 | 2018 | 2021 | 2022 |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|

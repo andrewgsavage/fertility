@@ -11,5 +11,6 @@ sex-and-socialising/index
 births-by-intention/index
 family-size/index
 education/index
+housing/index
 policy/index
 ```

@@ -137,3 +137,33 @@ Births at 15–19: Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrows
 :::
 
 ::::
+
+## No sex in the past year, US
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/gss/young_adults_no_sex_us.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Pooled years | No sex, 18–29: men | women | Never married, 25–29: men | women |
+|---|--:|--:|--:|--:|
+| 1989–92 | 15.1% | 13.4% | 47.0% | 32.5% |
+| 2009–12 | 16.2% | 12.7% | 72.4% | 49.1% |
+| 2021–24 | 21.0% | 22.3% | 69.2% | 61.8% |
+:::
+
+:::{tab-item} Notes
+```{note}
+[General Social Survey](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip) 1972–2024 file, pooled in four-year windows, weighted. In 2012 the sex-frequency item is coded inapplicable for all 405 respondents (all ages) with no partner in the past year; they are counted here as having had no sex. Groups have 90–716 respondents. From 2021 many interviews are by web.
+
+No sex: men 16.2% (2009–12) to 21.0% (2021–24), women 12.7% to 22.3%. Groups are small, so changes of a few points aren't reliable.
+```
+:::
+
+::::
+
+More young US adults had no sex in the past year in 2021–24 than in 2009–12, especially women.

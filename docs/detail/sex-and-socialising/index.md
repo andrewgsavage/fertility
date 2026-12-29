@@ -7,6 +7,7 @@ Time with friends, dating and sex.
 
 ../in-person-socialising
 ../teenagers-going-out-and-dating
+../young-peoples-internet-use
 ../couples-and-singles-sex
 ../sexual-inactivity-and-births
 ```

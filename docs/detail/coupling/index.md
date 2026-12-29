@@ -13,6 +13,10 @@ How many people live with a partner, who they are and who pairs with whom.
 ../partner-matching
 ../education-sorting
 ../assortative-mating-and-fertility
+../how-couples-meet
+../divorce-and-separation
+../political-views
+../partnership-studies
 ../marriage-and-children-expectations
 ../more-coupling-charts
 ```
