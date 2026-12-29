@@ -1,0 +1,333 @@
+id: marriage-children-desire-europe
+question: >-
+  What share of people in Europe (with the UK, Nordics and Russia) want, intend or expect to marry or have a
+  partner, and to have children, at young ages and at 30-50, and has it changed since 2010?
+status: partial
+answer: >-
+  Children: the share wanting or intending none rose at young ages in Switzerland, Norway, Sweden and Croatia, and
+  apparently the UK, but each rise coincides with a change of survey or mode. Germany (Shell) is described as stable.
+  Among childless women in Spain, three-year intentions fell most at 35-39. Marriage: Hungary asks the
+  same question every four years (about three-quarters of unmarried 15-29 who answered in 2012-2020, 65% in 2024).
+  The Netherlands repeats one but only 2003 and 2008 were found. Italy is a single wave. There is almost nothing on whether single people aged 30-50 want a partner.
+factors: [ideal-family-size, partnership-formation]
+measurables: [fertility-intentions, ideal-children, childlessness, marriage]
+countries: [ESP, CHE, NOR, SWE, ITA, DEUTNP, HUN, GBR_NP, POL, HRV, SVN, BGR, FIN, NLD, DNK, PRT, RUS]
+attempts:
+  - date: 2026-12-29
+    tried: "INE Encuesta de Fecundidad 2018 and 2025, press releases (advance 29 Sep and final 17 Dec 2026)"
+    url: "https://www.ine.es/dyngs/Prensa/pEF2025.htm"
+    outcome: found
+    why: "Women 18-55. Desired number of children zero: 12.3% (2018), 15.5% (2025). 2025 by age: under 25 24.2, 25-29 20.7, 30-34 16.7, 35-39 16.5, 40+ 11.3. Release gives relative changes only by age (35-39 up 127%, under 25 down 10.1%). Childless women intending a child within 3 years, 2018 to 2025: under 30 22.2 to 21.3, 30-34 62.1 to 56.9, 35-39 57.5 to 44.6, 40-44 26.8 to 23.9, 45+ 4.8 to 3.2. No marriage intention seen in the releases."
+  - date: 2026-12-29
+    tried: "INE EF2025 annex workbook"
+    url: "https://www.ine.es/dyngs/Prensa/EF2025.htm"
+    outcome: partial
+    why: "Annex xlsx has chart titles; chart data could not be extracted."
+    retry: "Use the INEbase tables for the 2018 and 2025 rounds, or the microdata."
+  - date: 2026-12-29
+    tried: "Swiss FSO Families and Generations Survey 2013, 2018, 2023 (Statistik Aktuell)"
+    url: "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36207052/master"
+    outcome: found
+    why: "Want no children, ages 20-29: 6, 8, 17%; ages 30-39: 9, 9, 16%. In 2023, childless 30-39 34%, childless 35-39 41%; at 20-29, 23% without a partner and 12% with one. Telephone only until 2018, mixed mode in 2023, which FSO calls only partly comparable."
+  - date: 2026-12-29
+    tried: "Dommermuth, Lyngstad and Wiik 2025, Norway 1977-2020"
+    url: "https://www.comparativepopulationstudies.de/index.php/CPoS/article/download/644/437/2813"
+    outcome: found
+    why: "Women 18-44, any intention of a (further) child. 18-24 almost 9 in 10 to 2007, about 75% in 2020 (p. 137). Read by eye off Figure 3, 2007 to 2020: 25-29 about 78 to 68, 30-34 about 48 to 46, 35-44 about 15 to 10. Telephone to web, response 78% to 41%, yes/no to a 5-point scale."
+  - date: 2026-12-29
+    tried: "Lai, Neyer and Andersson 2026, Sweden GGS 2012 and 2021"
+    url: "https://www.comparativepopulationstudies.de/index.php/CPoS/article/download/760/455/3254"
+    outcome: found
+    why: "Table A2, those not planning a child within 3 years: ages 20-30 definitely yes later 62.0 to 31.9%, definitely not 7.3 to 15.3%; ages 31-40 definitely not 57.5 to 41.4%, probably not 28.6 to 46.0%. Telephone to web, response 54% to 27%."
+  - date: 2026-12-29
+    tried: "Istat fertility intentions, Famiglie e soggetti sociali 2003, 2016, 2024, report and tables"
+    url: "https://www.istat.it/wp-content/uploads/2026/01/FertilityIntentions_20260114.pdf"
+    outcome: found
+    why: "Certainly or probably a child within 3 years, both sexes, 2003 to 2024: 18-24 12.7 to 10.7, 25-34 45.3 to 38.5, 35-44 21.8 to 21.6, 45-49 3.7 to 5.5. Later intention at 18-24, among those not intending within 3 years: women 88.9 to 75.5, men 87.8 to 87.2. No split by marital status, no marriage intention. Tables workbook Tavole_IntFec.xlsx. istat.it needs the Windows curl (Git Bash curl fails the certificate check)."
+  - date: 2026-12-29
+    tried: "Istat Bambini e ragazzi 2023, ages 11-19"
+    url: "https://www.istat.it/it/files/2024/05/Bambini-e-ragazzi-2023.pdf"
+    outcome: found
+    why: "pp. 7-8. 74.5% would like to live as a couple, 5.1% not. Of those who would, 72.5% want to marry (17-19 70.8). Want children 69.4%, no 8.7, undecided 21.8 (17-19 73.1 yes, 9.1 no). One wave."
+  - date: 2026-12-29
+    tried: "Web search for the same Istat questions in the 2021 round (three wordings, in Italian)"
+    outcome: nothing-found
+    why: "The 2023 report compares with 2021 only on feelings about the future. No 2021 marriage or children figure found."
+  - date: 2026-12-29
+    tried: "Shell Jugendstudie 2024 summary, ages 12-25"
+    url: "https://kja.de/export/sites/kja/.content/.galleries/downloads/_service/shell-jugendstudie-2024-zusammenfassung.pdf"
+    outcome: partial
+    why: "Summary only. Of those without children, 71% of young women and 66% of young men want children later (2024); West 64% (2002) to 69%, East 75 to 65%, described as stable for 20 years. Values for each wave are in the book, chapter 4.4."
+    retry: "Library or purchased copies of the 2010, 2015, 2019 and 2024 volumes (Beltz)."
+  - date: 2026-12-29
+    tried: "BiB.Aktuell 6/2025, FReDA 2021/22 to 2023/24"
+    url: "https://epflicht-hessen.hebis.de/hlbrm/download/pdf/8617610"
+    outcome: found
+    why: "Figure 3, ages 30-39, certainly or probably a (further) child within 3 years: women 28.0, 25.5, 24.1%; men 28.0, 26.1, 24.8%. Intended number stable. No marriage intention. The 2024/25 fall (about 1.7 and 1.6 children) is known from press only."
+  - date: 2026-12-29
+    tried: "Web search for marriage intentions in pairfam and FReDA (two wordings) and Allensbach or forsa marriage wishes"
+    outcome: nothing-found
+    why: "No published share wanting or intending to marry by age."
+    retry: "FReDA and pairfam microdata need a GESIS data contract."
+  - date: 2026-12-29
+    tried: "BMFSFJ Ungewollte Kinderlosigkeit 2020 (Wippermann), 2013 against 2020"
+    url: "https://www.bmfsfj.de/resource/blob/160450/bfd2ed23aaff27686cd81e6c37a132fa/ungewollte-kinderlosigkeit-2020-data.pdf"
+    outcome: found
+    why: "Childless people 20-50 who currently want a child, pp. 37-39: all 25 to 32%; 20-24 13 to 25, 25-29 30 to 42, 30-34 40 to 45, 35-39 36 (2020), 40-44 24 both years (women 20, men 28 in 2020), 45-50 13 both years (women 7, men 18). No includes not yet."
+  - date: 2026-12-29
+    tried: "BMFSFJ Kinderlose Frauen und Maenner 2013, full study"
+    url: "https://www.bmbfsfj.bund.de/resource/blob/94130/bc0479bf5f54e5d798720b32f9987bf2/kinderlose-frauen-und-maenner-ungewollte-oder-gewollte-kinderlosigkeit-im-lebenslauf-und-nutzung-von-unterstuetzungsangeboten-studie-data.pdf"
+    outcome: partial
+    why: "Downloaded; age figures not extracted from the text. 2013 values above are those reprinted in the 2020 report."
+  - date: 2026-12-29
+    tried: "Magyar Fiatalok 2024 (Kiss-Kozma and Pari 2026)"
+    url: "https://real.mtak.hu/249663/1/MagyarFiatalok2024_13-50.pdf"
+    outcome: found
+    why: "Table 1, pp. 21-22. Not married, 15-34, n=3,580, would rather or definitely like to live in marriage: 62.7%; 15-19 67.4, 20-24 66.6, 25-29 60.5, 30-34 54.4; women 65.9, men 60.0; definitely 21.6."
+  - date: 2026-12-29
+    tried: "Hungarian youth surveys, children not planned, 2000-2020 (Bencze 2021 and 2023; Erat and Bognar 2023)"
+    url: "https://real.mtak.hu/201889/1/02_Bencze_2021_03.pdf"
+    outcome: partial
+    why: "15-29 planning no child: 9.4% (2000), 20% (2004), about 15% (2016). 2023 paper: childless 15-29 not wanting any, 2020, men 14.2, women 11.0. Denominators differ between the papers and were not harmonised."
+    retry: "Read the main reports of the 2012, 2016, 2020 and 2024 waves for one denominator."
+  - date: 2026-12-29
+    tried: "Szekely 2021 on marriage wishes in the 2020 Hungarian youth survey"
+    url: "https://real.mtak.hu/227714/"
+    outcome: partial
+    why: "Search abstract only: about three-quarters of unmarried 15-29 want to marry. Not opened."
+    retry: "Open the PDF from REAL and compare the question with 2024."
+  - date: 2026-12-29
+    tried: "ISER Working Paper 2025-04, Understanding Society youth expectations, ages 16-21"
+    url: "https://www.iser.essex.ac.uk/wp-content/uploads/files/working-papers/iser/2025-04.pdf"
+    outcome: found
+    why: "pp. 9-10, Table 1. Age 16, waves pooled, mean stated likelihood: marry 75.3%, have a child 74.7%. Not published by wave. Standard deviations in the table are too large for a 0-100 scale, so uncleaned codes may be in the means."
+    retry: "Microdata waves 2, 3, 5, 7, 9, 11 need UK Data Service registration."
+  - date: 2026-12-29
+    tried: "Millennium Cohort Study at 14 and 17, marriage and children expectations (web search)"
+    outcome: nothing-found
+    why: "No published share found; questionnaires were not opened."
+    retry: "Check the MCS6 and MCS7 questionnaires on the CLS site."
+  - date: 2026-12-29
+    tried: "CPC Policy Briefing 72, UK GGS 2022-23"
+    url: "https://www.cpc.ac.uk/docs/PB72_Intending_to__remain_childless_are_concerns_about_climate_change_and_overpopulation_the_cause.pdf"
+    outcome: found
+    why: "pp. 2-3. Childless 18-25 definitely not 15%, probably not 11, unsure 22; 26-35 definitely not 14%; 36-41 about a third definitely not and 20% probably not. Compares with 5-10% definitely not at 18-25 in 2005-07, a different survey (GHS)."
+  - date: 2026-12-29
+    tried: "Ni Bhrolchain, Beaujouan and Berrington 2010, Population Trends 141; Berrington and Perelli-Harris working paper"
+    url: "https://eprints.soton.ac.uk/187557/"
+    outcome: blocked
+    why: "HTTP 403 to scripts on eprints.soton.ac.uk."
+    retry: "Open in a browser."
+  - date: 2026-12-29
+    tried: "Next Steps age 32, fertility intentions, England 2022-23"
+    url: "https://cls.ucl.ac.uk/wp-content/uploads/2017/02/Fertility-intentions-and-postponed-parenthood_Initial-findings-from-Next-Steps-at-Age-32.pdf"
+    outcome: found
+    why: "46% childless; of those 50% definitely want a child, 12% definitely do not, about a quarter unsure. One cohort, one age."
+  - date: 2026-12-29
+    tried: "UCL survey of 16-18 year old students in England, 2021-22"
+    url: "https://discovery.ucl.ac.uk/id/eprint/10187535/"
+    outcome: found
+    why: "64% (593 of 931) want children in the future, 36% do not. Yes or no only; 20 volunteer schools, 68% female; the authors say it is not representative."
+  - date: 2026-12-29
+    tried: "YouGov, Do Britons still want to get married"
+    url: "https://yougov.com/en-gb/articles/42967-do-britons-still-want-get-married"
+    outcome: found
+    why: "Unmarried Britons: 40% want to, 28% will not, 29% unsure. As a share of everyone in the age group: 18-34 49% want to; 45-54 8% want, 17% do not; 55+ 2 and 11. Undated in the extract, probably 2022."
+  - date: 2026-12-29
+    tried: "YouGov, Why are Britons choosing not to have children"
+    url: "https://yougov.com/en-gb/articles/25364-why-are-britons-choosing-not-have-children"
+    outcome: found
+    why: "Non-parents 18-24: 13% never, 48% want; 35-44: 51% do not want any, and a further 18% might change their mind. Undated in the extract."
+  - date: 2026-12-29
+    tried: "Marriage Foundation and OnePoll 2021; Centre for Social Justice I Do (2026)"
+    url: "https://marriagefoundation.org.uk/wp-content/uploads/2021/05/MF-note-FINAL-TikTok-generation-say-I-want-to-get-married.pdf"
+    outcome: unreliable
+    why: "Advocacy group, opt-in panel. Reported figures cover only the 941 unmarried 18-30 year olds in a relationship (185 men): 86% of women and 80% of men would like to marry. CSJ report quotes polls second-hand (60% of 18-34 want to marry, 2022)."
+  - date: 2026-12-29
+    tried: "CBOS 68/2025, Polish generations Z and Y on parenthood"
+    url: "https://www.cbos.pl/PL/publikacje/raporty/open_file.php?id=7053"
+    outcome: found
+    why: "Figures 9 and 14, read from the page images. Not planning a (further) child, women 18-24 17%, 25-29 30, 30-34 58, 35-39 80, 40-44 90; men 24, 20, 41, 64, 79. Includes parents. Childless not planning: women 32, men 28 (Figures 10 and 15). Autumn 2024, n=1,573."
+  - date: 2026-12-29
+    tried: "CBOS 57/2025, Polish single people"
+    url: "https://www.cbos.pl/PL/publikacje/raporty/open_file.php?id=7038"
+    outcome: found
+    why: "Figure 8 and text. Singles 18-44, n=432: 35% look for a serious relationship, 28% open to either, 32% look for none (38% at 40-44; women 38, men 27). Serious relationship 40% at 25-29 and 44% at 30-34. Current search, not whether they ever want a partner."
+  - date: 2026-12-29
+    tried: "CBOS 104/2022 and 87/2023, desired number of children"
+    url: "https://cbos.pl/SPISKOM.POL/2023/K_087_23.PDF"
+    outcome: found
+    why: "Want none: 18-24 21% (2022); 18-40 8%, women 10, men 6 (2023, n=671)."
+  - date: 2026-12-29
+    tried: "Polish Mlodziez 2025 report via pap.pl"
+    url: "https://www.pap.pl/"
+    outcome: blocked
+    why: "The PDF link returned a 212-byte HTML page."
+    retry: "Open in a browser, or look for the report on cbos.pl."
+  - date: 2026-12-29
+    tried: "FES Youth Study Croatia 2024"
+    url: "https://collections.fes.de/publikationen/download/pdf/1572125"
+    outcome: found
+    why: "p. 25. Ages 14-29 not planning children: 6.4% (2018), 23% (2024). Face-to-face in 2018, online panel in 2024 (p. 10), n=717 in 2024."
+  - date: 2026-12-29
+    tried: "FES Youth Study Southeast Europe 2024, regional report, 12 countries, 14-29"
+    url: "https://collections.fes.de/publikationen/download/pdf/1571903"
+    outcome: found
+    why: "p. 91. Do not see themselves becoming parents: Kosovo 0.9%, Albania 4.3, Bosnia and Herzegovina 42.6, Slovenia 46.9. Marriage only as an importance score. Modes differ by country (online, telephone, face-to-face; pp. 10-11), which may explain part of the spread. The Gender Gap web page gives 23.1% of men and 20.1% of women planning none across the region."
+  - date: 2026-12-29
+    tried: "FES Youth Study Bulgaria 2024"
+    url: "https://collections.fes.de/publikationen/download/pdf/1572906"
+    outcome: found
+    why: "p. 32. 13.4% of 14-29 have and want no children. Having a child very important for 50%, against 80% in the previous survey. Marriage importance only. Online panel, n=750."
+  - date: 2026-12-29
+    tried: "Vaestoliitto Family Barometer 2022, Finland"
+    url: "https://www.vaestoliitto.fi/uploads/2023/01/a0f54e56-kuka-haluaa-lapsia-2020luvulla_saavutettava_pienennetty.pdf"
+    outcome: found
+    why: "Table 7, p. 55. Childless not planning children: 20-34 women 33.3, men 28.3; 35-45 women 73.6 (n=116), men 53.7 (n=208). p. 36: ideal of zero 14.8% (2015), 22 (2018), 16.9 (2022), samples differ."
+  - date: 2026-12-29
+    tried: "Finnish Youth Barometer 2024 infographic, ages 15-29"
+    url: "https://nuorisotutkimus.fi/wp-content/uploads/2025/03/nb2024-infografiikka.pdf"
+    outcome: partial
+    why: "Own family and children very important: 51% (2005), 38% (2024); 52 (1998) and 46 (2016) from a search snippet. Importance, not a wish or plan."
+  - date: 2026-12-29
+    tried: "Statistics Netherlands, Onderzoek Gezinsvorming 2013"
+    url: "https://www.cbs.nl/-/media/imported/documents/2015/07/201503bt-twee-kinderen-maar-wanneer-en-met-wie.pdf"
+    outcome: found
+    why: "pp. 3-4. Ages 18-22 expect never to have children: men 4%, women 3%; do not know 14 and 11. Hardly changed since 2003. Later rounds not found by age."
+    retry: "CBS StatLine tables on expected children, rounds 2018 and later."
+  - date: 2026-12-29
+    tried: "NIDI Demos 41(9) 2025 and 42(5) 2026, GGS-II young adults"
+    url: "https://nidi.nl/wp-content/uploads/2025/10/demos-41-09.pdf"
+    outcome: partial
+    why: "Dutch 18-29 planning none 12%; survey year and exact base not confirmed. The Nordic and Austrian piece gives no percentages."
+  - date: 2026-12-29
+    tried: "Danish National Birth Cohort, fertility intentions, Dan Med J 2026"
+    url: "https://content.ugeskriftet.dk/sites/default/files/A02260118_WEB.pdf"
+    outcome: found
+    why: "Ages 20-28: women 81.1% have or want children, 7.8 do not, 11.1 unsure; men 79.9, 8.7, 11.3. Participation 36% of a birth cohort. One wave."
+  - date: 2026-12-29
+    tried: "SOM Institute 2025, Sweden (Markstedt et al.)"
+    url: "https://www.gu.se/sites/default/files/2026-05/373-386%20Markstedt%20m.fl_..pdf"
+    outcome: partial
+    why: "About half of those under 50 would probably or absolutely want (more) children without obstacles (Figure 2, p. 376, n about 680). No age table."
+  - date: 2026-12-29
+    tried: "Statistics Sweden 2017:1 Barn eller inte"
+    url: "https://www.scb.se/"
+    outcome: partial
+    why: "Follow-up of a 2009 survey, so it follows the same people. Downloaded; tables by age not read."
+  - date: 2026-12-29
+    tried: "Basque Youth Observatory 2020, ages 15-29"
+    url: "https://www.euskadi.eus/contenidos/informacion/estatistikak_2021/es_6778/adjuntos/amatasuna_aitatasuna_c.pdf"
+    outcome: found
+    why: "Childless who would like children: women 15-19 63.6%, 20-24 72.6, 25-29 73.3; men 65.3, 66.4, 67.5. Says it has fallen since 2015 without giving the earlier values."
+  - date: 2026-12-29
+    tried: "Portugal Inquerito a Fecundidade 2013 and 2019"
+    url: "https://www.ine.pt/"
+    outcome: partial
+    why: "2019: 10% are childless and do not think of having children (women 18-49, men 18-54). No age split extracted."
+    retry: "Read the 2019 results volume tables, or microdata from INE."
+  - date: 2026-12-29
+    tried: "CIS studies 3400 (2023) and 3501 (2025), Spain, tabulations"
+    url: "https://www.cis.es/documents/d/cis/es3501vp_a"
+    outcome: lacks-it
+    why: "Text searched for partner and marriage items: they cover having a partner and what matters in one, with no item found on whether single people want a partner or marriage. INJUVE 2024 volume 2 also searched, no such item seen."
+  - date: 2026-12-29
+    tried: "GGS intention to marry or move in with a partner within 3 years, published round 1 against round 2 (three wordings)"
+    outcome: nothing-found
+    why: "Wordings: marriage intentions GGS round 2 trend; intention to marry within three years cohabiters; cohabiters never want to marry Nordic. Found only determinants papers and longitudinal papers (Wiik, Bernhardt and Noack; Hiekel), from abstracts."
+    retry: "GGP microdata, both rounds, need registration and a research affiliation."
+  - date: 2026-12-29
+    tried: "Moldova GGS report on marital intentions 2026"
+    url: "https://social.gov.md/"
+    outcome: blocked
+    why: "Connection failed."
+    retry: "Try again or open in a browser."
+  - date: 2026-12-29
+    tried: "Desire for a partner among single people 30-50 in Europe (two wordings, plus Spanish)"
+    outcome: nothing-found
+    why: "No age-by-age national survey apart from CBOS. A German panel of never-partnered adults follows the same people. Parship 2016 (47% of childless singles 40-49 want no children) seen only as a snippet."
+  - date: 2026-12-29
+    tried: "European Social Survey timing of life 2006 and 2018"
+    url: "https://www.cogitatiopress.com/socialinclusion/article/download/5065/2668"
+    outcome: lacks-it
+    why: "Asks approval of other people's childlessness and ideal ages, not the respondent's own wish. Checked in a Bulgarian paper using both rounds."
+  - date: 2026-12-29
+    tried: "Eurobarometer 2011 childlessness intentions, Population Europe digest"
+    url: "https://www.population-europe.eu/node/18447"
+    outcome: found
+    why: "Ages 18-40 intending to stay childless, EU-27 2011: men 7%, women 5.2%. No later comparable round and no marriage question found."
+  - date: 2026-12-29
+    tried: "Eurofound e-survey 2023, young people's plans and wishes on family"
+    url: "https://www.eurofound.europa.eu/en/surveys-and-data/data-catalogue/young-peoples-plans-and-wishes-related-family-eu27-2023"
+    outcome: blocked
+    why: "HTTP 429 with a browser check. Search snippet of the report Becoming adults: under 35, over half want to move in with a partner within 3 years, about a third to marry and a similar share a child."
+    retry: "Open the page or report EF23097 in a browser."
+  - date: 2026-12-29
+    tried: "Rosstat reproductive plans survey 2012, 2017, 2022 (regional sites 33, 48, 51, 61)"
+    url: "https://rosstat.gov.ru/"
+    outcome: blocked
+    why: "All regional hosts timed out. Press snippets only: women wanting no children 2.0% (2017) and 2.4% (2022), only one 17 and 23%. No age split."
+    retry: "Open rosstat.gov.ru in a browser or from another network."
+  - date: 2026-12-29
+    tried: "Russian papers and press on the Rosstat survey (forbes.ru, mel.fm, istina, RUDN)"
+    url: "https://mel.fm/novosti/6713950-rosstat-za-5-let-v-strane-vyroslo-chislo-zhenshchin-zhelayushchikh-imet-odnogo-edinstvennogo-rebenka"
+    outcome: blocked
+    why: "journals.rudn.ru 403; the others returned pages without readable figures."
+    retry: "Open in a browser."
+  - date: 2026-12-29
+    tried: Eurofound Figure 41, opened in Chrome
+    url: https://www.eurofound.europa.eu/en/surveys-and-data/data-catalogue/young-peoples-plans-and-wishes-related-family-eu27-2023
+    outcome: found
+    why: 'EU27, ages 20-34, 2023, online survey. Within three years, plan to or would like to: marry about 34%, move
+      in with a partner about 54% (asked only of those not living with one), have children about 33%; read from the
+      chart. One round.'
+  - date: 2026-12-29
+    tried: rosstat.gov.ru in Chrome
+    url: https://rosstat.gov.ru/
+    outcome: blocked
+    why: Chrome shows a certificate error; not bypassed.
+    retry: The user decides whether to open the site.
+  - date: 2026-12-29
+    tried: "Magyar Fiatalok 2020 main report, marriage wish 2012, 2016 and 2020"
+    url: "https://unp.hu/hir_docs/227_magyar_fiatalok_2020_web.pdf"
+    outcome: found
+    why: "Figure 5, unmarried 15-29. Definitely/rather yes: 2020 26/45. Bars labelled 2016 33/30 and 2012 29/39, which look swapped: the 2016 volume (p. 44) and the 2020 study volume (mek.oszk.hu/23200/23269, p. 195) give 68% for 2016 and 63% for 2012. Same question as 2024."
+  - date: 2026-12-29
+    tried: "Hungarian 2016 youth survey volume, Margon kivul, marriage wish"
+    url: "https://www.mek.oszk.hu/18600/18654/18654.pdf"
+    outcome: found
+    why: "p. 44, n=7,185: definitely 29, rather yes 39, rather no 16, definitely no 6, no answer 10. By age 71 (15-19), 69 (20-24), 63 (25-29)."
+  - date: 2026-12-29
+    tried: "Statistics Netherlands, Relatie en gezin 2009, Onderzoek Gezinsvorming 2003 and 2008"
+    url: "https://www.cbs.nl/-/media/imported/documents/2009/44/2009-b70-pub.pdf"
+    outcome: found
+    why: "p. 17. Living with parents, 18-24, want to marry eventually: men 80% (2003), 70% (2008); women 80% (2008). Two-thirds of young cohabiters in both years."
+  - date: 2026-12-29
+    tried: "Statistics Netherlands, Opvattingen over trouwen 2019, for Onderzoek Gezinsvorming 2013"
+    url: "https://www.cbs.nl/-/media/_pdf/2019/29/opvattingen-over-trouwen-samenwonen-en-scheiden.pdf"
+    outcome: partial
+    why: "p. 15: a majority of people in their twenties in 2013 still wanted to marry some day. No share. Nothing found for the 2018 round."
+    retry: "Ask CBS or DANS for the 2013 and 2018 microdata tables."
+  - date: 2026-12-29
+    tried: "YouGov Big Survey on Weddings"
+    url: "https://yougov.com/en-gb/articles/55442-the-yougov-big-survey-on-weddings-how-do-britons-feel-about-weddings"
+    outcome: partial
+    why: "Unmarried 42% want to marry, 43% not; never married 51%, under 35 70%. Answer options differ from the 2022 poll and publication date not confirmed."
+  - date: 2026-12-29
+    tried: "Istat Bambini e ragazzi 2021 report, for marriage and children"
+    url: "https://www.istat.it/it/files/2022/05/REPORT_ALUNNI-SCUOLE-SECONDARIE_2021_2.pdf"
+    outcome: blocked
+    why: "The site did not answer. Rounds in 2015 and 2021 covered school pupils only; whether they asked about marriage is not known."
+    retry: "Open the 2021 report or questionnaire in a browser."
+  - date: 2026-12-29
+    tried: "Ifop 2012, unmarried people who intend to marry, trend from 2004"
+    url: "https://www.ifop.com/wp-content/uploads/2018/03/1986-1-study_file.pdf"
+    outcome: blocked
+    why: "No response from the server. A search extract describes a trend for under-35s since 2004."
+    retry: "Open in a browser."
+next: >-
+  Free: INEbase tables for 2018 and 2025, and the Hungarian youth survey main reports. With registration: GGP rounds 1
+  and 2 (three-year intention to marry and to have a child) and Understanding Society waves 2-11.
+notes: >-
+  Not tried: Austria, Belgium, Ireland, Greece, the Baltics and Czechia separately, Ungdata, and the MCS questionnaires.
+  Downloads are in the SURVEYS data folder, subfolder marriage-children-desire-europe.

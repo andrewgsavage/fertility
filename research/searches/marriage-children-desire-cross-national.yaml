@@ -1,0 +1,246 @@
+id: marriage-children-desire-cross-national
+question: "Which surveys covering many countries, or one country in Latin America, South and South-East Asia, the Middle East and North Africa, Turkey, Iran, sub-Saharan Africa, Australia or New Zealand, ask people whether they want, intend or expect to marry or have children, by age, and which give a trend from 2010?"
+status: partial
+answer: "Children: Mexico's ENADID gives the best trend, 2009 to 2023, childless women by age to 49, from open files; not wanting children and an ideal of zero were both higher in 2023 than in 2009 at every age. Chile's youth survey has ages 15-29 for 2018, 2022 and 2025. DHS gives an ideal of zero among childless women for many countries, without age. Iran 2023 and the UNFPA surveys of 2024 and 2025-26 are single points. Marriage: no repeated question by age found; the UNFPA surveys give one-off preferences. Used on docs/factors/ideal-family-size.md (Mexico, Australia)."
+factors: [partnership-formation, ideal-family-size]
+measurables: [fertility-intentions, ideal-children]
+countries: [all]
+attempts:
+  - date: 2026-12-29
+    tried: "Mexico ENADID 2009, 2014, 2018 and 2023, woman module microdata (INEGI open files, no sign-in)"
+    url: "https://www.inegi.org.mx/programas/enadid/2023/"
+    outcome: found
+    why: "Own tabulation, weighted, women 15-49 with no live birth and not pregnant, answers to 'would you like to have children?' (2009 item 6.9, 2018 item 7.7); in 2023 the wording became 'do you intend or will you try to have children?' (item 7.7). Answered no, 2009/2014/2018/2023: 15-19 10.6/13.7/19.5/32.0; 20-24 10.1/13.4/18.7/33.4; 25-29 11.9/13.5/20.7/35.2; 30-34 20.1/22.2/27.0/42.3; 35-39 35.4/32.9/39.1/59.4; 40-49 65.2/60.1/60.4/82.5. 2009 had no 'yes but cannot' option. Ideal number zero, the more comparable item (non-numeric answers left out): 15-19 5.1/7.0/10.4/15.4; 20-24 6.2/7.8/12.3/17.8; 25-29 8.1/8.9/14.5/20.6; 30-34 13.5/16.1/20.6/26.0; 35-39 24.0/23.8/30.7/36.0; 40-49 35.8/37.2/41.0/42.8. Ideal wording also changed slightly after 2009. Women only. Direct zip links, all under contenidos/programas/enadid/: 2023/datosabiertos/conjunto_de_datos_enadid_2023_csv.zip, the same for 2018, 2014/datosabiertos/enadid_2014_csv.zip, 2009/microdatos/base_datos_enadid09_dbf.zip. No standard errors computed. The 2014 question text was not read, only its label (desire for children). The site answers HTTP 200 for missing files, so check for the PK signature."
+  - date: 2026-12-29
+    tried: "INEGI ENADID 2018 and 2023 bulletins and 2023 results presentations"
+    url: "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/ENADID/ENADID2023.pdf"
+    outcome: lacks-it
+    why: "Text search found wantedness of pregnancies, no table of childless women not wanting children. Chilango magazine's 34.8 to 43.8% (2018 to 2023) for all women 15-49 is not in these files; seen in a search snippet only."
+  - date: 2026-12-29
+    tried: "Chile INJUV Encuesta Nacional de Juventudes 2018, 2022, 2025: summary report, questionnaires and open microdata"
+    url: "https://www.injuv.gob.cl/encuestanacionaldejuventud"
+    outcome: found
+    why: "Summary p. 9: people 15-29 with no children naming one or more to 'how many children do you want in total?', 2018/2022/2025: all 64.9/63.6/75.4; men 65.0/70.4/79.4; women 64.8/55.0/70.5; 15-19 63.9/64.6/80.1; 20-24 64.7/65.4/75.9; 25-29 66.7/60.1/68.4. Don't know or no answer fell from 20.5 to 7.3 to 3.8% and stays in the base, so the rise is overstated. Own tabulation of the share answering zero: women 15-29 16, 37, then about 26%; men 14, 23, about 18%. Tabulated 2025 file also holds adults 30-59, but few childless ones (about 200), too few by age; 2022 adult file has 157. Face to face, ages 15-29 probability sample."
+  - date: 2026-12-29
+    tried: "Chile INJUV 2009, 2012 and 2015 reports, and 2012 and 2015 microdata variable labels"
+    url: "https://www.injuv.gob.cl/encuestanacionaldejuventud"
+    outcome: lacks-it
+    why: "No question on wanting children found in the variable labels or by text search, so the series starts in 2018. No question on wanting to marry; the item is agreement that marriage is for life. The 2009 PDF was damaged and only partly searchable."
+  - date: 2026-12-29
+    tried: "UNFPA Demographic Futures Survey, Lives, Choices and Futures (July 2026)"
+    url: "https://www.unfpa.org/publications/lives-choices-and-futures-demographic-futures-survey"
+    outcome: found
+    why: "73 countries, 108,926 people 18-39, late 2025 to early 2026, online panels, not nationally representative. Ideal arrangement (fig 4.5, p. 42): marry then live together 36.4, live together then marry 33.5, cohabit without marrying 8.6, partner but living apart 5.3, being single 16.2; single as ideal 21% at 18-19, 14% at 35-39. Aged 25-39, wanting a partner but single and not dating: men 30, women 19 (p. 44). Childless at 35-39 with an ideal of one or more: men 79, women 72; high-income countries 71 and 64 (p. 59). Country values for that in fig 5.7, chart only. Also asked GGS total intended children and three-year intentions, not reported. One wave."
+  - date: 2026-12-29
+    tried: "Web search for a Demographic Futures Survey dataset or country tables"
+    outcome: nothing-found
+    why: "Wordings: Demographic Futures Survey country report, dataset download, regional report. Report says regional reports will follow."
+    retry: "Check the UNFPA survey page for regional reports or data."
+  - date: 2026-12-29
+    tried: "UNFPA/YouGov 2024 survey in State of World Population 2025, and the YouGov tables"
+    url: "https://www.unfpa.org/swp2025"
+    outcome: found
+    why: "14 countries, adults 18-88, 14,256 people, 15 Nov to 5 Dec 2024. Married people only in Morocco; online population only in Indonesia, Morocco, Nigeria, Thailand. Report fig 4 (p. 41): expected against ideal under 50, achieved against ideal over 50; averages in the figure: under 50 11% expect fewer, 37% their ideal, 7% more, 45% don't know; over 50 38% achieved, 12% more, 19% don't know (so about 31% fewer). Fig 8 (p. 77): ideal by sex. YouGov tables p. 18: intend no children in total, aged 50 or under (US 14, Germany 23, Sweden 22, Italy 17, Hungary 17, Brazil 16, South Korea 12), includes parents and don't knows up to 36%. Tables p. 23: ideal living arrangement, being single 7-28%. Tables have countries only, no age or sex."
+  - date: 2026-12-29
+    tried: "Neal and Neal 2025, PLOS ONE, childfree people in 51 developing countries (DHS 2014-2023)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12611150/"
+    outcome: found
+    why: "Childfree is no births and an ideal number of zero. Single women 15-29: mean 3.28%, from 0.3% (Liberia) to 15.6% (Papua New Guinea); Philippines 7.3, Turkey 5.3, South Africa 5.7, Ethiopia 8.9, Indonesia 0.4. Ever-married women 17-49 0.18%. One survey per country, no trend. Cites another study for single women in the Philippines rising from 4-5% through 2013 to 10.6% in 2022; that study was not opened. Code at osf.io/9zjax."
+  - date: 2026-12-29
+    tried: "DHS StatCompiler API, PR_IDLC_W_ID0 and PR_IDLC_M_ID0 (ideal number of children zero), breakdown=all"
+    url: "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_ID0&breakdown=all&f=json"
+    outcome: partial
+    why: "Broken down only by number of living children, not age or marital status. Women with no living children: Colombia 6.4 (2010), 9.6 (2015); Philippines 2.7 (2013), 7.4 (2022); Cambodia 3.8 (2010), 8.5 (2021); India 2.3 (2006), 8.2 (2015), 8.5 (2020); Nepal 2.9 (2011), 4.1 (2022); Indonesia 0.8 (2012, 2017); Nigeria 1.7 (2008), 2.3 (2024). Jordan 1.4 (2012), 7.2 (2023) covers ever-married women. Timor-Leste jumps from 3.7 to 24, treated as an outlier by Neal and Neal. Ideal number, not intention."
+    retry: "By age and never-married status needs the DHS recode files (free registration by the user)."
+  - date: 2026-12-29
+    tried: "DHS desire for more children indicators, PR_DESC_*"
+    url: "https://api.dhsprogram.com/rest/dhs/indicators?f=json"
+    outcome: lacks-it
+    why: "Defined for currently married or in-union people only, so never-married women are not in the published indicators."
+  - date: 2026-12-29
+    tried: "Iran, Values and Attitudes of Iranians wave 4 (1402, 2023), family values volume"
+    url: "https://irandataportal.syr.edu/"
+    outcome: found
+    why: "National, 15,878 people aged 15 and over in 31 provinces. Question: do you wish to have a child in future? Tables 58 and 59 (PDF pp. 60-61, read from page images): yes 51, no 24, have enough 16.2, cannot because of age 8.7. By age: 15-29 79.5 yes, 17.9 no; 30-49 45.6 yes, 29 no, 21.1 enough; 50+ 13.5 yes. Never-married 79.4 yes, 19.3 no. Men 58.7, women 43.3. Section titles show suitable age at marriage and marriage criteria, not whether people want to marry. Earlier waves not searched for the same item. PDF font has no usable text layer."
+  - date: 2026-12-29
+    tried: "Web searches on Iranian surveys of wanting to marry (English and Persian)"
+    outcome: partial
+    why: "Snippets only: a 2017 marriage survey where 98% of those planning to marry wanted children (Payesh letter), and a non-probability sample with 96% intending to marry (Current Psychology). Neither opened, and neither gives never-married people by age."
+  - date: 2026-12-29
+    tried: "Turkey, TUSIAR youth survey 2026, via Indigo Dergisi"
+    url: "https://indigodergisi.com/2026/12/turkiye-genclik-arastirmasi-2026/"
+    outcome: partial
+    why: "Press report. Online quota sample, 1,932 unmarried people 18-35, Nov 2026, not generalisable. Thinking of marrying in future: definitely 37.6, yes but unsure 47.8, no 9.6, definitely not 5.1. Negative: women 9.4, men 20.8; 19 at 30-35. No question on wanting children reported."
+  - date: 2026-12-29
+    tried: "Turkey 2023 Youth Survey (Hacettepe and UNFPA), quantitative report"
+    url: "https://turkiye.unfpa.org/en/news/2023-turkiye-youth-research-press-release"
+    outcome: lacks-it
+    why: "Ages 15-24. Marriage chapter gives current plans (6% of unmarried have a partner they plan to marry) and ideal age at marriage, not whether they want to marry. Text search found no wanted number of children."
+  - date: 2026-12-29
+    tried: "Turkey Family Structure Survey (TUIK) by web search"
+    outcome: nothing-found
+    why: "Only one wording tried (not thinking of marrying, by age, 2016 and 2021). TUIK tables not opened."
+    retry: "Search TUIK's data portal for the survey's 2016 and 2021 tables."
+  - date: 2026-12-29
+    tried: "Australia HILDA statistical report 2025 (waves 1-23), Melbourne Institute"
+    url: "https://melbourneinstitute.unimelb.edu.au/news/news/2025/hilda-2025-insights-into-a-changing-australia"
+    outcome: blocked
+    why: "HTTP 403 to WebFetch; unimelb.edu.au newsroom serves a browser challenge. From a search snippet only: desired number of children, men 2.22 (2005) to 1.99 (2023), women 2.35 to 2.09."
+    retry: "User opens the report in a browser and saves the fertility chapter."
+  - date: 2026-12-29
+    tried: "Lazzari and Beaujouan 2025, Demography 62(2), HILDA fertility expectations"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7617548"
+    outcome: partial
+    why: "How likely are you to have a child or more children, 0-10, HILDA 2001-2021. Table 1 mean by age, all years pooled: women 7.4 at 18-24 to 0.6 at 40-44, men 7.2 at 18-24 to 0.3 at 50-54. Read through a page-reading tool, not checked against the table. No trend. Drops waves 5, 8, 11, 15 and 19 because the question's filter changed."
+  - date: 2026-12-29
+    tried: "ANU report for the Centre for Population, Impacts of Policies on Fertility Rates (HILDA 2001-2019)"
+    url: "https://population.gov.au/sites/population.gov.au/files/2022-03/ANU_Impacts-of-Policies-on-Fertility-Rates-Full-report.pdf"
+    outcome: partial
+    why: "Women's desire for children (0-10) by wave in fig 53, chart only; by age and parity modelled in fig 44 and 45. Appendix (p. 185) says filters differ in 2005, 2008, 2011 and 2019, which moves the series."
+  - date: 2026-12-29
+    tried: "HILDA fertility intentions, Human Reproduction 2019 (10.1093/humrep/dez131 page)"
+    url: "https://academic.oup.com/humrep/article/34/10/1906/5575324"
+    outcome: partial
+    why: "Follows people with a strong intention in 2011 to 2015; does not give the share intending by age for everyone. DOI not checked."
+  - date: 2026-12-29
+    tried: "Australian Institute of Family Studies: LSAC snapshot 2026 and Families Then and Now"
+    url: "https://aifs.gov.au/node/41246"
+    outcome: blocked
+    why: "HTTP 403. The APO copy (apo-nid334877) returns a browser challenge and Scimex returns 403. Snippet only: ages 19-20 and 23-24 in 2023 together, 71% hope to have children, 17% do not, 13% had not considered it."
+    retry: "User opens the AIFS page in a browser."
+  - date: 2026-12-29
+    tried: "Web searches on wanting to marry in Australia (HILDA, singles, cohabiting couples)"
+    outcome: nothing-found
+    why: "Wordings: likelihood of marrying, intend to marry, plan to marry, never intend to marry. Only a HILDA study of cohabiting couples' marriage intentions (Hewitt and Vidal 2025, snippet) and undated dating-site polls."
+    retry: "HILDA microdata (application to the Australian Data Archive)."
+  - date: 2026-12-29
+    tried: "Web searches on New Zealand intentions to have children or marry"
+    outcome: nothing-found
+    why: "Wordings: want or intend to have children, childfree, fertility intentions with NZAVS, Growing Up, Youth19, Dunedin and Stats NZ. New Zealand is in ISSP family rounds and the UNFPA survey does not cover it."
+  - date: 2026-12-29
+    tried: "India, CSDS-Lokniti youth surveys 2007, 2016 and 2021"
+    url: "https://www.lokniti.org/youth-study"
+    outcome: partial
+    why: "2021 questionnaire (read) Q33 asks unmarried 15-34s love or arranged marriage, with 'will not get married' as an answer; the result is in figure 4.12 of the report, not opened. Importance of getting married, 80% (2007) and about half (2016), from the Goa Observer report. The 2007 and 2016 questionnaire links returned 404 and the Issuu page has no text."
+    retry: "Open the 2021 report in Issuu or ask Lokniti for the PDF."
+  - date: 2026-12-29
+    tried: "Malaysia Population and Family Surveys 5 (2014) and 6 (2024), LPPKN"
+    url: "https://www.thestar.com.my/news/nation/2026/11/04/malaysians-still-want-to-marry-despite-rising-hurdles"
+    outcome: partial
+    why: "Press only. 2024: more than eight in 10 single people intend to marry (The Star, read), no age split. 2014: 86.8% of singles 25-49 want a spouse (Berita Harian, snippet). Different wordings."
+    retry: "LPPKN key findings reports for both rounds."
+  - date: 2026-12-29
+    tried: "Indonesia BPS, Menelusuri Jejak Childfree di Indonesia (Susenas)"
+    url: "https://bigdata.bps.go.id/documents/datain/2023_01_1_Menelusuri_Jejak_Childfree_Di_Indonesia.pdf"
+    outcome: blocked
+    why: "HTTP 403. Snippets: 7.0% (2019) to 8.2% (2022) of ever-married women 15-49 with no births and no contraception, an inference from behaviour, not a question on wanting children."
+    retry: "Browser download."
+  - date: 2026-12-29
+    tried: "Vietnam Academy of Social Sciences online survey, August 2024, via news"
+    url: "https://news.laodong.vn/cong-doan/222-nguoi-doc-than-khong-co-y-dinh-lap-gia-dinh-va-khong-muon-sinh-con-1581796.ldo"
+    outcome: partial
+    why: "Page came back empty. Snippets: about 257,000 people 18-60; 27.1% do not wish to marry, 31.4% do not intend children; 22.2% of single people want neither. Base and sampling unclear."
+  - date: 2026-12-29
+    tried: "Philippines YAFS5 (2021) dissemination slides"
+    url: "https://www.uppi.upd.edu.ph/node/398"
+    outcome: lacks-it
+    why: "Ages 15-24. Slides give ideal age at marriage 1994-2021, no share wanting to marry or wanting no children by text search. The full report was not opened."
+  - date: 2026-12-29
+    tried: "Thailand: NIDA, Krungsri and Health Department surveys, by web search"
+    url: "https://www.bangkokpost.com/thailand/general/2800221/increasingly-thais-dont-want-to-tie-the-knot"
+    outcome: partial
+    why: "Snippets only: 44% of childless adults want children (NIDA), 38% of women and 29% of men 24+ in cities plan none (Krungsri, 2025). Bangkok Post redirects automated readers to a paid gateway, not followed."
+  - date: 2026-12-29
+    tried: "Ipsos Life Aspirations Report 2026"
+    url: "https://www.ipsos.com/en/more-gen-z-say-theyll-own-pet-have-child-despite-valuing-parenthood-more"
+    outcome: partial
+    why: "30 countries. Gen Z in Western countries: 44% expect to become or are parents. Page gives no ages, sample or marriage figure; the report sits behind a download form."
+    retry: "User downloads the report."
+  - date: 2026-12-29
+    tried: "ISSP Family and Changing Gender Roles 1988-2022, and Treas, Lui and Gubernskaya 2014"
+    url: "https://www.demographic-research.org/volumes/vol30/54/30-54.pdf"
+    outcome: partial
+    why: "Items are attitudes (married people are happier, people who want children ought to marry), not what respondents want for themselves. The paper covers 21 countries from the late 1980s to 2002 or 2008, with coefficients, not shares by age. ISSP released a cumulated 1988-2022 file."
+    retry: "GESIS download needs registration."
+  - date: 2026-12-29
+    tried: "World Values Survey and EVS, marriage is an outdated institution"
+    outcome: nothing-found
+    why: "Three searches (outdated institution with trend, with cohort and with regions) gave no published table by age and country for 2005-2022. It is an attitude, not a wish to marry."
+    retry: "WVS and EVS files need the user to register and accept terms."
+  - date: 2026-12-29
+    tried: "Pew and other cross-national polls on wanting to marry or have children"
+    outcome: nothing-found
+    why: "Wordings: want to have children with middle-income countries; never married and want to marry worldwide; voluntary singlehood international. Results were US only."
+  - date: 2026-12-29
+    tried: "Colombia ENDS 2025, contraception and fertility preferences chapter"
+    url: "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/ED/GCFI/publicacion-anticoncepcion-preferencias-fecundidad-ends-2025.pdf"
+    outcome: blocked
+    why: "Connection timed out three times on two hosts. Press snippets say one in six women want a child, with an unclear base."
+    retry: "Try again later or from a browser."
+  - date: 2026-12-29
+    tried: "Uruguay ENCoR 2015 and youth surveys 2013 and 2018 (INE)"
+    url: "https://catalog.ihsn.org/catalog/7978"
+    outcome: blocked
+    why: "www5.ine.gub.uy did not connect. IHSN lists item di28, do you plan to have (more) children in future, with 'no, does not want' as an answer, without frequencies."
+    retry: "Try the INE host from a browser; compare with any later round."
+  - date: 2026-12-29
+    tried: "Uruguay, El Observador and Udelar survey 2026"
+    url: "https://www.elobservador.com.uy/huelga-vientres-y-penes-intencion-reproductiva-uruguay-el-hallazgo-la-encuesta-el-observador-y-academicos-la-udelar-n6058473"
+    outcome: partial
+    why: "3,325 volunteers. Aged 18-24 with no children and planning none: women 11%, men 8%. Not a probability sample."
+  - date: 2026-12-29
+    tried: "Brazil: PNDS, Juventudes no Brasil, Datafolha and Nexus by web search"
+    url: "https://www.nexus.fsb.com.br/estudos-divulgados/seis-em-cada-dez-jovens-da-geracao-z-tem-certeza-de-que-querem-ter-filhos-aponta-pesquisa-da-nexus/"
+    outcome: partial
+    why: "The Nexus page opened without the study. Snippets: six in 10 Gen Z certain they want children, 26% of women rule it out. PNDS 2023 results not published as of a Rebep article (snippet)."
+    retry: "PNDS 2023 when released."
+  - date: 2026-12-29
+    tried: "Egypt Survey of Young People 2009 and 2014, ERF data portal"
+    url: "https://erfdataportal.com/index.php/catalog/98/variable/V10779"
+    outcome: partial
+    why: "Search snippets only. Ideal number of children once married, 2014; no item on wanting to marry seen. No later round found."
+  - date: 2026-12-29
+    tried: "Arab Barometer, Arab Youth Survey and SAHWA by web search"
+    outcome: nothing-found
+    why: "One search. No item on wanting to marry or have children in the results."
+    retry: "Search the Arab Barometer codebooks."
+  - date: 2026-12-29
+    tried: "Sub-Saharan Africa: Afrobarometer, SASAS, CAPS and Kenyan polls by web search"
+    outcome: nothing-found
+    why: "One search, marriage intentions of unmarried people. Only attitudes to women's choice (Afrobarometer) and a Nairobi poll without a stated sample."
+  - date: 2026-12-29
+    tried: HILDA 2025 statistical report, PDF saved from Chrome by the user
+    url: https://melbourneinstitute.unimelb.edu.au/__data/assets/pdf_file/0010/5387806/2025-HILDA-Statistical-Report.pdf
+    outcome: found
+    why: 'Table 2.5 (p. 26), children already had plus those intended, by sex and age, for 2005, 2008, 2011, 2015,
+      2019 and 2023. 2005, 2011, 2023: women 18-24 2.29, 2.37, 1.95; 25-29 2.52, 2.27, 2.13; 30-34 2.28, 2.36, 2.03;
+      men 25-29 2.28, 2.19, 1.86; 30-34 2.30, 2.25, 1.82. Wanting none, ages 18-44, 2005 to 2023: women under 8% to
+      about 14%, men about 11% to nearly 15% (p. 25). The fall disappears in the regression once attitudes to marriage,
+      children and work are included (p. 29). The table''s columns are scrambled in the text layer, so read the page
+      image.'
+  - date: 2026-12-29
+    tried: AIFS, Growing Up in Australia snapshot 16, in Chrome
+    url: https://aifs.gov.au/growing-australia/all-research/research-snapshots/young-australians-family-formation
+    outcome: found
+    why: 'Ages 19-20 and 23-24 together, 2023, without children: 71% hope to have children, 17% do not, 13% have not
+      considered it. One point.'
+  - date: 2026-12-29
+    tried: Colombia ENDS 2025, contraception and fertility preferences chapter
+    url: https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/ED/GCFI/publicacion-anticoncepcion-preferencias-fecundidad-ends-2025.pdf
+    outcome: partial
+    why: 'Downloaded. Women in a union: 32.3% want no (more) children and 44.4% are sterilised; 18.3% want one or
+      are undecided, from 88.1% at 13-14 to 2.5% at 45-49. Not split into never-married or childless women by age
+      in the passages read.'
+  - date: 2026-12-29
+    tried: Indonesia BPS childfree report, in Chrome
+    url: https://bigdata.bps.go.id/documents/datain/2023_01_1_Menelusuri_Jejak_Childfree_Di_Indonesia.pdf
+    outcome: blocked
+    why: The site's security system rejects the address in Chrome too.
+    retry: None known; ask BPS or look for a copy on another BPS page.
+next:
+  - "Standard errors and never-married women only for the ENADID series."
+  - "HILDA by age among the childless only (microdata, application needed)."
+  - "DHS recode files for never-married women by age (Philippines, Colombia, Cambodia, India)."
+  - "Earlier waves of Iran's Values and Attitudes survey; TUIK Family Structure Survey; Arab Barometer codebooks."
+  - "Not searched: MICS, South Asia outside India, Peru ENDES and Argentina."
+notes: "Downloads and extracted files are in data/SURVEYS/desire-cross-national (main checkout). Europe, North America and East Asia are in the other marriage-children-desire-* entries."

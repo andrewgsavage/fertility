@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-In Europe marriage is no longer a precondition for having children, so later marriage does not by itself mean later births. In East Asia less marriage is the main recent driver of falling fertility ([Tan, Cui & Uchikoshi 2025](https://doi.org/10.1080/21620555.2025.2480296)). This page covers legal marriage only; [Partnership formation](partnership-formation.md) counts married and cohabiting couples together.
+In Europe marriage is no longer a precondition for having children, so later marriage does not by itself mean later births. In East Asia less marriage is the main recent driver of falling fertility ([Tan, Cui & Uchikoshi 2025](https://doi.org/10.1080/21620555.2025.2480296)). This page covers legal marriage only; [Partnership formation](partnership-formation.md) counts married and cohabiting couples together, and [Wanting to marry](wanting-to-marry.md) covers whether unmarried people still intend to.
 
 ## Age at first marriage and first birth
 

@@ -7,12 +7,12 @@ answer: >-
   ESPAD is the direct equivalent: 15-16-year-olds, 49 European countries, eight waves 1995-2024, with going out in
   the evening (all waves) and going around with friends (from 2007), adapted from Monitoring the Future. No ESPAD
   percentages read yet. Evenings-out trends read for Norway (2010-12 to 2023-25), Ireland (1998-2022) and Iceland
-  (2000-2018); dating trends for Hong Kong (1981-2021), Japan (1974-2017), Seoul (2004-2021) and British Columbia
+  (2000-2020); dating trends for Hong Kong (1981-2021), Japan (1974-2017), Seoul (2004-2021) and British Columbia
   (2008-2023). All seven are charted on the page below. Germany (2021-2024) and Sweden (standardised only) are not.
 factors: [smartphones, social-media, partnership-formation]
 countries: all
 pages: [docs/factors/teenagers-going-out-and-dating.md]
-sources: [ungdata-2025-evenings, hbsc-ireland-trends-1998-2022, ungt-folk-2018, fpahk-youth-sexuality-study,
+sources: [ungdata-2025-evenings, hbsc-ireland-trends-1998-2022, ungt-folk-2020, fpahk-youth-sexuality-study,
   jase-youth-survey-dating, seoul-youth-sexual-culture-2021, bc-adolescent-health-survey, ball-2019-teen-trends]
 attempts:
   - date: 2026-12-29
@@ -127,13 +127,15 @@ attempts:
     why: Keyword search only. Text on falling in love, relationships, kissing and dating apps, no trend table extracted.
     retry: Full 2023 book, rutgers.nl/wp-content/uploads/2024/01/Boek-S25-2023-incl-cover.pdf.
   - date: 2026-12-29
-    tried: Ungt folk 2012, 2014 and 2018 (Iceland, grades 8-10)
-    url: https://www.rannsoknir.is/wp-content/uploads/2020/04/Ungt-f%C3%B3lk-2018-8.-10.-bekkur.pdf
+    tried: Ungt folk 2012, 2014, 2018, 2020 and 2021 (Iceland, grades 8-10), and upper secondary 2020 and 2021
+    url: https://rannsoknir.is/wp-content/uploads/2020/10/Ungt-folk-8.-10.-bekkur-2020.pdf
     outcome: found
     why: >-
-      Grades 9-10 out after 10 pm three or more times in the last week: boys 53% in 2000, 29% in 2012, 23% in 2018; girls 48, 24,
-      20. Weekly parties 11% in 1997, 3% in 2018. The 2021 upper-secondary report has no evening item by keyword.
-    retry: The 2020, 2021 and 2022 reports for grades 8-10, listed at rannsoknir.is/skyrslur/; not read. 2022 is over 10 MB.
+      Grades 9-10 out after 10 pm three or more times in the last week: boys 53% in 2000, 29% in 2012, 23% in 2020; girls 48, 24,
+      22. The 2021 report drops that item but has often or nearly always with friends after school, by grade (figure 7): grade 10 35%
+      in February 2018, 34% in February 2020, 43% in October 2020, 34% in February 2021. The upper-secondary reports have no such item
+      by keyword.
+    retry: The October 2020 and 2022 reports for grades 8-10, listed at rannsoknir.is/skyrslur/; over the 10 MB fetch limit, not read.
   - date: 2026-12-29
     tried: Ontario OSDUHS mental health reports 2017 and 2023
     url: https://www.camh.ca/-/media/research-files/osduhs-mental-health-and-wellbeing-report_2023.pdf
@@ -170,13 +172,27 @@ attempts:
       Hours a day hanging out with friends fell from 2007 to 2012 (thesis figure 50, page 207, bars without percentages); not asked in 2001.
       Fleming et al. (PMC11485765) say face-to-face time appears to have declined, with no figures. The Auckland prevalence PDFs return 404.
     retry: Ask the Youth2000 group for the 2007, 2012 and 2019 percentages. 2019 covers only northern regions.
+  - date: 2026-12-29
+    tried: Korean national child survey (Ministry of Health and Welfare), 2013, 2018 and 2023, after-school play with friends
+    url: https://www.korea.kr/news/policyNewsView.do?newsId=148930038
+    outcome: partial
+    why: >-
+      Actually play with friends after school, 13.8% in 2018 (segye.com/newsView/20190702504967, no age given) and 18.6% in 2023 at ages
+      9-17 (ministry release). Would like to: 32.7% and 42.9%. Press figures only; 2013 not found. The KIHASA repository pages did not load
+      and one report file returned 429.
+    retry: Open the 2013, 2018 and 2023 reports at repository.kihasa.re.kr in a browser.
+  - date: 2026-12-29
+    tried: New Zealand Youth Health and Wellbeing Survey 2025, questionnaire and data tables; 2021 findings page
+    url: https://www.msd.govt.nz/about-msd-and-our-work/publications-resources/consultations/youth-health-and-wellbeing-survey-results/
+    outcome: lacks-it
+    why: The 2025 questions on friends are about trust and support, not time together, and none is about dating. The 2021 page mentions neither.
   - date: 2026-12-28
     tried: One web search for the Swedish CAN school survey
     outcome: nothing-found
     why: One wording only, so not evidence that it lacks the item. No questionnaire was read.
     retry: Read the questionnaire, and search in Swedish.
 next: >-
-  ESPAD C03d and C03f by country and wave (free account, or application for microdata); Iceland 2020-2022; Japan 2023 from the
+  ESPAD C03d and C03f by country and wave (free account, or application for microdata); Korean child survey reports; Japan 2023 from the
   2025 book; JIM yearly reports; Bra Swedish report; New Zealand percentages from the Youth2000 group.
 notes: >-
   Related: in-person-socialising-trends. The Norwegian school figures do not match a steady fall: evenings out fell among
