@@ -1,0 +1,622 @@
+id: marriage-children-desire-east-asia
+question: >-
+  Which surveys in South Korea, China, Taiwan, Hong Kong, Singapore and Japan (beyond the National Fertility
+  Survey) ask people whether they want, intend or expect to marry or have children, by age, and which give a
+  trend from 2010?
+status: partial
+answer: >-
+  Yes for children among the young, and only in parts for marriage and for people in their 30s and 40s. Hong
+  Kong has the best trend for teenagers. The share of secondary students planning both marriage and children
+  was 79% of girls in 2011 and 54% in 2021. In China, the share of 18-24s wanting no children rose from 5% in
+  2012 to 32% in 2023 (a preprint using CGSS). Taiwan's survey of women shows marriage intention falling
+  between 2019 and 2024 at ages 15 to 44. Singapore's share of never-married 21-35s intending to marry slipped
+  from 86% in 2012 to 80% in 2021. Korea's long series by age is an attitude to marriage, which fell to 2018
+  and then partly recovered at 20-39. Korean surveys of own intention changed their base and disagree on the
+  direction since 2021. Every survey with an age split shows lower intention from the mid-30s.
+factors: [ideal-family-size, partnership-formation]
+measurables: [ideal-children, share-in-couple]
+countries: [KOR, CHN, TWN, HKG, SGP, JPN]
+attempts:
+  - date: 2026-12-29
+    tried: >-
+      Statistics Korea Social Survey 2008-2024 (KOSIS DT_1SSFA060R, DT_1SSFA056R) as tabulated in KIHASA
+      occasional report 2026-01, Tables 3-1, 3-3 and 4-2
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=35307
+    outcome: found
+    why: >-
+      Attitude to marriage in general, not own intention. All marital statuses, ages 20-69. 'Must' plus
+      'better to' marry, 2010, 2018, 2024: 20s 59.25, 33.48, 39.72; 30s 54.50, 36.18, 43.93; 40s 60.00, 41.85,
+      43.32. The children item starts only in 2018.
+  - date: 2026-12-29
+    tried: >-
+      KOSIS table page DT_1SSFA060R, for ages 13-19
+    url: https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1SSFA060R
+    outcome: blocked
+    why: >-
+      Plain request answered with a redirect and an empty body. The KOSIS API needs a registered key.
+    retry: >-
+      A person opens the table in a browser and exports age by year, including ages 13-19.
+  - date: 2026-12-29
+    tried: >-
+      Marriage Intention among Korean Young Adults, IJERPH 2022 (Social Survey microdata, unmarried 20-34,
+      2010-2020)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9324373/
+    outcome: partial
+    why: >-
+      Calls the general attitude item an intention, and drops 'don't know'. Positive at 25-29 fell from 61% in
+      2010 to 39% in 2020 (abstract).
+  - date: 2026-12-29
+    tried: >-
+      KIHASA 2018 fertility survey report 2018-37, never-married 20-44, Tables 11-10 and 12-1
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=21989
+    outcome: found
+    why: >-
+      Own marriage intention, men 74.5% in 2015 and 58.8% in 2018, women 64.7% and 45.3% (p. 321). By age for
+      2018. The child item is an attitude ('fine without').
+  - date: 2026-12-29
+    tried: >-
+      KIHASA 2015-31 report on the unmarried in 2015
+    url: https://repository.kihasa.re.kr/
+    outcome: blocked
+    why: >-
+      Repository returned a JavaScript page with no file.
+    retry: >-
+      Open the repository record in a browser and download the PDF.
+  - date: 2026-12-29
+    tried: >-
+      KIHASA 2024 Family and Fertility Survey, 19-49 without a spouse, Tables 4-19 and 5-25
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627
+    outcome: found
+    why: >-
+      Intends to marry 50.8% in 2021 and 62.2% in 2024 (p. 101), by age and sex for 2024. Child plans by age
+      (p. 168). Base includes divorced and widowed, so it breaks with 2015 and 2018.
+  - date: 2026-12-29
+    tried: >-
+      KIHASA report 2025-19, Table 2-13, 2024 survey never-married by sex and age
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=32535
+    outcome: found
+    why: >-
+      Childbearing intention by sex and age, p. 34. Its marriage-intention column leaves out the undecided, so
+      it does not match Table 4-19 of the main report.
+  - date: 2026-12-29
+    tried: >-
+      KIHASA Research in Brief 2026-04, 2024 public perception survey, Table 1
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=33452
+    outcome: found
+    why: >-
+      Without a spouse, 19-49, n 1,251. Want to marry 47.3%, well below the 62.2% in KIHASA's larger survey of
+      the same year.
+  - date: 2026-12-29
+    tried: >-
+      KIHASA file seq 34939
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=34939
+    outcome: blocked
+    why: >-
+      HTTP 429.
+    retry: >-
+      Request singly after a long pause.
+  - date: 2026-12-29
+    tried: >-
+      Youth Life Survey 2022, ages 19-34, KWDI report Table II-2
+    url: https://gsis.kwdi.re.kr/
+    outcome: found
+    why: >-
+      Joint marriage and childbearing intention by sex for people without a spouse. The same portal's file
+      20250108_13010100000.pdf quotes the 2024 Social Survey attitude item.
+  - date: 2026-12-29
+    tried: >-
+      Youth Life Survey 2024, press report
+    url: https://www.etoday.co.kr/news/view/2451643
+    outcome: partial
+    why: >-
+      Press only. Marriage plan 63.1% and child intention 59.3%, down 11.9 and 4.0 points on 2022, the
+      opposite direction to KIHASA 2021-2024.
+  - date: 2026-12-29
+    tried: >-
+      Seoul Shinmun on the Youth Life Survey 2022
+    url: https://m.seoul.co.kr/news/2023/03/07/20230307500068
+    outcome: partial
+    why: >-
+      Press only. Marriage plan 75.3% of unmarried 19-34.
+  - date: 2026-12-29
+    tried: >-
+      Presidential Committee on Ageing Society and Population Policy perception surveys, five rounds from
+      March 2024 to March 2026, ages 25-49
+    url: https://www.mt.co.kr/
+    outcome: partial
+    why: >-
+      Press only (Money Today 2026050714275393656, Hankyung May 2025, Newsis October 2024). Round 5, unmarried
+      marriage intention, men in their 20s 76.0, women 65.2, men in their 30s 78.1, women 55.4.
+  - date: 2026-12-29
+    tried: >-
+      Presidential Committee official release on the KDI EIEC portal
+    url: https://eiec.kdi.re.kr/policy/materialView.do?num=280697
+    outcome: blocked
+    why: >-
+      Returned only a stub with no tables. The Segye report on the same release gave HTTP 503.
+    retry: >-
+      Open in a browser and download the attachments for each of the five rounds.
+  - date: 2026-12-29
+    tried: >-
+      National Youth Policy Institute (NYPI) youth values survey 2008, 2010, 2012, 2020, 2023
+    url: https://magazine.hankyung.com/business/article/202402155190b
+    outcome: blocked
+    why: >-
+      HTTP 403. Search snippets give 'must marry' 73.2% in 2012 and 29.5% in 2023. A copy of the report on
+      koreapro.org was seen but not opened, as that site is not the producer.
+    retry: >-
+      Find the 2023 report on nypi.re.kr in a browser.
+  - date: 2026-12-29
+    tried: >-
+      Comprehensive Youth Survey 2017, 2020, 2023, Korea Times report
+    url: https://www.koreatimes.co.kr/amp/southkorea/society/20240530/lower-income-teens-less-likely-to-view-marriage-as-necessary-report
+    outcome: partial
+    why: >-
+      Press only, attitude. Marriage necessary 51% in 2017 and 39.1% in 2023, ages 9-24 sampled. The Asiae
+      report returned an empty body, and its headline fall of 12.5 points does not match these figures.
+  - date: 2026-12-29
+    tried: >-
+      Lee, Brzozowska and Sobotka 2024, five Korean fertility surveys 1991-2018, never-married 20-29
+    url: https://doi.org/10.1080/17441730.2024.2428026
+    outcome: blocked
+    why: >-
+      Abstract and snippet only; the jasmin.goeg.at copy gave HTTP 403.
+    retry: >-
+      Read through a library, or ask the user for the PDF.
+  - date: 2026-12-29
+    tried: >-
+      Korean papers on teenagers' childbearing intention (Generation Z youth panel, KoreaScience)
+    url: https://koreascience.kr/
+    outcome: blocked
+    why: >-
+      PDF timed out.
+    retry: >-
+      Retry the PDF once in a browser.
+  - date: 2026-12-29
+    tried: >-
+      OECD page on Korea's unborn future
+    url: https://www.oecd.org/
+    outcome: blocked
+    why: >-
+      HTTP 403.
+    retry: >-
+      Open in a browser.
+  - date: 2026-12-29
+    tried: >-
+      Japan-Korea youth attitudes survey 2026, 20-39, 2,000 each, online quota sample
+    url: https://cdn.kyodonewsprwire.jp/
+    outcome: found
+    why: >-
+      PDF pp. 10 and 13. Unmarried with no intention of ever marrying, Japan 42.4%, Korea 18.6%, by five-year
+      age and sex. Some chart labels for Korea's planned children were unclear and are not used.
+  - date: 2026-12-29
+    tried: >-
+      Cabinet Office international youth surveys 1983-2018, through a Ministry of Finance PRI paper
+      (jinkou_report08.pdf, p. 159)
+    url: https://www.mof.go.jp/pri/
+    outcome: partial
+    why: >-
+      Attitude only, 18-24, values shown only in a chart. Tables by age from the 2013 and 2018 rounds were not
+      found.
+  - date: 2026-12-29
+    tried: >-
+      Nippon Foundation 18-year-old survey, round 77 (2025) compared with round 52 (2022), ages 17-19
+    url: https://www.nippon-foundation.or.jp/wp-content/uploads/2026/03/new_pr_20260313_04.pdf
+    outcome: found
+    why: >-
+      Want to marry 65.5% in 2022 and 58.1% in 2025 (p. 46). Want children 58.6% and 51.5% (p. 61). Also asks
+      what they expect. Online, n 1,000.
+  - date: 2026-12-29
+    tried: >-
+      Nippon Foundation 18-year-old survey, round 3 (2018)
+    url: https://www.nippon-foundation.or.jp/
+    outcome: found
+    why: >-
+      Want to marry 74.9%, want children 78.6% (pp. 8-9). Yes/no question with no 'don't know', so it cannot
+      be joined to 2022 and 2025.
+  - date: 2026-12-29
+    tried: >-
+      Gender Equality Bureau survey on marriage, work and income 2021-22, ages 20-69, n 20,000 online
+    url: https://www.gender.go.jp/research/kenkyu/hyakunen_r03.html
+    outcome: found
+    why: >-
+      File 10.pdf, PDF pp. 16 and 18. Never-married marriage intention by sex and decade of age up to the 60s,
+      and wanting no children among the unmarried childless. One round.
+  - date: 2026-12-29
+    tried: >-
+      MHLW Longitudinal Survey of Adults in the 21st Century, 2002 and 2012 cohorts, singles 20-29
+    url: https://www.mhlw.go.jp/toukei/saikin/hw/judan/seinen14/
+    outcome: found
+    why: >-
+      Gaikyou figure 2 and its reference table. Want to marry, men 61.8% and 61.9%, women 69.9% and 75.6%,
+      calculated from published counts. First rounds only, nothing after 2012.
+  - date: 2026-12-29
+    tried: >-
+      Recruit Bridal Souken romance and marriage survey 2017-2023, unmarried 20-49 online
+    url: https://souken.zexy.net/
+    outcome: found
+    why: >-
+      2023 release p. 7. Want to marry 55.4, 55.4, 52.6 and 46.1% in 2017, 2019, 2021, 2023. Sex split but no
+      age split.
+  - date: 2026-12-29
+    tried: >-
+      Recruit Bridal Souken 2012-2015 releases
+    url: https://souken.zexy.net/
+    outcome: lacks-it
+    why: >-
+      Different sample and question; no comparable marriage-intention item.
+  - date: 2026-12-29
+    tried: >-
+      Children and Families Agency 2026 survey of people aged 15-39
+    url: https://www.nippon.com/
+    outcome: partial
+    why: >-
+      Snippets and a nippon.com article only. No intention of marrying 35.1%. No age breakdown, and 60% of
+      respondents were women.
+  - date: 2026-12-29
+    tried: >-
+      Rohto pregnancy white paper, unmarried childless 18-29, online n 400
+    url: https://news.mynavi.jp/article/20260311-4201296/
+    outcome: partial
+    why: >-
+      Press only. Do not want children 55.2% in 2023 and 62.6% in 2025. The 2020 figure of 44.0% comes from a
+      snippet.
+  - date: 2026-12-29
+    tried: >-
+      Meiji Yasuda marriage and birth surveys by age
+    outcome: nothing-found
+    why: >-
+      Wordings tried were the insurer's name with marriage intention, with birth and child-rearing, and with
+      never-married by age. Nothing gave a series by age.
+  - date: 2026-12-29
+    tried: >-
+      NIYE survey of young people's views on marriage, and its four-country high-school survey
+    url: https://www.niye.go.jp/
+    outcome: lacks-it
+    why: >-
+      Only a bibliographic record for the 2017 report. No marriage item located in the high-school survey.
+  - date: 2026-12-29
+    tried: >-
+      Cabinet Office surveys on marriage and family formation 2010, 2014, 2018
+    url: https://www8.cao.go.jp/shoushi/
+    outcome: nothing-found
+    why: >-
+      National report files not located under the survey name, the survey name with the year, or marriage
+      intention by age. Prefectural copies exist (Gunma, snippet only).
+    retry: >-
+      Try the National Diet Library web archive.
+  - date: 2026-12-29
+    tried: >-
+      Taiwan MOHW Women's Living Conditions Survey 2024, ages 15-64
+    url: https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html
+    outcome: found
+    why: >-
+      Tables 3, 4, 7 and 9. Unpartnered women intending to marry, by ten-year age; women wanting no children,
+      by age. Women only. Web answers added in 2024.
+  - date: 2026-12-29
+    tried: >-
+      Taiwan MOHW Women's Living Conditions Survey 2019
+    url: https://mohw.gov.tw/dl-68408-75843f04-fb76-4a48-87e8-d46a98e39e57.html
+    outcome: found
+    why: >-
+      Tables 2-2 and 2-3. Marriage intention, 2019 to 2024, 15-24 68.6 to 54.3, 25-34 64.4 to 48.9, 35-44 29.4
+      to 24.4. The table prints counts for all women beside percentages for unpartnered women. Waves from 1998
+      to 2015 were not checked.
+  - date: 2026-12-29
+    tried: >-
+      Taiwan Bureau of Health Promotion telephone polls 2004 and 2005, ages 20-39, Taipei Times
+    url: https://www.taipeitimes.com/News/taiwan/archives/2006/08/01/2003321327
+    outcome: partial
+    why: >-
+      Press only. Do not want to marry 16% in 2004 and 24.5% in 2005. Nothing after 2010.
+  - date: 2026-12-29
+    tried: >-
+      Taiwan Business Today poll, Taiwan News
+    url: https://www.taiwannews.com.tw/news/4851000
+    outcome: partial
+    why: >-
+      Snippet only. Unmarried wanting marriage, men 69.6, women 45.9.
+  - date: 2026-12-29
+    tried: >-
+      Cheng and Yang 2021, Taiwan Social Change Survey 1985-2015
+    url: https://doi.org/10.1007/s12546-021-09259-z
+    outcome: partial
+    why: >-
+      Abstract only. Attitudes to marriage, not own intention.
+  - date: 2026-12-29
+    tried: >-
+      Taiwan Youth Project theses (NTNU, NTPU)
+    outcome: blocked
+    why: >-
+      Thesis page gave HTTP 403; snippets only.
+    retry: >-
+      Open the theses in a browser through the national thesis library.
+  - date: 2026-12-29
+    tried: >-
+      Taiwan own marriage intention in the Taiwan Social Change Survey, Panel Study of Family Dynamics, or HPA
+      Family and Fertility Survey
+    outcome: nothing-found
+    why: >-
+      Three wordings tried, in Chinese (HPA family and fertility survey with marriage intention, and with
+      unmarried) and in English (TSCS or Family Dynamics, unmarried intention to marry).
+  - date: 2026-12-29
+    tried: >-
+      Xu 2026, The Rise of Zero Fertility Desire in China, Research Square preprint using CGSS 2012-2023, ages
+      18-24
+    url: https://doi.org/10.21203/rs.3.rs-8921502/v1
+    outcome: found
+    why: >-
+      Not peer reviewed. Wants no children, 5.17% in 2012, 8.65% in 2018, 15.06% in 2021, 32.22% in 2023;
+      women 21.72% in 2021 and 46.84% in 2023. The author warns of sample bias in 2021.
+  - date: 2026-12-29
+    tried: >-
+      Jin and Hu 2026, Renmin University Beijing survey 2025, unmarried 20-40
+    url: https://rkyj.ruc.edu.cn/CN/Y2026/V50/I4/3
+    outcome: partial
+    why: >-
+      Abstract only. Intend to marry 49.7%, let nature take its course 42.1%.
+  - date: 2026-12-29
+    tried: >-
+      Communist Youth League survey 2021, 2,905 unmarried urban 18-26
+    url: https://www.huanqiu.com/article/455A8KB0qLy
+    outcome: partial
+    why: >-
+      Press article. Will not marry 8.9%, not sure 25.1%; women 43.92% for the two together.
+  - date: 2026-12-29
+    tried: >-
+      Survey of 20,000 unmarried youth, October 2021 (China Population and Development Research Center)
+    url: https://www.thepaper.cn/newsDetail_forward_30749399
+    outcome: partial
+    why: >-
+      Second-hand. 20.7% do not want to marry.
+  - date: 2026-12-29
+    tried: >-
+      Renmin University 2023 survey on not marrying and not having children
+    url: https://www.thepaper.cn/baijiahao_29892638
+    outcome: partial
+    why: >-
+      Article by the survey's authors. Never-married aged 30-45, about 20% do not plan to marry.
+  - date: 2026-12-29
+    tried: >-
+      People's Tribune June 2026 survey article
+    url: https://www.rmlt.com.cn/
+    outcome: partial
+    why: >-
+      Survey method not checked. Unmarried 20-24, 'definitely will marry' 20.20%, unsure 28.78%.
+  - date: 2026-12-29
+    tried: >-
+      Online survey of 6,680 unmarried students 18-28, 2021, BMC Pregnancy and Childbirth 2022
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9372952/
+    outcome: found
+    why: >-
+      26.6% want no children. Convenience sample.
+  - date: 2026-12-29
+    tried: >-
+      Journal of Biosocial Science 2025, Credamo online sample born 1990-2006
+    url: https://www.cambridge.org/core/product/identifier/S0021932025000197/type/journal_article
+    outcome: partial
+    why: >-
+      About 20% intend to be childless. Online panel, one round.
+  - date: 2026-12-29
+    tried: >-
+      China 2017 National Fertility Survey paper
+    url: https://doi.org/10.1007/s42379-020-00053-7
+    outcome: blocked
+    why: >-
+      HTTP 503; abstract only. Women 15-49 intended 1.76 children, with no split for the unmarried.
+    retry: >-
+      Open in a browser.
+  - date: 2026-12-29
+    tried: >-
+      Blair and Madigan, papers on student marriage and fertility aspirations 2015-2019 and after
+    url: https://doi.org/10.1177/0192513X20980040
+    outcome: partial
+    why: >-
+      Search summary only. Convenience samples at several universities.
+  - date: 2026-12-29
+    tried: >-
+      Groningen thesis using CFPS 2010 and 2018
+    outcome: partial
+    why: >-
+      Downloaded, not read.
+  - date: 2026-12-29
+    tried: >-
+      Trend in own marriage intention in CGSS or CFPS
+    outcome: nothing-found
+    why: >-
+      Wordings tried were marriage intention with CGSS, with CFPS, expected age at marriage, and unmarried
+      youth willingness to marry. All results were single surveys.
+  - date: 2026-12-29
+    tried: >-
+      FPAHK Youth Sexuality Study 2021, Form 1-6 students, n 8,343
+    url: https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf
+    outcome: found
+    why: >-
+      Slide 30. Own plans 2006, 2011, 2016, 2021. Marry and have children, girls 61, 79, 74, 54; boys 68, 83,
+      78, 69. Neither, girls 4, 5, 6, 18; boys 3, 8, 8, 15. The 2011 and 2016 values equal the Form 3-6 tables
+      in the 2016 report, so the 2021 base of Form 1-6 may differ.
+  - date: 2026-12-29
+    tried: >-
+      FPAHK Youth Sexuality Study 2016 report, students and ages 18-27
+    url: https://www.famplan.org.hk/fpahk/Research/YSS2016Report.pdf
+    outcome: found
+    why: >-
+      Tables 4.10.1, 8.2.1 and 8.4.1. Never-married 18-27, marriage plans 2001-2016; wants to give birth 2011
+      and 2016.
+  - date: 2026-12-29
+    tried: >-
+      FPAHK Youth Sexuality Study 2011 report
+    url: https://www.famplan.org.hk/fpahk/Research/YSS2011report.pdf
+    outcome: found
+    why: >-
+      Table 8.2.1 gives the same marriage-plan item for ages 18-27 back to 1996.
+  - date: 2026-12-29
+    tried: >-
+      FPAHK Youth Sexuality Study 2021, results for ages 18-27
+    url: https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf
+    outcome: lacks-it
+    why: >-
+      The 2021 file covers secondary students only. No later results for ages 18-27 were found.
+  - date: 2026-12-29
+    tried: >-
+      FPAHK Knowledge, Attitude and Practice surveys 2012, 2017 and 2022
+    url: https://www.famplan.org.hk/fpahk/Research/KAP2017survey.pdf
+    outcome: lacks-it
+    why: >-
+      Sample is married or cohabiting women aged 15-49, so there is nothing on the unmarried. Only the section
+      headings and samples were read.
+  - date: 2026-12-29
+    tried: >-
+      Chen and others 2024, Hong Kong Family Surveys 2011-2017, non-parents
+    url: https://ira.lib.polyu.edu.hk/handle/10397/106685
+    outcome: partial
+    why: >-
+      Abstract only; Springer gave HTTP 503. Intention to have children fell, and is lower at older ages.
+  - date: 2026-12-29
+    tried: >-
+      HKFYG International Youth Values 2025, ages 13-29
+    url: https://yrc.hkfyg.org.hk/
+    outcome: blocked
+    why: >-
+      HTTP 403. Snippets only, inclined to marry 36.0%, want children 36.5%.
+    retry: >-
+      Open in a browser.
+  - date: 2026-12-29
+    tried: >-
+      PORI dating and child-rearing survey, November 2024
+    url: https://www.pori.hk/
+    outcome: blocked
+    why: >-
+      PDF gave HTTP 404.
+    retry: >-
+      Look for a new link on the PORI site.
+  - date: 2026-12-29
+    tried: >-
+      Hong Kong Census and Statistics Department, marriage or childbearing intention
+    outcome: nothing-found
+    why: >-
+      Wordings tried were Thematic Household Survey with marriage intention, with fertility intention, and
+      with never-married persons.
+  - date: 2026-12-29
+    tried: >-
+      Singapore Marriage and Parenthood Survey 2021 release
+    url: https://www.strategygroup.gov.sg/media-centre/press-releases/marriage-and-parenthood-survey-2021/
+    outcome: found
+    why: >-
+      Never-married 21-35 intending to marry 86% in 2012, 83% in 2016, 80% in 2021. Singles up to 45 were
+      sampled, but results are given only for 21-35.
+  - date: 2026-12-29
+    tried: >-
+      Singapore Marriage and Parenthood Survey 2012 release
+    url: https://www.strategygroup.gov.sg/
+    outcome: found
+    why: >-
+      All singles wanting to marry 74% in 2004, 85% in 2007, 83% in 2012.
+  - date: 2026-12-29
+    tried: >-
+      Singapore Marriage and Parenthood Survey 2016 PDF and 2021 annexes
+    url: https://www.strategygroup.gov.sg/
+    outcome: blocked
+    why: >-
+      HTTP 404.
+    retry: >-
+      Try the National Archives of Singapore or the Internet Archive.
+  - date: 2026-12-29
+    tried: >-
+      IPS Singapore Perspectives 2024 poll, ages 21-64, n 2,356, online quota sample
+    url: https://lkyspp.nus.edu.sg/ips
+    outcome: found
+    why: >-
+      Slide 7. Unmarried who foresee marrying in Singapore, 21-34 68%, 35-49 37%, 50-64 18%. Childless who
+      hope for children, 67, 47 and 11%. One round.
+  - date: 2026-12-29
+    tried: >-
+      IPS Perception of Policies in Singapore survey 6, never-married 21-39, n 2,000
+    url: https://lkyspp.nus.edu.sg/ips
+    outcome: found
+    why: >-
+      Table 5. Definitely want to marry, 21-24 79.3%, 25-29 76.9%, 30-34 53.8%, 35-39 38.7%. Reported in 2013.
+  - date: 2026-12-29
+    tried: >-
+      Singapore National Youth Survey
+    url: https://www.nyc.gov.sg/
+    outcome: blocked
+    why: >-
+      PDF gave HTTP 404. Snippet only, 'very important' to have children 37% in 2013 and 35% in 2016.
+    retry: >-
+      Open the current site in a browser.
+  - date: 2026-12-29
+    tried: >-
+      ISSP 2012 and EASS 2006 and 2016 family modules for the region
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=14964
+    outcome: partial
+    why: >-
+      Search result only. The items are attitudes to marriage and children in general, not own intentions. The
+      paper at doi 10.1007/s42379-022-00118-9 gave HTTP 503.
+  - date: 2026-12-29
+    tried: KOSIS DT_1SSFA060R opened in Chrome
+    url: https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1SSFA060R
+    outcome: partial
+    why: 'Attitude, all marital statuses. Now covers 2008-2026. In 2026, must marry plus better to marry: 13-19 7.2+29.6,
+      20-29 11.5+33.2, 30-39 12.2+37.0, 40-49 11.3+36.2; never-married men 10.3+33.6, women 5.8+24.1. Only 2026 shows
+      by default and the period and query-settings panels did not load.'
+    retry: The user opens the table, picks all years under the period button and downloads it.
+  - date: 2026-12-29
+    tried: NYPI, 2023 youth values survey, full report from the institute's repository
+    url: https://www.nypi.re.kr/repository/handle/2022.oak/6248
+    outcome: found
+    why: 'Attitude: agree that one must marry, 72.2% (2010), 73.2% (2012), 29.5% (2023), p. 136. 2010 covers middle
+      school year 1 to high school year 3; 2012 and 2023 start at primary year 5. A 2026 survey is listed on nypi.re.kr
+      with no file opened.'
+  - date: 2026-12-29
+    tried: KIHASA file seq 34939
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=34939
+    outcome: partial
+    why: 'Issue brief 477 (November 2026) on economically inactive unmarried people aged 19-34 in the 2024 survey:
+      52.1% of those ''resting'' intend to marry and 60.4% intend a child, the lowest of any activity group. No trend.'
+  - date: 2026-12-29
+    tried: KoreaScience JAKO202426943216968, teenagers' marriage intention
+    url: https://koreascience.kr/article/JAKO202426943216968.pdf
+    outcome: partial
+    why: Busan teenagers only, a scale score with no percentages in the abstract; no trend.
+  - date: 2026-12-29
+    tried: HKFYG Youth Research Centre in Chrome
+    url: https://yrc.hkfyg.org.hk/
+    outcome: blocked
+    why: CAPTCHA page.
+    retry: The user completes the CAPTCHA and saves the 2025 International Youth Values report.
+  - date: 2026-12-29
+    tried: KDI EIEC release in Chrome; KIHASA 2015-31 at a guessed repository address
+    url: https://eiec.kdi.re.kr/policy/materialView.do?num=280697
+    outcome: blocked
+    why: The EIEC page did not finish loading. The guessed KIHASA identifier was invalid, so the 2015 report was not
+      searched for properly.
+    retry: Search repository.kihasa.re.kr by title; try EIEC again.
+  - date: 2026-12-29
+    tried: China 2017 National Fertility Survey paper, Springer PDF
+    url: https://doi.org/10.1007/s42379-020-00053-7
+    outcome: blocked
+    why: HTTP 503 again; a site-wide Springer outage on 2026-12-29.
+    retry: Try again when Springer is up.
+  - date: 2026-12-29
+    tried: "KIHASA 2021 Family and Fertility Survey, Table 4-22, marriage intention without a spouse"
+    url: "https://www.kihasa.re.kr/api/kihasa/file/download?seq=20672"
+    outcome: found
+    why: "p. 116, by age and sex, the same question as 2024 Table 4-19. Both 50.8, men 56.1, women 43.4; 19-24 52.9, 25-29 60.0, 30-34 56.3, 35-39 45.3, 40-44 31.7, 45-49 19.9. Rose at every age by 2024."
+  - date: 2026-12-29
+    tried: "KIHASA 2018 fertility survey, Table 12-4, children never-married 20-44 would like"
+    url: "https://www.kihasa.re.kr/api/kihasa/file/download?seq=21989"
+    outcome: found
+    why: "pp. 340-341. None: women 1.3% (2015), 4.4% (2018); men 0.3, 1.2. Don't know, women 9.3, 13.1. Mean, women 1.97, 1.87."
+  - date: 2026-12-29
+    tried: "Presidential Committee on Ageing Society and Population Policy, perception survey, rounds 1, 2, 3 and 5"
+    url: "https://www.segye.com/newsView/20260507510826"
+    outcome: partial
+    why: "Press only. Unmarried 25-49 intending to marry 61% (Mar 2024), 65.4 (Sept 2024), 67.4 (Mar 2026); women 48.2, 55.7, 57.4 in rounds 1-3. Childless intending a child 32.6 (Mar 2024), 41.8 (Mar 2026)."
+next: >-
+  Export KOSIS DT_1SSFA060R and DT_1SSFA056R by age, including 13-19. Check the 1998-2015 waves of Taiwan's
+  women's survey for the same marriage question. Compute wanted children by age for the unmarried from CGSS
+  microdata, which needs registration.
+notes: >-
+  Downloads are in data/SURVEYS/east-asia-desire/. Some urls give the publisher's site because the exact file
+  address was not kept; the report and page are named in the entry.

@@ -1,0 +1,331 @@
+id: marriage-children-desire-north-america
+question: >-
+  Do people in the US and Canada want, intend or expect to marry (or have a partner) and to have children, by age
+  and sex, for teenagers to the 40s, with a trend from about 2010 where possible?
+status: partial
+answer: >-
+  Marriage: NSFG asks unmarried people whether they expect to marry in four comparable rounds, 2011-13 to 2017-19, ages
+  15-44; little change overall, and the item is gone from 2022-23. Pew asks whether they want to, 2010, 2014, 2023 and 2025,
+  with different age bands and modes. Canada has only 2001 by age. Children: NSFG 2002-2025, Gallup 2003-2023 at 18-40, Canadian
+  GSS/CSS 1990-2024. In Canada intentions fell sharply in 2021 and partly recovered by 2024.
+factors: [partnership-formation, ideal-family-size]
+measurables: [marriage, fertility-intentions]
+countries: [USA, CAN]
+attempts:
+  - date: 2026-12-29
+    tried: "NSFG public-use respondent files 2006-10 to 2017-19, MARRCHANCE (women CD-16, men JG-21 or JG-9), 'R thinks she/he will (re)marry in the future'"
+    url: "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NSFG/"
+    outcome: found
+    why: "Expectation, asked of people not married or cohabiting. 2011-13 to 2017-19 use definitely yes / probably yes / probably no / definitely no. 2006-10 used a five-point chance scale (no chance to almost certain) and about half of never-married non-cohabiting respondents at every age have no answer, so it can't join the series. 2002 has no such item in the public dictionaries. Computed here (weighted, never married and not cohabiting, definitely or probably yes, 2011-13 then 2017-19): women 15-19 95/94, 20-24 93/89, 25-29 85/86, 30-34 79/76, 35-39 61/70, 40-44 56/50; men 97/95, 92/92, 91/88, 83/81, 69/67, 56/63. Definitely yes, women 20-24 68/55, 30-34 38/28. Unweighted n 113-357 per cell at 30-44; no standard errors computed."
+  - date: 2026-12-29
+    tried: "NSFG 2022-23 and 2024-25 public-use files, marriage expectation"
+    url: "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/NSFG/"
+    outcome: lacks-it
+    why: "No MARRCHANCE column in either round; only WILLMARR (cohabiting partner) and partner items remain, so the marriage series ends in 2019. Judged from column names, codebooks not read. The 2024-25 male file is now public (men's INTENT can be added to survey_nsfg_intend_none.csv)."
+  - date: 2026-12-29
+    tried: "Web search: NSFG marry someday expectation, never-married, trends; NCFMR marriage expectations by age"
+    outcome: nothing-found
+    why: "No published NSFG table of marriage expectations by age and round. Wordings: 'marry someday expectation never-married noncohabiting', 'chance will marry', 'marriage expectations older singles', 'desire to marry', 'marital expectations' (OpenAlex title and abstract)."
+  - date: 2026-12-29
+    tried: "Pew 2014, Record Share of Americans Have Never Married, chapters 1 and 4 and topline SD.3"
+    url: "https://www.pewresearch.org/wp-content/uploads/sites/3/2014/09/2014-09-24_never-married-americans.pdf"
+    outcome: found
+    why: "Do you want to get married, don't you, or are you not sure. Never married (n=436, phone, includes some with partners): want 53, don't want 13, not sure 32. Under 30 66% want, 25-34 61%, 30 and over 33%."
+  - date: 2026-12-29
+    tried: "Pew 2013 short read on the 2010 survey (never-married adults who want to marry)"
+    url: "https://www.pewresearch.org/short-reads/2013/02/14/majority-of-never-married-adults-want-to-wed-2/"
+    outcome: partial
+    why: "61% want, 12% don't, 27% not sure in 2010. All adults, no age split on the page."
+    retry: "2010 topline or dataset from Pew (dataset needs a Pew account)."
+  - date: 2026-12-29
+    tried: "Pew 2024 short read, adults 18-34 (survey Oct-Nov 2023)"
+    url: "https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/"
+    outcome: found
+    why: "Never married 18-34, want to marry 69%, not sure 23, don't 8. Non-parents 18-34 want children 51% (men 57, women 45), not sure 30, don't 18. Only adults with a living parent they have contact with."
+  - date: 2026-12-29
+    tried: "Pew 2025 short read on LGBTQ and non-LGBTQ adults under 50 (Jan-Feb 2025), and topline"
+    url: "https://www.pewresearch.org/short-reads/2025/08/11/majorities-of-lgbtq-and-non-lgbtq-us-adults-under-50-want-to-get-married-someday/"
+    outcome: found
+    why: "Non-LGBTQ, want to marry someday, never married: 18-29 73%, 30-49 49%. Non-parents want children someday: 18-29 59%, 30-49 34%. LGBTQ 67/48 and 36/27. No single figure for all adults, web panel, question reworded from 2014."
+  - date: 2026-12-29
+    tried: "Pew 2020, A profile of single Americans (Oct 2019), and 2023 short read (July 2022)"
+    url: "https://www.pewresearch.org/social-trends/2020/08/20/a-profile-of-single-americans/"
+    outcome: partial
+    why: "Wanting a partner, not marriage: looking for a relationship or dates now, singles, 49% in 2019 and 42% in 2022. Not looking in 2019, under 40 men 33% and women 39%, 40 and over men 42% and women 71%. 2022 looking, under 50 57%, 50-64 36%. Bands differ between years."
+  - date: 2026-12-29
+    tried: "Pew 2025 teens report, Teens' future plans and goals (13-17, Sept-Oct 2024)"
+    url: "https://www.pewresearch.org/social-trends/2025/03/13/teens-future-plans-and-goals/"
+    outcome: found
+    why: "Importance to them personally as an adult, extremely or very: getting married 36%, having children 30%. Not a want or expect question. One wave."
+  - date: 2026-12-29
+    tried: "Pew Nov 2025 short read on Monitoring the Future 12th graders, 1993 and 2023"
+    url: "https://www.pewresearch.org/short-reads/2025/11/14/12th-grade-girls-are-less-likely-than-boys-to-say-they-want-to-get-married-someday/"
+    outcome: found
+    why: "Most likely to choose to marry in the long run 80% in 1993, 67% in 2023 (girls 83 to 61, boys 76 to 74). Very likely to want children if married 64% to 48%. Extends the held 2010-2024 series back."
+  - date: 2026-12-29
+    tried: "NCFMR FP-22-04, High School Seniors' Expectations to Marry, 1976-2020 (MTF)"
+    url: "https://www.bgsu.edu/ncfmr/resources/data/family-profiles/brown-high-school-seniors-expectation-to-marry-2020-fp-22-04.html"
+    outcome: found
+    why: "Peak 81% in 2006, 71% in 2020; no idea 15% to 23%; not marry 4-6% throughout. FP-19-11 gives 1976 and 2017 with different base figures for men and women."
+  - date: 2026-12-29
+    tried: "Pepin & Cohen 2024, Growing Uncertainty in Marriage Expectations among U.S. Youth, Socius"
+    url: "https://doi.org/10.1177/23780231241241035"
+    outcome: blocked
+    why: "HTTP 403 at the journal; repository abstract read only (MTF 12th graders 1976-2022)."
+    retry: "Open the open-access article in a browser."
+  - date: 2026-12-29
+    tried: "Web search: Monitoring the Future 8th and 10th grade, marriage and children, life goals, family aspirations"
+    outcome: nothing-found
+    why: "Every hit uses 12th graders. Wordings: '8th 10th 12th graders marriage expectations trends', 'getting married having children importance life goals 8th and 10th grade', 'adolescents family aspirations'. The 8th/10th-grade question index was not opened (ICPSR)."
+  - date: 2026-12-29
+    tried: "Child Trends / MAST Center, Teens' self-reported expectations, NSFG 2017-19"
+    url: "https://www.childtrends.org/publications/teens-self-reported-expectations-and-intentions-for-marriage-cohabitation-and-childbearing"
+    outcome: blocked
+    why: "HTTP 429, and 521 at mastresearchcenter.org. Second-hand from the IFS blog: 95% of 15-19 expect to marry, 87% intend children."
+    retry: "Open in a browser later."
+  - date: 2026-12-29
+    tried: "Gallup June 2013, Most in U.S. want marriage"
+    url: "https://news.gallup.com/poll/163802/marriage-importance-dropped.aspx"
+    outcome: found
+    why: "All adults 18-34: 56% unmarried and want to marry, 9% unmarried and don't. All ages 21% and 5% never married. Gallup says no earlier trend; no later repeat found."
+  - date: 2026-12-29
+    tried: "Gallup topline 2023 on children (Q32, age 18-40 without children, want children someday)"
+    url: "https://news.gallup.com/file/poll/511247/2023_06_01%20and%2007_03%20(Ideal%20Family%20Size).pdf"
+    outcome: found
+    why: "Do you want to have children someday, or not. Yes 86 (2003), 84 (2013), 82 (2018), 75 (2023); no 11, 13, 17, 23. n=321 in 2023, margin 7 points. One age band."
+  - date: 2026-12-29
+    tried: "Gallup Sept 2013, Desire for children still norm"
+    url: "https://news.gallup.com/poll/164618/desire-children-norm.aspx"
+    outcome: found
+    why: "Aged 45 and over without children (14%), 50% would have at least one if they had it to do over. The 2003 article (poll 9091) has the earlier wave."
+  - date: 2026-12-29
+    tried: "NCFMR FP-22-11, childless adults 40-49, NSFG 2015-19"
+    url: "https://www.bgsu.edu/ncfmr/resources/data/family-profiles/guzzo-childbearing-desires-intentions-attitudes-among-childless-adults-40-49-fp-22-11.html"
+    outcome: found
+    why: "Would want a child if possible: women 28.8%, men 37.8%. Intend one: women 11.9%, men 22.0%."
+  - date: 2026-12-29
+    tried: "NCFMR FP-18-09, women 40-44, NSFG 2002, 2006-10, 2011-15"
+    url: "https://www.bgsu.edu/ncfmr/resources/data/family-profiles/guzzo-childbearing-desires-intent-attitudes-women-40-44-fp-18-09.html"
+    outcome: found
+    why: "Childless women 40-44 intending a baby 16% in 2002, 18-19% later; wanting one 42% in 2013."
+  - date: 2026-12-29
+    tried: "NCFMR FP-21-14 and FP-18-12, men's childbearing goals, NSFG 2002 to 2017"
+    url: "https://www.bgsu.edu/ncfmr/resources/data/family-profiles/guzzo-manning-changes-mens-childbearing-goals-fp-21-14.html"
+    outcome: partial
+    why: "Childless men intending a child 77% (2002), over 80% (2008, 2013), 76% (2017); no age split over time."
+  - date: 2026-12-29
+    tried: "Guzzo & Hayford, synthetic cohorts, NSFG 1988 to 2015-19 (PMC10312362)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10312362/"
+    outcome: found
+    why: "Women 20-24 intending no children 9.2% (born 1990-94) to 16.2% (1995-99). Ages 40-44 with 0 or 1 child, Table 3, neither want nor intend: women 66.4% (born 1960-64) to 78.3% (1975-79), men 57.5% to 47.2%. Appendix Table A2 has all cells (docx, not opened)."
+  - date: 2026-12-29
+    tried: "Badolato & Hayford 2026, Population Research and Policy Review 45:6, NSFG 2011-19 men and women"
+    url: "https://doi.org/10.1007/s11113-025-09989-5"
+    outcome: found
+    why: "Intend a(nother) child, 2012 to 2018, pp. 8-11: childless men 87 to 82%, women 81 to 76%; ages 15-24 men 91 to 87, women 87 to 82; 35-44 in 2018 men 38, women 24. Leaves out people unable to have children. Read from the Oxford repository copy; estimates by year in its supplement."
+  - date: 2026-12-29
+    tried: "Badolato, Hayford & Guzzo 2025, Genus 81:14, uncertainty in fertility goals, NSFG 2002-19"
+    url: "https://doi.org/10.1186/s41118-025-00251-6"
+    outcome: found
+    why: "Childless women intending children 84% (2008) to 76% (2018); of those intending, very sure 60% (2002) to 52% (2018)."
+  - date: 2026-12-29
+    tried: "Hartnett & Gemmill 2020, Demography 57(6), NSFG 2006-17"
+    url: "https://doi.org/10.1007/s13524-020-00929-w"
+    outcome: partial
+    why: "Abstract only: total intended parity 2.26 to 2.16, larger fall at young ages."
+    retry: "Open version at osf.io/zxg2a."
+  - date: 2026-12-29
+    tried: "Neal & Neal 2025, Tracking types of non-parents, NSFG 2002 to 2022-23"
+    url: "https://doi.org/10.1111/jomf.13097"
+    outcome: partial
+    why: "Abstract only: childfree up, not yet parents down. Press gives childfree 13.8% to 29.4% of non-parents aged 15-44. The last round has a new design."
+    retry: "Open the article in a browser."
+  - date: 2026-12-29
+    tried: "Pew 2021 and 2024 on adults without children"
+    url: "https://www.pewresearch.org/social-trends/2024/07/25/the-experiences-of-u-s-adults-who-dont-have-children/"
+    outcome: found
+    why: "2024, aged 50 and over who never had children: 38% once wanted them, 32% never did, 25% weren't sure. 2021 likelihood figures are already held."
+  - date: 2026-12-29
+    tried: "GSS cumulative file 1972-2024 R3a, WILLWED2 (if the right person came along, would you like to be married)"
+    url: "https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip"
+    outcome: partial
+    why: "Asked 1996 and 1998 only. Computed here, pooled, weighted, never married 30-39: men 72% (n=42), women 82% (n=36); all unpartnered 40-49 men 79%, women 59%. CHLDMORE (expect more children) ran 1972-1994 only. No trend from 2010."
+  - date: 2026-12-29
+    tried: "Mahay & Lewin 2007, Age and the Desire to Marry, Journal of Family Issues (GSS, singles 18-69)"
+    url: "https://doi.org/10.1177/0192513x06297272"
+    outcome: partial
+    why: "Abstract only: singles aged 55-69 want marriage less than younger singles; the gap isn't fully explained by resources, children, divorce or religiosity."
+    retry: "Journal subscription."
+  - date: 2026-12-29
+    tried: "South 1993, Racial and Ethnic Differences in the Desire to Marry (NSFH)"
+    url: "https://doi.org/10.2307/352807"
+    outcome: partial
+    why: "Abstract only, one wave in 1987-88, no age pattern given."
+    retry: "Journal subscription."
+  - date: 2026-12-29
+    tried: "Works citing Mahay & Lewin 2007 (OpenAlex)"
+    url: "https://api.openalex.org/works?filter=cites:doi:10.1177/0192513x06297272"
+    outcome: blocked
+    why: "HTTP 400, the filter needs an OpenAlex work id rather than a DOI. Citations were not followed for any paper."
+    retry: "Look up the W id, then filter=cites:W...."
+  - date: 2026-12-29
+    tried: "Manning, Smock & Fettro 2019, single women 18-24, NSFG 2011-15 (PMC8014961)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8014961/"
+    outcome: partial
+    why: "One pooled period, women 18-24 only. Seen in search results and downloaded, not read through."
+  - date: 2026-12-29
+    tried: "NBER w36075, survey of nearly 8,000 US adults on marriage, children and life priorities"
+    url: "https://www.nber.org/papers/w36075"
+    outcome: partial
+    why: "Abstract only (PDF returned HTTP 403): most never-married childless adults 25-34 would like to marry but feel little urgency, fewer want children."
+    retry: "Open the PDF in a browser."
+  - date: 2026-12-29
+    tried: "American Family Survey 2025, Deseret News article"
+    url: "https://www.deseret.com/special-series/2025/11/14/american-family-survey-marriage-indifference-needed-family/"
+    outcome: partial
+    why: "Says slightly more men than women hope to marry; no share or age split in the text."
+    retry: "Read the survey's toplines and data at BYU for each year from 2015."
+  - date: 2026-12-29
+    tried: "IFS/Wheatley brief (Wang, April 2022)"
+    url: "https://ifstudies.org/ifs-admin/resources/research/ifsmarriageandfertilityresearchbrief-wang-april2022-final.pdf"
+    outcome: partial
+    why: "Children only: 23% of adults 18-55 are childless and don't desire a child (men 26, women 20). No marriage-desire question seen in the parts read."
+  - date: 2026-12-29
+    tried: "Wheatley Institute, Dating Recession report"
+    url: "https://wheatley.byu.edu/0000019c-4505-d61f-a3dc-dd478a270001/datingrecession-pdf"
+    outcome: partial
+    why: "Unmarried young adults, 86% expect to marry (N=4,539); one wave. Read in part."
+  - date: 2026-12-29
+    tried: "Joint Economic Committee, Is Marriage Still Popular?"
+    url: "https://www.jec.senate.gov/public/_cache/files/b7d01308-2a9f-435e-be32-d59ade37f527/is-marriage-still-popular-pdf.pdf"
+    outcome: blocked
+    why: "HTTP 403 to curl."
+    retry: "Open in a browser."
+  - date: 2026-12-29
+    tried: "Add Health, web search and Navigator item page"
+    url: "https://addhealth-navigator.cpc.unc.edu/item/example.org/6ebed8ed-32e9-4e77-a6da-2bb893c0ffd5"
+    outcome: partial
+    why: "Importance of being married someday is a Wave III item (early twenties, one cohort). Figures seen only in the search summary. No Wave IV or V desire item found."
+  - date: 2026-12-29
+    tried: "NLSY79 and NLSY97 marriage and fertility expectations"
+    outcome: nothing-found
+    why: "One search ('NLSY97 expectation to marry within five years cross-sectional percent') gave nothing. Single cohorts, so no trend at a fixed age; left to the life-course agent."
+  - date: 2026-12-29
+    tried: "NCHS Key Statistics (M listing) and Data Brief 560, birth expectations of women 20-49, 2022-23"
+    url: "https://www.cdc.gov/nchs/products/databriefs/db560.htm"
+    outcome: blocked
+    why: "HTTP 403 to curl."
+    retry: "Open in a browser."
+  - date: 2026-12-29
+    tried: "Laplante & Blouin 2026, Demographic Research 55(12), Canadian women 1990-2021"
+    url: "https://www.demographic-research.org/volumes/vol55/12/55-12.pdf"
+    outcome: found
+    why: "GSS Family 1990, 1995, 2001, 2006, 2011, 2017 and Canadian Social Survey 2021, women 15-49. Table 1 (p. 386), childless women intending none: 30.2% (2011), 32.6% (2017), 49.0% (2021). Figure 5 has it by age, about 0.20 before 2021 and 0.50 in 2021 at age 15. The text says 33% in 2017. 2021 is a different survey."
+  - date: 2026-12-29
+    tried: "Statistics Canada 2026, Making plans for the future, Canadian Social Survey 2021 and 2024"
+    url: "https://publications.gc.ca/collections/collection_2026/statcan/75-006-x/75-006-2026-2-3-eng.pdf"
+    outcome: found
+    why: "Table 1 and Chart 2, plan (more) biological children, 2021 to 2024: 15-24 52.9 to 64.0% (women 50 to 63), 25-34 55.0 to 59.4, 35-49 21.6 to 21.9; never married 47.5 to 55.6. Read through the Continue link on publications.gc.ca in the Browser pane."
+  - date: 2026-12-29
+    tried: "Statistics Canada pages for 75-006-x 00003, 45-28-0001 00041 (2021) and 89-650-x tables (GSS 2011 marriage intentions)"
+    url: "https://www150.statcan.gc.ca/n1/pub/89-650-x/2012001/tbl/tbl01-eng.htm"
+    outcome: blocked
+    why: "HTTP 403 with a browser security check on www150.statcan.gc.ca article pages. The Daily pages open normally. 89-650-x table 1 is marriage intentions of the never married, 2011."
+    retry: "The user opens tbl01-eng.htm in their own browser."
+  - date: 2026-12-29
+    tried: "Statistics Canada, The Daily, 26 January 2026, women without children, CSS 2024"
+    url: "https://www150.statcan.gc.ca/n1/daily-quotidien/260126/dq260126a-eng.htm"
+    outcome: found
+    why: "Women without children who definitely or probably want them: 20-29 66.0%, 30-39 44.2%, 40-49 13.1%; 20-49 51.7%, don't want 31.1%, unsure 17.2%."
+  - date: 2026-12-29
+    tried: "Crompton 2005, Always a bridesmaid (French edition), Canadian Social Trends no. 77, GSS 2001"
+    url: "https://publications.gc.ca/Pilot/Statcan/11-008-XIF/0010511-008-XIF.pdf"
+    outcome: found
+    why: "Pensez-vous vous marier un jour (do you think you will ever marry), never married, not cohabiting, women 29-54 and men 31-54, don't knows excluded. 550,000 say no, 597,000 yes. Share expecting to marry worked out here from the table on PDF p. 6: 29-34 75%, 35-39 57%, 40-44 37%, 45-49 31%."
+  - date: 2026-12-29
+    tried: "Web searches for Canadian marriage intentions after 2001 (English and French)"
+    outcome: nothing-found
+    why: "Wordings: 'intention to marry never-married do you think you will ever marry', 'Milan would you marry intentions 2006 2011', 'intention de se marier / ne pense pas se marier Enquete sociale generale'. Only the blocked 2011 tables and the 2018 Angus Reid poll."
+  - date: 2026-12-29
+    tried: "Angus Reid Institute 2018 marriage poll (n=1,520)"
+    url: "https://angusreid.org/marriage-trends-canada/"
+    outcome: blocked
+    why: "HTTP 403, and 404 for the PDF. Press only: never married, 40% want to marry, 33% not ruling it out; 18-34 want 54%, not sure 31%."
+    retry: "Open in a browser."
+  - date: 2026-12-29
+    tried: "Angus Reid Institute 2024 survey of childless adults under 50 (CTV article)"
+    url: "https://www.ctvnews.ca/canada/article/two-in-three-who-plan-to-remain-childless-said-it-just-wasnt-for-them-survey-finds/"
+    outcome: partial
+    why: "Press only: 21% definitely plan children, 32% may, 37% won't. No age split."
+    retry: "Tables at angusreid.org in a browser."
+  - date: 2026-12-29
+    tried: "Environics Institute / YMCA Canada 2024"
+    url: "https://cdnsurveystuff.substack.com/p/who-wants-to-have-children"
+    outcome: found
+    why: "Non-parents 18-44 who would like children 63% (men 66, women 60). Would not, single: 18-34 21%, 35-44 48%. One wave."
+  - date: 2026-12-29
+    tried: "Cardus 2023 and 2025 (Home Alone), Angus Reid Group, women 18-44 (men too in 2025)"
+    url: "https://www.cardus.ca/research/family/reports/home-alone/"
+    outcome: partial
+    why: "Mean desired 2.01 (2022) and 1.97 (2025), intended 1.56 and 1.54, women. Below desired size at 40-44: women 53%, men 59%. Mean numbers, no share wanting none seen."
+  - date: 2026-12-29
+    tried: "Cardus, For Love or Money (GSS 2017)"
+    url: "https://www.cardus.ca/?p=13567"
+    outcome: lacks-it
+    why: "Reasons for marrying or not among people with partners; not whether singles want to marry."
+  - date: 2026-12-29
+    tried: "Quelle famille? 13(1), spring 2026, Quebec birth cohort (ELDEQ)"
+    url: "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/famille/publications-adm/publications-complementaires/bulletin/Bulletin-QuelleFamille-vol13n1.pdf"
+    outcome: partial
+    why: "One cohort: intend a child 66% at 19 (2017), 52% at 25 (2023, plus 14% already parents), 14% don't at 25. Not a trend."
+  - date: 2026-12-29
+    tried: "Project Teen Canada (Bibby) by web search; IMFC article"
+    url: "https://imfcanada.org/archive/1085/glaring-omission-sex-education"
+    outcome: partial
+    why: "IMFC says about 88% of Canadian teens expect to marry, no survey year on the page. The Teen Canada reports themselves were not found."
+    retry: "Bibby's books (The Emerging Millennials) in a library."
+  - date: 2026-12-29
+    tried: Pepin and Cohen 2024, full text in Chrome
+    url: https://doi.org/10.1177/23780231241241035
+    outcome: found
+    why: US 12th graders. Women expecting to marry 84% (1976) and 73% (2022), down 14 points in 2012-2022; men back
+      at the 1976 level of 73%, down 7. Most of the change went to 'no idea'.
+  - date: 2026-12-29
+    tried: NCHS Data Brief 560, in Chrome
+    url: https://www.cdc.gov/nchs/products/databriefs/db560.htm
+    outcome: found
+    why: '2022-23, childless women not expecting a child: 38.9% at 20-29, 57.0% at 30-39, 90.2% at 40-49 (Figure 2).
+      NCHS advises caution in comparing with earlier rounds.'
+  - date: 2026-12-29
+    tried: Statistics Canada 89-650-x table 1, in Chrome
+    url: https://www150.statcan.gc.ca/n1/pub/89-650-x/2012001/tbl/tbl01-eng.htm
+    outcome: partial
+    why: '2011, never married and single: 62% intend to marry, 20% do not, 17% uncertain; living common-law 39, 38,
+      22. By region, not age.'
+  - date: 2026-12-29
+    tried: Child Trends brief on teenagers, in Chrome
+    url: https://www.childtrends.org/publications/teens-self-reported-expectations-and-intentions-for-marriage-cohabitation-and-childbearing
+    outcome: found
+    why: 'NSFG 2017-19, ages 15-19: 96% of boys and 95% of girls expect to marry; about 87% intend children.'
+  - date: 2026-12-29
+    tried: Angus Reid Institute 2018, in Chrome
+    url: https://angusreid.org/marriage-trends-canada/
+    outcome: partial
+    why: 'Never married: 40% would like to marry, 33% not sure, 27% not interested. Most under 35 want to, and far
+      fewer at 35 and over; the age figures are in a chart and tables not opened.'
+    retry: Open the comprehensive tables linked on the page.
+  - date: 2026-12-29
+    tried: Joint Economic Committee, Is Marriage Still Popular?, in Chrome
+    url: https://www.jec.senate.gov/public/_cache/files/b7d01308-2a9f-435e-be32-d59ade37f527/is-marriage-still-popular-pdf.pdf
+    outcome: partial
+    why: Opens. A 2019 five-page brief on attitudes in the 2018 American Family Survey; only the first page was read.
+next:
+  - "Canadian GSS Family 2006, 2011 and 2017 public-use files, for whether the never married think they will marry, by age (access terms not checked)."
+  - "Statistics Canada 89-650-x table 1 (2011 marriage intentions) in the user's browser."
+  - "NSFG standard errors for MARRCHANCE from the strata and PSU variables."
+  - "NSFG 2024-25 male file for men's intentions."
+  - "American Family Survey yearly toplines, and Pew 2010 and 2014 datasets for matching age bands (Pew account)."
+  - "Citations of Mahay & Lewin 2007, Guzzo & Hayford 2023 and Laplante & Blouin 2026."
+notes: >-
+  Papers following the same people over their lives are covered by another agent. The NSFG and GSS files were downloaded to
+  data_dir("SURVEYS")/nsfg and /gss, which were empty in this checkout. Pew pages return clean text with /markdown added to the URL.
