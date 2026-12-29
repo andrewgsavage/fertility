@@ -4,6 +4,7 @@ Each box is a value for people of an age now ÷ the value for people of that age
 
 couple            % of women in a couple, latest three years ÷ 2009-2011 (Denmark, Finland, Netherlands)
 first_birth       % with a child ÷ % in a couple, latest three years common to both sources ÷ 2009-2011
+couple_births     births per woman in a couple, 2022-2024 ÷ 2009-2011 (US, England and Wales)
 birth_rates       first- and second-birth rates, latest three years ÷ 2009-2011, standardised within the age band
                   to the 2009-2011 age distribution of women at risk; median across countries
 us_education      US birth rate by education, 2022 and 2024 ÷ 2008-2012
@@ -19,11 +20,12 @@ Hovering over a box shows the figures it was calculated from. Diagrams with seve
 (a median, all women or the United States), and a checkbox shows the rest (docs/_static/diagram-rows.css).
 
 Inputs: data_dir("HFD")/HFD (mi.txt, exposRRpa.txt); analysis/NSO/outputs/coupling_nso.csv;
-analysis/ACS/outputs/birth_rate_ratio_by_education_us.csv; analysis/time_use/intermediate (school_surveys.csv,
+analysis/ACS/outputs/birth_rate_ratio_by_education_us.csv and acs_births_by_union.csv;
+analysis/ONS/outputs/births_by_union_ew.csv; analysis/time_use/intermediate (school_surveys.csv,
 mtf_yearly_breakdowns.csv and the files mtf_series.py joins); analysis/time_use/outputs/socialising.csv;
 research/data (survey_jnfs_marriage_intention.csv, survey_enadid_ideal_none.csv).
-Outputs: analysis/HFD/outputs/family_transitions_birth_rates.svg and family_transitions_<name>.html for the others, which
-the page includes, and family_transitions_boxes.csv.
+Outputs: analysis/HFD/outputs/family_transitions_birth_rates.svg, family_transitions_couple_births.svg and
+family_transitions_<name>.html for the others, which the page includes, and family_transitions_boxes.csv.
 """
 
 import sys
@@ -137,6 +139,27 @@ def birth_rate_ratios(e):
                                        f"{v.min():.2f}, quartiles {q1:.2f} and {q3:.2f}, highest {v.max():.2f}\n"
                                        f"Below 1 in {(v < 1).sum()} countries\nMedian = {med:.2f}"))
     return out, len(rows)
+
+
+def couple_birth_ratios():
+    """Births per woman in a couple: {country: [Box per SCHOOL band]}. ONS has one group under 30, so the first Box for
+    England and Wales covers the first two bands. 2025 is left out: its youngest ONS group is 18-29, not 16-29."""
+    us = pd.read_csv(outputs_dir("ACS") / "acs_births_by_union.csv")
+    ew = pd.read_csv(outputs_dir("ONS") / "births_by_union_ew.csv")
+    bands = ew.age.str.split("-", expand=True).astype(int)
+    out = {}
+    for country, d, ages in (("United States", us.assign(lo=us.age, hi=us.age), list(SCHOOL.values())),
+                             ("England and Wales", ew.assign(lo=bands[0], hi=bands[1]), [(15, 29), (30, 34), (35, 39)])):
+        out[country] = []
+        for lo, hi in ages:
+            g = d[(d.lo >= lo) & (d.hi <= hi)].groupby("year")[["births_coupled", "coupled"]].sum()
+            rate = 1000 * g.births_coupled / g.coupled
+            late = [2022, 2023, 2024]
+            new, old = rate.loc[late].mean(), rate.loc[BASE].mean()
+            out[country].append(Box(new / old, f"{country}, births a year per 1,000 women in a couple, ages {lo}–{hi}\n"
+                                               f"{span(late)}: {new:.1f}\n{span(BASE)}: {old:.1f}\n"
+                                               f"{new:.1f} ÷ {old:.1f} = {new / old:.2f}"))
+    return out
 
 
 def education_ratios():
@@ -407,6 +430,25 @@ def rates_diagram(name, rates, n):
                f"median conditional birth rate relative to 2009 to 2011 by age. {said}.", body)
 
 
+def couple_births_diagram(name, rates):
+    x, w = 290, 64
+    body = node(130, ["Couple,", "cohabiting"]) + node(490, ["Birth"]) + arrow(name, 272, 488) + dashes((380, 44, 380, 108))
+    body += texts([(x + 2 * w, "Births per woman in a couple")], 126, **HEAD) + "\n"
+    body += texts([(x + w * (i + .5), a) for i, a in enumerate(SCHOOL)], 150, **SMALL) + "\n"
+    said = []
+    for r, (country, values) in enumerate(rates.items()):
+        y = 158 + 34 * r
+        body += texts([(x - 8, country)], y + 22, **LABEL) + "\n"
+        wide = len(values) < len(SCHOOL)  # the first box covers the first two ages
+        ages = ["15–29", *list(SCHOOL)[2:]] if wide else list(SCHOOL)
+        body += cells(x, y, w * (1 + wide), 34, values[:1], 14) + cells(x + w * (1 + wide), y, w, 34, values[1:], 14)
+        said.append(f"{country}: {spoken(ages, values)}")
+    y = 158 + 34 * len(rates) + 26
+    body += texts([(380, "1.00 = 2009–11 rate at that age; England and Wales has one group for 15–29")], y, **SMALL) + "\n"
+    return svg(name, y + 22, "Block diagram from couple to a birth. Under the arrow, births per woman in a couple relative "
+               f"to 2009 to 2011, by age. {'; '.join(said)}.", body)
+
+
 def with_overview(name, overview, full, label):
     """HTML with a checkbox that switches from the one-row overview to the full diagram."""
     return (f'<div class="diagram-rows">\n<input type="checkbox" id="rows-{name}"><label for="rows-{name}">{label}</label>\n'
@@ -446,6 +488,7 @@ def main():
     e = exposures()
     couple, ratio = register_ratios(e)
     rates, n = birth_rate_ratios(e)
+    couple_births = couple_birth_ratios()
     education = education_ratios()
     school = school_rows()
     in_couple, per_couple = "Share of women in a couple", "% with a child ÷ % in a couple"
@@ -502,6 +545,7 @@ def main():
         "first_birth": with_overview(
             "first_birth", first_birth_diagram("first_birth_overview", median_ratio, registers),
             first_birth_diagram("first_birth", {c: {per_couple: v} for c, v in ratio.items()}, ""), "Show all countries"),
+        "couple_births": couple_births_diagram("couple_births", couple_births),
         "birth_rates": rates_diagram("birth_rates", rates, n),
         "us_education": with_overview(
             "us_education", education_overview("us_education_overview", education["All women"]),
@@ -527,7 +571,8 @@ def main():
         ext = "svg" if text.startswith("<svg") else "html"
         (OUT / f"family_transitions_{name}.{ext}").write_text(text, encoding="utf-8", newline="\n")
 
-    rows = []
+    rows = [("couple_births", c, "Births per woman in a couple", a, round(b.ratio, 3), b.detail.replace("\n", "; "))
+            for c, v in couple_births.items() for a, b in zip(SCHOOL if len(v) == len(SCHOOL) else ["15–29", "30–34", "35–39"], v)]
     for name, ages, table in (
             ("couple", ADULT, {**{c: {in_couple: v} for c, v in couple.items()}, **median_couple}),
             ("first_birth", ADULT, {**{c: {per_couple: v} for c, v in ratio.items()}, **median_ratio}),
