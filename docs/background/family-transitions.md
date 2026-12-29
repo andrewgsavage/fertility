@@ -183,7 +183,7 @@ Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBS
 
 - Socialising fell in all five countries with boxes, by about a quarter to a half for those now in their early 20s. In Canada and Norway it had already fallen for people now in their 30s, so it began before smartphones there. In Norway, however, evenings out among [older school pupils](../detail/teenagers-going-out-and-dating.md) have not fallen since 2014–16. In the US, parties and seeing friends fell about as much as dating did.
 - Dating fell most in the US and, for those now in their early 20s, in Hong Kong. In Japan and among girls in Seoul it hardly changed for that age group, and in Hong Kong and Japan women now in their 30s had dated more than the women before them.
-- The [desire to marry](../factors/wanting-to-marry.md) changed little, by about a tenth at most. Where dating fell, it fell further.
+- The [desire to marry](../detail/wanting-to-marry.md) changed little, by about a tenth at most. Where dating fell, it fell further.
 
 This suggests that, in the US and Hong Kong, young people are missing the steps towards a couple more than they have stopped wanting one. It does not fit Japan, where neither changed much among teenagers although fewer couples form.
 
@@ -411,7 +411,7 @@ The age-matched evidence comes from Denmark, Finland and the Netherlands, where 
 The fall is mostly under 30 ([The 2010s Drop](explaining-the-2010s-drop.md)), and the other evidence narrows down where it happened:
 
 - Birth rates in the 20s generally fell at every education level, so more women staying in education is only a part of it ([Birth rates by age and education](education-age-curves.md)).
-- Outside Britain the fall since 2011 is mostly fewer pregnancies, not more abortions, so whatever lowered first births acted mostly before conception ([Fewer Pregnancies or More Abortions](../factors/young-pregnancies.md)).
+- Outside Britain the fall since 2011 is mostly fewer pregnancies, not more abortions, so whatever lowered first births acted mostly before conception ([Fewer Pregnancies or More Abortions](../detail/young-pregnancies.md)).
 - Fewer sexually active people could account for less than half of the fall in births at ages reaching 20 and over in almost all series, so most of it lies elsewhere ([Less sex and births](sex-vs-births.md)).
 
 **Since 2010 fewer women have become mothers at young ages, through both fewer couples and fewer mothers per coupled woman, with the second the larger part at 25–29. Second-birth rates among mothers have broadly held, so second births have fallen largely because fewer women become mothers.** It is not yet clear whether the missing first births are delayed or forgone, or which link is the cause.

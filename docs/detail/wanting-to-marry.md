@@ -296,4 +296,4 @@ US and Japan as above; under 25 is 20–24 in the table. Korea: KIHASA, [2018 fe
 
 ::::
 
-Weaker wishes to marry can't explain why marriage was already falling in Japan and the US before about 2015, but they may lower it further as today's teenagers and twenty-year-olds reach their thirties. The matching evidence on wanting children is on [Ideal family size](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children).
+Weaker wishes to marry can't explain why marriage was already falling in Japan and the US before about 2015, but they may lower it further as today's teenagers and twenty-year-olds reach their thirties. The matching evidence on wanting children is on [Ideal family size](ideal-family-size-young-adults.md#young-women-who-want-no-children).

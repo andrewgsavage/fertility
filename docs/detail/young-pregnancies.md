@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most of the fall in births at 20–24 since 2011 comes from fewer pregnancies, not more abortions. This is seen in almost all countries with data. Britain is the exception: about half of its fall comes from more pregnancies ending in abortion. See [Abortion](abortion.md).
+Most of the fall in births at 20–24 since 2011 comes from fewer pregnancies, not more abortions. This is seen in almost all countries with data. Britain is the exception: about half of its fall comes from more pregnancies ending in abortion. See [Abortion](../factors/abortion.md).
 
 Births under 25 account for half of England & Wales's fall in fertility since 2010 ([The 2010s Drop](../background/explaining-the-2010s-drop.md)). A birth rate falls if fewer women get pregnant, or if more of those who do end the pregnancy. Counting a known pregnancy as a live birth or an induced abortion,
 
@@ -18,7 +18,7 @@ Since 2019 the pattern has changed in Western Europe. A rising abortion share ex
 
 Under 20, abortion takes a bigger part in the Nordics and Britain, but fewer pregnancies are the larger part everywhere births fell.
 
-In parts of Central and Eastern Europe a falling abortion share held births up: in Romania, for example, the birth rate fell much less than the pregnancy rate. This continues the shift from abortion to contraception since 1990 ([Abortion](abortion.md)).
+In parts of Central and Eastern Europe a falling abortion share held births up: in Romania, for example, the birth rate fell much less than the pregnancy rate. This continues the shift from abortion to contraception since 1990 ([Abortion](../factors/abortion.md)).
 
 ::::{tab-set}
 
@@ -255,7 +255,7 @@ England & Wales, all ages, 2010 to 2022: births 723,165 to 605,479, abortions 18
 
 ## What this leaves to explain
 
-Fewer pregnancies could come from less sex, fewer couples or better contraception. The share of young women living with a partner fell over the same years ([Partnership formation](partnership-formation.md)), but this data can't separate these causes.
+Fewer pregnancies could come from less sex, fewer couples or better contraception. The share of young women living with a partner fell over the same years ([Partnership formation](../factors/partnership-formation.md)), but this data can't separate these causes.
 
 A rising abortion share suggests more women who conceive are choosing not to have a child then. In England and Wales early medical abortion could be taken at home from 2020, and the share rose fastest in 2022, so easier access may also contribute. The two trends point to different causes, so a single explanation is unlikely to cover both Britain and the rest of Europe.
 

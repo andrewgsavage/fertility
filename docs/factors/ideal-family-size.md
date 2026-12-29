@@ -77,4 +77,4 @@ Births: change in the total fertility rate 2012–2023, [UN World Population Pro
 
 ::::
 
-Rising intended childlessness among young women, rather than smaller ideal families, appears to be where changing preferences most plausibly contribute to the decline since 2010, but the comparison across countries does not show that it did. Whether young adults still [want to marry](wanting-to-marry.md) has its own page.
+Rising intended childlessness among young women, rather than smaller ideal families, appears to be where changing preferences most plausibly contribute to the decline since 2010, but the comparison across countries does not show that it did. Whether young adults still [want to marry](../detail/wanting-to-marry.md) has its own page.

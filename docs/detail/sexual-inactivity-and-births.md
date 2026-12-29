@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Charts taken off [Sexual inactivity](../factors/sexual-inactivity.md). [Less sex and births](../background/sex-vs-births.md) tests the link further.
+Charts taken off [Sexual inactivity](sexual-inactivity.md). [Less sex and births](../background/sex-vs-births.md) tests the link further.
 
 ## Share sexually active and births
 
@@ -34,7 +34,7 @@ Charts taken off [Sexual inactivity](../factors/sexual-inactivity.md). [Less sex
 ```{note}
 Share active and births per 1,000 women at the same ages. Upper limit carried = percentage fall in the share active divided by percentage fall in births, i.e. the fall that would follow if births per sexually active woman hadn't changed, as a share of the actual fall. It treats every woman who isn't sexually active as if she would otherwise have had a child at the average rate, and leaves out less frequent sex in couples.
 
-Sexual activity: the surveys in [Never had sex](../factors/sexual-inactivity.md#never-had-sex) and [Less sex in a year](../factors/sexual-inactivity.md#less-sex-in-a-year); women, except the Netherlands and Germany (both sexes). Finland is the unweighted mean of the two upper secondary tracks; its survey runs to 2025 and births to 2024. US 14–18 is the share with intercourse in the past three months, [YRBS](https://www.cdc.gov/yrbs/data/index.html). Britain's share is set against UK births, which end in 2022.
+Sexual activity: the surveys in [Never had sex](sexual-inactivity.md#never-had-sex) and [Less sex in a year](sexual-inactivity.md#less-sex-in-a-year); women, except the Netherlands and Germany (both sexes). Finland is the unweighted mean of the two upper secondary tracks; its survey runs to 2025 and births to 2024. US 14–18 is the share with intercourse in the past three months, [YRBS](https://www.cdc.gov/yrbs/data/index.html). Britain's share is set against UK births, which end in 2022.
 
 Births: [Human Fertility Database](https://www.humanfertility.org); Germany, Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table), 2024. The US 20–24 and 25–29 shares carry sampling error of a few points, so their ceilings are the least certain.
 ```

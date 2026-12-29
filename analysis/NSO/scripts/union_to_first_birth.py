@@ -1,4 +1,4 @@
-"""Time from forming a couple to a first birth, for docs/factors/union-to-first-birth.md, from
+"""Time from forming a couple to a first birth, for docs/detail/union-to-first-birth.md, from
 published tables transcribed into research/data/:
 
 - ffs_union_to_first_birth.csv: % of childless couples with a first child by years since the union

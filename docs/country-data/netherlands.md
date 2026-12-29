@@ -10,7 +10,7 @@ The first phase was mostly about starting a family later. Since 2010 first-birth
 
 Since 2019 the pattern has changed. At 30–34 the first-birth rate is about the same, yet the overall birth rate is down by almost a tenth, so the loss is in second and later births. Part of this is an echo of the first phase, because fewer women of that age are already mothers. Childlessness at 35 has also climbed to 31%, from 25% in 2010, which suggests that some delayed first births will not happen.
 
-- Fewer couples account for about [half of the fall](../factors/couples-vs-births-per-couple.md) and fewer births per couple for the other half. The split is rough, because it counts every birth as a couple's and later coupling also lowers births per couple.
+- Fewer couples account for about [half of the fall](../detail/couples-vs-births-per-couple.md) and fewer births per couple for the other half. The split is rough, because it counts every birth as a couple's and later coupling also lowers births per couple.
 - Formal unions are not disappearing. Registered partnerships have grown enough since 2010 to offset the fall in marriages.
 - Young women's [ideal family size](../factors/ideal-family-size.md) fell from about 2.5 to 2.2 children between surveys in 2011 and 2022–23, which covered slightly different ages. That is still far above the current rate.
 
