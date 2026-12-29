@@ -63,6 +63,16 @@ Eurostat [demo_fabort](https://ec.europa.eu/eurostat/databrowser/view/demo_fabor
 ::::
 `````
 
+On a line chart over time (survey year or birth year), draw a smoothed trend line with the actual values as faint dots in the same colour, instead of joining the points, when all of these hold:
+
+- The values are noisy estimates: they come from a sample survey, or from counts small enough to jump around by chance.
+- The series has at least 8 points, 1 or 2 years apart. With fewer, join the points with markers and show 95% intervals if there are standard errors.
+- The zigzag is large next to the trend: the root mean square of the second differences divided by √6 (the typical noise in one value) is at least a tenth of the series' range, in at least half the chart's series. Time-use and socialising surveys mostly score 0.1–0.3; birth rates and ages from registers mostly score under 0.1.
+
+Decide once per chart and treat every series and panel the same way. Don't smooth where the yearly movement is the finding (a policy, a recession, Covid, heaping), or where the values are already smoothed or pooled over years.
+
+Use `trend_traces` in `common/smooth.py` (`log=True` on a log axis), and `noise_ratio` there for the zigzag test. It is a local linear fit (tricube weights reaching zero 4 survey intervals either side, so 4 years for an annual survey), not a moving average, which flattens the ends. Don't smooth across a gap or a break in method: it splits at gaps by itself, fits each side separately and joins the points on a side with fewer than 5, but pass method breaks as `breaks`. Say in the `{note}` that the line is smoothed and how. Take figures in prose and tables from the actual values, or from pooled years, not the line. Don't date a turning point from the line alone, because smoothing moves and rounds off turns: check it against the dots.
+
 When a chart draws x and y on the same scale (`equal=True` in `common/trend_arrows.py`, or `scaleanchor`), give both axes the same gridlines: the same `dtick` and `tick0` on x and y, and on every panel of a grid, so gridlines form squares.
 
 On panels with a log y axis, give every panel the same span of log units (the same ratio from bottom to top) at the same panel height, so the same percentage change has the same gradient everywhere. Plotly's autorange gives each panel its own span, which makes gradients misleading across panels: in the log tab of `births_by_union_young_log.html` on `docs/background/coupling.md`, births per woman in a couple ran over about a doubling and births per woman not in a couple over about a fivefold range, so with each panel autoranged the same percentage fall looked about twice as steep in the first. Centre each panel's range on its data and set the half-span to the largest panel's. Give the panels the same gridline spacing too, such as one line per doubling (`tick0=1, dtick=math.log10(2)`: 10, 20, 40, 80...), not Plotly's default ticks, which fall at different round numbers in each panel and make equal spans look unequal.
