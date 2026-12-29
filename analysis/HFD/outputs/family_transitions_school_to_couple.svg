@@ -1,0 +1,301 @@
+<svg viewBox="0 0 760 562" role="img" aria-label="Block diagram from childless student to couple, with boxes by age in 2024 for desire to marry, dating and socialising at school age or as young adults, relative to an earlier generation. United States, desire to marry: 20 to 24 0.89, 25 to 29 0.95; United States, dating: 20 to 24 0.64, 25 to 29 0.72, 30 to 34 0.84, 35 to 39 0.86; United States, socialising: 20 to 24 0.75, 25 to 29 0.84, 30 to 34 0.94, 35 to 39 0.97; US, parties, socialising: 20 to 24 0.68, 25 to 29 0.75, 30 to 34 0.91, 35 to 39 0.95; US, seeing friends, socialising: 25 to 29 0.70, 30 to 34 0.87, 35 to 39 0.92; Hong Kong, desire to marry: 20 to 24 0.91, 25 to 29 0.99; Hong Kong, dating: 20 to 24 0.71, 25 to 29 0.92, 30 to 34 1.09, 35 to 39 1.19; Japan, desire to marry: 20 to 24 0.99, 25 to 29 1.04, 30 to 34 1.03, 35 to 39 1.00; Japan, dating: 20 to 24 0.97, 25 to 29 1.07, 30 to 34 1.19, 35 to 39 1.22; South Korea, Seoul, dating: 20 to 24 0.96; Ireland, socialising: 20 to 24 0.68, 25 to 29 0.85; Iceland, socialising: 20 to 24 0.46; Canada, ages 15–24, socialising: 20 to 24 0.68, 25 to 29 0.69, 30 to 34 0.80, 35 to 39 0.85; Norway, ages 16–24, socialising: 20 to 24 0.66, 25 to 29 0.68, 30 to 34 0.72, 35 to 39 0.75." style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
+<defs>
+<marker id="ft-arrow-school_to_couple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+</defs>
+<rect x="190" y="10" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="260" y="36" fill="currentColor" font-size="14" text-anchor="middle">Childless student</text>
+<text x="260" y="54" fill="currentColor" font-size="12" text-anchor="middle">at school</text>
+<rect x="550" y="10" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="620" y="45" fill="currentColor" font-size="14" text-anchor="middle">Couple</text>
+<line x1="332" y1="40" x2="548" y2="40" stroke="currentColor" stroke-width="2" marker-end="url(#ft-arrow-school_to_couple)"/>
+<g stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
+<line x1="440" y1="44" x2="440" y2="92"/>
+<line x1="222" y1="92" x2="658" y2="92"/>
+<line x1="222" y1="92" x2="222" y2="114"/>
+<line x1="440" y1="92" x2="440" y2="114"/>
+<line x1="658" y1="92" x2="658" y2="114"/>
+</g>
+<text x="222" y="131" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">Desire to marry</text><text x="440" y="131" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">Dating</text><text x="658" y="131" fill="currentColor" font-size="13" font-weight="bold" text-anchor="middle">Socialising</text>
+<text x="151.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">20–24</text><text x="198.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">25–29</text><text x="245.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">30–34</text><text x="292.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">35–39</text>
+<text x="369.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">20–24</text><text x="416.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">25–29</text><text x="463.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">30–34</text><text x="510.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">35–39</text>
+<text x="587.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">20–24</text><text x="634.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">25–29</text><text x="681.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">30–34</text><text x="728.5" y="154" fill="currentColor" font-size="12" text-anchor="middle">35–39</text>
+<text x="120" y="182" fill="currentColor" font-size="12" text-anchor="end">United States</text>
+<g><title>United States, 12th-grade girls, expect to marry
+Aged 20–24 in 2024, asked at about 18 in 2018–2022: 74.9% of 2,968 girls
+Pupils in 2010–2012: 83.9% of 3,326 girls
+74.9 ÷ 83.9 = 0.89</title><rect x="128" y="162" width="47" height="30" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="151.5" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.89</text></g>
+<g><title>United States, 12th-grade girls, expect to marry
+Aged 25–29 in 2024, asked at about 18 in 2013–2017: 80.1% of 4,833 girls
+Pupils in 2010–2012: 83.9% of 3,326 girls
+80.1 ÷ 83.9 = 0.95</title><rect x="175" y="162" width="47" height="30" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="198.5" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.95</text></g>
+<g><rect x="223" y="163" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="245.5" y="182" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><rect x="270" y="163" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="292.5" y="182" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><title>United States, 12th grade, go out with a date at all
+Aged 20–24 in 2024, asked at about 18 in 2018–2022: 46.5%
+   from surveys 2018: 50.3%, 2019: 49.1%, 2020: 47.1%, 2021: 41.6%, 2022: 44.6%
+Aged 20–24 in 2010, asked at about 18 in 2004–2008: 72.8%
+   from surveys 2004: 73.4%, 2005: 72.8%, 2006: 73.1%, 2007: 73.1%, 2008: 71.8%
+46.5 ÷ 72.8 = 0.64</title><rect x="346" y="162" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="369.5" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.64</text></g>
+<g><title>United States, 12th grade, go out with a date at all
+Aged 25–29 in 2024, asked at about 18 in 2013–2017: 56.2%
+   from surveys 2013: 61.8%, 2014: 58.3%, 2015: 55.5%, 2016: 53.8%, 2017: 51.7%
+Aged 25–29 in 2010, asked at about 18 in 1999–2003: 77.7%
+   from surveys 1999: 80%, 2000: 79.2%, 2001: 78%, 2002: 76.7%, 2003: 74.7%
+56.2 ÷ 77.7 = 0.72</title><rect x="393" y="162" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="416.5" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.72</text></g>
+<g><title>United States, 12th grade, go out with a date at all
+Aged 30–34 in 2024, asked at about 18 in 2008–2012: 68.5%
+   from surveys 2008: 71.8%, 2009: 70.6%, 2010: 69.6%, 2011: 65.9%, 2012: 64.4%
+Aged 30–34 in 2010, asked at about 18 in 1994–1998: 81.8%
+   from surveys 1994: 83.4%, 1995: 82.8%, 1996: 81.7%, 1997: 80.9%, 1998: 80.1%
+68.5 ÷ 81.8 = 0.84</title><rect x="440" y="162" width="47" height="30" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="463.5" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.84</text></g>
+<g><title>United States, 12th grade, go out with a date at all
+Aged 35–39 in 2024, asked at about 18 in 2003–2007: 73.4%
+   from surveys 2003: 74.7%, 2004: 73.4%, 2005: 72.8%, 2006: 73.1%, 2007: 73.1%
+Aged 35–39 in 2010, asked at about 18 in 1989–1993: 85.6%
+   from surveys 1989: 86.1%, 1990: 85.9%, 1991: 86.2%, 1992: 85.4%, 1993: 84.2%
+73.4 ÷ 85.6 = 0.86</title><rect x="487" y="162" width="47" height="30" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="510.5" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.86</text></g>
+<g><title>United States, 12th grade, two or more evenings out a week
+Aged 20–24 in 2024, asked at about 18 in 2018–2022: 56.7%
+   from surveys 2018: 59.1%, 2019: 58.9%, 2020: 54.5%, 2021: 54.5%, 2022: 56.4%
+Aged 20–24 in 2010, asked at about 18 in 2004–2008: 75.2%
+   from surveys 2004: 76.5%, 2005: 75.4%, 2006: 74.9%, 2007: 74.7%, 2008: 74.7%
+56.7 ÷ 75.2 = 0.75</title><rect x="564" y="162" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="587.5" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.75</text></g>
+<g><title>United States, 12th grade, two or more evenings out a week
+Aged 25–29 in 2024, asked at about 18 in 2013–2017: 64.3%
+   from surveys 2013: 67.8%, 2014: 64.9%, 2015: 64.1%, 2016: 63.3%, 2017: 61.3%
+Aged 25–29 in 2010, asked at about 18 in 1999–2003: 77.0%
+   from surveys 1999: 76.8%, 2000: 76.8%, 2001: 77%, 2002: 77.7%, 2003: 76.5%
+64.3 ÷ 77.0 = 0.84</title><rect x="611" y="162" width="47" height="30" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="634.5" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.84</text></g>
+<g><title>United States, 12th grade, two or more evenings out a week
+Aged 30–34 in 2024, asked at about 18 in 2008–2012: 72.6%
+   from surveys 2008: 74.7%, 2009: 74.3%, 2010: 73.3%, 2011: 70.1%, 2012: 70.8%
+Aged 30–34 in 2010, asked at about 18 in 1994–1998: 77.4%
+   from surveys 1994: 76.8%, 1995: 78.3%, 1996: 77.3%, 1997: 77.2%, 1998: 77.2%
+72.6 ÷ 77.4 = 0.94</title><rect x="658" y="162" width="47" height="30" fill="#fbece3" stroke="#ffffff" stroke-width="1.5"/><text x="681.5" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.94</text></g>
+<g><title>United States, 12th grade, two or more evenings out a week
+Aged 35–39 in 2024, asked at about 18 in 2003–2007: 75.6%
+   from surveys 2003: 76.5%, 2004: 76.5%, 2005: 75.4%, 2006: 74.9%, 2007: 74.7%
+Aged 35–39 in 2010, asked at about 18 in 1989–1993: 78.1%
+   from surveys 1989: 79%, 1990: 78.1%, 1991: 78.1%, 1992: 78.3%, 1993: 77.2%
+75.6 ÷ 78.1 = 0.97</title><rect x="705" y="162" width="47" height="30" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="728.5" y="182" font-size="13" text-anchor="middle" fill="#1a1a1a">0.97</text></g>
+<text x="120" y="212" fill="currentColor" font-size="12" text-anchor="end">US, parties</text>
+<g><title>United States, 12th grade, parties monthly or more
+Aged 20–24 in 2024, asked at about 18 in 2018–2022: 46.8%
+   from surveys 2018: 48%, 2019: 49.4%, 2020: 49.7%, 2021: 40.3%, 2022: 46.4%
+Aged 20–24 in 2010, asked at about 18 in 2004–2008: 69.0%
+   from surveys 2004: 70.8%, 2005: 69.7%, 2006: 68%, 2007: 67.9%, 2008: 68.5%
+46.8 ÷ 69.0 = 0.68</title><rect x="564" y="192" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="587.5" y="212" font-size="13" text-anchor="middle" fill="#1a1a1a">0.68</text></g>
+<g><title>United States, 12th grade, parties monthly or more
+Aged 25–29 in 2024, asked at about 18 in 2013–2017: 54.1%
+   from surveys 2013: 58.9%, 2014: 55.4%, 2015: 54.9%, 2016: 51.2%, 2017: 50%
+Aged 25–29 in 2010, asked at about 18 in 1999–2003: 71.8%
+   from surveys 1999: 73.6%, 2000: 71.4%, 2001: 71.4%, 2002: 71.9%, 2003: 70.5%
+54.1 ÷ 71.8 = 0.75</title><rect x="611" y="192" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="634.5" y="212" font-size="13" text-anchor="middle" fill="#1a1a1a">0.75</text></g>
+<g><title>United States, 12th grade, parties monthly or more
+Aged 30–34 in 2024, asked at about 18 in 2008–2012: 65.4%
+   from surveys 2008: 68.5%, 2009: 66.8%, 2010: 65.3%, 2011: 63.1%, 2012: 63.1%
+Aged 30–34 in 2010, asked at about 18 in 1994–1998: 71.5%
+   from surveys 1994: 72%, 1995: 70.2%, 1996: 71.1%, 1997: 72%, 1998: 72.3%
+65.4 ÷ 71.5 = 0.91</title><rect x="658" y="192" width="47" height="30" fill="#fbece3" stroke="#ffffff" stroke-width="1.5"/><text x="681.5" y="212" font-size="13" text-anchor="middle" fill="#1a1a1a">0.91</text></g>
+<g><title>United States, 12th grade, parties monthly or more
+Aged 35–39 in 2024, asked at about 18 in 2003–2007: 69.4%
+   from surveys 2003: 70.5%, 2004: 70.8%, 2005: 69.7%, 2006: 68%, 2007: 67.9%
+Aged 35–39 in 2010, asked at about 18 in 1989–1993: 72.9%
+   from surveys 1989: 75.1%, 1990: 73.6%, 1991: 71.4%, 1992: 72.8%, 1993: 71.8%
+69.4 ÷ 72.9 = 0.95</title><rect x="705" y="192" width="47" height="30" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="728.5" y="212" font-size="13" text-anchor="middle" fill="#1a1a1a">0.95</text></g>
+<text x="120" y="242" fill="currentColor" font-size="12" text-anchor="end">US, seeing friends</text>
+<g><rect x="565" y="223" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="587.5" y="242" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><title>United States, 12th grade, see friends almost daily
+Aged 25–29 in 2024, asked at about 18 in 2013–2017: 32.0%
+   from surveys 2013: 35.5%, 2014: 33%, 2015: 32.4%, 2016: 30.7%, 2017: 28.3%
+Aged 25–29 in 2010, asked at about 18 in 1999–2003: 45.8%
+   from surveys 1999: 47.9%, 2000: 46.2%, 2001: 46.2%, 2002: 44.8%, 2003: 43.9%
+32.0 ÷ 45.8 = 0.70</title><rect x="611" y="222" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="634.5" y="242" font-size="13" text-anchor="middle" fill="#1a1a1a">0.70</text></g>
+<g><title>United States, 12th grade, see friends almost daily
+Aged 30–34 in 2024, asked at about 18 in 2008–2012: 41.0%
+   from surveys 2008: 43.3%, 2009: 40.6%, 2010: 43.5%, 2011: 38.4%, 2012: 39.3%
+Aged 30–34 in 2010, asked at about 18 in 1994–1998: 47.0%
+   from surveys 1994: 46.6%, 1995: 46.1%, 1996: 48.9%, 1997: 47.2%, 1998: 46.4%
+41.0 ÷ 47.0 = 0.87</title><rect x="658" y="222" width="47" height="30" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="681.5" y="242" font-size="13" text-anchor="middle" fill="#1a1a1a">0.87</text></g>
+<g><title>United States, 12th grade, see friends almost daily
+Aged 35–39 in 2024, asked at about 18 in 2003–2007: 44.0%
+   from surveys 2003: 43.9%, 2004: 45.4%, 2005: 42.9%, 2006: 43.8%, 2007: 43.9%
+Aged 35–39 in 2010, asked at about 18 in 1989–1993: 47.9%
+   from surveys 1989: 50.4%, 1990: 49%, 1991: 46.9%, 1992: 47%, 1993: 46.2%
+44.0 ÷ 47.9 = 0.92</title><rect x="705" y="222" width="47" height="30" fill="#fbece3" stroke="#ffffff" stroke-width="1.5"/><text x="728.5" y="242" font-size="13" text-anchor="middle" fill="#1a1a1a">0.92</text></g>
+<text x="120" y="272" fill="currentColor" font-size="12" text-anchor="end">Hong Kong</text>
+<g><title>Hong Kong, girls, plan to marry
+Aged 20–24 in 2024, asked at about 16.5 in 2016.5–2020.5: 86.0%
+   from surveys 2016: 92%, 2021: 80%
+Pupils in 2011: 94%
+86.0 ÷ 94 = 0.91</title><rect x="128" y="252" width="47" height="30" fill="#fbece3" stroke="#ffffff" stroke-width="1.5"/><text x="151.5" y="272" font-size="13" text-anchor="middle" fill="#1a1a1a">0.91</text></g>
+<g><title>Hong Kong, girls, plan to marry
+Aged 25–29 in 2024, asked at about 16.5 in 2011.5–2015.5: 93.0%
+   from surveys 2011: 94%, 2016: 92%
+Pupils in 2011: 94%
+93.0 ÷ 94 = 0.99</title><rect x="175" y="252" width="47" height="30" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="198.5" y="272" font-size="13" text-anchor="middle" fill="#1a1a1a">0.99</text></g>
+<g><rect x="223" y="253" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="245.5" y="272" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><rect x="270" y="253" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="292.5" y="272" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><title>Hong Kong, girls, ever dated
+Aged 20–24 in 2024, asked at about 16.5 in 2016.5–2020.5: 43.5%
+   from surveys 2016: 49.9%, 2021: 37%
+Aged 20–24 in 2010, asked at about 16.5 in 2002.5–2006.5: 61.3%
+   from surveys 2001: 57.4%, 2006: 63.4%, 2011: 52.3%
+43.5 ÷ 61.3 = 0.71</title><rect x="346" y="252" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="369.5" y="272" font-size="13" text-anchor="middle" fill="#1a1a1a">0.71</text></g>
+<g><title>Hong Kong, girls, ever dated
+Aged 25–29 in 2024, asked at about 16.5 in 2011.5–2015.5: 51.1%
+   from surveys 2011: 52.3%, 2016: 49.9%
+Aged 25–29 in 2010, asked at about 16.5 in 1997.5–2001.5: 55.8%
+   from surveys 1996: 52%, 2001: 57.4%, 2006: 63.4%
+51.1 ÷ 55.8 = 0.92</title><rect x="393" y="252" width="47" height="30" fill="#fbece3" stroke="#ffffff" stroke-width="1.5"/><text x="416.5" y="272" font-size="13" text-anchor="middle" fill="#1a1a1a">0.92</text></g>
+<g><title>Hong Kong, girls, ever dated
+Aged 30–34 in 2024, asked at about 16.5 in 2006.5–2010.5: 57.9%
+   from surveys 2006: 63.4%, 2011: 52.3%
+Aged 30–34 in 2010, asked at about 16.5 in 1992.5–1996.5: 53.1%
+   from surveys 1991: 55%, 1996: 52%, 2001: 57.4%
+57.9 ÷ 53.1 = 1.09</title><rect x="440" y="252" width="47" height="30" fill="#b5d2ea" stroke="#ffffff" stroke-width="1.5"/><text x="463.5" y="272" font-size="13" text-anchor="middle" fill="#1a1a1a">1.09</text></g>
+<g><title>Hong Kong, girls, ever dated
+Aged 35–39 in 2024, asked at about 16.5 in 2001.5–2005.5: 60.4%
+   from surveys 2001: 57.4%, 2006: 63.4%
+Aged 35–39 in 2010, asked at about 16.5 in 1987.5–1991.5: 50.9%
+   from surveys 1986: 42.5%, 1991: 55%, 1996: 52%
+60.4 ÷ 50.9 = 1.19</title><rect x="487" y="252" width="47" height="30" fill="#b5d2ea" stroke="#ffffff" stroke-width="1.5"/><text x="510.5" y="272" font-size="13" text-anchor="middle" fill="#1a1a1a">1.19</text></g>
+<text x="120" y="302" fill="currentColor" font-size="12" text-anchor="end">Japan</text>
+<g><title>Japan, never-married women aged 18–19, intend to marry
+Aged 20–24 in 2024, asked at about 19 in 2019–2023: 88.5%
+   from surveys 2015: 90.8%, 2021: 88.2%
+Aged 20–24 in 2010, asked at about 19 in 2005–2009: 89.5%
+   from surveys 2005: 89.5%, 2010: 89.4%
+88.5 ÷ 89.5 = 0.99</title><rect x="128" y="282" width="47" height="30" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="151.5" y="302" font-size="13" text-anchor="middle" fill="#1a1a1a">0.99</text></g>
+<g><title>Japan, never-married women aged 18–19, intend to marry
+Aged 25–29 in 2024, asked at about 19 in 2014–2018: 90.2%
+   from surveys 2010: 89.4%, 2015: 90.8%, 2021: 88.2%
+Aged 25–29 in 2010, asked at about 19 in 2000–2004: 86.8%
+   from surveys 1997: 87.6%, 2002: 85.8%, 2005: 89.5%
+90.2 ÷ 86.8 = 1.04</title><rect x="175" y="282" width="47" height="30" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="198.5" y="302" font-size="13" text-anchor="middle" fill="#1a1a1a">1.04</text></g>
+<g><title>Japan, never-married women aged 18–19, intend to marry
+Aged 30–34 in 2024, asked at about 19 in 2009–2013: 89.7%
+   from surveys 2005: 89.5%, 2010: 89.4%, 2015: 90.8%
+Aged 30–34 in 2010, asked at about 19 in 1995–1999: 87.5%
+   from surveys 1992: 88.8%, 1997: 87.6%, 2002: 85.8%
+89.7 ÷ 87.5 = 1.03</title><rect x="222" y="282" width="47" height="30" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="245.5" y="302" font-size="13" text-anchor="middle" fill="#1a1a1a">1.03</text></g>
+<g><title>Japan, never-married women aged 18–19, intend to marry
+Aged 35–39 in 2024, asked at about 19 in 2004–2008: 89.2%
+   from surveys 2002: 85.8%, 2005: 89.5%, 2010: 89.4%
+Aged 35–39 in 2010, asked at about 19 in 1990–1994: 89.2%
+   from surveys 1987: 93.5%, 1992: 88.8%, 1997: 87.6%
+89.2 ÷ 89.2 = 1.00</title><rect x="269" y="282" width="47" height="30" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="292.5" y="302" font-size="13" text-anchor="middle" fill="#1a1a1a">1.00</text></g>
+<g><title>Japan, girls, ever dated
+Aged 20–24 in 2024, asked at about 16.5 in 2016.5–2020.5: 60.0%
+   from surveys 2011: 60%, 2017: 60%
+Aged 20–24 in 2010, asked at about 16.5 in 2002.5–2006.5: 61.7%
+   from surveys 1999: 55.4%, 2005: 63%, 2011: 60%
+60.0 ÷ 61.7 = 0.97</title><rect x="346" y="282" width="47" height="30" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="369.5" y="302" font-size="13" text-anchor="middle" fill="#1a1a1a">0.97</text></g>
+<g><title>Japan, girls, ever dated
+Aged 25–29 in 2024, asked at about 16.5 in 2011.5–2015.5: 60.0%
+   from surveys 2011: 60%, 2017: 60%
+Aged 25–29 in 2010, asked at about 16.5 in 1997.5–2001.5: 56.2%
+   from surveys 1993: 50.3%, 1999: 55.4%, 2005: 63%
+60.0 ÷ 56.2 = 1.07</title><rect x="393" y="282" width="47" height="30" fill="#b5d2ea" stroke="#ffffff" stroke-width="1.5"/><text x="416.5" y="302" font-size="13" text-anchor="middle" fill="#1a1a1a">1.07</text></g>
+<g><title>Japan, girls, ever dated
+Aged 30–34 in 2024, asked at about 16.5 in 2006.5–2010.5: 61.2%
+   from surveys 2005: 63%, 2011: 60%
+Aged 30–34 in 2010, asked at about 16.5 in 1992.5–1996.5: 51.6%
+   from surveys 1987: 49.7%, 1993: 50.3%, 1999: 55.4%
+61.2 ÷ 51.6 = 1.19</title><rect x="440" y="282" width="47" height="30" fill="#b5d2ea" stroke="#ffffff" stroke-width="1.5"/><text x="463.5" y="302" font-size="13" text-anchor="middle" fill="#1a1a1a">1.19</text></g>
+<g><title>Japan, girls, ever dated
+Aged 35–39 in 2024, asked at about 16.5 in 2001.5–2005.5: 60.9%
+   from surveys 1999: 55.4%, 2005: 63%, 2011: 60%
+Aged 35–39 in 2010, asked at about 16.5 in 1987.5–1991.5: 49.9%
+   from surveys 1987: 49.7%, 1993: 50.3%
+60.9 ÷ 49.9 = 1.22</title><rect x="487" y="282" width="47" height="30" fill="#b5d2ea" stroke="#ffffff" stroke-width="1.5"/><text x="510.5" y="302" font-size="13" text-anchor="middle" fill="#1a1a1a">1.22</text></g>
+<text x="120" y="332" fill="currentColor" font-size="12" text-anchor="end">South Korea, Seoul</text>
+<g><title>South Korea, girls, ever dated
+Aged 20–24 in 2024, asked at about 16.5 in 2016.5–2020.5: 57.1%
+   from surveys 2013: 46.4%, 2021: 61.9%
+Aged 20–24 in 2010, asked at about 16.5 in 2002.5–2006.5: 59.2%
+   from surveys 2004: 60.6%, 2007: 56.1%
+57.1 ÷ 59.2 = 0.96</title><rect x="346" y="312" width="47" height="30" fill="#ececec" stroke="#ffffff" stroke-width="1.5"/><text x="369.5" y="332" font-size="13" text-anchor="middle" fill="#1a1a1a">0.96</text></g>
+<g><rect x="394" y="313" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="416.5" y="332" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><rect x="441" y="313" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="463.5" y="332" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><rect x="488" y="313" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="510.5" y="332" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<text x="120" y="362" fill="currentColor" font-size="12" text-anchor="end">Ireland</text>
+<g><title>Ireland, girls, four or more evenings a week out with friends
+Aged 20–24 in 2024, asked at about 16.5 in 2016.5–2020.5: 22.3%
+   from surveys 2014: 24.2%, 2018: 22.2%, 2022: 21.6%
+Aged 20–24 in 2010, asked at about 16.5 in 2002.5–2006.5: 33.0%
+   from surveys 2002: 31.1%, 2006: 34.5%, 2010: 28.1%
+22.3 ÷ 33.0 = 0.68</title><rect x="564" y="342" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="587.5" y="362" font-size="13" text-anchor="middle" fill="#1a1a1a">0.68</text></g>
+<g><title>Ireland, girls, four or more evenings a week out with friends
+Aged 25–29 in 2024, asked at about 16.5 in 2011.5–2015.5: 24.9%
+   from surveys 2010: 28.1%, 2014: 24.2%, 2018: 22.2%
+Aged 25–29 in 2010, asked at about 16.5 in 1997.5–2001.5: 29.2%
+   from surveys 1998: 27.9%, 2002: 31.1%
+24.9 ÷ 29.2 = 0.85</title><rect x="611" y="342" width="47" height="30" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="634.5" y="362" font-size="13" text-anchor="middle" fill="#1a1a1a">0.85</text></g>
+<g><rect x="659" y="343" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="681.5" y="362" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><rect x="706" y="343" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="728.5" y="362" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<text x="120" y="392" fill="currentColor" font-size="12" text-anchor="end">Iceland</text>
+<g><title>Iceland, girls, out after 10 pm three or more times a week
+Aged 20–24 in 2024, asked at about 15 in 2015–2019: 20.5%
+   from surveys 2014: 23%, 2016: 20%, 2018: 20%, 2020: 22%
+Aged 20–24 in 2010, asked at about 15 in 2001–2005: 44.5%
+   from surveys 2000: 48%, 2006: 41%
+20.5 ÷ 44.5 = 0.46</title><rect x="564" y="372" width="47" height="30" fill="#e08a5b" stroke="#ffffff" stroke-width="1.5"/><text x="587.5" y="392" font-size="13" text-anchor="middle" fill="#1a1a1a">0.46</text></g>
+<g><rect x="612" y="373" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="634.5" y="392" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><rect x="659" y="373" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="681.5" y="392" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<g><rect x="706" y="373" width="45" height="28" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="3 3"/><text x="728.5" y="392" font-size="13" text-anchor="middle" fill="currentColor">–</text></g>
+<text x="120" y="422" fill="currentColor" font-size="12" text-anchor="end">Canada, ages 15–24</text>
+<g><title>Canada, ages 15–24, saw friends that day
+Aged 20–24 in 2024, asked at about 19.5 in 2019.5–2023.5: 41.4%
+   from surveys 2015: 45.3%, 2022: 40.8%
+Aged 20–24 in 2010, asked at about 19.5 in 2005.5–2009.5: 60.5%
+   from surveys 2005: 61.7%, 2010: 59.2%
+41.4 ÷ 60.5 = 0.68</title><rect x="564" y="402" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="587.5" y="422" font-size="13" text-anchor="middle" fill="#1a1a1a">0.68</text></g>
+<g><title>Canada, ages 15–24, saw friends that day
+Aged 25–29 in 2024, asked at about 19.5 in 2014.5–2018.5: 44.5%
+   from surveys 2010: 59.2%, 2015: 45.3%, 2022: 40.8%
+Aged 25–29 in 2010, asked at about 19.5 in 2000.5–2004.5: 64.1%
+   from surveys 1998: 68.5%, 2005: 61.7%
+44.5 ÷ 64.1 = 0.69</title><rect x="611" y="402" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="634.5" y="422" font-size="13" text-anchor="middle" fill="#1a1a1a">0.69</text></g>
+<g><title>Canada, ages 15–24, saw friends that day
+Aged 30–34 in 2024, asked at about 19.5 in 2009.5–2013.5: 54.8%
+   from surveys 2005: 61.7%, 2010: 59.2%, 2015: 45.3%
+Aged 30–34 in 2010, asked at about 19.5 in 1995.5–1999.5: 68.7%
+   from surveys 1992: 72.7%, 1998: 68.5%, 2005: 61.7%
+54.8 ÷ 68.7 = 0.80</title><rect x="658" y="402" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="681.5" y="422" font-size="13" text-anchor="middle" fill="#1a1a1a">0.80</text></g>
+<g><title>Canada, ages 15–24, saw friends that day
+Aged 35–39 in 2024, asked at about 19.5 in 2004.5–2008.5: 61.0%
+   from surveys 1998: 68.5%, 2005: 61.7%, 2010: 59.2%
+Aged 35–39 in 2010, asked at about 19.5 in 1990.5–1994.5: 72.1%
+   from surveys 1986: 72.4%, 1992: 72.7%, 1998: 68.5%
+61.0 ÷ 72.1 = 0.85</title><rect x="705" y="402" width="47" height="30" fill="#f8dfd0" stroke="#ffffff" stroke-width="1.5"/><text x="728.5" y="422" font-size="13" text-anchor="middle" fill="#1a1a1a">0.85</text></g>
+<text x="120" y="452" fill="currentColor" font-size="12" text-anchor="end">Norway, ages 16–24</text>
+<g><title>Norway, ages 16–24, socialising a day
+Aged 20–24 in 2024, asked at about 20 in 2020–2024: 62.5 min
+   from surveys 2010: 90 min, 2022: 61 min
+Aged 20–24 in 2010, asked at about 20 in 2006–2010: 94.8 min
+   from surveys 2000: 114 min, 2010: 90 min
+62.5 ÷ 94.8 = 0.66</title><rect x="564" y="432" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="587.5" y="452" font-size="13" text-anchor="middle" fill="#1a1a1a">0.66</text></g>
+<g><title>Norway, ages 16–24, socialising a day
+Aged 25–29 in 2024, asked at about 20 in 2015–2019: 73.1 min
+   from surveys 2010: 90 min, 2022: 61 min
+Aged 25–29 in 2010, asked at about 20 in 2001–2005: 106.8 min
+   from surveys 2000: 114 min, 2010: 90 min
+73.1 ÷ 106.8 = 0.68</title><rect x="611" y="432" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="634.5" y="452" font-size="13" text-anchor="middle" fill="#1a1a1a">0.68</text></g>
+<g><title>Norway, ages 16–24, socialising a day
+Aged 30–34 in 2024, asked at about 20 in 2010–2014: 85.2 min
+   from surveys 2010: 90 min, 2022: 61 min
+Aged 30–34 in 2010, asked at about 20 in 1996–2000: 118.6 min
+   from surveys 1990: 137 min, 2000: 114 min
+85.2 ÷ 118.6 = 0.72</title><rect x="658" y="432" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="681.5" y="452" font-size="13" text-anchor="middle" fill="#1a1a1a">0.72</text></g>
+<g><title>Norway, ages 16–24, socialising a day
+Aged 35–39 in 2024, asked at about 20 in 2005–2009: 97.2 min
+   from surveys 2000: 114 min, 2010: 90 min
+Aged 35–39 in 2010, asked at about 20 in 1991–1995: 130.1 min
+   from surveys 1990: 137 min, 2000: 114 min
+97.2 ÷ 130.1 = 0.75</title><rect x="705" y="432" width="47" height="30" fill="#efb595" stroke="#ffffff" stroke-width="1.5"/><text x="728.5" y="452" font-size="13" text-anchor="middle" fill="#1a1a1a">0.75</text></g>
+<text x="380" y="486" fill="currentColor" font-size="12" text-anchor="middle">By age in 2024, from answers given at about 15–19, or at the ages labelled</text>
+<text x="380" y="504" fill="currentColor" font-size="12" text-anchor="middle">1.00 = people who were that age in 2010, when they were asked at the same ages</text>
+<text x="380" y="522" fill="currentColor" font-size="12" text-anchor="middle">Desire to marry in the United States and Hong Kong: 1.00 = pupils in 2010–12</text>
+<text x="380" y="540" fill="currentColor" font-size="12" text-anchor="middle">Socialising is evenings out unless labelled; for Canada seeing friends that day, for Norway minutes socialising</text>
+</svg>
