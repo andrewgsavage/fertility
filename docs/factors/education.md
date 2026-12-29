@@ -44,7 +44,7 @@ Annual rates and completed family size give different answers. Graduates have th
 
 At 25–44 only graduates had fewer births per woman in 2024 than in 2010. Their rates fell at 25–34 and recovered only partly after 35. For women without a degree falls at 25–29 were offset by rises after 35. Graduates consequently went from a higher rate than women with a high-school diploma or some college to about the same one.
 
-Most of the US fall was at younger ages than this. Births under 25, school enrolment and the education mix are on [Birth rates by age and education](../background/education-age-curves.md#how-much-of-the-us-fall-is-due-to-education).
+Most of the US fall was at younger ages than this. Births under 25, school enrolment and the education mix are on [Birth rates by age and education](education-age-curves.md#how-much-of-the-us-fall-is-due-to-education).
 
 ::::{tab-set}
 
