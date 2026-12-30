@@ -4,11 +4,119 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer young adults live with a partner, and where they live instead depends on the country. In Finland more live alone, while in the Netherlands and the US more live with their parents. Flatsharing and lone parenthood do not account for the fall in coupling in any of them.
+Fewer people aged 25–34 live with a partner than in 2010 in almost every country with data. Where they live instead differs. In Spain, Peru, Mexico and Singapore more live with their parents, while in Finland, Japan and France more live alone.
 
 The fall itself is on [Coupling](../background/coupling.md) and home-leaving ages are on [Leaving home](../factors/leaving-home.md).
 
-## By country, sex and age
+## Ages 25–34 by country
+
+::::{tab-set}
+
+:::{tab-item} Women
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_countries_women.html" style="width: 100%; height: 1085px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Men
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_countries_men.html" style="width: 100%; height: 1085px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Both sexes together
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_countries_both.html" style="width: 100%; height: 325px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+The last four columns are changes in percentage points.
+
+**Women**
+
+| Country | Years | With a partner, first year (%) | Latest (%) | With a partner | With parents | Alone | Other |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Finland | 2010–2025 | 67 | 58 | −8.7 | +0.2 | +7.2 | +1.3 |
+| Sweden | 2011–2025 | 64 | 61 | −2.6 | +1.5 | +3.4 | −2.2 |
+| Netherlands | 2010–2025 | 67 | 60 | −7.1 | +4.4 | +2.9 | −0.1 |
+| France | 2010–2023 | 67 | 61 | −6.3 | +2.6 | +4.3 | −0.5 |
+| Austria (25–29) | 2010–2023 | 53 | 50 | −2.7 | −0.1 | +1.7 | +1.0 |
+| Ireland | 2011–2016 | 54 | 52 | −2.6 | +2.7 | −1.7 | +1.7 |
+| Italy | 2010–2025 | 54 | 44 | −10.5 | +6.1 | +2.8 | +1.5 |
+| Spain | 2010–2025 | 60 | 46 | −13.4 | +10.7 | +2.8 | −0.1 |
+| Slovenia | 2011–2021 | 40 | 47 | +6.9 | −3.3 | −1.1 | −2.5 |
+| US | 2010–2023 | 63 | 59 | −3.6 | +1.8 | +2.3 | −0.6 |
+| Canada | 2011–2021 | 60 | 56 | −4.1 | +3.2 | +1.1 | −0.2 |
+| New Zealand | 2013–2023 | 63 | 60 | −2.5 | +2.2 | −0.1 | +0.4 |
+| Mexico | 2010–2024 | 63 | 54 | −8.4 | +5.6 | +1.0 | +1.8 |
+| Brazil | 2012–2025 | 65 | 61 | −4.6 | −1.6 | +1.6 | +4.6 |
+| Argentina | 2010–2025 | 57 | 49 | −8.2 | +3.7 | +0.0 | +4.4 |
+| Chile | 2011–2024 | 55 | 52 | −2.6 | +1.3 | +2.3 | −1.0 |
+| Colombia | 2010–2024 | 59 | 54 | −4.9 | −2.6 | +2.5 | +5.0 |
+| Peru | 2010–2025 | 58 | 47 | −10.5 | +7.8 | +0.5 | +2.2 |
+| Japan | 2010–2025 | 47 | 41 | −6.2 | −5.6 | +10.4 | +1.4 |
+| Singapore | 2010–2020 | 54 | 42 | −11.8 | +11.3 | +1.0 | −0.4 |
+
+**Men**
+
+| Country | Years | With a partner, first year (%) | Latest (%) | With a partner | With parents | Alone | Other |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Finland | 2010–2025 | 57 | 46 | −10.8 | −0.5 | +8.6 | +2.8 |
+| Sweden | 2011–2025 | 51 | 46 | −4.5 | +1.6 | +3.2 | −0.3 |
+| Netherlands | 2010–2025 | 54 | 47 | −6.2 | +4.1 | +1.5 | +0.6 |
+| France | 2010–2023 | 59 | 52 | −6.4 | +3.0 | +4.6 | −1.2 |
+| Austria (25–29) | 2010–2023 | 36 | 36 | −0.7 | −5.1 | +0.7 | +5.2 |
+| Ireland | 2011–2016 | 46 | 43 | −3.8 | +3.6 | −1.7 | +1.9 |
+| Italy | 2010–2025 | 34 | 26 | −8.2 | +2.2 | +5.8 | +0.3 |
+| Spain | 2010–2025 | 44 | 32 | −12.3 | +11.2 | +1.6 | −0.5 |
+| Slovenia | 2011–2021 | 25 | 29 | +4.4 | −7.2 | +0.4 | +2.4 |
+| US | 2010–2023 | 55 | 50 | −4.5 | +3.7 | +1.5 | −0.7 |
+| Canada | 2011–2021 | 51 | 45 | −6.0 | +3.5 | +0.3 | +2.2 |
+| New Zealand | 2013–2023 | 59 | 53 | −5.8 | +2.9 | −0.7 | +3.6 |
+| Mexico | 2010–2024 | 64 | 52 | −11.8 | +8.1 | +2.0 | +1.6 |
+| Brazil | 2012–2025 | 59 | 54 | −5.2 | −0.6 | +4.9 | +1.0 |
+| Argentina | 2010–2025 | 54 | 45 | −9.4 | +5.5 | +3.3 | +0.6 |
+| Chile | 2011–2024 | 45 | 43 | −1.8 | −1.4 | +2.5 | +0.6 |
+| Colombia | 2010–2024 | 56 | 48 | −7.8 | +1.4 | +5.6 | +0.8 |
+| Peru | 2010–2025 | 52 | 38 | −13.5 | +12.9 | +0.8 | −0.2 |
+| Japan | 2010–2025 | 37 | 32 | −5.0 | −7.4 | +10.8 | +1.6 |
+| Singapore | 2010–2020 | 39 | 32 | −7.1 | +10.0 | −0.8 | −2.0 |
+
+**Women and men together**
+
+| Country | Years | With a partner, first year (%) | Latest (%) | With a partner | With parents | Alone | Other |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Germany | 2010–2025 | 52 | 50 | −2.0 | +0.5 | +1.5 | +0.0 |
+| England and Wales | 2011–2021 | 55 | 53 | −1.5 | +4.5 | −0.8 | −2.1 |
+| South Korea (19–34) | 2010–2020 | 25 | 15 | −9.4 | +4.1 | +7.6 | −2.3 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Ages 25–34, except Austria (25–29) and South Korea (19–34). With parents means no partner in the home. Other is lone parents, people sharing or with other relatives, and residents of institutions where the source counts them. Lines are cut where the method changed. Changes run from 2010, or the first year after it, to the latest year. Levels are not strictly comparable between countries.
+
+Registers and censuses: Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/); CBS [37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table); Statistics Sweden [HushallT07](https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101S/HushallT07); Statistics Slovenia [05E3002S](https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05E3002S.px); INSEE [MEN7](https://www.insee.fr/fr/statistiques/2053587) (each year is a five-year average; same-sex couples counted from 2013, new household form from 2018); Statistics Canada [98-10-0134](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810013401); Stats NZ [CEN23_FHH_036](https://explore.data.stats.govt.nz/vis?df[ds]=ds-nsiws-disseminate&df[id]=CEN23_FHH_036&df[ag]=STATSNZ&df[vs]=1.0) (administrative data fill more gaps in 2018 and 2023); CSO Ireland [F3059](https://data.cso.ie/table/F3059) and related tables (no full split published for 2022); ONS censuses 2011 and 2021 for England and Wales; Japan [Population Census](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521); [South Korea census](https://eiec.kdi.re.kr/policy/materialView.do?num=245134) (register-based from 2015; with a partner means a couple household).
+
+Surveys: US Census Bureau [Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html); Istat [Labour Force Survey](https://esploradati.istat.it/SDMXWS/rest/data/IT1,723_1040,1.0/all); INE Spain [Encuesta de Población Activa](https://www.ine.es/ftp/microdatos/epa/datos_2t10.zip) microdata; Destatis [Mikrozensus](https://www.statistischebibliothek.de/mir/receive/DESerie_mods_00000209); Statistik Austria [Mikrozensus](https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/familien-haushalte-lebensformen) (nothing found for 2013–2020); microdata from Mexico [ENIGH](https://www.inegi.org.mx/programas/enigh/nc/2024/), Brazil [PNAD and PNAD Contínua](https://ftp.ibge.gov.br/Trabalho_e_Rendimento/), Argentina [EPH](https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos) (31 urban areas), Chile [CASEN](https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen), Colombia [GEIH](https://microdatos.dane.gov.co/index.php/catalog/819) and Peru [ENAHO](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/966-Modulo02.zip). Surveys cover private households only.
+
+Singapore: SingStat [M810891](https://tablebuilder.singstat.gov.sg/table/TS/M810891), census (2010, 2020) and General Household Survey (2015, 2025); the change is between the censuses. Cohabiting couples are not visible in Singapore, and in Japan only if they report themselves as married.
+
+Changes that cross a change of method: Italy and Spain (2021), Austria (2021), Mexico (2016), Argentina (2016), Chile and Colombia (2022), Germany (several from 2011 to 2021) and South Korea (2015). In Spain about 3 points of the fall in coupling come between 2020 and 2021, when the survey changed. Brazil starts in 2012, when its survey was replaced. Coupling at 25–34 is mostly within 3 points of the ILO's or Financial Times' series for Argentina, Canada, Mexico and Peru. Chile's is up to 7 points higher, and Brazil's falls less than in the Financial Times' series.
+```
+:::
+
+::::
+
+The countries with the largest falls in coupling mostly saw more young adults living with their parents. In Spain, the share living with a partner fell by about 13 points between 2010 and 2025, and the share living with their parents rose by about 11. Peru, Mexico and Singapore followed the same pattern, as did Canada, New Zealand and the Netherlands with smaller falls. This suggests that in these countries fewer young adults form a household of their own, in addition to fewer forming a couple.
+
+In Finland, Japan and France the fall is matched mostly by living alone. In Japan living with parents also fell, so young adults increasingly leave home without moving in with a partner. In Italy the two sexes differ, as women more often stay with their parents and men more often live alone.
+
+Slovenia is the only country where coupling rose for both sexes, and fewer young adults there live with their parents.
+
+Coupling fell whether young adults stayed home or lived alone. It follows that staying in the parental home can't be a general explanation for the decline.
+
+## Finland, the Netherlands and the US by age
 
 ::::{tab-set}
 
@@ -33,15 +141,6 @@ The fall itself is on [Coupling](../background/coupling.md) and home-leaving age
 ::::
 
 Change from 2010 to the latest year, percentage points:
-
-| Aged 25–34 | Latest | With a partner | With parents | Alone | Other |
-|---|--:|--:|--:|--:|--:|
-| Finland, women | 2025 | −8.7 | +0.2 | +7.2 | +1.3 |
-| Finland, men | 2025 | −10.8 | −0.5 | +8.6 | +2.8 |
-| Netherlands, women | 2025 | −7.1 | +4.4 | +2.9 | −0.1 |
-| Netherlands, men | 2025 | −6.2 | +4.1 | +1.5 | +0.6 |
-| US, women | 2023 | −3.6 | +1.8 | +2.3 | −0.6 |
-| US, men | 2023 | −4.5 | +3.7 | +1.5 | −0.7 |
 
 | Aged 18–24 | Latest | With a partner | With parents | Alone | Other |
 |---|--:|--:|--:|--:|--:|
@@ -78,6 +177,69 @@ Netherlands: living with parents peaks at +13.5 points for women aged 23 and +8.
 
 In the Netherlands the rise in living with parents is largest in the early to mid 20s and small from 30, where it is about the same as the rise in living alone. In Finland living alone rose at every age, most in the early 20s.
 
+## Living with parents across Europe
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/nso/living_with_parents_europe.html" style="width: 100%; height: 1035px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+Share of 25–34-year-olds living with their parents, %:
+
+| Country | Years | Women, first year | Women, latest | Men, first year | Men, latest |
+|---|---|--:|--:|--:|--:|
+| Albania | 2017–2025 | 27 | 33 | 87 | 87 |
+| Austria | 2010–2025 | 16 | 14 | 35 | 20 |
+| Belgium | 2010–2025 | 10 | 19 | 18 | 31 |
+| Bulgaria | 2010–2025 | 36 | 28 | 72 | 56 |
+| Croatia | 2010–2025 | 43 | 51 | 69 | 72 |
+| Cyprus | 2010–2025 | 20 | 35 | 42 | 50 |
+| Czechia | 2010–2025 | 25 | 17 | 41 | 28 |
+| Denmark | 2010–2025 | 1 | 3 | 2 | 5 |
+| Estonia | 2010–2025 | 16 | 12 | 26 | 17 |
+| Finland | 2010–2025 | 2 | 2 | 6 | 6 |
+| France | 2010–2025 | 9 | 10 | 15 | 20 |
+| Germany | 2010–2025 | 10 | 10 | 20 | 17 |
+| Greece | 2010–2025 | 38 | 49 | 62 | 63 |
+| Hungary | 2010–2025 | 30 | 25 | 49 | 42 |
+| Iceland | 2010–2020 | 8 | 18 | 16 | 34 |
+| Ireland | 2010–2025 | 16 | 32 | 28 | 45 |
+| Italy | 2010–2025 | 38 | 44 | 52 | 57 |
+| Latvia | 2010–2025 | 29 | 23 | 44 | 37 |
+| Lithuania | 2010–2025 | 24 | 11 | 36 | 21 |
+| Luxembourg | 2010–2025 | 16 | 18 | 36 | 29 |
+| Malta | 2010–2025 | 40 | 34 | 58 | 40 |
+| Montenegro | 2013–2024 | 35 | 45 | 71 | 73 |
+| Netherlands | 2010–2025 | 4 | 9 | 12 | 13 |
+| North Macedonia | 2010–2024 | 29 | 37 | 86 | 77 |
+| Norway | 2010–2025 | 2 | 4 | 5 | 10 |
+| Poland | 2010–2025 | 35 | 43 | 47 | 59 |
+| Portugal | 2010–2025 | 40 | 37 | 54 | 47 |
+| Romania | 2010–2025 | 24 | 23 | 53 | 50 |
+| Serbia | 2013–2025 | 37 | 40 | 71 | 64 |
+| Slovakia | 2010–2025 | 44 | 44 | 60 | 64 |
+| Slovenia | 2010–2025 | 33 | 29 | 54 | 50 |
+| Spain | 2010–2025 | 29 | 44 | 41 | 56 |
+| Sweden | 2010–2025 | 2 | 6 | 7 | 9 |
+| Switzerland | 2010–2024 | 8 | 15 | 19 | 25 |
+| Türkiye | 2010–2025 | 19 | 29 | 46 | 52 |
+| United Kingdom | 2010–2025 | 8 | 11 | 17 | 23 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Eurostat [young adults living with their parents](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps08/default/table) (EU-SILC), 2003–2025; United Kingdom: ONS [young adults living with their parents](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/youngadultslivingwiththeirparents) (Labour Force Survey). Countries with at least 8 years of data. Türkiye's 2022 value is published as zero and left out; Iceland's series ends in 2020 after a jump. Lines are cut at breaks marked by Eurostat, and at 2020 for the UK, when interviews moved to telephone. Since 2010 there are breaks in Belgium, Bulgaria, Estonia, France, Germany, Hungary, Ireland, Luxembourg, the Netherlands, North Macedonia, Norway, Switzerland and the UK. EU-SILC can include people who live with both a partner and their parents, so its figures differ from the national ones above.
+```
+:::
+
+::::
+
+Among people aged 25–34, living with parents rose in most of Western and Southern Europe, and by about 15 points in Spain. It fell in most of Central and Eastern Europe, where the shares were high in 2010. Poland and Croatia are exceptions, with increases for both sexes.
+
 ## Across Europe, 18–24
 
 ::::{tab-set}
@@ -90,7 +252,7 @@ In the Netherlands the rise in living with parents is largest in the early to mi
 
 :::{tab-item} Notes
 ```{note}
-Eurostat [persons by household composition](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table) (EU Labour Force Survey) for with a partner (adult in a couple household) and alone (one adult, no children); Eurostat [young adults living with their parents](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps08/default/table) (EU-SILC) for with parents. Other is the remainder, so it also carries the difference between the two surveys. Countries where the remainder is below −5 points in either year are left out: Czechia, Germany, Estonia, Greece, Poland, Slovenia and Sweden. 2010 to 2019 (UK 2018), before the SILC break in Germany (2020) and the EU-LFS household methodology break (2021). Neither source publishes these splits for 25–34.
+Eurostat [persons by household composition](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table) (EU Labour Force Survey) for with a partner (adult in a couple household) and alone (one adult, no children); Eurostat [young adults living with their parents](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps08/default/table) (EU-SILC) for with parents. Other is the remainder, so it also carries the difference between the two surveys. Countries where the remainder is below −5 points in either year are left out: Czechia, Germany, Estonia, Greece, Poland, Slovenia and Sweden. 2010 to 2019 (UK 2018), before the SILC break in Germany (2020) and the EU-LFS household methodology break (2021). The EU-LFS table has no 25–34 band.
 
 Region figures are unweighted means of both sexes, 2010 to 2019. Finland is the only Nordic country that passes the consistency check.
 ```
@@ -110,4 +272,4 @@ Change from 2010 to 2019, percentage points:
 
 At 18–24 coupling fell in Western and Southern Europe and more young adults stayed with their parents. The rise in living with parents was larger than the fall in coupling, so some who would otherwise have lived alone or shared also stayed at home. In contrast, in Central and Eastern Europe coupling at 18–24 did not fall and fewer lived with their parents.
 
-Staying at home suggests a barrier to forming a household. However, people may also stay home because they have no partner, or not partner because they stay home. In Finland young adults lived alone instead, so living with parents can't be a general explanation for the fall in coupling.
+Staying at home suggests a barrier to forming a household. However, people may also stay home because they have no partner, or not partner because they stay home.

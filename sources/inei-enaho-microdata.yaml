@@ -1,0 +1,14 @@
+id: inei-enaho-microdata
+type: dataset
+title: ENAHO household survey, module 2, microdata
+publisher: INEI Peru
+url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/966-Modulo02.zip
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/latam_other.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- PER
+measurables:
+- share-in-couple

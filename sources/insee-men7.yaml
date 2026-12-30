@@ -1,0 +1,14 @@
+id: insee-men7
+type: dataset
+title: 'Census table MEN7: household population by living arrangement, age and sex'
+publisher: INSEE
+url: https://www.insee.fr/fr/statistiques/2053587
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/western.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- FRATNP
+measurables:
+- share-in-couple

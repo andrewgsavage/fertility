@@ -1,0 +1,14 @@
+id: indec-eph-microdata
+type: dataset
+title: Encuesta Permanente de Hogares, microdata
+publisher: INDEC
+url: https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/latam_other.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- ARG
+measurables:
+- share-in-couple

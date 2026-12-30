@@ -1,0 +1,122 @@
+id: living-arrangements-latam-other
+question: >-
+  Share of all men and of all women aged 18-39 living with a partner, with parents, alone or otherwise, by age and
+  year from before 2010, for Brazil, Mexico, Argentina, Chile, Colombia, Peru, Uruguay, Costa Rica, Ecuador, South
+  Africa and Israel.
+status: partial
+answer: >-
+  Computed from open household-survey microdata for Brazil (2004-2025), Mexico (2008-2024), Chile (2006-2024),
+  Argentina (2003-2025, 31 urban areas), Colombia (2010-2024) and Peru (2008-2025), in
+  analysis/NSO/outputs/living_arrangements_latam_other.csv. Nothing extracted for Uruguay, Costa Rica, Ecuador, South
+  Africa or Israel.
+countries: [BRA, MEX, ARG, CHL, COL, PER, URY, CRI, ECU, ZAF, ISR]
+pages:
+  - docs/detail/living-arrangements.md
+attempts:
+  - date: 2026-12-30
+    tried: IBGE PNAD microdata 2004-2015 (reponderacao_2001_2012 zips, then one folder per year)
+    url: https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_anual/microdados/
+    outcome: found
+    why: >-
+      Family number and position (V0403, V0402) identify couples living with relatives; V0406 says whether the mother
+      is in the home. About 30-45 MB a year. The 2013-2015 files download too but weren't used.
+  - date: 2026-12-30
+    tried: IBGE PNAD Continua annual microdata, first visit, 2012-2025
+    url: https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Anual/Microdados/Visita/Visita_1/Dados/
+    outcome: found
+    why: >-
+      Relationship to the head only (V2005), no marital status or person numbers of partner and parents. No first-visit
+      file for 2020 and 2021. At 25-34 in 2012 it gives about 2 points more with a partner than PNAD.
+  - date: 2026-12-30
+    tried: INEGI ENIGH microdata, poblacion and concentrado files, 2008-2024
+    url: https://www.inegi.org.mx/programas/enigh/nc/2024/
+    outcome: found
+    why: >-
+      Person numbers of partner, mother and father from 2010; 2008 has marital status and relationship only. Files are
+      ncv_poblacion_<y>_concil_2010_csv.zip to 2014 and enigh<y>_ns_poblacion_csv.zip from 2016. INEGI answers a missing
+      file, and HEAD requests, with an HTML page and status 200, so test for a zip with a small GET.
+  - date: 2026-12-30
+    tried: Chile CASEN microdata 2006-2024 (casen_<y>.dta.zip to 2017, casen_<y>.dta after)
+    url: https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen
+    outcome: found
+    why: >-
+      Family nucleus and position in it (nucleo, pco2) identify couples. The 2022 and 2024 files are 0.5 and 1.6 GB and
+      the server ignores range requests. The 2020 telephone survey wasn't used.
+  - date: 2026-12-30
+    tried: INDEC EPH individual files, third quarters 2003-2025
+    url: https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos
+    outcome: found
+    why: >-
+      Relationship to head and marital status, 31 urban areas. No third-quarter file found for 2007 or 2015; second
+      quarter used for 2014. About 3 MB a quarter, so pooling the four quarters would cut the noise.
+  - date: 2026-12-30
+    tried: INDEC youth dossier, chart 1.4, living arrangements at 18-29 from the 2001, 2010 and 2022 censuses
+    url: https://www.indec.gob.ar/ftp/cuadros/poblacion/dosier_juventud_12_26.pdf
+    outcome: partial
+    why: One band (18-29) and both sexes together. Used as a check on EPH.
+  - date: 2026-12-30
+    tried: DANE GEIH July-September person files 2010-2024, already downloaded
+    url: https://microdatos.dane.gov.co/index.php/catalog/819
+    outcome: found
+    why: >-
+      Relationship and marital status in every year; whether partner, father and mother live in the household (P6071,
+      P6081, P6083) only from the 2017 file, and badly filled in 2020.
+  - date: 2026-12-30
+    tried: INEI ENAHO module 200, 2008-2025 (descarga/CSV/<code>-Modulo02.zip)
+    url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/966-Modulo02.zip
+    outcome: found
+    why: >-
+      Relationship, family nucleus and marital status. Codes 280-283 (thought to be 2004-2007) have no CSV version.
+      Partner shares are well below the UN's (women 25-29 in 2016 about 51% against 65%), and so is ENAHO's own marital status.
+  - date: 2026-12-30
+    tried: Uruguay INE Encuesta Continua de Hogares microdata, ANDA catalogue 716-784
+    url: https://www4.ine.gub.uy/anda/index.php/catalog/784
+    outcome: blocked
+    why: The get-microdata page requires accepting terms of use before it lists files. Files for each year 2006-2026.
+    retry: The user accepts the terms in a browser and downloads the yearly person files.
+  - date: 2026-12-30
+    tried: "Web search: Uruguay jovenes emancipacion hogar de origen, viven con pareja, padres, solos, ECH por sexo serie"
+    outcome: nothing-found
+    why: Only papers on leaving home to about 2008 and youth-survey reports; no annual table.
+  - date: 2026-12-30
+    tried: Costa Rica INEC Encuesta Nacional de Hogares microdata 2010-2026, NADA catalogue
+    url: https://sistemas.inec.cr/nada5.4/index.php/catalog/128/get-microdata
+    outcome: blocked
+    why: Login needed ("Inicie sesion para acceder a los datos").
+    retry: Free registration by the user.
+  - date: 2026-12-30
+    tried: "Web search: Costa Rica ENAHO relacion de parentesco con jefatura por edad y sexo"
+    outcome: nothing-found
+    why: Press articles with single-year figures, such as an OECD figure for ages 20-29; no table by age and sex.
+  - date: 2026-12-30
+    tried: Ecuador INEC ENEMDU microdata, enemdu-<year> pages and enemdu-anual
+    url: https://www.ecuadorencifras.gob.ec/enemdu-2014/
+    outcome: partial
+    why: >-
+      Microdata links from 2014 to 2025 without login; the 2010 and 2012 pages have only tables and reports. No year near
+      2010, so not extracted. The ANDA catalogue (anda.inec.gob.ec) gives HTTP 403 to scripts.
+    retry: Open the ANDA catalogue in a browser for December 2007-2013.
+  - date: 2026-12-30
+    tried: South Africa General Household Survey microdata 2002-2025, DataFirst
+    url: https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/192/get-microdata
+    outcome: blocked
+    why: Public-use files, but the download needs a login.
+    retry: Free registration by the user.
+  - date: 2026-12-30
+    tried: Stats SA report 03-19-07 (youth profile 2014-2020), 03-00-21 and GHS 2025 release P0318
+    url: https://www.statssa.gov.za/publications/Report-03-19-07/Report-03-19-072020.pdf
+    outcome: blocked
+    why: The site answers scripts with an Incapsula bot-check page. Contents not read.
+    retry: Open the PDFs in a browser.
+  - date: 2026-12-30
+    tried: "Israel CBS, website and two searches (English and Hebrew) for ages 25-34 living with parents, partner or alone by sex"
+    url: https://www.cbs.gov.il/en/Pages/default.aspx
+    outcome: nothing-found
+    why: >-
+      Site menus don't load in a script. Search gave press reports of CBS surveys only: living with parents at 25-29 in
+      2000 and 2018 for Jewish and Arab men and women, no all-population table.
+    retry: Look through the CBS Social Survey and households-and-families publications in a browser.
+next:
+  - Pool the four EPH quarters of each year for Argentina.
+  - Ecuador ENEMDU December 2014-2025, if a series starting in 2014 is useful.
+  - Explain the gap between ENAHO and the UN figures for couples in Peru.

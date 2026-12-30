@@ -1,0 +1,634 @@
+country,sex,age,year,partner,parents,alone,other,source
+Finland,Men,25-34,1992,60.0,16.14,16.92,6.95,
+Finland,Men,25-34,1993,59.19,16.05,17.72,7.04,
+Finland,Men,25-34,1994,58.28,15.64,18.5,7.57,
+Finland,Men,25-34,1995,57.87,15.13,19.21,7.78,
+Finland,Men,25-34,1996,57.77,14.56,19.72,7.95,
+Finland,Men,25-34,1997,57.79,13.93,20.17,8.12,
+Finland,Men,25-34,1998,57.73,13.22,20.75,8.3,
+Finland,Men,25-34,1999,57.55,12.67,21.47,8.31,
+Finland,Men,25-34,2000,57.54,12.25,22.01,8.19,
+Finland,Men,25-34,2001,57.72,11.64,22.84,7.8,
+Finland,Men,25-34,2002,57.76,11.26,23.43,7.55,
+Finland,Men,25-34,2003,57.68,10.87,23.92,7.53,
+Finland,Men,25-34,2004,57.82,10.4,24.43,7.35,
+Finland,Men,25-34,2005,57.91,9.89,24.91,7.3,
+Finland,Men,25-34,2006,58.12,9.36,25.17,7.35,
+Finland,Men,25-34,2007,57.99,8.95,25.52,7.55,
+Finland,Men,25-34,2008,57.75,8.63,25.7,7.92,
+Finland,Men,25-34,2009,57.4,8.5,25.7,8.4,
+Finland,Men,25-34,2010,56.92,8.34,25.9,8.84,
+Finland,Men,25-34,2011,56.64,8.0,26.16,9.2,
+Finland,Men,25-34,2012,56.15,7.79,26.51,9.55,
+Finland,Men,25-34,2013,55.57,7.74,26.68,10.01,
+Finland,Men,25-34,2014,54.78,7.72,27.07,10.42,
+Finland,Men,25-34,2015,54.09,7.71,27.42,10.78,
+Finland,Men,25-34,2016,53.04,7.71,28.1,11.15,
+Finland,Men,25-34,2017,51.58,7.77,29.4,11.25,
+Finland,Men,25-34,2018,50.44,7.67,30.64,11.25,
+Finland,Men,25-34,2019,49.4,7.66,31.88,11.06,
+Finland,Men,25-34,2020,48.93,7.52,33.02,10.53,
+Finland,Men,25-34,2021,48.38,7.38,33.92,10.31,
+Finland,Men,25-34,2022,47.46,7.41,34.51,10.61,
+Finland,Men,25-34,2023,46.46,7.47,34.87,11.2,
+Finland,Men,25-34,2024,46.09,7.63,34.69,11.6,
+Finland,Men,25-34,2025,46.08,7.85,34.46,11.61,
+Finland,Women,25-34,1992,70.42,5.49,13.04,11.05,
+Finland,Women,25-34,1993,69.69,5.58,13.34,11.38,
+Finland,Women,25-34,1994,68.74,5.43,13.74,12.1,
+Finland,Women,25-34,1995,68.17,5.26,14.1,12.47,
+Finland,Women,25-34,1996,67.85,5.1,14.39,12.66,
+Finland,Women,25-34,1997,67.7,4.92,14.49,12.88,
+Finland,Women,25-34,1998,67.49,4.7,14.84,12.97,
+Finland,Women,25-34,1999,67.22,4.51,15.26,13.01,
+Finland,Women,25-34,2000,67.11,4.45,15.6,12.84,
+Finland,Women,25-34,2001,67.24,4.31,16.02,12.42,
+Finland,Women,25-34,2002,67.36,4.3,16.4,11.94,
+Finland,Women,25-34,2003,67.32,4.23,16.77,11.68,
+Finland,Women,25-34,2004,67.47,4.13,16.99,11.41,
+Finland,Women,25-34,2005,67.5,4.06,17.22,11.22,
+Finland,Women,25-34,2006,67.6,3.9,17.41,11.1,
+Finland,Women,25-34,2007,67.71,3.74,17.35,11.2,
+Finland,Women,25-34,2008,67.62,3.65,17.35,11.38,
+Finland,Women,25-34,2009,67.39,3.65,17.25,11.71,
+Finland,Women,25-34,2010,67.04,3.65,17.31,11.99,
+Finland,Women,25-34,2011,66.95,3.6,17.23,12.23,
+Finland,Women,25-34,2012,66.41,3.54,17.52,12.52,
+Finland,Women,25-34,2013,66.04,3.58,17.49,12.88,
+Finland,Women,25-34,2014,65.33,3.64,17.62,13.41,
+Finland,Women,25-34,2015,64.84,3.7,17.74,13.72,
+Finland,Women,25-34,2016,64.08,3.75,18.14,14.03,
+Finland,Women,25-34,2017,63.01,3.85,19.1,14.04,
+Finland,Women,25-34,2018,62.01,3.85,20.04,14.1,
+Finland,Women,25-34,2019,61.2,3.78,21.15,13.87,
+Finland,Women,25-34,2020,60.98,3.54,22.13,13.35,
+Finland,Women,25-34,2021,60.74,3.47,22.8,12.99,
+Finland,Women,25-34,2022,60.11,3.51,23.38,13.0,
+Finland,Women,25-34,2023,59.09,3.54,23.97,13.4,
+Finland,Women,25-34,2024,58.61,3.7,24.3,13.39,
+Finland,Women,25-34,2025,58.38,3.86,24.5,13.26,
+Sweden,Men,25-34,2011,50.8,10.31,26.7,12.19,SCB HushallT07
+Sweden,Men,25-34,2012,50.54,10.76,25.66,13.04,SCB HushallT07
+Sweden,Men,25-34,2013,50.09,11.23,25.2,13.48,SCB HushallT07
+Sweden,Men,25-34,2014,49.79,11.63,24.94,13.64,SCB HushallT07
+Sweden,Men,25-34,2015,49.29,12.01,25.14,13.55,SCB HushallT07
+Sweden,Men,25-34,2016,48.62,12.2,25.1,14.08,SCB HushallT07
+Sweden,Men,25-34,2017,48.19,12.37,25.38,14.06,SCB HushallT07
+Sweden,Men,25-34,2018,47.95,12.33,25.95,13.77,SCB HushallT07
+Sweden,Men,25-34,2019,47.73,12.17,26.49,13.6,SCB HushallT07
+Sweden,Men,25-34,2020,47.55,12.01,27.36,13.07,SCB HushallT07
+Sweden,Men,25-34,2021,47.52,11.66,28.0,12.82,SCB HushallT07
+Sweden,Men,25-34,2022,47.21,11.4,28.58,12.81,SCB HushallT07
+Sweden,Men,25-34,2023,46.7,11.39,29.48,12.43,SCB HushallT07
+Sweden,Men,25-34,2024,46.38,11.54,29.85,12.23,SCB HushallT07
+Sweden,Men,25-34,2025,46.29,11.9,29.95,11.87,SCB HushallT07
+Sweden,Women,25-34,2011,63.54,5.76,16.99,13.71,SCB HushallT07
+Sweden,Women,25-34,2012,63.14,6.0,16.52,14.35,SCB HushallT07
+Sweden,Women,25-34,2013,62.69,6.2,16.34,14.77,SCB HushallT07
+Sweden,Women,25-34,2014,62.58,6.46,16.14,14.82,SCB HushallT07
+Sweden,Women,25-34,2015,62.36,6.7,16.3,14.64,SCB HushallT07
+Sweden,Women,25-34,2016,62.08,6.83,16.32,14.77,SCB HushallT07
+Sweden,Women,25-34,2017,61.87,6.95,16.59,14.59,SCB HushallT07
+Sweden,Women,25-34,2018,61.85,6.93,17.07,14.14,SCB HushallT07
+Sweden,Women,25-34,2019,61.76,6.83,17.56,13.84,SCB HushallT07
+Sweden,Women,25-34,2020,61.77,6.67,18.25,13.32,SCB HushallT07
+Sweden,Women,25-34,2021,61.95,6.46,18.7,12.89,SCB HushallT07
+Sweden,Women,25-34,2022,61.82,6.45,19.12,12.6,SCB HushallT07
+Sweden,Women,25-34,2023,61.47,6.56,19.78,12.19,SCB HushallT07
+Sweden,Women,25-34,2024,61.16,6.83,20.13,11.88,SCB HushallT07
+Sweden,Women,25-34,2025,60.91,7.23,20.4,11.46,SCB HushallT07
+Netherlands,Men,25-34,1995,60.94,14.11,22.09,2.86,
+Netherlands,Men,25-34,1996,60.57,14.32,22.24,2.87,
+Netherlands,Men,25-34,1997,60.3,14.23,22.54,2.93,
+Netherlands,Men,25-34,1998,60.14,14.05,22.96,2.85,
+Netherlands,Men,25-34,1999,60.07,13.69,23.38,2.87,
+Netherlands,Men,25-34,2000,59.87,13.61,23.51,3.01,
+Netherlands,Men,25-34,2001,59.32,13.56,23.94,3.18,
+Netherlands,Men,25-34,2002,58.73,13.56,24.4,3.31,
+Netherlands,Men,25-34,2003,58.38,13.53,24.68,3.42,
+Netherlands,Men,25-34,2004,57.65,13.75,25.16,3.44,
+Netherlands,Men,25-34,2005,56.99,14.06,25.42,3.53,
+Netherlands,Men,25-34,2006,55.95,14.32,26.18,3.55,
+Netherlands,Men,25-34,2007,55.27,14.47,26.59,3.67,
+Netherlands,Men,25-34,2008,54.76,14.41,26.96,3.86,
+Netherlands,Men,25-34,2009,54.22,14.2,27.51,4.07,
+Netherlands,Men,25-34,2010,53.69,14.21,27.88,4.21,
+Netherlands,Men,25-34,2011,53.82,14.48,28.31,3.39,
+Netherlands,Men,25-34,2012,53.0,14.86,28.69,3.45,
+Netherlands,Men,25-34,2013,52.73,15.11,28.7,3.45,
+Netherlands,Men,25-34,2014,52.44,15.62,28.16,3.77,
+Netherlands,Men,25-34,2015,51.77,15.99,28.38,3.86,
+Netherlands,Men,25-34,2016,51.22,16.35,28.38,4.05,
+Netherlands,Men,25-34,2017,50.64,16.61,28.62,4.14,
+Netherlands,Men,25-34,2018,50.44,16.72,28.84,4.01,
+Netherlands,Men,25-34,2019,50.17,16.83,28.99,4.01,
+Netherlands,Men,25-34,2020,49.81,17.03,29.11,4.05,
+Netherlands,Men,25-34,2021,50.13,17.11,28.57,4.19,
+Netherlands,Men,25-34,2022,49.91,16.9,29.07,4.13,
+Netherlands,Men,25-34,2023,49.17,17.17,29.48,4.19,
+Netherlands,Men,25-34,2024,48.24,17.68,29.56,4.52,
+Netherlands,Men,25-34,2025,47.47,18.28,29.42,4.84,
+Netherlands,Women,25-34,1995,73.51,4.93,15.16,6.4,
+Netherlands,Women,25-34,1996,73.28,4.99,15.25,6.48,
+Netherlands,Women,25-34,1997,73.16,4.96,15.34,6.54,
+Netherlands,Women,25-34,1998,73.1,4.88,15.5,6.52,
+Netherlands,Women,25-34,1999,73.14,4.74,15.55,6.57,
+Netherlands,Women,25-34,2000,73.01,4.76,15.53,6.69,
+Netherlands,Women,25-34,2001,72.52,4.8,15.75,6.93,
+Netherlands,Women,25-34,2002,71.9,4.88,16.02,7.19,
+Netherlands,Women,25-34,2003,71.46,4.88,16.25,7.41,
+Netherlands,Women,25-34,2004,70.77,5.0,16.64,7.6,
+Netherlands,Women,25-34,2005,70.12,5.17,16.98,7.73,
+Netherlands,Women,25-34,2006,69.16,5.38,17.63,7.84,
+Netherlands,Women,25-34,2007,68.58,5.48,18.06,7.88,
+Netherlands,Women,25-34,2008,68.0,5.54,18.42,8.05,
+Netherlands,Women,25-34,2009,67.46,5.58,18.66,8.29,
+Netherlands,Women,25-34,2010,66.82,5.7,18.94,8.54,
+Netherlands,Women,25-34,2011,66.89,5.95,19.08,8.09,
+Netherlands,Women,25-34,2012,65.85,6.23,19.56,8.36,
+Netherlands,Women,25-34,2013,65.27,6.55,19.68,8.5,
+Netherlands,Women,25-34,2014,64.73,6.96,19.46,8.85,
+Netherlands,Women,25-34,2015,63.96,7.35,19.66,9.03,
+Netherlands,Women,25-34,2016,63.34,7.73,19.61,9.32,
+Netherlands,Women,25-34,2017,62.82,8.0,19.87,9.31,
+Netherlands,Women,25-34,2018,62.54,8.18,20.07,9.21,
+Netherlands,Women,25-34,2019,62.26,8.35,20.24,9.15,
+Netherlands,Women,25-34,2020,62.04,8.51,20.42,9.03,
+Netherlands,Women,25-34,2021,62.3,8.62,20.16,8.92,
+Netherlands,Women,25-34,2022,62.18,8.53,20.69,8.6,
+Netherlands,Women,25-34,2023,61.28,8.93,21.29,8.5,
+Netherlands,Women,25-34,2024,60.52,9.45,21.56,8.47,
+Netherlands,Women,25-34,2025,59.7,10.05,21.84,8.42,
+France,Men,25-34,2006,59.47,14.89,18.76,6.87,"INSEE census table MEN7, people in households"
+France,Men,25-34,2007,59.26,14.95,18.9,6.88,"INSEE census table MEN7, people in households"
+France,Men,25-34,2008,58.95,14.96,19.06,7.03,"INSEE census table MEN7, people in households"
+France,Men,25-34,2009,58.74,14.96,19.14,7.16,"INSEE census table MEN7, people in households"
+France,Men,25-34,2010,58.55,14.89,19.24,7.32,"INSEE census table MEN7, people in households"
+France,Men,25-34,2011,58.38,14.91,19.29,7.43,"INSEE census table MEN7, people in households"
+France,Men,25-34,2012,58.04,15.04,19.3,7.62,"INSEE census table MEN7, people in households"
+France,Men,25-34,2013,57.81,15.33,19.34,7.52,"INSEE census table MEN7, people in households"
+France,Men,25-34,2014,57.5,15.63,19.48,7.39,"INSEE census table MEN7, people in households"
+France,Men,25-34,2016,56.87,16.36,19.93,6.84,"INSEE census table MEN7, people in households"
+France,Men,25-34,2017,56.57,16.8,20.35,6.29,"INSEE census table MEN7, people in households"
+France,Men,25-34,2018,56.06,17.06,20.85,6.04,"INSEE census table MEN7, people in households"
+France,Men,25-34,2022,53.44,17.6,23.07,5.89,"INSEE census table MEN7, people in households"
+France,Men,25-34,2023,52.17,17.93,23.83,6.07,"INSEE census table MEN7, people in households"
+France,Women,25-34,2006,67.98,6.89,13.16,11.96,"INSEE census table MEN7, people in households"
+France,Women,25-34,2007,67.91,6.88,13.21,12.0,"INSEE census table MEN7, people in households"
+France,Women,25-34,2008,67.72,6.9,13.21,12.17,"INSEE census table MEN7, people in households"
+France,Women,25-34,2009,67.55,6.88,13.25,12.32,"INSEE census table MEN7, people in households"
+France,Women,25-34,2010,67.43,6.87,13.23,12.48,"INSEE census table MEN7, people in households"
+France,Women,25-34,2011,67.23,6.89,13.19,12.69,"INSEE census table MEN7, people in households"
+France,Women,25-34,2012,66.92,6.98,13.18,12.91,"INSEE census table MEN7, people in households"
+France,Women,25-34,2013,66.63,7.12,13.28,12.96,"INSEE census table MEN7, people in households"
+France,Women,25-34,2014,66.2,7.34,13.38,13.09,"INSEE census table MEN7, people in households"
+France,Women,25-34,2016,65.36,7.81,13.89,12.95,"INSEE census table MEN7, people in households"
+France,Women,25-34,2017,65.02,8.06,14.25,12.67,"INSEE census table MEN7, people in households"
+France,Women,25-34,2018,64.51,8.3,14.64,12.54,"INSEE census table MEN7, people in households"
+France,Women,25-34,2022,62.24,8.99,16.76,12.02,"INSEE census table MEN7, people in households"
+France,Women,25-34,2023,61.11,9.43,17.5,11.97,"INSEE census table MEN7, people in households"
+Austria,Men,25-29,2010,36.2,34.36,23.87,5.5,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Austria,Men,25-29,2011,35.86,35.1,22.85,6.08,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Austria,Men,25-29,2012,35.51,36.2,20.87,7.39,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Austria,Men,25-29,2021,36.22,32.11,22.6,9.07,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Austria,Men,25-29,2022,33.76,31.52,25.14,9.57,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Austria,Men,25-29,2023,35.54,29.23,24.58,10.65,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Austria,Women,25-29,2010,52.64,19.23,19.16,8.97,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Austria,Women,25-29,2011,52.21,18.71,18.96,10.15,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Austria,Women,25-29,2012,52.2,18.32,20.51,9.0,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Austria,Women,25-29,2021,52.82,19.24,19.15,8.79,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Austria,Women,25-29,2022,51.27,18.54,19.88,10.31,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Austria,Women,25-29,2023,49.97,19.16,20.84,10.02,"Statistik Austria Mikrozensus-Arbeitskräfteerhebung, Lebensformen by age"
+Ireland,Men,25-34,2011,46.48,21.98,8.61,22.93,"CSO F3059, F3052, E4076, F3040, E9087, F3037"
+Ireland,Men,25-34,2016,42.7,25.59,6.86,24.85,"CSO F3059, F3052, E4076, F3040, E9087, F3037"
+Ireland,Women,25-34,2011,54.17,12.07,6.09,27.67,"CSO F3059, F3052, E4076, F3040, E9087, F3037"
+Ireland,Women,25-34,2016,51.55,14.75,4.37,29.34,"CSO F3059, F3052, E4076, F3040, E9087, F3037"
+Italy,Men,25-34,2004,37.27,50.85,8.83,3.05,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2005,35.53,51.6,9.95,2.92,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2006,34.51,52.13,10.61,2.75,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2007,34.56,51.69,11.12,2.62,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2008,35.06,50.52,11.4,3.01,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2009,34.96,50.48,11.54,3.01,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2010,33.83,50.72,12.35,3.1,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2011,33.18,50.74,12.88,3.2,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2012,33.11,50.56,12.62,3.72,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2013,31.63,51.94,13.09,3.33,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2014,29.94,54.1,12.8,3.16,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2015,29.21,54.21,13.32,3.27,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2016,29.16,53.67,13.79,3.38,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2017,29.1,54.04,13.56,3.29,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2018,29.44,54.08,13.35,3.12,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2019,29.48,53.33,14.04,3.15,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2020,28.43,54.45,14.04,3.07,Istat Labour Force Survey 723_1208
+Italy,Men,25-34,2021,29.05,52.4,15.55,2.99,Istat Labour Force Survey 723_1040
+Italy,Men,25-34,2022,28.25,52.32,16.62,2.81,Istat Labour Force Survey 723_1040
+Italy,Men,25-34,2023,28.22,51.74,16.88,3.16,Istat Labour Force Survey 723_1040
+Italy,Men,25-34,2024,27.26,51.83,17.24,3.67,Istat Labour Force Survey 723_1040
+Italy,Men,25-34,2025,25.58,52.95,18.11,3.36,Istat Labour Force Survey 723_1040
+Italy,Women,25-34,2004,57.66,33.19,4.97,4.18,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2005,56.64,33.26,5.83,4.28,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2006,55.04,34.27,6.18,4.51,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2007,54.94,34.02,6.36,4.68,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2008,55.02,33.51,6.64,4.83,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2009,54.96,32.9,7.57,4.57,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2010,54.44,33.44,7.51,4.61,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2011,53.33,34.02,7.88,4.77,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2012,52.63,34.11,8.24,5.03,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2013,51.85,34.65,8.36,5.15,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2014,50.63,35.46,8.25,5.66,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2015,49.79,36.33,8.18,5.7,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2016,49.74,36.38,8.33,5.55,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2017,49.26,37.35,8.35,5.04,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2018,49.03,37.52,8.42,5.03,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2019,48.72,36.99,8.89,5.4,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2020,47.86,38.44,8.46,5.24,Istat Labour Force Survey 723_1208
+Italy,Women,25-34,2021,48.81,36.12,9.59,5.48,Istat Labour Force Survey 723_1040
+Italy,Women,25-34,2022,47.5,36.79,9.8,5.91,Istat Labour Force Survey 723_1040
+Italy,Women,25-34,2023,46.33,38.14,9.62,5.91,Istat Labour Force Survey 723_1040
+Italy,Women,25-34,2024,45.51,38.8,10.06,5.64,Istat Labour Force Survey 723_1040
+Italy,Women,25-34,2025,43.94,39.56,10.33,6.16,Istat Labour Force Survey 723_1040
+Spain,Men,25-34,2005,42.13,43.99,7.45,6.44,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2006,42.51,42.3,7.5,7.68,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2007,43.39,40.38,8.48,7.75,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2008,44.73,38.99,8.89,7.39,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2009,44.34,38.35,9.4,7.91,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2010,44.16,38.32,9.75,7.76,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2011,43.73,39.48,9.52,7.28,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2012,42.33,40.83,10.59,6.26,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2013,42.62,41.21,10.8,5.37,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2014,42.35,41.46,11.21,4.98,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2015,40.84,43.51,10.08,5.57,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2016,39.06,44.74,10.7,5.5,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2017,38.26,45.44,10.76,5.54,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2018,37.95,46.03,10.11,5.92,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2019,36.82,47.02,9.87,6.29,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2020,34.58,49.12,10.0,6.3,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2021,33.01,51.0,10.31,5.68,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2022,33.81,49.04,11.29,5.86,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2023,33.02,48.32,12.88,5.78,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2024,33.0,48.54,11.91,6.55,INE Encuesta de Población Activa microdata
+Spain,Men,25-34,2025,31.83,49.53,11.36,7.28,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2005,56.12,32.78,4.93,6.17,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2006,56.79,31.52,4.95,6.74,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2007,58.18,29.94,4.86,7.03,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2008,59.74,28.39,5.4,6.47,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2009,60.18,27.53,5.5,6.8,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2010,59.73,26.87,6.2,7.19,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2011,59.89,26.21,6.57,7.34,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2012,58.81,27.9,6.3,6.99,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2013,57.72,28.44,6.77,7.07,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2014,57.61,28.57,6.64,7.18,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2015,56.91,30.01,6.03,7.05,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2016,55.51,31.14,6.53,6.82,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2017,54.3,32.94,6.22,6.54,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2018,53.78,33.25,6.32,6.65,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2019,52.98,33.52,6.78,6.71,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2020,50.35,35.31,7.44,6.9,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2021,47.28,38.38,7.31,7.03,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2022,47.24,37.78,8.15,6.83,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2023,47.56,37.89,8.55,5.99,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2024,46.89,38.09,7.74,7.28,INE Encuesta de Población Activa microdata
+Spain,Women,25-34,2025,46.3,37.56,9.02,7.11,INE Encuesta de Población Activa microdata
+Slovenia,Men,25-34,2011,24.78,50.28,17.03,7.91,SURS SiStat 05E3002S
+Slovenia,Men,25-34,2015,27.03,52.09,13.31,7.57,SURS SiStat 05E3002S
+Slovenia,Men,25-34,2018,27.44,51.16,13.39,8.01,SURS SiStat 05E3002S
+Slovenia,Men,25-34,2021,29.19,43.06,17.45,10.31,SURS SiStat 05E3002S
+Slovenia,Women,25-34,2011,39.78,31.43,9.56,19.24,SURS SiStat 05E3002S
+Slovenia,Women,25-34,2015,42.05,34.73,7.49,15.74,SURS SiStat 05E3002S
+Slovenia,Women,25-34,2018,42.93,33.97,7.15,15.96,SURS SiStat 05E3002S
+Slovenia,Women,25-34,2021,46.68,28.11,8.48,16.73,SURS SiStat 05E3002S
+US,Men,25-34,1967,82.9,9.1,3.7,4.3,
+US,Men,25-34,1968,80.78,10.31,4.0,4.9,
+US,Men,25-34,1969,81.38,8.81,4.61,5.2,
+US,Men,25-34,1970,81.58,8.61,4.7,5.11,
+US,Men,25-34,1971,77.8,10.4,5.1,6.7,
+US,Men,25-34,1972,78.5,9.5,5.9,6.1,
+US,Men,25-34,1973,77.8,9.0,6.6,6.6,
+US,Men,25-34,1974,77.22,8.79,7.09,6.89,
+US,Men,25-34,1975,76.1,9.0,7.7,7.2,
+US,Men,25-34,1976,74.78,9.61,8.61,7.01,
+US,Men,25-34,1977,73.63,9.89,8.99,7.49,
+US,Men,25-34,1978,72.0,9.3,10.4,8.3,
+US,Men,25-34,1979,70.43,10.49,10.29,8.79,
+US,Men,25-34,1980,68.7,10.8,11.0,9.5,
+US,Men,25-34,1981,67.87,10.81,11.61,9.71,
+US,Men,25-34,1982,66.2,12.0,11.9,9.9,
+US,Men,25-34,1983,64.2,13.2,11.4,11.2,
+US,Men,25-34,1984,64.5,12.4,11.2,11.9,
+US,Men,25-34,1985,63.24,12.69,11.59,12.49,
+US,Men,25-34,1986,61.56,13.81,11.51,13.11,
+US,Men,25-34,1987,61.8,14.1,11.0,13.1,
+US,Men,25-34,1988,61.1,14.1,11.3,13.5,
+US,Men,25-34,1989,60.14,13.79,11.79,14.29,
+US,Men,25-34,1990,60.1,14.1,11.3,14.5,
+US,Men,25-34,1991,59.2,14.0,11.8,15.0,
+US,Men,25-34,1992,58.4,14.3,11.2,16.1,
+US,Men,25-34,1993,58.9,14.4,11.1,15.6,
+US,Men,25-34,1994,57.96,15.02,10.81,16.22,
+US,Men,25-34,1995,57.9,14.9,10.8,16.4,
+US,Men,25-34,1996,55.2,15.2,11.0,18.6,
+US,Men,25-34,1997,55.54,13.99,11.19,19.28,
+US,Men,25-34,1998,56.8,14.1,11.4,17.7,
+US,Men,25-34,1999,56.54,13.49,11.49,18.48,
+US,Men,25-34,2000,58.1,12.4,12.3,17.2,
+US,Men,25-34,2001,56.7,12.5,11.3,19.5,
+US,Men,25-34,2002,55.8,13.2,12.1,18.9,
+US,Men,25-34,2003,55.9,13.5,11.3,19.3,
+US,Men,25-34,2004,55.74,13.29,11.39,19.58,
+US,Men,25-34,2005,56.5,13.1,11.1,19.3,
+US,Men,25-34,2006,54.7,14.0,11.2,20.1,
+US,Men,25-34,2007,57.46,13.41,11.71,17.42,
+US,Men,25-34,2008,56.14,14.19,11.69,17.98,
+US,Men,25-34,2009,55.4,14.4,11.3,18.9,
+US,Men,25-34,2010,54.8,15.1,11.1,19.0,
+US,Men,25-34,2011,55.04,15.88,11.39,17.68,
+US,Men,25-34,2012,54.84,15.88,11.39,17.88,
+US,Men,25-34,2013,54.25,15.72,11.71,18.32,
+US,Men,25-34,2014,53.1,16.6,11.7,18.6,
+US,Men,25-34,2015,53.2,17.0,11.6,18.2,
+US,Men,25-34,2016,51.3,18.5,11.5,18.7,
+US,Men,25-34,2017,50.7,18.3,11.4,19.6,
+US,Men,25-34,2018,50.4,19.6,11.8,18.2,
+US,Men,25-34,2019,49.9,19.4,11.9,18.8,
+US,Men,25-34,2020,48.05,20.82,11.91,19.22,
+US,Men,25-34,2021,50.1,19.4,11.8,18.7,
+US,Men,25-34,2022,51.45,17.82,12.71,18.02,
+US,Men,25-34,2023,50.3,18.8,12.6,18.3,
+US,Women,25-34,1967,82.9,5.3,2.3,9.5,
+US,Women,25-34,1968,82.7,5.5,2.3,9.5,
+US,Women,25-34,1969,81.8,5.5,2.8,9.9,
+US,Women,25-34,1970,82.18,5.11,3.0,9.71,
+US,Women,25-34,1971,80.12,5.4,3.3,11.19,
+US,Women,25-34,1972,79.5,5.5,3.6,11.4,
+US,Women,25-34,1973,79.1,4.9,3.5,12.5,
+US,Women,25-34,1974,77.78,5.11,4.4,12.71,
+US,Women,25-34,1975,77.2,5.0,5.0,12.8,
+US,Women,25-34,1976,76.1,5.0,5.2,13.7,
+US,Women,25-34,1977,75.0,5.4,6.1,13.5,
+US,Women,25-34,1978,73.33,5.5,6.09,15.08,
+US,Women,25-34,1979,72.87,5.4,6.31,15.42,
+US,Women,25-34,1980,71.0,5.7,7.0,16.3,
+US,Women,25-34,1981,70.13,6.09,7.09,16.68,
+US,Women,25-34,1982,69.43,6.39,7.59,16.58,
+US,Women,25-34,1983,69.0,7.1,7.3,16.6,
+US,Women,25-34,1984,68.13,7.19,7.89,16.78,
+US,Women,25-34,1985,67.3,7.6,7.8,17.3,
+US,Women,25-34,1986,67.26,7.58,7.58,17.57,
+US,Women,25-34,1987,67.3,7.4,7.3,18.0,
+US,Women,25-34,1988,66.73,7.79,7.69,17.78,
+US,Women,25-34,1989,67.0,7.3,7.4,18.3,
+US,Women,25-34,1990,66.6,7.4,7.3,18.7,
+US,Women,25-34,1991,65.1,8.1,7.6,19.2,
+US,Women,25-34,1992,64.8,8.1,7.6,19.5,
+US,Women,25-34,1993,65.3,8.1,6.9,19.7,
+US,Women,25-34,1994,63.97,8.28,7.09,20.66,
+US,Women,25-34,1995,65.0,7.8,7.0,20.2,
+US,Women,25-34,1996,63.1,8.3,7.2,21.4,
+US,Women,25-34,1997,64.06,8.01,6.91,21.02,
+US,Women,25-34,1998,63.9,8.0,7.3,20.8,
+US,Women,25-34,1999,62.6,8.2,7.9,21.3,
+US,Women,25-34,2000,63.8,7.6,8.2,20.4,
+US,Women,25-34,2001,63.7,7.6,8.2,20.5,
+US,Women,25-34,2002,63.5,7.8,8.2,20.5,
+US,Women,25-34,2003,64.4,7.0,8.1,20.5,
+US,Women,25-34,2004,64.0,7.2,8.5,20.3,
+US,Women,25-34,2005,63.6,7.6,8.4,20.4,
+US,Women,25-34,2006,62.96,8.31,7.81,20.92,
+US,Women,25-34,2007,64.6,8.6,8.0,18.8,
+US,Women,25-34,2008,63.3,9.5,7.9,19.3,
+US,Women,25-34,2009,63.9,9.0,7.4,19.7,
+US,Women,25-34,2010,62.74,9.59,7.99,19.68,
+US,Women,25-34,2011,62.4,8.8,8.8,20.0,
+US,Women,25-34,2012,62.2,9.7,8.5,19.6,
+US,Women,25-34,2013,61.8,10.1,8.7,19.4,
+US,Women,25-34,2014,61.16,10.71,8.21,19.92,
+US,Women,25-34,2015,61.0,11.0,7.9,20.1,
+US,Women,25-34,2016,59.66,11.61,8.41,20.32,
+US,Women,25-34,2017,59.2,11.5,8.8,20.5,
+US,Women,25-34,2018,59.96,11.81,8.71,19.52,
+US,Women,25-34,2019,60.1,12.3,8.8,18.8,
+US,Women,25-34,2020,58.6,12.6,9.3,19.5,
+US,Women,25-34,2021,59.06,12.31,9.01,19.62,
+US,Women,25-34,2022,59.66,11.61,10.11,18.62,
+US,Women,25-34,2023,59.16,11.41,10.31,19.12,
+Canada,Men,25-34,2011,50.58,20.8,13.88,14.74,Statistics Canada 98-10-0134
+Canada,Men,25-34,2016,48.2,22.43,13.93,15.44,Statistics Canada 98-10-0134
+Canada,Men,25-34,2021,44.54,24.26,14.22,16.98,Statistics Canada 98-10-0134
+Canada,Women,25-34,2011,59.95,12.81,9.71,17.52,Statistics Canada 98-10-0134
+Canada,Women,25-34,2016,58.58,14.4,9.76,17.26,Statistics Canada 98-10-0134
+Canada,Women,25-34,2021,55.81,16.05,10.78,17.36,Statistics Canada 98-10-0134
+New Zealand,Men,25-34,2013,58.84,13.63,6.11,21.42,Stats NZ CEN23_FHH_036
+New Zealand,Men,25-34,2018,55.96,15.74,5.38,22.92,Stats NZ CEN23_FHH_036
+New Zealand,Men,25-34,2023,53.06,16.54,5.38,25.02,Stats NZ CEN23_FHH_036
+New Zealand,Women,25-34,2013,62.77,7.99,4.05,25.19,Stats NZ CEN23_FHH_036
+New Zealand,Women,25-34,2018,61.82,9.98,3.55,24.65,Stats NZ CEN23_FHH_036
+New Zealand,Women,25-34,2023,60.31,10.18,3.93,25.58,Stats NZ CEN23_FHH_036
+Mexico,Men,25-34,2010,63.6,29.12,2.76,4.52,INEGI ENIGH microdata
+Mexico,Men,25-34,2012,61.78,29.79,3.7,4.73,INEGI ENIGH microdata
+Mexico,Men,25-34,2014,61.57,30.31,3.28,4.83,INEGI ENIGH microdata
+Mexico,Men,25-34,2016,61.99,29.46,3.37,5.17,INEGI ENIGH microdata
+Mexico,Men,25-34,2018,59.49,31.77,3.53,5.21,INEGI ENIGH microdata
+Mexico,Men,25-34,2020,55.05,35.27,3.86,5.83,INEGI ENIGH microdata
+Mexico,Men,25-34,2022,54.29,35.87,4.04,5.8,INEGI ENIGH microdata
+Mexico,Men,25-34,2024,51.85,37.26,4.73,6.16,INEGI ENIGH microdata
+Mexico,Women,25-34,2010,62.74,26.58,0.88,9.81,INEGI ENIGH microdata
+Mexico,Women,25-34,2012,63.19,25.43,0.82,10.56,INEGI ENIGH microdata
+Mexico,Women,25-34,2014,64.37,25.72,1.16,8.75,INEGI ENIGH microdata
+Mexico,Women,25-34,2016,62.21,26.7,1.18,9.91,INEGI ENIGH microdata
+Mexico,Women,25-34,2018,61.23,27.2,1.15,10.43,INEGI ENIGH microdata
+Mexico,Women,25-34,2020,58.26,31.07,1.15,9.53,INEGI ENIGH microdata
+Mexico,Women,25-34,2022,56.11,31.19,1.55,11.15,INEGI ENIGH microdata
+Mexico,Women,25-34,2024,54.31,32.21,1.83,11.66,INEGI ENIGH microdata
+Brazil,Men,25-34,2004,61.98,28.52,3.53,5.97,IBGE PNAD microdata
+Brazil,Men,25-34,2006,59.63,29.84,4.05,6.48,IBGE PNAD microdata
+Brazil,Men,25-34,2008,57.77,31.27,4.26,6.7,IBGE PNAD microdata
+Brazil,Men,25-34,2009,57.21,31.78,4.11,6.9,IBGE PNAD microdata
+Brazil,Men,25-34,2011,57.72,31.25,4.31,6.72,IBGE PNAD microdata
+Brazil,Men,25-34,2012,58.82,29.8,4.68,6.7,"IBGE PNAD Continua microdata, first visit"
+Brazil,Men,25-34,2014,59.36,28.85,5.28,6.51,"IBGE PNAD Continua microdata, first visit"
+Brazil,Men,25-34,2016,58.96,28.9,5.37,6.76,"IBGE PNAD Continua microdata, first visit"
+Brazil,Men,25-34,2018,58.03,29.92,5.62,6.43,"IBGE PNAD Continua microdata, first visit"
+Brazil,Men,25-34,2019,56.28,30.58,5.98,7.17,"IBGE PNAD Continua microdata, first visit"
+Brazil,Men,25-34,2022,53.25,31.75,7.31,7.68,"IBGE PNAD Continua microdata, first visit"
+Brazil,Men,25-34,2023,53.1,30.71,8.28,7.92,"IBGE PNAD Continua microdata, first visit"
+Brazil,Men,25-34,2024,53.13,30.1,9.25,7.52,"IBGE PNAD Continua microdata, first visit"
+Brazil,Men,25-34,2025,53.57,29.2,9.58,7.65,"IBGE PNAD Continua microdata, first visit"
+Brazil,Women,25-34,2004,65.35,21.82,1.58,11.25,IBGE PNAD microdata
+Brazil,Women,25-34,2006,64.16,22.54,1.68,11.62,IBGE PNAD microdata
+Brazil,Women,25-34,2008,63.73,23.03,1.98,11.26,IBGE PNAD microdata
+Brazil,Women,25-34,2009,63.21,23.36,1.79,11.65,IBGE PNAD microdata
+Brazil,Women,25-34,2011,63.28,22.7,2.06,11.96,IBGE PNAD microdata
+Brazil,Women,25-34,2012,65.42,21.7,2.02,10.85,"IBGE PNAD Continua microdata, first visit"
+Brazil,Women,25-34,2014,65.53,21.44,2.2,10.82,"IBGE PNAD Continua microdata, first visit"
+Brazil,Women,25-34,2016,65.38,21.21,2.37,11.04,"IBGE PNAD Continua microdata, first visit"
+Brazil,Women,25-34,2018,64.7,21.41,2.38,11.5,"IBGE PNAD Continua microdata, first visit"
+Brazil,Women,25-34,2019,64.53,21.85,2.29,11.32,"IBGE PNAD Continua microdata, first visit"
+Brazil,Women,25-34,2022,62.3,22.71,2.92,12.08,"IBGE PNAD Continua microdata, first visit"
+Brazil,Women,25-34,2023,61.21,20.7,3.79,14.3,"IBGE PNAD Continua microdata, first visit"
+Brazil,Women,25-34,2024,60.49,20.43,3.91,15.17,"IBGE PNAD Continua microdata, first visit"
+Brazil,Women,25-34,2025,60.83,20.07,3.63,15.48,"IBGE PNAD Continua microdata, first visit"
+Argentina,Men,25-34,2003,54.89,34.8,4.15,6.16,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2004,57.57,30.63,4.92,6.88,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2005,55.07,34.57,4.95,5.41,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2006,56.85,31.61,5.07,6.47,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2008,52.26,34.37,6.37,7.0,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2009,54.0,34.31,5.55,6.13,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2010,54.32,33.45,5.9,6.33,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2011,53.54,32.81,6.11,7.55,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2012,53.28,31.62,6.79,8.31,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2013,53.04,33.51,7.1,6.35,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2014,54.15,33.11,6.07,6.68,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2016,47.8,38.15,7.08,6.98,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2017,48.02,38.1,6.55,7.33,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2018,48.98,37.39,7.46,6.17,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2019,46.17,38.48,7.96,7.39,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2020,50.65,35.98,6.51,6.87,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2021,45.7,40.47,7.2,6.63,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2022,46.97,36.35,9.55,7.13,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2023,44.91,35.12,10.88,9.09,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2024,46.36,37.12,9.55,6.97,"INDEC EPH microdata, 31 urban areas"
+Argentina,Men,25-34,2025,44.88,38.97,9.22,6.93,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2003,60.23,28.07,3.07,8.63,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2004,61.87,25.95,3.33,8.85,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2005,58.07,28.33,3.88,9.72,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2006,59.42,26.58,4.37,9.63,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2008,57.42,27.54,4.11,10.93,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2009,58.63,25.65,5.18,10.54,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2010,57.39,26.85,5.45,10.31,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2011,59.05,24.04,5.12,11.8,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2012,58.43,26.74,5.04,9.79,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2013,60.21,24.57,5.41,9.81,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2014,57.48,27.41,3.98,11.13,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2016,54.75,29.9,4.87,10.49,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2017,54.8,29.23,5.22,10.75,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2018,53.88,29.87,5.16,11.08,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2019,51.74,30.72,5.84,11.7,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2020,55.18,28.88,4.21,11.73,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2021,55.15,28.97,4.62,11.26,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2022,53.59,28.25,5.25,12.9,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2023,52.97,27.39,5.82,13.81,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2024,52.81,28.5,5.38,13.31,"INDEC EPH microdata, 31 urban areas"
+Argentina,Women,25-34,2025,49.23,30.59,5.5,14.68,"INDEC EPH microdata, 31 urban areas"
+Chile,Men,25-34,2006,50.23,38.87,3.01,7.89,MDS CASEN microdata
+Chile,Men,25-34,2009,46.5,40.46,5.04,8.01,MDS CASEN microdata
+Chile,Men,25-34,2011,45.03,40.74,6.38,7.85,MDS CASEN microdata
+Chile,Men,25-34,2013,45.67,40.16,5.31,8.86,MDS CASEN microdata
+Chile,Men,25-34,2015,45.44,38.73,7.08,8.74,MDS CASEN microdata
+Chile,Men,25-34,2017,44.7,36.6,7.95,10.74,MDS CASEN microdata
+Chile,Men,25-34,2022,45.1,36.22,9.43,9.25,MDS CASEN microdata
+Chile,Men,25-34,2024,43.27,39.35,8.91,8.47,MDS CASEN microdata
+Chile,Women,25-34,2006,59.58,30.24,1.24,8.94,MDS CASEN microdata
+Chile,Women,25-34,2009,56.11,31.68,1.23,10.98,MDS CASEN microdata
+Chile,Women,25-34,2011,54.81,29.69,1.73,13.77,MDS CASEN microdata
+Chile,Women,25-34,2013,54.68,30.31,1.91,13.1,MDS CASEN microdata
+Chile,Women,25-34,2015,54.64,30.4,2.58,12.37,MDS CASEN microdata
+Chile,Women,25-34,2017,53.89,30.06,2.72,13.33,MDS CASEN microdata
+Chile,Women,25-34,2022,55.06,27.79,3.76,13.39,MDS CASEN microdata
+Chile,Women,25-34,2024,52.2,31.02,4.01,12.78,MDS CASEN microdata
+Colombia,Men,25-34,2010,55.69,29.86,4.77,9.69,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2011,55.15,29.52,4.94,10.4,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2012,54.02,30.74,4.62,10.62,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2013,54.71,29.7,5.33,10.26,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2014,54.44,30.79,4.84,9.92,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2015,53.67,31.45,5.72,9.16,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2016,54.86,29.6,5.77,9.77,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2017,53.38,30.58,5.94,10.09,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2018,54.1,27.96,7.64,10.31,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2019,52.16,29.73,7.22,10.88,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2020,50.42,29.71,7.28,12.59,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2022,50.37,31.79,8.01,9.83,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2023,49.9,30.26,9.17,10.67,"DANE GEIH microdata, July-September"
+Colombia,Men,25-34,2024,47.89,31.25,10.37,10.49,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2010,58.96,23.15,1.51,16.39,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2011,59.83,21.66,2.14,16.37,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2012,57.72,22.58,2.29,17.4,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2013,58.16,22.99,2.0,16.85,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2014,58.28,22.46,2.1,17.17,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2015,57.81,22.94,2.75,16.5,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2016,57.49,22.14,2.54,17.83,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2017,58.7,21.4,1.89,18.02,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2018,58.6,20.02,3.03,18.34,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2019,57.83,20.09,2.97,19.11,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2020,56.44,20.38,2.56,20.62,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2022,56.2,19.76,3.81,20.24,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2023,54.57,20.62,4.58,20.23,"DANE GEIH microdata, July-September"
+Colombia,Women,25-34,2024,54.04,20.59,4.02,21.36,"DANE GEIH microdata, July-September"
+Peru,Men,25-34,2008,53.83,34.93,3.81,7.42,INEI ENAHO microdata
+Peru,Men,25-34,2009,53.0,36.92,3.33,6.75,INEI ENAHO microdata
+Peru,Men,25-34,2010,51.71,38.44,3.11,6.75,INEI ENAHO microdata
+Peru,Men,25-34,2011,49.18,41.16,3.08,6.58,INEI ENAHO microdata
+Peru,Men,25-34,2012,47.26,43.37,3.19,6.18,INEI ENAHO microdata
+Peru,Men,25-34,2013,45.31,45.17,3.16,6.36,INEI ENAHO microdata
+Peru,Men,25-34,2014,45.59,44.35,3.22,6.83,INEI ENAHO microdata
+Peru,Men,25-34,2015,49.62,40.81,3.38,6.19,INEI ENAHO microdata
+Peru,Men,25-34,2016,50.21,40.3,2.94,6.54,INEI ENAHO microdata
+Peru,Men,25-34,2017,48.75,41.84,3.26,6.15,INEI ENAHO microdata
+Peru,Men,25-34,2018,46.31,44.14,3.19,6.36,INEI ENAHO microdata
+Peru,Men,25-34,2019,44.86,45.92,2.89,6.34,INEI ENAHO microdata
+Peru,Men,25-34,2020,43.27,45.39,3.8,7.54,INEI ENAHO microdata
+Peru,Men,25-34,2021,47.11,42.5,4.2,6.19,INEI ENAHO microdata
+Peru,Men,25-34,2022,44.95,44.46,4.26,6.33,INEI ENAHO microdata
+Peru,Men,25-34,2023,43.83,45.06,4.38,6.73,INEI ENAHO microdata
+Peru,Men,25-34,2024,42.43,46.94,4.15,6.48,INEI ENAHO microdata
+Peru,Men,25-34,2025,38.25,51.29,3.91,6.55,INEI ENAHO microdata
+Peru,Women,25-34,2008,58.02,30.24,0.82,10.92,INEI ENAHO microdata
+Peru,Women,25-34,2009,57.8,30.05,1.04,11.11,INEI ENAHO microdata
+Peru,Women,25-34,2010,57.89,29.93,0.79,11.39,INEI ENAHO microdata
+Peru,Women,25-34,2011,56.23,31.97,0.77,11.03,INEI ENAHO microdata
+Peru,Women,25-34,2012,55.47,34.75,0.89,8.89,INEI ENAHO microdata
+Peru,Women,25-34,2013,55.6,34.38,0.83,9.19,INEI ENAHO microdata
+Peru,Women,25-34,2014,54.07,35.5,0.86,9.57,INEI ENAHO microdata
+Peru,Women,25-34,2015,56.43,32.08,0.98,10.5,INEI ENAHO microdata
+Peru,Women,25-34,2016,57.65,30.71,0.92,10.72,INEI ENAHO microdata
+Peru,Women,25-34,2017,56.72,31.78,0.92,10.58,INEI ENAHO microdata
+Peru,Women,25-34,2018,55.09,32.72,1.19,11.0,INEI ENAHO microdata
+Peru,Women,25-34,2019,54.35,33.72,1.03,10.9,INEI ENAHO microdata
+Peru,Women,25-34,2020,53.89,33.74,1.15,11.22,INEI ENAHO microdata
+Peru,Women,25-34,2021,54.7,30.98,1.52,12.8,INEI ENAHO microdata
+Peru,Women,25-34,2022,54.17,31.46,1.32,13.04,INEI ENAHO microdata
+Peru,Women,25-34,2023,52.23,32.17,1.55,14.05,INEI ENAHO microdata
+Peru,Women,25-34,2024,48.76,37.31,1.25,12.68,INEI ENAHO microdata
+Peru,Women,25-34,2025,47.43,37.7,1.26,13.62,INEI ENAHO microdata
+Japan,Men,25-34,2000,40.49,35.56,20.57,3.38,Population census (e-Stat)
+Japan,Men,25-34,2005,38.76,36.4,20.88,3.96,Population census (e-Stat)
+Japan,Men,25-34,2010,37.14,36.05,22.42,4.38,Population census (e-Stat)
+Japan,Men,25-34,2015,35.9,34.94,24.79,4.37,Population census (e-Stat)
+Japan,Men,25-34,2020,34.24,32.21,28.77,4.78,Population census (e-Stat)
+Japan,Men,25-34,2025,32.17,28.63,33.2,6.0,Population census (e-Stat)
+Japan,Women,25-34,2000,54.26,30.44,10.07,5.23,Population census (e-Stat)
+Japan,Women,25-34,2005,50.02,31.78,11.95,6.24,Population census (e-Stat)
+Japan,Women,25-34,2010,47.17,32.22,13.95,6.66,Population census (e-Stat)
+Japan,Women,25-34,2015,45.83,31.34,16.12,6.71,Population census (e-Stat)
+Japan,Women,25-34,2020,44.14,28.98,19.72,7.16,Population census (e-Stat)
+Japan,Women,25-34,2025,40.96,26.6,24.39,8.05,Population census (e-Stat)
+Singapore,Men,25-34,2010,38.9,49.65,4.89,6.56,SingStat M810891 (Census)
+Singapore,Men,25-34,2015,36.29,57.72,1.66,4.33,SingStat M810891 (General Household Survey)
+Singapore,Men,25-34,2020,31.8,59.6,4.08,4.52,SingStat M810891 (Census)
+Singapore,Men,25-34,2025,25.71,65.21,3.4,5.67,SingStat M810891 (General Household Survey)
+Singapore,Women,25-34,2010,54.06,35.94,3.2,6.8,SingStat M810891 (Census)
+Singapore,Women,25-34,2015,49.6,43.46,1.57,5.37,SingStat M810891 (General Household Survey)
+Singapore,Women,25-34,2020,42.24,47.2,4.16,6.4,SingStat M810891 (Census)
+Singapore,Women,25-34,2025,37.71,52.31,3.28,6.7,SingStat M810891 (General Household Survey)
+Germany,Both,25-34,2010,52.06,12.76,27.26,7.93,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2011,52.48,12.73,26.67,8.12,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2012,51.8,12.64,26.35,9.21,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2013,51.92,12.77,26.46,8.86,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2014,51.72,12.59,26.53,9.14,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2015,51.21,12.58,26.93,9.27,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2016,51.34,12.49,26.66,9.52,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2017,52.84,12.22,27.61,7.34,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2018,53.19,12.36,27.47,6.98,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2019,53.2,12.17,27.65,7.0,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2020,54.32,12.12,26.71,6.85,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2021,53.99,11.76,27.24,7.01,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2022,53.2,12.13,26.85,7.82,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2023,52.16,12.58,27.25,8.02,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2024,50.92,12.72,28.62,7.74,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+Germany,Both,25-34,2025,50.02,13.26,28.78,7.93,"Destatis Mikrozensus, population by Lebensform (table 4.1 / 12211-33)"
+England and Wales,Both,25-34,2011,54.93,14.45,10.27,20.36,"Census 2011 and 2021 (ONS, Nomis)"
+England and Wales,Both,25-34,2021,53.38,18.93,9.48,18.22,"Census 2011 and 2021 (ONS, Nomis)"
+South Korea,Both,19-34,2000,37.08,46.16,6.59,10.18,"Census 20% sample, young people release 2023"
+South Korea,Both,19-34,2005,29.84,49.04,9.52,11.61,"Census 20% sample, young people release 2023"
+South Korea,Both,19-34,2010,24.9,51.2,12.56,11.34,"Census 20% sample, young people release 2023"
+South Korea,Both,19-34,2015,20.47,58.42,12.89,8.23,"Census 20% sample, young people release 2023"
+South Korea,Both,19-34,2020,15.49,55.34,20.12,9.05,"Census 20% sample, young people release 2023"

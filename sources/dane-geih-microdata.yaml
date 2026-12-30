@@ -1,0 +1,14 @@
+id: dane-geih-microdata
+type: dataset
+title: Gran Encuesta Integrada de Hogares, microdata
+publisher: DANE
+url: https://microdatos.dane.gov.co/index.php/catalog/819
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/latam_other.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- COL
+measurables:
+- share-in-couple
