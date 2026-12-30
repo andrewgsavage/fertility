@@ -1,6 +1,6 @@
 This repo researches the general decline in fertility worldwide since 2010. Pay particular attention to ages 20–40. Include teenagers where their trends differ from those at 20–25, or where the topic is of interest in its own right.
 
-Measure changes from 2010, but keep data before 2010 in charts and tables for context.
+Measure changes from 2010, but keep earlier years in charts and tables for context, starting at 2000 where the data goes back further.
 
 Run arrows and other start-to-end trend marks (slopes, dumbbells) from 2010 to the latest year, or from the first year after 2010 if there is no 2010 value. Draw earlier years as a separate, lighter segment with no arrowhead, and leave them out of the trend's fit. `common/trend_arrows.py` does this by default. Charts meant to show a long-term trend can start earlier, such as the marriage age chart on `docs/detail/union-to-first-birth.md`; say so in the title or note.
 
@@ -79,6 +79,8 @@ Use `trend_traces` in `common/smooth.py` (`log=True` on a log axis), and `noise_
 When a chart draws x and y on the same scale (`equal=True` in `common/trend_arrows.py`, or `scaleanchor`), give both axes the same gridlines: the same `dtick` and `tick0` on x and y, and on every panel of a grid, so gridlines form squares.
 
 On panels with a log y axis, give every panel the same span of log units (the same ratio from bottom to top) at the same panel height, so the same percentage change has the same gradient everywhere. Plotly's autorange gives each panel its own span, which makes gradients misleading across panels: in the log tab of `births_by_union_young_log.html` on `docs/background/coupling.md`, births per woman in a couple ran over about a doubling and births per woman not in a couple over about a fivefold range, so with each panel autoranged the same percentage fall looked about twice as steep in the first. Centre each panel's range on its data and set the half-span to the largest panel's. Give the panels the same gridline spacing too, such as one line per doubling (`tick0=1, dtick=math.log10(2)`: 10, 20, 40, 80...), not Plotly's default ticks, which fall at different round numbers in each panel and make equal spans look unequal.
+
+On panels with a linear y axis in the same unit, give every panel the same limits by default, starting at 0 for shares and amounts, so the same change has the same gradient everywhere. Add a switch to separate limits for each panel with `y_limits_switch` in `common/plotting.py`, which opens on the shared ones. If one panel's values are too different to share them, open on separate limits (`shared=False`) and say so in the `{note}`.
 
 Label contour lines consistently: the same levels labelled on every panel (all, or every other one), each once, at the same place on each line (such as its end), in the same font and colour, with none missing or clipped. Plotly's `showlabels` places labels differently from line to line and drops or cuts some, so add the labels as annotations instead. To break the line under each label, as `showlabels` does, trace the lines with `contourpy` and draw them as Scatter traces with a gap (`_cut_for_label` in `analysis/NSO/scripts/coupling_mothers_lexis.py`).
 
