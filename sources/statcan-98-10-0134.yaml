@@ -1,0 +1,14 @@
+id: statcan-98-10-0134
+type: dataset
+title: Household living arrangements by age and gender, censuses 2011-2021 (98-10-0134)
+publisher: Statistics Canada
+url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810013401
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/anglo.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- CAN
+measurables:
+- share-in-couple

@@ -1,0 +1,121 @@
+id: living-arrangements-western
+question: >-
+  Share of all men and women aged 18-39, by narrow age and year (before 2010 to latest), living with
+  a partner, with parents, alone or otherwise, in Germany, Austria, Switzerland, Belgium, Luxembourg
+  and France, from national sources.
+status: partial
+answer: >-
+  France: all four categories at 5-year ages for 2006-2014, 2016-2018, 2022 and 2023, and single ages
+  for 2011, 2016 and 2022. Germany: all four by sex and 5-year age 2005-2009, and for both sexes
+  together at 25-34 and 35-44 for 2010-2025; by sex from 2010 without the share living with parents.
+  Austria: all four by sex, 2010-2012 and 2021-2025. Luxembourg: 2021 census, single ages. Switzerland:
+  living alone only, 2010-2025. Belgium: nothing beyond Eurostat. In
+  analysis/NSO/outputs/living_arrangements_western.csv.
+countries: [DEU, AUT, CHE, BEL, LUX, FRA]
+attempts:
+  - date: 2026-12-30
+    tried: Destatis Mikrozensus Haushalte und Familien (Fachserie 1 Reihe 3, editions 2004-2021; Statistischer Bericht 2021-2025)
+    url: https://www.statistischebibliothek.de/mir/receive/DESerie_mods_00000209
+    outcome: partial
+    why: >-
+      Tables 4.3 and 4.5 give Lebensform by sex and 5-year age only in the 2005-2009 editions. From 2010
+      ages are 25-34 and 35-44, and children in the parental home are not split by sex and age together.
+      The 2004 edition has no such table.
+    retry: The 2025 final results, or a special tabulation from Destatis for children by sex and age since 2010.
+  - date: 2026-12-30
+    tried: Destatis GENESIS-Online REST service, tables 12211-0400 to 12211-0404
+    url: https://www-genesis.destatis.de/genesis/online
+    outcome: blocked
+    why: The web service needs a login; a request with the published guest name was redirected and returned no data.
+    retry: Open the tables in a browser, or register for a free account (needs the user).
+  - date: 2026-12-30
+    tried: Statistik Austria Lebensformen by sex and age (ODS 2021-2025) and Familien- und Haushaltsstatistik 2010-2012, table 17 (PDF)
+    url: https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/familien-haushalte-lebensformen
+    outcome: partial
+    why: No files found for 2013-2020; guessed file names for 2015 and 2018-2020 gave 404. Age bands change to 25-34 and 35-44 in 2024.
+    retry: Ask Statistik Austria for the 2013-2020 tables, or look in the Demographisches Jahrbuch.
+  - date: 2026-12-30
+    tried: Statistik Austria press release 14 138-057/26, children in the family by age and sex 2005 and 2025
+    url: https://www.statistik.at/fileadmin/announcement/2026/03/20260316FamilienHaushalteLebensformen2025.pdf
+    outcome: partial
+    why: Living with parents only, two years.
+  - date: 2026-12-30
+    tried: INSEE census table MEN7, household population by sex, 5-year age and mode de cohabitation
+    url: https://www.insee.fr/fr/statistiques/2053587
+    outcome: partial
+    why: 2006-2014, 2016-2018, 2022 found. The 2015 file read covers only the overseas collectivities; pages for 2019-2021 not located.
+    retry: Find the 2015 and 2019-2021 editions of "Couples - Familles - Ménages, tableaux détaillés".
+  - date: 2026-12-30
+    tried: INSEE Melodi API, DS_RP_TD_MENAGES_FST_COMP
+    url: https://api.insee.fr/melodi/data/DS_RP_TD_MENAGES_FST_COMP?GEO=FRANCE-F
+    outcome: found
+    why: 2023 only; same content as MEN7.
+  - date: 2026-12-30
+    tried: INSEE census individual files INDREG 2011, 2016 and 2022 (variable MOCO, open download)
+    url: https://www.insee.fr/fr/statistiques/8590183
+    outcome: found
+    why: Single ages, whole population including communal housing. Other years exist and were not downloaded (about 700 MB each).
+  - date: 2026-12-30
+    tried: INSEE Séries longues SL_PERS1, persons by mode de cohabitation, 2011, 2016, 2022
+    url: https://www.insee.fr/fr/statistiques/8613715
+    outcome: partial
+    why: Ages 18-29 and 30-39 only. Used to check the individual files.
+  - date: 2026-12-30
+    tried: STATEC lustat, census 2021 flows DF_B1601 (household status) and DF_B1602 (family status) by single age
+    url: https://lustat.statec.lu
+    outcome: partial
+    why: 2021 only. No annual household-position series found; Eurostat has 2001 and 2011.
+  - date: 2026-12-30
+    tried: BFS STATPOP household typology, age pyramid data (asset 36757219)
+    url: https://dam-api.bfs.admin.ch/hub/api/dam/assets/36757219/master
+    outcome: partial
+    why: Single ages by sex, 2020-2025, but by type of household, so only living alone can be read.
+  - date: 2026-12-30
+    tried: BFS Strukturerhebung table T40.02.01.02.07, population by household type (asset 31085099)
+    url: https://dam-api.bfs.admin.ch/hub/api/dam/assets/31085099/master
+    outcome: partial
+    why: 2010-2022, ages 15-24 and 25-44, not split by sex and age together, by type of household; only living alone used.
+  - date: 2026-12-30
+    tried: BFS table T 13.07.01.12, Haushaltsform by age and marital status (asset 10148115)
+    url: https://www.bfs.admin.ch/asset/en/10148115
+    outcome: lacks-it
+    why: Classifies households by the age of a reference person, not all persons; young adults living with parents don't appear. Discontinued after 2017.
+  - date: 2026-12-30
+    tried: BFS PxWeb and stats.swiss cube lists, and asset titles with Haushalt, Haushaltstyp, Lebensform, junge Erwachsene, bei den Eltern
+    url: https://www.pxweb.bfs.admin.ch/api/v1/de/
+    outcome: nothing-found
+    why: No cube with a person's position in the household by age identified. Cubes under 0102 and 0103 were read by title only.
+    retry: BFS answers requests for Strukturerhebung tables; its microdata need a contract.
+  - date: 2026-12-30
+    tried: Statbel, LIPRO household position by age and sex
+    url: https://statbel.fgov.be/en/themes/population/structure-population/households
+    outcome: blocked
+    why: The site answers scripts with a CAPTCHA.
+    retry: Open the page in a normal browser and download the household-position tables by hand.
+  - date: 2026-12-30
+    tried: Statbel be.STAT (bestat) API view list
+    url: https://bestat.statbel.fgov.be
+    outcome: lacks-it
+    why: No view with household position by age and sex.
+  - date: 2026-12-30
+    tried: Belgian Federal Planning Bureau household projections 1992-2080
+    url: https://www.plan.be/en/data/household-projections-2025-2080
+    outcome: lacks-it
+    why: The data file counts households by type, not persons by position and age.
+  - date: 2026-12-30
+    tried: Statistiek Vlaanderen, bevolking naar positie in het huishouden
+    url: https://www.vlaanderen.be/statistiek-vlaanderen/bevolking/bevolking-naar-positie-in-het-huishouden
+    outcome: lacks-it
+    why: Flanders only; the text uses ages 0-17, 18-66 and 67+. Tables loaded by script were not read.
+  - date: 2026-12-30
+    tried: web.archive.org copies of statistics office pages
+    outcome: blocked
+    why: HTTP 429, automated requests refused.
+    retry: Open in a browser.
+next:
+  - Statbel LIPRO tables by a manual browser download; thought to be an annual register series, not seen.
+  - French individual files for other census years, for single ages every year.
+notes: >-
+  Eurostat's German 2021 census tables disagree on partners. Among women aged 25-29, cens_21ctzf_r3 has
+  993,270 of 2,261,250 (44%) and cens_21fe_r2 has 1,264,840 (56%). The files of statistischebibliothek.de can be listed
+  with mir/api/v1/objects/<DEHeft id>/derivates/<derivate id>/contents.

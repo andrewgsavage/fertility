@@ -1,0 +1,15 @@
+id: istat-lfs-household-role
+type: dataset
+title: 'Labour Force Survey: persons by role in the household, age and sex (723_1040,
+  723_1208)'
+publisher: Istat
+url: https://esploradati.istat.it/SDMXWS/rest/data/IT1,723_1040,1.0/all
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/south_east_europe.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- ITA
+measurables:
+- share-in-couple

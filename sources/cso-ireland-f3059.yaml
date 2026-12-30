@@ -1,0 +1,14 @@
+id: cso-ireland-f3059
+type: dataset
+title: Census tables on family status and persons living with parents (F3059 and related)
+publisher: Central Statistics Office, Ireland
+url: https://data.cso.ie/table/F3059
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/anglo.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- IRL
+measurables:
+- share-in-couple

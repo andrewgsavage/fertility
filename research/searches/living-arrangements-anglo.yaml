@@ -1,0 +1,113 @@
+id: living-arrangements-anglo
+question: Share of all men and of all women aged 18-39, by single year or 5-year age, living with a partner, with parents, alone or otherwise, from before 2010 to the latest year, in the UK and its nations, Ireland, the US, Canada, Australia and New Zealand.
+status: partial
+answer: >-
+  All four categories by sex for the US (ACS, single years, 2008-2024), Canada (censuses 2011-2021), New Zealand
+  (censuses 2013-2023) and Ireland (censuses 2011 and 2016; parents and alone also 2022). UK: with parents by sex and
+  single year to 34, 1996-2025. England and Wales: partner by sex, 2002-2025, and all four at 25-34 for both sexes
+  together, 2011 and 2021. Nothing extracted for Australia, Scotland or Northern Ireland. In
+  analysis/NSO/outputs/living_arrangements_anglo.csv.
+countries: [USA, CAN, NZL, IRL, GBR, AUS]
+pages: [docs/detail/living-arrangements.md]
+attempts:
+  - date: 2026-12-30
+    tried: US Census Bureau Table AD-3, newest release
+    url: https://www.census.gov/data/tables/time-series/demo/families/adults.html
+    outcome: lacks-it
+    why: The files are identical to the ones already used (released November 2024, data to 2023). Ages 18-24, 25-34, 35-64 and wider.
+    retry: A new release.
+  - date: 2026-12-30
+    tried: ACS 1-year PUMS person files already on disk (2008, 2010-2013, 2015, 2017-2019, 2022-2024)
+    url: https://www2.census.gov/programs-surveys/acs/data/pums/
+    outcome: found
+    why: Relationships are to the householder only, so unmarried couples in someone else's home are missed, and partner shares run about 5 points below the CPS at 25-34. The 2008 variable REL uses the RELP codes. The 2025 file returned 404.
+  - date: 2026-12-30
+    tried: Statistics Canada 98-10-0137 and 98-10-0134 (census family status and household living arrangements)
+    url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810013701
+    outcome: found
+    why: 98-10-0137 has 20-24, 25-29 and 30-34; 98-10-0134 has 15-24, 25-34 and 35-44. Censuses 2011, 2016 and 2021.
+  - date: 2026-12-30
+    tried: Statistics Canada 97-553-X2006018 (2006) and 95F0315X2001004 (2001), household living arrangements by age and sex
+    url: https://www150.statcan.gc.ca/n1/en/catalogue/97-553-X2006018
+    outcome: blocked
+    why: Security check page for the catalogue, HTTP 403 for the 2006 tables on www12. The 2006 title lists 20 age groups.
+    retry: Open in a browser by hand.
+  - date: 2026-12-30
+    tried: Stats NZ API, CEN23_FHH_036
+    url: https://api.data.stats.govt.nz/rest/data/STATSNZ,CEN23_FHH_036,1.0/all
+    outcome: blocked
+    why: HTTP 401, needs a subscription key. The list of tables needs none.
+    retry: Register for a free key on the Stats NZ API portal.
+  - date: 2026-12-30
+    tried: Stats NZ Aotearoa Data Explorer, CEN23_FHH_036 (role in family nucleus) and CEN23_FHH_002 (one-person households)
+    url: https://explore.data.stats.govt.nz/vis?df[ds]=ds-nsiws-disseminate&df[id]=CEN23_FHH_036&df[ag]=STATSNZ&df[vs]=1.0
+    outcome: found
+    why: Read from the displayed table, 5-year ages by sex, censuses 2013, 2018 and 2023.
+  - date: 2026-12-30
+    tried: Stats NZ family and household projections, 2013-base and 2018-base workbooks
+    url: https://www.stats.govt.nz/information-releases/family-and-household-projections-2018base-2043/
+    outcome: lacks-it
+    why: Living arrangement type is given by sex in the 2013-base workbook but not by age.
+  - date: 2026-12-30
+    tried: CSO PxStat F3059, F3052 (living with parents), E4076, F3040 (one-person households), E9087 (status in family nucleus), F3037 (family units)
+    url: https://data.cso.ie/table/F3059
+    outcome: partial
+    why: Status in family nucleus by age and sex is published for 2011 and 2016 only, so partner is missing for 2022. F3037 has couples by one age only, not each partner's. No matching 2006 table was seen in the catalogue.
+  - date: 2026-12-30
+    tried: ONS, Young adults living with their parents (Labour Force Survey), 1996-2025
+    url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/youngadultslivingwiththeirparents
+    outcome: partial
+    why: With parents only, single years 15-34 by sex, UK.
+  - date: 2026-12-30
+    tried: ONS, Families and households 2025, table 6 (people living alone)
+    url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/familiesandhouseholdsfamiliesandhouseholds
+    outcome: lacks-it
+    why: Living alone is by 16-24 and 25-44, too wide.
+  - date: 2026-12-30
+    tried: ONS population estimates by marital status and living arrangements, England and Wales, 2002-2025
+    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements
+    outcome: partial
+    why: Partner only. 16-29 is one band (18-29 in 2025); 30-34 and 35-39 are separate.
+  - date: 2026-12-30
+    tried: ONS, More adults living with their parents (Census 2011 and 2021), figure 1 data
+    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/articles/moreadultslivingwiththeirparents/2023-05-10
+    outcome: partial
+    why: Single years of age, England and Wales, both sexes together.
+  - date: 2026-12-30
+    tried: Nomis DC1108EW, DC1109EW, DC1117EW, RM057, RM067, and ONS census API living_arrangements_11a by single year and sex
+    url: https://www.nomisweb.co.uk/sources/census_2021
+    outcome: partial
+    why: Partner by age and sex for 2011 and 2021. One-person households only at 16-24, 25-34 and 35-49, without sex in 2021 (RM057). The ONS API lists no household composition variable for usual residents.
+  - date: 2026-12-30
+    tried: Scotland's Census 2022 bulk files, looking for UV106a (living arrangements by sex by age) and UV112a
+    url: https://www.scotlandscensus.gov.uk/documents/2022-output-area-data/
+    outcome: partial
+    why: The output-area zip has UV106b (5 age groups, no sex) but not UV106a or UV112a. The UK Data Service copy of UV106a gave HTTP 403 and 502. No download of a 2011 table by sex and age was found.
+    retry: Open the UK Data Service page or the Scottish table builder in a browser.
+  - date: 2026-12-30
+    tried: NISRA Census 2021 DT-0055 (living arrangements by age and sex) and a search for DC1108NI (2011)
+    url: https://build.nisra.gov.uk/en/standard/DT-0055
+    outcome: partial
+    why: Partner only, one year (2021), 5-year ages from 25; 16-24 is one band. No 2011 counterpart found, so no trend. Not extracted.
+  - date: 2026-12-30
+    tried: ABS website and Data API (Labour Force Status of Families, census family tables)
+    url: https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-status-families/latest-release
+    outcome: blocked
+    why: HTTP 503. The notice says the site and select services are offline as a precaution.
+    retry: The notice expects the site back at 9am AEDT on 4 January 2027. Try the Data API dataflow list for relationship in household by age and sex first.
+  - date: 2026-12-30
+    tried: AIFS, Young people living with their parents (censuses 2006-2021, by age and sex)
+    url: https://aifs.gov.au/research/facts-and-figures/young-people-living-their-parents
+    outcome: blocked
+    why: Bot check. Search summaries, not read at source, give 20-24 with parents as men 46% (2006) and 51% (2021), women 36% and 43%.
+    retry: Open in a browser by hand.
+  - date: 2026-12-30
+    tried: AIHW living arrangements page and HILDA Statistical Reports (Melbourne Institute)
+    url: https://melbourneinstitute.unimelb.edu.au/hilda/publications/hilda-statistical-reports
+    outcome: blocked
+    why: Bot check on both sites. Press coverage of HILDA gives 18-29 with parents by sex, 2001-2024, as one band.
+    retry: Open in a browser by hand and download the latest report PDF.
+next:
+  - ABS relationship in household by age and sex, once the site is back.
+  - ACS PUMS for 2009, 2014, 2016 and 2021, about 600 MB each, to fill gaps in the US series.
+  - The CPS annual table of family status and household relationship by 5-year age (America's Families and Living Arrangements, table A2), not opened.

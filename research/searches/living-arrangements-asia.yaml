@@ -1,0 +1,147 @@
+id: living-arrangements-asia
+question: >-
+  Share of all men and all women aged 18-39 (single ages or 5-year bands) living with a spouse or partner, with
+  parents and no partner, alone, or otherwise, yearly from before 2010 to the latest year, from official
+  statistics in Japan, South Korea, Taiwan, Hong Kong, Singapore and China, and in Thailand, Vietnam, the
+  Philippines, Indonesia and India if time allowed.
+status: partial
+answer: >-
+  All four categories by sex for Japan (census 2000-2025, single ages) and Singapore (2010-2025 yearly, 25-34
+  and 35-49). South Korea has all four for 19-34, both sexes together, 2000-2020, and living alone by sex for
+  30-39 in 2019, 2020, 2024 and 2025. Hong Kong has living with parents and alone, 2006-2021. Taiwan has women
+  living with a partner or alone, 2019 and 2024. China has living alone, 2010 and 2020. The figures are in
+  analysis/NSO/outputs/living_arrangements_asia.csv. The Southeast Asian countries and India were not properly
+  searched.
+countries: [JPN, KOR, TWN, HKG, SGP, CHN, THA, VNM, PHL, IDN, IND]
+attempts:
+  - date: 2026-12-30
+    tried: Japan census, living with parents by single age, sex and marital status (2000 table 32, 2005 table 25, 2010 table 32, 2015 table 40, 2020 table 49-1, 2025 table 21-1)
+    url: https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521&tstat=000001230925
+    outcome: found
+    why: >-
+      Whole population by single age. Marital status is unknown for 7-8% of people aged 25-34 in 2020 and 2025.
+      e-Stat omits an intermediate certificate, so Git Bash curl fails; Windows curl.exe works.
+  - date: 2026-12-30
+    tried: Japan census, private household members by household type, single age and sex (2000 table 16, 2010 and 2015 table 16-1, 2020 and 2025 table 14-1)
+    url: https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521&tstat=000001136464
+    outcome: found
+    why: One-person households. 2005 has 5-year ages only (table 4, statInfId 000009223283).
+  - date: 2026-12-30
+    tried: Japan census, couples by single age of husband and wife (2000 table 18, 2005 table 15, 2010 and 2015 table 17, 2020 table 17-1, 2025 table 19-1)
+    url: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040506509&fileKind=0
+    outcome: found
+    why: >-
+      Couples in the same private household. The census records de facto marital status, so couples who report
+      themselves as married are in, registered or not. Other unmarried couples cannot be seen.
+  - date: 2026-12-30
+    tried: Nishi, unmarried people living with parents, Labour Force Survey September data 1980-2016 (Statistical Research and Training Institute)
+    url: https://www.stat.go.jp/training/2kenkyu/pdf/parasi16.pdf
+    outcome: blocked
+    why: >-
+      HTTP 404. A search summary says 45.8% of people aged 20-34 in 2016, peak 48.9% in 2012; the series ends
+      in 2016 and covers only living with parents, in wide age bands.
+    retry: Find an archived copy (WARP or the Wayback Machine). Yearly, so it would date the turn in Japan.
+  - date: 2026-12-30
+    tried: SingStat M810891, residents in resident households by living arrangement, age group and sex
+    url: https://tablebuilder.singstat.gov.sg/table/TS/M810891
+    outcome: found
+    why: >-
+      Yearly 2010-2025, open API. Bands under 25, 25-34, 35-49. The source changes (census 2010 and 2020,
+      General Household Survey 2015 and 2025, Labour Force Survey in other years) and the figures jump with it.
+      Spouses only, no cohabitors.
+  - date: 2026-12-30
+    tried: Statistics Korea, change in the young generation 2000-2020 from the census (November 2023), HWPX release
+    url: https://eiec.kdi.re.kr/policy/materialView.do?num=245134
+    outcome: partial
+    why: >-
+      One-person, with parents, couple and other households for ages 19-34, 2000, 2005, 2010, 2015 and 2020. Both
+      sexes together. By single age only as a chart for 2000 and 2020.
+  - date: 2026-12-30
+    tried: South Korea register census releases for 2020 (tables 7, 8, 37) and 2025 (tables 3, 14, 50)
+    url: https://eiec.kdi.re.kr/policy/materialView.do?num=284799
+    outcome: partial
+    why: >-
+      One-person households by sex and ten-year age for 2019, 2020, 2024 and 2025. The 2025 release merges
+      everyone under 30. The 2020 PDF (korea.kr newsId 156464002) has no text layer and was read by eye.
+  - date: 2026-12-30
+    tried: KOSIS statHtml pages for DT_1PL1502, DT_1IN1502, DT_1ES4I002S and DT_1PL2005, and the site search
+    url: https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PL1502
+    outcome: blocked
+    why: >-
+      The first two pages load without figures, which come from scripted requests; the other two give an error.
+      KOSIS has blocked scripts here before (nso-births-kor), so no more requests were made.
+    retry: >-
+      Open KOSIS by hand and download one-person households, and household members by relationship to the head, by
+      sex and age, 2010 and 2015-2025. Or get a KOSIS API key.
+  - date: 2026-12-30
+    tried: South Korea 2025 census 20% sample release (24 November 2026)
+    url: https://mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=8
+    outcome: lacks-it
+    why: >-
+      A keyword search found household types only, with no young people by household type. It counts unmarried
+      cohabiting households, 174 thousand or 0.8% of households in 2025, with no figure for earlier years.
+  - date: 2026-12-30
+    tried: Statistics Korea digital library reports (lib1.kostat.go.kr, 000000009247, 9280, 9319 and 13237)
+    url: https://lib1.kostat.go.kr/
+    outcome: blocked
+    why: Connection timed out. Contents unknown; they came up in searches for one-person households by age.
+    retry: Open in a browser.
+  - date: 2026-12-30
+    tried: Hong Kong census thematic reports on youths, 2016 (B1120104) and 2021 (B1120115), table 7.2 and chart 7.2
+    url: https://www.censtatd.gov.hk/en/data/stat_report/product/B1120115/att/B11201152021XXXXB0100.pdf
+    outcome: partial
+    why: >-
+      15-24 for 2006, 2011 and 2016; 15-34 for 2011, 2016 and 2021. Spouse and children are one category. By sex
+      only for living with parents only, in 2016 (15-24) and 2021 (15-34), so there is no trend by sex.
+  - date: 2026-12-30
+    tried: Hong Kong Legislative Council research note on one-person households, ISSH31/2022
+    url: https://www.legco.gov.hk/research-publications/english/2022issh31-rental-housing-for-one-person-households-in-hong-kong-20221118-e.pdf
+    outcome: partial
+    why: Number living alone at 25-34, 66,751 in 2006 and 54,798 in 2021. Counts only, both sexes, no population. Not used.
+  - date: 2026-12-30
+    tried: Taiwan population and housing census 2010 and 2020, lists of result tables
+    url: https://www.stat.gov.tw/News.aspx?n=2755&sms=11065
+    outcome: lacks-it
+    why: >-
+      Household heads by age (2010 table 70, 2020 table 69) and household types separately; no title gives people
+      by living arrangement and age.
+  - date: 2026-12-30
+    tried: Taiwan census 1% sample file 2020 (SRDA, Academia Sinica)
+    url: https://srda.sinica.edu.tw/
+    outcome: blocked
+    why: The data were not requested, because the archive needs an account. A search summary says it has household type, sex and 5-year age.
+    retry: Register with SRDA, then compute 2010 and 2020 from the person file.
+  - date: 2026-12-30
+    tried: Taiwan DGBAS Survey of Family Income and Expenditure 2020 report
+    url: https://ws.dgbas.gov.tw/001/Upload/463/ebook/ebook_357924/pdf/full.pdf
+    outcome: nothing-found
+    why: Only the opening pages were read. The survey's unit is the household, so people by living arrangement are unlikely.
+  - date: 2026-12-30
+    tried: Taiwan MOHW survey of women aged 15-64, 2019 (table 29) and 2024 (table 4), who they live with
+    url: https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html
+    outcome: partial
+    why: >-
+      Women only, ten-year ages, from 2019. Includes cohabiting partners. Father and mother are separate answers
+      that overlap with partner, so living with parents and no partner can't be worked out. At 25-34, 57.2%
+      (2019) and 58.0% (2024) lived with their mother.
+  - date: 2026-12-30
+    tried: China census 2010 and 2020, table 5-2 (one-person households by age and sex)
+    url: https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/lefte.htm
+    outcome: partial
+    why: >-
+      Living alone only. No title in the contents list gives people by relationship to the head and age. In 2020,
+      5.4 million one-person households are of children under 15 (2.6 million in 2010), so the count looks too high.
+  - date: 2026-12-30
+    tried: One web search for Thailand, Vietnam, Philippines and Indonesia, one-person households by age and sex, census 2010 and 2020
+    outcome: nothing-found
+    why: >-
+      Only papers on one-person households from census samples around 2010 (Demographic Research 32, articles 41
+      and 42). One wording, in English, so not evidence that the offices lack it. India was not searched.
+next:
+  - KOSIS by hand for South Korea by sex and 5-year age.
+  - IPUMS International samples (free registration) for Thailand, Vietnam, the Philippines, Indonesia and India.
+  - National statistics office tables for those five countries, in their own languages.
+  - Japan's Comprehensive Survey of Living Conditions and Labour Force Survey for the years between censuses.
+notes: >-
+  e-Stat search pages list table ids (statInfId) that download without a key. The national files are in the
+  numbered subject groups; the "basic tabulation" group has one file per prefecture.

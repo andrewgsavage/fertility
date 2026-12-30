@@ -1,0 +1,14 @@
+id: casen-microdata
+type: dataset
+title: CASEN household survey, microdata
+publisher: Ministerio de Desarrollo Social, Chile
+url: https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/latam_other.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- CHL
+measurables:
+- share-in-couple
