@@ -1,0 +1,21 @@
+id: injuv-encuesta-juventud
+type: survey
+title: Encuesta Nacional de Juventud, 2012-2025, microdata
+publisher: Instituto Nacional de la Juventud, Chile
+url: https://www.injuv.gob.cl/encuestanacionaldejuventud
+oa: gold
+local:
+- data/SURVEYS/desire-cross-national/chile/
+scripts:
+- analysis/SURVEYS/scripts/no_partner.py
+countries:
+- CHL
+period:
+- 2012
+- 2025
+factors:
+- partnership-formation
+measurables:
+- share-in-couple
+notes: Relationship status at ages 15-29. The wording of the no-partner answer changed in 2022, and the 2015 file has no answer labels.
+accessed: '2026-12-30'

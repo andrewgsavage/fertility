@@ -1,5 +1,5 @@
 """Charts for docs/detail/in-person-socialising.md, wanting-to-marry.md and
-teenagers-going-out-and-dating.md, from fetch_socialising.py, digitise_twenge.py, digitise_dating.py and
+teenagers-going-out-and-dating.md, from fetch_socialising.py, fetch_adult_socialising.py, digitise_twenge.py, digitise_dating.py and
 mtf_yearly_percentages.py. intermediate/twenge_2019_table1.csv holds the means of table 1 of Twenge et al. 2019, typed in
 from the article. intermediate/school_surveys.csv holds percentages typed in from the reports of school surveys outside
 the US (sources in the page's note). intermediate/oecd_2025_friends_by_age.csv holds the values behind figure 4.5,
@@ -19,7 +19,7 @@ import plotly.graph_objects as go
 from mtf_series import mtf
 from plotly.subplots import make_subplots
 
-from common.paths import ANALYSIS, intermediate_dir, outputs_dir
+from common.paths import intermediate_dir, outputs_dir
 from common.plotting import write_html
 from common.smooth import trend_traces
 
@@ -182,33 +182,35 @@ def how_often(by_birth=False):
 
 
 def by_country(d):
-    ft = pd.read_csv(ANALYSIS / "FT" / "outputs" / "ft_birth_rates_everywhere.csv")
-    k = ft[(ft.chart == "socialising") & ft.facet.str.contains("Korea") & (ft.series == "smooth")]
-    k = pd.DataFrame({"country": "South Korea", "measure": "socialising", "age": "15–29", "year": k.year, "value": k.value})
-    d = pd.concat([d, k])
-    panels = [("Canada", "saw_friends", "Canada: % who saw<br>friends that day"),
+    adults = pd.read_csv(OUT / "adult_socialising.csv")
+    d = pd.concat([d[d.country != "Canada"], adults[adults.group == "all"]])
+    panels = [("Canada", "saw_friends", "Canada: % who saw<br>a friend that day"),
+              ("New Zealand", "weekly_friends", "New Zealand: % who see<br>friends weekly"),
               ("Sweden", "weekly_friends", "Sweden: % who see<br>friends weekly"),
               ("Netherlands", "daily_contact", "Netherlands: % in daily<br>contact, any kind"),
               ("Norway", "socialising", "Norway: minutes<br>a day socialising"),
               ("United States", "socialising", "United States: minutes<br>a day socialising"),
-              ("South Korea", "socialising", "South Korea: minutes<br>a day socialising")]
-    fig = make_subplots(2, 3, subplot_titles=[p[2] for p in panels], horizontal_spacing=0.06, vertical_spacing=0.2)
-    names = {"15–24": "15–24 or 16–24", "16–24": "15–24 or 16–24", "15–29": "15–29",
-             "25–34": "25–34", "25–44": "25–44", "25–64": "25–64"}
-    colors = {"15–24 or 16–24": YOUNG, "15–29": "#ff7f0e", "25–34": OLDER, "25–44": "#17becf", "25–64": "#7f7f7f"}
-    seen = set()
-    for i, (c, m, _) in enumerate(panels):
+              ("Japan", "social_life", "Japan: minutes a day<br>on social life"),
+              ("South Korea", "face_to_face", "South Korea: minutes a day<br>socialising face to face")]
+    fig = make_subplots(3, 3, subplot_titles=[p[2] for p in panels], horizontal_spacing=0.07, vertical_spacing=0.12)
+    young, twenties, thirties = "15–24, 16–24 or 20–24", "20–29 or 25–29", "30–39 or 35–44"
+    names = {"15–24": young, "16–24": young, "20–24": young, "20–29": twenties, "25–29": twenties, "25–34": "25–34",
+             "25–44": "25–44", "30–39": thirties, "35–44": thirties}
+    colors = {young: YOUNG, twenties: "#ff7f0e", "25–34": OLDER, "25–44": "#17becf", thirties: "#7b3294"}
+    for n, color in colors.items():
+        fig.add_trace(go.Scatter(x=[None], y=[None], name=n, legendgroup=n, mode="lines+markers", line=dict(color=color)), 1, 1)
+    for i, (c, m, title) in enumerate(panels):
         s = d[(d.country == c) & (d.measure == m) & d.age.isin(names)]
         for age, g in s.groupby("age"):
-            n = names[age]
-            fig.add_trace(go.Scatter(x=g.year, y=g.value.round(1), name=n, legendgroup=n, showlegend=n not in seen,
+            n, g = names[age], g.sort_values("year")
+            fig.add_trace(go.Scatter(x=g.year, y=g.value.round(1), name=age, legendgroup=n, showlegend=False,
                                      mode="lines+markers", marker=dict(size=5), line=dict(color=colors[n], width=2.2)),
                           i // 3 + 1, i % 3 + 1)
-            seen.add(n)
-    style(fig, "Time with friends and socialising, by country and age", 640)
+        top, step = (100, 25) if "%" in title else (160, 40) if c == "Norway" else (60, 15)
+        fig.update_yaxes(range=[0, top], dtick=step, row=i // 3 + 1, col=i % 3 + 1)
+    style(fig, "Time with friends and socialising, by country and age", 900)
+    fig.update_layout(legend=dict(y=-0.06))
     fig.update_xaxes(range=[1968, 2027], dtick=20)
-    fig.update_yaxes(range=[0, 100], row=1)
-    fig.update_yaxes(range=[0, 160], row=2)
     write_html(fig, OUT / "socialising_by_country.html")
 
 

@@ -1,0 +1,71 @@
+id: seeing-friends-to-finding-a-partner
+question: Does time with friends, going out or a larger social network predict adults finding a partner, and did
+  shocks to meeting people reduce partnering? Any country.
+status: partial
+answer: Little direct evidence. No study found that tests how often never-married adults see friends against finding
+  a partner. Among divorced Dutch people social contacts had no effect, and going out helped women but not men.
+factors:
+- partnership-formation
+- smartphones
+countries: all
+pages: [docs/detail/in-person-socialising.md]
+attempts:
+- date: 2026-12-30
+  tried: De Graaf and Kalmijn 2003, repartnering of divorced people, Netherlands (10.1353/sof.2003.0052)
+  outcome: partial
+  why: Results read. Number of social contacts no effect; leisure participation positive for women, negative for
+    men. Divorced people only.
+- date: 2026-12-30
+  tried: Filser and Preetz 2021, German panel (10.1007/s12110-021-09397-6)
+  outcome: partial
+  why: Singles who meet mostly their own sex partner less. Who they meet, not how often.
+- date: 2026-12-30
+  tried: Barzeva et al. 2021, TRAILS, Netherlands, ages 17-29 (10.1007/s10964-021-01469-1)
+  outcome: partial
+  why: Social withdrawal predicts later or no first relationship. A trait, not time use.
+- date: 2026-12-30
+  tried: Krämer et al. 2026, first relationship at 16-29, UK and Germany (10.1037/pspp0000595)
+  url: https://osf.io/preprints/psyarxiv/kvsxz_v2
+  outcome: partial
+  why: Lonelier people partner later, but direction unclear.
+- date: 2026-12-30
+  tried: Rosenfeld 2025, pandemic dating recession, US (10.1177/0192513X251322128)
+  outcome: partial
+  why: Abstract. Single adults 18.9 to 24.3%, before and after, no control group.
+- date: 2026-12-30
+  tried: Cantalini, Ohlsson-Wijk and Andersson 2024, Sweden (10.1007/s10680-024-09703-9)
+  outcome: partial
+  why: Starting to live together at 18-28 stable through the pandemic; restrictions differed from elsewhere.
+- date: 2026-12-30
+  tried: Kuperberg et al. 2026, US college students (10.4054/DemRes.2026.54.37)
+  outcome: partial
+  why: Abstract and sections. Relationship formation flat 2019-24.
+- date: 2026-12-30
+  tried: McClendon 2014, Keenan 2014, Goñi 2022, Kirkebøen NBER w28688, Bellou 2014, Jung and Lusher 2026
+  outcome: partial
+  why: Abstracts only; indirect. Jung and Lusher find no effect of Tinder on US marriage at 21-35 (10.1016/j.econlet.2026.112873).
+- date: 2026-12-30
+  tried: Iwasawa and Mita 2005, workplace meetings and Japanese marriage decline
+  url: https://www.jil.go.jp/institute/zassi/backnumber/2005/01/pdf/016-028.pdf
+  outcome: partial
+  why: Text decoded from a garbled PDF font.
+  retry: Read in a browser before citing.
+- date: 2026-12-30
+  tried: OpenAlex, about 45 queries, Europe PMC, and works citing De Graaf and Kalmijn, McClendon, Krämer and Rosenfeld
+  outcome: nothing-found
+  why: 'No direct test. Wordings: friendship network size, social participation, opportunity structure, social foci,
+    relationship initiation, network embeddedness, going out, repartnering, shyness, extraversion, loneliness.'
+- date: 2026-12-30
+  tried: Effects of nightclub or pub closures, lockdowns and remote work on partnering
+  outcome: nothing-found
+  why: One or two wordings each.
+- date: 2026-12-30
+  tried: Publisher full texts at SAGE, Duke, ScienceDirect, NBER, IZA, Springer
+  outcome: blocked
+  why: HTTP 403 or JavaScript check.
+  retry: Browser; Europe PMC for open papers.
+next:
+- Test it in pairfam, Understanding Society or TRAILS microdata (registration).
+- Eckhard and Stauder 2019; Kislev on friends and wanting a partner in pairfam; reference lists of the papers above.
+notes: Gathered by a subagent; only De Graaf and Kalmijn was reread. See also teen-dating-decline-to-births-novelty
+  and in-person-socialising-trends.

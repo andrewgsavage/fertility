@@ -1,0 +1,120 @@
+id: adult-socialising-east-asia
+question: In-person socialising and dating of adults aged 20-40 by age and sex, about 2010 to latest, in Japan,
+  South Korea, China, Taiwan, Hong Kong and Singapore.
+status: partial
+answer: 'Japan and Korea have trends by age. Japan, social life, minutes a day, 2001, 2011, 2016, 2021: ages 20-24
+  52, 36, 28, 22; 25-29 35, 28, 23, 15; 30-39 23, 17, 17, 9. Korea, face-to-face socialising, 2009, 2019, 2024:
+  ages 20-29 35, 23, 20; 30-39 30, 20, 18. No like-for-like trend in the share dating by age beyond the Japanese
+  National Fertility Survey.'
+factors:
+- partnership-formation
+- smartphones
+countries:
+- JPN
+- KOR
+- CHN
+- TWN
+- HKG
+- SGP
+pages: [docs/detail/in-person-socialising.md]
+sources: [estat-jp-time-use-social-life, kosis-time-use-socialising]
+attempts:
+- date: 2026-12-30
+  tried: Japan Survey on Time Use and Leisure Activities, social life by age and sex, 1976-2021, e-Stat 000032229318;
+    five-year ages in 000032262854 (2021), 000031617830 (2016), 000014895574 (2011), 000001094682 (2006), 000000150245
+    (2001)
+  url: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032229318&fileKind=0
+  outcome: found
+  why: 2021 is Covid-affected. Not checked whether the category counts calls. Git Bash curl fails on the certificate
+    chain; C:/Windows/System32/curl.exe works.
+- date: 2026-12-30
+  tried: Same survey, time with other people (not family, school or work), e-Stat 000001094683 (2006), 000014895575
+    (2011), 000031617846 (2016), 000032262873 (2021)
+  outcome: found
+  why: Closest to time with friends. The 2001 table covers participants only.
+- date: 2026-12-30
+  tried: stat.go.jp shakai kekka pages for 2001, 2006 and 2011
+  outcome: blocked
+  why: HTTP 404.
+  retry: Use the e-Stat tables above.
+- date: 2026-12-30
+  tried: Korean Time Use Survey by ten-year age and sex, 1999-2024, KOSIS DT_1TS202004 (minutes) and DT_1TS202005
+    (share doing it)
+  url: https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1TS202004
+  outcome: found
+  why: 'Opens in a browser without a key. Face-to-face socialising includes family. 1999-2019 recoded to the 2019
+    classification. Not checked: change of survey season between 2009 and 2014.'
+- date: 2026-12-30
+  tried: Korea Social Integration Survey, main way of contacting people, KOSIS DT_417001_0033, 2013-2025
+  outcome: partial
+  why: Noisy and includes work contacts.
+- date: 2026-12-30
+  tried: Korea National Leisure Activity Survey, leisure companion, KOSIS DT_113_STBL_1026899, 2014-2025
+  outcome: unreliable
+  why: Friend or partner at 20-29 doubles from 10.4% (2021) to 20.3% (2022), so probably a break.
+- date: 2026-12-30
+  tried: Korean Youth Life Survey, KOSIS org 170
+  outcome: partial
+  why: Table titles only (outing frequency DT_170002_F016); tables not opened.
+- date: 2026-12-30
+  tried: KIHASA fertility surveys, currently dating by age, 2012, 2018, 2021, 2024
+  outcome: unreliable
+  why: 'As a trend: 2012 leaves out students, 2018 is never-married 20-44, 2021 is people not living with a partner,
+    2024 asks about a spouse or dating partner. Usable as single points.'
+- date: 2026-12-30
+  tried: KIHASA 2015 survey by age, and 2014 Forum article
+  outcome: blocked
+  why: Held 2015 file is an error page; the repository needs JavaScript.
+  retry: Open in a browser.
+- date: 2026-12-30
+  tried: Japan Cabinet Office loneliness survey, meeting family or friends in person, by age and sex, 2021-2025
+  url: https://www.cao.go.jp/kodoku_koritsu/torikumi/zenkokuchousa/r7/pdf/tyosakekka_gaiyo.pdf
+  outcome: partial
+  why: 'Starts in the pandemic. Never meets: men 20-29 17.9% to 11.8%.'
+- date: 2026-12-30
+  tried: Japan Gender White Paper 2022, single people who never had a partner
+  url: https://www.gender.go.jp/about_danjo/whitepaper/r04/zentai/html/honpen/b1_s00_02.html
+  outcome: partial
+  why: 'One wave: men 20-29 39.3%, women 25.2%.'
+- date: 2026-12-30
+  tried: JGSS, meals with friends
+  outcome: partial
+  why: The yearly item exists; no table by age seen.
+  retry: Microdata by application.
+- date: 2026-12-30
+  tried: Singapore Marriage and Parenthood Survey, Annex B, 2012, 2016, 2021
+  outcome: partial
+  why: Singles dating 38, 41, 50%, no age split, and the question lost the word seriously in 2021. No 2025 round
+    found (two searches).
+- date: 2026-12-30
+  tried: China time use surveys 2018 and 2024 press releases
+  outcome: partial
+  why: Not comparable (ages, provinces, calls included in 2024); no age split.
+- date: 2026-12-30
+  tried: Chinese General Social Survey, seeing friends, and share dating in China
+  outcome: nothing-found
+  why: Two searches for CGSS tables and one for dating. Microdata only.
+  retry: 'The user runs any tabulation: a notice of 26 November 2026 bars sending CGSS microdata to external AI
+    services (cgss.ruc.edu.cn/info/1014/1051.htm).'
+- date: 2026-12-30
+  tried: Taiwan PSFD 2020 page, and questionnaires at srda.sinica.edu.tw
+  url: https://survey.sinica.edu.tw/?p=12058&lang=zh
+  outcome: partial
+  why: '2020 only: over a quarter of unmarried 29-43s never had a partner. The questionnaire site did not connect.'
+- date: 2026-12-30
+  tried: Taiwan time use or friends by age
+  outcome: nothing-found
+  why: One search only.
+- date: 2026-12-30
+  tried: Hong Kong PORI dating survey 2024
+  outcome: blocked
+  why: HTTP 404, site rebuilt.
+  retry: Wayback Machine.
+next:
+- Korea time use by marital status, KOSIS DT_1TS202016 and DT_1TS202017.
+- Japan social life by marital status, e-Stat 000007737337 (2006) and 000000150248 (2001).
+- IPSS survey on life and mutual support 2012, 2017, 2022, conversation frequency by age.
+- HKFYG 2011 dating report.
+- Results of the 2026 Japanese time use survey when published.
+notes: Extracts are in data/SURVEYS/socialising-dating-2026-12/ (shared data folder, not in git). Gathered by subagents;
+  the Japanese long table was rechecked against the source, the Korean values were not.

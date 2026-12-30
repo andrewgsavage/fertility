@@ -1,0 +1,19 @@
+id: kosis-time-use-socialising
+type: survey
+title: Korean Time Use Survey, average time by age group and activity, DT_1TS202004
+publisher: Statistics Korea (KOSIS)
+url: https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1TS202004
+oa: gold
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+countries:
+- KOR
+period:
+- 1999
+- 2024
+factors:
+- partnership-formation
+- smartphones
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+notes: Face-to-face socialising and all socialising at 20-29 and 30-39, every five years, copied into analysis/time_use/intermediate/korea_new_zealand_socialising.csv.
+accessed: '2026-12-30'

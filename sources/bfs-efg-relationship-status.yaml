@@ -1,0 +1,19 @@
+id: bfs-efg-relationship-status
+type: survey
+title: Families and Generations Survey, relationship status by age and sex, 2013, 2018 and 2023
+publisher: Federal Statistical Office, Switzerland
+url: https://dam-api.bfs.admin.ch/hub/api/dam/assets/32646267/master
+oa: gold
+scripts:
+- analysis/SURVEYS/scripts/no_partner.py
+countries:
+- CHE
+period:
+- 2013
+- 2023
+factors:
+- partnership-formation
+measurables:
+- share-in-couple
+notes: No partner, partner outside the household, partner in the household. 2018 is asset 10467788; 2013 is figure G3.1 of the 2017 report on families in Switzerland.
+accessed: '2026-12-30'

@@ -11,9 +11,12 @@ period:
 - 2025
 scripts:
 - analysis/SURVEYS/scripts/esp_ita_wanting_children.py
+- analysis/SURVEYS/scripts/no_partner.py
 factors:
 - ideal-family-size
+- partnership-formation
 measurables:
 - fertility-intentions
-notes: Whether childless people want children, desired number and intentions, ages 18-55. Same question in both rounds. Microdata in data/SURVEYS/ine_ef2025. Earlier rounds in 1985 and 1999, not read.
+- share-in-couple
+notes: Whether childless people want children, desired number and intentions, ages 18-55. Same question in both rounds. Microdata in data/SURVEYS/ine_ef2025. Earlier rounds in 1985 and 1999, not read. SITSENTI gives no partner, partner elsewhere or partner at home, for women and men.
 accessed: 2026-12-29

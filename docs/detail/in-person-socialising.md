@@ -449,8 +449,16 @@ Time alone has risen by far more than socialising has fallen. Most of the rise a
 
 :::{tab-item} Chart
 ```{raw} html
-<iframe src="../_static/time_use/socialising_by_country.html" style="width: 100%; height: 660px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/time_use/socialising_by_country.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+:::
+
+:::{tab-item} Canada, with or without a partner
+```{raw} html
+<iframe src="../_static/time_use/canada_friends_by_partner.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+
+Adults without a partner at home used to see friends much more often than those with one. By 2022 the gap had mostly closed, because the share seeing a friend on a given day halved among those without a partner and fell less among the rest.
 :::
 
 :::{tab-item} Data
@@ -458,8 +466,40 @@ Time alone has risen by far more than socialising has fallen. Most of the rise a
 
 | Series | Age | 1986 | 1992 | 1998 | 2005 | 2010 | 2015 | 2022 |
 |---|---|--:|--:|--:|--:|--:|--:|--:|
-| Canada, % who saw friends that day | 15–24 | 72 | 73 | 68 | 62 | 59 | 45 | 41 |
-| Canada, % who saw friends that day | 25–64 | 42 | 40 | 32 | 25 | 25 | 22 | 14 |
+| Canada, % who saw a friend that day | 15–24 | 72 | 73 | 69 | 62 | 59 | 45 | 41 |
+| Canada, % who saw a friend that day | 25–34 | 45 | 44 | 39 | 29 | 31 | 26 | 17 |
+| Canada, % who saw a friend that day | 35–44 | 42 | 38 | 30 | 24 | 24 | 21 | 13 |
+| Canada, no partner at home | 15–24 | 78 | 80 | 73 | 66 | 62 | 47 | 43 |
+| Canada, no partner at home | 25–34 | 60 | 60 | 57 | 43 | 44 | 36 | 21 |
+| Canada, no partner at home | 35–44 | 54 | 50 | 44 | 34 | 33 | 29 | 15 |
+| Canada, living with a partner | 15–24 | 48 | 40 | 33 | 26 | 26 | 25 | – |
+| Canada, living with a partner | 25–34 | 39 | 36 | 29 | 22 | 23 | 19 | 14 |
+| Canada, living with a partner | 35–44 | 40 | 35 | 27 | 21 | 22 | 19 | 12 |
+
+**Japan**
+
+| Series | Age | 1976 | 1986 | 1996 | 2001 | 2006 | 2011 | 2016 | 2021 |
+|---|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| Japan, minutes a day | 20–24 | 41 | 47 | 50 | 52 | 40 | 36 | 28 | 22 |
+| Japan, minutes a day | 25–29 | 30 | 33 | 36 | 35 | 31 | 28 | 23 | 15 |
+| Japan, minutes a day | 30–39 | 27 | 27 | 25 | 23 | 21 | 17 | 17 | 9 |
+
+**South Korea**
+
+| Series | Age | 1999 | 2004 | 2009 | 2014 | 2019 | 2024 |
+|---|---|--:|--:|--:|--:|--:|--:|
+| South Korea, face to face, minutes a day | 20–29 | 42 | 36 | 35 | 28 | 23 | 20 |
+| South Korea, face to face, minutes a day | 30–39 | 41 | 37 | 30 | 26 | 20 | 18 |
+| South Korea, with calls and messages, minutes a day | 20–29 | 53 | 53 | 50 | 47 | 45 | 45 |
+| South Korea, with calls and messages, minutes a day | 30–39 | 49 | 48 | 41 | 38 | 31 | 32 |
+
+**New Zealand**
+
+| Series | Age | 2018 | 2021 | 2023 |
+|---|---|--:|--:|--:|
+| New Zealand, % who see friends weekly | 15–24 | 84 | 80 | 74 |
+| New Zealand, % who see friends weekly | 25–34 | 74 | 71 | 63 |
+| New Zealand, % who see friends weekly | 35–44 | 70 | 64 | 60 |
 
 **Norway**
 
@@ -483,7 +523,7 @@ Time alone has risen by far more than socialising has fallen. Most of the rise a
 
 :::{tab-item} Notes
 ```{note}
-Canada: Statistics Canada [Time Use Survey](https://www150.statcan.gc.ca/n1/daily-quotidien/250617/dq250617d-eng.htm), 1986–2022; the last survey ran from July 2022 to July 2023. Norway: Statistics Norway [table 14320](https://www.ssb.no/en/statbank/table/14320), 1970–2022; the 2022 survey lists social media use as a separate activity. United States: Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/), 2003–2025, socialising and communicating as a main activity, without social events; no 2020 figure. South Korea: Korean Time Use Survey, 1999–2024, as smoothed in the [FT's chart data](../research/ft-birth-rates-everywhere.md). Sweden: Statistics Sweden [living conditions survey](https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__LE__LE0101__LE0101R/LE01012021SR02/), 2008–2020, where the question ends; two-year periods are plotted at their second year. Netherlands: CBS [table 85541NED](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85541NED/table), 2012–2025.
+Canada: Statistics Canada [table 45-10-0110-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510011001) (Time Use Survey), 1986–2022, with 95% intervals; a partner is a husband, wife or common-law partner in the home; the last survey ran from July 2022 to July 2023. Norway: Statistics Norway [table 14320](https://www.ssb.no/en/statbank/table/14320), 1970–2022; the 2022 survey lists social media use as a separate activity. United States: Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/), 2003–2025, socialising and communicating as a main activity, without social events; no 2020 figure. South Korea: Korean Time Use Survey, [KOSIS table DT_1TS202004](https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1TS202004), 1999–2024, minutes averaged over everyone, including family who live elsewhere or in the home; years to 2019 are recoded to the 2019 list of activities. Japan: Statistics Bureau, [Survey on Time Use and Leisure Activities](https://www.e-stat.go.jp/stat-search/files?toukei=00200533), table 7, social life (交際・付き合い) as a main activity, 1976–2021, October diaries. New Zealand: Stats NZ, [Wellbeing statistics](https://www.stats.govt.nz/information-releases/wellbeing-statistics-2023/) (General Social Survey), table 3, face-to-face contact with friends at least once a week, 2018–2023; sampling errors are 3 to 5 points, and the 2021 survey ran only from April to August. Sweden: Statistics Sweden [living conditions survey](https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__LE__LE0101__LE0101R/LE01012021SR02/), 2008–2020, where the question ends; two-year periods are plotted at their second year. Netherlands: CBS [table 85541NED](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85541NED/table), 2012–2025.
 
 The measures differ, so levels can't be compared between countries. The Dutch series counts messages and calls as well as meeting. Surveys from 2020 to 2022 may still reflect the pandemic.
 ```
@@ -491,7 +531,9 @@ The measures differ, so levels can't be compared between countries. The Dutch se
 
 ::::
 
-Among people aged about 15–24, socialising has dropped by roughly a third since 2010 in Canada, Norway and the US. It fell much less in the Netherlands, where the question includes messages, so friendships may partly have moved online. Teenagers [go out and date less](teenagers-going-out-and-dating.md) in some other countries, but not in all.
+Socialising has declined among adults as well as teenagers in most of these countries. Since about 2010 it has fallen by two-fifths or more among people in their late twenties and thirties in Canada, Japan and South Korea. In South Korea most of this came before Covid. In Canada and Japan much of it came between 2015–16 and 2021–22, so part may be an effect of the pandemic.
+
+Some of this contact has moved online. South Koreans in their twenties spend 15 minutes a day less socialising face to face than in 2009, but only 5 minutes less once calls, messages and social networks are included. In the Netherlands, where the question includes messages, there has been little change among adults. Messages may keep friendships going, but they are less likely to introduce people to someone new.
 
 ### Europe
 
@@ -500,6 +542,12 @@ Among people aged about 15–24, socialising has dropped by roughly a third sinc
 :::{tab-item} By country
 ```{raw} html
 <iframe src="../_static/time_use/europe_daily_friends.html" style="width: 100%; height: 1000px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Italy, every year
+```{raw} html
+<iframe src="../_static/time_use/italy_friends.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -551,6 +599,20 @@ Among people aged about 15–24, socialising has dropped by roughly a third sinc
 | Albania | – | – | 31 | – | – | 23 |
 | Turkey | 52 | – | 25 | 39 | – | 16 |
 
+**Italy, % of people**
+
+| Series | Age | 2001 | 2005 | 2010 | 2015 | 2019 | 2021 | 2023 | 2025 |
+|---|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| Every day | 20–24 | 49 | 47 | 43 | 39 | 28 | 16 | 23 | 19 |
+| Every day | 25–34 | 24 | 22 | 21 | 21 | 14 | 8 | 11 | 10 |
+| Every day | 35–44 | 12 | 12 | 11 | 10 | 7 | 4 | 6 | 5 |
+| At least once a week | 20–24 | 93 | 94 | 92 | 91 | 90 | 72 | 87 | 84 |
+| At least once a week | 25–34 | 82 | 81 | 81 | 79 | 75 | 60 | 72 | 70 |
+| At least once a week | 35–44 | 70 | 68 | 66 | 65 | 57 | 44 | 57 | 55 |
+| Went to a disco in the last year | 20–24 | 73 | 74 | 68 | 66 | 59 | 16 | 60 | 59 |
+| Went to a disco in the last year | 25–34 | 52 | 51 | 46 | 44 | 42 | 10 | 39 | 43 |
+| Went to a disco in the last year | 35–44 | 26 | 25 | 23 | 22 | 21 | 4 | 21 | 23 |
+
 **How often people meet friends, average of 21 European OECD countries (%)**
 
 | Age | Every day: 2006 | 2015 | 2022 | Every week: 2015 | 2022 | Never: 2015 | 2022 |
@@ -565,6 +627,10 @@ Among people aged about 15–24, socialising has dropped by roughly a third sinc
 ```{note}
 EU Statistics on Income and Living Conditions: Eurostat [hlth_ds020](https://ec.europa.eu/eurostat/databrowser/view/hlth_ds020/default/table) (2006) and [ilc_scp09](https://ec.europa.eu/eurostat/databrowser/view/ilc_scp09/default/table) (2015, 2022), share getting together with friends every day in a usual year. The 2006 figures cover people without an activity limitation, which slightly raises them against later years. Averages quoted are unweighted, over the 25 countries with all three years. Albania and Turkey have no 2015 figure and are in the table only.
 
+Italy, every year: Istat, [Aspects of Daily Life](https://esploradati.istat.it/databrowser/) survey, meeting friends in spare time and going to discos and dance halls, 2001–2025, with no survey in 2004. At least once a week adds up every day, more than once a week and once a week. Levels are lower than in the European survey, which asks a different question.
+
+Nineteen countries: [European Social Survey](https://www.europeansocialsurvey.org/), rounds 5 (2010) and 11 (2023), meeting friends, relatives or colleagues socially at least once a week, from the [Atlas of Social Attitudes](https://www.atlasofsocialattitudes.eu/). The average is unweighted, over the countries in rounds 5, 9 and 11.
+
 Estonia's jump in 2022 (9% to 37% at 25–34) is too large to be believable and is probably a change in coding or method. The 2022 survey followed the pandemic.
 
 OECD average: OECD, [Social Connections and Loneliness in OECD Countries](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=141) (2025), figure 4.5, panel A, p. 139 ([data](https://stat.link/6enya2)), from the same survey. The 2006 figure is from the text on the same page, which gives it for ages 16–24 only. The 21 countries are Austria, Belgium, Czechia, Denmark, Estonia, Finland, France, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, the Netherlands, Norway, Poland, Portugal, Slovakia, Slovenia and Spain. All changes in daily meeting from 2015 to 2022 are statistically significant.
@@ -575,9 +641,13 @@ OECD average: OECD, [Social Connections and Loneliness in OECD Countries](https:
 
 Daily meeting has fallen in almost every European country. The OECD calls the fall at 16–24 ["the steepest drop observed across all age groups"](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=140) (p. 138), but that is true only in percentage points. Relative to where each group started, older ages fell at least as much, so this is not only a change among the young.
 
+Italy has yearly figures, which show when this happened. The share of 25–34-year-olds who see friends every day has halved since 2010, and almost two-thirds of the fall came before Covid. Going to discos recovered after the pandemic, but daily meeting did not.
+
+People are meeting less often more than they are losing touch. At 25–34 the share of Italians who see friends at least weekly fell from 81% to 70%. Across 19 European countries, the share of 25–44-year-olds who meet people socially every week slipped only from 65% to 62%.
+
 ## Did phones cause it?
 
-American teenagers started meeting less when smartphones spread. However, socialising was falling long before then in Norway and Canada, and [time alone](https://doi.org/10.1007/s11205-020-02304-z) was rising in Finland. Studies comparing places or people with more and less access disagree:
+American teenagers started meeting less when smartphones spread. However, socialising was falling long before then in Norway, Canada, Japan and South Korea, and [time alone](https://doi.org/10.1007/s11205-020-02304-z) was rising in Finland. Studies comparing places or people with more and less access disagree:
 
 - **For:** where fibre internet spread in Spain, [more teenage girls](https://doi.org/10.1016/j.jhealeco.2025.103014) said they often preferred going online to time with family and friends. There was no clear effect for boys.
 - **For:** where broadband spread faster in Norway, [13–16-year-olds met friends less often](https://papers.ssrn.com/abstract=6676839). In US counties it lowered teen births, with no response at 25–34.
@@ -593,6 +663,8 @@ Spain: Arenas-Arroyo and colleagues, read in the [2022 working paper](https://do
 ## What it means for couples and births
 
 Generations that dated less as teenagers live with a partner about as often in their early twenties, but more of them appear to have no partner at all. Births fell mostly among women not living with a partner. [Teenage dating, couples and births](teenage-dating-couples-and-births.md) has the charts and evidence.
+
+Adults without a partner now see friends much less, and in several countries [more adults have no partner](no-partner.md). However, no study was found that tests whether never-married adults who see friends less are less likely to find a partner. Among [divorced people in the Netherlands](https://doi.org/10.1353/sof.2003.0052) the number of social contacts made no difference, while going out more helped women but not men. The link from less socialising to fewer couples is therefore plausible but untested.
 
 ## Monitoring the Future studies
 
