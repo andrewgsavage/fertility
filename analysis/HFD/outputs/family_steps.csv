@@ -13,6 +13,14 @@ Wants to marry,30–34,steady,Japan: steady
 Wants to marry,35–39,steady,Japan: steady
 Wants children,Under 25,fell,United States: fell; Hong Kong: fell
 Wants children,25–29,mixed,United States: fell; Hong Kong: steady
+Sees friends,Under 25,fell,"United States: fell; Canada: fell; Japan: fell; South Korea: fell; Italy: fell; Norway: fell; Sweden: fell; Europe, median of 24 countries: fell"
+Sees friends,25–29,fell,"United States: fell; Canada: fell; Japan: fell; South Korea: fell; Italy: fell; Norway: fell; Sweden: fell; Europe, median of 24 countries: fell"
+Sees friends,30–34,fell,"United States: fell; Canada: fell; Japan: fell; South Korea: fell; Italy: fell; Norway: fell; Sweden: fell; Europe, median of 24 countries: fell"
+Sees friends,35–39,fell,United States: fell; Canada: fell; Japan: fell; South Korea: fell; Italy: fell; Norway: fell
+Education,Under 25,rose,United States: rose; Denmark: rose; Finland: rose; Norway: rose; Europe (median): rose
+Education,25–29,rose,United States: rose; Denmark: rose; Finland: steady; Norway: rose; China: rose; Japan: rose; Europe (median): rose
+Education,30–34,mixed,United States: rose; Denmark: rose; Finland: fell; Norway: rose; China: rose; Japan: steady; Europe (median): rose
+Education,35–39,rose,United States: rose; Denmark: rose; Finland: steady; Norway: rose; China: rose; Japan: rose; Europe (median): rose
 In a couple,Under 25,fell,Denmark: fell; Finland: fell; Netherlands: fell
 In a couple,25–29,fell,Denmark: fell; Finland: fell; Netherlands: fell
 In a couple,30–34,fell,Denmark: fell; Finland: fell; Netherlands: fell

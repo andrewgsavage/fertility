@@ -4,7 +4,8 @@ An arrow is drawn only where there is data, coloured by whether the change since
 raise them (blue), and labelled with its direction. A place counts as fallen or
 risen if its ratio (value now / value around 2010) is more than 5% from 1. The arrow takes that direction if more than half
 the places moved that way and none the other way. It is steady if more than half are within 5% and the rest do not move in
-opposite directions, and mixed otherwise.
+opposite directions, and mixed otherwise. Dashed arrows, drawn at every age, are
+influences on forming a couple, not steps.
 
 Inputs: analysis/HFD/outputs/family_transitions_boxes.csv (family_transition_boxes.py), analysis/ACS/outputs/acs_births_by_union.csv.
 Outputs: analysis/HFD/outputs/family_steps.html, family_steps.csv.
@@ -18,6 +19,7 @@ OUT = outputs_dir("HFD")
 AGES = ["Under 25", "25–29", "30–34", "35–39"]
 YOUNG = {"<25", "18–24", "20–24"}  # the youngest band differs between sources
 COLORS = {"fewer": "#d9703c", "more": "#4a90c8", "steady": "#8a8a8a", "mixed": "#8a7fd0"}
+UNCLEAR = {"Education"}  # steps whose effect on births differs between countries
 MORE_IS_FEWER = {"Wants no children"}  # steps where a rise acts to reduce births
 # step: diagram and measure in the boxes file, rows left out, path, label x and y, label anchor
 STEPS = {
@@ -25,11 +27,14 @@ STEPS = {
     "Dates": ("school_to_couple", "Dating", [], "M257,60 V126", 267, 98, "start"),
     "Wants to marry": ("school_to_couple", "Desire to marry", [], "M422,60 V126", 432, 98, "start"),
     "Wants children": ("school_to_birth", "Desire for children", [], "M587,60 V126", 597, 98, "start"),
-    "In a couple": ("couple", "Share of women in a couple", ["Median"], "M120,345 H206", 163, 336, "middle"),
-    "First birth, in a couple": ("first_birth", "% with a child ÷ % in a couple", ["Median"], "M345,345 H446", 385, 336, "middle"),
-    "Birth outside a couple": (None, None, [], "M75,318 C75,222 495,222 495,314", 285, 238, "middle"),
-    "Second birth": ("birth_rates", "Second-birth rate", [], "M540,345 H581", 560, 336, "middle"),
-    "Wants no children": ("childless_desires", "Want no children", [], "M217,405 V451", 227, 433, "start"),
+    "Sees friends": ("socialising", "Time with friends or socialising", ["United States, no partner", "Canada, no partner"],
+                     "M100,393 H151", 124, 384, "middle"),
+    "Education": ("education", "High education", [], "M100,443 H151", 124, 434, "middle"),
+    "In a couple": ("couple", "Share of women in a couple", ["Median"], "M100,345 H286", 192, 336, "middle"),
+    "First birth, in a couple": ("first_birth", "% with a child ÷ % in a couple", ["Median"], "M415,345 H474", 449, 336, "middle"),
+    "Birth outside a couple": (None, None, [], "M65,318 C65,222 523,222 523,314", 294, 238, "middle"),
+    "Second birth": ("birth_rates", "Second-birth rate", [], "M568,345 H601", 585, 336, "middle"),
+    "Wants no children": ("childless_desires", "Want no children", [], "M220,495 V541", 230, 522, "start"),
 }
 
 
@@ -41,6 +46,8 @@ def effect(step, change):
     """What the change does to births: a key of COLORS."""
     if change not in ("fell", "rose"):
         return change
+    if step in UNCLEAR:
+        return "mixed"
     return "fewer" if (change == "rose") == (step in MORE_IS_FEWER) else "more"
 
 
@@ -81,31 +88,37 @@ def changes():
 
 
 def box(x, y, w, h, title, sub=None, href=None):
+    """Outline and text in the page's text colour, set here because currentColor is the link colour inside a link."""
+    ink = "var(--color-foreground-primary)"
     out = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="var(--color-background-primary)" '
-           'stroke="currentColor" stroke-width="1.5"/>')
-    ink = "var(--color-link)" if href else "currentColor"
+           f'stroke="{ink}" stroke-width="1.5"/>')
     out += f'<text x="{x + w / 2:g}" y="{y + h / 2 + (-3 if sub else 5):g}" font-size="14" text-anchor="middle" fill="{ink}">{title}</text>'
     if sub:
-        out += f'<text x="{x + w / 2:g}" y="{y + h / 2 + 14:g}" font-size="12" text-anchor="middle" fill="currentColor">{sub}</text>'
+        out += f'<text x="{x + w / 2:g}" y="{y + h / 2 + 14:g}" font-size="12" text-anchor="middle" fill="{ink}">{sub}</text>'
     return f'<a href="{href}">{out}</a>\n' if href else out + "\n"
 
 
 def drawing(i, age, d):
     said = ", ".join(f"{r.step}: {r.change}" for r in d.itertuples())
-    out = (f'<svg viewBox="0 0 680 500" role="img" aria-label="Women now aged {age.lower()}. {said}" style="width: 100%; '
+    out = (f'<svg viewBox="0 0 680 585" role="img" aria-label="Women now aged {age.lower()}. {said}" style="width: 100%; '
            'max-width: 760px; display: block; margin: 0.5em auto; color: var(--color-foreground-primary);">\n<defs>\n')
-    for k, c in COLORS.items():
+    for k, c in {**COLORS, "may": "currentColor"}.items():
         out += (f'<marker id="steps-{i}-{k}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" '
                 f'orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="{c}"/></marker>\n')
-    out += '</defs>\n<g fill="currentColor" font-size="12"><text x="20" y="14">When they were at school</text>'
-    out += '<text x="20" y="208">As adults</text><text x="412" y="398" text-anchor="end">No children yet</text></g>\n'
-    out += '<rect x="15" y="285" width="405" height="120" rx="6" fill="none" stroke="currentColor" stroke-dasharray="5 4"/>\n'
+    out += '</defs>\n<g fill="currentColor" font-size="12"><text x="15" y="15" font-size="17" font-weight="bold">When they were at school</text>'
+    out += '<text x="15" y="212" font-size="17" font-weight="bold">As adults</text><text x="415" y="487" text-anchor="end">No children yet</text></g>\n'
+    out += '<rect x="15" y="285" width="410" height="210" rx="6" fill="none" stroke="currentColor" stroke-dasharray="5 4"/>\n'
     out += box(20, 24, 640, 36, "School pupil", href="school.html")
     for x, t in ((20, "Goes out"), (185, "Dates"), (350, "Wants to marry"), (515, "Wants children")):
         out += box(x, 130, 145, 44, t)
-    out += box(30, 318, 90, 54, "Single") + box(210, 318, 135, 54, "In a couple", "married or cohabiting", "couples.html")
-    out += box(450, 318, 90, 54, "First birth", href="births.html") + box(585, 318, 80, 54, "Second")
-    out += box(122, 455, 190, 40, "Wants no children", href="childless.html")
+    out += box(30, 318, 70, 150, "Single") + box(290, 318, 125, 150, "In a couple", "married or cohabiting", "couples.html")
+    out += box(478, 318, 90, 54, "First birth", href="births.html") + box(605, 318, 65, 54, "Second")
+    out += box(155, 375, 95, 36, "Sees friends", href="socialising.html")
+    out += box(155, 425, 95, 36, "Education", href="education.html")
+    out += box(140, 545, 160, 36, "Wants no children", href="childless.html")
+    for y in (393, 443):
+        out += (f'<path d="M250,{y} H286" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4" '
+                f'marker-end="url(#steps-{i}-may)"/>\n')
     for r in d.itertuples():
         path, x, y, anchor = STEPS[r.step][3:]
         on_births = effect(r.step, r.change)
@@ -122,9 +135,9 @@ def main():
     for i, age in enumerate(AGES):
         html += (f'<input type="radio" name="steps-age" id="steps-age-{i}"{" checked" if i == 0 else ""}>'
                  f'<label for="steps-age-{i}">{age}</label>\n')
-    key = {"fewer": "Acts to reduce births", "more": "Acts to raise births", "steady": "Steady", "mixed": "Mixed"}
+    key = {"fewer": "Acts to reduce births", "more": "Acts to raise births", "steady": "Steady", "mixed": "Mixed or unclear"}
     html += '<div class="key">' + "".join(f'<span><i style="background: {COLORS[k]}"></i>{t}</span>' for k, t in key.items())
-    html += "<span>No arrow: no data</span></div>\n"
+    html += "<span>Dashed: may affect the step</span><span>No arrow: no data</span></div>\n"
     for i, age in enumerate(AGES):
         html += f'<div class="age age-{i}">\n{drawing(i, age, d[d.age == age])}</div>\n'
     (OUT / "family_steps.html").write_text(html + "</div>\n", encoding="utf-8", newline="\n")
