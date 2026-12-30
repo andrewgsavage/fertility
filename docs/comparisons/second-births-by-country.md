@@ -55,6 +55,29 @@ First- and second-birth rates: [Human Fertility Database](https://www.humanferti
 
 ::::
 
+:::{dropdown} Second-birth rates by country
+| Country (latest year) | First-birth rate | Second-birth rate | Second, 25–29 | Second, 30–34 | Second, 35–39 |
+|---|--:|--:|--:|--:|--:|
+| S Korea (2024) | 0.43 | 0.71 | 0.65 | 0.63 | 1.02 |
+| Finland (2024) | 0.59 | 0.82 | 0.81 | 0.78 | 0.89 |
+| Sweden (2024) | 0.63 | 0.90 | 0.96 | 0.88 | 0.84 |
+| Canada (2023) | 0.67 | 0.94 | 0.89 | 0.91 | 1.07 |
+| Netherlands (2023) | 0.74 | 0.95 | 0.96 | 0.91 | 1.00 |
+| Denmark (2025) | 0.67 | 0.98 | 1.00 | 0.95 | 1.01 |
+| Spain (2023) | 0.71 | 1.00 | 1.12 | 0.92 | 0.99 |
+| Japan (2024) | 0.78 | 1.00 | 0.90 | 1.00 | 1.17 |
+| US (2024) | 0.61 | 1.05 | 1.08 | 1.04 | 1.16 |
+| Hungary (2020) | 0.99 | 1.32 | 1.22 | 1.32 | 1.60 |
+| Russia (2018) | 0.82 | 1.40 | 1.34 | 1.34 | 1.51 |
+| **Median, 26 countries** | **0.75** | **1.02** | **1.04** | **1.01** | **1.16** |
+
+```{note}
+[Human Fertility Database](https://www.humanfertility.org/) conditional fertility rates (`mi`) and exposures by parity (`exposRRpa`). Each value is the mean rate over the latest three years ÷ the 2009–2011 mean, at ages 15–39 unless stated, standardised to the 2009–2011 age distribution of childless women (first births) or one-child mothers (second births). 26 countries with 2009–2011 data and a latest year of 2018 or later. The UK is not included.
+
+Of 26 countries, the first-birth rate fell by more than 5% in 24. The second-birth rate fell by more than 5% in 5 (clearly in South Korea, Finland, Chile and Sweden), was within 5% in 9 and rose by more than 5% in 12 (by about 20% or more in Russia, Hungary, Belarus, Bulgaria, Lithuania, Slovenia and Portugal). Median second-birth rate at 35–39: 1.16. HFD has no rates by time since first birth.
+```
+:::
+
 ## What it shows
 
 First-birth rates fell in almost all countries, most in the early 20s, while the typical second-birth rate rose at every age under 35. This difference is new, as in 2005–2010 both rates followed the same trend at 30 and over.

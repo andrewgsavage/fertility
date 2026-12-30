@@ -1,8 +1,9 @@
-"""Block diagrams with a box per age on docs/background/family-transitions.md, drawn as SVG.
+"""Block diagrams with a box per age on docs/steps/, drawn as SVG.
 
 Each box is a value for people of an age now ÷ the value for people of that age around 2010.
 
 couple            % of women in a couple, latest three years ÷ 2009-2011 (Denmark, Finland, Netherlands)
+marriage_rates    marriage rate of women, latest three years ÷ 2009-2011; no median, as each country's rate is defined differently
 first_birth       % with a child ÷ % in a couple, latest three years common to both sources ÷ 2009-2011
 couple_births     births per woman in a couple, 2022-2024 ÷ 2009-2011 (US, England and Wales)
 birth_rates       first- and second-birth rates, latest three years ÷ 2009-2011, standardised within the age band
@@ -21,14 +22,15 @@ wanting no children, interpolated).
 Hovering over a box shows the figures it was calculated from. Diagrams with several rows open on one row, the overview
 (a median, all women or the United States), and a checkbox shows the rest (docs/_static/diagram-rows.css).
 
-Inputs: data_dir("HFD")/HFD (mi.txt, exposRRpa.txt); analysis/NSO/outputs/coupling_nso.csv;
+Inputs: data_dir("HFD")/HFD (mi.txt, exposRRpa.txt); analysis/NSO/outputs/coupling_nso.csv and marriage_rates_by_age.csv;
 analysis/ACS/outputs/birth_rate_ratio_by_education_us.csv and acs_births_by_union.csv;
 analysis/ONS/outputs/births_by_union_ew.csv; analysis/time_use/intermediate (school_surveys.csv,
 mtf_yearly_breakdowns.csv and the files mtf_series.py joins); analysis/time_use/outputs/socialising.csv;
 research/data (survey_jnfs_marriage_intention.csv, survey_enadid_ideal_none.csv, survey_nsfg_intend_none.csv,
 survey_census_wanting_children.csv, survey_peru_ideal_children.csv).
 Outputs: analysis/HFD/outputs/family_transitions_birth_rates.svg, family_transitions_couple_births.svg,
-family_transitions_childless_desires.svg and family_transitions_<name>.html for the others, which the page includes, and family_transitions_boxes.csv.
+family_transitions_marriage_rates.svg,
+family_transitions_childless_desires.svg and family_transitions_<name>.html for the others, which the pages include, and family_transitions_boxes.csv.
 """
 
 import sys
@@ -53,6 +55,7 @@ RATE = {"<25": (15, 24), "25–29": (25, 29), "30–34": (30, 34), "35–39": (3
 SCHOOL = {"20–24": (20, 24), "25–29": (25, 29), "30–34": (30, 34), "35–39": (35, 39)}
 EDUCATION = {f"{a}–{a + 4}": f"{a}-{a + 4}" for a in range(20, 45, 5)}
 CHILDLESS = {"20–24": (20, 24), "25–29": (25, 29), "30–34": (30, 34)}
+MARRIAGE = "Marriage rate of women"
 NONE, OPEN, FIRST = "Want no children", "Do not rule them out", "First-birth rate"
 LAST_FIRST_YEAR = 2018  # a country's rates must run to at least this year
 # Hong Kong girls, Form 3 and above, % planning to marry (with or without children), % planning to marry and have
@@ -112,6 +115,21 @@ def register_ratios(e):
             lines.append(f"{per[0]:.3f} ÷ {per[1]:.3f} = {per[0] / per[1]:.2f}")
             ratio[country].append(Box(per[0] / per[1], "\n".join(lines)))
     return couple, ratio
+
+
+def marriage_rate_ratios():
+    """{country: [Box per SCHOOL band]}."""
+    d = pd.read_csv(outputs_dir("NSO") / "marriage_rates_by_age.csv")
+    out = {}
+    for (country, per), g in d.groupby(["country", "per"], sort=False):
+        t = g.pivot(index="year", columns="age", values="rate")
+        late = sorted(t.index)[-3:]
+        out[country] = []
+        for name in SCHOOL:
+            new, old = t.loc[late, name].mean(), t.loc[BASE, name].mean()
+            out[country].append(Box(new / old, f"{country}, marriages a year per 1,000 {per} aged {name}\n{span(late)}: "
+                                               f"{new:.1f}\n{span(BASE)}: {old:.1f}\n{new:.1f} ÷ {old:.1f} = {new / old:.2f}"))
+    return out
 
 
 def birth_rate_ratios(e):
@@ -378,8 +396,11 @@ def school_rows():
 
 # ---------- drawing ----------
 
-def color(v):
-    """Box colour of a ratio as printed: orange below 1, grey within 5%, blue above."""
+def color(v, more_is_fewer=False):
+    """Box colour of a ratio as printed: orange if the change acts to reduce births, blue if it acts to raise them, grey
+    within 5%. more_is_fewer: a rise in the measure reduces births (wanting no children)."""
+    if more_is_fewer and not .94 < v <= 1.05:
+        v = min(1 / v, .94) if v > 1 else max(1 / v, 1.06)
     for limit, c in ((.60, "#e08a5b"), (.80, "#efb595"), (.90, "#f8dfd0"), (.94, "#fbece3"), (1.05, "#ececec"),
                      (1.24, "#b5d2ea")):
         if v <= limit:
@@ -419,7 +440,7 @@ def dashes(*lines):
             + "".join(f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}"/>\n' for a, b, c, d in lines) + "</g>\n")
 
 
-def cells(x, y, w, h, boxes, size=13):
+def cells(x, y, w, h, boxes, size=13, more_is_fewer=False):
     """A row of boxes; None is an age with no early enough survey (dashed outline)."""
     out = ""
     for i, b in enumerate(boxes):
@@ -430,7 +451,7 @@ def cells(x, y, w, h, boxes, size=13):
             tip, text, ink = "", "–", "currentColor"
         else:
             v = round(b.ratio, 2)
-            rect = f'<rect x="{xx}" y="{y}" width="{w}" height="{h}" fill="{color(v)}" stroke="#ffffff" stroke-width="1.5"/>'
+            rect = f'<rect x="{xx}" y="{y}" width="{w}" height="{h}" fill="{color(v, more_is_fewer)}" stroke="#ffffff" stroke-width="1.5"/>'
             tip, text, ink = f"<title>{esc(b.detail)}</title>", f"{v:.2f}", "#1a1a1a"
         out += (f'<g>{tip}{rect}<text x="{mid:g}" y="{y + h / 2 + 5:g}" font-size="{size}" text-anchor="middle" '
                 f'fill="{ink}">{text}</text></g>\n')
@@ -469,7 +490,7 @@ def rows_diagram(name, start, end, groups, ages, rows, captions, label, *, left,
         body += texts([(label_x, row)], y + 20, **LABEL) + "\n"
         for x, g in zip(left, groups):
             if g in by_group:
-                body += cells(x, y, width, 30, by_group[g])
+                body += cells(x, y, width, 30, by_group[g], more_is_fewer=g == NONE)
                 said.append(f"{row}{', ' + g.lower() if len(groups) > 1 else ''}: {spoken(ages, by_group[g])}")
     y = 166 + 30 * len(rows) + 20
     for i, c in enumerate(captions):
@@ -493,7 +514,7 @@ def rates_diagram(name, rates, n):
         body += texts([(x + 120, title)], 126, **HEAD) + "\n"
         body += texts([(x + 60 * i + 30, a) for i, a in enumerate(RATE)], 150, **SMALL) + "\n"
         body += cells(x, 158, 60, 46, values, 14)
-    body += legend(240, [(205, "#e08a5b", "below 2009–11"), (335, "#ececec", "within 5%"), (435, "#b5d2ea", "above 2009–11")])
+    body += legend(240, [(205, "#e08a5b", "reduces births"), (335, "#ececec", "within 5%"), (435, "#b5d2ea", "raises births")])
     body += texts([(380, f"Median across {n} countries; 1.00 = 2009–11 rate at that age")], 282, **SMALL) + "\n"
     said = ". ".join(f"{t}: {spoken(RATE, v)}" for t, v in rates.items())
     return svg(name, 300, "Block diagram from childless women to first birth to second birth. Under each arrow, the "
@@ -545,8 +566,8 @@ def education_diagram(name, rates):
         y = 158 + 34 * r + 6 * total
         body += texts([(282, ed.replace("'", "’"))], y + 22, **LABEL, **({"font_weight": "bold"} if total else {})) + "\n"
         body += cells(290, y, 64, 34, values, 14)
-    body += legend(358, [(150, "#e08a5b", "below 2008–12"), (285, "#ececec", "within 5%"), (385, "#b5d2ea", "above"),
-                         (460, "#7fb0db", "25%+ above 2008–12")])
+    body += legend(358, [(150, "#e08a5b", "reduces births"), (285, "#ececec", "within 5%"), (385, "#b5d2ea", "raises"),
+                         (460, "#7fb0db", "raises by 25% or more")])
     body += texts([(380, "American Community Survey, 2022 and 2024 ÷ 2008–12; 1.00 = 2008–12 rate at that age")], 400,
                   **SMALL) + "\n"
     said = "; ".join(f"{ed}: {spoken(EDUCATION, v)}" for ed, v in rates.items())
@@ -557,6 +578,7 @@ def education_diagram(name, rates):
 def main():
     e = exposures()
     couple, ratio = register_ratios(e)
+    marriages = {c: {MARRIAGE: v} for c, v in marriage_rate_ratios().items()}
     rates, n = birth_rate_ratios(e)
     couple_births = couple_birth_ratios()
     education = education_ratios()
@@ -604,7 +626,7 @@ def main():
         return rows_diagram(
             name, ["Childless student", "at school"], ["First birth"], [desire, none], list(SCHOOL), rows,
             [f"Girls, by age in {NOW}, from answers given {asked}",
-             "1.00 = girls asked in 2010–12, now aged about 28–32; orange is a fall, blue a rise"],
+             "1.00 = girls asked in 2010–12, now aged about 28–32; orange acts to reduce births, blue to raise them"],
             f"Block diagram from childless student to first birth, with boxes by age in {NOW} for desire for children and "
             "wanting no children at school age, relative to girls in 2010 to 2012.",
             left=[190, 460], width=60, label_x=180, mid=445, small=True)
@@ -614,13 +636,18 @@ def main():
         "childless_desires": rows_diagram(
             "childless_desires", ["Childless", "woman"], ["First birth"], [NONE, OPEN, FIRST], list(CHILDLESS), childless,
             ["United States: 2017–19 ÷ 2006–10. Austria: 2021 ÷ 2012. Mexico: 2023 ÷ 2009. Peru: 2024 ÷ 2010",
-             "1.00 = earlier value at that age; orange is a fall, blue a rise"],
+             "1.00 = earlier value at that age; orange acts to reduce births, blue to raise them"],
             "Block diagram from childless woman to first birth, with the shares of childless women who want no children and who do "
             "not rule them out, and the first-birth rate, relative to about 2009, by age.",
             left=[128, 346, 564], width=60, label_x=120, mid=436),
         "couple": with_overview(
             "couple", couple_diagram("couple_overview", median_couple, registers),
             couple_diagram("couple", {c: {in_couple: v} for c, v in couple.items()}, ""), "Show all countries"),
+        "marriage_rates": rows_diagram(
+            "marriage_rates", ["Unmarried", "single or cohabiting"], ["Married"], [MARRIAGE], list(SCHOOL), marriages,
+            ["1.00 = 2009–11 rate at that age; orange acts to reduce births, blue to raise them"],
+            "Block diagram from unmarried to married, with the marriage rate of women relative to 2009 to 2011 by age.",
+            small=True, **adult),
         "first_birth": with_overview(
             "first_birth", first_birth_diagram("first_birth_overview", median_ratio, registers),
             first_birth_diagram("first_birth", {c: {per_couple: v} for c, v in ratio.items()}, ""), "Show all countries"),
@@ -654,6 +681,7 @@ def main():
             for c, v in couple_births.items() for a, b in zip(SCHOOL if len(v) == len(SCHOOL) else ["15–29", "30–34", "35–39"], v)]
     for name, ages, table in (
             ("couple", ADULT, {**{c: {in_couple: v} for c, v in couple.items()}, **median_couple}),
+            ("marriage_rates", SCHOOL, marriages),
             ("first_birth", ADULT, {**{c: {per_couple: v} for c, v in ratio.items()}, **median_ratio}),
             ("birth_rates", RATE, {f"Median, {n} countries": rates}),
             ("us_education", EDUCATION, {ed: {"Birth rate": v} for ed, v in education.items()}),
