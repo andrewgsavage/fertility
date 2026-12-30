@@ -1,0 +1,138 @@
+id: living-arrangements-south-east-europe
+question: >-
+  Share of all men and of all women aged about 18-39 living with a partner, with parents, alone or
+  otherwise, by narrow age and year from before 2010, for Italy, Spain, Portugal, Greece, Cyprus,
+  Malta, Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia, Bulgaria, Romania and Türkiye, from
+  national sources.
+status: partial
+answer: >-
+  All four categories for Italy (Istat Labour Force Survey, 25-34, 2004-2025), Spain (INE labour force
+  microdata, five-year ages, 2005-2026) and Slovenia (register-based census, 2011, 2015, 2018, 2021),
+  in analysis/NSO/outputs/living_arrangements_south_east_europe.csv. Nothing annual was found for the
+  others; their 2001, 2011 and 2021 census shares are in living-arrangements-eurostat-census.yaml.
+countries: [ITA, ESP, PRT, GRC, CYP, MLT, POL, CZE, SVK, HUN, SVN, HRV, BGR, ROU, TUR]
+pages: [docs/detail/living-arrangements.md]
+attempts:
+  - date: 2026-12-30
+    tried: Istat IstatData 723_1208 and 723_1040, persons by role in household, sex and age (Labour Force Survey)
+    url: https://esploradati.istat.it/SDMXWS/rest/data/IT1,723_1040,1.0/all
+    outcome: found
+    why: >-
+      Counts of employed, unemployed and inactive by role (partner without children, parent in couple,
+      child, single, lone parent, other). 25-34 is the youngest band. 2004-2020 on the old regulation,
+      2021-2025 on the new. The full 723_1208 download times out; ask for one age band. The certificate
+      chain needs the operating system's root store (system curl or Python), as Git's bundle lacks it.
+  - date: 2026-12-30
+    tried: Istat 83_63_DF_DCCV_AVQ_PERSONE_120, young people living in the family (Aspetti della vita quotidiana)
+    url: https://esploradati.istat.it/SDMXWS/rest/data/IT1,83_63_DF_DCCV_AVQ_PERSONE_120,1.0/all
+    outcome: partial
+    why: Never-married people living with a parent only, 1993-2025, 18-34, 20-24, 25-29 and 30-34 by sex.
+  - date: 2026-12-30
+    tried: Istat Aspetti della vita quotidiana public-use microdata, 2013-2024
+    url: https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+    outcome: partial
+    why: >-
+      Not downloaded. Has relationship, family nucleus type and age, so 18-24, 20-24, 25-29 and 30-34
+      could be split into the four categories, but starts in 2013. The page's script still holds text
+      saying the user must accept terms and log in first, though the Download link shows neither.
+    retry: The user confirms the terms and downloads the yearly files by hand.
+  - date: 2026-12-30
+    tried: INE Spain, Encuesta de Población Activa quarterly microdata
+    url: https://www.ine.es/ftp/microdatos/epa/datos_2t10.zip
+    outcome: found
+    why: >-
+      Open zip per quarter from 2005, with the person numbers of partner, father and mother. Five-year
+      ages only. File names are datos_<quarter>t<yy>.zip. Second and fourth quarters used.
+  - date: 2026-12-30
+    tried: INE Spain, Encuesta Continua de Hogares, table 01003 (living as a couple by sex and age)
+    url: https://www.ine.es/jaxi/Tabla.htm?path=/t20/p274/serie/def/p04/l0/&file=01003.px&L=0
+    outcome: partial
+    why: 2014-2020 and couples only. Used to check the labour force microdata, which are 0-4 points higher at 25-29.
+  - date: 2026-12-30
+    tried: INE Spain census tables, API operations 463 and 8, titles with hogar, pareja, convivencia, nucleo or padres
+    url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/463
+    outcome: nothing-found
+    why: No table title matched. Eurostat has the 2021 census by family status.
+  - date: 2026-12-30
+    tried: SURS SiStat 05E3002S, population by household status, five-year age and sex
+    url: https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05E3002S.px
+    outcome: found
+    why: 2011, 2015, 2018 and 2021 only.
+  - date: 2026-12-30
+    tried: TurkStat, Istatistiklerle Aile bulletins 2022 and 2025 (family statistics)
+    url: https://veriportali.tuik.gov.tr/tr/press/58137
+    outcome: partial
+    why: >-
+      Opens in a browser, not to scripts. Gives only the share of never-married people aged 25-29 who live
+      with a parent (70% in 2025), not of everyone, and the 2022 bulletin has no such figure. The table
+      list has households, not people by age.
+  - date: 2026-12-30
+    tried: TurkStat MEDAS database, family and household statistics
+    url: https://biruni.tuik.gov.tr/medas/
+    outcome: blocked
+    why: JavaScript application; only the topic list is readable by script.
+    retry: Use the menus in a browser.
+  - date: 2026-12-30
+    tried: Statistics Poland (stat.gov.pl, nsp2021.stat.gov.pl, bdl.stat.gov.pl API)
+    url: https://bdl.stat.gov.pl/api/v1/subjects?format=json
+    outcome: blocked
+    why: HTTP 503 to scripts on all three hosts.
+    retry: Open in a browser, or try later.
+  - date: 2026-12-30
+    tried: >-
+      Web search for GUS "gniazdownicy" (people aged 25-34 living with parents, without a spouse or child)
+    outcome: partial
+    why: >-
+      Search summary of press reports only: 36% in 2018, 30% in 2022, both sexes. The GUS report was not
+      opened.
+    retry: Open the GUS report "Pokolenie gniazdowników w Polsce" in a browser for the split by sex.
+  - date: 2026-12-30
+    tried: Statistics Portugal (www.ine.pt indicator API)
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011609&lang=EN
+    outcome: blocked
+    why: The server closes the connection to scripts.
+    retry: Open in a browser.
+  - date: 2026-12-30
+    tried: >-
+      Web search for Censos 2021 Portugal by sex, age and situation in the household or family nucleus
+      (situação no agregado doméstico, núcleo familiar, a viver sozinho)
+    outcome: nothing-found
+    why: Press reports with national totals and people over 80 only.
+  - date: 2026-12-30
+    tried: Czech Statistical Office open data catalogue, titles with domácnost, rodina or soužití
+    url: https://data.csu.gov.cz/api/katalog/v1/sady
+    outcome: lacks-it
+    why: Census 2021 sets have legal marital status by age, and households by type, but no family status by age.
+  - date: 2026-12-30
+    tried: CYSTAT-DB, Population and Census 2021 folders
+    url: https://cystatdb.cystat.gov.cy/api/v1/en/8.CYSTAT-DB/Population/
+    outcome: nothing-found
+    why: Folder titles only were read. They cover marital status, household size and household type; none names family or household status.
+  - date: 2026-12-30
+    tried: Croatian Bureau of Statistics PxWeb, Population folder, and the Census 2021 page
+    url: https://web.dzs.hr/PXWeb/api/v1/en/
+    outcome: nothing-found
+    why: PxWeb has vital statistics, migration, estimates and indicators. The census page lists no matching table; its files were not opened.
+  - date: 2026-12-30
+    tried: >-
+      Hungary KSH STADAT list and web search for the 2022 census by family status, age and sex
+      (családi állás, korcsoport, élettársi kapcsolat)
+    url: https://nepszamlalas2022.ksh.hu/en/database/
+    outcome: nothing-found
+    why: The census database page returns almost nothing to scripts, and the search found household totals only. The census volumes were not opened.
+  - date: 2026-12-30
+    tried: >-
+      Landing pages of Greece ELSTAT (SAM05, census 2021), Bulgaria NSI, Romania 2021 census and Slovakia
+      census 2021, searched for household status, family status and living arrangements; web search in
+      English for the 2011 census tables
+    outcome: nothing-found
+    why: Landing pages only; individual spreadsheets were not opened. Slovakia's open data API did not connect.
+  - date: 2026-12-30
+    tried: Malta NSO (nso.gov.mt)
+    url: https://nso.gov.mt
+    outcome: blocked
+    why: HTTP 403 to scripts.
+    retry: Open in a browser.
+next:
+  - Istat public-use microdata for ages under 25 in Italy, 2013-2024.
+  - TurkStat population register data on people by household type and age, if MEDAS has them.

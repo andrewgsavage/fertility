@@ -1,20 +1,91 @@
 id: how-couples-met-outside-us
 question: How couples met (online versus other ways), by year, for countries other than the US.
-status: open
-factors: [dating-apps]
-measurables: [how-couples-met]
-countries: [DEU, CHE, NLD]
-pages: [docs/factors/dating-apps.md]
+status: partial
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+countries:
+- DEU
+- CHE
+- NLD
+- JPN
+- FIN
+- FRA
+- ITA
+- CAN
+- GBR_NP
+pages:
+- docs/factors/dating-apps.md
 attempts:
-  - date: 2026-11-24
-    tried: pairfam (Germany), and Swiss and Dutch how-couples-meet series
-    outcome: blocked
-    why: Need registration, or weren't found as downloadable tables.
-    retry: The user registers for pairfam.
-  - date: 2026-11-24
-    tried: European Social Survey
-    url: https://www.europeansocialsurvey.org/data/
-    outcome: blocked
-    why: Data download requires a login.
-    retry: The user logs in and downloads the files.
-next: Published papers that tabulate these surveys, which would avoid the microdata.
+- date: 2026-11-24
+  tried: pairfam (Germany), and Swiss and Dutch how-couples-meet series
+  outcome: blocked
+  why: Need registration, or weren't found as downloadable tables.
+  retry: The user registers for pairfam.
+- date: 2026-11-24
+  tried: European Social Survey
+  url: https://www.europeansocialsurvey.org/data/
+  outcome: blocked
+  why: Data download requires a login.
+  retry: The user logs in and downloads the files.
+- date: 2026-12-30
+  tried: Japan National Fertility Survey 17th round, figures 5-2, 5-3 and 2-4, CSV
+  url: https://www.ipss.go.jp/ps-doukou/j/db_17/17GaiyoBaseData/JNFS17gaiyoFigure5-3.csv
+  outcome: found
+  why: Extracts in data/SURVEYS/socialising-dating-2026-12/. Later returned 403 to a script.
+- date: 2026-12-30
+  tried: Finland Väestöliitto Family Barometer 2024, figure 8
+  url: https://vaestoliitto.fi/uploads/sites/1/2025/04/423b473c-tahdotko-netti-korjattu.pdf
+  outcome: found
+  why: Web panel, ages 18-79, surviving relationships only. Read from chart labels by a subagent.
+- date: 2026-12-30
+  tried: Perelli-Harris, Kuang and Berrington, GGS II, 11 countries, figure 1
+  url: https://ipc2025.popconf.org/uploads/251212
+  outcome: partial
+  why: Read by eye; dated by moving in. Vector chart, so it could be digitised.
+- date: 2026-12-30
+  tried: France INED Erfi 2 (2024), Wayback copy; ined.fr itself
+  url: http://web.archive.org/web/20260916170532/https://www.ined.fr/fr/tout-savoir-population/focus-sur/couples-se-rencontrent-plus-souvent-en-ligne-et-moins-dans-fetes
+  outcome: partial
+  why: One page archived; ined.fr is down, expected back mid-January 2027.
+  retry: ined.fr after mid-January 2027.
+- date: 2026-12-30
+  tried: Switzerland BFS Families and Generations Survey 2023, p. 9
+  url: https://dam-api.bfs.admin.ch/hub/api/dam/assets/32646267/master
+  outcome: partial
+  why: Last five years against over 15 years ago only.
+- date: 2026-12-30
+  tried: Netherlands CBS 2011 and 2014 pages, Wayback copies
+  outcome: partial
+  why: Ends in 2013.
+- date: 2026-12-30
+  tried: Italy Istat 2016 via Arosio 2022; Canada Qian and Hu 2024 (10.1111/jomf.12967); Kowal et al. 2025, 50 countries;
+    YouGov UK 2026
+  outcome: partial
+  why: Single points or too few people per country.
+- date: 2026-12-30
+  tried: 'Dating app use by age: Pew 2013, 2015, 2019, 2022 (US)'
+  outcome: partial
+  why: Age bands change between 2015 and 2019. Ages 18-29 48% (2019), 53% (2022).
+- date: 2026-12-30
+  tried: 'Dating app use by age: Bitkom, Germany, 2023 and 2026'
+  outcome: unreliable
+  why: Falls from 77 to 60% at 16-29 in three years, so waves do not look comparable.
+- date: 2026-12-30
+  tried: Korea KIHASA 2021 and 2024 reports
+  outcome: blocked
+  why: Downloads stall.
+  retry: Browser; 2024 report p. 70.
+- date: 2026-12-30
+  tried: Spain CIS, Australia HILDA and AIFS, Sweden, Norway, German FReDA in German
+  outcome: nothing-found
+  why: One search each, so not settled.
+next:
+- Potârcă 2020, Swiss 2018 survey (PLOS ONE).
+- Natsal-4 and Understanding Society for Britain.
+- Digitise the GGS II chart.
+answer: 'Met online: Japan 20.2% of couples married in the five years to 2025 (11.0% to 2021, when it became an
+  answer); Finland 47% of current relationships begun in the 2020s, 17% in the 2000s; Switzerland 27% of relationships
+  begun in the five years to 2023; France 24% of first partners moving in 2020-24. Eleven GGS countries are charted
+  in a conference paper. All cover couples that formed.'

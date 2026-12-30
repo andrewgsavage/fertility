@@ -1,0 +1,18 @@
+id: statsnz-wellbeing-friends
+type: survey
+title: Wellbeing statistics (General Social Survey), table 3, contact with friends by age, 2018, 2021 and 2023
+publisher: Stats NZ
+url: https://www.stats.govt.nz/information-releases/wellbeing-statistics-2023/
+oa: gold
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+countries:
+- NZL_NP
+period:
+- 2018
+- 2023
+factors:
+- partnership-formation
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+notes: Copied into analysis/time_use/intermediate/korea_new_zealand_socialising.csv. Collection in 2021 ran from 1 April to 17 August.
+accessed: '2026-12-30'

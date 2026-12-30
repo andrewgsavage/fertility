@@ -30,7 +30,7 @@ Target and 2017 plan: [Portfolio](https://www.portfolio.hu/en/economy/20170526/o
 Major changes since 2004 set against birth rates: [Country timelines](../detail/country-timelines.md).
 ```
 
-A 2022 decree also requires doctors to show women seeking an [abortion](../background/abortion-by-age.md) signs of the foetus's vital functions. [Critics](https://cz.boell.org/en/2022/10/19/heartbeat-decree-hungary) asked whether it was meant to raise births, but no official statement giving that reason was found.
+A 2022 decree also requires doctors to show women seeking an [abortion](../detail/abortion-by-age.md) signs of the foetus's vital functions. [Critics](https://cz.boell.org/en/2022/10/19/heartbeat-decree-hungary) asked whether it was meant to raise births, but no official statement giving that reason was found.
 
 ## Effect on births
 

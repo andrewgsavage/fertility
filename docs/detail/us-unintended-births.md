@@ -149,9 +149,11 @@ Abortions per 100 births and abortions at 20–24: 27.5 (2005), 24.6 (2016), 28.
 
 Implants and IUDs rose sharply at every age while the pill and condoms fell. At 20–24 women changed methods, but no more of them used one, as the share using no method did not fall and withdrawal and other less effective methods rose.
 
-Fewer women had ever had sex, but the change by 2015–19 was small. Among those who had, the share having sex in the past three months barely changed. Women did have sex less often late in the period, but this is seen in a single round and isn't in the risk calculation below.
+Fewer women had ever had sex, but the change by 2015–19 was small. Among those who had, the share having sex in the past three months barely changed. Women had sex less often from 2017–19 on, but this isn't in the risk calculation below.
 
-The share trying to conceive at 20–24 didn't fall, although fewer were in a couple. Overall, sex and contraception changed far less than unintended births did.
+The share trying to conceive at 20–24 didn't fall by 2015–19, although fewer were in a couple. Overall, sex and contraception changed far less than unintended births did.
+
+Since 2022 the share of women under 30 using implants and IUDs has stopped rising, while use of the pill has kept falling. The share who had never had sex jumped, nearly doubling at 20–24. However, most interviews moved to the web in 2022, and at least part of this jump comes from the survey, as some women who have given birth are recorded as never having had sex.
 
 ::::{tab-set}
 
@@ -176,6 +178,21 @@ The share trying to conceive at 20–24 didn't fall, although fewer were in a co
 | Condom | 5.9 | 4.9 | 14.6 | 10.4 | 13.4 | 11.3 |
 | Withdrawal and other | 2.4 | 1.8 | 3.5 | 7.7 | 4.7 | 7.3 |
 | No method | 6.5 | 5.8 | 7.9 | 9.5 | 7.9 | 6.0 |
+
+**Mostly web interviews, not directly comparable, % of age group**
+
+| Status | 15–19, 2022–23 | 15–19, 2024–25 | 20–24, 2022–23 | 20–24, 2024–25 | 25–29, 2022–23 | 25–29, 2024–25 |
+|---|--:|--:|--:|--:|--:|--:|
+| Never had sex | 70.8 | 72.2 | 29.9 | 27.8 | 12.5 | 10.8 |
+| No sex in past 3 months | 5.3 | 7.8 | 17.0 | 15.0 | 14.0 | 15.6 |
+| Pregnant, postpartum or trying | 1.7 | 0.5 | 6.3 | 5.4 | 14.9 | 11.5 |
+| Sterile | 4.1 | 3.3 | 6.8 | 4.9 | 11.1 | 10.6 |
+| LARC (implant, IUD) | 3.2 | 1.9 | 9.6 | 8.8 | 12.6 | 13.1 |
+| Injectable | 2.2 | 1.3 | 1.7 | 0.6 | 0.5 | 0.4 |
+| Pill, patch or ring | 6.6 | 5.8 | 11.4 | 10.2 | 11.9 | 10.6 |
+| Condom | 2.1 | 2.8 | 7.3 | 9.0 | 8.4 | 8.3 |
+| Withdrawal and other | 1.0 | 0.7 | 5.8 | 7.8 | 7.2 | 10.7 |
+| No method | 3.1 | 3.6 | 4.3 | 10.4 | 6.9 | 8.5 |
 :::
 
 :::{tab-item} Notes
@@ -184,7 +201,11 @@ The share trying to conceive at 20–24 didn't fall, although fewer were in a co
 
 Frequency: weighted mean times in four weeks, all women, capped at 60 (2,077, 738 and 803 women).
 
-Times had sex in four weeks at 20–24: 5.8 (2006–10), 5.4 (2015–17), 4.1 (2017–19). At 20–24, 4% were trying to conceive in both periods; women in a couple went from 36% to 31%, which on its own lowers that by about half a point.
+2022–23 and 2024–25 are drawn after a gap because about three-quarters of interviews were by web, where earlier rounds were all in person, and response rates were much lower. The [User's Guide](https://cdc.gov/nchs/data/nsfg/guidefaqs/NSFG-2022-2023-UsersGuide-revJuly2025.pdf) urges caution in comparing them with earlier rounds. They have 606–895 women per age group and round. Any-method use in 2022–23 equals [NCHS Data Brief 539](https://www.cdc.gov/nchs/products/databriefs/db539.htm) within 0.1 points (54.3% at 15–49, 25.5% at 15–19, 52.4% at 20–29).
+
+Never had sex since 2022: NCHS's Topic-Specific Notes for 2022–23 say more women than before gave this answer when asked the date of first sex, and that not all are likely to be accurate. Of women of all ages recorded so, 41 of 1,032 in 2022–23 and 26 of 1,077 in 2024–25 have had a birth. At 20–24 the share is 20% in person and 34% by web in 2022–23, and 23% and 30% in 2024–25. The two groups may differ in other ways. Sterile at 15–24 is mostly women who said they could not get pregnant for a non-surgical reason, over half of them recorded as never having had sex.
+
+Times had sex in four weeks at 20–24: 5.8 (2006–10), 5.4 (2015–17), 4.1 (2017–19), then 2.9 (2022–23) and 3.8 (2024–25), mostly by web. At 20–24, 4% were trying to conceive in both 2006–10 and 2015–19; women in a couple went from 36% to 31%, which on its own lowers that by about half a point.
 ```
 :::
 
@@ -228,7 +249,7 @@ Risk: the share of women at risk of an unintended pregnancy (had sex in three mo
 
 The four parts add up to the change in risk; each is split in proportion to the logarithm of its own change. Births are from the three years before interview and risk is at interview, so risk is measured about two years later than births on average.
 
-Status and births are measured in different ways, so the gap also reflects reporting. Abortions, from provider counts, fell by as much as unintended births, which points away from reporting as the main reason. 2022–23 is left out: most interviews were by web and NCHS urges caution in comparing it with earlier rounds.
+Status and births are measured in different ways, so the gap also reflects reporting. Abortions, from provider counts, fell by as much as unintended births, which points away from reporting as the main reason. 2022–23 and 2024–25 are left out: most interviews were by web and NCHS urges caution in comparing them with earlier rounds.
 ```
 :::
 

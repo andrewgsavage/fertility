@@ -1,0 +1,24 @@
+id: us-abortions-by-age-2010
+question: US abortions per live birth by five-year age of woman for 2010-2012, joining on to the CDC series that starts in 2013.
+status: answered
+answer: >-
+  CDC Abortion Surveillance 2019, Table 4, 44 reporting areas, 2010-2019. Ratios for 2013-2019 are within 2% of the
+  2022 report's at ages 15 and over. Used on the abortion rates page.
+factors: [abortion]
+measurables: [abortions]
+countries: [USA]
+pages: [docs/background/abortion-rates.md]
+sources: [cdc-abortion-surveillance-2019, cdc-abortion-surveillance-2022]
+attempts:
+  - date: 2026-12-30
+    tried: CDC Abortion Surveillance 2019, MMWR SS 70(9), on cdc.gov
+    url: https://www.cdc.gov/mmwr/volumes/70/ss/ss7009a1.htm
+    outcome: blocked
+    why: HTTP 403 to scripts; a page-reading tool gave only a summary of the table.
+    retry: Use the PubMed Central copy, PMC8654281.
+  - date: 2026-12-30
+    tried: The same report through the PubMed Central API (efetch, db=pmc, id=8654281), Table 4
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8654281/
+    outcome: found
+notes: >-
+  PubMed Central also has the 2014, 2015, 2018, 2020 and 2021 reports, for years before 2010.

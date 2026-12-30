@@ -1,0 +1,14 @@
+id: destatis-mikrozensus-lebensformen
+type: dataset
+title: 'Mikrozensus, Haushalte und Familien: population by Lebensform and age'
+publisher: Destatis
+url: https://www.statistischebibliothek.de/mir/receive/DESerie_mods_00000209
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/western.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- DEUTNP
+measurables:
+- share-in-couple

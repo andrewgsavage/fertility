@@ -1,0 +1,14 @@
+id: inegi-enigh
+type: dataset
+title: ENIGH household income and expenditure survey, microdata
+publisher: INEGI
+url: https://www.inegi.org.mx/programas/enigh/nc/2024/
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/latam_other.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- MEX
+measurables:
+- share-in-couple

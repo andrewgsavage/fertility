@@ -18,8 +18,9 @@ education-age-curves
 ```{toctree}
 :maxdepth: 1
 
+socialising
 coupling
-abortion-by-age
+abortion-rates
 sex-vs-births
 ```
 

@@ -1,0 +1,20 @@
+id: estat-jp-time-use-social-life
+type: survey
+title: Survey on Time Use and Leisure Activities, table 7, time by activity, sex and age, 1976-2021
+publisher: Statistics Bureau of Japan (e-Stat)
+url: https://www.e-stat.go.jp/stat-search/files?toukei=00200533
+oa: gold
+local:
+- data/time_use/adult_socialising/
+scripts:
+- analysis/time_use/scripts/fetch_adult_socialising.py
+countries:
+- JPN
+period:
+- 1976
+- 2021
+factors:
+- partnership-formation
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+notes: File 000032229318. Social life (kosai, tsukiai) as a main activity, every five years. The 2021 round was taken during Covid.
+accessed: '2026-12-30'

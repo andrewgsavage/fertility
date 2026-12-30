@@ -1,0 +1,26 @@
+id: cdc-abortion-surveillance-2019
+type: report
+title: 'Abortion Surveillance — United States, 2019'
+publisher: Centers for Disease Control and Prevention (MMWR Surveillance Summaries)
+authors:
+- Kortsmit, Katherine
+- Mandel, Michele G.
+- Reeves, Jennifer A.
+- Clark, Elizabeth
+- Pagano, H. Pamela
+- Nguyen, Antoinette
+- Petersen, Emily E.
+- Whiteman, Maura K.
+year: 2021
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8654281/
+countries:
+- USA
+period:
+- 2010
+- 2019
+scripts:
+- analysis/eurostat/scripts/abortion_by_age_national.py
+measurables:
+- abortions
+notes: 'Table 4 (%, rate and ratio by known age and year, 44 reporting areas), read through the PubMed Central API; other tables not read. Used for 2010-2012. The erratum (mm7139a5) corrects only a New York figure in Table 2.'
+accessed: 2026-12-30

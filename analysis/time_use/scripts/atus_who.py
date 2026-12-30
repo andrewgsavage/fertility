@@ -19,7 +19,7 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.paths import data_dir, outputs_dir
-from common.plotting import write_html
+from common.plotting import write_html, y_limits_switch
 from common.smooth import trend_traces
 
 RAW = data_dir("ATUS")
@@ -142,9 +142,9 @@ def friends_split(split, colors, ages, title, filename, height):
     """Minutes a day with friends by period, a panel per age and a line per value of split, with 95% intervals."""
     d = pd.read_csv(OUT / "atus_who_by_period.csv")
     d = d[(d.measure == "friends") & (d["living" if split == "sex" else "sex"] == "All")]
-    rows = -(-len(ages) // 3) if len(ages) > 4 else 2
-    cols = -(-len(ages) // rows)
-    fig = make_subplots(rows, cols, subplot_titles=ages, shared_yaxes="rows", horizontal_spacing=0.05, vertical_spacing=0.14)
+    cols = 3 if len(ages) > 4 else 2
+    rows = -(-len(ages) // cols)
+    fig = make_subplots(rows, cols, subplot_titles=ages, horizontal_spacing=0.05, vertical_spacing=0.14)
     for i, age in enumerate(ages):
         for name, color in colors.items():
             v = d[(d.age == age) & (d[split] == name)]
@@ -155,6 +155,8 @@ def friends_split(split, colors, ages, title, filename, height):
                           i // cols + 1, i % cols + 1)
     style(fig, title, height)
     fig.update_yaxes(title_text="Minutes a day", col=1)
+    fig.update_layout(margin=dict(t=125), title_y=0.96)
+    y_limits_switch(fig, y=1.06)
     write_html(fig, OUT / filename)
 
 

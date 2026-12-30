@@ -263,14 +263,32 @@ US_RATIO = {
 US_GROUP = {"<15": "Under 20", "15-19": "Under 20", "20-24": "20–24", "25-29": "25–29",
             "30-34": "30–34", "35-39": "35+", "40+": "35+"}
 
+# 2010-2012: CDC, Abortion Surveillance — United States, 2019 (MMWR SS 70(9)), Table 4: 44 reporting areas that
+# reported every year 2010-2019 (excludes CA, DC, FL, ME, MD, NH, VT, WY). Its ratios for 2013-2019 are within 2%
+# of those above at ages 15 and over.
+# https://pmc.ncbi.nlm.nih.gov/articles/PMC8654281/
+US_EARLY_YEARS = [2010, 2011, 2012]
+US_EARLY_TOTAL = [672271, 640719, 611540]
+US_EARLY_PCT = {
+    "<15": [0.5, 0.4, 0.4], "15-19": [14.6, 13.5, 12.2], "20-24": [32.9, 32.9, 32.8], "25-29": [24.5, 24.9, 25.4],
+    "30-34": [15.3, 15.8, 16.4], "35-39": [8.9, 8.9, 9.1], "40+": [3.4, 3.6, 3.7],
+}
+US_EARLY_RATIO = {
+    "<15": [848, 839, 804], "15-19": [332, 326, 304], "20-24": [291, 284, 272], "25-29": [184, 178, 174],
+    "30-34": [138, 132, 128], "35-39": [171, 165, 158], "40+": [274, 275, 269],
+}
 
-def us():
-    """Rows of (year, age group, abortions, births) for the 43 US reporting areas."""
+
+def us(early=False):
+    """Rows of (year, age group, abortions, births) for the 43 US reporting areas, 2013-2022.
+    early: the 44 areas of the 2019 report, 2010-2012; use its ratios only, since the counts cover other areas."""
+    years, total, pct, ratio = ((US_EARLY_YEARS, US_EARLY_TOTAL, US_EARLY_PCT, US_EARLY_RATIO) if early
+                                else (US_YEARS, US_TOTAL, US_PCT, US_RATIO))
     out = {}
-    for i, y in enumerate(US_YEARS):
+    for i, y in enumerate(years):
         for a, g in US_GROUP.items():
-            ab = US_PCT[a][i] / 100 * US_TOTAL[i]
-            b = ab / US_RATIO[a][i] * 1000
+            ab = pct[a][i] / 100 * total[i]
+            b = ab / ratio[a][i] * 1000
             k = (y, g)
             out[k] = (out.get(k, (0, 0))[0] + ab, out.get(k, (0, 0))[1] + b)
     return [(y, g, ab, b) for (y, g), (ab, b) in out.items()]

@@ -1,8 +1,10 @@
 # old docname: new docname
 background/family-transitions: steps/index
+background/abortion-by-age: detail/abortion-by-age
 background/first-vs-second-birth: background/conditional-birth-rates
+detail/abortion-share: detail/abortion-by-age
 detail/marriage-and-children-expectations: detail/wanting-to-marry
-factors/abortion-by-age: background/abortion-by-age
+factors/abortion-by-age: detail/abortion-by-age
 factors/country-comparison-first-births: comparisons/country-comparison-first-births
 factors/country-comparison: comparisons/country-comparison
 factors/country-detail: comparisons/country-detail

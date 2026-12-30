@@ -1,0 +1,14 @@
+id: ine-epa-microdata
+type: dataset
+title: Encuesta de Población Activa, quarterly microdata
+publisher: INE Spain
+url: https://www.ine.es/ftp/microdatos/epa/
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/south_east_europe.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- ESP
+measurables:
+- share-in-couple

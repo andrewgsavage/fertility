@@ -1,0 +1,16 @@
+id: atlas-ess-social-meetings
+type: dataset
+title: How often people meet socially, European Social Survey, by age group and country
+publisher: Atlas of Social Attitudes
+url: https://www.atlasofsocialattitudes.eu/
+oa: gold
+regions:
+- europe
+period:
+- 2002
+- 2023
+factors:
+- partnership-formation
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+notes: Export of the sclmeet indicator. The docs use the unweighted mean of the 19 countries in rounds 5, 9 and 11.
+accessed: '2026-12-30'

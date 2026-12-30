@@ -37,6 +37,7 @@ NOT_ENTRY_POINTS = {
     "analysis/time_use/scripts/mtf_yearly_percentages.py",  # run by a person, on ICPSR files agents may not open
     "analysis/time_use/scripts/mtf_series.py",  # imported by the chart scripts
     "analysis/time_use/scripts/fetch_socialising.py",  # downloads data; not part of regenerating outputs
+    "analysis/time_use/scripts/fetch_adult_socialising.py",  # downloads data; not part of regenerating outputs
 }
 
 # Scripts whose outputs other scripts read, in the order they must run. Everything

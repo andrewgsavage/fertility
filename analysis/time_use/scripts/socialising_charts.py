@@ -1,5 +1,5 @@
-"""Charts for docs/detail/in-person-socialising.md, wanting-to-marry.md and
-teenagers-going-out-and-dating.md, from fetch_socialising.py, digitise_twenge.py, digitise_dating.py and
+"""Charts for docs/detail/in-person-socialising.md, docs/background/socialising.md, wanting-to-marry.md and
+teenagers-going-out-and-dating.md, from fetch_socialising.py, fetch_adult_socialising.py, digitise_twenge.py, digitise_dating.py and
 mtf_yearly_percentages.py. intermediate/twenge_2019_table1.csv holds the means of table 1 of Twenge et al. 2019, typed in
 from the article. intermediate/school_surveys.csv holds percentages typed in from the reports of school surveys outside
 the US (sources in the page's note). intermediate/oecd_2025_friends_by_age.csv holds the values behind figure 4.5,
@@ -7,9 +7,9 @@ panel A, of the OECD's 2025 report (https://stat.link/6enya2), and its 2006 figu
 
 Outputs: twenge_lexis.html, twenge_lexis_change.html, twenge_lexis_birth.html,
 twenge_lexis_birth_change.html, twenge_lexis_change_relative.html, twenge_lexis_birth_change_relative.html,
-twenge_by_birth_year.html, twenge_by_survey_year.html, socialising_by_country.html,
-twenge_how_often.html, twenge_how_often_birth.html, mtf_expectations.html, us_alone_gaming.html, europe_daily_friends.html,
-oecd_daily_friends.html, friends_vs_births.html, school_evenings_out.html, school_dating.html.
+twenge_by_birth_year.html, twenge_by_survey_year.html, socialising_by_country.html (and both with _since_2000),
+twenge_how_often.html, twenge_how_often_birth.html, mtf_expectations.html, us_alone_gaming.html, europe_daily_friends.html, europe_daily_friends_index_2010.html,
+oecd_daily_friends.html, friends_vs_births.html, school_evenings_out.html, school_dating.html, school_combined_since_2000.html.
 """
 
 import math
@@ -19,7 +19,7 @@ import plotly.graph_objects as go
 from mtf_series import mtf
 from plotly.subplots import make_subplots
 
-from common.paths import ANALYSIS, intermediate_dir, outputs_dir
+from common.paths import intermediate_dir, outputs_dir
 from common.plotting import write_html
 from common.smooth import trend_traces
 
@@ -42,12 +42,17 @@ def style(fig, title, height):
     fig.update_annotations(font_size=12)
 
 
-def twenge(by_birth):
+def twenge(by_birth, since=None):
     d = mtf()
+    d = d[d.year >= (since or 0)].copy()
     d["x"] = d.year - (d.grade.map(AGE_AT_GRADE) if by_birth else 0)
-    fig = make_subplots(2, 2, subplot_titles=[t.replace("<br>", " ") + (" (dotted:<br>from 2018, answers changed)" if m == "friends" else "")
-                                              for m, t in MEASURES.items()], horizontal_spacing=0.06,
-                        vertical_spacing=0.12, shared_yaxes=True, shared_xaxes="all")
+    cols = 4 if since else 2
+    rows = 4 // cols
+    brk = "<br>" if since else " "
+    fig = make_subplots(rows, cols, subplot_titles=[
+        t.replace("<br>", brk) + (("<br>(dotted: new answers)" if since else " (dotted:<br>from 2018, answers changed)")
+                                  if m == "friends" else "") for m, t in MEASURES.items()],
+        horizontal_spacing=0.03 if since else 0.06, vertical_spacing=0.12, shared_yaxes=True, shared_xaxes="all")
     for i, m in enumerate(MEASURES):
         for g in (12, 10, 8):
             for part, dash in ((m, "solid"), (f"{m}_later", "dot")):
@@ -55,13 +60,15 @@ def twenge(by_birth):
                 if len(s):
                     fig.add_trace(go.Scatter(x=s.x, y=s.percent, name=GRADE_NAMES[g], legendgroup=str(g),
                                              showlegend=i == 0 and part == m, mode="lines",
-                                             line=dict(color=GRADE_COLORS[g], width=2.2, dash=dash)), i // 2 + 1, i % 2 + 1)
-    style(fig, "US teenagers seeing friends and dating, by " + ("birth year" if by_birth else "survey year"), 680)
+                                             line=dict(color=GRADE_COLORS[g], width=2.2, dash=dash)), i // cols + 1, i % cols + 1)
+    style(fig, "US teenagers seeing friends and dating, by " + ("birth year" if by_birth else "survey year"), 440 if since else 680)
     fig.update_yaxes(range=[0, 90], dtick=10)
     fig.update_yaxes(title_text="% of students", col=1)
     fig.update_xaxes(dtick=10, showticklabels=True)
-    fig.update_xaxes(title_text="Birth year" if by_birth else "Survey year", row=2)
-    write_html(fig, OUT / f"twenge_by_{'birth' if by_birth else 'survey'}_year.html")
+    fig.update_xaxes(title_text="Birth year" if by_birth else "Survey year", row=rows)
+    if since:
+        fig.update_layout(legend_y=-0.28, margin_t=130, title_y=0.95)
+    write_html(fig, OUT / f"twenge_by_{'birth' if by_birth else 'survey'}_year{f'_since_{since}' if since else ''}.html")
 
 
 def twenge_lexis(change, by_birth=False, relative=False):
@@ -181,35 +188,54 @@ def how_often(by_birth=False):
     write_html(fig, OUT / f"twenge_how_often{'_birth' if by_birth else ''}.html")
 
 
-def by_country(d):
-    ft = pd.read_csv(ANALYSIS / "FT" / "outputs" / "ft_birth_rates_everywhere.csv")
-    k = ft[(ft.chart == "socialising") & ft.facet.str.contains("Korea") & (ft.series == "smooth")]
-    k = pd.DataFrame({"country": "South Korea", "measure": "socialising", "age": "15–29", "year": k.year, "value": k.value})
-    d = pd.concat([d, k])
-    panels = [("Canada", "saw_friends", "Canada: % who saw<br>friends that day"),
+def by_country(d, since=None):
+    adults = pd.read_csv(OUT / "adult_socialising.csv")
+    d = pd.concat([d[d.country != "Canada"], adults[adults.group == "all"]])
+    d = d[d.year >= (since or 0)]
+    panels = [("Canada", "saw_friends", "Canada: % who saw<br>a friend that day"),
+              ("New Zealand", "weekly_friends", "New Zealand: % who see<br>friends weekly"),
               ("Sweden", "weekly_friends", "Sweden: % who see<br>friends weekly"),
               ("Netherlands", "daily_contact", "Netherlands: % in daily<br>contact, any kind"),
               ("Norway", "socialising", "Norway: minutes<br>a day socialising"),
               ("United States", "socialising", "United States: minutes<br>a day socialising"),
-              ("South Korea", "socialising", "South Korea: minutes<br>a day socialising")]
-    fig = make_subplots(2, 3, subplot_titles=[p[2] for p in panels], horizontal_spacing=0.06, vertical_spacing=0.2)
-    names = {"15–24": "15–24 or 16–24", "16–24": "15–24 or 16–24", "15–29": "15–29",
-             "25–34": "25–34", "25–44": "25–44", "25–64": "25–64"}
-    colors = {"15–24 or 16–24": YOUNG, "15–29": "#ff7f0e", "25–34": OLDER, "25–44": "#17becf", "25–64": "#7f7f7f"}
-    seen = set()
-    for i, (c, m, _) in enumerate(panels):
+              ("Japan", "social_life", "Japan: minutes a day<br>on social life"),
+              ("South Korea", "face_to_face", "South Korea: minutes a day<br>socialising face to face")]
+    if since:  # two rows; New Zealand has only three surveys, from 2018
+        panels = [p for p in panels if p[0] != "New Zealand"]
+        panels.insert(3, ("United States", "friends", "United States: minutes<br>a day with friends"))
+        atus = pd.read_csv(OUT / "atus_who_by_year.csv").rename(columns={"TUYEAR": "year"})
+        atus = atus[(atus.measure == "friends") & (atus.sex == "All") & (atus.living == "All")]
+        d = pd.concat([d, atus[["measure", "age", "year", "value"]].assign(country="United States")])
+    cols = 4 if since else 3
+    fig = make_subplots(-(-len(panels) // cols), cols, subplot_titles=[p[2] for p in panels], horizontal_spacing=0.05 if since else 0.07,
+                        vertical_spacing=0.2 if since else 0.12)
+    young, twenties, thirties = "15–24, 16–24 or 20–24", "20–29 or 25–29", "30–39 or 35–44"
+    names = {"15–24": young, "16–24": young, "20–24": young, "20–29": twenties, "25–29": twenties, "25–34": "25–34",
+             "25–44": "25–44", "30–39": thirties, "35–44": thirties}
+    colors = {young: YOUNG, twenties: "#ff7f0e", "25–34": OLDER, "25–44": "#17becf", thirties: "#7b3294"}
+    if since:  # the age groups of the US time-with-friends panel
+        names |= {"15–19": "15–19", "30–34": "25–34", "35–39": thirties}
+        colors = {"15–19": TEEN} | colors
+    labels = {"25–34": "25–34 or 30–34", thirties: "30–39, 35–39 or 35–44"} if since else {}
+    for n, color in colors.items():
+        fig.add_trace(go.Scatter(x=[None], y=[None], name=labels.get(n, n), legendgroup=n, mode="lines+markers", line=dict(color=color)), 1, 1)
+    for i, (c, m, title) in enumerate(panels):
         s = d[(d.country == c) & (d.measure == m) & d.age.isin(names)]
         for age, g in s.groupby("age"):
-            n = names[age]
-            fig.add_trace(go.Scatter(x=g.year, y=g.value.round(1), name=n, legendgroup=n, showlegend=n not in seen,
+            n, g = names[age], g.sort_values("year")
+            if m == "friends":  # noisy single years: smoothed, as in atus_who.py
+                traces = trend_traces(g.year, g.value, name=age, color=colors[n], showlegend=False, hovertemplate="%{y:.0f}")
+                fig.add_traces([t.update(legendgroup=n) for t in traces], rows=i // cols + 1, cols=i % cols + 1)
+                continue
+            fig.add_trace(go.Scatter(x=g.year, y=g.value.round(1), name=age, legendgroup=n, showlegend=False,
                                      mode="lines+markers", marker=dict(size=5), line=dict(color=colors[n], width=2.2)),
-                          i // 3 + 1, i % 3 + 1)
-            seen.add(n)
-    style(fig, "Time with friends and socialising, by country and age", 640)
-    fig.update_xaxes(range=[1968, 2027], dtick=20)
-    fig.update_yaxes(range=[0, 100], row=1)
-    fig.update_yaxes(range=[0, 160], row=2)
-    write_html(fig, OUT / "socialising_by_country.html")
+                          i // cols + 1, i % cols + 1)
+        top, step = (100, 25) if "%" in title else (160, 40) if c == "Norway" or m == "friends" else (60, 15)
+        fig.update_yaxes(range=[0, top], dtick=step, row=i // cols + 1, col=i % cols + 1)
+    style(fig, "Time with friends and socialising, by country and age", 620 if since else 900)
+    fig.update_layout(legend=dict(y=-0.1 if since else -0.06))
+    fig.update_xaxes(range=[since - 1 if since else 1968, 2027], dtick=10 if since else 20)
+    write_html(fig, OUT / f"socialising_by_country{f'_since_{since}' if since else ''}.html")
 
 
 def us(d):
@@ -245,6 +271,31 @@ def europe(d):
     fig.update_yaxes(range=[0, 90], dtick=30)
     fig.update_xaxes(range=[2004, 2024], tickvals=[2006, 2015, 2022])
     write_html(fig, OUT / "europe_daily_friends.html", height="980px", full_page=False)
+
+
+def europe_index(d):
+    """Daily meeting, 2010 = 100, countries with all three surveys. The 2010 base is on the straight line from 2006 to 2015.
+    Estonia is left out: its 2022 jump (9% to 37% at 25–34) is probably a change of method."""
+    e = d[(d.measure == "daily_friends") & (d.country != "Estonia")]
+    ages = ["16–24", "25–34"]
+    fig = make_subplots(1, 2, subplot_titles=[f"Ages {a}" for a in ages], shared_yaxes=True, horizontal_spacing=0.04)
+    for col, age in enumerate(ages, 1):
+        p = e[e.age == age].pivot(index="country", columns="year", values="value").dropna()
+        index = p.div(p[2006] + (p[2015] - p[2006]) * (2010 - 2006) / (2015 - 2006), axis=0) * 100
+        for c, s in index.iterrows():
+            fig.add_trace(go.Scatter(x=s.index, y=s, name=c, mode="lines", showlegend=False, line=dict(color="#c4c4c4", width=1.2),
+                                     hovertemplate=f"{c} %{{x}}: %{{y:.0f}}<extra></extra>"), 1, col)
+        m = index.mean()
+        print(f"{age}: {len(index)} countries, average", m.round(0).to_dict())
+        fig.add_trace(go.Scatter(x=m.index, y=m, name="Average", mode="lines+markers", showlegend=col == 1, marker=dict(size=7),
+                                 line=dict(color="black", width=3), hovertemplate="Average %{x}: %{y:.0f}<extra></extra>"), 1, col)
+    style(fig, "Europe: share meeting friends in person every day, 2010 = 100", 480)
+    fig.update_layout(hovermode="closest")
+    fig.add_hline(y=100, line=dict(color="#888888", width=1, dash="dot"))
+    fig.update_yaxes(range=[0, 150], dtick=25)
+    fig.update_yaxes(title_text="Index, 2010 = 100", col=1)
+    fig.update_xaxes(range=[2005, 2023], tickvals=[2006, 2010, 2015, 2022])
+    write_html(fig, OUT / "europe_daily_friends_index_2010.html")
 
 
 def oecd():
@@ -301,10 +352,45 @@ def school_surveys(measure, title, panels, cols, xrange, height, path):
     write_html(fig, OUT / path)
 
 
+YOUNGER, PUPILS, UNIVERSITY = "Younger pupils (about 12–16)", "Older pupils or all ages", "University students"
+
+
+def school_combined(since=2000):
+    """Evenings out (top row) and dating (bottom row) outside the US: a panel per country and a line per age group, with boys
+    and girls averaged where the survey reports them separately."""
+    d = pd.read_csv(intermediate_dir("time_use") / "school_surveys.csv")
+    d = d[d.year >= since].groupby(["country", "group", "measure", "year", "period"], as_index=False).percent.mean()
+    panels = [("evenings", "Ireland", "Ireland: with friends<br>4+ evenings a week", {"ages 15–17": PUPILS}),
+              ("evenings", "Iceland", "Iceland: after 10 pm<br>3+ times last week", {"ages 14–16": YOUNGER}),
+              ("evenings", "Norway", "Norway: with friends<br>2+ evenings last week", {"lower secondary": YOUNGER, "upper secondary": PUPILS}),
+              ("evenings", "Spain", "Spain: out at night<br>2+ times a week", {"ages 14–18": PUPILS}),
+              ("dating", "Hong Kong", "Hong Kong:<br>ever dated", {"Forms 1–2": YOUNGER, "Form 3 and above": PUPILS}),
+              ("dating", "Japan", "Japan:<br>ever dated", {"high school": PUPILS, "university": UNIVERSITY}),
+              ("dating", "South Korea", "South Korea (Seoul):<br>ever dated", {"Seoul high school": PUPILS}),
+              ("dating", "Canada", "Canada (British Columbia):<br>dated in the last year", {"British Columbia": PUPILS})]
+    fig = make_subplots(2, 4, subplot_titles=[p[2] for p in panels], shared_yaxes=True, horizontal_spacing=0.04, vertical_spacing=0.2)
+    colors, seen = {YOUNGER: OLDER, PUPILS: "#222222", UNIVERSITY: "#ff7f0e"}, set()
+    for i, (measure, country, _, groups) in enumerate(panels):
+        for group, name in groups.items():
+            g = d[(d.measure == measure) & (d.country == country) & (d.group == group)].sort_values("year")
+            fig.add_trace(go.Scatter(x=g.year, y=g.percent, customdata=g.period, name=name, legendgroup=name,
+                                     showlegend=name not in seen, mode="lines+markers", marker=dict(size=5),
+                                     line=dict(color=colors[name], width=2.2),
+                                     hovertemplate=f"{group}, %{{customdata}}: %{{y:.0f}}%<extra></extra>"), i // 4 + 1, i % 4 + 1)
+            seen.add(name)
+    style(fig, "Teenagers going out in the evening and dating, by country", 600)
+    fig.update_layout(hovermode="closest", legend_y=-0.1)
+    fig.update_xaxes(range=[since, 2026], dtick=10, tick0=2000, showticklabels=True)
+    fig.update_yaxes(range=[0, 90], dtick=20)
+    fig.update_yaxes(title_text="% of students", col=1)
+    write_html(fig, OUT / f"school_combined_since_{since}.html")
+
+
 def main():
     d = pd.read_csv(OUT / "socialising.csv")
     twenge(True)
     twenge(False)
+    twenge(False, since=2000)
     for change in (False, True):
         twenge_lexis(change)
         twenge_lexis(change, by_birth=True)
@@ -314,8 +400,10 @@ def main():
     how_often()
     how_often(by_birth=True)
     by_country(d)
+    by_country(d, since=2000)
     us(d)
     europe(d)
+    europe_index(d)
     oecd()
     births()
     school_surveys("evenings", "Teenagers out in the evening several times a week", [
@@ -333,6 +421,7 @@ def main():
         ("South Korea", "Seoul high school", "South Korea, Seoul high schools:<br>ever dated"),
         ("Canada", "British Columbia", "Canada, British Columbia, about 12–18:<br>dated in the last year")],
         2, [1972, 2026], 900, "school_dating.html")
+    school_combined()
 
 
 if __name__ == "__main__":

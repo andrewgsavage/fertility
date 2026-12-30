@@ -1,0 +1,67 @@
+id: living-arrangements-eurostat-census
+question: >-
+  Share of all men and of all women aged 20-39, by five-year age, living with a partner, with parents,
+  alone or otherwise in every European country at the 2001, 2011 and 2021 censuses, and the latest
+  EU-SILC share living with parents at 25-34.
+status: partial
+answer: >-
+  Partner and parents for 32 countries in 2011 and 31 in 2021, alone for 31 in 2021 and 16 in 2011, and
+  27 countries in 2001; EU-SILC living with parents 2003-2025 for 37 countries. In
+  analysis/NSO/outputs/living_arrangements_eurostat_census.csv. Changes from 2011 to 2021 are affected
+  by countries moving to register-based censuses.
+countries: all
+pages: [docs/detail/living-arrangements.md]
+attempts:
+  - date: 2026-12-30
+    tried: Eurostat cens_11fs_r3, population by family status, five-year age and sex, 2011
+    url: https://ec.europa.eu/eurostat/databrowser/view/cens_11fs_r3/default/table
+    outcome: found
+    why: >-
+      In a couple, lone parent, child, not applicable. No person living alone. Family status unknown for
+      16% of women aged 25-34 in Greece and 7% in Malta.
+  - date: 2026-12-30
+    tried: Eurostat cens_21fe_r2 (family status) and cens_21he_r2 (household status), 2021
+    url: https://ec.europa.eu/eurostat/databrowser/view/cens_21fe_r2/default/table
+    outcome: found
+    why: >-
+      All four categories. Spain, Italy and Malta have fewer couples than the labour force survey (Spain,
+      women 25-34, 35% against 47%), so register-based censuses appear to miss cohabiting couples.
+  - date: 2026-12-30
+    tried: Eurostat cens_01nhtype, population by household status, single year of age and sex, 2001
+    url: https://ec.europa.eu/eurostat/databrowser/view/cens_01nhtype/default/table
+    outcome: found
+    why: >-
+      Slovakia is unusable (8% of men but 62% of women aged 25-49 in a couple). Denmark and Lithuania have
+      zero children living with parents.
+  - date: 2026-12-30
+    tried: Eurostat cens_11fts_r3 and cens_11htts_r2
+    url: https://ec.europa.eu/eurostat/databrowser/view/cens_11htts_r2/default/table
+    outcome: lacks-it
+    why: Counts of families and households by type, not people by age. Judged from the titles.
+  - date: 2026-12-30
+    tried: Eurostat Census Hub (CensusHub2), 2011 population by household status, age and sex
+    url: https://ec.europa.eu/CensusHub2/
+    outcome: blocked
+    why: The service is offline from 23 December to 4 January.
+    retry: After 4 January 2027, for people living alone in 2011 in the countries the UN table lacks.
+  - date: 2026-12-30
+    tried: UN Demographic Yearbook, household characteristics, table 2 (households by type, age and sex of reference person)
+    url: https://unstats.un.org/unsd/demographic/products/dyb/dyb_Household/2.pdf
+    outcome: partial
+    why: >-
+      One-person households by age and sex at the 2011 census, so people living alone, for 16 European
+      countries. Czechia's rows are incomplete.
+  - date: 2026-12-30
+    tried: Eurostat ilc_lvps08, share living with parents, EU-SILC
+    url: https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps08/default/table
+    outcome: found
+    why: >-
+      2003-2025, 18-24, 20-24, 25-29 and 25-34 by sex, with breaks flagged. Differs from the censuses by up to
+      20 points or more, partly because it counts supported students living elsewhere (CSO Ireland note).
+  - date: 2026-12-30
+    tried: Eurostat lfst_hhindws, adults by household composition, EU-LFS
+    url: https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table
+    outcome: lacks-it
+    why: No band between 18-24 and 25-49. Couples living with other adults are not counted as couples, so it was used only as a lower limit for the census.
+next:
+  - Census Hub, people living alone in 2011, once it is back.
