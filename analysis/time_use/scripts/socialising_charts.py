@@ -1,4 +1,4 @@
-"""Charts for docs/factors/in-person-socialising.md, marriage-and-children-expectations.md and
+"""Charts for docs/detail/in-person-socialising.md, wanting-to-marry.md and
 teenagers-going-out-and-dating.md, from fetch_socialising.py, digitise_twenge.py, digitise_dating.py and
 mtf_yearly_percentages.py. intermediate/twenge_2019_table1.csv holds the means of table 1 of Twenge et al. 2019, typed in
 from the article. intermediate/school_surveys.csv holds percentages typed in from the reports of school surveys outside
@@ -321,8 +321,9 @@ def main():
         ("Ireland", "ages 15–17", "Ireland, 15–17: with friends,<br>4 or more evenings a week"),
         ("Iceland", "ages 14–16", "Iceland, about 14–16: after 10 pm,<br>3 or more times in the last week"),
         ("Norway", "lower secondary", "Norway, about 13–16: with friends,<br>2 or more evenings in the last week"),
-        ("Norway", "upper secondary", "Norway, about 16–19: with friends,<br>2 or more evenings in the last week")],
-        2, [1996, 2026], 640, "school_evenings_out.html")
+        ("Norway", "upper secondary", "Norway, about 16–19: with friends,<br>2 or more evenings in the last week"),
+        ("Spain", "ages 14–18", "Spain, 14–18: out at night,<br>2 or more nights a week in the last year")],
+        2, [1996, 2026], 900, "school_evenings_out.html")
     school_surveys("dating", "Students who have dated", [
         ("Hong Kong", "Form 3 and above", "Hong Kong, about 14 and over:<br>ever dated"),
         ("Hong Kong", "Forms 1–2", "Hong Kong, about 12–14:<br>ever dated"),

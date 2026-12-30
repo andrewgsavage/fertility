@@ -10,6 +10,8 @@ birth_rates       first- and second-birth rates, latest three years ÷ 2009-2011
 us_education      US birth rate by education, 2022 and 2024 ÷ 2008-2012
 school_to_couple  desire to marry, dating and socialising at school age, by age in NOW
 school_to_birth   desire for children, and wanting none, at school age, by age in NOW
+childless_desires childless women who want no children (US, Austria, Mexico; all women in Peru), the rest, and the first-birth
+                  rate over the same years where HFD has it
 
 For the last two, people aged a in NOW were asked at school age in the year NOW - a + school age. They are compared
 with people aged a in 2010, asked 14 years earlier; survey years in between are interpolated. Desires in the US
@@ -23,9 +25,10 @@ Inputs: data_dir("HFD")/HFD (mi.txt, exposRRpa.txt); analysis/NSO/outputs/coupli
 analysis/ACS/outputs/birth_rate_ratio_by_education_us.csv and acs_births_by_union.csv;
 analysis/ONS/outputs/births_by_union_ew.csv; analysis/time_use/intermediate (school_surveys.csv,
 mtf_yearly_breakdowns.csv and the files mtf_series.py joins); analysis/time_use/outputs/socialising.csv;
-research/data (survey_jnfs_marriage_intention.csv, survey_enadid_ideal_none.csv).
-Outputs: analysis/HFD/outputs/family_transitions_birth_rates.svg, family_transitions_couple_births.svg and
-family_transitions_<name>.html for the others, which the page includes, and family_transitions_boxes.csv.
+research/data (survey_jnfs_marriage_intention.csv, survey_enadid_ideal_none.csv, survey_nsfg_intend_none.csv,
+survey_census_wanting_children.csv, survey_peru_ideal_children.csv).
+Outputs: analysis/HFD/outputs/family_transitions_birth_rates.svg, family_transitions_couple_births.svg,
+family_transitions_childless_desires.svg and family_transitions_<name>.html for the others, which the page includes, and family_transitions_boxes.csv.
 """
 
 import sys
@@ -49,6 +52,8 @@ ADULT = {"18–24": (18, 24), "25–29": (25, 29), "30–34": (30, 34), "35–39
 RATE = {"<25": (15, 24), "25–29": (25, 29), "30–34": (30, 34), "35–39": (35, 39)}
 SCHOOL = {"20–24": (20, 24), "25–29": (25, 29), "30–34": (30, 34), "35–39": (35, 39)}
 EDUCATION = {f"{a}–{a + 4}": f"{a}-{a + 4}" for a in range(20, 45, 5)}
+CHILDLESS = {"20–24": (20, 24), "25–29": (25, 29), "30–34": (30, 34)}
+NONE, OPEN, FIRST = "Want no children", "Do not rule them out", "First-birth rate"
 LAST_FIRST_YEAR = 2018  # a country's rates must run to at least this year
 # Hong Kong girls, Form 3 and above, % planning to marry (with or without children), % planning to marry and have
 # children, and % planning to marry without children or to do neither: Family Planning Association, Youth Sexuality Study 2016 report and 2021 briefing.
@@ -252,6 +257,71 @@ def mexico_none():
                                   f"2011: {old:.1f}%\n   from surveys {surveys(years, values, [2011], '%')}\n"
                                   f"{new:.1f} ÷ {old:.1f} = {new / old:.2f}"))
     return [*out, None, None]
+
+
+def peru_none():
+    """Peruvian women aged 15-19, ideal number zero: the two youngest SCHOOL bands ÷ the mean of 2010-12. 2020 (partly by
+    telephone) and 2021 (many without an answer) are left out and interpolated."""
+    d = pd.read_csv(REPO / "research" / "data" / "survey_peru_ideal_children.csv").sort_values("year")
+    d = d[(d.age_low == 15) & (d.measure == "ideal is no children") & ~d.year.isin([2020, 2021])]
+    years, values = d.year.to_numpy(float), d.value.to_numpy(float)
+    old = d[d.year.between(2010, 2012)].value.mean()
+    out = []
+    for name in ("20–24", "25–29"):
+        new, asked = at_school(years, values, SCHOOL[name], NOW, 17)
+        out.append(Box(new / old, f"Peru, women aged 15–19, ideal number is zero\nAged {name} in {NOW}, asked at about 17 in "
+                                  f"{span(asked)}: {new:.1f}%\n   from surveys {surveys(years, values, asked, '%')}\n"
+                                  f"2010–2012: {old:.1f}%\n{new:.1f} ÷ {old:.1f} = {new / old:.2f}"))
+    return [*out, None, None]
+
+
+def childless_desires(e):
+    """{row label: {measure: [Box per CHILDLESS band]}}.
+
+    The US stops at 2017-19 because the survey was redesigned in 2022. Austria publishes childless women wanting none as a
+    share of all women, so it is divided by the HFD share of women who are childless. Peru's files held have no number of
+    children born, so its row covers all women."""
+    m = read_hfd("mi.txt", ["code", "year", "age", "m1x", "m2x", "m3x", "m4x", "m5px"])
+    m["age"] = age_to_int(m.age)
+    r = m.merge(e, on=["code", "year", "age"])
+
+    def first_births(country, code, lo, hi, old_years, new_years):
+        g = r[(r.code == code) & r.age.between(lo, hi)]
+        old, new = (g[g.year.between(*ys)].groupby("age").mean(numeric_only=True) for ys in (old_years, new_years))
+        x, y = (1000 * (d.m1x * old.E0x).sum() / old.E0x.sum() for d in (new, old))
+        return Box(x / y, f"{country}, first births a year per 1,000 childless women aged {lo}–{hi}\n{span(new_years)}: {x:.1f}\n"
+                          f"{span(old_years)}: {y:.1f}\n{x:.1f} ÷ {y:.1f} = {x / y:.2f}")
+
+    def childless_share(code, year, lo, hi):
+        g = e[(e.code == code) & (e.year == year) & e.age.between(lo, hi)]
+        return g.E0x.sum() / g[PARITIES].sum().sum()
+
+    out = {}
+    for row, file, iso, measure, denominator, who, says, code, old_years, new_years in (
+            ("United States", "nsfg_intend_none", "USA", "does not intend to have any (more) children", "childless",
+             "childless women", "intend to have none", "USA", (2006, 2010), (2017, 2019)),
+            ("Austria", "census_wanting_children", "AUT", "childless and wants none", "all",
+             "childless women", "want none", "AUT", (2012, 2012), (2021, 2021)),
+            ("Mexico", "enadid_ideal_none", "MEX", "ideal number of children is zero", "women with no children",
+             "childless women", "ideal number is zero", None, (2009, 2009), (2023, 2023)),
+            ("Peru, all women", "peru_ideal_children", "PER", "ideal is no children", "all",
+             "all women", "ideal number is zero", None, (2010, 2010), (2024, 2024))):
+        d = pd.read_csv(REPO / "research" / "data" / f"survey_{file}.csv", dtype={"year": str})
+        t = d[(d.country == iso) & (d.sex == "female") & (d.denominator == denominator) & (d.measure == measure)]
+        t = t.set_index(["age_low", "age_high", "year"]).value
+        country = row.split(",")[0]
+        by = {NONE: [], OPEN: [], FIRST: []}
+        for name, (lo, hi) in CHILDLESS.items():
+            new, old = (t.loc[(lo, hi, span(ys).replace("–", "-"))] for ys in (new_years, old_years))
+            if iso == "AUT":
+                new, old = (v / childless_share("AUT", ys[0], lo, hi) for v, ys in ((new, new_years), (old, old_years)))
+            for key, x, y, text in ((NONE, new, old, says), (OPEN, 100 - new, 100 - old, f"all except “{says}”")):
+                by[key].append(Box(x / y, f"{country}, {who} aged {name}, {text}\n{span(new_years)}: {x:.1f}%\n"
+                                          f"{span(old_years)}: {y:.1f}%\n{x:.1f} ÷ {y:.1f} = {x / y:.2f}"))
+            if code:
+                by[FIRST].append(first_births(country, code, lo, hi, old_years, new_years))
+        out[row] = {k: v for k, v in by.items() if v}
+    return out
 
 
 def median_boxes(by_country, ages, what):
@@ -500,6 +570,7 @@ def main():
         "Hong Kong": {desire: hk_desires(HK_CHILDREN, "Hong Kong, girls, plan to marry and have children"),
                       none: hk_desires(HK_NONE, "Hong Kong, girls, plan to marry without children or to do neither")},
         "Mexico": {none: mexico_none()},
+        "Peru": {none: peru_none()},
     }
     median_couple = {"Median": {in_couple: median_boxes(couple, ADULT, "% in a couple, relative to 2009–11")}}
     median_ratio = {"Median": {per_couple: median_boxes(ratio, ADULT, "% with a child ÷ % in a couple, relative to 2009–11")}}
@@ -538,7 +609,15 @@ def main():
             "wanting no children at school age, relative to girls in 2010 to 2012.",
             left=[190, 460], width=60, label_x=180, mid=445, small=True)
 
+    childless = childless_desires(e)
     diagrams = {
+        "childless_desires": rows_diagram(
+            "childless_desires", ["Childless", "woman"], ["First birth"], [NONE, OPEN, FIRST], list(CHILDLESS), childless,
+            ["United States: 2017–19 ÷ 2006–10. Austria: 2021 ÷ 2012. Mexico: 2023 ÷ 2009. Peru: 2024 ÷ 2010",
+             "1.00 = earlier value at that age; orange is a fall, blue a rise"],
+            "Block diagram from childless woman to first birth, with the shares of childless women who want no children and who do "
+            "not rule them out, and the first-birth rate, relative to about 2009, by age.",
+            left=[128, 346, 564], width=60, label_x=120, mid=436),
         "couple": with_overview(
             "couple", couple_diagram("couple_overview", median_couple, registers),
             couple_diagram("couple", {c: {in_couple: v} for c, v in couple.items()}, ""), "Show all countries"),
@@ -579,7 +658,8 @@ def main():
             ("birth_rates", RATE, {f"Median, {n} countries": rates}),
             ("us_education", EDUCATION, {ed: {"Birth rate": v} for ed, v in education.items()}),
             ("school_to_couple", SCHOOL, school),
-            ("school_to_birth", SCHOOL, births)):
+            ("school_to_birth", SCHOOL, births),
+            ("childless_desires", CHILDLESS, childless)):
         rows += [(name, row, measure, a, round(b.ratio, 3), b.detail.replace("\n   ", ", ").replace("\n", "; ")) for row, by in table.items() for measure, values in by.items()
                  for a, b in zip(ages, values) if b]
     d = pd.DataFrame(rows, columns=["diagram", "row", "measure", "age", "ratio", "calculation"])

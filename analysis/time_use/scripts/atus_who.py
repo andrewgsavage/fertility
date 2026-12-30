@@ -7,7 +7,8 @@ By birth year (diary year minus age), a point covers only people born in years t
 age of the band, 3 birth years pooled, so that the age mix is the same along each line.
 
 Outputs: atus_who_by_year.csv, atus_who_by_period.csv, atus_who_by_birth_year.csv, atus_who_by_age.html,
-atus_friends_by_sex.html, atus_friends_by_partner.html, atus_who_by_birth_year.html, atus_friends_by_partner_birth.html. Without the zips, only the charts are redrawn, from the csv files.
+atus_who_by_age_log.html, atus_friends_by_sex.html, atus_friends_by_partner.html, atus_who_by_birth_year.html,
+atus_friends_by_partner_birth.html. Without the zips, only the charts are redrawn, from the csv files.
 """
 
 import zipfile
@@ -19,6 +20,7 @@ from plotly.subplots import make_subplots
 
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
+from common.smooth import trend_traces
 
 RAW = data_dir("ATUS")
 OUT = outputs_dir("time_use")
@@ -108,20 +110,32 @@ def style(fig, title, height):
     fig.update_yaxes(gridcolor="#e5e5e5", rangemode="tozero")
 
 
-def by_age():
+def by_age(log=False):
+    """Log: panels share one span of log units, and partners at 15–19 are left out because they are close to zero."""
     d = pd.read_csv(OUT / "atus_who_by_year.csv")
     d = d[(d.sex == "All") & (d.living == "All")]
     names = {"friends": "With friends", "partner": "With a partner they live with", "alone": "Alone"}
     fig = make_subplots(1, 3, subplot_titles=list(names.values()), horizontal_spacing=0.06)
+    ranges = []
     for col, m in enumerate(names, 1):
+        shown = []
         for age in AGES:
-            v = d[(d.measure == m) & (d.age == age)].set_index("TUYEAR").value.reindex(range(2003, 2026))
-            fig.add_trace(go.Scatter(x=v.index, y=v.round(0), name=age, legendgroup=age, showlegend=col == 1, mode="lines",
-                                     line=dict(color=COLORS[age], width=2.2)), 1, col)
-    style(fig, "United States: who people spend time with, by age", 520)
+            if log and m == "partner" and age == "15–19":
+                continue
+            v = d[(d.measure == m) & (d.age == age)]
+            shown += v.value.tolist()
+            fig.add_traces(trend_traces(v.TUYEAR, v.value, name=age, color=COLORS[age], showlegend=col == 1,
+                                        hovertemplate="%{y:.0f}", log=log), rows=1, cols=col)
+        ranges.append(np.log10([min(shown), max(shown)]))
+    style(fig, "United States: who people spend time with, by age" + (" (log scale)" if log else ""), 520)
+    if log:
+        half = max(hi - lo for lo, hi in ranges) / 2 + 0.03
+        for col, (lo, hi) in enumerate(ranges, 1):
+            mid = (lo + hi) / 2
+            fig.update_yaxes(type="log", range=[mid - half, mid + half], tick0=1, dtick=np.log10(2), col=col)
     fig.update_layout(hovermode="x unified")
     fig.update_yaxes(title_text="Minutes a day", col=1)
-    write_html(fig, OUT / "atus_who_by_age.html")
+    write_html(fig, OUT / f"atus_who_by_age{'_log' if log else ''}.html")
 
 
 def friends_split(split, colors, ages, title, filename, height):
@@ -174,6 +188,7 @@ def main():
     if list(RAW.glob("atusresp-*.zip")):
         tables()
     by_age()
+    by_age(log=True)
     friends_split("sex", {"Men": "#1f77b4", "Women": "#d62728"}, list(AGES), "United States: time with friends, by sex and age",
                   "atus_friends_by_sex.html", 680)
     friends_split("living", {"Without a partner": "#d62728", "With a partner": "#1f77b4"}, list(AGES)[1:],

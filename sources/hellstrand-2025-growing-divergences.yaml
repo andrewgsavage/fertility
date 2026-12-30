@@ -33,7 +33,7 @@ findings:
   tick: '?'
   direction: +
   basis: fulltext
-  ref: docs/factors/education-childlessness.md
+  ref: docs/detail/education-childlessness.md
   note: 'DNK, FIN, ISL, NOR, SWE (registers, native-born women born 1970-1987/88, observed to 1978/79, then forecast):
     ultimate childlessness rises most among the basic educated (Finland 20% to 36%, Denmark about 20% to 35%) and
     is stable for higher tertiary. Education is now associated with less childlessness, the reverse of older cohorts.'

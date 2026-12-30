@@ -8,7 +8,7 @@ answer: >-
   couples by birth cohort, or the same people from time with friends to pregnancies.
 factors: [smartphones, social-media]
 countries: [USA]
-pages: [docs/factors/in-person-socialising.md, docs/factors/teenage-dating-couples-and-births.md]
+pages: [docs/detail/in-person-socialising.md, docs/detail/teenage-dating-couples-and-births.md]
 sources: [raley-2007-sex-romance, meier-2009-romantic-relationships, arenas-arroyo-2025-high-speed-internet]
 attempts:
   - date: 2026-12-29

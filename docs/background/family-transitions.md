@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Having children can be drawn as a chain of transitions: single to couple, couple to first birth, and first to subsequent births. Fertility falls if fewer people make any one of them. Since 2010 the falls are mostly in the first two links, at young ages. These falls echo declines in dating and in the desire for marriage or children when the same cohorts were teenagers.
+Having children can be split into a chain of transitions: single to couple, couple to first birth, and first to subsequent births. Fertility falls if fewer people make any one of them. Since 2010 the declines are mostly in the first two transitions, at young ages. The same cohorts also saw declines in dating and in the desire for marriage or children when they were teenagers.
 
 ```{raw} html
 <svg viewBox="0 0 760 190" role="img" aria-label="Block diagram: single, to couple or cohabiting (share has fallen), to first birth (fallen in some places, static or rising in others), to subsequent births (broadly static)" style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
@@ -45,13 +45,13 @@ Having children can be drawn as a chain of transitions: single to couple, couple
 </svg>
 ```
 
-- Fewer young adults live with a partner in most countries, especially under 25. Rises are few and small, mainly among women in their 30s and early 40s. See [Coupling over time](../research/coupling-trends.md).
-- Fewer women in couples have a first child at young ages, while by the late 30s there is little change. See [Coupling and motherhood](coupling.md#couples-and-mothers).
-- Second-birth rates among mothers have mostly held or risen, with clear falls in only a few countries such as South Korea and Finland. Second births still fell overall, largely because fewer women become mothers. See [First vs Second Birth](first-vs-second-birth.md).
+- Fewer young adults live with a partner in most countries. The decline is strongest under 25, and the few rises are small and mainly among women in their 30s and early 40s. See [Coupling rates over time](../detail/coupling-trends.md).
+- Fewer women in couples have a first child at young ages, while there is little change by the late 30s. See [Coupling and motherhood](coupling.md#couples-and-mothers).
+- Second-birth rates among mothers have mostly been stable or risen, with clear declines in only a few countries such as South Korea and Finland. Second births still fell overall, largely because fewer women become mothers. See [First vs Second Birth](first-vs-second-birth.md).
 
 ## Observed falls
 
-In Denmark, Finland and the Netherlands the share of women in a couple fell at every age, most at 18–24.
+In Denmark, Finland and the Netherlands the share of women in a couple fell at every age. The decline is strongest at 18–24.
 
 ::::{tab-set}
 
@@ -69,7 +69,7 @@ National registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/
 
 ::::
 
-Mothers per woman in a couple fell most at 18–24 in all three countries and had changed little by 35–39. Fewer women of 35–39 have a child in Denmark and Finland, in step with fewer being in a couple.
+Mothers per woman in a couple fell most at 18–24 in all three countries and changed little by 35–39. Fewer women aged 35–39 have a child in Denmark and Finland, in line with fewer being in a couple.
 
 ::::{tab-set}
 
@@ -87,7 +87,7 @@ Women. \% with a child from the [Human Fertility Database](https://www.humanfert
 
 ::::
 
-Women in a couple under 30 are also having fewer births a year, in both the US and England and Wales. At 30 and over the two differ: births per woman in a couple held or rose in the US, but fell in England and Wales, though by less than under 30. Part of the fall at young ages is a coupling effect, because when couples form later, a woman in a couple at a given age has been in it for less time. In the US, birth rates under 30 fell even more among [women not in a couple](coupling.md#births-in-and-outside-couples), so fewer births within couples are only part of the fall there.
+Birth rates of women in a couple have also fallen under 30, in both the US and England and Wales. At 30 and over the trends differ. Births per woman in a couple were stable or rose in the US, whereas in England and Wales they fell, though by less than under 30. Part of the decline at young ages is a result of couples forming later, because a woman in a couple at a given age has then been in it for less time. In the US, birth rates under 30 fell even more among [women not in a couple](coupling.md#births-in-and-outside-couples), so fewer births within couples explain only part of the decline there.
 
 ::::{tab-set}
 
@@ -111,7 +111,7 @@ Yearly rates are on [Coupling](coupling.md#births-in-and-outside-couples).
 
 ::::
 
-First-birth rates fell most among the youngest women and were back at their 2009–11 level by 35–39. Second-birth rates held or rose at every age.
+First-birth rates fell most among the youngest women and by age 35–39 were back at their 2009–11 level. In contrast, second-birth rates were stable or rose at every age.
 
 ::::{tab-set}
 
@@ -129,7 +129,7 @@ First-birth rates fell most among the youngest women and were back at their 2009
 
 ::::
 
-In the US, birth rates under 25 fell by a third or more at every education level. From 25 to 34 they fell most for graduates, and from 35 they rose for all levels but least for graduates. The fall at 20–24 is larger for all women than in any education group, because more young women now have degrees and those women have fewer births. See [Education: evidence by country](../factors/education.md).
+In the US, birth rates under 25 fell by a third or more at every education level. From 25 to 34 they fell most for graduates, and from 35 they rose for all levels but least for graduates. The fall at 20–24 is larger for all women than in any education group, because more young women now have degrees and those women have fewer births. See [Education: evidence by country](../detail/education-by-country.md).
 
 ::::{tab-set}
 
@@ -147,9 +147,79 @@ Census Bureau [American Community Survey](https://www.census.gov/programs-survey
 
 ::::
 
+### Adult desires
+
+More women in their early 20s want no children than women of that age did around 2010, in all four countries with data. The rise is less consistent at older ages, and in Austria the share fell at 25–29.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+:file: ../../analysis/HFD/outputs/family_transitions_childless_desires.svg
+```
+:::
+
+:::{tab-item} Data
+**United States, % of childless women who intend to have none**
+
+| Age | 2006–10 | 2011–13 | 2013–15 | 2015–17 | 2017–19 | 2022–23 | 2024–25 |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| 20–24 | 12.6 | 10.1 | 12.9 | 13.9 | 19.8 | 40.4 | 34.8 |
+| 25–29 | 15.9 | 19.6 | 18.8 | 17.2 | 24.6 | 35.3 | 41.5 |
+| 30–34 | 24.6 | 35.3 | 26.0 | 29.7 | 40.7 | 49.0 | 45.7 |
+
+**Austria, % of childless women who want none**
+
+| Age | 2012 | 2016 | 2021 |
+|---|--:|--:|--:|
+| 20–24 | 15.0 | 14.9 | 23.6 |
+| 25–29 | 19.5 | 15.6 | 16.1 |
+| 30–34 | 20.6 | 18.1 | 26.2 |
+
+**Mexico, % of childless women whose ideal number is zero**
+
+| Age | 2009 | 2014 | 2018 | 2023 |
+|---|--:|--:|--:|--:|
+| 20–24 | 6.0 | 7.4 | 11.7 | 17.3 |
+| 25–29 | 7.7 | 8.4 | 13.9 | 20.0 |
+| 30–34 | 12.9 | 15.6 | 20.0 | 25.2 |
+
+**Peru, % of all women whose ideal number is zero**
+
+| Age | 2010 | 2014 | 2019 | 2024 |
+|---|--:|--:|--:|--:|
+| 20–24 | 1.7 | 2.4 | 4.5 | 7.7 |
+| 25–29 | 1.9 | 2.3 | 4.4 | 7.6 |
+| 30–34 | 2.8 | 2.1 | 4.9 | 5.2 |
+:::
+
+:::{tab-item} Notes
+```{note}
+United States: CDC [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/index.htm), public-use files, weighted; childless women who do not intend to have any children. 2017–19 has 598, 490 and 306 childless women in the three age groups. The 2022–23 and 2024–25 rounds are mostly online with a new sample design, so they are in the Data tab only.
+
+Austria: Statistik Austria, Mikrozensus, [2012](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2012.ods), [2016](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2016.ods) and [2021](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2021.ods). The published share is of all women, so it is divided here by the share who are childless in the Human Fertility Database. No margins of error are published, and the 2021 round was during the pandemic.
+
+Mexico: INEGI, [ENADID](https://www.inegi.org.mx/programas/enadid/2023/) 2009, 2014, 2018 and 2023, women with no children. Peru: INEI, [ENDES](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip) 2010–2024, weighted, 3,300–5,600 women per age group in 2010 and 2024. Peru's row covers all women, because the files used do not give the number of children born; mothers are asked to imagine having none yet. An ideal of zero is not the same as an intention to have none, so compare changes between countries, not levels.
+
+First-birth rates: [Human Fertility Database](https://www.humanfertility.org/) (`mi`, `exposRRpa`), over the same years as each survey, standardised within each age group to the earlier ages of childless women. It has none for Mexico or Peru.
+
+Other countries and men are on [Ideal family size of young adults](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children).
+```
+:::
+
+::::
+
+This is too small to explain most of the fall in first births in the early 20s. If every extra woman wanting no children meant one fewer potential mother, it would account for about a fifth of the fall at 20–24 in the US and under a third in Austria. In the US the timing is also different. The share at 20–24 hardly changed until 2015–17, when first-birth rates had already fallen by almost a third.
+
+At 30–34 lower desire could matter more in the US, where the share not ruling out children fell by more than the first-birth rate. However, in Austria first-birth rates at that age rose although more childless women wanted none. The answers may also partly be a result of not having had children, because women who wanted them may already have become mothers, and others may have changed their minds.
+
 ## Teenage desires, dating and socialising
 
-Fewer couples and births could start at school age, with teenagers wanting them less, dating less or spending less time together. In the US all three fell. Elsewhere teenagers also go out less in the places with long enough surveys, but dating and the desire to marry fell in some places and not others.
+The decline in couples and births could start at school age, if teenagers want them less, date less or spend less time together. In the US all three fell. In other places with long enough surveys teenagers also go out less, however dating and the desire to marry fell in only some of them.
+
+The charts above compare people of the same age at two dates. This section instead follows birth cohorts, to test whether those now having fewer births already wanted or did less as teenagers. For example, women aged 20–24 in 2024 were in their last year of school in about 2018–2022, so their figure is what pupils said in those years, relative to an earlier group of pupils. Different pupils are asked each year, so this shows how cohorts differ and can't show whether individuals changed their minds.
+
+For dating and socialising, the earlier group is people who were the same age in 2010, born 14 years before. Most surveys of the desire for marriage or children don't go back that far, so there the earlier group is mostly pupils asked around 2010–12. That gap is shorter, about nine years for those now aged 20–24 and four for those aged 25–29 in the US, so a small change at 25–29 partly reflects how little time had passed.
 
 ### To a couple
 
@@ -165,7 +235,7 @@ Fewer couples and births could start at school age, with teenagers wanting them 
 ```{note}
 Different pupils are asked each year, so these are birth cohorts, not the same people followed. Where surveys are several years apart, values between them are interpolated in a straight line. A dash marks an age with no survey early enough, and an empty space a measure with no data. Questions differ between places, so compare changes, not levels.
 
-United States: Monitoring the Future [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35), 12th grade, weighted ([studies used](../factors/in-person-socialising.md#monitoring-the-future-studies)); values before 2010 are read from published charts. Students are taken as 18, so 20–24 were asked in 2018–2022 and compared with 2004–2008, and so on. Expect to marry: girls, 84% in 2010–2012, 80% in 2013–2017 and 75% in 2018–2022; answers before 2010 have not been tabulated, so the base is 2010–2012. Dating (go out with a date at all), evenings out (two or more a week), parties (monthly or more) and seeing friends (almost daily): both sexes. Seeing friends stops at 2017 because an answer was added in 2018. Against 2010–2012, as for marriage, dating is 0.70 at 20–24 and 0.84 at 25–29. The 2020 and 2021 surveys were small.
+United States: Monitoring the Future [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35), 12th grade, weighted ([studies used](../detail/in-person-socialising.md#monitoring-the-future-studies)); values before 2010 are read from published charts. Students are taken as 18, so 20–24 were asked in 2018–2022 and compared with 2004–2008, and so on. Expect to marry: girls, 84% in 2010–2012, 80% in 2013–2017 and 75% in 2018–2022; answers before 2010 have not been tabulated, so the base is 2010–2012. Dating (go out with a date at all), evenings out (two or more a week), parties (monthly or more) and seeing friends (almost daily): both sexes. Seeing friends stops at 2017 because an answer was added in 2018. Against 2010–2012, as for marriage, dating is 0.70 at 20–24 and 0.84 at 25–29. The 2020 and 2021 surveys were small.
 
 Hong Kong: Family Planning Association, [Youth Sexuality Study 2016](https://www.famplan.org.hk/fpahk/Research/YSS2016Report.pdf) and [2021 briefing](https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf), girls, every five years, taken as 16.5. Plan to marry, with or without children: 94% in 2011, 92% in 2016, 80% in 2021; the base is 2011. The 2021 slide gives its base as Forms 1–6, but its earlier values match the Form 3–6 tables, so 2021 may include younger pupils. Dating: ever dated, Form 3 and above. The 2021 survey followed school closures and weighs most at 20–24.
 
@@ -181,11 +251,11 @@ Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBS
 
 ::::
 
-- Socialising fell in all five countries with boxes, by about a quarter to a half for those now in their early 20s. In Canada and Norway it had already fallen for people now in their 30s, so it began before smartphones there. In Norway, however, evenings out among [older school pupils](../factors/teenagers-going-out-and-dating.md) have not fallen since 2014–16. In the US, parties and seeing friends fell about as much as dating did.
-- Dating fell most in the US and, for those now in their early 20s, in Hong Kong. In Japan and among girls in Seoul it hardly changed for that age group, and in Hong Kong and Japan women now in their 30s had dated more than the women before them.
-- The [desire to marry](../factors/wanting-to-marry.md) changed little, by about a tenth at most. Where dating fell, it fell further.
+- Socialising fell in all five countries with boxes, by about a quarter to a half for those now in their early 20s. In the US, parties and seeing friends fell about as much as dating did. In Canada and Norway socialising had already fallen for people now in their 30s, so the decline began before smartphones there. However, evenings out among [older school pupils](../detail/teenagers-going-out-and-dating.md) in Norway have been stable since 2014–16.
+- Dating fell most in the US and, for those now in their early 20s, in Hong Kong. In Japan and among girls in Seoul it hardly changed for that age group. In Hong Kong and Japan women now in their 30s had dated more than the women before them.
+- The [desire to marry](../detail/wanting-to-marry.md) changed little, by about a tenth at most. Where dating fell, it fell by more than the desire to marry.
 
-This suggests that, in the US and Hong Kong, young people are missing the steps towards a couple more than they have stopped wanting one. It does not fit Japan, where neither changed much among teenagers although fewer couples form.
+This suggests that in the US and Hong Kong young people still want a partner, but fewer are taking the steps towards forming a couple. This does not explain Japan, where neither changed much among teenagers although fewer couples form.
 
 ### To a first birth
 
@@ -199,9 +269,9 @@ This suggests that, in the US and Hong Kong, young people are missing the steps 
 
 :::{tab-item} Notes
 ```{note}
-Surveys as in the notes to [To a couple](#to-a-couple). Desire for children, United States: girls very likely to want children if married, 66% in 2010–2012, 61% in 2013–2017 and 54% in 2018–2022. Hong Kong: girls planning to marry and have children, 79% in 2011, 74% in 2016 and 54% in 2021. At 30 and over there is no earlier survey to compare with in the United States, and in Hong Kong only 2006, when the share was lower (61%). Japan's survey splits the wish for children only at 18–34 ([Ideal family size](../factors/ideal-family-size.md#japan)).
+Surveys as in the notes to [To a couple](#to-a-couple). Desire for children, United States: girls very likely to want children if married, 66% in 2010–2012, 61% in 2013–2017 and 54% in 2018–2022. Hong Kong: girls planning to marry and have children, 79% in 2011, 74% in 2016 and 54% in 2021. At 30 and over there is no earlier survey to compare with in the United States, and in Hong Kong only 2006, when the share was lower (61%). Japan's survey splits the wish for children only at 18–34 ([Ideal family size](../detail/ideal-family-size-young-adults.md#japan)).
 
-Want no children, United States: the number girls would choose if they could have exactly the number they wanted, with "don't know" in the base, pooled by number of answers: 3% in 2010–2012, 6% in 2013–2017 and 7% in 2018–2022. Hong Kong: girls planning to marry without children or to do neither, 20% in 2011, 24% in 2016 and 44% in 2021, so nearly the reverse of the desire for children. Mexico: INEGI, [ENADID](https://www.inegi.org.mx/programas/enadid/2023/) 2009, 2014, 2018 and 2023, women aged 15–19 with no live birth, in or out of school, whose ideal number of children is zero: 5%, 7%, 10% and 15%, interpolated between surveys, with 2011 as the base. It has no matching row for the desire for children because the wording of that question changed in 2023.
+Want no children, United States: the number girls would choose if they could have exactly the number they wanted, with "don't know" in the base, pooled by number of answers: 3% in 2010–2012, 6% in 2013–2017 and 7% in 2018–2022. Hong Kong: girls planning to marry without children or to do neither, 20% in 2011, 24% in 2016 and 44% in 2021, so nearly the reverse of the desire for children. Mexico: INEGI, [ENADID](https://www.inegi.org.mx/programas/enadid/2023/) 2009, 2014, 2018 and 2023, women aged 15–19 with no live birth, in or out of school, whose ideal number of children is zero: 5%, 7%, 10% and 15%, interpolated between surveys, with 2011 as the base. It has no matching row for the desire for children because the wording of that question changed in 2023. Peru: INEI, [ENDES](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip), yearly, all women aged 15–19, in or out of school, whose ideal number of children is zero: 3% in 2010–2012, the base, and 10% in 2024. It includes mothers, who are asked to imagine having none yet. 2020 and 2021 are interpolated, because 2020 was partly by telephone and many gave no answer in 2021.
 
 Dating and socialising are shown only on the way to a couple, because they would be the same figures here.
 ```
@@ -209,9 +279,9 @@ Dating and socialising are shown only on the way to a couple, because they would
 
 ::::
 
-The desire for children also fell most among those now in their early 20s, as births did, but by far less than the near-halving of the US birth rate at 20–24. Lower desire is therefore unlikely to explain most of the fall in births at young ages, although it could matter more as girls who left school since 2022, who [want marriage and children less still](../factors/marriage-and-children-expectations.md), reach their 20s.
+The desire for children also fell most among those now in their early 20s, as births did, but by far less than the near-halving of the US birth rate at 20–24. Lower desire is therefore unlikely to explain most of the fall in births at young ages, although it could matter more as girls who left school since 2022, who [want marriage and children less still](../detail/wanting-to-marry.md#us-teenagers-marriage-and-children), reach their 20s.
 
-The share of girls wanting no children rose much faster in relative terms. Among those now in their early 20s it was about double the 2010–12 level in the US and Mexico, and about 70% higher in Hong Kong. However, it started low in the US and Mexico, so it is still a small minority there: in the US it went from 3% to 7%, while the share very likely to want children fell by about 11 points. Most of the change among American girls was therefore towards being less sure, not towards ruling children out. Some appear to decide later: the share of childless American women in their early 20s who [intend to have none](../factors/ideal-family-size.md#young-women-who-want-no-children) rose from about one in eight around 2010 to one in five by 2017–19. In the latest surveys of school-age girls the share is higher again, 15% in the US and Mexico and 44% in Hong Kong, so wanting no children could lower first births more in the coming decade than it has so far.
+The share of girls wanting no children rose much faster in percentage terms. Among those now in their early 20s it was about double the 2010–12 level in the US and Mexico, two and a half times in Peru, and about 70% higher in Hong Kong. However, it was low to begin with everywhere except Hong Kong, so these girls are still a small minority. In the US the share went from 3% to 7%, while the share very likely to want children fell by about 11 points. This means most of the change among American girls was towards being less sure. Some women appear to decide later, as the share of childless American women in their early 20s who [intend to have none](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children) rose from about one in eight around 2010 to one in five by 2017–19. In the latest surveys of school-age girls the share is higher again, 10% in Peru, 15% in the US and Mexico and 44% in Hong Kong. Wanting no children could therefore lower first births more in the coming decade than it has so far.
 
 ## Critique
 
@@ -223,7 +293,7 @@ The share of girls wanting no children rose much faster in relative terms. Among
 
 ### The links are not measured the same way
 
-The size of a change can't be compared between links. Single to couple is a share of all women, couple to first birth is a ratio of two shares, and only the birth rates are true transition rates. For example, a median of 0.69 for coupling and 0.52 for first births does not mean first births fell further than coupling.
+The size of a change can't be compared between transitions, as they are different measures. Single to couple is a share of all women and couple to first birth is a ratio of two shares, while the birth rates are true transition rates. For example, a median of 0.69 for coupling and 0.52 for first births does not mean first births fell further than coupling.
 
 ### How much of the fall in mothers is fewer couples?
 
@@ -242,7 +312,7 @@ Women in Denmark, Finland and the Netherlands. \% with a child from the [Human F
 Share of women with a child: −9.5 to −12.9 points at 25–29 and 0 to −5.1 at 35–39 (Denmark 82% to 78%, Finland 75% to 70%). First-birth rates at 35–39 are 1.03 of their 2009–11 level. Within-union fertility explains about three-quarters of Finland's first-birth decline since 2010 in Hellstrand et al.
 ```
 
-Below 35, fewer couples explain roughly a third to a half of the fall in mothers, and fewer mothers per coupled woman the rest. At 25–29, where the fall in percentage points is largest, about two-thirds is within couples. [Hellstrand, Nisén & Myrskylä (2022)](https://doi.org/10.1007/s10680-022-09605-8) find a similar result for Finland by following individuals.
+Below 35, fewer couples explain roughly a third to a half of the fall in mothers, and fewer mothers per coupled woman explain the rest. The fall in percentage points is largest at 25–29, where about two-thirds of it is within couples. [Hellstrand, Nisén & Myrskylä (2022)](https://doi.org/10.1007/s10680-022-09605-8) find a similar result for Finland by following individuals.
 
 Censuses give the same split for more countries. The 2010s fall in mothers was mostly within couples, except at 20–24:
 
@@ -258,13 +328,13 @@ Census coupling 2011 and 2021 (2010 and 2020 for Japan and South Korea, 2013 and
 Between 2001 and 2011 coupling changed by a median −3.8 points at 25–34 and mothers per coupled woman by a median 0.00.
 ```
 
-Coupling was already falling before 2011, but mothers per coupled woman held steady. What changed after 2010 was fewer mothers among coupled women, so fewer couples alone did not bring the fall in mothers.
+Coupling rates were already declining before 2011, while mothers per coupled woman were stable. Since 2010 mothers per coupled woman have declined as well. This suggests fewer couples alone did not cause the fall in mothers.
 
 ### Single → couple
 
 The share in a couple can fall because people couple later, couple less or separate more. In Finland, fewer marriages explain 19% of the first-birth decline since 2010, more separations 6% and fewer cohabitations 2–4% (Hellstrand et al.).
 
-The fall is not universal. In England and Wales the share of women in a couple at 30–44 is flat or slightly up ([Coupling over time](../research/coupling-trends.md)), and in Sweden fewer people entered a first marriage but not a cohabitation ([Cantalini, Ohlsson-Wijk & Andersson 2024](https://doi.org/10.1007/s10680-024-09703-9)).
+This trend is not universal. In England and Wales the share of women in a couple at 30–44 is stable or slightly up ([Coupling rates over time](../detail/coupling-trends.md)), and in Sweden fewer people entered a first marriage but as many entered a cohabitation ([Cantalini, Ohlsson-Wijk & Andersson 2024](https://doi.org/10.1007/s10680-024-09703-9)).
 
 ### Couple → first birth
 
@@ -326,9 +396,9 @@ Of 26 countries, the first-birth rate fell by more than 5% in 24. The second-bir
 ```
 :::
 
-Second-birth rates have limits too. Second births are most likely soon after a first, so when first births are later, mothers at a given age are closer to theirs and the rate rises with no change in behaviour. The largest rise is at 35–39, where this would be expected. Rates also rise if the women who no longer become mothers were those less likely to have a second child.
+Second-birth rates also have limits. Second births are most likely soon after a first. When first births are later, mothers at a given age had their first child more recently, so the rate rises without a change in behaviour. The largest rise is at 35–39, where this would be expected. Rates also rise if the women who no longer become mothers were those less likely to have a second child.
 
-Static rates do not mean second births held up. First births are 44% of the summed fall in TFR, second births 35% and later births 21%. With second-birth rates steady, much of that fall follows from fewer women becoming mothers. Mothers who start later also have fewer years left for a second child ([Smaller Families?](../hfd/smaller-families.md)).
+Stable second-birth rates do not mean the number of second births was stable. First births are 44% of the summed fall in TFR, second births 35% and later births 21%. Much of the fall in second and later births follows from fewer women becoming mothers. Mothers who start later also have fewer years left for a second child ([Smaller Families?](../hfd/smaller-families.md)).
 
 ```{note}
 [Human Fertility Database](https://www.humanfertility.org/) period TFR by birth order (`tfrRRbo`), 2010 to latest year (2018–2025).
@@ -336,17 +406,17 @@ Static rates do not mean second births held up. First births are 44% of the summ
 The 21 countries are those whose TFR fell by more than 0.05.
 ```
 
-Older cohorts show a different pattern. [Geruso & Spears (2025)](https://www.nber.org/papers/w33913) find childlessness explains 38% of the cohort fertility decline in advanced economies. [Zeman et al. (2018)](https://doi.org/10.4054/DemRes.2018.38.25) find that for women born 1955–1970 falling second births drove the decline in Central and Eastern Europe, and first births in German-speaking countries, Southern Europe and East Asia.
+Older cohorts saw a different trend. Childlessness explains 38% of the cohort fertility decline in advanced economies ([Geruso & Spears 2025](https://www.nber.org/papers/w33913)). For women born 1955–1970, falling second births drove the decline in Central and Eastern Europe, while first births drove it in German-speaking countries, Southern Europe and East Asia ([Zeman et al. 2018](https://doi.org/10.4054/DemRes.2018.38.25)).
 
 ### Delayed or forgone?
 
-The falls shrink with age, which is what delay would produce. However, this does not show that the births will be recovered. Women aged 35–39 in the latest years were 25–29 around 2013, early in the fall, and the cohorts with the largest falls have not reached 35. First-birth rates at 35–39 are only back at their 2009–11 level, so there is no extra catch-up, and fewer women of that age have a child in Denmark and Finland.
+The declines reduce with age, which is what delayed births would produce. However, it is too early to tell whether these births will be recovered. Women aged 35–39 in the latest years were 25–29 around 2013, early in the decline, and the cohorts with the largest declines have not reached 35. First-birth rates at 35–39 are only back at their 2009–11 level, so there is no extra catch-up, and fewer women of that age have a child in Denmark and Finland.
 
-Censuses that split couples by whether they live with children point both ways ([Couple to first birth](#couples-living-with-children-by-age)). In Japan the share of women in a couple with a child fell under 30 but held or rose in the 30s, which fits delay. In South Korea it fell at every age, which fits births forgone.
+Censuses that split couples by whether they live with children show both patterns ([Couple to first birth](#couples-living-with-children-by-age)). In Japan the share of women in a couple with a child fell under 30 but was stable or rose in the 30s, which suggests delay. In South Korea it fell at every age, which suggests fewer couples will ever have children.
 
 ### The chain is not a single path
 
-Couples separate and repartner, and some women have a first birth without a co-resident partner. In South Africa and Namibia at least 45% of women aged 25–29 are mothers outside a union ([Unused plots](#with-child-un-dhs)), so the chain describes low-fertility countries better than high-fertility ones.
+Couples separate and repartner, and some women have a first birth without a co-resident partner. In South Africa and Namibia at least 45% of women aged 25–29 are mothers outside a union ([More coupling rate charts](#with-child-un-dhs)), so the chain describes low-fertility countries better than high-fertility ones.
 
 ```{raw} html
 <svg viewBox="0 0 760 210" role="img" aria-label="Block diagram with the extra paths: couples separating back to single, single people having a first birth directly, and parents separating and repartnering" style="width: 100%; max-width: 760px; display: block; margin: 1em auto; color: var(--color-foreground-primary);">
@@ -387,9 +457,9 @@ Couples separate and repartner, and some women have a first birth without a co-r
 
 ### Accounting is not causation
 
-The chain shows where the fall appears, not why it happened. People who want children may seek or keep a partner, so falling desire for children could lower coupling; [Chiocchio & Garstenauer (2026)](https://fchiocchio.github.io/files/Papers/FewerCouplesFewerBirths.pdf) state that both directions are plausible. Against a purely desire-led story, "no suitable partner" is the most common reason given for unmet fertility intentions in 12 European countries ([Sturm, Koops & Rutigliano 2023](https://doi.org/10.1007/s10680-023-09664-5)).
+The chain shows where the decline appears, but it doesn't explain the cause. People who want children may seek or keep a partner, so a falling desire for children could lower coupling. [Chiocchio & Garstenauer (2026)](https://fchiocchio.github.io/files/Papers/FewerCouplesFewerBirths.pdf) state that both directions are plausible. However, "no suitable partner" is the most common reason given for unmet fertility intentions in 12 European countries ([Sturm, Koops & Rutigliano 2023](https://doi.org/10.1007/s10680-023-09664-5)), so desire is unlikely to be the only cause.
 
-Couples themselves are also changing. If the people who stop coupling are those least likely to have children, births per couple rise with no change in behaviour, hiding a real decline. Cohabiting mothers are less likely than married mothers to conceive a second child ([Perelli-Harris 2014](https://doi.org/10.1007/s10680-014-9320-2)), so a steady share in a couple can hide a shift towards unions less likely to have children.
+The people in couples are also changing. If the people who stop coupling are those least likely to have children, births per couple rise without a change in behaviour, which hides a real decline. Cohabiting mothers are also less likely than married mothers to conceive a second child ([Perelli-Harris 2014](https://doi.org/10.1007/s10680-014-9320-2)), so a stable share in a couple can hide a shift towards unions less likely to have children.
 
 ### Coverage
 
@@ -408,10 +478,10 @@ The age-matched evidence comes from Denmark, Finland and the Netherlands, where 
 
 ## What the chain supports
 
-The fall is mostly under 30 ([The 2010s Drop](explaining-the-2010s-drop.md)), and the other evidence narrows down where it happened:
+The decline is mostly under 30 ([The 2010s Drop](explaining-the-2010s-drop.md)), and other data narrows down where it happened:
 
-- Birth rates in the 20s generally fell at every education level, so more women staying in education is only a part of it ([Birth rates by age and education](education-age-curves.md)).
-- Outside Britain the fall since 2011 is mostly fewer pregnancies, not more abortions, so whatever lowered first births acted mostly before conception ([Fewer Pregnancies or More Abortions](../factors/young-pregnancies.md)).
-- Fewer sexually active people could account for less than half of the fall in births at ages reaching 20 and over in almost all series, so most of it lies elsewhere ([Less sex and births](sex-vs-births.md)).
+- Birth rates in the 20s generally fell at every education level, so more women staying in education explains only part of the decline ([Birth rates by age and education](education-age-curves.md)).
+- Outside Britain the decline since 2011 is mostly fewer pregnancies. This means the factors that lowered first births mostly affect the time before conception ([Fewer Pregnancies or More Abortions](../detail/young-pregnancies.md)).
+- Fewer sexually active people could explain less than half of the fall in births at ages reaching 20 and over in almost all series, so most of the decline has other causes ([Less sex and births](sex-vs-births.md)).
 
-**Since 2010 fewer women have become mothers at young ages, through both fewer couples and fewer mothers per coupled woman, with the second the larger part at 25–29. Second-birth rates among mothers have broadly held, so second births have fallen largely because fewer women become mothers.** It is not yet clear whether the missing first births are delayed or forgone, or which link is the cause.
+**Since 2010 fewer women have become mothers at young ages. This is due to both fewer couples and fewer mothers per coupled woman, with the second the larger part at 25–29. Second-birth rates among mothers have been broadly stable, so second births have fallen largely because fewer women become mothers.** It is not yet clear whether these first births are delayed or will never happen.

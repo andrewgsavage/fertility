@@ -11,7 +11,7 @@ answer: >-
 factors: [partnership-formation]
 measurables: [sexual-inactivity, share-in-couple]
 countries: [GBR, USA, NOR, SWE, FRA, all]
-pages: [research/sex-and-partnership-surveys.md, docs/factors/sexual-inactivity.md]
+pages: [research/sex-and-partnership-surveys.md, docs/detail/sexual-inactivity.md]
 attempts:
   - date: 2026-11-29
     tried: Web search for Natsal-4 results and data (summary only, pages not opened)

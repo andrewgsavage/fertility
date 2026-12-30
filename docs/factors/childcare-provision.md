@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Expanding childcare was followed by no change in fertility at 20–24 and a small improvement in first births at 25–29, which is within the noise. Childcare provision does not appear to be a main driver of young fertility.
+Expanding childcare was followed by no change in fertility at 20–24 and a small improvement in first births at 25–29, which is within the noise. This suggests childcare provision is not a main cause of the decline in young fertility.
 
 ::::{tab-set}
 
@@ -81,7 +81,7 @@ Expanding childcare was followed by no change in fertility at 20–24 and a smal
 
 :::{tab-item} Notes
 ```{note}
-Changes: found for 51 countries, 18 of them searched in more depth; sources and the rule for 'major' are on [Country timelines](country-timelines.md). Rates: ASFR at 20–24 and 25–29 and first-birth rates from Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) and [demo_fordagec](https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table), the [Human Fertility Database](https://www.humanfertility.org), the [Human Fertility Collection](https://www.fertilitydata.org/) Uruguay's MSP and [Singapore's Department of Statistics](https://tablebuilder.singstat.gov.sg/table/TS/M810091), 2005–2024. China is listed but not averaged, as its yearly rates by age were not available. Values are the % difference from the year before the change, minus the same difference averaged over all other countries in those years. Change in trend: the slope over the year before to 4 years after, minus the slope over 4 years before to the year before, in points a year; a change needs 3 or more years on each side. Changes in one country a year or two apart share years, so they are not independent. Governments often act after births have fallen, so a later rise can be a rebound rather than an effect.
+Changes: found for 51 countries, 18 of them searched in more depth; sources and the rule for 'major' are on [Country timelines](../detail/country-timelines.md). Rates: ASFR at 20–24 and 25–29 and first-birth rates from Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table) and [demo_fordagec](https://ec.europa.eu/eurostat/databrowser/view/demo_fordagec/default/table), the [Human Fertility Database](https://www.humanfertility.org), the [Human Fertility Collection](https://www.fertilitydata.org/) Uruguay's MSP and [Singapore's Department of Statistics](https://tablebuilder.singstat.gov.sg/table/TS/M810091), 2005–2024. China is listed but not averaged, as its yearly rates by age were not available. Values are the % difference from the year before the change, minus the same difference averaged over all other countries in those years. Change in trend: the slope over the year before to 4 years after, minus the slope over 4 years before to the year before, in points a year; a change needs 3 or more years on each side. Changes in one country a year or two apart share years, so they are not independent. Governments often act after births have fallen, so a later rise can be a rebound rather than an effect.
 
 National changes to legal entitlements, free hours and fee caps, 2004–2025. First births at 25–29: +1.2 points a year on average across 32 expansions, less than twice its standard error. Cuts: Finland 2016, the Netherlands 2012, Slovenia 2012.
 ```
@@ -89,4 +89,4 @@ National changes to legal entitlements, free hours and fee caps, 2004–2025. Fi
 
 ::::
 
-About 60% of expansions were followed by any improvement in first births at 25–29, so the average is not a consistent effect. Only three cuts could be tested and all were followed by a worse trend at 20–24, too few to say whether cuts matter.
+About 60% of expansions were followed by any improvement in first births at 25–29, so there is no consistent effect. Only three cuts could be tested. All were followed by a worse trend at 20–24, but this is too few to say whether cuts matter.

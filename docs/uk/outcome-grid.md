@@ -50,14 +50,14 @@ Synthetic cohort: a woman who lives through each year's first-, second- and late
 
 ## What moved
 
-The share of women aged 30–44 living with a partner rose slightly, and under 30 it fell slightly. Factors that act through fewer partnerships (smartphones, dating apps, the political divide, left-behind young men) predict a fall, which is not seen here. They could still act through the quality or stability of couples, or couples who live apart, which this measure does not capture.
+The share of women aged 30–44 living with a partner rose slightly, and under 30 it fell slightly. Factors that lower fertility through fewer partnerships (smartphones, dating apps, the political divide, left-behind young men) predict a decline, which is not seen here. They could still affect the quality or stability of couples, or couples who live apart, which this measure does not capture.
 
-First births moved most in timing. At 2022 rates far fewer women are mothers by 30 than at 2010 rates, and about two-thirds of that gap is made up by 45. The remaining third is first births that do not happen.
+First births are mainly happening later. At 2022 rates far fewer women are mothers by 30 than at 2010 rates, and about two-thirds of that gap is made up by 45. The remaining third is first births that do not happen.
 
-Desire for a first child also fell. The share of childless 18–25-year-olds who say they will definitely not have a child rose from 5–10% to 15% ([Berrington, Kuang & Perelli-Harris 2024](https://www.cpc.ac.uk/res/docs/PB72_Intending_to__remain_childless_are_concerns_about_climate_change_and_overpopulation_the_cause.pdf)). The surveys differ in mode and wording, so the size of the shift is uncertain, but the direction is clear.
+Fewer young people also want a first child. The share of childless 18–25-year-olds who say they will definitely not have a child rose from 5–10% to 15% ([Berrington, Kuang & Perelli-Harris 2024](https://www.cpc.ac.uk/res/docs/PB72_Intending_to__remain_childless_are_concerns_about_climate_change_and_overpopulation_the_cause.pdf)). The surveys differ in mode and wording, so the size of the change is uncertain, but the trend is clear.
 
 Mothers went on to have fewer children. Consequently fewer children per mother account for over half of the fall in the synthetic TFR, and fewer women becoming mothers for the rest.
 
 ## What this means for the factors table
 
-Factors that act only through forming couples are not supported as drivers of the 2010s drop in England & Wales. Factors that only delay first births explain at most the third of the delay that is not made up later, while factors that lower desire can explain fewer mothers by 45 directly. The table's preset, "young first births, not second+", leaves out the second+ cells, so factors acting on mothers (childcare costs, home size, working hours, gender equality at home, intensive parenting) matter too.
+Factors that affect only the forming of couples therefore do not explain the 2010s drop in England & Wales. Factors that only delay first births explain at most the third of the delay that is not made up later, while factors that lower desire can directly explain fewer mothers by 45. The table's preset, "young first births, not second+", leaves out the second+ cells, so factors affecting mothers (childcare costs, home size, working hours, gender equality at home, intensive parenting) matter too.

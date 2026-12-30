@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-There is good causal evidence that policies and circumstances move the timing of births, and little that any factor lowers how many children women end up with. This grades the studies collected for the [factors table](index.md) from their abstracts, so is a first pass.
+There is good causal evidence that policies and circumstances change the timing of births, and little that any factor lowers how many children women end up with. The studies collected for the [factors table](index.md) are graded here from their abstracts, so this is a first pass.
 
 ## Why correlation is not enough here
 
@@ -15,7 +15,7 @@ There is good causal evidence that policies and circumstances move the timing of
 
 ## Causal structure
 
-Upstream factors (planning rules, urbanisation, secularisation, technology, welfare state) act mostly through others, such as house prices, education, employment and partnership, which act on first and later birth rates ([factor influence graph](../_static/factor-graph.html)). This matters because a study that controls for income when estimating the effect of house prices removes part of the causal path, while one that doesn't mixes in whatever drives both. Neither estimate is "the" effect of housing.
+Upstream factors (planning rules, urbanisation, secularisation, technology, welfare state) act mostly through others, such as house prices, education, employment and partnership, which affect first and later birth rates ([factor influence graph](../_static/factor-graph.html)). This matters when controlling for other factors. A study that controls for income when estimating the effect of house prices removes part of the causal path, while one that doesn't also includes the effect of whatever causes both.
 
 ## Strength of evidence
 
@@ -98,13 +98,13 @@ Direction: **+** supports the factor lowering fertility, **−** contradicts it,
 
 ## What the evidence supports
 
-The best designs (education cut-offs, leave reforms, benefit cuts, contraception and abortion law) show that policies and institutions move births. Most of this is timing: staying in education longer, for example, delays first births with no change in completed fertility.
+The best designs (education cut-offs, leave reforms, benefit cuts, contraception and abortion law) show that policies and institutions affect births. Most of this is timing. For example, staying in education longer delays first births with no change in completed fertility.
 
-Almost no study tests whether a factor lowers the proportion of women who become mothers or have a second child. These decide the long-run decline, so the strongest causal claims are about the wrong quantity.
+Almost no study tests whether a factor lowers the proportion of women who become mothers or have a second child. These decide the long-run decline, so the strongest causal evidence doesn't cover the most important outcomes.
 
-Postponement is what links the factors to fewer births. A factor delays first births, which is well supported for education, job insecurity and house prices, and decline in fertility with age turns some of the delay into childlessness or smaller families, which is supported by simulation but not by observed cohorts. This predicts that factors acting at young ages matter most where recovery at older ages is weakest.
+The factors lower births mainly by delaying them. A delay in first births is well supported for education, job insecurity and house prices. As fertility declines with age, some of the delay leads to childlessness or smaller families, which is supported by simulation but not by observed cohorts. It follows that factors affecting young ages should matter most where fewer births are recovered at older ages.
 
-Technology and social media are the most talked about factors and have the least causal evidence, since there is no policy or institutional variation to test them with.
+Technology and social media are the most talked about factors and have the least causal evidence, since policies and institutions don't vary in ways that would test them.
 
 **The evidence supports delay as the common route, and leaves open how much of that delay becomes permanent.**
 

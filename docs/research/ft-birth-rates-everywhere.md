@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-The FT's [Why birth rates are falling everywhere all at once](https://www.ft.com/content/fba35eca-df3a-4ad6-b42d-eb08eb7c9ad3) (John Burn-Murdoch, 16 May 2026) argues that the fall in fertility since 2010 is tied to smartphones. Its evidence is a chart showing TFR dropping below its earlier trend after smartphones take off in each country. The chart reproduces, but it does not show a break at take-off: moving the take-off dates 1–3 years later makes the gap bigger. **It shows a decline that sped up everywhere through the 2010s, measured against a straight line.**
+The FT's [Why birth rates are falling everywhere all at once](https://www.ft.com/content/fba35eca-df3a-4ad6-b42d-eb08eb7c9ad3) (John Burn-Murdoch, 16 May 2026) argues that the decline in fertility since 2010 is tied to smartphones. Its evidence is a chart showing TFR dropping below its earlier trend after smartphones take off in each country. The chart can be reproduced, but it does not show a break at take-off, as moving the take-off dates 1–3 years later makes the gap bigger. **It shows a decline that sped up everywhere through the 2010s, measured against a straight line.**
 
 - Searches for app stores date take-off to 2010–2013 in almost all countries, so they can't produce the FT's spread of dates. The early dates come from adoption surveys.
 - With search dates the gap is about half the size, and a third of countries are at or above trend.
@@ -62,7 +62,7 @@ FT chart data read from the article's Flourish embeds (visualisations 28990445�
 
 ### Searches
 
-App-store searches rise, peak and then decline as phone owners stop needing to look up the store, so their rise is a usable marker of adoption. But the rise happens at nearly the same time everywhere. Part of this is an artefact: Android Market was renamed Google Play in 2012, which pulls dates towards that year.
+App-store searches rise, peak and then decline as phone owners stop needing to look up the store, so their rise is a usable marker of adoption. However, the rise happens at nearly the same time everywhere. Part of this is an artefact, as Android Market was renamed Google Play in 2012, which makes the dates closer to that year.
 
 Trends scales each country to its own peak, so it doesn't show what share of people had a smartphone. In poorer countries early searches come from the minority online, so the index rises before most people have a phone.
 
@@ -124,9 +124,9 @@ Per-country values: `analysis/FT/outputs/smartphone_placebo.csv`. FT countries: 
 
 ::::
 
-If smartphones caused a break at take-off, the gap should be largest at the true date and shrink away from it. Instead it keeps growing for later dates in the FT's countries and is flat in the wider set. Anchoring a straight line anywhere around 2010 gives a large gap, because the decline sped up everywhere, whatever the local smartphone date.
+If smartphones caused a break at take-off, the gap should be largest at the true date and smaller for earlier or later dates. Instead it keeps growing for later dates in the FT's countries and is stable in the wider set. A straight line starting anywhere around 2010 gives a large gap, because the decline sped up everywhere, whatever the local smartphone date.
 
-This can't rule smartphones out. It shows that the chart can't separate them from anything else that sped up the decline after about 2010. [Hudson and Moscoso Boedo](https://papers.ssrn.com/abstract=6676839), which the FT cites, use when fast broadband arrived in US counties, a stronger design. They find fewer teen births after a cable upgrade and no response at 25–34. The FT describes it as a 4G study, but 4G coverage is only a control and comes out near zero.
+Smartphones could still be a cause, but the chart can't separate them from anything else that sped up the decline after about 2010. [Hudson and Moscoso Boedo](https://papers.ssrn.com/abstract=6676839), which the FT cites, use when fast broadband arrived in US counties, which is a better test. They find fewer teen births after a cable upgrade and no response at 25–34. The FT describes it as a 4G study, but 4G coverage is only a control and comes out near zero.
 
 ## Mexico vs the US
 
@@ -251,7 +251,7 @@ Korea's fall in the early 1980s was mostly third and later births, while first b
 
 ::::
 
-Uruguay's TFR fell in two stages with different causes. Up to 2011 it was mostly third and later births, with first births almost unchanged. From 2013 to 2021 first births were the largest part, at about 40% of the fall.
+Uruguay's TFR fell in two stages. Up to 2011 the decline was mostly third and later births, with first births almost unchanged. From 2013 to 2021 first births were the largest part, at about 40% of the decline.
 
 ### Uruguay first births by age, 2016–2021
 
@@ -299,7 +299,7 @@ Digitised from Figure 5 of [Cabella et al. (2024)](https://www.demographic-resea
 
 ::::
 
-The fall in first births was steepest at the youngest ages, so the early peak around 19–20 has nearly gone. At 2021 rates 76% of women would have a first child by 50, against 86% at 2016 rates, so this is fewer first births as well as later ones.
+First births fell most at the youngest ages, so the early peak around 19–20 has nearly gone. At 2021 rates 76% of women would have a first child by 50, compared to 86% at 2016 rates. This means fewer women are having a first child, as well as having it later.
 
 ## Mexico by birth order
 
@@ -348,9 +348,9 @@ WPP 2.04 million births in 2023, 1.53 million registered so far; registered birt
 
 ::::
 
-Birth registrations side with the FT's national series. The difference from UN data is in births, not women: the UN has births falling slowly, while registrations fall quickly.
+Birth registrations support the FT's national series. The difference from UN data is in the number of births, as the UN has births falling slowly, while registrations fall quickly.
 
-Up to 2010 Mexico's fall was almost all third and later births, with first births level. Since 2015 first births are the largest part, at about 40%, close to Uruguay's recent split. They fell by a third, while the rise in age at first birth would cut them by only about a tenth, so this is mostly fewer first births rather than delay.
+Up to 2010 Mexico's decline was almost all third and later births, with stable first births. Since 2015 first births are the largest part, at about 40%, close to Uruguay's recent split. They fell by a third, while the rise in age at first birth would reduce them by only about a tenth. This suggests most of the decline is fewer first births, with delay explaining only a small part.
 
 ## Brazil by birth order
 
@@ -384,7 +384,7 @@ TFR 2.08 (2000), 1.72 (2010), 1.81 (2015), 1.50 (2024). 2015–2024: −0.31, fi
 
 ::::
 
-Brazil's fall in the 2000s was all second and later births. Since 2015 first births are the largest part, at 45%. Like Uruguay and Mexico, the recent fall is of a different kind to earlier ones.
+Brazil's decline in the 2000s was all second and later births. Since 2015 first births are the largest part, at 45%. This is similar to the recent trends in Uruguay and Mexico.
 
 ## The article's other charts
 
@@ -484,7 +484,7 @@ Ideal family size barely moved in the UK, France and Finland and fell slightly i
 
 :::{tab-item} Notes
 ```{note}
-FT chart data, Flourish visualisation 28955750. FT sources: International Labour Organization, Arab Barometer, Demographic and Health Surveys, national statistics agencies. Some countries count only legal marriage; see [coupling trends](coupling-trends.md) for the ILO and UN series.
+FT chart data, Flourish visualisation 28955750. FT sources: International Labour Organization, Arab Barometer, Demographic and Health Surveys, national statistics agencies. Some countries count only legal marriage; see [coupling trends](../detail/coupling-trends.md) for the ILO and UN series.
 
 2015 to 2023: East Asia 54% to 48%, Latin America 57% to 52%, Middle East and north Africa 58% to 46%, South Asia 83–85%, Sub-Saharan Africa 63–64%.
 ```
@@ -558,7 +558,7 @@ Latest year, coupling and TFR indices: Finland 74 and 73, Mexico 80 and 82, Tür
 
 ::::
 
-Coupling and TFR have fallen by similar proportions in most countries. This doesn't separate fewer couples from fewer births per couple, which is on [couples vs births per couple](../factors/couples-vs-births-per-couple.md).
+Coupling and TFR have fallen by similar proportions in most countries. This doesn't separate fewer couples from fewer births per couple, which is on [couples vs births per couple](../detail/couples-vs-births-per-couple.md).
 
 ### Earnings of young women vs men
 

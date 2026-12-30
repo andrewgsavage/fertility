@@ -26,6 +26,7 @@ extensions = [
     "search_log",
     "ai_pages",
     "country_pages",
+    "redirects",
 ]
 
 # AI-drafted pages are hidden from the navigation unless the reader asks for them

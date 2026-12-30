@@ -2,11 +2,20 @@ This repo researches the general decline in fertility worldwide since 2010. Pay 
 
 Measure changes from 2010, but keep data before 2010 in charts and tables for context.
 
-Run arrows and other start-to-end trend marks (slopes, dumbbells) from 2010 to the latest year, or from the first year after 2010 if there is no 2010 value. Draw earlier years as a separate, lighter segment with no arrowhead, and leave them out of the trend's fit. `common/trend_arrows.py` does this by default. Charts meant to show a long-term trend can start earlier, such as the marriage age chart on `docs/factors/union-to-first-birth.md`; say so in the title or note.
+Run arrows and other start-to-end trend marks (slopes, dumbbells) from 2010 to the latest year, or from the first year after 2010 if there is no 2010 value. Draw earlier years as a separate, lighter segment with no arrowhead, and leave them out of the trend's fit. `common/trend_arrows.py` does this by default. Charts meant to show a long-term trend can start earlier, such as the marriage age chart on `docs/detail/union-to-first-birth.md`; say so in the title or note.
 
 Before searching the web, a statistics portal or the literature for data or papers, check the search log: `pixi run searches-check <term>` (a factor tag, country code, dataset code or publisher). Don't repeat an attempt it records as `lacks-it` or `unreliable`; retry a `blocked` one only by the route in its `retry`. After searching, record every place tried, including failures, with the `log-search` skill.
 
 When searching for evidence on a factor, split its mechanism into steps and search each one separately, without fertility terms for the early steps. "Screen time displaces in-person socialising, so young adults meet fewer partners" needs a search for phones and time with friends, one for time with friends and partnering, and one for phones and births. Searching only for the factor and births missed Twenge, Spitzberg and Campbell 2019, the best-known paper on the first step. For each step, look at the most cited papers, and follow the citations of the best match both ways (what it cites, what cites it). Before recording "no evidence" or `nothing-found`, try at least two other wordings, including the terms the field itself uses, and list the wordings tried. A failed request or irrelevant results are not evidence of absence.
+
+Put each docs page in the section whose question it answers:
+
+- `docs/background/`: what happened. The overall argument, drawing on Detail.
+- `docs/factors/`: why it might have happened. One page per row of the table in `docs/factors/index.md`: the mechanism, which outcomes it should affect, whether the evidence supports it, and links to Detail. A chart belongs here only if it tests the factor's link to coupling or births.
+- `docs/detail/`: what the data shows, by topic rather than by factor. Pages sit directly in `docs/detail/`; each topic's `index.md` lists them. Descriptive trends go here.
+- `docs/research/`: unfinished work. Move a page to Detail once it has findings.
+
+A chart that fits no page's argument goes on its topic's `docs/detail/more-<topic>-charts.md`, with its Data and Notes tabs and a line on why it isn't used, not in Research. Add a new page of that kind to `LAST` in `docs/_ext/country_pages.py`. When moving or renaming a page, add its old name to `docs/_ext/redirects.yaml`.
 
 When an agent writes a new docs page (`docs/**/*.md`), put this warning directly under the page title:
 
@@ -54,6 +63,16 @@ Eurostat [demo_fabort](https://ec.europa.eu/eurostat/databrowser/view/demo_fabor
 ::::
 `````
 
+On a line chart over time (survey year or birth year), draw a smoothed trend line with the actual values as faint dots in the same colour, instead of joining the points, when all of these hold:
+
+- The values are noisy estimates: they come from a sample survey, or from counts small enough to jump around by chance.
+- The series has at least 8 points, 1 or 2 years apart. With fewer, join the points with markers and show 95% intervals if there are standard errors.
+- The zigzag is large next to the trend: the root mean square of the second differences divided by √6 (the typical noise in one value) is at least a tenth of the series' range, in at least half the chart's series. Time-use and socialising surveys mostly score 0.1–0.3; birth rates and ages from registers mostly score under 0.1.
+
+Decide once per chart and treat every series and panel the same way. Don't smooth where the yearly movement is the finding (a policy, a recession, Covid, heaping), or where the values are already smoothed or pooled over years.
+
+Use `trend_traces` in `common/smooth.py` (`log=True` on a log axis), and `noise_ratio` there for the zigzag test. It is a local linear fit (tricube weights reaching zero 4 survey intervals either side, so 4 years for an annual survey), not a moving average, which flattens the ends. Don't smooth across a gap or a break in method: it splits at gaps by itself, fits each side separately and joins the points on a side with fewer than 5, but pass method breaks as `breaks`. Say in the `{note}` that the line is smoothed and how. Take figures in prose and tables from the actual values, or from pooled years, not the line. Don't date a turning point from the line alone, because smoothing moves and rounds off turns: check it against the dots.
+
 When a chart draws x and y on the same scale (`equal=True` in `common/trend_arrows.py`, or `scaleanchor`), give both axes the same gridlines: the same `dtick` and `tick0` on x and y, and on every panel of a grid, so gridlines form squares.
 
 On panels with a log y axis, give every panel the same span of log units (the same ratio from bottom to top) at the same panel height, so the same percentage change has the same gradient everywhere. Plotly's autorange gives each panel its own span, which makes gradients misleading across panels: in the log tab of `births_by_union_young_log.html` on `docs/background/coupling.md`, births per woman in a couple ran over about a doubling and births per woman not in a couple over about a fivefold range, so with each panel autoranged the same percentage fall looked about twice as steep in the first. Centre each panel's range on its data and set the half-span to the largest panel's. Give the panels the same gridline spacing too, such as one line per doubling (`tick0=1, dtick=math.log10(2)`: 10, 20, 40, 80...), not Plotly's default ticks, which fall at different round numbers in each panel and make equal spans look unequal.
@@ -68,7 +87,33 @@ Before committing, run `pixi run check` and fix what it reports. It tests the ru
 
 ## Writing style
 
-Write findings as an argument, not an inventory of results. Models: the opening and closing of `docs/hfd/first-vs-second-birth.md`, the intro of `docs/hfd/smaller-families.md`, and the bullets in `docs/background/education-age-curves.md`. Copy their structure, not typos or unsupported claims.
+Applies to all text an agent writes or edits in `docs/`, including text already there that was written by AI.
+
+Write findings as an argument, not an inventory of results. Models, written by the user: `docs/hfd/first-vs-second-birth.md`, the intro of `docs/hfd/smaller-families.md`, `docs/background/first-vs-second-birth.md`, `docs/background/explaining-the-2010s-drop.md`, and the tempo, quantum and trends sections of `docs/background/education-age-curves.md`. Reread one before writing. Copy their structure and voice, not typos, comma splices, first-person opinions or unsupported claims.
+
+### Voice
+
+The models read like someone explaining a chart to a colleague. Each paragraph goes: the trend, what it means or why it happens, what follows from it.
+
+> The conditional first birth ASFRs have declined for women below 35 in the countries that have seen large fertility declines since the 2010s. The drop is strongest in younger women and reduces with age. By age 35–39 first birth rates are close to their 2009–11 values in most countries.
+
+- Make the subject the people, rate or trend, and say what it did: "fertility rates have fallen most at lower ages", "women are becoming mothers later". Don't make evidence, links or findings act: "the timing counts against it", "the gain did not hold", "the ratio carries the fall".
+- Say "trend", "decline", "rates" and "in percentage terms" plainly, and repeat the same word for the same thing. Don't swap in synonyms or figures of speech ("an obvious suspect", "the weak part", "the chain bends").
+- Connect sentences by starting the next with "This" and a verb ("This suggests", "This lowers", "This is seen in"), or with "However", "In contrast", "Consequently", "It follows that". Don't leave the reader to work out how two clipped sentences relate.
+- Say what a statistic means in terms of women, couples or births before drawing on it: "gives the probability that a woman will give birth to her next child in a given year".
+- State a conclusion directly when the data supports it: "Second birth rates have remained stable, so the factors causing the decline must affect first births". Give one qualifier, not several.
+- Don't define a finding by what it isn't. Cut "not X" and "rather than X" tails unless a reader would otherwise believe X. Cut sentences saying what a result doesn't show, unless it changes the conclusion.
+- Don't set up a point with a colon, or announce it ("The evidence is mixed", "Two things changed"). Say it.
+- Lead with the finding, then name the study if it matters who found it. Don't summarise studies one after another.
+- Link another page once, where the reader needs it. Don't end paragraphs with "(see X)".
+
+Before: "The age pattern also counts against infertility as a main cause, although Macron named it as one. Between 2010 and 2024 the birth rate fell by over a third at 20–24 and by about a third at 25–29, but rose slightly at 35–44, where infertility matters most."
+
+After: "Macron named infertility as a main cause of the decline. However, birth rates have fallen by about a third among women in their 20s and risen slightly at 35–44, where infertility is most common. This suggests infertility explains little of the decline."
+
+When revising existing text for style, cut, reorder and reword, but don't add claims, and don't change a figure, qualifier or source without checking it again.
+
+### Content
 
 - Open with the general trend or the question, in one to three sentences. No "Part of X" line, list of related pages, or scope and comparability caveats first.
 - Describe patterns across age, education, cohort or groups of countries. Don't go through countries one by one; the chart and Data tab do that.

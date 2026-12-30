@@ -29,7 +29,7 @@ findings:
   tick: '?'
   direction: mixed
   basis: fulltext
-  ref: docs/factors/education.md
+  ref: docs/detail/education-by-country.md
   note: 'FIN (registers, 153 fields of education, 2009-11 to 2017-19): the expected share of women having a first
     birth (TFRp1) fell somewhat more for the secondary and lower-tertiary than for the higher-tertiary educated;
     field mattered more than level (secondary: -12% in health and welfare, -40% in ICT).'
