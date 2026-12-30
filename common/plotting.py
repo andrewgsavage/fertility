@@ -27,6 +27,32 @@ def range_post_script(trace_groups):
     return RANGE_POST_SCRIPT.replace("__TRACE_GROUPS__", json.dumps(trace_groups))
 
 
+def y_limits_switch(fig, *, shared=True, x=1, y=1.12):
+    """Give panels the same linear y limits, from 0, with buttons to switch to separate limits for each panel.
+
+    For panels in one unit with no negative values. Call after the traces and axis styling are in place.
+    shared: which limits the chart opens on. x, y: position of the buttons' top right corner, in paper units.
+    """
+    tops = {}
+    for t in fig.data:
+        err = t.error_y.array if t.error_y.array is not None else [0] * len(t.y)
+        values = [v + (e or 0) for v, e in zip(t.y, err) if v is not None and v == v]
+        if values:
+            axis = "yaxis" + (t.yaxis or "y")[1:]
+            tops[axis] = max(tops.get(axis, 0), *values)
+    fig.update_yaxes(matches=None, showticklabels=True)
+
+    def limits(same):
+        return {f"{a}.range": [0, 1.05 * (max(tops.values()) if same else top)] for a, top in tops.items()}
+
+    fig.update_layout({k.replace(".", "_"): v for k, v in limits(shared).items()})
+    fig.update_layout(updatemenus=[dict(
+        type="buttons", direction="right", active=0 if shared else 1, x=x, xanchor="right", y=y, yanchor="bottom",
+        font_size=11, pad=dict(t=0, b=0), showactive=True,
+        buttons=[dict(label=label, method="relayout", args=[limits(same)])
+                 for label, same in (("Same y limits", True), ("Separate y limits", False))])])
+
+
 def write_html(fig, path, *, height="100%", post_script=None, full_page=True, log=True):
     """Write fig as a full HTML page loading plotly.js from the CDN, responsive and 100% wide.
 

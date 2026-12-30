@@ -1,0 +1,42 @@
+step,age,change,places
+Goes out,Under 25,fell,United States: fell; Ireland: fell; Iceland: fell; Canada: fell; Norway: fell
+Goes out,25–29,fell,United States: fell; Ireland: fell; Canada: fell; Norway: fell
+Goes out,30–34,fell,United States: fell; Canada: fell; Norway: fell
+Goes out,35–39,fell,United States: steady; Canada: fell; Norway: fell
+Dates,Under 25,mixed,"United States: fell; Hong Kong: fell; Japan: steady; South Korea, Seoul: steady"
+Dates,25–29,mixed,United States: fell; Hong Kong: fell; Japan: rose
+Dates,30–34,mixed,United States: fell; Hong Kong: rose; Japan: rose
+Dates,35–39,mixed,United States: fell; Hong Kong: rose; Japan: rose
+Wants to marry,Under 25,fell,United States: fell; Hong Kong: fell; Japan: steady
+Wants to marry,25–29,steady,United States: steady; Hong Kong: steady; Japan: steady
+Wants to marry,30–34,steady,Japan: steady
+Wants to marry,35–39,steady,Japan: steady
+Wants children,Under 25,fell,United States: fell; Hong Kong: fell
+Wants children,25–29,mixed,United States: fell; Hong Kong: steady
+Sees friends,Under 25,fell,"United States: fell; Canada: fell; Japan: fell; South Korea: fell; Italy: fell; Norway: fell; Sweden: fell; Europe, median of 24 countries: fell"
+Sees friends,25–29,fell,"United States: fell; Canada: fell; Japan: fell; South Korea: fell; Italy: fell; Norway: fell; Sweden: fell; Europe, median of 24 countries: fell"
+Sees friends,30–34,fell,"United States: fell; Canada: fell; Japan: fell; South Korea: fell; Italy: fell; Norway: fell; Sweden: fell; Europe, median of 24 countries: fell"
+Sees friends,35–39,fell,United States: fell; Canada: fell; Japan: fell; South Korea: fell; Italy: fell; Norway: fell
+Education,Under 25,rose,United States: rose; Denmark: rose; Finland: rose; Norway: rose; Europe (median): rose
+Education,25–29,rose,United States: rose; Denmark: rose; Finland: steady; Norway: rose; China: rose; Japan: rose; Europe (median): rose
+Education,30–34,mixed,United States: rose; Denmark: rose; Finland: fell; Norway: rose; China: rose; Japan: steady; Europe (median): rose
+Education,35–39,rose,United States: rose; Denmark: rose; Finland: steady; Norway: rose; China: rose; Japan: rose; Europe (median): rose
+In a couple,Under 25,fell,Denmark: fell; Finland: fell; Netherlands: fell
+In a couple,25–29,fell,Denmark: fell; Finland: fell; Netherlands: fell
+In a couple,30–34,fell,Denmark: fell; Finland: fell; Netherlands: fell
+In a couple,35–39,fell,Denmark: steady; Finland: fell; Netherlands: fell
+"First birth, in a couple",Under 25,fell,Denmark: fell; Finland: fell; Netherlands: fell
+"First birth, in a couple",25–29,fell,Denmark: fell; Finland: fell; Netherlands: fell
+"First birth, in a couple",30–34,fell,Denmark: fell; Finland: fell; Netherlands: steady
+"First birth, in a couple",35–39,steady,Denmark: steady; Finland: steady; Netherlands: rose
+Birth outside a couple,Under 25,fell,United States: fell
+Birth outside a couple,25–29,fell,United States: fell
+Birth outside a couple,30–34,steady,United States: steady
+Birth outside a couple,35–39,rose,United States: rose
+Second birth,Under 25,rose,"Median, 26 countries: rose"
+Second birth,25–29,steady,"Median, 26 countries: steady"
+Second birth,30–34,steady,"Median, 26 countries: steady"
+Second birth,35–39,rose,"Median, 26 countries: rose"
+Wants no children,Under 25,rose,"United States: rose; Austria: rose; Mexico: rose; Peru, all women: rose"
+Wants no children,25–29,mixed,"United States: rose; Austria: fell; Mexico: rose; Peru, all women: rose"
+Wants no children,30–34,rose,"United States: rose; Austria: rose; Mexico: rose; Peru, all women: rose"

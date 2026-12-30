@@ -64,6 +64,60 @@ In the US the decline is all under 35, while rates rose at older ages. Births pe
 
 The decline is strongest at young ages in all parts, so some of it is births happening later. Later coupling also shortens the time couples have been together at a given age, so part of the fall in births per coupled woman is a result of later coupling.
 
+## Fewer couples or fewer mothers per couple
+
+Denmark, Finland and the Netherlands:
+
+| Age | % with a child | % in a couple | Mothers per coupled woman | Share of fall from the ratio |
+|---|--:|--:|--:|--:|
+| 18–24 | 0.48 | 0.71 | 0.66 | 46–65% |
+| 25–29 | 0.68 | 0.90 | 0.76 | 63–73% |
+| 30–34 | 0.87 | 0.94 | 0.92 | 40–61% |
+| 35–39 | 0.95 | 0.95 | 1.01 | – |
+
+```{note}
+Women in Denmark, Finland and the Netherlands. \% with a child from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`); \% in a couple from the national registers. Latest three years common to both sources (ending 2023–2025) ÷ 2009–2011, so coupling differs slightly from the chart on [Couples](../steps/couples.md), which uses each register's latest years. Columns are medians taken separately and do not multiply exactly. Share of fall is the range across the three countries, in logs. Not shown at 35–39, where the fall is small and absent in the Netherlands.
+
+Share of women with a child: −9.5 to −12.9 points at 25–29 and 0 to −5.1 at 35–39 (Denmark 82% to 78%, Finland 75% to 70%). First-birth rates at 35–39 are 1.03 of their 2009–11 level. Within-union fertility explains about three-quarters of Finland's first-birth decline since 2010 in Hellstrand et al.
+```
+
+Countries with census data:
+
+| Age | % with a child | % in a couple | Mothers per coupled woman | Share of fall from fewer couples |
+|---|--:|--:|--:|--:|
+| 20–24 (child by 25) | −55% | −23% | −26% | 55% |
+| 25–34 (child by 30) | −26% | −6% | −19% | 24% |
+| 35–39 (child by 35) | −10% | −1% | −10% | 5% |
+
+```{note}
+Census coupling 2011 and 2021 (2010 and 2020 for Japan and South Korea, 2013 and 2018 for New Zealand) from the [country comparison](../comparisons/country-comparison.md), 12 or 13 countries where another series confirms the change; \% with a child from the matrix's with-a-child rows within two years of each census. Columns are medians of log changes taken separately; share of fall is the sum of coupling changes over the sum of with-a-child changes. At 20–24 Estonia's coupling fall is likely part artefact and Czechia rose.
+
+Between 2001 and 2011 coupling changed by a median −3.8 points at 25–34 and mothers per coupled woman by a median 0.00.
+```
+
+:::{dropdown} Ratio by 30 and by 35, by country
+| Country (latest year) | Child by 30 ÷ couple 25–34, 2010 → latest | Child by 35 ÷ couple 25–34, 2010 → latest |
+|---|--:|--:|
+| S Korea (2024) | 0.86 → 0.54 | 1.51 → 1.79 |
+| Canada (2023) | 0.84 → 0.67 | 1.19 → 1.12 |
+| US (2023) | 1.08 → 0.90 | 1.34 → 1.29 |
+| Finland (2024) | 0.78 → 0.65 | 1.08 → 1.08 |
+| Russia (2018) | 1.24 → 1.11 | 1.41 → 1.28 |
+| Denmark (2025) | 0.87 → 0.75 | 1.19 → 1.19 |
+| Netherlands (2023) | 0.77 → 0.67 | 1.12 → 1.18 |
+| Poland (2017) | 0.91 → 0.82 | 1.15 → 1.05 |
+| Japan (2023) | 0.85 → 0.79 | 1.24 → 1.30 |
+| Spain (2022) | 0.77 → 0.76 | 1.32 → 1.47 |
+| UK (2019) | 0.85 → 0.86 | 1.13 → 1.24 |
+| Chile (2020) | 1.42 → 1.49 | 1.70 → 1.84 |
+
+```{note}
+\% with a child from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`); UK from [ONS cohort tables](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), England and Wales. Coupling from [ILOSTAT](https://ilostat.ilo.org/data/) (Canada, Chile, Japan, S Korea, Russia), national registers (Denmark, Finland, Netherlands), [CPS Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html) (US) and the [FT](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) (Spain, Poland, UK; both sexes). Year nearest 2010. Belarus omitted (starts 2016).
+
+By 30 the ratio fell in 9 of 12 countries; by 35 it rose in 6 and fell in 4. South Korea's fell by 0.32 by 30 and rose by 0.28 by 35. With ages matched, no age band in the three register countries rises by more than 0.05 relative to 2009–11.
+```
+:::
+
 ## Approximations
 
 These figures count co-residential couples only, and couple status at the survey or registration instead of at conception. Couples formed during a pregnancy therefore count as couples, and births to partners who live apart do not. Wide age groups also hide a shift towards later coupling within the group.

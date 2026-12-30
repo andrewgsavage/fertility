@@ -169,4 +169,4 @@ France and Italy have no survey between 2003–05 and 2024, so part of their ris
 
 ::::
 
-Lower ideals are therefore not a general explanation for the fall in births. In most countries the average family people have in mind has changed little, while a growing minority want no children. The rest of the decline comes from people who still want children having fewer or none, which the [steps to a family](family-transitions.md) can help explain.
+Lower ideals are therefore not a general explanation for the fall in births. In most countries the average family people have in mind has changed little, while a growing minority want no children. The rest of the decline comes from people who still want children having fewer or none, which the [steps to a family](../steps/index.md) can help explain.
