@@ -7,7 +7,7 @@ answer: >-
 factors: [abortion]
 measurables: [abortions]
 countries: [SWE, DNK, NOR, GBRTENW]
-pages: [docs/background/abortion-by-age.md]
+pages: [docs/detail/abortion-by-age.md]
 sources: [eurostat-demo-fabortord, dhsc-abortion-statistics]
 attempts:
   - date: 2026-11-24

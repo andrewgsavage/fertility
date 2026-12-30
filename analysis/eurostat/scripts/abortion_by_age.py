@@ -188,8 +188,9 @@ def log_axis(values):
     return [math.log10(lo), math.log10(hi)], ticks
 
 
-def plot_small_multiples(d, start=2005, end=2025, cols=4, log=False):
-    """One small chart per country: abortions per 100 births by age, start-end."""
+def plot_small_multiples(d, start=2005, end=2025, cols=4, log=False, value="abortions_per_100_births",
+                         title="Abortions per 100 live births, by age", suffix="%"):
+    """One small chart per country: value by age, start-end. log only works with the ratio."""
     d = d[d.year.between(start, end)]
     n = d.groupby("country").year.nunique()
     countries = sorted(n[n >= 3].index)
@@ -199,19 +200,19 @@ def plot_small_multiples(d, start=2005, end=2025, cols=4, log=False):
     for i, c in enumerate(countries):
         r, k = i // cols + 1, i % cols + 1
         x = d[d.country == c]
-        fmt = ".2r" if log and x.abortions_per_100_births.max() < 1 else ".0f"
+        fmt = ".2r" if log and x[value].max() < 1 else ".0f" if suffix else ".1f"
         for a in AGES:
             s = x[x.age == a].sort_values("year")
             fig.add_trace(go.Scatter(
-                x=s.year, y=s.abortions_per_100_births, mode="lines", name=a, legendgroup=a,
+                x=s.year, y=s[value], mode="lines", name=a, legendgroup=a,
                 showlegend=(i == 0), line=dict(color=COLORS[a], width=1.8),
-                hovertemplate=f"{c} {a} %{{x}}: %{{y:{fmt}}}%<extra></extra>"), row=r, col=k)
+                hovertemplate=f"{c} {a} %{{x}}: %{{y:{fmt}}}{suffix}<extra></extra>"), row=r, col=k)
     fig.update_xaxes(range=[start, end], dtick=10, tickfont=dict(size=9))
-    fig.update_yaxes(rangemode="tozero", ticksuffix="%", tickfont=dict(size=9))
+    fig.update_yaxes(rangemode="tozero", ticksuffix=suffix, tickfont=dict(size=9))
     fig.update_annotations(font_size=12)
     # Buttons: each chart on its own y scale, or all on one shared scale.
     ynames = [f"yaxis{i + 1 if i else ''}" for i in range(len(countries))]  # skip empty slots
-    top = 1.05 * d[d.country.isin(countries)].abortions_per_100_births.max()
+    top = 1.05 * d[d.country.isin(countries)][value].max()
     own = {f"{y}.autorange": True for y in ynames}
     shared = {f"{y}.range": [0, top] for y in ynames} | {f"{y}.autorange": False for y in ynames}
     if log:
@@ -227,7 +228,7 @@ def plot_small_multiples(d, start=2005, end=2025, cols=4, log=False):
                        f"{y}.ticktext": ["1%", "10%", "100%", "1000%"]}
     fig.update_layout(
         template="plotly_white", height=170 * rows + 140,
-        title=dict(text=f"Abortions per 100 live births, by age, {start}–{end}{', log scale' if log else ''}", y=0.995, yanchor="top"),
+        title=dict(text=f"{title}, {start}–{end}{', log scale' if log else ''}", y=0.995, yanchor="top"),
         legend=dict(orientation="h", x=0, xanchor="left", y=1.0 + 60 / (170 * rows), yanchor="bottom"),
         updatemenus=[dict(type="buttons", direction="right", x=1.0, xanchor="right",
                           y=1.0 + 60 / (170 * rows), yanchor="bottom", showactive=True, active=0,

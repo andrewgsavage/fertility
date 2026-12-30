@@ -19,7 +19,7 @@ education-age-curves
 :maxdepth: 1
 
 coupling
-abortion-by-age
+abortion-rates
 sex-vs-births
 ```
 

@@ -6,7 +6,7 @@ How many pregnancies end in abortion, and whether the births that fell were inte
 :maxdepth: 1
 
 ../young-pregnancies
-../abortion-share
+../abortion-by-age
 ../us-unintended-births
 ../us-births-by-intention-since-1992
 ../births-by-intention-philippines-colombia-turkey
