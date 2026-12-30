@@ -1,0 +1,19 @@
+id: statistik-austria-kinderwunsch
+type: dataset
+title: Childbearing preferences (Kinderwunsch), voluntary questions in the Mikrozensus, 2012, 2016 and 2021
+publisher: Statistik Austria
+url: https://www.statistik.at/en/statistics/population-and-society/population/further-population-statistics/childbearing-preferences
+oa: gold
+countries:
+- AUT
+period:
+- 2012
+- 2021
+scripts:
+- analysis/SURVEYS/scripts/census_wanting_children.py
+factors:
+- ideal-family-size
+measurables:
+- fertility-intentions
+notes: Children born plus further children wanted, women 20-44 by five-year age and education; men 20-49 in 2021 only. Fieldwork Q4 in 2012 and 2016, Q3 in 2021.
+accessed: 2026-12-29

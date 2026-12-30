@@ -1,0 +1,53 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+Women's Health,EST,2004,female,16,17,wants no children,all,1.0,percent,,no,https://sisu.ut.ee/wp-content/uploads/sites/4/2004_raport.pdf,table 95
+Women's Health,EST,2004,female,16,17,"wanted number, mean",all,2.1,children,,no,https://sisu.ut.ee/wp-content/uploads/sites/4/2004_raport.pdf,table 95
+Women's Health,EST,2004,female,18,24,wants no children,all,1.0,percent,,no,https://sisu.ut.ee/wp-content/uploads/sites/4/2004_raport.pdf,table 95
+Women's Health,EST,2004,female,18,24,"wanted number, mean",all,2.2,children,,no,https://sisu.ut.ee/wp-content/uploads/sites/4/2004_raport.pdf,table 95
+Women's Health,EST,2004,female,25,34,wants no children,all,1.0,percent,,no,https://sisu.ut.ee/wp-content/uploads/sites/4/2004_raport.pdf,table 95
+Women's Health,EST,2004,female,25,34,"wanted number, mean",all,2.3,children,,no,https://sisu.ut.ee/wp-content/uploads/sites/4/2004_raport.pdf,table 95
+Women's Health,EST,2004,female,35,44,wants no children,all,1.6,percent,,no,https://sisu.ut.ee/wp-content/uploads/sites/4/2004_raport.pdf,table 95
+Women's Health,EST,2004,female,35,44,"wanted number, mean",all,2.4,children,,no,https://sisu.ut.ee/wp-content/uploads/sites/4/2004_raport.pdf,table 95
+Women's Health,EST,2014,female,16,17,wants no children,all,3.4,percent,,no,https://digar.ee/arhiiv/en/download/227888,table 72
+Women's Health,EST,2014,female,16,17,"wanted number, mean",all,2.4,children,,no,https://digar.ee/arhiiv/en/download/227888,table 72
+Women's Health,EST,2014,female,18,24,wants no children,all,3.1,percent,,no,https://digar.ee/arhiiv/en/download/227888,table 72
+Women's Health,EST,2014,female,18,24,"wanted number, mean",all,2.4,children,,no,https://digar.ee/arhiiv/en/download/227888,table 72
+Women's Health,EST,2014,female,25,34,wants no children,all,1.6,percent,,no,https://digar.ee/arhiiv/en/download/227888,table 72
+Women's Health,EST,2014,female,25,34,"wanted number, mean",all,2.5,children,,no,https://digar.ee/arhiiv/en/download/227888,table 72
+Women's Health,EST,2014,female,35,44,wants no children,all,0.4,percent,,no,https://digar.ee/arhiiv/en/download/227888,table 72
+Women's Health,EST,2014,female,35,44,"wanted number, mean",all,2.5,children,,no,https://digar.ee/arhiiv/en/download/227888,table 72
+EPSU round 2,EST,2004,female,31,35,ideal is no children,all,0.0,percent,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 48
+EPSU round 2,EST,2004,female,31,35,"ideal number, mean",all,2.47,children,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 48
+EPSU round 2,EST,2004,female,26,30,ideal is no children,all,0.0,percent,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 48
+EPSU round 2,EST,2004,female,26,30,"ideal number, mean",all,2.43,children,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 48
+EPSU round 2,EST,2004,female,21,25,ideal is no children,all,0.2,percent,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 48
+EPSU round 2,EST,2004,female,21,25,"ideal number, mean",all,2.38,children,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 48
+EPSU round 2,EST,2004,male,31,35,ideal is no children,all,0.4,percent,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 148
+EPSU round 2,EST,2004,male,31,35,"ideal number, mean",all,2.42,children,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 148
+EPSU round 2,EST,2004,male,26,30,ideal is no children,all,0.7,percent,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 148
+EPSU round 2,EST,2004,male,26,30,"ideal number, mean",all,2.32,children,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 148
+EPSU round 2,EST,2004,male,21,25,ideal is no children,all,0.0,percent,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 148
+EPSU round 2,EST,2004,male,21,25,"ideal number, mean",all,2.27,children,,not stated,https://www.digar.ee/arhiiv/et/raamatud/118104,table 148
+EPSU round 3,EST,2021,male,46,50,ideal is no children,all,0.2,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,male,46,50,"ideal number, mean",all,2.63,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,male,41,45,ideal is no children,all,1.7,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,male,41,45,"ideal number, mean",all,2.57,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,male,36,40,ideal is no children,all,3.2,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,male,36,40,"ideal number, mean",all,2.45,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,male,31,35,ideal is no children,all,4.7,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,male,31,35,"ideal number, mean",all,2.26,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,male,26,30,ideal is no children,all,5.3,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,male,26,30,"ideal number, mean",all,2.18,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,male,19,25,ideal is no children,all,8.8,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,male,19,25,"ideal number, mean",all,2.09,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,46,50,ideal is no children,all,0.6,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,46,50,"ideal number, mean",all,2.51,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,41,45,ideal is no children,all,1.1,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,41,45,"ideal number, mean",all,2.48,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,36,40,ideal is no children,all,2.0,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,36,40,"ideal number, mean",all,2.42,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,31,35,ideal is no children,all,3.7,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,31,35,"ideal number, mean",all,2.34,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,26,30,ideal is no children,all,5.2,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,26,30,"ideal number, mean",all,2.18,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,19,25,ideal is no children,all,8.6,percent,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506
+EPSU round 3,EST,2021,female,19,25,"ideal number, mean",all,2.14,children,,not stated,https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/14Lastearv/EPSU1506.px,EPSU1506

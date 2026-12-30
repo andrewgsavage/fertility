@@ -15,7 +15,7 @@ answer: >-
 factors: [partnership-formation, education]
 measurables: [asfr, tfr, births, childlessness, marriage]
 countries: [CHN]
-pages: [docs/factors/country-comparison.md, docs/factors/country-comparison-first-births.md]
+pages: [docs/comparisons/country-comparison.md, docs/comparisons/country-comparison-first-births.md]
 sources: [nbs-china-fertility-age-order, nbs-china-census-5-3, nbs-china-marriage-registrations, yang-2022-chinas-fertility]
 attempts:
   - date: 2026-12-23

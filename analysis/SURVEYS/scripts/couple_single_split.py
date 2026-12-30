@@ -1,4 +1,4 @@
-"""Charts and data for docs/research/couples-and-singles-sex.md (with sex_active_births.py).
+"""Charts and data for docs/detail/couples-and-singles-sex.md (with sex_active_births.py).
 
 Split the rise in no sex into fewer people in couples and less sex among couples and among singles.
 

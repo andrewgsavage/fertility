@@ -24,7 +24,7 @@ findings:
   tick: 'yes'
   direction: '-'
   basis: fulltext
-  ref: docs/factors/education.md
+  ref: docs/detail/education-by-country.md
   note: 'KOR (KLoWF 2007-18, women born 1960-84): odds of a first birth lower for university graduates than high
     school or less in every cohort (0.66 for 1960-64, 0.77 for 1965-69, 0.38 for 1980-84). Read in the 2021 IUSSP
     conference version, Table 3. All ages together.'

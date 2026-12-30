@@ -6,7 +6,7 @@ answer: >-
   2025 census of hair transplant surgeons (90% name attractiveness among common reasons, 36% spouse
   wanted it, 25% divorce), and a US survey of 511 mostly female, minimally invasive patients that
   doesn't ask about dating. Nothing with percentages for height surgery.
-pages: [docs/factors/height-surgery.md]
+pages: [docs/detail/height-surgery.md]
 attempts:
   - date: 2026-12-28
     tried: ISHRS 2025 Practice Census, full report PDF, page 18, reasons for hair transplantation

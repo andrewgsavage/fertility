@@ -29,7 +29,7 @@ from common.plotting import write_html
 from common.trend_arrows import from_year, trend_arrows_fig, write_trend_arrows
 
 OUTDIR = outputs_dir("ILO")
-FROM_YEAR = 2000  # first year on docs/background/coupling.md; all years on research/unused-plots.md
+FROM_YEAR = 2000  # first year on docs/background/coupling.md; all years on detail/more-coupling-charts.md
 
 # Grids: coupling at 15-24 and 25-34, each against % of the same women with a child in the same
 # year (GRID0), and 2 years on (GRID: ages +2, two years later), for the gap between forming a

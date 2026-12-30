@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most of the links in the <a href="../_static/factor-graph.html">factor influence graph</a> are proposed rather than shown. About a third are supported by a study or hold by definition, and about half have no study in the [source registry](../sources.md), including every link through house prices and rents. A factor's links to coupling and births are its marks in the [factors table](index.md).
+Most of the links in the <a href="../_static/factor-graph.html">factor influence graph</a> are proposed and have not been tested. About a third are supported by a study or hold by definition. About half have no study in the [source registry](../sources.md), including every link through house prices and rents. A factor's links to coupling and births are its marks in the [factors table](index.md).
 
 <!-- links start -->
 
@@ -29,10 +29,10 @@ Most of the links in the <a href="../_static/factor-graph.html">factor influence
 | Smartphones | Social media | by definition | Social media is used mostly on smartphones. |
 | Partnership formation | Sexual inactivity | by definition | Fewer people with a partner means fewer sexually active. The graph shows the other direction, which is the table's mark. |
 | Job insecurity | Economic uncertainty | mixed | US labour-market polarisation prolongs financial uncertainty ([Seltzer 2019](https://doi.org/10.1007/s13524-019-00790-6), abstract). Polarisation isn't job insecurity itself. |
-| Abortion | Age at first birth | mixed | US legalisation was one factor in fewer teen births outside marriage ([Donohue 2009](https://doi.org/10.1093/aler/ahp006), abstract). Since 2011 most of the fall in births at 20–24 is fewer pregnancies, not a rising abortion share ([young pregnancies](young-pregnancies.md)). |
+| Abortion | Age at first birth | mixed | US legalisation was one factor in fewer teen births outside marriage ([Donohue 2009](https://doi.org/10.1093/aler/ahp006), abstract). Since 2011 most of the fall in births at 20–24 is fewer pregnancies, not a rising abortion share ([young pregnancies](../detail/young-pregnancies.md)). |
 | Gender equality at home | Ideal family size | mixed | Spanish mothers of one with a very unequal split of housework less often intend a second ([Suero 2023](https://doi.org/10.1186/s41118-023-00182-0)). In three Nordic countries people with egalitarian attitudes intend fewer ([Begall 2025](https://doi.org/10.1111/padr.12721)). Intentions, not ideals. |
 | Smartphones | Sexual inactivity | mixed | Faster home broadband meant fewer US ninth graders had ever had sex ([Hudson 2026](https://papers.ssrn.com/abstract=6676839), abstract). Broadband, not phones. |
-| Partnership formation | Leaving home | mixed | Coupling fell alongside a rise in living with parents in Western and Southern Europe, but not in Finland, and the data can't say which came first ([living arrangements](living-arrangements.md)). |
+| Partnership formation | Leaving home | mixed | Coupling fell alongside a rise in living with parents in Western and Southern Europe, but not in Finland, and the data can't say which came first ([living arrangements](../detail/living-arrangements.md)). |
 | Partnership formation | Age at first birth | mixed | Finland: the link between first partnership and first birth weakened cohort by cohort ([Rahnu 2023](https://doi.org/10.1016/j.alcr.2023.100548)), and most of the first-birth fall since 2010 is among couples ([Hellstrand 2022](https://doi.org/10.1007/s10680-022-09605-8)). Both abstracts. |
 | Sex education and teen pregnancy campaigns | Age at first birth | against | England's under-18 rates fell no faster than comparators' under its teenage pregnancy strategy ([Baxter 2021](https://doi.org/10.1016/j.socscimed.2021.113685)). Some evidence that sex-education mandates go with higher teen fertility ([Paton 2020](https://doi.org/10.1002/hec.4021), abstract). |
 | Leaving home | Age at first birth | against | Countries where women leave home later don't have later first births: r = 0.01 in 2024 ([leaving home](leaving-home.md)). |

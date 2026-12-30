@@ -14,7 +14,7 @@ answer: >-
 factors: [contraception, abortion]
 measurables: [contraceptive-use, sexual-inactivity]
 countries: all
-pages: [docs/research/births-by-intention-philippines-colombia-turkey.md]
+pages: [docs/detail/births-by-intention-philippines-colombia-turkey.md]
 sources: [dhs-planning-status]
 attempts:
   - date: 2026-12-01

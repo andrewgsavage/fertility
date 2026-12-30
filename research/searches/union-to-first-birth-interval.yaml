@@ -9,7 +9,7 @@ answer: >-
 factors: [partnership-formation, age-at-first-birth]
 measurables: [cond-asfr-1]
 countries: [JPN, GBRTENW, NLD, FIN, DNK, HUN]
-pages: [docs/factors/union-to-first-birth.md]
+pages: [docs/detail/union-to-first-birth.md]
 attempts:
   - date: 2026-11-24
     tried: Generations and Gender Survey (rounds 1 and 2) and Harmonized Histories microdata

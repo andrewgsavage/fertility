@@ -1,0 +1,337 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator,se
+INEI ENDES,PER,2009,female,15,19,ideal is no children,all,2.9,percent,4591,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",0.4
+INEI ENDES,PER,2009,female,15,19,ideal number of children,all,2.07,children,4591,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,15,19,no numeric answer,all,0.3,percent,4591,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,20,24,ideal is no children,all,2.0,percent,3713,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",0.38
+INEI ENDES,PER,2009,female,20,24,ideal number of children,all,2.15,children,3713,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,20,24,no numeric answer,all,0.3,percent,3713,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,25,29,ideal is no children,all,1.9,percent,3627,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",0.37
+INEI ENDES,PER,2009,female,25,29,ideal number of children,all,2.24,children,3627,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,25,29,no numeric answer,all,0.5,percent,3627,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,30,34,ideal is no children,all,2.4,percent,3401,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",0.43
+INEI ENDES,PER,2009,female,30,34,ideal number of children,all,2.32,children,3401,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,30,34,no numeric answer,all,0.5,percent,3401,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,35,39,ideal is no children,all,3.2,percent,3372,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",0.5
+INEI ENDES,PER,2009,female,35,39,ideal number of children,all,2.44,children,3372,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,35,39,no numeric answer,all,0.6,percent,3372,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,40,44,ideal is no children,all,2.7,percent,2992,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",0.48
+INEI ENDES,PER,2009,female,40,44,ideal number of children,all,2.68,children,2992,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,40,44,no numeric answer,all,0.4,percent,2992,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,45,49,ideal is no children,all,2.9,percent,2516,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",0.55
+INEI ENDES,PER,2009,female,45,49,ideal number of children,all,2.77,children,2516,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2009,female,45,49,no numeric answer,all,0.6,percent,2516,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,15,19,ideal is no children,all,2.4,percent,4368,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",0.38
+INEI ENDES,PER,2010,female,15,19,ideal number of children,all,2.06,children,4368,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,15,19,no numeric answer,all,0.2,percent,4368,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,20,24,ideal is no children,all,1.7,percent,3398,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",0.36
+INEI ENDES,PER,2010,female,20,24,ideal number of children,all,2.19,children,3398,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,20,24,no numeric answer,all,0.2,percent,3398,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,25,29,ideal is no children,all,1.9,percent,3372,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",0.38
+INEI ENDES,PER,2010,female,25,29,ideal number of children,all,2.24,children,3372,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,25,29,no numeric answer,all,0.4,percent,3372,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,30,34,ideal is no children,all,2.8,percent,3326,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",0.47
+INEI ENDES,PER,2010,female,30,34,ideal number of children,all,2.34,children,3326,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,30,34,no numeric answer,all,0.1,percent,3326,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,35,39,ideal is no children,all,2.4,percent,3212,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",0.44
+INEI ENDES,PER,2010,female,35,39,ideal number of children,all,2.47,children,3212,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,35,39,no numeric answer,all,0.1,percent,3212,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,40,44,ideal is no children,all,2.4,percent,2807,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",0.46
+INEI ENDES,PER,2010,female,40,44,ideal number of children,all,2.61,children,2807,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,40,44,no numeric answer,all,0.1,percent,2807,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,45,49,ideal is no children,all,3.0,percent,2464,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",0.56
+INEI ENDES,PER,2010,female,45,49,ideal number of children,all,2.77,children,2464,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2010,female,45,49,no numeric answer,all,0.3,percent,2464,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,15,19,ideal is no children,all,3.3,percent,4216,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",0.45
+INEI ENDES,PER,2011,female,15,19,ideal number of children,all,2.04,children,4216,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,15,19,no numeric answer,all,0.1,percent,4216,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,20,24,ideal is no children,all,2.2,percent,3321,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",0.43
+INEI ENDES,PER,2011,female,20,24,ideal number of children,all,2.15,children,3321,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,20,24,no numeric answer,all,0.2,percent,3321,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,25,29,ideal is no children,all,2.7,percent,3312,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",0.46
+INEI ENDES,PER,2011,female,25,29,ideal number of children,all,2.2,children,3312,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,25,29,no numeric answer,all,0.1,percent,3312,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,30,34,ideal is no children,all,2.1,percent,3185,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",0.42
+INEI ENDES,PER,2011,female,30,34,ideal number of children,all,2.33,children,3185,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,30,34,no numeric answer,all,0.4,percent,3185,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,35,39,ideal is no children,all,2.4,percent,3191,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",0.45
+INEI ENDES,PER,2011,female,35,39,ideal number of children,all,2.46,children,3191,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,35,39,no numeric answer,all,0.2,percent,3191,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,40,44,ideal is no children,all,3.1,percent,2832,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",0.53
+INEI ENDES,PER,2011,female,40,44,ideal number of children,all,2.63,children,2832,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,40,44,no numeric answer,all,0.1,percent,2832,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,45,49,ideal is no children,all,3.2,percent,2460,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",0.58
+INEI ENDES,PER,2011,female,45,49,ideal number of children,all,2.73,children,2460,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2011,female,45,49,no numeric answer,all,0.4,percent,2460,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,15,19,ideal is no children,all,2.5,percent,4489,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",0.38
+INEI ENDES,PER,2012,female,15,19,ideal number of children,all,2.08,children,4489,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,15,19,no numeric answer,all,0.3,percent,4489,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,20,24,ideal is no children,all,1.9,percent,3589,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",0.39
+INEI ENDES,PER,2012,female,20,24,ideal number of children,all,2.16,children,3589,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,20,24,no numeric answer,all,0.1,percent,3589,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,25,29,ideal is no children,all,1.6,percent,3395,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",0.36
+INEI ENDES,PER,2012,female,25,29,ideal number of children,all,2.26,children,3395,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,25,29,no numeric answer,all,0.1,percent,3395,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,30,34,ideal is no children,all,2.9,percent,3474,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",0.48
+INEI ENDES,PER,2012,female,30,34,ideal number of children,all,2.32,children,3474,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,30,34,no numeric answer,all,0.1,percent,3474,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,35,39,ideal is no children,all,2.8,percent,3269,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",0.48
+INEI ENDES,PER,2012,female,35,39,ideal number of children,all,2.44,children,3269,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,35,39,no numeric answer,all,0.1,percent,3269,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,40,44,ideal is no children,all,3.3,percent,3061,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",0.54
+INEI ENDES,PER,2012,female,40,44,ideal number of children,all,2.6,children,3061,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,40,44,no numeric answer,all,0.2,percent,3061,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,45,49,ideal is no children,all,2.6,percent,2611,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",0.51
+INEI ENDES,PER,2012,female,45,49,ideal number of children,all,2.75,children,2611,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2012,female,45,49,no numeric answer,all,0.1,percent,2611,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,15,19,ideal is no children,all,2.3,percent,4104,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",0.4
+INEI ENDES,PER,2013,female,15,19,ideal number of children,all,2.09,children,4104,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,15,19,no numeric answer,all,0.1,percent,4104,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,20,24,ideal is no children,all,2.2,percent,3377,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",0.42
+INEI ENDES,PER,2013,female,20,24,ideal number of children,all,2.14,children,3377,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,20,24,no numeric answer,all,0.1,percent,3377,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,25,29,ideal is no children,all,1.8,percent,3393,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",0.38
+INEI ENDES,PER,2013,female,25,29,ideal number of children,all,2.27,children,3393,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,25,29,no numeric answer,all,0.3,percent,3393,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,30,34,ideal is no children,all,2.4,percent,3337,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",0.45
+INEI ENDES,PER,2013,female,30,34,ideal number of children,all,2.38,children,3337,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,30,34,no numeric answer,all,0.5,percent,3337,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,35,39,ideal is no children,all,2.9,percent,3141,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",0.5
+INEI ENDES,PER,2013,female,35,39,ideal number of children,all,2.5,children,3141,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,35,39,no numeric answer,all,0.3,percent,3141,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,40,44,ideal is no children,all,3.1,percent,2960,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",0.55
+INEI ENDES,PER,2013,female,40,44,ideal number of children,all,2.68,children,2960,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,40,44,no numeric answer,all,0.5,percent,2960,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,45,49,ideal is no children,all,3.0,percent,2608,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",0.57
+INEI ENDES,PER,2013,female,45,49,ideal number of children,all,2.76,children,2608,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2013,female,45,49,no numeric answer,all,0.4,percent,2608,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,15,19,ideal is no children,all,3.1,percent,4351,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",0.41
+INEI ENDES,PER,2014,female,15,19,ideal number of children,all,2.1,children,4351,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,15,19,no numeric answer,all,0.2,percent,4351,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,20,24,ideal is no children,all,2.4,percent,3648,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",0.4
+INEI ENDES,PER,2014,female,20,24,ideal number of children,all,2.21,children,3648,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,20,24,no numeric answer,all,0.1,percent,3648,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,25,29,ideal is no children,all,2.3,percent,3611,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",0.4
+INEI ENDES,PER,2014,female,25,29,ideal number of children,all,2.26,children,3611,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,25,29,no numeric answer,all,0.1,percent,3611,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,30,34,ideal is no children,all,2.1,percent,3624,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",0.38
+INEI ENDES,PER,2014,female,30,34,ideal number of children,all,2.37,children,3624,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,30,34,no numeric answer,all,0.1,percent,3624,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,35,39,ideal is no children,all,2.1,percent,3481,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",0.39
+INEI ENDES,PER,2014,female,35,39,ideal number of children,all,2.51,children,3481,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,35,39,no numeric answer,all,0.3,percent,3481,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,40,44,ideal is no children,all,3.3,percent,3208,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",0.51
+INEI ENDES,PER,2014,female,40,44,ideal number of children,all,2.62,children,3208,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,40,44,no numeric answer,all,0.1,percent,3208,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,45,49,ideal is no children,all,2.6,percent,2949,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",0.46
+INEI ENDES,PER,2014,female,45,49,ideal number of children,all,2.91,children,2949,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2014,female,45,49,no numeric answer,all,0.3,percent,2949,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,15,19,ideal is no children,all,3.2,percent,5417,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",0.51
+INEI ENDES,PER,2015,female,15,19,ideal number of children,all,2.09,children,5417,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,15,19,no numeric answer,all,0.1,percent,5417,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,20,24,ideal is no children,all,2.9,percent,6019,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",0.47
+INEI ENDES,PER,2015,female,20,24,ideal number of children,all,2.19,children,6019,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,20,24,no numeric answer,all,0.1,percent,6019,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,25,29,ideal is no children,all,1.8,percent,6336,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",0.35
+INEI ENDES,PER,2015,female,25,29,ideal number of children,all,2.26,children,6336,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,25,29,no numeric answer,all,0.0,percent,6336,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,30,34,ideal is no children,all,2.6,percent,5968,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",0.44
+INEI ENDES,PER,2015,female,30,34,ideal number of children,all,2.37,children,5968,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,30,34,no numeric answer,all,0.0,percent,5968,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,35,39,ideal is no children,all,2.6,percent,5173,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",0.47
+INEI ENDES,PER,2015,female,35,39,ideal number of children,all,2.55,children,5173,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,35,39,no numeric answer,all,0.2,percent,5173,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,40,44,ideal is no children,all,2.2,percent,3841,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",0.48
+INEI ENDES,PER,2015,female,40,44,ideal number of children,all,2.76,children,3841,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,40,44,no numeric answer,all,0.4,percent,3841,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,45,49,ideal is no children,all,2.5,percent,3012,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",0.57
+INEI ENDES,PER,2015,female,45,49,ideal number of children,all,2.88,children,3012,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2015,female,45,49,no numeric answer,all,0.3,percent,3012,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,15,19,ideal is no children,all,4.2,percent,4858,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",0.58
+INEI ENDES,PER,2016,female,15,19,ideal number of children,all,2.04,children,4858,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,15,19,no numeric answer,all,0.1,percent,4858,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,20,24,ideal is no children,all,2.7,percent,5606,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",0.46
+INEI ENDES,PER,2016,female,20,24,ideal number of children,all,2.13,children,5606,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,20,24,no numeric answer,all,0.1,percent,5606,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,25,29,ideal is no children,all,2.8,percent,5722,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",0.44
+INEI ENDES,PER,2016,female,25,29,ideal number of children,all,2.22,children,5722,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,25,29,no numeric answer,all,0.0,percent,5722,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,30,34,ideal is no children,all,3.4,percent,5633,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",0.5
+INEI ENDES,PER,2016,female,30,34,ideal number of children,all,2.36,children,5633,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,30,34,no numeric answer,all,0.1,percent,5633,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,35,39,ideal is no children,all,3.8,percent,4844,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",0.59
+INEI ENDES,PER,2016,female,35,39,ideal number of children,all,2.42,children,4844,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,35,39,no numeric answer,all,0.2,percent,4844,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,40,44,ideal is no children,all,3.2,percent,3695,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",0.59
+INEI ENDES,PER,2016,female,40,44,ideal number of children,all,2.68,children,3695,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,40,44,no numeric answer,all,0.3,percent,3695,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,45,49,ideal is no children,all,3.8,percent,2777,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",0.72
+INEI ENDES,PER,2016,female,45,49,ideal number of children,all,2.82,children,2777,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2016,female,45,49,no numeric answer,all,0.3,percent,2777,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,15,19,ideal is no children,all,4.3,percent,4710,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",0.66
+INEI ENDES,PER,2017,female,15,19,ideal number of children,all,2.07,children,4710,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,15,19,no numeric answer,all,0.1,percent,4710,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,20,24,ideal is no children,all,4.8,percent,5533,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",0.67
+INEI ENDES,PER,2017,female,20,24,ideal number of children,all,2.06,children,5533,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,20,24,no numeric answer,all,0.1,percent,5533,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,25,29,ideal is no children,all,3.3,percent,6007,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",0.55
+INEI ENDES,PER,2017,female,25,29,ideal number of children,all,2.2,children,6007,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,25,29,no numeric answer,all,0.1,percent,6007,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,30,34,ideal is no children,all,3.9,percent,5632,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",0.62
+INEI ENDES,PER,2017,female,30,34,ideal number of children,all,2.35,children,5632,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,30,34,no numeric answer,all,0.1,percent,5632,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,35,39,ideal is no children,all,3.8,percent,4860,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",0.63
+INEI ENDES,PER,2017,female,35,39,ideal number of children,all,2.46,children,4860,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,35,39,no numeric answer,all,0.1,percent,4860,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,40,44,ideal is no children,all,4.7,percent,3692,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",0.79
+INEI ENDES,PER,2017,female,40,44,ideal number of children,all,2.56,children,3692,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,40,44,no numeric answer,all,0.1,percent,3692,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,45,49,ideal is no children,all,3.4,percent,2734,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",0.74
+INEI ENDES,PER,2017,female,45,49,ideal number of children,all,2.85,children,2734,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2017,female,45,49,no numeric answer,all,0.2,percent,2734,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,15,19,ideal is no children,all,5.5,percent,4766,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",0.75
+INEI ENDES,PER,2018,female,15,19,ideal number of children,all,1.98,children,4766,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,15,19,no numeric answer,all,0.1,percent,4766,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,20,24,ideal is no children,all,4.1,percent,5781,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",0.63
+INEI ENDES,PER,2018,female,20,24,ideal number of children,all,2.1,children,5781,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,20,24,no numeric answer,all,0.3,percent,5781,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,25,29,ideal is no children,all,4.3,percent,6137,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",0.63
+INEI ENDES,PER,2018,female,25,29,ideal number of children,all,2.13,children,6137,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,25,29,no numeric answer,all,0.2,percent,6137,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,30,34,ideal is no children,all,3.4,percent,6056,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",0.57
+INEI ENDES,PER,2018,female,30,34,ideal number of children,all,2.28,children,6056,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,30,34,no numeric answer,all,0.0,percent,6056,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,35,39,ideal is no children,all,3.9,percent,5287,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",0.61
+INEI ENDES,PER,2018,female,35,39,ideal number of children,all,2.41,children,5287,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,35,39,no numeric answer,all,0.3,percent,5287,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,40,44,ideal is no children,all,3.9,percent,4039,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",0.73
+INEI ENDES,PER,2018,female,40,44,ideal number of children,all,2.57,children,4039,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,40,44,no numeric answer,all,0.2,percent,4039,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,45,49,ideal is no children,all,4.1,percent,2905,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",0.78
+INEI ENDES,PER,2018,female,45,49,ideal number of children,all,2.73,children,2905,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2018,female,45,49,no numeric answer,all,0.7,percent,2905,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,15,19,ideal is no children,all,6.9,percent,4668,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",0.87
+INEI ENDES,PER,2019,female,15,19,ideal number of children,all,1.91,children,4668,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,15,19,no numeric answer,all,0.1,percent,4668,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,20,24,ideal is no children,all,4.5,percent,5350,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",0.72
+INEI ENDES,PER,2019,female,20,24,ideal number of children,all,2.05,children,5350,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,20,24,no numeric answer,all,0.1,percent,5350,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,25,29,ideal is no children,all,4.4,percent,5836,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",0.66
+INEI ENDES,PER,2019,female,25,29,ideal number of children,all,2.11,children,5836,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,25,29,no numeric answer,all,0.0,percent,5836,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,30,34,ideal is no children,all,4.9,percent,5808,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",0.69
+INEI ENDES,PER,2019,female,30,34,ideal number of children,all,2.26,children,5808,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,30,34,no numeric answer,all,0.1,percent,5808,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,35,39,ideal is no children,all,3.8,percent,4951,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",0.67
+INEI ENDES,PER,2019,female,35,39,ideal number of children,all,2.45,children,4951,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,35,39,no numeric answer,all,0.1,percent,4951,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,40,44,ideal is no children,all,4.8,percent,3892,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",0.79
+INEI ENDES,PER,2019,female,40,44,ideal number of children,all,2.5,children,3892,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,40,44,no numeric answer,all,0.1,percent,3892,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,45,49,ideal is no children,all,4.4,percent,2784,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",0.85
+INEI ENDES,PER,2019,female,45,49,ideal number of children,all,2.72,children,2784,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2019,female,45,49,no numeric answer,all,0.2,percent,2784,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,15,19,ideal is no children,all,3.6,percent,5003,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",0.54
+INEI ENDES,PER,2020,female,15,19,ideal number of children,all,1.89,children,5003,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,15,19,no numeric answer,all,56.3,percent,5003,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,20,24,ideal is no children,all,3.7,percent,4665,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",0.61
+INEI ENDES,PER,2020,female,20,24,ideal number of children,all,1.94,children,4665,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,20,24,no numeric answer,all,49.5,percent,4665,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,25,29,ideal is no children,all,1.9,percent,5177,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",0.41
+INEI ENDES,PER,2020,female,25,29,ideal number of children,all,2.16,children,5177,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,25,29,no numeric answer,all,46.4,percent,5177,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,30,34,ideal is no children,all,1.9,percent,5153,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",0.4
+INEI ENDES,PER,2020,female,30,34,ideal number of children,all,2.28,children,5153,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,30,34,no numeric answer,all,49.4,percent,5153,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,35,39,ideal is no children,all,1.4,percent,4869,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",0.35
+INEI ENDES,PER,2020,female,35,39,ideal number of children,all,2.41,children,4869,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,35,39,no numeric answer,all,48.8,percent,4869,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,40,44,ideal is no children,all,2.2,percent,3982,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",0.48
+INEI ENDES,PER,2020,female,40,44,ideal number of children,all,2.45,children,3982,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,40,44,no numeric answer,all,53.0,percent,3982,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,45,49,ideal is no children,all,1.6,percent,3060,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",0.45
+INEI ENDES,PER,2020,female,45,49,ideal number of children,all,2.83,children,3060,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2020,female,45,49,no numeric answer,all,56.3,percent,3060,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,15,19,ideal is no children,all,9.7,percent,4676,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",0.97
+INEI ENDES,PER,2021,female,15,19,ideal number of children,all,1.81,children,4676,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,15,19,no numeric answer,all,6.5,percent,4676,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,20,24,ideal is no children,all,6.0,percent,5038,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",0.82
+INEI ENDES,PER,2021,female,20,24,ideal number of children,all,1.95,children,5038,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,20,24,no numeric answer,all,8.1,percent,5038,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,25,29,ideal is no children,all,4.8,percent,6048,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",0.67
+INEI ENDES,PER,2021,female,25,29,ideal number of children,all,2.1,children,6048,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,25,29,no numeric answer,all,8.5,percent,6048,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,30,34,ideal is no children,all,4.6,percent,5961,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",0.66
+INEI ENDES,PER,2021,female,30,34,ideal number of children,all,2.27,children,5961,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,30,34,no numeric answer,all,7.0,percent,5961,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,35,39,ideal is no children,all,3.7,percent,5163,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",0.63
+INEI ENDES,PER,2021,female,35,39,ideal number of children,all,2.44,children,5163,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,35,39,no numeric answer,all,9.2,percent,5163,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,40,44,ideal is no children,all,3.5,percent,3764,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",0.68
+INEI ENDES,PER,2021,female,40,44,ideal number of children,all,2.62,children,3764,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,40,44,no numeric answer,all,9.4,percent,3764,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,45,49,ideal is no children,all,4.4,percent,2529,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",0.85
+INEI ENDES,PER,2021,female,45,49,ideal number of children,all,2.7,children,2529,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2021,female,45,49,no numeric answer,all,7.8,percent,2529,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,15,19,ideal is no children,all,10.3,percent,4685,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",1.02
+INEI ENDES,PER,2022,female,15,19,ideal number of children,all,1.78,children,4685,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,15,19,no numeric answer,all,0.1,percent,4685,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,20,24,ideal is no children,all,7.0,percent,4745,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",0.92
+INEI ENDES,PER,2022,female,20,24,ideal number of children,all,1.94,children,4745,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,20,24,no numeric answer,all,0.1,percent,4745,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,25,29,ideal is no children,all,5.7,percent,5839,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",0.77
+INEI ENDES,PER,2022,female,25,29,ideal number of children,all,2.07,children,5839,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,25,29,no numeric answer,all,0.1,percent,5839,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,30,34,ideal is no children,all,5.7,percent,5902,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",0.77
+INEI ENDES,PER,2022,female,30,34,ideal number of children,all,2.21,children,5902,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,30,34,no numeric answer,all,0.2,percent,5902,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,35,39,ideal is no children,all,3.6,percent,4962,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",0.65
+INEI ENDES,PER,2022,female,35,39,ideal number of children,all,2.36,children,4962,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,35,39,no numeric answer,all,0.2,percent,4962,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,40,44,ideal is no children,all,2.9,percent,3638,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",0.64
+INEI ENDES,PER,2022,female,40,44,ideal number of children,all,2.56,children,3638,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,40,44,no numeric answer,all,0.3,percent,3638,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,45,49,ideal is no children,all,3.9,percent,2510,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",0.82
+INEI ENDES,PER,2022,female,45,49,ideal number of children,all,2.82,children,2510,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2022,female,45,49,no numeric answer,all,0.6,percent,2510,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,15,19,ideal is no children,all,11.5,percent,4715,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",1.1
+INEI ENDES,PER,2023,female,15,19,ideal number of children,all,1.73,children,4715,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,15,19,no numeric answer,all,0.1,percent,4715,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,20,24,ideal is no children,all,8.0,percent,4511,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",1.04
+INEI ENDES,PER,2023,female,20,24,ideal number of children,all,1.87,children,4511,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,20,24,no numeric answer,all,0.0,percent,4511,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,25,29,ideal is no children,all,6.4,percent,5612,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",0.86
+INEI ENDES,PER,2023,female,25,29,ideal number of children,all,2.0,children,5612,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,25,29,no numeric answer,all,0.0,percent,5612,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,30,34,ideal is no children,all,4.7,percent,5811,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",0.71
+INEI ENDES,PER,2023,female,30,34,ideal number of children,all,2.2,children,5811,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,30,34,no numeric answer,all,0.3,percent,5811,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,35,39,ideal is no children,all,5.8,percent,5080,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",0.8
+INEI ENDES,PER,2023,female,35,39,ideal number of children,all,2.32,children,5080,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,35,39,no numeric answer,all,0.0,percent,5080,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,40,44,ideal is no children,all,5.9,percent,3799,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",0.91
+INEI ENDES,PER,2023,female,40,44,ideal number of children,all,2.53,children,3799,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,40,44,no numeric answer,all,0.2,percent,3799,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,45,49,ideal is no children,all,4.7,percent,2618,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",0.9
+INEI ENDES,PER,2023,female,45,49,ideal number of children,all,2.67,children,2618,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2023,female,45,49,no numeric answer,all,0.5,percent,2618,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,15,19,ideal is no children,all,9.9,percent,4461,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",1.09
+INEI ENDES,PER,2024,female,15,19,ideal number of children,all,1.7,children,4461,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,15,19,no numeric answer,all,0.1,percent,4461,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,20,24,ideal is no children,all,7.7,percent,4226,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",1.08
+INEI ENDES,PER,2024,female,20,24,ideal number of children,all,1.85,children,4226,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,20,24,no numeric answer,all,0.0,percent,4226,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,25,29,ideal is no children,all,7.6,percent,5296,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",1.01
+INEI ENDES,PER,2024,female,25,29,ideal number of children,all,1.94,children,5296,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,25,29,no numeric answer,all,0.0,percent,5296,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,30,34,ideal is no children,all,5.2,percent,5632,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",0.78
+INEI ENDES,PER,2024,female,30,34,ideal number of children,all,2.1,children,5632,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,30,34,no numeric answer,all,0.1,percent,5632,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,35,39,ideal is no children,all,8.1,percent,4943,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",1.02
+INEI ENDES,PER,2024,female,35,39,ideal number of children,all,2.22,children,4943,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,35,39,no numeric answer,all,0.1,percent,4943,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,40,44,ideal is no children,all,6.6,percent,3701,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",0.97
+INEI ENDES,PER,2024,female,40,44,ideal number of children,all,2.44,children,3701,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,40,44,no numeric answer,all,0.2,percent,3701,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,45,49,ideal is no children,all,4.8,percent,2613,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",0.92
+INEI ENDES,PER,2024,female,45,49,ideal number of children,all,2.61,children,2613,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",
+INEI ENDES,PER,2024,female,45,49,no numeric answer,all,0.1,percent,2613,yes,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip,"microdata, V613",

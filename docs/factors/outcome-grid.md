@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-A factor can only explain a fall in fertility if it acts on an outcome that moved. A woman's path to a family has three stages: forming a couple, having a first child, and having a second or later child. Every factor in the [factors table](index.md) acts on one or more of these stages, by changing what people want, when they do it, or whether they can.
+A factor can only explain a fall in fertility if it affects an outcome that has changed. There are three stages to having a family: forming a couple, having a first child, and having a second or later child. Every factor in the [factors table](index.md) affects one or more of these stages, by changing what people want, when they do it, or whether they can.
 
 |  | Desire | Age | Ability |
 |---|---|---|---|
@@ -22,7 +22,7 @@ The split follows the motivation → intention → realisation chain used in fer
 
 ## Using the grid
 
-Check which outcomes moved before asking which factors explain a fall. A factor that acts only on age explains the part of the delay that is never made up, not the delay itself. Whether couples at 30–44 split more often, which would act on second and later births, is checked on [Union stability](union-stability.md).
+To find which factors explain a decline, first check which outcomes changed. A factor that affects only age explains the part of the delay that is never made up. Whether couples at 30–44 split more often, which would affect second and later births, is checked on [Union stability](union-stability.md).
 
 The outcomes need different data:
 
@@ -32,8 +32,8 @@ The outcomes need different data:
 
 ## By country
 
-- [Country comparison](country-comparison.md): 36 countries, 2010–2019, outcomes and factors side by side.
-- [Country detail](country-detail.md): the same data one country at a time.
+- [Country comparison](../comparisons/country-comparison.md): 36 countries, 2010–2019, outcomes and factors side by side.
+- [Country detail](../comparisons/country-detail.md): the same data one country at a time.
 - [UK: Which Outcomes Moved?](../uk/outcome-grid.md): England & Wales, 2010–2022, including desire for a first child.
 
 ## Further reading

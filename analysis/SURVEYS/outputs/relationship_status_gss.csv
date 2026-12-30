@@ -1,0 +1,19 @@
+age,period,status,percent,ci95,n
+20-24,2012-2018,living with a partner,25.5,3.8,254
+20-24,2012-2018,steady partner living elsewhere,17.9,3.1,254
+20-24,2012-2018,no steady partner,56.6,5.0,254
+20-24,2021-2024,living with a partner,22.7,5.4,250
+20-24,2021-2024,steady partner living elsewhere,9.8,3.1,250
+20-24,2021-2024,no steady partner,67.5,6.1,250
+20-24,2021-2024 in person or phone,living with a partner,17.6,6.7,97
+20-24,2021-2024 in person or phone,steady partner living elsewhere,5.4,2.0,97
+20-24,2021-2024 in person or phone,no steady partner,77.0,7.2,97
+25-34,2012-2018,living with a partner,63.2,3.4,801
+25-34,2012-2018,steady partner living elsewhere,9.2,1.7,801
+25-34,2012-2018,no steady partner,27.6,3.1,801
+25-34,2021-2024,living with a partner,59.6,4.2,837
+25-34,2021-2024,steady partner living elsewhere,8.9,2.5,837
+25-34,2021-2024,no steady partner,31.5,4.2,837
+25-34,2021-2024 in person or phone,living with a partner,63.5,5.6,234
+25-34,2021-2024 in person or phone,steady partner living elsewhere,7.0,2.9,234
+25-34,2021-2024 in person or phone,no steady partner,29.6,5.6,234

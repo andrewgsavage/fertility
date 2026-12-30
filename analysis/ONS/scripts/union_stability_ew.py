@@ -28,11 +28,11 @@ Input (download into data/ONS/families/ - not tracked in git):
 import pathlib
 
 import pandas as pd
-import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.plot_colors import age_color
 from common.plotting import write_html
+from common.smooth import trend_traces
 from common.paths import data_dir
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -98,10 +98,9 @@ def plot(d):
             for a in AGES:
                 x = d[(d.sex == sex) & (d.age == a)].sort_values("year")
                 label = a.replace(" to ", "-")
-                fig.add_trace(go.Scatter(
-                    x=x.year, y=x[col], mode="lines", name=label, legendgroup=a,
-                    showlegend=(r == 1 and j == 1), line=dict(color=COLORS[a], width=2),
-                    hovertemplate=f"{sex} {label}, %{{x}}: %{{y:.1f}}%<extra></extra>"), row=r, col=j)
+                fig.add_traces(trend_traces(
+                    x.year, x[col], name=label, color=COLORS[a], showlegend=(r == 1 and j == 1), width=2,
+                    hovertemplate=f"{sex} {label}, %{{x}}: %{{y:.1f}}%<extra></extra>"), rows=r, cols=j)
         fig.update_yaxes(title_text="% of all" if r < 3 else "% of prev. married", row=r, col=1)
     fig.update_yaxes(ticksuffix="%", rangemode="tozero")
     fig.update_layout(template="plotly_white", height=820,

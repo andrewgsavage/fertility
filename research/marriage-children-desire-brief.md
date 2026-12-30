@@ -6,7 +6,7 @@ or have a partner and (b) have children, at young ages (teenagers and 18–25) a
 surveys count if they ask both questions, or cover an age or country nothing else does.
 
 **Already held; don't search again.** Look for what these lack.
-- `docs/factors/ideal-family-size.md` and `docs/research/ideal-family-size-over-35.md`: ideal number of children
+- `docs/factors/ideal-family-size.md` and `docs/detail/ideal-family-size-over-35.md`: ideal number of children
   (US GSS, Eurobarometer, GGS, DHS); US NSFG intending no children 2002–2025; Pew non-parents 2018–2023;
   Finland Family Barometers; France Erfi 2005 and 2024; Korea KIHASA 2024.
 - Japan National Fertility Survey 1982–2021: `research/data/survey_jnfs_*.csv` (marriage intention, wish for

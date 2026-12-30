@@ -4,11 +4,11 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Women in a couple have substantially higher fertility rates: around 2010, young women in a couple in the US and in England and Wales had about 3 and 6 times the birth rate of those not in a couple, and the gap has since widened to about 5 and 8 times ([Births in and outside couples](#births-in-and-outside-couples)).
+Women in a couple have substantially higher fertility rates than those who are not. Around 2010, young women in a couple in the US and in England and Wales had about 3 and 6 times the birth rate of those not in a couple. The gap has since widened to about 5 and 8 times ([Births in and outside couples](#births-in-and-outside-couples)).
 
 ## Fewer Couples, even fewer Children
 
-The Financial Times did [an article](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) relating coupling rates to TFR (charts on [Coupling over time](../research/coupling-trends.md), TFR split on [Fewer couples or fewer births per couple](../factors/couples-vs-births-per-couple.md)). Let's compare against the reductions in fertility in younger women, where the bulk of fertility decline has occurred, instead of TFRs which include older women.
+The Financial Times did [an article](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) relating coupling rates to TFR (charts on [Coupling rates over time](../detail/coupling-trends.md), TFR split on [Fewer couples or fewer births per couple](../detail/couples-vs-births-per-couple.md)). Let's compare against the reductions in fertility in younger women, where the bulk of fertility decline has occurred, instead of TFRs which include older women.
 
 ## In a couple since 2000
 
@@ -48,7 +48,7 @@ The share of women in couples is a stock, so it shouldn't be compared against fe
 
 :::::{dropdown} How to read these charts
 
-If fewer couples were the only cause of fewer mothers, the share of women with a child would fall in step with the share in a couple. Comparing the two shows whether fewer women form couples, or fewer women in couples go on to have a child. Both axes are shares of all women at that age, drawn at the same scale, so the direction of a country's arrow, which runs along its trend from 2010 to its latest year, shows which share moved. The lighter line behind an arrow is the trend before 2010.
+If fewer couples were the only cause of fewer mothers, the share of women with a child would fall in step with the share in a couple. Comparing the two shows whether fewer women form couples, or fewer women in couples go on to have a child. Both axes are shares of all women at that age, drawn at the same scale, so the direction of a country's arrow shows which share changed. The arrow runs along the trend from 2010 to the latest year, and the lighter line behind it is the trend before 2010.
 
 ```{raw} html
 <svg viewBox="0 0 360 250" role="img" aria-label="Arrow directions on a chart of % in a couple (x) against % with a child (y)" style="max-width: 360px; width: 100%; display: block; margin: 0.5em auto; color: var(--color-foreground-primary);">
@@ -79,9 +79,9 @@ If fewer couples were the only cause of fewer mothers, the share of women with a
 - **C, straight left:** fewer couples but no fewer mothers, so the women who no longer form couples were not the ones having children, or have them outside a couple.
 - **D, diagonal up and right:** more couples and more mothers, point for point.
 
-The dashed lines through the origin each mark a constant ratio of mothers to coupled women. An arrow running along one means fewer couples with the same number of mothers per couple; an arrow crossing them downward means mothers per couple fell as well, and one crossing them upward means it rose. This is the simplest reading, as shares of all women do not say whether the mothers are the women in couples.
+The dashed lines through the origin each mark a constant ratio of mothers to coupled women. An arrow along one means there are fewer couples with the same number of mothers per couple. An arrow crossing them downward means mothers per couple fell as well, and one crossing them upward means mothers per couple rose. This is a simplification, as shares of all women do not say whether the mothers are the women in couples.
 
-It takes couples 2–5 years to have a first child ([Couple to first birth](../factors/union-to-first-birth.md)), so many women in couples near the top of an age range have their first child after it. The **+2** tabs compare the share of women in a couple with the share of the same women who have a child two years on, which covers most of that gap; the **+0** tabs compare the two in the same year.
+It takes couples 2–5 years to have a first child ([Couple to first birth](../detail/union-to-first-birth.md)), so many women in couples near the top of an age range have their first child after it. The **+2** tabs compare the share of women in a couple with the share of the same women who have a child two years on, which covers most of that gap; the **+0** tabs compare the two in the same year.
 
 Mothers per coupled woman over time is in the **Ratio** tabs. A flat line means fewer couples explain the fall in mothers, and a falling line means they do not explain all of it. Mothers outside a couple raise the ratio, so it can exceed 1.
 
@@ -92,7 +92,7 @@ Mothers per coupled woman over time is in the **Ratio** tabs. A flat line means 
 
 In almost all of Western and Southern Europe, Finland, Estonia and the US, **fewer young women are in a couple than in 2010, and fewer have a child.** In most of these countries the share with a child fell by a larger proportion than the share in a couple, so fewer couples explain only part of the fall in young mothers. In Spain, Portugal, Ireland and the Netherlands couples fell by about as much as mothers, or more, so there fewer couples could account for all of it.
 
-In most of Central and Eastern Europe the share in a couple rose instead, while the share with a child generally still fell. This suggests young women in couples there are having their first child later, or not at all. Fewer couples are therefore a large part of the fall in young mothers in the first group, but not a cause common to every country.
+In contrast, the share in a couple rose in most of Central and Eastern Europe, while the share with a child generally still fell. This suggests young women in couples there are having their first child later, or not at all. Fewer couples are therefore a large part of the fall in young mothers in the first group, but the trend is not common to every country.
 
 ::::{tab-set}
 
@@ -188,7 +188,7 @@ Eurostat [household composition table](https://ec.europa.eu/eurostat/databrowser
 | Spain, Poland, UK | FT, both sexes, 25–34 only | 2000–2022, 2001–2017, 2000–2019 |
 
 ```{note}
-First births per childless woman from the [Human Fertility Database](https://www.humanfertility.org/) (conditional fertility rates `mi`, pooled over the chosen ages with childless-women exposures `exposRRpa` as weights; % with a child = 100 minus childless women's share of all female exposure at that age and year, from `exposRRpa`). Coupling from ILOSTAT where it records cohabitation, otherwise from the national registers on [Coupling over time](../research/coupling-trends.md) for Denmark, Finland and the Netherlands. The US, Spain, Poland and the UK have coupling at 25–34 only, from the CPS (US) and the FT's series (Spain, Poland, UK; both sexes) on [Coupling over time](../research/coupling-trends.md); the US 18–24 is on the [Eurostat chart](#with-child-eurostat-18-24). UK % with a child is England and Wales: ONS [fertility for those born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), table 3 from age 20 and table 2 (to the nearest percentage point) at 16–19, averaged over single ages without population weights. HFD countries with no coupling series (e.g. France, Germany, Sweden) are left out. Arrows start in 2010, or 2016 for Belarus, which has too few years for an arrow in the +2 tab. Years before 2000 are left out; all years are on [Unused plots](#coupling-over-30). % with a child is childless and all women's exposures summed over the ages. In the +0 tabs it is for the coupling ages and year; in the +2 tabs it follows the same birth cohorts two years on (the coupling ages plus 2, two years after the coupling year), plotted at the coupling year, so the last two coupling years have no value.
+First births per childless woman from the [Human Fertility Database](https://www.humanfertility.org/) (conditional fertility rates `mi`, pooled over the chosen ages with childless-women exposures `exposRRpa` as weights; % with a child = 100 minus childless women's share of all female exposure at that age and year, from `exposRRpa`). Coupling from ILOSTAT where it records cohabitation, otherwise from the national registers on [Coupling rates over time](../detail/coupling-trends.md) for Denmark, Finland and the Netherlands. The US, Spain, Poland and the UK have coupling at 25–34 only, from the CPS (US) and the FT's series (Spain, Poland, UK; both sexes) on [Coupling rates over time](../detail/coupling-trends.md); the US 18–24 is on the [Eurostat chart](#with-child-eurostat-18-24). UK % with a child is England and Wales: ONS [fertility for those born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), table 3 from age 20 and table 2 (to the nearest percentage point) at 16–19, averaged over single ages without population weights. HFD countries with no coupling series (e.g. France, Germany, Sweden) are left out. Arrows start in 2010, or 2016 for Belarus, which has too few years for an arrow in the +2 tab. Years before 2000 are left out; all years are on [More coupling rate charts](#coupling-over-30). % with a child is childless and all women's exposures summed over the ages. In the +0 tabs it is for the coupling ages and year; in the +2 tabs it follows the same birth cohorts two years on (the coupling ages plus 2, two years after the coupling year), plotted at the coupling year, so the last two coupling years have no value.
 ```
 
 :::
@@ -210,7 +210,7 @@ Denmark, Finland and the Netherlands provide data unaggregated by each age. Thes
 :::{tab-item} Notes
 
 ```{note}
-Couples: women living with a spouse or partner (married, registered or cohabiting) over all women of that age, from national registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) (Netherlands), Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) over [BEFOLK1](https://www.statbank.dk/BEFOLK1), Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/). % with a child: 100 minus childless women's share of all women at that age and year, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`). Colour is % in a couple and lines are % with a child at the same age, every 10 points, over single ages 18–45. Birth cohort is calendar year minus age; age and cohort are on the same scale, so calendar years run at 45°. Cohorts born before 1980 are left out. Charts by age and with a lag are on [Couples and mothers in national registers](../research/couples-and-mothers-registers.md).
+Couples: women living with a spouse or partner (married, registered or cohabiting) over all women of that age, from national registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table) (Netherlands), Statistics Denmark [FAM100N](https://www.statbank.dk/FAM100N) over [BEFOLK1](https://www.statbank.dk/BEFOLK1), Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/). % with a child: 100 minus childless women's share of all women at that age and year, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`). Colour is % in a couple and lines are % with a child at the same age, every 10 points, over single ages 18–45. Birth cohort is calendar year minus age; age and cohort are on the same scale, so calendar years run at 45°. Cohorts born before 1980 are left out. Charts by age and with a lag are on [Coupling and motherhood rates in national registers](../detail/couples-and-mothers-registers.md).
 ```
 
 :::
@@ -221,11 +221,11 @@ Couples: women living with a spouse or partner (married, registered or cohabitin
 
 Although England and Wales and the US both have fewer young women in couples than in 2010, most of the fall in fertility under 30 comes from lower birth rates among women both in and out of couples.
 
-In England and Wales it is mainly women in couples having fewer children: their birth rate fell by about a quarter from 2010 to 2019, and because most births are to women in couples, this outweighs a similar proportional fall outside them.
+In England and Wales most of the fall is from women in couples having fewer children. Their birth rate fell by about a quarter from 2010 to 2019. The birth rate outside couples fell by a similar proportion, but most births are to women in couples so this contributes less.
 
 In the US, by contrast, most of the fall at 20–24 is in births to women not in a couple, whose birth rate fell by more than a third over the same years.
 
-Births per coupled woman also fall when couples form later, as a woman in a couple at a given age has then been in it for less time, so part of that fall is a coupling effect ([Fewer couples or fewer births per couple](../factors/couples-vs-births-per-couple.md)).
+Births per coupled woman also fall when couples form later, as a woman in a couple at a given age has then been in it for less time. Part of the fall in births per couple is therefore a result of later coupling ([Fewer couples or fewer births per couple](../detail/couples-vs-births-per-couple.md)).
 
 ::::{tab-set}
 

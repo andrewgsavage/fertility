@@ -10,7 +10,7 @@ answer: >-
   earnings are already charted from ACS. No trend by wealth or housing tenure found. France also by education for non-immigrants, 2009 and 2019.
 factors: [partnership-formation]
 measurables: [share-in-couple]
-pages: [docs/factors/coupling-by-income.md]
+pages: [docs/detail/coupling-by-income.md]
 sources: [jilpt-employment-status-marriage-by-income, insee-premiere-1937-couples, bloome-2020-marriage-union-formation]
 countries: [JPN, USA, FRATNP, FIN, SWE, GBR, KOR]
 attempts:

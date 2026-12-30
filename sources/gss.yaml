@@ -13,9 +13,11 @@ period:
 - 2024
 scripts:
 - analysis/GSS/scripts/education_sorting_us_gss.py
+- analysis/GSS/scripts/evenings_with_friends_us.py
 - analysis/GSS/scripts/parenthood_by_politics_us.py
 - analysis/GSS/scripts/political_gender_gap_us.py
 - analysis/GSS/scripts/young_adults_no_sex_us.py
+- analysis/SURVEYS/scripts/relationship_status_us.py
 measurables:
 - political-gender-gap
 - sexual-inactivity
@@ -24,3 +26,4 @@ measurables:
 notes: >-
   Variables polviews, childs, sexfreq (from 1989), partners, marital; weight wtssps. In 2012 sexfreq is coded
   inapplicable (.i) for all 405 respondents with partners = 0; count them as no sex.
+  socfrend and socbar (evenings with friends, at a bar) from 1974; web answers since 2021 are lower than in-person ones.

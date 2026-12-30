@@ -4,11 +4,11 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer pregnancies explain most of the fall in first births in Europe up to 2019, as women who conceived a first child kept it as often as before in most countries. Since 2020 more first pregnancies are being ended, mostly at young ages. Britain is different, as abortions rose among mothers as well as women with no children. See [Abortion](../factors/abortion.md).
+Most of the fall in first births in Europe up to 2019 came from fewer pregnancies. In most countries, women who conceived a first child kept it as often as before. Since 2020 abortion rates for first pregnancies have increased, mostly at young ages. Britain saw a different trend, as abortions rose among mothers as well as women with no children.
 
 ## First and later pregnancies by age
 
-Abortions are compared with births of the same order, so that the ratio doesn't move just because fewer women are mothers. A value of 20 means that for every 100 first pregnancies carried to a birth, 20 others ended in abortion.
+The charts compare abortions with births of the same order, so that the ratio doesn't change just because fewer women are mothers. A value of 20 means that for every 100 first pregnancies carried to a birth, 20 others ended in abortion.
 
 ::::{tab-set}
 
@@ -25,7 +25,7 @@ In England & Wales the ratio under 25 was stable for years and then jumped in 20
 <iframe src="../_static/eurostat/abortion_order_ratio_second_by_age.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-At all ages together the ratio rose slightly in Spain and Finland and fell in Italy and Central Europe. In Portugal, Finland and Spain, more women with one child are ending a pregnancy at the ages a second child usually comes.
+At all ages together the ratio rose slightly in Spain and Finland and fell in Italy and Central Europe. In Portugal, Finland and Spain, more women with one child are ending a pregnancy at the ages when a second child is usually born.
 :::
 
 :::{tab-item} Later pregnancies by age
@@ -33,7 +33,7 @@ At all ages together the ratio rose slightly in Spain and Finland and fell in It
 <iframe src="../_static/eurostat/abortion_order_ratio_later_by_age.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-In Spain the ratio fell for young mothers, the opposite of its first-pregnancy trend. England & Wales rose steadily at every age from 2013, unlike its first-pregnancy ratio, which only moved after 2021.
+In Spain the ratio fell for young mothers, while it rose for first pregnancies. In England & Wales the ratio for mothers has risen steadily at every age since 2013, whereas the first-pregnancy ratio only started to change after 2021.
 :::
 
 :::{tab-item} All pregnancies by age
@@ -41,7 +41,7 @@ In Spain the ratio fell for young mothers, the opposite of its first-pregnancy t
 <iframe src="../_static/eurostat/abortion_order_ratio_all_by_age.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-Without the split by order, countries fall into two groups. In Spain, Portugal, Finland and England & Wales the ratio rose since 2010 at every age under 35, most under 25 and fastest since 2019. Italy joined them under 25 after about 2020. In Central Europe and Estonia it fell at every age to 2019, most at 35 and over, and has changed little since, apart from a rise under 20 in some. At 30–34 the ratio stays low everywhere, so where abortion has risen it is mostly at ages where births are now uncommon.
+Without the split by order, countries fall into two groups. In Spain, Portugal, Finland and England & Wales the ratio has risen since 2010 at every age under 35. The rise is strongest under 25 and has been fastest since 2019. Italy has seen the same trend under 25 since about 2020. In Central Europe and Estonia the ratio fell at every age to 2019, most at 35 and over, and has changed little since, apart from a rise under 20 in some countries. The ratio is low at 30–34 everywhere, so the increase in abortion is mostly at ages where births are now uncommon.
 :::
 
 :::{tab-item} Data
@@ -116,17 +116,17 @@ Second pregnancies, all ages: Spain 19 to 21 (2013–2024), Finland 9 to 11. By 
 
 ### What these show
 
-Where the first-pregnancy ratio held or fell, the fall in first births is a fall in first pregnancies. This is seen at 25–29 in much of Central Europe and Italy: first births fell by about a third, and first pregnancies fell by almost the same. Once conceived, a first child is kept as often as before, and fewer women conceive one. This can come from fewer partnerships, contraception or postponement.
+Where the first-pregnancy ratio was stable or fell, the fall in first births is a fall in first pregnancies. This is seen at 25–29 in much of Central Europe and Italy, where first births and first pregnancies both fell by about a third. Women who conceive a first child keep it as often as before, but fewer women conceive one. Fewer partnerships, contraception or postponement would explain this.
 
-Where the ratio rose, such as Spain, Portugal and Finland, fewer pregnancies still explain half or more of the fall in first births. At 30–34 almost every first pregnancy is kept.
+In countries where the ratio rose, such as Spain, Portugal and Finland, fewer pregnancies still explain half or more of the fall in first births. At 30–34 almost every first pregnancy is kept.
 
 Since 2020 the ratio has risen at 20–24 in almost all countries with data, and by smaller amounts at 25–29. So far this is mostly at ages where first births are now uncommon.
 
-For mothers, the ratio is highest at the youngest ages and again at 35 and over, where women stop after the children they want. At 35 and over it fell sharply in Central Europe, and it rose at every age in England & Wales. The ratios are set against motherhood by 30 on the [country comparison](../factors/country-comparison.md).
+For mothers, the ratio is highest at the youngest ages and again at 35 and over, when women have had the children they want. At 35 and over it fell sharply in Central Europe, whereas in England & Wales it rose at every age. The ratios are compared with motherhood by 30 on the [country comparison](../comparisons/country-comparison.md).
 
 ### Abrupt changes and policy
 
-Most of these series move smoothly. Only some of the abrupt steps line up with a change in the law or in how abortion is provided.
+Most of these trends are smooth. Only some of the abrupt steps coincide with a change in the law or in how abortion is provided.
 
 | Country | Year | What moved | At the same time |
 |---|--:|---|---|
@@ -144,7 +144,7 @@ Most of these series move smoothly. Only some of the abrupt steps line up with a
 Ratios from the charts above. England & Wales 2022 counts: DHSC [Abortion statistics, England and Wales: 2022](https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2022). Slovakia 2019: NCZI [press release on 2019 abortions](https://www.nczisk.sk/Documents/aktuality/tlacove_spravy/2020/TS_Pocet_potratov_klesol_13052020.pdf) and Eurostat [demo_fabort](https://ec.europa.eu/eurostat/databrowser/view/demo_fabort/default/table). Policy dates: DHSC [temporary approval of home use](https://www.gov.uk/government/publications/temporary-approval-of-home-use-for-both-stages-of-early-medical-abortion--2) (England, 30 March 2020; Wales issued its own); Scottish Government [CMO(2020)09](https://www.publications.scot.nhs.uk/files/cmo-2020-09.pdf) (31 March 2020); [Health and Care Act 2022, s.178](https://www.legislation.gov.uk/ukpga/2022/31/section/178) and DHSC [press release](https://www.gov.uk/government/news/at-home-early-medical-abortions-made-permanent-in-england-and-wales) (permanent from 30 August 2022); Germany, repeal of §219a StGB, [BGBl. I 2022 S. 1082](https://dejure.org/BGBl/BGBl%20I%202022,%201082), law of 11 July 2022, published 18 July; Finland, Ministry of Social Affairs and Health, [amendments to the Abortion Act](https://stm.fi/en/-/amendments-to-the-abortion-act-approved) (in force 1 September 2023); Spain, [Ley Orgánica 1/2023](https://www.boe.es/boe/dias/2023/03/01/pdfs/BOE-A-2023-5364.pdf) (BOE, 1 March 2023); Hungary, decree 29/2022 (IX. 12.) BM amending decree 32/1992, in force 15 September 2022 ([Böll Foundation summary](https://cz.boell.org/en/2022/10/19/heartbeat-decree-hungary)); Portugal, [Lei n.º 16/2007](https://diariodarepublica.pt/dr/detalhe/lei/16-2007-519464) of 17 April 2007, regulated by Portaria 741-A/2007 of 21 June 2007.
 ```
 
-COVID also moves the 2020 and 2021 ratios, as births dipped and rebounded with no change in abortions.
+COVID also affected the 2020 and 2021 ratios, as births dipped and rebounded while abortions did not change.
 
 ## All pregnancies by age
 
@@ -235,7 +235,7 @@ Abortions and births as listed under Sources and coverage at the end of the page
 | Switzerland | 2020 | 208.8 | 39.0 | 12.0 | 7.4 | 12.2 | 12.5 | 10,800 | 85,900 |
 | United States (43 areas) | 2022 | 37.9 | 28.4 | 18.2 | 12.5 | 13.6 | 18.3 | 498,100 | 2,719,300 |
 
-In Western and Northern Europe the ratio falls steeply with age: teenagers mostly have more abortions than births, while at 30–34 there are few abortions per birth. In the former Soviet Union and parts of Eastern Europe it rises with age instead, which fits abortion being used to stop after the wanted number of children rather than to postpone the first.
+In Western and Northern Europe the ratio falls steeply with age. Teenagers mostly have more abortions than births, while at 30–34 there are few abortions per birth. In the former Soviet Union and parts of Eastern Europe the ratio rises with age instead. This suggests women there use abortion to stop after the number of children they want, rather than to postpone their first.
 
 Teenage births are now so rare in Sweden and Norway that there are about five abortions for every birth, and Japan follows the same pattern. The US teenage ratio is far lower because teenage births are still common.
 
@@ -302,11 +302,11 @@ Under 25 the ratio rose in most of Western Europe and in Japan, and more than do
 | Japan | 20–24 | 40,268 → 33,663 | 91,291 → 42,758 | −16% |
 | United States (43 areas) | Under 20 | 64,308 → 43,334 | 213,142 → 114,455 | −33% |
 
-Abortions at 20–24 rose only in England & Wales, Scotland and Spain. Everywhere else young women had fewer abortions and far fewer births, so there were fewer pregnancies overall. Even in England & Wales pregnancies at 20–24 fell. In Central and Eastern Europe the ratio fell at every age.
+Abortions at 20–24 rose only in England & Wales, Scotland and Spain. In all other countries young women had fewer abortions and far fewer births, so there were fewer pregnancies overall. Pregnancies at 20–24 fell even in England & Wales. In Central and Eastern Europe the ratio fell at every age.
 
 ### Births, abortions and women, by age
 
-Per woman, abortion rates at 20–24 rose in England & Wales and fell or were flat almost everywhere else. Under 20 they fell or held level almost everywhere, so the higher teenage ratios in Western Europe and Japan come from births falling faster than abortions.
+Abortion rates per woman at 20–24 rose in England & Wales and fell or were stable almost everywhere else. Under 20 they fell or were stable in almost all countries. The higher teenage ratios in Western Europe and Japan are therefore a result of births falling faster than abortions.
 
 ::::{tab-set}
 
@@ -370,7 +370,7 @@ Under 20, abortions per first birth rose faster after 2020 in most countries wit
 
 ## Abortions to women who already have a child
 
-A high share means abortion is mostly used to stop or space births after the first, rather than to delay or avoid the first. The share also moves when the number of mothers changes, so it is a rough guide to behaviour.
+A high share means abortion is mostly used to stop or space births after the first, while a low share means it is mostly used to delay or avoid the first. The share also changes when the number of mothers changes, so it is only a rough guide to behaviour.
 
 ::::{tab-set}
 
@@ -379,7 +379,7 @@ A high share means abortion is mostly used to stop or space births after the fir
 <iframe src="../_static/eurostat/abortion_parity_trend.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-In Central Europe about three-quarters of abortions are to mothers, with little change. In Britain and Finland the share rose until about 2020. In Spain, Portugal, Germany and Italy it fell, so more abortions now go to women with no children, which fits their late first births.
+In Central Europe about three-quarters of abortions are to mothers, and this has changed little. In Britain and Finland the share rose until about 2020. In Spain, Portugal, Germany and Italy it fell, so more abortions are now to women with no children. This is consistent with women in these countries having their first child later.
 :::
 
 :::{tab-item} Absolute numbers
@@ -387,7 +387,7 @@ In Central Europe about three-quarters of abortions are to mothers, with little 
 <iframe src="../_static/eurostat/abortion_parity_abs.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-England & Wales is the only country where abortions rose a lot in both groups, mothers more than women with no children. In Spain they rose for women with no children and fell for mothers.
+England & Wales is the only country where abortions rose a lot among both mothers and women with no children, with a larger rise among mothers. In Spain they rose for women with no children and fell for mothers.
 :::
 
 :::{tab-item} Absolute numbers by age
@@ -403,7 +403,7 @@ In Spain and Portugal abortions to women in their twenties with no children rose
 <iframe src="../_static/eurostat/abortion_parity_by_age.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-At 25–29 the share of abortions to women with a child fell in several countries, including Spain, Portugal and Germany. More women at the usual age for a first birth are ending a first pregnancy.
+At 25–29 the share of abortions to women with a child fell in several countries, including Spain, Portugal and Germany. This means more women are ending a first pregnancy at the age when a first child is usually born.
 :::
 
 :::{tab-item} Per 100 births of the same order
@@ -412,7 +412,7 @@ At 25–29 the share of abortions to women with a child fell in several countrie
 <iframe src="../_static/eurostat/abortion_order_ratio.html" style="width: 100%; height: 980px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-In Spain the rise is almost all in first pregnancies. In England & Wales both rose, later pregnancies more, so the British rise is as much about limiting family size as about first births. In Central Europe both fell.
+In Spain almost all of the rise is in first pregnancies. In England & Wales abortions of both first and later pregnancies rose, with later pregnancies rising more. This suggests the British rise is as much about limiting family size as about first births. In Central Europe both fell.
 :::
 
 :::{tab-item} Data

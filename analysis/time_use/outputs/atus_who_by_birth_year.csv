@@ -1,0 +1,1065 @@
+sex,living,age,born,measure,value,se,n
+All,All,15–19,1988,friends,129.47,5.28,1844
+All,All,15–19,1988,partner,4.13,2.31,1844
+All,All,15–19,1988,alone,203.66,5.08,1844
+All,All,15–19,1988,saw_friends,51.0,1.49,1844
+All,All,15–19,1989,friends,126.79,4.26,2795
+All,All,15–19,1989,partner,3.98,1.57,2795
+All,All,15–19,1989,alone,203.26,4.08,2795
+All,All,15–19,1989,saw_friends,50.22,1.19,2795
+All,All,15–19,1990,friends,128.32,4.33,2735
+All,All,15–19,1990,partner,3.08,0.67,2735
+All,All,15–19,1990,alone,203.02,4.04,2735
+All,All,15–19,1990,saw_friends,50.54,1.19,2735
+All,All,15–19,1991,friends,128.7,4.35,2699
+All,All,15–19,1991,partner,6.02,2.23,2699
+All,All,15–19,1991,alone,206.2,4.02,2699
+All,All,15–19,1991,saw_friends,51.12,1.17,2699
+All,All,15–19,1992,friends,130.55,4.38,2593
+All,All,15–19,1992,partner,6.18,2.24,2593
+All,All,15–19,1992,alone,204.88,3.97,2593
+All,All,15–19,1992,saw_friends,52.71,1.19,2593
+All,All,15–19,1993,friends,132.45,4.79,2417
+All,All,15–19,1993,partner,5.59,2.27,2417
+All,All,15–19,1993,alone,206.16,4.09,2417
+All,All,15–19,1993,saw_friends,51.94,1.24,2417
+All,All,15–19,1994,friends,130.68,4.92,2282
+All,All,15–19,1994,partner,2.98,0.89,2282
+All,All,15–19,1994,alone,205.25,4.43,2282
+All,All,15–19,1994,saw_friends,51.54,1.29,2282
+All,All,15–19,1995,friends,130.38,5.28,2087
+All,All,15–19,1995,partner,2.91,0.97,2087
+All,All,15–19,1995,alone,206.44,4.78,2087
+All,All,15–19,1995,saw_friends,51.14,1.36,2087
+All,All,15–19,1996,friends,125.73,5.1,1981
+All,All,15–19,1996,partner,2.96,0.98,1981
+All,All,15–19,1996,alone,210.51,5.03,1981
+All,All,15–19,1996,saw_friends,51.34,1.4,1981
+All,All,15–19,1997,friends,116.56,5.07,1805
+All,All,15–19,1997,partner,2.73,1.14,1805
+All,All,15–19,1997,alone,213.99,5.31,1805
+All,All,15–19,1997,saw_friends,50.2,1.48,1805
+All,All,15–19,1998,friends,112.89,5.3,1684
+All,All,15–19,1998,partner,3.87,1.75,1684
+All,All,15–19,1998,alone,223.66,5.79,1684
+All,All,15–19,1998,saw_friends,49.15,1.51,1684
+All,All,15–19,1999,friends,107.31,5.5,1525
+All,All,15–19,1999,partner,5.09,2.0,1525
+All,All,15–19,1999,alone,223.45,6.22,1525
+All,All,15–19,1999,saw_friends,47.92,1.58,1525
+All,All,15–19,2000,friends,99.85,5.57,1385
+All,All,15–19,2000,partner,4.96,1.98,1385
+All,All,15–19,2000,alone,223.02,6.44,1385
+All,All,15–19,2000,saw_friends,46.58,1.64,1385
+All,All,15–19,2001,friends,84.29,5.33,1173
+All,All,15–19,2001,partner,2.9,1.27,1173
+All,All,15–19,2001,alone,230.09,7.37,1173
+All,All,15–19,2001,saw_friends,43.02,1.78,1173
+All,All,15–19,2002,friends,74.37,5.43,988
+All,All,15–19,2002,partner,1.64,0.8,988
+All,All,15–19,2002,alone,243.68,8.1,988
+All,All,15–19,2002,saw_friends,38.99,1.92,988
+All,All,15–19,2003,friends,71.41,6.12,850
+All,All,15–19,2003,partner,4.07,1.46,850
+All,All,15–19,2003,alone,282.68,10.58,850
+All,All,15–19,2003,saw_friends,33.65,2.01,850
+All,All,15–19,2004,friends,66.66,6.38,757
+All,All,15–19,2004,partner,5.19,1.82,757
+All,All,15–19,2004,alone,288.44,10.72,757
+All,All,15–19,2004,saw_friends,28.57,2.05,757
+All,All,15–19,2005,friends,56.64,5.77,748
+All,All,15–19,2005,partner,4.16,1.56,748
+All,All,15–19,2005,alone,300.97,11.61,748
+All,All,15–19,2005,saw_friends,26.19,2.05,748
+All,All,15–19,2006,friends,51.19,6.59,486
+All,All,15–19,2006,partner,2.17,1.47,486
+All,All,15–19,2006,alone,287.47,13.54,486
+All,All,15–19,2006,saw_friends,25.58,2.55,486
+All,All,20–24,1983,friends,101.98,6.22,1220
+All,All,20–24,1983,partner,74.54,6.09,1220
+All,All,20–24,1983,alone,215.84,7.54,1220
+All,All,20–24,1983,saw_friends,36.71,1.91,1220
+All,All,20–24,1984,friends,107.66,5.95,1832
+All,All,20–24,1984,partner,72.54,4.81,1832
+All,All,20–24,1984,alone,214.11,6.09,1832
+All,All,20–24,1984,saw_friends,37.07,1.54,1832
+All,All,20–24,1985,friends,108.12,6.36,1712
+All,All,20–24,1985,partner,62.62,4.32,1712
+All,All,20–24,1985,alone,220.39,6.36,1712
+All,All,20–24,1985,saw_friends,36.53,1.59,1712
+All,All,20–24,1986,friends,111.56,6.54,1748
+All,All,20–24,1986,partner,63.18,4.13,1748
+All,All,20–24,1986,alone,217.79,6.19,1748
+All,All,20–24,1986,saw_friends,37.32,1.56,1748
+All,All,20–24,1987,friends,104.02,6.01,1688
+All,All,20–24,1987,partner,63.03,4.4,1688
+All,All,20–24,1987,alone,221.73,6.05,1688
+All,All,20–24,1987,saw_friends,35.61,1.57,1688
+All,All,20–24,1988,friends,104.42,6.02,1682
+All,All,20–24,1988,partner,69.48,4.76,1682
+All,All,20–24,1988,alone,222.6,6.12,1682
+All,All,20–24,1988,saw_friends,35.23,1.58,1682
+All,All,20–24,1989,friends,106.26,6.35,1624
+All,All,20–24,1989,partner,72.63,5.19,1624
+All,All,20–24,1989,alone,223.32,6.09,1624
+All,All,20–24,1989,saw_friends,34.09,1.59,1624
+All,All,20–24,1990,friends,105.53,6.18,1579
+All,All,20–24,1990,partner,69.28,4.93,1579
+All,All,20–24,1990,alone,230.52,6.82,1579
+All,All,20–24,1990,saw_friends,35.36,1.61,1579
+All,All,20–24,1991,friends,101.05,6.1,1491
+All,All,20–24,1991,partner,60.85,4.91,1491
+All,All,20–24,1991,alone,228.83,7.01,1491
+All,All,20–24,1991,saw_friends,35.05,1.63,1491
+All,All,20–24,1992,friends,93.92,5.84,1406
+All,All,20–24,1992,partner,57.93,4.64,1406
+All,All,20–24,1992,alone,241.33,7.46,1406
+All,All,20–24,1992,saw_friends,35.11,1.69,1406
+All,All,20–24,1993,friends,93.89,6.61,1287
+All,All,20–24,1993,partner,60.6,5.43,1287
+All,All,20–24,1993,alone,243.55,7.04,1287
+All,All,20–24,1993,saw_friends,33.5,1.75,1287
+All,All,20–24,1994,friends,86.77,6.31,1231
+All,All,20–24,1994,partner,68.37,5.7,1231
+All,All,20–24,1994,alone,262.84,7.73,1231
+All,All,20–24,1994,saw_friends,31.33,1.72,1231
+All,All,20–24,1995,friends,88.79,7.35,1043
+All,All,20–24,1995,partner,65.91,6.57,1043
+All,All,20–24,1995,alone,264.81,8.42,1043
+All,All,20–24,1995,saw_friends,30.38,1.84,1043
+All,All,20–24,1996,friends,77.39,6.81,936
+All,All,20–24,1996,partner,58.64,6.09,936
+All,All,20–24,1996,alone,270.91,9.45,936
+All,All,20–24,1996,saw_friends,26.61,1.83,936
+All,All,20–24,1997,friends,71.54,7.15,814
+All,All,20–24,1997,partner,52.59,6.37,814
+All,All,20–24,1997,alone,267.37,9.63,814
+All,All,20–24,1997,saw_friends,25.25,2.02,814
+All,All,20–24,1998,friends,56.22,5.53,832
+All,All,20–24,1998,partner,53.04,5.69,832
+All,All,20–24,1998,alone,281.72,9.73,832
+All,All,20–24,1998,saw_friends,21.52,1.88,832
+All,All,20–24,1999,friends,50.76,5.25,798
+All,All,20–24,1999,partner,56.87,5.9,798
+All,All,20–24,1999,alone,288.29,9.86,798
+All,All,20–24,1999,saw_friends,20.25,1.89,798
+All,All,20–24,2000,friends,48.06,5.59,835
+All,All,20–24,2000,partner,56.0,5.62,835
+All,All,20–24,2000,alone,301.83,10.1,835
+All,All,20–24,2000,saw_friends,16.84,1.62,835
+All,All,20–24,2001,friends,46.99,7.08,561
+All,All,20–24,2001,partner,56.05,6.93,561
+All,All,20–24,2001,alone,300.06,12.47,561
+All,All,20–24,2001,saw_friends,15.47,1.86,561
+All,All,25–29,1978,friends,59.31,3.84,1967
+All,All,25–29,1978,partner,165.9,5.87,1967
+All,All,25–29,1978,alone,193.6,5.89,1967
+All,All,25–29,1978,saw_friends,23.22,1.24,1967
+All,All,25–29,1979,friends,52.7,2.91,2949
+All,All,25–29,1979,partner,160.47,4.71,2949
+All,All,25–29,1979,alone,197.77,5.25,2949
+All,All,25–29,1979,saw_friends,21.79,0.99,2949
+All,All,25–29,1980,friends,52.34,3.07,2810
+All,All,25–29,1980,partner,155.84,4.89,2810
+All,All,25–29,1980,alone,201.47,5.18,2810
+All,All,25–29,1980,saw_friends,21.85,1.03,2810
+All,All,25–29,1981,friends,53.7,3.3,2787
+All,All,25–29,1981,partner,153.26,5.03,2787
+All,All,25–29,1981,alone,206.3,5.43,2787
+All,All,25–29,1981,saw_friends,22.06,1.04,2787
+All,All,25–29,1982,friends,63.91,3.86,2696
+All,All,25–29,1982,partner,154.13,5.47,2696
+All,All,25–29,1982,alone,207.5,5.07,2696
+All,All,25–29,1982,saw_friends,24.13,1.11,2696
+All,All,25–29,1983,friends,63.77,3.92,2678
+All,All,25–29,1983,partner,153.31,5.47,2678
+All,All,25–29,1983,alone,212.48,5.25,2678
+All,All,25–29,1983,saw_friends,23.38,1.08,2678
+All,All,25–29,1984,friends,63.64,3.99,2634
+All,All,25–29,1984,partner,148.19,5.42,2634
+All,All,25–29,1984,alone,212.19,5.0,2634
+All,All,25–29,1984,saw_friends,23.64,1.13,2634
+All,All,25–29,1985,friends,58.68,3.76,2555
+All,All,25–29,1985,partner,151.52,5.54,2555
+All,All,25–29,1985,alone,212.19,5.05,2555
+All,All,25–29,1985,saw_friends,23.27,1.15,2555
+All,All,25–29,1986,friends,57.74,4.03,2404
+All,All,25–29,1986,partner,148.86,5.75,2404
+All,All,25–29,1986,alone,212.45,5.29,2404
+All,All,25–29,1986,saw_friends,22.89,1.17,2404
+All,All,25–29,1987,friends,54.15,3.79,2206
+All,All,25–29,1987,partner,151.28,5.84,2206
+All,All,25–29,1987,alone,214.9,5.54,2206
+All,All,25–29,1987,saw_friends,22.42,1.19,2206
+All,All,25–29,1988,friends,56.08,3.95,2074
+All,All,25–29,1988,partner,146.38,5.77,2074
+All,All,25–29,1988,alone,215.02,5.63,2074
+All,All,25–29,1988,saw_friends,21.91,1.16,2074
+All,All,25–29,1989,friends,58.82,3.96,1995
+All,All,25–29,1989,partner,153.22,6.24,1995
+All,All,25–29,1989,alone,217.91,5.66,1995
+All,All,25–29,1989,saw_friends,23.38,1.24,1995
+All,All,25–29,1990,friends,54.14,3.9,1850
+All,All,25–29,1990,partner,146.99,6.44,1850
+All,All,25–29,1990,alone,219.33,5.82,1850
+All,All,25–29,1990,saw_friends,21.84,1.22,1850
+All,All,25–29,1991,friends,44.9,3.71,1591
+All,All,25–29,1991,partner,144.5,6.81,1591
+All,All,25–29,1991,alone,231.72,6.23,1591
+All,All,25–29,1991,saw_friends,19.01,1.22,1591
+All,All,25–29,1992,friends,36.36,3.15,1354
+All,All,25–29,1992,partner,132.77,6.66,1354
+All,All,25–29,1992,alone,242.13,6.71,1354
+All,All,25–29,1992,saw_friends,16.53,1.27,1354
+All,All,25–29,1993,friends,38.23,3.75,1298
+All,All,25–29,1993,partner,144.68,7.28,1298
+All,All,25–29,1993,alone,247.91,6.96,1298
+All,All,25–29,1993,saw_friends,15.62,1.26,1298
+All,All,25–29,1994,friends,38.67,3.8,1250
+All,All,25–29,1994,partner,152.68,7.77,1250
+All,All,25–29,1994,alone,247.98,7.85,1250
+All,All,25–29,1994,saw_friends,15.66,1.3,1250
+All,All,25–29,1995,friends,32.24,3.37,1259
+All,All,25–29,1995,partner,154.93,7.54,1259
+All,All,25–29,1995,alone,248.27,7.8,1259
+All,All,25–29,1995,saw_friends,13.32,1.17,1259
+All,All,25–29,1996,friends,26.88,3.2,796
+All,All,25–29,1996,partner,154.33,9.07,796
+All,All,25–29,1996,alone,252.54,10.16,796
+All,All,25–29,1996,saw_friends,11.98,1.4,796
+All,All,30–34,1973,friends,41.77,3.21,2512
+All,All,30–34,1973,partner,199.29,5.88,2512
+All,All,30–34,1973,alone,198.8,6.05,2512
+All,All,30–34,1973,saw_friends,18.73,1.09,2512
+All,All,30–34,1974,friends,41.38,2.48,3719
+All,All,30–34,1974,partner,195.53,4.85,3719
+All,All,30–34,1974,alone,195.95,4.6,3719
+All,All,30–34,1974,saw_friends,19.15,0.9,3719
+All,All,30–34,1975,friends,40.1,2.51,3515
+All,All,30–34,1975,partner,194.02,4.91,3515
+All,All,30–34,1975,alone,200.1,4.65,3515
+All,All,30–34,1975,saw_friends,18.53,0.93,3515
+All,All,30–34,1976,friends,40.21,2.19,3563
+All,All,30–34,1976,partner,191.85,4.92,3563
+All,All,30–34,1976,alone,200.22,4.65,3563
+All,All,30–34,1976,saw_friends,19.05,0.9,3563
+All,All,30–34,1977,friends,40.24,2.29,3504
+All,All,30–34,1977,partner,189.97,4.81,3504
+All,All,30–34,1977,alone,205.52,4.94,3504
+All,All,30–34,1977,saw_friends,18.33,0.89,3504
+All,All,30–34,1978,friends,42.66,2.36,3495
+All,All,30–34,1978,partner,184.64,4.58,3495
+All,All,30–34,1978,alone,199.64,4.65,3495
+All,All,30–34,1978,saw_friends,18.72,0.85,3495
+All,All,30–34,1979,friends,44.28,2.46,3467
+All,All,30–34,1979,partner,188.7,4.57,3467
+All,All,30–34,1979,alone,198.16,4.55,3467
+All,All,30–34,1979,saw_friends,18.55,0.83,3467
+All,All,30–34,1980,friends,46.84,2.73,3372
+All,All,30–34,1980,partner,189.82,4.52,3372
+All,All,30–34,1980,alone,194.99,4.37,3372
+All,All,30–34,1980,saw_friends,19.44,0.86,3372
+All,All,30–34,1981,friends,48.75,2.86,3219
+All,All,30–34,1981,partner,195.79,4.86,3219
+All,All,30–34,1981,alone,195.79,4.46,3219
+All,All,30–34,1981,saw_friends,20.28,0.91,3219
+All,All,30–34,1982,friends,44.71,2.82,3025
+All,All,30–34,1982,partner,194.59,4.9,3025
+All,All,30–34,1982,alone,196.78,4.4,3025
+All,All,30–34,1982,saw_friends,19.59,0.93,3025
+All,All,30–34,1983,friends,42.77,2.74,2892
+All,All,30–34,1983,partner,193.71,5.14,2892
+All,All,30–34,1983,alone,195.76,4.54,2892
+All,All,30–34,1983,saw_friends,18.9,0.92,2892
+All,All,30–34,1984,friends,38.84,2.66,2739
+All,All,30–34,1984,partner,190.03,5.13,2739
+All,All,30–34,1984,alone,198.77,4.69,2739
+All,All,30–34,1984,saw_friends,18.08,0.95,2739
+All,All,30–34,1985,friends,40.65,2.95,2473
+All,All,30–34,1985,partner,189.0,5.77,2473
+All,All,30–34,1985,alone,199.16,5.12,2473
+All,All,30–34,1985,saw_friends,17.47,0.98,2473
+All,All,30–34,1986,friends,36.46,2.84,2160
+All,All,30–34,1986,partner,186.42,5.97,2160
+All,All,30–34,1986,alone,204.25,5.42,2160
+All,All,30–34,1986,saw_friends,15.26,0.97,2160
+All,All,30–34,1987,friends,33.94,3.03,1891
+All,All,30–34,1987,partner,192.65,6.46,1891
+All,All,30–34,1987,alone,204.05,5.74,1891
+All,All,30–34,1987,saw_friends,13.02,0.93,1891
+All,All,30–34,1988,friends,27.47,2.64,1734
+All,All,30–34,1988,partner,189.96,6.21,1734
+All,All,30–34,1988,alone,213.42,5.85,1734
+All,All,30–34,1988,saw_friends,11.36,0.9,1734
+All,All,30–34,1989,friends,25.64,2.61,1728
+All,All,30–34,1989,partner,201.74,6.51,1728
+All,All,30–34,1989,alone,219.63,6.16,1728
+All,All,30–34,1989,saw_friends,10.73,0.87,1728
+All,All,30–34,1990,friends,27.25,3.08,1747
+All,All,30–34,1990,partner,199.3,6.49,1747
+All,All,30–34,1990,alone,226.84,6.25,1747
+All,All,30–34,1990,saw_friends,10.69,0.9,1747
+All,All,30–34,1991,friends,28.15,4.05,1207
+All,All,30–34,1991,partner,207.03,8.07,1207
+All,All,30–34,1991,alone,227.43,7.6,1207
+All,All,30–34,1991,saw_friends,10.46,1.1,1207
+All,All,35–39,1968,friends,33.8,2.33,2942
+All,All,35–39,1968,partner,185.14,4.85,2942
+All,All,35–39,1968,alone,217.68,4.46,2942
+All,All,35–39,1968,saw_friends,16.85,0.86,2942
+All,All,35–39,1969,friends,34.65,1.93,4299
+All,All,35–39,1969,partner,187.38,3.98,4299
+All,All,35–39,1969,alone,214.96,3.79,4299
+All,All,35–39,1969,saw_friends,17.54,0.75,4299
+All,All,35–39,1970,friends,34.4,1.95,4134
+All,All,35–39,1970,partner,187.64,3.99,4134
+All,All,35–39,1970,alone,219.1,4.03,4134
+All,All,35–39,1970,saw_friends,17.43,0.76,4134
+All,All,35–39,1971,friends,33.99,2.1,4074
+All,All,35–39,1971,partner,195.33,4.13,4074
+All,All,35–39,1971,alone,213.03,4.13,4074
+All,All,35–39,1971,saw_friends,16.19,0.73,4074
+All,All,35–39,1972,friends,35.5,2.23,3998
+All,All,35–39,1972,partner,204.6,4.38,3998
+All,All,35–39,1972,alone,210.71,4.13,3998
+All,All,35–39,1972,saw_friends,16.1,0.71,3998
+All,All,35–39,1973,friends,37.72,2.29,3836
+All,All,35–39,1973,partner,210.1,4.69,3836
+All,All,35–39,1973,alone,203.97,4.01,3836
+All,All,35–39,1973,saw_friends,16.94,0.74,3836
+All,All,35–39,1974,friends,40.19,2.25,3609
+All,All,35–39,1974,partner,210.29,5.0,3609
+All,All,35–39,1974,alone,205.59,4.22,3609
+All,All,35–39,1974,saw_friends,19.04,0.83,3609
+All,All,35–39,1975,friends,37.66,2.21,3436
+All,All,35–39,1975,partner,201.21,4.93,3436
+All,All,35–39,1975,alone,206.92,4.23,3436
+All,All,35–39,1975,saw_friends,18.0,0.82,3436
+All,All,35–39,1976,friends,36.57,2.25,3303
+All,All,35–39,1976,partner,196.06,4.82,3303
+All,All,35–39,1976,alone,205.08,4.42,3303
+All,All,35–39,1976,saw_friends,17.8,0.84,3303
+All,All,35–39,1977,friends,36.66,2.29,3153
+All,All,35–39,1977,partner,194.03,4.65,3153
+All,All,35–39,1977,alone,204.16,4.28,3153
+All,All,35–39,1977,saw_friends,17.45,0.82,3153
+All,All,35–39,1978,friends,37.23,2.5,3033
+All,All,35–39,1978,partner,192.46,4.8,3033
+All,All,35–39,1978,alone,201.17,4.59,3033
+All,All,35–39,1978,saw_friends,17.44,0.88,3033
+All,All,35–39,1979,friends,35.36,2.52,2946
+All,All,35–39,1979,partner,193.39,4.96,2946
+All,All,35–39,1979,alone,200.81,4.37,2946
+All,All,35–39,1979,saw_friends,16.66,0.86,2946
+All,All,35–39,1980,friends,34.07,2.59,2734
+All,All,35–39,1980,partner,195.75,5.35,2734
+All,All,35–39,1980,alone,203.09,4.79,2734
+All,All,35–39,1980,saw_friends,15.45,0.86,2734
+All,All,35–39,1981,friends,32.45,2.44,2477
+All,All,35–39,1981,partner,200.39,5.74,2477
+All,All,35–39,1981,alone,206.35,4.77,2477
+All,All,35–39,1981,saw_friends,15.05,0.85,2477
+All,All,35–39,1982,friends,24.88,2.04,2118
+All,All,35–39,1982,partner,198.45,6.12,2118
+All,All,35–39,1982,alone,216.93,5.84,2118
+All,All,35–39,1982,saw_friends,12.28,0.85,2118
+All,All,35–39,1983,friends,19.27,1.77,1964
+All,All,35–39,1983,partner,195.61,6.29,1964
+All,All,35–39,1983,alone,214.86,5.87,1964
+All,All,35–39,1983,saw_friends,9.97,0.79,1964
+All,All,35–39,1984,friends,16.94,1.73,1765
+All,All,35–39,1984,partner,192.35,6.36,1765
+All,All,35–39,1984,alone,218.69,6.16,1765
+All,All,35–39,1984,saw_friends,8.57,0.76,1765
+All,All,35–39,1985,friends,20.35,1.98,1853
+All,All,35–39,1985,partner,192.31,6.37,1853
+All,All,35–39,1985,alone,215.86,5.53,1853
+All,All,35–39,1985,saw_friends,9.22,0.77,1853
+All,All,35–39,1986,friends,21.87,2.54,1255
+All,All,35–39,1986,partner,191.87,7.69,1255
+All,All,35–39,1986,alone,219.36,6.63,1255
+All,All,35–39,1986,saw_friends,9.73,0.98,1255
+All,With a partner,20–24,1983,friends,38.87,9.71,364
+All,With a partner,20–24,1983,partner,299.67,16.17,364
+All,With a partner,20–24,1983,alone,136.56,11.23,364
+All,With a partner,20–24,1983,saw_friends,16.24,3.02,364
+All,With a partner,20–24,1984,friends,33.0,6.82,518
+All,With a partner,20–24,1984,partner,300.3,13.35,518
+All,With a partner,20–24,1984,alone,132.91,8.8,518
+All,With a partner,20–24,1984,saw_friends,15.88,2.34,518
+All,With a partner,20–24,1985,friends,28.79,6.31,471
+All,With a partner,20–24,1985,partner,268.59,12.87,471
+All,With a partner,20–24,1985,alone,140.72,9.55,471
+All,With a partner,20–24,1985,saw_friends,15.81,2.37,471
+All,With a partner,20–24,1986,friends,24.58,3.68,468
+All,With a partner,20–24,1986,partner,279.87,13.08,468
+All,With a partner,20–24,1986,alone,137.96,8.69,468
+All,With a partner,20–24,1986,saw_friends,15.43,2.07,468
+All,With a partner,20–24,1987,friends,26.99,4.21,456
+All,With a partner,20–24,1987,partner,282.63,14.17,456
+All,With a partner,20–24,1987,alone,145.98,10.15,456
+All,With a partner,20–24,1987,saw_friends,14.98,2.03,456
+All,With a partner,20–24,1988,friends,47.65,9.15,434
+All,With a partner,20–24,1988,partner,303.17,13.81,434
+All,With a partner,20–24,1988,alone,145.59,10.07,434
+All,With a partner,20–24,1988,saw_friends,18.52,2.51,434
+All,With a partner,20–24,1989,friends,51.18,9.16,410
+All,With a partner,20–24,1989,partner,318.45,14.79,410
+All,With a partner,20–24,1989,alone,143.6,10.05,410
+All,With a partner,20–24,1989,saw_friends,19.23,2.5,410
+All,With a partner,20–24,1990,friends,53.27,9.21,377
+All,With a partner,20–24,1990,partner,310.97,14.69,377
+All,With a partner,20–24,1990,alone,138.12,9.79,377
+All,With a partner,20–24,1990,saw_friends,20.15,2.62,377
+All,With a partner,20–24,1991,friends,33.3,5.34,346
+All,With a partner,20–24,1991,partner,300.29,17.1,346
+All,With a partner,20–24,1991,alone,137.44,10.52,346
+All,With a partner,20–24,1991,saw_friends,15.86,2.28,346
+All,With a partner,20–24,1992,friends,31.85,5.81,328
+All,With a partner,20–24,1992,partner,281.16,16.23,328
+All,With a partner,20–24,1992,alone,156.69,12.46,328
+All,With a partner,20–24,1992,saw_friends,14.24,2.21,328
+All,With a partner,20–24,1993,friends,29.0,5.66,312
+All,With a partner,20–24,1993,partner,294.39,18.54,312
+All,With a partner,20–24,1993,alone,166.47,11.83,312
+All,With a partner,20–24,1993,saw_friends,14.44,2.22,312
+All,With a partner,20–24,1994,friends,41.73,7.23,309
+All,With a partner,20–24,1994,partner,309.98,17.42,309
+All,With a partner,20–24,1994,alone,175.18,11.83,309
+All,With a partner,20–24,1994,saw_friends,18.01,2.58,309
+All,With a partner,20–24,1995,friends,42.67,8.02,245
+All,With a partner,20–24,1995,partner,330.69,21.21,245
+All,With a partner,20–24,1995,alone,167.88,12.39,245
+All,With a partner,20–24,1995,saw_friends,20.03,3.14,245
+All,With a partner,20–24,1996,friends,44.21,9.17,208
+All,With a partner,20–24,1996,partner,323.02,21.01,208
+All,With a partner,20–24,1996,alone,168.54,14.44,208
+All,With a partner,20–24,1996,saw_friends,18.69,3.37,208
+All,With a partner,20–24,1997,friends,22.68,6.57,172
+All,With a partner,20–24,1997,partner,320.56,24.7,172
+All,With a partner,20–24,1997,alone,171.09,16.85,172
+All,With a partner,20–24,1997,saw_friends,12.39,2.88,172
+All,With a partner,20–24,1998,friends,17.62,5.45,186
+All,With a partner,20–24,1998,partner,310.22,21.97,186
+All,With a partner,20–24,1998,alone,185.29,16.36,186
+All,With a partner,20–24,1998,saw_friends,10.28,2.5,186
+All,With a partner,20–24,1999,friends,14.88,4.51,191
+All,With a partner,20–24,1999,partner,287.77,21.81,191
+All,With a partner,20–24,1999,alone,200.7,17.55,191
+All,With a partner,20–24,1999,saw_friends,8.34,2.14,191
+All,With a partner,20–24,2000,friends,17.11,5.66,201
+All,With a partner,20–24,2000,partner,265.71,19.81,201
+All,With a partner,20–24,2000,alone,197.87,16.38,201
+All,With a partner,20–24,2000,saw_friends,7.41,2.37,201
+All,With a partner,20–24,2001,friends,17.7,6.97,137
+All,With a partner,20–24,2001,partner,247.0,23.27,137
+All,With a partner,20–24,2001,alone,196.0,20.03,137
+All,With a partner,20–24,2001,saw_friends,6.56,2.78,137
+All,With a partner,25–29,1978,friends,33.61,3.3,1144
+All,With a partner,25–29,1978,partner,279.36,7.84,1144
+All,With a partner,25–29,1978,alone,146.31,6.45,1144
+All,With a partner,25–29,1978,saw_friends,17.25,1.46,1144
+All,With a partner,25–29,1979,friends,30.86,2.61,1684
+All,With a partner,25–29,1979,partner,276.88,6.38,1684
+All,With a partner,25–29,1979,alone,147.08,5.2,1684
+All,With a partner,25–29,1979,saw_friends,16.38,1.2,1684
+All,With a partner,25–29,1980,friends,29.77,2.72,1573
+All,With a partner,25–29,1980,partner,277.74,6.82,1573
+All,With a partner,25–29,1980,alone,148.09,5.04,1573
+All,With a partner,25–29,1980,saw_friends,15.24,1.19,1573
+All,With a partner,25–29,1981,friends,32.98,3.04,1505
+All,With a partner,25–29,1981,partner,282.08,7.2,1505
+All,With a partner,25–29,1981,alone,150.11,5.51,1505
+All,With a partner,25–29,1981,saw_friends,15.49,1.2,1505
+All,With a partner,25–29,1982,friends,38.97,3.96,1429
+All,With a partner,25–29,1982,partner,291.52,8.13,1429
+All,With a partner,25–29,1982,alone,150.42,5.71,1429
+All,With a partner,25–29,1982,saw_friends,16.3,1.23,1429
+All,With a partner,25–29,1983,friends,43.92,4.6,1380
+All,With a partner,25–29,1983,partner,295.55,8.26,1380
+All,With a partner,25–29,1983,alone,157.2,5.96,1380
+All,With a partner,25–29,1983,saw_friends,16.51,1.26,1380
+All,With a partner,25–29,1984,friends,38.43,4.44,1333
+All,With a partner,25–29,1984,partner,295.68,8.36,1333
+All,With a partner,25–29,1984,alone,155.53,5.66,1333
+All,With a partner,25–29,1984,saw_friends,14.99,1.22,1333
+All,With a partner,25–29,1985,friends,35.21,3.84,1287
+All,With a partner,25–29,1985,partner,301.39,8.27,1287
+All,With a partner,25–29,1985,alone,156.58,5.56,1287
+All,With a partner,25–29,1985,saw_friends,14.84,1.21,1287
+All,With a partner,25–29,1986,friends,30.31,3.06,1202
+All,With a partner,25–29,1986,partner,305.11,8.71,1202
+All,With a partner,25–29,1986,alone,150.02,5.43,1202
+All,With a partner,25–29,1986,saw_friends,15.17,1.25,1202
+All,With a partner,25–29,1987,friends,34.43,3.53,1144
+All,With a partner,25–29,1987,partner,294.34,8.59,1144
+All,With a partner,25–29,1987,alone,153.45,5.55,1144
+All,With a partner,25–29,1987,saw_friends,16.2,1.33,1144
+All,With a partner,25–29,1988,friends,35.98,3.81,1067
+All,With a partner,25–29,1988,partner,290.52,8.64,1067
+All,With a partner,25–29,1988,alone,152.34,5.95,1067
+All,With a partner,25–29,1988,saw_friends,15.57,1.35,1067
+All,With a partner,25–29,1989,friends,38.54,4.51,1038
+All,With a partner,25–29,1989,partner,294.17,8.81,1038
+All,With a partner,25–29,1989,alone,159.26,6.23,1038
+All,With a partner,25–29,1989,saw_friends,16.64,1.43,1038
+All,With a partner,25–29,1990,friends,32.07,4.34,906
+All,With a partner,25–29,1990,partner,300.67,9.5,906
+All,With a partner,25–29,1990,alone,159.68,6.65,906
+All,With a partner,25–29,1990,saw_friends,14.82,1.4,906
+All,With a partner,25–29,1991,friends,25.6,4.17,769
+All,With a partner,25–29,1991,partner,296.73,10.15,769
+All,With a partner,25–29,1991,alone,172.57,7.35,769
+All,With a partner,25–29,1991,saw_friends,13.03,1.39,769
+All,With a partner,25–29,1992,friends,18.7,3.19,638
+All,With a partner,25–29,1992,partner,286.7,10.81,638
+All,With a partner,25–29,1992,alone,172.67,7.89,638
+All,With a partner,25–29,1992,saw_friends,10.45,1.44,638
+All,With a partner,25–29,1993,friends,20.34,3.25,641
+All,With a partner,25–29,1993,partner,300.35,11.55,641
+All,With a partner,25–29,1993,alone,174.58,7.94,641
+All,With a partner,25–29,1993,saw_friends,10.55,1.51,641
+All,With a partner,25–29,1994,friends,20.34,3.27,642
+All,With a partner,25–29,1994,partner,306.71,11.87,642
+All,With a partner,25–29,1994,alone,172.16,7.82,642
+All,With a partner,25–29,1994,saw_friends,10.18,1.5,642
+All,With a partner,25–29,1995,friends,17.25,2.83,651
+All,With a partner,25–29,1995,partner,301.35,11.33,651
+All,With a partner,25–29,1995,alone,174.69,8.05,651
+All,With a partner,25–29,1995,saw_friends,9.18,1.45,651
+All,With a partner,25–29,1996,friends,15.96,3.57,418
+All,With a partner,25–29,1996,partner,293.92,13.28,418
+All,With a partner,25–29,1996,alone,178.27,10.24,418
+All,With a partner,25–29,1996,saw_friends,8.29,1.78,418
+All,With a partner,30–34,1973,friends,31.57,3.49,1810
+All,With a partner,30–34,1973,partner,273.3,7.01,1810
+All,With a partner,30–34,1973,alone,165.16,5.73,1810
+All,With a partner,30–34,1973,saw_friends,16.13,1.24,1810
+All,With a partner,30–34,1974,friends,29.95,2.61,2645
+All,With a partner,30–34,1974,partner,273.91,5.8,2645
+All,With a partner,30–34,1974,alone,158.84,4.41,2645
+All,With a partner,30–34,1974,saw_friends,15.65,0.98,2645
+All,With a partner,30–34,1975,friends,29.8,2.76,2433
+All,With a partner,30–34,1975,partner,278.34,5.86,2433
+All,With a partner,30–34,1975,alone,159.06,5.06,2433
+All,With a partner,30–34,1975,saw_friends,14.55,0.96,2433
+All,With a partner,30–34,1976,friends,26.59,2.1,2405
+All,With a partner,30–34,1976,partner,281.2,5.88,2405
+All,With a partner,30–34,1976,alone,155.1,4.62,2405
+All,With a partner,30–34,1976,saw_friends,14.04,0.87,2405
+All,With a partner,30–34,1977,friends,26.72,2.14,2336
+All,With a partner,30–34,1977,partner,282.09,5.74,2336
+All,With a partner,30–34,1977,alone,159.89,4.85,2336
+All,With a partner,30–34,1977,saw_friends,14.01,0.88,2336
+All,With a partner,30–34,1978,friends,27.83,2.14,2290
+All,With a partner,30–34,1978,partner,276.54,5.49,2290
+All,With a partner,30–34,1978,alone,155.59,4.39,2290
+All,With a partner,30–34,1978,saw_friends,14.66,0.89,2290
+All,With a partner,30–34,1979,friends,30.34,2.24,2271
+All,With a partner,30–34,1979,partner,279.26,5.5,2271
+All,With a partner,30–34,1979,alone,156.26,4.37,2271
+All,With a partner,30–34,1979,saw_friends,15.1,0.92,2271
+All,With a partner,30–34,1980,friends,31.07,2.3,2186
+All,With a partner,30–34,1980,partner,278.44,5.41,2186
+All,With a partner,30–34,1980,alone,155.4,4.25,2186
+All,With a partner,30–34,1980,saw_friends,15.43,0.96,2186
+All,With a partner,30–34,1981,friends,33.24,2.64,2100
+All,With a partner,30–34,1981,partner,285.97,5.76,2100
+All,With a partner,30–34,1981,alone,155.03,4.07,2100
+All,With a partner,30–34,1981,saw_friends,16.17,1.01,2100
+All,With a partner,30–34,1982,friends,29.49,2.48,1995
+All,With a partner,30–34,1982,partner,281.79,5.78,1995
+All,With a partner,30–34,1982,alone,156.61,4.47,1995
+All,With a partner,30–34,1982,saw_friends,15.15,1.01,1995
+All,With a partner,30–34,1983,friends,29.92,2.52,1923
+All,With a partner,30–34,1983,partner,280.61,6.15,1923
+All,With a partner,30–34,1983,alone,152.48,4.46,1923
+All,With a partner,30–34,1983,saw_friends,15.27,1.01,1923
+All,With a partner,30–34,1984,friends,25.97,2.09,1847
+All,With a partner,30–34,1984,partner,274.22,6.22,1847
+All,With a partner,30–34,1984,alone,153.17,4.63,1847
+All,With a partner,30–34,1984,saw_friends,14.56,1.02,1847
+All,With a partner,30–34,1985,friends,26.4,2.22,1645
+All,With a partner,30–34,1985,partner,279.6,7.09,1645
+All,With a partner,30–34,1985,alone,152.93,4.9,1645
+All,With a partner,30–34,1985,saw_friends,14.64,1.08,1645
+All,With a partner,30–34,1986,friends,23.89,2.3,1438
+All,With a partner,30–34,1986,partner,275.85,7.42,1438
+All,With a partner,30–34,1986,alone,156.3,5.24,1438
+All,With a partner,30–34,1986,saw_friends,12.7,1.07,1438
+All,With a partner,30–34,1987,friends,23.17,3.03,1259
+All,With a partner,30–34,1987,partner,282.63,8.03,1259
+All,With a partner,30–34,1987,alone,157.53,5.74,1259
+All,With a partner,30–34,1987,saw_friends,10.79,1.08,1259
+All,With a partner,30–34,1988,friends,20.32,2.93,1164
+All,With a partner,30–34,1988,partner,275.02,7.73,1164
+All,With a partner,30–34,1988,alone,165.88,5.96,1164
+All,With a partner,30–34,1988,saw_friends,9.06,1.0,1164
+All,With a partner,30–34,1989,friends,20.65,3.06,1180
+All,With a partner,30–34,1989,partner,291.15,7.81,1180
+All,With a partner,30–34,1989,alone,169.84,5.98,1180
+All,With a partner,30–34,1989,saw_friends,8.9,0.96,1180
+All,With a partner,30–34,1990,friends,21.45,3.61,1188
+All,With a partner,30–34,1990,partner,292.01,7.74,1188
+All,With a partner,30–34,1990,alone,176.96,6.42,1188
+All,With a partner,30–34,1990,saw_friends,8.83,1.0,1188
+All,With a partner,30–34,1991,friends,23.68,4.94,830
+All,With a partner,30–34,1991,partner,303.7,9.44,830
+All,With a partner,30–34,1991,alone,175.24,7.76,830
+All,With a partner,30–34,1991,saw_friends,9.05,1.27,830
+All,With a partner,35–39,1968,friends,26.07,2.32,2136
+All,With a partner,35–39,1968,partner,254.04,5.73,2136
+All,With a partner,35–39,1968,alone,185.39,4.57,2136
+All,With a partner,35–39,1968,saw_friends,13.75,0.89,2136
+All,With a partner,35–39,1969,friends,26.58,1.89,3121
+All,With a partner,35–39,1969,partner,256.19,4.68,3121
+All,With a partner,35–39,1969,alone,182.65,4.09,3121
+All,With a partner,35–39,1969,saw_friends,14.47,0.78,3121
+All,With a partner,35–39,1970,friends,24.52,1.7,2997
+All,With a partner,35–39,1970,partner,254.79,4.73,2997
+All,With a partner,35–39,1970,alone,185.52,4.45,2997
+All,With a partner,35–39,1970,saw_friends,14.58,0.8,2997
+All,With a partner,35–39,1971,friends,23.42,1.56,2955
+All,With a partner,35–39,1971,partner,263.71,4.77,2955
+All,With a partner,35–39,1971,alone,178.54,4.39,2955
+All,With a partner,35–39,1971,saw_friends,13.71,0.76,2955
+All,With a partner,35–39,1972,friends,26.09,1.97,2899
+All,With a partner,35–39,1972,partner,272.96,5.04,2899
+All,With a partner,35–39,1972,alone,172.99,4.04,2899
+All,With a partner,35–39,1972,saw_friends,14.0,0.76,2899
+All,With a partner,35–39,1973,friends,30.71,2.34,2730
+All,With a partner,35–39,1973,partner,282.59,5.37,2730
+All,With a partner,35–39,1973,alone,166.63,3.62,2730
+All,With a partner,35–39,1973,saw_friends,15.12,0.83,2730
+All,With a partner,35–39,1974,friends,33.08,2.58,2537
+All,With a partner,35–39,1974,partner,286.56,5.84,2537
+All,With a partner,35–39,1974,alone,167.47,3.79,2537
+All,With a partner,35–39,1974,saw_friends,16.25,0.91,2537
+All,With a partner,35–39,1975,friends,30.27,2.3,2409
+All,With a partner,35–39,1975,partner,277.96,5.78,2409
+All,With a partner,35–39,1975,alone,172.87,4.1,2409
+All,With a partner,35–39,1975,saw_friends,15.27,0.9,2409
+All,With a partner,35–39,1976,friends,27.8,2.11,2329
+All,With a partner,35–39,1976,partner,272.17,5.69,2329
+All,With a partner,35–39,1976,alone,168.54,4.09,2329
+All,With a partner,35–39,1976,saw_friends,14.82,0.87,2329
+All,With a partner,35–39,1977,friends,27.29,2.04,2238
+All,With a partner,35–39,1977,partner,264.96,5.48,2238
+All,With a partner,35–39,1977,alone,169.9,4.18,2238
+All,With a partner,35–39,1977,saw_friends,14.82,0.88,2238
+All,With a partner,35–39,1978,friends,24.97,1.89,2120
+All,With a partner,35–39,1978,partner,266.4,5.8,2120
+All,With a partner,35–39,1978,alone,163.15,4.21,2120
+All,With a partner,35–39,1978,saw_friends,14.18,0.89,2120
+All,With a partner,35–39,1979,friends,24.11,1.93,2073
+All,With a partner,35–39,1979,partner,264.19,5.98,2073
+All,With a partner,35–39,1979,alone,165.69,4.41,2073
+All,With a partner,35–39,1979,saw_friends,13.66,0.89,2073
+All,With a partner,35–39,1980,friends,23.5,1.98,1934
+All,With a partner,35–39,1980,partner,270.16,6.51,1934
+All,With a partner,35–39,1980,alone,164.98,4.74,1934
+All,With a partner,35–39,1980,saw_friends,12.95,0.9,1934
+All,With a partner,35–39,1981,friends,23.16,2.07,1756
+All,With a partner,35–39,1981,partner,274.85,6.91,1756
+All,With a partner,35–39,1981,alone,167.24,4.84,1756
+All,With a partner,35–39,1981,saw_friends,12.37,0.91,1756
+All,With a partner,35–39,1982,friends,17.29,1.76,1500
+All,With a partner,35–39,1982,partner,274.42,7.24,1500
+All,With a partner,35–39,1982,alone,168.68,5.14,1500
+All,With a partner,35–39,1982,saw_friends,9.51,0.85,1500
+All,With a partner,35–39,1983,friends,13.21,1.53,1374
+All,With a partner,35–39,1983,partner,273.35,7.48,1374
+All,With a partner,35–39,1983,alone,165.53,4.94,1374
+All,With a partner,35–39,1983,saw_friends,7.24,0.77,1374
+All,With a partner,35–39,1984,friends,11.87,1.53,1233
+All,With a partner,35–39,1984,partner,267.02,7.68,1233
+All,With a partner,35–39,1984,alone,171.23,5.72,1233
+All,With a partner,35–39,1984,saw_friends,6.83,0.81,1233
+All,With a partner,35–39,1985,friends,14.96,1.87,1287
+All,With a partner,35–39,1985,partner,269.66,7.8,1287
+All,With a partner,35–39,1985,alone,176.59,5.86,1287
+All,With a partner,35–39,1985,saw_friends,7.87,0.84,1287
+All,With a partner,35–39,1986,friends,16.28,2.45,872
+All,With a partner,35–39,1986,partner,267.44,9.38,872
+All,With a partner,35–39,1986,alone,183.33,7.52,872
+All,With a partner,35–39,1986,saw_friends,8.33,1.06,872
+All,Without a partner,15–19,1988,friends,130.61,5.34,1823
+All,Without a partner,15–19,1988,partner,0.0,0.0,1823
+All,Without a partner,15–19,1988,alone,204.97,5.09,1823
+All,Without a partner,15–19,1988,saw_friends,50.87,1.49,1823
+All,Without a partner,15–19,1989,friends,127.65,4.3,2762
+All,Without a partner,15–19,1989,partner,0.0,0.0,2762
+All,Without a partner,15–19,1989,alone,204.5,4.09,2762
+All,Without a partner,15–19,1989,saw_friends,50.23,1.19,2762
+All,Without a partner,15–19,1990,friends,129.04,4.36,2702
+All,Without a partner,15–19,1990,partner,0.0,0.0,2702
+All,Without a partner,15–19,1990,alone,203.88,4.06,2702
+All,Without a partner,15–19,1990,saw_friends,50.75,1.19,2702
+All,Without a partner,15–19,1991,friends,129.82,4.38,2662
+All,Without a partner,15–19,1991,partner,0.0,0.0,2662
+All,Without a partner,15–19,1991,alone,207.65,4.03,2662
+All,Without a partner,15–19,1991,saw_friends,51.49,1.17,2662
+All,Without a partner,15–19,1992,friends,132.04,4.42,2558
+All,Without a partner,15–19,1992,partner,0.0,0.0,2558
+All,Without a partner,15–19,1992,alone,205.98,3.97,2558
+All,Without a partner,15–19,1992,saw_friends,53.05,1.19,2558
+All,Without a partner,15–19,1993,friends,134.01,4.83,2390
+All,Without a partner,15–19,1993,partner,0.0,0.0,2390
+All,Without a partner,15–19,1993,alone,207.12,4.1,2390
+All,Without a partner,15–19,1993,saw_friends,52.31,1.24,2390
+All,Without a partner,15–19,1994,friends,132.12,4.97,2258
+All,Without a partner,15–19,1994,partner,0.0,0.0,2258
+All,Without a partner,15–19,1994,alone,205.21,4.45,2258
+All,Without a partner,15–19,1994,saw_friends,51.93,1.29,2258
+All,Without a partner,15–19,1995,friends,131.78,5.32,2065
+All,Without a partner,15–19,1995,partner,0.0,0.0,2065
+All,Without a partner,15–19,1995,alone,206.86,4.81,2065
+All,Without a partner,15–19,1995,saw_friends,51.66,1.37,2065
+All,Without a partner,15–19,1996,friends,126.94,5.15,1960
+All,Without a partner,15–19,1996,partner,0.0,0.0,1960
+All,Without a partner,15–19,1996,alone,211.14,5.05,1960
+All,Without a partner,15–19,1996,saw_friends,51.69,1.4,1960
+All,Without a partner,15–19,1997,friends,117.38,5.11,1790
+All,Without a partner,15–19,1997,partner,0.0,0.0,1790
+All,Without a partner,15–19,1997,alone,214.84,5.32,1790
+All,Without a partner,15–19,1997,saw_friends,50.42,1.48,1790
+All,Without a partner,15–19,1998,friends,112.99,5.34,1668
+All,Without a partner,15–19,1998,partner,0.0,0.0,1668
+All,Without a partner,15–19,1998,alone,224.6,5.82,1668
+All,Without a partner,15–19,1998,saw_friends,49.11,1.52,1668
+All,Without a partner,15–19,1999,friends,107.46,5.54,1508
+All,Without a partner,15–19,1999,partner,0.0,0.0,1508
+All,Without a partner,15–19,1999,alone,224.13,6.26,1508
+All,Without a partner,15–19,1999,saw_friends,48.07,1.59,1508
+All,Without a partner,15–19,2000,friends,99.92,5.61,1369
+All,Without a partner,15–19,2000,partner,0.0,0.0,1369
+All,Without a partner,15–19,2000,alone,223.97,6.49,1369
+All,Without a partner,15–19,2000,saw_friends,46.72,1.65,1369
+All,Without a partner,15–19,2001,friends,84.9,5.37,1162
+All,Without a partner,15–19,2001,partner,0.0,0.0,1162
+All,Without a partner,15–19,2001,alone,230.77,7.43,1162
+All,Without a partner,15–19,2001,saw_friends,43.38,1.79,1162
+All,Without a partner,15–19,2002,friends,74.93,5.47,980
+All,Without a partner,15–19,2002,partner,0.0,0.0,980
+All,Without a partner,15–19,2002,alone,244.3,8.15,980
+All,Without a partner,15–19,2002,saw_friends,39.28,1.93,980
+All,Without a partner,15–19,2003,friends,72.33,6.19,838
+All,Without a partner,15–19,2003,partner,0.0,0.0,838
+All,Without a partner,15–19,2003,alone,283.48,10.69,838
+All,Without a partner,15–19,2003,saw_friends,34.07,2.04,838
+All,Without a partner,15–19,2004,friends,67.68,6.47,746
+All,Without a partner,15–19,2004,partner,0.0,0.0,746
+All,Without a partner,15–19,2004,alone,289.68,10.85,746
+All,Without a partner,15–19,2004,saw_friends,29.01,2.08,746
+All,Without a partner,15–19,2005,friends,57.39,5.84,738
+All,Without a partner,15–19,2005,partner,0.0,0.0,738
+All,Without a partner,15–19,2005,alone,302.01,11.73,738
+All,Without a partner,15–19,2005,saw_friends,26.53,2.08,738
+All,Without a partner,15–19,2006,friends,51.64,6.64,482
+All,Without a partner,15–19,2006,partner,0.0,0.0,482
+All,Without a partner,15–19,2006,alone,288.36,13.64,482
+All,Without a partner,15–19,2006,saw_friends,25.81,2.56,482
+All,Without a partner,20–24,1983,friends,122.87,7.59,856
+All,Without a partner,20–24,1983,partner,0.0,0.0,856
+All,Without a partner,20–24,1983,alone,242.09,9.07,856
+All,Without a partner,20–24,1983,saw_friends,43.49,2.28,856
+All,Without a partner,20–24,1984,friends,131.44,7.4,1314
+All,Without a partner,20–24,1984,partner,0.0,0.0,1314
+All,Without a partner,20–24,1984,alone,239.97,7.32,1314
+All,Without a partner,20–24,1984,saw_friends,43.82,1.83,1314
+All,Without a partner,20–24,1985,friends,132.23,7.92,1241
+All,Without a partner,20–24,1985,partner,0.0,0.0,1241
+All,Without a partner,20–24,1985,alone,244.61,7.58,1241
+All,Without a partner,20–24,1985,saw_friends,42.83,1.89,1241
+All,Without a partner,20–24,1986,friends,136.92,8.15,1280
+All,Without a partner,20–24,1986,partner,0.0,0.0,1280
+All,Without a partner,20–24,1986,alone,241.07,7.43,1280
+All,Without a partner,20–24,1986,saw_friends,43.7,1.86,1280
+All,Without a partner,20–24,1987,friends,126.12,7.48,1232
+All,Without a partner,20–24,1987,partner,0.0,0.0,1232
+All,Without a partner,20–24,1987,alone,243.47,7.11,1232
+All,Without a partner,20–24,1987,saw_friends,41.53,1.87,1232
+All,Without a partner,20–24,1988,friends,121.3,7.27,1248
+All,Without a partner,20–24,1988,partner,0.0,0.0,1248
+All,Without a partner,20–24,1988,alone,245.49,7.18,1248
+All,Without a partner,20–24,1988,saw_friends,40.2,1.87,1248
+All,Without a partner,20–24,1989,friends,122.54,7.71,1214
+All,Without a partner,20–24,1989,partner,0.0,0.0,1214
+All,Without a partner,20–24,1989,alone,246.88,7.15,1214
+All,Without a partner,20–24,1989,saw_friends,38.48,1.89,1214
+All,Without a partner,20–24,1990,friends,120.51,7.45,1202
+All,Without a partner,20–24,1990,partner,0.0,0.0,1202
+All,Without a partner,20–24,1990,alone,257.0,8.1,1202
+All,Without a partner,20–24,1990,saw_friends,39.72,1.9,1202
+All,Without a partner,20–24,1991,friends,118.26,7.43,1145
+All,Without a partner,20–24,1991,partner,0.0,0.0,1145
+All,Without a partner,20–24,1991,alone,252.06,8.23,1145
+All,Without a partner,20–24,1991,saw_friends,39.92,1.93,1145
+All,Without a partner,20–24,1992,friends,110.03,7.13,1078
+All,Without a partner,20–24,1992,partner,0.0,0.0,1078
+All,Without a partner,20–24,1992,alone,263.29,8.67,1078
+All,Without a partner,20–24,1992,saw_friends,40.53,2.02,1078
+All,Without a partner,20–24,1993,friends,110.72,8.11,975
+All,Without a partner,20–24,1993,partner,0.0,0.0,975
+All,Without a partner,20–24,1993,alone,263.53,8.2,975
+All,Without a partner,20–24,1993,saw_friends,38.44,2.09,975
+All,Without a partner,20–24,1994,friends,99.51,7.81,922
+All,Without a partner,20–24,1994,partner,0.0,0.0,922
+All,Without a partner,20–24,1994,alone,287.64,9.14,922
+All,Without a partner,20–24,1994,saw_friends,35.1,2.07,922
+All,Without a partner,20–24,1995,friends,100.27,8.94,798
+All,Without a partner,20–24,1995,partner,0.0,0.0,798
+All,Without a partner,20–24,1995,alone,288.94,9.83,798
+All,Without a partner,20–24,1995,saw_friends,32.95,2.16,798
+All,Without a partner,20–24,1996,friends,84.75,8.09,728
+All,Without a partner,20–24,1996,partner,0.0,0.0,728
+All,Without a partner,20–24,1996,alone,293.61,10.86,728
+All,Without a partner,20–24,1996,saw_friends,28.36,2.11,728
+All,Without a partner,20–24,1997,friends,81.13,8.41,642
+All,Without a partner,20–24,1997,partner,0.0,0.0,642
+All,Without a partner,20–24,1997,alone,286.26,10.88,642
+All,Without a partner,20–24,1997,saw_friends,27.78,2.33,642
+All,Without a partner,20–24,1998,friends,64.18,6.54,646
+All,Without a partner,20–24,1998,partner,0.0,0.0,646
+All,Without a partner,20–24,1998,alone,301.61,11.1,646
+All,Without a partner,20–24,1998,saw_friends,23.84,2.19,646
+All,Without a partner,20–24,1999,friends,59.6,6.37,607
+All,Without a partner,20–24,1999,partner,0.0,0.0,607
+All,Without a partner,20–24,1999,alone,309.86,11.34,607
+All,Without a partner,20–24,1999,saw_friends,23.19,2.26,607
+All,Without a partner,20–24,2000,friends,56.32,6.88,634
+All,Without a partner,20–24,2000,partner,0.0,0.0,634
+All,Without a partner,20–24,2000,alone,329.59,11.72,634
+All,Without a partner,20–24,2000,saw_friends,19.36,1.94,634
+All,Without a partner,20–24,2001,friends,55.59,8.88,424
+All,Without a partner,20–24,2001,partner,0.0,0.0,424
+All,Without a partner,20–24,2001,alone,330.61,14.59,424
+All,Without a partner,20–24,2001,saw_friends,18.09,2.25,424
+All,Without a partner,25–29,1978,friends,96.9,7.99,823
+All,Without a partner,25–29,1978,partner,0.0,0.0,823
+All,Without a partner,25–29,1978,alone,262.75,9.94,823
+All,Without a partner,25–29,1978,saw_friends,31.96,2.18,823
+All,Without a partner,25–29,1979,friends,82.8,5.9,1265
+All,Without a partner,25–29,1979,partner,0.0,0.0,1265
+All,Without a partner,25–29,1979,alone,267.65,9.33,1265
+All,Without a partner,25–29,1979,saw_friends,29.24,1.69,1265
+All,Without a partner,25–29,1980,friends,81.2,6.01,1237
+All,Without a partner,25–29,1980,partner,0.0,0.0,1237
+All,Without a partner,25–29,1980,alone,269.71,9.24,1237
+All,Without a partner,25–29,1980,saw_friends,30.29,1.77,1237
+All,Without a partner,25–29,1981,friends,78.35,6.19,1282
+All,Without a partner,25–29,1981,partner,0.0,0.0,1282
+All,Without a partner,25–29,1981,alone,273.14,9.28,1282
+All,Without a partner,25–29,1981,saw_friends,29.87,1.75,1282
+All,Without a partner,25–29,1982,friends,91.89,6.78,1267
+All,Without a partner,25–29,1982,partner,0.0,0.0,1267
+All,Without a partner,25–29,1982,alone,271.54,8.16,1267
+All,Without a partner,25–29,1982,saw_friends,32.92,1.85,1267
+All,Without a partner,25–29,1983,friends,85.17,6.42,1298
+All,Without a partner,25–29,1983,partner,0.0,0.0,1298
+All,Without a partner,25–29,1983,alone,272.07,8.35,1298
+All,Without a partner,25–29,1983,saw_friends,30.78,1.76,1298
+All,Without a partner,25–29,1984,friends,88.97,6.55,1301
+All,Without a partner,25–29,1984,partner,0.0,0.0,1301
+All,Without a partner,25–29,1984,alone,269.11,7.82,1301
+All,Without a partner,25–29,1984,saw_friends,32.33,1.84,1301
+All,Without a partner,25–29,1985,friends,82.42,6.36,1268
+All,Without a partner,25–29,1985,partner,0.0,0.0,1268
+All,Without a partner,25–29,1985,alone,268.41,8.04,1268
+All,Without a partner,25–29,1985,saw_friends,31.8,1.9,1268
+All,Without a partner,25–29,1986,friends,83.86,7.17,1202
+All,Without a partner,25–29,1986,partner,0.0,0.0,1202
+All,Without a partner,25–29,1986,alone,271.93,8.51,1202
+All,Without a partner,25–29,1986,saw_friends,30.24,1.89,1202
+All,Without a partner,25–29,1987,friends,75.01,6.77,1062
+All,Without a partner,25–29,1987,partner,0.0,0.0,1062
+All,Without a partner,25–29,1987,alone,279.9,9.33,1062
+All,Without a partner,25–29,1987,saw_friends,28.98,1.96,1062
+All,Without a partner,25–29,1988,friends,76.5,6.9,1007
+All,Without a partner,25–29,1988,partner,0.0,0.0,1007
+All,Without a partner,25–29,1988,alone,278.68,9.17,1007
+All,Without a partner,25–29,1988,saw_friends,28.35,1.88,1007
+All,Without a partner,25–29,1989,friends,80.85,6.55,957
+All,Without a partner,25–29,1989,partner,0.0,0.0,957
+All,Without a partner,25–29,1989,alone,281.68,9.12,957
+All,Without a partner,25–29,1989,saw_friends,30.7,2.01,957
+All,Without a partner,25–29,1990,friends,75.25,6.3,944
+All,Without a partner,25–29,1990,partner,0.0,0.0,944
+All,Without a partner,25–29,1990,alone,276.38,8.9,944
+All,Without a partner,25–29,1990,saw_friends,28.56,1.94,944
+All,Without a partner,25–29,1991,friends,63.23,5.98,822
+All,Without a partner,25–29,1991,partner,0.0,0.0,822
+All,Without a partner,25–29,1991,alone,287.86,9.36,822
+All,Without a partner,25–29,1991,saw_friends,24.69,1.95,822
+All,Without a partner,25–29,1992,friends,51.59,5.15,716
+All,Without a partner,25–29,1992,partner,0.0,0.0,716
+All,Without a partner,25–29,1992,alone,302.04,9.66,716
+All,Without a partner,25–29,1992,saw_friends,21.77,1.98,716
+All,Without a partner,25–29,1993,friends,54.86,6.52,657
+All,Without a partner,25–29,1993,partner,0.0,0.0,657
+All,Without a partner,25–29,1993,alone,316.06,10.26,657
+All,Without a partner,25–29,1993,saw_friends,20.33,1.97,657
+All,Without a partner,25–29,1994,friends,56.83,6.77,608
+All,Without a partner,25–29,1994,partner,0.0,0.0,608
+All,Without a partner,25–29,1994,alone,323.13,12.28,608
+All,Without a partner,25–29,1994,saw_friends,21.09,2.11,608
+All,Without a partner,25–29,1995,friends,48.1,6.23,608
+All,Without a partner,25–29,1995,partner,0.0,0.0,608
+All,Without a partner,25–29,1995,alone,326.14,12.31,608
+All,Without a partner,25–29,1995,saw_friends,17.71,1.88,608
+All,Without a partner,25–29,1996,friends,38.94,5.53,378
+All,Without a partner,25–29,1996,partner,0.0,0.0,378
+All,Without a partner,25–29,1996,alone,334.65,16.18,378
+All,Without a partner,25–29,1996,saw_friends,16.06,2.22,378
+All,Without a partner,30–34,1973,friends,69.25,7.21,702
+All,Without a partner,30–34,1973,partner,0.0,0.0,702
+All,Without a partner,30–34,1973,alone,289.39,15.14,702
+All,Without a partner,30–34,1973,saw_friends,25.74,2.27,702
+All,Without a partner,30–34,1974,friends,69.89,5.66,1074
+All,Without a partner,30–34,1974,partner,0.0,0.0,1074
+All,Without a partner,30–34,1974,alone,288.53,10.86,1074
+All,Without a partner,30–34,1974,saw_friends,27.87,1.95,1074
+All,Without a partner,30–34,1975,friends,63.81,5.26,1082
+All,Without a partner,30–34,1975,partner,0.0,0.0,1082
+All,Without a partner,30–34,1975,alone,294.51,9.16,1082
+All,Without a partner,30–34,1975,saw_friends,27.66,2.06,1082
+All,Without a partner,30–34,1976,friends,69.46,5.1,1158
+All,Without a partner,30–34,1976,partner,0.0,0.0,1158
+All,Without a partner,30–34,1976,alone,297.09,9.51,1158
+All,Without a partner,30–34,1976,saw_friends,29.81,2.03,1158
+All,Without a partner,30–34,1977,friends,68.12,5.34,1168
+All,Without a partner,30–34,1977,partner,0.0,0.0,1168
+All,Without a partner,30–34,1977,alone,299.62,10.07,1168
+All,Without a partner,30–34,1977,saw_friends,27.26,1.96,1168
+All,Without a partner,30–34,1978,friends,72.44,5.6,1205
+All,Without a partner,30–34,1978,partner,0.0,0.0,1205
+All,Without a partner,30–34,1978,alone,288.14,9.64,1205
+All,Without a partner,30–34,1978,saw_friends,26.88,1.8,1205
+All,Without a partner,30–34,1979,friends,73.34,5.88,1196
+All,Without a partner,30–34,1979,partner,0.0,0.0,1196
+All,Without a partner,30–34,1979,alone,285.47,9.65,1196
+All,Without a partner,30–34,1979,saw_friends,25.74,1.71,1196
+All,Without a partner,30–34,1980,friends,80.62,6.86,1186
+All,Without a partner,30–34,1980,partner,0.0,0.0,1186
+All,Without a partner,30–34,1980,alone,279.8,9.23,1186
+All,Without a partner,30–34,1980,saw_friends,28.02,1.74,1186
+All,Without a partner,30–34,1981,friends,82.44,6.9,1119
+All,Without a partner,30–34,1981,partner,0.0,0.0,1119
+All,Without a partner,30–34,1981,alone,284.27,9.76,1119
+All,Without a partner,30–34,1981,saw_friends,29.2,1.87,1119
+All,Without a partner,30–34,1982,friends,78.67,7.12,1030
+All,Without a partner,30–34,1982,partner,0.0,0.0,1030
+All,Without a partner,30–34,1982,alone,286.43,8.79,1030
+All,Without a partner,30–34,1982,saw_friends,29.51,1.96,1030
+All,Without a partner,30–34,1983,friends,71.41,6.76,969
+All,Without a partner,30–34,1983,partner,0.0,0.0,969
+All,Without a partner,30–34,1983,alone,292.23,9.21,969
+All,Without a partner,30–34,1983,saw_friends,26.98,1.94,969
+All,Without a partner,30–34,1984,friends,67.88,7.09,892
+All,Without a partner,30–34,1984,partner,0.0,0.0,892
+All,Without a partner,30–34,1984,alone,301.69,9.54,892
+All,Without a partner,30–34,1984,saw_friends,26.03,2.01,892
+All,Without a partner,30–34,1985,friends,70.38,7.66,828
+All,Without a partner,30–34,1985,partner,0.0,0.0,828
+All,Without a partner,30–34,1985,alone,295.6,10.76,828
+All,Without a partner,30–34,1985,saw_friends,23.36,1.99,828
+All,Without a partner,30–34,1986,friends,62.64,7.2,722
+All,Without a partner,30–34,1986,partner,0.0,0.0,722
+All,Without a partner,30–34,1986,alone,304.2,11.47,722
+All,Without a partner,30–34,1986,saw_friends,20.61,1.96,722
+All,Without a partner,30–34,1987,friends,57.0,6.99,632
+All,Without a partner,30–34,1987,partner,0.0,0.0,632
+All,Without a partner,30–34,1987,alone,303.64,11.92,632
+All,Without a partner,30–34,1987,saw_friends,17.79,1.78,632
+All,Without a partner,30–34,1988,friends,43.45,5.53,570
+All,Without a partner,30–34,1988,partner,0.0,0.0,570
+All,Without a partner,30–34,1988,alone,319.6,12.12,570
+All,Without a partner,30–34,1988,saw_friends,16.51,1.86,570
+All,Without a partner,30–34,1989,friends,36.9,5.03,548
+All,Without a partner,30–34,1989,partner,0.0,0.0,548
+All,Without a partner,30–34,1989,alone,331.95,13.64,548
+All,Without a partner,30–34,1989,saw_friends,14.88,1.82,548
+All,Without a partner,30–34,1990,friends,39.73,5.88,559
+All,Without a partner,30–34,1990,partner,0.0,0.0,559
+All,Without a partner,30–34,1990,alone,334.06,13.01,559
+All,Without a partner,30–34,1990,saw_friends,14.7,1.85,559
+All,Without a partner,30–34,1991,friends,37.71,7.12,377
+All,Without a partner,30–34,1991,partner,0.0,0.0,377
+All,Without a partner,30–34,1991,alone,339.22,15.82,377
+All,Without a partner,30–34,1991,saw_friends,13.5,2.14,377
+All,Without a partner,35–39,1968,friends,54.57,5.85,806
+All,Without a partner,35–39,1968,partner,0.0,0.0,806
+All,Without a partner,35–39,1968,alone,304.45,10.24,806
+All,Without a partner,35–39,1968,saw_friends,25.19,2.04,806
+All,Without a partner,35–39,1969,friends,56.65,4.92,1178
+All,Without a partner,35–39,1969,partner,0.0,0.0,1178
+All,Without a partner,35–39,1969,alone,302.95,8.28,1178
+All,Without a partner,35–39,1969,saw_friends,25.88,1.77,1178
+All,Without a partner,35–39,1970,friends,62.02,5.53,1137
+All,Without a partner,35–39,1970,partner,0.0,0.0,1137
+All,Without a partner,35–39,1970,alone,312.92,8.64,1137
+All,Without a partner,35–39,1970,saw_friends,25.41,1.77,1137
+All,Without a partner,35–39,1971,friends,64.16,6.54,1119
+All,Without a partner,35–39,1971,partner,0.0,0.0,1119
+All,Without a partner,35–39,1971,alone,311.55,9.42,1119
+All,Without a partner,35–39,1971,saw_friends,23.28,1.76,1119
+All,Without a partner,35–39,1972,friends,63.65,6.55,1099
+All,Without a partner,35–39,1972,partner,0.0,0.0,1099
+All,Without a partner,35–39,1972,alone,323.63,10.11,1099
+All,Without a partner,35–39,1972,saw_friends,22.38,1.67,1099
+All,Without a partner,35–39,1973,friends,58.04,5.77,1106
+All,Without a partner,35–39,1973,partner,0.0,0.0,1106
+All,Without a partner,35–39,1973,alone,312.16,10.27,1106
+All,Without a partner,35–39,1973,saw_friends,22.23,1.59,1106
+All,Without a partner,35–39,1974,friends,59.78,4.58,1072
+All,Without a partner,35–39,1974,partner,0.0,0.0,1072
+All,Without a partner,35–39,1974,alone,310.69,10.45,1072
+All,Without a partner,35–39,1974,saw_friends,26.73,1.84,1072
+All,Without a partner,35–39,1975,friends,57.04,5.27,1027
+All,Without a partner,35–39,1975,partner,0.0,0.0,1027
+All,Without a partner,35–39,1975,alone,296.16,10.05,1027
+All,Without a partner,35–39,1975,saw_friends,25.14,1.8,1027
+All,Without a partner,35–39,1976,friends,59.15,5.87,974
+All,Without a partner,35–39,1976,partner,0.0,0.0,974
+All,Without a partner,35–39,1976,alone,299.2,10.86,974
+All,Without a partner,35–39,1976,saw_friends,25.48,1.93,974
+All,Without a partner,35–39,1977,friends,62.3,6.35,915
+All,Without a partner,35–39,1977,partner,0.0,0.0,915
+All,Without a partner,35–39,1977,alone,297.89,10.43,915
+All,Without a partner,35–39,1977,saw_friends,24.64,1.86,915
+All,Without a partner,35–39,1978,friends,69.14,7.25,913
+All,Without a partner,35–39,1978,partner,0.0,0.0,913
+All,Without a partner,35–39,1978,alone,300.11,11.4,913
+All,Without a partner,35–39,1978,saw_friends,25.91,2.06,913
+All,Without a partner,35–39,1979,friends,66.09,7.49,873
+All,Without a partner,35–39,1979,partner,0.0,0.0,873
+All,Without a partner,35–39,1979,alone,296.74,10.13,873
+All,Without a partner,35–39,1979,saw_friends,24.85,2.01,873
+All,Without a partner,35–39,1980,friends,61.89,7.61,800
+All,Without a partner,35–39,1980,partner,0.0,0.0,800
+All,Without a partner,35–39,1980,alone,303.36,11.12,800
+All,Without a partner,35–39,1980,saw_friends,22.02,2.01,800
+All,Without a partner,35–39,1981,friends,57.45,6.94,721
+All,Without a partner,35–39,1981,partner,0.0,0.0,721
+All,Without a partner,35–39,1981,alone,311.63,10.79,721
+All,Without a partner,35–39,1981,saw_friends,22.27,1.95,721
+All,Without a partner,35–39,1982,friends,44.73,5.7,618
+All,Without a partner,35–39,1982,partner,0.0,0.0,618
+All,Without a partner,35–39,1982,alone,342.96,13.77,618
+All,Without a partner,35–39,1982,saw_friends,19.51,2.07,618
+All,Without a partner,35–39,1983,friends,34.51,4.84,590
+All,Without a partner,35–39,1983,partner,0.0,0.0,590
+All,Without a partner,35–39,1983,alone,338.97,14.5,590
+All,Without a partner,35–39,1983,saw_friends,16.84,1.94,590
+All,Without a partner,35–39,1984,friends,29.99,4.75,532
+All,Without a partner,35–39,1984,partner,0.0,0.0,532
+All,Without a partner,35–39,1984,alone,340.94,14.65,532
+All,Without a partner,35–39,1984,saw_friends,13.04,1.75,532
+All,Without a partner,35–39,1985,friends,33.74,5.09,566
+All,Without a partner,35–39,1985,partner,0.0,0.0,566
+All,Without a partner,35–39,1985,alone,313.49,12.21,566
+All,Without a partner,35–39,1985,saw_friends,12.59,1.69,566
+All,Without a partner,35–39,1986,friends,36.06,6.51,383
+All,Without a partner,35–39,1986,partner,0.0,0.0,383
+All,Without a partner,35–39,1986,alone,310.83,13.18,383
+All,Without a partner,35–39,1986,saw_friends,13.27,2.19,383

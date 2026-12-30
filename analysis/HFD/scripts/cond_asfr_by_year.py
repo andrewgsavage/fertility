@@ -1,5 +1,5 @@
 """Conditional ASFRs for first and second births by 5-year age group against year, one pair of panels
-per country: docs/background/first-vs-second-birth.md. Same countries as cond_asfr_facet.py, which has
+per country: docs/background/conditional-birth-rates.md. Same countries as cond_asfr_facet.py, which has
 the same rates by single year of age.
 
 First births per childless woman (m1x) and second births per woman with one child (m2x), HFD mi.txt,

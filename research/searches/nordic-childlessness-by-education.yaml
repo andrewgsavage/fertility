@@ -14,7 +14,7 @@ answer: >-
 factors: [education]
 measurables: [childlessness, ppr-0-1]
 countries: [FIN, SWE, NOR, DNK, ISL]
-pages: [docs/factors/education-childlessness.md]
+pages: [docs/detail/education-childlessness.md]
 sources: [hellstrand-2025-growing-divergences, jalovaara-2024-childlessness-trends, beck-2024-more-education, comolli-2020-economic-gaze, jalovaara-2018-education-gender]
 attempts:
   - date: 2026-11-30

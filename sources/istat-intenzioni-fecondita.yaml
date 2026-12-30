@@ -1,0 +1,19 @@
+id: istat-intenzioni-fecondita
+type: dataset
+title: Intenzioni di fecondità, Famiglie e soggetti sociali, 2003, 2016 and 2024
+publisher: Istat
+url: https://www.istat.it/comunicato-stampa/intenzioni-di-fecondita/
+oa: gold
+countries:
+- ITA
+period:
+- 2003
+- 2024
+scripts:
+- analysis/SURVEYS/scripts/esp_ita_wanting_children.py
+factors:
+- ideal-family-size
+measurables:
+- fertility-intentions
+notes: Intention to have a child within three years and later, by sex and age, 2003 and 2024. Number wanted for 2016 and 2024 only.
+accessed: 2026-12-29

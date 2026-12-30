@@ -8,7 +8,7 @@ Factors are proposed drivers of lower birth rates. Factors that have been invest
 
 ## Factor table
 
-Outcomes are the stages and rates a factor can act on. In most countries with large drops in fertility since the 2010s (see the [country comparison](country-comparison.md)):
+Outcomes are the stages and rates a factor can act on. In most countries with large drops in fertility since the 2010s (see the [country comparison](../comparisons/country-comparison.md)):
 
 - Coupling has fallen (marriage and cohabitation rates).
 - Fewer couples have had a first child (women with a child by an age, divided by women in a couple at that age).
@@ -27,7 +27,7 @@ In the table:
 - **Two marks** (first-birth cond. ASFR): the factor's effect under 25, then at 35 and over.
 - **↓ ↑ →** (Observed rows): the median change across countries fell, rose, or showed no consistent change, one arrow per age from youngest to oldest.
 
-A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the proposed mechanism implies. Later coupling also lowers Couple → first birth at a given age, because couples have had less time together ([Fewer couples or fewer births per couple](couples-vs-births-per-couple.md)), so a factor marked only under Single → couple can still move it.
+Many cells have no direct study and keep the mark the proposed mechanism implies, so a ✓ or ✗ isn't proof. Later coupling also lowers Couple → first birth at a given age, because couples have had less time together ([Fewer couples or fewer births per couple](../detail/couples-vs-births-per-couple.md)). A factor marked only under Single → couple can therefore still affect it.
 
 ```{raw} html
 <style>
@@ -86,12 +86,12 @@ A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the 
 | [Leaving home](leaving-home.md) | Later departure from the parental home delays partnership and first birth | ✓ | ✗ | ✓ | ✓ ✗ | ✗ | ✗ |
 | [Partnership formation](partnership-formation.md) | Fewer and later partnerships delay or prevent first births | ✓ | ✗ | ✓ | ✓ ✗ | ✗ | ✗ |
 | [Partnership stability](union-stability.md) | Separation and divorce end relationships before later births happen | ✗ | ? | ? | ? ? | ? | ? |
-| [Sexual inactivity](sexual-inactivity.md) | More young adults have no sexual partner, so fewer form couples or become pregnant | ? | ? | ? | ? ✗ | ✗ | ✗ |
+| [Sexual inactivity](less-sex.md) | More young adults have no sexual partner, so fewer form couples or become pregnant | ? | ? | ? | ? ✗ | ✗ | ✗ |
 | Age at first birth | Later first births leave less time for higher-order births | ✗ | ✗ | ✗ | ✗ ✗ | ? | ? |
 | Female age-related infertility | Fecundity falls with age; postponed births are more often not realised | ✗ | ✓ | ✓ | ✗ ✓ | ✓ | ✓ |
 | Falling sperm counts | Reported declines in semen quality may lower conception rates at all ages | ✗ | ? | ? | ? ? | ? | ? |
 | **Education and work** | | | | | | | |
-| [Education](../background/education-age-curves.md) | Longer schooling delays family formation; graduates have higher childlessness (coupling: delays marriage rather than preventing it) | ✓ | ✓ | ? | ✓ ✗ | ✗ | ✗ |
+| [Education](education.md) | Longer schooling delays family formation; graduates have higher childlessness (coupling: delays marriage rather than preventing it) | ✓ | ✓ | ? | ✓ ✗ | ✗ | ✗ |
 | [Student debt](student-debt.md) | Repayments reduce disposable income during prime childbearing years | ✓ | ✓ | ✓ | ✓ ✗ | ✗ | ✗ |
 | Female employment | More women in paid work raises the cost of time out of work for children | ✗ | ? | ? | ? ✗ | ? | ? |
 | Motherhood earnings penalty | Mothers' lasting loss of earnings after a birth raises the price of each child | ✗ | ✓ | ✓ | ✓ ✓ | ✓ | ✓ |
@@ -136,7 +136,7 @@ A ✓ or ✗ isn't proof: many cells have no direct study and keep the mark the 
 :::
 
 ```{note}
-Observed rows: medians of the [country comparison](country-comparison.md) cells for 2005–2010 and 2010–2019, up to 46 countries; sources and coverage are listed there. Couple → first birth is the share of women with a child by the end of each age band divided by the share in a couple in it. Census-based coupling cells compare 2001–2011 and 2011–2021, and coupling at 25–39 covers 9 to 13 countries (8 to 13 for Couple → first birth). Cells the country comparison fades as low confidence are left out. PPR 1→2 by age is the share of mothers by 25, 30, 35 and 40 with a second child by that age, run through each year's [HFD](https://www.humanfertility.org) period fertility table by birth order (pft), for HFD countries without the UK; it is not on the country comparison. An arrow is ↓ or ↑ when the median moved by at least 1 point, 0.02 in the ratio or 5% in a rate, and at least 60% of countries moved the same way; otherwise →.
+Observed rows: medians of the [country comparison](../comparisons/country-comparison.md) cells for 2005–2010 and 2010–2019, up to 46 countries; sources and coverage are listed there. Couple → first birth is the share of women with a child by the end of each age band divided by the share in a couple in it. Census-based coupling cells compare 2001–2011 and 2011–2021, and coupling at 25–39 covers 9 to 13 countries (8 to 13 for Couple → first birth). Cells the country comparison fades as low confidence are left out. PPR 1→2 by age is the share of mothers by 25, 30, 35 and 40 with a second child by that age, run through each year's [HFD](https://www.humanfertility.org) period fertility table by birth order (pft), for HFD countries without the UK; it is not on the country comparison. An arrow is ↓ or ↑ when the median moved by at least 1 point, 0.02 in the ratio or 5% in a rate, and at least 60% of countries moved the same way; otherwise →.
 
 Youth unemployment fell in 23 of 34 falling countries, young men's NEET rates in 9 of 15; childcare for under-3s expanded in 15 of 16. Women living with their parents at 20–24 rose a median 7.4 points in falling countries and changed little elsewhere, 2010–2019. Young women intended fewer children in all 4 falling countries with data. Fewer pregnancies explain most of the fall at 20–24 since 2011 in 19 of 20 countries; a rising abortion share explains over half of it since 2019 in England & Wales, Scotland, Spain and France.
 ```
@@ -211,16 +211,16 @@ Youth unemployment fell in 23 of 34 falling countries, young men's NEET rates in
 
 ## What moved with the fall in births
 
-- Coupling fell and more young women lived with their parents in countries where fertility fell ([country comparison](country-comparison.md)). Whether women stayed home because they had no partner, or the reverse, isn't known. Young women intended fewer children in the few falling countries with data.
-- Economic conditions mostly moved towards more births: in most falling countries youth unemployment fell, and childcare expanded.
-- Mobile internet and women's degrees rose in every falling country, but more where fertility fell least.
-- House prices and temporary contracts have a weak relation to the fall across countries, and policy changes were followed by little or no change in [young fertility](policy-and-the-state.md).
-- Births at 20–29 generally fell at every [education level](../background/education-age-curves.md), and men's coupling fell in every [employment group](coupling-by-employment.md). A factor that acts on one group therefore can't explain most of the fall.
-- Since 2011 fewer pregnancies explain most of the fall at 20–24 in almost all countries. Since 2019 a rising abortion share explains over half of it in several Western European countries ([young pregnancies](young-pregnancies.md)).
+- Coupling fell and more young women lived with their parents in countries where fertility fell ([country comparison](../comparisons/country-comparison.md)). It is not known whether women stayed home because they had no partner, or the reverse. Young women intended fewer children in the few of these countries with data.
+- Economic conditions mostly improved. In most countries where fertility fell, youth unemployment fell and childcare expanded.
+- Mobile internet and women's degrees rose in every country where fertility fell, but more where it fell least.
+- House prices and temporary contracts have a weak correlation with the decline across countries, and policy changes were followed by little or no change in [young fertility](policy-and-the-state.md).
+- Birth rates at 20–29 generally fell at every [education level](../background/education-age-curves.md), and men's coupling fell in every [employment group](../detail/coupling-by-employment.md). It follows that a factor affecting only one group can't explain most of the decline.
+- Since 2011 fewer pregnancies explain most of the fall at 20–24 in almost all countries. Since 2019 a rising abortion share explains over half of it in several Western European countries ([young pregnancies](../detail/young-pregnancies.md)).
 
 ## How factors influence each other
 
-Factors influence each other as well as births. Education, for example, delays partnership and so raises age at first birth. Low TFR also feeds back: population ageing shifts politics towards pensions and away from family policy, and the low-fertility trap lowers ideal family size in the next generation. Only about a third of the proposed [links between factors](factor-links.md) are supported by a study or hold by definition, and about half have no study in the source registry. Like the table, this is a map of hypotheses, not estimated effects.
+Factors influence each other as well as births. For example, education delays partnership and so raises age at first birth. Low TFR also affects the factors, as population ageing shifts politics towards pensions and away from family policy, and the low-fertility trap lowers ideal family size in the next generation. Only about a third of the proposed [links between factors](factor-links.md) are supported by a study or hold by definition, and about half have no study in the source registry. Like the table, these are hypotheses.
 
 ```{raw} html
 <p><a href="../_static/factor-graph.html">Open the factor influence graph</a></p>

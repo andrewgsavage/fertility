@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Student debt rose several-fold in England and the US while fertility fell. This alone is weak evidence, as the data does not compare borrowers with non-borrowers. See the [factors table](index.md).
+Student debt rose several-fold in England and the US while fertility fell. However, the data does not compare borrowers with non-borrowers, so it is weak evidence that debt is a cause.
 
 ## Proposed mechanism
 
@@ -53,21 +53,6 @@ Balances roughly quadrupled in England and tripled in the US, where they have be
 From the [causal analysis](causal-analysis.md), graded by research design (A quasi-experiment, B panel or register, C correlation or simulation, T theory):
 
 C (~): Japanese women at two-year colleges with loans are more likely to delay marriage ([Wang 2024](https://doi.org/10.1080/03075079.2024.2307972)). One country, correlation.
-
-## Studies found
-
-Studies found by searching OpenAlex, read from abstracts only. The verdict says whether the study supports the tick in that column.
-
-| Column | Verdict | Study | Finding |
-|---|---|---|---|
-| Coupling | mixed | Wang 2024, *Student loan debt and family formation of youth in Japan*, [10.1080/03075079.2024.2307972](https://doi.org/10.1080/03075079.2024.2307972) | Japan, 2017 graduate survey: 2-year-college women with loans more likely to delay marriage. |
-| Coupling | no evidence found | Bozick 2014, *Do student loans delay marriage?*, [10.4054/demres.2014.30.69](https://doi.org/10.4054/demres.2014.30.69) | US; abstract truncated before results. Kuperberg 2021 ([10.1111/soin.12416](https://doi.org/10.1111/soin.12416)) find only stated norms (a significant minority say marriage should be delayed). |
-| First-birth cond. ASFR | supports | Wang 2024 (above) | Loans negatively correlated with childbearing (count model), stronger for 2-year-college women. Correlation, one country. |
-| First-birth cond. ASFR | no evidence found | Yu 2007 (HECS, [10.1007/bf03031879](https://doi.org/10.1007/bf03031879)); Nau et al. 2015 ([10.1016/j.rssm.2015.05.003](https://doi.org/10.1016/j.rssm.2015.05.003)) | Australia/US; abstracts were empty. |
-
-No study found for: PPR 0→1, Young first births, PPR 1→2+, Second+ cond. ASFR.
-
-Source: [`research/factor-evidence/life-course-and-education-work.md`](https://github.com/andrewgsavage/fertility/blob/main/research/factor-evidence/life-course-and-education-work.md).
 
 ## Findings in the source registry
 

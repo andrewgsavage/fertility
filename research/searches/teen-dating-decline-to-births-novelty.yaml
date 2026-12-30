@@ -1,0 +1,66 @@
+id: teen-dating-decline-to-births-novelty
+question: Has anyone linked the fall in US teenagers' dating and time with friends (Monitoring the Future) to later births or coupling of the same birth cohorts, or told the fall in socialising as a cause of the fertility decline?
+status: partial
+answer: >-
+  The general story (phones, less in-person time, fewer births) is published, by Hudson and Moscoso Boedo, Myers and
+  Hooper, and in the press. For individuals, teenage relationships go with earlier cohabitation and marriage (Raley 2007;
+  Meier and Allen 2009, both Add Health). No study was found that follows Monitoring the Future dating to later births or
+  couples by birth cohort, or the same people from time with friends to pregnancies.
+factors: [smartphones, social-media]
+countries: [USA]
+pages: [docs/detail/in-person-socialising.md, docs/detail/teenage-dating-couples-and-births.md]
+sources: [raley-2007-sex-romance, meier-2009-romantic-relationships, arenas-arroyo-2025-high-speed-internet]
+attempts:
+  - date: 2026-12-29
+    tried: "Web search: decline in in-person socializing time with friends explains fertility decline fewer couples smartphones time use data"
+    outcome: found
+    why: "News coverage of Myers and Hooper, and two Hudson and Moscoso Boedo papers. Search summaries only; no paper opened."
+  - date: 2026-12-29
+    tried: "Web searches: Monitoring the Future teen dating decline cohort linked to birth rates early twenties; adolescent dating decline birth cohorts later marriage cohabitation childbearing Monitoring the Future American Community Survey"
+    outcome: nothing-found
+    why: "Dating and marriage-attitude reports only (ASPE, Pew, Wheatley Institute). Step searched: teen dating to later births and couples."
+  - date: 2026-12-29
+    tried: "OpenAlex searches: adolescent romantic relationships and union formation in young adulthood; adolescent dating timing first marriage cohabitation longitudinal"
+    outcome: found
+    why: "Raley, Crissey and Muller 2007 (242 citations). Results read in PMC."
+  - date: 2026-12-29
+    tried: "Papers citing Raley 2007 (OpenAlex W2054074315, top 100 of 226 by citations) and its 38 listed references, titles"
+    outcome: found
+    why: "Meier and Allen 2009 read in PMC. Nothing on trends between cohorts, or on births, by title. The other 126 citing papers were not screened."
+  - date: 2026-12-29
+    tried: "OpenAlex searches: never dated in adolescence later partnering singlehood; adolescent romantic experience and first birth timing; decline in adolescent dating cohort fertility decline; romantic inexperience pairfam; teen dating sexual activity decline cohort postponement of partnership formation"
+    outcome: nothing-found
+    why: "Top 10-15 hits per query. Step searched: teen dating to later births, and cohort trends."
+  - date: 2026-12-29
+    tried: "Ball et al. 2022, The great decline in adolescent risk behaviours (10.1016/j.socscimed.2022.115616), full text"
+    outcome: blocked
+    why: "HTTP 403 to scripts and a captcha in the browser. Abstract only."
+    retry: "The user opens it in a browser; it is open access."
+  - date: 2026-12-29
+    tried: "Anttila et al. 2020, time alone in Finland (10.1007/s11205-020-02304-z), full text"
+    outcome: blocked
+    why: "Springer returned HTTP 503 to scripts and an empty page in the browser. Abstract only."
+    retry: "Try the Springer page again later."
+  - date: 2026-12-29
+    tried: "Arenas-Arroyo et al., fibre internet in Spain, working paper IZA DP 15728"
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/745689
+    outcome: found
+    why: "docs.iza.org returns 403 to scripts; the Bonn library copy works."
+  - date: 2026-12-29
+    tried: "Buckles, Guldi and Schmidt 2019, unintended births (NBER w25521)"
+    outcome: blocked
+    why: "NBER PDF returned HTTP 403. The abstract puts 35% of the 2007-2016 fertility fall down to likely unintended births. Not used."
+    retry: "Open in a browser."
+  - date: 2026-12-29
+    tried: "Papers citing Meier and Allen 2009 (OpenAlex W1990184605, 61 papers), those mentioning unions, singlehood or births, titles"
+    outcome: nothing-found
+    why: "Studies of individuals only by title; none compares generations. Step searched: teen dating to later couples."
+  - date: 2026-12-29
+    tried: "OpenAlex searches: NLSY79 and NLSY97 cohabitation or marriage by cohort; delayed first romantic relationship and later cohabitation by cohort; decline in union formation by cohort; increase in singlehood, unpartnered trend; adolescent romantic experience and age at first union; never having had a partner by birth cohort"
+    outcome: found
+    why: "Kamp Dush, Jang and Snyder 2018 (10.1016/j.alcr.2018.09.001), abstract only: the 1997 cohort entered unions earlier than the 1979 cohort. Both were teenagers before dating collapsed, so it does not test the link. Not used."
+next: >-
+  The remaining papers citing Raley 2007, and Google Scholar, for links to first birth and for cohorts born after 1995.
+notes: >-
+  Papers citing Twenge 2019 are screened in papers-citing-twenge-in-person-interaction; none with more than 10 citations
+  measures couple formation.

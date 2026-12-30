@@ -7,7 +7,7 @@ answer: >-
   are one clinic's own figures (Paley, Florida, about 10 a year before 2011, 57 Stryde patients May 2018 to October 2019, about 100 a year in 2023, 155 in 2025), one Korean clinic's (1,022 height patients, January 2002 to August 2012), BBC per-clinic ranges for 2020 and 795 patients pooled across
   published case series to 2019. Used on the height-surgery page.
 countries: [USA, KOR, JPN]
-pages: [docs/factors/height-surgery.md]
+pages: [docs/detail/height-surgery.md]
 attempts:
   - date: 2026-12-28
     tried: Mittal et al. 2023, Trends and Practices in Limb Lengthening, an 11-year US database study (HCUP)

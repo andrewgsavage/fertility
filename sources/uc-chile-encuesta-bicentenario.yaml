@@ -1,0 +1,19 @@
+id: uc-chile-encuesta-bicentenario
+type: dataset
+title: Encuesta Nacional Bicentenario UC 2024, familia y natalidad
+publisher: Pontificia Universidad Católica de Chile
+url: https://encuestabicentenario.uc.cl/content/uploads/2024/12/Encuesta-Bicentenario-2024_Familia_Natalidad-1.pdf
+oa: gold
+countries:
+- CHL
+period:
+- 2009
+- 2024
+scripts:
+- analysis/SURVEYS/scripts/bolivia_chile_wanted_children.py
+factors:
+- ideal-family-size
+measurables:
+- fertility-intentions
+notes: Average number of children wanted by age, both sexes, 2009 and 2024; share wanting none for 2024 only. Urban adults, n=1638 in 2024.
+accessed: 2026-12-29

@@ -3,7 +3,7 @@
 Lives with a partner: partner (rounds 1-4), icpart1 (5-8), rshpsts 1-6 against 66 no partner in household (9 on).
 Degree is tertiary (ISCED 5+), from edulvla in rounds 1-4 and edulvlb from round 5. Post-stratification weights,
 rounds pooled within period, then the unweighted mean of the countries present in every period. 95% intervals use
-each country's weighted effective sample size. The Eurostat 2021 census check is in docs/factors/partner-matching.md.
+each country's weighted effective sample size. The Eurostat 2021 census check is in docs/detail/partner-matching.md.
 
 Input (not tracked in git): data/eurostat/ess/*.zip (see sources/ess-integrated.yaml)
 Outputs: analysis/eurostat/outputs/coupling_by_education_europe.csv, _changes.csv, .html

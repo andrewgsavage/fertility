@@ -584,14 +584,14 @@ FACTORS = [
     ("couple_census_25_34", "25–34 · census", -1, "partnership-formation", COUPLE_GROUP),
     ("couple_census_35_39", "35–39 · census", -1, "partnership-formation", COUPLE_GROUP),
     ("couple_ess_25_34", "25–34 · ESS survey", -1, "partnership-formation", COUPLE_GROUP),
-    *[(k, age, +1, "abortion-by-age", ABORTION_RATE_GROUP) for k, age in ABORTION_RATE_ROWS.items()],
-    *[(k, ABORTION_AGES[k.split("_", 2)[2]], +1, "abortion-by-age", ABORTION_GROUPS[k.split("_", 2)[1]])
+    *[(k, age, +1, "../background/abortion-by-age", ABORTION_RATE_GROUP) for k, age in ABORTION_RATE_ROWS.items()],
+    *[(k, ABORTION_AGES[k.split("_", 2)[2]], +1, "../background/abortion-by-age", ABORTION_GROUPS[k.split("_", 2)[1]])
       for k in ABORTION_ROWS],
-    ("parents_20_24", "20–24 · EU-SILC", +1, "living-arrangements", PARENTS_GROUP),
-    ("parents_25_29", "25–29 · EU-SILC", +1, "living-arrangements", PARENTS_GROUP),
-    ("parents_25_34", "25–34 · EU-SILC", +1, "living-arrangements", PARENTS_GROUP),
-    ("alone_18_24", "18–24 · EU-LFS", +1, "living-arrangements", ALONE_GROUP),
-    ("alone_25_34", "25–34 · registers, CPS", +1, "living-arrangements", ALONE_GROUP),
+    ("parents_20_24", "20–24 · EU-SILC", +1, "../detail/living-arrangements", PARENTS_GROUP),
+    ("parents_25_29", "25–29 · EU-SILC", +1, "../detail/living-arrangements", PARENTS_GROUP),
+    ("parents_25_34", "25–34 · EU-SILC", +1, "../detail/living-arrangements", PARENTS_GROUP),
+    ("alone_18_24", "18–24 · EU-LFS", +1, "../detail/living-arrangements", ALONE_GROUP),
+    ("alone_25_34", "25–34 · registers, CPS", +1, "../detail/living-arrangements", ALONE_GROUP),
     ("ideal_young", "Women under 30 · Eurobarometer, GGS, GSS", -1, "ideal-family-size", IDEAL_GROUP),
     ("ideal_30s", "Women in their 30s · Eurobarometer, GGS, GSS", -1, "ideal-family-size", IDEAL_GROUP),
     ("intended_young", "Women under 30 · Eurobarometer, GGS", -1, "ideal-family-size", INTENDED_GROUP),
@@ -1705,7 +1705,7 @@ def render_window(reference, window, latest=False):
             tpl = pathlib.Path(__file__).resolve().parent / "templates"
             html = (tpl / "change_matrix.html").read_text(encoding="utf-8")
             html = html.replace("__DATA__", data).replace("__PAGES__", "../../factors/").replace(
-                "__PROFILE__", "../../factors/country-detail.html")
+                "__PROFILE__", "../../comparisons/country-detail.html")
             (OUT / name).write_text(html, encoding="utf-8")
         render_first_second(countries, rows, ts, BASE, end, f"change_matrix_first_second_{tag}.html",
                             None if latest else main_window, last=last)
@@ -1762,7 +1762,7 @@ def render_first_second(countries, rows, ts, base, end, name, window=None, last=
     tpl = pathlib.Path(__file__).resolve().parent / "templates"
     html = (tpl / "change_matrix.html").read_text(encoding="utf-8")
     html = html.replace("__DATA__", data).replace("__PAGES__", "../../factors/").replace(
-        "__PROFILE__", "../../factors/country-detail.html")
+        "__PROFILE__", "../../comparisons/country-detail.html")
     (OUT / name).write_text(html, encoding="utf-8")
     csv = ["age,row,country,change_pct"]
     for r in out:
@@ -1788,12 +1788,12 @@ def render(countries, rows, ts, extra):
     tpl = pathlib.Path(__file__).resolve().parent / "templates"
     html = (tpl / "change_matrix.html").read_text(encoding="utf-8")
     html = html.replace("__DATA__", data).replace("__PAGES__", "../../factors/").replace(
-        "__PROFILE__", "../../factors/country-detail.html")
+        "__PROFILE__", "../../comparisons/country-detail.html")
     (OUT / "change_matrix.html").write_text(html, encoding="utf-8")
     data_ns = json.dumps(dict(base=BASE, end=END, countries=countries, rows=without_second(rows), series=slim, **extra),
                          ensure_ascii=False, default=lambda o: None).replace("NaN", "null")
     html_ns = (tpl / "change_matrix.html").read_text(encoding="utf-8").replace("__DATA__", data_ns).replace(
-        "__PAGES__", "../../factors/").replace("__PROFILE__", "../../factors/country-detail.html")
+        "__PAGES__", "../../factors/").replace("__PROFILE__", "../../comparisons/country-detail.html")
     (OUT / "change_matrix_no_second.html").write_text(html_ns, encoding="utf-8")
     html = (tpl / "country_profiles.html").read_text(encoding="utf-8")
     html = html.replace("__DATA__", data).replace("__BASE__", str(BASE)).replace("__END__", str(END))

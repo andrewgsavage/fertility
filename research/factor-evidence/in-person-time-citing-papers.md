@@ -2,7 +2,7 @@
 
 # Papers citing Twenge, Spitzberg and Campbell 2019 on in-person time
 
-[Twenge, Spitzberg and Campbell](https://doi.org/10.1177/0265407519836170) report that US adolescents spend less time with friends in person than earlier cohorts did. If that carries into the twenties, fewer young adults meet partners, which is the question on [In-person socialising](../../docs/factors/in-person-socialising.md). This note lists the citing papers that bear on it.
+[Twenge, Spitzberg and Campbell](https://doi.org/10.1177/0265407519836170) report that US adolescents spend less time with friends in person than earlier cohorts did. If that carries into the twenties, fewer young adults meet partners, which is the question on [In-person socialising](../../docs/detail/in-person-socialising.md). This note lists the citing papers that bear on it.
 
 The citing papers mostly study loneliness, mental health and screen time. Only one with 5 or more citations measures births, and none measures couple formation. Together they support the first step, less time together in person, at least in the US. They disagree on whether phones caused it, and leave the step from less socialising to fewer couples almost untested.
 
@@ -53,7 +53,7 @@ The citing papers mostly study loneliness, mental health and screen time. Only o
 
 ## What this adds
 
-- [In-person socialising](../../docs/factors/in-person-socialising.md) already charts the American Time Use Survey: socialising, gaming, and time alone, with friends and with a partner, by age. It agrees with the papers here that the US fall was largest among the young, and adds that people without a partner lost as much time with friends as everyone else.
+- [In-person socialising](../../docs/detail/in-person-socialising.md) already charts the American Time Use Survey: socialising, gaming, and time alone, with friends and with a partner, by age. It agrees with the papers here that the US fall was largest among the young, and adds that people without a partner lost as much time with friends as everyone else.
 - The youth risk-behaviour papers fit the repo's falls in teen sex and teen births. Early sex, drinking and crime falling together suggests a wider change in how teenagers spend time, not one specific to contraception.
 - Young adults may also have become less inclined to form close relationships, not only less likely to meet. The evidence is thin: rising shyness and dismissing attachment were each measured at a single university, and neither abstract reports on coupling.
 - Long-run rises in Finnish time alone and in young adults' loneliness began well before 2010, so phones can at most have added to them.
