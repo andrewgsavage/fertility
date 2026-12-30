@@ -1036,11 +1036,48 @@ attempts:
     url: "https://anda.ine.gob.bo/index.php/catalog/119/get-microdata"
     outcome: found
     why: "Access is given at once after stating a purpose and accepting the terms (no redistribution; INE gets a copy of publications). Ideal none, all women, 2016 to 2023: 15-19 23.7 to 31.9%, 20-24 17.2 to 26.1%, 25-29 14.2 to 15.8%. Matches INE's published totals and means by age. 2008 is only on the DHS site."
+  - date: 2026-12-30
+    tried: "DHS API, average ideal by age and ideal of none, all surveys to 2025, compared from 2010"
+    url: "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_MIDL_W_MNA&breakdown=all&f=json"
+    outcome: found
+    why: "36 countries with two all-women surveys since 2010 at least 4 years apart. Ideal at 20-24 changed by 0.1 or less in 18, fell by 0.2 or more in 9 and rose by as much in 9; births per woman fell by 0.2 or more in 31. On the page."
+  - date: 2026-12-30
+    tried: "Peru ENDES 2025 microdata, and childless women 2009 to 2025 (V219)"
+    url: "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1038-Modulo1635.zip"
+    outcome: found
+    why: "Survey code 1038. Same question, face to face. Ideal none 2025: 20-24 9.2%, 25-29 9.1%; childless 10.6 and 14.4%. V219 is in module 67 (1632 from 2020)."
+  - date: 2026-12-30
+    tried: "Poland CBOS 2010 report, tables 1 and 2"
+    url: "https://www.cbos.pl/SPISKOM.POL/2010/K_004_10.PDF"
+    outcome: found
+    why: "Autumn 2007. Childless women not planning children: 18-24 3%, 25-29 5%, 30-34 17%, 35-39 42%; do not know 11, 15, 19, 30%. Before 2010, and later rounds have no matching ages."
+  - date: 2026-12-30
+    tried: "Poland CBOS 2013 and 2023 reports, childless women 18-45"
+    url: "https://www.cbos.pl/SPISKOM.POL/2023/K_003_23.PDF"
+    outcome: found
+    why: "Not planning or do not know: 23% (2012-13, n=299), 22% (2017), 42% (2022). In the other-countries table."
+  - date: 2026-12-30
+    tried: "Ecuador report at stacks.cdc.gov cdc_8247"
+    url: "https://stacks.cdc.gov/view/cdc/8247/cdc_8247_DS1.pdf"
+    outcome: lacks-it
+    why: "Not ENDEMAIN 2004: an earlier survey, from around 1990. Has wanting more children but no ideal number."
+  - date: 2026-12-30
+    tried: "South Korea KOSIS DT_1BW0516 (2005), in Chrome"
+    url: "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1BW0516"
+    outcome: blocked
+    why: "No English version; the Korean page did not load in two tries."
+    retry: "Browse to it from the 2005 census list on kosis.kr."
+  - date: 2026-12-30
+    tried: "Generations and Gender Programme, conditions for microdata"
+    url: "https://www.ggp-i.org/data/ggp-access-policy/"
+    outcome: blocked
+    why: "Free, but applicants must be researchers employed at a scientific institution (universities, laboratories, think tanks, government agencies)."
+    retry: "Someone employed at such an institution applies."
 next:
   - "DHS recode files (free registration): ideal none by age, variable V613, for Colombia, India, Philippines, Cambodia and others"
   - "Estonia Women's Health survey 2024: ask the University of Tartu women's clinic for I2 and I5 by the 2014 age bands"
-  - "GGS rounds 1 and 2 microdata (registration at ggp-i.org), for a comparison across countries; UK GHS via the UK Data Service"
+  - "GGS rounds 1 and 2 microdata, only for someone employed at a scientific institution; UK GHS via the UK Data Service"
   - "INED figure data and appendix once ined.fr is back; KOSIS DT_1BW0516 for 2005"
   - "Rosstat 2015 microcensus table 5.2, from a network where the site's certificate is accepted"
-  - "Not reached: Portugal beyond 2013 and 2019, China's annual survey forms, CBOS's 2010 report, Ecuador's 2004 and 2018 reports"
-  - "Peru ENDES 2025 microdata, and childless women separately; Indonesia SUPAS 2025 report"
+  - "Not reached: Portugal beyond 2013 and 2019, China's annual survey forms, Ecuador's 2004 and 2018 reports"
+  - "Indonesia SUPAS 2025 report"
