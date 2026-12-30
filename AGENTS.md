@@ -89,7 +89,7 @@ Before committing, run `pixi run check` and fix what it reports. It tests the ru
 
 Applies to all text an agent writes or edits in `docs/`, including text already there that was written by AI.
 
-Write findings as an argument, not an inventory of results. Models, written by the user: `docs/hfd/first-vs-second-birth.md`, the intro of `docs/hfd/smaller-families.md`, `docs/background/first-vs-second-birth.md`, `docs/background/explaining-the-2010s-drop.md`, and the tempo, quantum and trends sections of `docs/background/education-age-curves.md`. Reread one before writing. Copy their structure and voice, not typos, comma splices, first-person opinions or unsupported claims.
+Write findings as an argument, not an inventory of results. Models, written by the user: `docs/hfd/first-vs-second-birth.md`, the intro of `docs/hfd/smaller-families.md`, `docs/background/conditional-birth-rates.md`, `docs/background/explaining-the-2010s-drop.md`, and the tempo, quantum and trends sections of `docs/background/education-age-curves.md`. Reread one before writing. Copy their structure and voice, not typos, comma splices, first-person opinions or unsupported claims.
 
 ### Voice
 

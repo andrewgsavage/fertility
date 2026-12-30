@@ -52,13 +52,13 @@ Changes in the price-to-income ratio have a weak relation to changes in the shar
 
 :::{tab-item} Notes
 ```{note}
-Change 2010–2019 by country, price-to-income ratio (OECD [analytical house price indicators](https://data-explorer.oecd.org/)), against the change in the share of women with a child by 30; from the [country comparison](country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
+Change 2010–2019 by country, price-to-income ratio (OECD [analytical house price indicators](https://data-explorer.oecd.org/)), against the change in the share of women with a child by 30; from the [country comparison](../comparisons/country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
 ```
 :::
 
 ::::
 
-See the [country comparison](country-comparison.md) for all factors side by side.
+See the [country comparison](../comparisons/country-comparison.md) for all factors side by side.
 
 ## Housing conditions and coupling or births, across countries
 
@@ -90,7 +90,7 @@ Neither correlates with the change in women living in a couple. First-birth rate
 
 :::{tab-item} Notes
 ```{note}
-Housing: Eurostat EU-SILC [ilc_lvho05a](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho05a/default/table), [ilc_lvho07a](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table) (ages 25–29) and [ilc_lvps05](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps05/default/table) (ages 25–34). Coupling: Eurostat 2011 and 2021 census rounds ([cens_11fs_r3](https://ec.europa.eu/eurostat/databrowser/view/cens_11fs_r3/default/table), [cens_21fe_r2](https://ec.europa.eu/eurostat/databrowser/view/cens_21fe_r2/default/table)), women 25–34 in a couple of those with a stated status; open markers are census changes no other series confirms. First-birth rates: [Human Fertility Database](https://www.humanfertility.org) conditional rates (mi) pooled with parity exposures (exposRRpa). With a child by 30: synthetic cohort through HFD period fertility tables by birth order, as on the [country comparison](country-comparison.md). Each end year takes the nearest year within one. EU-SILC has series breaks in some countries (Germany 2020). Correlations are Pearson across countries, unweighted.
+Housing: Eurostat EU-SILC [ilc_lvho05a](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho05a/default/table), [ilc_lvho07a](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table) (ages 25–29) and [ilc_lvps05](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps05/default/table) (ages 25–34). Coupling: Eurostat 2011 and 2021 census rounds ([cens_11fs_r3](https://ec.europa.eu/eurostat/databrowser/view/cens_11fs_r3/default/table), [cens_21fe_r2](https://ec.europa.eu/eurostat/databrowser/view/cens_21fe_r2/default/table)), women 25–34 in a couple of those with a stated status; open markers are census changes no other series confirms. First-birth rates: [Human Fertility Database](https://www.humanfertility.org) conditional rates (mi) pooled with parity exposures (exposRRpa). With a child by 30: synthetic cohort through HFD period fertility tables by birth order, as on the [country comparison](../comparisons/country-comparison.md). Each end year takes the nearest year within one. EU-SILC has series breaks in some countries (Germany 2020). Correlations are Pearson across countries, unweighted.
 
 Child by 30, 2010–2019: overcrowding r = −0.40 (n = 29; −0.11, n = 18, without the 11 post-communist countries, where overcrowding fell 3–35 points and the share with a child by 30 fell by 4.7 points on average, against 11.1 elsewhere); overburden −0.35 (n = 28; −0.24, n = 17), with Greece (+20.1 points) an outlier. Women 25–34 in a couple, 2011–2021 censuses: −0.06 and −0.12 (n = 29); in the 8 countries confirmed by another source −0.64 and +0.34. First-birth rates 2010–2022: overcrowding −0.10 at 25–29 and −0.20 at 30–34 (n = 15); overburden −0.04 and −0.46 (n = 14; −0.57 to −0.37 dropping any one country; Norway, Finland, Bulgaria, Portugal and the Netherlands). Tenure at 25–34, 2015–2022: |r| ≤ 0.17 (n = 15).
 ```

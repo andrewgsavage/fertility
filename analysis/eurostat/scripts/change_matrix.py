@@ -597,7 +597,7 @@ FACTORS = [
     ("intended_young", "Women under 30 · Eurobarometer, GGS", -1, "ideal-family-size", INTENDED_GROUP),
     ("intended_30s", "Women in their 30s · Eurobarometer, GGS", -1, "ideal-family-size", INTENDED_GROUP),
     ("leaving_home", "Women's age leaving home", +1, "leaving-home", "Life course"),
-    ("tertiary_women", "Women 25–34 with a degree", +1, "../detail/education-by-country", "Life course"),
+    ("tertiary_women", "Women 25–34 with a degree", +1, "education", "Life course"),
     ("youth_unemployment", "Unemployment, 15–24", +1, "job-insecurity", "Work and costs"),
     ("temp_contracts", "Temporary contracts, 15–29", +1, "job-insecurity", "Work and costs"),
     ("neet_men", "Young men not in work or study", +1, "left-behind-young-men", "Work and costs"),
@@ -1705,7 +1705,7 @@ def render_window(reference, window, latest=False):
             tpl = pathlib.Path(__file__).resolve().parent / "templates"
             html = (tpl / "change_matrix.html").read_text(encoding="utf-8")
             html = html.replace("__DATA__", data).replace("__PAGES__", "../../factors/").replace(
-                "__PROFILE__", "../../factors/country-detail.html")
+                "__PROFILE__", "../../comparisons/country-detail.html")
             (OUT / name).write_text(html, encoding="utf-8")
         render_first_second(countries, rows, ts, BASE, end, f"change_matrix_first_second_{tag}.html",
                             None if latest else main_window, last=last)
@@ -1762,7 +1762,7 @@ def render_first_second(countries, rows, ts, base, end, name, window=None, last=
     tpl = pathlib.Path(__file__).resolve().parent / "templates"
     html = (tpl / "change_matrix.html").read_text(encoding="utf-8")
     html = html.replace("__DATA__", data).replace("__PAGES__", "../../factors/").replace(
-        "__PROFILE__", "../../factors/country-detail.html")
+        "__PROFILE__", "../../comparisons/country-detail.html")
     (OUT / name).write_text(html, encoding="utf-8")
     csv = ["age,row,country,change_pct"]
     for r in out:
@@ -1788,12 +1788,12 @@ def render(countries, rows, ts, extra):
     tpl = pathlib.Path(__file__).resolve().parent / "templates"
     html = (tpl / "change_matrix.html").read_text(encoding="utf-8")
     html = html.replace("__DATA__", data).replace("__PAGES__", "../../factors/").replace(
-        "__PROFILE__", "../../factors/country-detail.html")
+        "__PROFILE__", "../../comparisons/country-detail.html")
     (OUT / "change_matrix.html").write_text(html, encoding="utf-8")
     data_ns = json.dumps(dict(base=BASE, end=END, countries=countries, rows=without_second(rows), series=slim, **extra),
                          ensure_ascii=False, default=lambda o: None).replace("NaN", "null")
     html_ns = (tpl / "change_matrix.html").read_text(encoding="utf-8").replace("__DATA__", data_ns).replace(
-        "__PAGES__", "../../factors/").replace("__PROFILE__", "../../factors/country-detail.html")
+        "__PAGES__", "../../factors/").replace("__PROFILE__", "../../comparisons/country-detail.html")
     (OUT / "change_matrix_no_second.html").write_text(html_ns, encoding="utf-8")
     html = (tpl / "country_profiles.html").read_text(encoding="utf-8")
     html = html.replace("__DATA__", data).replace("__BASE__", str(BASE)).replace("__END__", str(END))

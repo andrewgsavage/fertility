@@ -37,13 +37,13 @@ The share of women in a couple fell in all 8 countries with data under 25 and 11
 
 :::{tab-item} Notes
 ```{note}
-Change 2010–2019 by country in the share of women in a couple, under 25 and at 25–34, against the change in the share of women with a child by 30; from the [country comparison](country-comparison.md) matrix, whose Notes tab lists the coupling and birth sources and coverage. A correlation across countries, which doesn't show cause.
+Change 2010–2019 by country in the share of women in a couple, under 25 and at 25–34, against the change in the share of women with a child by 30; from the [country comparison](../comparisons/country-comparison.md) matrix, whose Notes tab lists the coupling and birth sources and coverage. A correlation across countries, which doesn't show cause.
 ```
 :::
 
 ::::
 
-See the [country comparison](country-comparison.md) for all factors side by side.
+See the [country comparison](../comparisons/country-comparison.md) for all factors side by side.
 
 How many couples go on to have a child, and when, is on [Couple to first birth](../detail/union-to-first-birth.md), including the share of women in a couple living with a child by age.
 

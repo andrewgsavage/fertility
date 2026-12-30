@@ -5,8 +5,8 @@ How births and the factors changed in each country, compared with the others, ov
 ```{toctree}
 :maxdepth: 1
 
-../factors/country-comparison
-../factors/country-comparison-first-births
-../factors/second-births-by-country
-../factors/country-detail
+country-comparison
+country-comparison-first-births
+second-births-by-country
+country-detail
 ```

@@ -70,13 +70,13 @@ Women left home later where the share with a child by 30 fell most, but the typi
 
 :::{tab-item} Notes
 ```{note}
-Change 2010–2019 by country, women's average age at leaving the parental home (Eurostat [average age of young people leaving the parental household](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women), against the change in the share of women with a child by 30; from the [country comparison](country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
+Change 2010–2019 by country, women's average age at leaving the parental home (Eurostat [average age of young people leaving the parental household](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women), against the change in the share of women with a child by 30; from the [country comparison](../comparisons/country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
 ```
 :::
 
 ::::
 
-See the [country comparison](country-comparison.md) for all factors side by side.
+See the [country comparison](../comparisons/country-comparison.md) for all factors side by side.
 
 ## Findings in the source registry
 
