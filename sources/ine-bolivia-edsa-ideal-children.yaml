@@ -11,9 +11,10 @@ period:
 - 2023
 scripts:
 - analysis/SURVEYS/scripts/bolivia_chile_wanted_children.py
+- analysis/SURVEYS/scripts/bolivia_ideal_none.py
 factors:
 - ideal-family-size
 measurables:
 - fertility-intentions
-notes: Average ideal number by five-year age, 2008, 2016 and 2023, all women. Ideal none by number of children only; the microdata needs an account at anda.ine.gob.bo.
-accessed: 2026-12-29
+notes: Average ideal number by five-year age, 2008, 2016 and 2023, all women. Published ideal none is by number of children only; by age it is calculated from the 2016 and 2023 microdata (anda.ine.gob.bo catalogues 28 and 119; account and stated purpose needed, files may not be redistributed, INE to be sent a copy of publications).
+accessed: 2026-12-30
