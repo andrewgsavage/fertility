@@ -12,6 +12,15 @@ countries: [USA, NLD]
 pages: [docs/background/sex-vs-births.md]
 sources: [guttmacher-pregnancies-1973-2020, lindberg-2016-adolescent, goodreau-2022-declines]
 attempts:
+  - date: 2026-12-30
+    tried: NSFG 2022-23 and 2024-25 public-use files (held), CONSTAT1, SEX3MO, HADSEX and PST4WKSX for women 15-29
+    url: https://www.cdc.gov/nchs/nsfg/documentation/2024-2025.html
+    outcome: partial
+    why: >-
+      Every variable behind the sex and contraception table is there, and any-method use in 2022-23 reproduces NCHS Data
+      Brief 539 exactly (54.2-54.3, 25.5 and 52.4% at 15-49, 15-19 and 20-29). But most interviews are by web since 2022
+      and the User's Guide advises caution comparing with earlier rounds. Never had sex at 20-24 is 20% in person and 34%
+      by web in 2022-23.
   - date: 2026-11-30
     tried: Guttmacher, Pregnancies, Births and Abortions in the United States 1973-2020, appendix tables xlsx
     url: https://www.guttmacher.org/sites/default/files/report_downloads/pregnancies-births-abortions-us-1973-2020-appendix-tables.xlsx

@@ -20,9 +20,9 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 ## Abortion share of pregnancies
 
-A rising [abortion share](../detail/abortion-share.md) means more pregnancies end in abortion rather than a birth. This may not mean that access caused fewer births, since women could have avoided the same births through contraception. Since 2010 the share has risen in some countries where fertility fell and been stable or falling in others, while in England & Wales it rose at every age.
+A rising [abortion share](../detail/abortion-by-age.md) means more pregnancies end in abortion rather than a birth. This may not mean that access caused fewer births, since women could have avoided the same births through contraception. Since 2010 the share has risen in some countries where fertility fell and been stable or falling in others, while in England & Wales it rose at every age.
 
-The split between fewer pregnancies and more abortions is on [Fewer Pregnancies or More Abortions](../detail/young-pregnancies.md), and rates by age are on [Abortions and Births by Age](../background/abortion-by-age.md).
+The split between fewer pregnancies and more abortions is on [Fewer Pregnancies or More Abortions](../detail/young-pregnancies.md), and rates by age are on [Abortion Rates](../detail/abortion-by-age.md).
 
 ## Causal evidence
 

@@ -12,6 +12,9 @@ Risk: each woman's status at interview; 12-month typical-use failure rates from 
 Abortions: national rates by age and year (Guttmacher, provider counts; age and year of the
 abortion). Every abortion is counted as ending an unintended pregnancy.
 
+Status at interview is also given for 2022-23 and 2024-25, which are mostly web interviews. They are kept out of the
+risk calculation and drawn after a gap.
+
 Inputs: data_dir("SURVEYS")/nsfg (see nsfg_measures.py); HFD asfrRR.txt;
   data_dir("SURVEYS")/guttmacher/pregnancies-births-abortions-us-1973-2020-appendix-tables.xlsx, from
   https://www.guttmacher.org/report/pregnancies-births-abortions-in-united-states-1973-2020
@@ -33,6 +36,8 @@ from nsfg_measures import DIR, WAVES, read
 OUT = outputs_dir("SURVEYS")
 PERIODS = {"2006–10": ["2006-2010"], "2011–15": ["2011-2013", "2013-2015"],
            "2015–19": ["2015-2017", "2017-2019"]}
+WEB = {"2022–23": ("NSFG-2022-2023-FemRespPUFData.sas7bdat", "wgt2022_2023"),
+       "2024–25": ("NSFG_2024_2025_FemRespPUFData.sas7bdat", "wgt2024_2025")}
 FIRST, LAST = "2006–10", "2015–19"
 AGES = {"15–19": (15, 19), "20–24": (20, 24), "25–29": (25, 29)}
 INTENT = {1: "Intended", 2: "Intended", 4: "Intended", 3: "Mistimed", 5: "Unwanted", 6: "Intended"}  # as NCHS
@@ -135,6 +140,39 @@ def status(d):
     s[m.isin([1, 2]) | m.between(33, 38)] = STERILE
     s[m.isin([30, 31, 32])] = PREG
     return s
+
+
+def load_web():
+    out = []
+    for label, (f, w) in WEB.items():
+        d = read(f, None, ["ager", "rmarital", "hadsex", "sex3mo", "constat1", "pst4wksx", "ftfmode", "vest", "vecl", w])
+        d = d.rename(columns={w: "w"})
+        d["period"] = label
+        d["stratum"] = label + "/" + d.vest.astype(int).astype(str)
+        d["psu"] = d.stratum + "/" + d.vecl.astype(int).astype(str)
+        out.append(d)
+    d = pd.concat(out, ignore_index=True)
+    d["status"] = status(d)
+    return d
+
+
+def web_status(d, reps=REPS):
+    """Status shares in the web-era rounds, with intervals, in the layout of estimate()."""
+    def shares(w):
+        res = {}
+        for p in WEB:
+            for a, (lo, hi) in AGES.items():
+                on = (d.period == p) & d.ager.between(lo, hi)
+                tot = w[on].sum()
+                res.update({("status " + s, p, a): 100 * w[on & (d.status == s)].sum() / tot for s in STATUS})
+                res["in a couple", p, a] = 100 * w[on & d.rmarital.isin([1, 2])].sum() / tot
+                res["trying", p, a] = 100 * w[on & (d.constat1 == 31)].sum() / tot
+        return res
+    est = shares(d.w)
+    rng = np.random.default_rng(1)
+    r = pd.DataFrame([shares(bootstrap_weights(d, rng)) for _ in range(reps)])
+    return pd.DataFrame([dict(window=WINDOW, measure=k[0], period=k[1], age=k[2], value=v,
+                              low=r[k].quantile(0.025), high=r[k].quantile(0.975)) for k, v in est.items()])
 
 
 def bootstrap_weights(d, rng):
@@ -271,11 +309,20 @@ def plots(t, abort):
     colors = ["#d9d9d9", "#bdbdbd", "#4c72b0", "#7f7f7f", "#1b7837", "#5aae61", "#a6dba0", "#fee08b", "#f46d43", "#a50026"]
     for s, c in zip(STATUS, colors):
         for i, a in enumerate(ages, 1):
-            fig.add_bar(x=list(PERIODS), y=[get("status " + s, a, p).value for p in PERIODS], name=s, marker_color=c,
-                        legendgroup=s, showlegend=i == 1, row=1, col=i, hovertemplate=s + ": %{y:.1f}%<extra></extra>")
-    fig.update_layout(barmode="stack", title="Sex and contraception at interview, US women", template="plotly_white",
-                      margin=dict(t=90, r=20), legend=dict(x=1.02, y=1))
-    fig.update_yaxes(ticksuffix="%", range=[0, 100])
+            rounds = [*PERIODS, *WEB]
+            fig.add_bar(x=[0, 1, 2, 3.6, 4.6], y=[get("status " + s, a, p).value for p in rounds], name=s, marker_color=c,
+                        legendgroup=s, showlegend=i == 1, row=1, col=i, customdata=rounds, width=0.85,
+                        hovertemplate="%{customdata}<br>" + s + ": %{y:.1f}%<extra></extra>")
+    fig.update_xaxes(tickvals=[0, 1, 2, 3.6, 4.6], ticktext=[*PERIODS, *WEB], tickangle=-45, showgrid=False)
+    for i in range(1, 4):
+        fig.add_vline(x=2.8, line=dict(color="#666", width=1, dash="dash"), row=1, col=i)
+        for x, t_ in ((1, "In person"), (4.1, "Web*")):
+            fig.add_annotation(x=x, y=101, text=t_, showarrow=False, yanchor="bottom", font=dict(size=11, color="#666"),
+                               row=1, col=i)
+    fig.update_layout(barmode="stack", title="Sex and contraception at interview, US women"
+                      "<br><sup>* About three-quarters of interviews by web, so not directly comparable</sup>", template="plotly_white",
+                      margin=dict(t=110, r=20), legend=dict(x=1.02, y=1, traceorder="reversed"))
+    fig.update_yaxes(ticksuffix="%", range=[0, 107], dtick=20)
     write_html(fig, OUT / "nsfg_sex_contraception.html")
 
     fig = go.Figure()
@@ -320,7 +367,8 @@ def main():
     abort, gbirth = abortion_rates()
     print("Guttmacher / HFD births per 1,000, 2003 and 2016:",
           {a: [round(float(gbirth[a][y] / hfd[a][y]), 3) for y in (2003, 2016)] for a in AGES})
-    t = pd.concat([estimate(d, hfd, abort, WINDOW), estimate(d, hfd, abort, 5)], ignore_index=True)
+    t = pd.concat([estimate(d, hfd, abort, WINDOW), estimate(d, hfd, abort, 5),
+                   web_status(load_web())], ignore_index=True)
     t.to_csv(OUT / "nsfg_pregnancy_breakdown.csv", index=False, float_format="%.4g", encoding="utf-8",
              lineterminator="\n")
     plots(t, abort)
