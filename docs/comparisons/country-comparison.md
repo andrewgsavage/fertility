@@ -70,7 +70,7 @@ Both coupling and first births among couples declined:
 
 More young women lived with their parents where fertility fell, while there was little change in other countries. It is not clear whether they stayed home because they had no partner, or did not partner because they stayed home. Living alone does not follow the same trend as fertility, and women left home only slightly later.
 
-Abortions do not explain the decline in most countries, as abortions and births fell together among young women. A first pregnancy at 25 and over was about as likely to be kept in 2019 as in 2010. At 20–24 abortions per first birth rose in the countries with data where fertility fell. Abortion therefore explains part of the decline at that age, although fewer pregnancies explain most of it ([Abortion Rates](../detail/abortion-by-age.md#what-these-show)). The UK is different, with abortion rates rising at 25 and over and, after 2019, in the early 20s too.
+Abortions do not explain the decline in most countries, as abortions and births fell together among young women. A first pregnancy at 25 and over was about as likely to be kept in 2019 as in 2010. At 20–24 abortions per first birth rose in the countries with data where fertility fell. Abortion therefore explains part of the decline at that age, although fewer pregnancies explain most of it ([Abortion Rates](../detail/abortion-by-age.md#first-and-later-pregnancies-by-age)). The UK is different, with abortion rates rising at 25 and over and, after 2019, in the early 20s too.
 
 Young women intended fewer children than a decade before in all four countries with data where fertility fell, and intentions changed little in the others. However, this compares two different surveys in few countries.
 
