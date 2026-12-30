@@ -6,6 +6,19 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 If young adults have fewer children because they can't afford them, those on low incomes should be the least likely to want or have a first child. This is seen in UK surveys, at least under 30. However, low income explains who has children better than it explains why births have fallen since 2010.
 
+## Proposed mechanism
+
+Income level: higher income makes children more affordable but also raises the cost of time spent on them. Economic uncertainty: recessions and insecure prospects lead couples to postpone births.
+
+## Where it acts
+
+Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to act, ? where the evidence is mixed or too thin to keep a tick.
+
+| Factor | Single → couple | Couple → first birth | PPR 0→1 | First-birth cond. ASFR (under 25, 35+) | PPR 1→2 | Second+ cond. ASFR |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Income level | ✗ | ✓ | ✓ | ✓ ✓ | ? | ? |
+| Economic uncertainty | ✗ | ? | ? | ✓ ? | ✓ | ✓ |
+
 ## Intending to have a child, UK
 
 ::::{tab-set}
@@ -55,25 +68,19 @@ People who gave no income (18%) or no view on their future finances (8%) were in
 
 Among childless people under 30, about three-quarters of those in the highest-income households intend to have a child, against under half in the lowest. At 30–44 the differences by income are small and not significant. This suggests income affects when people feel ready for a child more than whether they ever want one, although by their thirties many who wanted children already have them and are no longer in the sample.
 
-Expected income matters as well as current income. People who expect to be better off in three years are much more likely to intend a child than those who expect no change or worse, at all ages. Under 30, so are those who feel better off than their parents were at the same age. The correlations are similar for men and women.
-
-In contrast, people more worried about rising prices and unemployment were no less likely to intend a child. This suggests that people judge their own prospects more than the state of the economy. However, the survey was taken at the peak of inflation, when almost everyone was worried.
+People who expect to be better off in three years are also much more likely to intend a child than those who expect no change or worse. However, people more worried about rising prices and unemployment were no less likely to. This suggests that people judge their own prospects more than the state of the economy, although the survey was taken at the peak of inflation, when almost everyone was worried.
 
 ## Whether income explains the fall
 
-The correlation between income and first births has strengthened. [Van Wijk and Billari (2024)](https://doi.org/10.1111/padr.12624) find that people with higher incomes are more likely to conceive a first child in most of the seven countries they study, and that in the UK, Germany and Australia the gap widened for both sexes between the late 1990s and the late 2010s. In almost all the countries, first conceptions became less likely for people on median incomes or below. They also find that perceived economic uncertainty "contributed little, if at all" to the postponement of births, because it followed the business cycle and did not rise over time.
+The correlation between income and first births has strengthened. People with higher incomes are more likely to conceive a first child in most of the seven countries [Van Wijk and Billari (2024)](https://doi.org/10.1111/padr.12624) study, and in the UK, Germany and Australia the gap widened between the late 1990s and the late 2010s. They also find that perceived economic uncertainty "contributed little, if at all" to the postponement of births, because it followed the business cycle and did not rise over time.
 
-However, income alone can't account for the decline. In [Sweden](https://doi.org/10.4054/DemRes.2022.47.12) first births fell in the 2010s in every earnings group, even while the share of high earners grew. The decline was steepest among people with low earnings or no work. This suggests low income became a bigger obstacle, in addition to a decline that affected everyone.
-
-The UK survey was taken once and asks about intentions. It shows that young people with less money, or worse prospects, are less likely to plan a family, but not whether this has changed since 2010. Young people may be poorer than they were, or they may expect to need more before having a child. The rising income gap in first births suggests the second.
+However, income alone can't account for the decline. In [Sweden](https://doi.org/10.4054/DemRes.2022.47.12) first births fell in the 2010s in every earnings group, most steeply among people with low earnings or no work. This suggests low income became a bigger obstacle, in addition to a decline that affected everyone. Trends in coupling are on [Coupling rates by income](../detail/coupling-by-income.md).
 
 ```{note}
 Van Wijk, D. and Billari, F.C. (2024), [Fertility Postponement, Economic Uncertainty, and the Increasing Income Prerequisites of Parenthood](https://doi.org/10.1111/padr.12624), *Population and Development Review*. Panel surveys in Australia, Germany, South Korea, Russia, Switzerland, the UK and the US, late 1990s to late 2010s. Income is a person's own, relative to the median in each year.
 
 Ohlsson-Wijk, S. and Andersson, G. (2022), [Disentangling the Swedish fertility decline of the 2010s](https://doi.org/10.4054/DemRes.2022.47.12), *Demographic Research* 47(12). Registers, Swedish-born men and women aged 16–45, 1991–2018.
 ```
-
-Related pages cover [coupling by income](../detail/coupling-by-income.md), [job insecurity](job-insecurity.md) and [housing](housing.md).
 
 ## Findings in the source registry
 

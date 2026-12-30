@@ -76,13 +76,13 @@ Temporary contracts have a weak correlation with the change in women with a chil
 
 :::{tab-item} Notes
 ```{note}
-Change 2010–2019 by country in the share of employees aged 15–29 on temporary contracts (Eurostat [lfsa_etpgan](https://ec.europa.eu/eurostat/databrowser/view/lfsa_etpgan/default/table)) and in youth unemployment (World Bank [SL.UEM.1524.ZS](https://data.worldbank.org/indicator/SL.UEM.1524.ZS), ILO modelled), against the change in the share of women with a child by 30; from the [country comparison](country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
+Change 2010–2019 by country in the share of employees aged 15–29 on temporary contracts (Eurostat [lfsa_etpgan](https://ec.europa.eu/eurostat/databrowser/view/lfsa_etpgan/default/table)) and in youth unemployment (World Bank [SL.UEM.1524.ZS](https://data.worldbank.org/indicator/SL.UEM.1524.ZS), ILO modelled), against the change in the share of women with a child by 30; from the [country comparison](../comparisons/country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
 ```
 :::
 
 ::::
 
-See the [country comparison](country-comparison.md) for all factors side by side.
+See the [country comparison](../comparisons/country-comparison.md) for all factors side by side.
 
 ## Causal evidence
 

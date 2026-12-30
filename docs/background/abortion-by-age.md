@@ -122,7 +122,7 @@ In countries where the ratio rose, such as Spain, Portugal and Finland, fewer pr
 
 Since 2020 the ratio has risen at 20–24 in almost all countries with data, and by smaller amounts at 25–29. So far this is mostly at ages where first births are now uncommon.
 
-For mothers, the ratio is highest at the youngest ages and again at 35 and over, when women have had the children they want. At 35 and over it fell sharply in Central Europe, whereas in England & Wales it rose at every age. The ratios are compared with motherhood by 30 on the [country comparison](../factors/country-comparison.md).
+For mothers, the ratio is highest at the youngest ages and again at 35 and over, when women have had the children they want. At 35 and over it fell sharply in Central Europe, whereas in England & Wales it rose at every age. The ratios are compared with motherhood by 30 on the [country comparison](../comparisons/country-comparison.md).
 
 ### Abrupt changes and policy
 

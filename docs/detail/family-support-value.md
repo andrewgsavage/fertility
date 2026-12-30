@@ -332,7 +332,7 @@ Older benefits whose value inflation has eroded are not subtracted, so totals ov
 
 ::::
 
-Most of the new money goes to larger families. In nine of the 16 countries a third child gained more than a first, often several times as much, and in Belarus only the third counts. However, the decline in births has mostly been in [first births](../factors/country-comparison-first-births.md), so much of this support reaches people who have already started a family.
+Most of the new money goes to larger families. In nine of the 16 countries a third child gained more than a first, often several times as much, and in Belarus only the third counts. However, the decline in births has mostly been in [first births](../comparisons/country-comparison-first-births.md), so much of this support reaches people who have already started a family.
 
 The extra for a third child comes from different payments in each country. It comes through child allowances in Estonia and Japan, tax breaks and housing in Hungary, and birth payments in Belarus, Serbia and Singapore. Allowances for the first years of life usually pay the same for every child. Only in Russia did a first child gain more than a third.
 

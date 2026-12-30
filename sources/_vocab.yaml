@@ -21,7 +21,7 @@ factors:
   female-infertility:      {label: Female age-related infertility, group: life-course}
   sperm-counts:            {label: Falling sperm counts, group: life-course}
   # Education and work
-  education:               {label: Education, group: education-work, page: detail/education-by-country.md}
+  education:               {label: Education, group: education-work, page: factors/education.md}
   student-debt:            {label: Student debt, group: education-work, page: factors/student-debt.md}
   female-employment:       {label: Female employment, group: education-work}
   motherhood-penalty:      {label: Motherhood earnings penalty, group: education-work}
