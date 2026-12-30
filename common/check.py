@@ -8,6 +8,8 @@ Structural (always, every file):
   static-missing   a docs page links ../_static/<dir>/<file> that no analysis/<SOURCE>/outputs/ or
                    tracked docs/_static/ file provides
   ai-warning       a page added on this branch lacks the AI warning directly under its title
+  toctree          a docs page is in no toctree, so it's missing from the sidebar, or a toctree entry
+                   has no page
   data-path        a script builds REPO / "data" / "<folder>" (or the old REPO / "<folder>" / "data")
                    instead of using data_dir()
   sources, searches  `sources-check` and `searches-check` fail
@@ -47,6 +49,7 @@ REPO_DATA_RE = re.compile(r"""REPO\s*/\s*["']([^"']+)["']\s*/\s*["']data["']"""
 SCRIPT_RE = re.compile(r"\b[\w./-]+\.py\b")
 OPEN_RE = re.compile(r"^(:{3,})\s*\{([\w-]+)\}\s*(.*)$")
 CLOSE_RE = re.compile(r"^(:{3,})\s*$")
+TOCTREE_RE = re.compile(r"^(`{3,}|:{3,})\{toctree\}[^\n]*\n(.*?)^\1\s*$", re.M | re.S)
 NOTE_RE = re.compile(r"^(`{3,})\{note\}.*?^\1\s*$|^(:{3,})\{note\}.*?^\2\s*$", re.M | re.S)
 
 
@@ -133,6 +136,26 @@ def check_static(page, text, have, errors):
             errors.append((page, lineno(text, m.start()), "static-missing", f"_static/{d}/{f} not found"))
 
 
+def check_toctrees(texts, errors):
+    """Every page is listed in a toctree, and every entry has a page."""
+    listed = {DOCS / "index.md"}
+    for page, text in texts.items():
+        for m in TOCTREE_RE.finditer(text):
+            for i, line in enumerate(m.group(2).splitlines(), 1):
+                entry = line.strip()
+                titled = re.fullmatch(r".*<([^>]+)>", entry)
+                entry = titled.group(1) if titled else entry
+                if not entry or entry.startswith((":", "#")) or "://" in entry or entry == "self":
+                    continue
+                base = DOCS if entry.startswith("/") else page.parent
+                target = (base / (entry.strip("/").removesuffix(".md") + ".md")).resolve()
+                listed.add(target)
+                if target not in texts:
+                    errors.append((page, lineno(text, m.start()) + i, "toctree", f"entry {entry} has no page"))
+    for page in texts.keys() - listed:
+        errors.append((page, 1, "toctree", "in no toctree, so missing from the sidebar: add it to its section's index.md"))
+
+
 def check_warning(page, text, errors):
     if page.name == "index.md":
         return
@@ -199,8 +222,9 @@ def main():
     errors = []
     have = static_targets()
     styled = 0
-    for page in doc_pages():
-        text = page.read_text(encoding="utf-8")
+    texts = {page: page.read_text(encoding="utf-8") for page in doc_pages()}
+    check_toctrees(texts, errors)
+    for page, text in texts.items():
         check_static(page, text, have, errors)
         if rel(page) in added:
             check_warning(page, text, errors)
