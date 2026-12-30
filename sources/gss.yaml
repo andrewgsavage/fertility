@@ -17,6 +17,7 @@ scripts:
 - analysis/GSS/scripts/parenthood_by_politics_us.py
 - analysis/GSS/scripts/political_gender_gap_us.py
 - analysis/GSS/scripts/young_adults_no_sex_us.py
+- analysis/SURVEYS/scripts/relationship_status_us.py
 measurables:
 - political-gender-gap
 - sexual-inactivity

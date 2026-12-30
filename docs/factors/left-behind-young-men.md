@@ -57,13 +57,13 @@ The share of young men not in work or study fell in over half the countries with
 
 :::{tab-item} Notes
 ```{note}
-Change 2010–2019 by country, NEET rate of men aged 15–29 (Eurostat [lfsi_neet_a](https://ec.europa.eu/eurostat/databrowser/view/lfsi_neet_a/default/table)), against the change in the share of women with a child by 30; from the [country comparison](country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
+Change 2010–2019 by country, NEET rate of men aged 15–29 (Eurostat [lfsi_neet_a](https://ec.europa.eu/eurostat/databrowser/view/lfsi_neet_a/default/table)), against the change in the share of women with a child by 30; from the [country comparison](../comparisons/country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
 ```
 :::
 
 ::::
 
-See the [country comparison](country-comparison.md) for all factors side by side.
+See the [country comparison](../comparisons/country-comparison.md) for all factors side by side.
 
 ## Causal evidence
 

@@ -40,14 +40,14 @@ Having children can be split into a chain of transitions: single to couple, coup
 <g font-size="13" text-anchor="middle">
 <a href="coupling.html"><text x="168" y="160" fill="var(--color-link)">Coupling</text></a>
 <a href="coupling.html#couples-and-mothers"><text x="378" y="160" fill="var(--color-link)">Coupling and</text><text x="378" y="176" fill="var(--color-link)">motherhood</text></a>
-<a href="first-vs-second-birth.html"><text x="588" y="160" fill="var(--color-link)">First vs second</text><text x="588" y="176" fill="var(--color-link)">birth</text></a>
+<a href="conditional-birth-rates.html"><text x="588" y="160" fill="var(--color-link)">Conditional</text><text x="588" y="176" fill="var(--color-link)">birth rates</text></a>
 </g>
 </svg>
 ```
 
 - Fewer young adults live with a partner in most countries. The decline is strongest under 25, and the few rises are small and mainly among women in their 30s and early 40s. See [Coupling rates over time](../detail/coupling-trends.md).
 - Fewer women in couples have a first child at young ages, while there is little change by the late 30s. See [Coupling and motherhood](coupling.md#couples-and-mothers).
-- Second-birth rates among mothers have mostly been stable or risen, with clear declines in only a few countries such as South Korea and Finland. Second births still fell overall, largely because fewer women become mothers. See [First vs Second Birth](first-vs-second-birth.md).
+- Second-birth rates among mothers have mostly been stable or risen, with clear declines in only a few countries such as South Korea and Finland. Second births still fell overall, largely because fewer women become mothers. See [Conditional birth rates](conditional-birth-rates.md).
 
 ## Observed falls
 
@@ -323,7 +323,7 @@ Censuses give the same split for more countries. The 2010s fall in mothers was m
 | 35–39 (child by 35) | −10% | −1% | −10% | 5% |
 
 ```{note}
-Census coupling 2011 and 2021 (2010 and 2020 for Japan and South Korea, 2013 and 2018 for New Zealand) from the [country comparison](../factors/country-comparison.md), 12 or 13 countries where another series confirms the change; \% with a child from the matrix's with-a-child rows within two years of each census. Columns are medians of log changes taken separately; share of fall is the sum of coupling changes over the sum of with-a-child changes. At 20–24 Estonia's coupling fall is likely part artefact and Czechia rose.
+Census coupling 2011 and 2021 (2010 and 2020 for Japan and South Korea, 2013 and 2018 for New Zealand) from the [country comparison](../comparisons/country-comparison.md), 12 or 13 countries where another series confirms the change; \% with a child from the matrix's with-a-child rows within two years of each census. Columns are medians of log changes taken separately; share of fall is the sum of coupling changes over the sum of with-a-child changes. At 20–24 Estonia's coupling fall is likely part artefact and Czechia rose.
 
 Between 2001 and 2011 coupling changed by a median −3.8 points at 25–34 and mothers per coupled woman by a median 0.00.
 ```

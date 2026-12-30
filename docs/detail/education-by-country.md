@@ -8,28 +8,6 @@ More years in education lead to women having their first child later, so a risin
 
 The UK saw this in two stages. Rising school-leaving ages and university entry delayed births for women born in 1968–75, a gap that had closed by 40, while recent cohorts show a larger fall in early births than education explains ([Education vs Fertility](../uk/education-vs-fertility.md)). Since 2011 first-birth rates fell by a similar amount for graduates and non-graduates ([Bye Bye Baby?](../uk/childlessness-by-education.md)).
 
-## Across countries, 2010–2019
-
-The share of women aged 25–34 with a degree rose in every country, but rose more where the share of women with a child by 30 fell least. Rising education therefore doesn't explain which countries saw the largest falls.
-
-::::{tab-set}
-
-:::{tab-item} Chart
-```{raw} html
-<iframe src="../_static/eurostat/change_scatter_tertiary_women.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Notes
-```{note}
-Change 2010–2019 by country, share of women aged 25–34 with a degree (Eurostat [edat_lfse_03](https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table)), against the change in the share of women with a child by 30; from the [country comparison](../factors/country-comparison.md) matrix, whose Notes tab lists the birth sources and coverage. A correlation across countries, which doesn't show cause.
-```
-:::
-
-::::
-
-See the [country comparison](../factors/country-comparison.md) for all factors side by side.
-
 ## Has the fall been concentrated among less-educated women?
 
 In rich countries, mostly no.
@@ -507,12 +485,4 @@ Births to mothers with primary schooling fell by more than half while births to 
 TFR by education: [Cabella et al. (2024)](https://www.demographic-research.org/articles/volume/50/16), *Demographic Research* 50(16), citing Cabella and Velázquez (2023), an unpublished conference paper; the paper gives the figures for "the big decline" (2016–2021) without naming the years or the education groups' definitions. Births: Ministry of Public Health [Perinatal Information System (SIP)](https://uins.msp.gub.uy/) public microdata, 2013 and 2021, which covers 97% and 94% of births. Education is the mother's highest level of schooling recorded at the prenatal visit ("Estudios"); "none" is counted with primary. 1.4% of births in 2013 and 1.8% in 2021 have no education recorded and are left out.
 
 Uruguay's TFR: 2.0 in 2015, 1.4 in 2021; least educated 2.7 to 1.8, most educated 1.6 to 1.2 (gap 1.1 to 0.6). Births 2013–2021: primary or less −60%, secondary −31%, university +6%; university share of first births 21% to 33%.
-```
-
-## Findings in the source registry
-
-Each row is one source's verdict on one cell of the [factor table](../factors/index.md), against the tick the cell had when it was judged. "Read" says whether the verdict came from the abstract or the full text. Entries live in the [source registry](../sources.md).
-
-```{sources}
-:factor: education
 ```

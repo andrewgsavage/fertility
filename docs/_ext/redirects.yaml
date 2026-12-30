@@ -1,13 +1,16 @@
 # old docname: new docname
+background/first-vs-second-birth: background/conditional-birth-rates
 detail/marriage-and-children-expectations: detail/wanting-to-marry
 factors/abortion-by-age: background/abortion-by-age
+factors/country-comparison-first-births: comparisons/country-comparison-first-births
+factors/country-comparison: comparisons/country-comparison
+factors/country-detail: comparisons/country-detail
 factors/country-timelines: detail/country-timelines
 factors/couples-vs-births-per-couple: detail/couples-vs-births-per-couple
 factors/coupling-by-employment: detail/coupling-by-employment
 factors/coupling-by-income: detail/coupling-by-income
 factors/education-age-curves: detail/birth-rates-by-education
 factors/education-childlessness: detail/education-childlessness
-factors/education: detail/education-by-country
 factors/family-support-value: detail/family-support-value
 factors/height-surgery: detail/height-surgery
 factors/in-person-socialising: detail/in-person-socialising
@@ -15,6 +18,7 @@ factors/living-arrangements: detail/living-arrangements
 factors/marriage-and-children-expectations: detail/wanting-to-marry
 factors/marriage: detail/marriage
 factors/partner-matching: detail/partner-matching
+factors/second-births-by-country: comparisons/second-births-by-country
 factors/sex-and-coupling-by-education: detail/sex-and-coupling-by-education
 factors/sexual-inactivity: detail/sexual-inactivity
 factors/teenagers-going-out-and-dating: detail/teenagers-going-out-and-dating

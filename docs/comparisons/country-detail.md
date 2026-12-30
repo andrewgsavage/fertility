@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Countries reach low fertility through different outcomes, so each is shown against all the others. Outcomes follow the [outcome grid](outcome-grid.md), countries together are on the [country comparison](country-comparison.md), and England & Wales has its own page: [UK: Which Outcomes Moved?](../uk/outcome-grid.md).
+Countries reach low fertility through different outcomes, so each is shown against all the others. Outcomes follow the [outcome grid](../factors/outcome-grid.md), countries together are on the [country comparison](country-comparison.md), and England & Wales has its own page: [UK: Which Outcomes Moved?](../uk/outcome-grid.md).
 
 ::::{tab-set}
 
