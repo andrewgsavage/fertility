@@ -4,6 +4,8 @@ South Korea, transcribed from the sample-form releases:
   2015, 2020: 2020 release, table 6 (ever-married women by five-year age) and table 7 (by children born).
   2025: 2025 release, annex tables 4 (any plan or intention, by sex, age and marital status), 5 (children born) and
     6 (further children planned); shares and means calculated from the counts, 3 or more planned counted as 3.
+  Childless women planning none, by age: KOSIS tables DT_1PF1509, DT_1PF2009 and DT_1PF2509, counts copied to
+    browser/kosis_ever_married_childless_no_plan.csv.
 Taiwan: Ministry of Health and Welfare survey of women aged 15-64, transcribed from the 2019 report, table 7, and the
   2024 report, table 9.
 Austria: Statistik Austria Kinderwunsch tables (.ods) for 2012, 2016 and 2021, table 1 (women) and 3 (men, 2021).
@@ -11,7 +13,7 @@ Austria: Statistik Austria Kinderwunsch tables (.ods) for 2012, 2016 and 2021, t
 Inputs: data_dir("SURVEYS")/census-wanting-children (at2012.ods, at2016.ods, at2021.ods; the kr*.pdf and
 tw*_mohw.pdf files are the releases the numbers below were copied from).
 Outputs: research/data/survey_census_wanting_children.csv, analysis/SURVEYS/outputs/kor_census_no_plan.html,
-kor_census_expected_children.html, twn_survey_want_none.html, aut_microcensus_want_none.html
+kor_census_expected_children.html, kor_census_childless_no_plan.html, twn_survey_want_none.html, aut_microcensus_want_none.html
 """
 
 import re
@@ -28,6 +30,7 @@ from common.plotting import write_html
 SRC = data_dir("SURVEYS") / "census-wanting-children"
 KR20 = "https://kiri.or.kr/PDF/weeklytrend/20211206/trend20211206_8.pdf"
 KR25 = "https://mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=8"
+KOSIS = "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId={}"
 AT = "https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_{}.ods"
 TW = {2019: "https://www.mohw.gov.tw/dl-70424-2b1fccec-cca9-4201-817a-f4cbee2f6078.html",
       2024: "https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html"}
@@ -75,6 +78,11 @@ def korea():
         rows.append(row(name, "KOR", y, "female", (19 if y == 2025 else 15, 49), "plans no children",
                         "childless ever-married women", x, "percent", KR25 if y == 2025 else KR20,
                         "table 11" if y == 2025 else "table 7"))
+    k = pd.read_csv(SRC / "browser" / "kosis_ever_married_childless_no_plan.csv")
+    for x in k.itertuples():
+        rows.append(row(name, "KOR", x.year, "female", tuple(map(int, x.age.split("-"))), "plans no children",
+                        "childless ever-married women", round(100 * x.plan_no_children / x.childless_ever_married_women, 1),
+                        "percent", KOSIS.format(x.table), x.table))
     return rows
 
 
@@ -143,6 +151,9 @@ def main():
     write_html(lines(t[t.measure == "expected children"], "South Korea: children born plus planned, ever-married women",
                      "Children per ever-married woman", [2015, 2020, 2025], zero=False),
                o / "kor_census_expected_children.html")
+    k = t[(t.measure == "plans no children") & t.age_low.isin([25, 30, 35]) & (t.age_high < 49)]
+    write_html(lines(k, "South Korea: childless married women who plan no children, by age", "% planning no children",
+                     [2015, 2020, 2025], unit="%"), o / "kor_census_childless_no_plan.html")
     write_html(lines(t[t.country == "TWN"], "Taiwan: women who don't want children, by age", "% not wanting children",
                      [2019, 2024], unit="%"), o / "twn_survey_want_none.html")
     a = t[(t.country == "AUT") & (t.sex == "female") & (t.measure == "childless and wants none")]
