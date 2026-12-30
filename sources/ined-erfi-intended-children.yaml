@@ -1,0 +1,22 @@
+id: ined-erfi-intended-children
+type: paper
+title: People in France want fewer children
+authors: Bouchet-Valat M, Toulemon L
+publisher: INED, Population & Societies 635
+year: 2025
+url: https://shs.cairn.info/journal-population-societies-2025-7-8-page-1?lang=en
+doi: 10.3917/popsoc.635.0001
+oa: gold
+countries:
+- FRA
+period:
+- 1998
+- 2024
+scripts:
+- analysis/SURVEYS/scripts/france_intended_children.py
+factors:
+- ideal-family-size
+measurables:
+- fertility-intentions
+notes: Erfi 2005 and 2024. Intended children at 18-29 by sex read from figure 3; the data files and appendix are on ined.fr, offline until about mid-January 2027.
+accessed: 2026-12-30

@@ -993,12 +993,54 @@ attempts:
     outcome: blocked
     why: "403 from a bot check."
     retry: "Open in a browser."
+  - date: 2026-12-30
+    tried: "South Korea census sample 2015, 2020 and 2025 on KOSIS, ever-married women by age, children born and further children planned, in Chrome"
+    url: "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PF2509"
+    outcome: found
+    why: "Tables DT_1PF1509, DT_1PF2009 and DT_1PF2509. Childless ever-married women planning none, 2015, 2020, 2025: 25-29 14.1, 29.5, 26.2%; 30-34 17.0, 33.2, 27.7%; 35-39 38.4, 54.5, 49.1%. Totals match the releases (52.8% in 2020 is ages 15-49). In 2025 the item covered plans or intentions. Counts in browser/kosis_ever_married_childless_no_plan.csv."
+  - date: 2026-12-30
+    tried: "South Korea census sample 2010 and 2005 on KOSIS, ever-married women by age and further children planned, in Chrome"
+    url: "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PF1006"
+    outcome: found
+    why: "2010 is DT_1PF1006: further children planned per ever-married woman 1.01 at 25-29, 0.53 at 30-34, 0.14 at 35-39. Not split by children born and age together. 2005 is DT_1BW0516, listed but not opened."
+    retry: "Open DT_1BW0516 for 2005; DT_1PF1009 has 2010 by children born, all ages."
+  - date: 2026-12-30
+    tried: "South Korea census sample 2025 on KOSIS, everyone 19-49 by sex, age, marital status and children planned, in Chrome"
+    url: "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PO2512"
+    outcome: found
+    why: "Ten-year ages. Same counts as the release already on the page."
+  - date: 2026-12-30
+    tried: "France INED, People in France want fewer children, Population & Societies 635 (2025), on Cairn, in Chrome"
+    url: "https://shs.cairn.info/journal-population-societies-2025-7-8-page-1?lang=en"
+    outcome: found
+    why: "Read in full. Intended number including children born, ages 18-29, 2005 to 2024: women 2.5 to 1.9, men 2.3 to 1.8. Intending none, ages 18-49: 6 to 12%. Ages 18-29 intending none only in figure 3; by eye about 4 to 13% of women and 4 to 15% of men. Question almost identical; 2024 online and phone. Figure data are in Excel on ined.fr, offline since a cyberattack in October 2026."
+    retry: "ined.fr, expected back mid-January 2027, for the figure 3 data and online appendix."
+  - date: 2026-12-30
+    tried: "Latvia SKDS survey for the welfare ministry, July 2008, pages 15 to 17, in Chrome"
+    url: "https://www.lm.gov.lv/lv/media/4531/download"
+    outcome: partial
+    why: "Ages 15-74, both sexes, n=2137, number wanted if the necessary material conditions were provided: mean 2.02 at 15-18, 2.19 at 19-24, 2.30 at 25-34, 2.48 at 35-44; none 7.0% at all ages. One round, conditional question, none not by age."
+  - date: 2026-12-30
+    tried: "Statistics Canada 89-650-x, list of tables, in Chrome"
+    url: "https://www150.statcan.gc.ca/n1/pub/89-650-x/89-650-x2012001-eng.htm"
+    outcome: lacks-it
+    why: "19 tables on families from the 2011 survey; none on fertility intentions."
+  - date: 2026-12-30
+    tried: "Russia 2015 microcensus table 5.2 on rosstat.gov.ru, in Chrome"
+    url: "https://rosstat.gov.ru/free_doc/new_site/population/demo/micro-perepis/finish/micro-perepis.html"
+    outcome: blocked
+    why: "Chrome refuses the certificate (ERR_CERT_AUTHORITY_INVALID); warning not bypassed."
+    retry: "A person decides whether to open it, or a network where the certificate is accepted."
+  - date: 2026-12-30
+    tried: "Bolivia EDSA 2016 and 2023 microdata, women's files, question 714, with an account at anda.ine.gob.bo"
+    url: "https://anda.ine.gob.bo/index.php/catalog/119/get-microdata"
+    outcome: found
+    why: "Access is given at once after stating a purpose and accepting the terms (no redistribution; INE gets a copy of publications). Ideal none, all women, 2016 to 2023: 15-19 23.7 to 31.9%, 20-24 17.2 to 26.1%, 25-29 14.2 to 15.8%. Matches INE's published totals and means by age. 2008 is only on the DHS site."
 next:
   - "DHS recode files (free registration): ideal none by age, variable V613, for Colombia, India, Philippines, Cambodia and others"
-  - "Bolivia 2016 and 2023 microdata (register at anda.ine.gob.bo, catalogues 28 and 119): ideal none by age"
   - "Estonia Women's Health survey 2024: ask the University of Tartu women's clinic for I2 and I5 by the 2014 age bands"
   - "GGS rounds 1 and 2 microdata (registration at ggp-i.org), for a comparison across countries; UK GHS via the UK Data Service"
-  - "In a browser: KOSIS 2010 table by age, Latvia lm.gov.lv media/4531, Statistics Canada 89-650-x, the INED issue on intentions"
+  - "INED figure data and appendix once ined.fr is back; KOSIS DT_1BW0516 for 2005"
   - "Rosstat 2015 microcensus table 5.2, from a network where the site's certificate is accepted"
   - "Not reached: Portugal beyond 2013 and 2019, China's annual survey forms, CBOS's 2010 report, Ecuador's 2004 and 2018 reports"
   - "Peru ENDES 2025 microdata, and childless women separately; Indonesia SUPAS 2025 report"
