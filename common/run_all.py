@@ -55,6 +55,7 @@ RUN_FIRST = [
     "analysis/FT/scripts/ft_birth_rates_everywhere.py",  # -> analysis/FT/scripts/ft_birth_rates_charts.py, ft_headline_checks.py
     "analysis/FT/scripts/ft_coupling.py",  # -> common/coupling_hfd.py
     "analysis/NSO/scripts/coupling_nso.py",  # -> common/coupling_hfd.py
+    "analysis/NSO/scripts/married_cohabiting_marriage_rates.py",  # -> analysis/HFD/scripts/family_transition_boxes.py
     "analysis/UN/scripts/coupling_un.py",  # -> UN, DHS coupling charts
     "analysis/DHS/scripts/dhs_mothers.py",  # -> analysis/DHS/scripts/coupling_vs_mothers.py
     "analysis/ONS/scripts/parse_csv.py",  # -> build_plotly_map.py, build_plotly_scatter.py

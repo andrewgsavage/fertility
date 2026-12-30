@@ -8,7 +8,7 @@ answer: >-
   is flat, 69% in 2010 and 68% in 2024. Japan's never-married 18-19-year-olds intended to marry as often in 2021 as in 2010. Hong Kong and Japan are on the family transitions page; South Korea and Germany are not used.
 factors: [partnership-formation]
 countries: [HKG, KOR, DEU, JPN]
-pages: [docs/background/family-transitions.md]
+pages: [docs/steps/school.md, docs/steps/childless.md]
 sources: [ipss-jnfs, fpahk-youth-sexuality-study, nypi-youth-values-2023, shell-jugendstudie-2024]
 attempts:
   - date: 2026-12-29

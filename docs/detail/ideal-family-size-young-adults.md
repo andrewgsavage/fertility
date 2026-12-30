@@ -518,6 +518,14 @@ In Austria the rise is mostly among the youngest women. The share of women aged 
 | 2016 | 13.4 | 10.6 | 7.6 | 7.7 | 13.8 |
 | 2021 | 21.7 | 11.5 | 11.5 | 9.5 | 12.8 |
 
+**Childless women, % who want none**
+
+| Survey | 20–24 | 25–29 | 30–34 |
+|---|--:|--:|--:|
+| 2012 | 15.0 | 19.5 | 20.6 |
+| 2016 | 14.9 | 15.6 | 18.1 |
+| 2021 | 23.6 | 16.1 | 26.2 |
+
 **Women, children born plus further children wanted**
 
 | Survey | 20–24 | 25–29 | 30–34 | 35–39 | 40–44 |
@@ -536,6 +544,8 @@ In Austria the rise is mostly among the youngest women. The share of women aged 
 
 :::{tab-item} Notes
 ```{note}
+The share of childless women who want none is the published share of all women ÷ the share who are childless in the [Human Fertility Database](https://www.humanfertility.org/).
+
 Statistik Austria, [childbearing preferences](https://www.statistik.at/en/statistics/population-and-society/population/further-population-statistics/childbearing-preferences), voluntary questions in the Mikrozensus labour force survey: [2012](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2012.ods), [2016](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2016.ods) and [2021](https://www.statistik.at/fileadmin/pages/438/Kinderwunsch_2021.ods). The base is all women of each age, including mothers. Fieldwork was in the fourth quarter in 2012 and 2016 and the third in 2021. Men's tables start in 2021. No margins of error are published.
 ```
 :::

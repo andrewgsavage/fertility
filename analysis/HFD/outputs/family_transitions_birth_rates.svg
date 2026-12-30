@@ -59,8 +59,8 @@ Each country: latest three years (ending 2018–2025) ÷ 2009–2011
 26 countries: lowest 0.84, quartiles 1.00 and 1.37, highest 1.86
 Below 1 in 6 countries
 Median = 1.16</title><rect x="593" y="158" width="60" height="46" fill="#b5d2ea" stroke="#ffffff" stroke-width="1.5"/><text x="623" y="186" font-size="14" text-anchor="middle" fill="#1a1a1a">1.16</text></g>
-<rect x="205" y="240" width="16" height="16" fill="#e08a5b"/><text x="227" y="253" fill="currentColor" font-size="12">below 2009–11</text>
+<rect x="205" y="240" width="16" height="16" fill="#e08a5b"/><text x="227" y="253" fill="currentColor" font-size="12">reduces births</text>
 <rect x="335" y="240" width="16" height="16" fill="#ececec"/><text x="357" y="253" fill="currentColor" font-size="12">within 5%</text>
-<rect x="435" y="240" width="16" height="16" fill="#b5d2ea"/><text x="457" y="253" fill="currentColor" font-size="12">above 2009–11</text>
+<rect x="435" y="240" width="16" height="16" fill="#b5d2ea"/><text x="457" y="253" fill="currentColor" font-size="12">raises births</text>
 <text x="380" y="282" fill="currentColor" font-size="12" text-anchor="middle">Median across 26 countries; 1.00 = 2009–11 rate at that age</text>
 </svg>

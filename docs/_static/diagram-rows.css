@@ -1,4 +1,4 @@
-/* Diagrams with a one-row overview and all rows; the checkbox before them switches (docs/background/family-transitions.md). */
+/* Diagrams with a one-row overview and all rows; the checkbox before them switches (docs/steps/births.md). */
 .diagram-rows {
   position: relative;
 }
@@ -23,6 +23,50 @@
 }
 
 .diagram-rows > input:checked ~ .rows-all {
+  position: static;
+  visibility: visible;
+}
+
+/* A drawing per age group; the radio buttons before them switch (docs/steps/index.md). */
+.diagram-ages {
+  position: relative;
+  font-size: 0.875rem;
+}
+
+.diagram-ages > input {
+  margin: 0 0.3em 0 0.9em;
+  vertical-align: middle;
+}
+
+.diagram-ages > label {
+  cursor: pointer;
+}
+
+.diagram-ages > .key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em 1.2em;
+  margin-top: 0.5em;
+}
+
+.diagram-ages > .key i {
+  display: inline-block;
+  width: 18px;
+  height: 3px;
+  margin-right: 0.4em;
+  vertical-align: middle;
+}
+
+.diagram-ages > .age {
+  position: absolute;
+  visibility: hidden;
+  width: 100%;
+}
+
+#steps-age-0:checked ~ .age-0,
+#steps-age-1:checked ~ .age-1,
+#steps-age-2:checked ~ .age-2,
+#steps-age-3:checked ~ .age-3 {
   position: static;
   visibility: visible;
 }
