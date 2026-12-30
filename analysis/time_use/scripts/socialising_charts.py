@@ -21,6 +21,7 @@ from plotly.subplots import make_subplots
 
 from common.paths import ANALYSIS, intermediate_dir, outputs_dir
 from common.plotting import write_html
+from common.smooth import trend_traces
 
 OUT = outputs_dir("time_use")
 AGE_AT_GRADE = {8: 14, 10: 16, 12: 18}
@@ -132,8 +133,8 @@ def expectations():
     for col, (m, (_, top)) in enumerate(panels.items(), 1):
         for sex, name, color in (("Female", "Girls", YOUNG), ("Male", "Boys", OLDER)):
             s = d[(d.measure == m) & (d.group == sex)].sort_values("year")
-            fig.add_trace(go.Scatter(x=s.year, y=s.percent, name=name, legendgroup=name, showlegend=col == 1,
-                                     mode="lines+markers", marker=dict(size=4), line=dict(color=color, width=2.2)), 1, col)
+            fig.add_traces(trend_traces(s.year, s.percent, name=name, color=color, showlegend=col == 1,
+                                        hovertemplate="%{y:.0f}%"), rows=1, cols=col)
         fig.update_yaxes(range=[0, top], dtick=top / 5, row=1, col=col)
     style(fig, "What US 12th graders expect of marriage and children", 460)
     fig.update_yaxes(title_text="% of students", col=1)

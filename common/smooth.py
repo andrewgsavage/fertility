@@ -1,6 +1,7 @@
 """Smoothed trend lines with the actual values as faint dots, for noisy series over time (AGENTS.md says when).
 
 noise_ratio(x, y): typical noise in one value as a share of the series' range. The rule's cut-off is 0.1.
+    With span, the height of the y axis, a share of that instead: whether the noise is visible. Cut-off 0.02.
 smooth(x, y): (x, fitted y) for each stretch without a gap or a break in method.
 trend_traces(x, y, ...): the Scatter traces for one series, dots first. log=True for a log axis: fits the logs, so
 the line shows percentage changes, and leaves out values of zero or less.
@@ -31,12 +32,12 @@ def _stretches(x, breaks):
     return np.split(np.arange(len(x)), np.flatnonzero(cut) + 1)
 
 
-def noise_ratio(x, y, breaks=()):
+def noise_ratio(x, y, breaks=(), span=None):
     x, y = _clean(x, y)
     second = [np.diff(y[i], 2) for i in _stretches(x, breaks) if len(i) > 2]
     if not second or np.ptp(y) == 0:
         return float("nan")
-    return float(np.sqrt(np.mean(np.concatenate(second) ** 2) / 6) / np.ptp(y))
+    return float(np.sqrt(np.mean(np.concatenate(second) ** 2) / 6) / (span or np.ptp(y)))
 
 
 def _local_linear(x, y):

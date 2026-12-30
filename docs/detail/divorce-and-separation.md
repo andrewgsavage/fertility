@@ -53,21 +53,20 @@ Women 35–44 ever married, divorced or separated, 2010 to 2024: UK 22.0% to 13.
 | **Total** | **100%** | **100%** | **100%** |
 | *Not in a couple, any status (sum of the two "not in a couple" rows)* | *23.2%* | *28.1%* | *22.9%* |
 
+| Women 40–44, % of previously married women who have not remarried | 2002 | 2010 | 2025 |
 |---|--:|--:|--:|
 | Cohabiting with a new partner (re-partnered share) | 28.0% | 26.6% | 20.3% |
 :::
 
 :::{tab-item} Notes
 ```{note}
-ONS [Population estimates by marital status and living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements), England and Wales, 2002–2025 (Labour Force Survey weighted to mid-year population estimates). Previously married: separated, divorced or widowed. Legal marital status: separations of never-married cohabiting couples are not counted, and remarried people are counted as married. Partners living apart for work, prison or a care home count as previously married and not in a couple. Rows may not add to exactly 100% because of rounding. Survey estimates; single-year changes in the re-partnered share are within sampling error.
+ONS [Population estimates by marital status and living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements), England and Wales, 2002–2025 (Labour Force Survey weighted to mid-year population estimates). Previously married: separated, divorced or widowed. Legal marital status: separations of never-married cohabiting couples are not counted, and remarried people are counted as married. Partners living apart for work, prison or a care home count as previously married and not in a couple. Rows may not add to exactly 100% because of rounding. Survey estimates; single-year changes in the re-partnered share are within sampling error. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side).
 
 Previously married women not in a couple, as a share of all women: 15.6% to 8.5% at 40–44 and 9.3% to 4.9% at 35–39 (2010 to 2025). Of previously married people who have not remarried, cohabiting with a new partner at 40–44: women 26.6% to 20.3%, men 35.8% to 27.9%. Remarriages can't be separated from first marriages, so these are lower bounds.
 ```
 :::
 
 ::::
-
-| Women 40–44, % of previously married women who have not remarried | 2002 | 2010 | 2025 |
 
 ## Lone parents, Europe
 
