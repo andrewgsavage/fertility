@@ -1,0 +1,14 @@
+id: surs-05e3002s
+type: dataset
+title: Population by household status, age and sex (05E3002S)
+publisher: Statistical Office of Slovenia
+url: https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05E3002S.px
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/south_east_europe.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- SVN
+measurables:
+- share-in-couple

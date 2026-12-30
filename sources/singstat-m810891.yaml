@@ -1,0 +1,14 @@
+id: singstat-m810891
+type: dataset
+title: Residents by living arrangement, age and sex (M810891)
+publisher: Singapore Department of Statistics
+url: https://tablebuilder.singstat.gov.sg/table/TS/M810891
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/asia.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- SGP
+measurables:
+- share-in-couple

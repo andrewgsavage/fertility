@@ -1,0 +1,14 @@
+id: scb-hushallt07
+type: dataset
+title: Population by household status, age and sex (HushallT07)
+publisher: Statistics Sweden
+url: https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101S/HushallT07
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/nordic_baltic.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- SWE
+measurables:
+- share-in-couple

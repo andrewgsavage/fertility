@@ -1,0 +1,14 @@
+id: ons-young-adults-with-parents
+type: dataset
+title: Young adults living with their parents (Labour Force Survey)
+publisher: Office for National Statistics
+url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/youngadultslivingwiththeirparents
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/anglo.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- GBR_NP
+measurables:
+- leaving-home-timing

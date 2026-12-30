@@ -1,0 +1,14 @@
+id: ibge-pnad-microdata
+type: dataset
+title: PNAD and PNAD Contínua, microdata
+publisher: IBGE
+url: https://ftp.ibge.gov.br/Trabalho_e_Rendimento/
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/latam_other.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- BRA
+measurables:
+- share-in-couple
