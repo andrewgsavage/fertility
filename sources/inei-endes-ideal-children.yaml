@@ -1,19 +1,19 @@
 id: inei-endes-ideal-children
 type: dataset
-title: Encuesta Demográfica y de Salud Familiar (ENDES), 2009 to 2024, individual women's microdata
+title: Encuesta Demográfica y de Salud Familiar (ENDES), 2009 to 2025, individual women's microdata
 publisher: Instituto Nacional de Estadística e Informática (INEI), Peru
-url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip
+url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1038-Modulo1635.zip
 oa: gold
 countries:
 - PER
 period:
 - 2009
-- 2024
+- 2025
 scripts:
 - analysis/SURVEYS/scripts/peru_ideal_children.py
 factors:
 - ideal-family-size
 measurables:
 - fertility-intentions
-notes: Ideal number of children (V613) of all women 15-49, yearly. About half of women have no answer in 2020 and 8% in 2021. SPSS files in data/SURVEYS/census-wanting-children/more/pe_micro.
-accessed: 2026-12-29
+notes: Ideal number of children (V613) of all women 15-49, yearly. Childless women are V219 = 0 (module 67, or 1632 from 2020). About half of women have no answer in 2020 and 8% in 2021. SPSS files in data/SURVEYS/census-wanting-children/more/pe_micro.
+accessed: 2026-12-30

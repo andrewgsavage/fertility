@@ -1,0 +1,21 @@
+id: dhs-ideal-number-by-age
+type: dataset
+title: 'DHS indicators PR_MIDL_W_MNA and PR_IDLC_W_ID0: average ideal number of children by age, and ideal of none'
+publisher: The DHS Program (ICF / USAID)
+url: https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_MIDL_W_MNA&breakdown=all&f=json
+oa: gold
+local:
+- data/DHS/
+countries:
+- all
+period:
+- 2000
+- 2025
+scripts:
+- analysis/DHS/scripts/ideal_trend_dhs.py
+factors:
+- ideal-family-size
+measurables:
+- fertility-intentions
+notes: Averages by five-year age to one decimal, numeric answers only. Ideal of none has no age split. Ever-married-only surveys dropped.
+accessed: 2026-12-30
