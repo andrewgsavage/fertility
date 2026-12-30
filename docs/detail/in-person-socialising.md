@@ -4,14 +4,12 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Around 2012, American teenagers of every age began to see friends, go to parties and date much less, all at the same time. Most of these generations are now in their twenties, and are having far fewer children than people did at that age before them. Less time together could lead to fewer relationships, fewer couples and fewer births, but each of these steps needs testing.
-
-[Alice Evans](https://www.ggd.world/p/the-global-collapse-of-coupling-and) suggests something similar in an essay on falling coupling and fertility. She reproduces the key charts but uses them only to show that teenagers are more isolated, and moves on to Covid and to attitudes about gender. This page tests each step separately:
+Around 2012, American teenagers of every age began to see friends, go to parties and date much less. Most of them are now in their twenties and having far fewer children than earlier generations did. The first three links between the two are covered here, and the last two on [their own page](teenage-dating-couples-and-births.md):
 
 1. Teenagers started meeting less, suddenly and at every age. This is well supported.
-2. Adults also met less, including those without a partner. This is well supported.
+2. Young adults did so at the same time, including those without a partner. This is well supported.
 3. Phones helped to cause it. Studies disagree on this.
-4. Teenagers who don't date form couples later. This is true of individuals, but there are not yet fewer couples in the early twenties as a result.
+4. Teenagers who don't date have fewer partners later. This is true of individuals. More of the recent generations appear to have no partner, but about as many live with one.
 5. The births that no longer happen were mostly unplanned. This is well supported for US women under 25, but the link to socialising is inferred.
 
 **The collapse in social life probably helped to keep births falling among people under 25, mostly through fewer unplanned pregnancies and not fewer couples living together. It did not start the decline, which began about four years earlier in the US.**
@@ -137,11 +135,9 @@ The Lexis charts start in 1991, when all three grades are covered. Each band is 
 
 ::::
 
-[Twenge, Spitzberg and Campbell](https://doi.org/10.1177/0265407519836170) describe the decline as a difference between generations. If each generation had kept its own habits, the change would have started with the youngest and reached older teenagers a few years later. Instead it started in the same years at all ages. In all three grades and all four activities the decline was under way by 2012 and large by 2014, although the 18-year-olds were born four years before the 14-year-olds. This suggests something changed for all teenagers in those years. The trend is least clear for seeing friends almost daily, because it had already been declining in the younger grades.
+[Twenge, Spitzberg and Campbell](https://doi.org/10.1177/0265407519836170) describe the decline as a difference between generations. If so, it would have started with the youngest and reached older teenagers a few years later. Instead all three grades changed almost together, between 2012 and 2014. Most activities have since been stable at the lower level.
 
-The decline was large before the pandemic. By 2017, seeing friends almost daily was down by about a third in every grade. Most activities have since been stable at the lower level.
-
-Dating matters most for births, because it is the first step towards forming a couple. The share of 12th graders who ever go on dates fell from 70% in 2010 to 52% in 2017, and has been about 45% since 2022. It had been falling slowly since the 1990s, and fell nearly three times as fast after 2010. Among 8th graders it is down by almost half. Some of this may be a change of words, because the [brief that charts it](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf) notes that newer generations may use different terms for dating.
+The share of 12th graders who ever go on dates fell from 70% in 2010 to about 45% since 2022. Part of this may be wording, because [newer generations may use different terms](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf) for dating.
 
 ### Dating was caught up in a wider retreat
 
@@ -197,21 +193,25 @@ The authors estimated the means from answers given in ranges, so the levels are 
 
 ::::
 
-Every activity in the table has declined since 2010, including ones that have little to do with partners, such as drives and films. This suggests less dating is a result of teenagers spending less time together in general.
-
-Teenagers also do less of what they used to do when together. [Ball and colleagues](https://doi.org/10.1016/j.socscimed.2022.115616) review falls in smoking, drinking, early sex and crime in five rich countries, and name less unstructured time with friends as a common cause. Explanations specific to relationships, such as a growing gap between the views of young men and women, are therefore unlikely to be the main reason teenagers date less.
+Every activity in the table has declined since 2010, including drives and films. This suggests less dating is a result of teenagers spending less time together in general. [Ball and colleagues](https://doi.org/10.1016/j.socscimed.2022.115616) name less unstructured time with friends as a common cause of falls in teenage smoking, drinking, early sex and crime. Explanations specific to relationships are therefore unlikely to be the main reason.
 
 ```{note}
 Ball and colleagues: abstract only, because the publisher's page could not be opened.
 ```
 
-## Adults followed, including single people
+## Young adults stopped at the same time, including single people
 
 ::::{tab-set}
 
 :::{tab-item} Friends, partner, alone
 ```{raw} html
 <iframe src="../_static/time_use/atus_who_by_age.html" style="width: 100%; height: 540px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By birth year
+```{raw} html
+<iframe src="../_static/time_use/atus_who_by_birth_year.html" style="width: 100%; height: 540px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -224,6 +224,12 @@ Ball and colleagues: abstract only, because the publisher's page could not be op
 :::{tab-item} Friends, with or without a partner
 ```{raw} html
 <iframe src="../_static/time_use/atus_friends_by_partner.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Friends, with or without a partner, by birth year
+```{raw} html
+<iframe src="../_static/time_use/atus_friends_by_partner_birth.html" style="width: 100%; height: 540px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -293,6 +299,50 @@ Both men and women spend less time with friends at every age.
 | Women | 25–29 | 45 | 53 | 49 | 42 | 32 | 32 |
 | Women | 30–34 | 37 | 34 | 41 | 34 | 24 | 29 |
 | Women | 35–39 | 38 | 30 | 34 | 30 | 11 | 20 |
+
+**Minutes a day by birth year**
+
+| With | Lives | Born | 15–19 | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|---|--:|--:|--:|--:|--:|
+| Friends | Everyone | 1970 | – | – | – | – | 34 |
+| Friends | Everyone | 1975 | – | – | – | 40 | 38 |
+| Friends | Everyone | 1980 | – | – | 52 | 47 | 34 |
+| Friends | Everyone | 1985 | – | 108 | 59 | 41 | 20 |
+| Friends | Everyone | 1990 | 128 | 106 | 54 | 27 | – |
+| Friends | Everyone | 1995 | 130 | 89 | 32 | – | – |
+| Friends | Everyone | 2000 | 100 | 48 | – | – | – |
+| Friends | Everyone | 2005 | 57 | – | – | – | – |
+| Friends | Without a partner | 1970 | – | – | – | – | 62 |
+| Friends | Without a partner | 1975 | – | – | – | 64 | 57 |
+| Friends | Without a partner | 1980 | – | – | 81 | 81 | 62 |
+| Friends | Without a partner | 1985 | – | 132 | 82 | 70 | 34 |
+| Friends | Without a partner | 1990 | 129 | 121 | 75 | 40 | – |
+| Friends | Without a partner | 1995 | 132 | 100 | 48 | – | – |
+| Friends | Without a partner | 2000 | 100 | 56 | – | – | – |
+| Friends | Without a partner | 2005 | 57 | – | – | – | – |
+| Friends | With a partner | 1970 | – | – | – | – | 25 |
+| Friends | With a partner | 1975 | – | – | – | 30 | 30 |
+| Friends | With a partner | 1980 | – | – | 30 | 31 | 24 |
+| Friends | With a partner | 1985 | – | 29 | 35 | 26 | 15 |
+| Friends | With a partner | 1990 | – | 53 | 32 | 21 | – |
+| Friends | With a partner | 1995 | – | 43 | 17 | – | – |
+| Friends | With a partner | 2000 | – | 17 | – | – | – |
+| A partner they live with | Everyone | 1970 | – | – | – | – | 188 |
+| A partner they live with | Everyone | 1975 | – | – | – | 194 | 201 |
+| A partner they live with | Everyone | 1980 | – | – | 156 | 190 | 196 |
+| A partner they live with | Everyone | 1985 | – | 63 | 152 | 189 | 192 |
+| A partner they live with | Everyone | 1990 | 3 | 69 | 147 | 199 | – |
+| A partner they live with | Everyone | 1995 | 3 | 66 | 155 | – | – |
+| A partner they live with | Everyone | 2000 | 5 | 56 | – | – | – |
+| A partner they live with | Everyone | 2005 | 4 | – | – | – | – |
+| Alone | Everyone | 1970 | – | – | – | – | 219 |
+| Alone | Everyone | 1975 | – | – | – | 200 | 207 |
+| Alone | Everyone | 1980 | – | – | 201 | 195 | 203 |
+| Alone | Everyone | 1985 | – | 220 | 212 | 199 | 216 |
+| Alone | Everyone | 1990 | 203 | 231 | 219 | 227 | – |
+| Alone | Everyone | 1995 | 206 | 265 | 248 | – | – |
+| Alone | Everyone | 2000 | 223 | 302 | – | – | – |
+| Alone | Everyone | 2005 | 301 | – | – | – | – |
 :::
 
 :::{tab-item} Notes
@@ -306,14 +356,16 @@ A partner is a husband, wife or unmarried partner in the same household. Boyfrie
 By age, dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), fitted separately before and after 2020. With only five years after 2020, that part of the line still follows single years closely. On the log scale the line is fitted to the logs, every panel covers the same ratio from bottom to top, and people aged 15–19 are left out of the partner panel because almost none live with one.
 
 Bars are 95% intervals that ignore the survey's design, so the true ones are probably wider. Single years are noisy, above all in recent years, when the samples are smaller. The tables pool several years.
+
+Birth year is survey year minus age, so it can be a year out. Each point pools up to 3 birth years. Only birth years that the survey followed through every age in the group are shown, because time with friends falls quickly with age and people seen only at the younger ages would look more sociable. People move between living with and without a partner as they age. The line for people aged 20–24 with a partner rests on small samples and is noisy.
 ```
 :::
 
 ::::
 
-Young adults see friends far less than they did, and the decline began before the pandemic. At 15–24, time with friends was fairly stable until about 2014, dropped by about a quarter by 2015–19, and has since fallen by about two-fifths more. After 30 the decline before the pandemic was smaller.
+People in their twenties began to see friends less at the same time as teenagers, from around 2013, and had lost about as much by 2019. For people in their thirties the fall is clear only from about 2017. It was at least as large for single people, who therefore appear to have fewer chances to meet someone.
 
-People without a partner lost at least as many minutes as those with one. At 20–24 they now spend under an hour a day with friends, down from about two. Couples from 25 to 39 spend about as long together as before. Single people therefore appear to have fewer chances to meet a partner through friends.
+This suggests people started meeting less as adults, instead of carrying over habits from their teens. People born around 1990 had as much time with friends at 20–24 as those born in the mid-1980s, but over a third less by 30–34. For those born around 2000 the decline came at younger ages. Those living without a partner at 20–24 spend about half as long with friends as people born in the late 1980s did.
 
 ### Evenings out in the United States since the 1970s
 
@@ -359,11 +411,7 @@ Interviews were in person or by phone until 2018. From 2021 about two-thirds of 
 
 ::::
 
-The decline among people in their twenties is recent. From the 1970s to the early 2010s about two in five spent an evening with friends at least once a week, with no sign of decline. By 2016–18 only a third did, so this survey and the time diaries agree that the decline began before the pandemic. People in their thirties hardly changed over the same period.
-
-Whether it has continued since is less clear. In 2021–24 people in their twenties who were interviewed in person reported about as many evenings with friends as in 2016–18, and the further fall comes from those who answered online. Weekly trips to a bar, however, fell by around two-thirds or more after 2018 in both kinds of interview.
-
-Socialising therefore declined first at the ages when most people look for a first partner. This is consistent with couples forming later.
+From the 1970s to the early 2010s about two in five people in their twenties spent an evening with friends every week. By 2016–18 only a third did, while people in their thirties hardly changed. Any further fall since is unclear, because it appears only among those who answered online.
 
 ### Time alone in the United States
 
@@ -393,7 +441,7 @@ Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/).
 
 ::::
 
-Time alone has risen by far more than time spent socialising has fallen. Young Americans spend between an hour and a quarter and two hours more a day alone than in 2010. Most of the rise at 25–34 came after 2019, so remote work and the pandemic probably matter more than phones at that age. Gaming has risen, but by less than half an hour a day.
+Time alone has risen by far more than socialising has fallen. Most of the rise at 25–34 came after 2019, so remote work and the pandemic probably matter more than phones at that age.
 
 ### Other countries
 
@@ -443,7 +491,7 @@ The measures differ, so levels can't be compared between countries. The Dutch se
 
 ::::
 
-Among people aged about 15–24, socialising has dropped by roughly a third since 2010 in Canada, Norway and the US. In the Netherlands the question includes messages, and contact of any kind has fallen much less, which suggests that friendships partly moved online. Teenagers [go out and date less](teenagers-going-out-and-dating.md) in some other countries too, but not in all.
+Among people aged about 15–24, socialising has dropped by roughly a third since 2010 in Canada, Norway and the US. It fell much less in the Netherlands, where the question includes messages, so friendships may partly have moved online. Teenagers [go out and date less](teenagers-going-out-and-dating.md) in some other countries, but not in all.
 
 ### Europe
 
@@ -525,229 +573,26 @@ OECD average: OECD, [Social Connections and Loneliness in OECD Countries](https:
 
 ::::
 
-Across Europe, daily meeting has fallen at both ages in almost every country. The average fell from 55% to 37% at 16–24 and from 24% to 14% at 25–34, so in relative terms the fall was at least as large at the ages when most couples form. About half of it came before 2015. The OECD, using the same survey, [reports a similar fall at 16–24](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=140), "the steepest drop observed across all age groups" (p. 138). That is true in percentage points, because young people started from a much higher level. Relative to where each group started, daily meeting fell at least as much at older ages, and most at 25–49, so this is not only a change among the young.
+Daily meeting has fallen in almost every European country. The OECD calls the fall at 16–24 ["the steepest drop observed across all age groups"](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=140) (p. 138), but that is true only in percentage points. Relative to where each group started, older ages fell at least as much, so this is not only a change among the young.
 
 ## Did phones cause it?
 
-American teenagers started meeting less when smartphones spread, but anything else that reached them all in those years would also explain the timing. Phones can only be part of the cause, because socialising has been falling in Norway since around 1990 and in Canada since the 1990s. In Finland, [time spent alone](https://doi.org/10.1007/s11205-020-02304-z) rose steadily by about two hours a day between 1987 and 2010. Studies that compare places or people with more and less access to the technology disagree:
+American teenagers started meeting less when smartphones spread. However, socialising was falling long before then in Norway and Canada, and [time alone](https://doi.org/10.1007/s11205-020-02304-z) was rising in Finland. Studies comparing places or people with more and less access disagree:
 
-- **For:** in Spain, [Arenas-Arroyo and colleagues](https://doi.org/10.1016/j.jhealeco.2025.103014) find that where fibre internet spread, more teenage girls said they often preferred going online to spending time with family and friends. They find no clear effect for boys.
-- **For:** [Hudson and Moscoso Boedo](https://papers.ssrn.com/abstract=6676839) report that where broadband spread faster in Norway, 13–16-year-olds met friends less often. In US counties, faster broadband lowered teen births, with no response at 25–34.
-- **For, on births only:** [Myers and Hooper](https://doi.org/10.3386/w35310) compare areas by AT&T coverage while it was the only US network selling the iPhone. Access cut births by 2–9% at 15–19 and 1.5–7% at 20–24, with no negative effect at 25–29 but falls again at 30–44. Their link to in-person contact rests on national trends.
-- **Against:** [de Looze and colleagues](https://doi.org/10.1007/s00038-018-1182-7) studied adolescents in 26 mostly European countries from 2002 to 2010. Evenings out with friends fell in most of them, but not more where online contact grew most. They suggest stricter parents may be part of the reason.
+- **For:** where fibre internet spread in Spain, [more teenage girls](https://doi.org/10.1016/j.jhealeco.2025.103014) said they often preferred going online to time with family and friends. There was no clear effect for boys.
+- **For:** where broadband spread faster in Norway, [13–16-year-olds met friends less often](https://papers.ssrn.com/abstract=6676839). In US counties it lowered teen births, with no response at 25–34.
+- **For, on births only:** early [access to the iPhone](https://doi.org/10.3386/w35310) in the US cut births by 2–9% at 15–19 and 1.5–7% at 20–24, but not at 25–29.
+- **Against:** in 26 mostly European countries from 2002 to 2010, [evenings out](https://doi.org/10.1007/s00038-018-1182-7) did not fall more where online contact grew most.
 
 This suggests phones sped up an existing decline.
 
 ```{note}
-Arenas-Arroyo and colleagues: read in the [2022 working paper](https://docs.iza.org/dp15728.pdf), whose results on time use come from a school survey of 14–18-year-olds, 2014–2018 only; the authors advise caution about them. The published abstract reports the same effect. Finnish time alone: abstract only; linked by its authors to ageing and people living alone as well as to screens.
-
-Hudson and Moscoso Boedo: taken from notes on the abstract and introduction of the October 2026 version, made for the [FT page](../research/ft-birth-rates-everywhere.md); the paper could not be reopened. Myers and Hooper: abstract only, because the paper could not be opened. De Looze and colleagues: results and discussion read.
+Spain: Arenas-Arroyo and colleagues, read in the [2022 working paper](https://docs.iza.org/dp15728.pdf); school survey of 14–18-year-olds, 2014–2018, and the authors advise caution about these results. Norway and US counties: Hudson and Moscoso Boedo, from notes on the abstract and introduction of the October 2026 version, made for the [FT page](../research/ft-birth-rates-everywhere.md). iPhone: Myers and Hooper, abstract only; areas compared by AT&T coverage, and births fell again at 30–44. Finland: abstract only; the authors also link time alone to ageing and people living alone. Europe: de Looze and colleagues, results and discussion read.
 ```
 
-## Do teenagers who don't date form fewer couples?
+## What it means for couples and births
 
-As individuals, yes. A large US study followed people who were teenagers in the mid-1990s to ages 18–25. Those who had [no relationship in adolescence](https://doi.org/10.1111/j.1533-8525.2009.01142.x) had about 40% lower odds of having lived with a partner. In the same study, those [in a romantic relationship at the end of high school](https://doi.org/10.1111/j.1741-3737.2007.00442.x) married and moved in with partners sooner, even after allowing for family background, looks, popularity and school results. Neither paper can show that one caused the other, because some people may simply be less interested in relationships at every age.
-
-If the link were causal, generations that dated less should form fewer couples in their early twenties.
-
-```{warning}
-The share of students who go on dates should rise between 16 and 18, but for people born from about 1993 to 1997 it is almost the same at both ages. Among those born around 1980 it rose by about 11 points. The survey asks how often students go out with a date now, not whether they ever have, and it asks different students at each age. When these generations were surveyed, dating was falling by 2 to 3 points a year at both ages, and the gap between 10th and 12th graders in the same year had halved to about 6 points. Together these cancel out the usual rise with age. Don't read these lines as the share who have ever dated by each age.
-```
-
-::::{tab-set}
-
-:::{tab-item} Lines, all women
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lines_all_women.html" style="width: 100%; height: 1155px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lines, all women (log)
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lines_all_women_log.html" style="width: 100%; height: 924px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lines, high school
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lines_high_school.html" style="width: 100%; height: 1155px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lines, high school (log)
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lines_high_school_log.html" style="width: 100%; height: 924px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lines, some college
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lines_some_college.html" style="width: 100%; height: 1434px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lines, some college (log)
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lines_some_college_log.html" style="width: 100%; height: 1272px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lines, couples
-```{raw} html
-<iframe src="../_static/time_use/couples_by_birth_year_us.html" style="width: 100%; height: 1072px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} High school
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lexis_high_school.html" style="width: 100%; height: 734px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} High school, dating 5 years earlier
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lexis_high_school_shift5.html" style="width: 100%; height: 652px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Some college
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lexis_some_college.html" style="width: 100%; height: 734px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Some college, dating 5 years earlier
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lexis_some_college_shift5.html" style="width: 100%; height: 652px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} High school, stacked
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lexis_stacked_high_school.html" style="width: 100%; height: 853px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Some college, stacked
-```{raw} html
-<iframe src="../_static/time_use/births_dating_lexis_stacked_some_college.html" style="width: 100%; height: 981px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-**By birth year**
-
-| Birth year | Go on dates, 12th grade (%) | High school: births per 1,000 at 20–22 | at 26–28 | Some college: at 20–22 | at 26–28 | Students entering college: hours a week at parties |
-|---|--:|--:|--:|--:|--:|--:|
-| 1986 | 73 | 155 | 117 | 127 | 125 | 4.4 |
-| 1988 | 73 | 156 | 113 | 121 | 126 | 3.7 |
-| 1990 | 72 | 134 | 112 | 111 | 122 | 3.7 |
-| 1992 | 70 | 121 | 113 | 110 | 115 | 3.2 |
-| 1994 | 64 | 115 | 111 | 97 | 118 | 2.7 |
-| 1996 | 58 | 110 | 111 | 85 | 120 | 2.2 |
-| 1998 | 54 | 99 | – | 76 | – | 2.1 |
-| 2000 | 50 | 88 | – | 66 | – | – |
-| 2002 | 47 | 77 | – | 57 | – | – |
-
-**Women aged 20–22, by survey year**
-
-| | 2008 | 2015 | 2024 |
-|---|--:|--:|--:|
-| High school: % living with a partner | 28 | 21 | 21 |
-| High school: births per 1,000, living with a partner | 282 | 227 | 174 |
-| High school: births per 1,000, not living with a partner | 121 | 88 | 49 |
-| Some college: % living with a partner | 30 | 24 | 24 |
-| Some college: births per 1,000, living with a partner | 238 | 196 | 130 |
-| Some college: births per 1,000, not living with a partner | 90 | 66 | 33 |
-:::
-
-:::{tab-item} Notes
-```{note}
-Births: US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), ten survey years from 2006 to 2024, women not enrolled in school, 3-year moving averages across age. Years between surveys are interpolated. The education question was reworded in 2008, when about 3% of women appear to move from high school to some college; birth rates show no jump. Education is at the survey, so women can move to a higher group as they age.
-
-All women: births and couples for 2006 to 2024, every year, including women in school.
-
-Couples: the same survey, women living with a husband, or with an unmarried partner where one of the two is the household's reference person. Couples living in someone else's home, such as with parents, are missed, so the shares are too low: the Current Population Survey ([Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html)), which counts them, has 20% of women aged 18–24 in a couple in 2023 against 15% here, and 59% against 54% at 25–34. From 2019 to 2021 the share here rose by 1 to 3 points at 18–34, which the Current Population Survey does not show; the relationship question changed in 2019, and response was low in 2020. By education, the survey years and women covered are the same as for births. 2020 is the Census Bureau's [experimental release](https://www.census.gov/programs-surveys/acs/data/experimental-data/2020-1-year-pums.html).
-
-Dating: Monitoring the Future, as in the first charts on this page ([studies used](#monitoring-the-future-studies)). It covers boys and girls together, and all students whatever education they went on to, so the high school and some college charts carry the same dating lines.
-
-College hours: students entering college, reporting on their last year in high school, 1995–2016 (from 2000 in the line charts), from table 1 of [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170). That survey has no dating question in the table. Years before 2010 are five-year averages, drawn at the middle of each period. Birth year is survey year minus age, so it can be a year out.
-
-Couples and births: applying the 2024 share living with a partner to the 2008 birth rates in the table lowers births at 20–22 by about a tenth, an eighth of the actual fall in the high school group and a ninth in the some college group.
-
-Expected effect of dating on couples: the odds ratio of 0.58 for ever having cohabited in [Meier and Allen](https://doi.org/10.1111/j.1533-8525.2009.01142.x), applied to a couple share of about 25% at 20–22, with 12th-grade dating falling from 70% to 46%, gives about 2 points. This assumes that the whole association is causal and that ever cohabiting stands for living with a partner now.
-
-The charts start with people born in 1980. In each log chart equal slopes are equal percentage changes, in every panel. The college hours panel covers a wider ratio, so it is taller. In the "5 years earlier" charts, dating at 13–19 is drawn at 18–24 for the same birth year. Births are smoothed over neighbouring ages and years, and dating over neighbouring years within each grade. Dating between ages 14, 16 and 18 is interpolated. The Data tab gives values without this smoothing.
-```
-:::
-
-::::
-
-This is not seen in the data so far. The share of women living with a partner at 20–22 fell for those born up to about 1993, but has been stable since, even though dating dropped most after that. If all of the link were causal, the fall in dating would lower the share in a couple by only about two points, which is too little to see clearly in these surveys. It follows that fewer couples cannot be how less dating lowered births at this age by much. Evans writes that the decline of coupling is now the major factor in falling births, but at 20–22 it accounts for only about an eighth of the fall since 2008.
-
-Most of the fall in births was outside couples. From 2015 to 2024, about two-thirds to three-quarters of the fall at 20–22 was among women not living with a partner, whose birth rate roughly halved. These births come from relationships where the couple don't live together, which less dating would be expected to reduce. Birth rates fell among women living with a partner too, which less dating at school does not explain.
-
-## The births that disappeared were mostly unplanned
-
-Among US women under 25, most of the fall in births between 2003–09 and 2012–18 was in [births the mother had not wanted at the time](us-unintended-births.md). This is due to fewer unplanned pregnancies, as abortions did not increase. In contrast, at 25–29 it was births that had been wanted that fell.
-
-This would be expected if young people spend less time together, as fewer dates and short relationships mean fewer chances of an unplanned pregnancy. Other explanations do not account for the fall. Under 25, [fewer women having sex and better contraception](us-unintended-births.md#does-sex-and-contraception-explain-the-fall-in-unintended-births), as surveys measure them, explain only a small part of it. In many countries births have fallen [much more than the share of young people who are sexually active](../background/sex-vs-births.md). Those comparisons leave out how often people have sex and how many short relationships they have, and both could fall when people meet less. This is an inference, as no study found here follows the same people from less time with friends to fewer pregnancies.
-
-## How much can it explain?
-
-Less socialising explains how births kept falling better than how the decline began. Among women with a high school diploma, births at 20–22 fell by about a fifth between those born in 1988 and in 1992, while dating barely changed. The decline began around 2008 at each age from 20 to 25, four years before teenagers started meeting less. This suggests something that happened then, such as the recession, started it.
-
-It also explains the early twenties better than the late twenties. Births at 26–28 barely changed between women born in 1990 and in 1996, although dating had already fallen by then. Neither US study of phones finds fewer births at 25–29. This suggests women are having children later, but the generations that dated least, born after 2000, have not reached their late twenties yet.
-
-::::{tab-set}
-
-:::{tab-item} Chart
-```{raw} html
-<iframe src="../_static/time_use/friends_vs_births.html" style="width: 100%; height: 580px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-| Country | Change in daily meeting, 16–24 (points) | Births per woman at 20–29: 2006 | 2022 |
-|---|--:|--:|--:|
-| Austria | −9 | 0.72 | 0.57 |
-| Belgium | −12 | 0.95 | 0.62 |
-| Bulgaria | −2 | 0.87 | 0.90 |
-| Cyprus | −32 | 0.79 | 0.55 |
-| Czechia | −15 | 0.74 | 0.74 |
-| Denmark | −21 | 0.85 | 0.58 |
-| Estonia | +4 | 0.89 | 0.61 |
-| Finland | −36 | 0.87 | 0.50 |
-| France | +6 | 1.00 | 0.74 |
-| Greece | −16 | 0.63 | 0.41 |
-| Hungary | −16 | 0.69 | 0.69 |
-| Ireland | −17 | 0.64 | 0.40 |
-| Italy | −18 | 0.55 | 0.38 |
-| Latvia | −19 | 0.85 | 0.68 |
-| Lithuania | −35 | 0.81 | 0.59 |
-| Luxembourg | −39 | 0.76 | 0.40 |
-| Malta | −33 | 0.69 | 0.37 |
-| Netherlands | −17 | 0.73 | 0.51 |
-| Norway | −24 | 0.94 | 0.53 |
-| Poland | −13 | 0.74 | 0.63 |
-| Portugal | −14 | 0.64 | 0.46 |
-| Slovakia | −2 | 0.71 | 0.76 |
-| Slovenia | −16 | 0.69 | 0.72 |
-| Spain | −24 | 0.48 | 0.32 |
-| Sweden | −23 | 0.81 | 0.58 |
-:::
-
-:::{tab-item} Notes
-```{note}
-Daily meeting: as in the Europe chart. Births per woman at 20–29: sum of single-year rates from Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table). 25 countries. The correlation is 0.52, or 0.60 without Estonia. It is 0.4 or lower at 25–34, and about zero at 16–24 for 2006–2015 alone.
-```
-:::
-
-::::
-
-Across Europe, countries where young people stopped meeting daily also tended to have larger falls in births at 20–29. The correlation is moderate and depends on the years chosen, as it is absent for 2006–2015. It cannot show which caused which, because couples and parents also see friends less.
-
-The generations born after 2000 have not yet reached their late twenties. If they do so with fewer couples and do not catch up on births, the decline in teenagers' social lives will have had a much larger effect than it appears to have now. As dating fell, fewer 12th graders also came to [expect marriage and children](wanting-to-marry.md#us-teenagers-marriage-and-children), girls especially.
+Generations that dated less as teenagers live with a partner about as often in their early twenties, but more of them appear to have no partner at all. Births fell mostly among women not living with a partner. [Teenage dating, couples and births](teenage-dating-couples-and-births.md) has the charts and evidence.
 
 ## Monitoring the Future studies
 
