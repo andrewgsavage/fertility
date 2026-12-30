@@ -1,0 +1,14 @@
+id: statistik-austria-lebensformen
+type: dataset
+title: 'Mikrozensus: Lebensformen by sex and age'
+publisher: Statistik Austria
+url: https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/familien-haushalte-lebensformen
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/western.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- AUT
+measurables:
+- share-in-couple

@@ -1,0 +1,113 @@
+id: living-arrangements-nordic-baltic
+question: >-
+  Share of all men and women aged 18-39, by single year or 5-year age, living with a partner, with
+  parents, alone or otherwise, annually from before 2010, in Denmark, Sweden, Norway, Iceland,
+  Estonia, Latvia and Lithuania.
+status: partial
+answer: >-
+  All four categories annually only for Sweden (SCB, 2011-2025, single ages). Denmark and Iceland
+  have annual partner shares by single age, Norway annual partner (18-29, 30-44) and alone (16-29)
+  shares. Eurostat census tables give all four in 2021 for all seven, and partner and parents in
+  2011; with national tables 2011 is complete for Estonia, Lithuania and Norway (20-29 only). Series
+  in analysis/NSO/outputs/living_arrangements_nordic_baltic.csv.
+factors: [partnership-formation]
+measurables: [share-in-couple]
+countries: [DNK, SWE, NOR, ISL, EST, LVA, LTU]
+attempts:
+  - date: 2026-12-30
+    tried: Statistics Denmark StatBank API and website (FAM111N, FAM133N, household tables; analyses 51354 and 54723 on living with parents)
+    url: https://api.statbank.dk/v1/tables?format=JSON&lang=en
+    outcome: blocked
+    why: api.statbank.dk, statbank.dk and dst.dk all timed out on connection, from curl and from the web fetch tool, over about an hour. Tables on living with parents or alone by age were not seen.
+    retry: Try again later or from another network; query FAM111N and the household tables by age.
+  - date: 2026-12-30
+    tried: Statistics Denmark FAM100N and BEFOLK1, already downloaded
+    outcome: partial
+    why: Partner only, single ages, 1986-2026. Singles aren't split into with parents, alone and other.
+  - date: 2026-12-30
+    tried: SCB HushallT07 and HushallT07CKM (household position by single age and sex)
+    url: https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101S/HushallT07
+    outcome: found
+    why: 31 December 2011-2025; nothing in the BE0101S folder starts before 2011.
+  - date: 2026-12-30
+    tried: SSB 06090, 06091, 06095 (couples by age), 06071 (persons by household type and age), 1 January 2005-2026
+    url: https://www.ssb.no/statbank/table/06090
+    outcome: partial
+    why: Widest young bands only (18-29 and 30-44; 16-29 for household type). Living with parents can't be separated, since a couple's household includes their adult children. Break in 2014.
+  - date: 2026-12-30
+    tried: SSB 06831 (cohabiting, married or single by 5-year age and sex, surveys 1977-2022)
+    url: https://www.ssb.no/statbank/table/06831
+    outcome: partial
+    why: Partner only, whole percents, noisy, ends in 2022.
+  - date: 2026-12-30
+    tried: SSB 09690 (census 2011, household status by age) and 09506 (2001 and 2011, household type)
+    url: https://www.ssb.no/statbank/table/09690
+    outcome: partial
+    why: 09690 has 20-29 and 30-49 only, one year; used for living alone at 20-29. 09506 has 16-29 and no household position.
+  - date: 2026-12-30
+    tried: "SSB table search: bor hos foreldre, hjemmeboende, hjemmeboende unge, bor sammen med foreldre, husholdningsstatus, bor alene alder, samlivsform"
+    url: https://data.ssb.no/api/pxwebapi/v2/tables
+    outcome: nothing-found
+    why: No annual table of adults living with their parents by age. The hits on hjemmeboende are children aged 0-17.
+  - date: 2026-12-30
+    tried: Statistics Iceland MAN07209 (marital status including consensual union, single ages, 1998-2026)
+    url: https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__fjolsk__Fjolskyldan/MAN07209.px
+    outcome: partial
+    why: Partner only. Unknown status is 20% of men and 13% of women aged 25-34 in 2026; with them kept in the base the shares match the 2011 and 2021 censuses within a point.
+  - date: 2026-12-30
+    tried: Statistics Iceland LIF03410 (young people living with parents, EU-SILC, 2004-2026)
+    url: https://px.hagstofa.is/pxen/pxweb/en/Samfelag/
+    outcome: partial
+    why: Parents only, 18-24, 25-29 and 18-29. Small sample, moves by up to 10 points a year.
+  - date: 2026-12-30
+    tried: Statistics Iceland census tables CEN01420, CEN01421 (2011) and CEN1501-CEN1515 (2011 and 2021)
+    url: https://px.hagstofa.is/pxen/api/v1/en/Ibuar/manntal/2011/1manntalfjolsk
+    outcome: lacks-it
+    why: Household status by age groups everyone outside a family together, so living alone in 2011 isn't given by age. CEN1505 has partner at 18-24 and 25-34 only.
+  - date: 2026-12-30
+    tried: Statistics Estonia RL0704 (census 2011) and RL21703 (census 2021), household position by age and sex
+    url: https://andmed.stat.ee/en/stat/RL21703
+    outcome: found
+    why: Censuses only. 2021 is register-based, with partners identified by an index and households defined by dwelling, so 2011-2021 changes carry a break in method.
+  - date: 2026-12-30
+    tried: Statistics Estonia database folders for population, households and discontinued household tables
+    url: https://andmed.stat.ee/api/v1/en/stat
+    outcome: lacks-it
+    why: No annual table of living arrangements by age. Labour force tables give marital status and age separately, not crossed.
+  - date: 2026-12-30
+    tried: CSB Latvia MVS050 (population by type of private household, age and sex, 2020-2026)
+    url: https://data.stat.gov.lv/pxweb/en/OSP_PUB/START__POP__MV__MVS/MVS050
+    outcome: partial
+    why: Only one-person households are usable; couple households include adult children.
+  - date: 2026-12-30
+    tried: CSB Latvia MVS021, MVG031, census 2011 tables TSG11-26 and TSG11-27
+    url: https://data.stat.gov.lv/api/v1/en/OSP_PUB/POP/MV/MVS/MVS021
+    outcome: lacks-it
+    why: Household and family status by sex and area, not by age.
+  - date: 2026-12-30
+    tried: Statistics Lithuania S3R770 GBS020300 (2001, 2011) and GBS020300_1 (2021), family status in the household by single age and sex
+    url: https://osp-rs.stat.gov.lt/rest_xml/data/S3R770_GBS020300
+    outcome: partial
+    why: Censuses only, private households. In 2001 and 2011 children living with parents are in one group with other members; category labels weren't returned by the API and were matched to Eurostat's counts. Single ages are there but not extracted.
+  - date: 2026-12-30
+    tried: Eurostat census tables cens_01nhtype (2001), cens_11fs_r3 (2011), cens_21fe_r2 and cens_21he_r2 (2021)
+    url: https://ec.europa.eu/eurostat/databrowser/view/cens_21he_r2/default/table
+    outcome: found
+    why: >-
+      5-year ages by sex for all EU and EFTA reporters, so usable beyond this group. 2011 has no
+      living alone. 2001 lacks Sweden and Iceland, has no children with parents for Lithuania, and
+      for Denmark counts them only to 24 and counts all single adults as living alone.
+  - date: 2026-12-30
+    tried: Eurostat Census Hub (2011 household status by age, for living alone)
+    url: https://ec.europa.eu/CensusHub2/query.do?step=selectHyperCube
+    outcome: blocked
+    why: Redirects to a temporary shutdown page.
+    retry: Try again when the Hub is back; it would complete 2011 for Denmark, Iceland, Latvia and Norway.
+  - date: 2026-12-30
+    tried: Eurostat 2021 census metadata for Estonia, Latvia and Lithuania
+    url: https://ec.europa.eu/eurostat/cache/metadata/en/cens_21_esmscs21_lv.htm
+    outcome: found
+    why: Read through a page summary. Latvia counts two adults as cohabiting only if they are of opposite sex, under about 15 years apart and alone in the dwelling, so its 2021 partner share isn't comparable with 2011.
+next:
+  - Statistics Denmark household tables by age, once the host answers.
+  - Eurostat ilc_lvps08 (living with parents by sex, 18-24 to 25-34, annual) for Norway and the Baltic countries.

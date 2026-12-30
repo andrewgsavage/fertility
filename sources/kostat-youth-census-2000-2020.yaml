@@ -1,0 +1,14 @@
+id: kostat-youth-census-2000-2020
+type: dataset
+title: Changes in young people from the population census, 2000-2020
+publisher: Statistics Korea
+url: https://eiec.kdi.re.kr/policy/materialView.do?num=245134
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/asia.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+countries:
+- KOR
+measurables:
+- share-in-couple

@@ -1,0 +1,14 @@
+id: eurostat-ilc-lvps08
+type: dataset
+title: Share of young adults living with their parents by age and sex, EU-SILC (ilc_lvps08)
+publisher: Eurostat
+url: https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps08/default/table
+local:
+- data/NSO/living_arrangements/
+scripts:
+- analysis/NSO/scripts/living_arrangements/eurostat_census.py
+- analysis/NSO/scripts/living_arrangements_countries.py
+regions:
+- europe
+measurables:
+- leaving-home-timing
