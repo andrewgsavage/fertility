@@ -11,7 +11,8 @@ Inputs (not tracked in git), data/NSO/marriage_by_education/:
                    https://www.stats.gov.cn/sj/pcsj/rkpc/6rp/html/B0503a.htm, .../7rp/zk/html/B0503.xls
   tw2015.csv, tw113.zip  Taiwan Ministry of the Interior household register, data.gov.tw datasets 32944 and 117988
   d3105.json, d10184.json  IBGE SIDRA tables 3105 (2010) and 10184 (2022)
-Outputs: analysis/NSO/outputs/marriage_by_education_asia.{csv,html}, marriage_by_education_brazil.{csv,html}
+Outputs: analysis/NSO/outputs/marriage_by_education_asia.{csv,html}, marriage_by_education_brazil.{csv,html};
+women_by_education_asia.csv, women by low (lower secondary or less), medium (upper secondary) and high (tertiary) education.
 """
 
 import csv
@@ -35,6 +36,8 @@ D = data_dir("NSO") / "marriage_by_education"
 OUT = outputs_dir("NSO")
 EDU = edu_colors(["Upper secondary or less", "Junior college", "University"])
 LOW, JC, UNI = EDU
+LOWER, UPPER = "Lower secondary or less", "Upper secondary"  # the two parts of LOW
+LEVEL = {LOWER: "low", UPPER: "medium", JC: "high", UNI: "high"}
 AGES = {"25": "25–29", "30": "30–34", "35": "35–39"}
 
 
@@ -48,7 +51,7 @@ def japan():
             if age and age[1] in AGES and m in (1, 2, 3, 4):  # 5 is unknown
                 v = [int(x) if x.isdigit() else 0 for x in r[11:20]]
                 out += [("Japan", 2010, "MF"[int(r[6][-1]) - 1], age[1], e, m == 2, n) for e, n in
-                        [(LOW, v[2] + v[3]), (JC, v[4]), (UNI, v[5]), ("unknown", v[6])]]
+                        [(LOWER, v[2]), (UPPER, v[3]), (JC, v[4]), (UNI, v[5]), ("unknown", v[6])]]
     x = pd.read_excel(D / "jp2020_11_1.xlsx", header=None, dtype=str)
     x = x[(x[1] == "00000_全国") & x[2].isin(["1_男", "2_女"]) & x[3].str[0].isin(list("1234"))]
     for r in x.itertuples(index=False):
@@ -56,11 +59,11 @@ def japan():
         if age and age[1] in AGES:
             v = [int(c) if str(c).isdigit() else 0 for c in r[7:14]]  # primary, junior high, high, JC, uni, grad, unknown
             out += [("Japan", 2020, "M" if r[2][0] == "1" else "F", age[1], e, r[3][0] == "2", n) for e, n in
-                    [(LOW, v[0] + v[1] + v[2]), (JC, v[3]), (UNI, v[4] + v[5]), ("unknown", v[6])]]
+                    [(LOWER, v[0] + v[1]), (UPPER, v[2]), (JC, v[3]), (UNI, v[4] + v[5]), ("unknown", v[6])]]
     return out
 
 
-CN_EDU = {"未上过学": LOW, "学前教育": LOW, "小学": LOW, "初中": LOW, "高中": LOW, "大学专科": JC, "大学本科": UNI,
+CN_EDU = {"未上过学": LOWER, "学前教育": LOWER, "小学": LOWER, "初中": LOWER, "高中": UPPER, "大学专科": JC, "大学本科": UNI,
           "研究生": UNI, "硕士研究生": UNI, "博士研究生": UNI}
 
 
@@ -88,7 +91,8 @@ def china_both():
 
 
 def tw_edu(e):
-    for k, v in {"博": UNI, "碩": UNI, "大": UNI, "專": JC, "高": LOW, "國": LOW, "初": LOW, "自": LOW, "不識": LOW, "小": LOW}.items():
+    for k, v in {"博": UNI, "碩": UNI, "大": UNI, "專": JC, "高": UPPER, "國": LOWER, "初": LOWER, "自": LOWER, "不識": LOWER,
+                 "小": LOWER}.items():
         if e.startswith(k):
             return v
 
@@ -164,7 +168,11 @@ def main():
     print("Japan unknown education, % of graduates\n", (100 * unk.u / unk.n).loc["Japan"].unstack("year").round(1).to_string())
     uu = d[(d.country == "Japan") & (d.edu == "unknown")].groupby(["year", "sex", "age"])[["married", "n"]].apply(lambda g: 100 * g.n[g.married].sum() / g.n.sum())
     print("married among unknown\n", uu.unstack("year").round(1).to_string())
-    d = d[d.edu.isin(EDU)]
+    d = d[d.edu != "unknown"]
+    w = d[d.sex == "F"].assign(level=d.edu.map(LEVEL)).groupby(["country", "year", "age", "level"], as_index=False).n.sum()
+    w["share"] = (100 * w.n / w.groupby(["country", "year", "age"]).n.transform("sum")).round(2)
+    w.assign(age=w.age.map(AGES)).to_csv(OUT / "women_by_education_asia.csv", index=False)
+    d = d.assign(edu=d.edu.replace({LOWER: LOW, UPPER: LOW}))
     g = d.assign(m=d.married * d.n).groupby([*k, "edu"])[["m", "n"]].sum()
     g["pct"] = 100 * g.m / g.n
     g["share_of_group"] = 100 * g.n / g.groupby(level=k).n.transform("sum")

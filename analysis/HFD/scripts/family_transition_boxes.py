@@ -9,6 +9,9 @@ couple_births     births per woman in a couple, 2022-2024 ÷ 2009-2011 (US, Engl
 birth_rates       first- and second-birth rates, latest three years ÷ 2009-2011, standardised within the age band
                   to the 2009-2011 age distribution of women at risk; median across countries
 us_education      US birth rate by education, 2022 and 2024 ÷ 2008-2012
+socialising       adults' time with friends or socialising, latest survey ÷ about 2010, by survey age band
+education         % of women with medium or high, and with high, education, latest years ÷ about 2010; coloured neutrally, as the effect on coupling differs
+                  between countries
 school_to_couple  desire to marry, dating and socialising at school age, by age in NOW
 school_to_birth   desire for children, and wanting none, at school age, by age in NOW
 childless_desires childless women who want no children (US, Austria, Mexico; all women in Peru), the rest, and the first-birth
@@ -25,7 +28,9 @@ Hovering over a box shows the figures it was calculated from. Diagrams with seve
 Inputs: data_dir("HFD")/HFD (mi.txt, exposRRpa.txt); analysis/NSO/outputs/coupling_nso.csv and marriage_rates_by_age.csv;
 analysis/ACS/outputs/birth_rate_ratio_by_education_us.csv and acs_births_by_union.csv;
 analysis/ONS/outputs/births_by_union_ew.csv; analysis/time_use/intermediate (school_surveys.csv,
-mtf_yearly_breakdowns.csv and the files mtf_series.py joins); analysis/time_use/outputs/socialising.csv;
+mtf_yearly_breakdowns.csv and the files mtf_series.py joins); analysis/time_use/outputs/socialising.csv,
+adult_socialising.csv and atus_who_by_year.csv; coupling_by_education_age_us.csv (ACS), women_by_education_asia.csv (NSO),
+fertility_by_education_nordic_women.csv and fertility_by_education_europe_women.csv (eurostat);
 research/data (survey_jnfs_marriage_intention.csv, survey_enadid_ideal_none.csv, survey_nsfg_intend_none.csv,
 survey_census_wanting_children.csv, survey_peru_ideal_children.csv).
 Outputs: analysis/HFD/outputs/family_transitions_birth_rates.svg, family_transitions_couple_births.svg,
@@ -56,6 +61,9 @@ SCHOOL = {"20–24": (20, 24), "25–29": (25, 29), "30–34": (30, 34), "35–3
 EDUCATION = {f"{a}–{a + 4}": f"{a}-{a + 4}" for a in range(20, 45, 5)}
 CHILDLESS = {"20–24": (20, 24), "25–29": (25, 29), "30–34": (30, 34)}
 MARRIAGE = "Marriage rate of women"
+FRIENDS = "Time with friends or socialising"
+LEVELS = {"Medium or high education": ["medium", "high"], "High education": ["high"]}  # ISCED 3-8 and 5-8
+NEUTRAL = set(LEVELS)  # measures whose effect on births is unclear
 NONE, OPEN, FIRST = "Want no children", "Do not rule them out", "First-birth rate"
 LAST_FIRST_YEAR = 2018  # a country's rates must run to at least this year
 # Hong Kong girls, Form 3 and above, % planning to marry (with or without children), % planning to marry and have
@@ -129,6 +137,119 @@ def marriage_rate_ratios():
             new, old = t.loc[late, name].mean(), t.loc[BASE, name].mean()
             out[country].append(Box(new / old, f"{country}, marriages a year per 1,000 {per} aged {name}\n{span(late)}: "
                                                f"{new:.1f}\n{span(BASE)}: {old:.1f}\n{new:.1f} ÷ {old:.1f} = {new / old:.2f}"))
+    return out
+
+
+def adult_socialising():
+    """{row label: {FRIENDS: [Box per SCHOOL band]}}, both sexes. A survey band covering several SCHOOL bands gives the same Box to
+    each, drawn as one wide box. 35-44 stands for 35-39, and 15-24 or 16-24 for 20-24."""
+    us = pd.read_csv(outputs_dir("time_use") / "atus_who_by_year.csv").rename(columns={"TUYEAR": "year"})
+    us = us[(us.measure == "friends") & (us.sex == "All")]
+    adult = pd.read_csv(outputs_dir("time_use") / "adult_socialising.csv")
+    soc = pd.read_csv(outputs_dir("time_use") / "socialising.csv")
+
+    def ratio(g, row, age, what, unit, late, base):
+        v = g.set_index("year").value
+        new, old = v.loc[late].mean(), v.loc[base].mean()
+        return Box(new / old, f"{row}, ages {age}, {what}\n{span(late)}: {new:.1f}{unit}\n{span(base)}: {old:.1f}{unit}\n"
+                              f"{new:.1f} ÷ {old:.1f} = {new / old:.2f}")
+
+    def row(d, label, bands, *args):
+        """bands: {age band in the file: number of SCHOOL bands it covers}."""
+        out = []
+        for age, n in bands.items():
+            out += [ratio(d[d.age == age], label, age, *args)] * n
+        return {FRIENDS: out + [None] * (len(SCHOOL) - len(out))}
+
+    def pick(d, country, measure, group="all"):
+        d = d[(d.country == country) & (d.measure == measure)]
+        return d[d.group == group] if "group" in d else d
+
+    def europe(ages):
+        """Median of the countries with all three surveys. The 2010 value is on a straight line from 2006 to 2015. Estonia is
+        left out, as on the Socialising page: its jump in 2022 is probably a change of method."""
+        d = soc[(soc.measure == "daily_friends") & (soc.age == ages) & (soc.country != "Estonia")]
+        t = d.pivot(index="country", columns="year", values="value").dropna()
+        v = t[2022] / (t[2006] + (t[2015] - t[2006]) * 4 / 9)
+        return Box(v.median(), f"Europe, ages {ages}, meet friends every day\nEach country: 2022 ÷ 2010, interpolated between 2006 "
+                               f"and 2015\n{len(v)} countries: lowest {v.min():.2f}, highest {v.max():.2f}\n"
+                               f"Below 1 in {(v < 1).sum()} countries\nMedian = {v.median():.2f}"), len(v)
+
+    single = dict.fromkeys(SCHOOL, 1)
+    tens = {"15–24": 1, "25–34": 2, "35–44": 1}
+    minutes = ("minutes a day with friends", " min", [2023, 2024, 2025], BASE)
+    saw = ("saw a friend that day", "%", [2022], [2010])
+    (young, n), (older, _) = europe("16–24"), europe("25–34")
+    return {
+        "United States": row(us[us.living == "All"], "United States", single, *minutes),
+        "United States, no partner": row(us[us.living == "Without a partner"], "United States, no partner at home", single, *minutes),
+        "Canada": row(pick(adult, "Canada", "saw_friends"), "Canada", tens, *saw),
+        "Canada, no partner": row(pick(adult, "Canada", "saw_friends", "no partner"), "Canada, no partner at home", tens, *saw),
+        "Japan": row(pick(adult, "Japan", "social_life"), "Japan", {"20–24": 1, "25–29": 1, "30–39": 2},
+                     "minutes a day of social life", " min", [2021], [2011]),
+        "South Korea": row(pick(adult, "South Korea", "face_to_face"), "South Korea", {"20–29": 2, "30–39": 2},
+                           "minutes a day socialising face to face", " min", [2024], [2009]),
+        "Italy": row(pick(adult, "Italy", "daily_friends"), "Italy", {"20–24": 1, "25–34": 2, "35–44": 1},
+                     "see friends every day", "%", [2023, 2024, 2025], BASE),
+        "Norway": row(pick(soc, "Norway", "socialising"), "Norway", {"16–24": 1, "25–44": 3},
+                      "minutes a day socialising", " min", [2022], [2010]),
+        "Sweden": row(pick(soc, "Sweden", "weekly_friends"), "Sweden", {"16–24": 1, "25–34": 2},
+                      "see friends every week", "%", [2020], [2009, 2011]),
+        f"Europe, median of {n} countries": {FRIENDS: [young, older, older, None]},
+    }
+
+
+def education_level_ratios():
+    """{row label: {level: [Box per SCHOOL band]}}: % of women whose highest level is in each of LEVELS, latest ÷ about 2010."""
+
+    def box(label, age, level, share, late, base):
+        new, old = share.loc[late].mean(), share.loc[base].mean()
+        return Box(new / old, f"{label}, women aged {age}, % with {level.lower()}\n{span(late)}: {new:.1f}%\n{span(base)}: {old:.1f}%\n"
+                              f"{new:.1f} ÷ {old:.1f} = {new / old:.2f}")
+
+    def shares(file):
+        d = pd.read_csv(outputs_dir("eurostat") / f"fertility_by_education_{file}_women.csv")
+        t = d.pivot_table(index=["geo", "age", "year"], columns="ed", values="women").dropna()
+        t = t.rename(columns={"tertiary": "high"})
+        return pd.DataFrame({k: 100 * t[v].sum(axis=1) / t.sum(axis=1) for k, v in LEVELS.items()})
+
+    us = pd.read_csv(outputs_dir("ACS") / "coupling_by_education_age_us.csv")
+    us["level"] = us.education.map({"Less than high school": "low", "High school": "medium", "Some college": "medium",
+                                    "Bachelor's or more": "high"})
+    asia = pd.read_csv(outputs_dir("NSO") / "women_by_education_asia.csv")
+    nordic, europe = shares("nordic"), shares("europe")
+    n = europe.index.get_level_values("geo")[europe.index.get_level_values("year") == BASE[-1]].nunique()
+    out = {c: {} for c in ("United States", "Denmark", "Finland", "Norway", "China", "Japan", "Europe (median)")}
+    for level, parts in LEVELS.items():
+        boxes = []
+        for age, (lo, hi) in SCHOOL.items():
+            g = us[us.age.between(lo, hi)]
+            share = 100 * g[g.level.isin(parts)].groupby("year").women.sum() / g.groupby("year").women.sum()
+            boxes.append(box("United States", age, level, share, [2022, 2024], [2010]))
+        out["United States"][level] = boxes
+
+        for country, geo, bands in (("Denmark", "DK", dict.fromkeys(SCHOOL, 1)), ("Finland", "FI", dict.fromkeys(SCHOOL, 1)),
+                                    ("Norway", "NO", {"20–24": 1, "25–29": 1, "30–39": 2})):
+            boxes = []
+            for age, wide in bands.items():
+                s = nordic[level].loc[geo, age.replace("–", "-")]
+                boxes += [box(country, age, level, s, sorted(s.index)[-3:], [y for y in BASE if y in s.index])] * wide
+            out[country][level] = boxes
+
+        for country in ("China", "Japan"):
+            g = asia[(asia.country == country) & asia.level.isin(parts)].groupby(["age", "year"], as_index=False).share.sum()
+            out[country][level] = [None, *[box(country, a, level, g[g.age == a].set_index("year").share, [2020], [2010])
+                                           for a in list(SCHOOL)[1:]]]
+
+        boxes = []
+        for age in SCHOOL:
+            t = europe[level].xs(age.replace("–", "-"), level="age").unstack("year")
+            v = (t[[2023, 2024, 2025]].mean(axis=1) / t[BASE].mean(axis=1)).dropna()
+            assert len(v) == n, (level, age, len(v), n)
+            boxes.append(Box(v.median(), f"Europe, women aged {age}, % with {level.lower()}\nEach country: 2023–2025 ÷ 2009–2011\n{n} countries: "
+                                         f"lowest {v.min():.2f}, highest {v.max():.2f}\nAbove 1 in {(v > 1).sum()} countries\n"
+                                         f"Median = {v.median():.2f}"))
+        out["Europe (median)"][level] = boxes
     return out
 
 
@@ -281,7 +402,7 @@ def peru_none():
     """Peruvian women aged 15-19, ideal number zero: the two youngest SCHOOL bands ÷ the mean of 2010-12. 2020 (partly by
     telephone) and 2021 (many without an answer) are left out and interpolated."""
     d = pd.read_csv(REPO / "research" / "data" / "survey_peru_ideal_children.csv").sort_values("year")
-    d = d[(d.age_low == 15) & (d.measure == "ideal is no children") & ~d.year.isin([2020, 2021])]
+    d = d[(d.age_low == 15) & (d.denominator == "all") & (d.measure == "ideal is no children") & ~d.year.isin([2020, 2021])]
     years, values = d.year.to_numpy(float), d.value.to_numpy(float)
     old = d[d.year.between(2010, 2012)].value.mean()
     out = []
@@ -440,18 +561,23 @@ def dashes(*lines):
             + "".join(f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}"/>\n' for a, b, c, d in lines) + "</g>\n")
 
 
-def cells(x, y, w, h, boxes, size=13, more_is_fewer=False):
-    """A row of boxes; None is an age with no early enough survey (dashed outline)."""
-    out = ""
+def cells(x, y, w, h, boxes, size=13, more_is_fewer=False, neutral=False):
+    """A row of boxes; None is an age with no early enough survey (dashed outline). A Box repeated for several ages is drawn once,
+    across them."""
+    out, one = "", w
     for i, b in enumerate(boxes):
-        xx, mid = x + w * i, x + w * i + w / 2
+        if b is not None and i and b is boxes[i - 1]:
+            continue
+        w = one * (1 if b is None else sum(c is b for c in boxes))
+        xx, mid = x + one * i, x + one * i + w / 2
         if b is None:
             rect = (f'<rect x="{xx + 1}" y="{y + 1}" width="{w - 2}" height="{h - 2}" fill="none" stroke="currentColor" '
                     'stroke-opacity="0.35" stroke-dasharray="3 3"/>')
             tip, text, ink = "", "–", "currentColor"
         else:
             v = round(b.ratio, 2)
-            rect = f'<rect x="{xx}" y="{y}" width="{w}" height="{h}" fill="{color(v, more_is_fewer)}" stroke="#ffffff" stroke-width="1.5"/>'
+            fill = color(v, more_is_fewer) if not neutral or .94 < v <= 1.05 else "#d5d0f2"
+            rect = f'<rect x="{xx}" y="{y}" width="{w}" height="{h}" fill="{fill}" stroke="#ffffff" stroke-width="1.5"/>'
             tip, text, ink = f"<title>{esc(b.detail)}</title>", f"{v:.2f}", "#1a1a1a"
         out += (f'<g>{tip}{rect}<text x="{mid:g}" y="{y + h / 2 + 5:g}" font-size="{size}" text-anchor="middle" '
                 f'fill="{ink}">{text}</text></g>\n')
@@ -490,7 +616,7 @@ def rows_diagram(name, start, end, groups, ages, rows, captions, label, *, left,
         body += texts([(label_x, row)], y + 20, **LABEL) + "\n"
         for x, g in zip(left, groups):
             if g in by_group:
-                body += cells(x, y, width, 30, by_group[g], more_is_fewer=g == NONE)
+                body += cells(x, y, width, 30, by_group[g], more_is_fewer=g == NONE, neutral=g in NEUTRAL)
                 said.append(f"{row}{', ' + g.lower() if len(groups) > 1 else ''}: {spoken(ages, by_group[g])}")
     y = 166 + 30 * len(rows) + 20
     for i, c in enumerate(captions):
@@ -583,6 +709,8 @@ def main():
     couple_births = couple_birth_ratios()
     education = education_ratios()
     school = school_rows()
+    social = adult_socialising()
+    levels = education_level_ratios()
     in_couple, per_couple = "Share of women in a couple", "% with a child ÷ % in a couple"
     desire, none = "Desire for children", "Want no children"
     births = {
@@ -631,8 +759,26 @@ def main():
             "wanting no children at school age, relative to girls in 2010 to 2012.",
             left=[190, 460], width=60, label_x=180, mid=445, small=True)
 
+    def socialising_diagram(name, rows, captions):
+        return rows_diagram(
+            name, ["Single"], ["Couple,", "cohabiting"], [FRIENDS], list(SCHOOL), rows, captions,
+            "Block diagram from single to in a couple, with time with friends or socialising relative to about 2010 by age.", **adult)
+
     childless = childless_desires(e)
     diagrams = {
+        "education": rows_diagram(
+            "education", ["Single"], ["Couple,", "cohabiting"], list(LEVELS), list(SCHOOL), levels,
+            ["Share of women with each level: latest years ÷ about 2010; 1.00 = earlier share at that age",
+             "Medium: upper secondary. High: tertiary",
+             "Purple: changed by more than 5%, with an effect on coupling that differs between countries"],
+            "Block diagram from single to in a couple, with the shares of women with medium or high, and "
+            "with high, education relative to about 2010 by age.", left=[190, 460], width=60, label_x=180, mid=445),
+        "socialising": with_overview(
+            "socialising",
+            socialising_diagram("socialising_overview", {k: v for k, v in social.items() if k.startswith(us)},
+                                ["Minutes a day with friends, 2023–25; 1.00 = 2009–11 at that age"]),
+            socialising_diagram("socialising", social, ["Latest survey ÷ about 2010; 1.00 = earlier value at that age",
+                                                        "A wide box is one survey age group"]), "Show all countries"),
         "childless_desires": rows_diagram(
             "childless_desires", ["Childless", "woman"], ["First birth"], [NONE, OPEN, FIRST], list(CHILDLESS), childless,
             ["United States: 2017–19 ÷ 2006–10. Austria: 2021 ÷ 2012. Mexico: 2023 ÷ 2009. Peru: 2024 ÷ 2010",
@@ -681,6 +827,8 @@ def main():
             for c, v in couple_births.items() for a, b in zip(SCHOOL if len(v) == len(SCHOOL) else ["15–29", "30–34", "35–39"], v)]
     for name, ages, table in (
             ("couple", ADULT, {**{c: {in_couple: v} for c, v in couple.items()}, **median_couple}),
+            ("socialising", SCHOOL, social),
+            ("education", SCHOOL, levels),
             ("marriage_rates", SCHOOL, marriages),
             ("first_birth", ADULT, {**{c: {per_couple: v} for c, v in ratio.items()}, **median_ratio}),
             ("birth_rates", RATE, {f"Median, {n} countries": rates}),
