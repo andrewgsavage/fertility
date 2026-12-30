@@ -1,0 +1,19 @@
+id: inec-ecuador-ensanut-want-children
+type: dataset
+title: Encuesta Nacional de Salud y Nutrición (ENSANUT) 2012 and 2018, women's files
+publisher: Instituto Nacional de Estadística y Censos, Ecuador
+url: https://www.ecuadorencifras.gob.ec/salud-salud-reproductiva-y-nutricion/
+oa: gold
+countries:
+- ECU
+period:
+- 2012
+- 2018
+scripts:
+- analysis/SURVEYS/scripts/ecuador_want_none.py
+factors:
+- ideal-family-size
+measurables:
+- fertility-intentions
+notes: Whether she wants a (another) child, women 15-49 (question 501 in 2012, 701 in 2018). No ideal number is asked. Open download. ENDEMAIN 1999 and 2004 asked the same; their final report has women in a couple by number of living children (table 6.18).
+accessed: 2026-12-30

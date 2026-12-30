@@ -1073,11 +1073,62 @@ attempts:
     outcome: blocked
     why: "Free, but applicants must be researchers employed at a scientific institution (universities, laboratories, think tanks, government agencies)."
     retry: "Someone employed at such an institution applies."
+  - date: 2026-12-30
+    tried: "Ecuador ENSANUT 2012 and 2018 microdata, questions 501 and 701"
+    url: "https://www.ecuadorencifras.gob.ec/salud-salud-reproductiva-y-nutricion/"
+    outcome: found
+    why: "Open CSV files. No ideal number in either; asks whether she wants a (another) child. Childless women not wanting any, 2012 to 2018: 15-19 3.8 to 10.3%, 20-24 2.8 to 15.7%, 25-29 4.0 to 14.8%. Matches the published 2012 totals. On the page."
+  - date: 2026-12-30
+    tried: "Ecuador ENDEMAIN 2004 final report, table 6.18"
+    url: "https://microdata.worldbank.org/index.php/catalog/979/related-materials"
+    outcome: partial
+    why: "Women in a couple with no living children who want none: 10.3% (1999), 5.8% (2004). Not by age. No ideal number found in the text; most tables are images. Microdata is at GHDx."
+    retry: "GHDx microdata, for childless women by age before 2010."
+  - date: 2026-12-30
+    tried: "Ecuador ENDI round 3 women's questionnaire manual"
+    url: "https://www.ecuadorencifras.gob.ec/documentos/web-inec/ENDI/R3/Manual_del_encuestador_ENDI_R3.pdf"
+    outcome: lacks-it
+    why: "Searched the text for ideal and for wanting (more) children; nothing. The survey covers mothers of young children."
+  - date: 2026-12-30
+    tried: "Portugal Inquerito a Fecundidade, any round after 2019 and 2019 results by age"
+    url: "https://www.ine.pt/xurl/pub/6358344"
+    outcome: blocked
+    why: "Two searches (2025 round; 2019 tables by age, desired number, neither have nor intend) found no newer round. ine.pt did not respond by script or in Chrome."
+    retry: "Try ine.pt again later: publication 6358344 and the December 2020 press release tables."
+  - date: 2026-12-30
+    tried: "China NBS sample survey schemes for 2012, 2013 and 2014 (Beijing statistics bureau copies)"
+    url: "https://tjj.beijing.gov.cn/zwgkai/tjzd_31386/cgdczd/2014nb2015db_31541/jctjbbzd_31543/qt_31546/202002/P020220425597089130594.pdf"
+    outcome: lacks-it
+    why: "2014 asks couples when they plan a (another) child (R22), with no number; 2012 and 2013 have only births. No results by age published."
+  - date: 2026-12-30
+    tried: "China population and family surveys 2017, 2019, 2021 and 2024 (Health Commission), intending none by age"
+    url: "https://www.stats.gov.cn/fw/bmdcxmsp/bmzd/202501/t20250126_1958471.html"
+    outcome: partial
+    why: "Only averages: intended number 1.76, 1.73, 1.64; born 1990s 1.54, 2000s 1.48 in 2021 (snippets). The 2024 survey (30,000 people, ages 20-54) has no results found. Wordings: ideal number, plan to have, not planning, by age group, childless women."
+    retry: "Search again for 2024 survey results."
+  - date: 2026-12-30
+    tried: "China local fertility intention surveys 2024, press round-up"
+    url: "https://m.thepaper.cn/newsDetail_forward_29234224"
+    outcome: lacks-it
+    why: "One local survey has 10.6% not planning children, all ages together, sampling not described."
+  - date: 2026-12-30
+    tried: "Indonesia SUPAS 2025 report"
+    url: "https://www.bps.go.id/en/publication/2026/06/30/bdc814f38edf0a941f4f9d34/penduduk-dan-indikator-kependudukan-hasil-survei-penduduk-antar-sensus-2025"
+    outcome: blocked
+    why: "The page opens in Chrome, but the report opens as a blank tab and could not be saved. Abstract lists births, deaths and migration, nothing on wanting children. Three searches (ideal number, want children, childfree) found no question or figure from the survey."
+    retry: "A person clicks Download Publication on the page and saves the PDF."
+  - date: 2026-12-30
+    tried: "Russia 2015 microcensus, HSE report chapter 7"
+    url: "https://publications.hse.ru/pubs/share/direct/240617275.pdf"
+    outcome: partial
+    why: "Table 7.10 has the average expected number by age for 1994 and 2015 (as logged before), no share expecting none. The microdata tables site it cites, vpnmicrodata.gks.ru, no longer responds; regional rosstat.gov.ru hosts time out."
+    retry: "Table 5.2 on rosstat.gov.ru, as above."
 next:
   - "DHS recode files (free registration): ideal none by age, variable V613, for Colombia, India, Philippines, Cambodia and others"
   - "Estonia Women's Health survey 2024: ask the University of Tartu women's clinic for I2 and I5 by the 2014 age bands"
   - "GGS rounds 1 and 2 microdata, only for someone employed at a scientific institution; UK GHS via the UK Data Service"
   - "INED figure data and appendix once ined.fr is back; KOSIS DT_1BW0516 for 2005"
   - "Rosstat 2015 microcensus table 5.2, from a network where the site's certificate is accepted"
-  - "Not reached: Portugal beyond 2013 and 2019, China's annual survey forms, Ecuador's 2004 and 2018 reports"
-  - "Indonesia SUPAS 2025 report"
+  - "Portugal 2019 results by age, once ine.pt responds"
+  - "Results of China's 2024 population and family survey, when published"
+  - "Indonesia SUPAS 2025 report, downloaded by a person"

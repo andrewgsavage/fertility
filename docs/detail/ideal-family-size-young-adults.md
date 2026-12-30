@@ -946,6 +946,53 @@ Instituto Nacional de Estadística (INE), demographic and health surveys: ENDSA 
 
 ::::
 
+### Ecuador
+
+In Ecuador few young women without children said in 2012 that they didn't want any, but the share had more than tripled by 2018. It rose from about 3% to 16% among those aged 20–24 and by a similar amount at 25–29, while the share who wanted a child fell and the share undecided hardly changed. Three-quarters of childless women in their twenties still wanted a child.
+
+The change was specific to women without children. Among all women in a couple the share who wanted no more children was 57% in both surveys. Births fell from 3.0 to 2.2 per woman over the same years. However, too few women wanted no children for this to explain much of that decline.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/ecu_want_none_childless.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Women without children, % who don't want any (± 95% interval)**
+
+| Year | 15–19 | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|--:|
+| 2012 | 4 ± 2 | 3 ± 2 | 4 ± 4 | 8 ± 8 | 11 ± 9 |
+| 2018 | 10 ± 2 | 16 ± 3 | 15 ± 4 | 19 ± 7 | 19 ± 7 |
+
+**Women without children aged 15–29, by answer (%)**
+
+| Year | Wants a child | Doesn't want any | Undecided | Other |
+|---|--:|--:|--:|--:|
+| 2012 | 81.0 | 3.6 | 10.3 | 5.1 |
+| 2018 | 73.2 | 12.5 | 10.7 | 3.5 |
+
+**Women in a couple aged 15–49, % who don't want a child, or another**
+
+| Year | No living children | All |
+|---|--:|--:|
+| 1999 | 10.3 | 58.9 |
+| 2004 | 5.8 | 52.4 |
+| 2012 | 7.8 | 57.2 |
+| 2018 | 16.1 | 57.5 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Instituto Nacional de Estadística y Censos (INEC), ENSANUT [2012](https://www.ecuadorencifras.gob.ec/encuesta-nacional-de-salud-salud-reproductiva-y-nutricion-ensanut-2012/) and [2018](https://www.ecuadorencifras.gob.ec/salud-salud-reproductiva-y-nutricion/) microdata, weighted, with 95% intervals that allow for the sample design. Women without children have no living children and aren't pregnant: 1,703 aged 15–29 in 2012 and 8,767 in 2018. The question is whether she would like to have a child or would prefer not to have any, not an ideal number. The question is worded the same in both years, but the answer was printed as "no more children" in 2012 and "no children / no more children" in 2018, so some women may have been recorded under "other" in 2012. Counting all of those as not wanting children would still leave a rise at 15–29, from 8.7% to 12.5%. Women in a couple leave out those who are sterilised, menopausal, unable for medical reasons or gave another answer; the 2012 figure matches the published one. 1999 and 2004: ENDEMAIN 2004 [final report](https://microdata.worldbank.org/index.php/catalog/979/related-materials), table 6.18, which has no split by age for women without children. Births per woman: INEC, [Fecundidad](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Bibliotecas/Libros/Reportes/Estudio_sobre_Fecundidad-ENSANUT_18.pdf) (2022).
+```
+:::
+
+::::
+
 ### Chile
 
 In Chile the number of children adults want fell at every age between 2009 and 2024, and most among those under 35, by about 0.75. In 2009 young adults wanted a little over two, and now they want about one and a half. About a fifth of those under 35 want none, although there is no earlier figure to compare this with.
