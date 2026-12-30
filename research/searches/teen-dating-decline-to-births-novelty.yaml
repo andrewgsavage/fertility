@@ -8,7 +8,7 @@ answer: >-
   couples by birth cohort, or the same people from time with friends to pregnancies.
 factors: [smartphones, social-media]
 countries: [USA]
-pages: [docs/factors/in-person-socialising.md]
+pages: [docs/factors/in-person-socialising.md, docs/factors/teenage-dating-couples-and-births.md]
 sources: [raley-2007-sex-romance, meier-2009-romantic-relationships, arenas-arroyo-2025-high-speed-internet]
 attempts:
   - date: 2026-12-29
@@ -51,9 +51,16 @@ attempts:
     outcome: blocked
     why: "NBER PDF returned HTTP 403. The abstract puts 35% of the 2007-2016 fertility fall down to likely unintended births. Not used."
     retry: "Open in a browser."
+  - date: 2026-12-29
+    tried: "Papers citing Meier and Allen 2009 (OpenAlex W1990184605, 61 papers), those mentioning unions, singlehood or births, titles"
+    outcome: nothing-found
+    why: "Studies of individuals only by title; none compares generations. Step searched: teen dating to later couples."
+  - date: 2026-12-29
+    tried: "OpenAlex searches: NLSY79 and NLSY97 cohabitation or marriage by cohort; delayed first romantic relationship and later cohabitation by cohort; decline in union formation by cohort; increase in singlehood, unpartnered trend; adolescent romantic experience and age at first union; never having had a partner by birth cohort"
+    outcome: found
+    why: "Kamp Dush, Jang and Snyder 2018 (10.1016/j.alcr.2018.09.001), abstract only: the 1997 cohort entered unions earlier than the 1979 cohort. Both were teenagers before dating collapsed, so it does not test the link. Not used."
 next: >-
-  The remaining papers citing Raley 2007 and Meier and Allen 2009, and Google Scholar, for cohort comparisons (NLSY79 with
-  NLSY97) and links to first birth.
+  The remaining papers citing Raley 2007, and Google Scholar, for links to first birth and for cohorts born after 1995.
 notes: >-
   Papers citing Twenge 2019 are screened in papers-citing-twenge-in-person-interaction; none with more than 10 citations
   measures couple formation.

@@ -1,0 +1,449 @@
+table,sex,age,group,measure,value,lo,hi,n
+status,Women,18-19,2002,living with a partner,15.6,11.5,20.3,476
+status,Women,18-19,2002,"partner, not living together",51.0,45.6,57.3,476
+status,Women,18-19,2002,no partner in the past year,33.4,28.3,37.6,476
+status,Women,18-19,2002,two or more partners in the past year,23.1,19.1,28.0,476
+status,Women,20-24,2002,living with a partner,38.8,34.6,43.4,1363
+status,Women,20-24,2002,"partner, not living together",42.7,38.5,45.9,1363
+status,Women,20-24,2002,no partner in the past year,18.5,15.2,21.9,1363
+status,Women,20-24,2002,two or more partners in the past year,18.6,16.1,21.1,1363
+status,Women,25-29,2002,living with a partner,64.5,61.9,67.9,1296
+status,Women,25-29,2002,"partner, not living together",26.1,22.8,29.3,1296
+status,Women,25-29,2002,no partner in the past year,9.4,7.8,11.3,1296
+status,Women,25-29,2002,two or more partners in the past year,11.2,8.9,13.0,1296
+status,Women,18-19,2006-2010,living with a partner,11.9,9.3,14.4,980
+status,Women,18-19,2006-2010,"partner, not living together",47.0,41.7,51.8,980
+status,Women,18-19,2006-2010,no partner in the past year,41.1,36.2,46.0,980
+status,Women,18-19,2006-2010,two or more partners in the past year,20.0,16.7,23.2,980
+status,Women,20-24,2006-2010,living with a partner,36.2,32.2,40.4,2098
+status,Women,20-24,2006-2010,"partner, not living together",44.5,39.8,48.7,2098
+status,Women,20-24,2006-2010,no partner in the past year,19.2,16.0,22.6,2098
+status,Women,20-24,2006-2010,two or more partners in the past year,18.9,16.3,21.2,2098
+status,Women,25-29,2006-2010,living with a partner,61.3,58.3,64.8,2366
+status,Women,25-29,2006-2010,"partner, not living together",29.2,25.5,32.7,2366
+status,Women,25-29,2006-2010,no partner in the past year,9.5,7.7,11.6,2366
+status,Women,25-29,2006-2010,two or more partners in the past year,13.0,10.8,15.4,2366
+status,Women,18-19,2011-2013,living with a partner,12.8,8.1,18.9,446
+status,Women,18-19,2011-2013,"partner, not living together",45.8,37.1,53.2,446
+status,Women,18-19,2011-2013,no partner in the past year,41.4,32.8,49.9,446
+status,Women,18-19,2011-2013,two or more partners in the past year,17.3,12.2,22.0,446
+status,Women,20-24,2011-2013,living with a partner,36.8,32.8,41.4,960
+status,Women,20-24,2011-2013,"partner, not living together",44.6,40.7,49.1,960
+status,Women,20-24,2011-2013,no partner in the past year,18.5,15.0,21.9,960
+status,Women,20-24,2011-2013,two or more partners in the past year,19.9,15.9,23.1,960
+status,Women,25-29,2011-2013,living with a partner,66.9,62.8,71.6,1070
+status,Women,25-29,2011-2013,"partner, not living together",24.8,20.7,28.7,1070
+status,Women,25-29,2011-2013,no partner in the past year,8.3,6.4,10.4,1070
+status,Women,25-29,2011-2013,two or more partners in the past year,9.8,7.8,12.3,1070
+status,Women,18-19,2013-2015,living with a partner,9.9,6.9,12.5,397
+status,Women,18-19,2013-2015,"partner, not living together",48.3,40.8,56.1,397
+status,Women,18-19,2013-2015,no partner in the past year,41.8,33.8,49.4,397
+status,Women,18-19,2013-2015,two or more partners in the past year,19.6,15.0,25.4,397
+status,Women,20-24,2013-2015,living with a partner,35.4,31.1,40.1,953
+status,Women,20-24,2013-2015,"partner, not living together",44.9,40.5,48.8,953
+status,Women,20-24,2013-2015,no partner in the past year,19.7,16.1,23.6,953
+status,Women,20-24,2013-2015,two or more partners in the past year,18.1,15.0,21.4,953
+status,Women,25-29,2013-2015,living with a partner,59.9,54.5,64.4,1047
+status,Women,25-29,2013-2015,"partner, not living together",26.6,23.0,31.7,1047
+status,Women,25-29,2013-2015,no partner in the past year,13.5,10.8,16.5,1047
+status,Women,25-29,2013-2015,two or more partners in the past year,11.9,9.1,14.4,1047
+status,Women,18-19,2015-2017,living with a partner,7.6,2.9,14.6,384
+status,Women,18-19,2015-2017,"partner, not living together",55.2,44.5,63.5,384
+status,Women,18-19,2015-2017,no partner in the past year,37.2,29.6,46.9,384
+status,Women,18-19,2015-2017,two or more partners in the past year,19.9,13.0,26.2,384
+status,Women,20-24,2015-2017,living with a partner,34.9,28.7,41.5,744
+status,Women,20-24,2015-2017,"partner, not living together",46.0,39.8,52.0,744
+status,Women,20-24,2015-2017,no partner in the past year,19.1,14.4,23.5,744
+status,Women,20-24,2015-2017,two or more partners in the past year,25.7,21.1,30.5,744
+status,Women,25-29,2015-2017,living with a partner,58.4,52.9,63.1,934
+status,Women,25-29,2015-2017,"partner, not living together",29.2,25.8,33.3,934
+status,Women,25-29,2015-2017,no partner in the past year,12.4,8.5,16.5,934
+status,Women,25-29,2015-2017,two or more partners in the past year,13.5,10.2,16.7,934
+status,Women,18-19,2017-2019,living with a partner,5.4,2.3,9.7,388
+status,Women,18-19,2017-2019,"partner, not living together",50.6,43.1,58.5,388
+status,Women,18-19,2017-2019,no partner in the past year,44.0,36.0,52.8,388
+status,Women,18-19,2017-2019,two or more partners in the past year,22.8,18.2,28.3,388
+status,Women,20-24,2017-2019,living with a partner,26.3,22.0,30.2,812
+status,Women,20-24,2017-2019,"partner, not living together",48.2,43.0,53.6,812
+status,Women,20-24,2017-2019,no partner in the past year,25.5,20.2,30.4,812
+status,Women,20-24,2017-2019,two or more partners in the past year,17.9,14.1,22.0,812
+status,Women,25-29,2017-2019,living with a partner,54.8,50.2,58.5,1016
+status,Women,25-29,2017-2019,"partner, not living together",29.5,25.1,34.2,1016
+status,Women,25-29,2017-2019,no partner in the past year,15.7,13.0,18.2,1016
+status,Women,25-29,2017-2019,two or more partners in the past year,12.7,9.3,15.8,1016
+status,Women,18-19,2022-2023,living with a partner,5.1,1.8,8.7,332
+status,Women,18-19,2022-2023,"partner, not living together",37.5,32.4,44.0,332
+status,Women,18-19,2022-2023,no partner in the past year,57.4,51.4,64.0,332
+status,Women,18-19,2022-2023,two or more partners in the past year,13.2,10.1,16.9,332
+status,Women,20-24,2022-2023,living with a partner,20.6,15.1,26.4,606
+status,Women,20-24,2022-2023,"partner, not living together",38.1,32.8,42.7,606
+status,Women,20-24,2022-2023,no partner in the past year,41.2,36.2,47.0,606
+status,Women,20-24,2022-2023,two or more partners in the past year,14.0,10.4,17.8,606
+status,Women,25-29,2022-2023,living with a partner,54.6,49.8,58.9,803
+status,Women,25-29,2022-2023,"partner, not living together",24.3,20.5,29.2,803
+status,Women,25-29,2022-2023,no partner in the past year,21.1,16.9,25.1,803
+status,Women,25-29,2022-2023,two or more partners in the past year,10.2,7.6,13.1,803
+status,Women,18-19,2022-2023 in person,living with a partner,9.1,0.7,18.1,85
+status,Women,18-19,2022-2023 in person,"partner, not living together",44.7,31.8,57.7,85
+status,Women,18-19,2022-2023 in person,no partner in the past year,46.2,33.4,60.2,85
+status,Women,18-19,2022-2023 in person,two or more partners in the past year,18.9,11.0,27.2,85
+status,Women,20-24,2022-2023 in person,living with a partner,29.4,19.5,38.8,174
+status,Women,20-24,2022-2023 in person,"partner, not living together",45.5,36.1,56.2,174
+status,Women,20-24,2022-2023 in person,no partner in the past year,25.1,18.6,32.5,174
+status,Women,20-24,2022-2023 in person,two or more partners in the past year,20.7,15.4,27.1,174
+status,Women,25-29,2022-2023 in person,living with a partner,50.5,40.7,60.2,200
+status,Women,25-29,2022-2023 in person,"partner, not living together",30.1,21.6,39.1,200
+status,Women,25-29,2022-2023 in person,no partner in the past year,19.5,10.5,27.4,200
+status,Women,25-29,2022-2023 in person,two or more partners in the past year,13.4,7.6,19.2,200
+status,Women,18-19,2022-2023 web,living with a partner,3.7,1.6,5.7,247
+status,Women,18-19,2022-2023 web,"partner, not living together",35.1,29.8,41.2,247
+status,Women,18-19,2022-2023 web,no partner in the past year,61.2,54.3,67.2,247
+status,Women,18-19,2022-2023 web,two or more partners in the past year,11.2,7.5,15.8,247
+status,Women,20-24,2022-2023 web,living with a partner,17.1,11.9,22.0,432
+status,Women,20-24,2022-2023 web,"partner, not living together",35.2,30.0,39.5,432
+status,Women,20-24,2022-2023 web,no partner in the past year,47.7,42.6,53.6,432
+status,Women,20-24,2022-2023 web,two or more partners in the past year,11.3,6.6,15.0,432
+status,Women,25-29,2022-2023 web,living with a partner,56.4,50.6,61.6,603
+status,Women,25-29,2022-2023 web,"partner, not living together",21.8,17.4,27.8,603
+status,Women,25-29,2022-2023 web,no partner in the past year,21.8,17.8,25.2,603
+status,Women,25-29,2022-2023 web,two or more partners in the past year,8.8,5.8,12.7,603
+status,Women,18-19,2024-2025,living with a partner,4.0,1.7,6.8,362
+status,Women,18-19,2024-2025,"partner, not living together",31.6,24.3,37.5,362
+status,Women,18-19,2024-2025,no partner in the past year,64.4,58.3,71.3,362
+status,Women,18-19,2024-2025,two or more partners in the past year,10.9,7.3,14.8,362
+status,Women,20-24,2024-2025,living with a partner,22.3,18.6,26.8,673
+status,Women,20-24,2024-2025,"partner, not living together",40.0,35.1,44.8,673
+status,Women,20-24,2024-2025,no partner in the past year,37.8,32.6,42.9,673
+status,Women,20-24,2024-2025,two or more partners in the past year,13.3,10.4,16.6,673
+status,Women,25-29,2024-2025,living with a partner,52.0,47.3,56.2,895
+status,Women,25-29,2024-2025,"partner, not living together",27.8,24.2,31.6,895
+status,Women,25-29,2024-2025,no partner in the past year,20.2,16.6,24.3,895
+status,Women,25-29,2024-2025,two or more partners in the past year,11.2,8.7,13.8,895
+status,Women,18-19,2024-2025 in person,living with a partner,7.6,0.0,18.2,104
+status,Women,18-19,2024-2025 in person,"partner, not living together",31.4,18.4,42.7,104
+status,Women,18-19,2024-2025 in person,no partner in the past year,61.0,49.3,71.2,104
+status,Women,18-19,2024-2025 in person,two or more partners in the past year,11.8,4.9,19.6,104
+status,Women,20-24,2024-2025 in person,living with a partner,29.0,18.2,40.3,167
+status,Women,20-24,2024-2025 in person,"partner, not living together",42.3,31.1,54.2,167
+status,Women,20-24,2024-2025 in person,no partner in the past year,28.7,19.7,39.2,167
+status,Women,20-24,2024-2025 in person,two or more partners in the past year,10.5,5.3,16.3,167
+status,Women,25-29,2024-2025 in person,living with a partner,51.4,43.4,60.6,214
+status,Women,25-29,2024-2025 in person,"partner, not living together",35.6,25.5,43.9,214
+status,Women,25-29,2024-2025 in person,no partner in the past year,13.1,7.8,19.0,214
+status,Women,25-29,2024-2025 in person,two or more partners in the past year,12.3,6.6,19.4,214
+status,Women,18-19,2024-2025 web,living with a partner,2.7,1.1,4.3,258
+status,Women,18-19,2024-2025 web,"partner, not living together",31.6,23.3,39.2,258
+status,Women,18-19,2024-2025 web,no partner in the past year,65.7,58.3,74.0,258
+status,Women,18-19,2024-2025 web,two or more partners in the past year,10.6,6.1,15.7,258
+status,Women,20-24,2024-2025 web,living with a partner,19.9,15.5,24.7,506
+status,Women,20-24,2024-2025 web,"partner, not living together",39.1,32.6,44.3,506
+status,Women,20-24,2024-2025 web,no partner in the past year,41.0,35.5,46.4,506
+status,Women,20-24,2024-2025 web,two or more partners in the past year,14.3,10.2,18.1,506
+status,Women,25-29,2024-2025 web,living with a partner,52.2,46.8,56.5,681
+status,Women,25-29,2024-2025 web,"partner, not living together",25.3,21.4,30.1,681
+status,Women,25-29,2024-2025 web,no partner in the past year,22.5,18.8,26.5,681
+status,Women,25-29,2024-2025 web,two or more partners in the past year,10.8,8.6,13.6,681
+union,Women,20,1965,all,31.0,28.6,33.6,3989
+union,Women,20,1965,share early,55.9,53.6,58.7,3989
+union,Women,20,1965,first sex before 18,44.4,41.4,48.4,2173
+union,Women,20,1965,later or never,14.0,11.5,16.6,1816
+union,Women,20,1970,all,29.8,27.7,31.9,6118
+union,Women,20,1970,share early,57.9,55.9,60.3,6118
+union,Women,20,1970,first sex before 18,42.2,39.5,44.9,3491
+union,Women,20,1970,later or never,12.9,10.9,15.0,2627
+union,Women,20,1975,all,30.7,28.5,32.6,6656
+union,Women,20,1975,share early,59.3,57.4,61.4,6656
+union,Women,20,1975,first sex before 18,44.7,41.9,47.3,3932
+union,Women,20,1975,later or never,10.3,8.9,11.7,2724
+union,Women,20,1980,all,32.9,30.9,34.8,6930
+union,Women,20,1980,share early,58.1,55.7,60.2,6930
+union,Women,20,1980,first sex before 18,46.8,44.5,49.9,4125
+union,Women,20,1980,later or never,13.6,12.1,15.6,2805
+union,Women,20,1985,all,31.2,29.2,33.1,5540
+union,Women,20,1985,share early,57.5,55.5,60.1,5540
+union,Women,20,1985,first sex before 18,44.5,41.9,47.4,3382
+union,Women,20,1985,later or never,13.2,10.9,16.0,2158
+union,Women,20,1990,all,28.5,26.2,30.8,3268
+union,Women,20,1990,share early,57.8,55.3,60.5,3268
+union,Women,20,1990,first sex before 18,42.1,38.2,45.5,2016
+union,Women,20,1990,later or never,9.9,8.0,12.1,1252
+union,Women,20,1995,all,22.7,18.3,27.7,764
+union,Women,20,1995,share early,54.1,49.4,59.0,764
+union,Women,20,1995,first sex before 18,34.5,27.0,42.2,412
+union,Women,20,1995,later or never,8.8,5.6,13.6,352
+union,Women,22,1965,all,48.4,46.1,50.9,3989
+union,Women,22,1965,share early,55.9,53.6,58.7,3989
+union,Women,22,1965,first sex before 18,61.9,59.3,65.7,2173
+union,Women,22,1965,later or never,31.3,27.8,35.1,1816
+union,Women,22,1970,all,46.1,43.8,48.6,6118
+union,Women,22,1970,share early,57.9,55.9,60.3,6118
+union,Women,22,1970,first sex before 18,59.5,57.0,62.3,3491
+union,Women,22,1970,later or never,27.7,24.3,30.5,2627
+union,Women,22,1975,all,47.4,45.2,49.4,6656
+union,Women,22,1975,share early,59.3,57.4,61.4,6656
+union,Women,22,1975,first sex before 18,60.9,57.3,63.7,3932
+union,Women,22,1975,later or never,27.6,24.9,30.0,2724
+union,Women,22,1980,all,49.8,47.6,52.2,6403
+union,Women,22,1980,share early,58.3,55.6,60.7,6403
+union,Women,22,1980,first sex before 18,63.5,60.7,66.3,3829
+union,Women,22,1980,later or never,30.5,27.9,33.0,2574
+union,Women,22,1985,all,46.8,44.8,49.0,4715
+union,Women,22,1985,share early,57.7,55.5,60.4,4715
+union,Women,22,1985,first sex before 18,61.4,58.9,63.8,2897
+union,Women,22,1985,later or never,27.0,23.8,29.9,1818
+union,Women,22,1990,all,46.1,43.3,49.3,2501
+union,Women,22,1990,share early,57.0,54.4,60.3,2501
+union,Women,22,1990,first sex before 18,62.3,58.4,65.8,1533
+union,Women,22,1990,later or never,24.6,21.2,28.3,968
+union,Women,22,1995,all,40.2,34.2,48.4,303
+union,Women,22,1995,share early,51.3,42.0,59.4,303
+union,Women,22,1995,first sex before 18,54.1,41.9,67.6,159
+union,Women,22,1995,later or never,25.6,16.0,37.7,144
+union,Women,25,1965,all,69.5,67.2,71.5,3989
+union,Women,25,1965,share early,55.9,53.6,58.7,3989
+union,Women,25,1965,first sex before 18,79.0,76.6,81.5,2173
+union,Women,25,1965,later or never,57.5,53.8,60.9,1816
+union,Women,25,1970,all,67.9,65.7,70.4,6118
+union,Women,25,1970,share early,57.9,55.9,60.3,6118
+union,Women,25,1970,first sex before 18,78.8,76.9,80.8,3491
+union,Women,25,1970,later or never,52.9,49.6,56.7,2627
+union,Women,25,1975,all,69.9,67.9,72.0,6049
+union,Women,25,1975,share early,59.5,57.6,61.7,6049
+union,Women,25,1975,first sex before 18,79.8,77.6,81.7,3563
+union,Women,25,1975,later or never,55.3,51.6,58.5,2486
+union,Women,25,1980,all,70.6,68.4,72.9,5547
+union,Women,25,1980,share early,58.6,56.1,61.0,5547
+union,Women,25,1980,first sex before 18,79.2,76.5,82.1,3311
+union,Women,25,1980,later or never,58.2,55.1,61.1,2236
+union,Women,25,1985,all,68.2,66.1,70.9,3534
+union,Women,25,1985,share early,58.0,55.6,61.2,3534
+union,Women,25,1985,first sex before 18,79.8,76.8,82.6,2176
+union,Women,25,1985,later or never,52.3,49.0,55.9,1358
+union,Women,25,1990,all,64.7,60.6,68.5,1098
+union,Women,25,1990,share early,55.3,51.5,60.3,1098
+union,Women,25,1990,first sex before 18,78.0,72.8,82.4,663
+union,Women,25,1990,later or never,48.2,41.2,54.2,435
+status,Men,18-19,2002,living with a partner,4.1,2.3,5.8,488
+status,Men,18-19,2002,"partner, not living together",53.8,48.1,59.7,488
+status,Men,18-19,2002,no partner in the past year,42.1,36.1,48.2,488
+status,Men,18-19,2002,two or more partners in the past year,28.6,23.2,33.8,488
+status,Men,20-24,2002,living with a partner,28.8,25.0,32.9,938
+status,Men,20-24,2002,"partner, not living together",51.9,48.2,55.6,938
+status,Men,20-24,2002,no partner in the past year,19.3,15.9,22.6,938
+status,Men,20-24,2002,two or more partners in the past year,28.3,24.2,32.0,938
+status,Men,25-29,2002,living with a partner,63.0,58.3,68.2,708
+status,Men,25-29,2002,"partner, not living together",24.7,20.2,29.2,708
+status,Men,25-29,2002,no partner in the past year,12.3,8.5,15.0,708
+status,Men,25-29,2002,two or more partners in the past year,15.7,12.5,19.4,708
+status,Men,18-19,2006-2010,living with a partner,6.2,4.3,8.6,967
+status,Men,18-19,2006-2010,"partner, not living together",51.5,47.1,56.2,967
+status,Men,18-19,2006-2010,no partner in the past year,42.3,37.8,47.6,967
+status,Men,18-19,2006-2010,two or more partners in the past year,26.8,22.9,30.5,967
+status,Men,20-24,2006-2010,living with a partner,26.6,23.1,30.5,1733
+status,Men,20-24,2006-2010,"partner, not living together",49.5,43.1,54.5,1733
+status,Men,20-24,2006-2010,no partner in the past year,23.9,19.5,29.3,1733
+status,Men,20-24,2006-2010,two or more partners in the past year,26.2,21.8,30.4,1733
+status,Men,25-29,2006-2010,living with a partner,53.7,50.3,57.3,1807
+status,Men,25-29,2006-2010,"partner, not living together",34.9,32.1,37.7,1807
+status,Men,25-29,2006-2010,no partner in the past year,11.4,9.3,13.7,1807
+status,Men,25-29,2006-2010,two or more partners in the past year,18.3,15.6,20.8,1807
+status,Men,18-19,2011-2013,living with a partner,5.2,2.3,8.0,438
+status,Men,18-19,2011-2013,"partner, not living together",54.6,48.2,62.3,438
+status,Men,18-19,2011-2013,no partner in the past year,40.2,32.7,46.6,438
+status,Men,18-19,2011-2013,two or more partners in the past year,23.8,18.2,30.2,438
+status,Men,20-24,2011-2013,living with a partner,25.5,19.5,30.9,810
+status,Men,20-24,2011-2013,"partner, not living together",50.7,45.1,56.2,810
+status,Men,20-24,2011-2013,no partner in the past year,23.8,19.5,28.1,810
+status,Men,20-24,2011-2013,two or more partners in the past year,28.3,22.9,33.9,810
+status,Men,25-29,2011-2013,living with a partner,51.6,45.1,57.5,854
+status,Men,25-29,2011-2013,"partner, not living together",34.1,29.1,39.4,854
+status,Men,25-29,2011-2013,no partner in the past year,14.2,10.8,17.7,854
+status,Men,25-29,2011-2013,two or more partners in the past year,16.7,13.4,20.7,854
+status,Men,18-19,2013-2015,living with a partner,2.1,1.1,3.8,375
+status,Men,18-19,2013-2015,"partner, not living together",56.7,49.6,63.6,375
+status,Men,18-19,2013-2015,no partner in the past year,41.2,34.3,48.0,375
+status,Men,18-19,2013-2015,two or more partners in the past year,26.5,20.4,32.2,375
+status,Men,20-24,2013-2015,living with a partner,22.6,17.8,27.5,731
+status,Men,20-24,2013-2015,"partner, not living together",51.9,46.7,57.3,731
+status,Men,20-24,2013-2015,no partner in the past year,25.4,21.6,28.8,731
+status,Men,20-24,2013-2015,two or more partners in the past year,30.1,24.3,36.0,731
+status,Men,25-29,2013-2015,living with a partner,56.1,51.1,60.3,790
+status,Men,25-29,2013-2015,"partner, not living together",32.7,28.8,37.3,790
+status,Men,25-29,2013-2015,no partner in the past year,11.2,9.1,13.3,790
+status,Men,25-29,2013-2015,two or more partners in the past year,19.8,14.9,24.4,790
+status,Men,18-19,2015-2017,living with a partner,3.6,0.8,7.1,369
+status,Men,18-19,2015-2017,"partner, not living together",46.8,38.9,55.3,369
+status,Men,18-19,2015-2017,no partner in the past year,49.6,41.5,57.2,369
+status,Men,18-19,2015-2017,two or more partners in the past year,19.9,15.2,24.8,369
+status,Men,20-24,2015-2017,living with a partner,18.1,13.5,22.4,640
+status,Men,20-24,2015-2017,"partner, not living together",54.5,47.1,60.0,640
+status,Men,20-24,2015-2017,no partner in the past year,27.3,22.9,33.6,640
+status,Men,20-24,2015-2017,two or more partners in the past year,27.1,21.3,31.7,640
+status,Men,25-29,2015-2017,living with a partner,51.3,45.1,57.5,696
+status,Men,25-29,2015-2017,"partner, not living together",30.6,25.2,35.0,696
+status,Men,25-29,2015-2017,no partner in the past year,18.2,13.7,23.9,696
+status,Men,25-29,2015-2017,two or more partners in the past year,17.0,13.3,21.0,696
+status,Men,18-19,2017-2019,living with a partner,1.9,0.6,3.4,437
+status,Men,18-19,2017-2019,"partner, not living together",52.1,44.4,57.6,437
+status,Men,18-19,2017-2019,no partner in the past year,46.0,40.1,54.4,437
+status,Men,18-19,2017-2019,two or more partners in the past year,18.9,14.0,23.5,437
+status,Men,20-24,2017-2019,living with a partner,18.4,12.9,23.9,666
+status,Men,20-24,2017-2019,"partner, not living together",52.3,47.0,57.2,666
+status,Men,20-24,2017-2019,no partner in the past year,29.4,23.2,35.3,666
+status,Men,20-24,2017-2019,two or more partners in the past year,21.4,18.0,25.3,666
+status,Men,25-29,2017-2019,living with a partner,50.2,45.6,54.7,769
+status,Men,25-29,2017-2019,"partner, not living together",34.2,30.3,38.4,769
+status,Men,25-29,2017-2019,no partner in the past year,15.6,11.8,20.2,769
+status,Men,25-29,2017-2019,two or more partners in the past year,16.6,13.2,19.7,769
+status,Men,18-19,2022-2023,living with a partner,2.3,0.5,4.5,306
+status,Men,18-19,2022-2023,"partner, not living together",34.0,27.8,42.2,306
+status,Men,18-19,2022-2023,no partner in the past year,63.7,54.4,70.5,306
+status,Men,18-19,2022-2023,two or more partners in the past year,13.5,9.3,18.6,306
+status,Men,20-24,2022-2023,living with a partner,18.7,14.2,22.6,454
+status,Men,20-24,2022-2023,"partner, not living together",36.3,30.3,42.4,454
+status,Men,20-24,2022-2023,no partner in the past year,44.9,38.2,50.8,454
+status,Men,20-24,2022-2023,two or more partners in the past year,12.0,7.9,16.4,454
+status,Men,25-29,2022-2023,living with a partner,41.6,36.8,46.0,623
+status,Men,25-29,2022-2023,"partner, not living together",28.1,24.1,32.7,623
+status,Men,25-29,2022-2023,no partner in the past year,30.3,27.3,33.3,623
+status,Men,25-29,2022-2023,two or more partners in the past year,12.6,8.9,16.4,623
+status,Men,18-19,2022-2023 in person,living with a partner,3.8,0.6,8.3,88
+status,Men,18-19,2022-2023 in person,"partner, not living together",53.7,39.7,66.7,88
+status,Men,18-19,2022-2023 in person,no partner in the past year,42.4,28.9,56.3,88
+status,Men,18-19,2022-2023 in person,two or more partners in the past year,24.8,12.6,37.4,88
+status,Men,20-24,2022-2023 in person,living with a partner,17.1,10.2,23.8,144
+status,Men,20-24,2022-2023 in person,"partner, not living together",40.2,29.7,50.9,144
+status,Men,20-24,2022-2023 in person,no partner in the past year,42.7,32.9,51.9,144
+status,Men,20-24,2022-2023 in person,two or more partners in the past year,17.1,9.5,25.5,144
+status,Men,25-29,2022-2023 in person,living with a partner,38.7,29.9,46.3,174
+status,Men,25-29,2022-2023 in person,"partner, not living together",40.9,32.1,48.3,174
+status,Men,25-29,2022-2023 in person,no partner in the past year,20.4,14.6,28.4,174
+status,Men,25-29,2022-2023 in person,two or more partners in the past year,22.3,14.0,32.1,174
+status,Men,18-19,2022-2023 web,living with a partner,1.6,0.0,3.8,218
+status,Men,18-19,2022-2023 web,"partner, not living together",26.1,20.5,33.8,218
+status,Men,18-19,2022-2023 web,no partner in the past year,72.3,65.2,79.0,218
+status,Men,18-19,2022-2023 web,two or more partners in the past year,9.0,5.9,12.8,218
+status,Men,20-24,2022-2023 web,living with a partner,19.5,13.9,24.2,310
+status,Men,20-24,2022-2023 web,"partner, not living together",34.6,27.6,41.5,310
+status,Men,20-24,2022-2023 web,no partner in the past year,45.9,39.4,55.2,310
+status,Men,20-24,2022-2023 web,two or more partners in the past year,9.6,5.7,13.8,310
+status,Men,25-29,2022-2023 web,living with a partner,42.9,36.6,48.4,449
+status,Men,25-29,2022-2023 web,"partner, not living together",22.6,18.9,26.9,449
+status,Men,25-29,2022-2023 web,no partner in the past year,34.5,29.5,39.4,449
+status,Men,25-29,2022-2023 web,two or more partners in the past year,8.4,5.4,11.1,449
+status,Men,18-19,2024-2025,living with a partner,3.4,0.3,7.4,357
+status,Men,18-19,2024-2025,"partner, not living together",35.5,29.5,42.4,357
+status,Men,18-19,2024-2025,no partner in the past year,61.2,54.1,68.1,357
+status,Men,18-19,2024-2025,two or more partners in the past year,13.9,9.4,17.9,357
+status,Men,20-24,2024-2025,living with a partner,16.7,12.7,20.3,533
+status,Men,20-24,2024-2025,"partner, not living together",36.6,30.9,41.5,533
+status,Men,20-24,2024-2025,no partner in the past year,46.8,41.4,52.8,533
+status,Men,20-24,2024-2025,two or more partners in the past year,12.4,8.5,15.3,533
+status,Men,25-29,2024-2025,living with a partner,46.6,40.9,51.7,670
+status,Men,25-29,2024-2025,"partner, not living together",24.4,20.6,28.0,670
+status,Men,25-29,2024-2025,no partner in the past year,28.9,24.4,33.1,670
+status,Men,25-29,2024-2025,two or more partners in the past year,13.3,9.6,16.4,670
+status,Men,18-19,2024-2025 in person,living with a partner,0.0,0.0,0.0,103
+status,Men,18-19,2024-2025 in person,"partner, not living together",42.7,30.3,53.9,103
+status,Men,18-19,2024-2025 in person,no partner in the past year,57.3,46.1,69.7,103
+status,Men,18-19,2024-2025 in person,two or more partners in the past year,16.7,9.0,24.2,103
+status,Men,20-24,2024-2025 in person,living with a partner,20.8,12.4,30.6,147
+status,Men,20-24,2024-2025 in person,"partner, not living together",43.3,32.6,56.2,147
+status,Men,20-24,2024-2025 in person,no partner in the past year,35.8,27.4,45.5,147
+status,Men,20-24,2024-2025 in person,two or more partners in the past year,15.9,7.5,24.5,147
+status,Men,25-29,2024-2025 in person,living with a partner,42.4,30.5,51.2,179
+status,Men,25-29,2024-2025 in person,"partner, not living together",28.5,21.6,36.7,179
+status,Men,25-29,2024-2025 in person,no partner in the past year,29.1,21.4,38.7,179
+status,Men,25-29,2024-2025 in person,two or more partners in the past year,15.0,8.3,22.5,179
+status,Men,18-19,2024-2025 web,living with a partner,4.5,0.4,9.6,254
+status,Men,18-19,2024-2025 web,"partner, not living together",33.0,26.6,40.5,254
+status,Men,18-19,2024-2025 web,no partner in the past year,62.5,54.5,69.7,254
+status,Men,18-19,2024-2025 web,two or more partners in the past year,12.9,8.1,17.6,254
+status,Men,20-24,2024-2025 web,living with a partner,15.2,10.6,20.1,386
+status,Men,20-24,2024-2025 web,"partner, not living together",34.3,28.2,40.1,386
+status,Men,20-24,2024-2025 web,no partner in the past year,50.5,44.4,57.3,386
+status,Men,20-24,2024-2025 web,two or more partners in the past year,11.2,7.6,14.6,386
+status,Men,25-29,2024-2025 web,living with a partner,48.2,41.1,55.0,491
+status,Men,25-29,2024-2025 web,"partner, not living together",22.9,18.6,28.2,491
+status,Men,25-29,2024-2025 web,no partner in the past year,28.9,23.0,34.0,491
+status,Men,25-29,2024-2025 web,two or more partners in the past year,12.7,8.6,16.6,491
+union,Men,20,1965,all,15.8,13.7,17.9,3032
+union,Men,20,1965,share early,60.4,58.0,62.9,3032
+union,Men,20,1965,first sex before 18,22.0,19.2,25.1,1872
+union,Men,20,1965,later or never,6.4,4.7,8.3,1160
+union,Men,20,1970,all,15.8,14.3,17.3,4540
+union,Men,20,1970,share early,62.9,60.4,65.3,4540
+union,Men,20,1970,first sex before 18,22.0,19.9,24.3,2864
+union,Men,20,1970,later or never,5.4,3.7,7.3,1676
+union,Men,20,1975,all,17.6,16.0,19.1,4976
+union,Men,20,1975,share early,61.6,59.2,63.6,4976
+union,Men,20,1975,first sex before 18,24.3,22.1,26.6,3142
+union,Men,20,1975,later or never,6.9,5.4,9.0,1834
+union,Men,20,1980,all,18.5,16.8,20.6,5219
+union,Men,20,1980,share early,59.5,57.1,61.7,5219
+union,Men,20,1980,first sex before 18,26.6,24.0,29.1,3153
+union,Men,20,1980,later or never,6.7,5.0,8.6,2066
+union,Men,20,1985,all,16.9,15.3,18.8,4436
+union,Men,20,1985,share early,56.5,53.9,59.1,4436
+union,Men,20,1985,first sex before 18,25.8,23.2,28.2,2640
+union,Men,20,1985,later or never,5.3,4.2,6.8,1796
+union,Men,20,1990,all,17.4,15.1,19.4,2529
+union,Men,20,1990,share early,58.2,54.6,61.3,2529
+union,Men,20,1990,first sex before 18,26.0,23.0,29.2,1502
+union,Men,20,1990,later or never,5.4,3.7,7.5,1027
+union,Men,20,1995,all,12.7,8.9,16.9,714
+union,Men,20,1995,share early,50.9,44.9,58.5,714
+union,Men,20,1995,first sex before 18,20.4,15.0,27.0,390
+union,Men,20,1995,later or never,4.6,2.1,8.1,324
+union,Men,22,1965,all,32.1,29.2,34.5,3032
+union,Men,22,1965,share early,60.4,58.0,62.9,3032
+union,Men,22,1965,first sex before 18,41.0,37.1,44.2,1872
+union,Men,22,1965,later or never,18.5,15.2,22.0,1160
+union,Men,22,1970,all,30.0,28.0,32.1,4540
+union,Men,22,1970,share early,62.9,60.4,65.3,4540
+union,Men,22,1970,first sex before 18,39.0,36.3,41.3,2864
+union,Men,22,1970,later or never,14.9,12.7,17.2,1676
+union,Men,22,1975,all,34.5,32.2,36.7,4976
+union,Men,22,1975,share early,61.6,59.2,63.6,4976
+union,Men,22,1975,first sex before 18,44.8,42.0,47.9,3142
+union,Men,22,1975,later or never,18.2,15.7,20.9,1834
+union,Men,22,1980,all,34.4,32.2,36.5,4844
+union,Men,22,1980,share early,59.5,57.0,61.9,4844
+union,Men,22,1980,first sex before 18,45.7,42.2,48.7,2925
+union,Men,22,1980,later or never,17.8,14.9,20.4,1919
+union,Men,22,1985,all,32.3,29.6,34.9,3731
+union,Men,22,1985,share early,56.5,53.7,59.5,3731
+union,Men,22,1985,first sex before 18,44.4,41.1,47.3,2215
+union,Men,22,1985,later or never,16.4,14.2,19.1,1516
+union,Men,22,1990,all,29.9,26.3,33.4,1905
+union,Men,22,1990,share early,58.8,54.6,62.5,1905
+union,Men,22,1990,first sex before 18,40.0,35.3,44.4,1133
+union,Men,22,1990,later or never,15.4,11.4,18.9,772
+union,Men,22,1995,all,28.7,20.2,36.7,232
+union,Men,22,1995,share early,57.5,45.4,70.1,232
+union,Men,22,1995,first sex before 18,36.7,26.4,48.4,130
+union,Men,22,1995,later or never,17.8,8.7,29.1,102
+union,Men,25,1965,all,56.7,54.2,58.9,3032
+union,Men,25,1965,share early,60.4,58.0,62.9,3032
+union,Men,25,1965,first sex before 18,64.9,61.6,68.0,1872
+union,Men,25,1965,later or never,44.2,39.6,47.9,1160
+union,Men,25,1970,all,54.5,51.9,56.8,4540
+union,Men,25,1970,share early,62.9,60.4,65.3,4540
+union,Men,25,1970,first sex before 18,64.3,61.5,67.5,2864
+union,Men,25,1970,later or never,38.0,34.6,41.2,1676
+union,Men,25,1975,all,58.3,56.0,60.2,4559
+union,Men,25,1975,share early,61.6,59.0,63.6,4559
+union,Men,25,1975,first sex before 18,67.7,64.9,70.4,2882
+union,Men,25,1975,later or never,43.0,38.5,46.0,1677
+union,Men,25,1980,all,57.3,54.8,59.8,4203
+union,Men,25,1980,share early,60.0,57.7,62.5,4203
+union,Men,25,1980,first sex before 18,68.2,65.1,71.1,2553
+union,Men,25,1980,later or never,40.9,37.8,43.9,1650
+union,Men,25,1985,all,54.6,51.8,57.6,2770
+union,Men,25,1985,share early,55.8,52.8,58.5,2770
+union,Men,25,1985,first sex before 18,66.4,63.0,69.7,1627
+union,Men,25,1985,later or never,39.6,36.2,43.6,1143
+union,Men,25,1990,all,51.1,46.5,56.3,824
+union,Men,25,1990,share early,61.0,54.1,67.0,824
+union,Men,25,1990,first sex before 18,61.9,55.5,68.5,497
+union,Men,25,1990,later or never,34.2,26.1,41.8,327
