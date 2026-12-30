@@ -1,0 +1,20 @@
+id: statcan-45-10-0110
+type: dataset
+title: Time spent on social contacts by type of contact, table 45-10-0110-01
+publisher: Statistics Canada
+url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510011001
+oa: gold
+local:
+- data/time_use/adult_socialising/
+scripts:
+- analysis/time_use/scripts/fetch_adult_socialising.py
+countries:
+- CAN
+period:
+- 1986
+- 2022
+factors:
+- partnership-formation
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+notes: Share who saw a friend on the diary day by age, gender and whether living with a spouse or partner, with 95% intervals.
+accessed: '2026-12-30'

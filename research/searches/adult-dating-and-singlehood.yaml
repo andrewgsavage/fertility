@@ -1,0 +1,101 @@
+id: adult-dating-and-singlehood
+question: Share of adults aged 20-40 with no partner, or with a partner living elsewhere, and going on dates or
+  looking for a partner, by age and sex, about 2010 to latest, in the US, UK, Europe, Canada and Australia.
+status: partial
+answer: No partner at all, women 25-29 in Spain 33.4% (2018) to 39.0% (2025); Switzerland ages 25-34 2013 to 2023,
+  men 24.6 to 35.7%, women 16.5 to 24.5%. US women 20-29 37% (2012-14) to 47% (2021-24); men flat, and other US
+  changes since 2012-14 are within sampling error. Partners living elsewhere do not make up for the fall in living together.
+  No reliable trend in how often adults go on dates.
+factors:
+- partnership-formation
+measurables:
+- share-in-couple
+countries:
+- ESP
+- CHE
+- USA
+- NLD
+- DEUTNP
+- FIN
+- FRATNP
+- POL
+- CAN
+- GBR_NP
+pages: [docs/detail/no-partner.md]
+sources: [ine-encuesta-fecundidad, bfs-efg-relationship-status]
+attempts:
+- date: 2026-12-30
+  tried: Spain INE fertility survey 2018 and 2025, relationship situation by age, tables 30199, 83389 (women), 30350,
+    83542 (men)
+  url: https://www.ine.es/jaxi/files/tpx/csv_bdsc/83389.csv
+  outcome: found
+  why: Counts, so shares are calculated. Youngest male bands differ between rounds.
+- date: 2026-12-30
+  tried: Switzerland BFS Families and Generations Survey 2013, 2018 (asset 10467788), 2023 (asset 32646267), relationship
+    status
+  url: https://dam-api.bfs.admin.ch/hub/api/dam/assets/32646267/master
+  outcome: found
+  why: Ten-year bands by sex.
+- date: 2026-12-30
+  tried: US General Social Survey posslq and posslqy pooled 2000-2024 (file held)
+  outcome: partial
+  why: Two wordings, web interviews from 2021, intervals about 4 to 8 points.
+- date: 2026-12-30
+  tried: Netherlands CBS steady relationship, 2013-2025
+  url: https://www.cbs.nl/nl-nl/nieuws/2026/34/steeds-meer-mensen-zijn-single-of-hebben-een-latrelatie
+  outcome: partial
+  why: Yearly for all adults only; by age 2024 and 2024/25. Question changed in 2022 and 2024.
+  retry: Ask CBS for a table by age.
+- date: 2026-12-30
+  tried: Pew single adults 2019 and 2022 by age and sex
+  url: https://www.pewresearch.org/social-trends/2020/08/20/a-profile-of-single-americans/
+  outcome: partial
+  why: Two points either side of Covid; ages 18-29 single 41 to 47%.
+- date: 2026-12-30
+  tried: How Couples Meet and Stay Together 2017, 2020, 2022, met someone in the past year (file held)
+  outcome: unreliable
+  why: 40 to 135 unpartnered people per age group and wave.
+- date: 2026-12-30
+  tried: Germany FReDA 2024 (BiB policy brief); Finland Family Barometer 2024; INED Envie 2023; Poland CBOS 57/2025;
+    Survey Center on American Life 2023; YouGov UK July 2026
+  outcome: partial
+  why: One wave each.
+- date: 2026-12-30
+  tried: INED ERFI2 2024 sheet 24, couples living apart by age and sex
+  outcome: blocked
+  why: ined.fr is down after a cyberattack, expected back mid-January 2027.
+  retry: After mid-January 2027.
+- date: 2026-12-30
+  tried: Austrian GGS reports, phaidra.univie.ac.at o:2049715, o:2037762, o:2037765
+  outcome: blocked
+  why: Empty responses.
+  retry: Browser.
+- date: 2026-12-30
+  tried: Statistics Canada living apart together, 75-006-x
+  outcome: partial
+  why: Ages 20-34 19.6% (2001), 17.9% (2011); 2017 is 20% of people in couples at 25-34. Different bases.
+- date: 2026-12-30
+  tried: van den Berg and Verbakel 2021, singlehood by cohort (10.1016/j.alcr.2021.100449)
+  outcome: partial
+  why: Abstract only.
+- date: 2026-12-30
+  tried: Istat reports, NCFMR FP-26-07, older CBOS reports, Natsal-4 paper
+  outcome: lacks-it
+  why: No split between no partner and partner elsewhere by age and year. Natsal-4 by keyword search only.
+- date: 2026-12-30
+  tried: GGS I against II living apart by age; Understanding Society; NSFG partners not lived with; pairfam and
+    SOEP singlehood trends; OpenAlex
+  outcome: nothing-found
+  why: 'Wordings: living apart together, non-residential partnership, singlehood, unpartnered, union formation,
+    relationship initiation.'
+- date: 2026-12-30
+  tried: NLSY97 and Add Health, Sweden (särbo), Belgium, Dutch GGS
+  outcome: nothing-found
+  why: One query each, so not settled.
+next:
+- Spanish fertility survey microdata held, for narrow male ages and perhaps 1999.
+- Krämer et al. 2026 supplement, staying single at 16-29 (10.1037/pspp0000595).
+- INJUVE, British Social Attitudes, Denmark, Pew after 2022.
+notes: Extracts are in data/SURVEYS/socialising-dating-2026-12/ (shared data folder, not in git). Gathered by subagents;
+  the Spanish and Swiss 2023 figures were checked against the source and the US calculation rerun. The agent said
+  the US rose at 25-34; that is within sampling error since 2012-14.

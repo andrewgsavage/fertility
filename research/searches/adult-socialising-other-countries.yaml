@@ -1,0 +1,100 @@
+id: adult-socialising-other-countries
+question: Seeing friends, social time and dating of adults aged 20-40 by age and sex, about 2010 to latest, in Australia,
+  New Zealand, Canada, Latin America, India, Turkey, Israel, Iran and South Africa.
+status: partial
+answer: 'Canada, saw a friend that day, ages 25-34: 30.9% (2010), 26.3% (2015), 16.9% (2022); without a partner
+  at home 44.1, 35.8, 20.6. New Zealand, face to face with friends weekly, 25-34: 73.6% (2018), 62.7% (2023). Colombia
+  and Mexico fell too but count family. Chile, no partner, men 25-29: 35% (2012), 38% (2018), 51% (2025), with steady
+  dating flat near 20%.'
+factors:
+- partnership-formation
+- smartphones
+countries:
+- CAN
+- NZL_NP
+- AUS
+- CHL
+- COL
+- MEX
+- IND
+- TUR
+- ISR
+- IRN
+- ZAF
+pages: [docs/detail/in-person-socialising.md, docs/detail/no-partner.md]
+sources: [statcan-45-10-0110, statsnz-wellbeing-friends, injuv-encuesta-juventud]
+attempts:
+- date: 2026-12-30
+  tried: Statistics Canada 45-10-0110-01, time with friends by age, sex and partnership, 1986-2022
+  url: https://www150.statcan.gc.ca/n1/tbl/csv/45100110-eng.zip
+  outcome: found
+  why: 2022 fieldwork July 2022 to July 2023, wide intervals. Filter GEO to Canada.
+- date: 2026-12-30
+  tried: Stats NZ Wellbeing statistics (General Social Survey) 2018, 2021, 2023, table 3; 2016 from Figure.NZ
+  url: https://www.stats.govt.nz/information-releases/wellbeing-statistics-2023/
+  outcome: found
+  why: 2021 fieldwork short, wide errors. Not checked that the 2016 question matches.
+- date: 2026-12-30
+  tried: Chile INJUV youth survey microdata 2012-2025, current partner situation, ages 15-29 (file held)
+  outcome: found
+  why: Alone became Alone/without partner in 2022, the round with the largest rise. 2012 and 2015 list no married
+    category.
+- date: 2026-12-30
+  tried: Colombia DANE ENUT annex, table 18A-C, social life by age and sex, 2016-17, 2020-21, 2024-25
+  url: https://www.dane.gov.co/files/operaciones/ENUT/anex-ENUT-2024-2025-2.xlsx
+  outcome: partial
+  why: Includes talking with household members; 2020-21 is Covid; comparability note not read.
+- date: 2026-12-30
+  tried: Mexico INEGI ENUT, family and social time by age and sex, 2014, 2019, 2024
+  url: https://www.inegi.org.mx/contenidos/programas/enut/2024/tabulados/enut_2024_tabulados_y_precisiones_xlsx.zip
+  outcome: partial
+  why: Includes family. Women 20-29 taking part 84, 84, 77%.
+- date: 2026-12-30
+  tried: Australia HILDA 2025 report, chapter 10 (file held)
+  outcome: partial
+  why: By age and year only for agreeing one has many friends; contact by age is 2023 only.
+- date: 2026-12-30
+  tried: Melbourne Institute 2021 HILDA report; AIFS living apart together; AIHW social isolation page
+  outcome: blocked
+  why: HTTP 403 or bot check.
+  retry: Open by hand; AIHW is said to chart HILDA by age to 2024.
+- date: 2026-12-30
+  tried: ABS General Social Survey and time use 2020-21
+  outcome: blocked
+  why: Whole site offline until 4 January 2027.
+  retry: After 4 January 2027.
+- date: 2026-12-30
+  tried: India Time Use Survey 2019 and 2024
+  outcome: partial
+  why: Ages 15-29 only; category includes religious practice.
+- date: 2026-12-30
+  tried: TurkStat time use 2006, 2014-15, 2025 by age and sex
+  url: https://veriportali.tuik.gov.tr/tr/press/62065
+  outcome: partial
+  why: Tables exist for all three, only the 2025 press figures were read; downloads refuse scripts.
+  retry: Download by hand (press 62065, 18627, 528).
+- date: 2026-12-30
+  tried: Israel CBS Social Survey 2021 and 2024, table 9
+  outcome: partial
+  why: Combines meeting and phoning; one band 20-44.
+- date: 2026-12-30
+  tried: Peru ENUT 2024; Iran amar.org.ir; South Africa time use 2000 and 2010; NZ Social Report
+  outcome: blocked
+  why: Timed out or did not resolve. South Africa ends in 2010.
+  retry: Browser.
+- date: 2026-12-30
+  tried: Mexico youth survey, Uruguay, Argentina and Brazil time use; World Values Survey time with friends by age
+  outcome: nothing-found
+  why: One search each, so not settled.
+- date: 2026-12-30
+  tried: World Happiness Report 2025; Gallup and Meta 2022
+  outcome: partial
+  why: Support or a single wave, not a trend in meeting friends.
+next:
+- ISSP Social Networks 2001 and 2017 (login).
+- NZ General Social Survey 2008-2014 by age.
+- HILDA reports before 2025.
+- INEGI ENBIARE; Turkish life satisfaction survey.
+notes: Extracts are in data/SURVEYS/socialising-dating-2026-12/ (shared data folder, not in git). Gathered by subagents;
+  Canada was recomputed from the source file and the Chile 2018-2025 shares rerun; New Zealand 2018 and 2023 were checked in the published tables; the rest were
+  not rechecked.
