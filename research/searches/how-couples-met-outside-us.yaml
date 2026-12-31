@@ -53,6 +53,12 @@ sources:
 - arosio-2022-internet-meeting-place
 - sg-marriage-parenthood-survey-2021
 - som-2025-dejting-i-sverige
+- yougov-2020-spain-how-couples-met
+- cbos-2025-zycie-uczuciowe-mlodych
+- liu-mu-2022-mate-selection-china
+- cbs-israel-social-survey-2020-online
+- vrt-2016-partner-online
+- core-2020-dating-ireland
 - lampard-2020-meeting-online-offline
 - cbs-2014-met-partner-internet
 - taya-2016-family-structure-survey
@@ -262,12 +268,74 @@ attempts:
   outcome: nothing-found
   why: 'One search each except Poland, so not settled. Only polls for wedding sites or by pollsters came up for Spain, Czechia
     and Ireland. China has a 2014 survey of 10 cities, introductions the main way, with no table found.'
+- date: 2026-12-31
+  tried: 'Belgium, Who Forms a Couple with Whom?, chapter 13 of Well-being in Belgium 2020'
+  url: https://doi.org/10.1007/978-3-030-58509-9_13
+  outcome: blocked
+  retry: The user opens it through a library.
+  why: 'Paywalled. The abstract says it covers how partners first met. UCLouvain has no file and a search for the Dutch edition (MEQIN) found no figures.'
+- date: 2026-12-31
+  tried: 'Belgium, VRT 2016 survey of Flanders'
+  url: https://www.vrt.be/vrtnws/nl/2016/06/07/we_vinden_onze_partnersteedsvakeronline-1-2665493/
+  outcome: partial
+  why: 'One survey, main answers only.'
+- date: 2026-12-31
+  tried: 'Spain, YouGov 2020, how people met their partner by decade'
+  url: https://yougov.com/es-es/articulos/27902-el-30-de-los-espanoles-conoce-su-pareja-online
+  outcome: found
+  why: 'Seven ways of meeting, 1960s to 2010-20, as a chart. Online panel. INE, CIS, Funcas and the sociology journals had nothing (three searches).'
+- date: 2026-12-31
+  tried: 'Poland, CBOS 57/2025, table 11'
+  url: https://www.cbos.pl/SPISKOM.POL/2025/K_057_25.PDF
+  outcome: found
+  why: 'All ways of meeting by age in 2024. No year met.'
+- date: 2026-12-31
+  tried: 'China, Liu and Mu 2022, from CFPS 2010-2014'
+  url: https://doi.org/10.1111/fare.12718
+  outcome: partial
+  why: 'Arranged, introduced or self-met by marriage year. Online is 0.37% of all marriages, with no trend.'
+- date: 2026-12-31
+  tried: 'China, marital satisfaction by way of meeting, CFPS 2010-2020; Women''s Federation survey of ten cities 2015; Shanghai survey'
+  outcome: unreliable
+  why: 'The first gives no shares. The ten-city survey was run with a dating company. The Shanghai one has no date or sampling details.'
+- date: 2026-12-31
+  tried: 'Israel, Central Bureau of Statistics, Social Survey 2020'
+  outcome: partial
+  why: 'Met a partner online, 9% at 20 and over and 14% at 20-44. No other ways of meeting. The isoc.org.il summary shows a bot check. Bezeq (2014) is a telecom company poll.'
+- date: 2026-12-31
+  tried: 'Ireland, Core Research 2020'
+  url: https://www.onecore.ie/intel/intel/research/dating-relationships-2020
+  outcome: partial
+  why: 'One survey, four answers, sampling not described. Others are a drinks industry poll and a wedding site poll.'
+- date: 2026-12-31
+  tried: 'Czechia, Masaryk University, online dating sheet from the Generations and Gender Survey'
+  url: https://ggp-cz.fss.muni.cz/media/3737675/online_seznamovani.pdf
+  outcome: partial
+  why: '12% met online, by age. Same survey as the 11-country chart, no other ways of meeting.'
+- date: 2026-12-31
+  tried: 'Hungary, two more searches in Hungarian'
+  outcome: nothing-found
+  why: 'Wordings: hol ismerték meg egymást a párok (KSH, Életünk fordulópontjai, Kopp Mária Intézet); reprezentatív felmérés, jelenlegi partner, online társkereső (Medián, Závecz, Publicus, GGS). Mostly US figures. A 2011 Demográfia article samples users of a dating site.'
+- date: 2026-12-31
+  tried: 'New Zealand, two more searches'
+  outcome: nothing-found
+  why: 'Wordings: how couples met by year relationship began (NZAVS, Growing Up in New Zealand, Stats NZ); where did you meet your partner (Horizon, Colmar Brunton, Ipsos, UMR). Only a Durex poll. A dating blog credits figures to the 2021 General Social Survey, not confirmed.'
+- date: 2026-12-31
+  tried: 'Vietnam, three more searches, one in Vietnamese'
+  url: https://ifgs.vass.gov.vn/Uploads/files/TapChi/2019/2019-eng/2019-eng-no%202/Bai%203%20Nguyen%20Ha%20Dong%2030-45.pdf
+  outcome: blocked
+  retry: The PDF address later.
+  why: 'Nguyen Ha Dong 2019 has direct meeting or introduction by marriage year in the rural north, before 1986 and in 2018. The PDF did not load in curl or Chrome. No national figures on online meeting.'
+- date: 2026-12-31
+  tried: 'Philippines (SWS), Malaysia (LPPKN), Indonesia (IFLS, BPS, Populix, Jakpat), Thailand (Mahidol, NIDA Poll), more searches in English, Malay, Indonesian and Thai, and one on regional marriage surveys'
+  outcome: nothing-found
+  why: 'Two or more searches for each country in all. Only use of dating apps, or polls of app users.'
 next:
 - INED's English focus page has ways of meeting for the Netherlands and Denmark as well as France.
 - INED fiche 22 for France, all ways of meeting, once ined.fr is back in mid-January 2027.
-- Belgium, the chapter on how partners met in Well-being in Belgium 2020 (10.1007/978-3-030-58509-9_13).
+- Belgium, chapter 13 of Well-being in Belgium 2020 (10.1007/978-3-030-58509-9_13), if the user has library access.
 answer: 'All ways of meeting by period: Switzerland 1995-2023, Finland by decade, Japan by survey 1992-2025, UK 1990-2012
-  (and a poll to 2017-21), Netherlands 1998-2013, Turkey by marriage to 2007-16. Italy, marriages of 2000-09 and 2010-16. Singapore, daters in 2012,
-  2016 and 2021. South Korea (2.5% online) and Sweden in 2024 by age only. Online dating only,
+  (and a poll to 2017-21), Netherlands 1998-2013, Turkey by marriage to 2007-16, Spain by decade to 2010-20 (online panel). Italy, marriages of 2000-09 and 2010-16. Singapore, daters in 2012,
+  2016 and 2021. South Korea (2.5% online) , Poland and Sweden in 2024 by age only. Online dating only,
   1990-94 to 2020-23: 11 European countries. Six world regions, 2000-09 to 2020-23, from online panels. All are charted on the page with the US. Online rose in every country; it
   replaced mostly bars in Finland, Switzerland and the UK, and friends and family in Japan. All cover couples that formed.'

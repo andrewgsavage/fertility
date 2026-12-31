@@ -11,6 +11,8 @@ data/SURVEYS/how-couples-met/ and data/SURVEYS/socialising-dating-2026-12/):
   natsal3     Lampard 2020, table 1; online is internet dating plus other online, arranged includes agencies and adverts
   cbs         Statistics Netherlands 2014, measured from the chart's pixels (within 0.5 points); friends or family
               is relatives plus friends, acquaintances and neighbours, bar or nightlife is going out, holidays and recreation
+  yougov      YouGov Spain 2020, measured from the chart's pixels (within 0.3 points); friends or family and work or
+              study are each the sum of two lines
   taya        Turkish Family Structure Survey 2016, table 3.13; friends or family is family, relatives and friends,
               online is "internet and other"
   istat       Arosio 2022, table 1; friends or family is friends' party plus friends' and relatives' house
@@ -53,8 +55,8 @@ REGIONS = {
     "South and Central Asia": "Bangladesh India Kazakhstan Pakistan Sri_Lanka",
     "Africa and Turkey": "Algeria Egypt Ethiopia Ghana Kenya Morocco Nigeria South_Africa Turkey Uganda"}
 REGION_PERIODS = [(2000, 2009), (2010, 2014), (2015, 2019), (2020, 2023)]
-PANELS = ["United States", "United Kingdom", "Switzerland", "Finland", "Netherlands", "Italy", "Turkey", "Japan",
-          "Singapore"]
+PANELS = ["United States", "United Kingdom", "Switzerland", "Finland", "Netherlands", "Spain", "Italy", "Turkey",
+          "Japan", "Singapore"]
 
 
 def united_states():
@@ -78,7 +80,7 @@ def period(r):
 
 def ways(d):
     d = d[~d.source.isin(["ggs", "oii", "marriagefoundation"])]
-    fig = make_subplots(rows=3, cols=3, subplot_titles=PANELS, horizontal_spacing=0.07, vertical_spacing=0.1)
+    fig = make_subplots(rows=4, cols=3, subplot_titles=PANELS, horizontal_spacing=0.07, vertical_spacing=0.07)
     seen = set()
     for i, c in enumerate(PANELS):
         for way, color in WAYS.items():
@@ -95,8 +97,8 @@ def ways(d):
     fig.update_yaxes(ticksuffix="%")
     fig.update_yaxes(title_text="% of couples", col=1)
     fig.update_layout(template="plotly_white", title="How couples met, by when they met,<br>moved in together or married", hovermode="closest",
-                      legend=dict(orientation="h", x=0, y=-0.05, yanchor="top"), margin=dict(l=60, r=20, t=100, b=60))
-    y_limits_switch(fig, y=1.07)
+                      legend=dict(orientation="h", x=0, y=-0.04, yanchor="top"), margin=dict(l=60, r=20, t=100, b=60))
+    y_limits_switch(fig, y=1.05)
     return fig
 
 
