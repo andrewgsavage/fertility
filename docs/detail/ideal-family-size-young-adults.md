@@ -650,7 +650,11 @@ Pregnant women and those with only a partner's children weren't asked in 2018 an
 
 ### Italy
 
-Italian women in their late teens and early twenties have also become less sure that they will have children. The share of those aged 18–24 who intend none, either in the next three years or later, more than doubled between 2003 and 2024, to about a fifth. All of the rise is among those who say "probably not", as the share who are certain didn't increase. Men of the same age hardly changed, although the share rose for both sexes at 25–34. There are only two surveys, two decades apart, so it is not clear how much of the change is since 2010.
+Italian women in their late teens and early twenties have also become less sure that they will have children. The share of those aged 18–24 who intend none, either in the next three years or later, was 7–8% in 2003 and 2016, but had reached about a fifth by 2024. All of the rise is among those who say "probably not", as the share who are certain hardly changed. Men of the same age changed less.
+
+At 25–34 the share intending none, or no more, also rose mostly after 2016, for both sexes. This suggests most of the change among young adults is recent. However, the 2024 survey was the first of the three that could be answered online, which may account for part of the rise.
+
+Most Italian teenagers still want children. In 2023 over 70% of those aged 14–19 said they would like to have them. Girls were more likely than boys to say they wouldn't, at about one in ten, and the rest were undecided.
 
 ::::{tab-set}
 
@@ -663,19 +667,40 @@ Italian women in their late teens and early twenties have also become less sure 
 :::{tab-item} Data
 **% who intend no children, or no more, now or later**
 
-| Sex and answer | 18–24, 2003 | 18–24, 2024 | 25–34, 2003 | 25–34, 2024 | 35–44, 2003 | 35–44, 2024 |
-|---|--:|--:|--:|--:|--:|--:|
-| Women, probably or certainly | 8.3 | 19.4 | 23.3 | 32.3 | 74.7 | 75.3 |
-| Women, probably | 2.8 | 15.3 | 10.8 | 18.5 | 20.8 | 24.5 |
-| Women, certainly | 5.5 | 4.2 | 12.5 | 13.8 | 53.9 | 50.8 |
-| Men, probably or certainly | 10.5 | 11.4 | 15.0 | 24.0 | 59.0 | 57.8 |
-| Men, probably | 3.8 | 5.0 | 6.7 | 16.1 | 21.4 | 24.0 |
-| Men, certainly | 6.7 | 6.4 | 8.3 | 7.9 | 37.6 | 33.8 |
+| Sex and answer | 18–24, 2003 | 2016 | 2024 | 25–34, 2003 | 2016 | 2024 | 35–44, 2003 | 2016 | 2024 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Women, probably or certainly | 8.3 | 7.4 | 19.4 | 23.3 | 26.1 | 32.3 | 74.7 | 73.0 | 75.3 |
+| Women, probably | 2.8 | 4.4 | 15.3 | 10.8 | 11.6 | 18.5 | 20.8 | 20.0 | 24.5 |
+| Women, certainly | 5.5 | 3.1 | 4.2 | 12.5 | 14.5 | 13.8 | 53.9 | 52.9 | 50.8 |
+| Men, probably or certainly | 10.5 | 8.0 | 11.4 | 15.0 | 17.2 | 24.0 | 59.0 | 56.9 | 57.8 |
+| Men, probably | 3.8 | 4.4 | 5.0 | 6.7 | 8.4 | 16.1 | 21.4 | 23.7 | 24.0 |
+| Men, certainly | 6.7 | 3.6 | 6.4 | 8.3 | 8.8 | 7.9 | 37.6 | 33.1 | 33.8 |
+
+**Childless people who intend to have no children, 2016 (%)**
+
+| Age | Women, probably or certainly | Women, certainly | Men, probably or certainly | Men, certainly |
+|---|--:|--:|--:|--:|
+| 20–24 | 6.1 | 2.7 | 9.3 | 4.0 |
+| 25–29 | 9.7 | 5.5 | 9.7 | 4.4 |
+| 30–34 | 11.1 | 6.2 | 15.9 | 6.6 |
+| 35–39 | 27.1 | 12.5 | 27.2 | 13.3 |
+| 40–44 | 59.8 | 35.3 | 48.9 | 22.3 |
+
+**Teenagers: would like to have children when grown up, 2023 (%)**
+
+| Group | Yes | No | Never thought about it or don't know |
+|---|--:|--:|--:|
+| Girls 11–13 | 62.3 | 10.0 | 27.6 |
+| Girls 14–19 | 72.0 | 10.4 | 17.6 |
+| Boys 11–13 | 64.3 | 6.9 | 28.8 |
+| Boys 14–19 | 72.6 | 7.3 | 19.9 |
 :::
 
 :::{tab-item} Notes
 ```{note}
-Istat, [Intenzioni di fecondità](https://www.istat.it/comunicato-stampa/intenzioni-di-fecondita/), Famiglie e soggetti sociali survey, 2003 and 2024, tables 1.2 and 2.2. Shares are calculated from the published counts: people who don't intend a child within three years and probably or certainly don't intend one later, over everyone in the age group, including those who didn't answer. "Probably" and "certainly" refer to the answer about later. Parents are included, so at 25 and over many are people who don't intend another child. These are intentions, not wishes. The 2024 round was answered online or, failing that, in a face-to-face interview. There was a round in 2016, but the published tables don't give this measure for it. No margins of error are published in these tables.
+Istat, [Intenzioni di fecondità](https://www.istat.it/comunicato-stampa/intenzioni-di-fecondita/), Famiglie e soggetti sociali survey, 2003 and 2024, tables 1.2 and 2.2. Shares are calculated from the published counts: people who don't intend a child within three years and probably or certainly don't intend one later, over everyone in the age group, including those who didn't answer. "Probably" and "certainly" refer to the answer about later. Parents are included, so at 25 and over many are people who don't intend another child. These are intentions, not wishes. The 2024 round was answered online or, failing that, in a face-to-face interview. No margins of error are published in these tables. The published tables don't give this measure for 2016, so it is calculated on the same base from Istat's [public-use file](https://www.istat.it/dati/microdati/ad-uso-pubblico/) of Famiglie, soggetti sociali e ciclo di vita (24,753 people, [CC BY 4.0](https://www.istat.it/note-legali/)). Public-use files are cut down from the full survey, so figures can differ slightly from published ones, and Istat isn't responsible for this analysis. For 2016 the 95% margin is about ±2 points at 18–24 and ±3 at 25–34. The childless table leaves out people who didn't answer and those expecting a child, with 270–660 women and 340–730 men in each age group.
+
+Teenagers: public-use file of Istat's Bambini e ragazzi survey, 2023, answered online by 39,214 people aged 11–19 (36% of those invited responded). It asks about wishes, so the answers can't be compared with adults' intentions. The 2021 survey didn't ask.
 ```
 :::
 
@@ -783,6 +808,7 @@ The rise is also seen in middle-income countries. In Mexico the share of women w
 
 | Survey | 15–19 | 20–24 | 25–29 | 30–34 | 35–39 | 40–49 |
 |---|--:|--:|--:|--:|--:|--:|
+| 2006 | 7.2 | 6.4 | 8.8 | 16.7 | 30.9 | 45.1 |
 | 2009 | 4.9 | 6.0 | 7.7 | 12.9 | 23.5 | 35.7 |
 | 2014 | 6.8 | 7.4 | 8.4 | 15.6 | 23.5 | 37.1 |
 | 2018 | 10.1 | 11.7 | 13.9 | 20.0 | 30.2 | 41.0 |
@@ -791,7 +817,7 @@ The rise is also seen in middle-income countries. In Mexico the share of women w
 
 :::{tab-item} Notes
 ```{note}
-INEGI, [Encuesta Nacional de la Dinámica Demográfica](https://www.inegi.org.mx/programas/enadid/2023/) (ENADID) 2009, 2014, 2018 and 2023, open microdata, women who have had no live birth, weighted. Ideal number of children (item 6.12 in 2009, 7.10 later); answers that aren't a number are left out. At least 1,250 women per point. The survey also asks directly whether women want children, but the wording changed in 2023, so that item isn't used.
+INEGI, [Encuesta Nacional de la Dinámica Demográfica](https://www.inegi.org.mx/programas/enadid/2023/) (ENADID) 2009, 2014, 2018 and 2023, and [2006](https://uisp.insp.mx/resources/docs/encuestoteca/enadid/2006/bd/) from the National Institute of Public Health, open microdata, women who have had no live birth, weighted. Ideal number of children (item 7.6 in 2006, 6.12 in 2009, 7.10 later), reworded slightly between 2009 and 2014; answers that aren't a number are left out. At least 1,250 women per point, but about 490–5,900 in 2006, a smaller survey. The survey also asks directly whether women want children, but the wording changed in 2023, so that item is shown to 2018 only, on [Family Ideals](../background/family-ideals.md#wanting-no-children).
 ```
 :::
 

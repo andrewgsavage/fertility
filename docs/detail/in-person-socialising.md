@@ -551,6 +551,12 @@ Some of this contact has moved online. South Koreans in their twenties spend 15 
 ```
 :::
 
+:::{tab-item} Italy, with or without a partner
+```{raw} html
+<iframe src="../_static/time_use/italy_friends_by_partner.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} OECD average by age
 ```{raw} html
 <iframe src="../_static/time_use/oecd_daily_friends.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
@@ -613,6 +619,15 @@ Some of this contact has moved online. South Koreans in their twenties spend 15 
 | Went to a disco in the last year | 25–34 | 52 | 51 | 46 | 44 | 42 | 10 | 39 | 43 |
 | Went to a disco in the last year | 35–44 | 26 | 25 | 23 | 22 | 21 | 4 | 21 | 23 |
 
+**Italy, ages 25–34, by whether they live with a partner (%)**
+
+| Series | At home | 2013 | 2015 | 2017 | 2019 | 2021 | 2023 | 2024 |
+|---|---|--:|--:|--:|--:|--:|--:|--:|
+| Every day | No partner | 26 | 30 | 20 | 18 | 11 | 14 | 13 |
+| Every day | Partner | 8 | 7 | 5 | 5 | 2 | 3 | 4 |
+| At least once a week | No partner | 89 | 88 | 84 | 83 | 68 | 79 | 79 |
+| At least once a week | Partner | 71 | 65 | 59 | 60 | 45 | 57 | 57 |
+
 **How often people meet friends, average of 21 European OECD countries (%)**
 
 | Age | Every day: 2006 | 2015 | 2022 | Every week: 2015 | 2022 | Never: 2015 | 2022 |
@@ -627,7 +642,7 @@ Some of this contact has moved online. South Koreans in their twenties spend 15 
 ```{note}
 EU Statistics on Income and Living Conditions: Eurostat [hlth_ds020](https://ec.europa.eu/eurostat/databrowser/view/hlth_ds020/default/table) (2006) and [ilc_scp09](https://ec.europa.eu/eurostat/databrowser/view/ilc_scp09/default/table) (2015, 2022), share getting together with friends every day in a usual year. The 2006 figures cover people without an activity limitation, which slightly raises them against later years. Averages quoted are unweighted, over the 25 countries with all three years. Albania and Turkey have no 2015 figure and are in the table only.
 
-Italy, every year: Istat, [Aspects of Daily Life](https://esploradati.istat.it/databrowser/) survey, meeting friends in spare time and going to discos and dance halls, 2001–2025, with no survey in 2004. At least once a week adds up every day, more than once a week and once a week. Levels are lower than in the European survey, which asks a different question.
+Italy, every year: Istat, [Aspects of Daily Life](https://esploradati.istat.it/databrowser/) survey, meeting friends in spare time and going to discos and dance halls, 2001–2025, with no survey in 2004. At least once a week adds up every day, more than once a week and once a week. Levels are lower than in the European survey, which asks a different question. By whether they live with a partner: [public-use files](https://www.istat.it/dati/microdati/ad-uso-pubblico/) of the same survey, 2013–2024 ([CC BY 4.0](https://www.istat.it/note-legali/)), 820–1,640 people with a partner and 1,300–3,100 without in each year, with 95% intervals. These files can differ slightly from published figures, and Istat isn't responsible for this analysis.
 
 Nineteen countries: [European Social Survey](https://www.europeansocialsurvey.org/), rounds 5 (2010) and 11 (2023), meeting friends, relatives or colleagues socially at least once a week, from the [Atlas of Social Attitudes](https://www.atlasofsocialattitudes.eu/). The average is unweighted, over the countries in rounds 5, 9 and 11.
 
@@ -641,7 +656,7 @@ OECD average: OECD, [Social Connections and Loneliness in OECD Countries](https:
 
 Daily meeting has fallen in almost every European country. The OECD calls the fall at 16–24 ["the steepest drop observed across all age groups"](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=140) (p. 138), but that is true only in percentage points. Relative to where each group started, older ages fell at least as much, so this is not only a change among the young.
 
-Italy has yearly figures, which show when this happened. The share of 25–34-year-olds who see friends every day has halved since 2010, and almost two-thirds of the fall came before Covid. Going to discos recovered after the pandemic, but daily meeting did not.
+Italy has yearly figures, which show when this happened. The share of 25–34-year-olds who see friends every day has halved since 2010, and almost two-thirds of the fall came before Covid. Going to discos recovered after the pandemic, but daily meeting did not. Since 2013 the share has roughly halved both among those living with a partner and among those without one. This suggests that changes in who has a partner don't explain the decline.
 
 People are meeting less often more than they are losing touch. At 25–34 the share of Italians who see friends at least weekly fell from 81% to 70%. Across 19 European countries, the share of 25–44-year-olds who meet people socially every week slipped only from 65% to 62%.
 

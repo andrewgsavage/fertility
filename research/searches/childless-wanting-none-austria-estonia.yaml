@@ -1,0 +1,171 @@
+id: childless-wanting-none-austria-estonia
+question: >-
+  Surveys beyond the Statistik Austria tables for 2012, 2016 and 2021 and the Estonian Women's Health and
+  Family and Fertility surveys that give the share of childless women (and men) in Austria and Estonia who
+  want, intend or see as ideal no children, by age (20-24, 25-29, 30-34), at two or more dates.
+status: partial
+answer: >-
+  Austria has two more series. The Geburtenbarometer workbook (Vienna Institute of Demography) takes the
+  Mikrozensus back to 1986: women with no child and wanting none, share of all women, 20-29 and 30-40 at
+  seven dates, and share of childless women 20-29 in 2012, 2016 and 2021. The Generations and Gender Survey
+  brochures give the lifetime intention for 2008/09, 2012/13 and 2022/23 at 20-29, and by five-year age in
+  2008/09 and 2022/23. In the survey the rise among women is small (7.7 to 9.5% of all women 20-29) and at
+  about half the Mikrozensus level. Estonia has no second series by age: a 1999 and 2008 survey gives
+  childless people aged 20-40 with no plans (2.7 to 5.1%), and a 2022-23 online survey gives 11% of women
+  20-24 with an ideal of none.
+factors: [ideal-family-size]
+measurables: [fertility-intentions, ideal-children]
+countries: [AUT, EST]
+pages: [docs/factors/ideal-family-size.md]
+attempts:
+  - date: 2026-12-30
+    tried: "Geburtenbarometer (Vienna Institute of Demography, March 2026), workbook sheets KINDERWUNSCH_p5, p7 and p8, and the Kinderwunsch PDF"
+    url: "https://www.birthbarometer.at/de/download/GEBURTENBAROMETER.xlsx"
+    outcome: found
+    why: "Mikrozensus. Women with no child who want none, % of all women, 1986, 1991, 1996, 2001, 2012, 2016, 2021: 20-29 5.8, 7.9, 7.6, 9.9, 12.3, 12.1, 18.2; 30-40 7.9, 8.2, 11.1, 9.4, 10.3, 12.2, 17.5. Sheet p7 gives 17.7 for women 20-29 in 2021, and men 17.1 (20-29) and 11.6 (30-40). Childless women 20-29 wanting none: 16.1 (2012), 15.5 (2016), 21.5 (2021); childless men 19.8 (2021). No five-year ages, sample sizes or standard errors. Same source as the 2012-2021 Statistik Austria tables, so a check on them, not an independent series."
+  - date: 2026-12-30
+    tried: "Riederer et al. 2024, Urban-rural differences in the desired number of children in Austria 1986-2021, doi 10.1007/s11614-024-00578-y"
+    url: "https://link.springer.com/content/pdf/10.1007/s11614-024-00578-y.pdf"
+    outcome: partial
+    why: "Opens now (503 earlier). Gives the Mikrozensus method: 'Do you desire to have (yet) a(nother) child at any point in your future life?'; 28,426 women 20-40, about 2,100 to 7,200 per round; 2006 left out for different wording; face to face at first, then telephone, recently mostly web; undecided women who give no number are counted as wanting no more. No share wanting none."
+  - date: 2026-12-30
+    tried: "GGP Austria brochure 'Families in Austria' 2023, chapter 27 (Sobotka and Zeman), figures 27.1 and 27.2, p. 34"
+    url: "https://www.ggp-austria.at/fileadmin/user_upload/ggp-austria/Broschueren/2023_ggp_brochure_GGPat_Families_in_Austria_2023_engl.pdf"
+    outcome: found
+    why: "Same brochure as the empty Phaidra o:2037762 and o:2037765. All people 20-29 who are childless and probably or definitely do not intend a child, 2008/09 and 2022/23: women 7.7 to 9.5% (definitely 2.7 to 4.9), men 8.2 to 16.3 (definitely 3.7 to 8.4). 2012/13 has no label; read off the chart about 6.4 for women and 8.5 for men. 2022/23 by age, women: 20-24 6 probably and 5 definitely not, 25-29 3 and 5, 30-34 5 and 5; unsure 14, 12, 7. Men: 6 and 7, 10 and 10, 8 and 5. Divided by the childless share (own calculation from rounded labels), childless women about 11, 12 and 24%. Chapter 23: childlessness as own ideal 6% at 18-29 among people without children in the household."
+  - date: 2026-12-30
+    tried: "GGP Austria brochure 'Familienentwicklung in Österreich' 2008/09, chapter 4 (Sobotka and Buber), figures 4.2 and 4.3, p. 11"
+    url: "https://www.ggp-austria.at/fileadmin/user_upload/ggp-austria/Broschueren/2008-2009_ggp-Broschuere_Familienentwicklung_2008-09.pdf"
+    outcome: found
+    why: "Childless people who want no child, probably or definitely, read off figure 4.3: women 18-24 about 10, 25-29 about 10, 30-34 about 16, 35-39 about 40; men about 11, 9, 16, 21. Definitely not about 3.5, 3.5 and 5 for women. Text: 8% of women and 11% of men under 25 (all) want none."
+  - date: 2026-12-30
+    tried: "GGP Austria brochure 2009-2013, article 15 (Beaujouan and Sobotka), figure 15.1, p. 18"
+    url: "https://www.ggp-i.org/wp-content/uploads/2017/10/ggp_brochure_austria_2013_english.pdf"
+    outcome: found
+    why: "2009, % of all: women 20-24 78 want a child, 5 'maybe', 3 voluntarily childless; 25-29 58, 4, 2; 30-34 28, 4, 1. The text counts 'maybe' with those wishing to remain childless (under one in ten). Figure 15.2 shows many who wanted none in 2009 had changed their mind by 2013, most often at 20-24."
+  - date: 2026-12-30
+    tried: "AUSSDA documentation for GGS Austria 2008/09 (doi 10.11587/WA7I96), 2012/13 (6ET27L) and 2022/23 (CDF7OR): questionnaires, codebook, women's table volume"
+    url: "https://doi.org/10.11587/CDF7OR"
+    outcome: found
+    why: "Documentation is open. Those not intending a child within 3 years are asked 'Möchten Sie dann überhaupt noch (weitere) Kinder?' (fer15). 2008/09 has four answers and no 'unsure'; 2022/23 adds 'unsure'. 2008/09 was face to face, ages 18-45; 2022/23 a new web sample, 18-59, 8,247 people. Women's table volume (file 10825_ta02), item 60, p. 25, personal ideal of none, own calculation from weighted counts of valid answers: 18-24 7.9%, 25-29 5.8, 30-34 5.7. Item 54 is not split by whether the woman has children."
+  - date: 2026-12-30
+    tried: "AUSSDA microdata for the three GGS Austria rounds"
+    url: "https://data.aussda.at/dataset.xhtml?persistentId=doi:10.11587/CDF7OR"
+    outcome: blocked
+    why: "Login, access request and scientific use licence. Not downloaded. SPSS files 4.2 MB (2022/23), 3.4 MB (2008/09), 3.8 MB (2012/13). Variables fer14, fer15, fer16a, fer16b in 2022/23."
+    retry: "The user requests access at AUSSDA, or uses the international GGS files at ggp-i.org."
+  - date: 2026-12-30
+    tried: "Phaidra o:2037762, o:2037765, o:2049715, o:2052115, o:2037893, o:2092581, o:1655488; utheses file 70971"
+    url: "https://services.phaidra.univie.ac.at/api/object/o:2037762/download"
+    outcome: blocked
+    why: "Phaidra answers 200 with an empty file to curl and WebFetch; utheses answers 401. o:2092581 appears to be ÖIF working paper 100 on graduates' wishes for children."
+    retry: "For the 2023 brochure use ggp-austria.at. A Wayback Machine copy of o:2037762 opened; try that for the others."
+  - date: 2026-12-30
+    tried: "ÖAW news item on the 2022/23 survey, December 2023"
+    url: "https://www.oeaw.ac.at/news/familienplanung-in-oesterreich-kinderwunsch-geht-stark-zurueck"
+    outcome: partial
+    why: "403 to scripts; archived copy read. Says the number of women 18-45 who want no child at all more than tripled from 2009 to 2023. No percentages, base or treatment of 'unsure', and figure 27.2 of the brochure shows a much smaller rise at 20-29, so don't quote it as a trend by age."
+  - date: 2026-12-30
+    tried: "Sobotka 2009, Sub-replacement fertility intentions in Austria, doi 10.1007/s10680-009-9183-0"
+    url: "https://link.springer.com/article/10.1007/s10680-009-9183-0"
+    outcome: blocked
+    why: "Springer page has only the abstract and notes; SSOAR shows a bot check. The notes say the 2006 round is not comparable with earlier ones, with 34% proxy answers at 20-25."
+    retry: "Open the SSOAR copy (document 20398) in a browser."
+  - date: 2026-12-30
+    tried: "Neuwirth et al. 2011, Der Kinderwunsch in Österreich, ÖIF Forschungsbericht 5"
+    url: "https://ssoar.info/ssoar/bitstream/document/35017/1/35017_1.pdf"
+    outcome: blocked
+    why: "SSOAR bot check, not passed. Uses the 2008/09 survey, already covered by the brochures."
+    retry: "Open in a browser."
+  - date: 2026-12-30
+    tried: "Beaujouan 2021, Late fertility intentions increase over time in Austria (PMC8782643)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8782643/"
+    outcome: lacks-it
+    why: "Mikrozensus 1986-2016 by birth cohort at 34-36 and 40-42. No share of childless women wanting none under 30."
+  - date: 2026-12-30
+    tried: "Vienna Institute of Demography KIWU brochure on wishes for children in Vienna"
+    url: "https://www.oeaw.ac.at/fileadmin/subsites/Institute/VID/PDF/Projects/KIWU_II/kiwu-broschuere-en.pdf"
+    outcome: lacks-it
+    why: "Mikrozensus 2016 linked to births, by region. No share wanting none by age."
+  - date: 2026-12-30
+    tried: "Parship and marketagent survey, Austria, March 2025 (news report)"
+    url: "https://www.vienna.at/warum-sich-immer-mehr-frauen-in-osterreich-gegen-kinder-entscheiden/9276791"
+    outcome: partial
+    why: "20% of women under 40 have no wish for children and 11% are unsure; all women, not childless. Commercial survey, one date, no narrower ages, original not read."
+  - date: 2026-12-30
+    tried: "Miettinen et al. 2014, Vaestoliitto working paper 5, Eurobarometer 2011, figures 18 and 20"
+    url: "https://www.vaestoliitto.fi/uploads/2020/12/749fb12d-working-paper_5_increasing-childlessness-in-europe_2014.pdf"
+    outcome: partial
+    why: "Ages 18-40 in one band, one date, read off charts. Intend no children, Austria: women about 10% of all and 15% of childless, men about 27% of childless. Estonia: women about 2.5% of all and 6.5% of childless. Own ideal of none: Austria women about 7, men 11; Estonia women about 0.5, men 2.5. Country samples are small."
+  - date: 2026-12-30
+    tried: "Miettinen and Szalma 2014 (Eurobarometer 2011) and the Estonian GGS 2020 article, Finnish Yearbook of Population Research"
+    url: "https://journal.fi/fypr/article/view/48419/14105"
+    outcome: blocked
+    why: "journal.fi shows a bot check, not passed. The second article is view/141918/92375."
+    retry: "Open in a browser."
+  - date: 2026-12-30
+    tried: "Oras and Unt 2008, Sündimust mõjutavad tegurid Eestis (factors in fertility in Estonia), tables 5 and 9"
+    url: "https://www.sm.ee/sites/default/files/content-editors/Ministeerium_kontaktid/Uuringu_ja_analuusid/Sotsiaalvaldkond/sundimust_mojutavad_tegurid_eestis_2008.pdf"
+    outcome: partial
+    why: "Childless people not planning children: 2.7% (1999), 5.1% (2008). Wanting none in all, everyone: 2.0 to 4.3%. Both sexes, ages 20-40 in one band (one passage describes the 1999 sample as 20-35). 801 people in October 2008, response 60.4%, of whom about 340 had no children. Before 2010."
+  - date: 2026-12-30
+    tried: "Pere Sihtkapital and Norstat survey of fertility intentions, winter 2022-23, in Servinski's commentary of 22 April 2023, p. 2"
+    url: "https://peresihtkapital.ee/app/uploads/2023/04/Mihkel-Servinksi-arvamus-20042023-nipernaadidena-istudes-me-rahvastikukadu-ei-peata.pdf"
+    outcome: partial
+    why: "1,500 women 20-44. Asked the ideal number in general and in their own family; 11% of women 20-24 wanted none. All women, one date, no other ages, mode not stated. The survey report itself was not found."
+    retry: "Ask Pere Sihtkapital for the report 'Sünnikavatsused ja seda mõjutavad tegurid'."
+  - date: 2026-12-30
+    tried: "Estonia Family and Fertility Survey open database, folder list and tables EPSU113, EPSU1501, EPSU1506"
+    url: "https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU"
+    outcome: partial
+    why: "Still no table of intended or ideal number from the 2024-25 wave, and none by number of children. EPSU113 gives respondents by number of children: women without children in 2021-22 were 635 of 689 at 18-24, 422 of 709 at 25-29, 310 of 901 at 30-34 (unweighted). Born plus intended of none is 8.3% of women born 1996-2002, so about 9% of childless ones (own estimate)."
+    retry: "Check folder 14Lastearv again for the 2024-25 wave."
+  - date: 2026-12-30
+    tried: "Estonia Family and Fertility Survey 2004, standard table books on DIGAR"
+    url: "https://www.digar.ee/arhiiv/en/books/118104"
+    outcome: blocked
+    why: "Only an online viewer (nlib-digar:389511 for 2004, 389510 and 389512 for the others). arhiiv/en/download with the book number returns unrelated old books, so the download numbers differ."
+    retry: "Open the viewer in a browser."
+  - date: 2026-12-30
+    tried: "Estonia Population Policy Acceptance study 2003, popest.ee A43 and A44 (Wayback Machine copies)"
+    url: "https://web.archive.org/web/20220108043527id_/https://www.popest.ee/file/A43.pdf"
+    outcome: partial
+    why: "popest.ee returns 404. The archived PDFs have the method and list tables B05 (intention to have children) and B06 (intended number), but not the tables themselves. One round, before 2010."
+  - date: 2026-12-30
+    tried: "Estonia: Klesment and Puur RU B62, Russian women in Estonia (CPoS 2018), and Demographic Research 55(25)"
+    url: "https://web.archive.org/web/20260310210335id_/https://www.popest.ee/file/RU_B62.pdf"
+    outcome: lacks-it
+    why: "Keyword search of the texts: education and births, gender views and the 2017 child allowance. No share intending none by age."
+  - date: 2026-12-30
+    tried: "Estonia Women's Health survey 2024 report and the authors' September 2025 slides"
+    url: "https://sisu.ut.ee/wp-content/uploads/sites/4/uurimus-1.pdf"
+    outcome: lacks-it
+    why: "Checked again: desired number (I2) is in the questionnaire but not tabulated. The 17.6% (20-29) and 19.7% (30-39) of childless women who do not wish for children at all are already logged in census-questions-on-wanting-children."
+  - date: 2026-12-30
+    tried: "University of Tartu theses on voluntary childlessness (dspace.ut.ee, three files)"
+    url: "https://dspace.ut.ee/bitstreams/38ec108f-e917-4aaf-a93a-3bcc9db15d1d/download"
+    outcome: blocked
+    why: "Connection failed twice."
+    retry: "Open in a browser."
+  - date: 2026-12-30
+    tried: "ERR interviews with Puur (August 2025) and Ainsaar on wanting no children"
+    url: "https://www.err.ee/1609778880/rahvastikuteadlane-inimesed-soovivad-vaiksemaid-peresid"
+    outcome: partial
+    why: "Puur: around 10% and growing; Ainsaar: about 5%. No ages, dates or survey named."
+  - date: 2026-12-30
+    tried: "Web searches, Austria: any round after 2021, other surveys and cross-national papers"
+    outcome: nothing-found
+    why: "Wordings: Kinderwunsch kinderlose Frauen keine Kinder; gewollte Kinderlosigkeit Anstieg; junge Frauen wollen keine Kinder Jugendstudie; Mikrozensus Kinderwunsch 1986 to 2006; voluntary childlessness with ISSP, European Values and Social Survey Austria; intention to remain childless GGS round 1 and 2. The barometer of March 2026 still ends in 2021; the GGP Austria site plans the next wave for 2027."
+  - date: 2026-12-30
+    tried: "Web searches, Estonia: childless people wanting none by age"
+    outcome: nothing-found
+    why: "Wordings: soovitud laste arv, ei soovi lapsi, lastetud naised; soovitud lastetus põlvkond; vabatahtlik lastetus noored küsitlus; Rahvastikubaromeeter 20-24; intended childlessness Estonia GGS; GGS 2004-05 intended number. Nothing by age at two dates."
+next:
+  - "GGS microdata for Estonia 2004-05 and 2021-22 from ggp-i.org (registration): childless women by five-year age, the only likely source of an Estonian trend by age."
+  - "GGS Austria microdata from AUSSDA, to treat 'unsure' the same way in all rounds and get 2012/13 by five-year age."
+  - "Mikrozensus microdata from Statistik Austria or AUSSDA, for five-year ages before 2012."
+notes: >-
+  Base matters: the barometer's main series and figure 27.2 divide by all women, the Statistik Austria figures
+  already on the page by childless women. 'Unsure' is a separate answer in the 2022/23 survey, but the
+  Mikrozensus analysis counts undecided women without a number as wanting no more, which may be part of the gap
+  in level. Related: census-questions-on-wanting-children, marriage-children-desire-europe.

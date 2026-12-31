@@ -112,58 +112,116 @@ Change in the number wanted and in births: Australia −12% and −15%, Austria 
 
 ## Wanting no children
 
-The clearest change is that more young women want no children at all. The share has risen in all twelve countries here with comparable surveys, and among women in their early twenties it has at least doubled in several of them. Most young women still want children.
+The clearest change is that more young women want no children at all. Among childless women the share has risen in all eight countries here at almost every age under 35, and in most of them it has at least doubled among those in their early twenties. The trend is similar in [other surveys](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children), which cover wider groups of women in Taiwan, Japan, France and Italy. Most young women still want children.
 
-This rise mostly came late in the decline. In the US, births had been falling for about a decade before the share of childless women in their early twenties who intend none began to rise. In Mexico and Peru most of the increase was after 2014. **Wanting no children therefore can't have started the decline in the US, but may explain part of its continuation since the mid-2010s.**
+This rise mostly came late in the decline. In the US, births had been falling for about a decade before the share of childless women in their early twenties who intend none began to rise. In Mexico and Peru most of the increase was after 2014. The size of the latest US rise is uncertain, because it came when the survey moved mostly online. In a smaller survey that has always been online, the share of childless women under 30 who want none was about a fifth in both 2018–19 and 2022–23, and about a quarter in 2024–25. **Wanting no children therefore can't have started the decline in the US, but may explain part of its continuation since the mid-2010s.**
 
 It matters most for how many women become mothers, which is where [most of the fall in births](fewer-or-smaller-families.md) has been. In Spain most of the rise in childlessness among women in their thirties between 2018 and 2025 was among those who neither want nor intend children, while the share who are childless and would like a child hardly changed. However, women who reach their thirties without a partner or child may come to say they didn't want one.
 
 ::::{tab-set}
 
-:::{tab-item} Chart
+:::{tab-item} Want or intend none
 ```{raw} html
-<iframe src="../_static/surveys/family_ideals_want_none.html" style="width: 100%; height: 960px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/surveys/family_ideals_want_none.html" style="width: 100%; height: 800px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Ideal is none
+```{raw} html
+<iframe src="../_static/surveys/family_ideals_ideal_none.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Data
-**Share who want or intend no children**
+**Childless women who want or intend no children, %**
 
-| Country | Women | Age | First survey | Latest survey | First (%) | Latest (%) |
-|---|---|---|--:|--:|--:|--:|
-| United States | childless women | 20–24 | 2011-2013 | 2024-2025 | 10.1 | 34.8 |
-| United States | childless women | 30–34 | 2011-2013 | 2024-2025 | 35.3 | 45.7 |
-| Mexico | childless women | 20–24 | 2009 | 2023 | 6.0 | 17.3 |
-| Mexico | childless women | 30–34 | 2009 | 2023 | 12.9 | 25.2 |
-| Peru | childless women | 20–24 | 2010 | 2025 | 2.0 | 10.6 |
-| Peru | childless women | 30–34 | 2010 | 2025 | 5.0 | 17.1 |
-| Bolivia | childless women | 20–24 | 2016 | 2023 | 16.0 | 29.9 |
-| Bolivia | childless women | 30–34 | 2016 | 2023 | 20.9 | 32.0 |
-| Ecuador | childless women | 20–24 | 2012 | 2018 | 2.8 | 15.7 |
-| Ecuador | childless women | 30–34 | 2012 | 2018 | 8.3 | 19.0 |
-| Spain | childless women | 18–24 | 2018 | 2025 | 18.5 | 19.8 |
-| Spain | childless women | 30–34 | 2018 | 2025 | 16.7 | 24.6 |
-| South Korea | childless married women | 20–24 | 2015 | 2020 | 25.4 | 34.1 |
-| South Korea | childless married women | 30–34 | 2015 | 2025 | 17.0 | 27.7 |
-| Taiwan | all women | 15–24 | 2019 | 2024 | 31.3 | 45.9 |
-| Taiwan | all women | 25–34 | 2019 | 2024 | 27.3 | 37.4 |
-| Austria | all women | 20–24 | 2012 | 2021 | 13.2 | 21.7 |
-| Austria | all women | 30–34 | 2012 | 2021 | 8.4 | 11.5 |
-| France | all women | 18–29 | 2005 | 2024 | 4.0 | 13.0 |
-| Italy | all women | 18–24 | 2003 | 2024 | 8.3 | 19.4 |
-| Japan | expect to marry | 18–34 | 2010 | 2021 | 5.3 | 13.1 |
+| Country | Survey | 20–24 | 25–29 | 30–34 |
+|---|---|--:|--:|--:|
+| Mexico | 2006 | 8.5 | 11.6 | 23.1 |
+| Mexico | 2009 | 10.1 | 11.9 | 20.1 |
+| Mexico | 2014 | 13.4 | 13.5 | 22.2 |
+| Mexico | 2018 | 18.7 | 20.7 | 27.0 |
+| Peru | 2009 | 3.6 | 4.5 | 9.4 |
+| Peru | 2010 | 3.6 | 4.7 | 9.3 |
+| Peru | 2011 | 4.0 | 6.0 | 6.3 |
+| Peru | 2012 | 4.6 | 6.1 | 8.3 |
+| Peru | 2013 | 5.3 | 5.8 | 6.5 |
+| Peru | 2014 | 5.7 | 6.4 | 3.8 |
+| Peru | 2015 | 5.8 | 4.6 | 9.0 |
+| Peru | 2016 | 5.7 | 7.8 | 11.0 |
+| Peru | 2017 | 9.3 | 8.7 | 18.2 |
+| Peru | 2018 | 7.8 | 10.7 | 11.1 |
+| Peru | 2019 | 9.4 | 15.4 | 11.6 |
+| Peru | 2022 | 15.8 | 11.5 | 19.1 |
+| Peru | 2023 | 18.7 | 18.3 | 19.6 |
+| Peru | 2024 | 15.7 | 19.1 | 20.7 |
+| Peru | 2025 | 15.9 | 22.0 | 25.8 |
+| Bolivia | 2016 | 11.4 | 15.2 | 15.1 |
+| Bolivia | 2023 | 23.0 | 19.7 | 25.1 |
+| Ecuador | 2012 | 2.8 | 4.0 | 8.3 |
+| Ecuador | 2018 | 15.7 | 14.8 | 19.0 |
+| Austria | 2012 | 15.0 | 19.5 | 20.6 |
+| Austria | 2016 | 14.9 | 15.6 | 18.1 |
+| Austria | 2021 | 23.6 | 16.1 | 26.2 |
+| Spain | 1999 | 9.7 | 9.2 | 15.7 |
+| Spain | 2018 | 18.5 | 14.1 | 16.7 |
+| Spain | 2025 | 19.8 | 17.9 | 24.6 |
+| United States | 2002 | 8.7 | 16.3 | 27.1 |
+| United States | 2006–2010 | 12.6 | 15.9 | 24.6 |
+| United States | 2011–2013 | 10.1 | 19.6 | 35.3 |
+| United States | 2013–2015 | 12.9 | 18.8 | 26.0 |
+| United States | 2015–2017 | 13.9 | 17.2 | 29.7 |
+| United States | 2017–2019 | 19.8 | 24.6 | 40.7 |
+| United States | 2022–2023 | 40.4 | 35.3 | 49.0 |
+| United States | 2024–2025 | 34.8 | 41.5 | 45.7 |
+| Canada | 2001 | 8.8 | 11.8 | 20.4 |
+| Canada | 2006 | 7.5 | 8.2 | 18.0 |
+| Canada | 2011 | 6.2 | 14.8 | 19.8 |
+| Canada | 2017 | 14.2 | 19.0 | – |
+
+**Childless women whose ideal is no children, %**
+
+| Country | Survey | 20–24 | 25–29 | 30–34 |
+|---|---|--:|--:|--:|
+| Mexico | 2006 | 6.4 | 8.8 | 16.7 |
+| Mexico | 2009 | 6.0 | 7.7 | 12.9 |
+| Mexico | 2014 | 7.4 | 8.4 | 15.6 |
+| Mexico | 2018 | 11.7 | 13.9 | 20.0 |
+| Mexico | 2023 | 17.3 | 20.0 | 25.2 |
+| Peru | 2009 | 2.0 | 2.0 | 5.3 |
+| Peru | 2010 | 2.0 | 1.6 | 5.0 |
+| Peru | 2011 | 2.0 | 3.3 | 2.5 |
+| Peru | 2012 | 2.1 | 2.0 | 4.2 |
+| Peru | 2013 | 2.5 | 2.4 | 4.8 |
+| Peru | 2014 | 3.0 | 3.3 | 2.2 |
+| Peru | 2015 | 3.2 | 2.3 | 2.9 |
+| Peru | 2016 | 3.1 | 4.7 | 8.6 |
+| Peru | 2017 | 6.5 | 4.7 | 10.1 |
+| Peru | 2018 | 4.7 | 8.0 | 6.2 |
+| Peru | 2019 | 5.9 | 9.0 | 8.5 |
+| Peru | 2021 | 7.9 | 8.3 | 6.8 |
+| Peru | 2022 | 8.1 | 5.6 | 12.8 |
+| Peru | 2023 | 10.2 | 11.3 | 10.4 |
+| Peru | 2024 | 9.2 | 7.2 | 5.9 |
+| Peru | 2025 | 10.6 | 14.4 | 17.1 |
+| Bolivia | 2016 | 16.0 | 16.3 | 20.9 |
+| Bolivia | 2023 | 29.9 | 23.1 | 32.0 |
 :::
 
 :::{tab-item} Notes
 ```{note}
-Questions and groups differ, so compare changes within a country and not levels between them. First survey is the one closest to 2010. Bars are 95% intervals, where standard errors are available.
+Women with no children. Questions differ, so compare changes within a country and not levels between them. Bars are 95% intervals, where standard errors are available. The youngest group in Spain is 18–24.
 
-- Women without children: United States, CDC [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/), do not intend to have children; mostly online with a new design from 2022, so the dashed line marks a break. Mexico, INEGI [ENADID](https://www.inegi.org.mx/programas/enadid/2023/), ideal is none. Peru, INEI [ENDES](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1038-Modulo1635.zip), ideal is none, without 2020. Bolivia, INE EDSA [2016](https://anda.ine.gob.bo/index.php/catalog/28) and [2023](https://anda.ine.gob.bo/index.php/catalog/119), ideal is none. Ecuador, INEC ENSANUT [2012](https://www.ecuadorencifras.gob.ec/encuesta-nacional-de-salud-salud-reproductiva-y-nutricion-ensanut-2012/) and [2018](https://www.ecuadorencifras.gob.ec/salud-salud-reproductiva-y-nutricion/), don't want any. Spain, INE [Encuesta de Fecundidad](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177006&menu=resultados&idp=1254735573002), neither want nor intend any.
-- South Korea: [census](https://mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=8), childless women who have ever married and plan none; the question was widened in 2025.
-- All women, mothers included: Taiwan, Ministry of Health and Welfare [2019](https://www.mohw.gov.tw/dl-70424-2b1fccec-cca9-4201-817a-f4cbee2f6078.html) and [2024](https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html), don't want children. Austria, Statistik Austria [Mikrozensus](https://www.statistik.at/en/statistics/population-and-society/population/further-population-statistics/childbearing-preferences), have no child and want none. France, INED [Erfi](https://shs.cairn.info/journal-population-societies-2025-7-8-page-1?lang=en), intend none in total, read from a chart to about a point. Italy, Istat [Intenzioni di fecondità](https://www.istat.it/comunicato-stampa/intenzioni-di-fecondita/), probably or certainly intend none, or no more.
-- Japan: IPSS [National Fertility Survey](https://www.ipss.go.jp/ps-doukou/j/doukou16/doukou16_gaiyo.asp), never-married women who expect to marry, which leaves out the growing group who don't.
+- Mexico, ENADID: [2006](https://uisp.insp.mx/resources/docs/encuestoteca/enadid/2006/bd/) from the National Institute of Public Health, later rounds from [INEGI](https://www.inegi.org.mx/programas/enadid/2023/). Women who aren't pregnant are asked if they would like to have children. The 2023 round asked if they intend to, so it is only in the ideal tab. The ideal question was reworded slightly between 2009 and 2014. In [1997](https://uisp.insp.mx/resources/docs/encuestoteca/enadid/1997/bd/) 5.8% at 20–24 wanted none.
+- Peru, INEI [ENDES](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1038-Modulo1635.zip): would rather have none (question 602, without 2020 and 2021, when many had no answer), and ideal is none (without 2020). The 95% intervals are left off the charts: in 2025 they are ±4 points at 20–24, ±7 at 25–29 and ±11 at 30–34 for wanting none, and narrower in most earlier years.
+- Bolivia, INE EDSA [2016](https://anda.ine.gob.bo/index.php/catalog/28) and [2023](https://anda.ine.gob.bo/index.php/catalog/119): would rather have none, and ideal is none. Among childless women aged 15–49 the ideal was none for 9.0% in [2008](https://anda.ine.gob.bo/index.php/catalog/28/download/252), which isn't published by age.
+- Ecuador, INEC ENSANUT [2012](https://www.ecuadorencifras.gob.ec/encuesta-nacional-de-salud-salud-reproductiva-y-nutricion-ensanut-2012/) and [2018](https://www.ecuadorencifras.gob.ec/salud-salud-reproductiva-y-nutricion/), don't want any.
+- Austria, Statistik Austria [Mikrozensus](https://www.statistik.at/en/statistics/population-and-society/population/further-population-statistics/childbearing-preferences), want none: the published share of all women ÷ the share who are childless in the [Human Fertility Database](https://www.humanfertility.org/). The [Generations and Gender Survey](https://www.ggp-austria.at/fileadmin/user_upload/ggp-austria/Broschueren/2023_ggp_brochure_GGPat_Families_in_Austria_2023_engl.pdf) (figure 27.2) shows a smaller rise: women aged 20–29 who are childless and don't intend a child were 7.7% of all women in 2008/09 and 9.5% in 2022/23, when "unsure" was added to the answers.
+- Spain, INE [Encuesta de Fecundidad](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177006&menu=resultados&idp=1254735573002), neither want nor intend any.
+- United States: CDC [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/), do not intend to have children, the couple's joint intention for women with a partner. Mostly online with a new design from 2022, so the dotted line marks a break. About 200–1,300 women in each point. At 20–24 in 2022–23, 25% of women interviewed face to face and 46% of those answering online intended none, but women weren't assigned to either at random. The survey that was always online is the [American Family Survey](https://americanfamilysurvey.byu.edu/surveys): childless women aged 18–29 who don't hope or want to have a child, 21% in 2018–19, 21% in 2020–21, 21% in 2022–23 and 27% in 2024–25, about 350–480 women each and ±4–5 points. Its "yes" and "no" were split into "definitely" and "probably" from 2024.
+- Canada, Statistics Canada General Social Survey, from [Laplante and Blouin 2026](https://www.demographic-research.org/volumes/vol55/12/55-12.pdf), table A-1: do not intend to have a child. "Definitely" and "probably" were added to the answers in 2017. The 2017 figure at 30–34 (48%) is left out because it conflicts with the paper's figure 5. In [2024](https://www150.statcan.gc.ca/n1/daily-quotidien/260126/cg-a002-eng.htm), partly online, it was 17% at 20–29 and 37% at 30–39.
 
-France and Italy have no survey between 2003–05 and 2024, so part of their rise may be before 2010. Spain: childless women 30–34 rose from 54.8% to 61.5% of all women and those wanting and intending none from 8.1% to 14.0%; at 35–39, 31.8% to 42.7% and 6.2% to 15.0%.
+Women with no children are a more selected group at 30–34 than at 20–24, because many who want children already have them. Spain: childless women 30–34 rose from 54.8% to 61.5% of all women and those wanting and intending none from 8.1% to 14.0%; at 35–39, 31.8% to 42.7% and 6.2% to 15.0%.
 ```
 :::
 

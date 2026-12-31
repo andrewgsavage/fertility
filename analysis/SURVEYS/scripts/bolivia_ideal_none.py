@@ -1,4 +1,5 @@
-"""Bolivia: women whose ideal is no children, by age, EDSA 2016 and 2023 (INE microdata, question 714).
+"""Bolivia: women whose ideal is no children (question 714) and childless women who would rather have none (question
+702), by age, EDSA 2016 and 2023 (INE microdata).
 
 Weighted, all women aged 15-49 and those with no living children who aren't pregnant (INE's definition of childless).
 Answers that aren't a number stay in the base. Intervals are linearised over strata and primary sampling units.
@@ -32,22 +33,22 @@ def extract():
     import pyreadstat
 
     a, _ = pyreadstat.read_sav(SRC / "2016" / "EDSA16_MUJER_ANTECEDENTES.sav",
-                               usecols=[*KIDS, *DESIGN, "ms01_0110", "ms02_0233", "ms07_0714_1", "ms07_0714_1_1"])
+                               usecols=[*KIDS, *DESIGN, "ms01_0110", "ms02_0233", "ms07_0714_1", "ms07_0714_1_1", "ms07_0702_1"])
     ideal = a.ms07_0714_1_1.where(a.ms07_0714_1 == 1).mask(a.ms07_0714_1 == 0, 0)
-    a = a.assign(year=2016, age=a.ms01_0110, ideal=ideal, pregnant=a.ms02_0233 == 1)
+    a = a.assign(year=2016, age=a.ms01_0110, ideal=ideal, pregnant=a.ms02_0233 == 1, wants=a.ms07_0702_1)
     b, _ = pyreadstat.read_sav(SRC / "2023" / "BasesFinales" / "EDSA2023_Mujer.sav",
-                               usecols=[*KIDS, *DESIGN, "ms01_0101a", "ms02_0234", "ms07_0714_01", "ms07_0714_02"])
+                               usecols=[*KIDS, *DESIGN, "ms01_0101a", "ms02_0234", "ms07_0714_01", "ms07_0714_02", "ms07_0702_01"])
     ideal = b.ms07_0714_01.fillna(b.ms07_0714_02)
-    b = b.assign(year=2023, age=b.ms01_0101a, ideal=ideal.where(ideal < 96), pregnant=b.ms02_0234 == 1)
+    b = b.assign(year=2023, age=b.ms01_0101a, ideal=ideal.where(ideal < 96), pregnant=b.ms02_0234 == 1, wants=b.ms07_0702_01)
     d = pd.concat([a, b])
     d["living"] = d[KIDS].fillna(0).sum(axis=1)
     d = d[d.age.between(15, 49)]
-    d[["year", "age", "ideal", "pregnant", "living", *DESIGN]].to_csv(SRC / "extract.csv.gz", index=False)
+    d[["year", "age", "ideal", "pregnant", "living", "wants", *DESIGN]].to_csv(SRC / "extract.csv.gz", index=False)
 
 
-def share(t, group):
-    """Weighted % of `group` with an ideal of none, and its standard error, using the whole sample's design."""
-    w, y = t.ponderadorm * group, (t.ideal == 0).astype(float)
+def share(t, group, yes=None):
+    """Weighted % of `group` with an ideal of none (or for whom `yes` is true), and its standard error, using the whole sample's design."""
+    w, y = t.ponderadorm * group, (t.ideal == 0 if yes is None else yes).astype(float)
     p = (w * y).sum() / w.sum()
     psu = (w * (y - p) / w.sum()).groupby([t.estrato, t.upm]).sum()
     var = sum(len(u) / (len(u) - 1) * ((u - u.mean()) ** 2).sum() for _, u in psu.groupby(level=0) if len(u) > 1)
@@ -77,6 +78,10 @@ def main():
                 p, se = share(t, band)
                 rows.append(row("INE EDSA", "BOL", y, "female", (lo, lo + 4), "ideal is no children", g, round(p, 1),
                                 "percent", URL[y], "microdata, question 714") | {"n": int(band.sum()), "se": round(se, 2)})
+                if g == "childless":
+                    p, se = share(t, band, t.wants == 2)
+                    rows.append(row("INE EDSA", "BOL", y, "female", (lo, lo + 4), "wants no children", g, round(p, 1),
+                                    "percent", URL[y], "microdata, question 702") | {"n": int(band.sum()), "se": round(se, 2)})
     t = pd.DataFrame(rows)
     t.to_csv(REPO / "research" / "data" / "survey_bolivia_ideal_none.csv", index=False, encoding="utf-8",
              lineterminator="\n")
@@ -84,7 +89,7 @@ def main():
     for g, who, top in (("all", "women", 45), ("childless", "women without children", 35)):
         fig = go.Figure()
         for y, color in ((2016, "#a9b8c6"), (2023, "#1f5f8b")):
-            s = t[(t.denominator == g) & (t.year == y) & (t.age_low < top)]
+            s = t[(t.denominator == g) & (t.year == y) & (t.age_low < top) & (t.measure == "ideal is no children")]
             fig.add_trace(go.Bar(x=[f"{a}–{b}" for a, b in zip(s.age_low, s.age_high)], y=s.value, name=str(y),
                                  marker_color=color, hovertemplate=f"{y}, %{{x}}: %{{y}}%<extra></extra>",
                                  error_y=dict(type="data", array=(1.96 * s.se).round(1), color="#444", thickness=1.2, width=4)))
@@ -95,7 +100,7 @@ def main():
                           legend=dict(orientation="h", x=0, y=-0.18))
         write_html(fig, outputs_dir("SURVEYS") / f"bol_ideal_none_{g}.html")
     t["ci"] = (1.96 * t.se).round(1)
-    print(t[["denominator", "year", "age_low", "n", "value", "ci"]].to_string(index=False))
+    print(t[["measure", "denominator", "year", "age_low", "n", "value", "ci"]].to_string(index=False))
 
 
 if __name__ == "__main__":
