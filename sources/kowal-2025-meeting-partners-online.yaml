@@ -1,0 +1,30 @@
+id: kowal-2025-meeting-partners-online
+type: paper
+title: 'Meeting partners online is related to lower relationship satisfaction and love: Data from 50 countries'
+authors:
+- Kowal, M.
+- Sorokowski, P.
+- Bode, A.
+- Misiak, M.
+- Malecki, W. P.
+- Sorokowska, A.
+- Roberts, S. C.
+year: 2025
+doi: 10.1016/j.tele.2025.102309
+oa: hybrid
+oa_url: https://doi.org/10.1016/j.tele.2025.102309
+local:
+- data/SURVEYS/how-couples-met/
+regions:
+- multi
+period: [1945, 2024]
+scripts:
+- analysis/SURVEYS/scripts/how_couples_met.py
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+notes: Published in Telematics and Informatics. Public data at osf.io/uzf37. Online panels, 2024, about 130 people with a partner
+  per country. Couples who met online report slightly lower satisfaction (4.20 against 4.28 out of 5). Quotes Lampard 2020
+  for Britain, 6.8% met online in 2004-07 and 10.9% in 2008-12.
+accessed: '2026-12-31'
