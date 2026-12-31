@@ -30,22 +30,22 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
+from common.hcmst import couples, share
 from common.paths import data_dir, intermediate_dir, outputs_dir
 from common.plotting import write_html, y_limits_switch
 
 warnings.simplefilter("ignore")
 VALUES = intermediate_dir("SURVEYS") / "how_couples_met.csv"
-HCMST = data_dir("HCMST") / "hcmst_2017_2022.dta"
 KOWAL = data_dir("SURVEYS") / "how-couples-met" / "kowal" / "data.csv"
 OUT = outputs_dir("SURVEYS")
 
 WAYS = {"Online": "#d62728", "Friends or family": "#1f77b4", "Work or study": "#2ca02c",
         "Bar or nightlife": "#9467bd", "Arranged or matchmaker": "#e08a00"}
-US_WAYS = {"Online": ["w1_q24_met_online"],
-           "Friends or family": ["w1_q24_met_through_friend", "w1_q24_met_through_family"],
-           "Work or study": ["w1_q24_met_as_through_cowork", "w1_q24_school", "w1_q24_college"],
-           "Bar or nightlife": ["w1_q24_bar_restaurant"]}
-US_PERIODS = [(1990, 1999), (2000, 2004), (2005, 2009), (2010, 2014), (2015, 2017)]
+US_WAYS = {"Online": ["met_online"],
+           "Friends or family": ["met_through_friend", "met_through_family"],
+           "Work or study": ["met_as_through_cowork", "school", "college"],
+           "Bar or nightlife": ["bar_restaurant"]}
+US_PERIODS = [(1990, 1999), (2000, 2004), (2005, 2009), (2010, 2014), (2015, 2017), (2018, 2022)]
 REGIONS = {
     "Europe": "Bulgaria France Germany Greece Italy Poland Romania Spain UK",
     "United States, Australia, New Zealand": "USA Australia New_Zealand",
@@ -60,17 +60,15 @@ PANELS = ["United States", "United Kingdom", "Switzerland", "Finland", "Netherla
 
 
 def united_states():
-    d = pd.read_stata(HCMST, convert_categoricals=False)
-    d = d[d.w1_q21a_year.notna() & d.w1_weight_combo.notna() & d.w1_q24_met_online.notna()]
-    online = d["w1_q24_met_online"] == 1
+    d = couples()
     rows = []
     for a, b in US_PERIODS:
-        g = d[d.w1_q21a_year.between(a, b)]
+        g = d[d.met.between(a, b)]
         for way, cols in US_WAYS.items():
             # answers overlap: a couple who met online and then went to a bar counts as online, as in the other surveys
-            met = g[cols].fillna(0).max(axis=1) * (1 if way == "Online" else ~online[g.index])
+            met = g[cols].max(axis=1) * (1 if way == "Online" else g.met_online != 1)
             rows.append(dict(source="hcmst", country="United States", start=a, end=b, way=way,
-                             share=round(100 * (met * g.w1_weight_combo).sum() / g.w1_weight_combo.sum(), 1), n=len(g)))
+                             share=round(share(met, g.weight)[0], 1), n=len(g)))
     return pd.DataFrame(rows)
 
 
