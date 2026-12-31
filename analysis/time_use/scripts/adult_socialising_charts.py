@@ -11,10 +11,11 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.paths import outputs_dir
+from common.plot_colors import age_color
 from common.plotting import write_html
 
 OUT = outputs_dir("time_use")
-AGES = {"20–24": "#d62728", "25–34": "#1f77b4", "35–44": "#7b3294"}
+AGES = {a: age_color(a) for a in ("20–24", "25–34", "35–44")}
 GROUPS = {"no partner": ("No partner at home", "#7b3294"), "partner": ("Living with a partner", "#1b7837")}
 
 

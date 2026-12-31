@@ -1,0 +1,18 @@
+id: dcms-community-life-survey
+type: dataset
+title: Community Life Survey, reference tables, 2017/18 to 2021/22
+publisher: Department for Culture, Media and Sport
+url: https://www.gov.uk/government/collections/community-life-survey
+scripts:
+- analysis/time_use/scripts/meeting_people.py
+countries:
+- GBR_NP
+period:
+- 2013
+- 2022
+factors:
+- partnership-formation
+no_measurable: Reports how often people meet family or friends; no measurable in the vocabulary fits.
+notes: England only. Meets family or friends in person at least once a week, all adults from 2013/14 and by age from 2017/18.
+  Questions changed in 2023/24.
+accessed: '2026-12-31'

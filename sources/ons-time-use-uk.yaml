@@ -1,0 +1,18 @@
+id: ons-time-use-uk
+type: dataset
+title: Time use in the UK, March 2026 edition
+publisher: Office for National Statistics
+url: https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/timeuseintheuk
+scripts:
+- analysis/ONS/scripts/time_use_uk.py
+countries:
+- GBR_NP
+period:
+- 2020
+- 2026
+factors:
+- partnership-formation
+no_measurable: Reports minutes spent socialising; no measurable in the vocabulary fits.
+notes: Online Time Use Survey, ten survey periods. Socialising on its own for all adults only; by age only within entertainment,
+  socialising and other free time. The March 2023, September 2023 and March 2024 editions repeat the same figures. Great
+  Britain until March 2021. Ages 18+ until March 2024, then 16+.

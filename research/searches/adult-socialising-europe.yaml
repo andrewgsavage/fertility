@@ -19,7 +19,7 @@ countries:
 - FRATNP
 - EST
 pages: [docs/detail/in-person-socialising.md]
-sources: [istat-avq-friends, atlas-ess-social-meetings]
+sources: [istat-avq-friends, atlas-ess-social-meetings, ons-time-use-uk, dcms-community-life-survey]
 attempts:
 - date: 2026-12-30
   tried: ISTAT Aspetti della vita quotidiana, meeting friends by age and sex, flow 83_63_DF_DCCV_AVQ_PERSONE_104,
@@ -110,6 +110,38 @@ attempts:
   tried: Belgium, Switzerland, French Pratiques culturelles, German 2012/13 time use by age, Shell and JIM at 18-25
   outcome: nothing-found
   why: One search each, so not settled.
+- date: 2026-12-31
+  tried: ONS time use in the UK, all four editions (March 2023, September 2023, March 2024, March 2026), socialising for all
+    adults and free time by age
+  url: https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/timeuseintheuk
+  outcome: partial
+  why: Socialising on its own is in worksheets 17 to 26, for all adults only, and flat since 2022. By age (worksheet 7) only entertainment,
+    socialising and other free time combined. Earlier editions repeat the same figures and add nothing. Both are charted.
+- date: 2026-12-31
+  tried: UK between the 2014-15 and 2020 diary surveys - Centre for Time Use Research online diaries, 2016 and five waves 2020-2021
+    (UK Data Service 8741)
+  url: https://b2find.eudat.eu/dataset/257601ff-1a8c-57cd-8139-22c2b2774990
+  outcome: partial
+  why: Record only. Records who people were with, but the 2016 wave has about 1,000 diaries from a quota sample of a market
+    research panel. End User Licence, so AI tools may not open it.
+  retry: A person runs it, as in research/ukds-run.md.
+- date: 2026-12-31
+  tried: UK in the European Social Survey file already held (ess_sclmeet_atlas_age.csv), meets socially at least weekly, 2002-2023
+  outcome: found
+  why: Ages 15-24 and 25-44, with rounds in 2015, 2016, 2018 and 2022. Includes relatives and colleagues; no sample sizes.
+- date: 2026-12-31
+  tried: European Social Survey note for data users, round 10, which countries changed method
+  url: https://www.europeansocialsurvey.org/sites/default/files/2023-06/ESS10_note_for_data_users.pdf
+  outcome: found
+  why: Web and paper in place of interviews in Austria, Cyprus, Germany, Israel, Latvia, Poland, Serbia, Spain and Sweden. All 27
+    countries with more than one round in the held file are now charted.
+- date: 2026-12-31
+  tried: Community Life Survey reference tables 2016/17 to 2021/22, met family or friends in person weekly
+  url: https://www.gov.uk/government/collections/community-life-survey
+  outcome: partial
+  why: England. All adults every year from 2013/14 (73-74% until 2019/20, 66% in 2020/21, 71% in 2021/22). Family and friends
+    combined. By age from 2017/18 to 2021/22, 25-34 73, 77, 73, 66, 72%; 35-49 69, 68, 69, 62, 65%. No age table found in the 2016/17 file.
+  retry: Data files on the collection page for earlier years by age.
 next:
 - INJUVE Spain on discos and friends.
 - Insee SRCV 2011 by age.

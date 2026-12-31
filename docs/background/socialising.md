@@ -112,7 +112,9 @@ Hong Kong: Family Planning Association, [Youth Sexuality Study 2016](https://www
 
 People in their twenties began to see friends less at about the same time as teenagers. Americans aged 20–29 now spend about half as much time with friends as they did in the early 2010s. In their thirties the fall is clear only from about 2017. The fall is [at least as large among those without a partner](../detail/in-person-socialising.md#young-adults-stopped-at-the-same-time-including-single-people), who have fewer chances to meet someone as a result.
 
-Socialising has also fallen among young adults in most other countries with data. Since about 2010 it has fallen by two-fifths or more among people in their late twenties and thirties in Canada, Japan and South Korea. Daily meeting has fallen in almost every European country since 2010, by over a quarter at 16–24 and nearly half at 25–34 on average. In Italy the share of 25–34-year-olds who see friends every day has halved, although most still see them every week. This suggests people are meeting less often more than they are losing touch.
+Socialising has also fallen among young adults in most other countries with data. Since about 2010 it has fallen by two-fifths or more among people in their late twenties and thirties in Canada, Japan and South Korea. Daily meeting with friends has fallen in almost every European country since 2010, by over a quarter at 16–24 and nearly half at 25–34 on average. In Italy the share of 25–34-year-olds who see friends every day has halved, although most still see them every week. This suggests people are meeting less often more than they are losing touch.
+
+A second European survey, which also counts relatives and colleagues, shows the same pattern. Daily meeting at 15–24 has fallen by about a third since 2010, but the share who meet people at least weekly by under a tenth. However, at 25–44 it shows a smaller fall, of about a sixth in daily meeting, and little change before the pandemic. How far socialising has fallen among European adults over 25 is therefore less certain than the fall among the young.
 
 The decline is older than smartphones in several countries. Socialising was already falling in the 2000s in Norway, Japan and South Korea. Phones may therefore have [sped up the decline](../detail/in-person-socialising.md#did-phones-cause-it), but they did not start it there.
 
@@ -126,7 +128,7 @@ The decline is older than smartphones in several countries. Socialising was alre
 
 :::{tab-item} Europe, 2010 = 100
 ```{raw} html
-<iframe src="../_static/time_use/europe_daily_friends_index_2010.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/time_use/europe_meeting_index_2010.html" style="width: 100%; height: 660px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -220,6 +222,21 @@ The decline is older than smartphones in several countries. Socialising was alre
 | Austria | 32 | 25 | 24 | 14 | 8 | 6 |
 | Poland | 37 | 17 | 24 | 12 | 4 | 5 |
 
+**Europe, meeting friends, relatives or colleagues, average of 15 countries (2010 = 100)**
+
+| Year | Every day: 15–24 | Several times a week or more | At least once a week | Every day: 25–44 | Several times a week or more | At least once a week |
+|---|--:|--:|--:|--:|--:|--:|
+| 2002 | 110 | 102 | 101 | 114 | 107 | 105 |
+| 2004 | 109 | 104 | 102 | 106 | 108 | 107 |
+| 2006 | 106 | 102 | 101 | 116 | 108 | 105 |
+| 2008 | 105 | 102 | 101 | 107 | 103 | 102 |
+| 2010 | 104 | 101 | 101 | 101 | 101 | 101 |
+| 2012 | 91 | 97 | 98 | 92 | 96 | 96 |
+| 2014 | 83 | 94 | 97 | 100 | 99 | 98 |
+| 2016 | 81 | 94 | 96 | 104 | 98 | 99 |
+| 2018 | 80 | 90 | 94 | 96 | 94 | 96 |
+| 2023 | 68 | 89 | 91 | 83 | 93 | 95 |
+
 **Italy, % of people**
 
 | Series | Age | 2001 | 2005 | 2010 | 2015 | 2019 | 2021 | 2023 | 2025 |
@@ -241,7 +258,9 @@ The measures differ, so levels can't be compared between countries. The axes for
 
 Canada: Statistics Canada [table 45-10-0110-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510011001) (Time Use Survey), 2005–2022. Norway: Statistics Norway [table 14320](https://www.ssb.no/en/statbank/table/14320), 2000–2022; the 2022 survey lists social media use as a separate activity. United States: Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/), 2003–2025, with no 2020 figure. Time with friends is any time a friend was present, except during sleep, personal care, paid work and classes; dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), run across the missing 2020. Socialising is socialising and communicating as a main activity, with anyone, without social events. South Korea: Korean Time Use Survey, [KOSIS table DT_1TS202004](https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1TS202004), 2004–2024, including family; years to 2019 are recoded to the 2019 list of activities. Japan: Statistics Bureau, [Survey on Time Use and Leisure Activities](https://www.e-stat.go.jp/stat-search/files?toukei=00200533), table 7, social life as a main activity, 2001–2021. Sweden: Statistics Sweden [living conditions survey](https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__LE__LE0101__LE0101R/LE01012021SR02/), 2008–2020; two-year periods are plotted at their second year. Netherlands: CBS [table 85541NED](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85541NED/table), 2012–2025.
 
-Europe: EU Statistics on Income and Living Conditions, Eurostat [hlth_ds020](https://ec.europa.eu/eurostat/databrowser/view/hlth_ds020/default/table) (2006) and [ilc_scp09](https://ec.europa.eu/eurostat/databrowser/view/ilc_scp09/default/table) (2015, 2022), getting together with friends every day in a usual year. The question was not asked in 2010, so the base is each country's value on a straight line between 2006 and 2015. Countries with all three surveys, 24; the average is the unweighted mean of their indices. Estonia also has all three but is left out, because its jump in 2022 (9% to 37% at 25–34) is probably a change in coding or method. The 2006 figures cover people without an activity limitation, which slightly raises them against later years. The 2022 survey followed the pandemic. Shares at 25–34 are below 10% in many countries, so their indices move a lot for a few points. [All countries](../detail/in-person-socialising.md#europe) are on the detail page.
+Europe, first column: EU Statistics on Income and Living Conditions, Eurostat [hlth_ds020](https://ec.europa.eu/eurostat/databrowser/view/hlth_ds020/default/table) (2006) and [ilc_scp09](https://ec.europa.eu/eurostat/databrowser/view/ilc_scp09/default/table) (2015, 2022), getting together with friends every day in a usual year. The question was not asked in 2010, so the base is each country's value on a straight line between 2006 and 2015. Countries with all three surveys, 24; the average is the unweighted mean of their indices. Estonia also has all three but is left out, because its jump in 2022 (9% to 37% at 25–34) is probably a change in coding or method. The 2006 figures cover people without an activity limitation, which slightly raises them against later years. The 2022 survey followed the pandemic. Shares at 25–34 are below 10% in many countries, so their indices move a lot for a few points. [All countries](../detail/in-person-socialising.md#europe) are on the detail page.
+
+Europe, other columns: [European Social Survey](https://www.europeansocialsurvey.org/), rounds 1–9 and 11, 2002–2024, meeting friends, relatives or colleagues socially, from the [Atlas of Social Attitudes](https://www.atlasofsocialattitudes.eu/), which gives no sample sizes. Rounds are placed at their first year. Only the 15 countries in every round are included: Belgium, Finland, France, Germany, Hungary, Ireland, the Netherlands, Norway, Poland, Portugal, Slovenia, Spain, Sweden, Switzerland and the United Kingdom. The base is each country's average over the 2008, 2010 and 2012 rounds, because single rounds are noisy. Lines are smoothed (a local linear fit, with weights reaching zero four survey rounds either side), and dots are the actual averages. Round 10 (2021–22) is left out because it fell in the pandemic and some countries changed from interviews to web and paper questionnaires. The average is the unweighted mean of the countries' indices.
 
 Italy: Istat, [Aspects of Daily Life](https://esploradati.istat.it/databrowser/) survey, meeting friends in spare time and going to discos and dance halls, 2001–2025, with no survey in 2004.
 ```

@@ -8,7 +8,7 @@ panel A, of the OECD's 2025 report (https://stat.link/6enya2), and its 2006 figu
 Outputs: twenge_lexis.html, twenge_lexis_change.html, twenge_lexis_birth.html,
 twenge_lexis_birth_change.html, twenge_lexis_change_relative.html, twenge_lexis_birth_change_relative.html,
 twenge_by_birth_year.html, twenge_by_survey_year.html, socialising_by_country.html (and both with _since_2000),
-twenge_how_often.html, twenge_how_often_birth.html, mtf_expectations.html, us_alone_gaming.html, europe_daily_friends.html, europe_daily_friends_index_2010.html,
+twenge_how_often.html, twenge_how_often_birth.html, mtf_expectations.html, us_alone_gaming.html, europe_daily_friends.html,
 oecd_daily_friends.html, friends_vs_births.html, school_evenings_out.html, school_dating.html, school_combined_since_2000.html.
 """
 
@@ -20,6 +20,7 @@ from mtf_series import mtf
 from plotly.subplots import make_subplots
 
 from common.paths import intermediate_dir, outputs_dir
+from common.plot_colors import age_color
 from common.plotting import write_html
 from common.smooth import mark_change, trend_traces
 
@@ -262,10 +263,10 @@ def europe(d):
     fig = make_subplots(rows, cols, subplot_titles=list(order), shared_yaxes=True, shared_xaxes=True,
                         horizontal_spacing=0.02, vertical_spacing=0.045)
     for i, c in enumerate(order):
-        for age, color in (("16–24", YOUNG), ("25–34", OLDER)):
+        for age in ("16–24", "25–34"):
             s = e[(e.country == c) & (e.age == age)].sort_values("year")
             fig.add_trace(go.Scatter(x=s.year, y=s.value, name=age, legendgroup=age, showlegend=i == 0,
-                                     mode="lines+markers", marker=dict(size=5), line=dict(color=color, width=2)),
+                                     mode="lines+markers", marker=dict(size=5), line=dict(color=age_color(age), width=2)),
                           i // cols + 1, i % cols + 1)
     style(fig, "Share meeting friends in person every day (%), by age", 980)
     fig.update_layout(legend=dict(y=-0.05))
@@ -274,36 +275,11 @@ def europe(d):
     write_html(fig, OUT / "europe_daily_friends.html", height="980px", full_page=False)
 
 
-def europe_index(d):
-    """Daily meeting, 2010 = 100, countries with all three surveys. The 2010 base is on the straight line from 2006 to 2015.
-    Estonia is left out: its 2022 jump (9% to 37% at 25–34) is probably a change of method."""
-    e = d[(d.measure == "daily_friends") & (d.country != "Estonia")]
-    ages = ["16–24", "25–34"]
-    fig = make_subplots(1, 2, subplot_titles=[f"Ages {a}" for a in ages], shared_yaxes=True, horizontal_spacing=0.04)
-    for col, age in enumerate(ages, 1):
-        p = e[e.age == age].pivot(index="country", columns="year", values="value").dropna()
-        index = p.div(p[2006] + (p[2015] - p[2006]) * (2010 - 2006) / (2015 - 2006), axis=0) * 100
-        for c, s in index.iterrows():
-            fig.add_trace(go.Scatter(x=s.index, y=s, name=c, mode="lines", showlegend=False, line=dict(color="#c4c4c4", width=1.2),
-                                     hovertemplate=f"{c} %{{x}}: %{{y:.0f}}<extra></extra>"), 1, col)
-        m = index.mean()
-        print(f"{age}: {len(index)} countries, average", m.round(0).to_dict())
-        fig.add_trace(go.Scatter(x=m.index, y=m, name="Average", mode="lines+markers", showlegend=col == 1, marker=dict(size=7),
-                                 line=dict(color="black", width=3), hovertemplate="Average %{x}: %{y:.0f}<extra></extra>"), 1, col)
-    style(fig, "Europe: share meeting friends in person every day, 2010 = 100", 480)
-    fig.update_layout(hovermode="closest")
-    fig.add_hline(y=100, line=dict(color="#888888", width=1, dash="dot"))
-    fig.update_yaxes(range=[0, 150], dtick=25)
-    fig.update_yaxes(title_text="Index, 2010 = 100", col=1)
-    fig.update_xaxes(range=[2005, 2023], tickvals=[2006, 2010, 2015, 2022])
-    write_html(fig, OUT / "europe_daily_friends_index_2010.html")
-
-
 def oecd():
     d = pd.read_csv(intermediate_dir("time_use") / "oecd_2025_friends_by_age.csv")
     fig = go.Figure()
-    for (age, g), color in zip(d.groupby("age", sort=False), [YOUNG, OLDER, "#9a9a9a", "#4a4a4a"], strict=True):
-        fig.add_trace(go.Scatter(x=g.year, y=g.daily, name=age, mode="lines+markers", line=dict(color=color, width=2.5),
+    for age, g in d.groupby("age", sort=False):
+        fig.add_trace(go.Scatter(x=g.year, y=g.daily, name=age, mode="lines+markers", line=dict(color=age_color(age), width=2.5),
                                  hovertemplate="%{y:.0f}%"))
     style(fig, "Meeting friends every day, average of 21 European countries", 460)
     fig.update_yaxes(title_text="% every day", range=[0, 60], dtick=10)
@@ -404,7 +380,6 @@ def main():
     by_country(d, since=2000)
     us(d)
     europe(d)
-    europe_index(d)
     oecd()
     births()
     school_surveys("evenings", "Teenagers out in the evening several times a week", [

@@ -539,9 +539,21 @@ Some of this contact has moved online. South Koreans in their twenties spend 15 
 
 ::::{tab-set}
 
-:::{tab-item} By country
+:::{tab-item} Every day, by country
 ```{raw} html
 <iframe src="../_static/time_use/europe_daily_friends.html" style="width: 100%; height: 1000px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Several times a week, by country
+```{raw} html
+<iframe src="../_static/time_use/meeting_several_europe.html" style="width: 100%; height: 1140px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} At least weekly, by country
+```{raw} html
+<iframe src="../_static/time_use/meeting_weekly_europe.html" style="width: 100%; height: 1140px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -636,19 +648,89 @@ Some of this contact has moved online. South Koreans in their twenties spend 15 
 | 25–49 | – | 13 | 10 | 41 | 37 | 1 | 3 |
 | 50–64 | – | 10 | 8 | 36 | 33 | 3 | 5 |
 | 65+ | – | 11 | 9 | 34 | 30 | 6 | 11 |
+
+**Meet people several times a week or every day, average of survey rounds (%)**
+
+| Country | 15–24: 2006–11 | 2012–19 | 2023–24 | 25–44: 2006–11 | 2012–19 | 2023–24 |
+|---|--:|--:|--:|--:|--:|--:|
+| Austria | 85 | 75 | 81 | 55 | 46 | 45 |
+| Belgium | 75 | 74 | 65 | 54 | 51 | 50 |
+| Bulgaria | 81 | 86 | 80 | 51 | 45 | 45 |
+| Czechia | 74 | 63 | – | 37 | 36 | – |
+| Denmark | 86 | 85 | – | 57 | 55 | – |
+| Estonia | 74 | 59 | 57 | 34 | 25 | 26 |
+| Finland | 79 | 72 | 69 | 48 | 46 | 41 |
+| France | 77 | 75 | 75 | 53 | 54 | 54 |
+| Germany | 76 | 71 | 64 | 43 | 44 | 42 |
+| Greece | 49 | – | 38 | 23 | – | 30 |
+| Hungary | 50 | 39 | 38 | 21 | 13 | 12 |
+| Iceland | – | 79 | 81 | – | 55 | 53 |
+| Ireland | 72 | 65 | 64 | 33 | 30 | 20 |
+| Italy | – | 79 | 76 | – | 46 | 44 |
+| Latvia | 75 | 63 | 69 | 41 | 42 | 27 |
+| Lithuania | 65 | 67 | 67 | 26 | 18 | 27 |
+| Netherlands | 81 | 84 | 76 | 64 | 63 | 64 |
+| Norway | 91 | 88 | 89 | 64 | 60 | 67 |
+| Poland | 65 | 56 | 50 | 21 | 18 | 15 |
+| Portugal | 87 | 90 | 84 | 78 | 69 | 69 |
+| Slovakia | 72 | 71 | 72 | 37 | 42 | 38 |
+| Slovenia | 76 | 71 | 66 | 32 | 40 | 37 |
+| Spain | 84 | 74 | 72 | 56 | 51 | 57 |
+| Sweden | 86 | 80 | 84 | 56 | 63 | 52 |
+| Switzerland | 83 | 74 | 66 | 56 | 53 | 49 |
+| Ukraine | 68 | 60 | 54 | 34 | 31 | 28 |
+| United Kingdom | 75 | 65 | 59 | 42 | 35 | 37 |
+
+**Meet people at least once a week, average of survey rounds (%)**
+
+| Country | 15–24: 2006–11 | 2012–19 | 2023–24 | 25–44: 2006–11 | 2012–19 | 2023–24 |
+|---|--:|--:|--:|--:|--:|--:|
+| Austria | 92 | 87 | 88 | 74 | 67 | 69 |
+| Belgium | 86 | 85 | 79 | 73 | 70 | 67 |
+| Bulgaria | 87 | 91 | 89 | 66 | 60 | 61 |
+| Czechia | 83 | 80 | – | 60 | 56 | – |
+| Denmark | 94 | 91 | – | 77 | 74 | – |
+| Estonia | 85 | 77 | 70 | 56 | 50 | 50 |
+| Finland | 90 | 84 | 84 | 71 | 68 | 62 |
+| France | 86 | 85 | 85 | 70 | 71 | 76 |
+| Germany | 86 | 83 | 72 | 63 | 65 | 60 |
+| Greece | 63 | – | 66 | 40 | – | 53 |
+| Hungary | 67 | 55 | 52 | 36 | 26 | 28 |
+| Iceland | – | 88 | 86 | – | 69 | 69 |
+| Ireland | 88 | 82 | 82 | 62 | 54 | 44 |
+| Italy | – | 87 | 88 | – | 67 | 66 |
+| Latvia | 85 | 72 | 80 | 57 | 64 | 49 |
+| Lithuania | 81 | 84 | 82 | 54 | 41 | 58 |
+| Netherlands | 91 | 92 | 87 | 80 | 79 | 79 |
+| Norway | 95 | 93 | 93 | 80 | 74 | 80 |
+| Poland | 81 | 75 | 65 | 44 | 37 | 33 |
+| Portugal | 92 | 93 | 89 | 85 | 78 | 80 |
+| Slovakia | 86 | 84 | 89 | 58 | 60 | 58 |
+| Slovenia | 87 | 85 | 78 | 55 | 61 | 65 |
+| Spain | 93 | 88 | 83 | 78 | 74 | 74 |
+| Sweden | 93 | 87 | 88 | 74 | 78 | 71 |
+| Switzerland | 94 | 85 | 81 | 76 | 74 | 70 |
+| Ukraine | 80 | 70 | 68 | 50 | 49 | 50 |
+| United Kingdom | 86 | 81 | 72 | 66 | 60 | 60 |
 :::
 
 :::{tab-item} Notes
 ```{note}
-EU Statistics on Income and Living Conditions: Eurostat [hlth_ds020](https://ec.europa.eu/eurostat/databrowser/view/hlth_ds020/default/table) (2006) and [ilc_scp09](https://ec.europa.eu/eurostat/databrowser/view/ilc_scp09/default/table) (2015, 2022), share getting together with friends every day in a usual year. The 2006 figures cover people without an activity limitation, which slightly raises them against later years. Averages quoted are unweighted, over the 25 countries with all three years. Albania and Turkey have no 2015 figure and are in the table only.
+Every day, by country: EU Statistics on Income and Living Conditions, Eurostat [hlth_ds020](https://ec.europa.eu/eurostat/databrowser/view/hlth_ds020/default/table) (2006) and [ilc_scp09](https://ec.europa.eu/eurostat/databrowser/view/ilc_scp09/default/table) (2015, 2022), share getting together with friends every day in a usual year. The 2006 figures cover people without an activity limitation, which slightly raises them against later years. Averages quoted are unweighted, over the 25 countries with all three years. Albania and Turkey have no 2015 figure and are in the table only.
 
-Italy, every year: Istat, [Aspects of Daily Life](https://esploradati.istat.it/databrowser/) survey, meeting friends in spare time and going to discos and dance halls, 2001–2025, with no survey in 2004. At least once a week adds up every day, more than once a week and once a week. Levels are lower than in the European survey, which asks a different question. By whether they live with a partner: [public-use files](https://www.istat.it/dati/microdati/ad-uso-pubblico/) of the same survey, 2013–2024 ([CC BY 4.0](https://www.istat.it/note-legali/)), 820–1,640 people with a partner and 1,300–3,100 without in each year, with 95% intervals. These files can differ slightly from published figures, and Istat isn't responsible for this analysis.
+Several times a week and at least weekly, by country: [European Social Survey](https://www.europeansocialsurvey.org/), rounds 1–11, 2002–2024, meeting friends, relatives or colleagues socially, from the [Atlas of Social Attitudes](https://www.atlasofsocialattitudes.eu/). It gives no sample sizes or intervals, and only these age bands. Countries joined different rounds, and Romania is left out because it has one. The tables average the rounds in each period: 3 to 5, 6 to 9, and 11.
 
-Nineteen countries: [European Social Survey](https://www.europeansocialsurvey.org/), rounds 5 (2010) and 11 (2023), meeting friends, relatives or colleagues socially at least once a week, from the [Atlas of Social Attitudes](https://www.atlasofsocialattitudes.eu/). The average is unweighted, over the countries in rounds 5, 9 and 11.
+On these charts, dots are the survey's values. The line is a smoothed trend (a local linear fit, with weights reaching zero four survey intervals either side). It is fitted separately before and after 2020, and stretches with fewer than five rounds are joined instead.
+
+In round 10 (2021–22) Austria, Germany, Latvia, Poland, Spain and Sweden used web and paper questionnaires in place of interviews ([note for data users](https://www.europeansocialsurvey.org/sites/default/files/2023-06/ESS10_note_for_data_users.pdf)), so their figures for that round may not be comparable with the others. The round is left out of the tables and the averages, which are unweighted over the 22 countries with figures in all three periods. Daily meeting in the two surveys is compared over the 16 countries with figures in both at each end: 51% to 38% at 16–24 and 22% to 14% at 25–34 (Eurostat, 2006 to 2022), 44% to 30% at 15–24 and 20% to 15% at 25–44 (European Social Survey, round 3 to round 11).
+
+Italy, every year: Istat, [Aspects of Daily Life](https://esploradati.istat.it/databrowser/) survey, meeting friends in spare time and going to discos and dance halls, 2001–2025, with no survey in 2004. At least once a week adds up every day, more than once a week and once a week. Levels are lower than in the EU survey, which asks a different question. By whether they live with a partner: [public-use files](https://www.istat.it/dati/microdati/ad-uso-pubblico/) of the same survey, 2013–2024 ([CC BY 4.0](https://www.istat.it/note-legali/)), 820–1,640 people with a partner and 1,300–3,100 without in each year, with 95% intervals. These files can differ slightly from published figures, and Istat isn't responsible for this analysis.
+
+Nineteen countries: European Social Survey, rounds 5 (2010) and 11 (2023), at least once a week. The average is unweighted, over the countries in rounds 5, 9 and 11.
 
 Estonia's jump in 2022 (9% to 37% at 25–34) is too large to be believable and is probably a change in coding or method. The 2022 survey followed the pandemic.
 
-OECD average: OECD, [Social Connections and Loneliness in OECD Countries](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=141) (2025), figure 4.5, panel A, p. 139 ([data](https://stat.link/6enya2)), from the same survey. The 2006 figure is from the text on the same page, which gives it for ages 16–24 only. The 21 countries are Austria, Belgium, Czechia, Denmark, Estonia, Finland, France, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, the Netherlands, Norway, Poland, Portugal, Slovakia, Slovenia and Spain. All changes in daily meeting from 2015 to 2022 are statistically significant.
+OECD average: OECD, [Social Connections and Loneliness in OECD Countries](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=141) (2025), figure 4.5, panel A, p. 139 ([data](https://stat.link/6enya2)), from the EU Statistics on Income and Living Conditions. The 2006 figure is from the text on the same page, which gives it for ages 16–24 only. The 21 countries are Austria, Belgium, Czechia, Denmark, Estonia, Finland, France, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, the Netherlands, Norway, Poland, Portugal, Slovakia, Slovenia and Spain. All changes in daily meeting from 2015 to 2022 are statistically significant.
 ```
 :::
 
@@ -659,6 +741,12 @@ Daily meeting has fallen in almost every European country. The OECD calls the fa
 Italy has yearly figures, which show when this happened. The share of 25–34-year-olds who see friends every day has halved since 2010, and almost two-thirds of the fall came before Covid. Going to discos recovered after the pandemic, but daily meeting did not. Since 2013 the share has roughly halved both among those living with a partner and among those without one. This suggests that changes in who has a partner don't explain the decline.
 
 People are meeting less often more than they are losing touch. At 25–34 the share of Italians who see friends at least weekly fell from 81% to 70%. Across 19 European countries, the share of 25–44-year-olds who meet people socially every week slipped only from 65% to 62%.
+
+The charts of meeting several times a week or at least weekly come from a different survey, which counts relatives and colleagues as well as friends. It shows a similar average fall in daily meeting, of about a quarter to a third since 2006. Meeting several times a week fell by much less, which suggests that many people who used to meet others daily now do so several times a week.
+
+This fall is widest among the young. The share of 15–24-year-olds who meet people several times a week was lower in 2023–24 than in 2006–2011 in almost all countries, falling from 76% to 68% on average. Most of this fall came before the pandemic.
+
+At 25–44 the average fell from 45% to 41%, and about a third of countries had no fall. This suggests that less frequent meeting is general among teenagers and people in their early twenties, but differs between countries at the ages when most people have children.
 
 ### United Kingdom
 
@@ -724,6 +812,143 @@ Bars and margins are 95% intervals, which allow for unequal weights and people w
 ::::
 
 Young adults in the UK spent less time with friends, relatives and others from outside their household in 2014–15 than in 2000–01, and more time alone. The fall was about a third at 25–34, or an hour a day. Time with the adults they live with did not rise to replace it at these ages. With only two surveys, this can't show how much of the change came after 2010.
+
+::::{tab-set}
+
+:::{tab-item} How often people meet
+```{raw} html
+<iframe src="../_static/time_use/meeting_weekly_uk.html" style="width: 100%; height: 470px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} England, every year
+```{raw} html
+<iframe src="../_static/time_use/meeting_weekly_england.html" style="width: 100%; height: 470px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**United Kingdom, meet friends, relatives or colleagues socially (%)**
+
+| Year | At least weekly: 15–24 | 25–44 | Several times a week or every day: 15–24 | 25–44 |
+|---|--:|--:|--:|--:|
+| 2002 | 88 | 68 | 73 | 46 |
+| 2004 | 89 | 67 | 83 | 45 |
+| 2006 | 85 | 66 | 77 | 44 |
+| 2008 | 89 | 63 | 78 | 40 |
+| 2010 | 83 | 68 | 71 | 41 |
+| 2012 | 82 | 59 | 68 | 35 |
+| 2015 | 78 | 60 | 60 | 36 |
+| 2016 | 81 | 60 | 66 | 34 |
+| 2018 | 83 | 61 | 65 | 35 |
+| 2022 | 69 | 55 | 47 | 31 |
+| 2023 | 72 | 60 | 59 | 37 |
+
+**England, meet family or friends in person at least once a week (%, 95% interval)**
+
+| Year | 16–24 | 25–34 | 35–49 | All adults |
+|---|--:|--:|--:|--:|
+| 2013/14 | – | – | – | 73 |
+| 2014/15 | – | – | – | 74 |
+| 2015/16 | – | – | – | 72 |
+| 2016/17 | – | – | – | 74 |
+| 2017/18 | 76 (73–80) | 73 (70–76) | 69 (67–72) | 73 |
+| 2018/19 | 78 (75–81) | 77 (75–80) | 68 (66–70) | 74 |
+| 2019/20 | 79 (76–82) | 73 (70–75) | 69 (67–71) | 74 |
+| 2020/21 | 70 (66–73) | 66 (64–69) | 62 (60–64) | 66 |
+| 2021/22 | 76 (72–80) | 72 (69–75) | 65 (63–68) | 71 (70–72) |
+:::
+
+:::{tab-item} Notes
+```{note}
+United Kingdom: [European Social Survey](https://www.europeansocialsurvey.org/), rounds 1–11, 2002–2023, from the [Atlas of Social Attitudes](https://www.atlasofsocialattitudes.eu/). The Atlas gives no sample sizes or intervals, and only these age bands. Dots are the survey's values. The line is a smoothed trend (a local linear fit, with weights reaching zero four survey rounds either side), except after 2020, where the last two rounds are joined.
+
+England: Department for Culture, Media and Sport, [Community Life Survey](https://www.gov.uk/government/collections/community-life-survey), reference tables, 2013/14–2021/22, online and paper answers. Tables by age were found from 2017/18 only. Bars and brackets are 95% intervals. For all adults, intervals are shown for 2021/22 only. Years run from April to March, so 2020/21 was largely spent under Covid restrictions. Later surveys aren't shown because the questions changed in 2023/24.
+
+Both surveys count relatives as well as friends.
+```
+:::
+
+::::
+
+People in the UK meet others less often than they did in the late 2000s. The share of 15–24-year-olds who meet friends, relatives or colleagues several times a week fell from about three-quarters in 2006–2010 to under two-thirds in 2012–2018, and was lower again after the pandemic. At 25–44 it fell from 42% to 35%, a similar fall in percentage terms, but has changed little since 2012.
+
+The share who meet people at least once a week fell by about half as much in percentage terms between the same years. In England it was about the same at 25–34 in 2021/22 as in 2017/18, after a dip in the pandemic. This suggests that at the ages when most people have children, the fall came mainly in the early 2010s, and most people still see others every week.
+
+::::{tab-set}
+
+:::{tab-item} Socialising since 2020
+```{raw} html
+<iframe src="../_static/ons/time_socialising_uk.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} All free time by age
+```{raw} html
+<iframe src="../_static/ons/time_free_by_age_uk.html" style="width: 100%; height: 470px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Socialising, all adults, minutes a day (95% interval)**
+
+| Survey | Minutes |
+|---|--:|
+| March–April 2020 | 8 (6–10) |
+| September–October 2020 | 33 (26–40) |
+| March 2021 | 13 (10–15) |
+| March 2022 | 31 (28–35) |
+| November 2022 | 32 (29–36) |
+| March 2023 | 33 (30–36) |
+| September 2023 | 32 (28–36) |
+| March 2024 | 31 (27–34) |
+| March 2025 | 30 (27–34) |
+| March 2026 | 31 (28–35) |
+
+**Entertainment, socialising and other free time by age, minutes a day (95% interval)**
+
+| Survey | 18–24 | 25–34 | 35–44 |
+|---|--:|--:|--:|
+| March–April 2020 | – | 204 (177–232) | 212 (189–235) |
+| September–October 2020 | – | 234 (214–254) | 199 (175–223) |
+| March 2021 | 230 (192–267) | 195 (177–213) | 189 (172–206) |
+| March 2022 | 206 (174–237) | 198 (180–216) | 188 (172–204) |
+| November 2022 | 202 (155–249) | 196 (178–214) | 171 (157–185) |
+| March 2023 | 175 (147–202) | 165 (150–179) | 168 (156–181) |
+| September 2023 | 175 (138–212) | 171 (155–188) | 167 (154–180) |
+| March 2024 | 170 (129–211) | 157 (144–169) | 170 (156–184) |
+| March 2025 | 170 (146–194) | 151 (138–165) | 158 (144–170) |
+| March 2026 | 155 (118–193) | 165 (150–180) | 160 (148–173) |
+
+**Parts of this category, all adults, minutes a day**
+
+| Activity | March 2022 | March 2026 | Change |
+|---|--:|--:|--:|
+| Watching TV, including streaming | 147 | 122 | −24 |
+| Socialising | 31 | 31 | 0 |
+| Everything else | 65 | 53 | −12 |
+| Whole category | 243 | 207 | −36 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Office for National Statistics [Time use in the UK](https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/timeuseintheuk), March 2026 edition, from the Online Time Use Survey. The March 2023, September 2023 and March 2024 editions give the same figures for the surveys they cover.
+
+Averages include people who did none of the activity that day. Only the main activity is counted, so socialising over a meal may be recorded as eating. The category "socialising, spending time with friends, family, neighbours and colleagues" is published for all adults together, not by age.
+
+The line breaks after March 2021: until then some diaries were completed with a telephone interviewer and the survey covered Great Britain only. From March 2022 all are completed online and Northern Ireland is included. Ages are 18 and over until March 2024 and 16 and over from March 2025, so 18–24 is 16–24 in the last two surveys.
+
+Activities within entertainment, socialising and other free time were reworded, merged or dropped several times, mainly between March 2022 and September 2023. For example, work breaks were included until November 2022, and separate entries for talking with family and friends and for attending religious events ended after March 2022.
+
+Bars and brackets are 95% intervals. Each survey since 2022 has 3,090 to 5,793 diary days, but only 99 to 195 at 18–24. There were too few at 18–24 in 2020 to publish.
+```
+:::
+
+::::
+
+The Office for National Statistics began a new diary survey in 2020. Outside the lockdowns, adults of all ages have spent about half an hour a day on socialising as their main activity, and this has not changed since 2022.
+
+However, time on entertainment, socialising and other free time together fell by about a sixth at 25–44 between March 2022 and March 2026. Among all adults, about two-thirds of the fall in this category was in watching TV and none was in socialising. This suggests that the fall at 25–44 was also mostly in TV. For adults as a whole, there is no sign that socialising has kept falling since the pandemic.
 
 ## Did phones cause it?
 

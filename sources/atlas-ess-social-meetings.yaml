@@ -4,6 +4,8 @@ title: How often people meet socially, European Social Survey, by age group and 
 publisher: Atlas of Social Attitudes
 url: https://www.atlasofsocialattitudes.eu/
 oa: gold
+scripts:
+- analysis/time_use/scripts/meeting_people.py
 regions:
 - europe
 period:
