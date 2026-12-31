@@ -31,8 +31,9 @@ import plotly.graph_objects as go
 from contourpy import contour_generator
 from plotly.subplots import make_subplots
 
+from common.coupling_ew import mothers_ew
 from common.coupling_hfd import _read_hfd
-from common.paths import outputs_dir
+from common.paths import intermediate_dir
 from common.plot_colors import age_color
 from common.plotting import write_html
 from common.ratio_lines import write_ratio_lines
@@ -449,15 +450,25 @@ CODES = {"Denmark": "DK", "Finland": "FI", "Netherlands": "NL", "US": "US"}
 COUNTRY_COLORS = {name: COLORS[name] for name in ("Denmark", "Finland", "Netherlands")}
 
 
+EW_BANDS = ["20-24", "25-29"]
+
+
 def ew_series():
-    """England and Wales: women in a couple at 16-29 (ONS living arrangements; 18-29 in 2025)
-    against % of women aged 20-29 with a child (ONS cohort table 3, which starts at 20), from
-    analysis/ONS/scripts/coupling_vs_cond_asfr_ew.py's CSV."""
-    d = pd.read_csv(outputs_dir("ONS") / "coupling_vs_cond_asfr_ew.csv")
-    d = d.assign(mother=(d["y_mothers 20-24"] + d["y_mothers 25-29"]) / 2).dropna(subset=["couple 16-29", "mother"])
-    return [{"name": "England and Wales, in a couple 16-29, with a child 20-29", "label": "E&W",
-             "group": "England and Wales: in a couple 16-29, with a child 20-29", "color": "#444444", "years": [int(y) for y in d.year],
-             "x": {"couple": [float(v) for v in d["couple 16-29"]]}, "y": {"mother": [float(v) for v in d.mother]}}]
+    """Women in a couple at 20-24 and 25-29 (UK, April-June Labour Force Survey household files: the checked table
+    analysis/ONS/intermediate/lfs_living_arrangements.csv) against % of women that age with a child (England and
+    Wales, ONS cohort table 3), 2000 onward."""
+    d = pd.read_csv(intermediate_dir("ONS") / "lfs_living_arrangements.csv")
+    d = d[(d.sex == "Women") & (d.measure == "partner") & (d.breakdown == "all") & (d.year >= 2000)]
+    mo = mothers_ew()
+    out = []
+    for band in EW_BANDS:
+        both = pd.concat([d[d.age == band].set_index("year").percent, mo[f"mothers {band}"]], axis=1, join="inner").dropna()
+        both.columns = ["couple", "mother"]
+        both = both.sort_index()
+        out.append({"name": f"Aged {band}", "label": band, "group": f"Aged {band}", "age": band, "color": age_color(band),
+                    "years": [int(y) for y in both.index], "x": {"couple": both.couple.astype(float).tolist()},
+                    "y": {"mother": both.mother.astype(float).tolist()}})
+    return out
 
 
 def us_ew_axes(series):  # England and Wales chart
@@ -582,9 +593,11 @@ if __name__ == "__main__":
     write_trend_arrows(
         OUTDIR / "coupling_mothers_trends_ew.html", ew,
         {"couple": "% of women in a couple"}, {"mother": "% of women with a child"},
-        title="England and Wales linear trend, 2010 to latest year (points: every year)",
+        title="Couples (UK) and mothers (England and Wales), linear trend from 2010 (points: every year)",
         **{**kw, "layout": us_ew_axes(ew)})
     write_ratio_lines(
         OUTDIR / "coupling_mothers_trends_ew_ratio.html", ew,
-        [{"x": "couple", "y": "mother", "title": "In a couple 16-29, with a child 20-29", "series": ew}],
-        title="% of women with a child ÷ % in a couple, by year", cols=1, height=420)
+        [{"x": "couple", "y": "mother", "title": f"Aged {b}", "series": [s for s in ew if s["age"] == b]} for b in EW_BANDS],
+        title="% of women with a child ÷ % in a couple, by year", cols=2, height=420)
+    print("E&W", [(s["age"], y, round(x, 1), round(m, 1), round(m / x, 2)) for s in ew
+                  for y, x, m in zip(s["years"], s["x"]["couple"], s["y"]["mother"]) if y in (2000, 2009, 2010, 2011, 2019, 2022, 2023, 2024, 2025)])

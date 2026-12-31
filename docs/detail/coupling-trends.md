@@ -290,7 +290,57 @@ Living in a couple: married, civil partnered or cohabiting. Dotted lines are the
 
 ::::
 
-At 30–44 the share in a couple is stable or slightly up, with cohabitation replacing marriage. The FT's UK series (25–34) and the Resolution Foundation's (25–29) both fall. This suggests the UK decline is below age 30, which ONS publishes only as one 16–29 band.
+At 30–44 the share in a couple is stable or slightly up, with cohabitation replacing marriage. The FT's UK series (25–34) and the Resolution Foundation's (25–29) both fall. This suggests the UK decline is below age 30, which ONS publishes only as one 16–29 band. Survey records split by 5-year age confirm this.
+
+### Under 40 by 5-year age, United Kingdom
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/ons/coupling_lfs_uk_age.html" style="width: 100%; height: 540px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Living with a partner, three-year means**
+
+| | 2009–11 | 2024–26 | Change, points |
+|---|--:|--:|--:|
+| Women 20–24 | 29.1% | 18.4% | −10.7 ± 1.6 |
+| Women 25–29 | 60.4% | 56.6% | −3.8 ± 1.7 |
+| Women 30–34 | 71.8% | 73.5% | +1.7 ± 1.5 |
+| Women 35–39 | 73.5% | 77.4% | +3.9 ± 1.3 |
+| Men 20–24 | 16.4% | 10.6% | −5.8 ± 1.3 |
+| Men 25–29 | 46.9% | 41.4% | −5.6 ± 1.8 |
+| Men 30–34 | 67.4% | 66.6% | −0.8 ± 1.6 |
+| Men 35–39 | 73.7% | 75.7% | +2.0 ± 1.4 |
+
+**Living with parents, three-year means**
+
+| | 2009–11 | 2024–26 | Change, points |
+|---|--:|--:|--:|
+| Women 20–24 | 37.6% | 49.4% | +11.8 |
+| Women 25–29 | 12.3% | 17.6% | +5.2 |
+| Women 30–34 | 4.0% | 4.7% | +0.7 |
+| Men 20–24 | 51.3% | 60.8% | +9.5 |
+| Men 25–29 | 23.9% | 31.4% | +7.5 |
+| Men 30–34 | 10.2% | 12.8% | +2.6 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Office for National Statistics, Quarterly Labour Force Survey household datasets, April–June 2000–2026, UK Data Service study numbers 6036 (2000), 5461, 5462, 5463, 5464, 5465, 5500, 5716, 6034, 6292, 6575 (2010), 7101, 7102, 7527, 7586, 7817, 8045, 8249, 8389, 8514, 8679 (2020), 8852, 9017, 9142, 9303, 9445 and 9622 (2026), such as [2010](https://datacatalogue.ukdataservice.ac.uk/studies/study/6575). Weighted; partner means a husband, wife, civil partner or cohabiting partner in the same household. Groups with too few people are left out.
+
+Lines are cut before 2020, when first contact moved from face to face to telephone and fewer people took part. ONS suspended the accredited status of its estimates from this survey in November 2023 over falling response, so recent years are less certain. Intervals are 95% and allow for unequal weights, but not for people in one household being alike, so they are slightly too narrow.
+
+Living with parents: never married, with no partner or child of their own in the home. Students in halls count as not living with their parents, as in ONS's [published figures](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/youngadultslivingwiththeirparents), which these match within 0.3 points at ages 18–34.
+```
+:::
+
+::::
+
+The share of people in their 20s living with a partner has fallen since 2010, and the decline is strongest at 20–24, where it fell by over a third for both sexes. At 30–34 it has barely changed, and at 35–39 it has risen slightly. This suggests that much of the decline in the UK is couples forming later. More people in their 20s live with their parents instead, and this rise is at least as large as the fall in coupling.
 
 (coupling-ew-mothers)=
 ### Couples and mothers under 30, England and Wales
@@ -309,13 +359,41 @@ At 30–44 the share in a couple is stable or slightly up, with cohabitation rep
 ```
 :::
 
+:::{tab-item} Data
+**Women, three-year means**
+
+| Age | | 2009–11 | 2023–25 | Change |
+|---|---|--:|--:|--:|
+| 20–24 | In a couple (UK) | 29.1% | 18.9% | −35% |
+| 20–24 | With a child (England and Wales) | 21.2% | 10.3% | −52% |
+| 20–24 | Mothers per woman in a couple | 0.73 | 0.54 | |
+| 25–29 | In a couple (UK) | 60.4% | 56.3% | −7% |
+| 25–29 | With a child (England and Wales) | 42.6% | 29.3% | −31% |
+| 25–29 | Mothers per woman in a couple | 0.71 | 0.52 | |
+
+**Women living with a dependent child, United Kingdom, three-year means**
+
+| Age | | 2009–11 | 2023–25 | Change, points |
+|---|---|--:|--:|--:|
+| 20–24 | In a couple | 37.9% | 23.2% | −14.7 |
+| 20–24 | Not in a couple | 12.2% | 5.4% | −6.8 |
+| 25–29 | In a couple | 47.3% | 34.9% | −12.4 |
+| 25–29 | Not in a couple | 29.5% | 23.2% | −6.3 |
+:::
+
 :::{tab-item} Notes
 ```{note}
-England and Wales, % of women aged 20–29 with a child: ONS [childbearing for women born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), table 3 (parity distribution by age and year of birth), 100 minus the share childless at each age 20–29 in that year (cohort = year − age; women aged *a* taken as the mean of exact ages *a* and *a* + 1), averaged over the ages without population weights. Table 3 starts at age 20 and ends in 2024, so 16–19 and 2025 are missing. England and Wales, in a couple at 16–29: ONS [population estimates by marital status and living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements) (Labour Force Survey weighted to mid-year population estimates), women living as a married, civil partnered or cohabiting couple over all women 16–29. England and Wales, 2002–2025. ONS publishes living arrangements under 30 only as one 16–29 group, 18–29 in 2025 after the minimum marriage age rose to 18. ONS suspended the accredited status of LFS-based estimates in November 2023 over falling response; the 2023–2024 dip in coupling may reflect that.
+With a child, England and Wales: ONS [childbearing for women born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), table 3 (women by number of children, age and year of birth), 100 minus the share childless at each age in that year (year = year of birth + age; women aged *a* taken as the mean of exact ages *a* and *a* + 1), averaged over the five ages without population weights, 2000–2025.
+
+In a couple, United Kingdom: Quarterly Labour Force Survey household datasets, April–June 2000–2025, as in the [chart by 5-year age](#under-40-by-5-year-age-united-kingdom). England and Wales has nearly 90% of the UK's population, so the difference in area should matter little. First contact moved from face to face to telephone in 2020 and fewer people took part, so recent years are less certain. ONS publishes its own figures for couples under 30 only as one 16–29 group.
+
+The ratio is not the share of couples with a child, because some mothers don't live with a partner. The second table gives that share, from the Labour Force Survey: women living with a child of theirs or their partner's who is under 16, or 16–18 in full-time education.
 ```
 :::
 
 ::::
+
+The share of women with a child has fallen much more than the share in a couple. At 25–29 the share with a child fell by about a third between 2009–11 and 2023–25, while the share in a couple fell by less than a tenth. At 20–24 both fell substantially, but motherhood fell further. Women in a couple have become much less likely to have a child: at 25–29 about a third live with one, down from almost half. It follows that fewer couples explains part of the decline in motherhood at 20–24 and little of it at 25–29.
 
 ## Coupling by education, UK and US
 
@@ -339,4 +417,4 @@ UK: without a degree 71.1% (1992) to 56.4% (2019), graduates 66.3% to 61.2%. Res
 
 ::::
 
-People without a degree used to couple more than graduates in both countries, and now couple less. The share fell for both groups, but further for those without a degree. In the US it fell from 70% (1980) to 49% (2024), compared to 67% to 58% for graduates. The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) shows the same trend for the UK at 25–29, because the share of graduates in a couple rose until 2010. Since then it has [fallen at least as much](sex-and-coupling-by-education.md).
+People without a degree used to couple more than graduates in both countries, and now couple less. The share fell for both groups, but further for those without a degree. In the US it fell from 70% (1980) to 49% (2024), compared to 67% to 58% for graduates. The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) shows the same trend for the UK at 25–29, because the share of graduates in a couple rose until 2010. Since then the report has it falling at least as much as for others, but the Labour Force Survey shows [almost all of the fall among people without a degree](sex-and-coupling-by-education.md).

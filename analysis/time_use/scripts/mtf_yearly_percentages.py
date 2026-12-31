@@ -19,7 +19,8 @@ from pathlib import Path
 
 import pandas as pd
 
-from common.paths import DATA_ROOT, REPO, intermediate_dir
+from common.paths import intermediate_dir
+from common.restricted import check_folder
 
 # measure: (variable label without its changing prefix, valid codes, codes that count, 12th-grade forms).
 # Some years cut labels short, so the patterns stop early. Codes are the same in every codebook read (Forms 2 and 6
@@ -289,11 +290,7 @@ def main():
     ap.add_argument("folder", type=Path, help="folder outside the repo with the unzipped Stata downloads")
     ap.add_argument("--compare", type=Path, nargs="*", help="CSVs with measure, grade, year and percent to check against")
     args = ap.parse_args()
-    folder = args.folder.resolve()
-    if not folder.is_dir():
-        sys.exit(f"{folder} is not a folder.")
-    if any(folder.is_relative_to(root.resolve()) for root in (REPO, DATA_ROOT)):
-        sys.exit("Keep the files outside the repo: they can't be redistributed, and agents read the repo.")
+    folder = check_folder(args.folder)
     paths = sorted(p for p in folder.rglob("*.dta") if re.fullmatch(r"\d+-\d+-Data", p.stem, re.I))
     if not paths:
         sys.exit(f"No NNNNN-NNNN-Data.dta files under {folder}. Download the Stata version and unzip it.")
