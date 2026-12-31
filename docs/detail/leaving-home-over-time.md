@@ -88,4 +88,6 @@ G. Dalla Zuanna, [*The banquet of Aeolus: A familistic interpretation of Italy's
 
 Dalla Zuanna made this point for Italy in the 1990s. Italian women's age at first birth was the same as in the UK and France, where people left home early. He argued the problem was how few women went on to have a first, second or third child, with late home-leaving often ending in never marrying or having children.
 
+The same is seen over time in Canada, where the share of women who had left home by 25 changed little between 2001 and 2017 while [motherhood by 30 fell](union-to-first-birth.md#canada-first-partner-and-first-child).
+
 The TFR and mean age at first birth both mix women born decades apart. The comparison by birth cohort is on [Leaving Home](../factors/leaving-home.md#following-cohorts).

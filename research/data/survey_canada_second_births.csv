@@ -1,0 +1,9 @@
+survey,country,year,first_births,measure,value,se,n
+GSS Family,CAN,2001,1992-1996,second child within 4 years,58.7,1.73,1060
+GSS Family,CAN,2001,1987-1991,second child within 4 years,58.5,1.65,1143
+GSS Family,CAN,2006,1997-2001,second child within 4 years,57.4,1.9,887
+GSS Family,CAN,2006,1992-1996,second child within 4 years,58.8,1.83,972
+GSS Family,CAN,2011,2002-2006,second child within 4 years,60.6,2.1,747
+GSS Family,CAN,2011,1997-2001,second child within 4 years,57.6,2.12,774
+GSS Family,CAN,2017,2008-2012,second child within 4 years,62.0,2.31,679
+GSS Family,CAN,2017,2003-2007,second child within 4 years,62.4,2.29,670
