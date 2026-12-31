@@ -2,8 +2,8 @@
 
 Reads the disclosure-checked tables in analysis/UKDS/intermediate/ that a person makes with run_ukds.py
 (research/ukds-run.md). The survey files themselves can't be given to AI tools.
-Writes outputs/coupling_by_wealth_gb.html, coupling_by_wealth_gb_cohort.html, time_with_others_uk.html, time_with_others_by_sex_uk.html and
-coupling_by_wealth_change.csv (averages of the first two and last two rounds, for the docs' table).
+Writes outputs/coupling_by_wealth_gb.html, coupling_by_wealth_gb_cohort.html, children_by_wealth_gb.html, children_by_wealth_gb_cohort.html, time_with_others_uk.html, time_with_others_by_sex_uk.html and
+coupling_by_wealth_change.csv and children_by_wealth_change.csv (averages of the first two and last two rounds, for the docs' table).
 """
 
 import numpy as np
@@ -13,11 +13,11 @@ from plotly.subplots import make_subplots
 
 from common.paths import intermediate_dir, outputs_dir
 from common.plot_colors import age_color, income_colors
-from common.plotting import write_html, y_limits_switch
+from common.plotting import empty_panel, write_html, y_limits_switch
 
 AGES = ["20-24", "25-29", "30-34", "35-39"]
 SEXES = ["Women", "Men"]
-WEALTH = dict(reversed(income_colors(["Lowest third", "Middle third", "Highest third"]).items()))
+WEALTH = income_colors(["Lowest third", "Middle third", "Highest third"])
 FIRST, LAST = ["2010-2012", "2012-2014"], ["2018-2020", "2020-2022"]
 COMPANY = {"known_others": "People they know from<br>outside the household", "household_adults": "Adults they live with", "alone": "Alone"}
 SURVEYS = {"2000-2001": "#8cbfe6", "2014-2015": "#08306b"}
@@ -35,7 +35,7 @@ def line(x, y, se, name, color, showlegend, hover):
                       error_y=dict(type="data", array=1.96 * se, color=color, thickness=1, width=0))
 
 
-def by_wealth(d):
+def by_wealth(d, title):
     fig = make_subplots(rows=2, cols=len(AGES), subplot_titles=[f"{s} {a.replace('-', '–')}" for s in SEXES for a in AGES],
                         horizontal_spacing=0.05, vertical_spacing=0.12)
     for i, sex in enumerate(SEXES, 1):
@@ -49,13 +49,13 @@ def by_wealth(d):
                     customdata=x.period.str.replace("-", "–")), row=i, col=j)
     fig.update_yaxes(ticksuffix="%")
     fig.update_xaxes(range=[2010, 2022], dtick=5, tick0=2010)
-    style(fig, "Living with a partner by own wealth, Great Britain", 680)
+    style(fig, title, 680)
     fig.update_layout(legend_y=1.06)
     y_limits_switch(fig, y=1.06)
     return fig
 
 
-def by_wealth_cohort(d):
+def by_wealth_cohort(d, title):
     """A panel per wealth group and a line per age band, by approximate birth year: the middle of the round less that of the band."""
     fig = make_subplots(rows=2, cols=len(WEALTH), subplot_titles=[f"{s}, {g.lower()}" for s in SEXES for g in WEALTH],
                         horizontal_spacing=0.05, vertical_spacing=0.12)
@@ -70,7 +70,7 @@ def by_wealth_cohort(d):
     fig.update_yaxes(ticksuffix="%")
     fig.update_xaxes(range=[1972, 2001], dtick=5, tick0=1975)
     fig.update_xaxes(title_text="Birth year", row=2)
-    style(fig, "Living with a partner by own wealth and birth year, Great Britain", 690)
+    style(fig, title, 690)
     fig.update_layout(legend_y=1.06, margin_b=50)
     y_limits_switch(fig, y=1.06)
     return fig
@@ -110,10 +110,18 @@ def change(d):
 if __name__ == "__main__":
     folder, out = intermediate_dir("UKDS"), outputs_dir("UKDS")
     wealth = pd.read_csv(folder / "was_coupling_by_wealth.csv").dropna(subset=["value"])
-    wealth = wealth[(wealth.breakdown == "wealth_third") & (wealth.measure == "partner")]
-    write_html(by_wealth(wealth), out / "coupling_by_wealth_gb.html")
-    write_html(by_wealth_cohort(wealth), out / "coupling_by_wealth_gb_cohort.html")
+    wealth = wealth[wealth.breakdown == "wealth_third"]
+    wealth, children = wealth[wealth.measure == "partner"], wealth[wealth.measure == "dependent_child"]
+    title = "Living with a partner by own wealth{}, Great Britain"
+    write_html(by_wealth(wealth, title.format("")), out / "coupling_by_wealth_gb.html")
+    write_html(by_wealth_cohort(wealth, title.format(" and birth year")), out / "coupling_by_wealth_gb_cohort.html")
     change(wealth[wealth.age.isin(AGES)]).to_csv(out / "coupling_by_wealth_change.csv", index=False)
+    # Men aged 20-24: most rounds are withheld. The low values go first, so the ones left would look too high.
+    children = children[children.age.isin(AGES) & ((children.age != "20-24") | (children.sex == "Women"))]
+    title = "Living with a dependent child by own wealth{}, Great Britain"
+    write_html(empty_panel(by_wealth(children, title.format("")), 2, 1), out / "children_by_wealth_gb.html")
+    write_html(by_wealth_cohort(children, title.format(" and birth year")), out / "children_by_wealth_gb_cohort.html")
+    change(children).to_csv(out / "children_by_wealth_change.csv", index=False)
     time = pd.read_csv(folder / "time_use_company.csv").dropna(subset=["value"])
     title = "Time by company, without sleep, work and study, United Kingdom"
     write_html(with_others(time, ["Both"], title, 480), out / "time_with_others_uk.html")

@@ -1,0 +1,20 @@
+sex,age,group,first,last,change,ci
+Men,25-29,Highest third,18.0,22.7,4.7,6.6
+Men,25-29,Lowest third,26.4,14.4,-11.9,6.1
+Men,25-29,Middle third,15.2,11.8,-3.4,5.3
+Men,30-34,Highest third,52.5,47.9,-4.6,7.7
+Men,30-34,Lowest third,44.1,34.2,-9.9,7.6
+Men,30-34,Middle third,45.9,37.0,-9.0,7.2
+Men,35-39,Highest third,66.4,65.9,-0.5,6.4
+Men,35-39,Lowest third,51.0,49.8,-1.1,7.2
+Men,35-39,Middle third,65.7,67.4,1.8,6.3
+Women,20-24,Middle third,15.2,12.2,-3.1,5.6
+Women,25-29,Highest third,32.4,29.2,-3.3,7.2
+Women,25-29,Lowest third,51.6,39.8,-11.8,7.5
+Women,25-29,Middle third,38.5,26.5,-12.0,7.1
+Women,30-34,Highest third,66.2,65.9,-0.3,6.5
+Women,30-34,Lowest third,72.1,67.2,-4.9,7.2
+Women,30-34,Middle third,64.8,59.4,-5.4,7.0
+Women,35-39,Highest third,76.0,75.8,-0.2,5.1
+Women,35-39,Lowest third,77.2,80.9,3.7,5.2
+Women,35-39,Middle third,77.8,76.0,-1.9,5.5

@@ -156,7 +156,7 @@ def by_year(d, ages):
     for i, s in enumerate(SEXES):
         for j, a in enumerate(ages):
             top = (MAX_BAND if a == "30–34" else MAX_BAND_AGES)[s]
-            for n, b in enumerate([*reversed(bands), "Not in work"]):
+            for n, b in enumerate(["Not in work", *bands]):
                 x = d[(d.sex == s) & (d.age == a) & (d.group == b)].sort_values("year")
                 if b in bands and bands.index(b) > bands.index(top):
                     continue
