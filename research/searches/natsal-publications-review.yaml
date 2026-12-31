@@ -1,0 +1,95 @@
+id: natsal-publications-review
+question: >-
+  Which papers on the Natsal publications page (all waves, 1990 to 2026) have figures or findings on coupling,
+  sex, wanting children, contraception, unplanned pregnancy or infertility that the docs could use?
+status: partial
+answer: >-
+  Two are new and useful: Pathak 2026 (wanting children, contraception, pregnancy planning and infertility,
+  2010-12 against 2022-24) and Muschialli 2026 (which Natsal-3 to Natsal-4 changes may be bias). The rest that
+  bear on the topic are single-wave 2010-12 figures, or were already used. Natsal-1, 2 and COVID have no question
+  on wanting children. Pathak 2026 is charted on the young adults' family size page.
+factors: [partnership-formation]
+measurables: [fertility-intentions, sexual-inactivity]
+countries: [GBR]
+pages: [docs/detail/ideal-family-size-young-adults.md, docs/uk/outcome-grid.md]
+sources: [pathak-2026-reproductive-health, muschialli-2026-changes-bias]
+attempts:
+  - date: 2026-12-31
+    tried: Natsal publications page, all 207 listed entries, by title
+    url: https://www.natsal.ac.uk/publications/
+    outcome: found
+    why: >-
+      Opens by script. Mostly STIs, HIV, HPV, service use, sexual function and methods. Abstracts of about 20
+      were read on Europe PMC; the others were judged by title only.
+  - date: 2026-12-31
+    tried: Pathak et al. 2026 Lancet (10.1016/S0140-6736(26)01551-5), full text
+    url: https://doi.org/10.1016/S0140-6736(26)01551-5
+    outcome: found
+    why: >-
+      HTTP 403 to scripts, read in Chrome. Wanting children by age is in natsal-coupling-desire-trend.yaml.
+      Also, 2010-12 then 2022-24, women 16-54: pregnant in the past year 10.3% then 7.4%; unplanned or ambivalent
+      share of past-year pregnancies 42.6% then 41.9% (interval 33.8-50.6, n 200); ever infertile 12.5% then 13.9%
+      (no significant change); no effective contraception 17.5% then 18.5%; hormonal contraception at 16-24 64.6%
+      then 50.3%, at 25-34 51.7% then 44.6%. Bases differ: contraception is among those at risk of unintended pregnancy.
+  - date: 2026-12-31
+    tried: Muschialli et al. 2026 (10.1136/sextrans-2026-056955), full text on Europe PMC (PMC13897362)
+    url: https://europepmc.org/article/PMC/PMC13897362
+    outcome: found
+    why: >-
+      Now open; only the abstract could be read on 2026-11-29. Never had sex rose within the 1964-80 cohort, which
+      is impossible, but not within the 1981-94 cohort, so the authors think the rise at younger ages is likely
+      real. They could not test 16-24s. First live birth before 2010 is under-reported in Natsal-4 relative to
+      Natsal-3, and graduates and never-married people are over-represented. Figures are in supplements, not opened.
+  - date: 2026-12-31
+    tried: Datta et al. 2016 infertility and help-seeking (PMC4991655)
+    url: https://doi.org/10.1093/humrep/dew123
+    outcome: partial
+    why: One wave, 2010-12. Ever infertile 12.5% of women and 10.1% of men 16-74, higher with later first cohabitation. Abstract read.
+  - date: 2026-12-31
+    tried: Datta et al. 2023, reasons for later entry into parenthood (10.1016/j.ssaho.2023.100700)
+    url: https://doi.org/10.1016/j.ssaho.2023.100700
+    outcome: partial
+    why: >-
+      23 interviews with people who had a first child at 33-46; no rates. Abstract read on OpenAlex;
+      ScienceDirect returns HTTP 403 to scripts.
+    retry: Open in a browser.
+  - date: 2026-12-31
+    tried: Wellings et al. 2013 unplanned pregnancy (PMC3898922)
+    url: https://doi.org/10.1016/S0140-6736(13)62071-1
+    outcome: partial
+    why: One wave, the 2010-12 baseline for Pathak 2026. Abstract read.
+  - date: 2026-12-31
+    tried: Cabecinha et al. 2017, finding sexual partners online (PMC5739860)
+    url: https://doi.org/10.1136/sextrans-2016-052994
+    outcome: partial
+    why: >-
+      One wave, 2010-12, before most app use. 17.6% of men and 10.1% of women with a new partner in the past
+      year found one online. Sexual partners, not couples. Abstract read.
+  - date: 2026-12-31
+    tried: Gravningen et al. 2017, reasons for breakdown of marriage and cohabitation (PMC5363851)
+    url: https://doi.org/10.1371/journal.pone.0174129
+    outcome: partial
+    why: One wave, 2010-12, ages 16-74 together. Abstract read.
+  - date: 2026-12-31
+    tried: Wellings et al. 2016, under-18 conceptions and the Teenage Pregnancy Strategy (PMC4976101)
+    url: https://doi.org/10.1016/S0140-6736(16)30449-4
+    outcome: partial
+    why: >-
+      Falls to 2009-13 were larger in areas with more strategy spending. Local-area association, England only.
+      Abstract read.
+  - date: 2026-12-31
+    tried: Natsal-COVID papers, Baxter 2023 on contraception and pregnancy planning (PMC10579517)
+    url: https://doi.org/10.1136/bmjsrh-2022-201763
+    outcome: partial
+    why: >-
+      Web panel, March-April 2021, women 18-44. 199 pregnancies, 6.6% unplanned. The sample and mode differ from Natsal-3 and 4,
+      so it isn't a middle point. Abstract read. Frequency of sex and partners were already extracted.
+  - date: 2026-12-31
+    tried: Natsal-1 and Natsal-2 papers (1990 to 2012), by title
+    url: https://www.natsal.ac.uk/publications/
+    outcome: lacks-it
+    why: Sexual behaviour, STIs, contraception services, first sex and young mothers to 2001. Their sex trends are already used as earlier waves.
+next:
+  - Pathak 2026 and Muschialli 2026 appendices, for intervals and cohort figures.
+notes: >-
+  The user can download the Lancet appendix from the article page; scripts get HTTP 403.
