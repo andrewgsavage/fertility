@@ -1,0 +1,152 @@
+id: childless-wanting-none-andes
+question: >-
+  Peru, Bolivia and Ecuador: share of childless women (men too if available) who want, intend, plan or
+  have an ideal of no children, by age group (20-24, 25-29, 30-34), at two or more dates from about 2010,
+  to cross-check the ideal-of-zero series (Peru, Bolivia) and the want-none series (Ecuador).
+status: partial
+answer: >-
+  Peru and Bolivia have a second question in the survey files already held, whether she would like a
+  child or would prefer none, asked of single women too. Peru ENDES, childless women preferring none,
+  2010 to 2025: 20-24 3.6 to 15.9%, 25-29 4.7 to 22.0%, 30-34 9.3 to 25.8%. Bolivia EDSA, 2016 to
+  2023: 20-24 11.4 to 23.0%, 25-29 15.2 to 19.7%, 30-34 15.1 to 25.1%. Both rise like the ideal of
+  zero, and the question is nearly the same as Ecuador's in ENSANUT. No newer Ecuadorian survey and no
+  independent survey of any of the three countries by age was found. Published DHS and ENDEMAIN tables
+  give childless women by age only for Ecuador 1994, women in a couple aged 15-24. The calculated
+  figures are not on a page.
+factors: [ideal-family-size]
+measurables: [fertility-intentions, ideal-children]
+countries: [PER, BOL, ECU]
+sources: [inei-endes-ideal-children, ine-bolivia-edsa-ideal-children, inec-ecuador-ensanut-want-children]
+attempts:
+  - date: 2026-12-30
+    tried: "Peru INEI ENDES microdata already held, 2009 to 2025, V602 (would like a child or prefer none), childless women (V219 = 0)"
+    url: "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1038-Modulo1635.zip"
+    outcome: found
+    why: "Question 602, same words in the 2010 and 2025 forms. Asked of all women, single too; the 2010 file has no never-had-sex code in use. Weighted by V005. Prefers none, 2010, 2015, 2019, 2023, 2024, 2025: 20-24 3.6, 5.8, 9.4, 18.7, 15.7, 15.9%; 25-29 4.7, 4.6, 15.4, 18.3, 19.1, 22.0; 30-34 9.3, 9.0, 11.6, 19.6, 20.7, 25.8. Women in 2010 and 2025: 1,492 and 1,287; 701 and 550; 364 and 271. Matches the published 3.8% of childless women in a couple in 2016. In 2020 over half were not asked or coded never had sex, and about 7% in 2021, so leave both out. Same sample as the ideal of zero, so not an independent check."
+  - date: 2026-12-30
+    tried: "Peru INEI ENDES reports, chapter 6, 2013, 2014, 2015 and 2016 (tables 6.1 to 6.3), 2019, 2020 and 2021"
+    url: "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1433/pdf/cap006.pdf"
+    outcome: partial
+    why: "Women in a couple only. Wanting no more is given by number of children (table 6.2) or by age (6.3), never both. Childless, including sterilised: 5.1% (2013), 4.9 (2014), 2.8 (2015), 4.0 (2016). The chapters from 2019 use charts. The same address pattern for Lib1898 and Lib1950 returned 404."
+  - date: 2026-12-30
+    tried: "DHS API, PR_DESC_W_WNM, PR_DESC_M_WNM, PR_DESL_W_WNM, PR_IDLC_W_ID0 and PR_IDLC_M_ID0, for PE, BO and EC, breakdown=all"
+    url: "https://api.dhsprogram.com/rest/dhs/data?countryIds=PE,BO,EC&indicatorIds=PR_DESC_W_WNM,PR_IDLC_W_ID0,PR_IDLC_M_ID0&breakdown=all&f=json&perpage=5000"
+    outcome: partial
+    why: "By number of living children, not by age as well. Childless women with an ideal of zero: Peru 1.7% (1992), 0.4 (1996), 2.9 (2000), 2.1 (2004), 2.9 (2007), 3.5, 2.7, 3.3, 3.2 (2009 to 2012); Bolivia 5.9 (1994), 5.0 (1998), 9.3 (2003), 9.0 (2008); Ecuador 2.3 (1987). Childless men: Bolivia 3.1 (1998), 2.5 (2003), 4.3 (2008). Wanting no more is for women in a couple only: Bolivia 8.2, 6.4, 5.1; Peru 2.9 in 2010 and 2012. No Peruvian survey after 2012 and no Ecuadorian after 1987."
+    retry: "DHS recode files (free registration, approval by project): V602, V613, V013 and V218 in the Bolivia 1994 to 2008 women's files."
+  - date: 2026-12-30
+    tried: "Peru national youth survey ENAJUV 2011, first results"
+    url: "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/lib0991/libro.pdf"
+    outcome: lacks-it
+    why: "Text search of the report and the form in it for wanting, planning or ideal children found only questions on a pregnancy already begun. One round."
+  - date: 2026-12-30
+    tried: "Peru SENAJU reports (Informe Nacional de Juventudes 2020, Juventudes Peru 2017-2023, Juventud en Cifras)"
+    url: "https://juventud.gob.pe/wp-content/uploads/2025/06/JUVENTUDES-PERU.pdf"
+    outcome: blocked
+    why: "HTTP 406 to scripts. Not read."
+    retry: "Open in a browser. They reuse INEI surveys, so ENDES is the likely source."
+  - date: 2026-12-30
+    tried: "Datum and WIN, La maternidad, women in 11 American countries, March 2018"
+    url: "https://mail.datum.com.pe/new_web_files/files/pdf/Lamaternidad.pdf"
+    outcome: partial
+    why: "Peru: of women over 17 who are not mothers (4 in 10), 78% want children some day and 22% don't. All ages together, so older childless women are in it. 5,982 women over all 11 countries; no Peruvian sample size, survey mode or wording given. Ecuador was surveyed but its figure is not in the article."
+    retry: "Ask Datum for the full study, with Ecuador and age groups."
+  - date: 2026-12-30
+    tried: "Datum and WIN, world population day 2025, column by Urpi Torrado in El Comercio"
+    url: "https://elcomercio.pe/opinion/columnistas/sociedad-poblacion-educacion-cambio-demografico-por-urpi-torrado-noticia"
+    outcome: partial
+    why: "Peru: 8% of women and 12% of men have no children and don't want any. The base is all adults, not the childless, and there is no age split; the 22% at 18-24 is the world figure. Sample and mode not given. The WIN release on leger360.com returned 403."
+    retry: "WIN International's country tables for the 2025 survey, which also covers Ecuador."
+  - date: 2026-12-30
+    tried: "Peru polls by web search (Ipsos, Datum, CPI, IEP)"
+    url: "WebSearch"
+    outcome: nothing-found
+    why: "Wordings: jovenes no quieren tener hijos; peruanos que no quieren tener hijos, Generacion Z; mujeres sin hijos que no desean tener hijos; nuliparidad voluntaria; childfree. Only the two Datum items. The IEP youth report that came up asks whether people have children, not whether they want them."
+  - date: 2026-12-30
+    tried: "Ipsos Peru, Encuesta de valores (Lucia Wiener, 2026), and BCRP March 2026 inflation report box 5"
+    url: "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-04/PdV_Luc%C3%ADa%20Wiener_Encuesta%20de%20valores_2.pdf"
+    outcome: blocked
+    why: "Ipsos did not respond to a script; the BCRP file is behind a bot check, which was not passed. Not known to have the question."
+    retry: "Open both in a browser."
+  - date: 2026-12-30
+    tried: "Bolivia INE EDSA microdata already held, 2016 and 2023, question 702 (would like a child or prefer none), childless women"
+    url: "https://anda.ine.gob.bo/index.php/catalog/119"
+    outcome: found
+    why: "Variables ms07_0702_1 (2016) and ms07_0702_01 (2023), near-identical wording, all women. No living children and not pregnant, weighted. Prefers none, 2016 to 2023: 15-19 17.3 to 24.8%, 20-24 11.4 to 23.0 (807 and 1,171 women), 25-29 15.2 to 19.7 (384, 641), 30-34 15.1 to 25.1 (161, 315). Undecided rose too, 11.4 to 19.4% at 20-24. Lower than the ideal of zero, which has no undecided answer. Same sample as that series."
+  - date: 2026-12-30
+    tried: "Bolivia EDSA 2023 men's file already held, questions 503 and 505"
+    url: "https://anda.ine.gob.bo/index.php/catalog/119"
+    outcome: partial
+    why: "Ideal of none, men with no living children, 2023, weighted: 15-19 36.0%, 20-24 21.7 (598 men), 25-29 21.7 (395), 30-34 26.9 (228); all ages 28.8 against 28.3 published. The value labels of vs05_0505_02 are swapped (1 is none, 2 is a number), confirmed by the number column. Question 503, wanting a child, was skipped for 59% of childless men at 20-24, so it isn't usable. The 2016 men's file is not held."
+    retry: "2016 men's file, catalogue 28, for a trend."
+  - date: 2026-12-30
+    tried: "Bolivia ENDSA 2008 final report, chapter 7"
+    url: "https://www.dhsprogram.com/pubs/pdf/FR228/FR228%5B08Feb2010%5D.pdf"
+    outcome: partial
+    why: "Table 7.4: ideal of zero 9.0% of 5,055 women with no living children, all ages. No table of childless women by age. The 1998 and 2003 reports were not opened; their totals are in the DHS API."
+    retry: "Women's recode file from the DHS Program (registration)."
+  - date: 2026-12-30
+    tried: "Bolivia Encuesta Nacional de Adolescencia y Juventud 2008, general report"
+    url: "https://www.bivica.org/files/encuesta-adolescencia-juventud.pdf"
+    outcome: lacks-it
+    why: "106 pages, text searched for hijos: only rights and hiring of mothers, nothing on wanting children."
+  - date: 2026-12-30
+    tried: "Bolivia World Values Survey youth report (UNFPA, ages 12-17)"
+    url: "https://bolivia.unfpa.org/sites/default/files/pub-pdf/Los%20valores%20sociales%20de%20la%20juventud%20en%20Bolivia%20%281%29.pdf"
+    outcome: lacks-it
+    why: "Asks whether having children is a duty to society, not how many are wanted."
+  - date: 2026-12-30
+    tried: "Bolivia by web search"
+    url: "WebSearch"
+    outcome: nothing-found
+    why: "Wordings: jovenes no desea tener hijos, encuesta juventudes; mujeres jovenes no quieren tener hijos, numero ideal cero por edad; ENDSA preferencias de fecundidad mujeres sin hijos; Encuesta Nacional de Adolescencia y Juventud numero ideal. Only EDSA and global UNFPA items."
+  - date: 2026-12-30
+    tried: "Ecuador ENDEMAIN 1994 final report, tables 7.2 and 8.3"
+    url: "https://stacks.cdc.gov/view/cdc/8266/cdc_8266_DS1.pdf"
+    outcome: partial
+    why: "Women in a couple only. Childless wanting none: 10.2% at 15-24 (360 women), 10.6% at 15-49 (587). Scripts get 403; WebFetch saved the PDF."
+    retry: "Microdata at GHDx, from microdata.worldbank.org catalogue 996."
+  - date: 2026-12-30
+    tried: "Ecuador ENDEMAIN 1999 final report, tables 4.17 and 4.18"
+    url: "https://stacks.cdc.gov/view/cdc/8271/cdc_8271_DS1.pdf"
+    outcome: partial
+    why: "Women in a couple with no living children who want none: 10.6% (1994), 10.4% (1999, 531 women), coast and highlands. Not by age. Ideal of zero 1.8% of all women. The 2004 report prints 10.3% for 1999, on a base without women who are infertile or past menopause."
+    retry: "Microdata at GHDx, from microdata.worldbank.org catalogue 997, which lists the ideal number as p606idhi."
+  - date: 2026-12-30
+    tried: "Ecuador surveys after ENSANUT 2018, by web search"
+    url: "WebSearch"
+    outcome: nothing-found
+    why: "Wordings: no desean tener hijos por edad ENDI ENSANUT 2023 2024 2025; ENSANUT 2025, nueva ronda, fecundidad deseada; no quiere tener hijos with Click Report, Cedatos, Perfiles de Opinion; nuliparas, childfree, ENSANUT 2018. INEC's current survey is ENDI, already logged as lacking the question."
+  - date: 2026-12-30
+    tried: "Ecuador ENSANUT 2018 men's file already held (f3_ssrh)"
+    url: "https://www.ecuadorencifras.gob.ec/salud-salud-reproductiva-y-nutricion/"
+    outcome: lacks-it
+    why: "The data dictionary has the question on wanting children only in the women's form (701)."
+  - date: 2026-12-30
+    tried: "FES youth studies 2024 for Peru, Bolivia and Ecuador (YouGov, ages 15-35)"
+    url: "https://collections.fes.de/publikationen/download/pdf/1886226"
+    outcome: lacks-it
+    why: "National reports (1572846 Peru, 1572828 Bolivia, 1886226 Ecuador) searched for hijos: only whether women with children feel more fulfilled. library.fes.de links open a catalogue page, not the PDF."
+  - date: 2026-12-30
+    tried: "World Values Survey Peru 1996 (V91) and 2001 (V108), ideal number of children, IHSN catalogue"
+    url: "https://catalog.ihsn.org/catalog/9126/variable/F2/V439?name=V91"
+    outcome: partial
+    why: "The question is confirmed on the catalogue pages. Ideal of none, all adults: 0.4% (1996) and 0.9% (2001), from the search summary, not read on the page. No age or childless split. No Bolivian or Ecuadorian round with the question was found."
+  - date: 2026-12-30
+    tried: "LAPOP AmericasBarometer Bolivia 2023 questionnaire; Latinobarometro by web search"
+    url: "https://www.vanderbilt.edu/lapop/bolivia/ABBol2023-Bolivia-Questionnaire-V9.2.3.1-Spa-230419-W.pdf"
+    outcome: nothing-found
+    why: "LAPOP Bolivia 2023 asks how many children people have, not how many they want; other years and countries were not opened. For Latinobarometro, wordings numero ideal de hijos and hijos le gustaria tener found no such question; its questionnaires were not opened."
+  - date: 2026-12-30
+    tried: "UNFPA Demographic Futures Survey 2026, country figures for Peru, Bolivia and Ecuador"
+    url: "https://www.unfpa.org/sites/default/files/pub-pdf/Lives%2C%20Choices%20and%20Futures.pdf"
+    outcome: lacks-it
+    why: "Bolivia (268 people) and Peru (1,843) are in it; Ecuador is not in the country list. Online panels, 18-39, not representative. An ideal of zero is given by region and income group only."
+    retry: "The regional reports it says will follow."
+next:
+  - Add the prefer-none question to the Peru and Bolivia scripts, beside the ideal of zero.
+  - DHS recode files for Bolivia 1998, 2003 and 2008 (registration), to extend its series back by age.
+  - GHDx files for ENDEMAIN 1994, 1999 and 2004, for childless women by age in Ecuador before 2012.
+notes: >-
+  Related: census-questions-on-wanting-children has the ideal-of-zero series for Peru and Bolivia and the
+  ENSANUT series for Ecuador. stacks.cdc.gov refuses scripts but WebFetch saves its PDFs up to 10 MB.

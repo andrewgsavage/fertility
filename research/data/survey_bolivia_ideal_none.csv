@@ -7,12 +7,19 @@ INE EDSA,BOL,2016,female,35,39,ideal is no children,all,14.8,percent,1594,yes,ht
 INE EDSA,BOL,2016,female,40,44,ideal is no children,all,14.7,percent,1345,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 714",1.19
 INE EDSA,BOL,2016,female,45,49,ideal is no children,all,13.2,percent,1117,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 714",1.25
 INE EDSA,BOL,2016,female,15,19,ideal is no children,childless,23.5,percent,2024,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 714",1.26
+INE EDSA,BOL,2016,female,15,19,wants no children,childless,17.3,percent,2024,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 702",1.12
 INE EDSA,BOL,2016,female,20,24,ideal is no children,childless,16.0,percent,807,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 714",1.59
+INE EDSA,BOL,2016,female,20,24,wants no children,childless,11.4,percent,807,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 702",1.29
 INE EDSA,BOL,2016,female,25,29,ideal is no children,childless,16.3,percent,384,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 714",2.13
+INE EDSA,BOL,2016,female,25,29,wants no children,childless,15.2,percent,384,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 702",2.17
 INE EDSA,BOL,2016,female,30,34,ideal is no children,childless,20.9,percent,161,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 714",4.01
+INE EDSA,BOL,2016,female,30,34,wants no children,childless,15.1,percent,161,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 702",4.22
 INE EDSA,BOL,2016,female,35,39,ideal is no children,childless,23.0,percent,109,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 714",4.52
+INE EDSA,BOL,2016,female,35,39,wants no children,childless,21.9,percent,109,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 702",4.75
 INE EDSA,BOL,2016,female,40,44,ideal is no children,childless,37.1,percent,79,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 714",6.21
+INE EDSA,BOL,2016,female,40,44,wants no children,childless,39.7,percent,79,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 702",6.92
 INE EDSA,BOL,2016,female,45,49,ideal is no children,childless,29.0,percent,53,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 714",7.86
+INE EDSA,BOL,2016,female,45,49,wants no children,childless,36.9,percent,53,yes,https://anda.ine.gob.bo/index.php/catalog/28,"microdata, question 702",8.74
 INE EDSA,BOL,2023,female,15,19,ideal is no children,all,31.9,percent,2224,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",1.31
 INE EDSA,BOL,2023,female,20,24,ideal is no children,all,26.1,percent,2081,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",1.36
 INE EDSA,BOL,2023,female,25,29,ideal is no children,all,15.8,percent,2095,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",1.03
@@ -21,9 +28,16 @@ INE EDSA,BOL,2023,female,35,39,ideal is no children,all,14.6,percent,1758,yes,ht
 INE EDSA,BOL,2023,female,40,44,ideal is no children,all,14.7,percent,1660,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",1.1
 INE EDSA,BOL,2023,female,45,49,ideal is no children,all,14.7,percent,1414,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",1.17
 INE EDSA,BOL,2023,female,15,19,ideal is no children,childless,33.5,percent,1995,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",1.41
+INE EDSA,BOL,2023,female,15,19,wants no children,childless,24.8,percent,1995,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 702",1.31
 INE EDSA,BOL,2023,female,20,24,ideal is no children,childless,29.9,percent,1171,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",1.82
+INE EDSA,BOL,2023,female,20,24,wants no children,childless,23.0,percent,1171,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 702",1.5
 INE EDSA,BOL,2023,female,25,29,ideal is no children,childless,23.1,percent,641,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",2.05
+INE EDSA,BOL,2023,female,25,29,wants no children,childless,19.7,percent,641,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 702",1.9
 INE EDSA,BOL,2023,female,30,34,ideal is no children,childless,32.0,percent,315,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",3.36
+INE EDSA,BOL,2023,female,30,34,wants no children,childless,25.1,percent,315,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 702",3.02
 INE EDSA,BOL,2023,female,35,39,ideal is no children,childless,31.9,percent,163,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",4.23
+INE EDSA,BOL,2023,female,35,39,wants no children,childless,29.7,percent,163,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 702",4.11
 INE EDSA,BOL,2023,female,40,44,ideal is no children,childless,34.4,percent,91,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",5.5
+INE EDSA,BOL,2023,female,40,44,wants no children,childless,27.6,percent,91,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 702",5.09
 INE EDSA,BOL,2023,female,45,49,ideal is no children,childless,45.8,percent,90,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 714",6.47
+INE EDSA,BOL,2023,female,45,49,wants no children,childless,32.9,percent,90,yes,https://anda.ine.gob.bo/index.php/catalog/119,"microdata, question 702",5.85

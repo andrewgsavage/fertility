@@ -1,0 +1,13 @@
+year,sex,age_low,age_high,measure,denominator,value,se,n,survey,country,unit,source_url
+2023,male,11,13,wants children,all,64.3,0.85,8995,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/
+2023,male,11,13,wants no children,all,6.9,0.45,8995,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/
+2023,male,11,13,never thought about it or doesn't know,all,28.8,0.8,8995,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/
+2023,female,11,13,wants children,all,62.3,0.9,8446,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/
+2023,female,11,13,wants no children,all,10.0,0.56,8446,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/
+2023,female,11,13,never thought about it or doesn't know,all,27.6,0.83,8446,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/
+2023,male,14,19,wants children,all,72.6,0.78,11237,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/
+2023,male,14,19,wants no children,all,7.3,0.46,11237,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/
+2023,male,14,19,never thought about it or doesn't know,all,19.9,0.7,11237,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/
+2023,female,14,19,wants children,all,72.0,0.79,10536,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/
+2023,female,14,19,wants no children,all,10.4,0.54,10536,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/
+2023,female,14,19,never thought about it or doesn't know,all,17.6,0.67,10536,Istat Bambini e ragazzi,ITA,percent,https://www.istat.it/dati/microdati/ad-uso-pubblico/

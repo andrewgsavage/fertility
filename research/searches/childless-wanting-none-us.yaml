@@ -1,0 +1,140 @@
+id: childless-wanting-none-us
+question: >-
+  US surveys other than NSFG giving the share of childless women (and men) who want, intend, plan or expect no children,
+  by age (ideally 20-24, 25-29, 30-34), at two or more dates from about 2010, to test whether the NSFG jump after its
+  2022 redesign is real; and any assessment of the mode effect in NSFG 2022-23.
+status: partial
+answer: >-
+  No other US survey publishes childless women not wanting children by five-year age at two dates. Two web surveys repeat one
+  question across 2018-2023 for childless adults under 50, and disagree. American Family Survey, don't hope or desire a child,
+  27% (2018), 28, 29, 30, 31% (2022), 26% (2023). Pew, not too or not at all likely, 37% (2018), 44% (2021), 47% (2023).
+  From the American Family Survey files, childless women 18-29 not wanting a child were 21% in 2018-19, 2020-21 and 2022-23 and 27% in 2024-25. NCHS says the effect of the new design was never tested
+  experimentally. In the NSFG files, childless women 20-24 not intending any in 2022-23 were 25% face to face and 46% on the web,
+  against 20% in 2017-19 (all face to face); in 2024-25, 33% and 35%.
+factors: [ideal-family-size]
+measurables: [fertility-intentions]
+countries: [USA]
+attempts:
+  - date: 2026-12-30
+    tried: "American Family Survey toplines and codebooks 2018-2023 and 2025 (BYU, YouGov), 'Do you personally hope or desire to have a child someday?'"
+    url: https://americanfamilysurvey.byu.edu/surveys
+    outcome: partial
+    why: "Childless under 50, both sexes, web opt-in panel matched to a sample of 3,000. No / it depends / don't know: 2018 27/23/8, 2019 28/21/9, 2020 29/22/10, 2021 30/21/10, 2022 31/20/8, 2023 26/17/11. Yes 41, 42, 39, 39, 41, 46. Codebook counts answering 871, 818, 887, 900, 808, 588. Base stated in the toplines from 2021; assumed for 2018-2020. 2025 is not comparable, because the answers became definitely/probably: no 38% (12+26), n=916. No table by age and sex."
+    retry: "Compute women by age from the open .dta files."
+  - date: 2026-12-30
+    tried: "American Family Survey 2025 report and fact sheet, Desire to Have Children"
+    url: https://americanfamilysurvey.byu.edu/fertility-rates-the-desire-for-children-2025
+    outcome: partial
+    why: "One year. Childless under 50, don't want: women 44% (13 probably, 31 definitely), men 33%; ages 18-29 both sexes 29%."
+  - date: 2026-12-30
+    tried: "American Family Survey data files 2018-2025 "
+    url: https://americanfamilysurvey.byu.edu/surveys
+    outcome: found
+    why: "Stata files on each year's page, answering without login or registration, 1.9 to 16.4 MB. Variable s18_CHD002 to s22_CHD002, then CHD002 in 2023 and 2025. Downloaded and tabulated (survey_afs_want_none.csv). It was asked in 2024, with yes and no split into definitely and probably from then on. Childless women who don't want a child, two years pooled, 2018-19, 2020-21, 2022-23, 2024-25: 18-24 17.4, 20.1, 21.7, 27.1%; 25-29 25.6, 23.1, 20.2, 26.9%; 30-34 40.4, 28.5, 32.3, 37.6%; 18-29 21.1, 21.5, 21.0, 27.0% (355-478 women, se 2.0-2.4)."
+  - date: 2026-12-30
+    tried: "Pew American Trends Panel topline, HAVEKIDS1, July-August 2018 and October 2021"
+    url: https://www.pewresearch.org/wp-content/uploads/2021/11/Fertility-topline_final.pdf
+    outcome: partial
+    why: "'Thinking about the future, how likely is it that you will have children someday?' Non-parents 18-49, both sexes, web panel, n=1,617 in 2021. Not too / not at all likely: 16/21 (2018), 21/23 (2021). The short read gives 2021 by age, under 40 37%, 40-49 85%, and no difference by sex; no age split for 2018."
+    retry: "Pew datasets (free account), with age only as 18-29 and 30-49."
+  - date: 2026-12-30
+    tried: "Pew July 2024 report and 18-49 topline"
+    url: https://www.pewresearch.org/wp-content/uploads/sites/20/2024/07/PST_2024.7.26_adults-without-children_REPORT.pdf
+    outcome: partial
+    why: "Total only, 37% (2018) to 47% (August 2023). The 2024 survey took only people already unlikely to have children, so it gives no prevalence."
+  - date: 2026-12-30
+    tried: "Pew August 2025 short read, chart by sex, and topline (January-February 2025), CHILDPREF"
+    url: https://www.pewresearch.org/short-reads/2025/08/11/majorities-of-lgbtq-and-non-lgbtq-us-adults-under-50-want-to-get-married-someday/
+    outcome: partial
+    why: "One date. Never a parent, under 50, don't want children: non-LGBTQ women 30%, men 18% (n=960, both sexes); LGBTQ women 36%, men 36% (n=1,794). Don't-want shares by age are not published, only that they are higher at 30-49."
+  - date: 2026-12-30
+    tried: "Pew February 2024 short read, non-parents 18-34"
+    url: https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/
+    outcome: lacks-it
+    why: "No 18-24 or 25-34 split on the page, and one date. The figures are in marriage-children-desire-north-america."
+  - date: 2026-12-30
+    tried: "GSS cumulative file 1972-2024 R3a (held), CHLDMORE and CHLDNUM"
+    url: https://gss.norc.org/
+    outcome: lacks-it
+    why: "Counted by year: both asked 1972-1994 only. No other item on respondents' own expected children found in the variable labels."
+  - date: 2026-12-30
+    tried: "NSFG 2017-19, 2022-23 and 2024-25 female files (held), INTENT and RWANT by FTFMODE"
+    url: https://ftp.cdc.gov/pub/Health_Statistics/NCHS/NSFG/
+    outcome: found
+    why: "Own calculation, weighted, PARITY=0, INTENT=2 among 1-3, design standard errors in brackets. 20-24: 2017-19 19.8 (3.0); 2022-23 face to face 24.7 (4.9, n=120), web 45.7 (3.3, n=365); 2024-25 33.3 (4.8, n=132), 35.3 (2.7, n=442). 25-29: 24.6 (2.3); 27.8 (5.8), 37.5 (3.0); 31.6 (4.5), 43.8 (2.3). 30-34: 40.7 (4.0); 41.2 (8.1), 50.9 (3.6); 40.4 (8.6), 46.8 (2.9). Wants none (RWANT=5), 20-24: 14.7; 16.9, 37.1; 23.9, 29.1. At 20-34 face to face is 15.5 points lower in 2022-23 (16.6 adjusted for age, race, union and education) and 6.7 lower (8.1 adjusted) in 2024-25. Mode was not randomised, as interviewers followed up people who had not answered on the web, so this mixes selection and measurement."
+  - date: 2026-12-30
+    tried: "NCHS NSFG 2022-23 User's Guide, rev. July 2025, pp. 16-17 (held)"
+    url: https://www.cdc.gov/nchs/data/nsfg/guidefaqs/NSFG-2022-2023-UsersGuide-revJuly2025.pdf
+    outcome: found
+    why: "Says the pandemic prevented experimental evaluation of the multimode design, and that changes from before the pandemic mix real change, measurement and nonresponse. Advises caution. Nothing specific to intentions."
+  - date: 2026-12-30
+    tried: "NCHS NSFG 2022-23 Nonresponse Bias Analysis (held)"
+    url: https://www.cdc.gov/nchs/data/nsfg/NSFG-2022-2023-NonresponseBiasAnalysis.pdf
+    outcome: partial
+    why: "Finds nonresponse bias not a cause of concern, from checks on demographics, NHIS estimates and births; keyword search found no check on intentions. Web only for the first 4 weeks of each quarter, interviewers after that."
+  - date: 2026-12-30
+    tried: "NCHS NSFG 2022-23 Study Design report, and CDC Stacks 154734"
+    url: https://www.cdc.gov/nchs/data/nsfg/NSFG-2022-2023-StudyDesign-DataCollectionProceduresReport.pdf
+    outcome: blocked
+    why: "HTTP 403 to curl. A search summary says a planned first-year mode experiment did not take place."
+    retry: "Open in a browser."
+  - date: 2026-12-30
+    tried: "Stone 2025, You can't trust the NSFG 2022-2023 (Substack)"
+    url: https://lymanstone.substack.com/p/you-cant-trust-the-nsfg-2022-2023
+    outcome: partial
+    why: "Unreviewed, free part only, read through a page summariser. Says 75% of interviews were online against none before, childless women are over-represented against CPS (mean parity 1.26 face to face, 1.02 online, 1.15 CPS) and online respondents had lower intentions. Nothing by age; reweighted results are behind the paywall."
+    retry: "Substack subscription."
+  - date: 2026-12-30
+    tried: "Stone 2025, Is there a huge increase in women... (Substack)"
+    url: https://lymanstone.substack.com/p/is-there-a-huge-increase-in-women
+    outcome: partial
+    why: "Free part only, read through a page summariser. Claims intentions did not fall among 'method-invariant respondents'; the analysis is behind the paywall."
+    retry: "Substack subscription."
+  - date: 2026-12-30
+    tried: "Neal and Neal 2025, Tracking types of non-parents, full text in the Browser pane"
+    url: https://doi.org/10.1111/jomf.13097
+    outcome: partial
+    why: "NSFG, both sexes 15-44, childfree (doesn't want, whatever the intention) 13.8% of non-parents in 2002, 29.4% in 2022-23. Not by age. Does not mention the 2022 move to web; it describes NSFG as face to face. Undecided is 0.8-2.1% in NSFG against 16-20% in a Michigan web survey offering don't know. Other rounds are in its supplement, not opened."
+  - date: 2026-12-30
+    tried: "Neal and Neal 2026, spatial distribution of the U.S. childfree population, PLOS One (CHIP50 wave 33)"
+    url: https://doi.org/10.1371/journal.pone.0352872
+    outcome: partial
+    why: "Non-probability web quota sample, August-October 2024. Childfree 31.2% of non-parents 18-44, not significantly different from NSFG's 29.4%. One date, both sexes, no age split."
+  - date: 2026-12-30
+    tried: "Rybinska 2021, Trends in Intentions to Remain Childless in the United States"
+    url: https://doi.org/10.1007/s11113-020-09604-9
+    outcome: lacks-it
+    why: "NSFG 2002 to 2015-17, so not an independent source and before the redesign. Abstract seen in search results only; Springer shows a bot check and there is no open copy (Unpaywall)."
+  - date: 2026-12-30
+    tried: "Guzzo and Hayford synthetic cohorts (PMC10312362), read again for other surveys"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10312362/
+    outcome: lacks-it
+    why: "NSFG only, to 2015-19. Its shares are of all women, not childless women."
+  - date: 2026-12-30
+    tried: "Web searches for NLSY97 and NLSY79 expected children, share expecting none"
+    outcome: nothing-found
+    why: "Wordings: 'expected number of children expects no children childless at age 25 cohort comparison'; 'childless expect zero children percent age 25 30'. Chen and Gok 2021 (Boston College) compare mean expected children by cohort, seen in search summaries only. NLSY97 women were in their early twenties around 2005, so it can't test 2022."
+  - date: 2026-12-30
+    tried: "Web search for CPS, Household Pulse, SIPP and BRFSS items on planning children"
+    outcome: nothing-found
+    why: "One wording, 'plan to have children childless women do not plan any'. Only Pew results, so not settled."
+  - date: 2026-12-30
+    tried: "Web searches for other polls: Survey Center on American Life, AP-NORC, Gallup, KFF, NBC, YouGov, Morning Consult, Harris, Ipsos, IFS"
+    outcome: nothing-found
+    why: "Wordings: 'don't want children survey share women 18-29'; 'childfree prevalence women under 30 repeated cross-section voluntary childlessness'; 'never want children childless women 18-34 trend'; 'childless adults under 35 want children share decline'; 'childless women under 30 want children someday'. Single dates or other bases only, such as Survey Center on American Life, October 2025 newsletter, under 40 by religion (search summary)."
+  - date: 2026-12-30
+    tried: "Web search for the Monitoring the Future panel, ages 19-30, wanting children"
+    outcome: nothing-found
+    why: "One wording. Only 12th-grade results."
+  - date: 2026-12-30
+    tried: "Web and OpenAlex searches for papers on mode effects in NSFG intentions"
+    outcome: nothing-found
+    why: "Wordings: 'mode effect web redesign fertility intentions comparability'; 'intended childlessness data quality web mode'; 'fertility intentions survey mode web face-to-face'; 'zero intended parity'; 'voluntary childlessness trends'; 'intend to remain childless'. No reviewed paper found."
+next:
+  - Pew American Trends Panel datasets for 2018, 2021 and 2023 (free account), HAVEKIDS1 by sex for 18-29.
+  - NSFG male files by FTFMODE.
+  - NCHS Study Design report in a browser, for the cancelled mode experiment.
+  - Add Health and Monitoring the Future panel question lists.
+notes: >-
+  NSFG 2022-23 and later carry FTFMODE (1 face to face, 2 web). US age detail from the NSFG itself is in
+  young-women-intending-no-children, and other US desire questions are in marriage-children-desire-north-america.

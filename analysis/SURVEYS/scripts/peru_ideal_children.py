@@ -1,7 +1,8 @@
 """Peru: ideal number of children by age, ENDES 2009-2025 (INEI open microdata).
 
 All women aged 15-49, weighted. V613 is the ideal number (question 616A); codes of 90 and over are answers that aren't
-a number. V005 (weight) and V012 (age) come from REC0111. Childless
+a number. V602 asks whether she would like a (another) child or would rather have none (question 602); 3 is none.
+V005 (weight) and V012 (age) come from REC0111. Childless
 women have V219 (living children plus a current pregnancy) of 0, from RE223132.
 
 `--extract` reads the SPSS files and writes peru_ideal_extract.csv.gz beside them. It needs pyreadstat, which isn't in
@@ -53,10 +54,10 @@ def read_sav(code, module, name, cols):
 def extract_year(item):
     year, (code, (m1, m2, m3)) = item
     d = read_sav(code, m1, "REC0111", {"CASEID", "V005", "V012"}).merge(
-        read_sav(code, m2, "516171", {"CASEID", "V613"}), on="CASEID", validate="1:1").merge(
+        read_sav(code, m2, "516171", {"CASEID", "V613", "V602"}), on="CASEID", validate="1:1").merge(
         read_sav(code, m3, "223132|212232", {"CASEID", "V219"}), on="CASEID", how="left", validate="1:1")
     assert d.V219.notna().mean() > 0.999, (year, d.V219.isna().sum())
-    return d[d.V012.between(15, 49)].assign(year=year)[["year", "V005", "V012", "V613", "V219"]]
+    return d[d.V012.between(15, 49)].assign(year=year)[["year", "V005", "V012", "V613", "V219", "V602"]]
 
 
 def extract():
@@ -78,6 +79,7 @@ def main():
 
     d = pd.read_csv(EXTRACT)
     d["none"], d["given"] = d.V613 == 0, d.V613 < 90
+    d["wants_none"] = d.V602 == 3
     for y, p in PUBLISHED.items():
         g = d[d.year == y]
         got = 100 * g.V005[g.none].sum() / g.V005.sum()
@@ -95,6 +97,11 @@ def main():
             r = row("INEI ENDES", "PER", y, "female", (int(lo), int(lo) + 4), m, who, x, u,
                     URL.format(FILES[y][0], FILES[y][1][1]), "microdata, V613")
             rows.append(r | {"n": len(g), "se": round(se, 2) if m == "ideal is no children" else ""})
+        if who != "all" and y not in SKIP:  # over half have no answer to V602 in 2020 and 7% in 2021
+            p = w[g.wants_none].sum() / w.sum()
+            r = row("INEI ENDES", "PER", y, "female", (int(lo), int(lo) + 4), "wants no children", who, round(100 * p, 1),
+                    "percent", URL.format(FILES[y][0], FILES[y][1][1]), "microdata, V602")
+            rows.append(r | {"n": len(g), "se": round(100 * math.sqrt(1.5 * p * (1 - p) / neff), 2)})
     t = pd.DataFrame(rows)
     t.to_csv(REPO / "research" / "data" / "survey_peru_ideal_children.csv", index=False, encoding="utf-8",
              lineterminator="\n")

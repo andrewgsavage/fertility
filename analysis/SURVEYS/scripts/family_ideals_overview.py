@@ -1,7 +1,8 @@
-"""Three overview charts of what young adults want, by country, for docs/background/family-ideals.md.
+"""Four overview charts of what young adults want, by country, for docs/background/family-ideals.md.
 
 1. Average number of children wanted by young adults, against births per woman (UN WPP 2024 TFR, estimates to 2023).
-2. Share of young women who want or intend no children, in their early twenties and early thirties.
+2. Share of childless women who want or intend no children, by five-year age, a panel per country. Austria's published share
+   of all women is divided by the share who are childless (HFD exposRRpa.txt). A second chart has those whose ideal is none.
 3. Average wanted by those who want any, against children per mother at ages 40-44 (HFD women by parity, exposRRpa.txt, four or
    more counting as four; living children in the survey microdata for Peru and Bolivia), for countries with both.
 Survey values come from research/data/survey_*.csv (each written by its own script), the US average from the General Social
@@ -9,7 +10,7 @@ Survey (data_dir("GSS")) and Finland's from the Family Barometer table on docs/d
 Where a survey gives several age bands, the average is the unweighted mean of the bands.
 
 Outputs: analysis/SURVEYS/outputs/family_ideals_number_vs_births.html, family_ideals_want_none.html,
-family_ideals_per_mother.html and family_ideals_overview.csv; prints the docs tables.
+family_ideals_ideal_none.html, family_ideals_per_mother.html and family_ideals_overview.csv; prints the docs tables.
 """
 
 import pandas as pd
@@ -19,7 +20,7 @@ from plotly.subplots import make_subplots
 from common.hfd import age_to_int, read_hfd
 from common.paths import REPO, data_dir, outputs_dir
 from common.plot_colors import age_color
-from common.plotting import write_html
+from common.plotting import write_html, y_limits_switch
 
 WANTED, BIRTHS = "#eb6834", "#2a78d6"
 FINLAND = {2001: 2.28, 2006: 2.39, 2007: 2.45, 2011: 2.27, 2015: 1.99, 2018: 1.75, 2021: 2.05, 2022: 2.0}
@@ -37,22 +38,25 @@ NUMBER = {
     "Spain": ("esp_ita_wanting_children", "desired number of children", "all", [18, 25, 30], "Women 18–34"),
 }
 NO_CHILD = "no living children, not pregnant"
-# country: file, measure, denominator, {band: lowest age}, group
-NONE = {
-    "United States": ("nsfg_intend_none", "does not intend to have any (more) children", "childless", [20, 30], "childless women"),
-    "Mexico": ("enadid_ideal_none", "ideal number of children is zero", "women with no children", [20, 30], "childless women"),
-    "Peru": ("peru_ideal_children", "ideal is no children", NO_CHILD, [20, 30], "childless women"),
-    "Bolivia": ("bolivia_ideal_none", "ideal is no children", "childless", [20, 30], "childless women"),
-    "Ecuador": ("ecuador_want_none", "wants no (more) children", NO_CHILD, [20, 30], "childless women"),
-    "Spain": ("esp_ita_wanting_children", "wants no children and doesn't intend any", "childless women", [18, 30], "childless women"),
-    "South Korea": ("census_wanting_children", "plans no children", "childless ever-married women", [20, 30], "childless married women"),
-    "Taiwan": ("census_wanting_children", "does not want children", "all", [15, 25], "all women"),
-    "Austria": ("census_wanting_children", "childless and wants none", "all", [20, 30], "all women"),
-    "France": ("france_intended_children", "intended children: none", "all", [18], "all women"),
-    "Italy": ("esp_ita_wanting_children", "intends no (more) children, probably or certainly", "all", [18], "all women"),
-    "Japan": ("jnfs_desired_children", "wants no children", "never married, intends to marry", [18], "expect to marry"),
+# country: file, measure, denominator, age bands (lowest ages), what the survey asks. Childless women only.
+# In the order of the panels, three to a row, so that rows don't mix wanting and intending.
+NO_BIRTH = "women with no live birth, not pregnant"
+WANT_NONE = {
+    "Mexico": ("enadid_ideal_none", "wants no children", NO_BIRTH, [20, 25, 30], "Want none"),
+    "Peru": ("peru_ideal_children", "wants no children", NO_CHILD, [20, 25, 30], "Want none"),
+    "Bolivia": ("bolivia_ideal_none", "wants no children", "childless", [20, 25, 30], "Want none"),
+    "Ecuador": ("ecuador_want_none", "wants no (more) children", NO_CHILD, [20, 25, 30], "Want none"),
+    "Austria": ("census_wanting_children", "childless and wants none", "all", [20, 25, 30], "Want none"),
+    "Spain": ("esp_ita_wanting_children", "wants no children and doesn't intend any", "childless women", [18, 25, 30], "Want and intend none"),
+    "United States": ("nsfg_intend_none", "does not intend to have any (more) children", "childless", [20, 25, 30], "Intend none"),
+    "Canada": ("canada_intend_none", "does not intend to have a child", "childless women", [20, 25, 30], "Intend none"),
 }
-CODES = {**ISO, "Ecuador": "ECU", "South Korea": "KOR", "Taiwan": "TWN", "Italy": "ITA"}
+IDEAL_NONE = {
+    "Mexico": ("enadid_ideal_none", "ideal number of children is zero", "women with no children", [20, 25, 30], "Ideal is none"),
+    "Peru": ("peru_ideal_children", "ideal is no children", NO_CHILD, [20, 25, 30], "Ideal is none"),
+    "Bolivia": ("bolivia_ideal_none", "ideal is no children", "childless", [20, 25, 30], "Ideal is none"),
+}
+CODES = {**ISO, "Ecuador": "ECU", "Canada": "CAN"}
 
 
 def read(country, spec):
@@ -148,9 +152,9 @@ def per_mother():
         wanted[c] = (q.k / q.w).groupby("year").mean()
     # Published averages that count none as zero: divide by the share wanting any, band by band
     for c, number, none in (
-        ("Austria", NUMBER["Austria"], NONE["Austria"][:3]), ("Spain", NUMBER["Spain"], ("esp_ita_wanting_children", "childless and wants none", "all")),
+        ("Austria", NUMBER["Austria"], WANT_NONE["Austria"][:3]), ("Spain", NUMBER["Spain"], ("esp_ita_wanting_children", "childless and wants none", "all")),
         ("Japan", ("jnfs_desired_children", "mean desired number of children", "never married, intends to marry", [18]),
-         NONE["Japan"][:3])):
+         ("jnfs_desired_children", "wants no children", "never married, intends to marry"))):
         a, b = (read(c, (*x[:3], number[3])).set_index(["year", "age_low"]).value for x in (number, none))
         b = b.reindex(a.index)
         assert b.notna().all(), c
@@ -186,48 +190,70 @@ def mother_chart(rows):
     write_html(fig, outputs_dir("SURVEYS") / "family_ideals_per_mother.html")
 
 
-def none_chart(rows):
-    groups = {c: s[4] for c, s in NONE.items()}
-    names = list(NONE)
-    fig = grid(names, {c: g[0].upper() + g[1:] for c, g in groups.items()})
-    shown = set()
-    print("| Country | Women | Age | First survey | Latest survey | First (%) | Latest (%) |\n|---|---|---|--:|--:|--:|--:|")
+def austria_childless():
+    """Share of women with no children in Austria, by (year, lowest age of the band)."""
+    kids = ["n0", "n1", "n2", "n3", "n4"]
+    e = read_hfd("exposRRpa.txt", ["code", "year", "age", *kids])
+    e = e[(e.code == "AUT")].assign(low=lambda d: age_to_int(d.age) // 5 * 5).groupby(["year", "low"])[kids].sum()
+    return e.n0 / e.sum(axis=1)
+
+
+def none_chart(rows, spec, chart, title, name):
+    names, nrows = list(spec), -(-len(spec) // 3)
+    fig = make_subplots(nrows, 3, horizontal_spacing=0.07, vertical_spacing=0.11,
+                        subplot_titles=[f"{c}<br><sup>{spec[c][4]}</sup>" for c in names])
+    table = {}
     for i, c in enumerate(names):
-        t = read(c, NONE[c]).sort_values("year")
-        for j, lo in enumerate(NONE[c][3]):
-            s = t[(t.age_low == lo) & (t.year >= 2000)]
-            hi = int(s.age_high.iloc[0])
-            wide = len(NONE[c][3]) == 1 and hi > 25
-            label = "All under 30 or 35" if wide else ("Late twenties or early thirties" if j else "Early twenties")
-            color = "#6b6a66" if wide else age_color((30, 34) if j else (20, 24))
-            parts = [(s, "solid")]
+        t = read(c, spec[c]).sort_values("year")
+        t = t[t.year >= 1999]
+        if c == "Austria":  # published as a share of all women
+            share = austria_childless()
+            t["value"] = [v / share[int(y), lo] for v, y, lo in zip(t.value, t.year, t.age_low)]
+        for j, lo in enumerate(spec[c][3]):
+            s = t[t.age_low == lo]
+            band = (20 + 5 * j, 24 + 5 * j)
+            label, ages = f"{band[0]}–{band[1]}", f"{lo}–{int(s.age_high.iloc[0])}"
+            line = dict(color=age_color(band), width=2.5)
+            parts = [s]
             if c == "United States":  # new design from 2022
-                parts = [(s[s.year < 2020], "solid"), (s[s.year > 2016], "dash"), (s[s.year > 2020], "solid")]
-                parts[1] = (parts[1][0].iloc[[-3, -2]], "dash")
-            for q, dash in parts:
+                parts = [s[s.year < 2020], s[s.year > 2020]]
+                gap = pd.concat([parts[0].tail(1), parts[1].head(1)])
+                fig.add_trace(go.Scatter(x=gap.year, y=gap.value, legendgroup=label, showlegend=False, mode="lines",
+                                         line=line | dict(dash="dot", width=1.5), hoverinfo="skip"), i // 3 + 1, i % 3 + 1)
+            for k, q in enumerate(parts):
                 fig.add_trace(go.Scatter(
-                    x=q.year, y=q.value, name=label, legendgroup=label, showlegend=label not in shown,
-                    mode="lines" if dash == "dash" else "lines+markers", line=dict(color=color, width=2.5, dash=dash),
-                    marker=dict(size=7), text=q["round"],
-                    error_y=None if dash == "dash" or q.se.isna().all() else
-                    dict(type="data", array=1.96 * q.se, width=0, thickness=1.2),
-                    hovertemplate=f"{c}, {lo}–{hi}, " + "%{text}: %{y:.1f}%<extra></extra>"), i // 3 + 1, i % 3 + 1)
-                shown.add(label)
-            a = s.loc[[min(s.index, key=lambda n: (abs(s.year[n] - 2010), -s.year[n]))]].iloc[0]
-            z = s.iloc[-1]
-            print(f"| {c} | {groups[c]} | {lo}–{hi} | {a['round']} | {z['round']} | {a.value:.1f} | {z.value:.1f} |")
-            rows += [dict(chart="none", country=c, group=f"{groups[c]}, {lo}-{hi}", year=y, value=v)
+                    x=q.year + 0.25 * (j - 1), y=q.value, name=label, legendgroup=label, showlegend=i == 0 and k == 0,
+                    mode="lines+markers", line=line, marker=dict(size=4 if c == "Peru" else 6), text=q["round"],
+                    # Peru has a survey nearly every year, so bars would hide its lines; the docs note gives their size
+                    error_y=None if c == "Peru" or q.se.isna().all() else
+                    dict(type="data", array=1.96 * q.se, width=0, thickness=1),
+                    hovertemplate=f"{c}, {ages}, " + "%{text}: %{y:.1f}%<extra></extra>"), i // 3 + 1, i % 3 + 1)
+            table[c, lo] = s.set_index("round").value
+            rows += [dict(chart=chart, country=c, group=f"childless women, {ages}", year=y, value=round(v, 1))
                      for y, v in zip(s.year, s.value)]
-    fig.update_yaxes(range=[0, 60], dtick=20, ticksuffix="%")
-    fig.update_layout(title="Young women who want or intend no children")
-    write_html(fig, outputs_dir("SURVEYS") / "family_ideals_want_none.html")
+    fig.update_xaxes(range=[1998, 2026.5], tickvals=[2000, 2010, 2020])
+    fig.update_yaxes(ticksuffix="%", nticks=6)
+    fig.update_layout(template="plotly_white", hovermode="closest", margin=dict(t=110, b=40, l=50, r=20),
+                      title=title,
+                      legend=dict(title="Age", x=0.78, y=0.24, xanchor="left", yanchor="top") if nrows == 3 else
+                      dict(title="Age", orientation="h", x=0, y=-0.15, yanchor="top"))
+    y_limits_switch(fig, y=1.08 if nrows == 3 else 1.4)
+    # drawn in a tab that isn't open, the text has no size and the legend and buttons collapse, so draw again once it is
+    write_html(fig, outputs_dir("SURVEYS") / name,
+               post_script="if (!window.innerWidth) window.addEventListener('resize', () => location.reload(), {once: true});")
+    print("| Country | Survey | 20–24 | 25–29 | 30–34 |\n|---|---|--:|--:|--:|")
+    for c in names:
+        d = pd.DataFrame({j: table[c, lo] for j, lo in enumerate(spec[c][3])})
+        for r, v in d.iterrows():
+            print(f"| {c} | {r.replace('-', '–')} | " + " | ".join("–" if pd.isna(x) else f"{x:.1f}" for x in v) + " |")
 
 
 def main():
     rows = []
     number_chart(rows)
     mother_chart(rows)
-    none_chart(rows)
+    none_chart(rows, WANT_NONE, "none", "Childless women who want or intend no children", "family_ideals_want_none.html")
+    none_chart(rows, IDEAL_NONE, "ideal none", "Childless women whose ideal is no children", "family_ideals_ideal_none.html")
     pd.DataFrame(rows).to_csv(outputs_dir("SURVEYS") / "family_ideals_overview.csv", index=False, lineterminator="\n")
 
 

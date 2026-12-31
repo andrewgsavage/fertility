@@ -199,6 +199,11 @@ attempts:
     outcome: nothing-found
     why: "Wordings: keinginan punya anak, kuesioner SUPAS 2025 fertilitas. Results published June 2026 on bps.go.id, not readable by script."
     retry: "Open the June 2026 publication and questionnaire in a browser."
+  - date: 2026-12-30
+    tried: "Indonesia SUPAS 2025 report, full text (232 pages, downloaded in a browser)"
+    url: "https://www.bps.go.id/en/publication/2026/06/30/bdc814f38edf0a941f4f9d34/penduduk-dan-indikator-kependudukan-hasil-survei-penduduk-antar-sensus-2025"
+    outcome: lacks-it
+    why: "Text search in Indonesian and English (keinginan, ingin, menginginkan, ideal, want, desire, prefer) finds nothing on wanting children. Its fertility chapter has birth rates and contraception."
   - date: 2026-12-29
     tried: "IPUMS International, all 425 census and survey forms and 365 instruction files, searched for wanting, planning, intending or ideal with children"
     url: "https://international.ipums.org/international/enum_materials.shtml"

@@ -1,0 +1,17 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator,se
+American Family Survey,USA,2018-2019,female,18,24,doesn't want a child,childless,17.4,percent,259,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",2.42
+American Family Survey,USA,2020-2021,female,18,24,doesn't want a child,childless,20.1,percent,238,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",2.71
+American Family Survey,USA,2022-2023,female,18,24,doesn't want a child,childless,21.7,percent,192,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",3.29
+American Family Survey,USA,2024-2025,female,18,24,doesn't want a child,childless,27.1,percent,237,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",3.24
+American Family Survey,USA,2018-2019,female,25,29,doesn't want a child,childless,25.6,percent,199,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",3.19
+American Family Survey,USA,2020-2021,female,25,29,doesn't want a child,childless,23.1,percent,208,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",3.06
+American Family Survey,USA,2022-2023,female,25,29,doesn't want a child,childless,20.2,percent,163,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",3.35
+American Family Survey,USA,2024-2025,female,25,29,doesn't want a child,childless,26.9,percent,241,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",3.34
+American Family Survey,USA,2018-2019,female,30,34,doesn't want a child,childless,40.4,percent,130,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",4.36
+American Family Survey,USA,2020-2021,female,30,34,doesn't want a child,childless,28.5,percent,125,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",4.18
+American Family Survey,USA,2022-2023,female,30,34,doesn't want a child,childless,32.3,percent,113,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",4.77
+American Family Survey,USA,2024-2025,female,30,34,doesn't want a child,childless,37.6,percent,105,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",5.17
+American Family Survey,USA,2018-2019,female,18,29,doesn't want a child,childless,21.1,percent,458,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",1.96
+American Family Survey,USA,2020-2021,female,18,29,doesn't want a child,childless,21.5,percent,446,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",2.04
+American Family Survey,USA,2022-2023,female,18,29,doesn't want a child,childless,21.0,percent,355,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",2.36
+American Family Survey,USA,2024-2025,female,18,29,doesn't want a child,childless,27.0,percent,478,yes,https://americanfamilysurvey.byu.edu/surveys,"microdata, CHD002",2.33
