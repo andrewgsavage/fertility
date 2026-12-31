@@ -283,6 +283,10 @@ Among childless women aged 18–29, the share not intending children rose from 2
 
 The share does appear to have risen since. By 2024–25 it was 33% among women interviewed face to face, and the American Family Survey had risen from 21% to 27%. This suggests that more young women now expect to stay childless than before the pandemic, but that the rise was later and more gradual than the jump implies.
 
+```{warning}
+The American Family Survey uses an opt-in online panel, so its members may differ from other young women, and which way this moves the level isn't known. Its method was the same before and after 2022, so the change is more reliable than the level. Each point rests on 350–480 women, so a rise of a few points could be missed.
+```
+
 ::::{tab-set}
 
 :::{tab-item} Chart
