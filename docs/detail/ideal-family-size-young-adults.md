@@ -234,7 +234,7 @@ The DHS Program, Demographic and Health Surveys, [API](https://api.dhsprogram.co
 
 ## Young women who want no children
 
-Most young adults still want two children, while a growing minority want none, which average ideals do not show. In the US, the share of childless women in their early twenties who do not intend ever to have children rose from about one in eight around 2010 to one in five by 2017–19, and at 30–34 it rose from a quarter to two-fifths. Men's intentions saw a similar but smaller trend, and teenage girls' barely changed before 2019. This means the rise was among women at the ages when most first births used to happen. The 2022–25 rounds put the share at a third or more at every age, teenagers included. However, they were collected mostly online with a new sample design, so it is unclear how much of that jump is real.
+Most young adults still want two children, while a growing minority want none, which average ideals do not show. In the US, the share of childless women in their early twenties who do not intend ever to have children rose from about one in eight around 2010 to one in five by 2017–19, and at 30–34 it rose from a quarter to two-fifths. Men's intentions saw a similar but smaller trend, and teenage girls' barely changed before 2019. This means the rise was among women at the ages when most first births used to happen. The 2022–25 rounds put the share at a third or more at every age, teenagers included. However, they were collected mostly online with a new sample design, so part of that jump probably comes from the change in method.
 
 ::::{tab-set}
 
@@ -279,7 +279,52 @@ CDC NCHS [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) publ
 
 ::::
 
-Teenagers in a separate school survey show the same trend, so the jump is unlikely to be only an effect of the new design, although that survey also moved online after 2019. The share of girls in their last year of school who want no children doubled between 2010–12 and 2016–19, to 7%, and doubled again by 2022–24, to 15%. Boys' rose from 4% to 8%.
+Among childless women aged 18–29, the share not intending children rose from 20% to 37% between 2017–19 and 2022–23. However, it was only 24% among those still interviewed face to face, against 42% among those who answered online. The American Family Survey, which has always been online, found no change over the same years. This suggests that much of the jump comes from the new design. Women did not choose at random how to answer, so its exact share isn't known.
+
+The share does appear to have risen since. By 2024–25 it was 33% among women interviewed face to face, and the American Family Survey had risen from 21% to 27%. This suggests that more young women now expect to stay childless than before the pandemic, but that the rise was later and more gradual than the jump implies.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/us_no_children_survey_mode.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**US childless women aged 18–29, % not intending to have children, National Survey of Family Growth**
+
+| Survey | All | Face to face | Web |
+|---|--:|--:|--:|
+| 2006–10 | 12.7 | 12.7 | |
+| 2011–13 | 13.7 | 13.7 | |
+| 2013–15 | 14.7 | 14.7 | |
+| 2015–17 | 15.7 | 15.7 | |
+| 2017–19 | 19.8 | 19.8 | |
+| 2022–23 | 37.4 | 24.3 | 41.6 |
+| 2024–25 | 37.3 | 32.8 | 38.6 |
+
+**US childless women aged 18–29, other surveys**
+
+| Survey | Measure | 2018 | 2018–19 | 2020–21 | 2021 | 2022–23 | 2024–25 |
+|---|---|--:|--:|--:|--:|--:|--:|
+| American Family Survey | % who don't want a child | | 21.1 | 21.5 | | 21.0 | 27.0 |
+| Pew Research Center | % unlikely to have children | 22.5 | | | 24.4 | | |
+:::
+
+:::{tab-item} Notes
+```{note}
+Questions differ, so compare changes and not levels. Bars are 95% intervals.
+
+- CDC NCHS [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) (NSFG), as above. About 290 women were interviewed face to face in 2022–23 and 340 in 2024–25. Interviewers followed up people who hadn't answered online, so the two groups differ in more than how they answered.
+- [American Family Survey](https://americanfamilysurvey.byu.edu/surveys), online panel matched to a sample of adults: don't hope or want to have a child someday. Two years pooled, about 350–480 women each. "Yes" and "no" were split into "definitely" and "probably" from 2024, which may affect the latest value. Its points are drawn slightly to the right, so that the bars don't overlap.
+- Pew Research Center's American Trends Panel, Waves [37](https://www.pewresearch.org/politics/dataset/american-trends-panel-wave-37/) (July–August 2018) and [98](https://www.pewresearch.org/methods/dataset/american-trends-panel-wave-98/) (October 2021), online: "not too" or "not at all likely" to have children someday. About 160 and 340 women; the intervals allow for unequal weights only. Pew asked again in 2023, but the public file leaves the question out. The opinions expressed herein, including any implications for policy, are those of the author and not of Pew Research Center.
+```
+:::
+
+::::
+
+Teenagers in a separate school survey show a similar trend, so the jump is unlikely to be only an effect of the new design, although that survey also moved online after 2019. The share of girls in their last year of school who want no children doubled between 2010–12 and 2016–19, to 7%, and doubled again by 2022–24, to 15%. Boys' rose from 4% to 8%.
 
 ::::{tab-set}
 
