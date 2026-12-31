@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Studies disagree on how much of the fall in fertility is due to fewer couples. In Europe, lower fertility within couples explains more of the recent fall than fewer couples. In East Asia, less [marriage](marriage.md) is now the main cause. The cross-country studies put the effect of fewer couples at about 0.1–0.3 children per woman. These are studies that relate marriage, cohabitation or partnering to fertility, read from abstracts unless noted.
+Studies disagree on how much of the fall in fertility is due to fewer couples. In Europe, lower fertility within couples explains more of the recent fall than fewer couples. In East Asia, less [marriage](marriage.md) is now the main cause. However, more married women in South Korea are also childless at 40, about half of which is because they married later. The cross-country studies put the effect of fewer couples at about 0.1–0.3 children per woman. These are studies that relate marriage, cohabitation or partnering to fertility, read from abstracts unless noted.
 
 ## Decompositions: fewer couples or fewer births per couple
 
@@ -23,6 +23,15 @@ The same split, computed here for the US, England and Wales and the HFD countrie
 | Billari & Kohler 2004, *Patterns of low and lowest-low fertility in Europe*, Population Studies 58(2): 161–176, [10.1080/0032472042000213695](https://doi.org/10.1080/0032472042000213695) | Europe 1975–1999 | Cross-country correlations of TFR with the first-marriage rate and with the share of births outside marriage changed sign. Criticised by Frejka & Sardon 2005 (Population Studies 59(2)). |
 | Hayford 2013, *Marriage (still) matters*, Demography 50(5): 1641–1661, [10.1007/s13524-013-0215-3](https://doi.org/10.1007/s13524-013-0215-3) | US, 1980–2000 | Childlessness nearly doubled. More women unmarried by 40 contributed most, partly offset by more births to unmarried women; more college degrees also contributed. |
 | Jiang, Yang, Li & Feldman 2019, *The decline in China's fertility level*, Journal of Biosocial Science 51(6): 785–798, [10.1017/S0021932019000038](https://doi.org/10.1017/S0021932019000038) | China, censuses 1990, 2000, 2010 | 1989–2000: TFR fell by 1.03, about 60% from lower marital fertility and 40% from fewer married women. 2000–2010: later marriage lowered TFR by 0.17, higher marital fertility raised it by 0.14. Shares from the authors' summary in [N-IUSSP](https://www.niussp.org/fertility-and-reproduction/breaking-down-the-decline-in-fertility-and-births-in-china/). |
+| Lee & Zeman 2024, *Childlessness in Korea*, Demographic Research 51(21), [10.4054/DemRes.2024.51.21](https://doi.org/10.4054/DemRes.2024.51.21), full text read | South Korea, censuses 2005 and 2020, women aged 40 born in 1965 and 1980 | Childlessness rose from 7% to 27%. Of the 19.5-point rise, 14.2 points are from more women never marrying, 2.8 from later marriage and 2.4 from more childlessness among women who married at the same age. |
+| Hwang 2023, *Later, Fewer, None?*, Demography 60(2): 563–582, [10.1215/00703370-10585316](https://doi.org/10.1215/00703370-10585316), full text read | South Korea, vital statistics 1981–2021 and censuses 1966–2020 | Women born in the 1960s had children later, those born in the early 1970s had fewer, and from the late 1970s more did not marry or have a child. Childlessness among married women at 40 rose from about 4% to over 9% between women born in 1970 and 1980. |
+| Chen, Xiong & Tang 2024, *A decomposition study on the factors influencing China's total fertility rate changes*, Scientific Reports 14: 28176, [10.1038/s41598-024-79999-4](https://doi.org/10.1038/s41598-024-79999-4), full text read | China, censuses and 1% surveys 1990–2020 | 2010–2015: TFR fell by 0.14, about three-quarters from fewer married women and a third from more women still studying, slightly offset by higher marital fertility. For first births alone, lower marital fertility was a third of the fall. 2015–2020: fewer married women lowered TFR by a further 0.18, but higher marital fertility raised it by 0.48, a rise that looks too large to be reliable. |
+
+```{note}
+Lee & Zeman and Hwang count never-married women as childless, because few Korean births are outside marriage. Lee & Zeman leave out divorced, separated and widowed women, and their 1965 cohort is a 2% census sample. Hwang's vital statistics give lower levels than the census: 22% against 26% childless at 40 for women born in 1980.
+
+Chen et al. assume no births to students or unmarried women. China's census births are disputed because of under-reporting. The two-child policy (selective in 2013, universal in 2016) falls between their data points, which are five years apart.
+```
 
 ## Union histories and childlessness
 

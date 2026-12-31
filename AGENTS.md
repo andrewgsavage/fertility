@@ -65,6 +65,14 @@ Eurostat [demo_fabort](https://ec.europa.eu/eurostat/databrowser/view/demo_fabor
 ::::
 `````
 
+When a source has a problem that could mislead the reader, put a `{warning}` directly above the tab-set, not inside a tab or only in the `{note}`. This applies when a source:
+
+- was run or paid for by a group with an interest in the result, such as a campaign group or a company selling the product
+- leaves out many of the people the finding is about, such as an online panel, an opt-in poll, or only people aged 30 and over
+- rests a figure used in the prose or at the end of a line on about 100 people or fewer
+
+Name the source, the problem and which way it probably moves the figures, in one to three sentences, and keep the sample details in the `{note}`. If a better source covers the same country, use it in the main chart and give the weaker one its own tab. Example: the Marriage Foundation poll on `docs/detail/how-couples-meet.md`.
+
 When data covers several years, the default chart (the first tab) should usually have year on the x axis, with a line per group (income band, education, age), so the trend can be read along each line. If the source's own chart, or one already on a page you are editing, has the groups on the x axis and a line per year, add a version by year as the first tab and keep the original in a later one. Use another x axis first only when the shape across it is the finding, such as birth rates by single year of age. If the chart by year has only a few years, say in the `{note}` which years they are and that the timing of changes between them isn't known.
 
 When a chart compares rates or averages between groups of any kind (education, income, employment, partnership, housing, number of children, migrant background, region), also show each group's share of the whole over time where the data allows, in its own tab after the main chart, with its figures in the `Data` tab. The whole is whatever the rate is out of: people, women, couples, mothers or births. This shows whether a trend comes from the groups changing size or from the rates within them. If the groups are equal by definition, such as wealth thirds, say so in the `{note}` instead of adding a flat chart. If a group's share changes noticeably, warn the reader that part of its trend can come from a change in who is in it, with the size of the change: in a `{warning}` above the charts where it could alter the conclusion, otherwise in the `{note}`. Age, sex, year and country don't need it unless the mix is part of the argument.
@@ -102,7 +110,7 @@ Reach raw downloads through `common.paths.data_dir("<folder>")`, never `REPO / "
 
 Survey files from the UK Data Service and ICPSR can't be given to AI tools. Never open them, list their folder or run a script on them, including their codebooks. A person runs the script and gives you the finished table: follow `research/restricted-data.md`, and check a new provider's terms there before planning to use its microdata.
 
-Before committing, run `pixi run check` and fix what it reports. It tests the rules above that a script can (chart files exist, every page is in a toctree, AI warning on new pages, charts and notes in tab-sets, no script names or chart descriptions in notes, `data_dir()`) on pages changed on the branch, so editing an older page means bringing it up to these rules. `pixi run check --all` lists every page that breaks them.
+Before committing, run `pixi run check` and fix what it reports. It tests the rules above that a script can (chart files exist, every page is in a toctree, AI warning on new pages, charts and notes in tab-sets, warnings above tab-sets, no script names or chart descriptions in notes, `data_dir()`) on pages changed on the branch, so editing an older page means bringing it up to these rules. `pixi run check --all` lists every page that breaks them.
 
 ## Writing style
 
@@ -137,6 +145,7 @@ When revising existing text for style, cut, reorder and reword, but don't add cl
 - Open with the general trend or the question, in one to three sentences. No "Part of X" line, list of related pages, or scope and comparability caveats first.
 - Describe patterns across age, education, cohort or groups of countries. Don't go through countries one by one; the chart and Data tab do that.
 - Cover exceptions with accurate qualifiers ("almost all", "generally", "mostly"). Name one only if it has its own explanation or changes the conclusion. If several countries differ in the same way, describe them as a second group with its own trend.
+- Keep a qualifier to a word or two ("around", "most", "generally"). Don't add which countries or data a claim covers when the chart or note shows it: "around half of couples", not "about half of couples in most countries with data". Spell out the scope only if a reader would otherwise draw the wrong conclusion.
 - Use a number only when its size matters to the argument: usually none or one per sentence, rounded. Put intervals, robustness checks and other variants in the Data or Notes tab, but say in the prose if one undermines the finding.
 - Follow each trend with why it happens or what it implies, when the data or a cited source supports it. Use plain connectives (because, so, consequently, however). Say "suggests" or "appears" for inference.
 - If a reader needs a measure explained, say in a sentence what it means, and why it is used over the usual one. A worked example is fine. Put formulas and construction in the note.

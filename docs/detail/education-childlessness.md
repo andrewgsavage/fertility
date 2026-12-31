@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Childlessness at young ages has risen in all countries with data, but the education group with the largest rise varies by country. In the Nordic countries childlessness rises most among the least educated. Among graduates it is stable by 40, so their fall in births is so far mostly later births. In the US and Estonia it rises most in the middle of the education range, and in the UK among non-graduates at 25–29.
+Childlessness at young ages has risen in all countries with data, but the education group with the largest rise varies by country. In the Nordic countries childlessness rises most among the least educated. Among graduates it is stable by 40, so their fall in births is so far mostly later births. In South Korea it has also risen most among women with less education. In the US and Estonia it rises most in the middle of the education range, and in the UK among non-graduates at 25–29.
 
 Women whose births fell after 2010 have mostly not reached 40, so it is too early to tell how much of the rise is delay.
 
@@ -103,6 +103,28 @@ Statistics Estonia, register-based: [RV096](https://andmed.stat.ee/en/stat/RV096
 :::
 
 ::::
+
+## South Korea, census data
+
+Childlessness at 40 has risen steeply at every education level, and most among women who did not go to college. Among women born in 1965 the less educated were slightly less often childless, but among those born in 1980 they were more often childless. Most of the rise in both groups is because more women never marry.
+
+More women going to college explains none of the rise, although graduates were once less likely to marry. This suggests that whatever has reduced marriage affects women at all education levels. However, the less educated group has halved as a share of women, so part of its larger rise may come from a change in who is in it.
+
+In contrast, [first-birth rates by the mid-30s](education-by-country.md#south-korea-cohort-study) fell most among university graduates. This suggests part of the graduates' fall was later first births.
+
+**Women at 40 (%), born 1965 → 1980**
+
+| | High school or less | College or university | All |
+|---|--:|--:|--:|
+| Never married | 3.7 → 21.0 | 6.7 → 17.9 | 4.7 → 18.9 |
+| Married, childless | 2.9 → 9.0 | 1.8 → 7.2 | 2.5 → 7.8 |
+| All childless | 6.6 → 30.0 | 8.4 → 25.0 | 7.2 → 26.7 |
+
+```{note}
+[Lee & Zeman (2024)](https://doi.org/10.4054/DemRes.2024.51.21), *Demographic Research* 51(21), Tables 1 and 2: Korean censuses of 2005 (2% sample) and 2020 (20% sample). Two cohorts only, so the timing of the change between them isn't known. Never-married women are counted as childless; divorced, separated and widowed women are left out. College or university includes two-year colleges. Change in education: −0.6 of the 19.5-point rise. The high school or less group falls from about two-thirds to one-third of women, worked out from the paper's totals.
+
+[Hwang (2023)](https://doi.org/10.1215/00703370-10585316), *Demography* 60(2), also finds that education does not explain the rise, using four groups at ages 40–44. For women born 1976–80, childlessness is 30% below high school, 20% high school, 22% four-year college and 29% graduate school. The group below high school fell from 39% of women born 1956–60 to 2% of those born 1976–80.
+```
 
 ## United Kingdom
 

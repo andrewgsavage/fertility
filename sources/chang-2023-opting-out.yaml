@@ -1,0 +1,34 @@
+id: chang-2023-opting-out
+type: paper
+title: Opting out or left out? The gendered determinants of marriage in South Korea
+authors:
+- Chang, P. Y.
+- Oh, J.
+- Kim, Y.
+year: 2023
+doi: 10.1111/jomf.12935
+oa: closed
+countries:
+- KOR
+period:
+- 1998
+- 2020
+factors:
+- partnership-formation
+- left-behind-young-men
+- income
+measurables:
+- marriage
+- male-earnings
+findings:
+- factor: left-behind-young-men
+  measure: share-in-couple
+  verdict: supports
+  tick: '?'
+  direction: '-'
+  basis: abstract
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Korean Labor and Income Panel, 4,201 unmarried people, 1998-2020: men''s income and parental wealth
+    raise marriage chances, income most of all in the 1980s cohort. High education still lowers marriage chances
+    for women.'
+notes: Abstract only; paywalled. Published in Journal of Marriage and Family.

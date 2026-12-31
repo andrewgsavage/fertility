@@ -1,0 +1,50 @@
+id: kolk-2020-income-marriage-mediate
+type: paper
+title: Do income and marriage mediate the relationship between cognitive ability and fertility? Data from Swedish
+  taxation and conscriptions registers for men born 1951–1967
+authors:
+- Kolk, M.
+- Barclay, K.
+year: 2020
+doi: 10.1016/j.intell.2020.101514
+oa: hybrid
+oa_url: https://www.sciencedirect.com/science/article/pii/S0160289620300921/pdf
+countries:
+- SWE
+factors:
+- partnership-formation
+- income
+measurables:
+- completed-fertility
+- childlessness
+- marriage
+findings:
+- factor: income
+  measure: ppr-0-1
+  verdict: supports
+  tick: 'yes'
+  direction: +
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: '749,939 Swedish men born 1951-67: men in the lowest tenth of lifetime income were 32 points more often
+    childless than those in the highest, 39 when brothers are compared.'
+- factor: income
+  measure: share-in-couple
+  verdict: contradicts
+  tick: 'no'
+  direction: +
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Same men: those in the lowest tenth of income were 39 points less likely ever to have married by 45.
+    Income and marriage may each cause the other. Cohabitation not observed.'
+- factor: partnership-formation
+  measure: ppr-0-1
+  verdict: supports
+  tick: 'yes'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: The gap in childlessness between the lowest and highest income tenths is 10 points among ever-married
+    men and 31 among never-married men, so low income goes with childlessness mostly outside marriage.
+notes: Full text swept, in the working paper (MPIDR WP 2020-010). Cohorts too old to bear on change since 2010.
+  Published in Intelligence.

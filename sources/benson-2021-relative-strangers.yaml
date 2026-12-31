@@ -1,0 +1,23 @@
+id: benson-2021-relative-strangers
+type: report
+title: 'Relative Strangers: The Importance of Social Capital for Marriage'
+authors:
+- Benson, H.
+year: 2021
+publisher: Marriage Foundation
+url: https://marriagefoundation.org.uk/wp-content/uploads/2021/10/MF-Risk-of-online-weddings-v6.pdf
+local:
+- data/SURVEYS/how-couples-met/
+countries: [GBR]
+period: [1960, 2021]
+scripts:
+- analysis/SURVEYS/scripts/how_couples_met.py
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+notes: Savanta ComRes poll, July 2021, 2,027 ever-married people aged 30 and over, first marriages by decade. The Marriage
+  Foundation campaigns for marriage. Of marriages since 2000, those who met online were more likely to divorce within three
+  years than those who met through family and friends (12% against 2%, odds six times higher, p<.05), but not within five,
+  seven or ten years.
+accessed: '2026-12-31'

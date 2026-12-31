@@ -8,7 +8,7 @@ Couples are taking longer to have a first child after moving in together, where 
 
 Several trends contribute to the changing gap:
 
-- In the US, the UK and France the age couples first move in together has barely risen or risen slowly, while first births have moved later.
+- In the US, the UK, France and Canada the age couples first move in together has barely risen or risen slowly, while first births have moved later.
 - Fewer births are conceived before marriage, which come soon after the couple moves in. This accounts for some of the rise in Japan.
 - More first births happen within cohabitation. Marriage now often comes after the first birth, so measuring from marriage makes the gap look shorter than it is.
 
@@ -149,6 +149,100 @@ The survey loses people over time, and by 2021–2025 its share living with a pa
 Childless couples in the UK have become less likely to have a first child in a given year. In 2009–11 about 14% of childless women aged 25–29 living with a partner had a child within a year, against 9% in 2021–25, with most of the fall after 2018–20. The chance also appears to have fallen at 30–34, though for women that fall is within the margin of error.
 
 A separate survey shows the same trend at 25–29. In the Labour Force Survey, the share of women in a couple who live with a child fell from 47% to 34% between 2009–11 and 2024–26. This suggests that first births at these ages have fallen partly because couples wait longer, as well as because fewer people live with a partner.
+
+## Canada: first partner and first child
+
+Canadian women are about as likely to have moved in with a partner by age 30 as they were in the early 2000s, but much less likely to have had a child. Among women in their early 30s, just over 80% had lived with a partner by 30 in both 2001 and 2017, while the share with a child by then fell from more than half to about 40%. This suggests that the decline in motherhood by 30 came mostly from women who had already lived with a partner.
+
+However, the share who had moved in with a partner by 25 fell from about 60% to 50%, so later coupling also contributed. Leaving home doesn't explain the fall, as the share of women who had left by 25 changed little.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+
+```{raw} html
+<iframe src="../_static/surveys/canada_family_histories.html" style="width: 100%; height: 760px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+
+:::
+
+:::{tab-item} Data
+
+**Share who had done each by the age given, %**
+
+| Aged 30–34 | Survey | Left home by 25 | Left home by 30 | Partner by 25 | Partner by 30 | Child by 25 | Child by 30 |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Women | 2001 | 82 | 92 | 60 | 83 | 27 | 52 |
+| Women | 2006 | 79 | 92 | 56 | 83 | 26 | 49 |
+| Women | 2011 | 80 | 92 | 59 | 87 | 22 | 45 |
+| Women | 2017 | 78 | 90 | 51 | 82 | 18 | 40 |
+| Men | 2001 | 75 | 89 | 43 | 74 | – | – |
+| Men | 2006 | 73 | 88 | 41 | 73 | – | – |
+| Men | 2011 | 73 | 85 | 44 | 79 | – | – |
+| Men | 2017 | 72 | 85 | 40 | 70 | – | – |
+
+:::
+
+:::{tab-item} Notes
+
+```{note}
+Leaving home and first partner: Statistics Canada [General Social Survey](https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm) (Family) public-use files, 2001, 2006, 2011 and 2017, people aged 30–34 at the interview looking back, about 840–1,330 women and 660–990 men in each year. The timing of changes between the four surveys isn't known, and only two are after 2010. A partner is a spouse or common-law partner lived with, including one since separated. Intervals are 95% and allow for weights but not the rest of the design.
+
+Had a child: [Human Fertility Database](https://www.humanfertility.org/) cumulative first birth rates (ccfrVHbo) for the same birth years, women only. The surveys include too many mothers (59% by age 30 in 2011, against 45% in the registers). Reweighting them to match the registers gives 81%, 83% and 80% with a partner by 30 in 2006, 2011 and 2017. The registers leave out children born before moving to Canada, so they may understate motherhood among immigrants.
+
+People are compared at the same age because those interviewed in their early 20s report leaving home less often than the same birth years do later: of men born in 1985–89, 52% had left by 25 according to the 2011 survey and 71% according to the 2017 survey.
+```
+
+:::
+
+::::
+
+### Waiting longer or breaking up
+
+Most of the women who no longer have a child by 30 are still with the first partner they lived with. The share of women who had no child and were still with their first partner at 30 rose from about 20% in 2001 to 30% in 2017, which accounts for most of the fall in motherhood. The share who had no child and had been through a separation rose by about 3 points, so break-ups explain a smaller part. This suggests couples are mainly waiting longer to have a child.
+
+However, most of this change came before 2011. Between 2011 and 2017 motherhood by 30 continued to fall, while the share still with a first partner stopped rising. More women had separated or had never lived with a partner, although these changes are within the margin of error.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+
+```{raw} html
+<iframe src="../_static/surveys/canada_breakups.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+
+:::
+
+:::{tab-item} Data
+
+**Situation at age 30, %**
+
+| Aged 30–34 | Situation at age 30 | 2001 | 2006 | 2011 | 2017 |
+|---|---|--:|--:|--:|--:|
+| Women | Had a child | 52 (±3) | 49 (±4) | 45 (±4) | 40 (±4) |
+| Women | No child, still with first partner | 20 (±3) | 24 (±3) | 31 (±4) | 30 (±4) |
+| Women | No child, with a later partner | 3 (±1) | 5 (±2) | 5 (±2) | 6 (±2) |
+| Women | No child, separated | 6 (±2) | 5 (±2) | 4 (±2) | 7 (±2) |
+| Women | No child, never lived with a partner | 18 (±3) | 17 (±3) | 15 (±3) | 18 (±3) |
+| Men | Had a child | 41 (±3) | 40 (±4) | 40 (±4) | 35 (±4) |
+| Men | No child, still with first partner | 24 (±3) | 25 (±3) | 29 (±4) | 27 (±4) |
+| Men | No child, with a later partner | 4 (±1) | 4 (±2) | 6 (±2) | 3 (±1) |
+| Men | No child, separated | 6 (±2) | 6 (±2) | 4 (±2) | 6 (±2) |
+| Men | No child, never lived with a partner | 26 (±3) | 26 (±4) | 21 (±4) | 30 (±4) |
+
+:::
+
+:::{tab-item} Notes
+
+```{note}
+Statistics Canada [General Social Survey](https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm) (Family) public-use files, 2001, 2006, 2011 and 2017, people aged 30–34 at the interview looking back, 827–1,296 women and 633–961 men in each year. The timing of changes between the four surveys isn't known. A partner is a spouse or common-law partner lived with. A separation includes the death of a partner, which is rare at this age. People with a missing date are left out (1–4% in each year).
+
+The surveys include too many mothers, so women are reweighted to the share of mothers by 30 in the [Human Fertility Database](https://www.humanfertility.org/) (ccfrVHbo) for the same birth years. This assumes the survey has the right mix among women without a child. Before reweighting, those still with a first partner rose from 17% to 25%. There is no such register for men, so fathers are probably overstated. Intervals are 95% and allow for the survey weights but not the rest of the design.
+```
+
+:::
+
+::::
 
 (couples-living-with-children-by-age)=
 ## Couples living with children, by age

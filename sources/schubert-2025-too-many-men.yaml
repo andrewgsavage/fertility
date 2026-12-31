@@ -1,0 +1,46 @@
+id: schubert-2025-too-many-men
+type: paper
+title: Too many men? Subnational population imbalances and men’s childlessness in Finland
+authors:
+- Schubert, H. A.
+- Dudel, C.
+year: 2025
+doi: 10.1080/00324728.2025.2534876
+oa: hybrid
+oa_url: https://www.tandfonline.com/doi/pdf/10.1080/00324728.2025.2534876
+countries:
+- FIN
+period:
+- 1986
+- 2020
+factors:
+- partnership-formation
+- left-behind-young-men
+- income
+measurables:
+- childlessness
+findings:
+- factor: partnership-formation
+  measure: ppr-0-1
+  verdict: supports
+  tick: 'yes'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Finnish registers, 194,080 men born 1968-75: childless at 45, 51% where men outnumbered women, 45%
+    in balanced areas, 25% where women outnumbered men. After controls, balanced partner markets would lower
+    childlessness by only about 0.6 points.'
+- factor: left-behind-young-men
+  measure: ppr-0-1
+  verdict: supports
+  tick: '?'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Low-income Finnish men were more often childless, and more so where women were scarce: the gap between
+    the lowest and highest income quarters was 17 points there and 6 where women were plentiful. The interaction
+    reverses when brothers are compared.'
+notes: 'Full text swept, in the 2024 working paper (MPIDR WP 2024-010); the published version may differ. Do
+  not cite its claim that partner markets explain up to 35% of the 1990-2020 rise in childlessness: its own
+  figures (18% to 30%, or 22.2% with 1990 markets) imply 65%, and Table 2 implies far less. Published in Population
+  Studies.'

@@ -1,0 +1,21 @@
+id: lampard-2020-meeting-online-offline
+type: paper
+title: 'Meeting Online or Offline? Patterns and Trends for Co-Resident Couples in Early 21st-Century Britain'
+authors:
+- Lampard, R.
+year: 2020
+doi: 10.1177/1360780419895524
+oa: green
+oa_url: https://web.archive.org/web/20220117042756/http://wrap.warwick.ac.uk/131685/3/WRAP-meeting-online-offline-patterns-trends-couples-Lampard-2020.pdf
+countries: [GBR_NP]
+period: [1990, 2012]
+scripts:
+- analysis/SURVEYS/scripts/how_couples_met.py
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+notes: Published in Sociological Research Online. Natsal-3, 2010-12. Table 1 has 15 places of meeting for couples who moved in
+  together in 1990-99, 2000-03, 2004-07 and 2008-12. Met online 0.4, 2.5, 6.8 and 10.9%; under 5% of those aged under 30
+  when they moved in, 9% at 30-34 (table S2). Published tables only; the restricted survey file was not used.
+accessed: '2026-12-31'

@@ -1,0 +1,22 @@
+id: baines-2019-school-breaks
+type: report
+title: "School break and lunch times and young people's social lives: A follow-up national study"
+authors:
+- Baines, E.
+- Blatchford, P.
+year: 2019
+publisher: "UCL Institute of Education"
+url: https://www.nuffieldfoundation.org/wp-content/uploads/2019/05/Final-report-School-break-and-lunch-times-and-young-peoples-lives-A-follow-up-national-study.pdf
+oa: gold
+countries:
+- GBRTENW
+period:
+- 2006
+- 2017
+factors:
+- smartphones
+no_measurable: "Reports evenings out, meeting friends or loneliness among pupils; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+notes: "England only. Tables 55 and 58: after-school activity and how often pupils meet friends, Years 5, 8 and 10."
+accessed: '2026-12-31'

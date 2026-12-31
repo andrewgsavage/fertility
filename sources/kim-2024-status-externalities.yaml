@@ -1,0 +1,48 @@
+id: kim-2024-status-externalities
+type: paper
+title: Status Externalities in Education and Low Birth Rates in Korea
+authors:
+- Kim, S.
+- Tertilt, M.
+- Yum, M.
+year: 2024
+doi: 10.1257/aer.20220583
+oa: green
+oa_url: https://doi.org/10.2139/ssrn.3866660
+countries:
+- KOR
+factors:
+- intensive-parenting
+- child-costs
+- child-benefits
+measurables:
+- tfr
+findings:
+- factor: intensive-parenting
+  measure: tfr
+  verdict: supports
+  direction: '-'
+  basis: abstract
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Published version: calibrated model of Korean parents competing on education spending; fertility would
+    be 28% higher without the status externality. A model result, not an estimate from a policy change.'
+- factor: intensive-parenting
+  measure: ppr-0-1
+  verdict: supports
+  tick: '?'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: '2021 working paper, model of couples: without the status externality childlessness in the poorest
+    income fifth falls from 5.3% to 0.7%. The 5.3% is what the model was fitted to.'
+- factor: child-benefits
+  measure: completed-fertility
+  verdict: supports
+  direction: +
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: '2021 working paper, model: cash transfers raise children per couple from 1.89 to between 1.92 and
+    2.10. An education tax alone does not raise it.'
+notes: 'Abstract of the published version; full text swept in the 2021 working paper (CRC TR 224 DP 305), whose
+  results differ a lot: 16% rather than 28%. Take figures from the published version. Couples only, marriage
+  not modelled. Women born 1970-75. Published in American Economic Review.'

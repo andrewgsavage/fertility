@@ -1,0 +1,78 @@
+id: statcan-gss-public-files
+question: >-
+  Which of Statistics Canada's General Social Survey public-use files (45-25-0001, 45 files in ten subjects, 1985-2023)
+  have data on ages 20-40 that bears on coupling, first births or their factors, with a trend from about 2010?
+status: partial
+answer: >-
+  Family (2001, 2006, 2011, 2017) is the most useful: fertility intentions, dates of unions, births and leaving home, women
+  and men, five-year ages. Time Use (2010, 2015, 2022) adds time alone and time with friends by partnership to the published
+  table. Social Identity (2003, 2008, 2013, 2020) has contact with friends, but 2020 was collected during Covid. The other
+  subjects have one round, no bearing on the factors, or end too early. From about 2013 the public files other than Family
+  have ten-year ages only (15-24, 25-34, 35-44).
+factors: [partnership-formation, leaving-home, ideal-family-size]
+measurables: [fertility-intentions, leaving-home-timing]
+countries: [CAN]
+pages: [docs/background/family-ideals.md, docs/detail/union-to-first-birth.md, docs/detail/no-partner.md, docs/detail/in-person-socialising.md, docs/detail/one-and-done.md]
+attempts:
+  - date: 2026-12-31
+    tried: "GSS Family 2017 (c31_2017), 2011 (c25_2011), 2006 (c20_2006) and 2001 (c15_2001)"
+    url: "https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm"
+    outcome: found
+    why: >-
+      Fertility intentions used on family-ideals.md. 2017 also has age at first leaving home, start and end of each marriage and
+      common-law union, age at each birth, living apart together, intention to marry or live together, contraception, 500
+      bootstrap weights. 2011 has two teenage age codes (15-17, 18-19), so its AGEGR5 is one ahead of 2017's; its bootstrap
+      weights are means of 25 samples, so multiply the variance by 25. The next round, 2024, has no public file.
+      Leaving home and first unions used on union-to-first-birth.md. Compare people at the same age at interview: the same birth
+      years report leaving home much less in their early 20s. Mothers by 30 are 9 to 14 points above the registers.
+      Separations used there too: births for 2001 are in a separate child file, and 2001 repeats the current union among the
+      numbered ones. Partners living elsewhere used on no-partner.md, without 2006, which skipped people who had ever lived
+      common-law. Second births used on one-and-done.md. Not used: expecting to marry, among never-married people aged 25-34
+      not living with a partner: women 59% in 2011 and 62% in 2017, men 65% and 63%, so no change; "uncertain" was not an
+      answer in 2001 and 2006. Men's intentions in 2001: the published shares for women could not be reproduced.
+  - date: 2026-12-31
+    tried: "Time Use 2010 (c24_2010), 2015 (c29_2015), 2022 (TU_ET_2022)"
+    url: "https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm"
+    outcome: partial
+    why: >-
+      Minutes alone, with partner, friends and children, in-person socialising and TV; childcare; stress and wanting more time
+      with family or friends. Five-year ages in 2010, ten-year in 2015 and 2022. Seeing friends by age and partnership is
+      already published (45-10-0110-01) and used. Time alone is used on in-person-socialising.md, added up from the episode
+      files, because the main files' totals include sleep in 2015 and 2022 but not 2010. The SPSS layout for the 2022 episodes
+      is wrong; use the Stata or SAS one. 2010's bootstrap weights are means of 25 samples.
+  - date: 2026-12-31
+    tried: "Social Identity 2003 (c17), 2008 (c22), 2013 (c27), 2020 (c35)"
+    url: "https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm"
+    outcome: partial
+    why: >-
+      Number of close friends, how often friends were seen, texted or contacted online in the past month (same six answers in 2013 and
+      2020), new people met online, trust, religion, politics. 2020 was collected 17 August 2020 to 7 February 2021, with a
+      40% response, so a fall in seeing friends mixes in Covid. Ten-year ages in 2013 and 2020, five-year in 2003 and 2008.
+      Nothing on dating found in the variable labels.
+  - date: 2026-12-31
+    tried: "Canadians at Work and Home 2016 (c30)"
+    url: "https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm"
+    outcome: lacks-it
+    why: "One round, so no trend. Division of chores and childcare, work-life balance, stress, satisfaction with relationships, tenure. Ten-year ages."
+  - date: 2026-12-31
+    tried: "Caregiving 2018 (c32), Giving and Volunteering 2023, Canadians' Safety 2019 (c34); variable labels only"
+    url: "https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm"
+    outcome: lacks-it
+    why: >-
+      Caregiving is about care for illness or ageing, giving about donations and volunteering, safety about crime. Safety's public age
+      groups are 15-34, 35-54 and older. Earlier rounds of these were not opened.
+  - date: 2026-12-31
+    tried: "Internet use 2000 (c14)"
+    url: "https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm"
+    outcome: lacks-it
+    why: "One round, 2000. Asks if people made friends online."
+  - date: 2026-12-31
+    tried: "Education, Work and Retirement 2007 (c21, also listed under Caregiving); 1989, 1994, 2002 and Health (1985, 1991) judged from the catalogue page"
+    url: "https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm"
+    outcome: lacks-it
+    why: "2007 has marriage and common-law histories, but covers only ages 45 and over. Every round of both subjects predates 2010. The older files were not read."
+next:
+  - "Family 2024: ask Statistics Canada for a custom table, since no public file was found."
+notes: >-
+  www150 blocks scripts, but opening .../45-25-0001/cat<N>/<file>.zip in the user's Chrome starts the download. Files are in
+  data_dir("statcan"). The survey pages on www23 open to scripts; many old questionnaire PDFs there return 404, but the zips have them.

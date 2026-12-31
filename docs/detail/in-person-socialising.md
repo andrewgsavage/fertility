@@ -443,6 +443,85 @@ Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/).
 
 Time alone has risen by far more than socialising has fallen. Most of the rise at 25–34 came after 2019, so remote work and the pandemic probably matter more than phones at that age.
 
+### Time alone in Canada
+
+Canadians aged 25–34 spent about an hour more a day alone in 2022 than in 2010, a smaller rise than in the US. Almost all of it was time spent working alone, probably because more people worked from home. Outside work they spent about as much time alone as before. Only those aged 15–24 spent more of their free time alone.
+
+However, time with friends halved at 25–34. It fell most among those with no partner at home, from over two hours a day to about one, so the gap with people living with a partner narrowed from over an hour to under half an hour. This leaves them with less of the time in which they might meet a partner through friends.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+
+```{raw} html
+<iframe src="../_static/surveys/canada_time_alone.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+
+:::
+
+:::{tab-item} Share with no partner
+
+```{raw} html
+<iframe src="../_static/surveys/canada_time_alone_shares.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+
+:::
+
+:::{tab-item} Data
+
+**Minutes a day, awake**
+
+| Minutes a day | Age | Home | 2010 | 2015 | 2022 |
+|---|---|---|--:|--:|--:|
+| Alone | 15–24 | Everyone | 260 (±14) | 284 (±16) | 329 (±38) |
+| Alone | 15–24 | No partner | 266 (±15) | 290 (±17) | 333 (±40) |
+| Alone | 25–34 | Everyone | 271 (±14) | 256 (±13) | 331 (±20) |
+| Alone | 25–34 | No partner | 350 (±24) | 333 (±23) | 440 (±34) |
+| Alone | 25–34 | With a partner | 223 (±16) | 188 (±15) | 246 (±24) |
+| Alone | 35–44 | Everyone | 293 (±12) | 250 (±12) | 282 (±14) |
+| Alone | 35–44 | No partner | 420 (±25) | 360 (±26) | 395 (±29) |
+| Alone | 35–44 | With a partner | 263 (±14) | 215 (±13) | 246 (±15) |
+| Alone, not working | 15–24 | Everyone | 224 (±12) | 260 (±15) | 292 (±36) |
+| Alone, not working | 15–24 | No partner | 230 (±13) | 266 (±16) | 300 (±38) |
+| Alone, not working | 25–34 | Everyone | 192 (±10) | 201 (±11) | 203 (±14) |
+| Alone, not working | 25–34 | No partner | 271 (±20) | 280 (±19) | 296 (±24) |
+| Alone, not working | 25–34 | With a partner | 144 (±11) | 130 (±10) | 131 (±16) |
+| Alone, not working | 35–44 | Everyone | 182 (±8) | 184 (±8) | 161 (±10) |
+| Alone, not working | 35–44 | No partner | 291 (±20) | 286 (±20) | 285 (±22) |
+| Alone, not working | 35–44 | With a partner | 156 (±9) | 152 (±9) | 122 (±10) |
+| With friends | 15–24 | Everyone | 206 (±15) | 134 (±13) | 113 (±30) |
+| With friends | 15–24 | No partner | 215 (±16) | 138 (±14) | 119 (±32) |
+| With friends | 25–34 | Everyone | 84 (±10) | 71 (±8) | 42 (±9) |
+| With friends | 25–34 | No partner | 131 (±22) | 103 (±16) | 56 (±18) |
+| With friends | 25–34 | With a partner | 55 (±9) | 42 (±8) | 31 (±9) |
+| With friends | 35–44 | Everyone | 55 (±6) | 48 (±7) | 27 (±6) |
+| With friends | 35–44 | No partner | 90 (±17) | 69 (±17) | 34 (±11) |
+| With friends | 35–44 | With a partner | 46 (±7) | 41 (±7) | 24 (±7) |
+
+**No partner at home, %**
+
+| Age | 2010 | 2015 | 2022 |
+|---|--:|--:|--:|
+| 15–24 | 92 | 95 | 94 |
+| 25–34 | 38 | 47 | 44 |
+| 35–44 | 19 | 24 | 24 |
+
+:::
+
+:::{tab-item} Notes
+
+```{note}
+Statistics Canada General Social Survey (Time Use) 2010 and 2015 and Time Use Survey 2022, [public-use files](https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm). Minutes on the diary day, averaged over everyone, with sleep, rest and personal care left out in every year. The files' own totals of time alone include sleep in 2015 and 2022 but not in 2010, so they can't be compared. Time with friends counts any activity, with friends from outside the household. "Everyone" is in the Data tab only. People aged 15–24 living with a partner are too few to show.
+
+The share of people aged 25–34 with no partner at home rose from 38% to 44%, which adds slightly to time alone for the whole age group. Only three years are available, so the timing of changes between them isn't known.
+
+In 2022 most people could answer online, and the survey ran from July 2022 to July 2023. In that year who the person was with is missing for about an hour a day at 25–34, against about a minute before, so time alone and time with friends are both understated. If the missing time is shared out in proportion, time with friends at 25–34 still falls by over two-fifths. In 2010 households with only mobile phones were left out. Intervals are 95%, from the survey's bootstrap weights.
+```
+
+:::
+
+::::
+
 ### Other countries
 
 ::::{tab-set}

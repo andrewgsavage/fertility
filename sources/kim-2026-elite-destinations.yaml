@@ -1,0 +1,42 @@
+id: kim-2026-elite-destinations
+type: paper
+title: 'The Race for Elite Destinations: Education Competition and Low Fertility in Korea'
+authors:
+- Kim, D.
+year: 2026
+doi: 10.2139/ssrn.7362758
+url: https://arxiv.org/abs/2608.27980
+oa: green
+oa_url: https://arxiv.org/pdf/2608.27980
+countries:
+- KOR
+factors:
+- intensive-parenting
+- child-costs
+- ideal-family-size
+measurables:
+- completed-fertility
+findings:
+- factor: intensive-parenting
+  measure: ppr-1-2plus
+  verdict: supports
+  tick: 'yes'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Model of Korean couples: allocating university places by lottery raises completed fertility from 1.87
+    to 2.27; 42% of the gain is from one to two children and 51% from two to three. Childlessness hardly matters.'
+- factor: intensive-parenting
+  measure: completed-fertility
+  verdict: mixed
+  direction: '0'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Korean couples, wives born 1970-75 against 1976-81: children per couple fell from 1.87 to 1.79 while
+    education spending per child stayed at 6.6% of income. In the model, changed family preferences alone reproduce
+    96% of the fall, so competition may explain the low level but not the decline.'
+notes: 'Full text swept. Preprint, arXiv 2608.27980. Korean panel data to 2024: among couples, the share with
+  a child by the time the wife was 31 fell from 95.6% (born 1970-75) to 86.6%, 82.1% and 72.1% (born 1988-93).
+  Not adjusted for years in a couple or age at marriage, and the paper does not say how couples at 31 were
+  selected, so later marriage may explain part of it. Changing only the competition in the model also comes
+  close to the average fall but misses family sizes.'

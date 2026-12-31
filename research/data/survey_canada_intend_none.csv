@@ -1,12 +1,26 @@
-survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
-GSS Family,CAN,2001,female,20,24,does not intend to have a child,childless women,8.8,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
-GSS Family,CAN,2001,female,25,29,does not intend to have a child,childless women,11.8,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
-GSS Family,CAN,2001,female,30,34,does not intend to have a child,childless women,20.4,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
-GSS Family,CAN,2006,female,20,24,does not intend to have a child,childless women,7.5,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
-GSS Family,CAN,2006,female,25,29,does not intend to have a child,childless women,8.2,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
-GSS Family,CAN,2006,female,30,34,does not intend to have a child,childless women,18.0,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
-GSS Family,CAN,2011,female,20,24,does not intend to have a child,childless women,6.2,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
-GSS Family,CAN,2011,female,25,29,does not intend to have a child,childless women,14.8,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
-GSS Family,CAN,2011,female,30,34,does not intend to have a child,childless women,19.8,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
-GSS Family,CAN,2017,female,20,24,does not intend to have a child,childless women,14.2,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
-GSS Family,CAN,2017,female,25,29,does not intend to have a child,childless women,19.0,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,se,n,weighted,source_url,locator
+GSS Family,CAN,2001,female,20,24,does not intend to have a child,childless women,8.8,percent,,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2001,female,25,29,does not intend to have a child,childless women,11.8,percent,,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2001,female,30,34,does not intend to have a child,childless women,20.4,percent,,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2006,female,20,24,does not intend to have a child,childless women,7.5,percent,,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2006,female,25,29,does not intend to have a child,childless women,8.2,percent,,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2006,female,30,34,does not intend to have a child,childless women,18.0,percent,,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2006,male,20,24,does not intend to have a child,childless men,6.7,percent,1.22,538,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q110"
+GSS Family,CAN,2006,male,25,29,does not intend to have a child,childless men,10.0,percent,1.63,475,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q110"
+GSS Family,CAN,2006,male,30,34,does not intend to have a child,childless men,18.2,percent,2.51,363,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q110"
+GSS Family,CAN,2011,female,20,24,does not intend to have a child,childless women,6.1,percent,1.39,374,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q110"
+GSS Family,CAN,2011,female,25,29,does not intend to have a child,childless women,14.7,percent,3.0,284,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q110"
+GSS Family,CAN,2011,female,30,34,does not intend to have a child,childless women,19.6,percent,2.78,233,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q110"
+GSS Family,CAN,2011,female,35,39,does not intend to have a child,childless women,37.2,percent,3.98,187,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q110"
+GSS Family,CAN,2011,male,20,24,does not intend to have a child,childless men,6.9,percent,1.21,412,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q110"
+GSS Family,CAN,2011,male,25,29,does not intend to have a child,childless men,10.1,percent,1.85,322,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q110"
+GSS Family,CAN,2011,male,30,34,does not intend to have a child,childless men,20.4,percent,3.53,240,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q110"
+GSS Family,CAN,2011,male,35,39,does not intend to have a child,childless men,32.6,percent,4.35,181,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q110"
+GSS Family,CAN,2017,female,20,24,does not intend to have a child,childless women,12.0,percent,2.08,366,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q105 and FI_Q110"
+GSS Family,CAN,2017,female,25,29,does not intend to have a child,childless women,11.7,percent,1.99,414,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q105 and FI_Q110"
+GSS Family,CAN,2017,female,30,34,does not intend to have a child,childless women,22.8,percent,2.78,292,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q105 and FI_Q110"
+GSS Family,CAN,2017,female,35,39,does not intend to have a child,childless women,41.3,percent,4.58,196,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q105 and FI_Q110"
+GSS Family,CAN,2017,male,20,24,does not intend to have a child,childless men,9.3,percent,1.74,377,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q105 and FI_Q110"
+GSS Family,CAN,2017,male,25,29,does not intend to have a child,childless men,11.8,percent,1.89,427,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q105 and FI_Q110"
+GSS Family,CAN,2017,male,30,34,does not intend to have a child,childless men,14.0,percent,2.15,363,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q105 and FI_Q110"
+GSS Family,CAN,2017,male,35,39,does not intend to have a child,childless men,33.9,percent,3.88,248,yes,https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm,"microdata, FI_Q105 and FI_Q110"

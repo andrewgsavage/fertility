@@ -1,0 +1,21 @@
+id: arosio-2022-internet-meeting-place
+type: paper
+title: 'Internet as a Meeting Place for Spouses: Online Dating, Homogamy and Assortative Mating in Contemporary Italy'
+authors:
+- Arosio, L.
+year: 2022
+url: https://eujournal.org/index.php/esj/article/view/16113
+local:
+- data/SURVEYS/how-couples-met/
+countries: [ITA]
+period: [2000, 2016]
+scripts:
+- analysis/SURVEYS/scripts/how_couples_met.py
+doi: 10.19044/esipreprint.11.2022.p347
+notes: Istat 2016 survey, 3,906 first marriages since 2000, place of meeting for 2000-09 and 2010-16. This is the preprint; published
+  in European Scientific Journal in 2023 (10.19044/esj.2023.v19n2p1), not read.
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+accessed: '2026-12-31'

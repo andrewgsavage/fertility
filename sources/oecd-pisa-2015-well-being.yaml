@@ -1,0 +1,21 @@
+id: oecd-pisa-2015-well-being
+type: report
+title: "PISA 2015 Results (Volume III): Students' Well-Being"
+authors:
+- OECD
+year: 2017
+publisher: OECD
+url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2017/04/pisa-2015-results-volume-iii_g1g787cb/9789264273856-en.pdf
+oa: gold
+regions:
+- oecd
+period:
+- 2012
+- 2015
+factors:
+- smartphones
+no_measurable: "Minutes online outside school and life satisfaction at age 15; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/pisa_online_charts.py
+notes: "Tables III.13.9 (time online, 2012 and 2015) and III.3.2 (life satisfaction by sex, 2015), read from page images."
+accessed: '2026-12-31'

@@ -17,6 +17,7 @@ Structural (always, every file):
 Page style (changed pages, or all with --all):
   chart-tabs       a chart (iframe or image) is not inside a tab-set
   chart-notes      a tab-set with a chart has no Notes tab holding a {note}
+  warning-place    a {warning} is inside a tab-set, where readers on another tab miss it
   note-script      a {note} names a script file
   chart-caption    text describes the marks or the controls ("Each line is", "Hover over",
                    "Use the dropdown") instead of stating findings
@@ -50,6 +51,7 @@ SCRIPT_RE = re.compile(r"\b[\w./-]+\.py\b")
 OPEN_RE = re.compile(r"^(:{3,})\s*\{([\w-]+)\}\s*(.*)$")
 CLOSE_RE = re.compile(r"^(:{3,})\s*$")
 TOCTREE_RE = re.compile(r"^(`{3,}|:{3,})\{toctree\}[^\n]*\n(.*?)^\1\s*$", re.M | re.S)
+WARNING_RE = re.compile(r"^[`:]{3,}\{warning\}", re.M)
 NOTE_RE = re.compile(r"^(`{3,})\{note\}.*?^\1\s*$|^(:{3,})\{note\}.*?^\2\s*$", re.M | re.S)
 
 
@@ -185,6 +187,10 @@ def check_style(page, text, errors):
                  if name == "tab-item" and title.lower().startswith("note") and s < ts and te < e]
         if not any("{note}" in "\n".join(lines[ts:te]) for ts, te in notes):
             errors.append((page, s + 1, "chart-notes", "chart tab-set has no Notes tab with a {note}"))
+    for m in WARNING_RE.finditer(text):
+        ln = lineno(text, m.start()) - 1
+        if any(s < ln < e for s, e in outer):
+            errors.append((page, ln + 1, "warning-place", "{warning} inside a tab-set: put it directly above the tab-set"))
     for m in NOTE_RE.finditer(text):
         for s in SCRIPT_RE.finditer(m.group(0)):
             errors.append((page, lineno(text, m.start() + s.start()), "note-script",
