@@ -8,7 +8,7 @@ Young fertility did not start declining when smartphones spread. In the West it 
 
 ## Proposed mechanism
 
-Screen time displaces in-person socialising, so young adults meet fewer potential partners. [In-person socialising](../detail/in-person-socialising.md) has fallen in almost every country with data, although in several it was falling before smartphones.
+Screen time displaces in-person socialising, so young adults meet fewer potential partners. [In-person socialising](../detail/in-person-socialising.md) has fallen in almost every country with data, although in several it was falling before smartphones. The [time 15-year-olds spend online](../detail/young-peoples-internet-use.md#time-online-at-15) outside school rose by over half between 2012 and 2018. However, [those online longest don't see friends less](../detail/young-peoples-internet-use.md#do-teenagers-who-are-online-longest-see-friends-less), so any effect would have to work on whole age groups or through something other than each person's own screen time.
 
 ## Where it acts
 

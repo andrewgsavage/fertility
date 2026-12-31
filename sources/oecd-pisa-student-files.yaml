@@ -1,0 +1,22 @@
+id: oecd-pisa-student-files
+type: dataset
+title: "PISA 2018 and 2022 databases, student questionnaire files"
+publisher: OECD
+url: https://webfs.oecd.org/pisa2022/index.html
+oa: gold
+regions:
+- oecd
+period:
+- 2018
+- 2022
+factors:
+- smartphones
+no_measurable: "Reports days a week with friends after school; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/pisa_friends.py
+- analysis/time_use/scripts/pisa_online.py
+- analysis/time_use/scripts/pisa_online_charts.py
+- analysis/time_use/scripts/pisa_online_friends.py
+- analysis/time_use/scripts/socialising_charts.py
+notes: "Optional well-being questionnaire, WB158Q01HA; coded 1 for 0 days. Public files, no login."
+accessed: '2026-12-31'
