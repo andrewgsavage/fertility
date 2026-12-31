@@ -1,81 +1,641 @@
 year,sex,band,group,persons,couples,n,share,couple_rate
-2008,Men,25-34,Employed full-time,15590250,8599291,127882,79.26,55.16
-2008,Men,25-34,Employed part-time,1492955,510058,11703,7.59,34.16
-2008,Men,25-34,"Not in labour force, in education",346928,96519,2779,1.76,27.82
-2008,Men,25-34,"Not in labour force, not in education",1143455,289413,8301,5.81,25.31
-2008,Men,25-34,Unemployed,1095357,347483,8161,5.57,31.72
-2008,Men,35-44,Employed full-time,17281178,12318442,158122,83.29,71.28
-2008,Men,35-44,Employed part-time,1056847,562381,9057,5.09,53.21
-2008,Men,35-44,"Not in labour force, in education",99809,47912,838,0.48,48.0
-2008,Men,35-44,"Not in labour force, not in education",1412482,536966,11496,6.81,38.02
-2008,Men,35-44,Unemployed,897088,417514,7364,4.32,46.54
-2008,Women,25-34,Employed full-time,11307847,6001626,100208,57.64,53.07
-2008,Women,25-34,Employed part-time,2956524,1685465,26474,15.07,57.01
-2008,Women,25-34,"Not in labour force, in education",600372,287748,5342,3.06,47.93
-2008,Women,25-34,"Not in labour force, not in education",3779647,2584465,32356,19.27,68.38
-2008,Women,25-34,Unemployed,974299,385979,7939,4.97,39.62
-2008,Women,35-44,Employed full-time,12256148,7569191,115877,57.86,61.76
-2008,Women,35-44,Employed part-time,3386576,2490334,34021,15.99,73.54
-2008,Women,35-44,"Not in labour force, in education",272313,180491,2612,1.29,66.28
-2008,Women,35-44,"Not in labour force, not in education",4433079,3288383,41911,20.93,74.18
-2008,Women,35-44,Unemployed,834319,432286,7402,3.94,51.81
-2013,Men,25-34,Employed full-time,14906276,7831414,123885,72.44,52.54
-2013,Men,25-34,Employed part-time,2051349,638305,16345,9.97,31.12
-2013,Men,25-34,"Not in labour force, in education",517797,127719,4048,2.52,24.67
-2013,Men,25-34,"Not in labour force, not in education",1514288,334586,12033,7.36,22.1
-2013,Men,25-34,Unemployed,1588629,430626,12434,7.72,27.11
-2013,Men,35-44,Employed full-time,15450827,10990898,138874,78.52,71.13
-2013,Men,35-44,Employed part-time,1315096,675216,11160,6.68,51.34
-2013,Men,35-44,"Not in labour force, in education",142457,66869,1184,0.72,46.94
-2013,Men,35-44,"Not in labour force, not in education",1628275,611712,13479,8.27,37.57
-2013,Men,35-44,Unemployed,1141451,505076,9399,5.8,44.25
-2013,Women,25-34,Employed full-time,11310036,5767906,97667,54.04,51.0
-2013,Women,25-34,Employed part-time,3443943,1666408,29851,16.46,48.39
-2013,Women,25-34,"Not in labour force, in education",727123,314272,6278,3.47,43.22
-2013,Women,25-34,"Not in labour force, not in education",4054410,2557638,34533,19.37,63.08
-2013,Women,25-34,Unemployed,1392491,503610,11362,6.65,36.17
-2013,Women,35-44,Employed full-time,11260021,6991058,102786,55.19,62.09
-2013,Women,35-44,Employed part-time,3229993,2160904,30725,15.83,66.9
-2013,Women,35-44,"Not in labour force, in education",331726,203254,3026,1.63,61.27
-2013,Women,35-44,"Not in labour force, not in education",4496512,3199514,41000,22.04,71.16
-2013,Women,35-44,Unemployed,1083298,525911,9449,5.31,48.55
-2018,Men,25-34,Employed full-time,16949266,8425901,141056,76.7,49.71
-2018,Men,25-34,Employed part-time,2020359,520308,15914,9.14,25.75
-2018,Men,25-34,"Not in labour force, in education",467523,109371,3658,2.12,23.39
-2018,Men,25-34,"Not in labour force, not in education",1659866,315073,12766,7.51,18.98
-2018,Men,25-34,Unemployed,1001420,220804,7643,4.53,22.05
-2018,Men,35-44,Employed full-time,16527052,11571021,145592,82.14,70.01
-2018,Men,35-44,Employed part-time,1190033,608570,10080,5.91,51.14
-2018,Men,35-44,"Not in labour force, in education",116425,57691,990,0.58,49.55
-2018,Men,35-44,"Not in labour force, not in education",1616161,564911,13140,8.03,34.95
-2018,Men,35-44,Unemployed,671942,261562,5445,3.34,38.93
-2018,Women,25-34,Employed full-time,13258776,6519821,113932,59.86,49.17
-2018,Women,25-34,Employed part-time,3454026,1644506,29684,15.59,47.61
-2018,Women,25-34,"Not in labour force, in education",642462,269626,5298,2.9,41.97
-2018,Women,25-34,"Not in labour force, not in education",3902534,2394952,32763,17.62,61.37
-2018,Women,25-34,Unemployed,891603,302736,6870,4.03,33.95
-2018,Women,35-44,Employed full-time,12314097,7683788,110531,59.22,62.4
-2018,Women,35-44,Employed part-time,3175474,2150410,29189,15.27,67.72
-2018,Women,35-44,"Not in labour force, in education",237280,145903,2134,1.14,61.49
-2018,Women,35-44,"Not in labour force, not in education",4408887,3110216,38618,21.2,70.54
-2018,Women,35-44,Unemployed,656857,320174,5550,3.16,48.74
-2023,Men,25-34,Employed full-time,17227406,8947126,147295,77.83,51.94
-2023,Men,25-34,Employed part-time,1965028,573466,17026,8.88,29.18
-2023,Men,25-34,"Not in labour force, in education",357168,87914,3157,1.61,24.61
-2023,Men,25-34,"Not in labour force, not in education",1730966,360459,14974,7.82,20.82
-2023,Men,25-34,Unemployed,854944,222697,7136,3.86,26.05
-2023,Men,35-44,Employed full-time,17931735,12839325,157762,81.78,71.6
-2023,Men,35-44,Employed part-time,1445745,776748,12470,6.59,53.73
-2023,Men,35-44,"Not in labour force, in education",102866,48404,875,0.47,47.06
-2023,Men,35-44,"Not in labour force, not in education",1776538,672459,15686,8.1,37.85
-2023,Men,35-44,Unemployed,669727,302208,5674,3.05,45.12
-2023,Women,25-34,Employed full-time,14049864,7386404,121580,63.16,52.57
-2023,Women,25-34,Employed part-time,3325575,1683326,29265,14.95,50.62
-2023,Women,25-34,"Not in labour force, in education",540084,236145,4605,2.43,43.72
-2023,Women,25-34,"Not in labour force, not in education",3541692,2181040,30713,15.92,61.58
-2023,Women,25-34,Unemployed,786258,308903,6279,3.53,39.29
-2023,Women,35-44,Employed full-time,13738563,8940656,125306,61.97,65.08
-2023,Women,35-44,Employed part-time,3317217,2268112,30624,14.96,68.37
-2023,Women,35-44,"Not in labour force, in education",230954,147788,2058,1.04,63.99
-2023,Women,35-44,"Not in labour force, not in education",4220642,3033717,38285,19.04,71.88
-2023,Women,35-44,Unemployed,662509,343641,5539,2.99,51.87
+2008,Men,20-24,Employed full-time,5077001.0,1227261.0,39619,51.36,24.17
+2008,Men,20-24,Employed part-time,2050656.0,171138.0,16456,20.75,8.35
+2008,Men,20-24,"Not in labour force, in education",1108694.0,36069.0,8440,11.22,3.25
+2008,Men,20-24,"Not in labour force, not in education",670451.0,58727.0,4798,6.78,8.76
+2008,Men,20-24,Unemployed,977985.0,106358.0,7576,9.89,10.88
+2008,Men,25-29,Employed full-time,7811849.0,3798599.0,61500,76.3,48.63
+2008,Men,25-29,Employed part-time,913647.0,276883.0,7048,8.92,30.31
+2008,Men,25-29,"Not in labour force, in education",257415.0,58326.0,2051,2.51,22.66
+2008,Men,25-29,"Not in labour force, not in education",608670.0,133075.0,4258,5.94,21.86
+2008,Men,25-29,Unemployed,647413.0,191270.0,4710,6.32,29.54
+2008,Men,30-34,Employed full-time,7778401.0,5100472.0,66382,82.49,65.57
+2008,Men,30-34,Employed part-time,579308.0,266607.0,4655,6.14,46.02
+2008,Men,30-34,"Not in labour force, in education",89513.0,42565.0,728,0.95,47.55
+2008,Men,30-34,"Not in labour force, not in education",534785.0,180040.0,4043,5.67,33.67
+2008,Men,30-34,Unemployed,447944.0,188964.0,3451,4.75,42.18
+2008,Men,35-39,Employed full-time,8574293.0,6133171.0,76406,83.95,71.53
+2008,Men,35-39,Employed part-time,525395.0,286305.0,4395,5.14,54.49
+2008,Men,35-39,"Not in labour force, in education",61479.0,29108.0,491,0.6,47.35
+2008,Men,35-39,"Not in labour force, not in education",601075.0,225467.0,4784,5.89,37.51
+2008,Men,35-39,Unemployed,451226.0,215706.0,3625,4.42,47.8
+2008,Women,20-24,Employed full-time,3809525.0,1148885.0,31079,39.29,30.16
+2008,Women,20-24,Employed part-time,2767076.0,505561.0,23175,28.54,18.27
+2008,Women,20-24,"Not in labour force, in education",1157742.0,135276.0,9326,11.94,11.68
+2008,Women,20-24,"Not in labour force, not in education",1217620.0,550936.0,9653,12.56,45.25
+2008,Women,20-24,Unemployed,743745.0,142896.0,5878,7.67,19.21
+2008,Women,25-29,Employed full-time,5849043.0,2885933.0,50582,57.72,49.34
+2008,Women,25-29,Employed part-time,1556085.0,788496.0,13231,15.36,50.67
+2008,Women,25-29,"Not in labour force, in education",388859.0,168388.0,3368,3.84,43.3
+2008,Women,25-29,"Not in labour force, not in education",1785565.0,1177653.0,14372,17.62,65.95
+2008,Women,25-29,Unemployed,553720.0,204264.0,4345,5.46,36.89
+2008,Women,30-34,Employed full-time,5458804.0,3283120.0,49626,57.55,60.14
+2008,Women,30-34,Employed part-time,1400439.0,953787.0,13243,14.76,68.11
+2008,Women,30-34,"Not in labour force, in education",211513.0,129467.0,1974,2.23,61.21
+2008,Women,30-34,"Not in labour force, not in education",1994082.0,1508326.0,17984,21.02,75.64
+2008,Women,30-34,Unemployed,420579.0,203932.0,3594,4.43,48.49
+2008,Women,35-39,Employed full-time,5964671.0,3684181.0,54855,57.26,61.77
+2008,Women,35-39,Employed part-time,1643157.0,1209170.0,16210,15.77,73.59
+2008,Women,35-39,"Not in labour force, in education",161119.0,108099.0,1539,1.55,67.09
+2008,Women,35-39,"Not in labour force, not in education",2222720.0,1724726.0,20638,21.34,77.6
+2008,Women,35-39,Unemployed,424571.0,222162.0,3717,4.08,52.33
+2009,Men,20-24,Employed full-time,4438363.0,1108201.0,34781,43.7,24.97
+2009,Men,20-24,Employed part-time,2262943.0,203037.0,18118,22.28,8.97
+2009,Men,20-24,"Not in labour force, in education",1223457.0,43445.0,9303,12.05,3.55
+2009,Men,20-24,"Not in labour force, not in education",757158.0,63755.0,5657,7.45,8.42
+2009,Men,20-24,Unemployed,1474517.0,180767.0,11598,14.52,12.26
+2009,Men,25-29,Employed full-time,7236146.0,3507754.0,57311,68.84,48.48
+2009,Men,25-29,Employed part-time,1138972.0,339822.0,8563,10.84,29.84
+2009,Men,25-29,"Not in labour force, in education",324271.0,76894.0,2416,3.08,23.71
+2009,Men,25-29,"Not in labour force, not in education",681681.0,151324.0,4758,6.49,22.2
+2009,Men,25-29,Unemployed,1130534.0,362198.0,8233,10.76,32.04
+2009,Men,30-34,Employed full-time,7390153.0,4803593.0,62974,76.37,65.0
+2009,Men,30-34,Employed part-time,754031.0,363071.0,5883,7.79,48.15
+2009,Men,30-34,"Not in labour force, in education",108784.0,48315.0,904,1.12,44.41
+2009,Men,30-34,"Not in labour force, not in education",600917.0,211655.0,4589,6.21,35.22
+2009,Men,30-34,Unemployed,822839.0,380254.0,6388,8.5,46.21
+2009,Men,35-39,Employed full-time,7841420.0,5683673.0,70725,78.61,72.48
+2009,Men,35-39,Employed part-time,658689.0,367539.0,5449,6.6,55.8
+2009,Men,35-39,"Not in labour force, in education",60695.0,33832.0,546,0.61,55.74
+2009,Men,35-39,"Not in labour force, not in education",642378.0,256329.0,5204,6.44,39.9
+2009,Men,35-39,Unemployed,772237.0,396410.0,6367,7.74,51.33
+2009,Women,20-24,Employed full-time,3398369.0,1050352.0,28273,34.34,30.91
+2009,Women,20-24,Employed part-time,2938971.0,543413.0,24587,29.7,18.49
+2009,Women,20-24,"Not in labour force, in education",1291014.0,157754.0,10413,13.04,12.22
+2009,Women,20-24,"Not in labour force, not in education",1244726.0,528887.0,9786,12.58,42.49
+2009,Women,20-24,Unemployed,1023889.0,197901.0,8382,10.35,19.33
+2009,Women,25-29,Employed full-time,5743600.0,2788117.0,48452,55.23,48.54
+2009,Women,25-29,Employed part-time,1664476.0,795859.0,13984,16.01,47.81
+2009,Women,25-29,"Not in labour force, in education",450126.0,188567.0,3660,4.33,41.89
+2009,Women,25-29,"Not in labour force, not in education",1738815.0,1129002.0,14257,16.72,64.93
+2009,Women,25-29,Unemployed,801509.0,306209.0,6431,7.71,38.2
+2009,Women,30-34,Employed full-time,5345234.0,3163884.0,48309,55.07,59.19
+2009,Women,30-34,Employed part-time,1474069.0,976147.0,13913,15.19,66.22
+2009,Women,30-34,"Not in labour force, in education",247451.0,150350.0,2270,2.55,60.76
+2009,Women,30-34,"Not in labour force, not in education",1979606.0,1471000.0,17822,20.4,74.31
+2009,Women,30-34,Unemployed,659815.0,325116.0,5633,6.8,49.27
+2009,Women,35-39,Employed full-time,5571710.0,3494371.0,52018,54.93,62.72
+2009,Women,35-39,Employed part-time,1642433.0,1215162.0,16061,16.19,73.99
+2009,Women,35-39,"Not in labour force, in education",170348.0,110840.0,1581,1.68,65.07
+2009,Women,35-39,"Not in labour force, not in education",2135819.0,1625062.0,19975,21.06,76.09
+2009,Women,35-39,Unemployed,623275.0,330906.0,5501,6.14,53.09
+2010,Men,20-24,Employed full-time,4122410.0,995700.0,33205,40.67,24.15
+2010,Men,20-24,Employed part-time,2364975.0,204130.0,19431,23.33,8.63
+2010,Men,20-24,"Not in labour force, in education",1339020.0,41568.0,10498,13.21,3.1
+2010,Men,20-24,"Not in labour force, not in education",810061.0,69935.0,6229,7.99,8.63
+2010,Men,20-24,Unemployed,1499660.0,155174.0,12436,14.8,10.35
+2010,Men,25-29,Employed full-time,6726361.0,3216483.0,56470,67.06,47.82
+2010,Men,25-29,Employed part-time,1155911.0,349119.0,9295,11.52,30.2
+2010,Men,25-29,"Not in labour force, in education",348937.0,87965.0,2780,3.48,25.21
+2010,Men,25-29,"Not in labour force, not in education",673178.0,150625.0,5363,6.71,22.38
+2010,Men,25-29,Unemployed,1126492.0,342532.0,9118,11.23,30.41
+2010,Men,30-34,Employed full-time,7113888.0,4668027.0,62998,74.06,65.62
+2010,Men,30-34,Employed part-time,807242.0,391015.0,6710,8.4,48.44
+2010,Men,30-34,"Not in labour force, in education",131602.0,57207.0,1127,1.37,43.47
+2010,Men,30-34,"Not in labour force, not in education",647188.0,209585.0,5290,6.74,32.38
+2010,Men,30-34,Unemployed,905252.0,403451.0,7535,9.42,44.57
+2010,Men,35-39,Employed full-time,7498205.0,5393815.0,68390,77.01,71.93
+2010,Men,35-39,Employed part-time,675107.0,366753.0,5761,6.93,54.33
+2010,Men,35-39,"Not in labour force, in education",78836.0,41034.0,665,0.81,52.05
+2010,Men,35-39,"Not in labour force, not in education",688758.0,271466.0,5657,7.07,39.41
+2010,Men,35-39,Unemployed,795473.0,397877.0,6766,8.17,50.02
+2010,Women,20-24,Employed full-time,3191341.0,950858.0,26326,31.72,29.79
+2010,Women,20-24,Employed part-time,3077280.0,523992.0,26008,30.59,17.03
+2010,Women,20-24,"Not in labour force, in education",1425314.0,159763.0,11556,14.17,11.21
+2010,Women,20-24,"Not in labour force, not in education",1262444.0,497257.0,10020,12.55,39.39
+2010,Women,20-24,Unemployed,1103251.0,219602.0,9026,10.97,19.9
+2010,Women,25-29,Employed full-time,5509461.0,2684436.0,48395,53.44,48.72
+2010,Women,25-29,Employed part-time,1673110.0,783658.0,14713,16.23,46.84
+2010,Women,25-29,"Not in labour force, in education",475769.0,202437.0,4113,4.61,42.55
+2010,Women,25-29,"Not in labour force, not in education",1777017.0,1115346.0,14889,17.24,62.77
+2010,Women,25-29,Unemployed,873908.0,335598.0,7358,8.48,38.4
+2010,Women,30-34,Employed full-time,5346486.0,3234402.0,48558,53.9,60.5
+2010,Women,30-34,Employed part-time,1533514.0,999448.0,14219,15.46,65.17
+2010,Women,30-34,"Not in labour force, in education",273644.0,164759.0,2439,2.76,60.21
+2010,Women,30-34,"Not in labour force, not in education",2024650.0,1487988.0,18134,20.41,73.49
+2010,Women,30-34,Unemployed,740646.0,355289.0,6449,7.47,47.97
+2010,Women,35-39,Employed full-time,5453170.0,3462587.0,50727,53.83,63.5
+2010,Women,35-39,Employed part-time,1613890.0,1150586.0,15521,15.93,71.29
+2010,Women,35-39,"Not in labour force, in education",190153.0,120257.0,1781,1.88,63.24
+2010,Women,35-39,"Not in labour force, not in education",2167617.0,1630846.0,19981,21.4,75.24
+2010,Women,35-39,Unemployed,706075.0,371010.0,6088,6.97,52.55
+2011,Men,20-24,Employed full-time,4107108.0,927658.0,32254,39.74,22.59
+2011,Men,20-24,Employed part-time,2466065.0,201502.0,19353,23.86,8.17
+2011,Men,20-24,"Not in labour force, in education",1440887.0,46546.0,10615,13.94,3.23
+2011,Men,20-24,"Not in labour force, not in education",847957.0,62780.0,6600,8.2,7.4
+2011,Men,20-24,Unemployed,1474183.0,139248.0,11703,14.26,9.45
+2011,Men,25-29,Employed full-time,6839050.0,3175748.0,54589,67.47,46.44
+2011,Men,25-29,Employed part-time,1180980.0,331935.0,9196,11.65,28.11
+2011,Men,25-29,"Not in labour force, in education",378867.0,79854.0,2828,3.74,21.08
+2011,Men,25-29,"Not in labour force, not in education",694755.0,139499.0,5479,6.85,20.08
+2011,Men,25-29,Unemployed,1042963.0,303183.0,8148,10.29,29.07
+2011,Men,30-34,Employed full-time,7316856.0,4742519.0,61309,74.47,64.82
+2011,Men,30-34,Employed part-time,812763.0,374077.0,6426,8.27,46.03
+2011,Men,30-34,"Not in labour force, in education",147945.0,60750.0,1176,1.51,41.06
+2011,Men,30-34,"Not in labour force, not in education",684250.0,233266.0,5528,6.96,34.09
+2011,Men,30-34,Unemployed,863001.0,355900.0,6816,8.78,41.24
+2011,Men,35-39,Employed full-time,7417660.0,5318992.0,62985,77.81,71.71
+2011,Men,35-39,Employed part-time,669016.0,361658.0,5372,7.02,54.06
+2011,Men,35-39,"Not in labour force, in education",77511.0,36906.0,656,0.81,47.61
+2011,Men,35-39,"Not in labour force, not in education",679088.0,256399.0,5715,7.12,37.76
+2011,Men,35-39,Unemployed,689553.0,337398.0,5739,7.23,48.93
+2011,Women,20-24,Employed full-time,3120810.0,851890.0,25162,30.62,27.3
+2011,Women,20-24,Employed part-time,3170588.0,494833.0,26042,31.1,15.61
+2011,Women,20-24,"Not in labour force, in education",1484371.0,154777.0,11696,14.56,10.43
+2011,Women,20-24,"Not in labour force, not in education",1280889.0,479166.0,10280,12.57,37.41
+2011,Women,20-24,Unemployed,1137041.0,213195.0,9081,11.15,18.75
+2011,Women,25-29,Employed full-time,5439401.0,2577482.0,45507,52.61,47.39
+2011,Women,25-29,Employed part-time,1763870.0,791426.0,14894,17.06,44.87
+2011,Women,25-29,"Not in labour force, in education",507318.0,212609.0,4182,4.91,41.91
+2011,Women,25-29,"Not in labour force, not in education",1760687.0,1104862.0,14743,17.03,62.75
+2011,Women,25-29,Unemployed,867710.0,309794.0,7059,8.39,35.7
+2011,Women,30-34,Employed full-time,5409061.0,3186750.0,46561,53.45,58.92
+2011,Women,30-34,Employed part-time,1551391.0,968326.0,14000,15.33,62.42
+2011,Women,30-34,"Not in labour force, in education",287934.0,165673.0,2539,2.85,57.54
+2011,Women,30-34,"Not in labour force, not in education",2118840.0,1538983.0,18370,20.94,72.63
+2011,Women,30-34,Unemployed,752392.0,343522.0,6301,7.43,45.66
+2011,Women,35-39,Employed full-time,5298666.0,3303149.0,46527,53.68,62.34
+2011,Women,35-39,Employed part-time,1553594.0,1069108.0,14250,15.74,68.82
+2011,Women,35-39,"Not in labour force, in education",193972.0,125321.0,1702,1.97,64.61
+2011,Women,35-39,"Not in labour force, not in education",2169396.0,1614161.0,19011,21.98,74.41
+2011,Women,35-39,Unemployed,654610.0,339463.0,5593,6.63,51.86
+2012,Men,20-24,Employed full-time,4332713.0,973991.0,33479,41.19,22.48
+2012,Men,20-24,Employed part-time,2524935.0,191405.0,19631,24.0,7.58
+2012,Men,20-24,"Not in labour force, in education",1412640.0,41286.0,10766,13.43,2.92
+2012,Men,20-24,"Not in labour force, not in education",850299.0,56902.0,6512,8.08,6.69
+2012,Men,20-24,Unemployed,1397810.0,116799.0,10849,13.29,8.36
+2012,Men,25-29,Employed full-time,6998274.0,3196363.0,55599,68.05,45.67
+2012,Men,25-29,Employed part-time,1225897.0,327291.0,9341,11.92,26.7
+2012,Men,25-29,"Not in labour force, in education",377561.0,80788.0,2869,3.67,21.4
+2012,Men,25-29,"Not in labour force, not in education",723421.0,127719.0,5560,7.03,17.65
+2012,Men,25-29,Unemployed,958397.0,229067.0,7309,9.32,23.9
+2012,Men,30-34,Employed full-time,7555725.0,4821175.0,62969,75.45,63.81
+2012,Men,30-34,Employed part-time,820689.0,367580.0,6451,8.2,44.79
+2012,Men,30-34,"Not in labour force, in education",161093.0,67316.0,1242,1.61,41.79
+2012,Men,30-34,"Not in labour force, not in education",700419.0,216441.0,5599,6.99,30.9
+2012,Men,30-34,Unemployed,776431.0,301323.0,6029,7.75,38.81
+2012,Men,35-39,Employed full-time,7435687.0,5328471.0,63739,78.4,71.66
+2012,Men,35-39,Employed part-time,663927.0,351193.0,5331,7.0,52.9
+2012,Men,35-39,"Not in labour force, in education",75649.0,37674.0,655,0.8,49.8
+2012,Men,35-39,"Not in labour force, not in education",680821.0,261889.0,5582,7.18,38.47
+2012,Men,35-39,Unemployed,628405.0,297796.0,5114,6.63,47.39
+2012,Women,20-24,Employed full-time,3254897.0,869967.0,26018,31.24,26.73
+2012,Women,20-24,Employed part-time,3281780.0,516972.0,26330,31.5,15.75
+2012,Women,20-24,"Not in labour force, in education",1514589.0,149950.0,11791,14.54,9.9
+2012,Women,20-24,"Not in labour force, not in education",1263183.0,462654.0,10133,12.13,36.63
+2012,Women,20-24,Unemployed,1103017.0,179918.0,8651,10.59,16.31
+2012,Women,25-29,Employed full-time,5550633.0,2570801.0,45734,53.59,46.32
+2012,Women,25-29,Employed part-time,1760286.0,765715.0,14893,17.0,43.5
+2012,Women,25-29,"Not in labour force, in education",477798.0,193473.0,3907,4.61,40.49
+2012,Women,25-29,"Not in labour force, not in education",1745181.0,1082229.0,14612,16.85,62.01
+2012,Women,25-29,Unemployed,823592.0,284027.0,6548,7.95,34.49
+2012,Women,30-34,Employed full-time,5602654.0,3302362.0,48159,54.3,58.94
+2012,Women,30-34,Employed part-time,1573693.0,953907.0,13978,15.25,60.62
+2012,Women,30-34,"Not in labour force, in education",289965.0,162372.0,2502,2.81,56.0
+2012,Women,30-34,"Not in labour force, not in education",2134701.0,1540755.0,18646,20.69,72.18
+2012,Women,30-34,Unemployed,717583.0,318620.0,5916,6.95,44.4
+2012,Women,35-39,Employed full-time,5301489.0,3336182.0,46615,54.12,62.93
+2012,Women,35-39,Employed part-time,1511983.0,1044306.0,13888,15.44,69.07
+2012,Women,35-39,"Not in labour force, in education",195400.0,123224.0,1713,1.99,63.06
+2012,Women,35-39,"Not in labour force, not in education",2157143.0,1590037.0,19242,22.02,73.71
+2012,Women,35-39,Unemployed,628911.0,320568.0,5210,6.42,50.97
+2013,Men,20-24,Employed full-time,4461355.0,963587.0,34684,41.69,21.6
+2013,Men,20-24,Employed part-time,2590109.0,183546.0,20364,24.2,7.09
+2013,Men,20-24,"Not in labour force, in education",1431572.0,39316.0,10853,13.38,2.75
+2013,Men,20-24,"Not in labour force, not in education",901708.0,54339.0,6785,8.43,6.03
+2013,Men,20-24,Unemployed,1316180.0,99060.0,10061,12.3,7.53
+2013,Men,25-29,Employed full-time,7171527.0,3200329.0,57960,69.18,44.63
+2013,Men,25-29,Employed part-time,1195582.0,308905.0,9543,11.53,25.84
+2013,Men,25-29,"Not in labour force, in education",354532.0,72665.0,2752,3.42,20.5
+2013,Men,25-29,"Not in labour force, not in education",766831.0,134637.0,6060,7.4,17.56
+2013,Men,25-29,Unemployed,877768.0,197736.0,6835,8.47,22.53
+2013,Men,30-34,Employed full-time,7734749.0,4913238.0,65925,75.74,63.52
+2013,Men,30-34,Employed part-time,855767.0,374784.0,6802,8.38,43.8
+2013,Men,30-34,"Not in labour force, in education",163265.0,62823.0,1296,1.6,38.48
+2013,Men,30-34,"Not in labour force, not in education",747457.0,233511.0,5973,7.32,31.24
+2013,Men,30-34,Unemployed,710861.0,271096.0,5599,6.96,38.14
+2013,Men,35-39,Employed full-time,7501179.0,5378016.0,65776,78.51,71.7
+2013,Men,35-39,Employed part-time,664251.0,347140.0,5468,6.95,52.26
+2013,Men,35-39,"Not in labour force, in education",82149.0,35806.0,670,0.86,43.59
+2013,Men,35-39,"Not in labour force, not in education",739157.0,272737.0,6043,7.74,36.9
+2013,Men,35-39,Unemployed,568096.0,258624.0,4625,5.95,45.52
+2013,Women,20-24,Employed full-time,3384327.0,889105.0,26733,32.19,26.27
+2013,Women,20-24,Employed part-time,3380882.0,498282.0,27024,32.16,14.74
+2013,Women,20-24,"Not in labour force, in education",1457830.0,146029.0,11175,13.87,10.02
+2013,Women,20-24,"Not in labour force, not in education",1271959.0,450812.0,10027,12.1,35.44
+2013,Women,20-24,Unemployed,1018723.0,151611.0,7886,9.69,14.88
+2013,Women,25-29,Employed full-time,5634312.0,2571912.0,47581,53.86,45.65
+2013,Women,25-29,Employed part-time,1806942.0,761114.0,15371,17.27,42.12
+2013,Women,25-29,"Not in labour force, in education",450697.0,176329.0,3790,4.31,39.12
+2013,Women,25-29,"Not in labour force, not in education",1833587.0,1105495.0,15205,17.53,60.29
+2013,Women,25-29,Unemployed,735415.0,252508.0,5938,7.03,34.34
+2013,Women,30-34,Employed full-time,5675724.0,3363198.0,50086,54.22,59.26
+2013,Women,30-34,Employed part-time,1637001.0,976184.0,14480,15.64,59.63
+2013,Women,30-34,"Not in labour force, in education",276426.0,154742.0,2488,2.64,55.98
+2013,Women,30-34,"Not in labour force, not in education",2220823.0,1577494.0,19328,21.22,71.03
+2013,Women,30-34,Unemployed,657076.0,283547.0,5424,6.28,43.15
+2013,Women,35-39,Employed full-time,5393397.0,3390334.0,48130,54.57,62.86
+2013,Women,35-39,Employed part-time,1564228.0,1043426.0,14408,15.83,66.71
+2013,Women,35-39,"Not in labour force, in education",186632.0,116224.0,1687,1.89,62.27
+2013,Women,35-39,"Not in labour force, not in education",2199391.0,1628121.0,19697,22.25,74.03
+2013,Women,35-39,Unemployed,539844.0,268270.0,4619,5.46,49.69
+2014,Men,20-24,Employed full-time,4648182.0,975254.0,35909,43.4,20.98
+2014,Men,20-24,Employed part-time,2597622.0,168571.0,20216,24.25,6.49
+2014,Men,20-24,"Not in labour force, in education",1409412.0,38730.0,10707,13.16,2.75
+2014,Men,20-24,"Not in labour force, not in education",912816.0,48749.0,6765,8.52,5.34
+2014,Men,20-24,Unemployed,1141727.0,82231.0,8763,10.66,7.2
+2014,Men,25-29,Employed full-time,7369614.0,3253674.0,59539,69.6,44.15
+2014,Men,25-29,Employed part-time,1246997.0,293283.0,9706,11.78,23.52
+2014,Men,25-29,"Not in labour force, in education",387157.0,76003.0,2977,3.66,19.63
+2014,Men,25-29,"Not in labour force, not in education",792863.0,131165.0,6185,7.49,16.54
+2014,Men,25-29,Unemployed,791240.0,174273.0,5980,7.47,22.03
+2014,Men,30-34,Employed full-time,7973291.0,5045713.0,67240,77.22,63.28
+2014,Men,30-34,Employed part-time,828575.0,339304.0,6678,8.02,40.95
+2014,Men,30-34,"Not in labour force, in education",152984.0,60200.0,1203,1.48,39.35
+2014,Men,30-34,"Not in labour force, not in education",760257.0,216894.0,6003,7.36,28.53
+2014,Men,30-34,Unemployed,609979.0,208185.0,4776,5.91,34.13
+2014,Men,35-39,Employed full-time,7745241.0,5499402.0,66408,79.64,71.0
+2014,Men,35-39,Employed part-time,653171.0,339557.0,5385,6.72,51.99
+2014,Men,35-39,"Not in labour force, in education",75300.0,32994.0,618,0.77,43.82
+2014,Men,35-39,"Not in labour force, not in education",750007.0,281262.0,6042,7.71,37.5
+2014,Men,35-39,Unemployed,501500.0,223257.0,4021,5.16,44.52
+2014,Women,20-24,Employed full-time,3497484.0,920679.0,27602,33.31,26.32
+2014,Women,20-24,Employed part-time,3353232.0,477397.0,26552,31.93,14.24
+2014,Women,20-24,"Not in labour force, in education",1446784.0,128352.0,11048,13.78,8.87
+2014,Women,20-24,"Not in labour force, not in education",1295027.0,449457.0,10004,12.33,34.71
+2014,Women,20-24,Unemployed,908841.0,136481.0,6944,8.65,15.02
+2014,Women,25-29,Employed full-time,5849360.0,2634659.0,48737,54.65,45.04
+2014,Women,25-29,Employed part-time,1846331.0,757728.0,15462,17.25,41.04
+2014,Women,25-29,"Not in labour force, in education",481556.0,189720.0,3865,4.5,39.4
+2014,Women,25-29,"Not in labour force, not in education",1877370.0,1120783.0,15425,17.54,59.7
+2014,Women,25-29,Unemployed,649012.0,206875.0,5169,6.06,31.88
+2014,Women,30-34,Employed full-time,5865704.0,3457455.0,50597,55.21,58.94
+2014,Women,30-34,Employed part-time,1670123.0,996965.0,14628,15.72,59.69
+2014,Women,30-34,"Not in labour force, in education",264176.0,150089.0,2237,2.49,56.81
+2014,Women,30-34,"Not in labour force, not in education",2236964.0,1586939.0,19278,21.06,70.94
+2014,Women,30-34,Unemployed,586897.0,243641.0,4759,5.52,41.51
+2014,Women,35-39,Employed full-time,5512157.0,3468839.0,48721,55.17,62.93
+2014,Women,35-39,Employed part-time,1574386.0,1060367.0,14314,15.76,67.35
+2014,Women,35-39,"Not in labour force, in education",170207.0,104662.0,1556,1.7,61.49
+2014,Women,35-39,"Not in labour force, not in education",2243997.0,1627506.0,19610,22.46,72.53
+2014,Women,35-39,Unemployed,490966.0,231254.0,4095,4.91,47.1
+2015,Men,20-24,Employed full-time,4761835.0,975201.0,36567,44.66,20.48
+2015,Men,20-24,Employed part-time,2564676.0,166460.0,19546,24.05,6.49
+2015,Men,20-24,"Not in labour force, in education",1453879.0,39051.0,10743,13.64,2.69
+2015,Men,20-24,"Not in labour force, not in education",873130.0,45671.0,6423,8.19,5.23
+2015,Men,20-24,Unemployed,1009241.0,64218.0,7669,9.47,6.36
+2015,Men,25-29,Employed full-time,7667201.0,3279076.0,61788,70.98,42.77
+2015,Men,25-29,Employed part-time,1196050.0,278989.0,9356,11.07,23.33
+2015,Men,25-29,"Not in labour force, in education",376884.0,74455.0,2830,3.49,19.76
+2015,Men,25-29,"Not in labour force, not in education",832980.0,140912.0,6304,7.71,16.92
+2015,Men,25-29,Unemployed,728424.0,157956.0,5374,6.74,21.68
+2015,Men,30-34,Employed full-time,8164008.0,5112398.0,68749,78.33,62.62
+2015,Men,30-34,Employed part-time,814507.0,321252.0,6487,7.82,39.44
+2015,Men,30-34,"Not in labour force, in education",126914.0,50208.0,1066,1.22,39.56
+2015,Men,30-34,"Not in labour force, not in education",780648.0,226038.0,6158,7.49,28.96
+2015,Men,30-34,Unemployed,536195.0,193659.0,4188,5.14,36.12
+2015,Men,35-39,Employed full-time,7938158.0,5641399.0,67999,80.23,71.07
+2015,Men,35-39,Employed part-time,650915.0,322751.0,5341,6.58,49.58
+2015,Men,35-39,"Not in labour force, in education",69957.0,31998.0,596,0.71,45.74
+2015,Men,35-39,"Not in labour force, not in education",798390.0,285382.0,6350,8.07,35.74
+2015,Men,35-39,Unemployed,436725.0,190313.0,3518,4.41,43.58
+2015,Women,20-24,Employed full-time,3674483.0,913776.0,28530,35.29,24.87
+2015,Women,20-24,Employed part-time,3312833.0,445886.0,26088,31.82,13.46
+2015,Women,20-24,"Not in labour force, in education",1450914.0,121257.0,11004,13.94,8.36
+2015,Women,20-24,"Not in labour force, not in education",1217653.0,422457.0,9411,11.69,34.69
+2015,Women,20-24,Unemployed,756127.0,117692.0,5846,7.26,15.57
+2015,Women,25-29,Employed full-time,6126788.0,2748718.0,50996,56.29,44.86
+2015,Women,25-29,Employed part-time,1840981.0,761831.0,15255,16.91,41.38
+2015,Women,25-29,"Not in labour force, in education",465212.0,172447.0,3746,4.27,37.07
+2015,Women,25-29,"Not in labour force, not in education",1856397.0,1079202.0,15221,17.06,58.13
+2015,Women,25-29,Unemployed,595232.0,189397.0,4505,5.47,31.82
+2015,Women,30-34,Employed full-time,6030413.0,3531662.0,52041,56.46,58.56
+2015,Women,30-34,Employed part-time,1624441.0,974647.0,14412,15.21,60.0
+2015,Women,30-34,"Not in labour force, in education",245764.0,136192.0,2115,2.3,55.42
+2015,Women,30-34,"Not in labour force, not in education",2276149.0,1627488.0,19664,21.31,71.5
+2015,Women,30-34,Unemployed,503921.0,215309.0,3989,4.72,42.73
+2015,Women,35-39,Employed full-time,5774384.0,3641443.0,50440,56.32,63.06
+2015,Women,35-39,Employed part-time,1578327.0,1050175.0,14262,15.39,66.54
+2015,Women,35-39,"Not in labour force, in education",162534.0,101178.0,1463,1.59,62.25
+2015,Women,35-39,"Not in labour force, not in education",2298281.0,1708121.0,19930,22.42,74.32
+2015,Women,35-39,Unemployed,439084.0,207954.0,3556,4.28,47.36
+2016,Men,20-24,Employed full-time,4812771.0,932185.0,36951,45.86,19.37
+2016,Men,20-24,Employed part-time,2514131.0,163331.0,19613,23.96,6.5
+2016,Men,20-24,"Not in labour force, in education",1394187.0,33859.0,10483,13.28,2.43
+2016,Men,20-24,"Not in labour force, not in education",864940.0,42118.0,6278,8.24,4.87
+2016,Men,20-24,Unemployed,908589.0,61383.0,6827,8.66,6.76
+2016,Men,25-29,Employed full-time,7867812.0,3264627.0,63347,71.69,41.49
+2016,Men,25-29,Employed part-time,1231740.0,269138.0,9661,11.22,21.85
+2016,Men,25-29,"Not in labour force, in education",376053.0,71833.0,2806,3.43,19.1
+2016,Men,25-29,"Not in labour force, not in education",867692.0,133967.0,6479,7.91,15.44
+2016,Men,25-29,Unemployed,631807.0,131210.0,4778,5.76,20.77
+2016,Men,30-34,Employed full-time,8264602.0,5098111.0,69877,78.74,61.69
+2016,Men,30-34,Employed part-time,808030.0,320907.0,6518,7.7,39.71
+2016,Men,30-34,"Not in labour force, in education",150687.0,56714.0,1201,1.44,37.64
+2016,Men,30-34,"Not in labour force, not in education",791559.0,221839.0,6183,7.54,28.03
+2016,Men,30-34,Unemployed,481360.0,164357.0,3807,4.59,34.14
+2016,Men,35-39,Employed full-time,8110515.0,5691248.0,69617,80.52,70.17
+2016,Men,35-39,Employed part-time,653230.0,324046.0,5326,6.48,49.61
+2016,Men,35-39,"Not in labour force, in education",77370.0,38131.0,626,0.77,49.28
+2016,Men,35-39,"Not in labour force, not in education",806412.0,287074.0,6411,8.01,35.6
+2016,Men,35-39,Unemployed,425689.0,179394.0,3318,4.23,42.14
+2016,Women,20-24,Employed full-time,3782743.0,914083.0,29348,37.06,24.16
+2016,Women,20-24,Employed part-time,3203849.0,444455.0,25033,31.39,13.87
+2016,Women,20-24,"Not in labour force, in education",1396276.0,110961.0,10642,13.68,7.95
+2016,Women,20-24,"Not in labour force, not in education",1114987.0,371841.0,8705,10.92,33.35
+2016,Women,20-24,Unemployed,709264.0,105192.0,5278,6.95,14.83
+2016,Women,25-29,Employed full-time,6397279.0,2810701.0,52844,57.7,43.94
+2016,Women,25-29,Employed part-time,1853088.0,744854.0,15158,16.71,40.2
+2016,Women,25-29,"Not in labour force, in education",460089.0,167803.0,3622,4.15,36.47
+2016,Women,25-29,"Not in labour force, not in education",1819946.0,1054168.0,14732,16.41,57.92
+2016,Women,25-29,Unemployed,557601.0,171615.0,4205,5.03,30.78
+2016,Women,30-34,Employed full-time,6126512.0,3554858.0,53269,57.19,58.02
+2016,Women,30-34,Employed part-time,1653605.0,981445.0,14430,15.44,59.35
+2016,Women,30-34,"Not in labour force, in education",241763.0,136978.0,2016,2.26,56.66
+2016,Women,30-34,"Not in labour force, not in education",2238576.0,1574547.0,19037,20.9,70.34
+2016,Women,30-34,Unemployed,451355.0,193394.0,3581,4.21,42.85
+2016,Women,35-39,Employed full-time,5945713.0,3709136.0,52296,57.1,62.38
+2016,Women,35-39,Employed part-time,1587583.0,1080856.0,14369,15.25,68.08
+2016,Women,35-39,"Not in labour force, in education",153545.0,96005.0,1380,1.47,62.53
+2016,Women,35-39,"Not in labour force, not in education",2311948.0,1696078.0,19796,22.2,73.36
+2016,Women,35-39,Unemployed,413228.0,189816.0,3331,3.97,45.93
+2017,Men,20-24,Employed full-time,4844920.0,953419.0,37889,46.64,19.68
+2017,Men,20-24,Employed part-time,2474109.0,153764.0,19358,23.82,6.21
+2017,Men,20-24,"Not in labour force, in education",1367092.0,35927.0,10524,13.16,2.63
+2017,Men,20-24,"Not in labour force, not in education",853348.0,39284.0,6248,8.22,4.6
+2017,Men,20-24,Unemployed,848177.0,49515.0,6380,8.17,5.84
+2017,Men,25-29,Employed full-time,8165961.0,3378813.0,65383,72.65,41.38
+2017,Men,25-29,Employed part-time,1213078.0,268683.0,9610,10.79,22.15
+2017,Men,25-29,"Not in labour force, in education",378057.0,69312.0,2849,3.36,18.33
+2017,Men,25-29,"Not in labour force, not in education",872946.0,132063.0,6463,7.77,15.13
+2017,Men,25-29,Unemployed,609989.0,119865.0,4475,5.43,19.65
+2017,Men,30-34,Employed full-time,8403048.0,5175804.0,72376,79.11,61.59
+2017,Men,30-34,Employed part-time,816556.0,311534.0,6589,7.69,38.15
+2017,Men,30-34,"Not in labour force, in education",135339.0,52496.0,1098,1.27,38.79
+2017,Men,30-34,"Not in labour force, not in education",791872.0,213041.0,6330,7.45,26.9
+2017,Men,30-34,Unemployed,475505.0,150021.0,3724,4.48,31.55
+2017,Men,35-39,Employed full-time,8423393.0,5887117.0,73090,81.39,69.89
+2017,Men,35-39,Employed part-time,643936.0,319319.0,5340,6.22,49.59
+2017,Men,35-39,"Not in labour force, in education",78484.0,35566.0,640,0.76,45.32
+2017,Men,35-39,"Not in labour force, not in education",819639.0,289036.0,6614,7.92,35.26
+2017,Men,35-39,Unemployed,383738.0,158578.0,3101,3.71,41.32
+2017,Women,20-24,Employed full-time,3806281.0,961674.0,30206,37.63,25.27
+2017,Women,20-24,Employed part-time,3149838.0,422280.0,24931,31.14,13.41
+2017,Women,20-24,"Not in labour force, in education",1394048.0,115690.0,10567,13.78,8.3
+2017,Women,20-24,"Not in labour force, not in education",1122660.0,371363.0,8731,11.1,33.08
+2017,Women,20-24,Unemployed,641096.0,90104.0,4960,6.34,14.05
+2017,Women,25-29,Employed full-time,6585823.0,2857462.0,54620,58.6,43.39
+2017,Women,25-29,Employed part-time,1862553.0,752107.0,15489,16.57,40.38
+2017,Women,25-29,"Not in labour force, in education",436946.0,159120.0,3547,3.89,36.42
+2017,Women,25-29,"Not in labour force, not in education",1838872.0,1059112.0,14874,16.36,57.6
+2017,Women,25-29,Unemployed,513731.0,158797.0,3845,4.57,30.91
+2017,Women,30-34,Employed full-time,6297997.0,3661749.0,55843,58.57,58.14
+2017,Women,30-34,Employed part-time,1621857.0,970403.0,14606,15.08,59.83
+2017,Women,30-34,"Not in labour force, in education",218474.0,129776.0,1864,2.03,59.4
+2017,Women,30-34,"Not in labour force, not in education",2204726.0,1555382.0,19048,20.5,70.55
+2017,Women,30-34,Unemployed,410152.0,175272.0,3355,3.81,42.73
+2017,Women,35-39,Employed full-time,6192122.0,3887350.0,55069,58.01,62.78
+2017,Women,35-39,Employed part-time,1590089.0,1085580.0,14637,14.9,68.27
+2017,Women,35-39,"Not in labour force, in education",152068.0,97288.0,1352,1.42,63.98
+2017,Women,35-39,"Not in labour force, not in education",2342200.0,1715817.0,20358,21.94,73.26
+2017,Women,35-39,Unemployed,397705.0,188904.0,3195,3.73,47.5
+2018,Men,20-24,Employed full-time,4879847.0,975527.0,38667,47.68,19.99
+2018,Men,20-24,Employed part-time,2336880.0,150056.0,18541,22.83,6.42
+2018,Men,20-24,"Not in labour force, in education",1399968.0,40147.0,10574,13.68,2.87
+2018,Men,20-24,"Not in labour force, not in education",848240.0,43834.0,6291,8.29,5.17
+2018,Men,20-24,Unemployed,769878.0,44778.0,5887,7.52,5.82
+2018,Men,25-29,Employed full-time,8375886.0,3458541.0,67107,73.59,41.29
+2018,Men,25-29,Employed part-time,1215458.0,256992.0,9432,10.68,21.14
+2018,Men,25-29,"Not in labour force, in education",334561.0,65579.0,2601,2.94,19.6
+2018,Men,25-29,"Not in labour force, not in education",860941.0,133252.0,6459,7.56,15.48
+2018,Men,25-29,Unemployed,595567.0,109561.0,4340,5.23,18.4
+2018,Men,30-34,Employed full-time,8573380.0,5292305.0,73949,80.01,61.73
+2018,Men,30-34,Employed part-time,804901.0,299685.0,6482,7.51,37.23
+2018,Men,30-34,"Not in labour force, in education",132962.0,51498.0,1057,1.24,38.73
+2018,Men,30-34,"Not in labour force, not in education",798925.0,210961.0,6307,7.46,26.41
+2018,Men,30-34,Unemployed,405853.0,132785.0,3303,3.79,32.72
+2018,Men,35-39,Employed full-time,8578463.0,5982482.0,74642,82.04,69.74
+2018,Men,35-39,Employed part-time,630790.0,317967.0,5367,6.03,50.41
+2018,Men,35-39,"Not in labour force, in education",71053.0,33366.0,606,0.68,46.96
+2018,Men,35-39,"Not in labour force, not in education",810766.0,280227.0,6523,7.75,34.56
+2018,Men,35-39,Unemployed,365645.0,143280.0,2898,3.5,39.19
+2018,Women,20-24,Employed full-time,3871158.0,986951.0,30998,38.68,25.49
+2018,Women,20-24,Employed part-time,3135092.0,446104.0,25072,31.32,14.23
+2018,Women,20-24,"Not in labour force, in education",1326615.0,100576.0,10237,13.26,7.58
+2018,Women,20-24,"Not in labour force, not in education",1079212.0,359837.0,8289,10.78,33.34
+2018,Women,20-24,Unemployed,596316.0,82467.0,4535,5.96,13.83
+2018,Women,25-29,Employed full-time,6802755.0,2953578.0,56454,60.03,43.42
+2018,Women,25-29,Employed part-time,1833637.0,731555.0,15041,16.18,39.9
+2018,Women,25-29,"Not in labour force, in education",426816.0,154763.0,3405,3.77,36.26
+2018,Women,25-29,"Not in labour force, not in education",1773445.0,1018510.0,14251,15.65,57.43
+2018,Women,25-29,Unemployed,495378.0,155610.0,3658,4.37,31.41
+2018,Women,30-34,Employed full-time,6456021.0,3781108.0,57478,59.68,58.57
+2018,Women,30-34,Employed part-time,1620389.0,978005.0,14643,14.98,60.36
+2018,Women,30-34,"Not in labour force, in education",215646.0,130079.0,1893,1.99,60.32
+2018,Women,30-34,"Not in labour force, not in education",2129089.0,1500169.0,18512,19.68,70.46
+2018,Women,30-34,Unemployed,396225.0,165683.0,3212,3.66,41.82
+2018,Women,35-39,Employed full-time,6348543.0,3972894.0,56237,58.96,62.58
+2018,Women,35-39,Employed part-time,1658780.0,1125862.0,14997,15.41,67.87
+2018,Women,35-39,"Not in labour force, in education",134748.0,84229.0,1222,1.25,62.51
+2018,Women,35-39,"Not in labour force, not in education",2287856.0,1682458.0,19862,21.25,73.54
+2018,Women,35-39,Unemployed,337153.0,161979.0,2906,3.13,48.04
+2019,Men,20-24,Employed full-time,5001881.0,989908.0,39499,49.2,19.79
+2019,Men,20-24,Employed part-time,2374049.0,161033.0,18853,23.35,6.78
+2019,Men,20-24,"Not in labour force, in education",1258225.0,35935.0,9841,12.38,2.86
+2019,Men,20-24,"Not in labour force, not in education",819391.0,38946.0,6013,8.06,4.75
+2019,Men,20-24,Unemployed,713858.0,44649.0,5427,7.02,6.25
+2019,Men,25-29,Employed full-time,8437961.0,3458116.0,66893,74.28,40.98
+2019,Men,25-29,Employed part-time,1184313.0,252522.0,9313,10.43,21.32
+2019,Men,25-29,"Not in labour force, in education",325158.0,60284.0,2521,2.86,18.54
+2019,Men,25-29,"Not in labour force, not in education",888396.0,138140.0,6541,7.82,15.55
+2019,Men,25-29,Unemployed,523607.0,92980.0,3819,4.61,17.76
+2019,Men,30-34,Employed full-time,8728762.0,5256943.0,74659,80.29,60.23
+2019,Men,30-34,Employed part-time,822426.0,325271.0,6702,7.56,39.55
+2019,Men,30-34,"Not in labour force, in education",119291.0,41766.0,964,1.1,35.01
+2019,Men,30-34,"Not in labour force, not in education",799734.0,214666.0,6239,7.36,26.84
+2019,Men,30-34,Unemployed,401709.0,127167.0,3154,3.69,31.66
+2019,Men,35-39,Employed full-time,8667561.0,6075014.0,75341,82.24,70.09
+2019,Men,35-39,Employed part-time,653813.0,321676.0,5472,6.2,49.2
+2019,Men,35-39,"Not in labour force, in education",68523.0,32657.0,572,0.65,47.66
+2019,Men,35-39,"Not in labour force, not in education",809687.0,269347.0,6507,7.68,33.27
+2019,Men,35-39,Unemployed,339798.0,136191.0,2696,3.22,40.08
+2019,Women,20-24,Employed full-time,3902967.0,992046.0,30907,39.57,25.42
+2019,Women,20-24,Employed part-time,3083999.0,430948.0,24534,31.26,13.97
+2019,Women,20-24,"Not in labour force, in education",1302456.0,104997.0,10106,13.2,8.06
+2019,Women,20-24,"Not in labour force, not in education",1020210.0,332146.0,7731,10.34,32.56
+2019,Women,20-24,Unemployed,554533.0,81163.0,4087,5.62,14.64
+2019,Women,25-29,Employed full-time,6922918.0,3069103.0,56683,61.2,44.33
+2019,Women,25-29,Employed part-time,1818981.0,730818.0,15109,16.08,40.18
+2019,Women,25-29,"Not in labour force, in education",405305.0,151223.0,3220,3.58,37.31
+2019,Women,25-29,"Not in labour force, not in education",1705574.0,969443.0,13501,15.08,56.84
+2019,Women,25-29,Unemployed,458353.0,134215.0,3380,4.05,29.28
+2019,Women,30-34,Employed full-time,6692409.0,3923852.0,58548,60.88,58.63
+2019,Women,30-34,Employed part-time,1634800.0,984099.0,14669,14.87,60.2
+2019,Women,30-34,"Not in labour force, in education",206573.0,121693.0,1785,1.88,58.91
+2019,Women,30-34,"Not in labour force, not in education",2083756.0,1456150.0,17647,18.96,69.88
+2019,Women,30-34,Unemployed,375033.0,149687.0,2916,3.41,39.91
+2019,Women,35-39,Employed full-time,6460101.0,4051738.0,57339,59.82,62.72
+2019,Women,35-39,Employed part-time,1669877.0,1125606.0,15230,15.46,67.41
+2019,Women,35-39,"Not in labour force, in education",141134.0,89206.0,1242,1.31,63.21
+2019,Women,35-39,"Not in labour force, not in education",2211773.0,1616213.0,19057,20.48,73.07
+2019,Women,35-39,Unemployed,315870.0,152445.0,2659,2.93,48.26
+2021,Men,20-24,Employed full-time,4890938.0,1078901.0,38362,48.52,22.06
+2021,Men,20-24,Employed part-time,2089331.0,162805.0,16789,20.73,7.79
+2021,Men,20-24,"Not in labour force, in education",1264848.0,42271.0,9870,12.55,3.34
+2021,Men,20-24,"Not in labour force, not in education",972479.0,50450.0,7630,9.65,5.19
+2021,Men,20-24,Unemployed,862446.0,75612.0,6666,8.56,8.77
+2021,Men,25-29,Employed full-time,7799569.0,3400275.0,63609,72.25,43.6
+2021,Men,25-29,Employed part-time,1089596.0,267100.0,8981,10.09,24.51
+2021,Men,25-29,"Not in labour force, in education",278324.0,61644.0,2259,2.58,22.15
+2021,Men,25-29,"Not in labour force, not in education",938485.0,156914.0,7568,8.69,16.72
+2021,Men,25-29,Unemployed,689180.0,150179.0,5355,6.38,21.79
+2021,Men,30-34,Employed full-time,8644590.0,5340985.0,73766,77.24,61.78
+2021,Men,30-34,Employed part-time,849971.0,347638.0,7087,7.59,40.9
+2021,Men,30-34,"Not in labour force, in education",124671.0,47068.0,1018,1.11,37.75
+2021,Men,30-34,"Not in labour force, not in education",965982.0,268227.0,7842,8.63,27.77
+2021,Men,30-34,Unemployed,606359.0,217192.0,4795,5.42,35.82
+2021,Men,35-39,Employed full-time,8684278.0,6246299.0,73960,79.26,71.93
+2021,Men,35-39,Employed part-time,730572.0,397878.0,5923,6.67,54.46
+2021,Men,35-39,"Not in labour force, in education",57176.0,28596.0,503,0.52,50.01
+2021,Men,35-39,"Not in labour force, not in education",964095.0,357638.0,7982,8.8,37.1
+2021,Men,35-39,Unemployed,520160.0,240915.0,4245,4.75,46.32
+2021,Women,20-24,Employed full-time,3899220.0,1093396.0,30100,39.49,28.04
+2021,Women,20-24,Employed part-time,2819036.0,447371.0,22410,28.55,15.87
+2021,Women,20-24,"Not in labour force, in education",1318382.0,113074.0,10190,13.35,8.58
+2021,Women,20-24,"Not in labour force, not in education",1143171.0,345070.0,8852,11.58,30.19
+2021,Women,20-24,Unemployed,695168.0,115603.0,5235,7.04,16.63
+2021,Women,25-29,Employed full-time,6476556.0,3048350.0,53473,60.01,47.07
+2021,Women,25-29,Employed part-time,1620844.0,713850.0,13575,15.02,44.04
+2021,Women,25-29,"Not in labour force, in education",396967.0,147789.0,3310,3.68,37.23
+2021,Women,25-29,"Not in labour force, not in education",1709871.0,946747.0,13885,15.84,55.37
+2021,Women,25-29,Unemployed,587826.0,196285.0,4518,5.45,33.39
+2021,Women,30-34,Employed full-time,6797709.0,4123887.0,58555,60.08,60.67
+2021,Women,30-34,Employed part-time,1559316.0,946470.0,13776,13.78,60.7
+2021,Women,30-34,"Not in labour force, in education",209585.0,124974.0,1808,1.85,59.63
+2021,Women,30-34,"Not in labour force, not in education",2184759.0,1503905.0,18668,19.31,68.84
+2021,Women,30-34,Unemployed,562263.0,246551.0,4513,4.97,43.85
+2021,Women,35-39,Employed full-time,6492644.0,4262765.0,57010,58.71,65.66
+2021,Women,35-39,Employed part-time,1604585.0,1107932.0,14332,14.51,69.05
+2021,Women,35-39,"Not in labour force, in education",132438.0,90299.0,1155,1.2,68.18
+2021,Women,35-39,"Not in labour force, not in education",2336597.0,1738528.0,20213,21.13,74.4
+2021,Women,35-39,Unemployed,491892.0,260239.0,4029,4.45,52.91
+2022,Men,20-24,Employed full-time,5426854.0,1212389.0,41588,50.92,22.34
+2022,Men,20-24,Employed part-time,2292373.0,200007.0,17638,21.51,8.72
+2022,Men,20-24,"Not in labour force, in education",1289779.0,45945.0,9876,12.1,3.56
+2022,Men,20-24,"Not in labour force, not in education",959706.0,55080.0,7440,9.01,5.74
+2022,Men,20-24,Unemployed,688425.0,54397.0,5281,6.46,7.9
+2022,Men,25-29,Employed full-time,8174904.0,3634038.0,67526,75.22,44.45
+2022,Men,25-29,Employed part-time,1078125.0,273672.0,8943,9.92,25.38
+2022,Men,25-29,"Not in labour force, in education",274924.0,66266.0,2326,2.53,24.1
+2022,Men,25-29,"Not in labour force, not in education",856688.0,144515.0,7147,7.88,16.87
+2022,Men,25-29,Unemployed,483396.0,104145.0,3816,4.45,21.54
+2022,Men,30-34,Employed full-time,9105139.0,5603456.0,78547,80.08,61.54
+2022,Men,30-34,Employed part-time,847954.0,341065.0,7106,7.46,40.22
+2022,Men,30-34,"Not in labour force, in education",114986.0,44890.0,996,1.01,39.04
+2022,Men,30-34,"Not in labour force, not in education",907473.0,259164.0,7620,7.98,28.56
+2022,Men,30-34,Unemployed,394772.0,134847.0,3251,3.47,34.16
+2022,Men,35-39,Employed full-time,9009686.0,6439736.0,78762,81.78,71.48
+2022,Men,35-39,Employed part-time,714840.0,379580.0,6098,6.49,53.1
+2022,Men,35-39,"Not in labour force, in education",56506.0,28636.0,508,0.51,50.68
+2022,Men,35-39,"Not in labour force, not in education",899678.0,346422.0,7714,8.17,38.51
+2022,Men,35-39,Unemployed,335922.0,150245.0,2848,3.05,44.73
+2022,Women,20-24,Employed full-time,4370981.0,1207318.0,32919,42.35,27.62
+2022,Women,20-24,Employed part-time,2974081.0,493382.0,23308,28.82,16.59
+2022,Women,20-24,"Not in labour force, in education",1285030.0,118909.0,9868,12.45,9.25
+2022,Women,20-24,"Not in labour force, not in education",1134029.0,365892.0,8679,10.99,32.26
+2022,Women,20-24,Unemployed,555799.0,87975.0,4140,5.39,15.83
+2022,Women,25-29,Employed full-time,6698802.0,3183584.0,56925,62.69,47.52
+2022,Women,25-29,Employed part-time,1603740.0,708590.0,13902,15.01,44.18
+2022,Women,25-29,"Not in labour force, in education",366537.0,137527.0,3087,3.43,37.52
+2022,Women,25-29,"Not in labour force, not in education",1597538.0,920323.0,13640,14.95,57.61
+2022,Women,25-29,Unemployed,418765.0,135878.0,3231,3.92,32.45
+2022,Women,30-34,Employed full-time,7117736.0,4284869.0,63593,62.72,60.2
+2022,Women,30-34,Employed part-time,1611947.0,981705.0,14562,14.2,60.9
+2022,Women,30-34,"Not in labour force, in education",205479.0,131064.0,1791,1.81,63.78
+2022,Women,30-34,"Not in labour force, not in education",2043279.0,1442776.0,18167,18.0,70.61
+2022,Women,30-34,Unemployed,370859.0,170004.0,3049,3.27,45.84
+2022,Women,35-39,Employed full-time,6749487.0,4415291.0,61353,61.49,65.42
+2022,Women,35-39,Employed part-time,1579602.0,1094512.0,14851,14.39,69.29
+2022,Women,35-39,"Not in labour force, in education",129871.0,86080.0,1225,1.18,66.28
+2022,Women,35-39,"Not in labour force, not in education",2176620.0,1630396.0,19974,19.83,74.9
+2022,Women,35-39,Unemployed,340102.0,174245.0,2866,3.1,51.23
+2023,Men,20-24,Employed full-time,5307399.0,1181010.0,42061,51.75,22.25
+2023,Men,20-24,Employed part-time,2215454.0,197142.0,18074,21.6,8.9
+2023,Men,20-24,"Not in labour force, in education",1184411.0,39816.0,9757,11.55,3.36
+2023,Men,20-24,"Not in labour force, not in education",873697.0,46205.0,7337,8.52,5.29
+2023,Men,20-24,Unemployed,673981.0,46597.0,5452,6.57,6.91
+2023,Men,25-29,Employed full-time,8064524.0,3579107.0,67913,75.3,44.38
+2023,Men,25-29,Employed part-time,1095697.0,258806.0,9436,10.23,23.62
+2023,Men,25-29,"Not in labour force, in education",253040.0,51911.0,2235,2.36,20.51
+2023,Men,25-29,"Not in labour force, not in education",851788.0,134940.0,7306,7.95,15.84
+2023,Men,25-29,Unemployed,444965.0,95997.0,3704,4.15,21.57
+2023,Men,30-34,Employed full-time,9162882.0,5587359.0,79382,80.2,60.98
+2023,Men,30-34,Employed part-time,869331.0,342820.0,7590,7.61,39.43
+2023,Men,30-34,"Not in labour force, in education",104128.0,39984.0,922,0.91,38.4
+2023,Men,30-34,"Not in labour force, not in education",879178.0,248492.0,7668,7.69,28.26
+2023,Men,30-34,Unemployed,409979.0,140644.0,3432,3.59,34.31
+2023,Men,35-39,Employed full-time,9117207.0,6453417.0,79624,81.93,70.78
+2023,Men,35-39,Employed part-time,740664.0,386658.0,6375,6.66,52.2
+2023,Men,35-39,"Not in labour force, in education",59247.0,27170.0,515,0.53,45.86
+2023,Men,35-39,"Not in labour force, not in education",855142.0,315848.0,7511,7.68,36.94
+2023,Men,35-39,Unemployed,355258.0,157439.0,3008,3.19,44.32
+2023,Women,20-24,Employed full-time,4163693.0,1147277.0,32987,42.01,27.55
+2023,Women,20-24,Employed part-time,2952634.0,471072.0,24301,29.79,15.95
+2023,Women,20-24,"Not in labour force, in education",1182823.0,103829.0,9641,11.93,8.78
+2023,Women,20-24,"Not in labour force, not in education",1068424.0,330626.0,8622,10.78,30.95
+2023,Women,20-24,Unemployed,543440.0,78888.0,4279,5.48,14.52
+2023,Women,25-29,Employed full-time,6799760.0,3241857.0,57711,63.39,47.68
+2023,Women,25-29,Employed part-time,1654488.0,729226.0,14178,15.42,44.08
+2023,Women,25-29,"Not in labour force, in education",354393.0,133968.0,2987,3.3,37.8
+2023,Women,25-29,"Not in labour force, not in education",1529892.0,872210.0,12978,14.26,57.01
+2023,Women,25-29,Unemployed,388403.0,137089.0,3120,3.62,35.3
+2023,Women,30-34,Employed full-time,7250104.0,4299403.0,63869,62.95,59.3
+2023,Women,30-34,Employed part-time,1671087.0,1005755.0,15087,14.51,60.19
+2023,Women,30-34,"Not in labour force, in education",185691.0,109807.0,1618,1.61,59.13
+2023,Women,30-34,"Not in labour force, not in education",2011800.0,1389990.0,17735,17.47,69.09
+2023,Women,30-34,Unemployed,397855.0,181535.0,3159,3.45,45.63
+2023,Women,35-39,Employed full-time,6881023.0,4513304.0,62591,61.63,65.59
+2023,Women,35-39,Employed part-time,1677981.0,1148801.0,15354,15.03,68.46
+2023,Women,35-39,"Not in labour force, in education",130160.0,85165.0,1148,1.17,65.43
+2023,Women,35-39,"Not in labour force, not in education",2127994.0,1579990.0,19281,19.06,74.25
+2023,Women,35-39,Unemployed,347076.0,180674.0,2856,3.11,52.06
+2024,Men,20-24,Employed full-time,5355809.0,1200667.0,42219,50.64,22.42
+2024,Men,20-24,Employed part-time,2335570.0,198253.0,18975,22.08,8.49
+2024,Men,20-24,"Not in labour force, in education",1239157.0,40310.0,9915,11.72,3.25
+2024,Men,20-24,"Not in labour force, not in education",897546.0,41593.0,7281,8.49,4.63
+2024,Men,20-24,Unemployed,747395.0,50988.0,5953,7.07,6.82
+2024,Men,25-29,Employed full-time,8164961.0,3550542.0,67998,74.61,43.49
+2024,Men,25-29,Employed part-time,1146858.0,286332.0,9447,10.48,24.97
+2024,Men,25-29,"Not in labour force, in education",258660.0,55246.0,2162,2.36,21.36
+2024,Men,25-29,"Not in labour force, not in education",847051.0,125407.0,7196,7.74,14.81
+2024,Men,25-29,Unemployed,525369.0,107172.0,4241,4.8,20.4
+2024,Men,30-34,Employed full-time,9309804.0,5610032.0,78956,79.8,60.26
+2024,Men,30-34,Employed part-time,924854.0,365126.0,7670,7.93,39.48
+2024,Men,30-34,"Not in labour force, in education",119697.0,44562.0,935,1.03,37.23
+2024,Men,30-34,"Not in labour force, not in education",872559.0,211370.0,7459,7.48,24.22
+2024,Men,30-34,Unemployed,439230.0,139260.0,3591,3.76,31.71
+2024,Men,35-39,Employed full-time,9285022.0,6530294.0,80627,81.4,70.33
+2024,Men,35-39,Employed part-time,779401.0,410445.0,6559,6.83,52.66
+2024,Men,35-39,"Not in labour force, in education",61812.0,30210.0,512,0.54,48.87
+2024,Men,35-39,"Not in labour force, not in education",889746.0,315585.0,7756,7.8,35.47
+2024,Men,35-39,Unemployed,390986.0,163306.0,3208,3.43,41.77
+2024,Women,20-24,Employed full-time,4225114.0,1163265.0,32702,41.51,27.53
+2024,Women,20-24,Employed part-time,3059196.0,480520.0,24894,30.06,15.71
+2024,Women,20-24,"Not in labour force, in education",1238937.0,103284.0,9817,12.17,8.34
+2024,Women,20-24,"Not in labour force, not in education",1078790.0,319482.0,8532,10.6,29.61
+2024,Women,20-24,Unemployed,575776.0,94849.0,4507,5.66,16.47
+2024,Women,25-29,Employed full-time,6811667.0,3227544.0,56970,62.52,47.38
+2024,Women,25-29,Employed part-time,1724348.0,732618.0,14754,15.83,42.49
+2024,Women,25-29,"Not in labour force, in education",352176.0,135168.0,2850,3.23,38.38
+2024,Women,25-29,"Not in labour force, not in education",1563517.0,878126.0,12958,14.35,56.16
+2024,Women,25-29,Unemployed,443387.0,148922.0,3428,4.07,33.59
+2024,Women,30-34,Employed full-time,7428838.0,4390178.0,64155,63.38,59.1
+2024,Women,30-34,Employed part-time,1739356.0,1035590.0,15354,14.84,59.54
+2024,Women,30-34,"Not in labour force, in education",188408.0,111710.0,1602,1.61,59.29
+2024,Women,30-34,"Not in labour force, not in education",1951024.0,1345253.0,16938,16.65,68.95
+2024,Women,30-34,Unemployed,413744.0,182604.0,3289,3.53,44.13
+2024,Women,35-39,Employed full-time,7078463.0,4578886.0,63277,61.65,64.69
+2024,Women,35-39,Employed part-time,1749020.0,1204060.0,15783,15.23,68.84
+2024,Women,35-39,"Not in labour force, in education",134757.0,88153.0,1155,1.17,65.42
+2024,Women,35-39,"Not in labour force, not in education",2133507.0,1572397.0,18999,18.58,73.7
+2024,Women,35-39,Unemployed,386679.0,198402.0,3141,3.37,51.31

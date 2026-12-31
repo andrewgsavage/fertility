@@ -102,6 +102,17 @@ attempts:
     tried: Web searches, partnership by earnings quartile over time (Nordic registers, SOEP, HILDA, UKHLS, Netherlands)
     outcome: nothing-found
     why: Only education-based or single-cohort studies.
+  - date: 2026-12-31
+    tried: American Community Survey 1-year PUMS, 2008-2024 (all standard years)
+    url: https://www.census.gov/programs-surveys/acs/microdata/access.html
+    outcome: found
+    why: Couple share by own earnings and employment, 16 years. The rise after 2019 is not in the CPS (Table AD-3).
+  - date: 2026-12-31
+    tried: American Community Survey 1-year PUMS, 2025
+    url: https://www.census.gov/programs-surveys/acs/news/data-releases/2025/release-schedule.html
+    outcome: blocked
+    why: Not published yet. The 2025 tables are out, but the microdata is scheduled for 21 January 2027.
+    retry: From 21 January 2027, download it to data/ACS, extend YEARS in coupling_by_employment_us.py and run it with 2025.
 next:
   - US by wealth or housing tenure - Survey of Consumer Finances or PSID; ACS tenure is the household's, so it follows from living as a couple.
   - UKHLS, HILDA, SOEP or EU-SILC microdata by own earnings (registration needed).

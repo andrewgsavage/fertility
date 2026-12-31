@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If young adults couple less because they can't afford to, coupling should have fallen mainly among people out of work or on low incomes, or because there are more of them. In Europe and Japan coupling has generally fallen furthest among men without a job or on low incomes. However, it has also fallen among men in full-time work and on middle or high earnings, and changes in employment explain little of the decline.
+If young adults couple less because they can't afford to, coupling should have fallen mainly among people out of work or on low incomes, or because there are more of them. In Europe, Japan and the US coupling has generally fallen furthest among men without a job or on low incomes. However, it has also fallen among men in full-time work and on middle or high earnings, and changes in employment explain little of the decline.
 
 ## Europe
 
@@ -95,46 +95,100 @@ Where coupling rose, such as Poland, Sweden and the Baltics, part of the rise ma
 :::
 
 :::{tab-item} Data
-| Men 25–34 | In a couple 2008 | 2018 | 2023 |
-|---|--:|--:|--:|
-| Employed full-time | 55.2% | 49.7% | 51.9% |
-| Employed part-time | 34.2% | 25.8% | 29.2% |
-| Unemployed | 31.7% | 22.0% | 26.0% |
-| Not in labour force, in education | 27.8% | 23.4% | 24.6% |
-| Not in labour force, not in education | 25.3% | 19.0% | 20.8% |
-| Lowest earnings quintile | 28.3% | 21.0% | 24.3% |
-| Highest earnings quintile | 67.7% | 63.5% | 64.3% |
-| All | 50.0% | 43.4% | 46.0% |
+**Share in a couple, 2010 → 2019 → 2024**
 
-| Shift-share, 2008 to 2023 | Change | Employment mix | Within groups | of which full-time employed |
+| Men | 20–24 | 25–29 | 30–34 | 35–39 |
 |---|--:|--:|--:|--:|
-| Men 25–34 | −4.0 | −0.4 | −3.6 | −2.5 |
-| Men 35–44 | −0.2 | −0.4 | +0.2 | +0.3 |
-| Women 25–34 | −2.8 | −0.2 | −2.6 | −0.3 |
-| Women 35–44 | +0.6 | −0.2 | +0.7 | +2.0 |
+| Employed full-time | 24.2 → 19.8 → 22.4% | 47.8 → 41.0 → 43.5% | 65.6 → 60.2 → 60.3% | 71.9 → 70.1 → 70.3% |
+| Employed part-time | 8.6 → 6.8 → 8.5% | 30.2 → 21.3 → 25.0% | 48.4 → 39.6 → 39.5% | 54.3 → 49.2 → 52.7% |
+| Unemployed | 10.3 → 6.3 → 6.8% | 30.4 → 17.8 → 20.4% | 44.6 → 31.7 → 31.7% | 50.0 → 40.1 → 41.8% |
+| Not in labour force, in education | 3.1 → 2.9 → 3.3% | 25.2 → 18.5 → 21.4% | 43.5 → 35.0 → 37.2% | 52.0 → 47.7 → 48.9% |
+| Not in labour force, not in education | 8.6 → 4.8 → 4.6% | 22.4 → 15.5 → 14.8% | 32.4 → 26.8 → 24.2% | 39.4 → 33.3 → 35.5% |
+| Lowest earnings quintile | 5.5 → 3.3 → 3.5% | 23.8 → 16.5 → 18.8% | 39.1 → 31.4 → 30.9% | 45.5 → 40.7 → 42.4% |
+| Second | 6.9 → 5.5 → 7.8% | 34.5 → 27.2 → 29.4% | 52.1 → 45.7 → 46.1% | 59.5 → 57.9 → 57.5% |
+| Third | 11.4 → 10.0 → 11.9% | 43.7 → 37.5 → 38.5% | 61.9 → 57.5 → 57.5% | 68.7 → 67.7 → 68.3% |
+| Fourth | 19.2 → 17.7 → 20.3% | 49.6 → 45.2 → 48.2% | 70.0 → 65.9 → 65.6% | 76.0 → 75.9 → 75.7% |
+| Highest earnings quintile | 29.3 → 26.0 → 29.0% | 55.1 → 49.7 → 53.5% | 75.1 → 73.8 → 72.9% | 82.7 → 82.1 → 82.6% |
+| All | 14.5 → 12.5 → 14.5% | 41.3 → 35.2 → 37.7% | 59.6 → 54.9 → 54.6% | 66.5 → 64.9 → 65.3% |
 
-| Share of all people, 2008 → 2023 | Men 25–34 | Women 25–34 | Men 35–44 | Women 35–44 |
+**Share in a couple, 2010 → 2019 → 2024**
+
+| Women | 20–24 | 25–29 | 30–34 | 35–39 |
 |---|--:|--:|--:|--:|
-| Employed full-time | 79.3% → 77.8% | 57.6% → 63.2% | 83.3% → 81.8% | 57.9% → 62.0% |
-| Employed part-time | 7.6% → 8.9% | 15.1% → 15.0% | 5.1% → 6.6% | 16.0% → 15.0% |
-| Unemployed | 5.6% → 3.9% | 5.0% → 3.5% | 4.3% → 3.1% | 3.9% → 3.0% |
-| Not in labour force, in education | 1.8% → 1.6% | 3.1% → 2.4% | 0.5% → 0.5% | 1.3% → 1.0% |
-| Not in labour force, not in education | 5.8% → 7.8% | 19.3% → 15.9% | 6.8% → 8.1% | 20.9% → 19.0% |
+| Employed full-time | 29.8 → 25.4 → 27.5% | 48.7 → 44.3 → 47.4% | 60.5 → 58.6 → 59.1% | 63.5 → 62.7 → 64.7% |
+| Employed part-time | 17.0 → 14.0 → 15.7% | 46.8 → 40.2 → 42.5% | 65.2 → 60.2 → 59.5% | 71.3 → 67.4 → 68.8% |
+| Unemployed | 19.9 → 14.6 → 16.5% | 38.4 → 29.3 → 33.6% | 48.0 → 39.9 → 44.1% | 52.5 → 48.3 → 51.3% |
+| Not in labour force, in education | 11.2 → 8.1 → 8.3% | 42.5 → 37.3 → 38.4% | 60.2 → 58.9 → 59.3% | 63.2 → 63.2 → 65.4% |
+| Not in labour force, not in education | 39.4 → 32.6 → 29.6% | 62.8 → 56.8 → 56.2% | 73.5 → 69.9 → 69.0% | 75.2 → 73.1 → 73.7% |
+| Lowest earnings quintile | 24.1 → 17.7 → 17.6% | 55.5 → 49.8 → 49.1% | 68.5 → 66.6 → 65.1% | 70.7 → 70.7 → 71.3% |
+| Second | 17.4 → 12.4 → 13.9% | 44.3 → 37.5 → 39.9% | 60.3 → 52.6 → 52.6% | 66.4 → 60.6 → 61.0% |
+| Third | 17.6 → 16.0 → 18.4% | 44.1 → 40.7 → 44.0% | 56.7 → 51.7 → 53.2% | 60.1 → 57.3 → 60.1% |
+| Fourth | 25.2 → 22.3 → 24.9% | 51.1 → 45.4 → 50.1% | 62.1 → 62.0 → 61.9% | 65.2 → 64.5 → 66.8% |
+| Highest earnings quintile | 32.5 → 30.1 → 31.4% | 53.5 → 50.1 → 52.0% | 67.0 → 68.9 → 68.6% | 70.0 → 72.7 → 73.6% |
+| All | 23.4 → 19.7 → 21.2% | 49.7 → 44.7 → 47.0% | 62.9 → 60.4 → 60.3% | 66.5 → 65.1 → 66.6% |
+
+| Shift-share, 2010 to 2019 | Change | Employment mix | Within groups | of which full-time employed |
+|---|--:|--:|--:|--:|
+| Men 20–24 | −2.0 | +1.2 | −3.2 | −2.0 |
+| Men 25–29 | −6.1 | +1.4 | −7.5 | −4.8 |
+| Men 30–34 | −4.8 | +1.4 | −6.2 | −4.2 |
+| Men 35–39 | −1.6 | +1.2 | −2.9 | −1.5 |
+| Women 20–24 | −3.7 | +0.5 | −4.2 | −1.6 |
+| Women 25–29 | −5.0 | +0.3 | −5.3 | −2.5 |
+| Women 30–34 | −2.6 | +0.4 | −3.0 | −1.1 |
+| Women 35–39 | −1.3 | +0.4 | −1.7 | −0.4 |
+
+| Shift-share, 2010 to 2024 | Change | Employment mix | Within groups | of which full-time employed |
+|---|--:|--:|--:|--:|
+| Men 20–24 | 0.0 | +1.5 | −1.5 | −0.8 |
+| Men 25–29 | −3.6 | +1.5 | −5.1 | −3.1 |
+| Men 30–34 | −5.0 | +1.3 | −6.4 | −4.1 |
+| Men 35–39 | −1.1 | +1.0 | −2.2 | −1.3 |
+| Women 20–24 | −2.1 | +0.9 | −3.0 | −0.8 |
+| Women 25–29 | −2.7 | +0.3 | −3.0 | −0.8 |
+| Women 30–34 | −2.6 | +0.1 | −2.8 | −0.8 |
+| Women 35–39 | +0.1 | +0.1 | 0.0 | +0.7 |
+
+**Share of all people in each employment group, 2010 → 2019 → 2024**
+
+| Men | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| Employed full-time | 40.7 → 49.2 → 50.6% | 67.1 → 74.3 → 74.6% | 74.1 → 80.3 → 79.8% | 77.0 → 82.2 → 81.4% |
+| Employed part-time | 23.3 → 23.3 → 22.1% | 11.5 → 10.4 → 10.5% | 8.4 → 7.6 → 7.9% | 6.9 → 6.2 → 6.8% |
+| Unemployed | 14.8 → 7.0 → 7.1% | 11.2 → 4.6 → 4.8% | 9.4 → 3.7 → 3.8% | 8.2 → 3.2 → 3.4% |
+| Not in labour force, in education | 13.2 → 12.4 → 11.7% | 3.5 → 2.9 → 2.4% | 1.4 → 1.1 → 1.0% | 0.8 → 0.7 → 0.5% |
+| Not in labour force, not in education | 8.0 → 8.1 → 8.5% | 6.7 → 7.8 → 7.7% | 6.7 → 7.4 → 7.5% | 7.1 → 7.7 → 7.8% |
+
+**Share of all people in each employment group, 2010 → 2019 → 2024**
+
+| Women | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| Employed full-time | 31.7 → 39.6 → 41.5% | 53.4 → 61.2 → 62.5% | 53.9 → 60.9 → 63.4% | 53.8 → 59.8 → 61.6% |
+| Employed part-time | 30.6 → 31.3 → 30.1% | 16.2 → 16.1 → 15.8% | 15.5 → 14.9 → 14.8% | 15.9 → 15.5 → 15.2% |
+| Unemployed | 11.0 → 5.6 → 5.7% | 8.5 → 4.1 → 4.1% | 7.5 → 3.4 → 3.5% | 7.0 → 2.9 → 3.4% |
+| Not in labour force, in education | 14.2 → 13.2 → 12.2% | 4.6 → 3.6 → 3.2% | 2.8 → 1.9 → 1.6% | 1.9 → 1.3 → 1.2% |
+| Not in labour force, not in education | 12.5 → 10.3 → 10.6% | 17.2 → 15.1 → 14.4% | 20.4 → 19.0 → 16.6% | 21.4 → 20.5 → 18.6% |
 :::
 
 :::{tab-item} Notes
 ```{note}
-US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/programs-surveys/acs/microdata/access.html) person files, 2008, 2013, 2018 and 2023, weighted, without group quarters (prisons, barracks, dorms). The timing of changes between these years isn't known. "In a couple" is a householder living with a spouse or unmarried partner, or that partner, including same-sex couples. Couples living in a parent's or another person's home are missed, so the level is below CPS estimates.
+US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/programs-surveys/acs/microdata/access.html) person files, 2008–2024, weighted, without group quarters (prisons, barracks, dorms). The lines break at 2020, which has only an experimental file. "In a couple" is married with the spouse living in the household, or a householder living with an unmarried partner, or that partner, including same-sex couples. Unmarried couples living in a parent's or another person's home are missed, so the level is below Current Population Survey (CPS) estimates.
 
-Full-time is usual hours of 35 or more. "In education" is enrolled in the last 3 months. Earnings are wages plus self-employment income over the previous 12 months, ranked into quintiles within each year, sex and age band, so each quintile is a fifth of the population by definition. People with no earnings are in the bottom quintile. Employment mix is the part of the change from groups growing or shrinking, and within groups is the part from each group's couple share changing. The groups change size, so part of a trend within one can come from a change in who is in it.
+At 25–34 the couple share rises by nearly 2 points between 2019 and 2021. The CPS ([Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html)) does not confirm this: it has 54.8% of men in a couple in 2010, 49.9% in 2019 and 50.3% in 2023, and 62.8%, 60.1% and 59.1% of women. The relationship question was reworded in 2019.
+
+Full-time is usual hours of 35 or more. "In education" is enrolled in the last 3 months. Earnings are wages plus self-employment income over the previous 12 months, ranked into quintiles within each year, sex and age band, so each quintile is a fifth of the population by definition. People with no earnings are in the bottom quintile, or split at random between the lowest two where they are more than a fifth of the group. Employment mix is the part of the change from groups growing or shrinking, and within groups is the part from each group's couple share changing. Unemployment was high in 2010 after the recession.
 ```
 :::
 
 ::::
 
-The share of men aged 25–34 living with a partner fell between 2008 and 2018, then partly recovered. Almost all of the fall is within employment groups, and most of it is among men in full-time work. The highest and lowest earners saw similar falls. Among women the falls were mostly among those not in paid work or working part-time.
+The share of people living with a partner fell at every age from 20 to 39 between 2010 and 2019, and most among those aged 25–29. In this age group it fell among men at every level of earnings, by between 4 and 7 percentage points. At 30–34 the fall was larger the less men earned, and the share changed little among the highest-earning fifth. This suggests that high-earning men are moving in with a partner later, while low earners have also become less likely to have one by their early thirties. Among women in their thirties, coupling fell most in the second and third fifths of earnings and rose slightly in the highest.
 
-However, there is a gap by family background. [Bloome and Ang (2020)](https://doi.org/10.1007/s13524-020-00910-7) project that the share of Black and White women who ever marry by 40 will fall by 12 points between those born in 1970 and in 1990 if their parents' income was in the top third, and by 26 points if it was lower. Part of this is a move to cohabitation.
+Changes in employment do not explain the decline. Unemployment fell after 2010, which should have raised coupling, but among men coupling fell within every employment group at every age. From age 25 the fall was largest among unemployed men. However, they are a small group, so most of the decline comes from men in full-time work.
+
+Coupling appears to have partly recovered since 2019 among people in their twenties in this survey, but not at 30–34. The Current Population Survey shows little or no recovery at 25–34.
+
+There is also a gap by family background. [Bloome and Ang (2020)](https://doi.org/10.1007/s13524-020-00910-7) project that the share of Black and White women who ever marry by 40 will fall by 12 points between those born in 1970 and in 1990 if their parents' income was in the top third, and by 26 points if it was lower. Part of this is a move to cohabitation.
 
 ## United Kingdom
 
