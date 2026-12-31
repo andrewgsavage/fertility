@@ -281,6 +281,8 @@ Chart: Statistics Korea Social Survey, 2008–2024, as tabulated by KIHASA, [occ
 Lee, Brzozowska & Sobotka use the national fertility surveys of 1991, 2005, 2009, 2015 and 2018, unweighted. The 1991 question was worded differently, and partners weren't asked about in 2015.
 
 Intentions from 2021: KIHASA Family and Fertility Survey, [2021](https://www.kihasa.re.kr/api/kihasa/file/download?seq=20672), Table 4-22, and [2024](https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627), Table 4-19, ages 19–49. The base includes divorced and widowed people, so it can't be joined to the earlier series. Government polls: Presidential Committee on Ageing Society and Population Policy, from press reports of the [first two](https://www.newsis.com/view/NISX20241014_0002918693) and [fifth](https://www.segye.com/newsView/20260507510826) rounds. The Youth Life Survey (ages 19–34, 75% to 63%) was also read only in a [press report](https://www.etoday.co.kr/news/view/2451643).
+
+Ages 50 and over are in the table only.
 ```
 :::
 

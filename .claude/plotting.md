@@ -8,7 +8,7 @@ Colors for every chart that colors lines by birth cohort, calendar year, age, in
 |---|---|---|
 | Birth cohort | Viridis, reversed — first cohort **yellow**, later cohorts fade to purple | `COHORT_COLORSCALE` (`"Viridis_r"`) |
 | Calendar (period) year | Plasma | `PERIOD_COLORSCALE` |
-| Age (single ages or bands) | Thermal, trimmed at both ends | `age_color(label)` |
+| Age (single ages or bands) | Green, blue, purple, red, olive at constant lightness, paler for wider bands | `age_color(label)` |
 | Income, earnings or wealth group | YlGnBu, pale yellow end trimmed — lowest group **light green**, highest dark blue | `income_colors(labels)` |
 
 The colormap tells the reader which basis a chart uses, so don't swap them or use Turbo for any of them. Colormaps for maps, scatter value scales and diverging change scales are out of scope.
@@ -19,7 +19,11 @@ A line for a group of cohorts ("1950-54", "1950s") or calendar years ("2016-21",
 
 ## Ages
 
-`age_color(label)` maps an age onto one fixed axis, `AGE_AXIS = (15, 45)`, so 30 or "30-34" is the same color on every page. It accepts `25`, `"25-29"`, `"25–29"`, `"25 to 29"`, `(25, 29)`, `"Under 20"` (read as 15–19) and `"35+"` (read as 35–39); a band takes the color at its midpoint, and anything it can't read as an age ("All ages") gets `ALL_AGES_COLOR`. Ages outside 15–45 clamp to the end colors, so charts of wider adult age ranges (voters 18–65+, school-leaving ages) keep their own categorical colors.
+`age_color(label)` maps an age onto one fixed axis, `AGE_AXIS = (15, 45)`, so 30 or "30-34" is the same color on every page. It accepts `25`, `"25-29"`, `"25–29"`, `"25 to 29"`, `(25, 29)`, `"Under 25"` (also "less than", "below", "<"; read as 15–24) and `"35+"` (read as 35–39). Anything it can't read as an age ("All ages") gets `ALL_AGES_COLOR`.
+
+Hue shows the band's midpoint and lightness its width: 5-year bands and single ages have the scale's own color, bands down to 3 years are darker and bands up to 10 years paler. Bands wider than 10 years look the same as 10-year ones, so 25–44 and 30–39 share a color: don't put both on one chart. All bands of one width are about equally light, so they differ only in hue: label the lines with their ages, and don't rely on color alone. With red-green color blindness 35–39 (red) and 40–44 (olive) look alike.
+
+Leave out bands centred above 45 ("45–49", "65+") from charts colored by age: filter with `age_on_scale(label)`, and keep the rows in the CSV if another script reads them. Charts of wider adult age ranges (voters 18–65+, school-leaving ages) keep their own categorical colors.
 
 ## Income, earnings and wealth
 

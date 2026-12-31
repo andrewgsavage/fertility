@@ -20,7 +20,7 @@ from mtf_series import mtf
 from plotly.subplots import make_subplots
 
 from common.paths import intermediate_dir, outputs_dir
-from common.plot_colors import age_color
+from common.plot_colors import age_color, age_on_scale
 from common.plotting import write_html
 from common.smooth import mark_change, trend_traces
 
@@ -278,7 +278,7 @@ def europe(d):
 def oecd():
     d = pd.read_csv(intermediate_dir("time_use") / "oecd_2025_friends_by_age.csv")
     fig = go.Figure()
-    for age, g in d.groupby("age", sort=False):
+    for age, g in d[d.age.map(age_on_scale)].groupby("age", sort=False):
         fig.add_trace(go.Scatter(x=g.year, y=g.daily, name=age, mode="lines+markers", line=dict(color=age_color(age), width=2.5),
                                  hovertemplate="%{y:.0f}%"))
     style(fig, "Meeting friends every day, average of 21 European countries", 460)
