@@ -69,6 +69,8 @@ When data covers several years, the default chart (the first tab) should usually
 
 When a chart compares rates or averages between groups of any kind (education, income, employment, partnership, housing, number of children, migrant background, region), also show each group's share of the whole over time where the data allows, in its own tab after the main chart, with its figures in the `Data` tab. The whole is whatever the rate is out of: people, women, couples, mothers or births. This shows whether a trend comes from the groups changing size or from the rates within them. If the groups are equal by definition, such as wealth thirds, say so in the `{note}` instead of adding a flat chart. If a group's share changes noticeably, warn the reader that part of its trend can come from a change in who is in it, with the size of the change: in a `{warning}` above the charts where it could alter the conclusion, otherwise in the `{note}`. Age, sex, year and country don't need it unless the mix is part of the argument.
 
+Order income, earnings and wealth groups from lowest to highest, with people who have none (no earnings, not in work) before the lowest: left to right in panels, legends, x axes and table columns, and top to bottom in vertical legends and table rows.
+
 On a line chart over time (survey year or birth year), draw a smoothed trend line with the actual values as faint dots in the same colour, instead of joining the points, when all of these hold:
 
 - The values are noisy estimates: they come from a sample survey, or from counts small enough to jump around by chance.
