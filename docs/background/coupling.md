@@ -42,6 +42,15 @@ Births and first births per woman of that age (ASFR), whatever her partnership: 
 
 ::::
 
+## Difficulties comparing coupling and fertility
+
+There are a few difficulties in comparing coupling rates with fertility rates:
+
+- Data on people in relationships is less available than data on fertility rates. This makes it a less useful indicator for current trends, but may allow trends to be understood from previous years.
+- Social norms have changed with time. In western countries especially, couples have kids outside marriage more than in the past, making marriage rates a less useful metric.
+- Studies and articles relating coupling rates and fertility rates often use TFR. TFR is difficult to reason around as it includes second and n-th births, which makes it sensitive to when couples form AND the desire for multiple children. My preference is to use metrics like % with child, or conditional age specific fertility rates when comparing against new couples forming, which do not suffer these issues. However, these require birth order data, which is not always available.
+- Coupling rate data often aggregates ages, which makes trends that change with cohort take time to show up against noise in surveys. This is especially troublesome when the data is aggregated into 10 year buckets, eg 25-34, as trends in older women may mask trends in younger women. The recent fertility declines since the 2010s have seen lower birth rates in younger women, below 30, and slightly higher birth rates at older ages. This makes it difficult to pick a single age for statistics for comparison against coupling rates.
+
 ## Couples and mothers
 
 The share of women in couples is a stock, so it shouldn't be compared against fertility rates, which are flows. Childlessness is a stock, so let's compare against that. This isn't straightforward, as there's a lag between couples forming and having children. A 2-year lag has been assumed for simplicity, though in reality it will vary with country and age, and changes with year.
