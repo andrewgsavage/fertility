@@ -1,0 +1,18 @@
+id: salsus-2015-teenage-trends
+type: survey
+title: "Scottish Schools Adolescent Lifestyle and Substance Use Survey 2015: teenage lifestyle trends"
+publisher: "Scottish Government"
+url: https://www.gov.scot/publications/scottish-schools-adolescent-lifestyle-substance-use-survey-salsus-2015-teenage/pages/5/
+oa: gold
+countries:
+- GBR_SCO
+period:
+- 2000
+- 2015
+factors:
+- smartphones
+no_measurable: "Reports evenings out, meeting friends or loneliness among pupils; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+notes: "Evenings a week out with friends, ages 13 and 15 (figure 3.5); middle years read off the chart."
+accessed: '2026-12-31'
