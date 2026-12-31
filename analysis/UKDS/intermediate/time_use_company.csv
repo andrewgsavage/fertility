@@ -107,6 +107,261 @@ period,sex,age,breakdown,group,measure,unit,value,se,n,suppressed
 2000-2001,Women,40-44,all,All,any_alone,percent,78.1,1.8,430,False
 2000-2001,Women,40-44,all,All,any_known_others,percent,73.2,1.9,430,False
 2000-2001,Women,40-44,all,All,any_household_adults,percent,82.2,1.9,430,False
+2000-2001,Both,16-19,all,All,has_partner,percent,,,530,True
+2000-2001,Both,20-24,all,All,has_partner,percent,24.1,1.8,640,False
+2000-2001,Both,25-29,all,All,has_partner,percent,58.3,2.2,660,False
+2000-2001,Both,30-34,all,All,has_partner,percent,75.0,1.7,880,False
+2000-2001,Both,35-39,all,All,has_partner,percent,74.0,1.8,870,False
+2000-2001,Both,40-44,all,All,has_partner,percent,76.9,1.8,770,False
+2000-2001,Men,16-19,all,All,has_partner,percent,,,260,True
+2000-2001,Men,20-24,all,All,has_partner,percent,18.0,2.4,250,False
+2000-2001,Men,25-29,all,All,has_partner,percent,50.7,3.3,300,False
+2000-2001,Men,30-34,all,All,has_partner,percent,76.7,2.6,380,False
+2000-2001,Men,35-39,all,All,has_partner,percent,74.2,2.6,410,False
+2000-2001,Men,40-44,all,All,has_partner,percent,77.2,2.8,340,False
+2000-2001,Women,16-19,all,All,has_partner,percent,4.6,1.5,280,False
+2000-2001,Women,20-24,all,All,has_partner,percent,29.7,2.5,380,False
+2000-2001,Women,25-29,all,All,has_partner,percent,65.7,2.7,360,False
+2000-2001,Women,30-34,all,All,has_partner,percent,73.4,2.1,500,False
+2000-2001,Women,35-39,all,All,has_partner,percent,73.9,2.4,460,False
+2000-2001,Women,40-44,all,All,has_partner,percent,76.6,2.3,430,False
+2000-2001,Both,16-19,union,No partner,alone,minutes a day,,,520,True
+2000-2001,Both,16-19,union,No partner,known_others,minutes a day,,,520,True
+2000-2001,Both,16-19,union,No partner,household_adults,minutes a day,,,520,True
+2000-2001,Both,16-19,union,Partner and other adults,alone,minutes a day,,,0,True
+2000-2001,Both,16-19,union,Partner and other adults,known_others,minutes a day,,,0,True
+2000-2001,Both,16-19,union,Partner and other adults,household_adults,minutes a day,,,0,True
+2000-2001,Both,16-19,union,"Partner, no other adults",alone,minutes a day,,,10,True
+2000-2001,Both,16-19,union,"Partner, no other adults",known_others,minutes a day,,,10,True
+2000-2001,Both,16-19,union,"Partner, no other adults",household_adults,minutes a day,,,10,True
+2000-2001,Both,20-24,union,No partner,alone,minutes a day,156.7,7.8,450,False
+2000-2001,Both,20-24,union,No partner,known_others,minutes a day,233.9,9.2,450,False
+2000-2001,Both,20-24,union,No partner,household_adults,minutes a day,197.9,10.2,450,False
+2000-2001,Both,20-24,union,Partner and other adults,alone,minutes a day,,,30,True
+2000-2001,Both,20-24,union,Partner and other adults,known_others,minutes a day,,,30,True
+2000-2001,Both,20-24,union,Partner and other adults,household_adults,minutes a day,,,30,True
+2000-2001,Both,20-24,union,"Partner, no other adults",alone,minutes a day,,,150,True
+2000-2001,Both,20-24,union,"Partner, no other adults",known_others,minutes a day,,,150,True
+2000-2001,Both,20-24,union,"Partner, no other adults",household_adults,minutes a day,,,150,True
+2000-2001,Both,25-29,union,No partner,alone,minutes a day,,,250,True
+2000-2001,Both,25-29,union,No partner,known_others,minutes a day,,,250,True
+2000-2001,Both,25-29,union,No partner,household_adults,minutes a day,,,250,True
+2000-2001,Both,25-29,union,Partner and other adults,alone,minutes a day,,,30,True
+2000-2001,Both,25-29,union,Partner and other adults,known_others,minutes a day,,,30,True
+2000-2001,Both,25-29,union,Partner and other adults,household_adults,minutes a day,,,30,True
+2000-2001,Both,25-29,union,"Partner, no other adults",alone,minutes a day,96.1,6.4,370,False
+2000-2001,Both,25-29,union,"Partner, no other adults",known_others,minutes a day,154.6,9.9,370,False
+2000-2001,Both,25-29,union,"Partner, no other adults",household_adults,minutes a day,349.6,13.8,370,False
+2000-2001,Both,30-34,union,No partner,alone,minutes a day,,,200,True
+2000-2001,Both,30-34,union,No partner,known_others,minutes a day,,,200,True
+2000-2001,Both,30-34,union,No partner,household_adults,minutes a day,,,200,True
+2000-2001,Both,30-34,union,Partner and other adults,alone,minutes a day,,,80,True
+2000-2001,Both,30-34,union,Partner and other adults,known_others,minutes a day,,,80,True
+2000-2001,Both,30-34,union,Partner and other adults,household_adults,minutes a day,,,80,True
+2000-2001,Both,30-34,union,"Partner, no other adults",alone,minutes a day,102.3,6.0,600,False
+2000-2001,Both,30-34,union,"Partner, no other adults",known_others,minutes a day,143.6,6.3,600,False
+2000-2001,Both,30-34,union,"Partner, no other adults",household_adults,minutes a day,347.4,8.9,600,False
+2000-2001,Both,35-39,union,No partner,alone,minutes a day,219.9,17.3,200,False
+2000-2001,Both,35-39,union,No partner,known_others,minutes a day,192.2,15.3,200,False
+2000-2001,Both,35-39,union,No partner,household_adults,minutes a day,103.0,13.8,200,False
+2000-2001,Both,35-39,union,Partner and other adults,alone,minutes a day,99.0,10.3,130,False
+2000-2001,Both,35-39,union,Partner and other adults,known_others,minutes a day,114.8,11.6,130,False
+2000-2001,Both,35-39,union,Partner and other adults,household_adults,minutes a day,365.3,22.2,130,False
+2000-2001,Both,35-39,union,"Partner, no other adults",alone,minutes a day,102.9,5.0,550,False
+2000-2001,Both,35-39,union,"Partner, no other adults",known_others,minutes a day,131.9,6.8,550,False
+2000-2001,Both,35-39,union,"Partner, no other adults",household_adults,minutes a day,314.4,8.8,550,False
+2000-2001,Both,40-44,union,No partner,alone,minutes a day,278.7,19.2,160,False
+2000-2001,Both,40-44,union,No partner,known_others,minutes a day,199.7,14.7,160,False
+2000-2001,Both,40-44,union,No partner,household_adults,minutes a day,142.0,20.8,160,False
+2000-2001,Both,40-44,union,Partner and other adults,alone,minutes a day,,,270,True
+2000-2001,Both,40-44,union,Partner and other adults,known_others,minutes a day,,,270,True
+2000-2001,Both,40-44,union,Partner and other adults,household_adults,minutes a day,,,270,True
+2000-2001,Both,40-44,union,"Partner, no other adults",alone,minutes a day,,,340,True
+2000-2001,Both,40-44,union,"Partner, no other adults",known_others,minutes a day,,,340,True
+2000-2001,Both,40-44,union,"Partner, no other adults",household_adults,minutes a day,,,340,True
+2000-2001,Men,16-19,union,No partner,alone,minutes a day,,,260,True
+2000-2001,Men,16-19,union,No partner,known_others,minutes a day,,,260,True
+2000-2001,Men,16-19,union,No partner,household_adults,minutes a day,,,260,True
+2000-2001,Men,16-19,union,"Partner, no other adults",alone,minutes a day,,,0,True
+2000-2001,Men,16-19,union,"Partner, no other adults",known_others,minutes a day,,,0,True
+2000-2001,Men,16-19,union,"Partner, no other adults",household_adults,minutes a day,,,0,True
+2000-2001,Men,20-24,union,No partner,alone,minutes a day,161.7,12.2,190,False
+2000-2001,Men,20-24,union,No partner,known_others,minutes a day,212.4,11.9,190,False
+2000-2001,Men,20-24,union,No partner,household_adults,minutes a day,203.8,15.9,190,False
+2000-2001,Men,20-24,union,Partner and other adults,alone,minutes a day,,,10,True
+2000-2001,Men,20-24,union,Partner and other adults,known_others,minutes a day,,,10,True
+2000-2001,Men,20-24,union,Partner and other adults,household_adults,minutes a day,,,10,True
+2000-2001,Men,20-24,union,"Partner, no other adults",alone,minutes a day,,,50,True
+2000-2001,Men,20-24,union,"Partner, no other adults",known_others,minutes a day,,,50,True
+2000-2001,Men,20-24,union,"Partner, no other adults",household_adults,minutes a day,,,50,True
+2000-2001,Men,25-29,union,No partner,alone,minutes a day,,,120,True
+2000-2001,Men,25-29,union,No partner,known_others,minutes a day,,,120,True
+2000-2001,Men,25-29,union,No partner,household_adults,minutes a day,,,120,True
+2000-2001,Men,25-29,union,Partner and other adults,alone,minutes a day,,,10,True
+2000-2001,Men,25-29,union,Partner and other adults,known_others,minutes a day,,,10,True
+2000-2001,Men,25-29,union,Partner and other adults,household_adults,minutes a day,,,10,True
+2000-2001,Men,25-29,union,"Partner, no other adults",alone,minutes a day,113.4,10.7,160,False
+2000-2001,Men,25-29,union,"Partner, no other adults",known_others,minutes a day,145.8,16.3,160,False
+2000-2001,Men,25-29,union,"Partner, no other adults",household_adults,minutes a day,329.7,22.7,160,False
+2000-2001,Men,30-34,union,No partner,alone,minutes a day,,,70,True
+2000-2001,Men,30-34,union,No partner,known_others,minutes a day,,,70,True
+2000-2001,Men,30-34,union,No partner,household_adults,minutes a day,,,70,True
+2000-2001,Men,30-34,union,Partner and other adults,alone,minutes a day,,,40,True
+2000-2001,Men,30-34,union,Partner and other adults,known_others,minutes a day,,,40,True
+2000-2001,Men,30-34,union,Partner and other adults,household_adults,minutes a day,,,40,True
+2000-2001,Men,30-34,union,"Partner, no other adults",alone,minutes a day,96.3,9.3,280,False
+2000-2001,Men,30-34,union,"Partner, no other adults",known_others,minutes a day,139.9,9.3,280,False
+2000-2001,Men,30-34,union,"Partner, no other adults",household_adults,minutes a day,343.9,13.5,280,False
+2000-2001,Men,35-39,union,No partner,alone,minutes a day,,,80,True
+2000-2001,Men,35-39,union,No partner,known_others,minutes a day,,,80,True
+2000-2001,Men,35-39,union,No partner,household_adults,minutes a day,,,80,True
+2000-2001,Men,35-39,union,Partner and other adults,alone,minutes a day,,,50,True
+2000-2001,Men,35-39,union,Partner and other adults,known_others,minutes a day,,,50,True
+2000-2001,Men,35-39,union,Partner and other adults,household_adults,minutes a day,,,50,True
+2000-2001,Men,35-39,union,"Partner, no other adults",alone,minutes a day,99.4,6.3,280,False
+2000-2001,Men,35-39,union,"Partner, no other adults",known_others,minutes a day,114.3,7.8,280,False
+2000-2001,Men,35-39,union,"Partner, no other adults",household_adults,minutes a day,310.9,12.2,280,False
+2000-2001,Men,40-44,union,No partner,alone,minutes a day,,,60,True
+2000-2001,Men,40-44,union,No partner,known_others,minutes a day,,,60,True
+2000-2001,Men,40-44,union,No partner,household_adults,minutes a day,,,60,True
+2000-2001,Men,40-44,union,Partner and other adults,alone,minutes a day,,,100,True
+2000-2001,Men,40-44,union,Partner and other adults,known_others,minutes a day,,,100,True
+2000-2001,Men,40-44,union,Partner and other adults,household_adults,minutes a day,,,100,True
+2000-2001,Men,40-44,union,"Partner, no other adults",alone,minutes a day,135.9,10.1,180,False
+2000-2001,Men,40-44,union,"Partner, no other adults",known_others,minutes a day,111.4,9.6,180,False
+2000-2001,Men,40-44,union,"Partner, no other adults",household_adults,minutes a day,321.7,14.8,180,False
+2000-2001,Women,16-19,union,No partner,alone,minutes a day,116.4,8.1,260,False
+2000-2001,Women,16-19,union,No partner,known_others,minutes a day,245.1,11.8,260,False
+2000-2001,Women,16-19,union,No partner,household_adults,minutes a day,225.8,10.7,260,False
+2000-2001,Women,16-19,union,Partner and other adults,alone,minutes a day,,,0,True
+2000-2001,Women,16-19,union,Partner and other adults,known_others,minutes a day,,,0,True
+2000-2001,Women,16-19,union,Partner and other adults,household_adults,minutes a day,,,0,True
+2000-2001,Women,16-19,union,"Partner, no other adults",alone,minutes a day,,,10,True
+2000-2001,Women,16-19,union,"Partner, no other adults",known_others,minutes a day,,,10,True
+2000-2001,Women,16-19,union,"Partner, no other adults",household_adults,minutes a day,,,10,True
+2000-2001,Women,20-24,union,No partner,alone,minutes a day,151.4,9.4,260,False
+2000-2001,Women,20-24,union,No partner,known_others,minutes a day,257.0,13.8,260,False
+2000-2001,Women,20-24,union,No partner,household_adults,minutes a day,191.6,12.5,260,False
+2000-2001,Women,20-24,union,Partner and other adults,alone,minutes a day,,,20,True
+2000-2001,Women,20-24,union,Partner and other adults,known_others,minutes a day,,,20,True
+2000-2001,Women,20-24,union,Partner and other adults,household_adults,minutes a day,,,20,True
+2000-2001,Women,20-24,union,"Partner, no other adults",alone,minutes a day,,,100,True
+2000-2001,Women,20-24,union,"Partner, no other adults",known_others,minutes a day,,,100,True
+2000-2001,Women,20-24,union,"Partner, no other adults",household_adults,minutes a day,,,100,True
+2000-2001,Women,25-29,union,No partner,alone,minutes a day,,,130,True
+2000-2001,Women,25-29,union,No partner,known_others,minutes a day,,,130,True
+2000-2001,Women,25-29,union,No partner,household_adults,minutes a day,,,130,True
+2000-2001,Women,25-29,union,Partner and other adults,alone,minutes a day,,,20,True
+2000-2001,Women,25-29,union,Partner and other adults,known_others,minutes a day,,,20,True
+2000-2001,Women,25-29,union,Partner and other adults,household_adults,minutes a day,,,20,True
+2000-2001,Women,25-29,union,"Partner, no other adults",alone,minutes a day,82.7,7.7,210,False
+2000-2001,Women,25-29,union,"Partner, no other adults",known_others,minutes a day,161.4,12.2,210,False
+2000-2001,Women,25-29,union,"Partner, no other adults",household_adults,minutes a day,364.9,17.2,210,False
+2000-2001,Women,30-34,union,No partner,alone,minutes a day,,,140,True
+2000-2001,Women,30-34,union,No partner,known_others,minutes a day,,,140,True
+2000-2001,Women,30-34,union,No partner,household_adults,minutes a day,,,140,True
+2000-2001,Women,30-34,union,Partner and other adults,alone,minutes a day,,,40,True
+2000-2001,Women,30-34,union,Partner and other adults,known_others,minutes a day,,,40,True
+2000-2001,Women,30-34,union,Partner and other adults,household_adults,minutes a day,,,40,True
+2000-2001,Women,30-34,union,"Partner, no other adults",alone,minutes a day,108.3,7.5,320,False
+2000-2001,Women,30-34,union,"Partner, no other adults",known_others,minutes a day,147.3,8.4,320,False
+2000-2001,Women,30-34,union,"Partner, no other adults",household_adults,minutes a day,350.9,11.4,320,False
+2000-2001,Women,35-39,union,No partner,alone,minutes a day,,,120,True
+2000-2001,Women,35-39,union,No partner,known_others,minutes a day,,,120,True
+2000-2001,Women,35-39,union,No partner,household_adults,minutes a day,,,120,True
+2000-2001,Women,35-39,union,Partner and other adults,alone,minutes a day,,,80,True
+2000-2001,Women,35-39,union,Partner and other adults,known_others,minutes a day,,,80,True
+2000-2001,Women,35-39,union,Partner and other adults,household_adults,minutes a day,,,80,True
+2000-2001,Women,35-39,union,"Partner, no other adults",alone,minutes a day,106.5,7.9,270,False
+2000-2001,Women,35-39,union,"Partner, no other adults",known_others,minutes a day,149.8,11.0,270,False
+2000-2001,Women,35-39,union,"Partner, no other adults",household_adults,minutes a day,318.1,12.7,270,False
+2000-2001,Women,40-44,union,No partner,alone,minutes a day,,,100,True
+2000-2001,Women,40-44,union,No partner,known_others,minutes a day,,,100,True
+2000-2001,Women,40-44,union,No partner,household_adults,minutes a day,,,100,True
+2000-2001,Women,40-44,union,Partner and other adults,alone,minutes a day,125.4,10.3,170,False
+2000-2001,Women,40-44,union,Partner and other adults,known_others,minutes a day,118.7,11.0,170,False
+2000-2001,Women,40-44,union,Partner and other adults,household_adults,minutes a day,414.2,19.4,170,False
+2000-2001,Women,40-44,union,"Partner, no other adults",alone,minutes a day,,,160,True
+2000-2001,Women,40-44,union,"Partner, no other adults",known_others,minutes a day,,,160,True
+2000-2001,Women,40-44,union,"Partner, no other adults",household_adults,minutes a day,,,160,True
+2000-2001,Both,16-19,union,"Partner, no other adults",partner,minutes a day,,,10,True
+2000-2001,Both,20-24,union,"Partner, no other adults",partner,minutes a day,,,150,True
+2000-2001,Both,25-29,union,"Partner, no other adults",partner,minutes a day,349.6,13.8,370,False
+2000-2001,Both,30-34,union,"Partner, no other adults",partner,minutes a day,347.4,8.9,600,False
+2000-2001,Both,35-39,union,"Partner, no other adults",partner,minutes a day,314.4,8.8,550,False
+2000-2001,Both,40-44,union,"Partner, no other adults",partner,minutes a day,330.5,11.0,340,False
+2000-2001,Men,16-19,union,"Partner, no other adults",partner,minutes a day,,,0,True
+2000-2001,Men,20-24,union,"Partner, no other adults",partner,minutes a day,,,50,True
+2000-2001,Men,25-29,union,"Partner, no other adults",partner,minutes a day,329.7,22.7,160,False
+2000-2001,Men,30-34,union,"Partner, no other adults",partner,minutes a day,343.9,13.5,280,False
+2000-2001,Men,35-39,union,"Partner, no other adults",partner,minutes a day,310.9,12.2,280,False
+2000-2001,Men,40-44,union,"Partner, no other adults",partner,minutes a day,321.7,14.8,180,False
+2000-2001,Women,16-19,union,"Partner, no other adults",partner,minutes a day,,,10,True
+2000-2001,Women,20-24,union,"Partner, no other adults",partner,minutes a day,343.2,19.2,100,False
+2000-2001,Women,25-29,union,"Partner, no other adults",partner,minutes a day,364.9,17.2,210,False
+2000-2001,Women,30-34,union,"Partner, no other adults",partner,minutes a day,350.9,11.4,320,False
+2000-2001,Women,35-39,union,"Partner, no other adults",partner,minutes a day,318.1,12.7,270,False
+2000-2001,Women,40-44,union,"Partner, no other adults",partner,minutes a day,342.1,16.3,160,False
+2000-2001,Both,20-29,union,No partner,alone,minutes a day,176.8,6.9,710,False
+2000-2001,Both,20-29,union,No partner,known_others,minutes a day,232.4,7.5,710,False
+2000-2001,Both,20-29,union,No partner,household_adults,minutes a day,182.8,9.5,710,False
+2000-2001,Both,20-29,union,Partner and other adults,alone,minutes a day,,,60,True
+2000-2001,Both,20-29,union,Partner and other adults,known_others,minutes a day,,,60,True
+2000-2001,Both,20-29,union,Partner and other adults,household_adults,minutes a day,,,60,True
+2000-2001,Both,20-29,union,"Partner, no other adults",alone,minutes a day,,,530,True
+2000-2001,Both,20-29,union,"Partner, no other adults",known_others,minutes a day,,,530,True
+2000-2001,Both,20-29,union,"Partner, no other adults",household_adults,minutes a day,,,530,True
+2000-2001,Both,30-39,union,No partner,alone,minutes a day,,,400,True
+2000-2001,Both,30-39,union,No partner,known_others,minutes a day,,,400,True
+2000-2001,Both,30-39,union,No partner,household_adults,minutes a day,,,400,True
+2000-2001,Both,30-39,union,Partner and other adults,alone,minutes a day,,,210,True
+2000-2001,Both,30-39,union,Partner and other adults,known_others,minutes a day,,,210,True
+2000-2001,Both,30-39,union,Partner and other adults,household_adults,minutes a day,,,210,True
+2000-2001,Both,30-39,union,"Partner, no other adults",alone,minutes a day,102.6,3.9,1150,False
+2000-2001,Both,30-39,union,"Partner, no other adults",known_others,minutes a day,137.9,4.6,1150,False
+2000-2001,Both,30-39,union,"Partner, no other adults",household_adults,minutes a day,331.5,6.3,1150,False
+2000-2001,Men,20-29,union,No partner,alone,minutes a day,192.0,10.5,320,False
+2000-2001,Men,20-29,union,No partner,known_others,minutes a day,223.2,10.2,320,False
+2000-2001,Men,20-29,union,No partner,household_adults,minutes a day,181.2,14.9,320,False
+2000-2001,Men,20-29,union,Partner and other adults,alone,minutes a day,,,20,True
+2000-2001,Men,20-29,union,Partner and other adults,known_others,minutes a day,,,20,True
+2000-2001,Men,20-29,union,Partner and other adults,household_adults,minutes a day,,,20,True
+2000-2001,Men,20-29,union,"Partner, no other adults",alone,minutes a day,,,210,True
+2000-2001,Men,20-29,union,"Partner, no other adults",known_others,minutes a day,,,210,True
+2000-2001,Men,20-29,union,"Partner, no other adults",household_adults,minutes a day,,,210,True
+2000-2001,Men,30-39,union,No partner,alone,minutes a day,,,140,True
+2000-2001,Men,30-39,union,No partner,known_others,minutes a day,,,140,True
+2000-2001,Men,30-39,union,No partner,household_adults,minutes a day,,,140,True
+2000-2001,Men,30-39,union,Partner and other adults,alone,minutes a day,,,90,True
+2000-2001,Men,30-39,union,Partner and other adults,known_others,minutes a day,,,90,True
+2000-2001,Men,30-39,union,Partner and other adults,household_adults,minutes a day,,,90,True
+2000-2001,Men,30-39,union,"Partner, no other adults",alone,minutes a day,97.8,5.7,560,False
+2000-2001,Men,30-39,union,"Partner, no other adults",known_others,minutes a day,127.6,6.1,560,False
+2000-2001,Men,30-39,union,"Partner, no other adults",household_adults,minutes a day,328.0,9.2,560,False
+2000-2001,Women,20-29,union,No partner,alone,minutes a day,158.9,8.3,390,False
+2000-2001,Women,20-29,union,No partner,known_others,minutes a day,243.4,11.1,390,False
+2000-2001,Women,20-29,union,No partner,household_adults,minutes a day,184.6,10.9,390,False
+2000-2001,Women,20-29,union,Partner and other adults,alone,minutes a day,,,40,True
+2000-2001,Women,20-29,union,Partner and other adults,known_others,minutes a day,,,40,True
+2000-2001,Women,20-29,union,Partner and other adults,household_adults,minutes a day,,,40,True
+2000-2001,Women,20-29,union,"Partner, no other adults",alone,minutes a day,,,310,True
+2000-2001,Women,20-29,union,"Partner, no other adults",known_others,minutes a day,,,310,True
+2000-2001,Women,20-29,union,"Partner, no other adults",household_adults,minutes a day,,,310,True
+2000-2001,Women,30-39,union,No partner,alone,minutes a day,176.9,12.0,260,False
+2000-2001,Women,30-39,union,No partner,known_others,minutes a day,214.5,14.0,260,False
+2000-2001,Women,30-39,union,No partner,household_adults,minutes a day,105.3,12.3,260,False
+2000-2001,Women,30-39,union,Partner and other adults,alone,minutes a day,96.1,10.3,120,False
+2000-2001,Women,30-39,union,Partner and other adults,known_others,minutes a day,140.1,17.2,120,False
+2000-2001,Women,30-39,union,Partner and other adults,household_adults,minutes a day,372.0,21.8,120,False
+2000-2001,Women,30-39,union,"Partner, no other adults",alone,minutes a day,107.4,5.4,590,False
+2000-2001,Women,30-39,union,"Partner, no other adults",known_others,minutes a day,148.5,6.8,590,False
+2000-2001,Women,30-39,union,"Partner, no other adults",household_adults,minutes a day,335.2,8.5,590,False
+2000-2001,Both,20-29,union,"Partner, no other adults",partner,minutes a day,345.3,11.3,530,False
+2000-2001,Both,30-39,union,"Partner, no other adults",partner,minutes a day,331.5,6.3,1150,False
+2000-2001,Men,20-29,union,"Partner, no other adults",partner,minutes a day,326.1,19.2,210,False
+2000-2001,Men,30-39,union,"Partner, no other adults",partner,minutes a day,328.0,9.2,560,False
+2000-2001,Women,20-29,union,"Partner, no other adults",partner,minutes a day,359.1,13.6,310,False
+2000-2001,Women,30-39,union,"Partner, no other adults",partner,minutes a day,335.2,8.5,590,False
 2014-2015,Both,16-19,all,All,alone,minutes a day,202.4,8.0,410,False
 2014-2015,Both,16-19,all,All,known_others,minutes a day,180.4,10.0,410,False
 2014-2015,Both,16-19,all,All,household_adults,minutes a day,208.6,9.5,410,False
@@ -215,3 +470,261 @@ period,sex,age,breakdown,group,measure,unit,value,se,n,suppressed
 2014-2015,Women,40-44,all,All,any_alone,percent,89.2,1.5,350,False
 2014-2015,Women,40-44,all,All,any_known_others,percent,65.1,2.3,350,False
 2014-2015,Women,40-44,all,All,any_household_adults,percent,88.5,1.8,350,False
+2014-2015,Both,16-19,all,All,has_partner,percent,2.9,1.1,410,False
+2014-2015,Both,20-24,all,All,has_partner,percent,21.8,2.1,450,False
+2014-2015,Both,25-29,all,All,has_partner,percent,56.4,2.4,520,False
+2014-2015,Both,30-34,all,All,has_partner,percent,74.9,2.0,590,False
+2014-2015,Both,35-39,all,All,has_partner,percent,81.4,1.9,530,False
+2014-2015,Both,40-44,all,All,has_partner,percent,75.5,1.9,600,False
+2014-2015,Men,16-19,all,All,has_partner,percent,,,180,True
+2014-2015,Men,20-24,all,All,has_partner,percent,15.7,2.6,220,False
+2014-2015,Men,25-29,all,All,has_partner,percent,49.0,3.7,210,False
+2014-2015,Men,30-34,all,All,has_partner,percent,74.2,3.0,280,False
+2014-2015,Men,35-39,all,All,has_partner,percent,80.0,3.0,240,False
+2014-2015,Men,40-44,all,All,has_partner,percent,74.5,3.1,250,False
+2014-2015,Women,16-19,all,All,has_partner,percent,,,220,True
+2014-2015,Women,20-24,all,All,has_partner,percent,28.7,3.3,230,False
+2014-2015,Women,25-29,all,All,has_partner,percent,63.1,3.1,310,False
+2014-2015,Women,30-34,all,All,has_partner,percent,75.6,2.5,320,False
+2014-2015,Women,35-39,all,All,has_partner,percent,82.8,2.3,290,False
+2014-2015,Women,40-44,all,All,has_partner,percent,76.4,2.4,350,False
+2014-2015,Both,16-19,union,No partner,alone,minutes a day,204.2,8.2,400,False
+2014-2015,Both,16-19,union,No partner,known_others,minutes a day,180.3,10.0,400,False
+2014-2015,Both,16-19,union,No partner,household_adults,minutes a day,205.2,9.6,400,False
+2014-2015,Both,16-19,union,Partner and other adults,alone,minutes a day,,,0,True
+2014-2015,Both,16-19,union,Partner and other adults,known_others,minutes a day,,,0,True
+2014-2015,Both,16-19,union,Partner and other adults,household_adults,minutes a day,,,0,True
+2014-2015,Both,16-19,union,"Partner, no other adults",alone,minutes a day,,,10,True
+2014-2015,Both,16-19,union,"Partner, no other adults",known_others,minutes a day,,,10,True
+2014-2015,Both,16-19,union,"Partner, no other adults",household_adults,minutes a day,,,10,True
+2014-2015,Both,20-24,union,No partner,alone,minutes a day,231.0,10.7,350,False
+2014-2015,Both,20-24,union,No partner,known_others,minutes a day,177.3,10.5,350,False
+2014-2015,Both,20-24,union,No partner,household_adults,minutes a day,145.8,9.5,350,False
+2014-2015,Both,20-24,union,Partner and other adults,alone,minutes a day,,,20,True
+2014-2015,Both,20-24,union,Partner and other adults,known_others,minutes a day,,,20,True
+2014-2015,Both,20-24,union,Partner and other adults,household_adults,minutes a day,,,20,True
+2014-2015,Both,20-24,union,"Partner, no other adults",alone,minutes a day,,,80,True
+2014-2015,Both,20-24,union,"Partner, no other adults",known_others,minutes a day,,,80,True
+2014-2015,Both,20-24,union,"Partner, no other adults",household_adults,minutes a day,,,80,True
+2014-2015,Both,25-29,union,No partner,alone,minutes a day,,,210,True
+2014-2015,Both,25-29,union,No partner,known_others,minutes a day,,,210,True
+2014-2015,Both,25-29,union,No partner,household_adults,minutes a day,,,210,True
+2014-2015,Both,25-29,union,Partner and other adults,alone,minutes a day,,,30,True
+2014-2015,Both,25-29,union,Partner and other adults,known_others,minutes a day,,,30,True
+2014-2015,Both,25-29,union,Partner and other adults,household_adults,minutes a day,,,30,True
+2014-2015,Both,25-29,union,"Partner, no other adults",alone,minutes a day,166.8,9.1,280,False
+2014-2015,Both,25-29,union,"Partner, no other adults",known_others,minutes a day,98.3,8.1,280,False
+2014-2015,Both,25-29,union,"Partner, no other adults",household_adults,minutes a day,315.4,12.6,280,False
+2014-2015,Both,30-34,union,No partner,alone,minutes a day,,,150,True
+2014-2015,Both,30-34,union,No partner,known_others,minutes a day,,,150,True
+2014-2015,Both,30-34,union,No partner,household_adults,minutes a day,,,150,True
+2014-2015,Both,30-34,union,Partner and other adults,alone,minutes a day,,,50,True
+2014-2015,Both,30-34,union,Partner and other adults,known_others,minutes a day,,,50,True
+2014-2015,Both,30-34,union,Partner and other adults,household_adults,minutes a day,,,50,True
+2014-2015,Both,30-34,union,"Partner, no other adults",alone,minutes a day,139.5,6.8,400,False
+2014-2015,Both,30-34,union,"Partner, no other adults",known_others,minutes a day,98.6,7.3,400,False
+2014-2015,Both,30-34,union,"Partner, no other adults",household_adults,minutes a day,333.7,10.2,400,False
+2014-2015,Both,35-39,union,No partner,alone,minutes a day,,,100,True
+2014-2015,Both,35-39,union,No partner,known_others,minutes a day,,,100,True
+2014-2015,Both,35-39,union,No partner,household_adults,minutes a day,,,100,True
+2014-2015,Both,35-39,union,Partner and other adults,alone,minutes a day,,,80,True
+2014-2015,Both,35-39,union,Partner and other adults,known_others,minutes a day,,,80,True
+2014-2015,Both,35-39,union,Partner and other adults,household_adults,minutes a day,,,80,True
+2014-2015,Both,35-39,union,"Partner, no other adults",alone,minutes a day,155.7,7.9,360,False
+2014-2015,Both,35-39,union,"Partner, no other adults",known_others,minutes a day,95.7,6.5,360,False
+2014-2015,Both,35-39,union,"Partner, no other adults",household_adults,minutes a day,349.3,11.1,360,False
+2014-2015,Both,40-44,union,No partner,alone,minutes a day,317.1,19.6,140,False
+2014-2015,Both,40-44,union,No partner,known_others,minutes a day,152.6,14.5,140,False
+2014-2015,Both,40-44,union,No partner,household_adults,minutes a day,126.1,14.4,140,False
+2014-2015,Both,40-44,union,Partner and other adults,alone,minutes a day,188.9,18.2,150,False
+2014-2015,Both,40-44,union,Partner and other adults,known_others,minutes a day,124.1,14.8,150,False
+2014-2015,Both,40-44,union,Partner and other adults,household_adults,minutes a day,377.6,19.7,150,False
+2014-2015,Both,40-44,union,"Partner, no other adults",alone,minutes a day,177.3,7.8,300,False
+2014-2015,Both,40-44,union,"Partner, no other adults",known_others,minutes a day,89.9,6.9,300,False
+2014-2015,Both,40-44,union,"Partner, no other adults",household_adults,minutes a day,334.9,11.3,300,False
+2014-2015,Men,16-19,union,No partner,alone,minutes a day,214.8,13.0,180,False
+2014-2015,Men,16-19,union,No partner,known_others,minutes a day,178.5,14.3,180,False
+2014-2015,Men,16-19,union,No partner,household_adults,minutes a day,208.6,14.2,180,False
+2014-2015,Men,16-19,union,Partner and other adults,alone,minutes a day,,,0,True
+2014-2015,Men,16-19,union,Partner and other adults,known_others,minutes a day,,,0,True
+2014-2015,Men,16-19,union,Partner and other adults,household_adults,minutes a day,,,0,True
+2014-2015,Men,16-19,union,"Partner, no other adults",alone,minutes a day,,,0,True
+2014-2015,Men,16-19,union,"Partner, no other adults",known_others,minutes a day,,,0,True
+2014-2015,Men,16-19,union,"Partner, no other adults",household_adults,minutes a day,,,0,True
+2014-2015,Men,20-24,union,No partner,alone,minutes a day,257.6,16.5,180,False
+2014-2015,Men,20-24,union,No partner,known_others,minutes a day,180.0,15.2,180,False
+2014-2015,Men,20-24,union,No partner,household_adults,minutes a day,136.9,12.9,180,False
+2014-2015,Men,20-24,union,Partner and other adults,alone,minutes a day,,,10,True
+2014-2015,Men,20-24,union,Partner and other adults,known_others,minutes a day,,,10,True
+2014-2015,Men,20-24,union,Partner and other adults,household_adults,minutes a day,,,10,True
+2014-2015,Men,20-24,union,"Partner, no other adults",alone,minutes a day,,,30,True
+2014-2015,Men,20-24,union,"Partner, no other adults",known_others,minutes a day,,,30,True
+2014-2015,Men,20-24,union,"Partner, no other adults",household_adults,minutes a day,,,30,True
+2014-2015,Men,25-29,union,No partner,alone,minutes a day,,,90,True
+2014-2015,Men,25-29,union,No partner,known_others,minutes a day,,,90,True
+2014-2015,Men,25-29,union,No partner,household_adults,minutes a day,,,90,True
+2014-2015,Men,25-29,union,Partner and other adults,alone,minutes a day,,,10,True
+2014-2015,Men,25-29,union,Partner and other adults,known_others,minutes a day,,,10,True
+2014-2015,Men,25-29,union,Partner and other adults,household_adults,minutes a day,,,10,True
+2014-2015,Men,25-29,union,"Partner, no other adults",alone,minutes a day,184.6,13.8,110,False
+2014-2015,Men,25-29,union,"Partner, no other adults",known_others,minutes a day,95.0,13.6,110,False
+2014-2015,Men,25-29,union,"Partner, no other adults",household_adults,minutes a day,292.8,19.1,110,False
+2014-2015,Men,30-34,union,No partner,alone,minutes a day,,,60,True
+2014-2015,Men,30-34,union,No partner,known_others,minutes a day,,,60,True
+2014-2015,Men,30-34,union,No partner,household_adults,minutes a day,,,60,True
+2014-2015,Men,30-34,union,Partner and other adults,alone,minutes a day,,,20,True
+2014-2015,Men,30-34,union,Partner and other adults,known_others,minutes a day,,,20,True
+2014-2015,Men,30-34,union,Partner and other adults,household_adults,minutes a day,,,20,True
+2014-2015,Men,30-34,union,"Partner, no other adults",alone,minutes a day,148.9,9.4,190,False
+2014-2015,Men,30-34,union,"Partner, no other adults",known_others,minutes a day,97.7,9.8,190,False
+2014-2015,Men,30-34,union,"Partner, no other adults",household_adults,minutes a day,315.4,14.4,190,False
+2014-2015,Men,35-39,union,No partner,alone,minutes a day,,,40,True
+2014-2015,Men,35-39,union,No partner,known_others,minutes a day,,,40,True
+2014-2015,Men,35-39,union,No partner,household_adults,minutes a day,,,40,True
+2014-2015,Men,35-39,union,Partner and other adults,alone,minutes a day,,,30,True
+2014-2015,Men,35-39,union,Partner and other adults,known_others,minutes a day,,,30,True
+2014-2015,Men,35-39,union,Partner and other adults,household_adults,minutes a day,,,30,True
+2014-2015,Men,35-39,union,"Partner, no other adults",alone,minutes a day,160.7,10.3,170,False
+2014-2015,Men,35-39,union,"Partner, no other adults",known_others,minutes a day,88.0,9.0,170,False
+2014-2015,Men,35-39,union,"Partner, no other adults",household_adults,minutes a day,333.0,16.9,170,False
+2014-2015,Men,40-44,union,No partner,alone,minutes a day,,,60,True
+2014-2015,Men,40-44,union,No partner,known_others,minutes a day,,,60,True
+2014-2015,Men,40-44,union,No partner,household_adults,minutes a day,,,60,True
+2014-2015,Men,40-44,union,Partner and other adults,alone,minutes a day,,,60,True
+2014-2015,Men,40-44,union,Partner and other adults,known_others,minutes a day,,,60,True
+2014-2015,Men,40-44,union,Partner and other adults,household_adults,minutes a day,,,60,True
+2014-2015,Men,40-44,union,"Partner, no other adults",alone,minutes a day,176.1,11.0,140,False
+2014-2015,Men,40-44,union,"Partner, no other adults",known_others,minutes a day,76.1,8.8,140,False
+2014-2015,Men,40-44,union,"Partner, no other adults",household_adults,minutes a day,308.5,15.3,140,False
+2014-2015,Women,16-19,union,No partner,alone,minutes a day,193.4,9.8,220,False
+2014-2015,Women,16-19,union,No partner,known_others,minutes a day,182.2,14.0,220,False
+2014-2015,Women,16-19,union,No partner,household_adults,minutes a day,201.8,12.8,220,False
+2014-2015,Women,16-19,union,Partner and other adults,alone,minutes a day,,,0,True
+2014-2015,Women,16-19,union,Partner and other adults,known_others,minutes a day,,,0,True
+2014-2015,Women,16-19,union,Partner and other adults,household_adults,minutes a day,,,0,True
+2014-2015,Women,16-19,union,"Partner, no other adults",alone,minutes a day,,,0,True
+2014-2015,Women,16-19,union,"Partner, no other adults",known_others,minutes a day,,,0,True
+2014-2015,Women,16-19,union,"Partner, no other adults",household_adults,minutes a day,,,0,True
+2014-2015,Women,20-24,union,No partner,alone,minutes a day,195.7,10.7,170,False
+2014-2015,Women,20-24,union,No partner,known_others,minutes a day,173.7,14.0,170,False
+2014-2015,Women,20-24,union,No partner,household_adults,minutes a day,157.5,14.1,170,False
+2014-2015,Women,20-24,union,Partner and other adults,alone,minutes a day,,,10,True
+2014-2015,Women,20-24,union,Partner and other adults,known_others,minutes a day,,,10,True
+2014-2015,Women,20-24,union,Partner and other adults,household_adults,minutes a day,,,10,True
+2014-2015,Women,20-24,union,"Partner, no other adults",alone,minutes a day,,,50,True
+2014-2015,Women,20-24,union,"Partner, no other adults",known_others,minutes a day,,,50,True
+2014-2015,Women,20-24,union,"Partner, no other adults",household_adults,minutes a day,,,50,True
+2014-2015,Women,25-29,union,No partner,alone,minutes a day,,,120,True
+2014-2015,Women,25-29,union,No partner,known_others,minutes a day,,,120,True
+2014-2015,Women,25-29,union,No partner,household_adults,minutes a day,,,120,True
+2014-2015,Women,25-29,union,Partner and other adults,alone,minutes a day,,,20,True
+2014-2015,Women,25-29,union,Partner and other adults,known_others,minutes a day,,,20,True
+2014-2015,Women,25-29,union,Partner and other adults,household_adults,minutes a day,,,20,True
+2014-2015,Women,25-29,union,"Partner, no other adults",alone,minutes a day,154.3,11.9,170,False
+2014-2015,Women,25-29,union,"Partner, no other adults",known_others,minutes a day,100.6,9.9,170,False
+2014-2015,Women,25-29,union,"Partner, no other adults",household_adults,minutes a day,331.4,16.6,170,False
+2014-2015,Women,30-34,union,No partner,alone,minutes a day,,,90,True
+2014-2015,Women,30-34,union,No partner,known_others,minutes a day,,,90,True
+2014-2015,Women,30-34,union,No partner,household_adults,minutes a day,,,90,True
+2014-2015,Women,30-34,union,Partner and other adults,alone,minutes a day,,,20,True
+2014-2015,Women,30-34,union,Partner and other adults,known_others,minutes a day,,,20,True
+2014-2015,Women,30-34,union,Partner and other adults,household_adults,minutes a day,,,20,True
+2014-2015,Women,30-34,union,"Partner, no other adults",alone,minutes a day,129.5,9.8,210,False
+2014-2015,Women,30-34,union,"Partner, no other adults",known_others,minutes a day,99.5,10.8,210,False
+2014-2015,Women,30-34,union,"Partner, no other adults",household_adults,minutes a day,353.2,14.3,210,False
+2014-2015,Women,35-39,union,No partner,alone,minutes a day,,,60,True
+2014-2015,Women,35-39,union,No partner,known_others,minutes a day,,,60,True
+2014-2015,Women,35-39,union,No partner,household_adults,minutes a day,,,60,True
+2014-2015,Women,35-39,union,Partner and other adults,alone,minutes a day,,,40,True
+2014-2015,Women,35-39,union,Partner and other adults,known_others,minutes a day,,,40,True
+2014-2015,Women,35-39,union,Partner and other adults,household_adults,minutes a day,,,40,True
+2014-2015,Women,35-39,union,"Partner, no other adults",alone,minutes a day,150.6,12.2,190,False
+2014-2015,Women,35-39,union,"Partner, no other adults",known_others,minutes a day,103.8,9.4,190,False
+2014-2015,Women,35-39,union,"Partner, no other adults",household_adults,minutes a day,366.2,14.2,190,False
+2014-2015,Women,40-44,union,No partner,alone,minutes a day,,,90,True
+2014-2015,Women,40-44,union,No partner,known_others,minutes a day,,,90,True
+2014-2015,Women,40-44,union,No partner,household_adults,minutes a day,,,90,True
+2014-2015,Women,40-44,union,Partner and other adults,alone,minutes a day,,,100,True
+2014-2015,Women,40-44,union,Partner and other adults,known_others,minutes a day,,,100,True
+2014-2015,Women,40-44,union,Partner and other adults,household_adults,minutes a day,,,100,True
+2014-2015,Women,40-44,union,"Partner, no other adults",alone,minutes a day,178.6,11.0,160,False
+2014-2015,Women,40-44,union,"Partner, no other adults",known_others,minutes a day,103.8,10.4,160,False
+2014-2015,Women,40-44,union,"Partner, no other adults",household_adults,minutes a day,361.5,16.4,160,False
+2014-2015,Both,16-19,union,"Partner, no other adults",partner,minutes a day,,,10,True
+2014-2015,Both,20-24,union,"Partner, no other adults",partner,minutes a day,,,80,True
+2014-2015,Both,25-29,union,"Partner, no other adults",partner,minutes a day,293.0,12.3,280,False
+2014-2015,Both,30-34,union,"Partner, no other adults",partner,minutes a day,299.8,9.7,400,False
+2014-2015,Both,35-39,union,"Partner, no other adults",partner,minutes a day,306.7,11.0,360,False
+2014-2015,Both,40-44,union,"Partner, no other adults",partner,minutes a day,276.5,10.3,300,False
+2014-2015,Men,16-19,union,"Partner, no other adults",partner,minutes a day,,,0,True
+2014-2015,Men,20-24,union,"Partner, no other adults",partner,minutes a day,,,30,True
+2014-2015,Men,25-29,union,"Partner, no other adults",partner,minutes a day,278.4,19.3,110,False
+2014-2015,Men,30-34,union,"Partner, no other adults",partner,minutes a day,292.7,14.1,190,False
+2014-2015,Men,35-39,union,"Partner, no other adults",partner,minutes a day,307.6,17.0,170,False
+2014-2015,Men,40-44,union,"Partner, no other adults",partner,minutes a day,269.9,14.8,140,False
+2014-2015,Women,16-19,union,"Partner, no other adults",partner,minutes a day,,,0,True
+2014-2015,Women,20-24,union,"Partner, no other adults",partner,minutes a day,,,50,True
+2014-2015,Women,25-29,union,"Partner, no other adults",partner,minutes a day,303.3,15.9,170,False
+2014-2015,Women,30-34,union,"Partner, no other adults",partner,minutes a day,307.5,13.2,210,False
+2014-2015,Women,35-39,union,"Partner, no other adults",partner,minutes a day,305.8,13.8,190,False
+2014-2015,Women,40-44,union,"Partner, no other adults",partner,minutes a day,283.2,14.2,160,False
+2014-2015,Both,20-29,union,No partner,alone,minutes a day,227.5,8.2,550,False
+2014-2015,Both,20-29,union,No partner,known_others,minutes a day,162.6,8.0,550,False
+2014-2015,Both,20-29,union,No partner,household_adults,minutes a day,142.6,7.7,550,False
+2014-2015,Both,20-29,union,Partner and other adults,alone,minutes a day,,,50,True
+2014-2015,Both,20-29,union,Partner and other adults,known_others,minutes a day,,,50,True
+2014-2015,Both,20-29,union,Partner and other adults,household_adults,minutes a day,,,50,True
+2014-2015,Both,20-29,union,"Partner, no other adults",alone,minutes a day,,,360,True
+2014-2015,Both,20-29,union,"Partner, no other adults",known_others,minutes a day,,,360,True
+2014-2015,Both,20-29,union,"Partner, no other adults",household_adults,minutes a day,,,360,True
+2014-2015,Both,30-39,union,No partner,alone,minutes a day,290.3,15.1,240,False
+2014-2015,Both,30-39,union,No partner,known_others,minutes a day,145.7,11.7,240,False
+2014-2015,Both,30-39,union,No partner,household_adults,minutes a day,138.0,15.6,240,False
+2014-2015,Both,30-39,union,Partner and other adults,alone,minutes a day,153.2,10.5,120,False
+2014-2015,Both,30-39,union,Partner and other adults,known_others,minutes a day,120.6,12.8,120,False
+2014-2015,Both,30-39,union,Partner and other adults,household_adults,minutes a day,355.2,19.7,120,False
+2014-2015,Both,30-39,union,"Partner, no other adults",alone,minutes a day,147.1,5.2,750,False
+2014-2015,Both,30-39,union,"Partner, no other adults",known_others,minutes a day,97.2,4.9,750,False
+2014-2015,Both,30-39,union,"Partner, no other adults",household_adults,minutes a day,341.0,7.5,750,False
+2014-2015,Men,20-29,union,No partner,alone,minutes a day,245.5,12.5,270,False
+2014-2015,Men,20-29,union,No partner,known_others,minutes a day,161.4,11.4,270,False
+2014-2015,Men,20-29,union,No partner,household_adults,minutes a day,138.9,10.6,270,False
+2014-2015,Men,20-29,union,Partner and other adults,alone,minutes a day,,,20,True
+2014-2015,Men,20-29,union,Partner and other adults,known_others,minutes a day,,,20,True
+2014-2015,Men,20-29,union,Partner and other adults,household_adults,minutes a day,,,20,True
+2014-2015,Men,20-29,union,"Partner, no other adults",alone,minutes a day,,,140,True
+2014-2015,Men,20-29,union,"Partner, no other adults",known_others,minutes a day,,,140,True
+2014-2015,Men,20-29,union,"Partner, no other adults",household_adults,minutes a day,,,140,True
+2014-2015,Men,30-39,union,No partner,alone,minutes a day,,,100,True
+2014-2015,Men,30-39,union,No partner,known_others,minutes a day,,,100,True
+2014-2015,Men,30-39,union,No partner,household_adults,minutes a day,,,100,True
+2014-2015,Men,30-39,union,Partner and other adults,alone,minutes a day,,,50,True
+2014-2015,Men,30-39,union,Partner and other adults,known_others,minutes a day,,,50,True
+2014-2015,Men,30-39,union,Partner and other adults,household_adults,minutes a day,,,50,True
+2014-2015,Men,30-39,union,"Partner, no other adults",alone,minutes a day,154.4,6.9,360,False
+2014-2015,Men,30-39,union,"Partner, no other adults",known_others,minutes a day,93.2,6.7,360,False
+2014-2015,Men,30-39,union,"Partner, no other adults",household_adults,minutes a day,323.6,11.0,360,False
+2014-2015,Women,20-29,union,No partner,alone,minutes a day,203.9,9.4,280,False
+2014-2015,Women,20-29,union,No partner,known_others,minutes a day,164.1,10.8,280,False
+2014-2015,Women,20-29,union,No partner,household_adults,minutes a day,147.4,11.1,280,False
+2014-2015,Women,20-29,union,Partner and other adults,alone,minutes a day,,,30,True
+2014-2015,Women,20-29,union,Partner and other adults,known_others,minutes a day,,,30,True
+2014-2015,Women,20-29,union,Partner and other adults,household_adults,minutes a day,,,30,True
+2014-2015,Women,20-29,union,"Partner, no other adults",alone,minutes a day,,,220,True
+2014-2015,Women,20-29,union,"Partner, no other adults",known_others,minutes a day,,,220,True
+2014-2015,Women,20-29,union,"Partner, no other adults",household_adults,minutes a day,,,220,True
+2014-2015,Women,30-39,union,No partner,alone,minutes a day,,,140,True
+2014-2015,Women,30-39,union,No partner,known_others,minutes a day,,,140,True
+2014-2015,Women,30-39,union,No partner,household_adults,minutes a day,,,140,True
+2014-2015,Women,30-39,union,Partner and other adults,alone,minutes a day,,,70,True
+2014-2015,Women,30-39,union,Partner and other adults,known_others,minutes a day,,,70,True
+2014-2015,Women,30-39,union,Partner and other adults,household_adults,minutes a day,,,70,True
+2014-2015,Women,30-39,union,"Partner, no other adults",alone,minutes a day,139.5,7.8,400,False
+2014-2015,Women,30-39,union,"Partner, no other adults",known_others,minutes a day,101.5,7.2,400,False
+2014-2015,Women,30-39,union,"Partner, no other adults",household_adults,minutes a day,359.4,10.1,400,False
+2014-2015,Both,20-29,union,"Partner, no other adults",partner,minutes a day,303.8,11.3,360,False
+2014-2015,Both,30-39,union,"Partner, no other adults",partner,minutes a day,303.1,7.3,750,False
+2014-2015,Men,20-29,union,"Partner, no other adults",partner,minutes a day,299.7,18.5,140,False
+2014-2015,Men,30-39,union,"Partner, no other adults",partner,minutes a day,299.6,10.9,360,False
+2014-2015,Women,20-29,union,"Partner, no other adults",partner,minutes a day,306.5,14.2,220,False
+2014-2015,Women,30-39,union,"Partner, no other adults",partner,minutes a day,306.7,9.5,400,False

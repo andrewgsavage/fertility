@@ -3,7 +3,7 @@
 Reads analysis/DWP/intermediate/hbai_coupling.csv, the disclosure-checked table a person makes with
 hbai_coupling_by_earnings.py (research/hbai-run.md). The survey files themselves can't be given to AI tools.
 Writes outputs/coupling_by_earnings_uk.html, earnings_groups_share_uk.html, children_by_earnings_uk.html, the same three by birth year (_cohort), couples_child_under_2_by_housing_uk.html,
-couples_child_by_housing_uk.html and hbai_change.csv (three-year means, 2009-11 and 2022-24, for the docs' tables).
+couples_child_by_housing_uk.html, homes_share_uk.html, coupling_by_home_uk.html and hbai_change.csv (three-year means, 2009-11 and 2022-24, for the docs' tables).
 """
 
 import numpy as np
@@ -25,6 +25,8 @@ THIRDS = income_colors(["Lowest third", "Middle third", "Highest third"])
 EARNINGS = {"No earnings": NO_INCOME_LINE["color"]} | THIRDS
 SHARES = {"No earnings": NO_INCOME_LINE["color"], "Each third of earners": THIRDS["Middle third"]}
 HOUSING = {"Owned": "#1f77b4", "Private rent": "#d95f02"}  # too few couples in social housing to chart
+HOMES = {"Someone else's home": "#8c8c8c", "Social rent": "#7b5ea7", "Private rent": HOUSING["Private rent"], "Owned": HOUSING["Owned"]}
+HOME_MEASURES = {"others_home": "Someone else's home", "social_rent": "Social rent", "private_rent": "Private rent", "owned": "Owned"}
 PERIODS = {"base": [2009, 2010, 2011], "latest": [2022, 2023, 2024]}
 
 
@@ -38,6 +40,12 @@ def group_shares(d):
     a = d[(d.breakdown == "all") & (d.measure == "any_earnings")].assign(breakdown="group_share", measure="share")
     return pd.concat([a.assign(group="No earnings", percent=100 - a.percent),
                       a.assign(group="Each third of earners", percent=a.percent / 3, se=a.se / 3)])
+
+
+def home_shares(d):
+    """Percent of everyone in each kind of home."""
+    a = d[(d.breakdown == "all") & d.measure.isin(HOME_MEASURES)]
+    return a.assign(group=a.measure.map(HOME_MEASURES), breakdown="home_share", measure="share")
 
 
 def grid(d, breakdown, measure, groups, title, ages=AGES):
@@ -101,7 +109,7 @@ def change(d):
 
 if __name__ == "__main__":
     d, out = load(), outputs_dir("DWP")
-    d = pd.concat([d, group_shares(d)])
+    d = pd.concat([d, group_shares(d), home_shares(d)])
     change(d).to_csv(out / "hbai_change.csv", index=False)
     write_html(grid(d, "earnings", "partner", EARNINGS, "Living with a partner by own earnings, United Kingdom"),
                out / "coupling_by_earnings_uk.html")
@@ -120,6 +128,9 @@ if __name__ == "__main__":
                out / "children_by_earnings_uk.html")
     write_html(by_cohort(children, "earnings", "dependent_child", EARNINGS, title.format(" and birth year")),
                out / "children_by_earnings_uk_cohort.html")
+    young = AGES[1:3]
+    write_html(grid(d, "home_share", "share", HOMES, "Share of all people in each kind of home, United Kingdom", young), out / "homes_share_uk.html")
+    write_html(grid(d, "housing", "partner", HOMES, "Living with a partner by kind of home, United Kingdom", young), out / "coupling_by_home_uk.html")
     write_html(grid(d, couples, "child_under_2", HOUSING, "Couples with a child under 2 by housing, United Kingdom", older),
                out / "couples_child_under_2_by_housing_uk.html")
     write_html(grid(d, couples, "dependent_child", HOUSING, "Couples with a dependent child by housing, United Kingdom", older),

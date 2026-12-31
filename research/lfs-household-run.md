@@ -5,8 +5,8 @@ script on them or read their folder.** Work only from the finished table once a 
 
 It gives the share of men and women aged 16–49 who live with a partner (married or cohabiting), with parents or alone,
 and who live with a dependent child or a child under 1. Figures are by single year of age and five-year band, by degree
-from age 25, and for the child measures by whether the person is in a couple. ONS's published living arrangements
-don't give these by narrow age and education together.
+and by level of qualification below a degree from age 25, by country of birth, and for the child measures by whether the person is in a couple.
+ONS's published living arrangements don't give these by narrow age and education together.
 
 ## 1. Register and download
 
@@ -40,13 +40,15 @@ Earlier years, for a longer background trend:
 | 1997 | 5459 | April–June | Should |
 | 1998 | 6035 | April–June | Should |
 | 1999 | 5460 | April–June | Should |
-| 1995 | 3940 | March–May | Not yet |
-| 1994 | 3939 | March–May | Not yet |
-| 1993 | 3938 | March–May | Not yet |
-| 1992 | 3937 | March–May | Not yet |
-| 1990 | 3936 | Annual | Not yet |
+| 1995 | 3940 | March–May | Yes, without degree |
+| 1994 | 3939 | March–May | Yes, without degree |
+| 1993 | 3938 | March–May | No: its months aren't the ones expected |
+| 1992 | 3937 | March–May | Yes, without degree |
+| 1990 | 3936 | March–May | No: it has no AYFL19 (age of youngest child) |
 
-Files before 1996 use a different variable for the type of family, so the script skips them. There is no household file for 1991
+The files before 1996 are optional. They use a different variable for the type of
+family, which doesn't separate married from cohabiting couples, so those two measures are left out. Until 1995 interviewers decided who
+belonged to which family, and ONS had to correct 1992 and 1993, so compare 1995 with 1996 before using them. There is no household file for 1991
 or before 1990, only the main annual survey (1975, 1977, 1979, 1981 and 1983–1991).
 
 Each study's page is `https://datacatalogue.ukdataservice.ac.uk/studies/study/NNNN`. The numbers come from the titles in the
@@ -76,6 +78,22 @@ Then copy `lfs_living_arrangements.csv` to `analysis/ONS/intermediate/` and tell
 
 ## 4. Before using the numbers
 
+- **Third run, 2026-12-31:** added qualifications below a degree, country of birth and 1992, 1994 and 1995. Every earlier figure came out the same.
+  CRY01 uses CRY12's country codes from 2007. "NO COUNTRY OF BIRTH" on a file's line means the
+  file lacks CRY12, CRY01 and CRY: tell the agent.
+- **Qualifications below a degree** (`level`) are higher education or A level, GCSE A\*–C, other and none. Berrington, Stone and Falkingham
+  used five groups in [2009](https://repository.lboro.ac.uk/articles/journal_contribution/The_changing_living_arrangements_of_young_adults_in_the_UK_/9472820),
+  with higher education below a degree counted with degrees. In [2011](https://www.demographic-research.org/volumes/vol25/20/) they
+  merged A level and GCSE, because living arrangements differed little between them.
+- **Other isn't merged with none.** Of people aged 16–34 with "other" qualifications in 2008, 44% had foreign ones and about a third had UK ones
+  such as GCSEs below grade C (2009 paper, note 22). Its trend follows migration.
+- **`level_share`** is each level's share of people whose qualification is known. Look for jumps in 2004, 2005, 2008, 2011, 2015 and 2022,
+  when the variable changed. The codes mean the same in ONS's guides for 1992–2002, 2021, 2022, 2023 and 2026. The guides for
+  2004–2010 weren't checked.
+- **Country of birth:** few people born abroad have a parent to live with in the UK. In 2021–2024, 5% of those aged 18–34 and in the labour force
+  lived with one, against 38% of those born in the UK
+  ([Ramos and Berrington 2026](https://doi.org/10.1093/esr/jcaf058), Table 2). `education_uk_born` gives the split by degree without them.
+  From 2015, country of birth isn't filled in for people who didn't answer.
 - **Checked against ONS, 2026-12-30:** 1996–2026 were read. The share living with parents matches ONS's
   published figures for 1996–2025 at ages 18–34 within 0.3 points in all 1,199 comparisons. The other measures have no
   published figures to compare with here.

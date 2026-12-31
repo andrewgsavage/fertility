@@ -8,9 +8,9 @@ One command makes three tables, by sex and five-year age band from 16 to 44. The
 
 | Survey | Study | Table | What it adds |
 |---|---|---|---|
-| Understanding Society, with the British Household Panel Survey | [6614](https://datacatalogue.ukdataservice.ac.uk/studies/study/6614) | `ukhls_transitions.csv` | Yearly chance of moving in with a partner, separating, and a childless couple having a first child, by own earnings and housing. Share of childless people who expect a child |
-| Wealth and Assets Survey | [7215](https://datacatalogue.ukdataservice.ac.uk/studies/study/7215) | `was_coupling_by_wealth.csv` | Share with a partner and with a dependent child, by own wealth |
-| Time Use Surveys, 2000–01 and 2014–15 | [4504](https://datacatalogue.ukdataservice.ac.uk/studies/study/4504), [8128](https://datacatalogue.ukdataservice.ac.uk/studies/study/8128) | `time_use_company.csv` | Time alone and with people from outside the household |
+| Understanding Society, with the British Household Panel Survey | [6614](https://datacatalogue.ukdataservice.ac.uk/studies/study/6614) | `ukhls_transitions.csv` | Yearly chance of moving in with a partner, separating, and a childless couple having a first child, by own earnings and housing. Share of childless people who expect a child, and who are unsure, by whether they answered online |
+| Wealth and Assets Survey | [7215](https://datacatalogue.ukdataservice.ac.uk/studies/study/7215) | `was_coupling_by_wealth.csv` | Share with a partner and with a dependent child, by own wealth. Property, savings and debts by whether living with a partner |
+| Time Use Surveys, 2000–01 and 2014–15 | [4504](https://datacatalogue.ukdataservice.ac.uk/studies/study/4504), [8128](https://datacatalogue.ukdataservice.ac.uk/studies/study/8128) | `time_use_company.csv` | Time alone, with people from outside the household and with a partner |
 
 **Not processed: the General Household Survey, 2000–2006** (4518, 4646, 4981, 5150, 5346, 5640, 5804). It ends before
 2010, the Labour Force Survey already covers coupling for those years, and no openly published code or guide naming its
@@ -36,6 +36,20 @@ Then copy the three files to `analysis/UKDS/intermediate/` and tell the agent.
 
 ## 3. Before using the numbers
 
+- **Second run, 2026-12-31:** added the parts below. Every earlier figure came out the same.
+  - **Expecting a child by interview mode:** `breakdown` is `mode` (Online, With an interviewer). `unsure_child` is the share who didn't know or
+    refused. `asked_next` follows the same people: `wants_child` when asked by an interviewer, and `wants_child_next` the next time, for those
+    who had moved online and those who hadn't. If the fall comes from the move online, it is much larger among those who moved.
+    INDMODE's codes are found by the words in their labels, because no public guide gives them. The survey says some telephone
+    interviews in 2020–21 are marked as face to face, so the two are one group. People chose or were given their mode, so
+    the groups differ in more than how they were asked. Result: in their 20s the share fell 12 to 15 points more among those who moved online. By
+    2021–2025 over 90% answered online, so there is no interviewer figure to compare.
+  - **Time with a partner:** only for couples with nobody else aged 15 or over at home (`Partner, no other adults`). The 2000 diary has one column for
+    all household members of that age, so it can't tell a partner from another adult. `has_partner` is the share living with a partner.
+    Relationship codes are from [public code](https://github.com/emilyfu1/thesis) that uses both surveys.
+  - **Property, savings and debts:** `owns_property` is having any net property wealth, which includes second homes. `savings` and `debts` are medians in
+    the pounds of each round, so adjust them for prices. Debts leave out mortgages and include student loans. Each person's own share is used.
+    Property and savings net of debts start in 2010–2012.
 - **First run on the real files, 2026-12-31:** Understanding Society was read for every year from 1991 to 2024. Round 6 of Wealth and
   Assets and the 2014–15 time use survey were missed, and half the Understanding Society figures were blank. The scripts were changed
   for all three, so tables from that run shouldn't be used.

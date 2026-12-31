@@ -16,4 +16,4 @@ measurables:
 factors:
 - income
 notes: UK Data Service study 5828, Safeguarded, so AI tools may not read the files. A person runs the first script and gives the
-  checked table (research/hbai-run.md). Coupling by own earnings, and couples with children by housing tenure.
+  checked table (research/hbai-run.md). Coupling by own earnings, and couples with children by housing tenure. Education before 2021/22 has errors DWP can't correct.

@@ -1,4 +1,4 @@
-# Coupling by earnings and housing from Households Below Average Income
+# Coupling by earnings, housing and degree from Households Below Average Income
 
 Steps for a person to run, following [restricted-data.md](restricted-data.md). **Agents: don't open the files, run the
 script on them or read their folder.** Work only from the finished table once a person has put it in the repo.
@@ -9,7 +9,9 @@ by five-year age band and financial year from 1994/95. The breakdowns are what t
 
 - **Own earnings:** the share with any, and the family measures for people with none, and for the lowest, middle and highest third of earners of the same age band, sex and year.
 - **Housing:** the share whose family owns, rents privately, rents socially, or lives in someone else's home (with parents,
-  or as a housemate). For couples, the share with children in each kind of housing.
+  or as a housemate). For couples, the share with children in each kind of housing. Also the family measures for people in each kind.
+- **Degree:** the family measures from age 25 by whether the person has a degree, to test the peak in coupling among graduate
+  men around 2010 in the Resolution Foundation's *Bye bye baby* (Figure 7).
 
 ## 1. Files
 
@@ -41,6 +43,11 @@ Then copy `hbai_coupling.csv` to `analysis/DWP/intermediate/` and tell the agent
 
 ## 4. Before using the numbers
 
+- **Third run, 2026-12-31:** added degree, which has values from 2005/06. Every earlier figure came out the same. No label for EDATTAIN mentions
+  a degree, so run the script with `--degree-codes` and the codes for a degree or above from the variables guide in the download. The share
+  with a degree (`any_degree`) is 1 point from the Labour Force Survey on average. A large gap would mean the wrong code.
+- **Result for degree:** the report's figures for men aged 25–29 are reproduced within 2 points, so the peak among graduates is in the data. 2009/10 alone is
+  61%.
 - **Run on the real files, 2026-12-31:** all years 1994/95–2024/25 were read. Against the Labour Force Survey from 1996, the share with a
   partner is 1.7 points higher on average and the share with a dependent child 0.6 lower.
 - **The surveys give different trends in coupling.** The gap in partners was about 3 points in 2007–2015 and between -0.5 and +1.3 from
@@ -62,7 +69,9 @@ Then copy `hbai_coupling.csv` to `analysis/DWP/intermediate/` and tell the agent
 - **Own earnings** are gross pay and self-employment income. DWP adjusts the highest incomes to match tax records. Women's earnings
   fall after having children, so their earnings and children can't be read as cause and effect in either direction.
 - **Someone else's home** means not being in the family of the household reference person, whom DWP defines as a householder.
-- **Education** isn't used: DWP reports errors in the variable for years before 2021/22 that it won't correct.
+- **Degree** is only for testing the Resolution Foundation's figure. DWP reports errors in EDATTAIN for years before 2021/22 that it can't
+  correct, so its trend shouldn't be used. The degree code is found by the words in its label, because no public guide gives it.
+- **Coupling by housing** can't be read as cause and effect, because people move home when they couple up.
 - **`linked`** marks years where benefit incomes come from administrative records. It shouldn't affect these measures, but the weights were
   revised slightly.
 - **`se`** allows for unequal weights, but not for the survey's clustered sample, so intervals are too narrow.

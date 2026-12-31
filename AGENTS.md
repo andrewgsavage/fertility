@@ -71,16 +71,22 @@ When a chart compares rates or averages between groups of any kind (education, i
 
 Order income, earnings and wealth groups from lowest to highest, with people who have none (no earnings, not in work) before the lowest: left to right in panels, legends, x axes and table columns, and top to bottom in vertical legends and table rows.
 
-On a line chart over time (survey year or birth year), draw a smoothed trend line with the actual values as faint dots in the same colour, instead of joining the points, when all of these hold:
+On a line chart over time (survey year or birth year), draw a smoothed trend line with the actual values as faint dots in the same colour, instead of joining the points, in either of these cases.
+
+With 20 or more yearly values in at least half the chart's series, smooth whenever the values come from a sample survey, without testing the noise.
+
+With fewer values, smooth when all of these hold:
 
 - The values are noisy estimates: they come from a sample survey, or from counts small enough to jump around by chance.
 - The series has at least 8 points, 1 or 2 years apart. With fewer, join the points with markers and show 95% intervals if there are standard errors.
 - The zigzag is large next to the trend: the root mean square of the second differences divided by √6 (the typical noise in one value) is at least a tenth of the series' range, in at least half the chart's series. Time-use and socialising surveys mostly score 0.1–0.3; birth rates and ages from registers mostly score under 0.1.
 - The noise is visible: the same figure is at least 2% of the height of the panel's y axis, in the same series that pass the zigzag test. A nearly flat line on a wide axis can pass the zigzag test with wiggles too small to see.
 
+This is only for time series. Don't smooth lines across age, income or any other x axis under this rule, however many points they have.
+
 Decide once per chart and treat every series and panel the same way. Don't smooth where the yearly movement is the finding (a policy, a recession, Covid, heaping), or where the values are already smoothed or pooled over years.
 
-Use `trend_traces` in `common/smooth.py` (`log=True` on a log axis), and `noise_ratio` there for the zigzag test and, with `span` set to the height of the y axis, the visibility test. It is a local linear fit (tricube weights reaching zero 4 survey intervals either side, so 4 years for an annual survey), not a moving average, which flattens the ends. It smooths across missing years, and splits only at a gap longer than that reach. Don't smooth across a large change in the dataset, such as a different survey, a redesigned sample or a new question or definition: pass the first year after it as `breaks`, which fits each side separately and joins the points on a side with fewer than 5. A move from in-person to telephone or internet interviews can be smoothed across for now, but mark it with a labelled dotted line, using `mark_change` in the same file, and give the dates in the `{note}`. Say in the `{note}` that the line is smoothed and how. Take figures in prose and tables from the actual values, or from pooled years, not the line. Don't date a turning point from the line alone, because smoothing moves and rounds off turns: check it against the dots.
+Use `trend_traces` in `common/smooth.py` (`log=True` on a log axis), and, for charts with fewer points, `noise_ratio` there for the zigzag test and, with `span` set to the height of the y axis, the visibility test. It is a local linear fit (tricube weights reaching zero 4 survey intervals either side, so 4 years for an annual survey), not a moving average, which flattens the ends. It smooths across missing years, and splits only at a gap longer than that reach. Don't smooth across a large change in the dataset, such as a different survey, a redesigned sample or a new question or definition: pass the first year after it as `breaks`, which fits each side separately and joins the points on a side with fewer than 5. A move from in-person to telephone or internet interviews can be smoothed across for now, but mark it with a labelled dotted line, using `mark_change` in the same file, and give the dates in the `{note}`. Say in the `{note}` that the line is smoothed and how. Take figures in prose and tables from the actual values, or from pooled years, not the line. Don't date a turning point from the line alone, because smoothing moves and rounds off turns: check it against the dots.
 
 When a chart draws x and y on the same scale (`equal=True` in `common/trend_arrows.py`, or `scaleanchor`), give both axes the same gridlines: the same `dtick` and `tick0` on x and y, and on every panel of a grid, so gridlines form squares.
 
