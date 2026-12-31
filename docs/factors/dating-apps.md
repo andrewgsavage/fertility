@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-A third of US couples formed in 2015–17 met online, up from almost none in the 1980s. However, the share of 25–49-year-olds in couples did not generally fall in Europe as apps spread, and meeting online does not predict breaking up. There is therefore little evidence that apps cause fewer couples, although these measures could miss young adults who never formed one.
+A third of US couples formed in 2015–17 met online, up from almost none in the 1980s. However, the share of 25–49-year-olds in couples did not generally fall in Europe as apps spread, and couples who met online are more likely to break up in some European countries but not in the United States. There is therefore little evidence that apps cause fewer couples, although these measures could miss young adults who never formed one.
 
 ## Proposed mechanism
 
@@ -41,9 +41,9 @@ Tinder reached most European countries between late 2013 and early 2014, about a
 
 ## Where couples meet, and who is partnered
 
-### How US couples met
+### How couples met
 
-Meeting online has replaced meeting through family, work and friends ([How couples meet](../detail/how-couples-meet.md)). This only covers couples that did form, so it can't show whether more people failed to form one.
+Meeting online has become more common in every country with data, and has generally replaced meeting through friends, family, work and bars ([How couples meet](../detail/how-couples-meet.md)). This only covers couples that did form, so it can't show whether more people failed to form one.
 
 ### Couple households and first-birth age, Europe
 
@@ -93,7 +93,7 @@ Searches for [height surgery](../detail/height-surgery.md) have about doubled si
 
 From the [causal analysis](causal-analysis.md), graded by research design (A quasi-experiment, B panel or register, C correlation or simulation, T theory):
 
-C (−): meeting online does not predict breakup and predicts faster transitions to marriage, but only among couples that form ([Rosenfeld 2017](https://doi.org/10.15195/v4.a20)).
+C (−): meeting online does not predict breakup and predicts faster transitions to marriage, but only among couples that form ([Rosenfeld 2017](https://doi.org/10.15195/v4.a20)). This is for the United States. In Europe, first live-in couples who met through online dating were more likely to separate in five of 11 countries, by about 30–70%, with no significant difference in the other six ([Perelli-Harris, Kuang and Berrington 2025](https://ipc2025.popconf.org/uploads/251212)).
 
 ## Findings in the source registry
 

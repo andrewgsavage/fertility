@@ -1,0 +1,22 @@
+id: hogan-2011-global-shift
+type: report
+title: 'A Global Shift in the Social Relationships of Networked Individuals: Meeting and Dating Online Comes of Age'
+authors:
+- Hogan, B.
+- Dutton, W. H.
+- Li, N.
+year: 2011
+publisher: Oxford Internet Institute
+url: https://www.oii.ox.ac.uk/wp-content/uploads/old-docs/Me-MySpouse_GlobalReport.pdf
+local:
+- data/SURVEYS/how-couples-met/
+countries: [DEUTNP, FRATNP, GBR_NP, ITA, ESP, NLD, GRC, PRT, BEL, SWE, AUT, CHE, DNK, FIN, NOR, IRL, JPN, BRA]
+scripts:
+- analysis/SURVEYS/scripts/how_couples_met.py
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+notes: Also SSRN 1763884. Cohabiting couples with internet at home, from Toluna's opt-in online panel, unweighted;
+  the authors say it represents internet users, not the population. Funded by eHarmony. Fieldwork dates not stated.
+accessed: '2026-12-31'

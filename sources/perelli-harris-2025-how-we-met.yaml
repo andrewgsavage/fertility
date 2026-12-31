@@ -1,0 +1,22 @@
+id: perelli-harris-2025-how-we-met
+type: report
+title: 'How we met: the demography of online and offline partnerships'
+authors:
+- Perelli-Harris, B.
+- Kuang, B.
+- Berrington, A.
+year: 2025
+url: https://ipc2025.popconf.org/uploads/251212
+local:
+- data/SURVEYS/how-couples-met/
+countries: [AUT, HRV, CZE, DNK, EST, FIN, FRATNP, DEUTNP, NLD, NOR, GBR_NP]
+period: [1990, 2024]
+scripts:
+- analysis/SURVEYS/scripts/how_couples_met.py
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+notes: Conference paper, International Population Conference 2025. Generations and Gender Survey round II, first
+  live-in partners met through online dating, by year of moving in. Values of figure 1 read from the PDF's vector lines.
+accessed: '2026-12-31'
