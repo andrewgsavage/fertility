@@ -1,15 +1,10 @@
 # Coupling and Partnership formation
 
-Forming a partnership is generally a precsuor to having children, and this is seen in data - coupling rates correlate very well with fertility rates. 
+```{warning}
+This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
+```
 
-Many argue that fewer relationships cause fewer children.
-
-There's a few difficulties here:
-- Data on people in relationships is less available than data on fertility rates. This makes it a less useful indicator for current trends - but may allow trends to be understood from previous years.
-- Social norms have changed with time. In western countries especially, couples have kids outside marriage more than in the past, making marriage rates a less useful metric.
-- Coupling rate data often aggregates ages, which makes trends that change with cohort take time to show up against noise in surveys. This is especially difficult when the data is aggregated into 10 year buckets, eg 25-34, as the recent fertility declines since the 2010s have been predominantly in younger women below 30, which makes looking at childbearing at end of term difficult.
-
-- Studies and articles relating coupling rates and fertility rates often use TFR. TFR is difficult to reason around as it includes second and n-th births, which makes it sensitive to when couples form AND the desire for multiple children. My preference is to use metrics like % with child which does not suffer these issues, however this requires birth order data which is not always available.
+Forming a partnership is generally a precursor to having children. Many argue that fewer relationships cause fewer children.
 
 Data and studies on marriage alone (age at first marriage, marriage decline in East Asia) are on the [Marriage rates and ages](../detail/marriage.md) subpage, and coupling and birth rates by age and year on [Coupling](../background/coupling.md). This page counts married and cohabiting couples together. The share of women with a child against coupling rates, by age, is on [Coupling and motherhood](../background/coupling.md#couples-and-mothers). The share of people who have never had sex, or had no partner in the past year, is on [Sexual inactivity rates](../detail/sexual-inactivity.md). How long couples take to have a first child is on [Couple to first birth](../detail/union-to-first-birth.md).
 

@@ -1,7 +1,7 @@
 # Extending Monitoring the Future past 2017
 
-Steps for [issue 178](https://github.com/andrewgsavage/fertility/issues/178). A person has to download the
-files and run the script. ICPSR's [AI policy](https://wpvip.icpsr.umich.edu/icpsr/wp-content/uploads/sites/11/2025/06/ICPSR-Policy-on-the-Use-of-Large-Language-Models.pdf)
+Steps for [issue 178](https://github.com/andrewgsavage/fertility/issues/178), following the method and storage rules in
+[restricted-data.md](restricted-data.md). A person has to download the files and run the script. ICPSR's [AI policy](https://wpvip.icpsr.umich.edu/icpsr/wp-content/uploads/sites/11/2025/06/ICPSR-Policy-on-the-Use-of-Large-Language-Models.pdf)
 (approved 11 December 2024) bars giving its data to a model that retains it, and says to contact ICPSR before
 using one that doesn't. **Agents: don't open the files, run the script on them or read its output folder.** Work
 only from the finished yearly table once a person has put it in the repo.
@@ -54,6 +54,8 @@ Unzip everything into one folder outside the repo, keeping each study's `NNNNN-m
 script the year and grade.
 
 ## 3. Run
+
+Use an ordinary PowerShell window: the script refuses to run in one an agent controls.
 
 ```powershell
 pixi run python analysis/time_use/scripts/mtf_yearly_percentages.py C:/Users/A/mtf

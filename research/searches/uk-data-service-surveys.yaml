@@ -1,0 +1,69 @@
+id: uk-data-service-surveys
+question: >-
+  Which UK surveys held by the UK Data Service would add to this repo (coupling, living arrangements,
+  housing, income, time use, fertility intentions, ages 16-44, 2000 on), and on what licence terms?
+status: partial
+answer: >-
+  Most useful are the Labour Force Survey household datasets, Family Resources Survey, General
+  Household Survey, UK Time Use Survey and Wealth and Assets Survey. Nearly all are Safeguarded, under
+  an End User Licence that bars online AI tools, so agents must not open the files. See notes.
+factors: [partnership-formation, leaving-home, house-prices, rents, income, ideal-family-size]
+measurables: [share-in-couple, leaving-home-timing, housing-tenure, fertility-intentions]
+countries: [GBR]
+attempts:
+  - date: 2026-12-30
+    tried: UK Data Service list of key UK surveys, and catalogue series pages for access level and years
+    url: https://ukdataservice.ac.uk/help/data-types/uk-surveys/
+    outcome: partial
+    why: >-
+      Studies and access levels only; variables and age detail were not checked. Household LFS to April-June
+      2026, FRS to 2024-25, English Housing Survey to 2024-25, BSA to 2024, Wealth and Assets 2006-2022.
+      The General Household Survey list stops at 2006 apart from a Secure Access file for 2000-2011.
+      Time use is held for 2000 and 2014-15 only, not 2023. The page leaves out the longitudinal studies
+      (Understanding Society, Next Steps, Millennium Cohort).
+  - date: 2026-12-30
+    tried: Safeguarded microdata from the UK Data Service, for analysis by an agent
+    url: https://ukdataservice.ac.uk/app/uploads/cd137-enduserlicence.pdf
+    outcome: blocked
+    why: >-
+      End User Licence v16.00 (25 February 2026), clause 5, bars online data tools, including generative
+      AI, without written permission. The data handling guide v20.00 (16 December 2026), section 4.5.3,
+      strictly prohibits uploading individual-level data to free or paid personal consumer accounts.
+    retry: >-
+      The user registers, keeps the files outside the repo's data folder and runs the scripts themselves (research/restricted-data.md);
+      or written permission from the Service, for an institutionally managed enterprise account.
+  - date: 2026-12-30
+    tried: UK Data Service open teaching datasets (no registration)
+    url: https://ukdataserviceopen.github.io/Teaching_datasets/Open
+    outcome: lacks-it
+    why: >-
+      Single-year subsamples with few variables (LFS 2015 and 2025, BSA 2017, 2019 and 2021, others). No
+      trend on coupling, housing or intentions. The last entries on the page were not read.
+  - date: 2026-12-30
+    tried: Labour Force Survey user guides on the ONS website (volumes 1, 3, 8 and 10), for the household files' variables
+    url: https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/labourforcesurveyuserguidance
+    outcome: found
+    why: >-
+      Openly published, so agents can read them instead of the UK Data Service's copies. Enough to write
+      analysis/ONS/scripts/lfs_household_living_arrangements.py, which a person runs
+      (research/lfs-household-run.md).
+  - date: 2026-12-31
+    tried: UK Data Service catalogue, study numbers of the next surveys (titles and access levels only)
+    url: https://datacatalogue.ukdataservice.ac.uk/series/series/2000022#access-data
+    outcome: found
+    why: >-
+      Households Below Average Income is one study, 5828 (1994/95-2024/25). Family Resources Survey has one
+      a year, 3332 (1993-94) to 9563 (2024-25). Understanding Society with BHPS is 6614 (1991-2025). General Household
+      Survey 2000-01 to 2006 is 4518, 4646, 4981, 5150, 5346, 5640 and 5804. Time use is 4504 (2000) and 8128 (2014-15).
+      Wealth and Assets is 7215 (2006-2022). Variables and age detail not checked.
+next: >-
+  The surveys above, starting with Households Below Average Income. The Labour Force Survey table is done
+  (analysis/ONS/intermediate/lfs_living_arrangements.csv).
+  Published tables that avoid the licence: DWP Stat-Xplore for Households Below Average Income
+  (breakdowns not checked); the six Open studies in the English Housing Survey series (not identified).
+notes: >-
+  The licence counts documentation and metadata (questionnaires, codebooks) as part of the Data
+  Collection, so those need permission too. Clause 4 bars sharing data or derived datasets with anyone
+  not registered; clause 18 requires all copies destroyed at the end of the access period. Disclosure-checked
+  tables may be published and used with online tools without permission: no cell based on 1-2 cases, and
+  10 or more is advised.
