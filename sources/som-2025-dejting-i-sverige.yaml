@@ -1,0 +1,19 @@
+id: som-2025-dejting-i-sverige
+type: report
+title: Dejting i Sverige - var svenskarna finner kärleken (SOM-rapport 2025:44)
+authors:
+- Bergquist, J.
+- Wessman, F.
+year: 2025
+publisher: SOM Institute, University of Gothenburg
+url: https://www.gu.se/sites/default/files/2025-09/Dejting%20i%20Sverige%20-%20var%20svenskarna%20finner%20k%C3%A4rleken.pdf
+local:
+- data/SURVEYS/how-couples-met/
+countries: [SWE]
+period: [2024, 2024]
+notes: Table 2, where people met their current or latest partner, by age. First year the question was asked, so no trend.
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+accessed: '2026-12-31'

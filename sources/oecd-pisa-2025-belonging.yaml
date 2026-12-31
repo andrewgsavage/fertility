@@ -1,0 +1,22 @@
+id: oecd-pisa-2025-belonging
+type: report
+title: "PISA 2025 Results (Volume I)"
+authors:
+- OECD
+year: 2026
+publisher: OECD
+url: https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en.html
+oa: gold
+regions:
+- oecd
+period:
+- 2015
+- 2025
+factors:
+- smartphones
+no_measurable: "Reports feeling lonely at school; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/pisa_online_charts.py
+- analysis/time_use/scripts/socialising_charts.py
+notes: "Tables I.B1.4.29 and I.B1.4.39 (leisure on devices) and I.B1.3.79-80 (life satisfaction) are also used. Table I.B1.3.64, sense of belonging by statement and country. 2003 and 2012 come from PISA 2012 volume III table III.2.3f and PISA 2015 volume III table III.7.5."
+accessed: '2026-12-31'

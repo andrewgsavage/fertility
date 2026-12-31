@@ -1,0 +1,19 @@
+id: cbos-2025-zycie-uczuciowe-mlodych
+type: report
+title: Życie towarzyskie i uczuciowe młodych Polaków (CBOS 57/2025)
+authors:
+- CBOS
+year: 2025
+publisher: CBOS
+url: https://www.cbos.pl/SPISKOM.POL/2025/K_057_25.PDF
+local:
+- data/SURVEYS/how-couples-met/
+countries: [POL]
+period: [2024, 2024]
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+notes: Table 11, how people aged 18-44 met their current partner, by age. 17% online (9% apps or sites, 8% elsewhere). 1,573
+  people, 1,074 with a partner, October-November 2024.
+accessed: '2026-12-31'

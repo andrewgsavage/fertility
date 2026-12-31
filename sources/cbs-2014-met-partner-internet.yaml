@@ -1,0 +1,20 @@
+id: cbs-2014-met-partner-internet
+type: report
+title: More and more people access the internet to find partners
+authors:
+- Kooiman, N.
+- Latten, J.
+year: 2014
+publisher: Statistics Netherlands (CBS)
+url: https://web.archive.org/web/20141113195849/http://www.cbs.nl/en-GB/menu/themas/bevolking/publicaties/artikelen/archief/2014/2014-4087-wm.htm
+countries: [NLD]
+period: [1998, 2013]
+scripts:
+- analysis/SURVEYS/scripts/how_couples_met.py
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+notes: Archived copy; the live page is gone. Chart of seven ways of meeting for couples who moved in together in 1998-2003,
+  2003-08 and 2008-13, read by measuring the bars. In 2008-13 6% of under-30s met online, against over 37% at 50-64.
+accessed: '2026-12-31'

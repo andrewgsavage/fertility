@@ -1,0 +1,16 @@
+id: kihasa-2024-family-fertility-survey
+type: survey
+title: 2024 Family and Fertility Survey (2024년도 가족과 출산 조사), report 2024-45
+publisher: Korea Institute for Health and Social Affairs (KIHASA)
+url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627
+local:
+- data/SURVEYS/how-couples-met/
+countries: [KOR]
+period: [2024, 2024]
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+notes: Table 4-2, how people aged 19-49 with a spouse or partner met, by age, sex and marital status. Interviewed at home,
+  August to November 2024. Only this section was read.
+accessed: '2026-12-31'
