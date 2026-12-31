@@ -4,15 +4,16 @@ question: >-
   five-year bands, at two or more dates from about 2010 to latest, to set beside the US NSFG series.
 status: partial
 answer: >-
-  Women, five-year bands: Laplante and Blouin 2026 Table A-1, General Social Survey (GSS) Family 1990-2017, childless
-  women answering no to intending a child: 6.2% (2011) and 14.2% (2017) at 20-24, 14.8 and 19.0% at 25-29, 19.8 and 48.1%
-  at 30-34. The 2017 values at 30-39 conflict with the same paper's Table 1 and Figure 5. The next round of the same
-  programme, the Survey on Family Transitions 2024, gives 16.9% at 20-29, 37.0% at 30-39 and 72.3% at 40-49, with 17.1,
-  18.8 and 14.6% uncertain. The answer scale changed in 2017 and the mode in 2024. 2021 (Canadian Social Survey) exists by
-  age only as a modelled curve. Men: 2001 by five-year age (all men as base) and 18-34 in 2024 (Angus Reid) only.
+  Childless not intending a child, from the General Social Survey (GSS) Family public files, at 20-24, 25-29, 30-34, 35-39.
+  Women: 6.1, 14.7, 19.6, 37.2% (2011) and 12.0, 11.7, 22.8, 41.3% (2017). Men: 6.9, 10.1, 20.4, 32.6% and 9.3, 11.8, 14.0,
+  33.9%. Laplante and Blouin 2026 Table A-1 has 2017 too high (14.2, 19.0, 48.1, 62.3%) because it leaves out women who said
+  yes to a child within three years, who weren't asked the "sometime" question. The next round, the Survey on Family
+  Transitions 2024, gives women 16.9% at 20-29 and 37.0% at 30-39 (2017: 11.9 and 29.5%), with 17.1 and 18.8% uncertain.
+  The answer scale changed in 2017 and the mode in 2024.
 factors: [ideal-family-size]
 measurables: [fertility-intentions, childlessness]
 countries: [CAN]
+pages: [docs/background/family-ideals.md]
 attempts:
   - date: 2026-12-30
     tried: "Laplante and Blouin 2026, Demographic Research 55(12), Table A-1 (p. 411), childless women by age and survey"
@@ -129,10 +130,31 @@ attempts:
       transitions familiales 2024 femmes sans enfant'; 'men without children Survey on Family Transitions 2024'; 'poll young
       Canadians don't want children Ipsos Leger Abacus Environics Research Co.'. No repeated poll with a childless base by
       age. Environics 2024 and Cardus 2022 and 2025 were already logged in marriage-children-desire-north-america.yaml.
+  - date: 2026-12-31
+    tried: "Statistics Canada Open Licence, terms for the GSS public-use files"
+    url: "https://www.statcan.gc.ca/en/terms-conditions/open-licence"
+    outcome: found
+    why: >-
+      Opens to scripts. The definition of "Information" names public use microdata files, and the grant covers using,
+      reproducing and freely distributing them, with a source notice and no linking to identify people. Nothing bars AI
+      tools. The GSS 2017 catalogue page itself was not opened, so any extra terms shown there are unread.
+  - date: 2026-12-31
+    tried: "Web search for the GSS 2017 public-use codebook: 'General Social Survey Cycle 31 Families 2017 public use microdata file PUMF Canada variables AGEGR10 fertility intentions codebook 45-25-0001'"
+    outcome: nothing-found
+    why: >-
+      One wording only. Mostly the US survey of the same name. The University of Saskatchewan copies of the 2011 guide
+      it listed still return 404, as does that library's GSS folder. Age bands and variable names in the public file remain unchecked.
+  - date: 2026-12-31
+    tried: "GSS Family 2011 and 2017 public-use files, downloaded in the user's Chrome"
+    url: "https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm"
+    outcome: found
+    why: >-
+      Reproduces Table A-1 for 2011 within 0.2 points, and for 2017 within 1 point if women who answered yes to FI_Q105 (within
+      three years) are left out, which explains the 48.1%. Script: analysis/SURVEYS/scripts/canada_intend_none.py.
 next:
-  - "GSS 2011 and 2017 public-use files: recompute childless women and men by five-year age, which would settle the 2017 values at 30-39."
-  - "Ask Laplante and Blouin to check the 2017 rows of Table A-1."
+  - "Tell Laplante and Blouin about the 2017 rows of Table A-1."
   - "Custom Statistics Canada table or data-centre access for SFT 2024 men and five-year ages."
+  - "Men in 2001 and 2006 from the public files (downloaded)."
 notes: >-
   publications.gc.ca answers a direct request with an archive notice; following its Continue link gives the PDF.
   Chart data tables in The Daily are at cg-a00N-eng.htm beside the release page and open to scripts.

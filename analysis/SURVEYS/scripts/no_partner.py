@@ -1,4 +1,4 @@
-"""Spain, Switzerland and Chile: no partner, a partner living elsewhere, or living with a partner, by age and sex.
+"""Spain, Switzerland, Chile and Canada: no partner, a partner living elsewhere, or living with a partner, by age and sex.
 
 Spain: INE Encuesta de Fecundidad 2018 and 2025, individual microdata, SITSENTI, weighted by FACTOR. The women's shares
   match INE's published tables 30199 and 83389.
@@ -6,6 +6,7 @@ Switzerland: Federal Statistical Office, Families and Generations Survey, chart 
   G3.1, p. 18), 2018 (asset 10467788, G1) and 2023 (asset 32646267, G1).
 Chile: INJUV Encuesta Nacional de Juventud 2012-2025, individual microdata, weighted. The 2015 file has no answer labels;
   its codes are the 2012 ones. Other answers, "separated" and non-response are left out.
+Canada: General Social Survey (Family), research/data/survey_canada_living_apart.csv, made by canada_breakups.py.
 Intervals are 95%, from the effective sample size under the weights (Kish); they ignore clustering.
 
 Inputs: data_dir("SURVEYS")/ine_ef2025/{2018,2025}, data_dir("SURVEYS")/desire-cross-national/chile
@@ -21,7 +22,7 @@ import pandas.io.stata as stata
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
-from common.paths import data_dir, outputs_dir
+from common.paths import REPO, data_dir, outputs_dir
 from common.plotting import write_html
 
 OUT = outputs_dir("SURVEYS")
@@ -43,8 +44,8 @@ CHILE = {2012: ("BBDD J*2012.dta", "EDAD_EXACTA", "SEXO", "Z2", "PONDERADOR", OL
          2018: ("BBDD J*2018.dta", "EDAD", "SEXO", "P88", "PONDERADOR", NEW),
          2022: ("*Encuesta J*venes.dta", "EDAD", "SEXO", "P53", "PONDERADOR", NEW),
          2025: ("Base Final 2025 2.dta", "edad_sel_fin", "sexo_fct", "m7_p43", "pond", NEW)}
-PANELS = {"no_partner_25_34": ("late twenties and early thirties", {"Spain": "25–34", "Switzerland": "25–34", "Chile": "25–29"}),
-          "no_partner_20_24": ("early twenties", {"Spain": "20–24", "Switzerland": "18–24", "Chile": "20–24"})}
+PANELS = {"no_partner_25_34": ("late twenties and early thirties", {"Spain": "25–34", "Switzerland": "25–34", "Chile": "25–29", "Canada": "25–34"}),
+          "no_partner_20_24": ("early twenties", {"Spain": "20–24", "Switzerland": "18–24", "Chile": "20–24", "Canada": "20–24"})}
 
 
 def shares(d, country, year, bands):
@@ -97,8 +98,15 @@ def swiss():
             yield "Switzerland", year, sex, age, s, v, None, None
 
 
+def canada():
+    names = {"no partner": "none", "partner elsewhere": "elsewhere", "living together": "together"}
+    for r in pd.read_csv(REPO / "research" / "data" / "survey_canada_living_apart.csv").itertuples():
+        if (r.age_low, r.age_high) in ((20, 24), (25, 34)):
+            yield "Canada", r.year, {"female": "Women", "male": "Men"}[r.sex], f"{r.age_low}–{r.age_high}", names[r.status], r.value, 1.96 * r.se, r.n
+
+
 def chart(d, path, when, ages):
-    fig = make_subplots(2, 3, shared_yaxes=True, shared_xaxes=True, horizontal_spacing=0.03, vertical_spacing=0.1,
+    fig = make_subplots(2, 4, shared_yaxes=True, shared_xaxes=True, horizontal_spacing=0.03, vertical_spacing=0.1,
                         subplot_titles=[f"{c}, {sex.lower()} {a}" for sex in ("Women", "Men") for c, a in ages.items()])
     for row, sex in enumerate(("Women", "Men"), 1):
         for col, (country, age) in enumerate(ages.items(), 1):
@@ -110,15 +118,15 @@ def chart(d, path, when, ages):
                                          error_y=dict(type="data", array=g.ci95, thickness=1, width=3)), row, col)
     fig.update_layout(title=f"Partners in the {when}, at home and elsewhere", template="plotly_white", height=700,
                       hovermode="x unified", legend=dict(orientation="h", y=-0.08), margin=dict(l=60, r=20, t=90, b=60))
-    fig.update_annotations(font_size=13)
+    fig.update_annotations(font_size=12)
     fig.update_yaxes(range=[0, 80], dtick=20)
     fig.update_yaxes(title_text="% of people", col=1)
-    fig.update_xaxes(range=[2011, 2026], tickvals=[2012, 2015, 2018, 2022, 2025], showticklabels=True)
+    fig.update_xaxes(range=[2000, 2026], tickvals=[2001, 2011, 2018, 2025], ticktext=["’01", "’11", "’18", "’25"], showticklabels=True)
     write_html(fig, OUT / f"{path}.html")
 
 
 def main():
-    d = pd.DataFrame([*spain(), *swiss(), *chile()], columns=["country", "year", "sex", "age", "status", "percent", "ci95", "n"])
+    d = pd.DataFrame([*spain(), *swiss(), *chile(), *canada()], columns=["country", "year", "sex", "age", "status", "percent", "ci95", "n"])
     d.round(1).to_csv(OUT / "no_partner.csv", index=False, lineterminator="\n")
     for path, (when, ages) in PANELS.items():
         chart(d, path, when, ages)
