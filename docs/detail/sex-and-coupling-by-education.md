@@ -122,6 +122,15 @@ The people in each group have changed over time, which may account for some of t
 | All | Non-graduate | 60.1% | 57.4% | 54.5% | 52.8% | −4.6 | −3.5 |
 | All | Graduate | 54.0% | 62.8% | 59.2% | 57.1% | −5.7 | −5.7 |
 
+**Men 25–29 living with a partner, three-year means, both sources**
+
+| | Source | 1999–2001 | 2009–11 | 2021–23 |
+|---|---|--:|--:|--:|
+| Graduates | Bye Bye Baby | 48.9% | 55.5% | 47.8% |
+| Graduates | Labour Force Survey | 45.8% | 42.9% | 45.9% |
+| Non-graduates | Bye Bye Baby | 55.4% | 53.3% | 50.3% |
+| Non-graduates | Labour Force Survey | 52.7% | 49.1% | 44.7% |
+
 **Living in a couple, England and Wales, Census 2021**
 
 | | Below level 4 | Level 4 or above |
@@ -140,7 +149,7 @@ Office for National Statistics, Quarterly Labour Force Survey household datasets
 
 Degree means a degree or equivalent; others with a known qualification level, including none, are no degree. The qualification question was revised in 2004, 2005, 2008, 2011, 2015 and 2022. Lines are cut before 2020, when first contact moved from face to face to telephone and fewer people took part. ONS suspended the accredited status of its estimates from this survey in November 2023 over falling response, so recent years are less certain. Intervals are 95% and allow for unequal weights, but not for people in one household being alike, so they are slightly too narrow.
 
-Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) ([PDF](https://www.resolutionfoundation.org/app/uploads/2026/03/Bye-bye-baby.pdf)), Figure 7: share of people aged 25–29 cohabiting or married, RF analysis of DWP Households Below Average Income, financial years 1998–99 to 2023–24. Values are read from the chart's vector lines. The report gives no sample sizes or intervals. Problems with the report's other charts are on [Bye Bye Baby](../dataisugly/bye-bye-baby.md).
+Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) ([PDF](https://www.resolutionfoundation.org/app/uploads/2026/03/Bye-bye-baby.pdf)), Figure 7: share of people aged 25–29 cohabiting or married, RF analysis of DWP Households Below Average Income, financial years 1998–99 to 2023–24. Values are read from the chart's vector lines. The report gives no sample sizes or intervals, and doesn't define a graduate. Its lines are about two to three times smoother from year to year than the Labour Force Survey's, which suggests it averages several years, but it doesn't say so. In the table of both sources, its years are financial years, so 2009–11 is 2009–10 to 2011–12. Problems with the report's other charts are on [Bye Bye Baby](../dataisugly/bye-bye-baby.md).
 
 ONS [Census 2021 custom dataset](https://www.ons.gov.uk/datasets/create), England and Wales, household residents, 21 March 2021, during a lockdown. Level 4 or above includes HNCs, HNDs and professional qualifications as well as degrees. No published 2011 table crosses qualifications with living in a couple by age. The [census share of all women 25–29](../uk/coupling-by-area.md) in a couple was 53.9% in 2011 and 49.6% in 2021.
 ```
@@ -154,7 +163,11 @@ The growing number of graduates explains almost none of the fall at 25–29, bec
 
 The 2021 census agrees that graduates are more likely to live with a partner from age 30. However, at 25–29 it finds no gap between the groups for women, where the survey has graduates about 9 points ahead that year, and it puts coupling lower for everyone. The census can't show the trend by education, so the split at 25–29 rests on the survey.
 
-The Resolution Foundation's report says coupling has slumped, “especially so for those without a university education”. The Labour Force Survey supports this at 25–29, but the report's own chart does not: it has graduate men falling about twice as far as other men since 2010. The Labour Force Survey shows no fall among graduate men over the same years. The two surveys are within about 3 points of each other for this group around 2000 and in 2021–23, but about 13 apart in 2009–11, so the report's fall comes from a peak around 2010 that the Labour Force Survey doesn't show. The report doesn't say how it defines graduates, how many people it covers or whether it averages years, so the cause of the peak is unknown.
+The Resolution Foundation's report also finds that coupling at 25–29 has fallen since 2010 among people without a degree, for both sexes. It says coupling has slumped, “especially so for those without a university education”. The Labour Force Survey supports this, but the report's own chart does not when measured from 2010, because it has graduate men falling about twice as far as other men.
+
+This fall among graduate men comes from a peak around 2010 that the Labour Force Survey doesn't show. The two sources are within about 3 points of each other for this group around 2000 and in 2021–23, but about 13 apart in 2009–11. Measured from 2000, coupling among graduate men has barely changed in either source.
+
+The cause of the peak can't be found from what the report publishes. It uses a different survey, Households Below Average Income, which puts coupling higher than the Labour Force Survey for both sexes and education groups, and so further from the census. It also doesn't say how it defines a graduate, and sorting people differently could move the fall from one group to the other. The Labour Force Survey appears more reliable here, because its figures for young adults living with their parents [match those ONS publishes](coupling-trends.md). However, this doesn't check its split by degree.
 
 ### Europe
 
