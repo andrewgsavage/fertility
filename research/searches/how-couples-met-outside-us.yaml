@@ -30,6 +30,13 @@ countries:
 - AUT
 - HRV
 - CZE
+- TUR
+- ESP
+- BEL
+- HUN
+- ISR
+- NZL
+- IRL
 pages:
 - docs/detail/how-couples-meet.md
 - docs/factors/dating-apps.md
@@ -46,6 +53,9 @@ sources:
 - arosio-2022-internet-meeting-place
 - sg-marriage-parenthood-survey-2021
 - som-2025-dejting-i-sverige
+- lampard-2020-meeting-online-offline
+- cbs-2014-met-partner-internet
+- taya-2016-family-structure-survey
 attempts:
 - date: 2026-11-24
   tried: pairfam (Germany), and Swiss and Dutch how-couples-meet series
@@ -227,12 +237,37 @@ attempts:
     single VCIOM poll (5% online, undated extract; site returns 403). China CFPS has a pooled 33% of 1980-2014 marriages
     introduced by relatives, second-hand. Mexico and Argentina have only polls by wedding sites. India (Allendorf and
     Pandian, PMC5362258) covers arranged marriage, not meeting online.'
+- date: 2026-12-31
+  tried: Netherlands CBS 2014 page, 2014 Wayback copy in Chrome
+  url: https://web.archive.org/web/20141113195849/http://www.cbs.nl/en-GB/menu/themas/bevolking/publicaties/artikelen/archief/2014/2014-4087-wm.htm
+  outcome: found
+  why: Seven ways of meeting for 1998-2003, 2003-08 and 2008-13. Copies from 2016 on have lost the chart; this one has it.
+- date: 2026-12-31
+  tried: Lampard 2020, Wayback copy of the Warwick PDF in Chrome
+  url: https://web.archive.org/web/20220117042756/http://wrap.warwick.ac.uk/131685/3/WRAP-meeting-online-offline-patterns-trends-couples-Lampard-2020.pdf
+  outcome: found
+  why: Table 1 has every way of meeting for four periods, 1990-99 to 2008-12.
+- date: 2026-12-31
+  tried: INED fiche 22, Wayback Machine in Chrome
+  outcome: lacks-it
+  why: The PDF and the English focus page were never archived.
+- date: 2026-12-31
+  tried: Turkey Family Structure Survey 2016, advanced analysis, table 3.13
+  url: https://www.aile.gov.tr/media/35869/taya-18_turkce_kitap.pdf
+  outcome: found
+  why: Where women met their husband by period of marriage, to 2007-16. Internet is counted with "other".
+- date: 2026-12-31
+  tried: Spain INE Fertility Survey 2018, China in Chinese, Belgium, Hungary, Czechia, Poland (second wording), Israel, New
+    Zealand, Ireland, Vietnam, Thailand, Philippines, Indonesia, Malaysia
+  outcome: nothing-found
+  why: 'One search each except Poland, so not settled. Only polls for wedding sites or by pollsters came up for Spain, Czechia
+    and Ireland. China has a 2014 survey of 10 cities, introductions the main way, with no table found.'
 next:
 - INED's English focus page has ways of meeting for the Netherlands and Denmark as well as France.
 - INED fiche 22 for France, all ways of meeting, once ined.fr is back in mid-January 2027.
-- Lampard 2020 full text, to check the British poll against Natsal-3.
-answer: 'All ways of meeting by period: Switzerland 1995-2023, Finland by decade, Japan by survey 1992-2025, UK by
-  decade of marriage to 2017-21. Italy, marriages of 2000-09 and 2010-16. Singapore, daters in 2012,
+- Belgium, the chapter on how partners met in Well-being in Belgium 2020 (10.1007/978-3-030-58509-9_13).
+answer: 'All ways of meeting by period: Switzerland 1995-2023, Finland by decade, Japan by survey 1992-2025, UK 1990-2012
+  (and a poll to 2017-21), Netherlands 1998-2013, Turkey by marriage to 2007-16. Italy, marriages of 2000-09 and 2010-16. Singapore, daters in 2012,
   2016 and 2021. South Korea (2.5% online) and Sweden in 2024 by age only. Online dating only,
   1990-94 to 2020-23: 11 European countries. Six world regions, 2000-09 to 2020-23, from online panels. All are charted on the page with the US. Online rose in every country; it
   replaced mostly bars in Finland, Switzerland and the UK, and friends and family in Japan. All cover couples that formed.'

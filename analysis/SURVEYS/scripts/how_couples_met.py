@@ -8,6 +8,11 @@ data/SURVEYS/how-couples-met/ and data/SURVEYS/socialising-dating-2026-12/):
   swiss2023   Federal Statistical Office 2023, chart G3; friends or family includes relatives, the unlabelled remainder
   marriagefoundation  Benson 2021, table of first marriages by decade; work or study is work plus school or university,
               bar or nightlife is "bar/elsewhere"
+  natsal3     Lampard 2020, table 1; online is internet dating plus other online, arranged includes agencies and adverts
+  cbs         Statistics Netherlands 2014, measured from the chart's pixels (within 0.5 points); friends or family
+              is relatives plus friends, acquaintances and neighbours, bar or nightlife is going out, holidays and recreation
+  taya        Turkish Family Structure Survey 2016, table 3.13; friends or family is family, relatives and friends,
+              online is "internet and other"
   istat       Arosio 2022, table 1; friends or family is friends' party plus friends' and relatives' house
   singapore   Marriage and Parenthood Survey 2021, annex B chart 10, by survey year; work or study is school plus work
   japan       17th National Fertility Survey, figure 5-3
@@ -48,7 +53,8 @@ REGIONS = {
     "South and Central Asia": "Bangladesh India Kazakhstan Pakistan Sri_Lanka",
     "Africa and Turkey": "Algeria Egypt Ethiopia Ghana Kenya Morocco Nigeria South_Africa Turkey Uganda"}
 REGION_PERIODS = [(2000, 2009), (2010, 2014), (2015, 2019), (2020, 2023)]
-PANELS = ["United States", "United Kingdom", "Switzerland", "Finland", "Italy", "Japan", "Singapore"]
+PANELS = ["United States", "United Kingdom", "Switzerland", "Finland", "Netherlands", "Italy", "Turkey", "Japan",
+          "Singapore"]
 
 
 def united_states():
@@ -71,7 +77,7 @@ def period(r):
 
 
 def ways(d):
-    d = d[~d.source.isin(["ggs", "oii"])]
+    d = d[~d.source.isin(["ggs", "oii", "marriagefoundation"])]
     fig = make_subplots(rows=3, cols=3, subplot_titles=PANELS, horizontal_spacing=0.07, vertical_spacing=0.1)
     seen = set()
     for i, c in enumerate(PANELS):
@@ -88,9 +94,28 @@ def ways(d):
     fig.update_xaxes(range=[1988.5, 2024.5], dtick=10, tick0=1990, tickangle=0)
     fig.update_yaxes(ticksuffix="%")
     fig.update_yaxes(title_text="% of couples", col=1)
-    fig.update_layout(template="plotly_white", title="How couples met, by when they met or married", hovermode="closest",
+    fig.update_layout(template="plotly_white", title="How couples met, by when they met,<br>moved in together or married", hovermode="closest",
                       legend=dict(orientation="h", x=0, y=-0.05, yanchor="top"), margin=dict(l=60, r=20, t=100, b=60))
     y_limits_switch(fig, y=1.07)
+    return fig
+
+
+def uk_poll(d):
+    d = d[d.source == "marriagefoundation"]
+    fig = go.Figure()
+    for way, color in WAYS.items():
+        x = d[d.way == way].sort_values("start")
+        label = "Bar or elsewhere" if way == "Bar or nightlife" else way
+        if len(x):
+            fig.add_trace(go.Scatter(
+                x=(x.start + x.end) / 2, y=x.share, mode="lines+markers", name=label,
+                line=dict(color=color, width=3 if way == "Online" else 2), marker_size=7,
+                customdata=x.apply(period, axis=1), hovertemplate=f"{label}<br>%{{customdata}}: %{{y:.0f}}%<extra></extra>"))
+    fig.update_xaxes(range=[1993, 2020.5], dtick=5, tick0=1995)
+    fig.update_yaxes(ticksuffix="%", title_text="% of first marriages", rangemode="tozero")
+    fig.update_layout(template="plotly_white", title="United Kingdom: how couples met, by year of first marriage<br>"
+                      "<sub>2021 poll for the Marriage Foundation, people aged 30 and over</sub>",
+                      legend=dict(orientation="h", x=0, y=-0.12, yanchor="top"), margin=dict(l=60, r=20, t=80, b=60))
     return fig
 
 
@@ -168,6 +193,7 @@ if __name__ == "__main__":
     data = pd.concat([united_states(), pd.read_csv(VALUES)], ignore_index=True)
     data.to_csv(OUT / "how_couples_met.csv", index=False, lineterminator="\n")
     write_html(ways(data), OUT / "how_couples_met_by_country.html")
+    write_html(uk_poll(data), OUT / "how_couples_met_uk_poll.html")
     write_html(online_europe(data), OUT / "met_online_europe.html")
     write_html(before_apps(data), OUT / "met_online_18_countries_2010.html")
     by_region = regions()
