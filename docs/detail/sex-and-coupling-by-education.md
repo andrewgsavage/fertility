@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If longer education is why young adults have less sex and fewer partners, both should have fallen mainly among graduates, or because there are more of them. This is generally not seen in the data. Coupling mostly fell at least as much among people without a degree, and the rise in US adults without a sexual partner is clear only among them. The main exceptions are UK men and Chinese women in their late twenties, among whom graduates fell furthest, and Taiwanese men in their thirties. In China the growing number of graduates also explains about half of the fall for those women.
+If longer education is why young adults have less sex and fewer partners, both should have fallen mainly among graduates, or because there are more of them. This is generally not seen in the data. Coupling mostly fell at least as much among people without a degree, and the rise in US adults without a sexual partner is clear only among them. The main exceptions are Chinese women in their late twenties, among whom graduates fell furthest, and Taiwanese men in their thirties. In China the growing number of graduates also explains about half of the fall for those women.
 
 ## Coupling
 
@@ -81,6 +81,12 @@ The people in each group have changed over time, which may account for some of t
 
 ::::{tab-set}
 
+:::{tab-item} Labour Force Survey
+```{raw} html
+<iframe src="../_static/ons/coupling_lfs_uk_education.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} Bye Bye Baby
 ```{raw} html
 <iframe src="../_static/resolution/coupling_by_education_uk.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
@@ -88,6 +94,23 @@ The people in each group have changed over time, which may account for some of t
 :::
 
 :::{tab-item} Data
+**Living with a partner, three-year means, Labour Force Survey**
+
+| | Education | 2009–11 | 2024–26 | Change, points |
+|---|---|--:|--:|--:|
+| Women 25–29 | Degree | 60.6% | 59.1% | −1.5 ± 2.6 |
+| Women 25–29 | No degree | 60.3% | 53.1% | −7.2 ± 2.4 |
+| Women 30–34 | Degree | 76.5% | 79.7% | +3.2 ± 2.0 |
+| Women 30–34 | No degree | 69.0% | 65.7% | −3.2 ± 2.1 |
+| Women 35–39 | Degree | 79.5% | 83.9% | +4.4 ± 1.8 |
+| Women 35–39 | No degree | 70.7% | 68.6% | −2.1 ± 2.0 |
+| Men 25–29 | Degree | 42.9% | 42.2% | −0.7 ± 2.9 |
+| Men 25–29 | No degree | 49.1% | 40.4% | −8.7 ± 2.4 |
+| Men 30–34 | Degree | 69.6% | 67.0% | −2.6 ± 2.5 |
+| Men 30–34 | No degree | 66.5% | 66.3% | −0.2 ± 2.1 |
+| Men 35–39 | Degree | 79.1% | 80.4% | +1.2 ± 2.1 |
+| Men 35–39 | No degree | 71.5% | 71.7% | +0.2 ± 1.9 |
+
 **Cohabiting or married, ages 25–29, Bye Bye Baby**
 
 | | Education | 1998–99 | 2010–11 | 2019–20 | 2023–24 | Change 2010–11 to 2023–24 | Change in three-year means, 2009–12 to 2021–24 |
@@ -113,6 +136,10 @@ The people in each group have changed over time, which may account for some of t
 
 :::{tab-item} Notes
 ```{note}
+Office for National Statistics, Quarterly Labour Force Survey household datasets, April–June 2000–2026, UK Data Service study numbers 6036 (2000), 5461, 5462, 5463, 5464, 5465, 5500, 5716, 6034, 6292, 6575 (2010), 7101, 7102, 7527, 7586, 7817, 8045, 8249, 8389, 8514, 8679 (2020), 8852, 9017, 9142, 9303, 9445 and 9622 (2026), such as [2010](https://datacatalogue.ukdataservice.ac.uk/studies/study/6575). Weighted; partner means a husband, wife, civil partner or cohabiting partner in the same household. Groups with too few people are left out.
+
+Degree means a degree or equivalent; others with a known qualification level, including none, are no degree. The qualification question was revised in 2004, 2005, 2008, 2011, 2015 and 2022. Lines are cut before 2020, when first contact moved from face to face to telephone and fewer people took part. ONS suspended the accredited status of its estimates from this survey in November 2023 over falling response, so recent years are less certain. Intervals are 95% and allow for unequal weights, but not for people in one household being alike, so they are slightly too narrow.
+
 Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) ([PDF](https://www.resolutionfoundation.org/app/uploads/2026/03/Bye-bye-baby.pdf)), Figure 7: share of people aged 25–29 cohabiting or married, RF analysis of DWP Households Below Average Income, financial years 1998–99 to 2023–24. Values are read from the chart's vector lines. The report gives no sample sizes or intervals. Problems with the report's other charts are on [Bye Bye Baby](../dataisugly/bye-bye-baby.md).
 
 ONS [Census 2021 custom dataset](https://www.ons.gov.uk/datasets/create), England and Wales, household residents, 21 March 2021, during a lockdown. Level 4 or above includes HNCs, HNDs and professional qualifications as well as degrees. No published 2011 table crosses qualifications with living in a couple by age. The [census share of all women 25–29](../uk/coupling-by-area.md) in a couple was 53.9% in 2011 and 49.6% in 2021.
@@ -121,9 +148,13 @@ ONS [Census 2021 custom dataset](https://www.ons.gov.uk/datasets/create), Englan
 
 ::::
 
-The report says coupling has slumped, “especially so for those without a university education”. Its own data show this over the long run but not since 2010. Graduate coupling rose through the 2000s and peaked around 2010. Since then it has fallen more among graduates than others overall, and the difference is all among men. Graduate men fell about twice as far as other men, mostly after 2017, while graduate women fell somewhat less than other women. Non-graduate coupling was already declining slowly before 2010.
+Coupling at 25–29 has fallen since 2010 almost entirely among people without a degree. The share of them living with a partner fell by about 9 points for men and 7 for women, while the share of graduates changed by less than 2. In 2010 graduate men were less likely than other men to live with a partner at this age, and they are now about as likely. In their 30s graduate women have become more likely to live with a partner and other women less likely.
 
-Other data shows different levels. The 2021 census puts coupling at 25–29 about ten points or more lower for each group, and finds graduates no more likely to be in a couple than others, where the report has graduate women well ahead. Only from 30 are graduates clearly more likely to couple. The census supports a fall since 2011 but cannot show it by education, so only this one series shows graduate men falling furthest.
+The growing number of graduates explains almost none of the fall at 25–29, because the two groups had similar rates. However, the share with a degree rose from about a third to about half, so people without one are now a smaller and probably more disadvantaged group. This may account for part of their decline. Most of it also came after 2022, when fewer people were answering the survey, so its size is uncertain.
+
+The 2021 census agrees that graduates are more likely to live with a partner from age 30. However, at 25–29 it finds no gap between the groups for women, where the survey has graduates about 9 points ahead that year, and it puts coupling lower for everyone. The census can't show the trend by education, so the split at 25–29 rests on the survey.
+
+The Resolution Foundation's report says coupling has slumped, “especially so for those without a university education”. The Labour Force Survey supports this at 25–29, but the report's own chart does not: it has graduate men falling about twice as far as other men since 2010. The Labour Force Survey shows no fall among graduate men over the same years. The two surveys are within about 3 points of each other for this group around 2000 and in 2021–23, but about 13 apart in 2009–11, so the report's fall comes from a peak around 2010 that the Labour Force Survey doesn't show. The report doesn't say how it defines graduates, how many people it covers or whether it averages years, so the cause of the peak is unknown.
 
 ### Europe
 
@@ -438,4 +469,4 @@ In Japan and Britain, women with higher education have less sexual experience, b
 
 [Virtanen et al. 2024](https://www.etla.fi/wp-content/uploads/ETLA-Working-Papers-116.pdf) compare Finnish applicants just above and just below admission cutoffs. Gaining a place in further education raised women's chance of finding a partner or having children, and men's effects were near zero. This suggests graduate men couple more mainly because men who would couple anyway are more likely to get a degree. Enrolment may still delay partnering, but the Finnish result is the opposite of education permanently reducing it. Reforms that keep teenagers in school longer have been studied for births and marriage, and no study of their effect on sex was found.
 
-Longer education therefore explains little of the fall in sex and coupling since 2010. In the US, Europe, Japan and Brazil the data suggests a cause that affects people without degrees at least as much, men especially, such as their [work and earnings](coupling-by-employment.md), or a change common to all groups. In China education accounts for part of the fall in marriage among women in their twenties. Graduate men in the UK and Taiwan need another explanation, although the UK trend is only seen in one series.
+Longer education therefore explains little of the fall in sex and coupling since 2010. In the US, the UK, the rest of Europe, Japan and Brazil the data suggests a cause that affects people without degrees at least as much, men especially, such as their [work and earnings](coupling-by-employment.md), or a change common to all groups. In China education accounts for part of the fall in marriage among women in their twenties. Graduate men in Taiwan need another explanation.
