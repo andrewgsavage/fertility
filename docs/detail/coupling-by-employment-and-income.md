@@ -359,6 +359,108 @@ The share with a partner at 20–39 matches the [Labour Force Survey](coupling-t
 
 Coupling under 35 has fallen among people with little wealth, but not among the wealthiest third. By 30–34 the gap between them has grown by over 10 points for both sexes. This suggests that people without savings find it harder to set up home together, though some of the gap may be because couples can save more easily than single people.
 
+### Living with a child
+
+::::{tab-set}
+
+:::{tab-item} By earnings
+```{raw} html
+<iframe src="../_static/dwp/children_by_earnings_uk.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By earnings and birth year
+```{raw} html
+<iframe src="../_static/dwp/children_by_earnings_uk_cohort.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By wealth
+```{raw} html
+<iframe src="../_static/ukds/children_by_wealth_gb.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By wealth and birth year
+```{raw} html
+<iframe src="../_static/ukds/children_by_wealth_gb_cohort.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Living with a dependent child by own earnings, three-year means, United Kingdom**
+
+| | Earnings | 2009–11 | 2022–24 | Change, points |
+|---|---|--:|--:|--:|
+| Women 20–24 | No earnings | 34.8% | 15.0% | −19.8 ± 3.8 |
+| Women 25–29 | Highest third | 12.0% | 7.0% | −5.0 ± 3.2 |
+| Women 25–29 | Middle third | 19.9% | 17.6% | −2.4 ± 4.3 |
+| Women 25–29 | Lowest third | 58.6% | 40.3% | −18.3 ± 5.5 |
+| Women 25–29 | No earnings | 68.7% | 57.8% | −10.9 ± 5.5 |
+| Women 30–34 | Highest third | 29.7% | 31.4% | +1.7 ± 4.7 |
+| Women 30–34 | Middle third | 45.9% | 43.4% | −2.5 ± 4.8 |
+| Women 30–34 | Lowest third | 77.8% | 76.6% | −1.2 ± 4.0 |
+| Women 30–34 | No earnings | 83.8% | 72.8% | −11.0 ± 4.1 |
+| Women 35–39 | Highest third | 51.9% | 60.3% | +8.4 ± 4.6 |
+| Women 35–39 | Middle third | 68.5% | 68.3% | −0.2 ± 4.1 |
+| Women 35–39 | Lowest third | 87.3% | 86.0% | −1.3 ± 3.2 |
+| Women 35–39 | No earnings | 84.8% | 79.7% | −5.1 ± 4.0 |
+| Men 25–29 | Highest third | 19.7% | 14.3% | −5.4 ± 4.3 |
+| Men 25–29 | Middle third | 21.3% | 12.4% | −8.9 ± 4.0 |
+| Men 25–29 | Lowest third | 23.9% | 14.9% | −9.0 ± 4.5 |
+| Men 25–29 | No earnings | 20.2% | 12.1% | −8.1 ± 4.8 |
+| Men 30–34 | Highest third | 44.0% | 35.3% | −8.7 ± 4.5 |
+| Men 30–34 | Middle third | 42.5% | 34.6% | −7.9 ± 4.6 |
+| Men 30–34 | Lowest third | 44.2% | 35.9% | −8.3 ± 4.8 |
+| Men 30–34 | No earnings | 34.1% | 21.9% | −12.2 ± 7.0 |
+| Men 35–39 | Highest third | 65.9% | 62.1% | −3.9 ± 4.5 |
+| Men 35–39 | Middle third | 56.3% | 58.2% | +1.9 ± 4.5 |
+
+**Living with a dependent child by own wealth, average of two survey rounds, Great Britain**
+
+| | Wealth | 2010–14 | 2018–22 | Change, points |
+|---|---|--:|--:|--:|
+| Women 20–24 | Middle third | 15.2% | 12.2% | −3.1 ± 5.6 |
+| Women 25–29 | Highest third | 32.4% | 29.2% | −3.3 ± 7.2 |
+| Women 25–29 | Middle third | 38.5% | 26.5% | −12.0 ± 7.1 |
+| Women 25–29 | Lowest third | 51.6% | 39.8% | −11.8 ± 7.5 |
+| Women 30–34 | Highest third | 66.2% | 65.9% | −0.3 ± 6.5 |
+| Women 30–34 | Middle third | 64.8% | 59.4% | −5.4 ± 7.0 |
+| Women 30–34 | Lowest third | 72.1% | 67.2% | −4.9 ± 7.2 |
+| Women 35–39 | Highest third | 76.0% | 75.8% | −0.2 ± 5.1 |
+| Women 35–39 | Middle third | 77.8% | 76.0% | −1.9 ± 5.5 |
+| Women 35–39 | Lowest third | 77.2% | 80.9% | +3.7 ± 5.2 |
+| Men 25–29 | Highest third | 18.0% | 22.7% | +4.7 ± 6.6 |
+| Men 25–29 | Middle third | 15.2% | 11.8% | −3.4 ± 5.3 |
+| Men 25–29 | Lowest third | 26.4% | 14.4% | −11.9 ± 6.1 |
+| Men 30–34 | Highest third | 52.5% | 47.9% | −4.6 ± 7.7 |
+| Men 30–34 | Middle third | 45.9% | 37.0% | −9.0 ± 7.2 |
+| Men 30–34 | Lowest third | 44.1% | 34.2% | −9.9 ± 7.6 |
+| Men 35–39 | Highest third | 66.4% | 65.9% | −0.5 ± 6.4 |
+| Men 35–39 | Middle third | 65.7% | 67.4% | +1.8 ± 6.3 |
+| Men 35–39 | Lowest third | 51.0% | 49.8% | −1.1 ± 7.2 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Department for Work and Pensions, [Households Below Average Income](https://datacatalogue.ukdataservice.ac.uk/studies/study/5828) (earnings), and Office for National Statistics, [Wealth and Assets Survey](https://datacatalogue.ukdataservice.ac.uk/studies/study/7215) (wealth). The groups, years, birth years, smoothing and intervals are as in the charts above, and so is the size of each earnings group.
+
+The fall after 2019 is not only caused by the move to telephone interviews, because the [Labour Force Survey](coupling-trends.md#under-40-by-5-year-age-united-kingdom) shows it too. Between 2017–19 and 2022–24 the share with a child fell by about as much in both surveys at 25–29, but by 2 to 5 points more in the earnings survey at 30–39, so the falls at those ages may be overstated.
+
+The share is of everyone in the group, with or without a partner. Children who live elsewhere are not counted, so men's shares are lower than the share who are fathers. A child can be a partner's.
+
+Figures resting on fewer than 10 people are withheld to protect respondents, and sometimes a second group's figure so that the first can't be worked out. This removes low values first, so the ones left can look too high. At 20–24 men are left out for this reason, and so are women in the highest and middle thirds of earnings. For women aged 20–24 in the lowest third of earnings, 2017/18, 2022/23 and 2024/25 are missing, so the end of that line may be too high. By wealth, the last round is missing for women aged 20–24 in the highest and lowest thirds.
+
+Groups with a year or round missing from either period are not in the table. Men aged 35–39 in the lowest third or with no earnings are missing from the table because their 2024/25 figures are withheld.
+```
+:::
+
+::::
+
+The share of men aged 25–34 living with a child has fallen since 2010 in every earnings group, including the highest earners. Most of the fall came after 2019, except at 25–29 among men in the lowest third or with no earnings, where most of it came earlier. This suggests that low earnings are not the main reason fewer young men are fathers. By wealth, the falls under 35 are mostly in the lower two thirds, and there is no clear change among the wealthiest third.
+
+Among women aged 25–29 the fall is largest for those in the lowest third or with no earnings. However, women often work less after having a child, so having children is partly the cause of their low earnings. At 20–24 the share living with a child has more than halved among women with no earnings, from 35% to 15%. This group includes students, so part of that fall could come from a change in who is in it. At 35–39 women in the highest third are more likely to live with a child than in 2010, which suggests that high earners are having children later.
+
 ## Japan
 
 ::::{tab-set}

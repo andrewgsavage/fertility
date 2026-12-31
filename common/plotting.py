@@ -53,6 +53,27 @@ def y_limits_switch(fig, *, shared=True, x=1, y=1.12):
                  for label, same in (("Same y limits", True), ("Separate y limits", False))])])
 
 
+def keep_legend(fig):
+    """Plotly drops the legend entry of a trace with no points. Give those that carry one an invisible point."""
+    for t in fig.data:
+        if t.showlegend and len(t.x) == 0:
+            t.update(x=[None], y=[None])
+    return fig
+
+
+def empty_panel(fig, row, col, text="Too few people to show"):
+    """Replace a panel that has no data with a line of text."""
+    panel = fig.get_subplot(row, col)
+    x, y = (axis.plotly_name.replace("axis", "") for axis in (panel.xaxis, panel.yaxis))
+    for kind in ("shapes", "annotations"):  # lines and labels drawn across every panel; titles use paper coordinates
+        fig.layout[kind] = [m for m in fig.layout[kind] if (m.xref or "").split(" ")[0] != x]
+    fig.update_xaxes(visible=False, row=row, col=col)
+    fig.update_yaxes(visible=False, row=row, col=col)
+    fig.add_annotation(text=text, x=0.5, y=0.5, xref=f"{x} domain", yref=f"{y} domain", showarrow=False,
+                       font=dict(size=11, color="#666666"))
+    return fig
+
+
 def write_html(fig, path, *, height="100%", post_script=None, full_page=True, log=True):
     """Write fig as a full HTML page loading plotly.js from the CDN, responsive and 100% wide.
 

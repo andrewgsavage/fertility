@@ -2,7 +2,7 @@
 
 Reads analysis/DWP/intermediate/hbai_coupling.csv, the disclosure-checked table a person makes with
 hbai_coupling_by_earnings.py (research/hbai-run.md). The survey files themselves can't be given to AI tools.
-Writes outputs/coupling_by_earnings_uk.html, earnings_groups_share_uk.html, the same two by birth year (_cohort), couples_child_under_2_by_housing_uk.html,
+Writes outputs/coupling_by_earnings_uk.html, earnings_groups_share_uk.html, children_by_earnings_uk.html, the same three by birth year (_cohort), couples_child_under_2_by_housing_uk.html,
 couples_child_by_housing_uk.html and hbai_change.csv (three-year means, 2009-11 and 2022-24, for the docs' tables).
 """
 
@@ -13,7 +13,7 @@ from plotly.subplots import make_subplots
 
 from common.paths import intermediate_dir, outputs_dir
 from common.plot_colors import NO_INCOME_LINE, age_color, income_colors
-from common.plotting import write_html, y_limits_switch
+from common.plotting import empty_panel, keep_legend, write_html, y_limits_switch
 from common.smooth import mark_change, trend_traces
 
 START = 2000
@@ -22,8 +22,8 @@ PHONE = 2021  # the only year charted that was collected by telephone
 AGES = ["20-24", "25-29", "30-34", "35-39"]
 SEXES = ["Women", "Men"]
 THIRDS = income_colors(["Lowest third", "Middle third", "Highest third"])
-EARNINGS = dict(reversed(THIRDS.items())) | {"No earnings": NO_INCOME_LINE["color"]}
-SHARES = {"Each third of earners": THIRDS["Middle third"], "No earnings": NO_INCOME_LINE["color"]}
+EARNINGS = {"No earnings": NO_INCOME_LINE["color"]} | THIRDS
+SHARES = {"No earnings": NO_INCOME_LINE["color"], "Each third of earners": THIRDS["Middle third"]}
 HOUSING = {"Owned": "#1f77b4", "Private rent": "#d95f02"}  # too few couples in social housing to chart
 PERIODS = {"base": [2009, 2010, 2011], "latest": [2022, 2023, 2024]}
 
@@ -58,7 +58,7 @@ def grid(d, breakdown, measure, groups, title, ages=AGES):
                       legend=dict(orientation="h", x=0, y=1.05, yanchor="bottom", font=dict(size=11)), hovermode="closest")
     mark_change(fig, 2019.5, "By phone<br>2020–22")  # face to face again for most from April 2022
     y_limits_switch(fig, y=1.1)
-    return fig
+    return keep_legend(fig)
 
 
 def by_cohort(d, breakdown, measure, groups, title):
@@ -85,7 +85,7 @@ def by_cohort(d, breakdown, measure, groups, title):
                       margin=dict(t=140, r=20, l=50, b=50), hovermode="closest",
                       legend=dict(orientation="h", x=0, y=1.05, yanchor="bottom", font=dict(size=11)))
     y_limits_switch(fig, y=1.1)
-    return fig
+    return keep_legend(fig)
 
 
 def change(d):
@@ -112,6 +112,14 @@ if __name__ == "__main__":
     write_html(by_cohort(d, "group_share", "share", SHARES, "Share of all people in each earnings group by birth year, United Kingdom"),
                out / "earnings_groups_share_uk_cohort.html")
     couples, older = "couples_by_housing", AGES[1:]  # too few couples under 25 own their home
+    # At 20-24 too many years are withheld for men, and for women in the top two thirds. The low values go first, so
+    # the ones left would look too high.
+    children = d[(d.age != "20-24") | ((d.sex == "Women") & d.group.isin(["Lowest third", "No earnings"]))]
+    title = "Living with a dependent child by own earnings{}, United Kingdom"
+    write_html(empty_panel(grid(children, "earnings", "dependent_child", EARNINGS, title.format("")), 2, 1),
+               out / "children_by_earnings_uk.html")
+    write_html(by_cohort(children, "earnings", "dependent_child", EARNINGS, title.format(" and birth year")),
+               out / "children_by_earnings_uk_cohort.html")
     write_html(grid(d, couples, "child_under_2", HOUSING, "Couples with a child under 2 by housing, United Kingdom", older),
                out / "couples_child_under_2_by_housing_uk.html")
     write_html(grid(d, couples, "dependent_child", HOUSING, "Couples with a dependent child by housing, United Kingdom", older),
