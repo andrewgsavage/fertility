@@ -1,0 +1,19 @@
+id: ons-wealth-and-assets
+type: dataset
+title: Wealth and Assets Survey, 2006-2022
+publisher: Office for National Statistics
+url: https://datacatalogue.ukdataservice.ac.uk/studies/study/7215
+scripts:
+- analysis/UKDS/scripts/was_coupling_by_wealth.py
+- analysis/UKDS/scripts/charts_uk.py
+countries:
+- GBR_NP
+period:
+- 2006
+- 2022
+measurables:
+- share-in-couple
+factors:
+- income
+notes: UK Data Service study 7215, Safeguarded, so AI tools may not read the files. A person runs run_ukds.py and gives the checked
+  table (research/ukds-run.md). Great Britain. Coupling by own wealth.

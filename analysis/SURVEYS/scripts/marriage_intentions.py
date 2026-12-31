@@ -27,7 +27,7 @@ from plotly.subplots import make_subplots
 from common.paths import REPO, outputs_dir
 from common.plot_colors import age_color, sex_color
 from common.plotting import write_html
-from common.smooth import trend_traces
+from common.smooth import mark_change, trend_traces
 
 DATA = REPO / "research" / "data"
 OUT = outputs_dir("SURVEYS")
@@ -171,10 +171,11 @@ def main():
 
     m = pd.read_csv(REPO / "analysis" / "time_use" / "intermediate" / "mtf_yearly_breakdowns.csv")
     m = m[(m.grade == 12) & (m.breakdown == "sex") & (m.measure == "expect_to_marry")]
-    write_html(lines([(n, m.year[m.group == g], m.percent[m.group == g], sex_color(g))
-                      for n, g in [("Girls", "Female"), ("Boys", "Male")]],
-                     "US 12th graders who expect to marry", "% expecting to marry", "Survey year", smoothed=True),
-               OUT / "marry_us_teens.html")
+    fig = lines([(n, m.year[m.group == g], m.percent[m.group == g], sex_color(g))
+                 for n, g in [("Girls", "Female"), ("Boys", "Male")]],
+                "US 12th graders who expect to marry", "% expecting to marry", "Survey year", smoothed=True)
+    mark_change(fig, 2020, "Paper to web<br>2019–21")
+    write_html(fig, OUT / "marry_us_teens.html")
 
     write_html(lines([(f"{lo}–{hi}", KR_YEARS, v, age_color((lo, hi)) if lo < 50 else c)
                       for ((lo, hi), v), c in zip(KR_ATTITUDE.items(), [None] * 3 + ["#9a9a9a", "#5a5a5a"])],

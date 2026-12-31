@@ -1,6 +1,6 @@
 # Plotting conventions (for agents)
 
-Colors for every chart that colors lines by birth cohort, calendar year, age, birth order, sex, education or living arrangement. All of it lives in `common/plot_colors.py` (`from common.plot_colors import ...`) — import from there, never hardcode a colorscale name, year range or hex color for these groupings in a chart script.
+Colors for every chart that colors lines by birth cohort, calendar year, age, income, birth order, sex, education or living arrangement. All of it lives in `common/plot_colors.py` (`from common.plot_colors import ...`) — import from there, never hardcode a colorscale name, year range or hex color for these groupings in a chart script.
 
 ## Colormaps
 
@@ -8,8 +8,8 @@ Colors for every chart that colors lines by birth cohort, calendar year, age, bi
 |---|---|---|
 | Birth cohort | Viridis, reversed — first cohort **yellow**, later cohorts fade to purple | `COHORT_COLORSCALE` (`"Viridis_r"`) |
 | Calendar (period) year | Plasma | `PERIOD_COLORSCALE` |
-
 | Age (single ages or bands) | Thermal, trimmed at both ends | `age_color(label)` |
+| Income, earnings or wealth group | YlGnBu, pale yellow end trimmed — lowest group **light green**, highest dark blue | `income_colors(labels)` |
 
 The colormap tells the reader which basis a chart uses, so don't swap them or use Turbo for any of them. Colormaps for maps, scatter value scales and diverging change scales are out of scope.
 
@@ -21,6 +21,10 @@ A line for a group of cohorts ("1950-54", "1950s") or calendar years ("2016-21",
 
 `age_color(label)` maps an age onto one fixed axis, `AGE_AXIS = (15, 45)`, so 30 or "30-34" is the same color on every page. It accepts `25`, `"25-29"`, `"25–29"`, `"25 to 29"`, `(25, 29)`, `"Under 20"` (read as 15–19) and `"35+"` (read as 35–39); a band takes the color at its midpoint, and anything it can't read as an age ("All ages") gets `ALL_AGES_COLOR`. Ages outside 15–45 clamp to the end colors, so charts of wider adult age ranges (voters 18–65+, school-leaving ages) keep their own categorical colors.
 
+## Income, earnings and wealth
+
+`income_colors(labels)` takes thirds, quarters, fifths or other ranked groups, ordered low to high, and returns `{label: color}`. The lowest group is always the lightest, so check the order of the labels. Draw people with no income or earnings with `NO_INCOME_LINE` (dotted grey), because they aren't a step on the scale. Use lines at least 2 px wide, since the lightest green is faint on white. With thirds, the middle blue is almost the same as men's `sex_color`, so split men and women into panels, not lines, on these charts. Where income is the x axis and the lines are years, the year colors apply.
+
 ## Categories
 
 Fixed colors for groupings that recur across pages:
@@ -29,7 +33,7 @@ Fixed colors for groupings that recur across pages:
 |---|---|---|
 | Birth order | `ORDER_COLORS[n]`, `order_color("Second births")` | 1st blue, 2nd orange, 3rd (or 3rd+) aqua, 4th amber |
 | Sex | `sex_color("Women")` (also female/male, F/M) | women red, men blue, total grey |
-| Education, low to high | `edu_colors(labels)` for 2–4 levels, or `EDU_LOW`, `EDU_LOWER_MID`, `EDU_UPPER_MID`, `EDU_HIGH` | orange, amber, aqua, blue; three levels skip aqua, degree-or-not uses orange and blue |
+| Education, low to high | `edu_colors(labels)`, or `EDU_LOW`, `EDU_LOWER_MID`, `EDU_UPPER_MID`, `EDU_HIGH` | orange, amber, aqua, blue; three levels skip aqua, degree-or-not uses orange and blue, five or more are blended between the four |
 | Living arrangement | `LIVING_COLORS` | partner, parents, alone, other |
 
 Paper reproductions that copy a figure's own greyscale or line colors (so the reader can match them against the original) keep those colors.

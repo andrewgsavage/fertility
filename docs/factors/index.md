@@ -215,7 +215,7 @@ Youth unemployment fell in 23 of 34 falling countries, young men's NEET rates in
 - Economic conditions mostly improved. In most countries where fertility fell, youth unemployment fell and childcare expanded.
 - Mobile internet and women's degrees rose in every country where fertility fell, but more where it fell least.
 - House prices and temporary contracts have a weak correlation with the decline across countries, and policy changes were followed by little or no change in [young fertility](policy-and-the-state.md).
-- Birth rates at 20–29 generally fell at every [education level](../background/education-age-curves.md), and men's coupling fell in every [employment group](../detail/coupling-by-employment.md). It follows that a factor affecting only one group can't explain most of the decline.
+- Birth rates at 20–29 generally fell at every [education level](../background/education-age-curves.md), and men's coupling fell in every [employment group](../detail/coupling-by-employment-and-income.md). It follows that a factor affecting only one group can't explain most of the decline.
 - Since 2011 fewer pregnancies explain most of the fall at 20–24 in almost all countries. Since 2019 a rising abortion share explains over half of it in several Western European countries ([young pregnancies](../detail/young-pregnancies.md)).
 
 ## How factors influence each other

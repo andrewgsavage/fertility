@@ -54,7 +54,7 @@ Temporary employees (fixed-term or agency contracts) as a share of all employees
 
 The correlation across countries is moderate. Over time within countries it is weak. Poland's first births came later as temporary contracts became common, but Spain's temporary share fell sharply while first births kept getting later. The correlation across countries may be a result of other differences, such as long education or late home-leaving in southern Europe.
 
-How the temporary share changed in each country is on [Young people's work and qualifications](../detail/young-peoples-work.md). Coupling rates by employment are on [Coupling rates by employment status](../detail/coupling-by-employment.md).
+How the temporary share changed in each country is on [Young people's work and qualifications](../detail/young-peoples-work.md). Coupling rates by employment are on [Coupling rates by employment and income](../detail/coupling-by-employment-and-income.md).
 
 ## Across countries, 2010–2019
 

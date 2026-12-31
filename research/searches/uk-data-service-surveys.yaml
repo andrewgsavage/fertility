@@ -56,9 +56,51 @@ attempts:
       a year, 3332 (1993-94) to 9563 (2024-25). Understanding Society with BHPS is 6614 (1991-2025). General Household
       Survey 2000-01 to 2006 is 4518, 4646, 4981, 5150, 5346, 5640 and 5804. Time use is 4504 (2000) and 8128 (2014-15).
       Wealth and Assets is 7215 (2006-2022). Variables and age detail not checked.
+  - date: 2026-12-31
+    tried: DWP methodology report for Households Below Average Income 2024/25 and its Stat-Xplore user guide, for definitions
+    url: https://www.gov.uk/government/statistics/households-below-average-income-for-financial-years-ending-1995-to-2025/households-below-average-income-background-information-and-methodology-report-fye-2025
+    outcome: partial
+    why: >-
+      Openly published. Defines the benefit unit, its head and the household reference person, and warns about 2020/21 and
+      the education variable (EDATTAIN). Names few variables. DWP's gov.uk pages don't include the variables guide.
+  - date: 2026-12-31
+    tried: UK Data Service copies of the Households Below Average Income user guide and variables guide
+    url: https://doc.ukdataservice.ac.uk/doc/5828/mrdoc/pdf/5828_hbai_2425_harmonised_dataset_user_guide.pdf
+    outcome: blocked
+    why: The licence counts documentation as part of the data, so agents can't open it. Not opened.
+    retry: The user reads it, or asks team.hbai@dwp.gov.uk for the derivations.
+  - date: 2026-12-31
+    tried: Public code that uses Households Below Average Income (GitHub code search for GS_NEWPP and S_OE_BHC)
+    url: https://github.com/ScotGovAnalysis/poverty-publications
+    outcome: found
+    why: >-
+      Scottish Government R code and UKMOD's 13a_GetHBAIData.do name the variables for age, sex, partner, children, tenure,
+      own earnings and weights. Enough to write analysis/DWP/scripts/hbai_coupling_by_earnings.py, which a person runs
+      (research/hbai-run.md).
+  - date: 2026-12-31
+    tried: Public code naming variables in Understanding Society, Wealth and Assets and the Time Use Surveys (GitHub code search)
+    url: https://github.com/simpaths/SimPaths
+    outcome: found
+    why: >-
+      CPF-Code, SimPaths, relationship-life-course and was-pension-wealth name the variables. For time use 2000, the Centre for Time
+      Use Research's readme_uk2000.doc gives the who-with codes. Enough for analysis/UKDS/scripts, which a person runs
+      (research/ukds-run.md).
+  - date: 2026-12-31
+    tried: Understanding Society's online variable pages
+    url: https://www.understandingsociety.ac.uk/documentation/mainstage/variables/
+    outcome: blocked
+    why: The site refuses automated requests (403).
+    retry: The user opens the pages for tenure_dv and lchmor in a browser, to confirm the codes given in research/ukds-run.md.
+  - date: 2026-12-31
+    tried: Public code or guides naming General Household Survey 2000-2006 variables
+    url: https://github.com/UK-Generations-Study/UK-cancer-trends
+    outcome: lacks-it
+    why: >-
+      The code found uses only the number of rows, or a copy of the Service's dictionary, which wasn't opened. The survey ends before
+      2010, so it wasn't pursued. Published papers use it for fertility intentions, 1991-2007.
 next: >-
-  The surveys above, starting with Households Below Average Income. The Labour Force Survey table is done
-  (analysis/ONS/intermediate/lfs_living_arrangements.csv).
+  Labour Force Survey, Households Below Average Income, Wealth and Assets and the time use surveys are done. Understanding Society is
+  tabulated but not charted: split expecting a child by interview mode first (research/ukds-run.md).
   Published tables that avoid the licence: DWP Stat-Xplore for Households Below Average Income
   (breakdowns not checked); the six Open studies in the English Housing Survey series (not identified).
 notes: >-

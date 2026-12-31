@@ -5,8 +5,7 @@ Coupling by work and income, and pairing by education.
 ```{toctree}
 :maxdepth: 1
 
-../coupling-by-employment
-../coupling-by-income
+../coupling-by-employment-and-income
 ../partner-matching
 ../education-sorting
 ../assortative-mating-and-fertility
