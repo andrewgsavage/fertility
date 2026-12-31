@@ -338,7 +338,7 @@ United States: Monitoring the Future, a yearly survey of US students, 2000–202
 
 Friends from 2018: the answer "Every day" was added above "Almost every day", and the share jumped by 9 to 10 points in every grade that year, so later years are a separate series (dotted).
 
-The 2020 survey stopped in March, with about a quarter of the usual 12th graders. The 2021 survey fell in the pandemic.
+The 2020 survey stopped in March, with about a quarter of the usual 12th graders. The 2021 survey fell in the pandemic. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side). The questionnaire moved from paper to tablet and then web between 2019 and 2021. Lines are fitted across that change, because it has no single break year.
 
 Outside the US, questions and age groups differ, so levels can't be compared between countries. Where a survey reports boys and girls separately, the figure is their simple average. All are samples of pupils in school. Surveys from 2021 and 2022 followed or overlapped pandemic closures.
 
@@ -413,7 +413,7 @@ Dating has also fallen in Hong Kong and British Columbia, and slightly among Jap
 ```{note}
 United States: Monitoring the Future, a yearly survey of US students, 2000–2024, and 2025 in 12th grade. From 2010 in 12th grade and from 2015 in 8th and 10th, percentages were calculated from the survey's [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35) with its weights ([studies used](../detail/in-person-socialising.md#monitoring-the-future-studies)). Earlier values are read from the charts in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170) and a [2020 MAST Center brief](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf). Dating in 12th grade in 2025 is from a chart by [The Nuance Pill](https://nuancepill.substack.com/p/teen-data-and-the-sex-recession).
 
-The 2020 survey stopped in March, with about a quarter of the usual 12th graders. The 2021 survey fell in the pandemic. Part of the fall in dating may be wording, because newer generations may use different terms for it.
+The 2020 survey stopped in March, with about a quarter of the usual 12th graders. The 2021 survey fell in the pandemic. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side). The questionnaire moved from paper to tablet and then web between 2019 and 2021. Lines are fitted across that change, because it has no single break year. Part of the fall in dating may be wording, because newer generations may use different terms for it.
 
 Outside the US, questions and age groups differ, so levels can't be compared between countries. Where a survey reports boys and girls separately, the figure is their simple average. All are samples of pupils in school. Surveys from 2021 and 2022 followed or overlapped pandemic closures.
 

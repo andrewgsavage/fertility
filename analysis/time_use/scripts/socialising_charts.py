@@ -63,9 +63,11 @@ def twenge(by_birth, since=None):
             for part, dash in ((m, "solid"), (f"{m}_later", "dot")):
                 s = d[(d.measure == part) & (d.grade == g)]
                 if len(s):
-                    fig.add_trace(go.Scatter(x=s.x, y=s.percent, name=GRADE_NAMES[g], legendgroup=str(g),
-                                             showlegend=i == 0 and part == m, mode="lines",
-                                             line=dict(color=GRADE_COLORS[g], width=2.2, dash=dash)), i // cols + 1, i % cols + 1)
+                    fig.add_traces(trend_traces(s.x, s.percent, name=GRADE_NAMES[g], color=GRADE_COLORS[g], dash=dash,
+                                                showlegend=i == 0 and part == m, hovertemplate="%{y:.0f}%"),
+                                   rows=i // cols + 1, cols=i % cols + 1)
+    if not by_birth:  # by birth year the change comes at a different place for each grade
+        mark_change(fig, 2020, "Paper to web<br>2019–21")
     style(fig, ("US teenagers seeing friends and going out, by " if since else "US teenagers seeing friends and dating, by ") + ("birth year" if by_birth else "survey year"), 440 if since else 680)
     fig.update_yaxes(range=[0, 90], dtick=10)
     fig.update_yaxes(title_text="% of students", col=1)
@@ -82,7 +84,8 @@ def us_dating(since=2000):
     fig = go.Figure()
     for g in (12, 10, 8):
         s = d[d.grade == g].sort_values("year")
-        fig.add_trace(go.Scatter(x=s.year, y=s.percent, name=GRADE_NAMES[g], mode="lines", line=dict(color=GRADE_COLORS[g], width=2.2)))
+        fig.add_traces(trend_traces(s.year, s.percent, name=GRADE_NAMES[g], color=GRADE_COLORS[g], hovertemplate="%{y:.0f}%"))
+    mark_change(fig, 2020, "Paper to web<br>2019–21")
     style(fig, "US teenagers who ever go on dates", 440)
     fig.update_yaxes(range=[0, 90], dtick=10, title_text="% of students")
     fig.update_xaxes(dtick=5, title_text="Survey year")

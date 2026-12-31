@@ -125,6 +125,8 @@ Friends from 2018: the answer "Every day" was added above "Almost every day". Bo
 
 The 2020 survey stopped in March, with about a quarter of the usual 12th graders. The 2021 survey fell in the pandemic, and many 12th graders were not shown the friends and parties questions.
 
+In the charts with a line per grade, dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side). The questionnaire moved from paper to tablet and then web between 2019 and 2021. Lines are fitted across that change, because it has no single break year. It is marked on the chart by survey year only, because it falls at a different birth year in each grade.
+
 Friends: gets together with friends almost every day. Parties: once a month or more. Going out: twice a week or more. Birth year is survey year minus 14, 16 or 18, which is right to within about a year.
 
 Fit was tested by regressing each activity on grade plus either survey year or birth year, 1991–2024 (friends to 2017), using years and birth years with at least two grades (98 values each, 77 for friends). Typical error by survey year and by birth year: friends 1.4 and 1.4 points, parties 1.8 and 3.0, going out 1.2 and 1.8, dating 2.6 and 3.9. Age, year and birth year can't be fully separated, because any two fix the third.

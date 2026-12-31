@@ -3,7 +3,8 @@
 ONS, Population estimates by marital status and living arrangements, England and Wales
 (Labour Force Survey weighted to mid-year population estimates), tables 5 (males) and
 6 (females). Living in a couple = married or civil partnered + cohabiting, regardless of
-legal marital status. The youngest group is 16-29 up to 2024 and 18-29 in 2025.
+legal marital status. The youngest group is 16-29 up to 2024 and 18-29 in 2025,
+so its line stops in 2024.
 
 Input (download into data/ONS/families/ - not tracked in git):
   maritalstatuslivingarrangements2002to2025englandandwales.xlsx
@@ -13,11 +14,11 @@ Input (download into data/ONS/families/ - not tracked in git):
 import pathlib
 
 import pandas as pd
-import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.plot_colors import age_color, age_on_scale
 from common.plotting import write_html
+from common.smooth import mark_change, trend_traces
 from common.paths import data_dir
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -58,16 +59,16 @@ def plot(d):
         for a in filter(age_on_scale, AGES):
             x = d[(d.sex == sex) & (d.age == a)].sort_values("year")
             label = a.replace(" to ", "-")
-            fig.add_trace(go.Scatter(
-                x=x.year, y=x.couple, mode="lines", name=label, legendgroup=a, showlegend=j == 1,
-                line=dict(color=COLORS[a], width=2),
-                customdata=x.cohab,
-                hovertemplate=f"{sex} {label}, %{{x}}: %{{y:.1f}}% in a couple "
-                              "(%{customdata:.1f}% cohabiting)<extra></extra>"), row=1, col=j)
-            fig.add_trace(go.Scatter(
-                x=x.year, y=x.cohab, mode="lines", name=label + " cohabiting", legendgroup=a,
-                showlegend=False, line=dict(color=COLORS[a], width=1.2, dash="dot"),
-                hovertemplate=f"{sex} {label}, %{{x}}: %{{y:.1f}}% cohabiting<extra></extra>"), row=1, col=j)
+            breaks = (2025,) if a == "16 to 29" else ()  # 18-29 from 2025
+            dots, line = trend_traces(
+                x.year, x.couple, name=label, color=COLORS[a], showlegend=j == 1, width=2, breaks=breaks,
+                hovertemplate=f"{sex} {label}, %{{x}}: %{{y:.1f}}% in a couple (%{{customdata:.1f}}% cohabiting)<extra></extra>")
+            dots.update(customdata=x.cohab)
+            cohab = trend_traces(x.year, x.cohab, name=label + " cohabiting", color=COLORS[a], showlegend=False, width=1.2,
+                                 dash="dot", breaks=breaks,
+                                 hovertemplate=f"{sex} {label}, %{{x}}: %{{y:.1f}}% cohabiting<extra></extra>")
+            fig.add_traces([t.update(legendgroup=a) for t in (dots, line, *cohab)], rows=1, cols=j)
+    mark_change(fig, 2019.5, "By phone<br>2020–23")
     fig.update_yaxes(ticksuffix="%", range=[0, 90])
     fig.update_yaxes(title_text="% living in a couple (solid) / cohabiting (dotted)", row=1, col=1)
     fig.update_layout(template="plotly_white", title="Living in a couple by age, England and Wales",

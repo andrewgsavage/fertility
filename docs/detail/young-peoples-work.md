@@ -41,6 +41,8 @@ More young women than young men now have degrees almost everywhere, while fewer 
 Eurostat [attainment by sex and age](https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table) (edat_lfse_03; 38 countries, 1992–2025) and [NEET rates](https://ec.europa.eu/eurostat/databrowser/view/lfsi_neet_a/default/table) (lfsi_neet_a; 37 countries, 2003–2025, most from 2013 or later).
 
 Tertiary-educated share of 25–34s (women minus men); NEET rate of 15–29s by sex. Women were ahead in tertiary attainment in 29 of 32 countries in 2005 and all 35 in 2024; Finland's gap was already about 16 points in 2000. Men's NEET rate was below women's in 30 of 35 countries in 2024.
+
+Both are from the EU Labour Force Survey. In the degrees chart, dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), cut at the breaks in series Eurostat marks; stretches of fewer than five years are joined instead. NEET rates are joined, because almost all their series have fewer than 20 years.
 ```
 :::
 
@@ -80,7 +82,7 @@ Spain's temporary share fell sharply after 2010, while Poland's rose from very l
 
 :::{tab-item} Notes
 ```{note}
-Eurostat [temporary employees by age](https://ec.europa.eu/eurostat/databrowser/view/lfsa_etpgan/default/table) (38 countries, 1995–2025, many series start later). Temporary employees (fixed-term or agency contracts) as a share of all employees aged 15–29, including students working part-time, which inflates the share.
+Eurostat [temporary employees by age](https://ec.europa.eu/eurostat/databrowser/view/lfsa_etpgan/default/table) (38 countries, 1995–2025, many series start later). Temporary employees (fixed-term or agency contracts) as a share of all employees aged 15–29, including students working part-time, which inflates the share. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), cut at the breaks in series Eurostat marks; stretches of fewer than five years are joined instead.
 ```
 :::
 

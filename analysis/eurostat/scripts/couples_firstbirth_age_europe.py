@@ -2,7 +2,8 @@
 
 Left panel: persons aged 25-49 in couple households (married or cohabiting, with or without
 children) as a share of all persons aged 25-49, EU Labour Force Survey (lfst_hhindws),
-2006-2025. Right panel: mean age of mother at first birth (demo_find, AGEMOTH1).
+2006-2025, smoothed because it is a sample survey and cut at the breaks Eurostat flags. Right panel: mean age
+of mother at first birth (demo_find, AGEMOTH1), from birth registrations, so the yearly values are joined.
 
 Inputs (download into data/eurostat/ - not tracked in git):
   lfst_hhindws_couples.csv        https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/lfst_hhindws/A..Y25-49+Y18-24.A_CPL+A1+TOTAL.THS_PER.POP.?format=SDMX-CSV
@@ -16,6 +17,8 @@ from plotly.subplots import make_subplots
 
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
+from common.smooth import trend_traces
+from analysis.eurostat.scripts._common import flagged_breaks
 
 DATA = data_dir("eurostat")
 OUTPUT = outputs_dir("eurostat") / "couples_firstbirth_age_europe.html"
@@ -35,6 +38,7 @@ SHOWN = ["EU27", "Italy", "Spain", "Germany", "France", "Sweden", "Poland", "Fin
 def load(age="Y25-49"):
     h = pd.read_csv(DATA / "lfst_hhindws_couples.csv")
     h = h[(h.sex == "T") & (h.age == age)]
+    breaks = {NAMES[g]: y for g, y in flagged_breaks(h).items() if g in NAMES}
     h = h.pivot_table(index=["geo", "TIME_PERIOD"], columns="phhcomp", values="OBS_VALUE").reset_index()
     h["couple"] = 100 * h.A_CPL / h.TOTAL
     h["country"] = h.geo.map(NAMES)
@@ -42,10 +46,10 @@ def load(age="Y25-49"):
     b = pd.read_csv(DATA / "demo_find_firstbirth_age.csv")
     b = b.assign(country=b.geo.map(NAMES)).dropna(subset=["country"])
     b = b.rename(columns={"TIME_PERIOD": "year", "OBS_VALUE": "age"})[["country", "year", "age"]]
-    return h[["country", "year", "couple"]], b
+    return h[["country", "year", "couple"]], b, breaks
 
 
-def plot(h, b):
+def plot(h, b, breaks):
     fig = make_subplots(rows=1, cols=2, horizontal_spacing=0.08, subplot_titles=(
         "Aged 25-49 living in a couple household", "Mean age at first birth"))
     colors = pc.qualitative.Dark24
@@ -57,10 +61,15 @@ def plot(h, b):
             x = d[d.country == c].sort_values("year")
             if x.empty:
                 continue
+            hover = c + " %{x}: " + fmt + "<extra></extra>"
+            width = 2.5 if c == "EU27" else 1.5
+            if ycol == "couple":
+                traces = trend_traces(x.year, x.couple, name=c, color=col, width=width, breaks=breaks.get(c, ()), hovertemplate=hover)
+                fig.add_traces([t.update(visible=vis) for t in traces], rows=1, cols=1)
+                continue
             fig.add_trace(go.Scatter(
-                x=x.year, y=x[ycol], mode="lines", name=c, legendgroup=c, showlegend=(j == 0),
-                line=dict(color=col, width=2.5 if c == "EU27" else 1.5), visible=vis,
-                hovertemplate=c + " %{x}: " + fmt + "<extra></extra>",
+                x=x.year, y=x[ycol], mode="lines", name=c, legendgroup=c, showlegend=c not in set(h.country),
+                line=dict(color=col, width=width), visible=vis, hovertemplate=hover,
             ), row=1, col=j + 1)
     fig.update_yaxes(ticksuffix="%", title_text="% of age group", row=1, col=1)
     fig.update_yaxes(title_text="Years", row=1, col=2)

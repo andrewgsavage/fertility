@@ -34,7 +34,7 @@ Fertility falls if fewer people couple, if fewer couples have a first child, or 
 
 :::{tab-item} Notes
 ```{note}
-Couples: ONS [population estimates by marital status and living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements), England & Wales, Table 6 (women), from the Labour Force Survey.
+Couples: ONS [population estimates by marital status and living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements), England & Wales, Table 6 (women), from the Labour Force Survey. For couples, dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side). The dotted line marks when in-person interviews stopped, in the pandemic; they [resumed in October 2023](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/labourforcesurveyplannedimprovementsanditsreintroduction). Later interviews with each household were already mostly by telephone. The other lines come from birth registrations, so their yearly values are joined.
 
 Births: ONS [childbearing for women born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), Table 3, differenced into parity-progression rates by age and regrouped by calendar year. Births before 21 come from the parity mix at age 20 of the cohort turning 20 that year.
 
