@@ -12,7 +12,7 @@ Couples increasingly meet online in almost every country with data, and generall
 
 :::{tab-item} Chart
 ```{raw} html
-<iframe src="../_static/surveys/how_couples_met_by_country.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/surveys/how_couples_met_by_country.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -32,6 +32,10 @@ Couples increasingly meet online in almost every country with data, and generall
 | United States | 2005–09 | 16% | 30% | 34% | 11% | – |
 | United States | 2010–14 | 21% | 32% | 28% | 12% | – |
 | United States | 2015–17 | 34% | 22% | 20% | 11% | – |
+| United Kingdom | 1990–99 | 1% | 35% | 31% | 33% | – |
+| United Kingdom | 2000–09 | 7% | 35% | 28% | 29% | – |
+| United Kingdom | 2010–19 | 21% | 30% | 28% | 21% | – |
+| United Kingdom | 2017–21 | 28% | 28% | 28% | 16% | – |
 | Switzerland | 1995–99 | 1% | 35% | 27% | 17% | – |
 | Switzerland | 2000–04 | 6% | 36% | 22% | 18% | – |
 | Switzerland | 2005–09 | 11% | 33% | 23% | 16% | – |
@@ -42,6 +46,8 @@ Couples increasingly meet online in almost every country with data, and generall
 | Finland | 2000–09 | 17% | 23% | 22% | 25% | – |
 | Finland | 2010–19 | 31% | 22% | 22% | 13% | – |
 | Finland | 2020–24 | 47% | 16% | 20% | 6% | – |
+| Italy | 2000–09 | 0.4% | 32% | 17% | 9% | – |
+| Italy | 2010–16 | 2.5% | 33% | 21% | 8% | – |
 | Japan | 1987–92 | – | 22% | 47% | – | 15% |
 | Japan | 1992–97 | – | 27% | 49% | – | 10% |
 | Japan | 1997–02 | – | 29% | 47% | – | 7% |
@@ -50,6 +56,31 @@ Couples increasingly meet online in almost every country with data, and generall
 | Japan | 2010–15 | – | 31% | 44% | – | 6% |
 | Japan | 2016–21 | 11% | 25% | 43% | – | 9% |
 | Japan | 2020–25 | 20% | 20% | 40% | – | 9% |
+| Singapore | 2012 | 7% | 32% | 51% | – | – |
+| Singapore | 2016 | 13% | 27% | 46% | – | – |
+| Singapore | 2021 | 29% | 18% | 37% | – | – |
+
+**South Korea, people with a spouse or partner in 2024, by age**
+
+| Country | Age | Online | Friends or family | Work or study | Hobby or religious groups, or by chance | Matchmaking agency |
+|---|---|--:|--:|--:|--:|--:|
+| South Korea | All 19–49 | 2.5% | 60.0% | 21.8% | 14.4% | 1.1% |
+| South Korea | 19–24 | 2.9% | 35.9% | 47.8% | 12.9% | 0.5% |
+| South Korea | 25–29 | 2.3% | 51.8% | 31.7% | 13.9% | 0.4% |
+| South Korea | 30–34 | 2.9% | 60.4% | 20.6% | 15.0% | 0.8% |
+| South Korea | 35–39 | 2.2% | 60.1% | 20.0% | 16.1% | 1.5% |
+| South Korea | 40–44 | 2.5% | 65.4% | 17.2% | 13.6% | 1.2% |
+| South Korea | 45–49 | 2.8% | 64.5% | 17.3% | 14.1% | 1.3% |
+
+**Sweden, current or latest partner in 2024, by age**
+
+| Country | Age | Online | Friends or family | Work or study | Bar, restaurant or nightclub | Hobby or club | Neighbours or elsewhere |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Sweden | All 16 and over | 15% | 26% | 24% | 14% | 5% | 16% |
+| Sweden | 16–29 | 24% | 23% | 31% | 10% | 5% | 7% |
+| Sweden | 30–49 | 25% | 26% | 27% | 11% | 4% | 7% |
+| Sweden | 50–64 | 12% | 31% | 20% | 17% | 6% | 14% |
+| Sweden | 65 and over | 5% | 26% | 24% | 15% | 5% | 25% |
 
 **United States, all answers**
 
@@ -68,19 +99,33 @@ Every survey asks people in a couple how they met, so couples that split before 
 
 United States: [How Couples Meet and Stay Together](https://data.stanford.edu/hcmst2017) 2017 wave (Rosenfeld, Thomas and Hausen; weighted, n = 3,341 couples), by year met. Answers overlap. In the first tab couples who met online are counted only as online, because many also name the bar or restaurant where they first met in person; the United States tab counts every answer. Met online: 0.0% of couples formed in the 1980s, 2.2% in the 1990s.
 
+United Kingdom: [Benson 2021](https://marriagefoundation.org.uk/wp-content/uploads/2021/10/MF-Risk-of-online-weddings-v6.pdf) for the Marriage Foundation, a charity that promotes marriage. A Savanta ComRes poll in July 2021 of 2,027 people aged 30 and over who had ever married, weighted, by year of first marriage. 2017–21 is the latest 101 marriages, which has a margin of error of about 9 points for a share of 28%, and 2017–19 is also in 2010–19. Leaving out people under 30 removes many recent marriages. Bar or nightlife is "bar/elsewhere", so it includes every other place. Friends or family includes neighbours.
+
 Switzerland: Families and Generations Survey, by year met. To 2018, different-sex couples from the 2018 survey ([Potârcă 2020](https://doi.org/10.1371/journal.pone.0243733), table S2), with single years pooled by number of couples. 2019–23 is relationships begun in the five years before the [2023 survey](https://dam-api.bfs.admin.ch/hub/api/dam/assets/32646267/master) (chart G3), so the last step also crosses two surveys. Bar or nightlife includes concerts and local festivals. Work or study includes school.
 
 Finland: [Family Barometer 2024](https://vaestoliitto.fi/uploads/sites/1/2025/04/423b473c-tahdotko-netti-korjattu.pdf) (Väestöliitto), figure 8, by decade the relationship began, ages 18–79, n = 3,738, from web panels, weighted. Read from the chart's lines. Its text gives about 4% for bars in the 2020s, against 5.5% in the chart.
 
+Italy: [Arosio 2022](https://doi.org/10.19044/esipreprint.11.2022.p347) (preprint), table 1, from Istat's 2016 Family, Social Subjects and Life Cycle survey (home interviews). First marriages by year of marriage, so couples who live together unmarried are missing. Bar or nightlife is "disco". About a third met in places not shown, mostly in the street, on holiday or in the neighbourhood.
+
 Japan: [17th National Fertility Survey](https://www.ipss.go.jp/ps-doukou/j/db_17/17GaiyoBaseData/JNFS17gaiyoFigure5-3.csv) (IPSS), figure 5-3, first marriages of the five years before each survey, 1992–2025, n = 570 in 2025. Online became an answer in 2021. From 2002 to 2015, 0.4–1.4% met "through media". Friends or family is friends and siblings; introductions by relatives or a boss count as arranged. Matchmaker is marriage agencies, including online ones.
+
+Singapore: [Marriage and Parenthood Survey 2021](https://www.strategygroup.gov.sg/media-centre/press-releases/marriage-and-parenthood-survey-2021/), annex B, chart 10. Never-married residents aged 21–45 who were dating, by survey year (2012, 2016 and 2021), so the timing of changes between surveys isn't known and some couples may not last. The 2016 report describes the same 2012 and 2016 figures as singles who are or had been in a serious relationship. Only the five most common answers are published. The fifth, social activities and places of leisure, rose from 4% to 9%. The 2021 survey ran from February to June, during Covid restrictions.
+
+Sweden (Data tab): [SOM Institute report 2025:44](https://www.gu.se/sites/default/files/2025-09/Dejting%20i%20Sverige%20-%20var%20svenskarna%20finner%20k%C3%A4rleken.pdf), table 2, a random sample of the population in 2024, n = 1,557, of whom 154 were 16–29. Current or latest partner, with no year met. Online is dating apps and sites (17% at 16–29) and elsewhere on the internet (7%).
+
+South Korea (Data tab): [2024 Family and Fertility Survey](https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627) (KIHASA, report 2024-45), table 4-2, 8,538 people aged 19–49 with a spouse or partner, interviewed at home, weighted. It gives no year met. Friends or family is introductions by friends, colleagues or relatives. Online is dating apps and online communities. The 50-country survey below gives 16% online for South Korean couples formed since 2015, but from 51 people on an online panel.
 ```
 :::
 
 ::::
 
-Meeting online has replaced different ways of meeting in each country. In Finland it has mostly replaced bars, where a quarter of couples formed in the 2000s met but only about one in twenty of those formed in the 2020s. In Switzerland bars have also declined most since 2010. In Japan the largest decline is in meeting through friends and family, while in the United States friends and family and work and study have declined about equally.
+Meeting online has replaced different ways of meeting in each country. In Finland it has mostly replaced bars, where a quarter of couples formed in the 2000s met but only about one in twenty of those formed in the 2020s. In Switzerland bars have also declined most since 2010. In the United Kingdom bars and other social venues have declined most, from a third of marriages in the 1990s to a sixth in 2017–21. In Japan and Singapore meeting through friends or family has declined by over a third since the early 2010s, while in the United States friends and family and work and study have declined about equally.
 
-Work and study have declined less outside the United States. In Japan they are still the most common way to meet, at about 40% of marriages. This suggests meeting online mostly replaces places people went to in their free time and introductions by others, and replaces daily contact with colleagues and classmates more slowly.
+Work and study have declined less in most countries than in the United States and Singapore. In the United Kingdom their share of marriages has been stable since the 2000s, and in Japan they are still the most common way to meet, at about 40% of marriages. This suggests meeting online mostly replaces places people went to in their free time and introductions by others, and replaces daily contact with colleagues and classmates more slowly.
+
+In Sweden about a quarter of people under 50 met their current or latest partner online, compared to one in twenty of those aged 65 and over. Friends are about as common an answer at every age.
+
+Italy and South Korea are exceptions, as meeting online was still rare there in the latest data. In Italy only 2.5% of couples who married in 2010–16 had met online, although this may have risen since. In South Korea under 3% of people aged 19–49 with a partner in 2024 had met them online, and this was about the same among those aged 19–24, whose relationships must be recent. Most were introduced by friends, colleagues or relatives. However, births per woman and the share of women aged 25–34 in a couple have both fallen by about two-fifths [in South Korea](../country-data/south-korea.md) since 2010. This shows a large decline can happen without couples moving to meeting online.
 
 ## Meeting online in Europe
 
@@ -97,7 +142,7 @@ Work and study have declined less outside the United States. In Japan they are s
 <iframe src="../_static/surveys/met_online_18_countries_2010.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-This survey shows couples already met online in large numbers before Tinder. However, it only covers people with internet at home who had joined a survey panel, so its shares are probably too high for the whole population.
+This survey shows couples already met online in large numbers before Tinder. However, it only covers people with internet at home who had joined a survey panel, so its shares are probably too high for the whole population. In Italy it gives 16%, whereas a household survey finds that about 1% of couples married in 2000–16 met online.
 :::
 
 :::{tab-item} Data

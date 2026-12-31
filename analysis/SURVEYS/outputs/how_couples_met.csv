@@ -136,6 +136,39 @@ swiss2023,Switzerland,2019,2023,Online,26.9,
 swiss2023,Switzerland,2019,2023,Friends or family,29.8,
 swiss2023,Switzerland,2019,2023,Work or study,18.8,
 swiss2023,Switzerland,2019,2023,Bar or nightlife,8.1,
+marriagefoundation,United Kingdom,1990,1999,Online,1.0,347.0
+marriagefoundation,United Kingdom,1990,1999,Friends or family,35.0,347.0
+marriagefoundation,United Kingdom,1990,1999,Work or study,31.0,347.0
+marriagefoundation,United Kingdom,1990,1999,Bar or nightlife,33.0,347.0
+marriagefoundation,United Kingdom,2000,2009,Online,7.0,436.0
+marriagefoundation,United Kingdom,2000,2009,Friends or family,35.0,436.0
+marriagefoundation,United Kingdom,2000,2009,Work or study,28.0,436.0
+marriagefoundation,United Kingdom,2000,2009,Bar or nightlife,29.0,436.0
+marriagefoundation,United Kingdom,2010,2019,Online,21.0,348.0
+marriagefoundation,United Kingdom,2010,2019,Friends or family,30.0,348.0
+marriagefoundation,United Kingdom,2010,2019,Work or study,28.0,348.0
+marriagefoundation,United Kingdom,2010,2019,Bar or nightlife,21.0,348.0
+marriagefoundation,United Kingdom,2017,2021,Online,28.0,101.0
+marriagefoundation,United Kingdom,2017,2021,Friends or family,28.0,101.0
+marriagefoundation,United Kingdom,2017,2021,Work or study,28.0,101.0
+marriagefoundation,United Kingdom,2017,2021,Bar or nightlife,16.0,101.0
+istat,Italy,2000,2009,Online,0.4,2618.0
+istat,Italy,2000,2009,Friends or family,32.5,2618.0
+istat,Italy,2000,2009,Work or study,17.2,2618.0
+istat,Italy,2000,2009,Bar or nightlife,9.1,2618.0
+istat,Italy,2010,2016,Online,2.5,1288.0
+istat,Italy,2010,2016,Friends or family,32.7,1288.0
+istat,Italy,2010,2016,Work or study,20.7,1288.0
+istat,Italy,2010,2016,Bar or nightlife,8.2,1288.0
+singapore,Singapore,2012,2012,Online,7.0,
+singapore,Singapore,2012,2012,Friends or family,32.0,
+singapore,Singapore,2012,2012,Work or study,51.0,
+singapore,Singapore,2016,2016,Online,13.0,
+singapore,Singapore,2016,2016,Friends or family,27.0,
+singapore,Singapore,2016,2016,Work or study,46.0,
+singapore,Singapore,2021,2021,Online,29.0,
+singapore,Singapore,2021,2021,Friends or family,18.0,
+singapore,Singapore,2021,2021,Work or study,37.0,
 japan,Japan,1987,1992,Friends or family,22.3,1525.0
 japan,Japan,1987,1992,Work or study,46.9,1525.0
 japan,Japan,1987,1992,Arranged or matchmaker,15.2,1525.0

@@ -16,6 +16,15 @@ countries:
 - CAN
 - GBR_NP
 - NOR
+- KOR
+- AUS
+- SWE
+- SGP
+- POL
+- CHN
+- RUS
+- TWN
+- IND
 - EST
 - DNK
 - AUT
@@ -32,6 +41,11 @@ sources:
 - potarca-2020-demography-swiping
 - bfs-efg-relationship-status
 - ipss-jnfs
+- benson-2021-relative-strangers
+- kihasa-2024-family-fertility-survey
+- arosio-2022-internet-meeting-place
+- sg-marriage-parenthood-survey-2021
+- som-2025-dejting-i-sverige
 attempts:
 - date: 2026-11-24
   tried: pairfam (Germany), and Swiss and Dutch how-couples-meet series
@@ -136,9 +150,89 @@ attempts:
   why: Relationship length and online or not for 6,646 people, so shares by start year and region. Too few per country. Online
     panels; Europe comes out far above the Generations and Gender Survey in 2010-14. ScienceDirect PDF links return 403 to
     scripts, but the article page opens in Chrome.
+- date: 2026-12-31
+  tried: Marriage Foundation 2021 (Benson), Savanta ComRes poll, first marriages by decade and way of meeting, UK
+  url: https://marriagefoundation.org.uk/wp-content/uploads/2021/10/MF-Risk-of-online-weddings-v6.pdf
+  outcome: found
+  why: Five ways of meeting, 1960s to 2017-21. Ever-married people aged 30 and over; 101 marriages in the last period.
+- date: 2026-12-31
+  tried: Korea KIHASA 2024 report, table 4-2 (p. 74)
+  url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627
+  outcome: partial
+  why: Way of meeting by age of people with a partner, 2.5% online. No year met. The download stalls near the end; curl -C -
+    fetches the rest. The 2021 report was not tried.
+- date: 2026-12-31
+  tried: INED Erfi 2 fiche 22, all ways of meeting in France
+  url: https://www.ined.fr/sites/default/files/inline-files/-ined-2602-fiche-22.pdf
+  outcome: blocked
+  why: Search extracts say its chart has the other ways of meeting. ined.fr returns 503, archined.ined.fr does not resolve,
+    the Wayback Machine returns 429 to scripts.
+  retry: This address after mid-January 2027.
+- date: 2026-12-31
+  tried: Lampard 2020 again, Warwick repository
+  url: https://wrap.warwick.ac.uk/131685/
+  outcome: blocked
+  why: Connection times out. OpenAlex lists no other open copy.
+  retry: The user downloads the PDF in a browser.
+- date: 2026-12-31
+  tried: Relationships Australia, Relationship Indicators 2011, 2022 and 2024 reports and the 2022 partnered relationships
+    fact sheet
+  url: https://www.relationships.org.au/document/online-dating-and-the-rise-of-open-relationships/
+  outcome: partial
+  why: 2022, 12% met online, 37% of those together under 10 years and 6% over 20 years. Asked only of people who named their
+    partner as their most important person. 2011 has ways of meeting by age of respondent, not by year met. The 2024 report
+    does not have the question.
+- date: 2026-12-31
+  tried: Spain CIS studies 3400 (2023), 3501 (2025) and 3508 (2025), result tables
+  url: https://www.cis.es/documents/d/cis/es3501mar_a
+  outcome: lacks-it
+  why: No question on how people met their current partner; 3508 asks only about dates with someone from an app.
+- date: 2026-12-31
+  tried: Natsal-4 and Understanding Society, Netherlands CBS after 2013, Norway SSB, Germany pairfam and FReDA
+  outcome: nothing-found
+  why: 'Second search each. Wordings: where first met partner online pub work friends trend by year relationship started;
+    hoe hebben paren elkaar ontmoet Onderzoek Gezinsvorming 2023; hvordan møtte du partneren din SSB; wie Paare sich
+    kennenlernen Kennenlernjahr pairfam FReDA. Only polls for dating companies came up for Norway and Germany.'
+- date: 2026-12-31
+  tried: Italy, Arosio 2022 full text, table 1, from Istat's 2016 survey
+  url: https://eujournal.org/index.php/esj/article/view/16113
+  outcome: found
+  why: Fourteen places of meeting for first marriages of 2000-09 and 2010-16. Marriages only, ends in 2016.
+- date: 2026-12-31
+  tried: Singapore Marriage and Parenthood Survey 2021 and 2016, annex B
+  url: https://www.strategygroup.gov.sg/media-centre/press-releases/marriage-and-parenthood-survey-2021/
+  outcome: found
+  why: Top five ways of meeting in 2012, 2016 and 2021, of never-married people who are dating, not of couples formed.
+- date: 2026-12-31
+  tried: Sweden SOM Institute report 2025:44
+  url: https://www.gu.se/sites/default/files/2025-09/Dejting%20i%20Sverige%20-%20var%20svenskarna%20finner%20k%C3%A4rleken.pdf
+  outcome: partial
+  why: All ways of meeting by age in 2024, the first year asked. No year met.
+- date: 2026-12-31
+  tried: Canada, Qian and Hu 2024 full text
+  url: https://discovery.ucl.ac.uk/id/eprint/10210740/
+  outcome: partial
+  why: 139 of 795 couples formed since 1996 met online, unweighted, with immigrants oversampled. No trend.
+- date: 2026-12-31
+  tried: Netherlands CBS 2011 and 2014 news pages and data page, live site
+  outcome: blocked
+  why: The pages now return 404, and the Wayback Machine returns 429 to scripts. Search extracts say under 2% online in
+    1998-2003 and over 13% in 2008-13.
+  retry: The Wayback copies in a browser.
+- date: 2026-12-31
+  tried: Poland CBOS, Russia VCIOM, China CGSS and CFPS, Taiwan Social Change Survey, Denmark, India IHDS, Mexico, Chile,
+    Argentina
+  outcome: nothing-found
+  why: 'One search each, in the local language for Poland, Russia, Denmark and Latin America, so not settled. Russia has a
+    single VCIOM poll (5% online, undated extract; site returns 403). China CFPS has a pooled 33% of 1980-2014 marriages
+    introduced by relatives, second-hand. Mexico and Argentina have only polls by wedding sites. India (Allendorf and
+    Pandian, PMC5362258) covers arranged marriage, not meeting online.'
 next:
-- Lampard 2020 full text, for Britain before 2012 by way of meeting. Online shares are quoted in Kowal et al. 2025.
-- INED's Erfi 2 tables for France, all ways of meeting.
-answer: 'All ways of meeting by period: Switzerland 1995-2023, Finland by decade, Japan by survey 1992-2025. Online dating only,
+- INED's English focus page has ways of meeting for the Netherlands and Denmark as well as France.
+- INED fiche 22 for France, all ways of meeting, once ined.fr is back in mid-January 2027.
+- Lampard 2020 full text, to check the British poll against Natsal-3.
+answer: 'All ways of meeting by period: Switzerland 1995-2023, Finland by decade, Japan by survey 1992-2025, UK by
+  decade of marriage to 2017-21. Italy, marriages of 2000-09 and 2010-16. Singapore, daters in 2012,
+  2016 and 2021. South Korea (2.5% online) and Sweden in 2024 by age only. Online dating only,
   1990-94 to 2020-23: 11 European countries. Six world regions, 2000-09 to 2020-23, from online panels. All are charted on the page with the US. Online rose in every country; it
-  replaced mostly bars in Finland and Switzerland, and friends and family in Japan. All cover couples that formed.'
+  replaced mostly bars in Finland, Switzerland and the UK, and friends and family in Japan. All cover couples that formed.'
