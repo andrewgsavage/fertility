@@ -111,6 +111,45 @@ Japan, mean time from moving in to a first marital birth: 1.55 years in 1975, 1.
 
 ::::
 
+## Childless couples having a first child, United Kingdom
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/ukds/first_births_couples_uk.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Childless people in a couple who have a first child within a year (%)**
+
+| | 1997–2002 | 2003–2007 | 2009–2011 | 2012–2014 | 2015–2017 | 2018–2020 | 2021–2025 |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| Women 25–29 | 13.7 ± 2.5 | 12.8 ± 2.9 | 13.9 ± 2.2 | 10.5 ± 2.2 | 12.8 ± 2.7 | 12.3 ± 2.7 | 9.2 ± 2.4 |
+| Women 30–34 | 15.5 ± 3.1 | 14.8 ± 3.5 | 19.1 ± 2.7 | 19.0 ± 3.1 | 17.8 ± 3.3 | 19.5 ± 3.9 | 14.8 ± 4.1 |
+| Women 35–39 | 7.0 ± 2.5 | 6.6 ± 2.9 | 11.8 ± 2.7 | 10.9 ± 3.1 | 9.6 ± 3.1 | 13.8 ± 4.5 | 10.2 ± 4.3 |
+| Men 25–29 | 11.4 ± 2.4 | 11.4 ± 2.9 | 11.5 ± 2.4 | 11.4 ± 2.7 | 10.6 ± 2.9 | 11.4 ± 3.1 | 8.0 ± 3.3 |
+| Men 30–34 | 15.8 ± 2.9 | 15.2 ± 3.7 | 18.4 ± 2.7 | 16.0 ± 2.9 | 17.4 ± 3.5 | 16.8 ± 4.3 | 12.2 ± 3.3 |
+| Men 35–39 | 9.6 ± 2.9 | 11.4 ± 3.7 | 13.6 ± 2.5 | 12.4 ± 3.1 | 10.7 ± 3.3 | 13.2 ± 4.5 | 12.0 ± 4.3 |
+:::
+
+:::{tab-item} Notes
+```{note}
+[Understanding Society and the harmonised British Household Panel Survey](https://datacatalogue.ukdataservice.ac.uk/studies/study/6614), UK Data Service study 6614. People living with a partner and with no child of their own under 16 at home in one interview, and the share with one at the next, about a year later. Years are those of the first interview.
+
+Up to 2007 the figures (lighter) are from the British Household Panel Survey, a smaller and separate sample. Intervals are 95% and allow for unequal weights and people counted more than once, but not for the clustered sample, so they are too narrow.
+
+The survey loses people over time, and by 2021–2025 its share living with a partner is 10 to 18 points below the Labour Force Survey at most ages from 25 to 39, for an unknown reason. These figures cover only people already in a couple, but would be affected if the couples who left were more or less likely to have a child. How long couples had been together isn't taken into account. Breakdowns by earnings and housing rest on too few births to compare groups over time.
+```
+:::
+
+::::
+
+Childless couples in the UK have become less likely to have a first child in a given year. In 2009–11 about 14% of childless women aged 25–29 living with a partner had a child within a year, against 9% in 2021–25, with most of the fall after 2018–20. The chance also appears to have fallen at 30–34, though for women that fall is within the margin of error.
+
+A separate survey shows the same trend at 25–29. In the Labour Force Survey, the share of women in a couple who live with a child fell from 47% to 34% between 2009–11 and 2024–26. This suggests that first births at these ages have fallen partly because couples wait longer, as well as because fewer people live with a partner.
+
 ## Canada: first partner and first child
 
 Canadian women are about as likely to have moved in with a partner by age 30 as they were in the early 2000s, but much less likely to have had a child. Among women in their early 30s, just over 80% had lived with a partner by 30 in both 2001 and 2017, while the share with a child by then fell from more than half to about 40%. This suggests that the decline in motherhood by 30 came mostly from women who had already lived with a partner.

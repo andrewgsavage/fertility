@@ -405,6 +405,56 @@ The response rate was 58% in 2010–12 and 24% in 2022–24, when part of the sa
 
 ::::
 
+::::{tab-set}
+
+:::{tab-item} Expecting a child
+```{raw} html
+<iframe src="../_static/ukds/expects_child_uk.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Childless people who expect to have a child (%)**
+
+| | 1997–2002 | 2003–2007 | 2009–2011 | 2012–2014 | 2018–2020 | 2021–2025 |
+|---|--:|--:|--:|--:|--:|--:|
+| Women 20–24 | 84 ± 4 | 87 ± 4 | 92 ± 2 | 88 ± 2 | 79 ± 3 | 63 ± 4 |
+| Women 25–29 | 84 ± 4 | 85 ± 4 | 87 ± 2 | 87 ± 3 | 74 ± 5 | 61 ± 5 |
+| Women 30–34 | 64 ± 7 | 67 ± 7 | 78 ± 4 | 75 ± 5 | 60 ± 7 | 57 ± 6 |
+| Women 35–39 | 18 ± 6 | 22 ± 7 | 42 ± 5 | 40 ± 6 | 33 ± 7 | 31 ± 7 |
+| Men 20–24 | 87 ± 3 | 86 ± 3 | 90 ± 2 | 86 ± 2 | 73 ± 4 | 57 ± 5 |
+| Men 25–29 | 82 ± 4 | 82 ± 5 | 87 ± 2 | 78 ± 4 | 65 ± 5 | 52 ± 5 |
+| Men 30–34 | 63 ± 6 | 70 ± 6 | 79 ± 3 | 75 ± 4 | 54 ± 6 | 46 ± 6 |
+| Men 35–39 | 26 ± 6 | 28 ± 6 | 53 ± 4 | 51 ± 6 | 36 ± 7 | 24 ± 6 |
+
+**The same people asked twice (%)**
+
+| | Second time | First answer, to an interviewer | Second answer |
+|---|---|--:|--:|
+| Women 20–29 | Stayed with an interviewer | 88 ± 3 | 83 ± 3 |
+| Women 20–29 | Moved online | 84 ± 3 | 66 ± 4 |
+| Women 30–39 | Stayed with an interviewer | 43 ± 5 | 30 ± 5 |
+| Women 30–39 | Moved online | 49 ± 6 | 30 ± 6 |
+| Men 20–29 | Stayed with an interviewer | 86 ± 3 | 78 ± 3 |
+| Men 20–29 | Moved online | 78 ± 4 | 56 ± 5 |
+| Men 30–39 | Stayed with an interviewer | 53 ± 5 | 40 ± 5 |
+| Men 30–39 | Moved online | 52 ± 6 | 25 ± 5 |
+:::
+
+:::{tab-item} Notes
+```{note}
+[Understanding Society and the harmonised British Household Panel Survey](https://datacatalogue.ukdataservice.ac.uk/studies/study/6614), UK Data Service study 6614. People with no child of their own at home who say they think they will have one, as a share of those who answered yes or no. The question isn't asked every year, and there are no figures for 2015–2017. Up to 2007 (lighter) the figures are from the British Household Panel Survey, a smaller and separate sample. Intervals are 95% but don't allow for the clustered sample, so they are too narrow.
+
+The survey moved online between 2014 and 2020. About two-thirds of those asked answered online in 2018–2020, and over 90% in 2021–2025. The second table follows childless people first asked by an interviewer from 2009 on. Those who stayed with an interviewer may differ from those who moved online, and the time between the two answers may differ too. Both groups are older at the second answer, which lowers the share expecting a child. Among people aged 20–24 asked by an interviewer, the share was 90% of men and 92% of women in 2009–2011, and 82% (±6) and 84% (±6) in 2018–2020.
+```
+:::
+
+::::
+
+Far fewer childless people in the UK expect to have a child than in 2009–11, for both sexes and at all ages under 40. At 25–29 the share fell from 87% to about 61% of women and 52% of men.
+
+However, part of this fall comes from the survey moving online. When the same people in their 20s were asked again, the share expecting a child fell by 12 to 15 points more among those who had moved online. Expectations do appear to have weakened, because the share at 20–24 was also about 8 points lower in 2018–20 than in 2009–11 among those still asked by an interviewer. However, the fall is smaller than the chart shows.
+
 ### Japan
 
 The share of never-married Japanese women aged 18–34 who expect to marry but want no children stayed between 3% and 7% from 1982 to 2015, then roughly doubled by 2021, to 13%. Men's rose more steadily over the same period. Their average desired number also fell after 2010. It fell further among all never-married young adults, who now want about 1.5 children, because the growing group who never intend to marry want almost none.

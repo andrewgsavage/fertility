@@ -1,4 +1,4 @@
-"""Coupling and children by age, own earnings and housing in the UK, from Households Below Average Income (study
+"""Coupling and children by age, own earnings, degree and housing in the UK, from Households Below Average Income (study
 5828). For a person to run: the UK Data Service licence bars AI tools, so an agent must not open the files or run
 this on them. research/hbai-run.md has the steps. Written from DWP's published methodology report and public code
 that uses the dataset, without the data or the Service's guides.
@@ -19,7 +19,7 @@ import numpy as np
 import pandas as pd
 
 from common.paths import intermediate_dir
-from common.restricted import check_folder, suppress, write_checked
+from common.restricted import check_folder, codes_labelled, suppress, write_checked
 
 BANDS = [(20, 24), (25, 29), (30, 34), (35, 39), (40, 44), (45, 49)]  # some at 16-19 count as children
 FIRST_YEAR = 1994  # YEAR 1 is the financial year 1994/95
@@ -45,7 +45,17 @@ OPTIONAL = {  # the table leaves out what needs a variable the file lacks
     "job_sp": ["ESGJOBSP"],
     "self_hd": ["ESGRSEHD"],
     "self_sp": ["ESGRSESP"],
+    # On each adult's own row, unlike the rest. DWP corrected EDATTAIN from 2022 (the year ending 2022, so 2021/22), and says
+    # earlier years have errors.
+    "person": ["PERSON"],
+    "person_hd": ["PERSONHD"],
+    "attainment": ["EDATTAIN"],
 }
+EDUCATION = ["person", "person_hd", "attainment"]
+DEGREE_KNOWN = 0.8  # least share of people whose education must be recorded for a year to be used
+# No public guide gives the codes, so the degree one is found by the words in its label.
+DEGREE, NOT_DEGREE = r"degree", r"below|no degree|not degree|non-degree|less than|other than|without|under degree"
+EDUCATION_FROM = 25  # younger people may still be studying
 EARNINGS = ["job_hd", "job_sp", "self_hd", "self_sp"]
 TENURE = {1: "Social rent", 2: "Social rent", 3: "Private rent", 4: "Private rent", 5: "Owned", 6: "Owned"}
 OTHER_HOME = "Someone else's home"  # not in the householder's family: with parents, or a housemate
@@ -98,6 +108,17 @@ def families(df):
     return f
 
 
+def degrees(df, codes):
+    """Whether the head of each family and the head's partner have a degree, by family. Blank where it isn't known.
+
+    Only adults have a level, and a family has at most two, so whoever else has one is the partner."""
+    known = df[(df.attainment > 0) & (df.person_hd > 0)]
+    known = known.assign(degree=known.attainment.isin(codes).astype(float)).sort_values("person", kind="stable")
+    head = known.person == known.person_hd
+    keys = ["year", "household", "family"]
+    return pd.DataFrame({"degree_hd": known[head].groupby(keys).degree.first(), "degree_sp": known[~head].groupby(keys).degree.first()})
+
+
 def adults(f):
     """One row per adult aged 20-49, from one row per family: its head, and the head's partner if there is one."""
     couple = f.sex_sp.isin([1, 2])
@@ -113,6 +134,8 @@ def adults(f):
         if all(k in rows for k in EARNINGS):
             # Blank where someone has no income of that kind. A loss from self-employment is negative.
             d["earnings"] = rows[f"job_{who}"].fillna(0).clip(lower=0) + rows[f"self_{who}"].fillna(0)
+        if "degree_hd" in rows:
+            d["degree"] = rows[f"degree_{who}"].where(d.age >= EDUCATION_FROM)
         if "tenure" in rows:
             known = rows.tenure.isin(TENURE)
             d["housing"] = rows.tenure.map(TENURE).where(rows.family == 1, OTHER_HOME).where(known)
@@ -121,7 +144,7 @@ def adults(f):
     return d[d.age.between(BANDS[0][0], BANDS[-1][1]) & d.sex.notna() & (d.weight > 0)].reset_index(drop=True)
 
 
-def load(path):
+def load(path, degree_codes=()):
     """(adults aged 20-49 from every year in the file, the weight used each year, notes on empty variables)."""
     used = choose(path)
     parts = []
@@ -132,14 +155,25 @@ def load(path):
     df = pd.concat(parts, ignore_index=True)
     names = {k: o[0] for k, o in {**REQUIRED, **OPTIONAL}.items()} | {w: w for w in WEIGHTS}
     f = families(df)
+    education = set(EDUCATION) <= set(used)
+    codes = list(degree_codes) or codes_labelled(path, used["attainment"], DEGREE, NOT_DEGREE) if education else []
+    if codes:
+        years = df.assign(year=df.year.astype(int) + FIRST_YEAR - 1)
+        f = f.join(degrees(years, codes), on=["year", "household", "family"])
     notes = {}
     for year, y in f.groupby("year"):
-        empty = [names[k] for k in used if k in y and k != "year" and not (y[k] > 0).any()]
+        empty = [names[k] for k in used if k in y and k not in ("year", *EDUCATION) and not (y[k] > 0).any()]
         notes[year] = [f"{', '.join(empty)} empty"] if empty else []
         if "spouse" in y and (y.spouse > 0).any():
             differ = ((y.spouse > 0) != y.sex_sp.isin([1, 2])).mean()
             if differ > 0.005:
                 notes[year].append("PERSONSP and SEXSP disagree on who has a partner")
+        if education and not codes:
+            notes[year].append("NO DEGREE LABEL in EDATTAIN")
+        elif education and y.degree_hd.isna().all():
+            notes[year].append("EDATTAIN or PERSONHD empty")
+        elif education and y.degree_hd.eq(1).sum() == 0:
+            notes[year].append("NOBODY HAS A DEGREE")
         if len(set(y.age_hd[y.age_hd.between(20, 49)])) < 30:
             notes[year].append("AGEHD isn't in single years")
     d = adults(f)
@@ -187,6 +221,12 @@ def tabulate(year, d):
     if has_earnings:
         d["any_earnings"] = d.earnings > 0
         d["third"] = thirds(d)
+    old = d.age >= EDUCATION_FROM
+    # Pensioners have no level, but nobody here is that old.
+    has_degree = "degree" in d and d.degree[old].notna().mean() > DEGREE_KNOWN
+    if has_degree:
+        d["any_degree"] = d.degree
+        d["education"] = d.degree.map({1: "Degree", 0: "No degree"})
     rows = []
     for (sex, age), a in d.groupby(["sex", "band"]):
         keys = dict(year=year, sex=sex, age=age)
@@ -194,9 +234,16 @@ def tabulate(year, d):
         if has_earnings:
             for g, e in a.groupby("third"):
                 rows += rows_for(e, family, {**keys, "breakdown": "earnings", "group": g})
+        if has_degree and a.education.notna().any():
+            known = a.dropna(subset=["education"])
+            rows += rows_for(known, ["any_degree"], {**keys, "breakdown": "all", "group": "All"})
+            for g, e in known.groupby("education"):
+                rows += rows_for(e, family, {**keys, "breakdown": "education", "group": g})
         if has_housing:
             known = a.dropna(subset=["housing"])
             rows += rows_for(known, HOUSING, {**keys, "breakdown": "all", "group": "All"})
+            for g, e in known.groupby("housing"):
+                rows += rows_for(e, family, {**keys, "breakdown": "housing", "group": g})
             couples = known[known.partner]
             for g, e in couples.groupby("housing"):
                 rows += rows_for(e, [m for m in family if m != "partner"],
@@ -233,7 +280,7 @@ def compare(table, lfs):
             print(f"    by {by}: " + ", ".join(f"{k} {v:+.1f}" for k, v in g.groupby(by).gap.mean().items()))
 
 
-def run(folder):
+def run(folder, degree_codes=()):
     """Make the table from every person-level file under the folder and write it."""
     paths = sorted(p for p in folder.rglob("*") if p.suffix.lower() == ".dta" and "checked" not in p.parts)
     if not paths:
@@ -243,7 +290,7 @@ def run(folder):
     # Prices don't change the ranking, so the first file is used for each year, linked ones before others.
     for path in sorted(paths, key=lambda p: (not is_linked(p), p.name)):
         try:
-            d, weights, empty, used = load(path)
+            d, weights, empty, used = load(path, degree_codes)
         except Problem as e:
             skipped[str(e)] = skipped.get(str(e), 0) + 1
             continue
@@ -259,6 +306,9 @@ def run(folder):
                 continue
             tables[year], source[year] = tabulate(year, y), is_linked(path)
             notes[year].insert(0, f"weight {weights[year]}")
+            if "degree" in y and "education" not in set(tables[year].breakdown):
+                known = 100 * y.degree[y.age >= EDUCATION_FROM].notna().mean()
+                notes[year].append(f"DEGREE LEFT OUT: education recorded for {known:.0f}% of people")
             if "earnings" in y and "earnings" not in set(tables[year].breakdown):
                 most = np.average(y.earnings > 0, weights=y.weight) > EARNING_SHARE[1]
                 notes[year].append(f"EARNINGS LEFT OUT: {'nearly everyone has' if most else 'fewer than half have'} some")
@@ -280,22 +330,30 @@ def run(folder):
         without = [y for y in sorted(tables) if column not in set(tables[y].measure)]
         if without:
             print(f"NOTE no {name} for {', '.join(map(str, without))}")
+    without = [y for y in sorted(tables) if "education" not in set(tables[y].breakdown)]
+    if without:
+        print(f"NOTE no degree for {', '.join(map(str, without))}")
     without = [y for y in sorted(tables) if "earnings" not in set(tables[y].breakdown)]
     if without:
         print(f"NOTE no earnings for {', '.join(map(str, without))}")
     print(f"{len(table)} figures, {int(table.suppressed.sum())} blanked because they rest on too few people")
     lfs = intermediate_dir("ONS") / "lfs_living_arrangements.csv"
     if lfs.exists():
-        compare(table, pd.read_csv(lfs))
+        lfs = pd.read_csv(lfs)
+        degree = lfs[(lfs.breakdown == "level_share") & (lfs.measure == "share_degree")]
+        compare(table, pd.concat([lfs, degree.assign(breakdown="all", group="All", measure="any_degree")]))
     out = write_checked(table, folder, "hbai_coupling.csv")
     print(f"\nWrote {out}")
     return table
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Coupling and children by age, own earnings and housing from HBAI.")
+    ap = argparse.ArgumentParser(description="Coupling and children by age, own earnings, degree and housing from HBAI.")
     ap.add_argument("folder", type=Path, help="folder outside the repo with the unzipped Stata downloads")
-    run(check_folder(ap.parse_args().folder))
+    ap.add_argument("--degree-codes", type=int, nargs="+", default=[], metavar="CODE",
+                    help="EDATTAIN codes for a degree or above, from the variables guide, if the script can't find the label")
+    args = ap.parse_args()
+    run(check_folder(args.folder), args.degree_codes)
 
 
 if __name__ == "__main__":

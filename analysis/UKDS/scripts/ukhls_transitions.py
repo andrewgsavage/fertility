@@ -11,6 +11,8 @@ import pandas as pd
 
 import restricted_tables as rt
 
+from common.restricted import codes_labelled
+
 STUDY, OUTPUT = "6614", "ukhls_transitions.csv"
 FILE = re.compile(r"^(b[a-r]|[a-z])_(indresp|hhresp)(_protect)?\.dta$", re.I)
 # Years of the first of the two interviews. The two surveys don't join: 2008 has no next interview a year on.
@@ -19,18 +21,32 @@ WEIGHTS = ["inding2_xw", "indinui_xw", "indinub_xw", "indinus_xw", "indin01_xw",
 PERSON = {
     "person": ["pidp"], "home": ["hidp"], "age": ["age_dv", "age", "dvage"], "sex": ["sex_dv", "sex"],
     "status_now": ["mastat_dv"], "status_old": ["mastat"], "children": ["nchild_dv", "nchild"],
-    "earnings": ["fimnlabgrs_dv"], "more": ["lchmor"], **{w: [w] for w in WEIGHTS},
+    "earnings": ["fimnlabgrs_dv"], "more": ["lchmor"], "mode": ["indmode"], **{w: [w] for w in WEIGHTS},
 }
 PARTNER_NOW, PARTNER_OLD = [2, 3, 10], [1, 2, 7]  # married, civil partner, living as a couple, in each survey's codes
 TENURE = {1: "Owned", 2: "Owned", 3: "Social rent", 4: "Social rent", 5: "Private rent", 6: "Private rent", 7: "Private rent"}
 EXPECTS = {1: 1.0, 2: 1.0, 3: 0.0}  # yes; they or their partner are pregnant; no
+UNSURE = [-1, -2]  # don't know, refused: the survey's usual codes, not among those the question itself uses
+# How the interview was done, by the words in the variable's own labels. The web came in at wave 7 (2015). In 2020-21 some
+# telephone interviews are marked face to face by mistake, so the two are also shown together, as with an interviewer.
+MODES = {"Online": r"web|online|cawi", "With an interviewer": r"face|capi|f2f|tel|cati|phone"}
+WEB_FROM = 2015
 # Few renting couples have a first child in a year, so renters are also shown together.
 SPLITS = ["earnings_third", "housing", "own_or_rent"]
 # The breakdowns use ten-year bands, because few people in a five-year one have any given change.
 WIDE = {"20-24": "20-29", "25-29": "20-29", "30-34": "30-39", "35-39": "30-39"}
 
 
-def wave(path, homes, prefix, bhps):
+def interview_mode(path, d, prefix, year):
+    """How each person was interviewed, or None if it can't be told."""
+    if "mode" not in d:
+        return "With an interviewer" if year < WEB_FROM else None
+    name = rt.variables(path).get(prefix + "indmode") or rt.variables(path)["indmode"]
+    codes = {c: mode for mode, words in MODES.items() for c in codes_labelled(path, name, words)}
+    return d["mode"].map(codes) if codes else None
+
+
+def wave(path, homes, prefix, bhps, year):
     """One row per person interviewed in a wave, and notes on what it lacks."""
     d = rt.read(path, PERSON, ["person", "age", "sex", "children"], prefix)
     notes = []
@@ -48,10 +64,16 @@ def wave(path, homes, prefix, bhps):
         out["earnings"] = d.earnings.where(d.earnings > -1e6).clip(lower=0)  # losses from self-employment count as none
     else:
         notes.append("no earnings")
-    out["wants_child"] = float("nan")
+    out["wants_child"] = out["unsure_child"] = float("nan")
+    out["mode"] = None
     if "more" in d:
-        out["wants_child"] = d.more.map(EXPECTS).where(out.childless.eq(True))
+        childless = out.childless.eq(True)
+        out["wants_child"] = d.more.map(EXPECTS).where(childless)
+        out["unsure_child"] = d.more.isin(UNSURE).astype(float).where(childless & d.more.isin([*EXPECTS, *UNSURE]))
+        out["mode"] = interview_mode(path, d, prefix, year)
         notes.append("asks about having children")
+        if out["mode"].isna().mean() > 0.05:
+            notes.append("CHECK: INTERVIEW MODE UNKNOWN for many people")
     out["housing"] = None
     if homes is not None and "home" in d:
         h = rt.read(homes, {"home": ["hidp"], "tenure": ["tenure_dv"]}, ["home"], prefix)
@@ -90,6 +112,23 @@ def prepare(d):
     return d
 
 
+def switchers(asked):
+    """Answers of the same childless people the last time they were asked by an interviewer and the first time online,
+    against people asked by an interviewer both times. Ages are those at the first of the two."""
+    d = asked[asked.wants_child.notna()].sort_values(["person", "year"])
+    after = d.groupby("person")[["year", "mode", "wants_child"]].shift(-1)
+    pair = d[(d["mode"] == "With an interviewer") & after["mode"].notna()].copy()
+    after = after.loc[pair.index]
+    pair["wants_child_next"] = after.wants_child
+    pair["asked_next"] = after["mode"].map({"Online": "Moved online", "With an interviewer": "Stayed with an interviewer"})
+    pair["band"] = pair.band.map(WIDE)
+    pair = pair[pair.year >= 2009]  # both kinds of pair from the same survey
+    if pair.empty:
+        return []
+    pair["period"] = f"{int(pair.year.min())}-{int(asked.year.max())}"
+    return rt.rows(pair, ["wants_child", "wants_child_next"], "asked_next")
+
+
 def run(root):
     files = {}
     for p in rt.stata_files(root / STUDY):
@@ -103,14 +142,20 @@ def run(root):
         bhps = len(w) == 2
         year = 1991 + ord(w[1]) - ord("a") if bhps else 2009 + ord(w) - ord("a")
         try:
-            waves[year], notes = wave(path, files.get((w, "hhresp")), w + "_", bhps)
+            waves[year], notes = wave(path, files.get((w, "hhresp")), w + "_", bhps, year)
             print(f"  {year}: {'; '.join(notes)}")
         except rt.Problem as e:
             print(f"  {year}: SKIPPED, {e}")
     if not waves:
         raise rt.Problem("no interview files with the expected names")
     here = prepare(pd.concat([w.assign(year=y) for y, w in waves.items()], ignore_index=True))
-    table = rt.rows(here, ["partner", "wants_child"], "all")
+    table = rt.rows(here, ["partner", "wants_child", "unsure_child"], "all")
+    # Whether the fall in expecting a child is within each kind of interview, or comes from the move online.
+    table += rt.rows(here, ["wants_child", "unsure_child"], "mode")
+    # Among everyone asked, how many answered online, and for the same people asked before and after moving online.
+    asked = here[here.unsure_child.notna() & here["mode"].notna()].assign(online=lambda d: d["mode"].eq("Online").astype(float))
+    table += rt.rows(asked, ["online"], "all")
+    table += switchers(asked)
     # Asked of people without children at home; split by whether they have a partner.
     here["couple"] = here.partner.map({1: "Partner", 0: "No partner"})
     table += rt.rows(here, ["wants_child"], "couple")

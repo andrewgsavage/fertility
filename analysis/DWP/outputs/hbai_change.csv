@@ -1,4 +1,14 @@
 breakdown,measure,sex,age,group,base,latest,change,ci
+all,any_degree,Men,25-29,All,30.1,44.3,14.2,2.9
+all,any_degree,Men,30-34,All,34.8,48.6,13.7,2.6
+all,any_degree,Men,35-39,All,31.4,46.4,15.0,2.4
+all,any_degree,Men,40-44,All,25.4,44.4,19.0,2.4
+all,any_degree,Men,45-49,All,23.2,40.6,17.5,2.4
+all,any_degree,Women,25-29,All,37.1,51.5,14.5,2.8
+all,any_degree,Women,30-34,All,41.2,53.7,12.5,2.4
+all,any_degree,Women,35-39,All,33.1,51.1,18.0,2.3
+all,any_degree,Women,40-44,All,24.3,50.6,26.3,2.2
+all,any_degree,Women,45-49,All,22.9,45.8,22.9,2.3
 all,any_earnings,Men,20-24,All,58.7,61.1,2.3,3.1
 all,any_earnings,Men,25-29,All,80.6,83.2,2.7,2.3
 all,any_earnings,Men,30-34,All,84.2,87.5,3.3,1.8
@@ -227,6 +237,62 @@ earnings,partner,Women,45-49,Highest third,73.6,80.9,7.3,3.9
 earnings,partner,Women,45-49,Lowest third,79.9,72.0,-7.9,4.1
 earnings,partner,Women,45-49,Middle third,74.8,74.1,-0.7,4.3
 earnings,partner,Women,45-49,No earnings,64.4,64.7,0.3,5.0
+education,child_under_2,Men,25-29,Degree,7.9,3.6,-4.4,2.2
+education,child_under_2,Men,25-29,No degree,14.6,9.6,-5.0,2.4
+education,child_under_2,Men,30-34,Degree,21.6,14.8,-6.8,3.1
+education,child_under_2,Men,30-34,No degree,18.9,16.3,-2.6,2.6
+education,child_under_2,Men,35-39,Degree,23.2,19.2,-4.1,3.2
+education,child_under_2,Men,35-39,No degree,14.4,12.7,-1.7,2.2
+education,child_under_2,Men,40-44,Degree,11.2,8.5,-2.7,2.4
+education,child_under_2,Men,40-44,No degree,6.2,7.1,0.9,1.7
+education,child_under_2,Women,25-29,Degree,13.0,9.2,-3.8,2.7
+education,child_under_2,Women,25-29,No degree,23.9,18.2,-5.7,3.0
+education,child_under_2,Women,30-34,Degree,25.3,22.0,-3.3,3.0
+education,child_under_2,Women,30-34,No degree,20.7,18.6,-2.1,2.7
+education,child_under_2,Women,35-39,Degree,22.0,18.9,-3.1,2.8
+education,child_under_2,Women,35-39,No degree,11.1,12.0,0.9,2.2
+education,child_under_2,Women,40-44,Degree,7.1,5.6,-1.4,1.9
+education,child_under_2,Women,40-44,No degree,2.8,3.1,0.3,1.1
+education,dependent_child,Men,25-29,Degree,11.6,4.7,-6.9,2.6
+education,dependent_child,Men,25-29,No degree,25.5,20.4,-5.1,3.2
+education,dependent_child,Men,30-34,Degree,36.6,26.7,-9.8,3.7
+education,dependent_child,Men,30-34,No degree,45.1,40.0,-5.0,3.5
+education,dependent_child,Men,35-39,Degree,59.8,55.4,-4.3,3.9
+education,dependent_child,Men,35-39,No degree,57.0,57.5,0.5,3.3
+education,dependent_child,Men,40-44,Degree,66.3,69.4,3.1,3.8
+education,dependent_child,Men,40-44,No degree,57.4,59.3,1.9,3.4
+education,dependent_child,Men,45-49,Degree,62.2,65.9,3.6,4.2
+education,dependent_child,Men,45-49,No degree,46.0,50.2,4.2,3.2
+education,dependent_child,Women,25-29,Degree,19.2,16.1,-3.0,3.3
+education,dependent_child,Women,25-29,No degree,55.0,45.4,-9.7,3.8
+education,dependent_child,Women,30-34,Degree,47.2,45.5,-1.8,3.5
+education,dependent_child,Women,30-34,No degree,70.8,68.6,-2.2,3.2
+education,dependent_child,Women,35-39,Degree,68.9,69.8,0.8,3.2
+education,dependent_child,Women,35-39,No degree,76.4,77.6,1.2,2.8
+education,dependent_child,Women,40-44,Degree,72.6,77.2,4.6,3.3
+education,dependent_child,Women,40-44,No degree,70.2,73.1,2.9,2.8
+education,dependent_child,Women,45-49,Degree,61.6,66.4,4.8,3.9
+education,dependent_child,Women,45-49,No degree,45.3,53.6,8.2,3.3
+education,partner,Men,25-29,Degree,55.7,47.5,-8.1,4.8
+education,partner,Men,25-29,No degree,53.1,45.4,-7.7,3.9
+education,partner,Men,30-34,Degree,77.2,74.8,-2.3,3.4
+education,partner,Men,30-34,No degree,68.7,62.3,-6.3,3.3
+education,partner,Men,35-39,Degree,83.1,84.2,1.1,2.9
+education,partner,Men,35-39,No degree,73.8,72.7,-1.1,2.9
+education,partner,Men,40-44,Degree,84.5,86.2,1.6,2.8
+education,partner,Men,40-44,No degree,75.0,73.6,-1.4,3.0
+education,partner,Men,45-49,Degree,83.9,82.2,-1.7,3.3
+education,partner,Men,45-49,No degree,76.4,73.4,-2.9,2.8
+education,partner,Women,25-29,Degree,69.3,65.5,-3.8,4.1
+education,partner,Women,25-29,No degree,61.7,55.8,-5.9,3.8
+education,partner,Women,30-34,Degree,81.9,81.2,-0.7,2.8
+education,partner,Women,30-34,No degree,71.6,67.4,-4.2,3.2
+education,partner,Women,35-39,Degree,85.4,84.3,-1.1,2.5
+education,partner,Women,35-39,No degree,71.5,67.8,-3.7,3.1
+education,partner,Women,40-44,Degree,80.6,82.4,1.8,3.0
+education,partner,Women,40-44,No degree,71.8,67.4,-4.4,3.0
+education,partner,Women,45-49,Degree,77.1,79.9,2.8,3.3
+education,partner,Women,45-49,No degree,72.2,67.6,-4.6,2.9
 group_share,share,Men,20-24,Each third of earners,19.6,20.4,0.8,1.0
 group_share,share,Men,20-24,No earnings,41.3,38.9,-2.3,3.1
 group_share,share,Men,25-29,Each third of earners,26.9,27.7,0.9,0.8
@@ -251,3 +317,96 @@ group_share,share,Women,40-44,Each third of earners,24.5,26.0,1.5,0.7
 group_share,share,Women,40-44,No earnings,26.5,22.1,-4.4,2.0
 group_share,share,Women,45-49,Each third of earners,25.6,25.9,0.3,0.7
 group_share,share,Women,45-49,No earnings,23.3,22.3,-1.0,2.1
+home_share,share,Men,20-24,Owned,4.4,3.8,-0.6,1.2
+home_share,share,Men,20-24,Private rent,20.3,14.4,-5.9,2.3
+home_share,share,Men,20-24,Social rent,5.2,2.5,-2.7,1.2
+home_share,share,Men,20-24,Someone else's home,70.1,79.2,9.1,2.7
+home_share,share,Men,25-29,Owned,27.7,23.9,-3.8,2.6
+home_share,share,Men,25-29,Private rent,30.4,28.7,-1.6,2.7
+home_share,share,Men,25-29,Social rent,9.1,6.0,-3.2,1.5
+home_share,share,Men,25-29,Someone else's home,32.8,41.4,8.6,3.0
+home_share,share,Men,30-34,Owned,46.7,45.9,-0.8,2.6
+home_share,share,Men,30-34,Private rent,28.6,28.8,0.2,2.4
+home_share,share,Men,30-34,Social rent,10.5,8.7,-1.8,1.5
+home_share,share,Men,30-34,Someone else's home,14.2,16.6,2.4,1.9
+home_share,share,Men,35-39,Owned,61.3,54.9,-6.4,2.4
+home_share,share,Men,35-39,Private rent,19.6,25.1,5.5,2.1
+home_share,share,Men,35-39,Social rent,11.0,10.7,-0.3,1.5
+home_share,share,Men,35-39,Someone else's home,8.1,9.3,1.2,1.4
+home_share,share,Men,40-44,Owned,67.3,62.3,-4.9,2.4
+home_share,share,Men,40-44,Private rent,13.6,20.7,7.1,2.0
+home_share,share,Men,40-44,Social rent,13.0,11.1,-1.9,1.7
+home_share,share,Men,40-44,Someone else's home,6.1,5.9,-0.2,1.2
+home_share,share,Men,45-49,Owned,72.2,64.4,-7.8,2.4
+home_share,share,Men,45-49,Private rent,11.0,17.0,6.0,1.8
+home_share,share,Men,45-49,Social rent,12.4,12.4,0.0,1.7
+home_share,share,Men,45-49,Someone else's home,4.4,6.2,1.8,1.2
+home_share,share,Women,20-24,Owned,8.7,6.4,-2.3,1.6
+home_share,share,Women,20-24,Private rent,27.6,18.7,-8.9,2.5
+home_share,share,Women,20-24,Social rent,11.3,5.9,-5.4,1.6
+home_share,share,Women,20-24,Someone else's home,52.4,69.0,16.6,2.9
+home_share,share,Women,25-29,Owned,33.6,32.4,-1.2,2.6
+home_share,share,Women,25-29,Private rent,34.0,33.3,-0.7,2.7
+home_share,share,Women,25-29,Social rent,14.3,11.1,-3.2,1.8
+home_share,share,Women,25-29,Someone else's home,18.1,23.2,5.1,2.3
+home_share,share,Women,30-34,Owned,54.2,48.0,-6.2,2.4
+home_share,share,Women,30-34,Private rent,25.8,29.4,3.6,2.2
+home_share,share,Women,30-34,Social rent,13.3,14.6,1.3,1.7
+home_share,share,Women,30-34,Someone else's home,6.7,8.1,1.3,1.3
+home_share,share,Women,35-39,Owned,65.1,54.7,-10.4,2.3
+home_share,share,Women,35-39,Private rent,16.0,25.0,9.0,1.9
+home_share,share,Women,35-39,Social rent,14.8,16.0,1.2,1.7
+home_share,share,Women,35-39,Someone else's home,4.1,4.4,0.2,0.9
+home_share,share,Women,40-44,Owned,68.8,60.2,-8.6,2.2
+home_share,share,Women,40-44,Private rent,11.9,21.2,9.3,1.8
+home_share,share,Women,40-44,Social rent,16.9,15.9,-1.0,1.7
+home_share,share,Women,40-44,Someone else's home,2.4,2.8,0.3,0.8
+home_share,share,Women,45-49,Owned,74.5,66.1,-8.4,2.2
+home_share,share,Women,45-49,Private rent,9.4,15.9,6.5,1.7
+home_share,share,Women,45-49,Social rent,13.8,15.4,1.6,1.7
+home_share,share,Women,45-49,Someone else's home,2.5,2.7,0.2,0.8
+housing,child_under_2,Men,25-29,Owned,19.0,14.5,-4.5,3.9
+housing,child_under_2,Men,25-29,Private rent,14.2,6.3,-7.9,3.4
+housing,child_under_2,Men,30-34,Owned,26.4,20.3,-6.1,3.0
+housing,child_under_2,Men,30-34,Private rent,16.4,15.9,-0.5,3.7
+housing,child_under_2,Men,35-39,Owned,19.9,18.8,-1.1,2.5
+housing,child_under_2,Men,35-39,Private rent,16.3,15.7,-0.6,4.0
+housing,child_under_2,Men,40-44,Owned,8.1,8.4,0.3,1.7
+housing,child_under_2,Men,45-49,Owned,2.3,2.3,0.0,0.9
+housing,child_under_2,Women,25-29,Owned,25.3,15.1,-10.2,3.6
+housing,child_under_2,Women,25-29,Private rent,18.0,13.7,-4.4,3.7
+housing,child_under_2,Women,30-34,Owned,27.0,25.2,-1.7,2.8
+housing,child_under_2,Women,30-34,Private rent,18.3,17.7,-0.6,3.8
+housing,child_under_2,Women,35-39,Owned,16.9,17.8,0.9,2.2
+housing,child_under_2,Women,40-44,Owned,4.1,5.1,1.1,1.2
+housing,dependent_child,Men,25-29,Owned,29.7,21.7,-7.9,4.6
+housing,dependent_child,Men,30-34,Owned,51.9,40.3,-11.7,3.6
+housing,dependent_child,Men,30-34,Private rent,36.6,33.6,-3.0,4.8
+housing,dependent_child,Men,35-39,Owned,66.3,63.4,-2.9,3.0
+housing,dependent_child,Men,35-39,Private rent,51.3,55.8,4.6,5.4
+housing,dependent_child,Men,40-44,Owned,67.7,71.4,3.7,2.8
+housing,dependent_child,Men,45-49,Owned,56.0,62.0,6.0,3.0
+housing,dependent_child,Women,20-24,Private rent,31.6,17.9,-13.6,5.3
+housing,dependent_child,Women,20-24,Someone else's home,3.9,2.6,-1.3,1.4
+housing,dependent_child,Women,25-29,Owned,42.4,26.8,-15.6,4.3
+housing,dependent_child,Women,25-29,Private rent,40.8,33.2,-7.5,5.0
+housing,dependent_child,Women,30-34,Owned,62.5,55.5,-7.0,3.2
+housing,dependent_child,Women,30-34,Private rent,56.0,54.4,-1.6,5.0
+housing,dependent_child,Women,35-39,Owned,75.7,75.2,-0.5,2.5
+housing,dependent_child,Women,40-44,Owned,74.2,78.0,3.8,2.4
+housing,dependent_child,Women,45-49,Owned,52.3,63.2,10.9,2.8
+housing,partner,Men,30-34,Owned,87.2,86.4,-0.8,2.4
+housing,partner,Men,30-34,Private rent,75.8,75.6,-0.2,4.4
+housing,partner,Men,35-39,Owned,88.2,88.9,0.7,2.0
+housing,partner,Men,35-39,Private rent,74.1,82.9,8.8,4.3
+housing,partner,Men,40-44,Owned,88.6,88.5,-0.0,2.0
+housing,partner,Men,45-49,Owned,86.9,86.3,-0.6,2.1
+housing,partner,Women,20-24,Private rent,64.0,58.8,-5.2,6.4
+housing,partner,Women,20-24,Someone else's home,4.4,4.8,0.4,1.7
+housing,partner,Women,25-29,Owned,89.7,89.4,-0.3,2.9
+housing,partner,Women,25-29,Private rent,72.7,72.6,-0.2,4.7
+housing,partner,Women,30-34,Owned,89.1,91.3,2.2,1.8
+housing,partner,Women,30-34,Private rent,71.9,74.6,2.7,4.4
+housing,partner,Women,35-39,Owned,87.7,89.1,1.4,1.8
+housing,partner,Women,40-44,Owned,84.7,87.3,2.6,1.9
+housing,partner,Women,45-49,Owned,82.3,84.1,1.8,2.1

@@ -359,6 +359,88 @@ The share with a partner at 20–39 matches the [Labour Force Survey](coupling-t
 
 Coupling under 35 has fallen among people with little wealth, but not among the wealthiest third. By 30–34 the gap between them has grown by over 10 points for both sexes. This suggests that people without savings find it harder to set up home together, though some of the gap may be because couples can save more easily than single people.
 
+### By housing
+
+::::{tab-set}
+
+:::{tab-item} Coupling in each kind of home
+```{raw} html
+<iframe src="../_static/dwp/coupling_by_home_uk.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share in each kind of home
+```{raw} html
+<iframe src="../_static/dwp/homes_share_uk.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Owning property, by partner
+```{raw} html
+<iframe src="../_static/ukds/property_by_partner_gb.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Three-year means, 2009–11 and 2022–24, and change in points**
+
+| | Home | Share of people | Change | Living with a partner | Change |
+|---|---|--:|--:|--:|--:|
+| Women 25–29 | Someone else's home | 18.1% → 23.2% | +5.1 ± 2.3 | – | – |
+| Women 25–29 | Social rent | 14.3% → 11.1% | −3.2 ± 1.8 | – | – |
+| Women 25–29 | Private rent | 34.0% → 33.3% | −0.7 ± 2.7 | 72.7% → 72.6% | −0.2 ± 4.7 |
+| Women 25–29 | Owned | 33.6% → 32.4% | −1.2 ± 2.6 | 89.7% → 89.4% | −0.3 ± 2.9 |
+| Women 30–34 | Someone else's home | 6.7% → 8.1% | +1.3 ± 1.3 | – | – |
+| Women 30–34 | Social rent | 13.3% → 14.6% | +1.3 ± 1.7 | – | – |
+| Women 30–34 | Private rent | 25.8% → 29.4% | +3.6 ± 2.2 | 71.9% → 74.6% | +2.7 ± 4.4 |
+| Women 30–34 | Owned | 54.2% → 48.0% | −6.2 ± 2.4 | 89.1% → 91.3% | +2.2 ± 1.8 |
+| Men 25–29 | Someone else's home | 32.8% → 41.4% | +8.6 ± 3.0 | – | – |
+| Men 25–29 | Social rent | 9.1% → 6.0% | −3.2 ± 1.5 | – | – |
+| Men 25–29 | Private rent | 30.4% → 28.7% | −1.6 ± 2.7 | – | – |
+| Men 25–29 | Owned | 27.7% → 23.9% | −3.8 ± 2.6 | – | – |
+| Men 30–34 | Someone else's home | 14.2% → 16.6% | +2.4 ± 1.9 | – | – |
+| Men 30–34 | Social rent | 10.5% → 8.7% | −1.8 ± 1.5 | – | – |
+| Men 30–34 | Private rent | 28.6% → 28.8% | +0.2 ± 2.4 | 75.8% → 75.6% | −0.2 ± 4.4 |
+| Men 30–34 | Owned | 46.7% → 45.9% | −0.8 ± 2.6 | 87.2% → 86.4% | −0.8 ± 2.4 |
+
+**Owning property, average of two survey rounds, Great Britain**
+
+| | | 2010–14 | 2018–22 | Change, points |
+|---|---|--:|--:|--:|
+| Women 25–29 | No partner | 10.9% | 9.8% | −1.1 ± 3.7 |
+| Women 25–29 | Partner | 40.1% | 43.7% | +3.6 ± 6.2 |
+| Women 30–34 | No partner | 23.4% | 17.6% | −5.8 ± 5.5 |
+| Women 30–34 | Partner | 60.6% | 60.0% | −0.5 ± 4.8 |
+| Women 35–39 | No partner | 28.1% | 28.4% | +0.3 ± 6.4 |
+| Women 35–39 | Partner | 71.8% | 60.6% | −11.1 ± 4.1 |
+| Men 25–29 | No partner | 7.7% | 6.9% | −0.8 ± 2.7 |
+| Men 25–29 | Partner | 41.0% | 46.6% | +5.6 ± 7.2 |
+| Men 30–34 | No partner | 23.0% | 14.9% | −8.1 ± 5.6 |
+| Men 30–34 | Partner | 59.2% | 61.5% | +2.3 ± 5.4 |
+| Men 35–39 | No partner | 32.4% | 28.5% | −3.9 ± 7.4 |
+| Men 35–39 | Partner | 71.5% | 64.4% | −7.1 ± 4.4 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Kind of home: Department for Work and Pensions, [Households Below Average Income](https://datacatalogue.ukdataservice.ac.uk/studies/study/5828), UK Data Service study number 5828. Years are financial years, named by the first. 2020/21 is left out, and 2021/22 was collected by telephone. Someone else's home means not being in the householder's family: mostly living with parents, but also lodging or sharing. Owned includes homes with a mortgage. Groups with too few people in any of the three years are left out of the table. For men aged 25–29, applying the average coupling rate in each kind of home to the change in shares gives a fall of about 6 points, out of 7.5. Some years are missing from those rates. Between 2009–11 and 2022–24 coupling fell by 7.5 points in this survey and 3.2 in the Labour Force Survey for men aged 25–29, and by 3.7 and 2.4 for women. The cause of the difference isn't known. Lines are smoothed (local linear fit over 4 years either side), and dots are the actual values. Years with too few people are missing from the chart, and lines break at the longest gaps.
+
+Property: Office for National Statistics, [Wealth and Assets Survey](https://datacatalogue.ukdataservice.ac.uk/studies/study/7215), UK Data Service study number 7215. Owning means a person's own share of property is worth more than any mortgage on it, and includes second homes. The share with a partner is in the section by wealth.
+
+Intervals are 95% and allow for unequal weights but not for the clustered samples, so they are too narrow.
+```
+:::
+
+::::
+
+Among people who own or rent privately, about as many live with a partner as in 2010. The fall in coupling at 25–29 has come with fewer people having a home of their own. The share of men this age living in someone else's home, mostly with parents, rose from a third to about 41%. In this survey, the change in where men live accounts for most of the fall in their coupling.
+
+However, the survey probably overstates the size of these changes. Coupling among men aged 25–29 fell by 7.5 points here but only about 3 in the [Labour Force Survey](coupling-trends.md#under-40-by-5-year-age-united-kingdom), where the share living with their parents also rose, from 24% to 30%.
+
+This doesn't show which came first. People who can't afford to move out may find it harder to couple, but moving in with a partner is also one of the main reasons for leaving home.
+
+Few young people own a home without a partner. At 25–34 fewer than one in five people without a partner own property, against around half or more of those with one, and the gap has not narrowed since 2010.
+
 ### Living with a child
 
 ::::{tab-set}

@@ -23,6 +23,186 @@ period,sex,age,breakdown,group,measure,unit,value,se,n,suppressed
 2014-2016,Women,35-39,all,All,dependent_child,percent,79.3,1.5,1040,False
 2014-2016,Women,40-44,all,All,partner,percent,73.9,1.4,1380,False
 2014-2016,Women,40-44,all,All,dependent_child,percent,70.4,1.6,1190,False
+2014-2016,Men,16-19,all,All,owns_property,percent,1.0,0.3,1030,False
+2014-2016,Men,16-19,all,All,any_debt,percent,7.9,1.1,1030,False
+2014-2016,Men,16-19,all,All,debts_exceed_savings,percent,7.0,1.0,1030,False
+2014-2016,Men,20-24,all,All,owns_property,percent,2.2,0.5,1000,False
+2014-2016,Men,20-24,all,All,any_debt,percent,30.3,1.8,1000,False
+2014-2016,Men,20-24,all,All,debts_exceed_savings,percent,24.9,1.7,1000,False
+2014-2016,Men,25-29,all,All,owns_property,percent,20.2,1.6,810,False
+2014-2016,Men,25-29,all,All,any_debt,percent,41.4,2.1,810,False
+2014-2016,Men,25-29,all,All,debts_exceed_savings,percent,26.8,1.8,810,False
+2014-2016,Men,30-34,all,All,owns_property,percent,43.1,2.0,940,False
+2014-2016,Men,30-34,all,All,any_debt,percent,47.8,2.0,940,False
+2014-2016,Men,30-34,all,All,debts_exceed_savings,percent,32.4,1.8,940,False
+2014-2016,Men,35-39,all,All,owns_property,percent,61.2,1.9,980,False
+2014-2016,Men,35-39,all,All,any_debt,percent,52.5,1.9,980,False
+2014-2016,Men,35-39,all,All,debts_exceed_savings,percent,33.9,1.8,980,False
+2014-2016,Men,40-44,all,All,owns_property,percent,64.8,1.6,1240,False
+2014-2016,Men,40-44,all,All,any_debt,percent,47.1,1.7,1240,False
+2014-2016,Men,40-44,all,All,debts_exceed_savings,percent,29.2,1.5,1240,False
+2014-2016,Women,16-19,all,All,owns_property,percent,,,930,True
+2014-2016,Women,16-19,all,All,any_debt,percent,7.3,1.1,930,False
+2014-2016,Women,16-19,all,All,debts_exceed_savings,percent,6.3,1.1,930,False
+2014-2016,Women,20-24,all,All,owns_property,percent,4.4,0.8,950,False
+2014-2016,Women,20-24,all,All,any_debt,percent,36.9,1.8,950,False
+2014-2016,Women,20-24,all,All,debts_exceed_savings,percent,30.1,1.7,950,False
+2014-2016,Women,25-29,all,All,owns_property,percent,23.1,1.7,840,False
+2014-2016,Women,25-29,all,All,any_debt,percent,51.5,2.1,840,False
+2014-2016,Women,25-29,all,All,debts_exceed_savings,percent,38.7,2.0,840,False
+2014-2016,Women,30-34,all,All,owns_property,percent,45.3,1.8,1090,False
+2014-2016,Women,30-34,all,All,any_debt,percent,54.8,1.8,1090,False
+2014-2016,Women,30-34,all,All,debts_exceed_savings,percent,37.6,1.8,1090,False
+2014-2016,Women,35-39,all,All,owns_property,percent,58.9,1.7,1180,False
+2014-2016,Women,35-39,all,All,any_debt,percent,51.2,1.7,1180,False
+2014-2016,Women,35-39,all,All,debts_exceed_savings,percent,34.1,1.6,1180,False
+2014-2016,Women,40-44,all,All,owns_property,percent,64.2,1.6,1380,False
+2014-2016,Women,40-44,all,All,any_debt,percent,48.2,1.6,1380,False
+2014-2016,Women,40-44,all,All,debts_exceed_savings,percent,30.5,1.5,1380,False
+2014-2016,Men,16-19,all,All,debts,median pounds,0.0,0.0,1030,False
+2014-2016,Men,16-19,all,All,net_financial,median pounds,100.0,30.0,1030,False
+2014-2016,Men,20-24,all,All,debts,median pounds,0.0,0.0,1000,False
+2014-2016,Men,20-24,all,All,net_financial,median pounds,200.0,30.0,1000,False
+2014-2016,Men,25-29,all,All,debts,median pounds,0.0,0.0,810,False
+2014-2016,Men,25-29,all,All,net_financial,median pounds,200.0,60.0,810,False
+2014-2016,Men,30-34,all,All,debts,median pounds,0.0,20.0,940,False
+2014-2016,Men,30-34,all,All,net_financial,median pounds,500.0,130.0,940,False
+2014-2016,Men,35-39,all,All,debts,median pounds,200.0,130.0,980,False
+2014-2016,Men,35-39,all,All,net_financial,median pounds,700.0,140.0,980,False
+2014-2016,Men,40-44,all,All,debts,median pounds,0.0,10.0,1240,False
+2014-2016,Men,40-44,all,All,net_financial,median pounds,1000.0,180.0,1240,False
+2014-2016,Women,16-19,all,All,debts,median pounds,0.0,0.0,930,False
+2014-2016,Women,16-19,all,All,net_financial,median pounds,100.0,30.0,930,False
+2014-2016,Women,20-24,all,All,debts,median pounds,0.0,0.0,950,False
+2014-2016,Women,20-24,all,All,net_financial,median pounds,100.0,30.0,950,False
+2014-2016,Women,25-29,all,All,debts,median pounds,100.0,50.0,840,False
+2014-2016,Women,25-29,all,All,net_financial,median pounds,100.0,40.0,840,False
+2014-2016,Women,30-34,all,All,debts,median pounds,200.0,60.0,1090,False
+2014-2016,Women,30-34,all,All,net_financial,median pounds,200.0,50.0,1090,False
+2014-2016,Women,35-39,all,All,debts,median pounds,0.0,40.0,1180,False
+2014-2016,Women,35-39,all,All,net_financial,median pounds,500.0,90.0,1180,False
+2014-2016,Women,40-44,all,All,debts,median pounds,0.0,10.0,1380,False
+2014-2016,Women,40-44,all,All,net_financial,median pounds,600.0,110.0,1380,False
+2014-2016,Men,16-19,union,No partner,owns_property,percent,,,1020,True
+2014-2016,Men,16-19,union,No partner,any_debt,percent,,,1020,True
+2014-2016,Men,16-19,union,No partner,debts_exceed_savings,percent,,,1020,True
+2014-2016,Men,16-19,union,Partner,owns_property,percent,,,10,True
+2014-2016,Men,16-19,union,Partner,any_debt,percent,,,10,True
+2014-2016,Men,16-19,union,Partner,debts_exceed_savings,percent,,,10,True
+2014-2016,Men,20-24,union,No partner,owns_property,percent,,,900,True
+2014-2016,Men,20-24,union,No partner,any_debt,percent,,,900,True
+2014-2016,Men,20-24,union,No partner,debts_exceed_savings,percent,,,900,True
+2014-2016,Men,20-24,union,Partner,owns_property,percent,,,100,True
+2014-2016,Men,20-24,union,Partner,any_debt,percent,,,100,True
+2014-2016,Men,20-24,union,Partner,debts_exceed_savings,percent,,,100,True
+2014-2016,Men,25-29,union,No partner,owns_property,percent,8.1,1.4,490,False
+2014-2016,Men,25-29,union,No partner,any_debt,percent,35.9,2.6,490,False
+2014-2016,Men,25-29,union,No partner,debts_exceed_savings,percent,22.1,2.2,490,False
+2014-2016,Men,25-29,union,Partner,owns_property,percent,42.8,3.2,320,False
+2014-2016,Men,25-29,union,Partner,any_debt,percent,51.6,3.3,320,False
+2014-2016,Men,25-29,union,Partner,debts_exceed_savings,percent,35.7,3.1,320,False
+2014-2016,Men,30-34,union,No partner,owns_property,percent,20.7,2.8,300,False
+2014-2016,Men,30-34,union,No partner,any_debt,percent,39.1,3.4,300,False
+2014-2016,Men,30-34,union,No partner,debts_exceed_savings,percent,24.3,3.0,300,False
+2014-2016,Men,30-34,union,Partner,owns_property,percent,54.3,2.4,640,False
+2014-2016,Men,30-34,union,Partner,any_debt,percent,52.2,2.4,640,False
+2014-2016,Men,30-34,union,Partner,debts_exceed_savings,percent,36.5,2.3,640,False
+2014-2016,Men,35-39,union,No partner,owns_property,percent,25.2,3.6,190,False
+2014-2016,Men,35-39,union,No partner,any_debt,percent,36.2,4.1,190,False
+2014-2016,Men,35-39,union,No partner,debts_exceed_savings,percent,24.3,3.6,190,False
+2014-2016,Men,35-39,union,Partner,owns_property,percent,70.0,2.0,780,False
+2014-2016,Men,35-39,union,Partner,any_debt,percent,56.4,2.1,780,False
+2014-2016,Men,35-39,union,Partner,debts_exceed_savings,percent,36.3,2.0,780,False
+2014-2016,Men,40-44,union,No partner,owns_property,percent,28.8,3.3,240,False
+2014-2016,Men,40-44,union,No partner,any_debt,percent,41.7,3.7,240,False
+2014-2016,Men,40-44,union,No partner,debts_exceed_savings,percent,27.3,3.4,240,False
+2014-2016,Men,40-44,union,Partner,owns_property,percent,74.1,1.7,1000,False
+2014-2016,Men,40-44,union,Partner,any_debt,percent,48.5,1.9,1000,False
+2014-2016,Men,40-44,union,Partner,debts_exceed_savings,percent,29.7,1.7,1000,False
+2014-2016,Women,16-19,union,No partner,owns_property,percent,,,920,True
+2014-2016,Women,16-19,union,No partner,any_debt,percent,,,920,True
+2014-2016,Women,16-19,union,No partner,debts_exceed_savings,percent,,,920,True
+2014-2016,Women,16-19,union,Partner,owns_property,percent,,,10,True
+2014-2016,Women,16-19,union,Partner,any_debt,percent,,,10,True
+2014-2016,Women,16-19,union,Partner,debts_exceed_savings,percent,,,10,True
+2014-2016,Women,20-24,union,No partner,owns_property,percent,2.7,0.8,800,False
+2014-2016,Women,20-24,union,No partner,any_debt,percent,33.4,1.9,800,False
+2014-2016,Women,20-24,union,No partner,debts_exceed_savings,percent,27.1,1.8,800,False
+2014-2016,Women,20-24,union,Partner,owns_property,percent,14.2,3.2,150,False
+2014-2016,Women,20-24,union,Partner,any_debt,percent,57.7,4.7,150,False
+2014-2016,Women,20-24,union,Partner,debts_exceed_savings,percent,48.2,4.7,150,False
+2014-2016,Women,25-29,union,No partner,owns_property,percent,7.3,1.4,400,False
+2014-2016,Women,25-29,union,No partner,any_debt,percent,48.1,3.0,400,False
+2014-2016,Women,25-29,union,No partner,debts_exceed_savings,percent,34.2,2.8,400,False
+2014-2016,Women,25-29,union,Partner,owns_property,percent,38.1,2.8,440,False
+2014-2016,Women,25-29,union,Partner,any_debt,percent,54.7,2.8,440,False
+2014-2016,Women,25-29,union,Partner,debts_exceed_savings,percent,43.0,2.7,440,False
+2014-2016,Women,30-34,union,No partner,owns_property,percent,21.2,2.7,300,False
+2014-2016,Women,30-34,union,No partner,any_debt,percent,56.0,3.5,300,False
+2014-2016,Women,30-34,union,No partner,debts_exceed_savings,percent,39.2,3.3,300,False
+2014-2016,Women,30-34,union,Partner,owns_property,percent,53.8,2.1,790,False
+2014-2016,Women,30-34,union,Partner,any_debt,percent,54.4,2.1,790,False
+2014-2016,Women,30-34,union,Partner,debts_exceed_savings,percent,37.0,2.1,790,False
+2014-2016,Women,35-39,union,No partner,owns_property,percent,23.3,2.9,270,False
+2014-2016,Women,35-39,union,No partner,any_debt,percent,60.6,3.6,270,False
+2014-2016,Women,35-39,union,No partner,debts_exceed_savings,percent,45.1,3.6,270,False
+2014-2016,Women,35-39,union,Partner,owns_property,percent,68.6,1.9,920,False
+2014-2016,Women,35-39,union,Partner,any_debt,percent,48.7,2.0,920,False
+2014-2016,Women,35-39,union,Partner,debts_exceed_savings,percent,31.0,1.8,920,False
+2014-2016,Women,40-44,union,No partner,owns_property,percent,39.2,3.0,350,False
+2014-2016,Women,40-44,union,No partner,any_debt,percent,55.7,3.1,350,False
+2014-2016,Women,40-44,union,No partner,debts_exceed_savings,percent,41.0,3.1,350,False
+2014-2016,Women,40-44,union,Partner,owns_property,percent,73.0,1.7,1030,False
+2014-2016,Women,40-44,union,Partner,any_debt,percent,45.5,1.8,1030,False
+2014-2016,Women,40-44,union,Partner,debts_exceed_savings,percent,26.7,1.7,1030,False
+2014-2016,Men,16-19,union,No partner,debts,median pounds,,,1020,True
+2014-2016,Men,16-19,union,No partner,net_financial,median pounds,,,1020,True
+2014-2016,Men,16-19,union,Partner,debts,median pounds,,,10,True
+2014-2016,Men,16-19,union,Partner,net_financial,median pounds,,,10,True
+2014-2016,Men,20-24,union,No partner,debts,median pounds,,,900,True
+2014-2016,Men,20-24,union,No partner,net_financial,median pounds,,,900,True
+2014-2016,Men,20-24,union,Partner,debts,median pounds,,,100,True
+2014-2016,Men,20-24,union,Partner,net_financial,median pounds,,,100,True
+2014-2016,Men,25-29,union,No partner,debts,median pounds,0.0,0.0,490,False
+2014-2016,Men,25-29,union,No partner,net_financial,median pounds,200.0,90.0,490,False
+2014-2016,Men,25-29,union,Partner,debts,median pounds,100.0,90.0,320,False
+2014-2016,Men,25-29,union,Partner,net_financial,median pounds,200.0,130.0,320,False
+2014-2016,Men,30-34,union,No partner,debts,median pounds,0.0,0.0,300,False
+2014-2016,Men,30-34,union,No partner,net_financial,median pounds,500.0,180.0,300,False
+2014-2016,Men,30-34,union,Partner,debts,median pounds,100.0,80.0,640,False
+2014-2016,Men,30-34,union,Partner,net_financial,median pounds,400.0,180.0,640,False
+2014-2016,Men,35-39,union,No partner,debts,median pounds,0.0,0.0,190,False
+2014-2016,Men,35-39,union,No partner,net_financial,median pounds,600.0,470.0,190,False
+2014-2016,Men,35-39,union,Partner,debts,median pounds,600.0,220.0,780,False
+2014-2016,Men,35-39,union,Partner,net_financial,median pounds,800.0,190.0,780,False
+2014-2016,Men,40-44,union,No partner,debts,median pounds,0.0,0.0,240,False
+2014-2016,Men,40-44,union,No partner,net_financial,median pounds,300.0,240.0,240,False
+2014-2016,Men,40-44,union,Partner,debts,median pounds,0.0,30.0,1000,False
+2014-2016,Men,40-44,union,Partner,net_financial,median pounds,1200.0,270.0,1000,False
+2014-2016,Women,16-19,union,No partner,debts,median pounds,,,920,True
+2014-2016,Women,16-19,union,No partner,net_financial,median pounds,,,920,True
+2014-2016,Women,16-19,union,Partner,debts,median pounds,,,10,True
+2014-2016,Women,16-19,union,Partner,net_financial,median pounds,,,10,True
+2014-2016,Women,20-24,union,No partner,debts,median pounds,0.0,0.0,800,False
+2014-2016,Women,20-24,union,No partner,net_financial,median pounds,100.0,30.0,800,False
+2014-2016,Women,20-24,union,Partner,debts,median pounds,200.0,180.0,150,False
+2014-2016,Women,20-24,union,Partner,net_financial,median pounds,0.0,60.0,150,False
+2014-2016,Women,25-29,union,No partner,debts,median pounds,0.0,40.0,400,False
+2014-2016,Women,25-29,union,No partner,net_financial,median pounds,100.0,40.0,400,False
+2014-2016,Women,25-29,union,Partner,debts,median pounds,200.0,130.0,440,False
+2014-2016,Women,25-29,union,Partner,net_financial,median pounds,0.0,40.0,440,False
+2014-2016,Women,30-34,union,No partner,debts,median pounds,200.0,120.0,300,False
+2014-2016,Women,30-34,union,No partner,net_financial,median pounds,100.0,50.0,300,False
+2014-2016,Women,30-34,union,Partner,debts,median pounds,200.0,70.0,790,False
+2014-2016,Women,30-34,union,Partner,net_financial,median pounds,300.0,100.0,790,False
+2014-2016,Women,35-39,union,No partner,debts,median pounds,300.0,150.0,270,False
+2014-2016,Women,35-39,union,No partner,net_financial,median pounds,0.0,100.0,270,False
+2014-2016,Women,35-39,union,Partner,debts,median pounds,0.0,20.0,920,False
+2014-2016,Women,35-39,union,Partner,net_financial,median pounds,800.0,140.0,920,False
+2014-2016,Women,40-44,union,No partner,debts,median pounds,100.0,100.0,350,False
+2014-2016,Women,40-44,union,No partner,net_financial,median pounds,100.0,100.0,350,False
+2014-2016,Women,40-44,union,Partner,debts,median pounds,0.0,0.0,1030,False
+2014-2016,Women,40-44,union,Partner,net_financial,median pounds,800.0,160.0,1030,False
 2014-2016,Men,16-19,wealth_third,Highest third,partner,percent,,,380,True
 2014-2016,Men,16-19,wealth_third,Highest third,dependent_child,percent,,,330,True
 2014-2016,Men,16-19,wealth_third,Lowest third,partner,percent,,,310,True
@@ -119,6 +299,186 @@ period,sex,age,breakdown,group,measure,unit,value,se,n,suppressed
 2016-2018,Women,35-39,all,All,dependent_child,percent,78.9,1.6,950,False
 2016-2018,Women,40-44,all,All,partner,percent,76.1,1.5,1220,False
 2016-2018,Women,40-44,all,All,dependent_child,percent,73.5,1.6,1060,False
+2016-2018,Men,16-19,all,All,owns_property,percent,,,920,True
+2016-2018,Men,16-19,all,All,any_debt,percent,7.5,1.1,920,False
+2016-2018,Men,16-19,all,All,debts_exceed_savings,percent,6.7,1.1,920,False
+2016-2018,Men,20-24,all,All,owns_property,percent,4.7,0.9,900,False
+2016-2018,Men,20-24,all,All,any_debt,percent,34.4,1.9,900,False
+2016-2018,Men,20-24,all,All,debts_exceed_savings,percent,27.6,1.8,900,False
+2016-2018,Men,25-29,all,All,owns_property,percent,18.2,1.6,740,False
+2016-2018,Men,25-29,all,All,any_debt,percent,45.4,2.2,740,False
+2016-2018,Men,25-29,all,All,debts_exceed_savings,percent,30.8,2.0,740,False
+2016-2018,Men,30-34,all,All,owns_property,percent,43.5,2.0,830,False
+2016-2018,Men,30-34,all,All,any_debt,percent,53.9,2.0,830,False
+2016-2018,Men,30-34,all,All,debts_exceed_savings,percent,33.6,1.9,830,False
+2016-2018,Men,35-39,all,All,owns_property,percent,59.3,1.9,900,False
+2016-2018,Men,35-39,all,All,any_debt,percent,57.9,2.0,900,False
+2016-2018,Men,35-39,all,All,debts_exceed_savings,percent,34.2,1.9,900,False
+2016-2018,Men,40-44,all,All,owns_property,percent,65.6,1.8,1040,False
+2016-2018,Men,40-44,all,All,any_debt,percent,55.5,1.8,1040,False
+2016-2018,Men,40-44,all,All,debts_exceed_savings,percent,27.2,1.6,1040,False
+2016-2018,Women,16-19,all,All,owns_property,percent,1.4,0.5,830,False
+2016-2018,Women,16-19,all,All,any_debt,percent,8.8,1.2,830,False
+2016-2018,Women,16-19,all,All,debts_exceed_savings,percent,8.0,1.2,830,False
+2016-2018,Women,20-24,all,All,owns_property,percent,4.0,0.8,840,False
+2016-2018,Women,20-24,all,All,any_debt,percent,42.3,2.0,840,False
+2016-2018,Women,20-24,all,All,debts_exceed_savings,percent,34.9,2.0,840,False
+2016-2018,Women,25-29,all,All,owns_property,percent,24.2,1.8,770,False
+2016-2018,Women,25-29,all,All,any_debt,percent,54.7,2.1,770,False
+2016-2018,Women,25-29,all,All,debts_exceed_savings,percent,39.7,2.0,770,False
+2016-2018,Women,30-34,all,All,owns_property,percent,45.0,2.0,890,False
+2016-2018,Women,30-34,all,All,any_debt,percent,60.2,1.9,890,False
+2016-2018,Women,30-34,all,All,debts_exceed_savings,percent,40.3,1.9,890,False
+2016-2018,Women,35-39,all,All,owns_property,percent,57.0,1.8,1080,False
+2016-2018,Women,35-39,all,All,any_debt,percent,53.9,1.8,1080,False
+2016-2018,Women,35-39,all,All,debts_exceed_savings,percent,33.0,1.7,1080,False
+2016-2018,Women,40-44,all,All,owns_property,percent,65.8,1.6,1220,False
+2016-2018,Women,40-44,all,All,any_debt,percent,54.8,1.7,1220,False
+2016-2018,Women,40-44,all,All,debts_exceed_savings,percent,32.5,1.6,1220,False
+2016-2018,Men,16-19,all,All,debts,median pounds,0.0,0.0,920,False
+2016-2018,Men,16-19,all,All,net_financial,median pounds,100.0,40.0,920,False
+2016-2018,Men,20-24,all,All,debts,median pounds,0.0,0.0,900,False
+2016-2018,Men,20-24,all,All,net_financial,median pounds,200.0,40.0,900,False
+2016-2018,Men,25-29,all,All,debts,median pounds,0.0,0.0,740,False
+2016-2018,Men,25-29,all,All,net_financial,median pounds,200.0,90.0,740,False
+2016-2018,Men,30-34,all,All,debts,median pounds,100.0,100.0,830,False
+2016-2018,Men,30-34,all,All,net_financial,median pounds,300.0,70.0,830,False
+2016-2018,Men,35-39,all,All,debts,median pounds,300.0,100.0,900,False
+2016-2018,Men,35-39,all,All,net_financial,median pounds,800.0,280.0,900,False
+2016-2018,Men,40-44,all,All,debts,median pounds,200.0,80.0,1040,False
+2016-2018,Men,40-44,all,All,net_financial,median pounds,1500.0,330.0,1040,False
+2016-2018,Women,16-19,all,All,debts,median pounds,0.0,0.0,830,False
+2016-2018,Women,16-19,all,All,net_financial,median pounds,200.0,30.0,830,False
+2016-2018,Women,20-24,all,All,debts,median pounds,0.0,0.0,840,False
+2016-2018,Women,20-24,all,All,net_financial,median pounds,100.0,30.0,840,False
+2016-2018,Women,25-29,all,All,debts,median pounds,200.0,100.0,770,False
+2016-2018,Women,25-29,all,All,net_financial,median pounds,100.0,50.0,770,False
+2016-2018,Women,30-34,all,All,debts,median pounds,500.0,140.0,890,False
+2016-2018,Women,30-34,all,All,net_financial,median pounds,200.0,60.0,890,False
+2016-2018,Women,35-39,all,All,debts,median pounds,100.0,70.0,1080,False
+2016-2018,Women,35-39,all,All,net_financial,median pounds,500.0,110.0,1080,False
+2016-2018,Women,40-44,all,All,debts,median pounds,200.0,90.0,1220,False
+2016-2018,Women,40-44,all,All,net_financial,median pounds,900.0,180.0,1220,False
+2016-2018,Men,16-19,union,No partner,owns_property,percent,,,910,True
+2016-2018,Men,16-19,union,No partner,any_debt,percent,,,910,True
+2016-2018,Men,16-19,union,No partner,debts_exceed_savings,percent,,,910,True
+2016-2018,Men,16-19,union,Partner,owns_property,percent,,,10,True
+2016-2018,Men,16-19,union,Partner,any_debt,percent,,,10,True
+2016-2018,Men,16-19,union,Partner,debts_exceed_savings,percent,,,10,True
+2016-2018,Men,20-24,union,No partner,owns_property,percent,,,820,True
+2016-2018,Men,20-24,union,No partner,any_debt,percent,,,820,True
+2016-2018,Men,20-24,union,No partner,debts_exceed_savings,percent,,,820,True
+2016-2018,Men,20-24,union,Partner,owns_property,percent,,,70,True
+2016-2018,Men,20-24,union,Partner,any_debt,percent,,,70,True
+2016-2018,Men,20-24,union,Partner,debts_exceed_savings,percent,,,70,True
+2016-2018,Men,25-29,union,No partner,owns_property,percent,9.0,1.5,460,False
+2016-2018,Men,25-29,union,No partner,any_debt,percent,38.2,2.7,460,False
+2016-2018,Men,25-29,union,No partner,debts_exceed_savings,percent,25.6,2.4,460,False
+2016-2018,Men,25-29,union,Partner,owns_property,percent,35.7,3.3,280,False
+2016-2018,Men,25-29,union,Partner,any_debt,percent,59.2,3.4,280,False
+2016-2018,Men,25-29,union,Partner,debts_exceed_savings,percent,40.9,3.4,280,False
+2016-2018,Men,30-34,union,No partner,owns_property,percent,17.8,2.8,260,False
+2016-2018,Men,30-34,union,No partner,any_debt,percent,42.7,3.6,260,False
+2016-2018,Men,30-34,union,No partner,debts_exceed_savings,percent,23.0,3.1,260,False
+2016-2018,Men,30-34,union,Partner,owns_property,percent,56.5,2.4,560,False
+2016-2018,Men,30-34,union,Partner,any_debt,percent,59.6,2.4,560,False
+2016-2018,Men,30-34,union,Partner,debts_exceed_savings,percent,39.0,2.3,560,False
+2016-2018,Men,35-39,union,No partner,owns_property,percent,25.6,3.5,200,False
+2016-2018,Men,35-39,union,No partner,any_debt,percent,48.0,4.1,200,False
+2016-2018,Men,35-39,union,No partner,debts_exceed_savings,percent,24.8,3.5,200,False
+2016-2018,Men,35-39,union,Partner,owns_property,percent,68.8,2.1,700,False
+2016-2018,Men,35-39,union,Partner,any_debt,percent,60.7,2.2,700,False
+2016-2018,Men,35-39,union,Partner,debts_exceed_savings,percent,36.9,2.2,700,False
+2016-2018,Men,40-44,union,No partner,owns_property,percent,31.3,3.9,190,False
+2016-2018,Men,40-44,union,No partner,any_debt,percent,45.9,4.3,190,False
+2016-2018,Men,40-44,union,No partner,debts_exceed_savings,percent,24.4,3.6,190,False
+2016-2018,Men,40-44,union,Partner,owns_property,percent,72.9,1.9,860,False
+2016-2018,Men,40-44,union,Partner,any_debt,percent,57.5,2.0,860,False
+2016-2018,Men,40-44,union,Partner,debts_exceed_savings,percent,27.8,1.8,860,False
+2016-2018,Women,16-19,union,No partner,owns_property,percent,,,810,True
+2016-2018,Women,16-19,union,No partner,any_debt,percent,,,810,True
+2016-2018,Women,16-19,union,No partner,debts_exceed_savings,percent,,,810,True
+2016-2018,Women,16-19,union,Partner,owns_property,percent,,,20,True
+2016-2018,Women,16-19,union,Partner,any_debt,percent,,,20,True
+2016-2018,Women,16-19,union,Partner,debts_exceed_savings,percent,,,20,True
+2016-2018,Women,20-24,union,No partner,owns_property,percent,1.5,0.6,720,False
+2016-2018,Women,20-24,union,No partner,any_debt,percent,42.2,2.2,720,False
+2016-2018,Women,20-24,union,No partner,debts_exceed_savings,percent,34.3,2.1,720,False
+2016-2018,Women,20-24,union,Partner,owns_property,percent,18.9,4.2,120,False
+2016-2018,Women,20-24,union,Partner,any_debt,percent,43.4,5.1,120,False
+2016-2018,Women,20-24,union,Partner,debts_exceed_savings,percent,38.8,5.0,120,False
+2016-2018,Women,25-29,union,No partner,owns_property,percent,7.6,1.5,370,False
+2016-2018,Women,25-29,union,No partner,any_debt,percent,50.6,3.1,370,False
+2016-2018,Women,25-29,union,No partner,debts_exceed_savings,percent,37.1,2.9,370,False
+2016-2018,Women,25-29,union,Partner,owns_property,percent,40.0,2.8,400,False
+2016-2018,Women,25-29,union,Partner,any_debt,percent,58.6,2.8,400,False
+2016-2018,Women,25-29,union,Partner,debts_exceed_savings,percent,42.1,2.8,400,False
+2016-2018,Women,30-34,union,No partner,owns_property,percent,17.7,2.8,250,False
+2016-2018,Women,30-34,union,No partner,any_debt,percent,57.7,3.7,250,False
+2016-2018,Women,30-34,union,No partner,debts_exceed_savings,percent,46.3,3.7,250,False
+2016-2018,Women,30-34,union,Partner,owns_property,percent,55.5,2.3,640,False
+2016-2018,Women,30-34,union,Partner,any_debt,percent,61.1,2.3,640,False
+2016-2018,Women,30-34,union,Partner,debts_exceed_savings,percent,38.0,2.2,640,False
+2016-2018,Women,35-39,union,No partner,owns_property,percent,26.1,3.0,250,False
+2016-2018,Women,35-39,union,No partner,any_debt,percent,62.9,3.6,250,False
+2016-2018,Women,35-39,union,No partner,debts_exceed_savings,percent,42.3,3.7,250,False
+2016-2018,Women,35-39,union,Partner,owns_property,percent,66.4,2.0,830,False
+2016-2018,Women,35-39,union,Partner,any_debt,percent,51.2,2.1,830,False
+2016-2018,Women,35-39,union,Partner,debts_exceed_savings,percent,30.2,1.9,830,False
+2016-2018,Women,40-44,union,No partner,owns_property,percent,42.6,3.5,280,False
+2016-2018,Women,40-44,union,No partner,any_debt,percent,62.8,3.4,280,False
+2016-2018,Women,40-44,union,No partner,debts_exceed_savings,percent,42.8,3.5,280,False
+2016-2018,Women,40-44,union,Partner,owns_property,percent,73.1,1.8,930,False
+2016-2018,Women,40-44,union,Partner,any_debt,percent,52.3,1.9,930,False
+2016-2018,Women,40-44,union,Partner,debts_exceed_savings,percent,29.2,1.8,930,False
+2016-2018,Men,16-19,union,No partner,debts,median pounds,,,910,True
+2016-2018,Men,16-19,union,No partner,net_financial,median pounds,,,910,True
+2016-2018,Men,16-19,union,Partner,debts,median pounds,,,10,True
+2016-2018,Men,16-19,union,Partner,net_financial,median pounds,,,10,True
+2016-2018,Men,20-24,union,No partner,debts,median pounds,,,820,True
+2016-2018,Men,20-24,union,No partner,net_financial,median pounds,,,820,True
+2016-2018,Men,20-24,union,Partner,debts,median pounds,,,70,True
+2016-2018,Men,20-24,union,Partner,net_financial,median pounds,,,70,True
+2016-2018,Men,25-29,union,No partner,debts,median pounds,0.0,0.0,460,False
+2016-2018,Men,25-29,union,No partner,net_financial,median pounds,300.0,80.0,460,False
+2016-2018,Men,25-29,union,Partner,debts,median pounds,800.0,360.0,280,False
+2016-2018,Men,25-29,union,Partner,net_financial,median pounds,100.0,80.0,280,False
+2016-2018,Men,30-34,union,No partner,debts,median pounds,0.0,0.0,260,False
+2016-2018,Men,30-34,union,No partner,net_financial,median pounds,300.0,180.0,260,False
+2016-2018,Men,30-34,union,Partner,debts,median pounds,800.0,230.0,560,False
+2016-2018,Men,30-34,union,Partner,net_financial,median pounds,200.0,100.0,560,False
+2016-2018,Men,35-39,union,No partner,debts,median pounds,0.0,50.0,200,False
+2016-2018,Men,35-39,union,No partner,net_financial,median pounds,1000.0,480.0,200,False
+2016-2018,Men,35-39,union,Partner,debts,median pounds,500.0,180.0,700,False
+2016-2018,Men,35-39,union,Partner,net_financial,median pounds,700.0,300.0,700,False
+2016-2018,Men,40-44,union,No partner,debts,median pounds,0.0,20.0,190,False
+2016-2018,Men,40-44,union,No partner,net_financial,median pounds,700.0,430.0,190,False
+2016-2018,Men,40-44,union,Partner,debts,median pounds,300.0,90.0,860,False
+2016-2018,Men,40-44,union,Partner,net_financial,median pounds,1700.0,370.0,860,False
+2016-2018,Women,16-19,union,No partner,debts,median pounds,,,810,True
+2016-2018,Women,16-19,union,No partner,net_financial,median pounds,,,810,True
+2016-2018,Women,16-19,union,Partner,debts,median pounds,,,20,True
+2016-2018,Women,16-19,union,Partner,net_financial,median pounds,,,20,True
+2016-2018,Women,20-24,union,No partner,debts,median pounds,0.0,0.0,720,False
+2016-2018,Women,20-24,union,No partner,net_financial,median pounds,100.0,30.0,720,False
+2016-2018,Women,20-24,union,Partner,debts,median pounds,0.0,90.0,120,False
+2016-2018,Women,20-24,union,Partner,net_financial,median pounds,100.0,60.0,120,False
+2016-2018,Women,25-29,union,No partner,debts,median pounds,0.0,80.0,370,False
+2016-2018,Women,25-29,union,No partner,net_financial,median pounds,100.0,50.0,370,False
+2016-2018,Women,25-29,union,Partner,debts,median pounds,400.0,180.0,400,False
+2016-2018,Women,25-29,union,Partner,net_financial,median pounds,0.0,50.0,400,False
+2016-2018,Women,30-34,union,No partner,debts,median pounds,300.0,230.0,250,False
+2016-2018,Women,30-34,union,No partner,net_financial,median pounds,0.0,100.0,250,False
+2016-2018,Women,30-34,union,Partner,debts,median pounds,600.0,160.0,640,False
+2016-2018,Women,30-34,union,Partner,net_financial,median pounds,300.0,90.0,640,False
+2016-2018,Women,35-39,union,No partner,debts,median pounds,600.0,260.0,250,False
+2016-2018,Women,35-39,union,No partner,net_financial,median pounds,200.0,80.0,250,False
+2016-2018,Women,35-39,union,Partner,debts,median pounds,0.0,40.0,830,False
+2016-2018,Women,35-39,union,Partner,net_financial,median pounds,700.0,170.0,830,False
+2016-2018,Women,40-44,union,No partner,debts,median pounds,500.0,150.0,280,False
+2016-2018,Women,40-44,union,No partner,net_financial,median pounds,100.0,150.0,280,False
+2016-2018,Women,40-44,union,Partner,debts,median pounds,100.0,80.0,930,False
+2016-2018,Women,40-44,union,Partner,net_financial,median pounds,1100.0,240.0,930,False
 2016-2018,Men,16-19,wealth_third,Highest third,partner,percent,,,350,True
 2016-2018,Men,16-19,wealth_third,Highest third,dependent_child,percent,,,310,True
 2016-2018,Men,16-19,wealth_third,Lowest third,partner,percent,,,260,True
@@ -215,6 +575,186 @@ period,sex,age,breakdown,group,measure,unit,value,se,n,suppressed
 2018-2020,Women,35-39,all,All,dependent_child,percent,79.0,1.5,1080,False
 2018-2020,Women,40-44,all,All,partner,percent,75.3,1.6,1090,False
 2018-2020,Women,40-44,all,All,dependent_child,percent,76.3,1.5,1090,False
+2018-2020,Men,16-19,all,All,owns_property,percent,,,800,True
+2018-2020,Men,16-19,all,All,any_debt,percent,5.1,1.0,800,False
+2018-2020,Men,16-19,all,All,debts_exceed_savings,percent,3.4,0.9,800,False
+2018-2020,Men,20-24,all,All,owns_property,percent,3.8,0.7,820,False
+2018-2020,Men,20-24,all,All,any_debt,percent,30.9,1.9,820,False
+2018-2020,Men,20-24,all,All,debts_exceed_savings,percent,22.6,1.7,820,False
+2018-2020,Men,25-29,all,All,owns_property,percent,21.7,1.8,680,False
+2018-2020,Men,25-29,all,All,any_debt,percent,48.0,2.2,680,False
+2018-2020,Men,25-29,all,All,debts_exceed_savings,percent,31.4,2.1,680,False
+2018-2020,Men,30-34,all,All,owns_property,percent,42.2,2.1,730,False
+2018-2020,Men,30-34,all,All,any_debt,percent,56.8,2.1,730,False
+2018-2020,Men,30-34,all,All,debts_exceed_savings,percent,33.7,2.0,730,False
+2018-2020,Men,35-39,all,All,owns_property,percent,56.8,2.0,860,False
+2018-2020,Men,35-39,all,All,any_debt,percent,54.1,2.0,860,False
+2018-2020,Men,35-39,all,All,debts_exceed_savings,percent,27.4,1.7,860,False
+2018-2020,Men,40-44,all,All,owns_property,percent,67.0,1.8,960,False
+2018-2020,Men,40-44,all,All,any_debt,percent,58.1,1.9,960,False
+2018-2020,Men,40-44,all,All,debts_exceed_savings,percent,27.1,1.7,960,False
+2018-2020,Women,16-19,all,All,owns_property,percent,,,760,True
+2018-2020,Women,16-19,all,All,any_debt,percent,7.6,1.2,760,False
+2018-2020,Women,16-19,all,All,debts_exceed_savings,percent,5.9,1.1,760,False
+2018-2020,Women,20-24,all,All,owns_property,percent,7.4,1.1,760,False
+2018-2020,Women,20-24,all,All,any_debt,percent,37.4,2.1,760,False
+2018-2020,Women,20-24,all,All,debts_exceed_savings,percent,27.2,2.0,760,False
+2018-2020,Women,25-29,all,All,owns_property,percent,23.3,1.9,670,False
+2018-2020,Women,25-29,all,All,any_debt,percent,55.6,2.3,670,False
+2018-2020,Women,25-29,all,All,debts_exceed_savings,percent,41.0,2.2,670,False
+2018-2020,Women,30-34,all,All,owns_property,percent,46.8,2.0,830,False
+2018-2020,Women,30-34,all,All,any_debt,percent,55.8,2.0,830,False
+2018-2020,Women,30-34,all,All,debts_exceed_savings,percent,36.0,1.9,830,False
+2018-2020,Women,35-39,all,All,owns_property,percent,52.7,1.8,1080,False
+2018-2020,Women,35-39,all,All,any_debt,percent,56.1,1.8,1080,False
+2018-2020,Women,35-39,all,All,debts_exceed_savings,percent,31.9,1.6,1080,False
+2018-2020,Women,40-44,all,All,owns_property,percent,64.1,1.7,1090,False
+2018-2020,Women,40-44,all,All,any_debt,percent,54.0,1.8,1090,False
+2018-2020,Women,40-44,all,All,debts_exceed_savings,percent,30.1,1.6,1090,False
+2018-2020,Men,16-19,all,All,debts,median pounds,0.0,0.0,800,False
+2018-2020,Men,16-19,all,All,net_financial,median pounds,400.0,90.0,800,False
+2018-2020,Men,20-24,all,All,debts,median pounds,0.0,0.0,820,False
+2018-2020,Men,20-24,all,All,net_financial,median pounds,300.0,50.0,820,False
+2018-2020,Men,25-29,all,All,debts,median pounds,0.0,30.0,680,False
+2018-2020,Men,25-29,all,All,net_financial,median pounds,300.0,80.0,680,False
+2018-2020,Men,30-34,all,All,debts,median pounds,200.0,90.0,730,False
+2018-2020,Men,30-34,all,All,net_financial,median pounds,500.0,150.0,730,False
+2018-2020,Men,35-39,all,All,debts,median pounds,200.0,100.0,860,False
+2018-2020,Men,35-39,all,All,net_financial,median pounds,1200.0,280.0,860,False
+2018-2020,Men,40-44,all,All,debts,median pounds,400.0,80.0,960,False
+2018-2020,Men,40-44,all,All,net_financial,median pounds,2200.0,510.0,960,False
+2018-2020,Women,16-19,all,All,debts,median pounds,0.0,0.0,760,False
+2018-2020,Women,16-19,all,All,net_financial,median pounds,500.0,100.0,760,False
+2018-2020,Women,20-24,all,All,debts,median pounds,0.0,0.0,760,False
+2018-2020,Women,20-24,all,All,net_financial,median pounds,200.0,30.0,760,False
+2018-2020,Women,25-29,all,All,debts,median pounds,200.0,120.0,670,False
+2018-2020,Women,25-29,all,All,net_financial,median pounds,100.0,40.0,670,False
+2018-2020,Women,30-34,all,All,debts,median pounds,200.0,110.0,830,False
+2018-2020,Women,30-34,all,All,net_financial,median pounds,300.0,90.0,830,False
+2018-2020,Women,35-39,all,All,debts,median pounds,200.0,70.0,1080,False
+2018-2020,Women,35-39,all,All,net_financial,median pounds,500.0,130.0,1080,False
+2018-2020,Women,40-44,all,All,debts,median pounds,200.0,70.0,1090,False
+2018-2020,Women,40-44,all,All,net_financial,median pounds,1500.0,270.0,1090,False
+2018-2020,Men,16-19,union,No partner,owns_property,percent,,,790,True
+2018-2020,Men,16-19,union,No partner,any_debt,percent,,,790,True
+2018-2020,Men,16-19,union,No partner,debts_exceed_savings,percent,,,790,True
+2018-2020,Men,16-19,union,Partner,owns_property,percent,,,0,True
+2018-2020,Men,16-19,union,Partner,any_debt,percent,,,0,True
+2018-2020,Men,16-19,union,Partner,debts_exceed_savings,percent,,,0,True
+2018-2020,Men,20-24,union,No partner,owns_property,percent,,,760,True
+2018-2020,Men,20-24,union,No partner,any_debt,percent,,,760,True
+2018-2020,Men,20-24,union,No partner,debts_exceed_savings,percent,,,760,True
+2018-2020,Men,20-24,union,Partner,owns_property,percent,,,70,True
+2018-2020,Men,20-24,union,Partner,any_debt,percent,,,70,True
+2018-2020,Men,20-24,union,Partner,debts_exceed_savings,percent,,,70,True
+2018-2020,Men,25-29,union,No partner,owns_property,percent,7.8,1.4,410,False
+2018-2020,Men,25-29,union,No partner,any_debt,percent,40.5,2.9,410,False
+2018-2020,Men,25-29,union,No partner,debts_exceed_savings,percent,22.9,2.4,410,False
+2018-2020,Men,25-29,union,Partner,owns_property,percent,43.5,3.5,270,False
+2018-2020,Men,25-29,union,Partner,any_debt,percent,59.7,3.5,270,False
+2018-2020,Men,25-29,union,Partner,debts_exceed_savings,percent,44.8,3.5,270,False
+2018-2020,Men,30-34,union,No partner,owns_property,percent,15.7,2.5,260,False
+2018-2020,Men,30-34,union,No partner,any_debt,percent,41.8,3.7,260,False
+2018-2020,Men,30-34,union,No partner,debts_exceed_savings,percent,22.2,3.1,260,False
+2018-2020,Men,30-34,union,Partner,owns_property,percent,59.3,2.6,470,False
+2018-2020,Men,30-34,union,Partner,any_debt,percent,66.4,2.5,470,False
+2018-2020,Men,30-34,union,Partner,debts_exceed_savings,percent,41.1,2.6,470,False
+2018-2020,Men,35-39,union,No partner,owns_property,percent,27.1,3.7,200,False
+2018-2020,Men,35-39,union,No partner,any_debt,percent,44.1,4.1,200,False
+2018-2020,Men,35-39,union,No partner,debts_exceed_savings,percent,25.2,3.6,200,False
+2018-2020,Men,35-39,union,Partner,owns_property,percent,66.0,2.1,660,False
+2018-2020,Men,35-39,union,Partner,any_debt,percent,57.1,2.2,660,False
+2018-2020,Men,35-39,union,Partner,debts_exceed_savings,percent,28.1,2.0,660,False
+2018-2020,Men,40-44,union,No partner,owns_property,percent,31.1,4.2,160,False
+2018-2020,Men,40-44,union,No partner,any_debt,percent,45.6,4.6,160,False
+2018-2020,Men,40-44,union,No partner,debts_exceed_savings,percent,18.7,3.6,160,False
+2018-2020,Men,40-44,union,Partner,owns_property,percent,74.5,1.9,790,False
+2018-2020,Men,40-44,union,Partner,any_debt,percent,60.7,2.1,790,False
+2018-2020,Men,40-44,union,Partner,debts_exceed_savings,percent,28.8,1.9,790,False
+2018-2020,Women,16-19,union,No partner,owns_property,percent,,,750,True
+2018-2020,Women,16-19,union,No partner,any_debt,percent,,,750,True
+2018-2020,Women,16-19,union,No partner,debts_exceed_savings,percent,,,750,True
+2018-2020,Women,16-19,union,Partner,owns_property,percent,,,10,True
+2018-2020,Women,16-19,union,Partner,any_debt,percent,,,10,True
+2018-2020,Women,16-19,union,Partner,debts_exceed_savings,percent,,,10,True
+2018-2020,Women,20-24,union,No partner,owns_property,percent,3.5,0.9,630,False
+2018-2020,Women,20-24,union,No partner,any_debt,percent,36.2,2.3,630,False
+2018-2020,Women,20-24,union,No partner,debts_exceed_savings,percent,25.7,2.2,630,False
+2018-2020,Women,20-24,union,Partner,owns_property,percent,26.2,4.2,130,False
+2018-2020,Women,20-24,union,Partner,any_debt,percent,43.1,4.9,130,False
+2018-2020,Women,20-24,union,Partner,debts_exceed_savings,percent,34.5,4.7,130,False
+2018-2020,Women,25-29,union,No partner,owns_property,percent,9.2,1.9,350,False
+2018-2020,Women,25-29,union,No partner,any_debt,percent,50.4,3.2,350,False
+2018-2020,Women,25-29,union,No partner,debts_exceed_savings,percent,36.7,3.0,350,False
+2018-2020,Women,25-29,union,Partner,owns_property,percent,40.4,3.2,320,False
+2018-2020,Women,25-29,union,Partner,any_debt,percent,61.9,3.2,320,False
+2018-2020,Women,25-29,union,Partner,debts_exceed_savings,percent,46.3,3.3,320,False
+2018-2020,Women,30-34,union,No partner,owns_property,percent,17.0,2.7,240,False
+2018-2020,Women,30-34,union,No partner,any_debt,percent,50.5,3.8,240,False
+2018-2020,Women,30-34,union,No partner,debts_exceed_savings,percent,36.6,3.6,240,False
+2018-2020,Women,30-34,union,Partner,owns_property,percent,58.7,2.4,590,False
+2018-2020,Women,30-34,union,Partner,any_debt,percent,58.0,2.4,590,False
+2018-2020,Women,30-34,union,Partner,debts_exceed_savings,percent,35.8,2.3,590,False
+2018-2020,Women,35-39,union,No partner,owns_property,percent,25.5,3.1,260,False
+2018-2020,Women,35-39,union,No partner,any_debt,percent,62.8,3.5,260,False
+2018-2020,Women,35-39,union,No partner,debts_exceed_savings,percent,35.9,3.4,260,False
+2018-2020,Women,35-39,union,Partner,owns_property,percent,61.6,2.0,820,False
+2018-2020,Women,35-39,union,Partner,any_debt,percent,53.9,2.0,820,False
+2018-2020,Women,35-39,union,Partner,debts_exceed_savings,percent,30.6,1.9,820,False
+2018-2020,Women,40-44,union,No partner,owns_property,percent,37.4,3.5,250,False
+2018-2020,Women,40-44,union,No partner,any_debt,percent,64.2,3.5,250,False
+2018-2020,Women,40-44,union,No partner,debts_exceed_savings,percent,39.1,3.5,250,False
+2018-2020,Women,40-44,union,Partner,owns_property,percent,72.8,1.9,850,False
+2018-2020,Women,40-44,union,Partner,any_debt,percent,50.7,2.0,850,False
+2018-2020,Women,40-44,union,Partner,debts_exceed_savings,percent,27.2,1.8,850,False
+2018-2020,Men,16-19,union,No partner,debts,median pounds,,,790,True
+2018-2020,Men,16-19,union,No partner,net_financial,median pounds,,,790,True
+2018-2020,Men,16-19,union,Partner,debts,median pounds,,,0,True
+2018-2020,Men,16-19,union,Partner,net_financial,median pounds,,,0,True
+2018-2020,Men,20-24,union,No partner,debts,median pounds,,,760,True
+2018-2020,Men,20-24,union,No partner,net_financial,median pounds,,,760,True
+2018-2020,Men,20-24,union,Partner,debts,median pounds,,,70,True
+2018-2020,Men,20-24,union,Partner,net_financial,median pounds,,,70,True
+2018-2020,Men,25-29,union,No partner,debts,median pounds,0.0,0.0,410,False
+2018-2020,Men,25-29,union,No partner,net_financial,median pounds,500.0,180.0,410,False
+2018-2020,Men,25-29,union,Partner,debts,median pounds,400.0,300.0,270,False
+2018-2020,Men,25-29,union,Partner,net_financial,median pounds,100.0,130.0,270,False
+2018-2020,Men,30-34,union,No partner,debts,median pounds,0.0,0.0,260,False
+2018-2020,Men,30-34,union,No partner,net_financial,median pounds,500.0,230.0,260,False
+2018-2020,Men,30-34,union,Partner,debts,median pounds,900.0,240.0,470,False
+2018-2020,Men,30-34,union,Partner,net_financial,median pounds,300.0,200.0,470,False
+2018-2020,Men,35-39,union,No partner,debts,median pounds,0.0,50.0,200,False
+2018-2020,Men,35-39,union,No partner,net_financial,median pounds,500.0,330.0,200,False
+2018-2020,Men,35-39,union,Partner,debts,median pounds,300.0,130.0,660,False
+2018-2020,Men,35-39,union,Partner,net_financial,median pounds,1400.0,340.0,660,False
+2018-2020,Men,40-44,union,No partner,debts,median pounds,0.0,70.0,160,False
+2018-2020,Men,40-44,union,No partner,net_financial,median pounds,1000.0,530.0,160,False
+2018-2020,Men,40-44,union,Partner,debts,median pounds,500.0,140.0,790,False
+2018-2020,Men,40-44,union,Partner,net_financial,median pounds,2500.0,510.0,790,False
+2018-2020,Women,16-19,union,No partner,debts,median pounds,,,750,True
+2018-2020,Women,16-19,union,No partner,net_financial,median pounds,,,750,True
+2018-2020,Women,16-19,union,Partner,debts,median pounds,,,10,True
+2018-2020,Women,16-19,union,Partner,net_financial,median pounds,,,10,True
+2018-2020,Women,20-24,union,No partner,debts,median pounds,0.0,0.0,630,False
+2018-2020,Women,20-24,union,No partner,net_financial,median pounds,300.0,50.0,630,False
+2018-2020,Women,20-24,union,Partner,debts,median pounds,0.0,10.0,130,False
+2018-2020,Women,20-24,union,Partner,net_financial,median pounds,100.0,60.0,130,False
+2018-2020,Women,25-29,union,No partner,debts,median pounds,0.0,80.0,350,False
+2018-2020,Women,25-29,union,No partner,net_financial,median pounds,100.0,70.0,350,False
+2018-2020,Women,25-29,union,Partner,debts,median pounds,600.0,420.0,320,False
+2018-2020,Women,25-29,union,Partner,net_financial,median pounds,100.0,100.0,320,False
+2018-2020,Women,30-34,union,No partner,debts,median pounds,0.0,100.0,240,False
+2018-2020,Women,30-34,union,No partner,net_financial,median pounds,100.0,90.0,240,False
+2018-2020,Women,30-34,union,Partner,debts,median pounds,400.0,150.0,590,False
+2018-2020,Women,30-34,union,Partner,net_financial,median pounds,300.0,110.0,590,False
+2018-2020,Women,35-39,union,No partner,debts,median pounds,400.0,110.0,260,False
+2018-2020,Women,35-39,union,No partner,net_financial,median pounds,100.0,80.0,260,False
+2018-2020,Women,35-39,union,Partner,debts,median pounds,200.0,70.0,820,False
+2018-2020,Women,35-39,union,Partner,net_financial,median pounds,800.0,190.0,820,False
+2018-2020,Women,40-44,union,No partner,debts,median pounds,500.0,170.0,250,False
+2018-2020,Women,40-44,union,No partner,net_financial,median pounds,200.0,150.0,250,False
+2018-2020,Women,40-44,union,Partner,debts,median pounds,0.0,50.0,850,False
+2018-2020,Women,40-44,union,Partner,net_financial,median pounds,2000.0,380.0,850,False
 2018-2020,Men,16-19,wealth_third,Highest third,partner,percent,,,320,True
 2018-2020,Men,16-19,wealth_third,Highest third,dependent_child,percent,,,320,True
 2018-2020,Men,16-19,wealth_third,Lowest third,partner,percent,,,220,True
@@ -311,6 +851,186 @@ period,sex,age,breakdown,group,measure,unit,value,se,n,suppressed
 2020-2022,Women,35-39,all,All,dependent_child,percent,76.2,2.0,800,False
 2020-2022,Women,40-44,all,All,partner,percent,73.3,2.3,880,False
 2020-2022,Women,40-44,all,All,dependent_child,percent,76.2,2.1,880,False
+2020-2022,Men,16-19,all,All,owns_property,percent,1.5,0.5,780,False
+2020-2022,Men,16-19,all,All,any_debt,percent,6.2,1.2,780,False
+2020-2022,Men,16-19,all,All,debts_exceed_savings,percent,3.9,1.1,780,False
+2020-2022,Men,20-24,all,All,owns_property,percent,3.0,0.8,620,False
+2020-2022,Men,20-24,all,All,any_debt,percent,34.5,2.8,620,False
+2020-2022,Men,20-24,all,All,debts_exceed_savings,percent,21.6,2.2,620,False
+2020-2022,Men,25-29,all,All,owns_property,percent,22.8,2.6,530,False
+2020-2022,Men,25-29,all,All,any_debt,percent,51.5,3.1,530,False
+2020-2022,Men,25-29,all,All,debts_exceed_savings,percent,29.7,2.8,530,False
+2020-2022,Men,30-34,all,All,owns_property,percent,47.0,3.0,550,False
+2020-2022,Men,30-34,all,All,any_debt,percent,54.7,3.0,550,False
+2020-2022,Men,30-34,all,All,debts_exceed_savings,percent,30.2,2.8,550,False
+2020-2022,Men,35-39,all,All,owns_property,percent,55.0,2.6,660,False
+2020-2022,Men,35-39,all,All,any_debt,percent,56.1,2.6,660,False
+2020-2022,Men,35-39,all,All,debts_exceed_savings,percent,30.3,2.5,660,False
+2020-2022,Men,40-44,all,All,owns_property,percent,60.2,2.6,740,False
+2020-2022,Men,40-44,all,All,any_debt,percent,54.4,2.5,740,False
+2020-2022,Men,40-44,all,All,debts_exceed_savings,percent,28.0,2.5,740,False
+2020-2022,Women,16-19,all,All,owns_property,percent,1.6,0.6,740,False
+2020-2022,Women,16-19,all,All,any_debt,percent,9.1,1.7,740,False
+2020-2022,Women,16-19,all,All,debts_exceed_savings,percent,5.2,1.2,740,False
+2020-2022,Women,20-24,all,All,owns_property,percent,3.3,0.8,560,False
+2020-2022,Women,20-24,all,All,any_debt,percent,41.4,2.9,560,False
+2020-2022,Women,20-24,all,All,debts_exceed_savings,percent,28.0,2.6,560,False
+2020-2022,Women,25-29,all,All,owns_property,percent,30.1,2.8,570,False
+2020-2022,Women,25-29,all,All,any_debt,percent,51.5,3.1,570,False
+2020-2022,Women,25-29,all,All,debts_exceed_savings,percent,36.2,2.9,570,False
+2020-2022,Women,30-34,all,All,owns_property,percent,47.9,2.9,590,False
+2020-2022,Women,30-34,all,All,any_debt,percent,54.4,2.9,590,False
+2020-2022,Women,30-34,all,All,debts_exceed_savings,percent,34.7,2.8,590,False
+2020-2022,Women,35-39,all,All,owns_property,percent,53.1,2.4,800,False
+2020-2022,Women,35-39,all,All,any_debt,percent,56.8,2.3,800,False
+2020-2022,Women,35-39,all,All,debts_exceed_savings,percent,31.1,2.3,800,False
+2020-2022,Women,40-44,all,All,owns_property,percent,57.1,2.6,880,False
+2020-2022,Women,40-44,all,All,any_debt,percent,48.3,2.5,880,False
+2020-2022,Women,40-44,all,All,debts_exceed_savings,percent,23.3,2.2,880,False
+2020-2022,Men,16-19,all,All,debts,median pounds,0.0,0.0,780,False
+2020-2022,Men,16-19,all,All,net_financial,median pounds,900.0,110.0,780,False
+2020-2022,Men,20-24,all,All,debts,median pounds,0.0,0.0,620,False
+2020-2022,Men,20-24,all,All,net_financial,median pounds,500.0,110.0,620,False
+2020-2022,Men,25-29,all,All,debts,median pounds,100.0,100.0,530,False
+2020-2022,Men,25-29,all,All,net_financial,median pounds,500.0,290.0,530,False
+2020-2022,Men,30-34,all,All,debts,median pounds,100.0,130.0,550,False
+2020-2022,Men,30-34,all,All,net_financial,median pounds,1000.0,390.0,550,False
+2020-2022,Men,35-39,all,All,debts,median pounds,200.0,170.0,660,False
+2020-2022,Men,35-39,all,All,net_financial,median pounds,1800.0,540.0,660,False
+2020-2022,Men,40-44,all,All,debts,median pounds,200.0,100.0,740,False
+2020-2022,Men,40-44,all,All,net_financial,median pounds,3000.0,740.0,740,False
+2020-2022,Women,16-19,all,All,debts,median pounds,0.0,0.0,740,False
+2020-2022,Women,16-19,all,All,net_financial,median pounds,800.0,150.0,740,False
+2020-2022,Women,20-24,all,All,debts,median pounds,0.0,0.0,560,False
+2020-2022,Women,20-24,all,All,net_financial,median pounds,400.0,170.0,560,False
+2020-2022,Women,25-29,all,All,debts,median pounds,100.0,150.0,570,False
+2020-2022,Women,25-29,all,All,net_financial,median pounds,300.0,140.0,570,False
+2020-2022,Women,30-34,all,All,debts,median pounds,200.0,200.0,590,False
+2020-2022,Women,30-34,all,All,net_financial,median pounds,800.0,240.0,590,False
+2020-2022,Women,35-39,all,All,debts,median pounds,200.0,110.0,800,False
+2020-2022,Women,35-39,all,All,net_financial,median pounds,1200.0,290.0,800,False
+2020-2022,Women,40-44,all,All,debts,median pounds,0.0,20.0,880,False
+2020-2022,Women,40-44,all,All,net_financial,median pounds,2500.0,570.0,880,False
+2020-2022,Men,16-19,union,No partner,owns_property,percent,,,780,True
+2020-2022,Men,16-19,union,No partner,any_debt,percent,,,780,True
+2020-2022,Men,16-19,union,No partner,debts_exceed_savings,percent,,,780,True
+2020-2022,Men,16-19,union,Partner,owns_property,percent,,,0,True
+2020-2022,Men,16-19,union,Partner,any_debt,percent,,,0,True
+2020-2022,Men,16-19,union,Partner,debts_exceed_savings,percent,,,0,True
+2020-2022,Men,20-24,union,No partner,owns_property,percent,,,590,True
+2020-2022,Men,20-24,union,No partner,any_debt,percent,,,590,True
+2020-2022,Men,20-24,union,No partner,debts_exceed_savings,percent,,,590,True
+2020-2022,Men,20-24,union,Partner,owns_property,percent,,,40,True
+2020-2022,Men,20-24,union,Partner,any_debt,percent,,,40,True
+2020-2022,Men,20-24,union,Partner,debts_exceed_savings,percent,,,40,True
+2020-2022,Men,25-29,union,No partner,owns_property,percent,6.0,1.6,340,False
+2020-2022,Men,25-29,union,No partner,any_debt,percent,47.6,4.0,340,False
+2020-2022,Men,25-29,union,No partner,debts_exceed_savings,percent,29.7,3.7,340,False
+2020-2022,Men,25-29,union,Partner,owns_property,percent,49.7,5.0,190,False
+2020-2022,Men,25-29,union,Partner,any_debt,percent,57.7,5.0,190,False
+2020-2022,Men,25-29,union,Partner,debts_exceed_savings,percent,29.8,4.2,190,False
+2020-2022,Men,30-34,union,No partner,owns_property,percent,14.1,2.9,190,False
+2020-2022,Men,30-34,union,No partner,any_debt,percent,39.7,4.6,190,False
+2020-2022,Men,30-34,union,No partner,debts_exceed_savings,percent,22.6,4.0,190,False
+2020-2022,Men,30-34,union,Partner,owns_property,percent,63.8,3.8,360,False
+2020-2022,Men,30-34,union,Partner,any_debt,percent,62.4,3.7,360,False
+2020-2022,Men,30-34,union,Partner,debts_exceed_savings,percent,34.1,3.6,360,False
+2020-2022,Men,35-39,union,No partner,owns_property,percent,29.9,4.7,160,False
+2020-2022,Men,35-39,union,No partner,any_debt,percent,44.8,5.2,160,False
+2020-2022,Men,35-39,union,No partner,debts_exceed_savings,percent,19.3,4.2,160,False
+2020-2022,Men,35-39,union,Partner,owns_property,percent,62.8,3.1,510,False
+2020-2022,Men,35-39,union,Partner,any_debt,percent,59.6,2.9,510,False
+2020-2022,Men,35-39,union,Partner,debts_exceed_savings,percent,33.8,3.0,510,False
+2020-2022,Men,40-44,union,No partner,owns_property,percent,29.2,4.8,140,False
+2020-2022,Men,40-44,union,No partner,any_debt,percent,61.2,5.4,140,False
+2020-2022,Men,40-44,union,No partner,debts_exceed_savings,percent,28.1,5.8,140,False
+2020-2022,Men,40-44,union,Partner,owns_property,percent,69.1,2.9,600,False
+2020-2022,Men,40-44,union,Partner,any_debt,percent,52.5,2.8,600,False
+2020-2022,Men,40-44,union,Partner,debts_exceed_savings,percent,27.9,2.8,600,False
+2020-2022,Women,16-19,union,No partner,owns_property,percent,,,730,True
+2020-2022,Women,16-19,union,No partner,any_debt,percent,,,730,True
+2020-2022,Women,16-19,union,No partner,debts_exceed_savings,percent,,,730,True
+2020-2022,Women,16-19,union,Partner,owns_property,percent,,,10,True
+2020-2022,Women,16-19,union,Partner,any_debt,percent,,,10,True
+2020-2022,Women,16-19,union,Partner,debts_exceed_savings,percent,,,10,True
+2020-2022,Women,20-24,union,No partner,owns_property,percent,,,500,True
+2020-2022,Women,20-24,union,No partner,any_debt,percent,,,500,True
+2020-2022,Women,20-24,union,No partner,debts_exceed_savings,percent,,,500,True
+2020-2022,Women,20-24,union,Partner,owns_property,percent,,,60,True
+2020-2022,Women,20-24,union,Partner,any_debt,percent,,,60,True
+2020-2022,Women,20-24,union,Partner,debts_exceed_savings,percent,,,60,True
+2020-2022,Women,25-29,union,No partner,owns_property,percent,10.5,2.3,310,False
+2020-2022,Women,25-29,union,No partner,any_debt,percent,48.1,4.3,310,False
+2020-2022,Women,25-29,union,No partner,debts_exceed_savings,percent,33.4,4.1,310,False
+2020-2022,Women,25-29,union,Partner,owns_property,percent,47.0,4.2,260,False
+2020-2022,Women,25-29,union,Partner,any_debt,percent,54.5,4.3,260,False
+2020-2022,Women,25-29,union,Partner,debts_exceed_savings,percent,38.7,4.1,260,False
+2020-2022,Women,30-34,union,No partner,owns_property,percent,18.3,3.4,170,False
+2020-2022,Women,30-34,union,No partner,any_debt,percent,57.3,5.5,170,False
+2020-2022,Women,30-34,union,No partner,debts_exceed_savings,percent,40.3,5.8,170,False
+2020-2022,Women,30-34,union,Partner,owns_property,percent,61.4,3.3,420,False
+2020-2022,Women,30-34,union,Partner,any_debt,percent,53.0,3.3,420,False
+2020-2022,Women,30-34,union,Partner,debts_exceed_savings,percent,32.1,3.0,420,False
+2020-2022,Women,35-39,union,No partner,owns_property,percent,31.4,4.4,180,False
+2020-2022,Women,35-39,union,No partner,any_debt,percent,60.8,4.8,180,False
+2020-2022,Women,35-39,union,No partner,debts_exceed_savings,percent,38.4,4.8,180,False
+2020-2022,Women,35-39,union,Partner,owns_property,percent,59.6,2.8,620,False
+2020-2022,Women,35-39,union,Partner,any_debt,percent,55.6,2.7,620,False
+2020-2022,Women,35-39,union,Partner,debts_exceed_savings,percent,28.8,2.7,620,False
+2020-2022,Women,40-44,union,No partner,owns_property,percent,40.4,4.8,200,False
+2020-2022,Women,40-44,union,No partner,any_debt,percent,60.7,5.0,200,False
+2020-2022,Women,40-44,union,No partner,debts_exceed_savings,percent,29.5,5.1,200,False
+2020-2022,Women,40-44,union,Partner,owns_property,percent,63.1,3.0,680,False
+2020-2022,Women,40-44,union,Partner,any_debt,percent,43.8,2.7,680,False
+2020-2022,Women,40-44,union,Partner,debts_exceed_savings,percent,21.1,2.3,680,False
+2020-2022,Men,16-19,union,No partner,debts,median pounds,,,780,True
+2020-2022,Men,16-19,union,No partner,net_financial,median pounds,,,780,True
+2020-2022,Men,16-19,union,Partner,debts,median pounds,,,0,True
+2020-2022,Men,16-19,union,Partner,net_financial,median pounds,,,0,True
+2020-2022,Men,20-24,union,No partner,debts,median pounds,,,590,True
+2020-2022,Men,20-24,union,No partner,net_financial,median pounds,,,590,True
+2020-2022,Men,20-24,union,Partner,debts,median pounds,,,40,True
+2020-2022,Men,20-24,union,Partner,net_financial,median pounds,,,40,True
+2020-2022,Men,25-29,union,No partner,debts,median pounds,0.0,30.0,340,False
+2020-2022,Men,25-29,union,No partner,net_financial,median pounds,500.0,190.0,340,False
+2020-2022,Men,25-29,union,Partner,debts,median pounds,400.0,360.0,190,False
+2020-2022,Men,25-29,union,Partner,net_financial,median pounds,600.0,460.0,190,False
+2020-2022,Men,30-34,union,No partner,debts,median pounds,0.0,0.0,190,False
+2020-2022,Men,30-34,union,No partner,net_financial,median pounds,900.0,490.0,190,False
+2020-2022,Men,30-34,union,Partner,debts,median pounds,500.0,260.0,360,False
+2020-2022,Men,30-34,union,Partner,net_financial,median pounds,1300.0,510.0,360,False
+2020-2022,Men,35-39,union,No partner,debts,median pounds,0.0,50.0,160,False
+2020-2022,Men,35-39,union,No partner,net_financial,median pounds,2000.0,1400.0,160,False
+2020-2022,Men,35-39,union,Partner,debts,median pounds,500.0,240.0,510,False
+2020-2022,Men,35-39,union,Partner,net_financial,median pounds,1800.0,560.0,510,False
+2020-2022,Men,40-44,union,No partner,debts,median pounds,300.0,270.0,140,False
+2020-2022,Men,40-44,union,No partner,net_financial,median pounds,1700.0,1610.0,140,False
+2020-2022,Men,40-44,union,Partner,debts,median pounds,100.0,110.0,600,False
+2020-2022,Men,40-44,union,Partner,net_financial,median pounds,3200.0,790.0,600,False
+2020-2022,Women,16-19,union,No partner,debts,median pounds,,,730,True
+2020-2022,Women,16-19,union,No partner,net_financial,median pounds,,,730,True
+2020-2022,Women,16-19,union,Partner,debts,median pounds,,,10,True
+2020-2022,Women,16-19,union,Partner,net_financial,median pounds,,,10,True
+2020-2022,Women,20-24,union,No partner,debts,median pounds,,,500,True
+2020-2022,Women,20-24,union,No partner,net_financial,median pounds,,,500,True
+2020-2022,Women,20-24,union,Partner,debts,median pounds,,,60,True
+2020-2022,Women,20-24,union,Partner,net_financial,median pounds,,,60,True
+2020-2022,Women,25-29,union,No partner,debts,median pounds,0.0,130.0,310,False
+2020-2022,Women,25-29,union,No partner,net_financial,median pounds,200.0,230.0,310,False
+2020-2022,Women,25-29,union,Partner,debts,median pounds,600.0,240.0,260,False
+2020-2022,Women,25-29,union,Partner,net_financial,median pounds,400.0,180.0,260,False
+2020-2022,Women,30-34,union,No partner,debts,median pounds,800.0,480.0,170,False
+2020-2022,Women,30-34,union,No partner,net_financial,median pounds,300.0,350.0,170,False
+2020-2022,Women,30-34,union,Partner,debts,median pounds,100.0,130.0,420,False
+2020-2022,Women,30-34,union,Partner,net_financial,median pounds,1000.0,360.0,420,False
+2020-2022,Women,35-39,union,No partner,debts,median pounds,200.0,280.0,180,False
+2020-2022,Women,35-39,union,No partner,net_financial,median pounds,600.0,380.0,180,False
+2020-2022,Women,35-39,union,Partner,debts,median pounds,200.0,130.0,620,False
+2020-2022,Women,35-39,union,Partner,net_financial,median pounds,1500.0,360.0,620,False
+2020-2022,Women,40-44,union,No partner,debts,median pounds,100.0,150.0,200,False
+2020-2022,Women,40-44,union,No partner,net_financial,median pounds,600.0,490.0,200,False
+2020-2022,Women,40-44,union,Partner,debts,median pounds,0.0,0.0,680,False
+2020-2022,Women,40-44,union,Partner,net_financial,median pounds,3900.0,810.0,680,False
 2020-2022,Men,16-19,wealth_third,Highest third,partner,percent,,,350,True
 2020-2022,Men,16-19,wealth_third,Highest third,dependent_child,percent,,,350,True
 2020-2022,Men,16-19,wealth_third,Lowest third,partner,percent,,,200,True
@@ -407,6 +1127,78 @@ period,sex,age,breakdown,group,measure,unit,value,se,n,suppressed
 2006-2008,Women,35-39,all,All,dependent_child,percent,74.4,0.9,2720,False
 2006-2008,Women,40-44,all,All,partner,percent,74.7,0.9,2730,False
 2006-2008,Women,40-44,all,All,dependent_child,percent,70.0,0.9,2730,False
+2006-2008,Men,16-19,all,All,any_debt,percent,8.6,0.7,2140,False
+2006-2008,Men,20-24,all,All,any_debt,percent,50.8,1.2,1760,False
+2006-2008,Men,25-29,all,All,any_debt,percent,57.1,1.2,1790,False
+2006-2008,Men,30-34,all,All,any_debt,percent,55.8,1.2,1860,False
+2006-2008,Men,35-39,all,All,any_debt,percent,54.5,1.1,2390,False
+2006-2008,Men,40-44,all,All,any_debt,percent,51.0,1.0,2520,False
+2006-2008,Women,16-19,all,All,any_debt,percent,9.6,0.7,2160,False
+2006-2008,Women,20-24,all,All,any_debt,percent,51.3,1.2,1840,False
+2006-2008,Women,25-29,all,All,any_debt,percent,58.4,1.2,1990,False
+2006-2008,Women,30-34,all,All,any_debt,percent,55.8,1.1,2180,False
+2006-2008,Women,35-39,all,All,any_debt,percent,53.7,1.0,2720,False
+2006-2008,Women,40-44,all,All,any_debt,percent,52.1,1.0,2730,False
+2006-2008,Men,16-19,all,All,debts,median pounds,0.0,0.0,2140,False
+2006-2008,Men,20-24,all,All,debts,median pounds,0.0,20.0,1760,False
+2006-2008,Men,25-29,all,All,debts,median pounds,300.0,80.0,1790,False
+2006-2008,Men,30-34,all,All,debts,median pounds,200.0,60.0,1860,False
+2006-2008,Men,35-39,all,All,debts,median pounds,200.0,50.0,2390,False
+2006-2008,Men,40-44,all,All,debts,median pounds,0.0,30.0,2520,False
+2006-2008,Women,16-19,all,All,debts,median pounds,0.0,0.0,2160,False
+2006-2008,Women,20-24,all,All,debts,median pounds,0.0,20.0,1840,False
+2006-2008,Women,25-29,all,All,debts,median pounds,200.0,50.0,1990,False
+2006-2008,Women,30-34,all,All,debts,median pounds,100.0,30.0,2180,False
+2006-2008,Women,35-39,all,All,debts,median pounds,100.0,20.0,2720,False
+2006-2008,Women,40-44,all,All,debts,median pounds,0.0,30.0,2730,False
+2006-2008,Men,16-19,union,No partner,any_debt,percent,,,2110,True
+2006-2008,Men,16-19,union,Partner,any_debt,percent,,,20,True
+2006-2008,Men,20-24,union,No partner,any_debt,percent,49.2,1.4,1450,False
+2006-2008,Men,20-24,union,Partner,any_debt,percent,58.6,2.9,310,False
+2006-2008,Men,25-29,union,No partner,any_debt,percent,50.9,1.8,860,False
+2006-2008,Men,25-29,union,Partner,any_debt,percent,63.0,1.6,930,False
+2006-2008,Men,30-34,union,No partner,any_debt,percent,52.3,2.2,540,False
+2006-2008,Men,30-34,union,Partner,any_debt,percent,57.4,1.4,1320,False
+2006-2008,Men,35-39,union,No partner,any_debt,percent,52.2,2.2,540,False
+2006-2008,Men,35-39,union,Partner,any_debt,percent,55.3,1.2,1850,False
+2006-2008,Men,40-44,union,No partner,any_debt,percent,49.1,2.2,530,False
+2006-2008,Men,40-44,union,Partner,any_debt,percent,51.5,1.2,2000,False
+2006-2008,Women,16-19,union,No partner,any_debt,percent,,,2080,True
+2006-2008,Women,16-19,union,Partner,any_debt,percent,,,80,True
+2006-2008,Women,20-24,union,No partner,any_debt,percent,50.7,1.5,1260,False
+2006-2008,Women,20-24,union,Partner,any_debt,percent,52.5,2.1,580,False
+2006-2008,Women,25-29,union,No partner,any_debt,percent,64.0,1.8,810,False
+2006-2008,Women,25-29,union,Partner,any_debt,percent,55.1,1.5,1180,False
+2006-2008,Women,30-34,union,No partner,any_debt,percent,66.1,1.9,650,False
+2006-2008,Women,30-34,union,Partner,any_debt,percent,52.1,1.3,1530,False
+2006-2008,Women,35-39,union,No partner,any_debt,percent,67.1,1.8,780,False
+2006-2008,Women,35-39,union,Partner,any_debt,percent,48.8,1.2,1950,False
+2006-2008,Women,40-44,union,No partner,any_debt,percent,64.5,1.8,720,False
+2006-2008,Women,40-44,union,Partner,any_debt,percent,47.9,1.2,2010,False
+2006-2008,Men,16-19,union,No partner,debts,median pounds,,,2110,True
+2006-2008,Men,16-19,union,Partner,debts,median pounds,,,20,True
+2006-2008,Men,20-24,union,No partner,debts,median pounds,0.0,10.0,1450,False
+2006-2008,Men,20-24,union,Partner,debts,median pounds,300.0,120.0,310,False
+2006-2008,Men,25-29,union,No partner,debts,median pounds,0.0,50.0,860,False
+2006-2008,Men,25-29,union,Partner,debts,median pounds,700.0,130.0,930,False
+2006-2008,Men,30-34,union,No partner,debts,median pounds,100.0,70.0,540,False
+2006-2008,Men,30-34,union,Partner,debts,median pounds,400.0,80.0,1320,False
+2006-2008,Men,35-39,union,No partner,debts,median pounds,100.0,60.0,540,False
+2006-2008,Men,35-39,union,Partner,debts,median pounds,200.0,60.0,1850,False
+2006-2008,Men,40-44,union,No partner,debts,median pounds,0.0,30.0,530,False
+2006-2008,Men,40-44,union,Partner,debts,median pounds,100.0,50.0,2000,False
+2006-2008,Women,16-19,union,No partner,debts,median pounds,,,2080,True
+2006-2008,Women,16-19,union,Partner,debts,median pounds,,,80,True
+2006-2008,Women,20-24,union,No partner,debts,median pounds,0.0,20.0,1260,False
+2006-2008,Women,20-24,union,Partner,debts,median pounds,100.0,50.0,580,False
+2006-2008,Women,25-29,union,No partner,debts,median pounds,500.0,120.0,810,False
+2006-2008,Women,25-29,union,Partner,debts,median pounds,100.0,50.0,1180,False
+2006-2008,Women,30-34,union,No partner,debts,median pounds,500.0,100.0,650,False
+2006-2008,Women,30-34,union,Partner,debts,median pounds,0.0,30.0,1530,False
+2006-2008,Women,35-39,union,No partner,debts,median pounds,500.0,100.0,780,False
+2006-2008,Women,35-39,union,Partner,debts,median pounds,0.0,10.0,1950,False
+2006-2008,Women,40-44,union,No partner,debts,median pounds,400.0,70.0,720,False
+2006-2008,Women,40-44,union,Partner,debts,median pounds,0.0,0.0,2010,False
 2008-2010,Men,16-19,all,All,partner,percent,1.0,0.3,1350,False
 2008-2010,Men,16-19,all,All,dependent_child,percent,,,1350,True
 2008-2010,Men,20-24,all,All,partner,percent,11.5,1.1,980,False
@@ -431,6 +1223,78 @@ period,sex,age,breakdown,group,measure,unit,value,se,n,suppressed
 2008-2010,Women,35-39,all,All,dependent_child,percent,76.2,1.2,1530,False
 2008-2010,Women,40-44,all,All,partner,percent,71.8,1.2,1800,False
 2008-2010,Women,40-44,all,All,dependent_child,percent,71.0,1.3,1800,False
+2008-2010,Men,16-19,all,All,any_debt,percent,6.0,0.7,1350,False
+2008-2010,Men,20-24,all,All,any_debt,percent,40.9,1.8,980,False
+2008-2010,Men,25-29,all,All,any_debt,percent,54.8,1.8,940,False
+2008-2010,Men,30-34,all,All,any_debt,percent,58.0,1.7,1050,False
+2008-2010,Men,35-39,all,All,any_debt,percent,54.6,1.5,1340,False
+2008-2010,Men,40-44,all,All,any_debt,percent,52.9,1.4,1570,False
+2008-2010,Women,16-19,all,All,any_debt,percent,8.6,0.9,1380,False
+2008-2010,Women,20-24,all,All,any_debt,percent,49.3,1.8,970,False
+2008-2010,Women,25-29,all,All,any_debt,percent,58.3,1.7,1090,False
+2008-2010,Women,30-34,all,All,any_debt,percent,53.1,1.6,1260,False
+2008-2010,Women,35-39,all,All,any_debt,percent,53.1,1.4,1530,False
+2008-2010,Women,40-44,all,All,any_debt,percent,52.9,1.3,1800,False
+2008-2010,Men,16-19,all,All,debts,median pounds,0.0,0.0,1350,False
+2008-2010,Men,20-24,all,All,debts,median pounds,0.0,0.0,980,False
+2008-2010,Men,25-29,all,All,debts,median pounds,200.0,100.0,940,False
+2008-2010,Men,30-34,all,All,debts,median pounds,300.0,120.0,1050,False
+2008-2010,Men,35-39,all,All,debts,median pounds,200.0,80.0,1340,False
+2008-2010,Men,40-44,all,All,debts,median pounds,200.0,70.0,1570,False
+2008-2010,Women,16-19,all,All,debts,median pounds,0.0,0.0,1380,False
+2008-2010,Women,20-24,all,All,debts,median pounds,0.0,10.0,970,False
+2008-2010,Women,25-29,all,All,debts,median pounds,200.0,80.0,1090,False
+2008-2010,Women,30-34,all,All,debts,median pounds,100.0,50.0,1260,False
+2008-2010,Women,35-39,all,All,debts,median pounds,100.0,50.0,1530,False
+2008-2010,Women,40-44,all,All,debts,median pounds,100.0,40.0,1800,False
+2008-2010,Men,16-19,union,No partner,any_debt,percent,,,1340,True
+2008-2010,Men,16-19,union,Partner,any_debt,percent,,,10,True
+2008-2010,Men,20-24,union,No partner,any_debt,percent,38.7,1.8,860,False
+2008-2010,Men,20-24,union,Partner,any_debt,percent,58.0,5.2,120,False
+2008-2010,Men,25-29,union,No partner,any_debt,percent,48.8,2.5,500,False
+2008-2010,Men,25-29,union,Partner,any_debt,percent,61.5,2.6,440,False
+2008-2010,Men,30-34,union,No partner,any_debt,percent,53.6,3.2,310,False
+2008-2010,Men,30-34,union,Partner,any_debt,percent,59.8,2.0,750,False
+2008-2010,Men,35-39,union,No partner,any_debt,percent,54.3,3.3,290,False
+2008-2010,Men,35-39,union,Partner,any_debt,percent,54.7,1.7,1060,False
+2008-2010,Men,40-44,union,No partner,any_debt,percent,53.8,3.1,310,False
+2008-2010,Men,40-44,union,Partner,any_debt,percent,52.6,1.6,1260,False
+2008-2010,Women,16-19,union,No partner,any_debt,percent,,,1360,True
+2008-2010,Women,16-19,union,Partner,any_debt,percent,,,30,True
+2008-2010,Women,20-24,union,No partner,any_debt,percent,46.7,2.1,720,False
+2008-2010,Women,20-24,union,Partner,any_debt,percent,55.9,3.6,250,False
+2008-2010,Women,25-29,union,No partner,any_debt,percent,58.2,2.7,450,False
+2008-2010,Women,25-29,union,Partner,any_debt,percent,58.3,2.2,640,False
+2008-2010,Women,30-34,union,No partner,any_debt,percent,61.5,2.9,370,False
+2008-2010,Women,30-34,union,Partner,any_debt,percent,50.3,1.9,890,False
+2008-2010,Women,35-39,union,No partner,any_debt,percent,67.6,2.6,410,False
+2008-2010,Women,35-39,union,Partner,any_debt,percent,48.5,1.7,1120,False
+2008-2010,Women,40-44,union,No partner,any_debt,percent,65.3,2.4,510,False
+2008-2010,Women,40-44,union,Partner,any_debt,percent,48.0,1.6,1290,False
+2008-2010,Men,16-19,union,No partner,debts,median pounds,,,1340,True
+2008-2010,Men,16-19,union,Partner,debts,median pounds,,,10,True
+2008-2010,Men,20-24,union,No partner,debts,median pounds,0.0,0.0,860,False
+2008-2010,Men,20-24,union,Partner,debts,median pounds,400.0,170.0,120,False
+2008-2010,Men,25-29,union,No partner,debts,median pounds,0.0,40.0,500,False
+2008-2010,Men,25-29,union,Partner,debts,median pounds,900.0,230.0,440,False
+2008-2010,Men,30-34,union,No partner,debts,median pounds,100.0,80.0,310,False
+2008-2010,Men,30-34,union,Partner,debts,median pounds,600.0,190.0,750,False
+2008-2010,Men,35-39,union,No partner,debts,median pounds,200.0,100.0,290,False
+2008-2010,Men,35-39,union,Partner,debts,median pounds,200.0,110.0,1060,False
+2008-2010,Men,40-44,union,No partner,debts,median pounds,100.0,100.0,310,False
+2008-2010,Men,40-44,union,Partner,debts,median pounds,200.0,90.0,1260,False
+2008-2010,Women,16-19,union,No partner,debts,median pounds,,,1360,True
+2008-2010,Women,16-19,union,Partner,debts,median pounds,,,30,True
+2008-2010,Women,20-24,union,No partner,debts,median pounds,0.0,10.0,720,False
+2008-2010,Women,20-24,union,Partner,debts,median pounds,100.0,80.0,250,False
+2008-2010,Women,25-29,union,No partner,debts,median pounds,200.0,110.0,450,False
+2008-2010,Women,25-29,union,Partner,debts,median pounds,200.0,100.0,640,False
+2008-2010,Women,30-34,union,No partner,debts,median pounds,400.0,130.0,370,False
+2008-2010,Women,30-34,union,Partner,debts,median pounds,0.0,30.0,890,False
+2008-2010,Women,35-39,union,No partner,debts,median pounds,600.0,110.0,410,False
+2008-2010,Women,35-39,union,Partner,debts,median pounds,0.0,10.0,1120,False
+2008-2010,Women,40-44,union,No partner,debts,median pounds,400.0,110.0,510,False
+2008-2010,Women,40-44,union,Partner,debts,median pounds,0.0,10.0,1290,False
 2010-2012,Men,16-19,all,All,partner,percent,,,1160,True
 2010-2012,Men,16-19,all,All,dependent_child,percent,,,1160,True
 2010-2012,Men,20-24,all,All,partner,percent,9.5,0.9,1160,False
@@ -455,6 +1319,186 @@ period,sex,age,breakdown,group,measure,unit,value,se,n,suppressed
 2010-2012,Women,35-39,all,All,dependent_child,percent,76.2,1.3,1550,False
 2010-2012,Women,40-44,all,All,partner,percent,74.8,1.2,1820,False
 2010-2012,Women,40-44,all,All,dependent_child,percent,71.1,1.3,1820,False
+2010-2012,Men,16-19,all,All,owns_property,percent,,,1160,True
+2010-2012,Men,16-19,all,All,any_debt,percent,7.6,0.9,1160,False
+2010-2012,Men,16-19,all,All,debts_exceed_savings,percent,5.9,0.8,1160,False
+2010-2012,Men,20-24,all,All,owns_property,percent,4.1,0.6,1160,False
+2010-2012,Men,20-24,all,All,any_debt,percent,38.7,1.7,1160,False
+2010-2012,Men,20-24,all,All,debts_exceed_savings,percent,30.4,1.6,1160,False
+2010-2012,Men,25-29,all,All,owns_property,percent,22.1,1.6,1010,False
+2010-2012,Men,25-29,all,All,any_debt,percent,44.6,2.0,1010,False
+2010-2012,Men,25-29,all,All,debts_exceed_savings,percent,33.6,1.8,1010,False
+2010-2012,Men,30-34,all,All,owns_property,percent,51.3,1.9,1100,False
+2010-2012,Men,30-34,all,All,any_debt,percent,53.1,1.9,1100,False
+2010-2012,Men,30-34,all,All,debts_exceed_savings,percent,36.4,1.8,1100,False
+2010-2012,Men,35-39,all,All,owns_property,percent,64.0,1.6,1360,False
+2010-2012,Men,35-39,all,All,any_debt,percent,55.3,1.6,1360,False
+2010-2012,Men,35-39,all,All,debts_exceed_savings,percent,36.2,1.5,1360,False
+2010-2012,Men,40-44,all,All,owns_property,percent,68.5,1.4,1640,False
+2010-2012,Men,40-44,all,All,any_debt,percent,50.0,1.4,1640,False
+2010-2012,Men,40-44,all,All,debts_exceed_savings,percent,31.0,1.4,1640,False
+2010-2012,Women,16-19,all,All,owns_property,percent,,,1180,True
+2010-2012,Women,16-19,all,All,any_debt,percent,7.7,1.0,1180,False
+2010-2012,Women,16-19,all,All,debts_exceed_savings,percent,5.7,0.8,1180,False
+2010-2012,Women,20-24,all,All,owns_property,percent,4.8,0.7,1160,False
+2010-2012,Women,20-24,all,All,any_debt,percent,46.7,1.8,1160,False
+2010-2012,Women,20-24,all,All,debts_exceed_savings,percent,37.5,1.8,1160,False
+2010-2012,Women,25-29,all,All,owns_property,percent,29.9,1.7,1150,False
+2010-2012,Women,25-29,all,All,any_debt,percent,59.1,1.8,1150,False
+2010-2012,Women,25-29,all,All,debts_exceed_savings,percent,45.5,1.8,1150,False
+2010-2012,Women,30-34,all,All,owns_property,percent,54.2,1.7,1300,False
+2010-2012,Women,30-34,all,All,any_debt,percent,52.9,1.7,1300,False
+2010-2012,Women,30-34,all,All,debts_exceed_savings,percent,35.4,1.6,1300,False
+2010-2012,Women,35-39,all,All,owns_property,percent,63.0,1.4,1550,False
+2010-2012,Women,35-39,all,All,any_debt,percent,53.9,1.5,1550,False
+2010-2012,Women,35-39,all,All,debts_exceed_savings,percent,36.3,1.4,1550,False
+2010-2012,Women,40-44,all,All,owns_property,percent,64.8,1.4,1820,False
+2010-2012,Women,40-44,all,All,any_debt,percent,48.5,1.4,1820,False
+2010-2012,Women,40-44,all,All,debts_exceed_savings,percent,29.2,1.3,1820,False
+2010-2012,Men,16-19,all,All,debts,median pounds,0.0,0.0,1160,False
+2010-2012,Men,16-19,all,All,net_financial,median pounds,0.0,20.0,1160,False
+2010-2012,Men,20-24,all,All,debts,median pounds,0.0,0.0,1160,False
+2010-2012,Men,20-24,all,All,net_financial,median pounds,100.0,20.0,1160,False
+2010-2012,Men,25-29,all,All,debts,median pounds,0.0,0.0,1010,False
+2010-2012,Men,25-29,all,All,net_financial,median pounds,200.0,40.0,1010,False
+2010-2012,Men,30-34,all,All,debts,median pounds,200.0,90.0,1100,False
+2010-2012,Men,30-34,all,All,net_financial,median pounds,300.0,70.0,1100,False
+2010-2012,Men,35-39,all,All,debts,median pounds,200.0,70.0,1360,False
+2010-2012,Men,35-39,all,All,net_financial,median pounds,500.0,150.0,1360,False
+2010-2012,Men,40-44,all,All,debts,median pounds,0.0,40.0,1640,False
+2010-2012,Men,40-44,all,All,net_financial,median pounds,900.0,160.0,1640,False
+2010-2012,Women,16-19,all,All,debts,median pounds,0.0,0.0,1180,False
+2010-2012,Women,16-19,all,All,net_financial,median pounds,100.0,30.0,1180,False
+2010-2012,Women,20-24,all,All,debts,median pounds,0.0,0.0,1160,False
+2010-2012,Women,20-24,all,All,net_financial,median pounds,0.0,10.0,1160,False
+2010-2012,Women,25-29,all,All,debts,median pounds,300.0,80.0,1150,False
+2010-2012,Women,25-29,all,All,net_financial,median pounds,0.0,20.0,1150,False
+2010-2012,Women,30-34,all,All,debts,median pounds,100.0,40.0,1300,False
+2010-2012,Women,30-34,all,All,net_financial,median pounds,300.0,80.0,1300,False
+2010-2012,Women,35-39,all,All,debts,median pounds,100.0,50.0,1550,False
+2010-2012,Women,35-39,all,All,net_financial,median pounds,400.0,100.0,1550,False
+2010-2012,Women,40-44,all,All,debts,median pounds,0.0,10.0,1820,False
+2010-2012,Women,40-44,all,All,net_financial,median pounds,900.0,150.0,1820,False
+2010-2012,Men,16-19,union,No partner,owns_property,percent,,,1160,True
+2010-2012,Men,16-19,union,No partner,any_debt,percent,,,1160,True
+2010-2012,Men,16-19,union,No partner,debts_exceed_savings,percent,,,1160,True
+2010-2012,Men,16-19,union,Partner,owns_property,percent,,,10,True
+2010-2012,Men,16-19,union,Partner,any_debt,percent,,,10,True
+2010-2012,Men,16-19,union,Partner,debts_exceed_savings,percent,,,10,True
+2010-2012,Men,20-24,union,No partner,owns_property,percent,1.6,0.4,1010,False
+2010-2012,Men,20-24,union,No partner,any_debt,percent,37.6,1.8,1010,False
+2010-2012,Men,20-24,union,No partner,debts_exceed_savings,percent,29.3,1.7,1010,False
+2010-2012,Men,20-24,union,Partner,owns_property,percent,28.0,4.7,150,False
+2010-2012,Men,20-24,union,Partner,any_debt,percent,49.7,5.1,150,False
+2010-2012,Men,20-24,union,Partner,debts_exceed_savings,percent,40.5,4.9,150,False
+2010-2012,Men,25-29,union,No partner,owns_property,percent,8.6,1.3,570,False
+2010-2012,Men,25-29,union,No partner,any_debt,percent,37.0,2.5,570,False
+2010-2012,Men,25-29,union,No partner,debts_exceed_savings,percent,27.6,2.3,570,False
+2010-2012,Men,25-29,union,Partner,owns_property,percent,41.5,3.0,440,False
+2010-2012,Men,25-29,union,Partner,any_debt,percent,55.5,3.0,440,False
+2010-2012,Men,25-29,union,Partner,debts_exceed_savings,percent,42.1,3.0,440,False
+2010-2012,Men,30-34,union,No partner,owns_property,percent,26.6,3.2,310,False
+2010-2012,Men,30-34,union,No partner,any_debt,percent,45.0,3.6,310,False
+2010-2012,Men,30-34,union,No partner,debts_exceed_savings,percent,28.8,3.3,310,False
+2010-2012,Men,30-34,union,Partner,owns_property,percent,61.5,2.2,790,False
+2010-2012,Men,30-34,union,Partner,any_debt,percent,56.5,2.2,790,False
+2010-2012,Men,30-34,union,Partner,debts_exceed_savings,percent,39.6,2.1,790,False
+2010-2012,Men,35-39,union,No partner,owns_property,percent,34.7,3.1,310,False
+2010-2012,Men,35-39,union,No partner,any_debt,percent,50.0,3.4,310,False
+2010-2012,Men,35-39,union,No partner,debts_exceed_savings,percent,34.8,3.3,310,False
+2010-2012,Men,35-39,union,Partner,owns_property,percent,73.0,1.6,1040,False
+2010-2012,Men,35-39,union,Partner,any_debt,percent,57.0,1.8,1040,False
+2010-2012,Men,35-39,union,Partner,debts_exceed_savings,percent,36.6,1.7,1040,False
+2010-2012,Men,40-44,union,No partner,owns_property,percent,36.1,2.9,340,False
+2010-2012,Men,40-44,union,No partner,any_debt,percent,45.2,3.2,340,False
+2010-2012,Men,40-44,union,No partner,debts_exceed_savings,percent,31.2,3.0,340,False
+2010-2012,Men,40-44,union,Partner,owns_property,percent,77.9,1.4,1310,False
+2010-2012,Men,40-44,union,Partner,any_debt,percent,51.4,1.6,1310,False
+2010-2012,Men,40-44,union,Partner,debts_exceed_savings,percent,30.9,1.5,1310,False
+2010-2012,Women,16-19,union,No partner,owns_property,percent,,,1160,True
+2010-2012,Women,16-19,union,No partner,any_debt,percent,,,1160,True
+2010-2012,Women,16-19,union,No partner,debts_exceed_savings,percent,,,1160,True
+2010-2012,Women,16-19,union,Partner,owns_property,percent,,,20,True
+2010-2012,Women,16-19,union,Partner,any_debt,percent,,,20,True
+2010-2012,Women,16-19,union,Partner,debts_exceed_savings,percent,,,20,True
+2010-2012,Women,20-24,union,No partner,owns_property,percent,1.4,0.4,910,False
+2010-2012,Women,20-24,union,No partner,any_debt,percent,43.9,2.0,910,False
+2010-2012,Women,20-24,union,No partner,debts_exceed_savings,percent,35.8,1.9,910,False
+2010-2012,Women,20-24,union,Partner,owns_property,percent,18.6,3.0,250,False
+2010-2012,Women,20-24,union,Partner,any_debt,percent,58.0,4.0,250,False
+2010-2012,Women,20-24,union,Partner,debts_exceed_savings,percent,44.5,4.0,250,False
+2010-2012,Women,25-29,union,No partner,owns_property,percent,12.0,1.7,500,False
+2010-2012,Women,25-29,union,No partner,any_debt,percent,57.3,2.8,500,False
+2010-2012,Women,25-29,union,No partner,debts_exceed_savings,percent,45.0,2.8,500,False
+2010-2012,Women,25-29,union,Partner,owns_property,percent,40.8,2.4,660,False
+2010-2012,Women,25-29,union,Partner,any_debt,percent,60.2,2.4,660,False
+2010-2012,Women,25-29,union,Partner,debts_exceed_savings,percent,45.8,2.4,660,False
+2010-2012,Women,30-34,union,No partner,owns_property,percent,24.1,2.6,360,False
+2010-2012,Women,30-34,union,No partner,any_debt,percent,57.9,3.2,360,False
+2010-2012,Women,30-34,union,No partner,debts_exceed_savings,percent,42.3,3.2,360,False
+2010-2012,Women,30-34,union,Partner,owns_property,percent,62.3,2.0,940,False
+2010-2012,Women,30-34,union,Partner,any_debt,percent,51.6,2.0,940,False
+2010-2012,Women,30-34,union,Partner,debts_exceed_savings,percent,33.5,1.9,940,False
+2010-2012,Women,35-39,union,No partner,owns_property,percent,29.2,2.6,410,False
+2010-2012,Women,35-39,union,No partner,any_debt,percent,64.1,2.9,410,False
+2010-2012,Women,35-39,union,No partner,debts_exceed_savings,percent,49.6,2.9,410,False
+2010-2012,Women,35-39,union,Partner,owns_property,percent,73.4,1.6,1140,False
+2010-2012,Women,35-39,union,Partner,any_debt,percent,50.8,1.7,1140,False
+2010-2012,Women,35-39,union,Partner,debts_exceed_savings,percent,32.2,1.6,1140,False
+2010-2012,Women,40-44,union,No partner,owns_property,percent,39.8,2.5,490,False
+2010-2012,Women,40-44,union,No partner,any_debt,percent,63.1,2.6,490,False
+2010-2012,Women,40-44,union,No partner,debts_exceed_savings,percent,47.0,2.7,490,False
+2010-2012,Women,40-44,union,Partner,owns_property,percent,73.2,1.6,1330,False
+2010-2012,Women,40-44,union,Partner,any_debt,percent,43.5,1.6,1330,False
+2010-2012,Women,40-44,union,Partner,debts_exceed_savings,percent,23.2,1.4,1330,False
+2010-2012,Men,16-19,union,No partner,debts,median pounds,,,1160,True
+2010-2012,Men,16-19,union,No partner,net_financial,median pounds,,,1160,True
+2010-2012,Men,16-19,union,Partner,debts,median pounds,,,10,True
+2010-2012,Men,16-19,union,Partner,net_financial,median pounds,,,10,True
+2010-2012,Men,20-24,union,No partner,debts,median pounds,0.0,0.0,1010,False
+2010-2012,Men,20-24,union,No partner,net_financial,median pounds,100.0,20.0,1010,False
+2010-2012,Men,20-24,union,Partner,debts,median pounds,0.0,100.0,150,False
+2010-2012,Men,20-24,union,Partner,net_financial,median pounds,0.0,20.0,150,False
+2010-2012,Men,25-29,union,No partner,debts,median pounds,0.0,0.0,570,False
+2010-2012,Men,25-29,union,No partner,net_financial,median pounds,200.0,50.0,570,False
+2010-2012,Men,25-29,union,Partner,debts,median pounds,300.0,170.0,440,False
+2010-2012,Men,25-29,union,Partner,net_financial,median pounds,100.0,50.0,440,False
+2010-2012,Men,30-34,union,No partner,debts,median pounds,0.0,20.0,310,False
+2010-2012,Men,30-34,union,No partner,net_financial,median pounds,400.0,170.0,310,False
+2010-2012,Men,30-34,union,Partner,debts,median pounds,400.0,150.0,790,False
+2010-2012,Men,30-34,union,Partner,net_financial,median pounds,200.0,90.0,790,False
+2010-2012,Men,35-39,union,No partner,debts,median pounds,0.0,40.0,310,False
+2010-2012,Men,35-39,union,No partner,net_financial,median pounds,300.0,180.0,310,False
+2010-2012,Men,35-39,union,Partner,debts,median pounds,300.0,100.0,1040,False
+2010-2012,Men,35-39,union,Partner,net_financial,median pounds,600.0,200.0,1040,False
+2010-2012,Men,40-44,union,No partner,debts,median pounds,0.0,30.0,340,False
+2010-2012,Men,40-44,union,No partner,net_financial,median pounds,400.0,160.0,340,False
+2010-2012,Men,40-44,union,Partner,debts,median pounds,100.0,50.0,1310,False
+2010-2012,Men,40-44,union,Partner,net_financial,median pounds,1200.0,280.0,1310,False
+2010-2012,Women,16-19,union,No partner,debts,median pounds,,,1160,True
+2010-2012,Women,16-19,union,No partner,net_financial,median pounds,,,1160,True
+2010-2012,Women,16-19,union,Partner,debts,median pounds,,,20,True
+2010-2012,Women,16-19,union,Partner,net_financial,median pounds,,,20,True
+2010-2012,Women,20-24,union,No partner,debts,median pounds,0.0,0.0,910,False
+2010-2012,Women,20-24,union,No partner,net_financial,median pounds,0.0,20.0,910,False
+2010-2012,Women,20-24,union,Partner,debts,median pounds,100.0,120.0,250,False
+2010-2012,Women,20-24,union,Partner,net_financial,median pounds,0.0,20.0,250,False
+2010-2012,Women,25-29,union,No partner,debts,median pounds,200.0,80.0,500,False
+2010-2012,Women,25-29,union,No partner,net_financial,median pounds,0.0,30.0,500,False
+2010-2012,Women,25-29,union,Partner,debts,median pounds,400.0,140.0,660,False
+2010-2012,Women,25-29,union,Partner,net_financial,median pounds,0.0,40.0,660,False
+2010-2012,Women,30-34,union,No partner,debts,median pounds,200.0,90.0,360,False
+2010-2012,Women,30-34,union,No partner,net_financial,median pounds,0.0,60.0,360,False
+2010-2012,Women,30-34,union,Partner,debts,median pounds,100.0,40.0,940,False
+2010-2012,Women,30-34,union,Partner,net_financial,median pounds,400.0,80.0,940,False
+2010-2012,Women,35-39,union,No partner,debts,median pounds,500.0,180.0,410,False
+2010-2012,Women,35-39,union,No partner,net_financial,median pounds,0.0,70.0,410,False
+2010-2012,Women,35-39,union,Partner,debts,median pounds,0.0,40.0,1140,False
+2010-2012,Women,35-39,union,Partner,net_financial,median pounds,800.0,180.0,1140,False
+2010-2012,Women,40-44,union,No partner,debts,median pounds,400.0,110.0,490,False
+2010-2012,Women,40-44,union,No partner,net_financial,median pounds,0.0,50.0,490,False
+2010-2012,Women,40-44,union,Partner,debts,median pounds,0.0,0.0,1330,False
+2010-2012,Women,40-44,union,Partner,net_financial,median pounds,1600.0,240.0,1330,False
 2010-2012,Men,16-19,wealth_third,Highest third,partner,percent,,,440,True
 2010-2012,Men,16-19,wealth_third,Highest third,dependent_child,percent,,,440,True
 2010-2012,Men,16-19,wealth_third,Lowest third,partner,percent,,,340,True
@@ -551,6 +1595,186 @@ period,sex,age,breakdown,group,measure,unit,value,se,n,suppressed
 2012-2014,Women,35-39,all,All,dependent_child,percent,77.9,1.4,1290,False
 2012-2014,Women,40-44,all,All,partner,percent,72.1,1.3,1570,False
 2012-2014,Women,40-44,all,All,dependent_child,percent,69.8,1.4,1570,False
+2012-2014,Men,16-19,all,All,owns_property,percent,1.1,0.4,1130,False
+2012-2014,Men,16-19,all,All,any_debt,percent,6.4,0.9,1130,False
+2012-2014,Men,16-19,all,All,debts_exceed_savings,percent,5.4,0.8,1130,False
+2012-2014,Men,20-24,all,All,owns_property,percent,3.5,0.6,1100,False
+2012-2014,Men,20-24,all,All,any_debt,percent,34.4,1.7,1100,False
+2012-2014,Men,20-24,all,All,debts_exceed_savings,percent,26.2,1.6,1100,False
+2012-2014,Men,25-29,all,All,owns_property,percent,20.3,1.5,890,False
+2012-2014,Men,25-29,all,All,any_debt,percent,40.5,1.9,890,False
+2012-2014,Men,25-29,all,All,debts_exceed_savings,percent,28.9,1.8,890,False
+2012-2014,Men,30-34,all,All,owns_property,percent,45.6,1.8,1030,False
+2012-2014,Men,30-34,all,All,any_debt,percent,48.4,1.8,1030,False
+2012-2014,Men,30-34,all,All,debts_exceed_savings,percent,32.0,1.7,1030,False
+2012-2014,Men,35-39,all,All,owns_property,percent,62.1,1.7,1080,False
+2012-2014,Men,35-39,all,All,any_debt,percent,51.3,1.7,1080,False
+2012-2014,Men,35-39,all,All,debts_exceed_savings,percent,32.1,1.6,1080,False
+2012-2014,Men,40-44,all,All,owns_property,percent,65.8,1.5,1410,False
+2012-2014,Men,40-44,all,All,any_debt,percent,46.6,1.5,1410,False
+2012-2014,Men,40-44,all,All,debts_exceed_savings,percent,29.3,1.4,1410,False
+2012-2014,Women,16-19,all,All,owns_property,percent,,,1040,True
+2012-2014,Women,16-19,all,All,any_debt,percent,9.1,1.1,1040,False
+2012-2014,Women,16-19,all,All,debts_exceed_savings,percent,7.3,1.0,1040,False
+2012-2014,Women,20-24,all,All,owns_property,percent,4.3,0.7,1060,False
+2012-2014,Women,20-24,all,All,any_debt,percent,40.9,1.7,1060,False
+2012-2014,Women,20-24,all,All,debts_exceed_savings,percent,32.8,1.6,1060,False
+2012-2014,Women,25-29,all,All,owns_property,percent,26.1,1.6,980,False
+2012-2014,Women,25-29,all,All,any_debt,percent,49.4,1.9,980,False
+2012-2014,Women,25-29,all,All,debts_exceed_savings,percent,39.3,1.9,980,False
+2012-2014,Women,30-34,all,All,owns_property,percent,50.4,1.7,1230,False
+2012-2014,Women,30-34,all,All,any_debt,percent,52.8,1.7,1230,False
+2012-2014,Women,30-34,all,All,debts_exceed_savings,percent,34.1,1.6,1230,False
+2012-2014,Women,35-39,all,All,owns_property,percent,60.3,1.6,1290,False
+2012-2014,Women,35-39,all,All,any_debt,percent,50.1,1.6,1290,False
+2012-2014,Women,35-39,all,All,debts_exceed_savings,percent,33.2,1.5,1290,False
+2012-2014,Women,40-44,all,All,owns_property,percent,62.1,1.5,1570,False
+2012-2014,Women,40-44,all,All,any_debt,percent,46.6,1.4,1570,False
+2012-2014,Women,40-44,all,All,debts_exceed_savings,percent,29.9,1.3,1570,False
+2012-2014,Men,16-19,all,All,debts,median pounds,0.0,0.0,1130,False
+2012-2014,Men,16-19,all,All,net_financial,median pounds,100.0,20.0,1130,False
+2012-2014,Men,20-24,all,All,debts,median pounds,0.0,0.0,1100,False
+2012-2014,Men,20-24,all,All,net_financial,median pounds,100.0,30.0,1100,False
+2012-2014,Men,25-29,all,All,debts,median pounds,0.0,0.0,890,False
+2012-2014,Men,25-29,all,All,net_financial,median pounds,200.0,40.0,890,False
+2012-2014,Men,30-34,all,All,debts,median pounds,0.0,30.0,1030,False
+2012-2014,Men,30-34,all,All,net_financial,median pounds,300.0,70.0,1030,False
+2012-2014,Men,35-39,all,All,debts,median pounds,100.0,50.0,1080,False
+2012-2014,Men,35-39,all,All,net_financial,median pounds,800.0,170.0,1080,False
+2012-2014,Men,40-44,all,All,debts,median pounds,0.0,0.0,1410,False
+2012-2014,Men,40-44,all,All,net_financial,median pounds,800.0,130.0,1410,False
+2012-2014,Women,16-19,all,All,debts,median pounds,0.0,0.0,1040,False
+2012-2014,Women,16-19,all,All,net_financial,median pounds,0.0,20.0,1040,False
+2012-2014,Women,20-24,all,All,debts,median pounds,0.0,0.0,1060,False
+2012-2014,Women,20-24,all,All,net_financial,median pounds,100.0,20.0,1060,False
+2012-2014,Women,25-29,all,All,debts,median pounds,0.0,20.0,980,False
+2012-2014,Women,25-29,all,All,net_financial,median pounds,100.0,30.0,980,False
+2012-2014,Women,30-34,all,All,debts,median pounds,100.0,50.0,1230,False
+2012-2014,Women,30-34,all,All,net_financial,median pounds,200.0,60.0,1230,False
+2012-2014,Women,35-39,all,All,debts,median pounds,0.0,20.0,1290,False
+2012-2014,Women,35-39,all,All,net_financial,median pounds,500.0,120.0,1290,False
+2012-2014,Women,40-44,all,All,debts,median pounds,0.0,0.0,1570,False
+2012-2014,Women,40-44,all,All,net_financial,median pounds,700.0,130.0,1570,False
+2012-2014,Men,16-19,union,No partner,owns_property,percent,,,1120,True
+2012-2014,Men,16-19,union,No partner,any_debt,percent,,,1120,True
+2012-2014,Men,16-19,union,No partner,debts_exceed_savings,percent,,,1120,True
+2012-2014,Men,16-19,union,Partner,owns_property,percent,,,10,True
+2012-2014,Men,16-19,union,Partner,any_debt,percent,,,10,True
+2012-2014,Men,16-19,union,Partner,debts_exceed_savings,percent,,,10,True
+2012-2014,Men,20-24,union,No partner,owns_property,percent,2.9,0.6,980,False
+2012-2014,Men,20-24,union,No partner,any_debt,percent,32.6,1.8,980,False
+2012-2014,Men,20-24,union,No partner,debts_exceed_savings,percent,24.6,1.6,980,False
+2012-2014,Men,20-24,union,Partner,owns_property,percent,10.7,3.0,110,False
+2012-2014,Men,20-24,union,Partner,any_debt,percent,53.4,5.2,110,False
+2012-2014,Men,20-24,union,Partner,debts_exceed_savings,percent,43.1,5.2,110,False
+2012-2014,Men,25-29,union,No partner,owns_property,percent,6.7,1.2,500,False
+2012-2014,Men,25-29,union,No partner,any_debt,percent,33.9,2.5,500,False
+2012-2014,Men,25-29,union,No partner,debts_exceed_savings,percent,23.4,2.3,500,False
+2012-2014,Men,25-29,union,Partner,owns_property,percent,40.5,2.9,390,False
+2012-2014,Men,25-29,union,Partner,any_debt,percent,50.2,2.9,390,False
+2012-2014,Men,25-29,union,Partner,debts_exceed_savings,percent,37.0,2.8,390,False
+2012-2014,Men,30-34,union,No partner,owns_property,percent,19.3,2.7,300,False
+2012-2014,Men,30-34,union,No partner,any_debt,percent,37.5,3.3,300,False
+2012-2014,Men,30-34,union,No partner,debts_exceed_savings,percent,22.1,2.9,300,False
+2012-2014,Men,30-34,union,Partner,owns_property,percent,57.0,2.2,730,False
+2012-2014,Men,30-34,union,Partner,any_debt,percent,53.2,2.2,730,False
+2012-2014,Men,30-34,union,Partner,debts_exceed_savings,percent,36.3,2.1,730,False
+2012-2014,Men,35-39,union,No partner,owns_property,percent,30.1,3.5,220,False
+2012-2014,Men,35-39,union,No partner,any_debt,percent,42.3,3.9,220,False
+2012-2014,Men,35-39,union,No partner,debts_exceed_savings,percent,24.7,3.4,220,False
+2012-2014,Men,35-39,union,Partner,owns_property,percent,70.1,1.8,870,False
+2012-2014,Men,35-39,union,Partner,any_debt,percent,53.5,1.9,870,False
+2012-2014,Men,35-39,union,Partner,debts_exceed_savings,percent,33.9,1.8,870,False
+2012-2014,Men,40-44,union,No partner,owns_property,percent,39.8,3.3,280,False
+2012-2014,Men,40-44,union,No partner,any_debt,percent,48.2,3.4,280,False
+2012-2014,Men,40-44,union,No partner,debts_exceed_savings,percent,30.3,3.2,280,False
+2012-2014,Men,40-44,union,Partner,owns_property,percent,73.4,1.5,1130,False
+2012-2014,Men,40-44,union,Partner,any_debt,percent,46.2,1.7,1130,False
+2012-2014,Men,40-44,union,Partner,debts_exceed_savings,percent,29.0,1.5,1130,False
+2012-2014,Women,16-19,union,No partner,owns_property,percent,,,1020,True
+2012-2014,Women,16-19,union,No partner,any_debt,percent,,,1020,True
+2012-2014,Women,16-19,union,No partner,debts_exceed_savings,percent,,,1020,True
+2012-2014,Women,16-19,union,Partner,owns_property,percent,,,20,True
+2012-2014,Women,16-19,union,Partner,any_debt,percent,,,20,True
+2012-2014,Women,16-19,union,Partner,debts_exceed_savings,percent,,,20,True
+2012-2014,Women,20-24,union,No partner,owns_property,percent,2.2,0.6,860,False
+2012-2014,Women,20-24,union,No partner,any_debt,percent,38.7,1.9,860,False
+2012-2014,Women,20-24,union,No partner,debts_exceed_savings,percent,30.6,1.8,860,False
+2012-2014,Women,20-24,union,Partner,owns_property,percent,14.2,2.7,200,False
+2012-2014,Women,20-24,union,Partner,any_debt,percent,51.8,3.9,200,False
+2012-2014,Women,20-24,union,Partner,debts_exceed_savings,percent,43.4,3.9,200,False
+2012-2014,Women,25-29,union,No partner,owns_property,percent,9.8,1.5,440,False
+2012-2014,Women,25-29,union,No partner,any_debt,percent,50.3,2.9,440,False
+2012-2014,Women,25-29,union,No partner,debts_exceed_savings,percent,40.8,2.8,440,False
+2012-2014,Women,25-29,union,Partner,owns_property,percent,39.5,2.5,540,False
+2012-2014,Women,25-29,union,Partner,any_debt,percent,48.6,2.5,540,False
+2012-2014,Women,25-29,union,Partner,debts_exceed_savings,percent,38.1,2.5,540,False
+2012-2014,Women,30-34,union,No partner,owns_property,percent,22.7,2.5,320,False
+2012-2014,Women,30-34,union,No partner,any_debt,percent,53.0,3.2,320,False
+2012-2014,Women,30-34,union,No partner,debts_exceed_savings,percent,38.1,3.2,320,False
+2012-2014,Women,30-34,union,Partner,owns_property,percent,58.9,1.9,910,False
+2012-2014,Women,30-34,union,Partner,any_debt,percent,52.7,1.9,910,False
+2012-2014,Women,30-34,union,Partner,debts_exceed_savings,percent,32.9,1.8,910,False
+2012-2014,Women,35-39,union,No partner,owns_property,percent,27.1,2.7,300,False
+2012-2014,Women,35-39,union,No partner,any_debt,percent,57.1,3.2,300,False
+2012-2014,Women,35-39,union,No partner,debts_exceed_savings,percent,43.0,3.2,300,False
+2012-2014,Women,35-39,union,Partner,owns_property,percent,70.1,1.8,980,False
+2012-2014,Women,35-39,union,Partner,any_debt,percent,48.0,1.8,980,False
+2012-2014,Women,35-39,union,Partner,debts_exceed_savings,percent,30.3,1.7,980,False
+2012-2014,Women,40-44,union,No partner,owns_property,percent,40.6,2.7,430,False
+2012-2014,Women,40-44,union,No partner,any_debt,percent,57.6,2.7,430,False
+2012-2014,Women,40-44,union,No partner,debts_exceed_savings,percent,38.9,2.6,430,False
+2012-2014,Women,40-44,union,Partner,owns_property,percent,70.4,1.7,1140,False
+2012-2014,Women,40-44,union,Partner,any_debt,percent,42.4,1.7,1140,False
+2012-2014,Women,40-44,union,Partner,debts_exceed_savings,percent,26.4,1.5,1140,False
+2012-2014,Men,16-19,union,No partner,debts,median pounds,,,1120,True
+2012-2014,Men,16-19,union,No partner,net_financial,median pounds,,,1120,True
+2012-2014,Men,16-19,union,Partner,debts,median pounds,,,10,True
+2012-2014,Men,16-19,union,Partner,net_financial,median pounds,,,10,True
+2012-2014,Men,20-24,union,No partner,debts,median pounds,0.0,0.0,980,False
+2012-2014,Men,20-24,union,No partner,net_financial,median pounds,200.0,30.0,980,False
+2012-2014,Men,20-24,union,Partner,debts,median pounds,100.0,180.0,110,False
+2012-2014,Men,20-24,union,Partner,net_financial,median pounds,0.0,40.0,110,False
+2012-2014,Men,25-29,union,No partner,debts,median pounds,0.0,0.0,500,False
+2012-2014,Men,25-29,union,No partner,net_financial,median pounds,200.0,60.0,500,False
+2012-2014,Men,25-29,union,Partner,debts,median pounds,0.0,80.0,390,False
+2012-2014,Men,25-29,union,Partner,net_financial,median pounds,100.0,60.0,390,False
+2012-2014,Men,30-34,union,No partner,debts,median pounds,0.0,0.0,300,False
+2012-2014,Men,30-34,union,No partner,net_financial,median pounds,500.0,160.0,300,False
+2012-2014,Men,30-34,union,Partner,debts,median pounds,200.0,120.0,730,False
+2012-2014,Men,30-34,union,Partner,net_financial,median pounds,300.0,90.0,730,False
+2012-2014,Men,35-39,union,No partner,debts,median pounds,0.0,0.0,220,False
+2012-2014,Men,35-39,union,No partner,net_financial,median pounds,600.0,330.0,220,False
+2012-2014,Men,35-39,union,Partner,debts,median pounds,200.0,100.0,870,False
+2012-2014,Men,35-39,union,Partner,net_financial,median pounds,900.0,190.0,870,False
+2012-2014,Men,40-44,union,No partner,debts,median pounds,0.0,50.0,280,False
+2012-2014,Men,40-44,union,No partner,net_financial,median pounds,500.0,170.0,280,False
+2012-2014,Men,40-44,union,Partner,debts,median pounds,0.0,0.0,1130,False
+2012-2014,Men,40-44,union,Partner,net_financial,median pounds,1000.0,190.0,1130,False
+2012-2014,Women,16-19,union,No partner,debts,median pounds,,,1020,True
+2012-2014,Women,16-19,union,No partner,net_financial,median pounds,,,1020,True
+2012-2014,Women,16-19,union,Partner,debts,median pounds,,,20,True
+2012-2014,Women,16-19,union,Partner,net_financial,median pounds,,,20,True
+2012-2014,Women,20-24,union,No partner,debts,median pounds,0.0,0.0,860,False
+2012-2014,Women,20-24,union,No partner,net_financial,median pounds,100.0,20.0,860,False
+2012-2014,Women,20-24,union,Partner,debts,median pounds,0.0,70.0,200,False
+2012-2014,Women,20-24,union,Partner,net_financial,median pounds,0.0,30.0,200,False
+2012-2014,Women,25-29,union,No partner,debts,median pounds,0.0,30.0,440,False
+2012-2014,Women,25-29,union,No partner,net_financial,median pounds,0.0,40.0,440,False
+2012-2014,Women,25-29,union,Partner,debts,median pounds,0.0,30.0,540,False
+2012-2014,Women,25-29,union,Partner,net_financial,median pounds,100.0,40.0,540,False
+2012-2014,Women,30-34,union,No partner,debts,median pounds,0.0,60.0,320,False
+2012-2014,Women,30-34,union,No partner,net_financial,median pounds,100.0,50.0,320,False
+2012-2014,Women,30-34,union,Partner,debts,median pounds,100.0,60.0,910,False
+2012-2014,Women,30-34,union,Partner,net_financial,median pounds,400.0,110.0,910,False
+2012-2014,Women,35-39,union,No partner,debts,median pounds,200.0,90.0,300,False
+2012-2014,Women,35-39,union,No partner,net_financial,median pounds,0.0,50.0,300,False
+2012-2014,Women,35-39,union,Partner,debts,median pounds,0.0,10.0,980,False
+2012-2014,Women,35-39,union,Partner,net_financial,median pounds,800.0,140.0,980,False
+2012-2014,Women,40-44,union,No partner,debts,median pounds,200.0,80.0,430,False
+2012-2014,Women,40-44,union,No partner,net_financial,median pounds,100.0,80.0,430,False
+2012-2014,Women,40-44,union,Partner,debts,median pounds,0.0,0.0,1140,False
+2012-2014,Women,40-44,union,Partner,net_financial,median pounds,1000.0,190.0,1140,False
 2012-2014,Men,16-19,wealth_third,Highest third,partner,percent,,,420,True
 2012-2014,Men,16-19,wealth_third,Highest third,dependent_child,percent,,,420,True
 2012-2014,Men,16-19,wealth_third,Lowest third,partner,percent,,,330,True

@@ -892,6 +892,23 @@ Bars and margins are 95% intervals, which allow for unequal weights and people w
 
 Young adults in the UK spent less time with friends, relatives and others from outside their household in 2014–15 than in 2000–01, and more time alone. The fall was about a third at 25–34, or an hour a day. Time with the adults they live with did not rise to replace it at these ages. With only two surveys, this can't show how much of the change came after 2010.
 
+The same trend is seen among single people in their 20s and couples in their 30s, so it doesn't come from fewer people living with a partner. Couples spent about as much time with each other in both surveys.
+
+**Minutes a day, without sleep, work and study**
+
+| | With | 2000–01 | 2014–15 | Change |
+|---|---|--:|--:|--:|
+| 20–29, no partner | People they know from outside the household | 232 | 163 | −70 ± 21 |
+| 20–29, no partner | Adults they live with | 183 | 143 | −40 ± 24 |
+| 20–29, no partner | Alone | 177 | 228 | +51 ± 21 |
+| 30–39, with a partner | People they know from outside the household | 138 | 97 | −41 ± 13 |
+| 30–39, with a partner | Adults they live with | 332 | 341 | +10 ± 19 |
+| 30–39, with a partner | Alone | 103 | 147 | +44 ± 13 |
+
+```{note}
+UK Time Use Surveys, [2000–01](https://datacatalogue.ukdataservice.ac.uk/studies/study/4504) and [2014–15](https://datacatalogue.ukdataservice.ac.uk/studies/study/8128), UK Data Service study numbers 4504 and 8128. Couples are those with no one else aged 15 or over at home, so the adults they live with are their partner. The 2014–15 diary also has a column for a partner alone, which gives 303 minutes instead of 341 for these couples. The 2000–01 diary has no such column, so the wider one is used for both years. Couples in their 20s and single people in their 30s are left out because too few were surveyed in one of the years. Intervals are 95%.
+```
+
 ::::{tab-set}
 
 :::{tab-item} How often people meet

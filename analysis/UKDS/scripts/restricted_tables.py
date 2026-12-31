@@ -58,11 +58,31 @@ def thirds(values, weight, by):
     return out
 
 
+def quantile(y, w, p):
+    """The value below which a weighted share p of y lies."""
+    order = np.argsort(y.to_numpy(), kind="stable")
+    below = np.cumsum(w.to_numpy()[order])
+    return float(y.to_numpy()[order][min(np.searchsorted(below, p * below[-1]), len(y) - 1)])
+
+
+def median(y, weight, person):
+    """Weighted median, rounded to 100 so that it isn't one person's answer, with a standard error from the quantiles 1.96
+    standard errors of a share either side (Woodruff's method)."""
+    y, w = y.astype(float), weight / weight.sum()
+    half = 1.96 * float(np.sqrt((w.groupby(person).sum() ** 2).sum())) * 0.5
+    low, high = quantile(y, w, 0.5 - half), quantile(y, w, 0.5 + half)
+    n = int(person.nunique())
+    return dict(unit="median pounds", value=round(quantile(y, w, 0.5), -2), se=round((high - low) / 3.92, -1),
+                count=n // 2, n=n)
+
+
 def estimate(y, weight, person, unit):
     """Weighted mean of y with a standard error that allows for weights and for a person counted more than once.
 
     n and count are people, not rows, so that suppression counts people. An average over a large group reveals nobody
     even if nearly all of them have some, so for averages the count stays clear of the rule on people left out."""
+    if unit == "median pounds":
+        return median(y, weight, person)
     y, w = y.astype(float), weight / weight.sum()
     mean = float((w * y).sum())
     se = float(np.sqrt(((w * (y - mean)).groupby(person).sum() ** 2).sum()))

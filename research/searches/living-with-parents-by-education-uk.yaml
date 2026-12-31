@@ -1,0 +1,51 @@
+id: living-with-parents-by-education-uk
+question: How have Berrington and co-authors grouped education below a degree, and defined living with parents, when comparing UK young adults' living arrangements?
+status: answered
+answer: >-
+  With the Labour Force Survey, five groups in 2009 (degree or higher education, A level, GCSE A-C, other, none), three in 2011
+  (degree, below degree, none) and four in 2026 (degree, upper, some secondary, none). The rise in living with parents from 1988 to 2008
+  was largest for people with no qualifications: among men aged 30-34, from 16% to 27%. Used for the qualification levels in the household file script
+  (research/lfs-household-run.md).
+countries: [GBR_NP]
+attempts:
+  - date: 2026-12-31
+    tried: Berrington, Stone and Falkingham 2009, The changing living arrangements of young adults in the UK, Population Trends 138
+    url: https://repository.lboro.ac.uk/articles/journal_contribution/The_changing_living_arrangements_of_young_adults_in_the_UK_/9472820
+    outcome: found
+    why: >-
+      Living with parents by five qualification levels, sex and age (22-24, 25-29, 30-34), 1988 and 2008, in Figure 4 without a table.
+      Other qualifications are 44% foreign in 2008. The Southampton copy gives 403 to scripts, Loughborough's opens.
+  - date: 2026-12-31
+    tried: Stone, Berrington and Falkingham 2011, The changing determinants of UK young adults' living arrangements, Demographic Research 25(20)
+    url: https://www.demographic-research.org/volumes/vol25/20/
+    outcome: found
+    why: >-
+      1998 and 2008, ages 16-34. Footnote 10 says A level and GCSE differed little in living arrangements, so they were merged. Counts nursing
+      and teaching qualifications as degrees, and people in halls as living with others.
+  - date: 2026-12-31
+    tried: Ramos and Berrington 2026, Labour market insecurity and parental co-residence in the United Kingdom, European Sociological Review 42(5)
+    url: https://eprints.soton.ac.uk/508611/
+    outcome: found
+    why: >-
+      Table 2 has living with parents by four levels for the economically active aged 18-34, 2021-2024 pooled, so no trend and no split by age. The PDF gives 403 to
+      scripts and the journal asks for a check that the reader is human. The repository's PDF opens in a browser. Pages 1-2 and 5-10 were read.
+  - date: 2026-12-31
+    tried: Berrington and co-authors 2010, Transitions to Adulthood, Centre for Population Change working paper 5
+    url: https://www.cpc.ac.uk/docs/2010_WP5_Transitions_to_Adulthood_Berrington_et_al.pdf
+    outcome: partial
+    why: Share of people at each of five levels by age and sex, 1998 and 2008. Education section only was read.
+  - date: 2026-12-31
+    tried: Berrington, Tammes and Roberts 2014, Economic precariousness and living in the parental home in the UK, working paper 55
+    url: https://eprints.soton.ac.uk/371902/
+    outcome: lacks-it
+    why: Understanding Society 2009/10. Compares work, contract and income, not the person's own qualifications.
+  - date: 2026-12-31
+    tried: Berrington and Perelli-Harris 2024, Understanding intergenerational co-residence in the UK, working paper 108
+    url: https://www.cpc.ac.uk/res/docs/WP108_Understanding_intergenerational_coresidence_in_the_UK.pdf
+    outcome: lacks-it
+    why: Generations and Gender Survey 2022/23. Gives reasons for living with parents by parents' education, not the person's own.
+  - date: 2026-12-31
+    tried: Berrington 2026, Parental co-residence, intergenerational support and transitions to adulthood, Nuffield Foundation
+    url: https://www.nuffieldfoundation.org/wp-content/uploads/2026/03/Parental-co-residence_31.3.pdf
+    outcome: lacks-it
+    why: Review of the evidence, with no figures by the person's own education.

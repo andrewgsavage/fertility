@@ -1,6 +1,6 @@
 """Smoothed trend lines with the actual values as faint dots, for noisy series over time (AGENTS.md says when).
 
-noise_ratio(x, y): typical noise in one value as a share of the series' range. The rule's cut-off is 0.1.
+noise_ratio(x, y): typical noise in one value as a share of the series' range. The rule's cut-off is 0.1, for series of 8 to 19 points.
     With span, the height of the y axis, a share of that instead: whether the noise is visible. Cut-off 0.02.
 smooth(x, y): (x, fitted y) for each stretch without a long gap or a large change in the data. Missing years are bridged.
 trend_traces(x, y, ...): the Scatter traces for one series, dots first. log=True for a log axis: fits the logs, so

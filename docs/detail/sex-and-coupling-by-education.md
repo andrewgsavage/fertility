@@ -131,6 +131,19 @@ The people in each group have changed over time, which may account for some of t
 | Non-graduates | Bye Bye Baby | 55.4% | 53.3% | 50.3% |
 | Non-graduates | Labour Force Survey | 52.7% | 49.1% | 44.7% |
 
+**Ages 25–29 living with a partner, three-year means with 95% intervals, both surveys**
+
+| | | Survey | 2005–07 | 2009–11 | 2013–15 | 2017–19 | 2022–24 |
+|---|---|---|--:|--:|--:|--:|--:|
+| Women | No degree | Households Below Average Income | 63.1% ± 1.7 | 61.7% ± 1.8 | 62.2% ± 2.1 | 61.0% ± 2.8 | 55.8% ± 3.3 |
+| Women | No degree | Labour Force Survey | 61.1% ± 1.1 | 60.3% ± 1.2 | 58.5% ± 1.3 | 59.5% ± 1.4 | 53.6% ± 2.4 |
+| Women | Degree | Households Below Average Income | 67.4% ± 2.4 | 69.3% ± 2.6 | 65.5% ± 2.8 | 65.9% ± 3.1 | 65.5% ± 3.1 |
+| Women | Degree | Labour Force Survey | 59.2% ± 1.7 | 60.6% ± 1.6 | 59.3% ± 1.7 | 60.8% ± 1.7 | 61.4% ± 2.2 |
+| Men | No degree | Households Below Average Income | 51.9% ± 1.9 | 53.1% ± 2.0 | 50.2% ± 2.3 | 48.8% ± 2.6 | 45.4% ± 3.3 |
+| Men | No degree | Labour Force Survey | 48.8% ± 1.1 | 49.1% ± 1.2 | 48.7% ± 1.4 | 47.3% ± 1.5 | 43.2% ± 2.3 |
+| Men | Degree | Households Below Average Income | 52.0% ± 3.0 | 55.7% ± 3.2 | 52.7% ± 3.7 | 51.7% ± 4.2 | 47.5% ± 3.6 |
+| Men | Degree | Labour Force Survey | 45.4% ± 1.8 | 42.9% ± 1.8 | 43.5% ± 1.9 | 44.4% ± 2.0 | 44.6% ± 2.5 |
+
 **Living in a couple, England and Wales, Census 2021**
 
 | | Below level 4 | Level 4 or above |
@@ -147,9 +160,11 @@ The people in each group have changed over time, which may account for some of t
 ```{note}
 Office for National Statistics, Quarterly Labour Force Survey household datasets, April–June 2000–2026, UK Data Service study numbers 6036 (2000), 5461, 5462, 5463, 5464, 5465, 5500, 5716, 6034, 6292, 6575 (2010), 7101, 7102, 7527, 7586, 7817, 8045, 8249, 8389, 8514, 8679 (2020), 8852, 9017, 9142, 9303, 9445 and 9622 (2026), such as [2010](https://datacatalogue.ukdataservice.ac.uk/studies/study/6575). Weighted; partner means a husband, wife, civil partner or cohabiting partner in the same household. Groups with too few people are left out.
 
-Degree means a degree or equivalent; others with a known qualification level, including none, are no degree. The qualification question was revised in 2004, 2005, 2008, 2011, 2015 and 2022. Lines are cut before 2020, when first contact moved from face to face to telephone and fewer people took part. ONS suspended the accredited status of its estimates from this survey in November 2023 over falling response, so recent years are less certain. Intervals are 95% and allow for unequal weights, but not for people in one household being alike, so they are slightly too narrow.
+Degree means a degree or equivalent; others with a known qualification level, including none, are no degree. The qualification question was revised in 2004, 2005, 2008, 2011, 2015 and 2022. Lines are smoothed (local linear fit, 4 years either side) and dots are the yearly values. The dotted line marks 2020, when first contact moved from face to face to telephone and fewer people took part. ONS suspended the accredited status of its estimates from this survey in November 2023 over falling response, so recent years are less certain. Intervals are 95% and allow for unequal weights, but not for people in one household being alike, so they are slightly too narrow.
 
 Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) ([PDF](https://www.resolutionfoundation.org/app/uploads/2026/03/Bye-bye-baby.pdf)), Figure 7: share of people aged 25–29 cohabiting or married, RF analysis of DWP Households Below Average Income, financial years 1998–99 to 2023–24. Values are read from the chart's vector lines. The report gives no sample sizes or intervals, and doesn't define a graduate. Its lines are about two to three times smoother from year to year than the Labour Force Survey's, which suggests it averages several years, but it doesn't say so. In the table of both sources, its years are financial years, so 2009–11 is 2009–10 to 2011–12. Problems with the report's other charts are on [Bye Bye Baby](../dataisugly/bye-bye-baby.md).
+
+Department for Work and Pensions, [Households Below Average Income](https://datacatalogue.ukdataservice.ac.uk/studies/study/5828), UK Data Service study number 5828, used to test the report's figures. Years are financial years, named by the first, and the education variable has values from 2005–06. Averaged over 2009–11 and 2021–23, the shares for men are within 2 points of the report's for both groups. Intervals don't allow for the clustered sample, so they are too narrow.
 
 ONS [Census 2021 custom dataset](https://www.ons.gov.uk/datasets/create), England and Wales, household residents, 21 March 2021, during a lockdown. Level 4 or above includes HNCs, HNDs and professional qualifications as well as degrees. No published 2011 table crosses qualifications with living in a couple by age. The [census share of all women 25–29](../uk/coupling-by-area.md) in a couple was 53.9% in 2011 and 49.6% in 2021.
 ```
@@ -165,9 +180,171 @@ The 2021 census agrees that graduates are more likely to live with a partner fro
 
 The Resolution Foundation's report also finds that coupling at 25–29 has fallen since 2010 among people without a degree, for both sexes. It says coupling has slumped, “especially so for those without a university education”. The Labour Force Survey supports this, but the report's own chart does not when measured from 2010, because it has graduate men falling about twice as far as other men.
 
-This fall among graduate men comes from a peak around 2010 that the Labour Force Survey doesn't show. The two sources are within about 3 points of each other for this group around 2000 and in 2021–23, but about 13 apart in 2009–11. Measured from 2000, coupling among graduate men has barely changed in either source.
+This fall among graduate men is in the survey the report uses, Households Below Average Income, because the survey's own education variable gives almost the same figures. However, it is measured from a peak around 2010 that the Labour Force Survey doesn't show. The two sources are within about 3 points of each other for this group around 2000 and in 2021–23, but about 13 apart in 2009–11. Measured from 2000, coupling among graduate men has barely changed in either source. Part of the peak is one unusual year: 61% of graduate men lived with a partner in 2009–10, compared to 49–60% in the other years up to 2016–17.
 
-The cause of the peak can't be found from what the report publishes. It uses a different survey, Households Below Average Income, which puts coupling higher than the Labour Force Survey for both sexes and education groups, and so further from the census. It also doesn't say how it defines a graduate, and sorting people differently could move the fall from one group to the other. The Labour Force Survey appears more reliable here, because its figures for young adults living with their parents [match those ONS publishes](coupling-trends.md). However, this doesn't check its split by degree.
+The cause of the peak isn't known, but errors in the survey's education data are one possibility. The Department for Work and Pensions says it [found problems](https://www.gov.uk/government/statistics/households-below-average-income-for-financial-years-ending-1995-to-2025/households-below-average-income-background-information-and-methodology-report-fye-2025) with that survey's education variable. It has corrected the years from 2021–22 but can't correct earlier ones, which include the peak. This fits the gap between the surveys for graduate men, which shrank from about 13 points in 2009–11 to 3 in 2022–24. However, the gap for all men aged 25–29 also shrank, from 7 to 2.5 points, and errors in education can't explain that. The survey also puts coupling higher than the Labour Force Survey for both sexes and education groups, and so further from the census. The Labour Force Survey appears more reliable here, because its figures for young adults living with their parents [match those ONS publishes](coupling-trends.md). However, this doesn't check its split by degree.
+
+::::{tab-set}
+
+:::{tab-item} With parents
+```{raw} html
+<iframe src="../_static/ons/parents_lfs_uk_education.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Alone
+```{raw} html
+<iframe src="../_static/ons/alone_lfs_uk_education.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a child
+```{raw} html
+<iframe src="../_static/ons/children_lfs_uk_education.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share with a degree
+```{raw} html
+<iframe src="../_static/ons/degree_share_lfs_uk.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Three-year means, 2009–11 and 2024–26, and change in points**
+
+| | Education | With parents | Change | Alone | Change | With a dependent child | Change |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Women 25–29 | No degree | 11.3% → 18.1% | +6.9 ± 1.8 | 4.9% → 5.4% | +0.5 ± 1.1 | 54.0% → 47.0% | −7.0 ± 2.4 |
+| Women 25–29 | Degree | 14.1% → 17.2% | +3.1 ± 1.9 | 9.9% → 8.1% | −1.8 ± 1.5 | 16.6% → 13.8% | −2.7 ± 1.9 |
+| Women 30–34 | No degree | 4.2% → 5.6% | +1.4 ± 1.0 | 5.0% → 4.9% | −0.1 ± 1.0 | 70.7% → 71.0% | +0.3 ± 2.1 |
+| Women 30–34 | Degree | 3.6% → 3.8% | +0.2 ± 0.9 | 9.6% → 7.6% | −2.0 ± 1.3 | 45.2% → 49.9% | +4.7 ± 2.3 |
+| Women 35–39 | No degree | 2.5% → 2.9% | +0.3 ± 0.7 | 5.8% → 4.5% | −1.2 ± 0.9 | 76.9% → 79.6% | +2.7 ± 1.8 |
+| Women 35–39 | Degree | 1.9% → 1.6% | −0.3 ± 0.6 | 10.0% → 6.5% | −3.6 ± 1.3 | 65.9% → 73.0% | +7.1 ± 2.2 |
+| Men 25–29 | No degree | 25.7% → 39.1% | +13.5 ± 2.4 | 10.3% → 8.2% | −2.1 ± 1.4 | 24.5% → 18.2% | −6.3 ± 1.9 |
+| Men 25–29 | Degree | 20.3% → 23.3% | +3.0 ± 2.5 | 12.0% → 12.1% | +0.2 ± 1.9 | 7.9% → 4.9% | −3.0 ± 1.4 |
+| Men 30–34 | No degree | 11.6% → 16.7% | +5.2 ± 1.6 | 12.4% → 10.5% | −1.9 ± 1.4 | 45.1% → 43.3% | −1.8 ± 2.2 |
+| Men 30–34 | Degree | 7.6% → 8.5% | +0.9 ± 1.5 | 13.3% → 13.9% | +0.5 ± 1.9 | 33.1% → 30.5% | −2.5 ± 2.5 |
+| Men 35–39 | No degree | 7.3% → 9.9% | +2.5 ± 1.2 | 14.1% → 12.2% | −1.9 ± 1.4 | 56.0% → 59.0% | +3.0 ± 2.1 |
+| Men 35–39 | Degree | 3.3% → 3.2% | −0.1 ± 0.9 | 12.7% → 11.8% | −0.9 ± 1.7 | 56.8% → 58.7% | +1.9 ± 2.6 |
+
+**Share with a degree among people interviewed**
+
+| | 2000 | 2010 | 2026 |
+|---|--:|--:|--:|
+| Women 25–29 | 22% | 34% | 56% |
+| Women 30–34 | 16% | 35% | 58% |
+| Women 35–39 | 15% | 29% | 59% |
+| Men 25–29 | 24% | 31% | 49% |
+| Men 30–34 | 19% | 32% | 51% |
+| Men 35–39 | 18% | 30% | 50% |
+:::
+
+:::{tab-item} Notes
+```{note}
+Office for National Statistics, Quarterly Labour Force Survey household datasets, April–June 2000–2026, UK Data Service, such as [2010](https://datacatalogue.ukdataservice.ac.uk/studies/study/6575). The study numbers, the definition of a degree and the limits of recent years are in the notes of the chart above.
+
+With parents means a never-married person with no partner or child of their own in the household. Students in halls of residence count as neither with parents nor alone. Dependent children are under 16, or 16–18 in full-time education, and include stepchildren. People living with other relatives, with housemates or as a lone parent are in neither of the first two groups.
+
+Lines are smoothed (local linear fit, 4 years either side) and dots are the yearly values. The dotted line marks the change to first contact by telephone in 2020. The share with a degree is unweighted. It rose by about 20 points or more between 2010 and 2026 in every group, so part of each trend can come from a change in who is in it.
+```
+:::
+
+::::
+
+Young people without a degree have become much more likely to live with their parents. Among men aged 25–29 without a degree the share rose from about a quarter in 2009–11 to 39% in 2024–26, more than the fall in living with a partner. Among women without a degree it rose by 7 points, about as much as living with a partner fell. The rise was only 3 points among graduates of either sex.
+
+Living alone has changed little or become less common since 2010. This suggests that the fall in coupling at 25–29 is linked to leaving home later or moving back, and that few of those without a partner have a home of their own instead.
+
+The share living with a child at 25–29 has also fallen, by 6 to 7 points among people without a degree and about 3 among graduates. Among graduate women it has risen at 30–39, so graduates are having children later. Among people without a degree there is no similar rise at 30–34 to make up for the fall.
+
+::::{tab-set}
+
+:::{tab-item} With a partner
+```{raw} html
+<iframe src="../_static/ons/partner_lfs_uk_level.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With parents
+```{raw} html
+<iframe src="../_static/ons/parents_lfs_uk_level.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share at each level
+```{raw} html
+<iframe src="../_static/ons/level_share_lfs_uk.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Three-year means, 2009–11 and 2024–26, and change in points**
+
+| | Highest qualification | With parents | Change | With a partner | Change |
+|---|---|--:|--:|--:|--:|
+| Women 25–29 | GCSE A\*–C | – | – | 58.0% → 50.2% | −7.7 ± 4.8 |
+| Women 25–29 | Higher education or A level | 13.8% → 18.4% | +4.6 ± 2.5 | 60.4% → 56.2% | −4.3 ± 3.3 |
+| Women 25–29 | Degree | 14.1% → 17.2% | +3.1 ± 1.9 | 60.6% → 59.1% | −1.5 ± 2.6 |
+| Women 30–34 | GCSE A\*–C | 4.7% → 7.4% | +2.7 ± 2.2 | 67.2% → 59.4% | −7.8 ± 4.2 |
+| Women 30–34 | Higher education or A level | 4.2% → 4.3% | +0.2 ± 1.2 | 72.1% → 70.3% | −1.8 ± 2.8 |
+| Women 30–34 | Degree | 3.6% → 3.8% | +0.2 ± 0.9 | 76.5% → 79.7% | +3.2 ± 2.0 |
+| Women 35–39 | GCSE A\*–C | – | – | 71.2% → 62.9% | −8.3 ± 3.8 |
+| Women 35–39 | Higher education or A level | 2.1% → 1.7% | −0.4 ± 0.8 | 73.8% → 73.0% | −0.8 ± 2.7 |
+| Women 35–39 | Degree | 1.9% → 1.6% | −0.3 ± 0.6 | 79.5% → 83.9% | +4.4 ± 1.8 |
+| Men 25–29 | GCSE A\*–C | 30.9% → 47.9% | +17.1 ± 4.5 | 50.0% → 37.8% | −12.2 ± 4.5 |
+| Men 25–29 | Higher education or A level | 24.7% → 34.5% | +9.8 ± 3.1 | 49.9% → 43.5% | −6.5 ± 3.4 |
+| Men 25–29 | Degree | 20.3% → 23.3% | +3.0 ± 2.5 | 42.9% → 42.2% | −0.7 ± 2.9 |
+| Men 30–34 | GCSE A\*–C | 13.4% → 16.8% | +3.4 ± 3.2 | 66.0% → 67.7% | +1.7 ± 4.1 |
+| Men 30–34 | Higher education or A level | 9.1% → 13.4% | +4.2 ± 2.0 | 69.7% → 69.6% | −0.1 ± 2.9 |
+| Men 30–34 | Degree | 7.6% → 8.5% | +0.9 ± 1.5 | 69.6% → 67.0% | −2.6 ± 2.5 |
+| Men 35–39 | GCSE A\*–C | 6.8% → 10.2% | +3.3 ± 2.4 | 71.7% → 69.5% | −2.2 ± 3.7 |
+| Men 35–39 | Higher education or A level | 5.0% → 7.2% | +2.3 ± 1.5 | 74.8% → 75.1% | +0.3 ± 2.7 |
+| Men 35–39 | Degree | 3.3% → 3.2% | −0.1 ± 0.9 | 79.1% → 80.4% | +1.2 ± 2.1 |
+
+**Share of people at each level**
+
+| | Year | None | Other | GCSE A\*–C | Higher education or A level | Degree |
+|---|--:|--:|--:|--:|--:|--:|
+| Women 25–29 | 2000 | 9% | 12% | 28% | 28% | 23% |
+| Women 25–29 | 2010 | 6% | 11% | 18% | 28% | 36% |
+| Women 25–29 | 2026 | 4% | 4% | 12% | 25% | 55% |
+| Women 30–34 | 2000 | 11% | 15% | 32% | 26% | 17% |
+| Women 30–34 | 2010 | 7% | 11% | 18% | 27% | 37% |
+| Women 30–34 | 2026 | 4% | 5% | 10% | 23% | 58% |
+| Women 35–39 | 2000 | 14% | 14% | 31% | 26% | 15% |
+| Women 35–39 | 2010 | 7% | 11% | 23% | 28% | 30% |
+| Women 35–39 | 2026 | 4% | 6% | 10% | 22% | 58% |
+| Men 25–29 | 2000 | 8% | 13% | 18% | 36% | 25% |
+| Men 25–29 | 2010 | 7% | 14% | 18% | 29% | 32% |
+| Men 25–29 | 2026 | 4% | 5% | 13% | 27% | 51% |
+| Men 30–34 | 2000 | 9% | 15% | 21% | 36% | 19% |
+| Men 30–34 | 2010 | 7% | 15% | 16% | 29% | 32% |
+| Men 30–34 | 2026 | 4% | 5% | 13% | 24% | 53% |
+| Men 35–39 | 2000 | 11% | 15% | 17% | 38% | 19% |
+| Men 35–39 | 2010 | 7% | 14% | 19% | 30% | 30% |
+| Men 35–39 | 2026 | 4% | 8% | 14% | 22% | 51% |
+:::
+
+:::{tab-item} Notes
+```{note}
+Office for National Statistics, Quarterly Labour Force Survey household datasets, April–June 2000–2026, UK Data Service, such as [2010](https://datacatalogue.ukdataservice.ac.uk/studies/study/6575).
+
+Higher education here is below a degree, such as an HND. GCSE A\*–C includes O levels and equivalents. "Other" includes foreign and vocational qualifications and GCSEs below grade C, and in 2008 [44% were foreign](https://repository.lboro.ac.uk/articles/journal_contribution/The_changing_living_arrangements_of_young_adults_in_the_UK_/9472820), so it follows migration. Too few people have other or no qualifications in recent years to chart their living arrangements. Women with GCSEs are missing from the table for living with parents where a year has too few.
+
+The question on qualifications changed in 2004, 2005, 2008, 2011, 2015 and 2022. In 2011 only, the GCSE group is about 5 points larger and "other" about half its usual size. The changes in the table are similar without that year. Lines are smoothed (local linear fit, 4 years either side) and dots are the yearly values. The dotted line marks 2020, when first contact moved to telephone.
+
+Few people born abroad have parents to live with in the UK. Among men aged 25–29 born in the UK, living with parents rose by about 11 points without a degree and 4 points with one, similar to the figures for everyone.
+```
+:::
+
+::::
+
+The lower the qualification, the larger the changes. Almost half of men aged 25–29 with GCSEs as their highest qualification now live with their parents, up from under a third in 2009–11. The rise was about 10 points for those with A levels or similar, and 3 points for graduates.
+
+Coupling has also fallen most among people with GCSEs. For men the fall is at 25–29 only, so they appear to be coupling later. For women it is about 8 points at every age from 25 to 39, while coupling among graduate women over 30 has risen. This suggests that women with fewer qualifications are not only delaying but increasingly living without a partner.
+
+However, the group with GCSEs has shrunk to about one in eight people and may be more disadvantaged than it was in 2010. Part of the change may come from who is in it.
 
 ### Europe
 

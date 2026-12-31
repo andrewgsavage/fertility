@@ -98,9 +98,40 @@ attempts:
     why: >-
       The code found uses only the number of rows, or a copy of the Service's dictionary, which wasn't opened. The survey ends before
       2010, so it wasn't pursued. Published papers use it for fertility intentions, 1991-2007.
+  - date: 2026-12-31
+    tried: Labour Force Survey user guides, volume 3 for 1992-2002, volume 7 (1979-1991) and volume 8 (household data, 2003), for the household files before 1996
+    url: https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/labourforcesurveyuserguidance
+    outcome: found
+    why: >-
+      TFUADJ and THHADJ give family and household type for 1992-1995, without separating marriage from cohabiting. Spring 1990 has
+      TYPEHH and RELTOHOH; its date variables aren't given. Degree isn't comparable before 1999.
+  - date: 2026-12-31
+    tried: Understanding Society's variable page for indmode (interview mode), and GitHub code search for its codes
+    url: https://www.understandingsociety.ac.uk/?p=233507
+    outcome: partial
+    why: >-
+      The page gives 403 to scripts. A search summary of it says telephone is included from wave 2 and web from wave 7, and that
+      some telephone interviews in 2020-21 are coded 1, face to face. No code list found, so the script reads the labels.
+    retry: The user opens the page in a browser to confirm the codes.
+  - date: 2026-12-31
+    tried: Public code that finds couples in the 2000 and 2014-15 Time Use Surveys (emilyfu1/thesis on GitHub)
+    url: https://github.com/emilyfu1/thesis
+    outcome: found
+    why: >-
+      Relationship grid REL01_02 in the 2000 household file (1-2 partner) and RELATE1-10 in 2014-15 (1-3 partner). The 2000 diary has no
+      column for a partner, only other household members (Centre for Time Use Research readme).
+  - date: 2026-12-31
+    tried: EDATTAIN (education) in Households Below Average Income, DWP methodology report 2024/25 and GitHub code search
+    url: https://www.gov.uk/government/statistics/households-below-average-income-for-financial-years-ending-1995-to-2025/households-below-average-income-background-information-and-methodology-report-fye-2025
+    outcome: partial
+    why: >-
+      The report says the variable is corrected from the year ending 2022, and that earlier years have issues that won't be adjusted because
+      of data deletion rules. No public list of its codes found, also with a web search for the wording of the levels. The script reads the labels, but on the
+      real files none mentions a degree.
 next: >-
-  Labour Force Survey, Households Below Average Income, Wealth and Assets and the time use surveys are done. Understanding Society is
-  tabulated but not charted: split expecting a child by interview mode first (research/ukds-run.md).
+  Labour Force Survey, Households Below Average Income, Wealth and Assets and the time use surveys are done.
+  The Family Resources Survey isn't needed for now: Households Below Average Income is built from it and already gives housing,
+  earnings and degree by five-year age band, and the Labour Force Survey gives single years of age.
   Published tables that avoid the licence: DWP Stat-Xplore for Households Below Average Income
   (breakdowns not checked); the six Open studies in the English Housing Survey series (not identified).
 notes: >-
