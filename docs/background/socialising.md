@@ -9,6 +9,8 @@ A long term trend, dating back before 2000 in developed countries, is a decline 
 Before online dating, these social interactions led to most relationships. With fewer people meeting friends, going to bars or parties, fewer relationships form. The resulting effect is twofold; there's less children born out of fewer relationships, then in later years people have less dating or relationship experience, making navigating dating and relationships more difficult than it was for previous cohorts. Generations of Americans who dated less as teenagers [appear more likely to have no partner](../detail/teenage-dating-couples-and-births.md) in their early twenties.
 
 ```{warning}
+In the United States, many couples who met online also name the bar or restaurant where they first met in person. Counting them as meeting in a bar makes it look like this has become more common, reaching 23% of couples formed in 2015–17. The charts here leave them out of bars, which gives 11%. The figures for 2018–22 are from only 127 couples, so the share who met online (42%) has a margin of error of about 11 points.
+
 In the chart by country, the figures for Finland and Spain are from web panels, so people who use the internet little are missing and the share who met online is probably too high.
 ```
 
@@ -29,16 +31,16 @@ In the chart by country, the figures for Finland and Spain are from web panels, 
 :::{tab-item} Data
 **United States, % of couples**
 
-| Met | Before 1960 | 1960–69 | 1970–79 | 1980–89 | 1990–99 | 2000–04 | 2005–09 | 2010–14 | 2015–17 |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Online (all kinds) | 0 | 1 | 1 | 0 | 2 | 12 | 16 | 21 | 34 |
-| Dating site or app | 0 | 0 | 0 | 0 | 0 | 5 | 5 | 12 | 19 |
-| Through friends | 38 | 31 | 35 | 26 | 26 | 29 | 28 | 26 | 21 |
-| Through family | 21 | 22 | 22 | 16 | 15 | 14 | 10 | 11 | 6 |
-| Work | 2 | 13 | 17 | 24 | 22 | 16 | 14 | 13 | 10 |
-| Bar or restaurant | 16 | 14 | 17 | 21 | 17 | 15 | 16 | 18 | 23 |
-| College | 3 | 7 | 11 | 6 | 7 | 6 | 10 | 7 | 4 |
-| Church | 7 | 5 | 8 | 6 | 6 | 7 | 6 | 5 | 3 |
+| Met | Before 1960 | 1960–69 | 1970–79 | 1980–89 | 1990–99 | 2000–04 | 2005–09 | 2010–14 | 2015–17 | 2018–22 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Online (all kinds) | 0 | 1 | 1 | 0 | 2 | 12 | 16 | 21 | 34 | 42 |
+| Dating site or app | 0 | 0 | 0 | 0 | 0 | 5 | 5 | 12 | 19 | 23 |
+| Through friends | 38 | 31 | 35 | 26 | 26 | 29 | 28 | 26 | 21 | 18 |
+| Through family | 21 | 22 | 22 | 16 | 15 | 14 | 10 | 11 | 6 | 1 |
+| Work | 2 | 13 | 17 | 24 | 22 | 16 | 14 | 13 | 10 | 14 |
+| Bar or restaurant | 16 | 14 | 17 | 21 | 17 | 12 | 11 | 11 | 11 | 5 |
+| College | 3 | 7 | 11 | 6 | 7 | 6 | 10 | 7 | 4 | 3 |
+| Church | 7 | 5 | 8 | 6 | 6 | 7 | 6 | 5 | 3 | 5 |
 
 **By country**
 
@@ -47,8 +49,9 @@ In the chart by country, the figures for Finland and Spain are from web panels, 
 | United States | 1990–99 | 2% | 35% | 37% | 17% | – |
 | United States | 2000–04 | 12% | 36% | 33% | 12% | – |
 | United States | 2005–09 | 16% | 30% | 34% | 11% | – |
-| United States | 2010–14 | 21% | 32% | 28% | 12% | – |
+| United States | 2010–14 | 21% | 32% | 28% | 11% | – |
 | United States | 2015–17 | 34% | 22% | 20% | 11% | – |
+| United States | 2018–22 | 42% | 19% | 15% | 5% | – |
 | United Kingdom | 1990–99 | 0.4% | 25% | 32% | 22% | 4% |
 | United Kingdom | 2000–03 | 2.5% | 22% | 35% | 21% | 4% |
 | United Kingdom | 2004–07 | 7% | 23% | 30% | 20% | 4% |
@@ -91,7 +94,7 @@ In the chart by country, the figures for Finland and Spain are from web panels, 
 ```{note}
 Every survey asks people in a couple how they met, so couples that split before the survey are missing. Definitions differ, so compare trends within a country and not levels between countries. Points are drawn at the middle of each period.
 
-United States: [How Couples Meet and Stay Together](https://data.stanford.edu/hcmst2017) 2017 wave (Rosenfeld, Thomas and Hausen; weighted, n = 3,341 couples), by year met. Answers overlap. Only 92 couples met before 1960. In the chart by country couples who met online are counted only as online, because many also name the bar or restaurant where they first met in person; the United States tab counts every answer. Met online: 0.0% of couples formed in the 1980s, 2.2% in the 1990s.
+United States: [How Couples Meet and Stay Together](https://data.stanford.edu/hcmst2017) (Rosenfeld, Thomas and Hausen), by year met, weighted. Couples who met by 2017 are from the 2017 wave (n = 3,341). Those who met in 2018–22 are new partners reported in the follow-up waves of autumn 2020 and spring 2022 (n = 127, dotted in the United States tab), and only 28 of them met after 2020. The earlier periods only include couples still together in 2017, whereas couples from 2018–22 were interviewed within a few years of meeting, so more of them may later split. Margins of error for 2018–22 are about 11 points for online, 8 for friends and for work, and 5 for bars. Part of the period is the Covid lockdowns. Answers overlap. Only 92 couples met before 1960. In the chart by country couples who met online are counted only as online, because many also name the bar or restaurant where they first met in person; the United States tab counts every answer, except that bar or restaurant leaves out couples who met online. With them it would rise from 15% in 2000–04 to 23% in 2015–17. Met online: 0.0% of couples formed in the 1980s, 2.2% in the 1990s.
 
 United Kingdom: [Lampard 2020](https://doi.org/10.1177/1360780419895524), table 1, from Natsal-3, a random-sample survey of Britain in 2010–12, by year the couple moved in together, n = 907–1,280 per period. Read in the [accepted version](https://web.archive.org/web/20220117042756/http://wrap.warwick.ac.uk/131685/3/WRAP-meeting-online-offline-patterns-trends-couples-Lampard-2020.pdf). Past relationships are missing for people with three or more later partners. Arranged or matchmaker includes agencies and adverts. Meeting at work fell from 23% to 16% between 2000–03 and 2008–12, but meeting at school, college or university rose from 12% to 15%, and the chart adds these together. Neighbours aren't shown.
 
@@ -348,11 +351,7 @@ Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBS
 
 ::::
 
-### Dating
-
-This carries through into dating habits. The share of American 18-year-olds who ever go on dates fell from 70% in 2010 to under half. Dating fell alongside every other way of spending time together, which suggests teenagers date less mainly because they spend less time together in general.
-
-Dating has also fallen in Hong Kong and British Columbia, and slightly among Japanese university students. However, it shows no clear fall among high school pupils in Japan or Seoul.
+This carries through into dating habits.
 
 ::::{tab-set}
 

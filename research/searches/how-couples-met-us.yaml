@@ -1,0 +1,45 @@
+id: how-couples-met-us
+question: How US couples met (online versus other ways), by year met, after 2017.
+status: partial
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+countries:
+- USA
+pages:
+- docs/detail/how-couples-meet.md
+- docs/background/socialising.md
+sources:
+- hcmst-2017-2022
+answer: HCMST has 127 couples who met in 2018-22, from new partners in its 2020 and 2022 waves. No later wave
+  and no other representative US survey by year met was found.
+attempts:
+- date: 2026-12-31
+  tried: HCMST 2017-2022 public file v2.2, 2020 and 2022 waves (w2_q24, w3_q24)
+  url: https://data.stanford.edu/hcmst2017
+  outcome: found
+  why: New partners only, 84 couples in the 2020 wave and 43 in the 2022 wave; 28 met in 2021-22.
+- date: 2026-12-31
+  tried: HCMST waves after 2022, Stanford data pages and web search
+  url: https://data.stanford.edu/hcmst2017
+  outcome: nothing-found
+  why: Neither Stanford page lists a wave after 2022. Search wording was "How Couples Meet and Stay Together" new wave 2024 or 2025.
+- date: 2026-12-31
+  tried: HCMST 2009-2015, version 3.04
+  url: https://data.stanford.edu/hcmst
+  outcome: partial
+  why: 3,009 couples in 2009, so it adds only couples who met by 2009, plus new partners up to 2015 in later waves. Not
+    downloaded; the page describes registration and a data use agreement. The 6,519 in the Marriage Pact chart equals this
+    sample plus the 3,510 respondents of 2017.
+- date: 2026-12-31
+  tried: The Knot engagement and Real Weddings studies, 2022-2025
+  url: https://theknot.com/content/online-dating-most-popular-way-to-meet-spouse
+  outcome: unreliable
+  why: Members of a wedding company's websites, engaged or newly married couples only. About 27% met on an app or site
+    in 2024 and 2025. Seen in search results only.
+- date: 2026-12-31
+  tried: Pew Research Center, July 2022 survey
+  outcome: lacks-it
+  why: Share of all partnered adults who met on a dating site or app (about 10%), with no year met. Seen in search results only.
+next: Ask the user before downloading HCMST 2009-2015, which would enlarge the periods to 2015.

@@ -11,6 +11,8 @@ Couples increasingly meet online in almost every country with data, and generall
 ```{warning}
 The United Kingdom poll was commissioned by the Marriage Foundation, a charity that promotes marriage. It only asked people aged 30 and over who had ever married, so it leaves out unmarried couples and most people who married young in recent years. This probably raises the share who met online, which is lower among people who form a couple in their 20s. Its latest figures are from only 101 marriages, so the main chart uses a random-sample survey for the United Kingdom instead, which ends in 2012.
 
+In the United States, many couples who met online also name the bar or restaurant where they first met in person. Counting them as meeting in a bar makes it look like this has become more common, reaching 23% of couples formed in 2015–17. The charts here leave them out of bars, which gives 11%. The figures for 2018–22 are from only 127 couples, so the share who met online (42%) has a margin of error of about 11 points.
+
 The figures for Finland and Spain are from web panels, so people who use the internet little are missing and the share who met online is probably too high.
 ```
 
@@ -42,8 +44,9 @@ The figures for Finland and Spain are from web panels, so people who use the int
 | United States | 1990–99 | 2% | 35% | 37% | 17% | – |
 | United States | 2000–04 | 12% | 36% | 33% | 12% | – |
 | United States | 2005–09 | 16% | 30% | 34% | 11% | – |
-| United States | 2010–14 | 21% | 32% | 28% | 12% | – |
+| United States | 2010–14 | 21% | 32% | 28% | 11% | – |
 | United States | 2015–17 | 34% | 22% | 20% | 11% | – |
+| United States | 2018–22 | 42% | 19% | 15% | 5% | – |
 | United Kingdom | 1990–99 | 0.4% | 25% | 32% | 22% | 4% |
 | United Kingdom | 2000–03 | 2.5% | 22% | 35% | 21% | 4% |
 | United Kingdom | 2004–07 | 7% | 23% | 30% | 20% | 4% |
@@ -134,20 +137,21 @@ The figures for Finland and Spain are from web panels, so people who use the int
 
 **United States, all answers**
 
-| Met | 1980–89 | 2000–04 | 2010–14 | 2015–17 |
-|---|--:|--:|--:|--:|
-| Online (all kinds) | 0.0% | 11.8% | 21.3% | 34.0% |
-| Dating site or app | 0.0% | 4.7% | 11.5% | 18.7% |
-| Through friends | 26.3% | 28.8% | 25.9% | 20.6% |
-| Work | 24.3% | 16.0% | 12.6% | 10.4% |
-| Through family | 15.6% | 14.1% | 10.8% | 5.6% |
+| Met | 1980–89 | 2000–04 | 2010–14 | 2015–17 | 2018–22 |
+|---|--:|--:|--:|--:|--:|
+| Online (all kinds) | 0.0% | 11.8% | 21.3% | 34.0% | 42.2% |
+| Dating site or app | 0.0% | 4.7% | 11.5% | 18.7% | 23.1% |
+| Through friends | 26.3% | 28.8% | 25.9% | 20.6% | 18.1% |
+| Work | 24.3% | 16.0% | 12.6% | 10.4% | 14.1% |
+| Bar or restaurant | 20.6% | 12.1% | 11.5% | 10.6% | 5.2% |
+| Through family | 15.6% | 14.1% | 10.8% | 5.6% | 1.4% |
 :::
 
 :::{tab-item} Notes
 ```{note}
 Every survey asks people in a couple how they met, so couples that split before the survey are missing. Definitions differ, so compare trends within a country and not levels between countries. Points are drawn at the middle of each period.
 
-United States: [How Couples Meet and Stay Together](https://data.stanford.edu/hcmst2017) 2017 wave (Rosenfeld, Thomas and Hausen; weighted, n = 3,341 couples), by year met. Answers overlap. In the first tab couples who met online are counted only as online, because many also name the bar or restaurant where they first met in person; the United States tab counts every answer. Met online: 0.0% of couples formed in the 1980s, 2.2% in the 1990s.
+United States: [How Couples Meet and Stay Together](https://data.stanford.edu/hcmst2017) (Rosenfeld, Thomas and Hausen), by year met, weighted. Couples who met by 2017 are from the 2017 wave (n = 3,341). Those who met in 2018–22 are new partners reported in the follow-up waves of autumn 2020 and spring 2022 (n = 127, dotted in the United States tab), and only 28 of them met after 2020. The earlier periods only include couples still together in 2017, whereas couples from 2018–22 were interviewed within a few years of meeting, so more of them may later split. Margins of error for 2018–22 are about 11 points for online, 8 for friends and for work, and 5 for bars. Part of the period is the Covid lockdowns. Answers overlap. In the first tab couples who met online are counted only as online, because many also name the bar or restaurant where they first met in person; the United States tab counts every answer, except that bar or restaurant leaves out couples who met online. With them it would rise from 15% in 2000–04 to 23% in 2015–17. Met online: 0.0% of couples formed in the 1980s, 2.2% in the 1990s.
 
 United Kingdom: [Lampard 2020](https://doi.org/10.1177/1360780419895524), table 1, from Natsal-3, a random-sample survey of Britain in 2010–12, by year the couple moved in together, n = 907–1,280 per period. Read in the [accepted version](https://web.archive.org/web/20220117042756/http://wrap.warwick.ac.uk/131685/3/WRAP-meeting-online-offline-patterns-trends-couples-Lampard-2020.pdf). Past relationships are missing for people with three or more later partners. Arranged or matchmaker includes agencies and adverts. Meeting at work fell from 23% to 16% between 2000–03 and 2008–12, but meeting at school, college or university rose from 12% to 15%, and the chart adds these together. Neighbours aren't shown.
 
