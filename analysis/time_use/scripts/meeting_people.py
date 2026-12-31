@@ -127,6 +127,7 @@ def indices():
 
 
 def index_chart(data):
+    """Styled like the 2019 = 100 charts in abortion_rates_since_2010.py, with the average's latest value at its end."""
     columns = list(dict.fromkeys(c for _, c in data))
     ages = {1: ("16–24", "15–24"), 2: ("25–34", "25–44")}
     fig = make_subplots(rows=2, cols=len(columns), shared_yaxes=True, shared_xaxes=True, horizontal_spacing=0.02, vertical_spacing=0.09,
@@ -135,7 +136,7 @@ def index_chart(data):
         col, yearly = columns.index(title) + 1, len(index.columns) > 3
         for country, s in index.iterrows():
             x, y = smooth(s.index, s)[0] if yearly else (s.index, s)
-            fig.add_trace(go.Scatter(x=x, y=y, mode="lines", showlegend=False, line=dict(color="#c4c4c4", width=1.2), customdata=s,
+            fig.add_trace(go.Scatter(x=x, y=y, mode="lines", showlegend=False, line=dict(color="rgba(130,130,130,0.45)", width=1.2), customdata=s,
                                      hovertemplate=f"{country} %{{x}}: %{{customdata:.0f}}<extra></extra>"), row, col)
         m, hover, first = index.mean(), "Average %{x}: %{y:.0f}<extra></extra>", row == col == 1
         if yearly:
@@ -145,12 +146,17 @@ def index_chart(data):
                                  marker=dict(size=7), line=dict(color="black", width=3), hovertemplate=hover)]
         for t in traces:
             fig.add_trace(t, row, col)
+    fig.add_trace(go.Scatter(x=[None], y=[None], mode="lines", name="Each country", line=dict(color="rgba(130,130,130,0.8)", width=1.2)), 1, 1)
     fig.add_hline(y=100, line=dict(color="#888888", width=1, dash="dot"))
     style(fig, "Europe: share meeting people in person, 2010 = 100", 130)
     fig.update_annotations(font_size=12)
     fig.update_yaxes(range=[0, 200], dtick=50, ticksuffix="")
-    fig.update_xaxes(range=[2001, 2024], tick0=2010, dtick=10)
-    fig.update_layout(height=640, legend_y=-0.1)
+    fig.update_xaxes(range=[2001, 2029], tick0=2010, dtick=10)
+    fig.update_layout(height=640, legend_y=-0.1, hovermode="closest")
+    for (row, title), index in data.items():
+        m = index.mean()
+        fig.add_annotation(x=m.index[-1] + 0.6, y=m.iloc[-1], text=f"<b>{m.iloc[-1]:.0f}</b>", showarrow=False, xanchor="left",
+                           font=dict(size=13, color="black"), row=row, col=columns.index(title) + 1)
     return fig
 
 
