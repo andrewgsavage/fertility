@@ -6,7 +6,8 @@ Spain: INE Encuesta de Fecundidad 2018 and 2025, women's individual microdata. D
   1999 is a fixed-width file with the same question (positions in its record design). The intention question was about any
   time in the future in 1999, and within three years or later in 2018 (yes/no) and 2025 (four answers, 1-2 are yes).
 Italy: Istat, Famiglie e soggetti sociali 2003 and 2024, workbook tables 1.2 and 2.2 (thousands): women and men who
-  don't intend a child within three years and probably or certainly not later, over everyone in the age group.
+  don't intend a child within three years and probably or certainly not later, over everyone in the age group. The chart adds
+  2016 from the public-use microdata, on the same measure (istat_public_use.py, run first).
 
 Inputs: data_dir("SURVEYS")/ine_ef2025/{2018,2025}/Mujeres_Individual.zip,
 data_dir("SURVEYS")/spain-2026-12-29/ine1999/datos/ffecuano.txt (from datos_fecun_99.zip), and
@@ -127,16 +128,18 @@ def main():
                      "Spain: women who have no children and want and intend none, by age", "% of all women", years, unit="%"),
                o / "esp_all_want_none.html")
 
-    s = t[(t.country == "ITA") & (t.sex == "female") & t.measure.str.endswith("probably or certainly")]
+    t16 = pd.read_csv(REPO / "research" / "data" / "survey_istat_intend_none.csv").query("denominator == 'all'")
+    s = pd.concat([t[t.country == "ITA"], t16])
+    s = s[(s.sex == "female") & s.measure.str.endswith("probably or certainly")]
     fig = go.Figure()
-    for year, color in ((2003, "#b0b0b0"), (2024, sex_color("Women"))):
+    for year, color in ((2003, "#c4c4c4"), (2016, "#8a8a8a"), (2024, sex_color("Women"))):
         g = s[s.year == year]
         fig.add_trace(go.Bar(x=[f"{a}–{b}" for a, b in zip(g.age_low, g.age_high)], y=g.value, name=str(year),
                              marker_color=color, hovertemplate=f"{year}, " + "%{x}: %{y}%<extra></extra>"))
     fig.update_yaxes(title_text="% of all women", range=[0, 100])
     fig.update_xaxes(title_text="Age")
     fig.update_layout(template="plotly_white", barmode="group", margin=dict(t=70, b=110),
-                      title="Italy: women who intend no children, or no more, by age, 2003 and 2024",
+                      title="Italy: women who intend no children, or no more, by age, 2003, 2016 and 2024",
                       legend=dict(orientation="h", x=0, y=-0.18))
     write_html(fig, o / "ita_intend_none.html")
     print(t.pivot_table(index=["country", "sex", "measure", "denominator", "age_low"], columns="year", values="value").to_string())

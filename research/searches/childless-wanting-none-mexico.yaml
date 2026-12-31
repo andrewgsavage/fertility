@@ -1,0 +1,164 @@
+id: childless-wanting-none-mexico
+question: >-
+  Mexican surveys, other than ENADID's ideal number item for 2009-2023, giving the share of childless women (and men) who want,
+  intend, plan or have as their ideal no children, by age (ideally 20-24, 25-29, 30-34), at two or more dates, to cross-check
+  the ENADID ideal-of-none series.
+status: partial
+answer: >-
+  No independent survey gives it by age at two dates, and nothing usable was found for men. The checks are inside ENADID.
+  Its separate item, "Le gustaría tener hijos?", kept its core wording in 2009, 2014 and 2018: answering no was 10.1, 13.4 and 18.7%
+  at 20-24, 11.9, 13.5 and 20.7% at 25-29, 20.1, 22.2 and 27.0% at 30-34, so it rises like the ideal. The 2023 figures
+  (33.4, 35.2, 42.3%) use "Intenta o intentará tener" and are not comparable. The ideal item's wording changed between 2009
+  and 2014 and is the same in 2018 and 2023. For all childless women 15-49 an ideal of none was 3.9% in 1987 (ENFES),
+  8.4% in 2009, 10.5% in 2014, 14.9% in 2018 and 20.3% in 2023; CONAPO prints 1.8% for 1997. Open ENADID 1997 and 2006
+  microdata extend both back: not wanting at 20-24, 25-29, 30-34 was 5.8, 8.5, 19.1% in 1997 and 8.5, 11.6, 23.1% in 2006; an ideal of none
+  3.7, 5.0, 11.5% and 6.4, 8.8, 16.7%.
+factors: [ideal-family-size]
+measurables: [fertility-intentions, ideal-children]
+countries: [MEX]
+attempts:
+  - date: 2026-12-30
+    tried: "ENADID woman questionnaires and data dictionaries 1997, 2006, 2009, 2014, 2018, 2023: wording of the wanting and ideal items for women with no children"
+    url: "https://uisp.insp.mx/resources/docs/encuestoteca/enadid/"
+    outcome: found
+    why: >-
+      Wanting: 1997 item 11.4 "En un futuro, le gustaría tener hijos?"; 2006 item 7.4, 2009 item 6.9 and 2014 item 7.7 "Le gustaría
+      tener hijos?"; 2018 item 7.7 "tener hijas o hijos"; 2023 item 7.7 "Intenta o intentará tener hijas o hijos?". From 2014 there is
+      an extra answer, yes but cannot. Ideal: 1997, 2006 and 2009 "Si usted pudiera escoger el número de hijos por tener en toda su
+      vida, cuántos (hijos) tendría?"; 2014 "Si pudiera escoger, cuántos hijos le gustaría tener en toda su vida?"; 2018 and 2023
+      the same with "hijas o hijos". So the ideal item breaks between 2009 and 2014, not in 2023.
+  - date: 2026-12-30
+    tried: "ENADID 2009, 2014, 2018, 2023 microdata already held, retabulated: wanting item and ideal, women with no live birth, by age"
+    url: "https://www.inegi.org.mx/programas/enadid/2023/"
+    outcome: found
+    why: >-
+      Own tabulation, weighted. Reproduces the wanting figures in marriage-children-desire-cross-national. Not wanting, 15-49: 15.2,
+      18.3, 24.1, 38.9%. Yes but cannot is at most 4.2% at 20-34. Don't know rises from 2.2 to 9.3% at 20-24 (2009 to 2023), mostly in
+      2023. Nearly all women with an ideal of none also answer that they don't want children. Unweighted n for wanting, 2009 to 2023:
+      20-24 8,071, 6,912, 7,364, 8,491; 25-29 3,926, 3,439, 4,048, 4,656; 30-34 2,039, 1,909, 2,167, 2,661. No standard errors.
+  - date: 2026-12-30
+    tried: "INEGI ENADID 2009 basic tables, reproductive preferences (Preferencias_reproductivas.pdf), cuadros 5.1, 5.4, 5.7, 5.8"
+    url: "https://www.snieg.mx/Documentos/IIN/Acuerdo_9_IV_2014/Preferencias_reproductivas.pdf"
+    outcome: partial
+    why: >-
+      Published check for 2009 only. Cuadro 5.1 gives counts by age and wish; dividing gives childless women not wanting children
+      of 11.0% (15-19), 10.4 (20-24), 12.0 (25-29), 20.1 (30-34), against 10.6, 10.1, 11.9, 20.1 from the microdata. Childless means no
+      surviving child, and pregnant women are included. Ideal of none among childless women 8.3% at 15-49 (cuadro 5.8); by age
+      only for all women (5.4).
+  - date: 2026-12-30
+    tried: "CONAPO Perfiles de salud reproductiva, República Mexicana (2011), cuadros 5 and 6, ideal by number of children, 1997 and 2009"
+    url: "https://www.gob.mx/cms/uploads/attachment/file/90043/Perfiles_SR_Republica_Mexicana.pdf"
+    outcome: partial
+    why: >-
+      Ideal of none, no children yet: 1.8% (1997), 8.4% (2009), page 35. No age split. The tables are headed women in a union, but 8.4%
+      equals the microdata figure for all childless women 15-49, and INEGI has 1.5% for all women in a union, so the heading looks
+      wrong for 2009. Whether 1997 covers all childless women is unknown.
+  - date: 2026-12-30
+    tried: "ENADID 1997 and 2006 microdata at the INSP survey library"
+    url: "https://uisp.insp.mx/resources/docs/encuestoteca/enadid/1997/bd/"
+    outcome: found
+    why: >-
+      Open directory, no sign-in. Downloaded and tabulated by enadid_ideal_none.py (survey_enadid_ideal_none.csv). 1997 women file ENADID97_CMU.csv (15 MB): P11_4 wants (more) children, 5 yes, 6
+      no, 9 don't know; P11_6A ideal number, 00 none, 81-86 non-numeric; P9_7 live births (P9_5 for whether any); FAC_MUJ weight. 2006
+      ENADID06_Mujer.csv (23 MB) in ../../2006/bd/: P07D04 wants, P07D06 ideal, codes from the questionnaire; 41,926 dwellings.
+  - date: 2026-12-30
+    tried: "ENADID 1992 questionnaire and record layouts"
+    url: "https://uisp.insp.mx/resources/docs/encuestoteca/enadid/1992/cuestionario/ENADID92_Cuestionario.pdf"
+    outcome: lacks-it
+    why: "Text search found no ideal number or wanting-children item; wishing for more children appears only as a reason for not using contraception."
+  - date: 2026-12-30
+    tried: "ENFES 1987 (Mexico DHS) final report FR24, cuadro 7.7"
+    url: "https://dhsprogram.com/pubs/pdf/FR24/FR24.pdf"
+    outcome: partial
+    why: >-
+      Ideal of none among women with no living child 3.9% (n 3,408, current pregnancy counted as a child, about 4% non-numeric answers
+      left in the base); all women 2.5%. By age only the mean (cuadro 7.6). Microdata need DHS registration.
+  - date: 2026-12-30
+    tried: "INEGI results slides ENADID 2014, 2018, 2014-2018 and 2023 extended results"
+    url: "https://www.inegi.org.mx/contenidos/programas/enadid/2018/doc/resultados_enadid18.pdf"
+    outcome: lacks-it
+    why: "Reproductive preferences sections give only the mean ideal (2.7 in 2009, 2.6, 2.4, 2.2 in 2023) and 2023 reasons for exceeding the ideal."
+  - date: 2026-12-30
+    tried: "UNAM thesis on voluntary sterilisation (TES01000805454), a UNAM Global article and Chilango, quoting ENADID"
+    url: "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000805454/3/0805454.pdf"
+    outcome: partial
+    why: >-
+      Second-hand, no age split. Thesis: ideal of none 8.4% (2009) and 10.5% (2014) citing CONAPO 2016, which match the microdata for
+      childless women; 24.2% of never-pregnant women not wanting children in 2018. UNAM Global: 18.3% (2014) and 24.2% (2018). Chilango:
+      34.8% (2018) and 43.8% (2023) of women 15-49, base unclear, so not a figure for childless women.
+  - date: 2026-12-30
+    tried: "Fundación SM, Jóvenes en México 2026 (fieldwork 2025, 1,231 people aged 15-29), report and press dossier; 2019 edition"
+    url: "https://oji.fundacion-sm.org/wp-content/uploads/sites/4/2026/08/232369_jovenes_mexico_digital_100826.pdf"
+    outcome: lacks-it
+    why: >-
+      Asks whether they see themselves with children in one year (77.9% no), what matters most for the future (children 3.3%), and
+      willingness to give up having children for the environment. None measures wanting none. The 2019 report was not found.
+  - date: 2026-12-30
+    tried: "National youth surveys ENJ 2000, 2005, 2010 (IMJUVE), web searches"
+    outcome: nothing-found
+    why: >-
+      Wordings: jóvenes sin hijos no quieren tener hijos; cuántos hijos te gustaría tener; número de hijos deseados; Jóvenes mexicanos del
+      siglo XXI; Encuesta Nacional de Valores en Juventud. Only secondary papers. The reports and questionnaires were not opened, so
+      not settled.
+    retry: "Find the ENJ 2000, 2005 and 2010 questionnaires; they would add men and ages 12-29."
+  - date: 2026-12-30
+    tried: "ENNViH (Mexican Family Life Survey) 2002, 2005-06, 2009-12, via Estudios Demográficos y Urbanos 33(3), 2018"
+    url: "https://www.redalyc.org/journal/312/31256865001/31256865001.pdf"
+    outcome: partial
+    why: >-
+      Women (book IV, section iv) are asked "Cuántos hijos (más) le gustaría tener?" and men a similar item (book IIIA, section vi). The
+      paper covers couples and has no table of childless people by age. Site says data are free to download; sign-up terms not checked.
+      The only source found with men.
+    retry: "Read the terms at ennvih-mxfls.org, then use the microdata; a panel, so later waves need care."
+  - date: 2026-12-30
+    tried: "ENFaDEA 2017 report, Diagnóstico nacional embarazo adolescente (UNAM)"
+    url: "https://trabajosocial.unam.mx/enfadea/publicacion/DIAGNOSTICO%20NACIONAL%20EMBARAZO%20ADOLESCENTE.pdf"
+    outcome: lacks-it
+    why: "One round, women 20-24. Text search found ideal age to start and reasons about adolescent pregnancy, no share wanting none."
+  - date: 2026-12-30
+    tried: "ENSANUT 2022 sexual health article and adolescent questionnaire"
+    url: "https://ensanut.insp.mx/encuestas/ensanutcontinua2022/doctos/analiticos/12-Salud.sexual-ENSANUT2022-14795-72318-2-10-20230619.pdf"
+    outcome: blocked
+    why: "The article has no such item. The questionnaire's host, datos-abiertos.insp.mx, timed out twice."
+    retry: "Open the questionnaire in a browser or later."
+  - date: 2026-12-30
+    tried: "EDER 2025 (INEGI) results report and slides"
+    url: "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/eder/EDER_RR_26.pdf"
+    outcome: lacks-it
+    why: "Life histories; first births by age, nothing on wanting children. TV Azteca's claim that 10% want to be parents is not in the text."
+  - date: 2026-12-30
+    tried: "World Values Survey Mexico, ideal family size, wave 4 (2000), IHSN catalogue V108"
+    url: "https://catalog.ihsn.org/catalog/9142/variable/F1/V137?name=V108"
+    outcome: unreliable
+    why: "Ideal size of a family in general, all adults, 0.2% none (3 of 1,429), unweighted. No age or childlessness split. Search summary has 0.8% for 1990."
+  - date: 2026-12-30
+    tried: "UNAM Encuesta Nacional de Familia 2014-15 (Los mexicanos vistos por sí mismos)"
+    url: "https://librosoa.unam.mx/bitstream/handle/123456789/451/Coleccion_Mexicanos_familia.pdf?sequence=3"
+    outcome: lacks-it
+    why: "Text search found no share not wanting children."
+  - date: 2026-12-30
+    tried: "Polls by Mitofsky, Parametría, El Financiero, De las Heras, Kantar, Nielsen, De la Riva; Latinobarómetro, Pew and Gallup for Mexico"
+    outcome: nothing-found
+    why: >-
+      Wordings: mexicanos no quieren tener hijos; millennials no quieren tener hijos; no planea tener hijos; número ideal de hijos with
+      Latinobarómetro; Pew global with Mexico. Results were news without a survey, Pew's US reports and the UNFPA surveys. One or two
+      searches each.
+  - date: 2026-12-30
+    tried: "Papers on voluntary childlessness and fertility preferences in Mexico"
+    outcome: nothing-found
+    why: >-
+      Wordings: no maternidad, nulíparas, sin hijos por elección, no desean tener hijos, voluntary childlessness, childfree, ideal family
+      size zero. Qualitative studies, or couples and means; none has childless women by age over time.
+  - date: 2026-12-30
+    tried: "CONAPO Situación de los derechos sexuales y reproductivos 2018 (Quintana Roo COESPO copy)"
+    url: "https://coespo.qroo.gob.mx/wp-content/uploads/2025/03/SITUACION-DE-LOS-DERECHOS-SEXUALES-Y-REPRODUCTIVOS-2018.pdf"
+    outcome: blocked
+    why: "Connection timed out. Uses ENADID 2014 and 2018, so at best a published check."
+    retry: "Open in a browser, or find the copy on gob.mx/conapo."
+next:
+  - "ENNViH for men and women, 2002 to 2009-12."
+  - "ENJ 2000, 2005, 2010 questionnaires for a wanted-children item."
+  - "ENSAR 2003 ideal by age, not searched beyond one query."
+notes: >-
+  Narrower than marriage-children-desire-cross-national, which holds the ENADID figures first tabulated. The host uisp.insp.mx lists ENADID
+  questionnaires, layouts and data for 1992 to 2018 in open directories.

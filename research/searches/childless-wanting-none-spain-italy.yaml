@@ -1,0 +1,219 @@
+id: childless-wanting-none-spain-italy
+question: >-
+  For Spain and Italy, more surveys giving the share of childless women (and men) who want, intend or idealise no children, by age
+  (20-24, 25-29, 30-34), at two or more dates from about 2010, to cross-check INE 1999-2025 and Istat 2003 and 2024.
+status: partial
+answer: >-
+  Spain: INJUVE youth survey tables give wanting none by age for 2012, 2016, 2019 and 2023 (all young people, both sexes; by sex and
+  age in 2019 only). At 20-24 it is 9.4, 8.7, about 16 and 16.8%; at 25-29 9.3, 11.1, about 16 and 16.3%. The questionnaire was redesigned in 2019,
+  where the jump is. Italy: Istituto Toniolo youth survey, desired number zero, 5% (2012), 8% (2015), 14-15% (2020-2022) at 18-34, with
+  modelled values by age; women 18% and men 12% in 2022. Istat 2016 can be derived from table 3.2 of the 2024 release: women not
+  counted as intending a child (none intended or no answer) were 11.6% (2003), about 9-10% (2016) and 21.5% (2024) at 18-24, and 27.1, about 26
+  and 36.6% at 25-34. No repeated childless-only table by age was found for either country.
+factors: [ideal-family-size]
+measurables: [fertility-intentions, ideal-children, childlessness]
+countries: [ESP, ITA]
+attempts:
+  - date: 2026-12-30
+    tried: INJUVE Informe Juventud en España 2012 (EJ155), tables by sex and age group, P18
+    url: https://www.injuve.es/sites/default/files/EJ155%20-%20Tablas%20SexoyEdades3.pdf
+    outcome: found
+    why: >-
+      p. 12, "¿Cuántos hijos quieres tener en total?", none 8.4 (15-19), 9.4 (20-24), 9.3% (25-29); men 9.0, women 9.2; don't know 14.9.
+      n 5,000 (1,361, 1,749, 1,890). Base is all young people, 91% childless. No sex by age.
+  - date: 2026-12-30
+    tried: INJUVE Informe Juventud en España 2016, Tabla 4.11
+    url: https://injuve.es/sites/default/files/2017/24/publicaciones/informe-juventud-2016.pdf
+    outcome: found
+    why: >-
+      p. 249, none 7.6 (15-19), 8.7 (20-24), 11.1% (25-29); men 9.9, women 8.6; don't know 20.4. n 5,002, face-to-face at home (p. 641).
+      Base is all young people. No sex by age.
+  - date: 2026-12-30
+    tried: INJUVE Informe Juventud en España 2020 (survey of 2019), Gráfico 5.18
+    url: https://www.injuve.es/sites/default/files/adjuntos/2021/03/informe_juventud_espana_2020.pdf
+    outcome: found
+    why: >-
+      Printed p. 149, by sex and age. None, women 19.2 (15-19), 16.1 (20-24), 15.8% (25-29); men 17.7, 15.4, 16.8. Read from labels on the
+      page image. Face-to-face, about 5,000. The introduction (pp. 12-13) says the questionnaire was restructured and wordings and
+      answer options changed, so 2016 to 2019 (9.3 to 16.8% overall) crosses a break. The 2020 figure (18%) is a telephone poll of 1,202.
+  - date: 2026-12-30
+    tried: INJUVE Informe Juventud en España 2024 (survey of Oct 2023 to Jan 2024), Tabla 2.10
+    url: https://www.injuve.es/sites/default/files/EJ190/01_INFORME-JUVENTUD-2024_VOLUMEN-I.pdf
+    outcome: found
+    why: >-
+      p. 131, none 16.3 (15-19), 16.8 (20-24), 16.3 (25-29), 17.7% (30-34); men 17.6, women 15.3; don't know or no answer 11.2.
+      Checked on the page image. n 5,010 aged 15-34, face-to-face. Base is all young people.
+  - date: 2026-12-30
+    tried: INJUVE Informe Juventud en España 2000, table T.5.2
+    url: https://www.injuve.es/sites/default/files/TablasA.pdf
+    outcome: partial
+    why: p. 469, wanting none at 15-29 by sex, 1996 (men 5, women 5%) and 2000 (5, 4%). No age split.
+  - date: 2026-12-30
+    tried: INJUVE Informe Juventud en España 2008 volumes (9314-02, 9314-05) and 2004 part 7
+    url: https://www.injuve.es/sites/default/files/9314-02.pdf
+    outcome: lacks-it
+    why: >-
+      Text searched for wanted number of children, no table found. Only some of the volumes were opened, and the 2008 report's index page
+      gives HTTP 404. The 2004 and 2008 values by age are still missing.
+  - date: 2026-12-30
+    tried: CIS study 3475 (2024), addresses es3475sdMT_a and es3475marMT_a on cis.es
+    url: https://cis.es/documents/d/cis/es3475sdMT_a
+    outcome: blocked
+    why: HTTP 410 again on both, though a search engine still lists them.
+    retry: Find the current link on the study page for 3475, or the user fills in the CIS microdata form.
+  - date: 2026-12-30
+    tried: Seiz 2013, Voluntary childlessness in Southern Europe, the case of Spain (CIS 2639, 2006), Population Review 52(1)
+    url: https://muse.jhu.edu/article/495696/pdf
+    outcome: blocked
+    why: HTTP 403 from Project MUSE to scripts; the UNED record reset the connection.
+    retry: Open in a browser with library access. Gives 2006 only.
+  - date: 2026-12-30
+    tried: Centre d'Estudis Demogràfics, Perspectives Demogràfiques 1 (2016), Childlessness in Spain
+    url: https://ddd.uab.cat/pub/worpap/2016/163618/Perspectives-Demografiques_ENG_012016.pdf
+    outcome: lacks-it
+    why: Text searched. About childlessness by birth cohort, with no table of wanting none by age.
+  - date: 2026-12-30
+    tried: >-
+      Web searches for Spain, wordings "mujeres sin hijos no quieren tener hijos por edad CIS INJUVE", "ningún hijo número deseado de hijos
+      mujeres jóvenes 2006 estudio 2639", "no quieren tener hijos mujeres 18-34 Fundación BBVA Centro Reina Sofía Funcas intención
+      reproductiva", "childless women Spain intend to remain childless by age"
+    outcome: partial
+    why: Led to the INJUVE tables and Seiz. Nothing from Fundación BBVA or Funcas, and no new Centro Reina Sofía series.
+  - date: 2026-12-30
+    tried: Luppi, Bellani and Rosina, Trends in fertility preferences among Italian young adults (preprint of Population Studies 2025)
+    url: https://osf.io/preprints/socarxiv/ukqnx
+    outcome: found
+    why: >-
+      Toniolo Youth Report, quota samples, n 9,087 (2012, ages 18-30 only), 9,358 (2015), 7,012 (2020), 4,209 (2021), 2,000 (2022, a
+      different international survey). "If you had no constraints or impediments of any kind, how many children would you want to have in
+      total?" Desiring at least one, Tab. 1A, 94.46, 91.99, 86.23, 85.16, 84.63%. By age (p. 14, modelled probabilities) 18-24 and 25-29
+      95% in 2012 to 87% in 2022, 30-34 90% (2015) to 82% (2022). Base includes parents (6-17%). Survey mode not stated in the passages read.
+      By sex and age together not given. The journal page gives HTTP 403.
+  - date: 2026-12-30
+    tried: Neodemos, Luppi, La crescente incidenza dei childfree fra i giovani italiani (11 March 2025)
+    url: https://www.neodemos.info/2025/03/11/la-crescente-incidenza-dei-childfree-fra-i-giovani-italiani/
+    outcome: found
+    why: Same data. Desired number zero in 2022, women 18%, men 12%, ages 18-34.
+  - date: 2026-12-30
+    tried: Toniolo survey of about 7,000 childless women aged 18-34, 21% want none, as reported by Open
+    url: https://www.open.online/2024/04/15/maternita-generazione-no-figli-istinto-materno/
+    outcome: partial
+    why: Press report only, one date, no age split, no survey year or wording. The primary table was not found.
+  - date: 2026-12-30
+    tried: Luppi, Rosina and Testa 2025, Parenthood and self-fulfilment, Genus 81:31 (repository copy)
+    url: https://publicatt.unicatt.it/handle/10807/324356
+    outcome: blocked
+    why: HTTP 403 to scripts on the PDF. Uses the 2020 Toniolo survey of childless people aged 18-34, so may hold the childless-only share.
+    retry: Open in a browser; the journal is open access.
+  - date: 2026-12-30
+    tried: Feltrin et al. 2026, Population Research and Policy Review (iris.unitn.it copy)
+    url: https://iris.unitn.it/retrieve/3068e1ba-1b8a-4c5d-86c0-05f75d52231b/Feltrin_et_al-2026-Population_Research_and_Policy_Review.pdf
+    outcome: blocked
+    why: HTTP 403 to scripts. Content not known beyond the search result.
+    retry: Open in a browser.
+  - date: 2026-12-30
+    tried: Istat Tavole_IntFec.xlsx (Intenzioni di fecondità, 2024), tables 1.4, 2.4 and 3.2
+    url: https://www.istat.it/wp-content/uploads/2025/12/Tavole_IntFec.xlsx
+    outcome: partial
+    why: >-
+      Table 3.2 counts people intending a child within three years or later by sex and age for 2016 as well as 2024: women 18-24 1,811
+      thousand (2016), 25-34 2,436; men 1,878 and 2,687. Divided by Eurostat population (1 Jan 2016 and 2017) this gives the rest, no child
+      intended or no answer. That is a calculation, not an Istat figure, and the denominator is not the survey's. The same
+      rest from Istat's own 2003 and 2024 totals: women 18-24 11.6 and 21.5%, 25-34 27.1 and 36.6; men 18-24 15.6 and 14.1, 25-34 19.6 and
+      28.8. Men in 2016, 12.4 and about 20. Childless only, tables 1.4 and 2.4, 2024, ages 18-49 together: certainly or
+      probably none, women 30.4%, men 25.7% (calculated). No table crosses age with number of children. The 2024 round was web first, then face-to-face.
+  - date: 2026-12-30
+    tried: Istat ebook 2022, Famiglie, reti familiari, percorsi lavorativi e di vita (2016 round), chapter 1
+    url: https://www.istat.it/it/files/2022/10/Ebook_Famiglie-reti-familiari-percorsi-lavorativi-e-di-vita.pdf
+    outcome: unreliable
+    why: >-
+      p. 13 says under 5% of childless women aged 18-49 don't see parenthood in their life plan. No table, wording or age split, and far from
+      the 30.4% certainly or probably intending none in 2024, so the definitions must differ.
+  - date: 2026-12-30
+    tried: Fiori, Rinesi and Graham 2017, Choosing to remain childless, Istat 2009 round, Figure 3
+    url: https://strathprints.strath.ac.uk/88090/1/Fiori-etal-EJP-2017-comparative-study-of-fertility-intentions-among-women-and-men-in-Italy-and-Britain.pdf
+    outcome: partial
+    why: >-
+      Childless and living with a partner, intending none, 2009, read by eye from the chart: women about 1 (25-29), 4 (30-34), 17% (35-39);
+      men about 4, 4, 14 and 32% (40-44). 571 women and 660 men. Leaves out singles and don't knows, so it can't be set beside 2003 or 2024.
+  - date: 2026-12-30
+    tried: Tocchioni 2016 working paper, Istat 2009 round, Table 3
+    url: https://labdisia.disia.unifi.it/wp_disia/2016/wp_disia_2016_09.pdf
+    outcome: lacks-it
+    why: Childless people born 1960-1969 only, aged about 40-49 in 2009 (75.1% of women intend none).
+  - date: 2026-12-30
+    tried: Istat Strutture familiari e opinioni su famiglia e figli (2003 round) and La vita di coppia 2003
+    url: https://ebiblio.istat.it/digibib/Sociali/Strutture%20familiari%20e%20opinioni%202006%20testo.pdf
+    outcome: lacks-it
+    why: >-
+      Text only. Of those not planning a child soon, almost 90% under 25 and over 75% at 25-29 want one later. No childless-only
+      share by age.
+  - date: 2026-12-30
+    tried: Istat podcast transcript Figli (February 2026), Avere figli in Italia negli anni 2000 (2015) and Rapporto annuale 2018 chapter 3
+    url: https://www.istat.it/it/files/2015/02/Avere_Figli.pdf
+    outcome: lacks-it
+    why: The first repeats the 2024 release, the second surveys mothers only, the third has no intentions item.
+  - date: 2026-12-30
+    tried: Ipsos for Istituto Toniolo, I giovani e i figli, October 2016, disclosure document
+    url: https://www.agcom.it/sites/default/files/migration/sondaggio/Sondaggio%2028-12-2016.pdf
+    outcome: lacks-it
+    why: Method sheet for ages 18-34. No results seen in the part read.
+  - date: 2026-12-30
+    tried: Rosina slides for ANCI 2016 and Ipsos slides 2017 on the Rapporto Giovani
+    url: https://anci.lombardia.it/documenti/6024-ROSINA%20-%20ANCI-23sett2016%20ok.pdf
+    outcome: lacks-it
+    why: The desired-children slide is a picture with no extractable numbers and was not read; the Ipsos text has no share wanting none.
+  - date: 2026-12-30
+    tried: LUISS IRIS paper on Italian women without children (DEMOGRAFIA iris.pdf)
+    url: https://iris.luiss.it/retrieve/e163de42-ef09-19c7-e053-6605fe0a8397/DEMOGRAFIA%20iris.pdf
+    outcome: blocked
+    why: HTTP 403 to scripts.
+    retry: Open in a browser.
+  - date: 2026-12-30
+    tried: Testa 2007, Childless future (SOFID), Eurobarometer 2001 and 2006, women 25-39 (ssoar.info)
+    url: https://ssoar.info/ssoar/handle/document/20163
+    outcome: blocked
+    why: The PDF address returned an HTML page to scripts. The search result says it covers the childless ideal at 25-39 with Spain and Italy.
+    retry: Open in a browser. Dates stop at 2006.
+  - date: 2026-12-30
+    tried: Régnier-Loilier and Vignoli 2011, fertility intentions in France and Italy (flore.unifi.it)
+    url: https://flore.unifi.it/bitstream/2158/597644/1/publi_pdf2_07_pope1102_regnier.pdf
+    outcome: blocked
+    why: HTTP 403 to scripts.
+    retry: Open in a browser. One Italian round only.
+  - date: 2026-12-30
+    tried: Istat Famiglia e soggetti sociali microdata pages, 1998-2003 and 2009 (archivio/5725), with questionnaires and record layouts
+    url: https://www.istat.it/it/archivio/5725
+    outcome: blocked
+    why: >-
+      Standard files need registration with the Contact Centre and an online form; size not shown. The metadata zips are open. Same two
+      questions in 2009 as in the 2024 tables, "Intende avere un figlio nei prossimi 3 anni?" and "In futuro, lei intende comunque avere
+      dei figli?", each on a four-point scale; the 2003 layout has both (positions 2448 and 2449). About 19,200 households in 2003 and 17,800 in 2009.
+    retry: The user registers and requests the 2003 and 2009 files.
+  - date: 2026-12-30
+    tried: Istat Famiglie, soggetti sociali e ciclo di vita 2016, public-use microdata page (archivio/237448)
+    url: https://www.istat.it/it/archivio/237448
+    outcome: blocked
+    why: >-
+      Public-use file for 2016, no direct download link or size on the page, which points to the microdata page and Contact Centre. Lists
+      variables NUMIDFIG, FINUM and MOTFI1-MOTFI10. A research file is at archivio/236637. Not requested.
+    retry: The user requests the public-use file through istat.it's microdata page.
+  - date: 2026-12-30
+    tried: >-
+      Web searches for Italy, wordings "intenzioni di fecondità 2016 donne senza figli non intendono avere figli per classe di età", "non
+      intende avere figli childless volontarie 2009 2016", "non vogliono figli childfree Rapporto Giovani", "intend to remain
+      childless by age 2003 2009 2016", "quanti figli vorresti avere zero 2023 2024 2025"
+    outcome: partial
+    why: Led to the sources above. No 2009 or 2016 childless-only table by age, and no Toniolo value after 2022.
+  - date: 2026-12-30
+    tried: >-
+      Web searches for Eurobarometer 2006 and 2011 ideal of none by age for Spain and Italy, and for GGS Italy childless women intending none
+    outcome: nothing-found
+    why: >-
+      One wording each. No country table by age. The European Social Survey was not searched again.
+next: >-
+  Microdata: Istat Famiglie e soggetti sociali 2003, 2009, 2016 and 2024 (childless women by age, the direct answer), INJUVE EJ155 and
+  later files (sex by age, childless only) and Toniolo Youth Report files. In a browser: Genus 81:31 for the childless-only 2020 share, and Testa 2007.
+notes: >-
+  Related: spain-desires-coupling-and-teens, which marks the INJUVE 2000-2023 trend unreliable because of its jumps;
+  marriage-children-desire-europe; young-women-intending-no-children. istat.it, unifi.it and injuve.es need the Windows curl.

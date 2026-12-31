@@ -1,0 +1,12 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+GSS Family,CAN,2001,female,20,24,does not intend to have a child,childless women,8.8,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2001,female,25,29,does not intend to have a child,childless women,11.8,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2001,female,30,34,does not intend to have a child,childless women,20.4,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2006,female,20,24,does not intend to have a child,childless women,7.5,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2006,female,25,29,does not intend to have a child,childless women,8.2,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2006,female,30,34,does not intend to have a child,childless women,18.0,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2011,female,20,24,does not intend to have a child,childless women,6.2,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2011,female,25,29,does not intend to have a child,childless women,14.8,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2011,female,30,34,does not intend to have a child,childless women,19.8,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2017,female,20,24,does not intend to have a child,childless women,14.2,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)
+GSS Family,CAN,2017,female,25,29,does not intend to have a child,childless women,19.0,percent,,yes,https://www.demographic-research.org/volumes/vol55/12/55-12.pdf,Table A-1 (p. 411)

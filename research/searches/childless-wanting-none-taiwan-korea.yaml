@@ -1,0 +1,221 @@
+id: childless-wanting-none-taiwan-korea
+question: >-
+  Taiwan and South Korea: share of childless women (men too), above all the never-married, who want,
+  intend, plan or see as ideal no children, by age group (20-24, 25-29, 30-34), at two or more dates
+  from about 2010, beyond the surveys already logged.
+status: partial
+answer: >-
+  Korea has two usable series. KIHASA's surveys ask never-married people aged 20-44 how many children
+  they would like: women wanting none 2.4% (2005), 1.7 (2009), 3.6 (2012), 1.3 (2015), 4.4 (2018); by
+  age 2012 to 2018, 20-24 1.2 to 4.4, 25-29 2.2 to 4.9, 30-34 7.8 to 3.0. The Presidential Committee's
+  web surveys ask childless people aged 25-49, single or married, whether they will have a child: women
+  who do not intend to, March 2024 to March 2026 (five rounds), 25-29 36.8, 34.1, 28.4, 28.9, 33.2;
+  30-39 32.1, 26.3, 28.0, 30.6, 22.6. KIHASA 2024 has never-married women by age, one round. The levels
+  of the three are far apart because the questions differ, so they cannot be joined. Taiwan has no
+  series by age for childless women since 2010. The health ministry's survey has never-married women
+  15-64 (40.6% in 2019, 54.1% in 2024) and childless ever-married women (43.0, 50.4). The 2004 KAP
+  survey has never-married women by age (20-24 2.2%, 25-29 2.4, 30-34 5.0), on a different question.
+factors: [ideal-family-size]
+measurables: [ideal-children, childlessness]
+countries: [TWN, KOR]
+attempts:
+  - date: 2026-12-30
+    tried: KIHASA 2012 National Survey on Marriage and Fertility Trends, full report, Tables 9-1, 9-16, 9-30 and 9-31
+    url: https://www.korea.kr/archive/expDocView.do?docId=33896
+    outcome: found
+    why: >-
+      Never-married 20-44. Table 9-31 (p. 343), number of children wanted, none: women 2.4% (2005, n
+      1,203), 1.7 (2009, 1,568), 3.6 (2012, 1,595); by age in 2012 20-24 1.2 (645), 25-29 2.2 (542),
+      30-34 7.8 (258), 35-44 12.2 (148); men 1.5, 0.9, 2.1, by age 1.6, 1.8, 3.1, 2.1. Don't know, women
+      1.2, 5.4, 4.3. Table 9-30 (p. 342), do not much want or do not want at all, women 7.6 (2005), 9.0
+      (2009), 10.2 (2012); by age in 2012 6.2, 9.4, 16.4, 20.7. Table 9-16 (p. 330), ideal of none, women
+      1.4, 2.5, 2.2. By age only for 2012. The appendix questionnaire does not render, so the wording is
+      unread. The text layer drops Hangul; Table 9-31 was checked on the page image.
+  - date: 2026-12-30
+    tried: KIHASA 2018 fertility survey report 2018-37, Tables 12-1, 12-3 and 12-4 by age, and questionnaire
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=21989
+    outcome: found
+    why: >-
+      Never-married 20-44, household interviews. Table 12-4 (pp. 340-341), would like none, women 2018:
+      20-24 4.4% (n 477), 25-29 4.9 (399), 30-34 3.0 (205), 35-39 2.8 (149), 40-44 7.5 (95); don't know
+      15.8, 10.1, 7.1, 15.9, 20.9. Men 0.6, 1.4, 0.7, 2.1, 2.3. Wording (p. 485): how many children would
+      you like if circumstances allowed. Table 12-1 (p. 333), fine without children, an attitude: women
+      29.5 (2015), 48.0 (2018); 2018 by age 51.2, 45.9, 44.9, 48.2, 47.4. Table 12-3, ideal of none, women
+      0.7 (2015), 0.9 (2018). 2015 has totals only.
+  - date: 2026-12-30
+    tried: KIHASA 2015 fertility survey report 2015-31, for wanted number of children by age
+    url: https://repository.kihasa.re.kr/en/handle/201002/16290
+    outcome: blocked
+    why: >-
+      The PDF address in the search results answers scripts with a JavaScript check page. Not passed. A
+      korea.kr copy, as found for 2012, was searched for and not found.
+    retry: A person opens the record in a browser and downloads the PDF; read the never-married chapter by age.
+  - date: 2026-12-30
+    tried: KIHASA 2009 National Survey on Marriage and Fertility Trends (policy report 2009-83)
+    url: https://lib1.kostat.go.kr/dl_image2/IMG/02/000000005120/SERVICE/000000005120_01.PDF
+    outcome: blocked
+    why: >-
+      lib1.kostat.go.kr times out, so whether this file is the report is unconfirmed. Totals for 2005 and
+      2009 are in the 2012 report; ages are not. KIHASA file seq 10131 is the companion report 2009-33,
+      whose text layer is unreadable and was not read by eye.
+    retry: Open the kostat library PDF from a Korean network, or the KIHASA repository in a browser.
+  - date: 2026-12-30
+    tried: Presidential Committee on Ageing Society and Population Policy, fifth perception survey release with trend tables (KDI EIEC attachment)
+    url: https://eiec.kdi.re.kr/policy/callDownload.do?num=280697&filenum=1
+    outcome: found
+    why: >-
+      Page 12, childless people 25-49 (never married, or married without children), all five rounds. Do not
+      intend to have a child, March 2024, September 2024, March 2025, August 2025, March 2026: women 25-29
+      36.8, 34.1, 28.4, 28.9, 33.2; 30-39 32.1, 26.3, 28.0, 30.6, 22.6; 40-49 51.7, 44.3, 48.9, 42.2, 46.7;
+      men 25-29 9.7, 12.8, 10.9, 12.9, 11.7; 30-39 17.3, 15.2, 11.7, 14.7, 14.8. Other answers are will
+      have, thinking about it, and no thought of it. Never-married, both sexes, 28.4 to 21.3. Mobile web
+      quota survey by Hankook Research, 2,011 to 2,800 people in all; no counts of childless women by age.
+      The attachment downloads without the page script that blocked an earlier try.
+  - date: 2026-12-30
+    tried: KIHASA report 2025-19, Table 2-13, 2024 Family and Fertility Survey, never-married by sex and age
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=32535
+    outcome: partial
+    why: >-
+      Page 34, intends to have a child, never-married women 59.1% (n 3,138); so not intending, by
+      subtraction, 19-24 30.4 (1,208), 25-29 35.3 (933), 30-34 43.1 (467), 35-39 62.2 (249), 40-49 82.6
+      (282); men 22.0, 24.0, 22.6, 31.3, 58.3. The answers are only will and will not. 2024 only.
+  - date: 2026-12-30
+    tried: KIHASA Family and Fertility Survey 2021 and 2024, own need for children and ideal number (2024 report Tables 10-4 and 10-6, 2021 report Table 10-7)
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627
+    outcome: partial
+    why: >-
+      Fine without children, an attitude. Never-married, both sexes, 41.8% (2021), 41.6 (2024); all people
+      19-24 43.1 to 40.0, 25-29 36.3 to 38.7, 30-34 27.0 to 28.5. No table by sex and age. An ideal of none
+      is 0.2% or less in 2024, so that item does not measure wanting none.
+  - date: 2026-12-30
+    tried: Youth Life Survey 2022, KWDI report 24-1, Table II-2
+    url: https://gsis.kwdi.re.kr/gsis/upload/file/20250108_13010100000.pdf
+    outcome: partial
+    why: >-
+      People 19-34 without a spouse, weighted. No intention of a child, adding two rows, women 43.9%
+      (n 6,025), men 28.3 (7,345). No split of this item by age and sex.
+  - date: 2026-12-30
+    tried: Youth Life Survey 2024, KIHASA commissioned report 2025-07, and a blog's microdata tabulation
+    url: https://www.kihasa.re.kr/publish/report/policy/view?seq=68710
+    outcome: partial
+    why: >-
+      The KIHASA page has the contents list and no file link. The blog brunch.co.kr/@cookiekh/14, second-hand
+      and unweighted, gives no intention of a child for women 43.8% (2022) and 47.2 (2024), men 28.4 and
+      34.9. Its figures by age are for marriage plans.
+    retry: KOSIS tables of the survey in a browser, or the microdata (MDIS, access terms not checked).
+  - date: 2026-12-30
+    tried: Planned Population Federation of Korea national population behaviour surveys, rounds 1 to 3 (2023, 2024, 2025)
+    url: https://biz.newdaily.co.kr/site/data/html/2024/03/26/2024032600355.amp.html
+    outcome: partial
+    why: >-
+      Press only. Round 1, telephone, 500 never-married women in their 20s to 40s, 21.3% prefer no children, men
+      13.7. Round 2, ages 20-44, no intention or undecided, women 59.1, men 41.6. Round 3 seen only in a
+      search summary. The item changed after round 1; no age split.
+    retry: The federation's own reports, if posted on ppfk.or.kr.
+  - date: 2026-12-30
+    tried: Korean Peninsula Population Institute for Future survey 2024, Segye report
+    url: https://www.segye.com/view/20240901506406
+    outcome: partial
+    why: >-
+      Press only, one round, 2,000 people 20-49 including parents. No intention of a child, women 52.9, men
+      33.1; 20s 23.6, 30s 35.2, both sexes.
+  - date: 2026-12-30
+    tried: KIHASA report 2025-36 on the 2024 rise in births, Table 4-36
+    url: https://www.kihasa.re.kr/api/kihasa/file/download?seq=32561
+    outcome: lacks-it
+    why: >-
+      Women 25-44 in one 2025 survey, no intention among the childless 31.1% (p. 179). The report studies
+      married people and has no earlier round.
+  - date: 2026-12-30
+    tried: Statistics Korea Social Survey, should have children once married, by age, press reports
+    url: https://www.segye.com/view/20241125516377
+    outcome: partial
+    why: >-
+      Attitude only, all marital statuses. Seen in search summaries, not opened: people in their 20s 51.5%
+      agree (2018), 51.3 (2024). The table is KOSIS DT_1SSFA056R, already logged.
+  - date: 2026-12-30
+    tried: Web searches, Korean General Social Survey and English papers on never-married women intending none
+    outcome: nothing-found
+    why: >-
+      Wordings, in Korean: ideal number of children none, never-married women, by age, with KGSS or East
+      Asian Social Survey; no intention of birth with KGSS, women's family panel or family survey. In English:
+      never-married women intend no children by age, National Survey on Fertility. Only one-off surveys came
+      up. koreascience.kr (JAKO202023758858957, which uses KGSS) timed out.
+  - date: 2026-12-30
+    tried: Taiwan MOHW Survey of Women 2019 (Table 7) and 2024 (Table 9), by marital status and children
+    url: https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html
+    outcome: found
+    why: >-
+      Do not want children, 2019 to 2024: never-married women 15-64 40.60 to 54.06%, childless ever-married
+      43.02 to 50.37; the two together 40.9 to 53.5, own calculation from the counts. Not crossed with age.
+      15,104 and 15,165 women in all. Asked as the ideal number of children, with not wanting any as an
+      answer. Interviews with forms left to fill in (2019) or web forms (2024); households sampled in 2019,
+      women in 2024.
+    retry: Ask the ministry's statistics department for wanting none by five-year age and marital status.
+  - date: 2026-12-30
+    tried: Taiwan Ninth Family and Fertility Survey (KAP9), 2004, report, Table 2.2.1
+    url: https://srda.sinica.edu.tw/file/fa26e5f8-44d4-4fda-ac13-a5d0a3fcd047
+    outcome: found
+    why: >-
+      Report p. 34, read from the page image. Never-married women wanting none: 20-24 2.2% (n 588), 25-29
+      2.4 (413), 30-34 5.0 (166), 35-39 5.0 (95), 20-49 2.7 (1,354); leave it to nature 7.2, 6.7, 7.6, 4.6,
+      7.6. Interviews, October 2004 to March 2005. The question (C5) supposes she has just married and can
+      have the number she wishes, so it is not comparable with the 2019 and 2024 item. Childless married
+      women wanting none 25.1% (p. 23).
+  - date: 2026-12-30
+    tried: Taiwan KAP9 codebooks, never-married questionnaires (SRDA)
+    url: https://srda.sinica.edu.tw/file/d97814a8-3fc6-4cf4-bfac-ceef3f095a65
+    outcome: partial
+    why: >-
+      Variables c5 (number wished for, 77 is leave it to nature), c5b (ideal number) and c6a to c6c. No
+      frequencies. Access terms for the data were not checked.
+  - date: 2026-12-30
+    tried: Taiwan Family and Fertility Survey 2016 report (HPA, 2018), Tables 40-1 to 43
+    url: https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/1_20210120145348_8160325.pdf
+    outcome: lacks-it
+    why: >-
+      Never-married people 20-49 were interviewed (1,307 women, 1,774 men), but only mean ideal number is
+      given: never-married women 1.91 (20-24), 1.92 (25-29), 1.94 (30-34). No share wanting none.
+    retry: Health Promotion Administration microdata for 2008, 2012 and 2016.
+  - date: 2026-12-30
+    tried: Taiwan Family and Fertility Surveys 2008 (10th), 2012 (11th) and after 2016, reports
+    url: https://mohw.gov.tw/cp-16-25676-1.html
+    outcome: nothing-found
+    why: >-
+      Health ministry pages on the 2008 round (1,424 never-married women) give marriage intention only.
+      Wordings, in Chinese: tenth or eleventh family and fertility survey, never-married women, hoped-for,
+      expected or ideal number of children, no wish for children, with the years 97, 101, 105, 109, 110, 112
+      and 113. No report file and no round after 2016 found.
+  - date: 2026-12-30
+    tried: Taiwan Social Change Survey reports, 1991, 1996, 2006, 2011, 2016 and 2021 frequencies (SRDA)
+    url: https://srda.sinica.edu.tw/file/552cd3e6-6c30-4329-981a-f36455e766c6
+    outcome: unreliable
+    why: >-
+      Item is the ideal number of children for a family in general, all adults, no age table. None: 1.4%
+      (2006), 0.8 (2011), 1.7 (2021). The 2021 report prints a 2016 column identical to 2011, so 2016 is
+      probably mislabelled. In 1996 people unmarried or without children were asked how many they plan
+      (variable N3A); later rounds opened have only the general item.
+  - date: 2026-12-30
+    tried: Child Welfare League Foundation 2019 survey of women's childbearing wishes
+    url: https://www.children.org.tw/publication_research/research_report/727
+    outcome: partial
+    why: >-
+      Online opt-in form, 9,706 women 20-44, one round. Childless women with no wish for a child 46.4% by
+      subtraction, at 20-29 40.4% by subtraction. No later round found.
+  - date: 2026-12-30
+    tried: Web searches, Panel Study of Family Dynamics, National Development Council and English papers for Taiwan
+    outcome: nothing-found
+    why: >-
+      Wordings: in Chinese, never-married women not planning children by age, childbearing wishes survey, with
+      Academia Sinica, family dynamics, social change survey or National Development Council; in English,
+      childless unmarried women want no children, with PSFD, TSCS and KAP. Only press polls and the ministry's
+      survey came up. PSFD questionnaires were not opened.
+next:
+  - KIHASA 2009 and 2015 reports, never-married chapter, by a person in a browser, to complete the ages.
+  - KIHASA microdata 2005 to 2024 for childless never-married women by five-year age.
+  - Taiwan Family and Fertility Survey microdata 2008, 2012 and 2016, never-married questionnaire.
+  - Earlier rounds of the Presidential Committee release, for the number of childless women by age.
+notes: >-
+  Extends marriage-children-desire-east-asia, census-questions-on-wanting-children and
+  young-women-intending-no-children. korea.kr's archive holds PDFs of ministry reports whose KIHASA copies
+  are behind a script check. pypdf in layout mode reads the Chinese and Korean PDFs that pdftotext cannot.

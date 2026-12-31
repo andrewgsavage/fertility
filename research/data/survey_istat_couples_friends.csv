@@ -1,0 +1,1347 @@
+year,sex,age_low,age_high,group,measure,value,se,n,source_url
+2013,female,18,24,all,in a couple,8.1,1.35,736,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,all,with parents,87.4,1.64,736,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,all,alone,0.7,0.4,736,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,all,lone parent,2.2,0.72,736,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,all,other,1.6,0.62,736,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,all,sees friends every day,32.0,2.3,733,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,all,sees friends weekly,89.9,1.48,733,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,in a couple,sees friends every day,10.9,5.96,43,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,in a couple,sees friends weekly,79.7,7.7,43,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,not in a couple,sees friends every day,33.9,2.41,690,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,not in a couple,sees friends weekly,90.9,1.47,690,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,with parents,sees friends every day,35.2,2.48,664,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,18,24,with parents,sees friends weekly,92.6,1.36,664,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,all,in a couple,10.4,1.75,530,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,all,with parents,83.6,2.13,530,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,all,alone,0.9,0.54,530,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,all,lone parent,2.9,0.97,530,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,all,other,2.2,0.84,530,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,all,sees friends every day,27.9,2.58,528,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,all,sees friends weekly,90.3,1.7,528,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,in a couple,sees friends every day,11.5,6.19,42,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,in a couple,sees friends weekly,84.4,7.05,42,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,not in a couple,sees friends every day,29.8,2.75,486,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,not in a couple,sees friends weekly,91.0,1.72,486,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,with parents,sees friends every day,31.4,2.86,460,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,20,24,with parents,sees friends weekly,93.5,1.52,460,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,all,in a couple,51.7,2.11,1040,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,all,with parents,32.8,1.98,1040,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,all,alone,7.9,1.14,1040,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,all,lone parent,4.7,0.9,1040,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,all,other,2.8,0.69,1040,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,all,sees friends every day,12.5,1.4,1038,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,all,sees friends weekly,79.2,1.71,1038,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,in a couple,sees friends every day,6.9,1.53,501,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,in a couple,sees friends weekly,71.0,2.75,501,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,not in a couple,sees friends every day,18.5,2.28,537,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,not in a couple,sees friends weekly,88.1,1.9,537,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,with parents,sees friends every day,21.6,2.86,392,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,female,25,34,with parents,sees friends weekly,93.0,1.77,392,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,18,24,all,in a couple,1.9,0.68,746,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,18,24,all,with parents,95.2,1.07,746,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,18,24,all,alone,1.1,0.52,746,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,18,24,all,lone parent,0.0,0.0,746,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,18,24,all,other,1.8,0.67,746,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,18,24,all,sees friends every day,47.1,2.5,742,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,18,24,all,sees friends weekly,96.4,0.94,742,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,18,24,not in a couple,sees friends every day,47.7,2.52,732,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,18,24,not in a couple,sees friends weekly,96.8,0.89,732,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,18,24,with parents,sees friends every day,48.0,2.57,706,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,18,24,with parents,sees friends weekly,96.9,0.89,706,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,20,24,all,in a couple,2.5,0.92,548,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,20,24,all,with parents,93.5,1.45,548,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,20,24,all,alone,1.5,0.71,548,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,20,24,all,lone parent,0.0,0.0,548,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,20,24,all,other,2.5,0.92,548,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,20,24,all,sees friends every day,45.6,2.94,545,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,20,24,all,sees friends weekly,96.3,1.11,545,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,20,24,not in a couple,sees friends every day,46.5,2.98,535,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,20,24,not in a couple,sees friends weekly,96.9,1.04,535,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,20,24,with parents,sees friends every day,46.8,3.06,509,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,20,24,with parents,sees friends weekly,97.1,1.03,509,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,all,in a couple,32.0,1.91,1087,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,all,with parents,48.9,2.04,1087,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,all,alone,12.0,1.33,1087,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,all,lone parent,0.5,0.28,1087,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,all,other,6.6,1.02,1087,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,all,sees friends every day,24.7,1.77,1081,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,all,sees friends weekly,84.3,1.49,1081,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,in a couple,sees friends every day,10.4,2.28,316,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,in a couple,sees friends weekly,71.5,3.38,316,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,not in a couple,sees friends every day,31.4,2.27,765,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,not in a couple,sees friends weekly,90.3,1.45,765,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,with parents,sees friends every day,32.7,2.59,591,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,male,25,34,with parents,sees friends weekly,92.3,1.47,591,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,all,in a couple,5.1,0.77,1482,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,all,with parents,91.2,0.99,1482,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,all,alone,0.9,0.33,1482,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,all,lone parent,1.1,0.37,1482,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,all,other,1.7,0.46,1482,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,all,sees friends every day,39.3,1.72,1475,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,all,sees friends weekly,93.1,0.89,1475,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,in a couple,sees friends every day,10.8,5.34,53,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,in a couple,sees friends weekly,78.7,7.05,53,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,not in a couple,sees friends every day,40.8,1.76,1422,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,not in a couple,sees friends weekly,93.8,0.86,1422,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,with parents,sees friends every day,41.7,1.8,1370,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,18,24,with parents,sees friends weekly,94.8,0.81,1370,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,all,in a couple,6.6,1.02,1078,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,all,with parents,88.4,1.31,1078,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,all,alone,1.2,0.44,1078,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,all,lone parent,1.5,0.5,1078,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,all,other,2.3,0.62,1078,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,all,sees friends every day,36.5,1.98,1073,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,all,sees friends weekly,93.2,1.04,1073,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,in a couple,sees friends every day,11.3,5.5,52,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,in a couple,sees friends weekly,82.5,6.61,52,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,not in a couple,sees friends every day,38.3,2.06,1021,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,not in a couple,sees friends weekly,94.0,1.01,1021,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,with parents,sees friends every day,39.3,2.12,969,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,20,24,with parents,sees friends weekly,95.3,0.92,969,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,all,in a couple,41.8,1.45,2127,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,all,with parents,40.9,1.44,2127,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,all,alone,10.0,0.88,2127,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,all,lone parent,2.6,0.47,2127,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,all,other,4.7,0.62,2127,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,all,sees friends every day,18.6,1.15,2119,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,all,sees friends weekly,81.8,1.14,2119,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,in a couple,sees friends every day,8.2,1.29,817,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,in a couple,sees friends weekly,71.2,2.13,817,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,not in a couple,sees friends every day,26.1,1.65,1302,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,not in a couple,sees friends weekly,89.4,1.16,1302,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,with parents,sees friends every day,28.3,1.95,983,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2013,both,25,34,with parents,sees friends weekly,92.6,1.13,983,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,all,in a couple,5.3,0.67,1480,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,all,with parents,90.5,0.88,1480,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,all,alone,1.7,0.38,1480,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,all,lone parent,0.9,0.29,1480,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,all,other,1.6,0.38,1480,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,all,sees friends every day,37.3,1.46,1465,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,all,sees friends weekly,91.4,0.84,1465,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,in a couple,sees friends every day,10.0,4.15,72,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,in a couple,sees friends weekly,70.3,6.32,72,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,not in a couple,sees friends every day,38.7,1.5,1393,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,not in a couple,sees friends weekly,92.5,0.81,1393,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,with parents,sees friends every day,39.6,1.55,1329,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,18,24,with parents,sees friends weekly,92.8,0.82,1329,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,all,in a couple,7.2,0.9,1084,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,all,with parents,87.3,1.16,1084,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,all,alone,2.3,0.52,1084,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,all,lone parent,1.2,0.38,1084,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,all,other,2.1,0.5,1084,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,all,sees friends every day,34.7,1.67,1072,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,all,sees friends weekly,91.1,1.0,1072,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,in a couple,sees friends every day,10.0,4.15,72,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,in a couple,sees friends weekly,70.3,6.32,72,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,not in a couple,sees friends every day,36.6,1.75,1000,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,not in a couple,sees friends weekly,92.6,0.95,1000,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,with parents,sees friends every day,37.7,1.81,940,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,20,24,with parents,sees friends weekly,93.0,0.95,940,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,all,in a couple,48.8,1.22,2253,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,all,with parents,37.3,1.18,2253,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,all,alone,7.5,0.64,2253,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,all,lone parent,4.1,0.48,2253,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,all,other,2.3,0.36,2253,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,all,sees friends every day,14.3,0.86,2228,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,all,sees friends weekly,74.4,1.07,2228,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,in a couple,sees friends every day,7.9,0.97,1013,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,in a couple,sees friends weekly,63.9,1.73,1013,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,not in a couple,sees friends every day,20.4,1.34,1215,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,not in a couple,sees friends weekly,84.4,1.21,1215,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,with parents,sees friends every day,23.5,1.63,902,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,female,25,34,with parents,sees friends weekly,89.1,1.2,902,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,18,24,all,in a couple,1.1,0.3,1656,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,18,24,all,with parents,93.2,0.71,1656,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,18,24,all,alone,2.8,0.47,1656,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,18,24,all,lone parent,0.2,0.13,1656,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,18,24,all,other,2.6,0.45,1656,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,18,24,all,sees friends every day,50.8,1.43,1641,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,18,24,all,sees friends weekly,95.1,0.62,1641,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,18,24,not in a couple,sees friends every day,51.1,1.44,1622,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,18,24,not in a couple,sees friends weekly,95.2,0.62,1622,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,18,24,with parents,sees friends every day,51.5,1.48,1533,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,18,24,with parents,sees friends weekly,95.5,0.61,1533,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,20,24,all,in a couple,1.6,0.41,1213,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,20,24,all,with parents,91.1,0.95,1213,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,20,24,all,alone,3.9,0.64,1213,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,20,24,all,lone parent,0.3,0.18,1213,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,20,24,all,other,3.2,0.58,1213,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,20,24,all,sees friends every day,46.8,1.67,1201,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,20,24,all,sees friends weekly,93.9,0.8,1201,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,20,24,not in a couple,sees friends every day,47.2,1.69,1182,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,20,24,not in a couple,sees friends weekly,94.0,0.8,1182,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,20,24,with parents,sees friends every day,47.5,1.75,1100,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,20,24,with parents,sees friends weekly,94.3,0.81,1100,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,all,in a couple,29.9,1.12,2245,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,all,with parents,52.5,1.23,2245,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,all,alone,13.5,0.84,2245,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,all,lone parent,0.2,0.12,2245,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,all,other,3.9,0.47,2245,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,all,sees friends every day,26.0,1.08,2228,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,all,sees friends weekly,84.8,0.88,2228,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,in a couple,sees friends every day,10.1,1.4,612,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,in a couple,sees friends weekly,69.2,2.15,612,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,not in a couple,sees friends every day,32.7,1.36,1616,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,not in a couple,sees friends weekly,91.4,0.81,1616,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,with parents,sees friends every day,35.4,1.56,1234,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,male,25,34,with parents,sees friends weekly,92.4,0.87,1234,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,all,in a couple,3.1,0.36,3136,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,all,with parents,91.9,0.56,3136,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,all,alone,2.3,0.31,3136,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,all,lone parent,0.6,0.15,3136,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,all,other,2.1,0.3,3136,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,all,sees friends every day,44.2,1.03,3106,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,all,sees friends weekly,93.3,0.52,3106,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,in a couple,sees friends every day,12.2,4.03,91,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,in a couple,sees friends weekly,73.0,5.46,91,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,not in a couple,sees friends every day,45.2,1.05,3015,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,not in a couple,sees friends weekly,93.9,0.5,3015,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,with parents,sees friends every day,45.8,1.08,2862,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,18,24,with parents,sees friends weekly,94.2,0.51,2862,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,all,in a couple,4.3,0.49,2297,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,all,with parents,89.3,0.75,2297,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,all,alone,3.1,0.42,2297,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,all,lone parent,0.7,0.2,2297,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,all,other,2.6,0.39,2297,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,all,sees friends every day,40.9,1.19,2273,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,all,sees friends weekly,92.5,0.64,2273,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,in a couple,sees friends every day,12.2,4.03,91,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,in a couple,sees friends weekly,73.0,5.46,91,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,not in a couple,sees friends every day,42.2,1.22,2182,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,not in a couple,sees friends weekly,93.4,0.62,2182,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,with parents,sees friends every day,42.9,1.27,2040,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,20,24,with parents,sees friends weekly,93.7,0.62,2040,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,all,in a couple,39.3,0.84,4498,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,all,with parents,45.0,0.86,4498,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,all,alone,10.5,0.53,4498,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,all,lone parent,2.2,0.25,4498,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,all,other,3.1,0.3,4498,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,all,sees friends every day,20.2,0.7,4456,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,all,sees friends weekly,79.6,0.7,4456,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,in a couple,sees friends every day,8.8,0.81,1625,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,in a couple,sees friends weekly,66.0,1.35,1625,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,not in a couple,sees friends every day,27.5,0.98,2831,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,not in a couple,sees friends weekly,88.5,0.7,2831,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,with parents,sees friends every day,30.5,1.15,2136,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2014,both,25,34,with parents,sees friends weekly,91.0,0.71,2136,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,all,in a couple,5.4,0.68,1469,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,all,with parents,89.9,0.9,1469,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,all,alone,1.8,0.4,1469,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,all,lone parent,0.9,0.28,1469,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,all,other,2.0,0.42,1469,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,all,sees friends every day,36.1,1.45,1453,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,all,sees friends weekly,89.9,0.91,1453,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,in a couple,sees friends every day,13.1,4.93,68,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,in a couple,sees friends weekly,61.5,7.1,68,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,not in a couple,sees friends every day,37.4,1.49,1385,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,not in a couple,sees friends weekly,91.5,0.86,1385,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,with parents,sees friends every day,37.4,1.53,1314,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,18,24,with parents,sees friends weekly,91.7,0.87,1314,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,all,in a couple,7.2,0.92,1046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,all,with parents,86.8,1.21,1046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,all,alone,2.4,0.55,1046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,all,lone parent,1.2,0.39,1046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,all,other,2.4,0.55,1046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,all,sees friends every day,34.2,1.71,1034,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,all,sees friends weekly,88.4,1.15,1034,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,in a couple,sees friends every day,12.3,4.94,65,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,in a couple,sees friends weekly,59.3,7.39,65,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,not in a couple,sees friends every day,35.8,1.77,969,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,not in a couple,sees friends weekly,90.5,1.08,969,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,with parents,sees friends every day,36.0,1.83,905,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,20,24,with parents,sees friends weekly,90.8,1.1,905,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,all,in a couple,47.2,1.23,2312,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,all,with parents,36.9,1.19,2312,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,all,alone,8.1,0.67,2312,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,all,lone parent,4.7,0.52,2312,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,all,other,3.0,0.42,2312,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,all,sees friends every day,15.4,0.89,2296,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,all,sees friends weekly,75.0,1.07,2296,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,in a couple,sees friends every day,7.0,0.97,985,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,in a couple,sees friends weekly,62.8,1.83,985,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,not in a couple,sees friends every day,23.0,1.36,1311,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,not in a couple,sees friends weekly,85.8,1.13,1311,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,with parents,sees friends every day,26.1,1.66,940,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,female,25,34,with parents,sees friends weekly,89.1,1.17,940,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,18,24,all,in a couple,0.9,0.28,1545,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,18,24,all,with parents,94.4,0.66,1545,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,18,24,all,alone,1.2,0.32,1545,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,18,24,all,lone parent,0.2,0.12,1545,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,18,24,all,other,3.2,0.51,1545,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,18,24,all,sees friends every day,48.4,1.45,1534,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,18,24,all,sees friends weekly,95.3,0.61,1534,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,18,24,not in a couple,sees friends every day,48.6,1.46,1517,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,18,24,not in a couple,sees friends weekly,95.3,0.62,1517,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,18,24,with parents,sees friends every day,48.7,1.5,1448,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,18,24,with parents,sees friends weekly,95.5,0.62,1448,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,20,24,all,in a couple,1.2,0.38,1086,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,20,24,all,with parents,93.0,0.88,1086,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,20,24,all,alone,1.6,0.44,1086,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,20,24,all,lone parent,0.2,0.17,1086,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,20,24,all,other,3.9,0.67,1086,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,20,24,all,sees friends every day,43.8,1.72,1077,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,20,24,all,sees friends weekly,94.9,0.77,1077,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,20,24,not in a couple,sees friends every day,44.2,1.74,1061,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,20,24,not in a couple,sees friends weekly,94.9,0.77,1061,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,20,24,with parents,sees friends every day,44.1,1.79,999,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,20,24,with parents,sees friends weekly,95.0,0.79,999,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,all,in a couple,29.9,1.14,2236,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,all,with parents,52.1,1.24,2236,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,all,alone,12.9,0.83,2236,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,all,lone parent,0.1,0.09,2236,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,all,other,5.0,0.54,2236,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,all,sees friends every day,26.9,1.1,2223,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,all,sees friends weekly,83.2,0.93,2223,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,in a couple,sees friends every day,7.4,1.28,595,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,in a couple,sees friends weekly,67.6,2.28,595,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,not in a couple,sees friends every day,35.2,1.38,1628,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,not in a couple,sees friends weekly,89.9,0.87,1628,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,with parents,sees friends every day,37.4,1.59,1236,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,male,25,34,with parents,sees friends weekly,91.0,0.94,1236,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,all,in a couple,3.1,0.36,3014,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,all,with parents,92.2,0.56,3014,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,all,alone,1.5,0.25,3014,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,all,lone parent,0.5,0.15,3014,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,all,other,2.6,0.33,3014,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,all,sees friends every day,42.5,1.04,2987,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,all,sees friends weekly,92.7,0.55,2987,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,in a couple,sees friends every day,15.0,4.67,85,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,in a couple,sees friends weekly,66.9,6.15,85,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,not in a couple,sees friends every day,43.3,1.05,2902,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,not in a couple,sees friends weekly,93.5,0.52,2902,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,with parents,sees friends every day,43.3,1.08,2762,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,18,24,with parents,sees friends weekly,93.7,0.53,2762,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,all,in a couple,4.2,0.5,2132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,all,with parents,90.0,0.75,2132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,all,alone,2.0,0.35,2132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,all,lone parent,0.7,0.21,2132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,all,other,3.2,0.43,2132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,all,sees friends every day,39.1,1.22,2111,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,all,sees friends weekly,91.7,0.69,2111,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,in a couple,sees friends every day,13.0,4.55,81,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,in a couple,sees friends weekly,64.8,6.46,81,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,not in a couple,sees friends every day,40.2,1.25,2030,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,not in a couple,sees friends weekly,92.8,0.66,2030,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,with parents,sees friends every day,40.3,1.29,1904,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,20,24,with parents,sees friends weekly,93.0,0.67,1904,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,all,in a couple,38.5,0.85,4548,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,all,with parents,44.6,0.87,4548,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,all,alone,10.5,0.54,4548,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,all,lone parent,2.4,0.27,4548,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,all,other,4.0,0.34,4548,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,all,sees friends every day,21.2,0.72,4519,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,all,sees friends weekly,79.1,0.71,4519,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,in a couple,sees friends every day,7.2,0.77,1580,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,in a couple,sees friends weekly,64.7,1.43,1580,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,not in a couple,sees friends every day,30.0,0.99,2939,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,not in a couple,sees friends weekly,88.1,0.7,2939,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,with parents,sees friends every day,32.7,1.16,2176,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2015,both,25,34,with parents,sees friends weekly,90.2,0.74,2176,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,all,in a couple,7.0,0.81,1384,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,all,with parents,88.0,1.03,1384,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,all,alone,1.4,0.38,1384,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,all,lone parent,1.3,0.36,1384,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,all,other,2.3,0.47,1384,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,all,sees friends every day,32.5,1.5,1376,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,all,sees friends weekly,91.4,0.89,1376,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,in a couple,sees friends every day,4.8,2.95,83,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,in a couple,sees friends weekly,67.1,6.47,83,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,not in a couple,sees friends every day,34.6,1.56,1293,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,not in a couple,sees friends weekly,93.3,0.82,1293,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,with parents,sees friends every day,35.7,1.6,1226,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,18,24,with parents,sees friends weekly,93.2,0.84,1226,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,all,in a couple,9.1,1.07,1009,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,all,with parents,84.7,1.34,1009,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,all,alone,1.8,0.5,1009,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,all,lone parent,1.7,0.48,1009,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,all,other,2.7,0.6,1009,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,all,sees friends every day,28.9,1.69,1005,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,all,sees friends weekly,89.9,1.13,1005,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,in a couple,sees friends every day,5.1,3.11,80,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,in a couple,sees friends weekly,66.9,6.66,80,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,not in a couple,sees friends every day,31.3,1.79,925,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,not in a couple,sees friends weekly,92.2,1.03,925,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,with parents,sees friends every day,32.4,1.85,864,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,20,24,with parents,sees friends weekly,92.1,1.07,864,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,all,in a couple,45.8,1.24,2195,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,all,with parents,39.4,1.22,2195,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,all,alone,8.0,0.68,2195,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,all,lone parent,4.5,0.52,2195,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,all,other,2.4,0.38,2195,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,all,sees friends every day,13.3,0.85,2168,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,all,sees friends weekly,75.1,1.08,2168,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,in a couple,sees friends every day,6.1,0.92,941,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,in a couple,sees friends weekly,62.6,1.87,941,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,not in a couple,sees friends every day,19.3,1.29,1227,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,not in a couple,sees friends weekly,85.5,1.15,1227,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,with parents,sees friends every day,22.9,1.6,905,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,female,25,34,with parents,sees friends weekly,88.3,1.22,905,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,18,24,all,in a couple,1.6,0.36,1608,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,18,24,all,with parents,94.8,0.65,1608,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,18,24,all,alone,1.5,0.35,1608,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,18,24,all,lone parent,0.1,0.09,1608,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,18,24,all,other,2.0,0.41,1608,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,18,24,all,sees friends every day,44.8,1.45,1593,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,18,24,all,sees friends weekly,94.7,0.66,1593,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,18,24,not in a couple,sees friends every day,45.5,1.47,1569,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,18,24,not in a couple,sees friends weekly,95.1,0.64,1569,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,18,24,with parents,sees friends every day,45.8,1.5,1507,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,18,24,with parents,sees friends weekly,95.1,0.65,1507,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,20,24,all,in a couple,2.2,0.5,1159,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,20,24,all,with parents,93.0,0.87,1159,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,20,24,all,alone,2.0,0.48,1159,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,20,24,all,lone parent,0.1,0.12,1159,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,20,24,all,other,2.6,0.54,1159,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,20,24,all,sees friends every day,41.2,1.68,1146,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,20,24,all,sees friends weekly,94.6,0.78,1146,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,20,24,not in a couple,sees friends every day,42.0,1.71,1122,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,20,24,not in a couple,sees friends weekly,95.2,0.74,1122,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,20,24,with parents,sees friends every day,42.4,1.75,1063,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,20,24,with parents,sees friends weekly,95.1,0.76,1063,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,all,in a couple,26.7,1.11,2169,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,all,with parents,53.1,1.25,2169,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,all,alone,13.7,0.86,2169,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,all,lone parent,0.5,0.18,2169,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,all,other,6.0,0.6,2169,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,all,sees friends every day,23.0,1.06,2154,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,all,sees friends weekly,83.5,0.94,2154,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,in a couple,sees friends every day,7.7,1.34,564,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,in a couple,sees friends weekly,68.0,2.34,564,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,not in a couple,sees friends every day,28.6,1.32,1590,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,not in a couple,sees friends weekly,89.2,0.91,1590,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,with parents,sees friends every day,31.3,1.53,1192,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,male,25,34,with parents,sees friends weekly,90.5,0.97,1192,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,all,in a couple,4.2,0.43,2992,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,all,with parents,91.6,0.6,2992,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,all,alone,1.5,0.26,2992,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,all,lone parent,0.7,0.18,2992,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,all,other,2.1,0.31,2992,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,all,sees friends every day,38.9,1.05,2969,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,all,sees friends weekly,93.1,0.55,2969,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,in a couple,sees friends every day,5.0,2.59,107,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,in a couple,sees friends weekly,67.5,5.59,107,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,not in a couple,sees friends every day,40.4,1.08,2862,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,not in a couple,sees friends weekly,94.2,0.51,2862,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,with parents,sees friends every day,41.1,1.1,2733,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,18,24,with parents,sees friends weekly,94.2,0.52,2733,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,all,in a couple,5.5,0.57,2168,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,all,with parents,89.0,0.79,2168,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,all,alone,1.9,0.35,2168,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,all,lone parent,0.9,0.24,2168,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,all,other,2.6,0.4,2168,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,all,sees friends every day,35.3,1.21,2151,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,all,sees friends weekly,92.3,0.67,2151,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,in a couple,sees friends every day,5.2,2.71,104,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,in a couple,sees friends weekly,67.4,5.72,104,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,not in a couple,sees friends every day,37.0,1.25,2047,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,not in a couple,sees friends weekly,93.8,0.62,2047,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,with parents,sees friends every day,37.8,1.28,1927,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,20,24,with parents,sees friends weekly,93.7,0.64,1927,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,all,in a couple,36.2,0.85,4364,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,all,with parents,46.3,0.88,4364,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,all,alone,10.9,0.55,4364,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,all,lone parent,2.5,0.28,4364,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,all,other,4.2,0.36,4364,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,all,sees friends every day,18.2,0.69,4322,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,all,sees friends weekly,79.3,0.72,4322,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,in a couple,sees friends every day,6.7,0.76,1505,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,in a couple,sees friends weekly,64.6,1.46,1505,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,not in a couple,sees friends every day,24.7,0.94,2817,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,not in a couple,sees friends weekly,87.7,0.72,2817,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,with parents,sees friends every day,27.8,1.12,2097,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2016,both,25,34,with parents,sees friends weekly,89.6,0.76,2097,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,all,in a couple,6.7,0.83,1600,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,all,with parents,88.4,1.06,1600,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,all,alone,1.5,0.4,1600,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,all,lone parent,1.1,0.34,1600,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,all,other,2.4,0.5,1600,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,all,sees friends every day,28.1,1.5,1583,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,all,sees friends weekly,87.0,1.12,1583,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,in a couple,sees friends every day,6.0,3.42,87,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,in a couple,sees friends weekly,52.3,7.2,87,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,not in a couple,sees friends every day,29.7,1.56,1496,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,not in a couple,sees friends weekly,89.5,1.05,1496,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,with parents,sees friends every day,30.8,1.62,1422,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,18,24,with parents,sees friends weekly,89.9,1.06,1422,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,all,in a couple,9.1,1.13,1124,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,all,with parents,84.6,1.42,1124,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,all,alone,2.1,0.56,1124,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,all,lone parent,1.5,0.48,1124,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,all,other,2.7,0.64,1124,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,all,sees friends every day,24.4,1.69,1113,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,all,sees friends weekly,85.5,1.38,1113,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,in a couple,sees friends every day,4.9,3.16,85,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,in a couple,sees friends weekly,50.9,7.34,85,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,not in a couple,sees friends every day,26.3,1.79,1028,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,not in a couple,sees friends weekly,89.0,1.27,1028,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,with parents,sees friends every day,27.5,1.88,958,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,20,24,with parents,sees friends weekly,89.7,1.28,958,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,all,in a couple,45.7,1.29,2446,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,all,with parents,37.4,1.25,2446,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,all,alone,7.9,0.7,2446,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,all,lone parent,5.6,0.6,2446,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,all,other,3.3,0.46,2446,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,all,sees friends every day,10.9,0.81,2427,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,all,sees friends weekly,69.0,1.2,2427,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,in a couple,sees friends every day,5.2,0.9,1012,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,in a couple,sees friends weekly,57.0,2.01,1012,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,not in a couple,sees friends every day,15.7,1.22,1415,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,not in a couple,sees friends weekly,79.2,1.36,1415,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,with parents,sees friends every day,19.3,1.58,998,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,female,25,34,with parents,sees friends weekly,83.4,1.49,998,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,18,24,all,in a couple,1.6,0.39,1656,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,18,24,all,with parents,93.4,0.77,1656,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,18,24,all,alone,2.7,0.5,1656,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,18,24,all,lone parent,0.1,0.11,1656,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,18,24,all,other,2.2,0.46,1656,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,18,24,all,sees friends every day,41.0,1.53,1644,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,18,24,all,sees friends weekly,91.5,0.87,1644,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,18,24,not in a couple,sees friends every day,41.4,1.54,1617,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,18,24,not in a couple,sees friends weekly,92.1,0.85,1617,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,18,24,with parents,sees friends every day,42.1,1.58,1539,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,18,24,with parents,sees friends weekly,92.4,0.85,1539,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,20,24,all,in a couple,1.9,0.5,1197,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,20,24,all,with parents,92.1,0.98,1197,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,20,24,all,alone,3.2,0.64,1197,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,20,24,all,lone parent,0.2,0.15,1197,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,20,24,all,other,2.5,0.57,1197,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,20,24,all,sees friends every day,37.0,1.77,1188,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,20,24,all,sees friends weekly,90.9,1.05,1188,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,20,24,not in a couple,sees friends every day,37.5,1.79,1163,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,20,24,not in a couple,sees friends weekly,91.7,1.02,1163,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,20,24,with parents,sees friends every day,38.0,1.85,1092,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,20,24,with parents,sees friends weekly,91.8,1.04,1092,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,all,in a couple,29.0,1.21,2325,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,all,with parents,52.3,1.33,2325,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,all,alone,14.0,0.92,2325,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,all,lone parent,0.3,0.14,2325,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,all,other,4.4,0.54,2325,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,all,sees friends every day,18.5,1.04,2308,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,all,sees friends weekly,79.8,1.07,2308,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,in a couple,sees friends every day,5.3,1.14,624,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,in a couple,sees friends weekly,62.3,2.48,624,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,not in a couple,sees friends every day,23.9,1.34,1684,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,not in a couple,sees friends weekly,87.0,1.05,1684,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,with parents,sees friends every day,25.4,1.55,1284,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,male,25,34,with parents,sees friends weekly,87.9,1.16,1284,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,all,in a couple,4.1,0.45,3256,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,all,with parents,90.9,0.65,3256,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,all,alone,2.1,0.32,3256,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,all,lone parent,0.6,0.17,3256,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,all,other,2.3,0.34,3256,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,all,sees friends every day,34.7,1.08,3227,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,all,sees friends weekly,89.3,0.71,3227,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,in a couple,sees friends every day,8.2,3.49,114,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,in a couple,sees friends weekly,52.4,6.37,114,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,not in a couple,sees friends every day,35.8,1.11,3113,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,not in a couple,sees friends weekly,90.8,0.67,3113,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,with parents,sees friends every day,36.7,1.14,2961,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,18,24,with parents,sees friends weekly,91.2,0.67,2961,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,all,in a couple,5.4,0.61,2321,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,all,with parents,88.5,0.85,2321,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,all,alone,2.7,0.43,2321,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,all,lone parent,0.8,0.24,2321,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,all,other,2.6,0.43,2321,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,all,sees friends every day,30.9,1.24,2301,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,all,sees friends weekly,88.3,0.86,2301,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,in a couple,sees friends every day,6.2,3.16,110,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,in a couple,sees friends weekly,50.2,6.57,110,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,not in a couple,sees friends every day,32.3,1.28,2191,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,not in a couple,sees friends weekly,90.5,0.8,2191,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,with parents,sees friends every day,33.1,1.33,2050,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,20,24,with parents,sees friends weekly,90.8,0.81,2050,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,all,in a couple,37.3,0.9,4771,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,all,with parents,44.9,0.92,4771,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,all,alone,11.0,0.58,4771,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,all,lone parent,2.9,0.31,4771,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,all,other,3.9,0.36,4771,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,all,sees friends every day,14.7,0.66,4735,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,all,sees friends weekly,74.5,0.81,4735,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,in a couple,sees friends every day,5.2,0.71,1636,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,in a couple,sees friends weekly,59.1,1.56,1636,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,not in a couple,sees friends every day,20.4,0.92,3099,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,not in a couple,sees friends weekly,83.7,0.85,3099,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,with parents,sees friends every day,22.9,1.12,2282,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2017,both,25,34,with parents,sees friends weekly,86.1,0.92,2282,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,all,in a couple,4.0,0.61,1394,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,all,with parents,91.3,0.88,1394,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,all,alone,1.5,0.38,1394,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,all,lone parent,0.9,0.29,1394,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,all,other,2.2,0.46,1394,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,all,sees friends every day,31.8,1.46,1392,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,all,sees friends weekly,88.4,1.0,1392,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,in a couple,sees friends every day,10.3,5.87,50,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,in a couple,sees friends weekly,61.4,9.42,50,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,not in a couple,sees friends every day,32.7,1.48,1342,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,not in a couple,sees friends weekly,89.6,0.97,1342,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,with parents,sees friends every day,32.7,1.52,1276,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,18,24,with parents,sees friends weekly,89.7,0.98,1276,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,all,in a couple,5.4,0.85,972,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,all,with parents,88.6,1.2,972,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,all,alone,2.1,0.55,972,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,all,lone parent,1.0,0.37,972,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,all,other,3.0,0.64,972,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,all,sees friends every day,28.6,1.71,970,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,all,sees friends weekly,87.3,1.26,970,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,in a couple,sees friends every day,4.6,4.23,47,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,in a couple,sees friends weekly,58.4,9.99,47,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,not in a couple,sees friends every day,30.0,1.75,923,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,not in a couple,sees friends weekly,88.9,1.2,923,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,with parents,sees friends every day,29.7,1.8,864,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,20,24,with parents,sees friends weekly,89.0,1.23,864,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,all,in a couple,47.0,1.24,2262,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,all,with parents,35.7,1.19,2262,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,all,alone,9.2,0.72,2262,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,all,lone parent,4.5,0.51,2262,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,all,other,3.6,0.47,2262,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,all,sees friends every day,10.5,0.77,2249,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,all,sees friends weekly,71.3,1.13,2249,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,in a couple,sees friends every day,5.4,0.85,1025,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,in a couple,sees friends weekly,61.5,1.84,1025,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,not in a couple,sees friends every day,15.1,1.18,1224,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,not in a couple,sees friends weekly,79.9,1.33,1224,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,with parents,sees friends every day,18.6,1.49,873,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,female,25,34,with parents,sees friends weekly,84.4,1.39,873,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,18,24,all,in a couple,1.1,0.31,1473,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,18,24,all,with parents,92.7,0.78,1473,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,18,24,all,alone,3.0,0.52,1473,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,18,24,all,lone parent,0.2,0.12,1473,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,18,24,all,other,3.0,0.52,1473,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,18,24,all,sees friends every day,38.6,1.46,1470,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,18,24,all,sees friends weekly,92.8,0.78,1470,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,18,24,not in a couple,sees friends every day,38.9,1.47,1453,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,18,24,not in a couple,sees friends weekly,92.9,0.77,1453,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,18,24,with parents,sees friends every day,39.0,1.51,1372,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,18,24,with parents,sees friends weekly,93.0,0.79,1372,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,20,24,all,in a couple,1.2,0.39,1084,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,20,24,all,with parents,91.6,0.97,1084,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,20,24,all,alone,3.6,0.66,1084,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,20,24,all,lone parent,0.1,0.12,1084,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,20,24,all,other,3.4,0.63,1084,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,20,24,all,sees friends every day,36.4,1.69,1083,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,20,24,all,sees friends weekly,93.5,0.87,1083,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,20,24,not in a couple,sees friends every day,36.8,1.7,1068,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,20,24,not in a couple,sees friends weekly,93.4,0.87,1068,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,20,24,with parents,sees friends every day,36.5,1.75,997,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,20,24,with parents,sees friends weekly,93.4,0.9,997,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,all,in a couple,27.7,1.1,2243,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,all,with parents,51.5,1.23,2243,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,all,alone,15.6,0.89,2243,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,all,lone parent,0.3,0.15,2243,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,all,other,4.9,0.53,2243,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,all,sees friends every day,20.5,1.0,2230,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,all,sees friends weekly,81.3,0.96,2230,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,in a couple,sees friends every day,8.0,1.32,618,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,in a couple,sees friends weekly,65.1,2.33,618,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,not in a couple,sees friends every day,25.3,1.25,1612,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,not in a couple,sees friends weekly,87.5,0.95,1612,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,with parents,sees friends every day,28.1,1.44,1228,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,male,25,34,with parents,sees friends weekly,90.2,0.95,1228,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,all,in a couple,2.5,0.34,2867,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,all,with parents,92.0,0.59,2867,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,all,alone,2.3,0.33,2867,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,all,lone parent,0.5,0.15,2867,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,all,other,2.7,0.35,2867,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,all,sees friends every day,35.4,1.04,2862,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,all,sees friends weekly,90.7,0.63,2862,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,in a couple,sees friends every day,9.7,4.97,67,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,in a couple,sees friends weekly,66.5,7.91,67,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,not in a couple,sees friends every day,36.0,1.05,2795,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,not in a couple,sees friends weekly,91.4,0.61,2795,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,with parents,sees friends every day,36.0,1.07,2648,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,18,24,with parents,sees friends weekly,91.4,0.63,2648,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,all,in a couple,3.1,0.45,2056,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,all,with parents,90.2,0.76,2056,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,all,alone,2.9,0.43,2056,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,all,lone parent,0.5,0.19,2056,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,all,other,3.2,0.45,2056,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,all,sees friends every day,32.8,1.21,2053,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,all,sees friends weekly,90.6,0.75,2053,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,in a couple,sees friends every day,5.6,4.07,62,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,in a couple,sees friends weekly,66.4,8.39,62,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,not in a couple,sees friends every day,33.7,1.23,1991,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,not in a couple,sees friends weekly,91.4,0.73,1991,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,with parents,sees friends every day,33.4,1.26,1861,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,20,24,with parents,sees friends weekly,91.4,0.75,1861,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,all,in a couple,37.2,0.85,4505,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,all,with parents,43.7,0.87,4505,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,all,alone,12.4,0.58,4505,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,all,lone parent,2.4,0.27,4505,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,all,other,4.3,0.35,4505,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,all,sees friends every day,15.6,0.64,4479,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,all,sees friends weekly,76.4,0.75,4479,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,in a couple,sees friends every day,6.4,0.73,1643,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,in a couple,sees friends weekly,62.8,1.45,1643,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,not in a couple,sees friends every day,21.1,0.88,2836,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,not in a couple,sees friends weekly,84.4,0.79,2836,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,with parents,sees friends every day,24.3,1.05,2101,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2018,both,25,34,with parents,sees friends weekly,87.9,0.8,2101,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,all,in a couple,5.6,0.7,1426,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,all,with parents,90.0,0.92,1426,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,all,alone,0.8,0.27,1426,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,all,lone parent,1.6,0.39,1426,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,all,other,2.0,0.43,1426,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,all,sees friends every day,22.6,1.28,1426,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,all,sees friends weekly,85.9,1.06,1426,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,in a couple,sees friends every day,6.9,3.82,60,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,in a couple,sees friends weekly,65.1,7.17,60,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,not in a couple,sees friends every day,23.6,1.32,1366,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,not in a couple,sees friends weekly,87.1,1.04,1366,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,with parents,sees friends every day,23.8,1.35,1311,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,18,24,with parents,sees friends weekly,87.9,1.03,1311,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,all,in a couple,7.1,0.92,1032,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,all,with parents,87.7,1.17,1032,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,all,alone,0.9,0.34,1032,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,all,lone parent,1.8,0.47,1032,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,all,other,2.5,0.56,1032,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,all,sees friends every day,20.6,1.45,1032,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,all,sees friends weekly,86.0,1.24,1032,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,in a couple,sees friends every day,5.8,3.67,55,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,in a couple,sees friends weekly,64.8,7.53,55,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,not in a couple,sees friends every day,21.7,1.51,977,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,not in a couple,sees friends weekly,87.6,1.21,977,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,with parents,sees friends every day,21.8,1.55,930,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,20,24,with parents,sees friends weekly,88.5,1.2,930,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,all,in a couple,44.7,1.25,2132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,all,with parents,39.1,1.23,2132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,all,alone,7.4,0.66,2132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,all,lone parent,4.4,0.52,2132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,all,other,4.4,0.52,2132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,all,sees friends every day,9.3,0.73,2131,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,all,sees friends weekly,69.9,1.15,2131,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,in a couple,sees friends every day,4.9,0.86,852,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,in a couple,sees friends weekly,57.3,1.97,852,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,not in a couple,sees friends every day,12.8,1.07,1279,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,not in a couple,sees friends weekly,80.2,1.28,1279,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,with parents,sees friends every day,14.0,1.31,923,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,female,25,34,with parents,sees friends weekly,81.4,1.47,923,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,18,24,all,in a couple,0.8,0.26,1550,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,18,24,all,with parents,95.2,0.64,1550,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,18,24,all,alone,1.7,0.39,1550,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,18,24,all,lone parent,0.2,0.13,1550,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,18,24,all,other,2.2,0.44,1550,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,18,24,all,sees friends every day,35.7,1.44,1550,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,18,24,all,sees friends weekly,92.8,0.77,1550,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,18,24,not in a couple,sees friends every day,35.9,1.44,1537,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,18,24,not in a couple,sees friends weekly,92.9,0.77,1537,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,18,24,with parents,sees friends every day,36.6,1.47,1479,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,18,24,with parents,sees friends weekly,93.4,0.76,1479,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,20,24,all,in a couple,1.1,0.37,1110,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,20,24,all,with parents,94.1,0.83,1110,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,20,24,all,alone,2.4,0.54,1110,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,20,24,all,lone parent,0.3,0.18,1110,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,20,24,all,other,2.1,0.51,1110,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,20,24,all,sees friends every day,33.9,1.67,1110,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,20,24,all,sees friends weekly,92.8,0.91,1110,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,20,24,not in a couple,sees friends every day,34.1,1.68,1097,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,20,24,not in a couple,sees friends weekly,93.1,0.9,1097,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,20,24,with parents,sees friends every day,35.2,1.73,1046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,20,24,with parents,sees friends weekly,93.7,0.88,1046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,all,in a couple,27.6,1.11,2198,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,all,with parents,54.6,1.24,2198,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,all,alone,11.6,0.8,2198,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,all,lone parent,1.0,0.25,2198,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,all,other,5.3,0.56,2198,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,all,sees friends every day,18.0,0.96,2195,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,all,sees friends weekly,80.0,1.0,2195,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,in a couple,sees friends every day,6.3,1.24,513,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,in a couple,sees friends weekly,64.9,2.43,513,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,not in a couple,sees friends every day,22.4,1.18,1682,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,not in a couple,sees friends weekly,85.7,0.99,1682,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,with parents,sees friends every day,25.6,1.4,1299,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,male,25,34,with parents,sees friends weekly,86.9,1.08,1299,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,all,in a couple,3.1,0.37,2976,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,all,with parents,92.7,0.56,2976,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,all,alone,1.3,0.24,2976,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,all,lone parent,0.9,0.2,2976,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,all,other,2.1,0.3,2976,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,all,sees friends every day,29.4,0.97,2976,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,all,sees friends weekly,89.5,0.66,2976,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,in a couple,sees friends every day,7.6,3.65,73,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,in a couple,sees friends weekly,66.1,6.53,73,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,not in a couple,sees friends every day,30.1,0.99,2903,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,not in a couple,sees friends weekly,90.2,0.64,2903,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,with parents,sees friends every day,30.7,1.02,2790,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,18,24,with parents,sees friends weekly,90.8,0.64,2790,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,all,in a couple,4.0,0.49,2142,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,all,with parents,91.0,0.72,2142,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,all,alone,1.7,0.32,2142,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,all,lone parent,1.0,0.25,2142,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,all,other,2.3,0.37,2142,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,all,sees friends every day,27.4,1.12,2142,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,all,sees friends weekly,89.5,0.77,2142,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,in a couple,sees friends every day,6.6,3.57,68,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,in a couple,sees friends weekly,65.9,6.81,68,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,not in a couple,sees friends every day,28.2,1.15,2074,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,not in a couple,sees friends weekly,90.5,0.75,2074,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,with parents,sees friends every day,28.8,1.18,1976,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,20,24,with parents,sees friends weekly,91.3,0.74,1976,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,all,in a couple,36.0,0.85,4330,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,all,with parents,46.9,0.88,4330,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,all,alone,9.5,0.52,4330,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,all,lone parent,2.7,0.29,4330,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,all,other,4.9,0.38,4330,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,all,sees friends every day,13.7,0.61,4326,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,all,sees friends weekly,75.0,0.77,4326,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,in a couple,sees friends every day,5.4,0.71,1365,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,in a couple,sees friends weekly,60.2,1.54,1365,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,not in a couple,sees friends every day,18.3,0.82,2961,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,not in a couple,sees friends weekly,83.3,0.79,2961,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,with parents,sees friends every day,20.8,0.99,2222,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2019,both,25,34,with parents,sees friends weekly,84.7,0.88,2222,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,all,in a couple,3.2,0.57,1357,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,all,with parents,93.1,0.82,1357,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,all,alone,1.4,0.38,1357,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,all,lone parent,0.8,0.29,1357,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,all,other,1.5,0.39,1357,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,all,sees friends every day,19.3,1.27,1357,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,all,sees friends weekly,84.2,1.17,1357,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,in a couple,sees friends every day,12.6,7.38,37,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,in a couple,sees friends weekly,46.0,11.07,37,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,not in a couple,sees friends every day,19.5,1.28,1320,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,not in a couple,sees friends weekly,85.5,1.14,1320,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,with parents,sees friends every day,19.6,1.31,1268,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,18,24,with parents,sees friends weekly,85.8,1.15,1268,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,all,in a couple,4.6,0.8,955,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,all,with parents,90.3,1.13,955,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,all,alone,2.0,0.54,955,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,all,lone parent,1.2,0.41,955,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,all,other,1.9,0.52,955,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,all,sees friends every day,17.9,1.46,955,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,all,sees friends weekly,83.1,1.43,955,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,in a couple,sees friends every day,12.8,7.49,36,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,in a couple,sees friends weekly,46.5,11.19,36,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,not in a couple,sees friends every day,18.1,1.48,919,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,not in a couple,sees friends weekly,84.9,1.38,919,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,with parents,sees friends every day,18.3,1.52,872,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,20,24,with parents,sees friends weekly,85.2,1.4,872,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,all,in a couple,43.7,1.3,2006,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,all,with parents,38.1,1.27,2006,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,all,alone,8.7,0.74,2006,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,all,lone parent,5.4,0.59,2006,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,all,other,4.1,0.52,2006,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,all,sees friends every day,8.7,0.74,2005,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,all,sees friends weekly,68.1,1.22,2005,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,in a couple,sees friends every day,4.4,0.86,768,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,in a couple,sees friends weekly,54.3,2.11,768,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,not in a couple,sees friends every day,12.0,1.08,1237,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,not in a couple,sees friends weekly,78.8,1.35,1237,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,with parents,sees friends every day,14.7,1.36,897,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,female,25,34,with parents,sees friends weekly,84.1,1.41,897,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,18,24,all,in a couple,0.4,0.18,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,18,24,all,with parents,95.9,0.61,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,18,24,all,alone,1.9,0.42,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,18,24,all,lone parent,0.1,0.1,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,18,24,all,other,1.8,0.41,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,18,24,all,sees friends every day,30.4,1.42,1450,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,18,24,all,sees friends weekly,88.1,1.0,1450,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,18,24,not in a couple,sees friends every day,30.4,1.42,1444,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,18,24,not in a couple,sees friends weekly,88.2,1.0,1444,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,18,24,with parents,sees friends every day,30.6,1.45,1392,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,18,24,with parents,sees friends weekly,88.4,1.01,1392,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,20,24,all,in a couple,0.5,0.26,1033,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,20,24,all,with parents,94.3,0.85,1033,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,20,24,all,alone,2.6,0.59,1033,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,20,24,all,lone parent,0.1,0.14,1033,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,20,24,all,other,2.5,0.57,1033,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,20,24,all,sees friends every day,28.0,1.65,1033,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,20,24,all,sees friends weekly,87.4,1.22,1033,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,20,24,not in a couple,sees friends every day,28.0,1.65,1027,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,20,24,not in a couple,sees friends weekly,87.4,1.22,1027,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,20,24,with parents,sees friends every day,28.3,1.7,976,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,20,24,with parents,sees friends weekly,87.8,1.23,976,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,all,in a couple,24.6,1.13,2023,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,all,with parents,55.1,1.31,2023,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,all,alone,12.0,0.85,2023,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,all,lone parent,0.8,0.23,2023,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,all,other,7.5,0.69,2023,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,all,sees friends every day,14.0,0.91,2023,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,all,sees friends weekly,75.4,1.13,2023,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,in a couple,sees friends every day,4.1,1.12,425,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,in a couple,sees friends weekly,57.4,2.8,425,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,not in a couple,sees friends every day,17.2,1.11,1598,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,not in a couple,sees friends weekly,81.3,1.15,1598,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,with parents,sees friends every day,18.7,1.27,1245,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,male,25,34,with parents,sees friends weekly,84.1,1.19,1245,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,all,in a couple,1.7,0.29,2808,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,all,with parents,94.6,0.51,2808,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,all,alone,1.7,0.28,2808,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,all,lone parent,0.4,0.15,2808,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,all,other,1.7,0.28,2808,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,all,sees friends every day,25.1,0.97,2807,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,all,sees friends weekly,86.3,0.77,2807,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,in a couple,sees friends every day,13.4,6.94,43,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,in a couple,sees friends weekly,50.0,10.2,43,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,not in a couple,sees friends every day,25.3,0.97,2764,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,not in a couple,sees friends weekly,86.9,0.75,2764,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,with parents,sees friends every day,25.5,0.99,2660,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,18,24,with parents,sees friends weekly,87.2,0.76,2660,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,all,in a couple,2.4,0.41,1988,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,all,with parents,92.4,0.7,1988,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,all,alone,2.4,0.4,1988,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,all,lone parent,0.6,0.21,1988,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,all,other,2.2,0.39,1988,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,all,sees friends every day,23.3,1.12,1988,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,all,sees friends weekly,85.4,0.93,1988,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,in a couple,sees friends every day,13.5,7.03,42,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,in a couple,sees friends weekly,50.5,10.29,42,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,not in a couple,sees friends every day,23.5,1.13,1946,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,not in a couple,sees friends weekly,86.3,0.92,1946,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,with parents,sees friends every day,23.7,1.16,1848,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,20,24,with parents,sees friends weekly,86.6,0.93,1848,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,all,in a couple,34.0,0.88,4029,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,all,with parents,46.7,0.93,4029,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,all,alone,10.4,0.57,4029,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,all,lone parent,3.1,0.32,4029,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,all,other,5.9,0.44,4029,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,all,sees friends every day,11.4,0.59,4028,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,all,sees friends weekly,71.8,0.84,4028,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,in a couple,sees friends every day,4.3,0.69,1193,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,in a couple,sees friends weekly,55.5,1.68,1193,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,not in a couple,sees friends every day,15.0,0.79,2835,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,not in a couple,sees friends weekly,80.3,0.88,2835,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,with parents,sees friends every day,17.1,0.94,2142,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2020,both,25,34,with parents,sees friends weekly,84.1,0.91,2142,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,18,24,all,in a couple,2.3,0.45,1413,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,18,24,all,with parents,92.8,0.78,1413,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,18,24,all,alone,1.9,0.42,1413,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,18,24,all,lone parent,0.9,0.28,1413,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,18,24,all,other,2.1,0.43,1413,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,18,24,all,sees friends every day,12.5,1.0,1411,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,18,24,all,sees friends weekly,70.6,1.38,1411,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,18,24,not in a couple,sees friends every day,12.8,1.02,1384,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,18,24,not in a couple,sees friends weekly,71.2,1.39,1384,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,18,24,with parents,sees friends every day,12.7,1.04,1323,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,18,24,with parents,sees friends weekly,70.8,1.43,1323,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,20,24,all,in a couple,3.2,0.64,989,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,20,24,all,with parents,90.7,1.05,989,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,20,24,all,alone,2.6,0.58,989,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,20,24,all,lone parent,1.1,0.38,989,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,20,24,all,other,2.4,0.56,989,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,20,24,all,sees friends every day,11.7,1.17,987,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,20,24,all,sees friends weekly,70.5,1.66,987,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,20,24,not in a couple,sees friends every day,12.1,1.2,961,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,20,24,not in a couple,sees friends weekly,71.4,1.67,961,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,20,24,with parents,sees friends every day,12.1,1.24,909,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,20,24,with parents,sees friends weekly,71.0,1.72,909,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,all,in a couple,42.1,1.32,1888,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,all,with parents,41.7,1.31,1888,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,all,alone,8.1,0.73,1888,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,all,lone parent,4.6,0.56,1888,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,all,other,3.4,0.49,1888,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,all,sees friends every day,4.2,0.54,1888,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,all,sees friends weekly,53.4,1.33,1888,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,in a couple,sees friends every day,1.8,0.6,672,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,in a couple,sees friends weekly,42.1,2.2,672,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,not in a couple,sees friends every day,6.0,0.78,1216,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,not in a couple,sees friends weekly,61.7,1.59,1216,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,with parents,sees friends every day,6.7,0.94,918,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,female,25,34,with parents,sees friends weekly,63.7,1.81,918,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,18,24,all,in a couple,0.5,0.22,1543,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,18,24,all,with parents,94.8,0.67,1543,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,18,24,all,alone,1.7,0.39,1543,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,18,24,all,lone parent,0.3,0.16,1543,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,18,24,all,other,2.7,0.49,1543,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,18,24,all,sees friends every day,19.7,1.2,1543,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,18,24,all,sees friends weekly,75.5,1.3,1543,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,18,24,not in a couple,sees friends every day,19.6,1.2,1533,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,18,24,not in a couple,sees friends weekly,75.4,1.3,1533,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,18,24,with parents,sees friends every day,19.5,1.21,1479,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,18,24,with parents,sees friends weekly,75.3,1.32,1479,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,20,24,all,in a couple,0.7,0.3,1108,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,20,24,all,with parents,92.9,0.91,1108,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,20,24,all,alone,2.4,0.54,1108,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,20,24,all,lone parent,0.4,0.22,1108,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,20,24,all,other,3.6,0.66,1108,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,20,24,all,sees friends every day,19.1,1.39,1108,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,20,24,all,sees friends weekly,74.1,1.55,1108,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,20,24,not in a couple,sees friends every day,19.0,1.4,1098,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,20,24,not in a couple,sees friends weekly,73.9,1.56,1098,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,20,24,with parents,sees friends every day,18.7,1.42,1045,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,20,24,with parents,sees friends weekly,73.7,1.6,1045,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,all,in a couple,23.1,1.08,2046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,all,with parents,59.8,1.25,2046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,all,alone,11.3,0.81,2046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,all,lone parent,0.5,0.18,2046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,all,other,5.3,0.57,2046,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,all,sees friends every day,11.6,0.82,2044,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,all,sees friends weekly,67.1,1.2,2044,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,in a couple,sees friends every day,2.3,0.89,373,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,in a couple,sees friends weekly,49.7,2.94,373,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,not in a couple,sees friends every day,14.4,0.99,1671,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,not in a couple,sees friends weekly,72.4,1.26,1671,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,with parents,sees friends every day,14.8,1.1,1377,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,male,25,34,with parents,sees friends weekly,73.2,1.37,1377,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,all,in a couple,1.4,0.25,2956,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,all,with parents,93.9,0.51,2956,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,all,alone,1.8,0.29,2956,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,all,lone parent,0.6,0.16,2956,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,all,other,2.4,0.33,2956,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,all,sees friends every day,16.3,0.79,2954,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,all,sees friends weekly,73.2,0.95,2954,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,in a couple,sees friends every day,5.5,4.22,37,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,in a couple,sees friends weekly,56.2,9.2,37,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,not in a couple,sees friends every day,16.4,0.8,2917,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,not in a couple,sees friends weekly,73.4,0.95,2917,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,with parents,sees friends every day,16.3,0.81,2802,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,18,24,with parents,sees friends weekly,73.2,0.97,2802,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,all,in a couple,1.8,0.34,2097,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,all,with parents,91.9,0.69,2097,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,all,alone,2.5,0.4,2097,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,all,lone parent,0.7,0.21,2097,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,all,other,3.1,0.44,2097,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,all,sees friends every day,15.7,0.93,2095,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,all,sees friends weekly,72.4,1.14,2095,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,in a couple,sees friends every day,5.7,4.37,36,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,in a couple,sees friends weekly,54.5,9.4,36,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,not in a couple,sees friends every day,15.9,0.94,2059,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,not in a couple,sees friends weekly,72.8,1.14,2059,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,with parents,sees friends every day,15.7,0.96,1954,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,20,24,with parents,sees friends weekly,72.5,1.17,1954,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,all,in a couple,32.4,0.86,3934,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,all,with parents,50.9,0.92,3934,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,all,alone,9.7,0.55,3934,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,all,lone parent,2.5,0.29,3934,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,all,other,4.4,0.38,3934,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,all,sees friends every day,8.0,0.5,3932,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,all,sees friends weekly,60.4,0.9,3932,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,in a couple,sees friends every day,2.0,0.5,1045,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,in a couple,sees friends weekly,44.8,1.77,1045,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,not in a couple,sees friends every day,10.8,0.66,2887,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,not in a couple,sees friends weekly,67.9,1.0,2887,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,with parents,sees friends every day,11.5,0.76,2295,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2021,both,25,34,with parents,sees friends weekly,69.4,1.1,2295,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,all,in a couple,3.7,0.59,1372,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,all,with parents,93.3,0.79,1372,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,all,alone,1.0,0.32,1372,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,all,lone parent,0.2,0.16,1372,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,all,other,1.8,0.42,1372,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,all,sees friends every day,20.6,1.28,1372,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,all,sees friends weekly,87.4,1.05,1372,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,in a couple,sees friends every day,3.8,4.09,33,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,in a couple,sees friends weekly,58.6,10.56,33,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,not in a couple,sees friends every day,21.3,1.3,1339,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,not in a couple,sees friends weekly,88.5,1.01,1339,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,with parents,sees friends every day,21.7,1.33,1294,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,18,24,with parents,sees friends weekly,88.7,1.02,1294,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,20,24,all,in a couple,4.9,0.83,948,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,20,24,all,with parents,91.3,1.08,948,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,20,24,all,alone,1.5,0.47,948,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,20,24,all,lone parent,0.3,0.19,948,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,20,24,all,other,2.0,0.54,948,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,20,24,all,sees friends every day,17.3,1.44,948,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,20,24,all,sees friends weekly,85.6,1.34,948,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,20,24,not in a couple,sees friends every day,17.9,1.47,918,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,20,24,not in a couple,sees friends weekly,87.1,1.28,918,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,20,24,with parents,sees friends every day,18.5,1.52,878,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,20,24,with parents,sees friends weekly,87.4,1.3,878,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,all,in a couple,40.4,1.31,1935,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,all,with parents,42.5,1.32,1935,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,all,alone,8.3,0.74,1935,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,all,lone parent,4.8,0.57,1935,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,all,other,4.0,0.52,1935,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,all,sees friends every day,6.9,0.67,1934,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,all,sees friends weekly,68.6,1.24,1934,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,in a couple,sees friends every day,2.5,0.7,706,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,in a couple,sees friends weekly,56.2,2.24,706,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,not in a couple,sees friends every day,9.9,0.97,1228,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,not in a couple,sees friends weekly,77.0,1.37,1228,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,with parents,sees friends every day,11.5,1.2,905,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,female,25,34,with parents,sees friends weekly,79.8,1.52,905,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,18,24,all,in a couple,1.1,0.32,1529,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,18,24,all,with parents,94.3,0.69,1529,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,18,24,all,alone,2.4,0.46,1529,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,18,24,all,lone parent,0.1,0.07,1529,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,18,24,all,other,2.1,0.43,1529,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,18,24,all,sees friends every day,28.6,1.35,1529,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,18,24,all,sees friends weekly,89.6,0.91,1529,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,18,24,not in a couple,sees friends every day,29.0,1.35,1519,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,18,24,not in a couple,sees friends weekly,90.0,0.89,1519,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,18,24,with parents,sees friends every day,29.8,1.4,1457,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,18,24,with parents,sees friends weekly,90.2,0.91,1457,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,20,24,all,in a couple,1.6,0.43,1123,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,20,24,all,with parents,92.7,0.91,1123,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,20,24,all,alone,3.2,0.61,1123,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,20,24,all,lone parent,0.1,0.1,1123,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,20,24,all,other,2.5,0.54,1123,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,20,24,all,sees friends every day,25.7,1.53,1123,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,20,24,all,sees friends weekly,88.9,1.1,1123,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,20,24,not in a couple,sees friends every day,26.1,1.54,1113,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,20,24,not in a couple,sees friends weekly,89.4,1.08,1113,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,20,24,with parents,sees friends every day,27.1,1.6,1056,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,20,24,with parents,sees friends weekly,89.7,1.1,1056,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,all,in a couple,23.6,1.12,2035,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,all,with parents,56.8,1.31,2035,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,all,alone,13.8,0.91,2035,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,all,lone parent,0.5,0.18,2035,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,all,other,5.4,0.59,2035,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,all,sees friends every day,14.2,0.92,2035,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,all,sees friends weekly,76.9,1.11,2035,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,in a couple,sees friends every day,3.2,1.01,426,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,in a couple,sees friends weekly,60.2,2.83,426,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,not in a couple,sees friends every day,17.6,1.13,1609,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,not in a couple,sees friends weekly,82.1,1.13,1609,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,with parents,sees friends every day,19.3,1.33,1220,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,male,25,34,with parents,sees friends weekly,82.9,1.26,1220,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,all,in a couple,2.3,0.33,2901,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,all,with parents,93.8,0.52,2901,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,all,alone,1.8,0.28,2901,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,all,lone parent,0.1,0.08,2901,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,all,other,2.0,0.3,2901,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,all,sees friends every day,24.8,0.94,2901,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,all,sees friends weekly,88.6,0.69,2901,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,in a couple,sees friends every day,2.8,3.03,43,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,in a couple,sees friends weekly,57.8,9.04,43,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,not in a couple,sees friends every day,25.4,0.95,2858,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,not in a couple,sees friends weekly,89.3,0.67,2858,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,with parents,sees friends every day,26.0,0.97,2751,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,18,24,with parents,sees friends weekly,89.5,0.68,2751,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,all,in a couple,3.1,0.45,2071,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,all,with parents,92.1,0.7,2071,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,all,alone,2.4,0.4,2071,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,all,lone parent,0.2,0.1,2071,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,all,other,2.3,0.38,2071,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,all,sees friends every day,21.8,1.06,2071,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,all,sees friends weekly,87.4,0.86,2071,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,in a couple,sees friends every day,3.0,3.24,40,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,in a couple,sees friends weekly,55.3,9.48,40,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,not in a couple,sees friends every day,22.5,1.08,2031,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,not in a couple,sees friends weekly,88.4,0.83,2031,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,with parents,sees friends every day,23.2,1.12,1934,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,20,24,with parents,sees friends weekly,88.7,0.84,1934,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,all,in a couple,31.8,0.87,3970,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,all,with parents,49.8,0.94,3970,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,all,alone,11.1,0.59,3970,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,all,lone parent,2.6,0.3,3970,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,all,other,4.7,0.4,3970,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,all,sees friends every day,10.6,0.58,3969,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,all,sees friends weekly,72.8,0.83,3969,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,in a couple,sees friends every day,2.7,0.58,1132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,in a couple,sees friends weekly,57.7,1.76,1132,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,not in a couple,sees friends every day,14.3,0.77,2837,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,not in a couple,sees friends weekly,79.9,0.88,2837,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,with parents,sees friends every day,16.0,0.92,2125,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2022,both,25,34,with parents,sees friends weekly,81.6,0.97,2125,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,all,in a couple,3.2,0.55,1383,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,all,with parents,90.7,0.9,1383,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,all,alone,3.1,0.54,1383,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,all,lone parent,0.4,0.2,1383,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,all,other,2.5,0.48,1383,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,all,sees friends every day,19.8,1.23,1383,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,all,sees friends weekly,86.1,1.07,1383,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,in a couple,sees friends every day,0.0,0.0,33,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,in a couple,sees friends weekly,58.1,9.58,33,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,not in a couple,sees friends every day,20.5,1.26,1350,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,not in a couple,sees friends weekly,87.0,1.05,1350,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,with parents,sees friends every day,20.8,1.3,1274,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,18,24,with parents,sees friends weekly,86.8,1.09,1274,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,20,24,all,in a couple,4.1,0.73,968,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,20,24,all,with parents,87.6,1.22,968,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,20,24,all,alone,4.5,0.76,968,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,20,24,all,lone parent,0.6,0.28,968,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,20,24,all,other,3.2,0.65,968,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,20,24,all,sees friends every day,17.0,1.39,968,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,20,24,all,sees friends weekly,85.1,1.31,968,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,20,24,not in a couple,sees friends every day,17.7,1.43,939,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,20,24,not in a couple,sees friends weekly,86.2,1.29,939,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,20,24,with parents,sees friends every day,18.1,1.5,868,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,20,24,with parents,sees friends weekly,85.8,1.36,868,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,all,in a couple,43.5,1.31,1954,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,all,with parents,37.2,1.27,1954,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,all,alone,9.9,0.79,1954,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,all,lone parent,5.8,0.62,1954,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,all,other,3.6,0.49,1954,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,all,sees friends every day,7.7,0.71,1954,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,all,sees friends weekly,67.8,1.23,1954,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,in a couple,sees friends every day,2.7,0.7,736,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,in a couple,sees friends weekly,56.3,2.12,736,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,not in a couple,sees friends every day,11.6,1.06,1218,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,not in a couple,sees friends weekly,76.6,1.4,1218,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,with parents,sees friends every day,14.5,1.38,855,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,female,25,34,with parents,sees friends weekly,81.4,1.52,855,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,18,24,all,in a couple,1.0,0.3,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,18,24,all,with parents,92.6,0.79,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,18,24,all,alone,3.0,0.52,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,18,24,all,lone parent,0.1,0.11,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,18,24,all,other,3.2,0.53,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,18,24,all,sees friends every day,32.3,1.41,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,18,24,all,sees friends weekly,90.1,0.9,1451,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,18,24,not in a couple,sees friends every day,32.5,1.42,1441,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,18,24,not in a couple,sees friends weekly,90.2,0.9,1441,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,18,24,with parents,sees friends every day,32.5,1.45,1364,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,18,24,with parents,sees friends weekly,90.8,0.9,1364,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,20,24,all,in a couple,1.3,0.41,1037,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,20,24,all,with parents,90.9,1.03,1037,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,20,24,all,alone,4.0,0.7,1037,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,20,24,all,lone parent,0.2,0.15,1037,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,20,24,all,other,3.7,0.67,1037,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,20,24,all,sees friends every day,27.8,1.6,1037,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,20,24,all,sees friends weekly,88.9,1.12,1037,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,20,24,not in a couple,sees friends every day,28.2,1.61,1028,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,20,24,not in a couple,sees friends weekly,89.2,1.11,1028,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,20,24,with parents,sees friends every day,28.0,1.66,959,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,20,24,with parents,sees friends weekly,90.0,1.11,959,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,all,in a couple,24.7,1.14,1931,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,all,with parents,51.5,1.32,1931,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,all,alone,18.1,1.01,1931,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,all,lone parent,0.5,0.19,1931,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,all,other,5.2,0.59,1931,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,all,sees friends every day,13.1,0.89,1931,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,all,sees friends weekly,75.0,1.14,1931,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,in a couple,sees friends every day,3.8,1.07,423,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,in a couple,sees friends weekly,57.9,2.77,423,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,not in a couple,sees friends every day,16.1,1.1,1508,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,not in a couple,sees friends weekly,80.6,1.18,1508,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,with parents,sees friends every day,17.9,1.32,1100,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,male,25,34,with parents,sees friends weekly,84.1,1.26,1100,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,all,in a couple,2.1,0.31,2834,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,all,with parents,91.6,0.6,2834,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,all,alone,3.1,0.37,2834,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,all,lone parent,0.3,0.11,2834,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,all,other,2.9,0.36,2834,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,all,sees friends every day,26.2,0.95,2834,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,all,sees friends weekly,88.1,0.7,2834,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,in a couple,sees friends every day,1.7,2.19,43,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,in a couple,sees friends weekly,62.0,8.17,43,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,not in a couple,sees friends every day,26.7,0.96,2791,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,not in a couple,sees friends weekly,88.7,0.69,2791,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,with parents,sees friends every day,26.8,0.99,2638,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,18,24,with parents,sees friends weekly,88.8,0.7,2638,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,all,in a couple,2.7,0.41,2005,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,all,with parents,89.3,0.79,2005,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,all,alone,4.2,0.51,2005,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,all,lone parent,0.4,0.16,2005,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,all,other,3.5,0.47,2005,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,all,sees friends every day,22.6,1.07,2005,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,all,sees friends weekly,87.1,0.86,2005,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,in a couple,sees friends every day,0.0,0.0,38,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,in a couple,sees friends weekly,63.7,8.62,38,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,not in a couple,sees friends every day,23.2,1.09,1967,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,not in a couple,sees friends weekly,87.7,0.85,1967,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,with parents,sees friends every day,23.3,1.13,1827,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,20,24,with parents,sees friends weekly,88.0,0.87,1827,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,all,in a couple,33.9,0.88,3885,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,all,with parents,44.5,0.93,3885,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,all,alone,14.1,0.65,3885,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,all,lone parent,3.1,0.32,3885,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,all,other,4.4,0.38,3885,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,all,sees friends every day,10.5,0.57,3885,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,all,sees friends weekly,71.4,0.84,3885,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,in a couple,sees friends every day,3.1,0.59,1159,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,in a couple,sees friends weekly,56.9,1.68,1159,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,not in a couple,sees friends every day,14.2,0.78,2726,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,not in a couple,sees friends weekly,78.9,0.91,2726,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,with parents,sees friends every day,16.5,0.96,1955,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2023,both,25,34,with parents,sees friends weekly,83.0,0.97,1955,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,all,in a couple,3.1,0.52,1465,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,all,with parents,91.9,0.82,1465,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,all,alone,1.0,0.31,1465,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,all,lone parent,1.2,0.33,1465,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,all,other,2.7,0.49,1465,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,all,sees friends every day,18.4,1.16,1463,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,all,sees friends weekly,83.8,1.1,1463,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,in a couple,sees friends every day,6.2,4.91,31,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,in a couple,sees friends weekly,52.8,10.13,31,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,not in a couple,sees friends every day,18.8,1.18,1432,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,not in a couple,sees friends weekly,84.8,1.09,1432,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,with parents,sees friends every day,19.6,1.23,1362,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,18,24,with parents,sees friends weekly,86.0,1.07,1362,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,20,24,all,in a couple,4.2,0.72,1013,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,20,24,all,with parents,89.2,1.12,1013,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,20,24,all,alone,1.5,0.44,1013,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,20,24,all,lone parent,1.5,0.45,1013,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,20,24,all,other,3.6,0.67,1013,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,20,24,all,sees friends every day,17.8,1.38,1011,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,20,24,all,sees friends weekly,82.2,1.38,1011,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,20,24,not in a couple,sees friends every day,18.2,1.42,981,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,20,24,not in a couple,sees friends weekly,83.3,1.37,981,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,20,24,with parents,sees friends every day,19.2,1.49,916,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,20,24,with parents,sees friends weekly,84.7,1.36,916,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,all,in a couple,45.7,1.24,2116,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,all,with parents,36.9,1.2,2116,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,all,alone,9.9,0.75,2116,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,all,lone parent,4.2,0.5,2116,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,all,other,3.3,0.45,2116,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,all,sees friends every day,6.8,0.63,2115,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,all,sees friends weekly,65.2,1.19,2115,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,in a couple,sees friends every day,3.6,0.74,837,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,in a couple,sees friends weekly,53.4,1.97,837,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,not in a couple,sees friends every day,9.5,0.94,1278,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,not in a couple,sees friends weekly,75.1,1.38,1278,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,with parents,sees friends every day,10.9,1.14,938,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,female,25,34,with parents,sees friends weekly,78.6,1.49,938,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,18,24,all,in a couple,0.7,0.24,1592,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,18,24,all,with parents,93.3,0.73,1592,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,18,24,all,alone,3.3,0.52,1592,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,18,24,all,lone parent,0.1,0.09,1592,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,18,24,all,other,2.6,0.47,1592,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,18,24,all,sees friends every day,30.3,1.34,1592,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,18,24,all,sees friends weekly,89.1,0.91,1592,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,18,24,not in a couple,sees friends every day,30.4,1.34,1584,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,18,24,not in a couple,sees friends weekly,89.2,0.9,1584,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,18,24,with parents,sees friends every day,30.9,1.38,1499,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,18,24,with parents,sees friends weekly,89.3,0.93,1499,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,20,24,all,in a couple,0.9,0.33,1157,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,20,24,all,with parents,91.5,0.96,1157,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,20,24,all,alone,4.5,0.71,1157,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,20,24,all,lone parent,0.1,0.12,1157,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,20,24,all,other,3.0,0.58,1157,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,20,24,all,sees friends every day,27.0,1.52,1157,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,20,24,all,sees friends weekly,88.2,1.1,1157,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,20,24,not in a couple,sees friends every day,27.2,1.53,1149,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,20,24,not in a couple,sees friends weekly,88.4,1.1,1149,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,20,24,with parents,sees friends every day,27.4,1.58,1071,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,20,24,with parents,sees friends weekly,88.5,1.13,1071,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,all,in a couple,27.4,1.1,2134,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,all,with parents,51.1,1.23,2134,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,all,alone,16.2,0.91,2134,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,all,lone parent,0.3,0.14,2134,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,all,other,4.9,0.53,2134,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,all,sees friends every day,12.0,0.8,2134,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,all,sees friends weekly,76.8,1.04,2134,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,in a couple,sees friends every day,4.5,1.03,517,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,in a couple,sees friends weekly,63.1,2.4,517,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,not in a couple,sees friends every day,14.8,1.0,1617,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,not in a couple,sees friends weekly,81.9,1.09,1617,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,with parents,sees friends every day,16.8,1.2,1236,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,male,25,34,with parents,sees friends weekly,82.1,1.22,1236,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,all,in a couple,1.9,0.28,3057,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,all,with parents,92.6,0.55,3057,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,all,alone,2.2,0.31,3057,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,all,lone parent,0.7,0.17,3057,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,all,other,2.7,0.34,3057,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,all,sees friends every day,24.5,0.9,3055,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,all,sees friends weekly,86.5,0.71,3055,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,in a couple,sees friends every day,5.8,4.31,39,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,in a couple,sees friends weekly,56.6,9.13,39,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,not in a couple,sees friends every day,24.9,0.91,3016,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,not in a couple,sees friends weekly,87.1,0.7,3016,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,with parents,sees friends every day,25.4,0.94,2861,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,18,24,with parents,sees friends weekly,87.7,0.71,2861,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,all,in a couple,2.5,0.39,2170,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,all,with parents,90.4,0.73,2170,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,all,alone,3.1,0.43,2170,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,all,lone parent,0.8,0.22,2170,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,all,other,3.3,0.44,2170,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,all,sees friends every day,22.6,1.04,2168,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,all,sees friends weekly,85.4,0.88,2168,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,in a couple,sees friends every day,6.2,4.47,38,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,in a couple,sees friends weekly,59.8,9.13,38,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,not in a couple,sees friends every day,23.0,1.06,2130,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,not in a couple,sees friends weekly,86.0,0.87,2130,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,with parents,sees friends every day,23.6,1.1,1987,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,20,24,with parents,sees friends weekly,86.7,0.88,1987,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,all,in a couple,36.3,0.84,4250,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,all,with parents,44.2,0.87,4250,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,all,alone,13.2,0.59,4250,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,all,lone parent,2.2,0.26,4250,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,all,other,4.1,0.35,4250,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,all,sees friends every day,9.5,0.51,4249,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,all,sees friends weekly,71.2,0.79,4249,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,in a couple,sees friends every day,4.0,0.6,1354,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,in a couple,sees friends weekly,57.2,1.53,1354,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,not in a couple,sees friends every day,12.7,0.7,2895,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,not in a couple,sees friends weekly,79.1,0.86,2895,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,with parents,sees friends every day,14.5,0.85,2174,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+2024,both,25,34,with parents,sees friends weekly,80.7,0.95,2174,https://www.istat.it/microdati/aspetti-della-vita-quotidiana/

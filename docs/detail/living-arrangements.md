@@ -255,6 +255,8 @@ Among people aged 25–34, living with parents rose in most of Western and South
 Eurostat [persons by household composition](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table) (EU Labour Force Survey) for with a partner (adult in a couple household) and alone (one adult, no children); Eurostat [young adults living with their parents](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps08/default/table) (EU-SILC) for with parents. Other is the remainder, so it also carries the difference between the two surveys. Countries where the remainder is below −5 points in either year are left out: Czechia, Germany, Estonia, Greece, Poland, Slovenia and Sweden. 2010 to 2019 (UK 2018), before the SILC break in Germany (2020) and the EU-LFS household methodology break (2021). The EU-LFS table has no 25–34 band.
 
 Region figures are unweighted means of both sexes, 2010 to 2019. Finland is the only Nordic country that passes the consistency check.
+
+Italy after 2019: Istat, Aspects of Daily Life, [public-use files](https://www.istat.it/dati/microdati/ad-uso-pubblico/) ([CC BY 4.0](https://www.istat.it/note-legali/)), averages of 2013–14 and 2023–24. These files can differ slightly from published figures, and Istat isn't responsible for this analysis.
 ```
 :::
 
@@ -270,6 +272,6 @@ Change from 2010 to 2019, percentage points:
 | Nordic | FI | −3.8 | +0.4 | +5.7 | −2.3 |
 | Türkiye | TR | −3.4 | +6.7 | +1.2 | −4.5 |
 
-At 18–24 coupling fell in Western and Southern Europe and more young adults stayed with their parents. The rise in living with parents was larger than the fall in coupling, so some who would otherwise have lived alone or shared also stayed at home. In contrast, in Central and Eastern Europe coupling at 18–24 did not fall and fewer lived with their parents.
+At 18–24 coupling fell in Western and Southern Europe and more young adults stayed with their parents. The rise in living with parents was larger than the fall in coupling, so some who would otherwise have lived alone or shared also stayed at home. In Italy the share of women aged 18–24 living with a partner fell by half between 2013 and 2024, from 7% to 3%, and nine in ten now live with their parents. In contrast, in Central and Eastern Europe coupling at 18–24 did not fall and fewer lived with their parents.
 
 Staying at home suggests a barrier to forming a household. However, people may also stay home because they have no partner, or not partner because they stay home.

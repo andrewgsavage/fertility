@@ -1,0 +1,138 @@
+id: childless-wanting-none-canada
+question: >-
+  Share of childless women (and men) in Canada who want, intend, plan or expect no children, by age group, ideally
+  five-year bands, at two or more dates from about 2010 to latest, to set beside the US NSFG series.
+status: partial
+answer: >-
+  Women, five-year bands: Laplante and Blouin 2026 Table A-1, General Social Survey (GSS) Family 1990-2017, childless
+  women answering no to intending a child: 6.2% (2011) and 14.2% (2017) at 20-24, 14.8 and 19.0% at 25-29, 19.8 and 48.1%
+  at 30-34. The 2017 values at 30-39 conflict with the same paper's Table 1 and Figure 5. The next round of the same
+  programme, the Survey on Family Transitions 2024, gives 16.9% at 20-29, 37.0% at 30-39 and 72.3% at 40-49, with 17.1,
+  18.8 and 14.6% uncertain. The answer scale changed in 2017 and the mode in 2024. 2021 (Canadian Social Survey) exists by
+  age only as a modelled curve. Men: 2001 by five-year age (all men as base) and 18-34 in 2024 (Angus Reid) only.
+factors: [ideal-family-size]
+measurables: [fertility-intentions, childlessness]
+countries: [CAN]
+attempts:
+  - date: 2026-12-30
+    tried: "Laplante and Blouin 2026, Demographic Research 55(12), Table A-1 (p. 411), childless women by age and survey"
+    url: "https://www.demographic-research.org/volumes/vol55/12/55-12.pdf"
+    outcome: partial
+    why: >-
+      Has yes, no and uncertain, weighted, ages 15-17, 18-19 and five-year bands to 35-39, 1990, 1995, 2001, 2006, 2011,
+      2017; no 2021 (the question was not asked) and no sample sizes. Read from the page image, since the text layer
+      scrambles columns. No, %, at 15-17, 18-19, 20-24, 25-29, 30-34, 35-39: 1990 4.9, 4.3, 7.1, 8.0, 17.4, 52.3; 1995 9.0,
+      7.7, 4.5, 9.5, 22.6, 55.9; 2001 6.5, 8.0, 8.8, 11.8, 20.4, 53.2; 2006 6.6, 5.4, 7.5, 8.2, 18.0, 47.6; 2011 6.9, 3.2,
+      6.2, 14.8, 19.8, 37.1; 2017 10.3, 14.3, 14.2, 19.0, 48.1, 62.3. Uncertain, %: 2011 3.3, 5.7, 5.3, 6.9, 11.8, 13.2; 2017
+      8.5, 4.8, 6.4, 9.4, 24.2, 22.5. The 2017 rows at 30-34 and 35-39 look wrong: no plus uncertain is 72% at 30-34, but
+      the paper's Figure 5 has about 35% intending none there, and Table 1 rises only from 30.2 to 32.6% for all ages.
+  - date: 2026-12-30
+    tried: "Laplante and Blouin 2026, Figure 5 (p. 389), curves traced from the vector paths in the PDF"
+    url: "https://www.demographic-research.org/volumes/vol55/12/55-12.pdf"
+    outcome: partial
+    why: >-
+      Predicted probabilities from a weighted multinomial logit with age and age squared, one per survey, not observed
+      shares. Before 2021 uncertain and don't know are counted as intending none. Means over single years of age at 20-24,
+      25-29, 30-34, 35-39: 2006 13, 19, 36, 63%; 2011 17, 22, 35, 58%; 2017 20, 23, 35, 57%; 2021 41, 41, 47, 60%. Tracing is
+      good to about 1 point; the quadratic adds error not stated. The 2021 Canadian Social Survey (CSS) dropped the
+      yes/no question and asked only the total number, so the 2021 jump mixes survey, question and Covid.
+  - date: 2026-12-30
+    tried: "Statistics Canada, The Daily, 26 January 2026, Chart 2 data table, Survey on Family Transitions (SFT) 2024"
+    url: "https://www150.statcan.gc.ca/n1/daily-quotidien/260126/cg-a002-eng.htm"
+    outcome: found
+    why: >-
+      Women without biological or adopted children, probably or definitely not / uncertain: 20-29 16.9 / 17.1%, 30-39
+      37.0 / 18.8%, 40-49 72.3 / 14.6%, 20-49 31.1 / 17.2%. 6,642 women aged 20-49 in the release (mothers included), web
+      and telephone, 22 April to 20 September 2024. Indigenous women are left out. This is the seventh round of the GSS
+      Family survey, not the CSS as marriage-children-desire-north-america.yaml has it. Ten-year bands, women only. Table 2
+      of the release gives only the share wanting children, by characteristics.
+  - date: 2026-12-30
+    tried: "Questionnaires for GSS 2011 (Item_Id 132471), GSS 2017 (335815) and SFT 2024 (1536766) on www23.statcan.gc.ca"
+    url: "https://www23.statcan.gc.ca/imdb/p3Instr.pl?Function=assembleInstr&lang=en&Item_Id=1536766"
+    outcome: found
+    why: >-
+      Same stem, "Do you intend to have a/another child sometime?" (FI_Q110 in 2011 and 2017, FIN_Q20 in 2024). 2011: yes,
+      no, don't know not offered. 2017: definitely yes, probably yes, probably not, definitely not, unsure. 2024: same four
+      plus "I don't know" shown on screen; and 2017 and 2024 first ask about the next 3 years. GSS 2011 telephone, 22,435
+      respondents, non-response 34%; GSS 2017 telephone, response 52.4%, about 20,000 expected; ages 15 and over. SFT ages
+      20-79. The survey pages have the methods.
+  - date: 2026-12-30
+    tried: "Statistics Canada 2026, Making plans for the future (75-006-x), CSS 2021 and 2024, Table 1 and methods"
+    url: "https://publications.gc.ca/collections/collection_2026/statcan/75-006-x/75-006-2026-2-3-eng.pdf"
+    outcome: lacks-it
+    why: >-
+      No table of childless people by age. All without biological children aged 15-49, both sexes, planning a child: 51.7%
+      (2021) and 58.1% (2024), so 48 and 42% not. By age only for everyone. CSS cycles 3 (26 October to 7 December 2021,
+      9,951 respondents, response 58.4%) and 15 (18 October to 2 December 2024, 8,491, 46.8%); intended total number only.
+  - date: 2026-12-30
+    tried: "Stobert and Kemeny 2003, Childfree by choice, Canadian Social Trends, Summer 2003, p. 8, GSS 2001"
+    url: "https://publications.gc.ca/Pilot/Statcan/11-008-XIE/0010311-008-XIE.pdf"
+    outcome: partial
+    why: >-
+      Intend to stay childfree as % of everyone, parents included: women 8, 7, 6% and men 7, 7, 9% at 20-24, 25-29, 30-34.
+      Divided by those without children in the same chart: women 10, 13, 23%, men 8, 10, 21%. One date, before 2010.
+  - date: 2026-12-30
+    tried: "Angus Reid Institute, Birth rate crisis?, October 2024, release tables, QPR2"
+    url: "https://angusreid.org/wp-content/uploads/2024/10/2024.10.07_child_care_release_tables.pdf"
+    outcome: partial
+    why: >-
+      Childless, 50 and under, n=1,300, online panel, 12-18 September 2024. "You're definitely not going to have/raise a
+      child or children in the future": 18-24 20% (n=175), 25-34 29% (704), 35-44 55% (350); women 18-34 33% (429), men 18-34
+      21% (450); women 30-34 not separate. One round, and "might or might not" is offered (32%).
+  - date: 2026-12-30
+    tried: "CBC News 2024, GSS 1990 and 2017 on childless people not wanting children"
+    url: "https://amp.cbc.ca/news/canada/women-children-study-1.7119845"
+    outcome: unreliable
+    why: "Second-hand tabulation of the public file. 2017, ages 18-34: women 19%, men 16%. 1990, ages 15-44: women 15%, men 10%. Different ages, so not a trend."
+  - date: 2026-12-30
+    tried: "Angus Reid Institute March 2019 release found in the same search (2019.03.01_Birth-Release.pdf)"
+    url: "https://angusreid.org/wp-content/uploads/2019/03/2019.03.01_Birth-Release.pdf"
+    outcome: lacks-it
+    why: "Searched the text only: nothing on wanting or having no children. It covers birthright citizenship."
+  - date: 2026-12-30
+    tried: "Fostik and Galbraith 2021 (45-28-0001, article 00041), and The Daily of 1 December 2021"
+    url: "https://www150.statcan.gc.ca/n1/pub/45-28-0001/2021001/article/00041-eng.htm"
+    outcome: blocked
+    why: "Article not opened: known browser security check. The Daily notice covers only changed plans because of Covid (19% fewer or later), no share intending none."
+    retry: "The user opens the article in their own browser and looks for a table by parity and age."
+  - date: 2026-12-30
+    tried: "Statistics Canada 11-627-m2023006 (2023 infographic) and 91f0015m2024001 (Provencher and Galbraith 2024)"
+    url: "https://www150.statcan.gc.ca/n1/pub/91f0015m/91f0015m2024001-eng.pdf"
+    outcome: blocked
+    why: "HTTP 403 with a security check."
+    retry: "Open in the user's browser. The related StatsCAN Plus page gives only mean desired number in 2022 (1.50 per woman)."
+  - date: 2026-12-30
+    tried: "Edmonston, Lee and Wu 2010 and Ravanera and Beaujot 2014, Canadian Studies in Population"
+    url: "https://ejournals.library.ualberta.ca/index.php/csp/article/view/21603"
+    outcome: blocked
+    why: "Bot check on the journal site, and 403 on core.ac.uk/download/61634691.pdf. Search summary of the abstract only: 2006, young men intending to be childfree 8 to 10%, 16% at 45-49."
+    retry: "Open in the user's browser. Both stop at 2006."
+  - date: 2026-12-30
+    tried: "GSS Family 2017 public-use file (45-25-0001, issue 2020001) and GSS 2011 (12M0025X), catalogue pages"
+    url: "https://www150.statcan.gc.ca/n1/en/catalogue/452500012020001"
+    outcome: blocked
+    why: "HTTP 403 with a security check, so size and terms were not read. Not downloaded. University of Saskatchewan copies of the 2011 documentation return 404."
+    retry: "The user opens the page and downloads the files. Questionnaire items FI_Q105, FI_Q110, FI_Q120; the names and age bands in the public file were not checked."
+  - date: 2026-12-30
+    tried: "SFT 2024 microdata, Canadian Research Data Centre Network page and a web search for a public-use file"
+    url: "https://crdcn.ca/data/survey-on-family-transitions/"
+    outcome: blocked
+    why: "Listed for the research data centres, which need an application. No public-use file found."
+    retry: "Ask Statistics Canada for a custom table: childless by sex and five-year age, FIN_Q15A and FIN_Q20, 2011, 2017 and 2024."
+  - date: 2026-12-30
+    tried: "Web searches, English and French, for other series by age"
+    outcome: nothing-found
+    why: >-
+      Wordings: 'childless women Canada intend no children by age group General Social Survey 2017'; 'Canadian Social Survey
+      childless do not want children childfree'; 'voluntary childlessness Canada childfree intend to remain childless';
+      'intentions de fecondite femmes sans enfant infecondite volontaire Enquete sociale generale'; 'Enquete sur les
+      transitions familiales 2024 femmes sans enfant'; 'men without children Survey on Family Transitions 2024'; 'poll young
+      Canadians don't want children Ipsos Leger Abacus Environics Research Co.'. No repeated poll with a childless base by
+      age. Environics 2024 and Cardus 2022 and 2025 were already logged in marriage-children-desire-north-america.yaml.
+next:
+  - "GSS 2011 and 2017 public-use files: recompute childless women and men by five-year age, which would settle the 2017 values at 30-39."
+  - "Ask Laplante and Blouin to check the 2017 rows of Table A-1."
+  - "Custom Statistics Canada table or data-centre access for SFT 2024 men and five-year ages."
+notes: >-
+  publications.gc.ca answers a direct request with an archive notice; following its Continue link gives the PDF.
+  Chart data tables in The Daily are at cg-a00N-eng.htm beside the release page and open to scripts.

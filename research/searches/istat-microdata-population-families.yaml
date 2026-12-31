@@ -1,0 +1,118 @@
+id: istat-microdata-population-families
+question: >-
+  Which Istat microdata files on population and families (site filters category 4096, Microdati, and theme 4042, Popolazione e famiglie)
+  help with childless people wanting none, coupling, births or time use at ages 20-40, and how is each file obtained?
+status: partial
+answer: >-
+  The listing has 16 items, all read. The 2016 round of Famiglie, soggetti sociali e ciclo di vita has a free public-use file with both
+  fertility intention questions, number of children, age, sex and a personal weight. With the standard files for 2003 and 2009
+  (registration and a request) that gives childless women intending none at three dates. The 2024 round has no microdata listed.
+  The 2016 public-use file has five-year ages: childless women who
+  probably or certainly intend none are 6.1% at 20-24, 9.7 at 25-29 and 11.1 at 30-34. The public-use files were downloaded on
+  2026-12-30 (free, no login, CC BY 4.0) and used on the young adults' ideals, in-person socialising and living arrangements pages.
+factors: [ideal-family-size, partnership-formation, leaving-home]
+measurables: [fertility-intentions, ideal-children, childlessness, share-in-couple, leaving-home-timing]
+countries: [ITA]
+attempts:
+  - date: 2026-12-30
+    tried: Istat site listing, filters 4096 and 4042, all results
+    url: https://www.istat.it/?s=&limit=100&page=1&filter_category%5B%5D=4096&filter_tema%5B%5D=4042
+    outcome: found
+    why: >-
+      16 results on one page. Without "s=" in the address the site redirects scripts to its home page and drops the page number. Results
+      are filled in by a script, so they need a browser. A dataset can be missing from the theme (Aspetti della vita quotidiana is).
+  - date: 2026-12-30
+    tried: Famiglie, soggetti sociali e ciclo di vita 2016, public-use file (archivio/237448), page, note and variable list
+    url: https://www.istat.it/it/archivio/237448
+    outcome: partial
+    why: >-
+      Opened in a browser, the page has a Download link that requests SOG_2016_IT.zip directly. The page script has terms and login
+      texts but does not use them, and a header-only request returned HTTP 200 with the file name, no login and no size. Listed variables include
+      intends a child in the next 3 years, intends any in future, number wanted in total, ideal number, children born, sex, age, individual
+      weight, past and current cohabitation dates and plans to marry. 32,585 people aged 18 and over were interviewed. The list shows
+      labels only, so the age bands are unknown. File not downloaded.
+    retry: The user clicks Download on the page in a browser, then checks the age bands in the metadata inside the zip.
+  - date: 2026-12-30
+    tried: Famiglie, soggetti sociali e ciclo di vita 2016, research file (archivio/236637), metadata zip
+    url: https://www.istat.it/wp-content/uploads/2019/12/ISTAT_MFR_SOG_2016_IT.zip
+    outcome: blocked
+    why: >-
+      Metadata read. Variables FI3AN and FIFUTU (1 certainly no to 4 certainly yes, asked up to age 49), FINUM, NUMIDFIG, MONOFIG, NFIGLI2M,
+      NFIGPRM, SESSO, ETAM (18-19, then five-year bands to 60-64), coefin_ind. The file itself is only for researchers at a recognised
+      research body, with a project proposal. Its description says the public-use file holds less detail.
+    retry: A researcher at a body recognised by Comstat or Eurostat applies through the Contact Centre.
+  - date: 2026-12-30
+    tried: Famiglia, soggetti sociali e condizione dell'infanzia 1998, 2003 and 2009, standard files (archivio/5725), layouts
+    url: https://www.istat.it/it/archivio/5725
+    outcome: blocked
+    why: >-
+      Released on a reasoned request after registering with the Contact Centre. Age is a three-digit field in all three layouts (values 000-104 in
+      2003), so single years. 2003 and 2009 have both intention questions, put to ages 18-49 in 2003. No intention question was found in the 1998 layout by keyword, and
+      the 1998 questionnaire is a scan that was not read.
+    retry: >-
+      The user registers at contact.istat.it, picks "Rilascio di microdati" and fills in the standard-file form (purpose, where the data will be kept).
+  - date: 2026-12-30
+    tried: Microdata for the 2024 round (Famiglie e soggetti sociali 2024)
+    url: https://www.istat.it/tag/file-per-la-ricerca/
+    outcome: lacks-it
+    why: Not in the listing, the public-use dataset feed (2016 only), or the lists of research and standard files. One web search found none.
+    retry: Look again after a new release, or ask the Contact Centre for a date.
+  - date: 2026-12-30
+    tried: Aspetti della vita quotidiana, public-use files 2013-2024 (not under this theme)
+    url: https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+    outcome: partial
+    why: >-
+      Twelve yearly files with the same direct Download link, about 24,000 households planned a year. The 2024 list has age, sex, marital status, relationship to the
+      reference person, education, citizenship, weight and how often friends are seen. No question on wanting children seen in the 2024 labels. Age bands not
+      documented outside the files.
+    retry: The user clicks Download for each year.
+  - date: 2026-12-30
+    tried: Uso del tempo 2013 and 2023, public-use (uso-del-tempo-2) and research files
+    url: https://www.istat.it/microdati/multiscopo-sulle-famiglie-uso-del-tempo-2/
+    outcome: partial
+    why: >-
+      Public-use files for both years by direct Download link; the 2023 list has frequency of seeing friends, nucleus type and marital status. The 2023 research file
+      bands age 15-24 and 25-34, so the public one is unlikely to be finer. The research files need a recognised body.
+    retry: The user clicks Download for each year.
+  - date: 2026-12-30
+    tried: Indagine campionaria sulle nascite e le madri 2002, 2005 and 2012, standard files
+    url: https://www.istat.it/microdati/indagine-campionaria-sulle-nascite-anni-2002-e-2005/
+    outcome: blocked
+    why: >-
+      Registration and request. The 2012 round covers births registered July 2009 to June 2010, with mother's age, birth order, citizenship,
+      education, marital status and wish for more children. Mothers only, and nothing after 2010.
+    retry: The user requests the standard files through the Contact Centre.
+  - date: 2026-12-30
+    tried: Bambini e ragazzi 2021 and 2023, public-use files (ages 11-19 in 2023)
+    url: https://www.istat.it/microdati/indagine-indagine-su-bambini-e-ragazzi-comportamenti-atteggiamenti-e-progetti-futuri-microstat/
+    outcome: partial
+    why: >-
+      Direct Download link. The 2023 list has whether they want children, how many, at what age, and whether they expect to marry. The 2021
+      labels show no such question, and its sample is secondary school students, so there is no trend. Below the 20-40 age range.
+    retry: The user clicks Download.
+  - date: 2026-12-30
+    tried: Census 2011, 1 per cent public-use sample
+    url: https://www.istat.it/microdati/censimento-generale-della-popolazione-e-delle-abitazioni-2011-campione-all1-per-cento/
+    outcome: partial
+    why: Direct Download link. Five-year age groups, sex, marital status, relationship in the household, citizenship, education. One date only.
+    retry: The user clicks Download.
+  - date: 2026-12-30
+    tried: >-
+      Remaining items, by page only: Integrazione delle seconde generazioni 2015 (two files), Bambini e ragazzi research files, Sicurezza delle donne 2014, I
+      cittadini e il tempo libero 2015, Census 2011 5 per cent, Cittadini stranieri 2011-2012, Criticità dei percorsi lavorativi 2007
+    outcome: lacks-it
+    why: One date each, research-only access, or another subject. Variable lists were not read, so a stray useful question could be missed.
+  - date: 2026-12-30
+    tried: Public-use zips opened, SOG 2016, AVQ 2013-2024, Uso del tempo 2013 and 2023, Bambini e ragazzi 2021 and 2023
+    url: https://www.istat.it/dati/microdati/ad-uso-pubblico/
+    outcome: found
+    why: >-
+      SOG 2016 has 24,753 people and five-year ages. AVQ has five-year ages in 2013, but 25-34 is a single band from 2014. Its weight is COEMICRO
+      in 2013 and COEFIN after. Uso del tempo 2023 holds the volunteering questionnaire only, with no diary, so it can't be compared with the
+      2013 diary. Bambini e ragazzi 2023 has ages 11-13 and 14-19
+      only; at 14-19, 10.4% of girls and 7.3% of boys don't want children.
+next: >-
+  Request 2003 and 2009. Read the scanned 1998 questionnaire.
+notes: >-
+  Related: childless-wanting-none-spain-italy, which logged the 2016 file as having no download link because the link is added by script. istat.it
+  fails certificate checks in Git Bash curl; the Windows curl.exe works. Methodological notes and variable lists open without login.
