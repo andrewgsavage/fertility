@@ -37,6 +37,7 @@ NOT_ENTRY_POINTS = {
     "analysis/time_use/scripts/mtf_yearly_percentages.py",  # run by a person, on ICPSR files agents may not open
     "analysis/ONS/scripts/lfs_household_living_arrangements.py",  # run by a person, on UK Data Service files
     "analysis/DWP/scripts/hbai_coupling_by_earnings.py",  # run by a person, on UK Data Service files
+    "analysis/SURVEYS/scripts/pew_unlikely_children.py",  # run by a person, on Pew panel files
     "analysis/UKDS/scripts/run_ukds.py",  # run by a person, on UK Data Service files
     "analysis/UKDS/scripts/restricted_tables.py",  # imported by run_ukds.py's scripts
     "analysis/UKDS/scripts/ukhls_transitions.py",  # run through run_ukds.py
