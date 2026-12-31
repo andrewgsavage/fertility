@@ -1,0 +1,13 @@
+id: cbs-israel-social-survey-2020-online
+type: survey
+title: Social Survey 2020, social ties in the internet age (media release 379/2021)
+publisher: Central Bureau of Statistics, Israel
+url: https://www.cbs.gov.il/he/mediarelease/Pages/2021/%D7%9C%D7%A7%D7%98-%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D-%D7%9E%D7%AA%D7%95%D7%9A-%D7%94%D7%A1%D7%A7%D7%A8-%D7%94%D7%97%D7%91%D7%A8%D7%AA%D7%99-2020-%D7%A7%D7%A9%D7%A8%D7%99%D7%9D-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%99%D7%9D-%D7%91%D7%A2%D7%99%D7%93%D7%9F-%D7%94%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98.aspx
+countries: [ISR]
+period: [2020, 2020]
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+notes: 9% of people aged 20 and over had met a partner through the internet, 14% at 20-44.
+accessed: '2026-12-31'

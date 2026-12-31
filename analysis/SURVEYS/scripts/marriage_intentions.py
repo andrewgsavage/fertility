@@ -25,7 +25,7 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from common.paths import REPO, outputs_dir
-from common.plot_colors import age_color, sex_color
+from common.plot_colors import age_color, age_on_scale, sex_color
 from common.plotting import write_html
 from common.smooth import mark_change, trend_traces
 
@@ -177,8 +177,8 @@ def main():
     mark_change(fig, 2020, "Paper to web<br>2019–21")
     write_html(fig, OUT / "marry_us_teens.html")
 
-    write_html(lines([(f"{lo}–{hi}", KR_YEARS, v, age_color((lo, hi)) if lo < 50 else c)
-                      for ((lo, hi), v), c in zip(KR_ATTITUDE.items(), [None] * 3 + ["#9a9a9a", "#5a5a5a"])],
+    write_html(lines([(f"{lo}–{hi}", KR_YEARS, v, age_color((lo, hi)))
+                      for (lo, hi), v in KR_ATTITUDE.items() if age_on_scale((lo, hi))],
                      "Korea: adults who think people should marry, by age", "% saying must or better to marry",
                      "Survey year"), OUT / "marry_korea_attitude.html")
 

@@ -24,7 +24,7 @@ import pandas as pd
 import plotly.graph_objects as go
 
 from common.paths import REPO, data_dir, outputs_dir
-from common.plot_colors import age_color, sex_color
+from common.plot_colors import age_color, age_on_scale, sex_color
 from common.plotting import write_html
 
 SRC = data_dir("SURVEYS") / "census-wanting-children"
@@ -117,10 +117,10 @@ def austria():
 
 def lines(t, title, ytitle, years, zero=True, unit=""):
     fig = go.Figure()
-    for band in sorted(set(zip(t.age_low, t.age_high))):
+    for band in filter(age_on_scale, sorted(set(zip(t.age_low, t.age_high)))):
         s, label = t[t.age_low == band[0]], f"{band[0]}–{band[1]}"
         fig.add_trace(go.Scatter(x=s.year, y=s.value, name=label, mode="lines+markers",
-                                 line=dict(color="#888888" if band[0] >= 55 else age_color(band), width=2.5),
+                                 line=dict(color=age_color(band), width=2.5),
                                  hovertemplate=label + ", %{x}: %{y}" + unit + "<extra></extra>"))
     fig.update_yaxes(title_text=ytitle, rangemode="tozero" if zero else "normal")
     fig.update_xaxes(title_text="Survey year", tickvals=years)

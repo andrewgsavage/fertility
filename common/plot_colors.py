@@ -1,12 +1,14 @@
 """Shared color conventions for charts: cohort-basis charts (one line per
 birth cohort) use reversed Viridis, period-basis charts (one line per
-calendar year) use Plasma, and lines by age use Thermal on a fixed age axis.
+calendar year) use Plasma, and lines by age use a fixed scale of their own, hue
+for the age and lightness for the width of the band.
 Buckets of cohorts or years take the color at their midpoint. Income,
 earnings and wealth groups use YlGnBu, light to dark. Birth order,
 sex, education and living arrangement have fixed categorical colors.
 See .claude/plotting.md.
 """
 
+import math
 import re
 
 import plotly.colors as pc
@@ -107,48 +109,98 @@ def period_color(label, axis=PERIOD_CAXIS):
 
 
 # --- Ages ---------------------------------------------------------------------
-# One fixed scale for every chart that colors lines by age, so 30 (or "30-34")
-# is the same color on every page. A band takes the color at its midpoint;
-# open bands are read as five years wide ("Under 20" = 15-19, "35+" = 35-39).
-# Thermal's darkest and palest ends are trimmed so every line shows on white.
+# One fixed scale for every chart that colors lines by age, so "30-34" is the
+# same color on every page. Hue is the band's midpoint: green at 15, through
+# blue, purple and red, to olive at 45, all about equally light. Lightness is the
+# band's width: 5-year bands and single ages have the scale's own color,
+# narrower ones (to 3 years) are darker, wider ones (to 10 years) paler.
+# "Under 25" is read as 15-24, the ages it covers here; "35+" as 35-39,
+# because rates in open top bands come mostly from the youngest ages.
 
-AGE_COLORSCALE = "Thermal"
 AGE_AXIS = (15, 45)
-AGE_T = (0.05, 0.85)
+AGE_WIDTHS = (3, 10)  # years; narrower and wider bands clamp
+# OKLCH degrees by age. Steps are wider at the top, so 30-34, 35-39 and 40-44 can be told apart.
+AGE_HUES = {15: 155, 17.5: 177, 22.5: 220, 27.5: 263, 32.5: 305, 37.5: 380, 42.5: 470, 45: 480}
+AGE_LIGHTNESS, AGE_CHROMA = 0.6, 0.17  # of a 5-year band, chroma cut to what sRGB can show
 ALL_AGES_COLOR = "#555555"
 
 _AGE_BAND = re.compile(r"(\d+)\s*(?:[-–]|to)\s*(\d+)")
-_AGE_UNDER = re.compile(r"(?:under|<)\s*(\d+)", re.I)
+_AGE_UNDER = re.compile(r"(?:under|below|less than|younger than|<)\s*(\d+)", re.I)
 _AGE_OVER = re.compile(r"(\d+)\s*(?:\+|and over|or over|plus)", re.I)
 
 
-def age_mid(label):
-    """Representative age of an age or age band label, or None for "All ages"."""
+def age_span(label):
+    """(lowest age, age after the highest) of an age band label, (25, 25) for a single age,
+    or None for "All ages"."""
     if isinstance(label, (int, float)):
-        return label
+        return label, label
     if isinstance(label, tuple):
-        return (label[0] + label[1] + 1) / 2
+        return label[0], label[1] + 1
     s = str(label)
     if m := _AGE_BAND.search(s):
-        return (int(m.group(1)) + int(m.group(2)) + 1) / 2
+        return int(m.group(1)), int(m.group(2)) + 1
     if m := _AGE_UNDER.search(s):
-        return int(m.group(1)) - 2.5
+        top = int(m.group(1))
+        return (AGE_AXIS[0] if top > AGE_AXIS[0] else top - 5), top
     if m := _AGE_OVER.search(s):
-        return int(m.group(1)) + 2.5
+        return int(m.group(1)), int(m.group(1)) + 5
     if m := re.fullmatch(r"\s*(\d+)\s*", s):
-        return int(m.group(1))
+        return int(m.group(1)), int(m.group(1))
     return None
 
 
+def age_mid(label):
+    """Middle of an age band, a single age itself, or None for "All ages"."""
+    span = age_span(label)
+    return None if span is None else (span[0] + span[1]) / 2
+
+
+def age_on_scale(label):
+    """False for bands centred above 45 ("45-49", "65+"), which charts by age leave out."""
+    mid = age_mid(label)
+    return mid is None or mid <= AGE_AXIS[1]
+
+
 def age_color(label):
-    """Color for an age (25), band ("25-29", (25, 29), "Under 20", "35+")."""
-    age = age_mid(label)
-    if age is None:
+    """Color for an age (25), band ("25-29", (25, 29)) or open band ("Under 20", "35+")."""
+    span = age_span(label)
+    if span is None:
         return ALL_AGES_COLOR
-    lo, hi = AGE_AXIS
-    t0, t1 = AGE_T
-    t = t0 + (t1 - t0) * _clamp((age - lo) / (hi - lo))
-    return _hex(pc.sample_colorscale(AGE_COLORSCALE, [t])[0])
+    hue = _age_hue(min(AGE_AXIS[1], max(AGE_AXIS[0], (span[0] + span[1]) / 2)))
+    width = span[1] - span[0] or 5
+    extra = min(AGE_WIDTHS[1], max(AGE_WIDTHS[0], width)) - 5
+    chroma = _max_chroma(AGE_LIGHTNESS, AGE_CHROMA, hue) * (1 - 0.06 * max(0, extra))
+    light = AGE_LIGHTNESS + (0.022 if extra > 0 else 0.035) * extra  # wide bands stay readable on white
+    rgb = _oklch_to_linear(light, _max_chroma(light, chroma, hue), hue)
+    return "#" + "".join(f"{round(255 * _gamma(_clamp(v))):02x}" for v in rgb)
+
+
+def _age_hue(age):
+    ages = list(AGE_HUES)
+    lo, hi = next((a, b) for a, b in zip(ages, ages[1:]) if age <= b)
+    return AGE_HUES[lo] + (AGE_HUES[hi] - AGE_HUES[lo]) * (age - lo) / (hi - lo)
+
+
+def _oklch_to_linear(light, chroma, hue):
+    """Linear sRGB of an OKLCH color (Ottosson 2020); outside 0-1 if sRGB can't show it."""
+    a, b = chroma * math.cos(math.radians(hue)), chroma * math.sin(math.radians(hue))
+    x = (light + 0.3963377774 * a + 0.2158037573 * b) ** 3
+    y = (light - 0.1055613458 * a - 0.0638541728 * b) ** 3
+    z = (light - 0.0894841775 * a - 1.2914855480 * b) ** 3
+    return (4.0767416621 * x - 3.3077115913 * y + 0.2309699292 * z,
+            -1.2684380046 * x + 2.6097574011 * y - 0.3413193965 * z,
+            -0.0041960863 * x - 0.7034186147 * y + 1.7076147010 * z)
+
+
+def _max_chroma(light, chroma, hue):
+    """The chroma, or the most sRGB can show at this lightness and hue if that is less."""
+    while chroma > 0 and not all(-1e-4 <= v <= 1.0001 for v in _oklch_to_linear(light, chroma, hue)):
+        chroma -= 0.002
+    return max(0.0, chroma)
+
+
+def _gamma(v):
+    return 12.92 * v if v <= 0.0031308 else 1.055 * v ** (1 / 2.4) - 0.055
 
 
 def _hex(rgb):

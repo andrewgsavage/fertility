@@ -1,0 +1,54 @@
+country,year,percent,se
+Ireland,2003,4.6,0.40
+Ireland,2012,6.7,0.50
+Ireland,2015,12.2,0.50
+Ireland,2018,13.7,0.50
+Ireland,2022,13.8,0.62
+Ireland,2025,13.8,0.48
+United Kingdom,2012,7.5,0.40
+United Kingdom,2015,13.6,0.45
+United Kingdom,2018,16.0,0.42
+United Kingdom,2022,16.0,0.61
+United Kingdom,2025,13.4,0.41
+Iceland,2003,10.4,0.50
+Iceland,2012,8.2,0.60
+Iceland,2015,16.4,0.56
+Iceland,2018,17.1,0.69
+Iceland,2022,13.7,0.65
+Iceland,2025,9.6,0.48
+Norway,2003,7.1,0.40
+Norway,2012,9.5,0.50
+Norway,2015,14.4,0.55
+Norway,2018,14.2,0.56
+Norway,2022,14.0,0.48
+Norway,2025,11.5,0.41
+Spain,2003,5.0,0.50
+Spain,2012,5.8,0.30
+Spain,2015,9.3,0.42
+Spain,2018,9.8,0.24
+Spain,2022,12.1,0.32
+Spain,2025,9.1,0.30
+Canada,2003,7.9,0.30
+Canada,2012,11.2,0.40
+Canada,2015,18.4,0.39
+Canada,2018,20.0,0.45
+Canada,2022,21.3,0.49
+Canada,2025,18.0,0.34
+Hong Kong,2003,11.5,0.60
+Hong Kong,2012,14.0,0.60
+Hong Kong,2015,19.3,0.67
+Hong Kong,2018,21.8,0.60
+Hong Kong,2022,19.5,0.66
+Hong Kong,2025,18.5,0.58
+Japan,2003,29.7,0.90
+Japan,2012,10.2,0.50
+Japan,2015,11.5,0.46
+Japan,2018,11.7,0.42
+Japan,2022,10.0,0.46
+Japan,2025,9.0,0.46
+South Korea,2003,7.1,0.40
+South Korea,2012,8.9,0.50
+South Korea,2015,8.3,0.38
+South Korea,2018,9.7,0.46
+South Korea,2022,9.1,0.45
+South Korea,2025,8.3,0.38

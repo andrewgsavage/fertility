@@ -11,8 +11,10 @@ period:
 scripts:
 - analysis/SURVEYS/scripts/sexual_inactivity.py
 - analysis/SURVEYS/scripts/marriage_intentions.py
+- analysis/SURVEYS/scripts/how_couples_met.py
 measurables:
 - sexual-inactivity
 - ideal-children
+- how-couples-met
 notes: "Rounds 11-16, e-Stat count tables; sexual experience of the never-married, unweighted. Intention to marry by age, rounds 8-16, in research/data/survey_jnfs_marriage_intention.csv. Round 17 (2025), from the summary report's figures, in research/data/survey_jnfs_round17.csv."
 accessed: 2026-11-29

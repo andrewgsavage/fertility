@@ -8,12 +8,15 @@ answer: >-
   the evening (all waves) and going around with friends (from 2007), adapted from Monitoring the Future. No ESPAD
   percentages read yet. Evenings-out trends read for Norway (2010-12 to 2023-25), Ireland (1998-2022) and Iceland
   (2000-2020); dating trends for Hong Kong (1981-2021), Japan (1974-2017), Seoul (2004-2021) and British Columbia
-  (2008-2023). All seven are charted on the page below. Germany (2021-2024) and Sweden (standardised only) are not.
+  (2008-2023). Added 2026-12-31 from loneliness and school-survey searches: Scotland (2000-2015), England at 15 (2002, 2010,
+  2026 poll) and Year 10 (2006, 2017), and feeling lonely at school in PISA (2003-2025). All are charted on the page below. Germany (2021-2024) and Sweden (standardised only) are not.
 factors: [smartphones, social-media, partnership-formation]
 countries: all
 pages: [docs/detail/teenagers-going-out-and-dating.md]
 sources: [ungdata-2025-evenings, hbsc-ireland-trends-1998-2022, ungt-folk-2020, fpahk-youth-sexuality-study,
-  jase-youth-survey-dating, seoul-youth-sexual-culture-2021, bc-adolescent-health-survey, ball-2019-teen-trends]
+  jase-youth-survey-dating, seoul-youth-sexual-culture-2021, bc-adolescent-health-survey, ball-2019-teen-trends,
+  salsus-2015-teenage-trends, csj-2026-inactive-nation-2, baines-2019-school-breaks, oecd-pisa-2025-belonging,
+  oecd-pisa-student-files]
 attempts:
   - date: 2026-12-29
     tried: ESPAD Trend DB codebook 1995-2024, question C03
@@ -191,6 +194,110 @@ attempts:
     outcome: nothing-found
     why: One wording only, so not evidence that it lacks the item. No questionnaire was read.
     retry: Read the questionnaire, and search in Swedish.
+  - date: 2026-12-31
+    tried: >-
+      SALSUS 2015 teenage lifestyle trends (Scotland), figure 3.5
+    url: https://www.gov.scot/publications/scottish-schools-adolescent-lifestyle-substance-use-survey-salsus-2015-teenage/pages/5/
+    outcome: found
+    why: >-
+      Evenings a week out with friends, ages 13 and 15 together, seven waves 2000-2015. Only the end values are printed; the rest read off the chart. The 2018 round was seen only as a wellbeing cross-tabulation in search results.
+    retry: >-
+      SALSUS 2018 trend tables, for one more year.
+  - date: 2026-12-31
+    tried: >-
+      Centre for Social Justice, Inactive Nation part two (England, age 15)
+    url: https://www.centreforsocialjustice.org.uk/wp-content/uploads/2026/09/CSJ-Inactive_Nation_2.pdf
+    outcome: found
+    why: >-
+      Four or more evenings a week 39.0% in 2001/02, 35.1% in 2009/10 (HBSC microdata), 16.7% in 2026 (its own online poll, so a break).
+  - date: 2026-12-31
+    tried: >-
+      Baines and Blatchford 2019, school break survey (England), tables 55 and 58
+    url: https://www.nuffieldfoundation.org/wp-content/uploads/2019/05/Final-report-School-break-and-lunch-times-and-young-peoples-lives-A-follow-up-national-study.pdf
+    outcome: found
+    why: >-
+      Meets friends out of school every night or a few times a week, Year 10: 68% in 2006, 42% in 2017. Two waves; 14 secondary schools in 2017.
+  - date: 2026-12-31
+    tried: >-
+      HBSC Canada trends report 1990-2010, figures 5.1 to 5.4
+    url: https://www.canada.ca/en/public-health/services/child-infant-health/school-health/health-behaviour-school-aged-children/trends-report-1990-2010.html
+    outcome: partial
+    why: >-
+      403 or timeout to scripts, opens in a browser. Five or more evenings a week with friends, grade 10 boys 27, 28, 19, 21, 20% and girls 22, 23, 14, 14, 19% in 1994, 1998, 2002, 2006, 2010. Ends in 2010, so not charted. The 2014 report has no evenings item by keyword.
+    retry: >-
+      The 2018 and 2022 national reports, in a browser; the 2018 PDF timed out to scripts.
+  - date: 2026-12-31
+    tried: >-
+      de Looze 2018, tables 1 and 3 read directly (daily evenings with friends, 25 countries, 2002 and 2010)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6439251/
+    outcome: unreliable
+    why: >-
+      The daily label cannot be right. Canada is 24.1% in 2002, above the 14-19% for five or more evenings in Canada's own report, and the UK is 33.7% against 13.5% every evening at 15 in England. 18 of 25 countries fell from 2002 to 2010.
+    retry: >-
+      Ask the authors what cut-off daily used.
+  - date: 2026-12-31
+    tried: >-
+      Twenge 2021, PISA school loneliness by country (10.1016/j.adolescence.2021.06.006), full text
+    outcome: found
+    why: >-
+      Table 2 has the share with high loneliness (a six-statement scale) for 37 countries, 2000-2018. Not used: the OECD tables
+      give one statement to 2025.
+  - date: 2026-12-31
+    tried: PISA 2025 Volume I, table I.B1.3.64, sense of belonging by statement, 2015-2025
+    url: https://stat.link/5eaxdr
+    outcome: found
+    why: >-
+      Opens by script. Feels lonely at school by country, 2015, 2018, 2022, 2025. For 2003 and 2012, PISA 2012 volume III table
+      III.2.3f and PISA 2015 volume III table III.7.5; read those as page images, because text extraction shifts the country rows.
+  - date: 2026-12-31
+    tried: PISA questionnaires and tables, for time with friends, going out, dating, phones and future plans
+    url: https://webfs.oecd.org/pisa2022/index.html
+    outcome: partial
+    why: >-
+      Days a week with friends right after school (WB158Q01HA) is in the optional well-being questionnaire, 2018 (9 countries) and
+      2022 (15), including Ireland, Spain and Hong Kong. Computed from the student files in
+      pisa_friends.py. The code is days plus 1; the 3.27 days for Ireland in erc.ie, Nelis et al. 2025, table A4.18, is the mean
+      code, so really 2.27. In 2018 the same students also gave time online (IC006Q01TA) in eight countries; those online longest
+      see friends on more days (pisa_online_friends.py). Contact by phone or
+      social media is WB160Q01HA. PISA 2015 has the share who meet or talk with friends after school (77.5% OECD, volume III table
+      III.8.21), one round only, and talking is included. Keyword searches of the 2022 and 2025 student questionnaires found no
+      item on dating, marriage or wanting children. Not friends, but with a trend - internet hours outside school 2012 and 2015
+      (III.13.9), leisure hours on devices 2022 and 2025 (I.B1.4.38), bullying 2015-2025 (I.B1.4.143),
+      life satisfaction 2015-2025. All but bullying are charted on docs/detail/young-peoples-internet-use.md, with time online for
+      2018 from the student file; 2022 and 2025 changed that question.
+      The 2025 round had no well-being questionnaire (volume I lists only ICT, parent and teacher options), and the friends item
+      is not in its student or ICT questionnaire, so there is no third point.
+  - date: 2026-12-31
+    tried: >-
+      HBSC Scotland 2018 and 2022 executive summaries and launch slides
+    url: https://www.gla.ac.uk/media/Media_976057_smxx.pdf
+    outcome: lacks-it
+    why: >-
+      No item on evenings or meeting friends in person by keyword; only online contact and peer support.
+  - date: 2026-12-31
+    tried: >-
+      HBSC Scotland 2010 and 2014 national reports, St Andrews repository
+    url: https://research-repository.st-andrews.ac.uk/bitstream/10023/21556/1/HBSC_2014_Scotland_National_Report.pdf
+    outcome: blocked
+    why: >-
+      The 2010 file timed out and the 2014 one returned HTTP 503 to scripts.
+    retry: >-
+      Open in a browser; look for evenings with friends since 1990.
+  - date: 2026-12-31
+    tried: >-
+      HBSC England report 2021-22
+    url: https://hbscengland.org/wp-content/uploads/2023/11/2022_FULL_REPORT_final_21.11.23-1.pdf
+    outcome: lacks-it
+    why: >-
+      No evenings item by keyword.
+  - date: 2026-12-31
+    tried: >-
+      Web searches for loneliness and dating trends in school surveys
+    outcome: nothing-found
+    why: >-
+      Wordings: adolescent loneliness trends school survey time with friends; adolescents never had a romantic relationship trend repeated cross-sectional; loneliness with less face-to-face time, Nordic countries; Kouluterveyskysely seurustelu yksinaisyys; Skoleborns-undersogelsen venner efter skole kaereste; Freunde treffen Abend Jugendliche. No new dating series. Loneliness only for Norway (Young-HUNT) and Finland.
+    retry: >-
+      Finnish School Health Promotion results service, and the full Danish 2022 HBSC report.
 next: >-
   ESPAD C03d and C03f by country and wave (free account, or application for microdata); Korean child survey reports; Japan 2023 from the
   2025 book; JIM yearly reports; Bra Swedish report; New Zealand percentages from the Youth2000 group.

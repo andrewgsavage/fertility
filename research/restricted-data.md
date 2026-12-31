@@ -9,6 +9,7 @@ an agent wrote without seeing them. The agent then works from the finished table
 | UK Data Service (UK) | Households Below Average Income | [hbai-run.md](hbai-run.md) |
 | UK Data Service (UK) | Understanding Society, Wealth and Assets, Time Use Surveys | [ukds-run.md](ukds-run.md) |
 | ICPSR (US) | Monitoring the Future | [mtf-icpsr-run.md](mtf-icpsr-run.md) |
+| Pew Research Center (US) | American Trends Panel | [pew-atp-run.md](pew-atp-run.md) |
 
 ## Who does what
 
@@ -77,7 +78,18 @@ If the script fails, tell the agent the message it printed. Don't paste rows, va
 | Citing | Cite as the study's page says and send the Service the publication details (clauses 11 and 12) | Cite each study and send the citation to icpsrbibliography@umich.edu |
 | At the end | Destroy all copies (clause 18) | Not stated in the terms read |
 
-This table is a reading of the terms, not legal advice. Ask the provider if a use isn't clearly covered.
+Pew Research Center's American Trends Panel has its own agreement, shown on each dataset's page after logging in (read on
+2026-12-31), not the site's general terms:
+
+- **AI tools** aren't mentioned. However, you "may not share (or otherwise permit access to) the Data to any other
+  individual or entity" and must keep it confidential, so files aren't given to an AI service here.
+- **Use** is for research, scholarly or academic purposes, or personal non-commercial use. No attempt to identify anyone.
+- **Published tables:** "limited portions" may go in scholarly, research or academic publications or news reporting, with the
+  citation "Pew Research Center's American Trends Panel" and the disclaimer in [pew-atp-run.md](pew-atp-run.md). No rule on
+  small cells. The script leaves out groups under 100.
+- **At the end:** destroy all copies if the licence is terminated.
+
+This is a reading of the terms, not legal advice. Ask the provider if a use isn't clearly covered.
 
 UK Data Service files marked **Open** need no account and none of this. Files marked **Special Licence** can't be kept on a
 personal device, and **Controlled** (Secure Access) files can't be downloaded, so neither fits this method.

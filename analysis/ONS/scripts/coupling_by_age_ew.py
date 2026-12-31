@@ -16,7 +16,7 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
-from common.plot_colors import age_color
+from common.plot_colors import age_color, age_on_scale
 from common.plotting import write_html
 from common.paths import data_dir
 
@@ -55,7 +55,7 @@ def load():
 def plot(d):
     fig = make_subplots(rows=1, cols=2, shared_yaxes=True, subplot_titles=list(SHEETS.values()))
     for j, sex in enumerate(SHEETS.values(), start=1):
-        for a in AGES:
+        for a in filter(age_on_scale, AGES):
             x = d[(d.sex == sex) & (d.age == a)].sort_values("year")
             label = a.replace(" to ", "-")
             fig.add_trace(go.Scatter(

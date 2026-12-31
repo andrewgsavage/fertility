@@ -1,0 +1,12 @@
+id: pathak-2026-reproductive-health
+type: paper
+title: "Reproductive health in women in Britain from 2010 to 2024: findings from repeated, cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal)"
+authors: ["Pathak, N.", "Gascoyne, C.", "Hough, A.", "Paul, E.", "Bonell, C.", "Field, N.", "Gibbs, J.", "Preminger, Z.", "Solomon, D.", "Clifton, S.", "Sadler, K.", "Knuppel, A.", "Macdowall, W.", "Mitchell, K. R.", "Unemo, M.", "French, R.", "Hall, J.", "Copas, A.", "Mercer, C. H.", "Sonnenberg, P.", "Oakley, L. L."]
+year: 2026
+doi: 10.1016/S0140-6736(26)01551-5
+oa: hybrid
+countries: [GBR_NP]
+period: [2010, 2024]
+scripts: [analysis/SURVEYS/scripts/natsal_wanting_children.py]
+measurables: [fertility-intentions, contraceptive-use]
+notes: "Natsal-3 and Natsal-4, Britain (no Northern Ireland). Full text read; the appendix was not. Figure 2 prints n = 304 at both 16-24 and 35-44 in Natsal-4, which does not add up to 843."

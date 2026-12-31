@@ -15,6 +15,7 @@ countries:
 - USA
 scripts:
 - analysis/HCMST/scripts/how_couples_meet_us.py
+- analysis/SURVEYS/scripts/how_couples_met.py
 measurables:
 - how-couples-met
 notes: Wave 1 (2017) partnered respondents; retrospective, so couples that split before 2017 are missing.

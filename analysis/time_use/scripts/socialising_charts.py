@@ -2,14 +2,16 @@
 teenagers-going-out-and-dating.md, from fetch_socialising.py, fetch_adult_socialising.py, digitise_twenge.py, digitise_dating.py and
 mtf_yearly_percentages.py. intermediate/twenge_2019_table1.csv holds the means of table 1 of Twenge et al. 2019, typed in
 from the article. intermediate/school_surveys.csv holds percentages typed in from the reports of school surveys outside
-the US (sources in the page's note). intermediate/oecd_2025_friends_by_age.csv holds the values behind figure 4.5,
+the US (sources in the page's note), with Scotland read off a chart. intermediate/pisa_school_loneliness.csv holds 100
+minus the share disagreeing with "I feel lonely at school" in OECD tables (PISA 2012 III.2.3f, 2015 III.7.5, 2025 I.B1.3.64). intermediate/oecd_2025_friends_by_age.csv holds the values behind figure 4.5,
 panel A, of the OECD's 2025 report (https://stat.link/6enya2), and its 2006 figure from the text on p. 139.
 
 Outputs: twenge_lexis.html, twenge_lexis_change.html, twenge_lexis_birth.html,
 twenge_lexis_birth_change.html, twenge_lexis_change_relative.html, twenge_lexis_birth_change_relative.html,
 twenge_by_birth_year.html, twenge_by_survey_year.html, socialising_by_country.html (and both with _since_2000),
 twenge_how_often.html, twenge_how_often_birth.html, mtf_expectations.html, us_alone_gaming.html, europe_daily_friends.html,
-oecd_daily_friends.html, friends_vs_births.html, school_evenings_out.html, school_dating.html, school_combined_since_2000.html.
+oecd_daily_friends.html, friends_vs_births.html, school_evenings_out.html, school_dating.html, school_loneliness.html,
+school_friends_none.html, school_friends_days.html (from pisa_friends.py), school_combined_since_2000.html.
 """
 
 import math
@@ -20,8 +22,8 @@ from mtf_series import mtf
 from plotly.subplots import make_subplots
 
 from common.paths import intermediate_dir, outputs_dir
-from common.plot_colors import age_color
-from common.plotting import write_html
+from common.plot_colors import age_color, age_on_scale
+from common.plotting import write_html, y_limits_switch
 from common.smooth import mark_change, trend_traces
 
 OUT = outputs_dir("time_use")
@@ -278,7 +280,7 @@ def europe(d):
 def oecd():
     d = pd.read_csv(intermediate_dir("time_use") / "oecd_2025_friends_by_age.csv")
     fig = go.Figure()
-    for age, g in d.groupby("age", sort=False):
+    for age, g in d[d.age.map(age_on_scale)].groupby("age", sort=False):
         fig.add_trace(go.Scatter(x=g.year, y=g.daily, name=age, mode="lines+markers", line=dict(color=age_color(age), width=2.5),
                                  hovertemplate="%{y:.0f}%"))
     style(fig, "Meeting friends every day, average of 21 European countries", 460)
@@ -313,8 +315,8 @@ def school_surveys(measure, title, panels, cols, xrange, height, path):
     fig.update_annotations(yshift=6)
     colors, seen = {"Boys": OLDER, "Girls": YOUNG, "All": "#222222"}, set()
     for i, (country, group, _) in enumerate(panels):
-        s = d[(d.measure == measure) & (d.country == country) & (d.group == group)]
-        for who, g in s.groupby("who"):
+        s = d[(d.measure == measure) & (d.country == country) & d.group.isin([group, f"{group} in the 2026 poll"])]
+        for (_, who), g in s.groupby(["group", "who"]):
             name = "Boys and girls together" if who == "All" else who
             fig.add_trace(go.Scatter(x=g.year, y=g.percent, customdata=g.period, name=name, legendgroup=who,
                                      showlegend=who not in seen, mode="lines+markers", marker=dict(size=5),
@@ -324,9 +326,49 @@ def school_surveys(measure, title, panels, cols, xrange, height, path):
     style(fig, title, height)
     fig.update_layout(hovermode="closest")
     fig.update_xaxes(range=xrange, dtick=10, tick0=1980)
-    fig.update_yaxes(range=[0, 90 if measure == "dating" else 60], dtick=20)
+    fig.update_yaxes(range=[0, 90 if measure == "dating" else 80], dtick=20)
     fig.update_yaxes(title_text="% of students", col=1)
     write_html(fig, OUT / path)
+
+
+FRIENDS_COUNTRIES = {"IRL": "Ireland", "ESP": "Spain", "HKG": "Hong Kong", "MEX": "Mexico", "PAN": "Panama", "ARE": "United Arab Emirates"}
+
+
+def school_friends(stat, title, unit, path):
+    """Time with friends right after school in PISA 2018 and 2022, boys and girls, a panel per country with both rounds."""
+    d = pd.read_csv(intermediate_dir("time_use") / "pisa_friends.csv")
+    fig = make_subplots(2, 3, subplot_titles=list(FRIENDS_COUNTRIES.values()), horizontal_spacing=0.07, vertical_spacing=0.16)
+    for i, c in enumerate(FRIENDS_COUNTRIES):
+        for who, color in (("Boys", OLDER), ("Girls", YOUNG)):
+            g = d[(d.cnt == c) & (d.who == who)]
+            fig.add_trace(go.Scatter(x=g.year, y=g[stat], name=who, legendgroup=who, showlegend=i == 0, mode="lines+markers",
+                                     error_y=dict(array=1.96 * g[stat + "_se"], thickness=1, width=2), marker=dict(size=6),
+                                     line=dict(color=color, width=2.2), hovertemplate=f"{who}, %{{x}}: %{{y:.1f}}<extra></extra>"),
+                          i // 3 + 1, i % 3 + 1)
+    style(fig, title, 560)
+    fig.update_layout(hovermode="closest")
+    fig.update_xaxes(range=[2017, 2023], tickvals=[2018, 2022])
+    fig.update_yaxes(title_text=unit, col=1)
+    y_limits_switch(fig, y=1.08)
+    write_html(fig, OUT / path)
+
+
+def school_loneliness():
+    """Share of 15-year-olds who feel lonely at school in PISA, a panel per country."""
+    d = pd.read_csv(intermediate_dir("time_use") / "pisa_school_loneliness.csv")
+    countries = list(dict.fromkeys(d.country))
+    fig = make_subplots(3, 3, subplot_titles=countries, horizontal_spacing=0.07, vertical_spacing=0.1)
+    for i, c in enumerate(countries):
+        g = d[d.country == c]
+        fig.add_trace(go.Scatter(x=g.year, y=g.percent, name=c, showlegend=False, mode="lines+markers", marker=dict(size=6),
+                                 error_y=dict(array=1.96 * g.se, thickness=1, width=2),
+                                 line=dict(color=OLDER, width=2.2), hovertemplate="%{x}: %{y:.0f}%"), i // 3 + 1, i % 3 + 1)
+    style(fig, "15-year-olds who feel lonely at school", 720)
+    fig.update_layout(hovermode="closest")
+    fig.update_xaxes(range=[2001, 2027], dtick=5, tick0=2005)
+    fig.update_yaxes(title_text="% of students", col=1)
+    y_limits_switch(fig, y=1.06)
+    write_html(fig, OUT / "school_loneliness.html")
 
 
 YOUNGER, PUPILS, UNIVERSITY = "Younger pupils (about 12–16)", "Older pupils or all ages", "University students"
@@ -387,8 +429,11 @@ def main():
         ("Iceland", "ages 14–16", "Iceland, about 14–16: after 10 pm,<br>3 or more times in the last week"),
         ("Norway", "lower secondary", "Norway, about 13–16: with friends,<br>2 or more evenings in the last week"),
         ("Norway", "upper secondary", "Norway, about 16–19: with friends,<br>2 or more evenings in the last week"),
-        ("Spain", "ages 14–18", "Spain, 14–18: out at night,<br>2 or more nights a week in the last year")],
-        2, [1996, 2026], 900, "school_evenings_out.html")
+        ("Spain", "ages 14–18", "Spain, 14–18: out at night,<br>2 or more nights a week in the last year"),
+        ("Scotland", "ages 13 and 15", "Scotland, 13 and 15: with friends,<br>3 or more evenings a week"),
+        ("England", "age 15", "England, 15: with friends,<br>4 or more evenings a week"),
+        ("England", "Year 10", "England, 14–15: meets friends out of<br>school a few times a week or more")],
+        2, [1996, 2028], 1150, "school_evenings_out.html")
     school_surveys("dating", "Students who have dated", [
         ("Hong Kong", "Form 3 and above", "Hong Kong, about 14 and over:<br>ever dated"),
         ("Hong Kong", "Forms 1–2", "Hong Kong, about 12–14:<br>ever dated"),
@@ -397,6 +442,9 @@ def main():
         ("South Korea", "Seoul high school", "South Korea, Seoul high schools:<br>ever dated"),
         ("Canada", "British Columbia", "Canada, British Columbia, about 12–18:<br>dated in the last year")],
         2, [1972, 2026], 900, "school_dating.html")
+    school_friends("none", "No days a week with friends after school, age 15", "% of students", "school_friends_none.html")
+    school_friends("days", "Days a week with friends after school, age 15", "Days a week", "school_friends_days.html")
+    school_loneliness()
     school_combined()
 
 

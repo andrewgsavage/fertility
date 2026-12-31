@@ -234,7 +234,7 @@ The DHS Program, Demographic and Health Surveys, [API](https://api.dhsprogram.co
 
 ## Young women who want no children
 
-Most young adults still want two children, while a growing minority want none, which average ideals do not show. In the US, the share of childless women in their early twenties who do not intend ever to have children rose from about one in eight around 2010 to one in five by 2017–19, and at 30–34 it rose from a quarter to two-fifths. Men's intentions saw a similar but smaller trend, and teenage girls' barely changed before 2019. This means the rise was among women at the ages when most first births used to happen. The 2022–25 rounds put the share at a third or more at every age, teenagers included. However, they were collected mostly online with a new sample design, so it is unclear how much of that jump is real.
+Most young adults still want two children, while a growing minority want none, which average ideals do not show. In the US, the share of childless women in their early twenties who do not intend ever to have children rose from about one in eight around 2010 to one in five by 2017–19, and at 30–34 it rose from a quarter to two-fifths. Men's intentions saw a similar but smaller trend, and teenage girls' barely changed before 2019. This means the rise was among women at the ages when most first births used to happen. The 2022–25 rounds put the share at a third or more at every age, teenagers included. However, they were collected mostly online with a new sample design, so part of that jump probably comes from the change in method.
 
 ::::{tab-set}
 
@@ -279,7 +279,56 @@ CDC NCHS [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) publ
 
 ::::
 
-Teenagers in a separate school survey show the same trend, so the jump is unlikely to be only an effect of the new design, although that survey also moved online after 2019. The share of girls in their last year of school who want no children doubled between 2010–12 and 2016–19, to 7%, and doubled again by 2022–24, to 15%. Boys' rose from 4% to 8%.
+Among childless women aged 18–29, the share not intending children rose from 20% to 37% between 2017–19 and 2022–23. However, it was only 24% among those still interviewed face to face, against 42% among those who answered online. The American Family Survey, which has always been online, found no change over the same years. This suggests that much of the jump comes from the new design. Women did not choose at random how to answer, so its exact share isn't known.
+
+The share does appear to have risen since. By 2024–25 it was 33% among women interviewed face to face, and the American Family Survey had risen from 21% to 27%. This suggests that more young women now expect to stay childless than before the pandemic, but that the rise was later and more gradual than the jump implies.
+
+```{warning}
+The American Family Survey uses an opt-in online panel, so its members may differ from other young women, and which way this moves the level isn't known. Its method was the same before and after 2022, so the change is more reliable than the level. Each point rests on 350–480 women, so a rise of a few points could be missed.
+```
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/us_no_children_survey_mode.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**US childless women aged 18–29, % not intending to have children, National Survey of Family Growth**
+
+| Survey | All | Face to face | Web |
+|---|--:|--:|--:|
+| 2006–10 | 12.7 | 12.7 | |
+| 2011–13 | 13.7 | 13.7 | |
+| 2013–15 | 14.7 | 14.7 | |
+| 2015–17 | 15.7 | 15.7 | |
+| 2017–19 | 19.8 | 19.8 | |
+| 2022–23 | 37.4 | 24.3 | 41.6 |
+| 2024–25 | 37.3 | 32.8 | 38.6 |
+
+**US childless women aged 18–29, other surveys**
+
+| Survey | Measure | 2018 | 2018–19 | 2020–21 | 2021 | 2022–23 | 2024–25 |
+|---|---|--:|--:|--:|--:|--:|--:|
+| American Family Survey | % who don't want a child | | 21.1 | 21.5 | | 21.0 | 27.0 |
+| Pew Research Center | % unlikely to have children | 22.5 | | | 24.4 | | |
+:::
+
+:::{tab-item} Notes
+```{note}
+Questions differ, so compare changes and not levels. Bars are 95% intervals.
+
+- CDC NCHS [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) (NSFG), as above. About 290 women were interviewed face to face in 2022–23 and 340 in 2024–25. Interviewers followed up people who hadn't answered online, so the two groups differ in more than how they answered.
+- [American Family Survey](https://americanfamilysurvey.byu.edu/surveys), online panel matched to a sample of adults: don't hope or want to have a child someday. Two years pooled, about 350–480 women each. "Yes" and "no" were split into "definitely" and "probably" from 2024, which may affect the latest value. Its points are drawn slightly to the right, so that the bars don't overlap.
+- Pew Research Center's American Trends Panel, Waves [37](https://www.pewresearch.org/politics/dataset/american-trends-panel-wave-37/) (July–August 2018) and [98](https://www.pewresearch.org/methods/dataset/american-trends-panel-wave-98/) (October 2021), online: "not too" or "not at all likely" to have children someday. About 160 and 340 women; the intervals allow for unequal weights only. Pew asked again in 2023, but the public file leaves the question out. The opinions expressed herein, including any implications for policy, are those of the author and not of Pew Research Center.
+```
+:::
+
+::::
+
+Teenagers in a separate school survey show a similar trend, so the jump is unlikely to be only an effect of the new design, although that survey also moved online after 2019. The share of girls in their last year of school who want no children doubled between 2010–12 and 2016–19, to 7%, and doubled again by 2022–24, to 15%. Boys' rose from 4% to 8%.
 
 ::::{tab-set}
 
@@ -314,6 +363,43 @@ Teenagers in a separate school survey show the same trend, so the jump is unlike
 :::{tab-item} Notes
 ```{note}
 [Monitoring the Future](https://monitoringthefuture.org/), 12th-grade public-use files from ICPSR: [2010](https://www.icpsr.umich.edu/web/NAHDAP/studies/30985), [2011](https://www.icpsr.umich.edu/web/NAHDAP/studies/34409), [2012](https://www.icpsr.umich.edu/web/NAHDAP/studies/34861), [2013](https://www.icpsr.umich.edu/web/NAHDAP/studies/35218), [2014](https://www.icpsr.umich.edu/web/NAHDAP/studies/36263), [2015](https://www.icpsr.umich.edu/web/NAHDAP/studies/36408), [2016](https://www.icpsr.umich.edu/web/NAHDAP/studies/36798), [2017](https://www.icpsr.umich.edu/web/NAHDAP/studies/37182), [2018](https://www.icpsr.umich.edu/web/NAHDAP/studies/37416), [2019](https://www.icpsr.umich.edu/web/NAHDAP/studies/37841), [2020](https://www.icpsr.umich.edu/web/NAHDAP/studies/38156), [2021](https://www.icpsr.umich.edu/web/NAHDAP/studies/38503), [2022](https://www.icpsr.umich.edu/web/NAHDAP/studies/38882), [2023](https://www.icpsr.umich.edu/web/NAHDAP/studies/39172), [2024](https://www.icpsr.umich.edu/web/NAHDAP/studies/39444). Number of children wanted if the student "could have exactly the number"; share answering none, with "don't know" in the base. Weighted. About 900–1,200 students of each sex a year to 2019 and 230–370 since, so single years after 2019 are noisy. Fieldwork stopped on 15 March in 2020, and the questionnaire moved from paper to tablet and then web between 2019 and 2021.
+```
+:::
+
+::::
+
+### United Kingdom
+
+Fewer young women in Britain are sure they want children. Among those aged 25–34 without any, the share who definitely want them fell from almost three-quarters in 2010–12 to under half in 2022–24. Some of this was a shift to being unsure, but the share who definitely don't want children also rose, from 4% to 17%. The trend is the same but smaller at 16–24, and there was little change at 35–44.
+
+This suggests that weaker preferences for having children contributed to the fall in first births among women under 35. However, the later survey had a much lower response rate and too many graduates and never-married women, so part of the change may come from who took part.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/natsal_wanting_children.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Women with no live birth, %**
+
+| Age | Definitely don't want, 2010–12 | Definitely don't want, 2022–24 | Not sure, 2010–12 | Not sure, 2022–24 | Definitely want, 2010–12 | Definitely want, 2022–24 |
+|---|--:|--:|--:|--:|--:|--:|
+| 16–24 | 3.0 | 7.3 | 32.3 | 38.6 | 64.7 | 54.2 |
+| 25–34 | 4.4 | 16.6 | 24.0 | 35.6 | 71.6 | 47.8 |
+| 35–44 | 30.5 | 34.3 | 29.7 | 29.7 | 39.8 | 36.0 |
+| 16–44 | 7.7 | 16.6 | 28.9 | 35.5 | 63.4 | 47.8 |
+:::
+
+:::{tab-item} Notes
+```{note}
+National Surveys of Sexual Attitudes and Lifestyles, Natsal-3 (September 2010 to August 2012) and Natsal-4 (September 2022 to April 2024), from [Pathak et al. 2026](https://doi.org/10.1016/S0140-6736(26)01551-5), figure 2. There is no survey between them, so the timing of the change isn't known. Britain, without Northern Ireland. Women who have had vaginal sex, have had no live birth and aren't pregnant; weighted. More young women had never had sex by 2022–24, and they are left out. "Not sure" is "do not know" in the paper. The questionnaires ([Natsal-3](https://www.natsal.ac.uk/natsal/wp-content/uploads/2023/03/Natsal-3-final-questionnaire_technical-report-appendix-b.pdf), [Natsal-4](https://www.natsal.ac.uk/natsal/wp-content/uploads/2025/12/Natsal-4-PAF-and-CATI-Long-Questionnaire.pdf)) offer both "might like children in the future, I'm not sure yet" and "don't know", and count adoption and IVF as ways of having children.
+
+The rise in definitely not wanting children is statistically clear at 16–44 (age-adjusted odds ratio 1.66, 95% interval 1.28–2.16) and at 25–34 (2.54, 1.60–4.04). The unadjusted odds ratios from the shares above are larger, about 2.4 and 4.3, so adjusting for age accounts for part of the rise. Intervals for the shares are in the paper's appendix, which was not read. The samples are 1,467 and 843 women. The paper prints 304 women in 2022–24 at both 16–24 and 35–44, which doesn't match its total, so one is probably a misprint.
+
+The response rate was 58% in 2010–12 and 24% in 2022–24, when part of the sample came from an existing survey panel answering by telephone or online. The authors got similar results without the panel. The over-representation of graduates and never-married people is described in [Muschialli et al. 2026](https://doi.org/10.1136/sextrans-2026-056955). Natsal-1 (1990–91), Natsal-2 (1999–2001) and Natsal-COVID (2020–21) didn't ask whether people want children.
 ```
 :::
 
@@ -447,6 +533,8 @@ More married women without children now plan to have none. Between 2015 and 2020
 :::{tab-item} Notes
 ```{note}
 Ministry of Data and Statistics (formerly Statistics Korea), Population and Housing Census sample form, a 20% sample of households: [2025 release](https://mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=8), table 11 and annex tables 4–6, and [2020 release](https://kiri.or.kr/PDF/weeklytrend/20211206/trend20211206_8.pdf), tables 6 and 7, which also gives 2015. 2025 shares and means are calculated from the published counts, with three or more planned children counted as three; they match the published means for women in their 30s and 40s. Childless women planning none by age are calculated from the counts in KOSIS tables [DT_1PF1509](https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PF1509) (2015), [DT_1PF2009](https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PF2009) (2020) and [DT_1PF2509](https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PF2509) (2025); 20–24 is 19–24 in 2025, and all ages is 15–49, or 19–49 in 2025. Ever-married includes divorced and widowed. Until 2020 only ever-married women were asked. In 2025 the item covered plans or intentions of everyone aged 19–49, and even women aged 45–49 reported more plans than in 2020. For all ever-married women aged 15–49, expected children were [1.91 in 2005 and 1.96 in 2010](https://www.korea.kr/news/policyNewsView.do?newsId=148720159), then 1.83 in 2015 and 1.68 in 2020; no age split was found for 2010. The vertical axis of the expected children chart doesn't start at zero.
+
+Ages 45–49 are in the tables only.
 ```
 :::
 
@@ -492,6 +580,8 @@ The survey began in 2019, so it can't show whether this contributed to the fall 
 :::{tab-item} Notes
 ```{note}
 Ministry of Health and Welfare, survey of the living conditions of women aged 15–64: [2019](https://www.mohw.gov.tw/dl-70424-2b1fccec-cca9-4201-817a-f4cbee2f6078.html), tables 2-3 and 7, and [2024](https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html), tables 4 and 9; about 15,100 women in each. The question asks for the ideal number of children, with "don't want children" as one answer. The base is all women, including mothers. Both rounds were mainly face to face, with paper forms left for some respondents in 2019 and web forms in 2024. The survey began in 2019. An earlier labour force survey supplement asked only married or cohabiting women, so it can't extend the series back.
+
+Ages 45 and over are in the tables only.
 ```
 :::
 

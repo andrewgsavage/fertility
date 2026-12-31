@@ -1,0 +1,21 @@
+id: csj-2026-inactive-nation-2
+type: report
+title: "Inactive Nation, part two: Getting England's teenagers moving"
+authors:
+- Centre for Social Justice
+publisher: "Centre for Social Justice"
+year: 2026
+url: https://www.centreforsocialjustice.org.uk/wp-content/uploads/2026/09/CSJ-Inactive_Nation_2.pdf
+oa: gold
+countries:
+- GBRTENW
+period:
+- 2002
+- 2026
+factors:
+- smartphones
+no_measurable: "Reports evenings out, meeting friends or loneliness among pupils; no measurable in the vocabulary fits."
+scripts:
+- analysis/time_use/scripts/socialising_charts.py
+notes: "England only. Evenings out at age 15: HBSC 2001/02 and 2009/10, then an online poll in 2026."
+accessed: '2026-12-31'

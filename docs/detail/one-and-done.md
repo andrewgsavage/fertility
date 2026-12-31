@@ -98,3 +98,19 @@ Eurostat [lfst_hhnhtych](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhn
 :::
 
 ::::
+
+## Second children in Canada
+
+Canadian mothers are as likely as before to go on to a second child. About 60% of those who had a first child between 2008 and 2012 had another within four years, much the same as in the early 1990s. This suggests that the decline in births in Canada comes mainly from fewer or later first births.
+
+| First child born | Second child within 4 years, % |
+|---|--:|
+| 1987–1991 | 58 (±3) |
+| 1992–1996 | 59 (±3) |
+| 1997–2001 | 57 (±4) |
+| 2002–2006 | 61 (±4) |
+| 2008–2012 | 62 (±5) |
+
+```{note}
+Statistics Canada [General Social Survey](https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm) (Family) public-use files, 2001, 2006, 2011 and 2017, about 680–1,140 mothers in each period, from the survey that followed it. Birth dates are worked out from ages, so periods are approximate. The surveys include too many mothers compared with birth registers. Intervals are 95% and allow for the survey weights but not the rest of the design.
+```
