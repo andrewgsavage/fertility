@@ -4,7 +4,8 @@ version of the UK one-child families chart (docs/detail/one-and-done.md).
 Eurostat lfst_hhnhtych (EU Labour Force Survey), households with dependent children (phhcomp=DCH), all ages of
 youngest child. Downloaded on first run to data/eurostat/lfst_hhnhtych_dch.csv:
 https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/lfst_hhnhtych/A.TOTAL..DCH.THS_HH.?format=SDMX-CSV
-Share = households with one / two / three or more children over their sum.
+Share = households with one / two / three or more children over their sum. Lines are smoothed, and cut at the breaks
+Eurostat flags.
 
 Outputs (analysis/eurostat/outputs/): one_child_households_europe.html, one_child_households_europe.csv.
 """
@@ -15,7 +16,8 @@ import pandas as pd
 from plotly.subplots import make_subplots
 
 from common.plotting import write_html
-from analysis.eurostat.scripts._common import DATA, NAMES, OUTDIR
+from common.smooth import trend_traces
+from analysis.eurostat.scripts._common import DATA, NAMES, OUTDIR, flagged_breaks
 
 URL = "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/lfst_hhnhtych/A.TOTAL..DCH.THS_HH.?format=SDMX-CSV"
 RAW = DATA / "lfst_hhnhtych_dch.csv"
@@ -33,8 +35,7 @@ def fetch():
     return pd.read_csv(RAW)
 
 
-def shares():
-    d = fetch()
+def shares(d):
     d = d[d.n_child.isin(LINES)].pivot_table(index=["geo", "TIME_PERIOD"], columns="n_child", values="OBS_VALUE")
     d = d.dropna().div(d.dropna().sum(axis=1), axis=0)
     d = d.reset_index().rename(columns={"TIME_PERIOD": "year"})
@@ -42,7 +43,9 @@ def shares():
 
 
 if __name__ == "__main__":
-    d = shares()
+    raw = fetch()
+    breaks = flagged_breaks(raw)
+    d = shares(raw)
     d.round(4).to_csv(OUTDIR / "one_child_households_europe.csv", index=False)
     others = sorted((g for g in d.geo.unique() if g not in FIRST), key=NAMES.get)
     geos = FIRST + others
@@ -53,10 +56,10 @@ if __name__ == "__main__":
     last = int(d.year.max())
     for i, g in enumerate(geos):
         row, col = i // COLS + 1, i % COLS + 1
-        s = d[d.geo == g].set_index("year").reindex(range(FIRST_YEAR, last + 1))
+        s = d[d.geo == g].set_index("year")
         for code, (label, color) in LINES.items():
-            fig.add_scatter(x=s.index, y=s[code], mode="lines", line=dict(width=1.8, color=color), name=label, legendgroup=label,
-                            showlegend=i == 0, hovertemplate=f"{label}: %{{y:.0%}}<extra></extra>", row=row, col=col)
+            fig.add_traces(trend_traces(s.index, s[code], name=label, color=color, showlegend=i == 0, width=1.8, breaks=breaks.get(g, ()),
+                                        hovertemplate=f"{label}: %{{y:.0%}}<extra></extra>"), rows=row, cols=col)
         fig.add_vline(x=2010, line=dict(color="#999", width=1, dash="dot"), row=row, col=col)
         fig.update_xaxes(range=[FIRST_YEAR, last + 1], tickvals=[2010, 2015, 2020, 2025], ticktext=["'10", "'15", "'20", "'25"],
                          showticklabels=i + COLS >= len(geos), unifiedhovertitle=dict(text=f"<b>{NAMES[g]}</b>, %{{x}}"), row=row, col=col)

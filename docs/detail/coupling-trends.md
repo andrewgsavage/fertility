@@ -282,9 +282,11 @@ Married or in a consensual union, 116 countries. Points are census, survey or re
 
 :::{tab-item} Notes
 ```{note}
-ONS [population estimates by marital status and living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements), England and Wales, 2002–2025 (Labour Force Survey weighted to mid-year population estimates), tables 5–6. The youngest group is 18–29 in 2025.
+ONS [population estimates by marital status and living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements), England and Wales, 2002–2025 (Labour Force Survey weighted to mid-year population estimates), tables 5–6. The youngest group is 18–29 in 2025, so that year is not joined to the 16–29 line.
 
-Living in a couple: married, civil partnered or cohabiting. Dotted lines are the cohabiting share alone. Women aged 30–34 cohabiting: 18.2% to 25.8%.
+Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side). The vertical dotted line marks when in-person interviews stopped, in the pandemic; they [resumed in October 2023](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/labourforcesurveyplannedimprovementsanditsreintroduction). Later interviews with each household were already mostly by telephone.
+
+Living in a couple: married, civil partnered or cohabiting. The other dotted lines are the cohabiting share alone. Women aged 30–34 cohabiting: 18.2% to 25.8%.
 ```
 :::
 

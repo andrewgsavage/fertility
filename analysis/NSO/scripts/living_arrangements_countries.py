@@ -4,8 +4,9 @@ Joins living_arrangements_nso.csv (Finland, Netherlands, US CPS; living_arrangem
 regional extractions in analysis/NSO/scripts/living_arrangements/ (run those first; URLs and category
 mappings are in their docstrings). One source per country, chosen in SERIES.
 
-Lines are not smoothed: under a tenth of the series pass both noise tests in AGENTS.md. They are cut at
-the changes of method in BREAKS.
+The living arrangements charts join the yearly values: under half the series have 20 of them, and under a tenth
+pass both noise tests in AGENTS.md. living_with_parents_europe.html is smoothed, as most of its series have 20.
+Lines are cut at changes of method: BREAKS, and the breaks Eurostat flags.
 
 Outputs (analysis/NSO/outputs/):
   living_arrangements_countries.csv                   the series drawn, %
@@ -21,6 +22,7 @@ from plotly.subplots import make_subplots
 from common.paths import outputs_dir
 from common.plot_colors import LIVING_COLORS, SEX_COLORS
 from common.plotting import write_html
+from common.smooth import trend_traces
 
 OUTDIR = outputs_dir("NSO")
 CATS = ["partner", "parents", "alone", "other"]
@@ -156,12 +158,11 @@ def plot_parents(d):
     fig, cells = grid(list(last.index), 6, 150)
     for i, (c, (r, k)) in enumerate(zip(last.index, cells)):
         for sex in ["Women", "Men"]:
-            g = d[(d.country == c) & (d.sex == sex)].sort_values("year")
-            x, y = cut(g.year.tolist(), g.parents.round(1).tolist(), g[g.flag.notna()].year.tolist())
-            fig.add_trace(go.Scatter(x=x, y=y, name=sex, legendgroup=sex, showlegend=i == 0, mode="lines+markers",
-                                     marker_size=3, line=dict(color=SEX_COLORS[sex.lower()], width=1.8),
-                                     hovertemplate=f"{c}, {sex.lower()}, %{{x}}: %{{y:.1f}}%<extra></extra>"),
-                          row=r, col=k)
+            g = d[(d.country == c) & (d.sex == sex)]
+            dots, line = trend_traces(g.year, g.parents.round(1), name=sex, color=SEX_COLORS[sex.lower()], showlegend=i == 0,
+                                      width=1.8, breaks=g[g.flag.notna()].year.tolist(),
+                                      hovertemplate=f"{c}, {sex.lower()}, %{{x}}: %{{y:.1f}}%<extra></extra>")
+            fig.add_traces([dots.update(marker_size=4), line], rows=r, cols=k)
     fig.update_yaxes(range=[0, 100], dtick=25, ticksuffix="%")
     fig.update_xaxes(range=[2002, 2026], dtick=10, tick0=2000, showticklabels=True)
     fig.update_layout(title=dict(text="Share of 25–34-year-olds living with their parents", x=0.01, y=0.99, yanchor="top"))

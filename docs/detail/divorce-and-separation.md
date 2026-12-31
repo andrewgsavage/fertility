@@ -80,7 +80,7 @@ Previously married women not in a couple, as a share of all women: 15.6% to 8.5%
 
 :::{tab-item} Notes
 ```{note}
-Eurostat [household composition table](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table) (EU Labour Force Survey), 2006–2025. Single adult with children over all adults in households with children; children are under 15, or 15–24, inactive and living with a parent. Includes never-partnered parents and lone parents of any marital status. EU-LFS household data has a methodology break in 2021, marked by the gap; Sweden, Slovenia and Greece halve or more at the break. 25–49 is the narrowest age band published.
+Eurostat [household composition table](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table) (EU Labour Force Survey), 2006–2025. Single adult with children over all adults in households with children; children are under 15, or 15–24, inactive and living with a parent. Includes never-partnered parents and lone parents of any marital status. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), cut at the breaks in series Eurostat marks; stretches of fewer than five years are joined instead. EU-LFS household data has a methodology break in 2021, marked by the dotted line; Sweden, Slovenia and Greece halve or more at the break. 25–49 is the narrowest age band published.
 
 Lone mothers among women aged 25–49 living with children rose in 20 of 28 countries, 2010 to 2019 (EU27 9.1% to 10.2%, Estonia 14.3% to 20.8%, Malta 5.0% to 9.6%, UK 22.0% to 19.8%).
 ```

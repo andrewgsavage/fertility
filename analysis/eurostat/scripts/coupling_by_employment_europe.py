@@ -33,6 +33,8 @@ from plotly.subplots import make_subplots
 
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
+from common.smooth import trend_traces
+from analysis.eurostat.scripts._common import flagged_breaks
 
 DATA = data_dir("eurostat")
 OUT = outputs_dir("eurostat")
@@ -54,8 +56,11 @@ BASE_YEAR = 2010
 DEFAULT = "EU27"
 
 
-def load():
-    d = pd.read_csv(DATA / "lfst_hhindws_wstatus.csv")
+def raw():
+    return pd.read_csv(DATA / "lfst_hhindws_wstatus.csv")
+
+
+def load(d):
     d = d[d.geo.isin(NAMES)].assign(country=lambda x: x.geo.map(NAMES))
     p = d.pivot_table(index=["country", "sex", "age", "TIME_PERIOD"], columns=["phhcomp", "wstatus"],
                       values="OBS_VALUE")
@@ -102,7 +107,7 @@ def shift_share(df, age="Y25-49"):
     return pd.DataFrame(out).round(2)
 
 
-def plot_lines(df, age="Y25-49", shares=False):
+def plot_lines(df, breaks, age="Y25-49", shares=False):
     """Couple share by status, or with shares=True each status's percent of everyone, with a menu of countries."""
     title = "Share of all people in each employment group" if shares else "Living in a couple by employment status"
     d = df[df.age == age]
@@ -117,14 +122,12 @@ def plot_lines(df, age="Y25-49", shares=False):
             for g in GROUPS if shares else ["POP", *GROUPS]:
                 y = 100 * (x[f"pop_{g}"] / everyone if shares else x[f"cpl_{g}"] / x[f"pop_{g}"])
                 name = "All" if g == "POP" else GROUPS[g]
-                fig.add_trace(go.Scatter(
-                    x=x.year, y=y, mode="lines+markers", name=name, legendgroup=g,
-                    showlegend=(j == 0), visible=(c == DEFAULT), marker=dict(size=4),
-                    line=dict(color=COLORS[g], width=3 if g == "POP" else 1.8,
-                              dash="dot" if g == "POP" else "solid"),
-                    hovertemplate=f"{c}, {SEXES[sex].lower()}, {name.lower()} %{{x}}: %{{y:.1f}}%<extra></extra>",
-                ), row=1, col=j + 1)
-                traces.append(c)
+                pair = trend_traces(
+                    x.year, y, name=name, color=COLORS[g], showlegend=(j == 0), breaks=breaks.get(c, ()),
+                    width=3 if g == "POP" else 1.8, dash="dot" if g == "POP" else "solid",
+                    hovertemplate=f"{c}, {SEXES[sex].lower()}, {name.lower()} %{{x}}: %{{y:.1f}}%<extra></extra>")
+                fig.add_traces([t.update(visible=(c == DEFAULT)) for t in pair], rows=1, cols=j + 1)
+                traces += [c] * len(pair)
     buttons = [dict(label=c, method="update", args=[{"visible": [t == c for t in traces]},
                                                      {"title.text": f"{title}: {c}"}])
                for c in countries]
@@ -170,11 +173,13 @@ def plot_shift(ss):
 
 
 if __name__ == "__main__":
-    df = load()
+    d = raw()
+    breaks = {NAMES[g]: y for g, y in flagged_breaks(d[d.age == "Y25-49"]).items() if g in NAMES}
+    df = load(d)
     ss = shift_share(df)
     ss.to_csv(OUT / "coupling_by_employment_shift_share.csv", index=False)
-    write_html(plot_lines(df), OUT / "coupling_by_employment_europe.html")
-    write_html(plot_lines(df, shares=True), OUT / "employment_groups_share_europe.html")
+    write_html(plot_lines(df, breaks), OUT / "coupling_by_employment_europe.html")
+    write_html(plot_lines(df, breaks, shares=True), OUT / "employment_groups_share_europe.html")
     write_html(plot_shift(ss), OUT / "coupling_by_employment_shift_share.html")
     pd.set_option("display.width", 200)
     print(ss[["country", "sex", "year1", "couple_0", "couple_1", "change", "composition", "within",
