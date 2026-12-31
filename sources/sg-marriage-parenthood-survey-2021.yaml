@@ -1,0 +1,17 @@
+id: sg-marriage-parenthood-survey-2021
+type: survey
+title: Marriage and Parenthood Survey 2021, how singles who are dating met their partner
+publisher: National Population and Talent Division, Singapore
+url: https://www.strategygroup.gov.sg/media-centre/press-releases/marriage-and-parenthood-survey-2021/
+local:
+- data/SURVEYS/how-couples-met/
+countries: [SGP]
+period: [2012, 2021]
+scripts:
+- analysis/SURVEYS/scripts/how_couples_met.py
+notes: Annex B, chart 10, with 2012 and 2016 for comparison. 2,848 never-married residents aged 21-45, half of them dating.
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+accessed: '2026-12-31'
