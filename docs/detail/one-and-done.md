@@ -35,7 +35,7 @@ It counts children living at home who are under 16, or 16–18 and in education,
 
 :::{tab-item} Notes
 ```{note}
-ONS [Families and households in the UK: 2025](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/familiesandhouseholdsfamiliesandhouseholds), Table 3, 1996–2025, from the Labour Force Survey. Shares are families with that number of dependent children over all families with dependent children. A dependent child is under 16, or 16–18 and in full-time education, living with the parent; older children at home are not counted. Married, cohabiting and lone parent families are included; civil partner and same-sex cohabiting couples are in the total but not split by number of children. The survey moved from face-to-face to telephone interviews in 2020 and was reweighted from 2021.
+ONS [Families and households in the UK: 2025](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/familiesandhouseholdsfamiliesandhouseholds), Table 3, 1996–2025, from the Labour Force Survey. Shares are families with that number of dependent children over all families with dependent children. A dependent child is under 16, or 16–18 and in full-time education, living with the parent; older children at home are not counted. Married, cohabiting and lone parent families are included; civil partner and same-sex cohabiting couples are in the total but not split by number of children. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side). The dotted line between 2019 and 2020 marks the move from face-to-face to telephone interviews. The survey was reweighted from 2021.
 ```
 :::
 
@@ -93,7 +93,7 @@ Across Europe, the share of households with dependent children that have one chi
 
 :::{tab-item} Notes
 ```{note}
-Eurostat [lfst_hhnhtych](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhnhtych/default/table) (EU Labour Force Survey), households with dependent children by number of children, 2006–2025. Shares are of households with one, two or three or more children. Eurostat counts households, not families, so a household with two families counts once. Its dependent children are under 15, or 15–24, economically inactive and living with a parent, a wider band than the ONS's under 16, or 16–18 in education. Sweden starts in 2010, Denmark in 2015 and Norway in 2021, and the UK ends in 2019. The survey changed under a new EU regulation in 2021, and some countries have breaks in other years, such as Sweden's dip in 2019.
+Eurostat [lfst_hhnhtych](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhnhtych/default/table) (EU Labour Force Survey), households with dependent children by number of children, 2006–2025. Shares are of households with one, two or three or more children. Eurostat counts households, not families, so a household with two families counts once. Its dependent children are under 15, or 15–24, economically inactive and living with a parent, a wider band than the ONS's under 16, or 16–18 in education. Sweden starts in 2010, Denmark in 2015 and Norway in 2021, and the UK ends in 2019. The survey changed under a new EU regulation in 2021, and some countries have breaks in other years, such as Sweden's dip in 2019. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), cut at the breaks in series Eurostat marks; stretches of fewer than five years are joined instead.
 ```
 :::
 

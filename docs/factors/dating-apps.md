@@ -71,7 +71,7 @@ Meeting online has become more common in every country with data, and has genera
 
 :::{tab-item} Notes
 ```{note}
-Eurostat [couple households](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table) (EU-LFS, 2006–2025; the UK ends in 2019) and [mean age at first birth](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table), 35 and 34 countries.
+Eurostat [couple households](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhindws/default/table) (EU-LFS, 2006–2025; the UK ends in 2019) and [mean age at first birth](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table), 35 and 34 countries. For couple households, dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), cut at the breaks in series Eurostat marks; stretches of fewer than five years are joined instead. First-birth ages come from birth registrations, so their yearly values are joined.
 
 EU share 50.9% (2012) to 51.2% (2024). It fell in 12 of 30 countries (median change +1.2 points). The Spanish and Swedish series show apparent breaks. Cohabiting and married couples at ages 25–49.
 ```

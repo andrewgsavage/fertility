@@ -15,6 +15,7 @@ import plotly.graph_objects as go
 from common.paths import data_dir, outputs_dir
 from common.plot_colors import ORDER_COLORS
 from common.plotting import write_html
+from common.smooth import mark_change, trend_traces
 
 SOURCE = data_dir("ONS") / "families" / "familiesandhouseholdsuk2025.xlsx"
 OUT = outputs_dir("ONS")
@@ -36,9 +37,10 @@ if __name__ == "__main__":
     d.round(4).to_csv(OUT / "families_by_dependent_children_uk.csv")
     fig = go.Figure()
     for label, color in LINES.items():
-        fig.add_scatter(x=d.index, y=d[label], mode="lines", name=label, line=dict(width=2, color=color),
-                        hovertemplate=f"{label}: %{{y:.1%}}<extra></extra>")
+        fig.add_traces(trend_traces(d.index, d[label], name=label, color=color, width=2,
+                                    hovertemplate=f"{label}: %{{y:.1%}}<extra></extra>"))
     fig.add_vline(x=2010, line=dict(color="#999", width=1, dash="dot"))
+    mark_change(fig, 2019.5, "By phone<br>2020–23")
     fig.update_layout(template="plotly_white", height=420, hovermode="x unified", margin=dict(t=90, l=50, r=20, b=40),
                       title=dict(text="UK families with dependent children, by number of dependent children", y=1, yref="container", yanchor="top", pad=dict(t=14)),
                       legend=dict(orientation="h", x=0, xanchor="left", yref="container", y=0.86, yanchor="top"),

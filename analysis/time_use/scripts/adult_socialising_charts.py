@@ -2,8 +2,7 @@
 
 canada_friends_by_partner.html: share who saw a friend that day, with and without a partner at home.
 italy_friends.html: Italians who see friends daily and weekly, and who went to a disco, every year.
-The yearly Italian values are joined, not smoothed: their year-to-year noise is under 2% of the axis (common/smooth.py), and
-the drop in 2020-2021 is itself a finding.
+The yearly Italian values are joined, not smoothed, because the drop in 2020-2021 is itself a finding.
 """
 
 import pandas as pd

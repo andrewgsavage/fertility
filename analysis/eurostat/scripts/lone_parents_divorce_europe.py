@@ -5,8 +5,8 @@
    children (A_CH = single adult + couple + other households with children). EU Labour Force
    Survey (lfst_hhindws), 2006-2025. Children are under 15, or 15-24 and economically inactive
    and living with a parent. Lone parents include never-partnered parents as well as those who
-   separated. The EU-LFS household data has a methodology break in 2021, so lines are split
-   there (Sweden, Slovenia and Greece drop by half or more at the break).
+   separated. Lines are smoothed and cut at the breaks Eurostat flags. All countries have one in 2021
+   (Sweden, Slovenia and Greece drop by half or more there).
 2. Crude divorce rate: divorces per 1,000 population (demo_ndivind, GDIVRT). Divorces end
    legal marriages only; a fall can mean fewer marriages to dissolve as well as more stable ones.
 
@@ -24,6 +24,8 @@ from plotly.subplots import make_subplots
 
 from common.paths import data_dir, outputs_dir
 from common.plotting import write_html
+from common.smooth import trend_traces
+from analysis.eurostat.scripts._common import flagged_breaks
 
 DATA = data_dir("eurostat")
 OUTDIR = outputs_dir("eurostat")
@@ -45,12 +47,13 @@ BREAK = 2021
 
 def load_lone():
     h = pd.read_csv(DATA / "lfst_hhindws_lone.csv")
+    breaks = {NAMES[g]: y for g, y in flagged_breaks(h).items() if g in NAMES}
     h = h.pivot_table(index=["sex", "geo", "TIME_PERIOD"], columns="phhcomp", values="OBS_VALUE").reset_index()
     h["lone"] = 100 * h.A1_CH / h.A_CH
     h["country"] = h.geo.map(NAMES)
     h["sex"] = h.sex.map(SEXES)
     h = h.dropna(subset=["country", "lone", "sex"]).rename(columns={"TIME_PERIOD": "year"})
-    return h[["country", "geo", "sex", "year", "lone"]]
+    return h[["country", "geo", "sex", "year", "lone"]], breaks
 
 
 def load_divorce():
@@ -61,29 +64,22 @@ def load_divorce():
         ["country", "geo", "year", "divorce_rate"]]
 
 
-def split_at_break(x, col):
-    """Insert a gap between BREAK-1 and BREAK so the line doesn't join across the LFS break."""
-    gap = pd.DataFrame({"year": [BREAK - 0.5], col: [float("nan")]})
-    return pd.concat([x[x.year < BREAK], gap, x[x.year >= BREAK]])[["year", col]]
-
-
 def order(countries):
     return [c for c in SHOWN if c in countries] + sorted(set(countries) - set(SHOWN))
 
 
-def plot_lone(h):
+def plot_lone(h, breaks):
     fig = make_subplots(rows=1, cols=2, shared_yaxes=True, subplot_titles=[
         "Lone mothers (% of women 25-49 living with children)",
         "Lone fathers (% of men 25-49 living with children)"])
     colors = pc.qualitative.Dark24
     for i, c in enumerate(order(set(h.country))):
         for j, sex in enumerate(SEXES.values(), start=1):
-            x = split_at_break(h[(h.country == c) & (h.sex == sex)].sort_values("year"), "lone")
-            fig.add_trace(go.Scatter(
-                x=x.year, y=x.lone, mode="lines", name=c, legendgroup=c, showlegend=j == 1,
-                line=dict(color=colors[i % len(colors)], width=1.8), connectgaps=False,
-                visible=True if c in SHOWN else "legendonly",
-                hovertemplate=f"{c}, {sex.lower()} 25-49, %{{x}}: %{{y:.1f}}%<extra></extra>"), row=1, col=j)
+            x = h[(h.country == c) & (h.sex == sex)]
+            traces = trend_traces(x.year, x.lone, name=c, color=colors[i % len(colors)], showlegend=j == 1, width=1.8,
+                                  breaks=breaks.get(c, ()),
+                                  hovertemplate=f"{c}, {sex.lower()} 25-49, %{{x}}: %{{y:.1f}}%<extra></extra>")
+            fig.add_traces([t.update(visible=True if c in SHOWN else "legendonly") for t in traces], rows=1, cols=j)
     fig.add_vline(x=BREAK - 0.5, line=dict(color="grey", dash="dot", width=1))
     fig.update_yaxes(ticksuffix="%", rangemode="tozero")
     fig.update_layout(template="plotly_white", title="Lone parents aged 25-49 (click names to add countries)",
@@ -109,11 +105,11 @@ def plot_divorce(d):
 
 
 if __name__ == "__main__":
-    h = load_lone()
+    h, breaks = load_lone()
     d = load_divorce()
     h.round(2).to_csv(OUTDIR / "lone_parents_europe.csv", index=False)
     d.to_csv(OUTDIR / "divorce_rate_europe.csv", index=False)
-    write_html(plot_lone(h), OUTDIR / "lone_parents_europe.html")
+    write_html(plot_lone(h, breaks), OUTDIR / "lone_parents_europe.html")
     write_html(plot_divorce(d), OUTDIR / "divorce_rate_europe.html")
     w = h[h.sex == "Women"].pivot_table(index="country", columns="year", values="lone")
     print(w[[2010, 2019, 2021, 2025]].round(1).to_string())

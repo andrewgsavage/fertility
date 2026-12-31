@@ -16,3 +16,9 @@ NAMES = {
 
 DATA = data_dir("eurostat")
 OUTDIR = outputs_dir("eurostat")
+
+
+def flagged_breaks(d):
+    """{geo: years Eurostat flags as a break in series} from a raw SDMX-CSV table, for `breaks` in common/smooth.py."""
+    b = d[d.OBS_FLAG.astype(str).str.contains("b")]
+    return {g: sorted(set(y)) for g, y in b.groupby("geo").TIME_PERIOD}

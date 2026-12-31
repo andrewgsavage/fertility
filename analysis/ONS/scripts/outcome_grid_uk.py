@@ -4,7 +4,8 @@ between 2010 and 2022.
 
 Measured series:
 - Coupling: share of women living in a couple by age group (ONS
-  population estimates by marital status and living arrangements, LFS).
+  population estimates by marital status and living arrangements, LFS),
+  smoothed because it is a sample survey.
 - First child and second+: synthetic-cohort summaries from period
   parity-progression hazards, rebuilt from ONS cohort Table 3 the same way
   as mdf_uk_ons.py, but starting each synthetic cohort from the parity mix
@@ -28,6 +29,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from common import ons_mdf as m  # noqa: E402
 from common.ons_table3 import load_table3_shares  # noqa: E402
 from common.paths import data_dir, outputs_dir  # noqa: E402
+from common.smooth import trend_traces  # noqa: E402
 
 LIVING = data_dir("ONS") / "families" / "maritalstatuslivingarrangements2002to2025englandandwales.xlsx"
 OUT_HTML = outputs_dir("ONS") / "outcome_grid_uk.html"
@@ -134,23 +136,30 @@ def main():
     fig = make_subplots(rows=3, cols=3, subplot_titles=titles, horizontal_spacing=0.07, vertical_spacing=0.11)
     yrs = [y for y in YEARS]
 
-    def line(row, col, ys, name, color, fmt, label=True):
+    def line(row, col, ys, name, color, fmt, label=True, survey=False):
         xs = [y for y in yrs if ys.get(y) is not None]
         vals = [ys[y] for y in xs]
-        fig.add_trace(go.Scatter(
-            x=xs, y=vals, mode="lines", name=name, line=dict(color=color, width=2),
-            hovertemplate=f"{name}<br>%{{x}}: %{{y:{fmt}}}<extra></extra>", showlegend=False,
-        ), row=row, col=col)
+        hover = f"{name}<br>%{{x}}: %{{y:{fmt}}}<extra></extra>"
+        if survey:
+            fig.add_traces(trend_traces(xs, vals, name=name, color=color, showlegend=False, width=2, hovertemplate=hover),
+                           rows=row, cols=col)
+        else:
+            fig.add_trace(go.Scatter(x=xs, y=vals, mode="lines", name=name, line=dict(color=color, width=2),
+                                     hovertemplate=hover, showlegend=False), row=row, col=col)
         if label and xs:
             fig.add_annotation(x=xs[-1], y=vals[-1], text=name, showarrow=False, xanchor="left", xshift=4,
                                font=dict(size=10, color=INK), row=row, col=col)
 
     # Coupling age: share in a couple at 16-29 and 30-34
-    line(1, 2, couples["16 to 29"], "16–29", BLUE, ".1%")
-    line(1, 2, couples["30 to 34"], "30–34", ORANGE, ".1%")
+    line(1, 2, couples["16 to 29"], "16–29", BLUE, ".1%", survey=True)
+    line(1, 2, couples["30 to 34"], "30–34", ORANGE, ".1%", survey=True)
     # Coupling final: 40-44
-    line(1, 3, couples["35 to 39"], "35–39", BLUE, ".1%")
-    line(1, 3, couples["40 to 44"], "40–44", ORANGE, ".1%")
+    line(1, 3, couples["35 to 39"], "35–39", BLUE, ".1%", survey=True)
+    line(1, 3, couples["40 to 44"], "40–44", ORANGE, ".1%", survey=True)
+    for c in (2, 3):  # the survey's panels only, so not mark_change
+        fig.add_vline(x=2019.5, line=dict(color="#666666", width=1, dash="dot"), row=1, col=c, annotation_text="By phone<br>2020–23",
+                      annotation_position="bottom left", annotation_font=dict(color="#666666"), annotation_align="right",
+                      annotation_yshift=45 if c == 2 else 0)  # clear of the 16–29 line
     # First child
     line(2, 2, {y: parity[y]["mean_age_first"] for y in parity}, "Mean age", BLUE, ".1f", label=False)
     line(2, 3, {y: parity[y]["first_by_30"] for y in parity}, "By 30", BLUE, ".1%")
