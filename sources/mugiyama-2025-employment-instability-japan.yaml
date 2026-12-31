@@ -1,0 +1,54 @@
+id: mugiyama-2025-employment-instability-japan
+type: paper
+title: 'Decomposing delayed first marriage and birth across cohorts: The role of increased employment instability
+  among men in Japan'
+authors:
+- Mugiyama, R.
+year: 2025
+doi: 10.4054/DemRes.2025.52.21
+oa: gold
+oa_url: https://www.demographic-research.org/volumes/vol52/21/52-21.pdf
+countries:
+- JPN
+period:
+- 1945
+- 2015
+factors:
+- job-insecurity
+measurables:
+- marriage
+- temporary-contracts
+findings:
+- factor: job-insecurity
+  measure: share-in-couple
+  verdict: supports
+  tick: '?'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 2,507 Japanese men born 1945-84 (2015 SSM survey). A year in nonstandard work lowers the yearly chance
+    of first marriage by 3.0 points and not working by 5.5. Employment explains 26% of the fall in first-marriage
+    rates between the 1945-54 and 1975-84 cohorts, and 6.8 of the 21.8-point rise in never married at 30.
+- factor: job-insecurity
+  measure: ppr-0-1
+  verdict: supports
+  tick: '?'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'All men, so the effect through marriage is included: employment explains 27% of the fall in first-birth
+    rates (1975-84 against 1945-54 cohorts) and 45% of the rise in childlessness at 30, but 30% at 40 for the
+    1965-74 cohort.'
+- factor: job-insecurity
+  measure: cond-asfr-1
+  verdict: mixed
+  tick: '?'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Married men only: employment explains 27% of the fall in first-birth rates, but nonstandard work (+0.008,
+    SE 0.022) and not working (-0.047, SE 0.056) are not significant on their own; only years in regular work
+    is.'
+notes: Full text swept. The latest cohort turned 30 in 2005-14, so this is not a test of the fall since 2010.
+  Not working does not separate unemployment from inactivity. Women not studied. Period is birth cohorts from
+  1945 to the survey in 2015. Published in Demographic Research.

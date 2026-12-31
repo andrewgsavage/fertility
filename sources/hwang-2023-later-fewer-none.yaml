@@ -1,0 +1,41 @@
+id: hwang-2023-later-fewer-none
+type: paper
+title: Later, Fewer, None? Recent Trends in Cohort Fertility in South Korea
+authors:
+- Hwang, J.
+year: 2023
+doi: 10.1215/00703370-10585316
+oa: gold
+oa_url: https://read.dukeupress.edu/demography/article-pdf/60/2/563/1842486/563hwang.pdf
+countries:
+- KOR
+period:
+- 1966
+- 2021
+factors:
+- education
+measurables:
+- childlessness
+- marriage
+- completed-fertility
+findings:
+- factor: partnership-formation
+  measure: ppr-0-1
+  verdict: supports
+  tick: 'yes'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Korean censuses and vital statistics: at age 40, 7% never married and 10% childless in the 1970 cohort,
+    nearly 18% and 26% in the 1980 cohort (census). Childless among married women rose too, from about 4% to
+    over 9%, so marriage explains most but not all of it.'
+- factor: education
+  measure: completed-fertility
+  verdict: contradicts
+  direction: '0'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Change in education composition explains 8% of the fall in children per woman between the 1956-60
+    and 1976-80 cohorts; 97% of the rise in never-married is within education groups. Childlessness in the
+    1976-80 cohort is U-shaped: 30% below high school, 20% high school, 22% college, 29% graduate school.'
+notes: Read in a browser; the publisher returns 403 to scripts. Descriptive. Published in Demography.

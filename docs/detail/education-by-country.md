@@ -267,7 +267,7 @@ Norway: register data, multistate model of education and births; the period spli
 
 ### South Korea, cohort study
 
-Korea has no published births by mother's education. A survey-based study finds the fall in first births was largest among university graduates, whose odds of a first birth fell by two-thirds between women born in 1960–64 and 1980–84, against over a third for the rest. Graduates are also a growing share of women. The youngest cohort was 34–38 when surveyed, so part of this is delay.
+Korea has no published births by mother's education. A survey-based study finds the fall in first births was largest among university graduates, whose odds of a first birth fell by two-thirds between women born in 1960–64 and 1980–84, against over a third for the rest. Graduates are also a growing share of women. The youngest cohort was 34–38 when surveyed, so part of this is delay. By 40, [childlessness has risen most among women with less education](education-childlessness.md#south-korea-census-data).
 
 ::::{tab-set}
 

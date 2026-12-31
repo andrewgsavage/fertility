@@ -1,0 +1,32 @@
+id: barclay-2020-health-male-fertility
+type: paper
+title: The Influence of Health in Early Adulthood on Male Fertility
+authors:
+- Barclay, K.
+- Kolk, M.
+year: 2020
+doi: 10.1111/padr.12357
+oa: hybrid
+oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/padr.12357
+countries:
+- SWE
+factors:
+- partnership-formation
+- income
+measurables:
+- childlessness
+- completed-fertility
+findings:
+- factor: partnership-formation
+  measure: ppr-0-1
+  verdict: supports
+  tick: 'yes'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: '405,427 Swedish men born 1965-72: 6.6% of those who ever married were childless against 40.1% of those
+    who never did.'
+notes: Full text swept, in the working paper. 42% of men obese at 17-20 were childless against under 19% with
+  a normal BMI; 30% in the lowest fitness tenth against 15% in the highest. Obese men were also about 10 points
+  less likely to marry by 40. No measure of fecundity. Cohorts too old to bear on change since 2010. Published
+  in Population and Development Review.

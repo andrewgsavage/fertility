@@ -1,0 +1,52 @@
+id: chen-2024-decomposition-china
+type: paper
+title: A decomposition study on the factors influencing China’s total fertility rate changes between 1990 and
+  2020
+authors:
+- Chen, C.
+- Xiong, X.
+- Tang, G.
+year: 2024
+doi: 10.1038/s41598-024-79999-4
+oa: gold
+oa_url: https://www.nature.com/articles/s41598-024-79999-4.pdf
+countries:
+- CHN
+period:
+- 1990
+- 2020
+factors:
+- education
+measurables:
+- tfr
+- marriage
+findings:
+- factor: partnership-formation
+  measure: tfr
+  verdict: supports
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'China censuses and 1% surveys: TFR 2.250 to 1.296 in 1990-2020; fewer married women -0.862, more students
+    -0.213, marital fertility +0.121. For 2015-20: -0.180, -0.054 and +0.483.'
+- factor: education
+  measure: tfr
+  verdict: supports
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: A rising share of women still studying accounts for 22% of the 1990-2020 fall in TFR (-0.213). Assumes
+    students have no births.
+- factor: partnership-formation
+  measure: ppr-0-1
+  verdict: supports
+  tick: 'yes'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'First-order TFR fell from 0.728 to 0.556 in 2010-15: fewer married women 45.5% of the fall, lower
+    first births within marriage 32.8%, more students 21.7%. A rate, not a parity progression ratio.'
+notes: 'Full text swept. By period: 2010-15 TFR -0.141 (married -0.108, students -0.045, marital fertility
+  +0.012); 2015-20 +0.249 (-0.180, -0.054, +0.483). Assumes no births outside marriage or to students. The
+  2020 marital fertility estimate (3.103) looks implausibly high. The text gives the 2015-20 shares for 2010-15
+  on p. 7; Table 2 is right. Published in Scientific Reports.'

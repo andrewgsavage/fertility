@@ -1,0 +1,27 @@
+id: kim-2026-shadow-education
+type: paper
+title: The impact of shadow education expenditures on fertility rates in South Korea
+authors:
+- Kim, T.
+year: 2026
+doi: 10.1007/s00148-026-01156-0
+oa: closed
+countries:
+- KOR
+factors:
+- intensive-parenting
+- child-costs
+measurables:
+- tfr
+findings:
+- factor: child-costs
+  measure: ppr-1-2plus
+  verdict: supports
+  tick: 'yes'
+  direction: '-'
+  basis: abstract
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Korean provinces, fixed effects with an instrument from the mix of parents with school-aged children:
+    1% more private tutoring spending per child lowers TFR by 0.18-0.26%, more for higher-order births.'
+notes: 'Paywalled: abstract and footnotes read. No figure for first births in the abstract. Published in Journal
+  of Population Economics.'

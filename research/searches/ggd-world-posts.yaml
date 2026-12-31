@@ -1,0 +1,338 @@
+id: ggd-world-posts
+question: Which papers, surveys and datasets behind Alice Evans's ggd.world posts on fertility, coupling and socialising
+  are worth using here, especially data by age and year since 2010, countries the docs lack, and tests of cause?
+status: partial
+answer: Most posts rest on sources already used here or have no data since 2010. The best new ones split the fall
+  in Korea and China into marriage and births within marriage, and test education spending and fertility in Korea.
+  The British broadband study a post cites for declining community found no effect on meeting friends. Nothing is
+  on a docs page yet; proposals are under next.
+factors:
+- partnership-formation
+- intensive-parenting
+- child-costs
+- smartphones
+- left-behind-young-men
+- job-insecurity
+measurables:
+- childlessness
+- marriage
+- tfr
+countries:
+- KOR
+- CHN
+- JPN
+- GBR_NP
+- USA
+- SWE
+- FIN
+- BWA
+- ZAF
+sources:
+- bailey-2025-cross-gender-ties
+- barclay-2020-health-male-fertility
+- bellou-2014-internet-marriage
+- chambers-2026-bachelors-without
+- chang-2023-opting-out
+- chen-2024-decomposition-china
+- fang-2026-confucian-paradox
+- geraci-2022-broadband-social-capital
+- geruso-2025-childless-child-fewer
+- han-2026-korea-below-japan
+- hwang-2023-later-fewer-none
+- kim-2024-status-externalities
+- kim-2026-elite-destinations
+- kim-2026-shadow-education
+- kolk-2019-cognitive-ability-fertility
+- kolk-2020-income-marriage-mediate
+- lee-2024-childlessness-korea
+- mugiyama-2025-employment-instability-japan
+- schubert-2025-too-many-men
+- spoorenberg-2024-adolescent-fertility
+- statsbots-vital-statistics
+- woldesenbet-2021-unintended-pregnancy
+attempts:
+- date: 2026-12-31
+  tried: 'ggd.world post: A Unified Theory of Marriage'
+  url: https://www.ggd.world/p/a-unified-theory-of-marriage
+  outcome: lacks-it
+  why: Cites theory (Stevenson and Wolfers) and psychology on attraction; no data on coupling or births by age and
+    year.
+- date: 2026-12-31
+  tried: 'ggd.world post: Are Men & Women Scrolling Apart? Podcast with John Burn-Murdoch'
+  url: https://www.ggd.world/p/are-men-and-women-scrolling-apart
+  outcome: lacks-it
+  why: Links and keyword passages checked, not read in full. Podcast transcript on social media, politics and AI
+    companions; charts are Financial Times ones (coupling at 25-34, time alone, young men out of work) that other
+    logs cover.
+- date: 2026-12-31
+  tried: 'ggd.world post: Blood & Terror: China''s Anti-Natal Social Media'
+  url: https://www.ggd.world/p/blood-and-terror-chinas-anti-natal
+  outcome: lacks-it
+  why: Links and keyword passages checked, not read in full. About Chinese social media on childbirth; no survey
+    or register data.
+- date: 2026-12-31
+  tried: 'ggd.world post: Can Men and Women Be Friends? Evidence from 1.3 Trillion Facebook Connections'
+  url: https://www.ggd.world/p/can-men-and-women-be-friends-evidence
+  outcome: partial
+  why: Bailey et al. 2025, share of friends of the other sex by country (Facebook), with open data. One date, and
+    no link to partnering tested.
+- date: 2026-12-31
+  tried: 'ggd.world post: China''s Growing Gender Divide'
+  url: https://www.ggd.world/p/chinas-growing-gender-divide
+  outcome: partial
+  why: Links and keyword passages checked, not read in full. Yang 2023 on gender attitudes in China (10.1177/00207152221147493),
+    abstract only; marriages and births from a Statista chart of official counts, which the China log covers.
+- date: 2026-12-31
+  tried: 'ggd.world post: Cultural Leapfrogging: Swiping Past Tradition'
+  url: https://www.ggd.world/p/cultural-leapfrogging-swiping-past
+  outcome: lacks-it
+  why: Links and keyword passages checked, not read in full. Cites older studies of television and gender attitudes,
+    not coupling or births since 2010.
+- date: 2026-12-31
+  tried: 'ggd.world post: Depression and low fertility. Coincidence?'
+  url: https://www.ggd.world/p/depression-and-low-fertility-coincidence
+  outcome: partial
+  why: IFS blog on US women's anxiety and intentions, and a cross-section from China (10.3389/fpsyg.2020.565508).
+    Neither separates depression causing childlessness from the reverse.
+- date: 2026-12-31
+  tried: 'ggd.world post: Do We Need More Babies?'
+  url: https://www.ggd.world/p/do-we-need-more-babies
+  outcome: lacks-it
+  why: A list of the author's own posts and a panel.
+- date: 2026-12-31
+  tried: 'ggd.world post: Fertility is a collective action problem. Can it be tackled with taxation?'
+  url: https://www.ggd.world/p/fertility-is-a-collective-action
+  outcome: found
+  why: Kim, Tertilt and Yum 2024, a model of education spending and fertility in Korea.
+- date: 2026-12-31
+  tried: 'ggd.world post: Ghosting the Patriarchy: Female Empowerment and the Crisis of Masculinity'
+  url: https://www.ggd.world/p/ghosting-the-patriarchy-female-empowerment
+  outcome: partial
+  why: 'Links and keyword passages checked, not read in full. Tan on first births in Korea by education, already
+    on docs/detail/education-by-country.md; Chambers, Goldman and Winkelmann on US marriage by education, already
+    on docs/detail/assortative-mating-and-fertility.md but not in the registry until now. Straits Times on Korean
+    women who say marriage is not necessary: press report of a survey, original not traced. Its Financial Times
+    charts of young men out of work and earnings are covered by left-behind-young-men.'
+- date: 2026-12-31
+  tried: 'ggd.world post: How Courtship Transformed Masculinity'
+  url: https://www.ggd.world/p/how-courtship-transformed-masculinity
+  outcome: lacks-it
+  why: Links and keyword passages checked, not read in full. Historical.
+- date: 2026-12-31
+  tried: 'ggd.world post: How do we Boost Birth Rates?'
+  url: https://www.ggd.world/p/how-do-we-boost-birth-rates
+  outcome: lacks-it
+  why: Opinion; no outside data links.
+- date: 2026-12-31
+  tried: 'ggd.world post: How does Low Fertility Affect Economic Growth, Worldwide? Jesús Fernández-Villaverde'
+  url: https://www.ggd.world/p/how-does-low-fertility-affect-economic
+  outcome: lacks-it
+  why: Links and keyword passages checked, not read in full. Podcast transcript on the effects of low fertility,
+    not its causes.
+- date: 2026-12-31
+  tried: 'ggd.world post: Romantic Love is an Under-Rated Driver of Gender Equality'
+  url: https://www.ggd.world/p/romantic-love-is-an-under-rated-driver
+  outcome: lacks-it
+  why: Links and keyword passages checked, not read in full. Historical and cross-country; no trend since 2010.
+- date: 2026-12-31
+  tried: 'ggd.world post: Sexual Competition, Social Media & Algorithms'
+  url: https://www.ggd.world/p/sexual-competition-social-media-and
+  outcome: lacks-it
+  why: Teenage sadness series only, which other logs cover; no link to partnering or births.
+- date: 2026-12-31
+  tried: 'ggd.world post: The Global Collapse of Coupling & Fertility'
+  url: https://www.ggd.world/p/the-global-collapse-of-coupling-and
+  outcome: lacks-it
+  why: Logged 2026-12-28 in in-person-socialising-trends. Its named sources (Financial Times, Twenge et al. 2019)
+    are already used.
+- date: 2026-12-31
+  tried: 'ggd.world post: The Great Splintering: How Digital Tech Shattered Cultural Control'
+  url: https://www.ggd.world/p/the-great-splintering-how-digital
+  outcome: found
+  why: Links and keyword passages checked, not read in full. Geraci et al. 2022, broadband and social capital in
+    Britain. The post cites the fall in civic participation; the same study finds no effect on meeting friends.
+- date: 2026-12-31
+  tried: 'ggd.world post: The Motherhood Penalty'
+  url: https://www.ggd.world/p/the-motherhood-penalty
+  outcome: lacks-it
+  why: Links and keyword passages checked, not read in full. About academic careers in the US.
+- date: 2026-12-31
+  tried: 'ggd.world post: The Global Rise of Singles'
+  url: https://www.ggd.world/p/the-rise-of-singles
+  outcome: found
+  why: Hwang 2023 on Korea; three Swedish studies of men and childlessness (Kolk and Barclay 2019, 2020; Barclay
+    and Kolk 2020). Its Finland chart is Virtanen 2024, already used. OECD HM1.4 and Eurostat household tables overlap
+    with data already used.
+- date: 2026-12-31
+  tried: 'ggd.world post: “The Two-Parent Privilege” by Melissa Kearney (review)'
+  url: https://www.ggd.world/p/the-two-parent-privilege-by-melissa
+  outcome: lacks-it
+  why: Links and keyword passages checked, not read in full. Book review; the related Kearney papers are in sources/.
+- date: 2026-12-31
+  tried: 'ggd.world post: What caused East Asia''s rapid fall in fertility?'
+  url: https://www.ggd.world/p/what-led-to-east-asias-rapid-fall
+  outcome: lacks-it
+  why: Links and keyword passages checked, not read in full. Covers the 1960s-90s decline and family planning. Links
+    Hwang 2023 as well.
+- date: 2026-12-31
+  tried: 'ggd.world post: Why does Southern Africa have so many unintended pregnancies and absent fathers?'
+  url: https://www.ggd.world/p/whats-breaking-the-market-for-love
+  outcome: found
+  why: Statistics Botswana 2023 births by age and marital status, and Woldesenbet et al. 2021 on unintended pregnancy
+    in South Africa. The report gives 85% of births outside marriage, against 84% in the post. Its maps of single
+    mothers at 20-24 and absent fathers are the author's own, from the latest Demographic and Health Survey in each
+    country, so one date each.
+- date: 2026-12-31
+  tried: 'ggd.world post: What''s Driving the Global Decline in Trust?'
+  url: https://www.ggd.world/p/whats-driving-the-global-decline
+  outcome: lacks-it
+  why: Links and keyword passages checked, not read in full. About falling trust, not births.
+- date: 2026-12-31
+  tried: 'ggd.world post: Why are Childless Singles on the Rise in East Asia?'
+  url: https://www.ggd.world/p/why-are-childless-singles-on-the
+  outcome: found
+  why: Hwang 2023 and Choi and Qian 2023 (10.1111/jftr.12507, a review, 403 to scripts). The post says the never-married
+    share tracks childlessness; Hwang shows the gap widening as married women also become more often childless.
+- date: 2026-12-31
+  tried: 'ggd.world post: Why are Chinese Marriages Plummeting?'
+  url: https://www.ggd.world/p/why-are-chinese-marriages-plummeting
+  outcome: found
+  why: Chen, Xiong and Tang 2024, split of the fall in TFR into marriage, study and births within marriage. Marriage
+    counts are covered by china-fertility-and-marriage.
+- date: 2026-12-31
+  tried: 'ggd.world post: Why are Marriage and Fertility Both Falling?'
+  url: https://www.ggd.world/p/why-are-marriage-and-fertility-both
+  outcome: lacks-it
+  why: Autor, Dorn and Hanson, already in sources/, and OECD and Statista summaries. Charts are from Our World in
+    Data, Pew and the General Social Survey.
+- date: 2026-12-31
+  tried: 'ggd.world post: Why are Marriage & Fertility Plummeting in MENA?'
+  url: https://www.ggd.world/p/why-are-marriage-and-fertility-plummeting
+  outcome: partial
+  why: TurkStat marriages 2001-2023 (crude rate 8.35 to 6.63) and Iran marriages 2013-2023 from a Financial Times
+    chart of civil registration. Counts and crude rates only, not by age; originals not read.
+- date: 2026-12-31
+  tried: 'ggd.world post: Why don’t men want so many kids?'
+  url: https://www.ggd.world/p/why-dont-men-want-so-many-kids
+  outcome: lacks-it
+  why: Economics of Fertility handbook chapter (NBER w29948) a 2011 UK ideal family size chart from Eurobarometer,
+    and one Pew poll; no trend.
+- date: 2026-12-31
+  tried: 'ggd.world post: Why has fertility plummeted across East Asia?'
+  url: https://www.ggd.world/p/why-has-fertility-plummeted-across
+  outcome: partial
+  why: Zhang, Ding and Hu 2022, Chinese provinces 2011-19 (10.1038/s41598-022-22403-w), abstract only. Kim, Tertilt
+    and Yum again.
+- date: 2026-12-31
+  tried: 'ggd.world post: Why has Fertility Plummeted? Insights from Hong Kong'
+  url: https://www.ggd.world/p/why-has-fertility-plummeted-insights
+  outcome: lacks-it
+  why: Interviews and press reports; Doepke et al. NBER w29948 again.
+- date: 2026-12-31
+  tried: 'ggd.world post: Why is African Teen Fertility So High?'
+  url: https://www.ggd.world/p/why-is-african-teen-fertility-so
+  outcome: partial
+  why: Spoorenberg et al. 2024 on teen births by region, and Clark on marriage after a premarital birth (10.1111/jomf.12433),
+    abstracts only. The rest are single Demographic and Health Survey years.
+- date: 2026-12-31
+  tried: 'ggd.world post: Why is Fertility Collapsing, Globally?'
+  url: https://www.ggd.world/p/why-is-fertility-collapsing-globally
+  outcome: lacks-it
+  why: Kearney, Levine and Pardue (NBER w29286), Pew 2020 and Eurostat households, all already used.
+- date: 2026-12-31
+  tried: 'ggd.world post: Why is Online Dating So Grim?'
+  url: https://www.ggd.world/p/why-is-online-dating-so-grim
+  outcome: partial
+  why: 'Gallup 2025: 25% of US men aged 15-34 lonely, against an OECD median of 15% for young men; no trend. Hogan,
+    Li and Dutton belong to the how-couples-met question (issue 249). Pew and HCMST already used.'
+- date: 2026-12-31
+  tried: 'Rest of the ggd.world archive: 341 other posts in the sitemap, outbound links scanned by script where
+    the post mentions fertility, singles or smartphones at least three times'
+  url: https://www.ggd.world/archive
+  outcome: partial
+  why: '340 read by script; one, lights-camera-ovulation, returned 404. One further post had relevant links: "What''s
+    the connection between despair..." cites Berrington and co-authors on intentions to stay childless in the UK,
+    whose paper is already in sources/. Their brief (CPC 72, below) was read. The rest repeat the sources above
+    or are about history, work or politics.'
+- date: 2026-12-31
+  tried: Centre for Population Change policy briefing 72, UK Generations and Gender Survey 2022-23
+  url: https://www.cpc.ac.uk/docs/PB72_Intending_to__remain_childless_are_concerns_about_climate_change_and_overpopulation_the_cause.pdf
+  outcome: partial
+  why: 'Already logged in census-questions-on-wanting-children; found again here. Childless people aged 18-25: 15%
+    definitely do not intend to have a child, against 5-10% at the same ages in 2005-07 in another survey. The brief
+    compares two surveys, so the size of the rise is uncertain.'
+- date: 2026-12-31
+  tried: OpenAlex, papers citing Hwang 2023
+  url: https://doi.org/10.1215/00703370-10585316
+  outcome: found
+  why: Lee and Zeman 2024; Han and Uchikoshi 2026; Geruso and Spears 2025; Chang et al. 2023 (top 40 by citations).
+- date: 2026-12-31
+  tried: OpenAlex, papers citing Kim, Tertilt and Yum 2024
+  url: https://doi.org/10.1257/aer.20220583
+  outcome: found
+  why: Kim 2026 on shadow education, the one estimate from actual changes in spending; Kim 2026 on elite universities;
+    Fang and Liu 2026.
+- date: 2026-12-31
+  tried: OpenAlex, papers citing Chen et al. 2024, Kolk and Barclay 2019, Barclay and Kolk 2020 and Spoorenberg
+    et al. 2024
+  outcome: partial
+  why: Schubert and Dudel 2025 on Finland and Mugiyama 2025 on Japan. Top 40 by citations each. Works they cite
+    were followed only through the Hwang reference list.
+- date: 2026-12-31
+  tried: OpenAlex, papers citing Geraci et al. 2022
+  outcome: partial
+  why: Mostly about home internet, politics and trust. "Surfing alone? Indonesia" (10.1186/s40008-022-00267-7) not
+    read. None tests partnering; Bellou 2014 does, for US marriage.
+- date: 2026-12-31
+  tried: Gender gaps in smartphone addiction, 24 countries (10.1016/j.chb.2021.107138)
+  outcome: blocked
+  why: No abstract in OpenAlex; publisher page not opened.
+  retry: Open in a browser.
+- date: 2026-12-31
+  tried: Equimundo 2023 report on US men
+  outcome: blocked
+  why: HTTP 403 to scripts.
+  retry: Open in a browser.
+- date: 2026-12-31
+  tried: Kim 2026, shadow education and fertility in Korea, full text
+  url: https://doi.org/10.1007/s00148-026-01156-0
+  outcome: blocked
+  why: Paywalled; abstract and footnotes read. The footnotes name provincial data and birth-order results.
+  retry: A library copy, or the replication package in the supplement.
+- date: 2026-12-31
+  tried: Full texts of the new sources, open copies
+  outcome: partial
+  why: Fourteen found and read in full, five from working-paper or repository copies. Geruso and Spears, and Chambers
+    et al., gave HTTP 403 from nber.org to scripts; the abstract page opens in a browser. Han and Uchikoshi gave 403
+    to scripts; Chang et al. and Kim (shadow education) are paywalled; Spoorenberg et al. read as an abstract.
+  retry: Download the NBER, Hong Kong University repository and Wiley PDFs in a browser.
+next:
+- 'Cited by the papers read, not in sources/: Meng et al. 2025, survey experiment on China''s tutoring ban and wanted
+  children (10.1093/ej/ueaf096); Raymo and Shibata 2017, unemployment and fertility in Japan (10.1007/s13524-017-0614-y);
+  Piotrowski, Kalleberg and Rindfuss 2015, nonstandard work and marriage in Japan (10.1111/jomf.12224); Alderotti
+  et al. 2021, meta-analysis of employment instability and fertility (10.1215/00703370-9164737); Chudnovskaya and
+  Ueda 2021 (10.1017/S0021932021000638) and Eckhard and Stauder 2019 (10.1002/psp.2178), partner markets.'
+- 'To docs/factors/dating-apps.md or docs/factors/smartphones.md: Bellou 2014 (US broadband raised marriage at 21-30)
+  and Geraci et al. 2022 (UK broadband did not reduce meeting friends). Both are home internet before smartphones.
+  In Bellou broadband cut the time singles spent socialising while marriage rose, so less socialising need not mean
+  fewer couples.'
+- 'A new docs/factors page for intensive parenting and the cost of children: Kim 2026 (shadow education), Kim, Tertilt
+  and Yum 2024, Kim 2026 (elite universities), Fang and Liu 2026. Needs the user to decide, as no such page exists.'
+- 'To docs/factors/job-insecurity.md: Mugiyama 2025 (Japanese men, a quarter of the fall in first marriage and first
+  birth rates between men born 1945-54 and 1975-84). It is not a test of the fall since 2010.'
+- 'To docs/factors/left-behind-young-men.md: Chang et al. 2023 (Korea), Schubert and Dudel 2025 (Finland), Han and
+  Uchikoshi 2026 (Korea and Japan). Read the full texts first.'
+- 'To docs/hfd/first-vs-second-birth.md or docs/detail/couples-vs-births-per-couple.md: Geruso and Spears 2025,
+  childlessness 38% of the fall in completed fertility. Read the full text first; completed cohorts mostly predate
+  the 2010s fall.'
+- 'Lower priority: Statistics Botswana (births by age and marital status) and Woldesenbet et al. 2021 (South Africa)
+  for a page on births by intention or marital status; Spoorenberg et al. 2024 for teen births by region.'
+- 'Not worth adding: the three Swedish studies of men born 1951-72, Bailey et al. 2025 and Gallup 2025, which have
+  no trend since 2010.'
+- 'Not opened: Yoo 2014 (10.4054/DemRes.2014.30.53) and Lim 2021 (10.4054/DemRes.2021.44.39) from the Hwang reference
+  list; TurkStat and Iranian marriages by age.'
+notes: Issue 250. Written up - Lee and Zeman 2024, Hwang 2023 and Chen et al. 2024 on docs/detail/partnership-studies.md,
+  the first two also on docs/detail/education-childlessness.md. Kim 2026 (elite universities) was left out there because its
+  figures for couples at age 31 are not adjusted for years in a couple. Post text comes from https://www.ggd.world/api/v1/posts/<slug>, which returns HTTP 429 if asked
+  quickly; one request every two seconds, with a pause after a 429, works. Figures come from the originals named,
+  not the posts.

@@ -1,0 +1,44 @@
+id: bellou-2014-internet-marriage
+type: paper
+title: 'The impact of Internet diffusion on marriage rates: evidence from the broadband market'
+authors:
+- Bellou, A.
+year: 2014
+doi: 10.1007/s00148-014-0527-7
+oa: green
+oa_url: https://docs.iza.org/dp7316.pdf
+countries:
+- USA
+period:
+- 1990
+- 2006
+factors:
+- smartphones
+- dating-apps
+measurables:
+- marriage
+findings:
+- factor: dating-apps
+  measure: share-in-couple
+  verdict: contradicts
+  tick: '?'
+  direction: +
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Non-Hispanic white Americans aged 21-30 (Current Population Survey 1990-95 and 2001-06): one more
+    broadband line per 100 people raised the share ever married by 0.53 points (SE 0.16), 1.2 with an instrument.
+    Also positive at 16-20; no clear effect at 31-35. Marriage only; people who cohabit count as single. Dating
+    websites, before apps.'
+- factor: smartphones
+  measure: share-in-couple
+  verdict: mixed
+  tick: '?'
+  direction: mixed
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'American singles aged 21-30 (time use 2003-06): more broadband went with less leisure socialising
+    (-10.5 minutes a day per line per 100 people, SE 4.4, mean 110) and slightly more computer time, while
+    marriage rose. So less socialising did not mean fewer marriages. Home broadband, before smartphones.'
+notes: 'Full text swept, in the 2013 working paper (IZA DP 7316); the published version may differ. The working
+  paper has errors: the college coefficient in Table 3 (0.057) is probably 0.0057, and the text misstates the
+  16-20 effect. Published in Journal of Population Economics.'
