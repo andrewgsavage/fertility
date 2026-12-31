@@ -6,6 +6,8 @@ an agent wrote without seeing them. The agent then works from the finished table
 | Provider | Studies here | Run instructions |
 |---|---|---|
 | UK Data Service (UK) | Labour Force Survey household files | [lfs-household-run.md](lfs-household-run.md) |
+| UK Data Service (UK) | Households Below Average Income | [hbai-run.md](hbai-run.md) |
+| UK Data Service (UK) | Understanding Society, Wealth and Assets, Time Use Surveys | [ukds-run.md](ukds-run.md) |
 | ICPSR (US) | Monitoring the Future | [mtf-icpsr-run.md](mtf-icpsr-run.md) |
 
 ## Who does what

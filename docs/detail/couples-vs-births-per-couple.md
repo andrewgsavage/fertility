@@ -118,6 +118,74 @@ By 30 the ratio fell in 9 of 12 countries; by 35 it rose in 6 and fell in 4. Sou
 ```
 :::
 
+## Couples with children by housing, United Kingdom
+
+::::{tab-set}
+
+:::{tab-item} Child under 2
+```{raw} html
+<iframe src="../_static/dwp/couples_child_under_2_by_housing_uk.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Any dependent child
+```{raw} html
+<iframe src="../_static/dwp/couples_child_by_housing_uk.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**In a couple with a child under 2, three-year means**
+
+| | | 2009–11 | 2022–24 | Change, points |
+|---|---|--:|--:|--:|
+| Women 25–29 | Owned | 27.4% | 16.6% | −10.8 ± 4.0 |
+| Women 25–29 | Private rent | 20.3% | 15.1% | −5.2 ± 4.3 |
+| Women 30–34 | Owned | 29.8% | 27.3% | −2.6 ± 3.1 |
+| Women 30–34 | Private rent | 21.7% | 21.1% | −0.6 ± 4.6 |
+| Women 35–39 | Owned | 18.8% | 19.4% | +0.7 ± 2.4 |
+| Women 35–39 | Private rent | 16.9% | 17.2% | +0.3 ± 5.4 |
+| Men 25–29 | Owned | 22.8% | 17.1% | −5.7 ± 4.7 |
+| Men 25–29 | Private rent | 19.4% | 9.2% | −10.3 ± 4.7 |
+| Men 30–34 | Owned | 30.2% | 23.5% | −6.7 ± 3.4 |
+| Men 30–34 | Private rent | 21.6% | 21.0% | −0.6 ± 4.5 |
+| Men 35–39 | Owned | 22.5% | 21.2% | −1.3 ± 2.8 |
+| Men 35–39 | Private rent | 21.9% | 18.9% | −3.0 ± 4.8 |
+
+**In a couple with a dependent child, three-year means**
+
+| | | 2009–11 | 2022–24 | Change, points |
+|---|---|--:|--:|--:|
+| Women 25–29 | Owned | 44.3% | 28.5% | −15.8 ± 4.7 |
+| Women 25–29 | Private rent | 39.2% | 33.8% | −5.4 ± 5.7 |
+| Women 30–34 | Owned | 66.4% | 57.6% | −8.7 ± 3.3 |
+| Women 30–34 | Private rent | 55.6% | 55.4% | −0.2 ± 5.7 |
+| Women 35–39 | Owned | 78.6% | 78.4% | −0.2 ± 2.5 |
+| Women 35–39 | Private rent | 72.6% | 72.4% | −0.2 ± 6.4 |
+| Men 25–29 | Owned | 35.5% | 25.1% | −10.4 ± 5.3 |
+| Men 25–29 | Private rent | 32.4% | 22.9% | −9.5 ± 6.4 |
+| Men 30–34 | Owned | 59.4% | 46.1% | −13.3 ± 3.8 |
+| Men 30–34 | Private rent | 47.5% | 43.4% | −4.1 ± 5.5 |
+| Men 35–39 | Owned | 74.7% | 70.4% | −4.3 ± 3.0 |
+| Men 35–39 | Private rent | 67.0% | 66.2% | −0.8 ± 5.7 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Department for Work and Pensions, [Households Below Average Income](https://datacatalogue.ukdataservice.ac.uk/studies/study/5828), 1994/95–2024/25, UK Data Service study number 5828. Years are financial years, named by the first. Great Britain only before 2002/03. 2020/21 is left out because DWP doesn't publish it, over the quality of the sample, and 2021/22 was collected by telephone.
+
+People living with a partner, as a share of couples in homes of each kind. Owned includes homes with a mortgage. Too few couples in social housing or in someone else's home were sampled to chart. Private renters are missing in earlier years at 30–39 for the same reason. A dependent child is under 16, or 16–19 and in full-time education or training.
+
+The line is smoothed (local linear fit over 4 years either side) and runs across missing years. Dots are the actual values. The dotted line marks when interviews moved from in person to telephone, in April 2020. They have been [mostly face to face](https://www.gov.uk/government/statistics/family-resources-survey-financial-year-2022-to-2023/family-resources-survey-background-information-and-methodology) again since 2022/23 (72% that year). The table gives three-year means with 95% intervals, which allow for unequal weights but not for the clustered sample, so they are too narrow. Groups with too few people are left out.
+```
+:::
+
+::::
+
+Young couples have become less likely to have a child whether they own or rent. At 25–29 the share of women in a couple with a child under 2 has fallen since 2010 among both owners and private renters, and the difference between the two falls is within the margin of error. For any dependent child, the fall among women at 25–34 is larger for owners.
+
+This suggests that being unable to buy a home doesn't explain the whole decline in births to young couples, because couples who did buy are also having fewer. However, fewer young couples own than in the 2000s, and those who still do may differ from the owners of 2010. Couples may also buy because they plan a child, so the gap between owners and renters is not the effect of owning.
+
 ## Approximations
 
 These figures count co-residential couples only, and couple status at the survey or registration instead of at conception. Couples formed during a pregnancy therefore count as couples, and births to partners who live apart do not. Wide age groups also hide a shift towards later coupling within the group.

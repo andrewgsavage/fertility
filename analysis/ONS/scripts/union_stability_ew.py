@@ -32,7 +32,7 @@ from plotly.subplots import make_subplots
 
 from common.plot_colors import age_color
 from common.plotting import write_html
-from common.smooth import trend_traces
+from common.smooth import mark_change, trend_traces
 from common.paths import data_dir
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -103,6 +103,7 @@ def plot(d):
                     hovertemplate=f"{sex} {label}, %{{x}}: %{{y:.1f}}%<extra></extra>"), rows=r, cols=j)
         fig.update_yaxes(title_text="% of all" if r < 3 else "% of prev. married", row=r, col=1)
     fig.update_yaxes(ticksuffix="%", rangemode="tozero")
+    mark_change(fig, 2019.5, "By phone<br>2020–23")
     fig.update_layout(template="plotly_white", height=820,
                       title="Previously married at 30-44, England and Wales (legal marital status)",
                       legend=dict(title="Age", x=1.02, y=1.0, xanchor="left", yanchor="top"),

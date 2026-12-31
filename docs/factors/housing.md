@@ -104,6 +104,8 @@ UK fertility does not follow house prices. TFR rose through the 2000s as prices 
 
 Falling real prices since 2022 don't mean housing got cheaper to buy or rent. Interest rates rose, so monthly payments on a new loan rose even as prices fell, and rents rose faster than inflation. House *prices* are therefore not the main cause of the UK decline since 2022, but housing *costs* could be.
 
+In the UK, births to young couples have fallen among those who own as well as those who rent privately ([Couples with children by housing](../detail/couples-vs-births-per-couple.md#couples-with-children-by-housing-united-kingdom)). This suggests that being unable to buy doesn't explain the whole decline.
+
 ## House size
 
 Bedroom count is the housing variable most strongly associated with fertility. Most of the evidence is cross-sectional, so it can't rule out that couples who plan children move to bigger homes first.

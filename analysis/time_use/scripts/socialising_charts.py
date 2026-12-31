@@ -21,7 +21,7 @@ from plotly.subplots import make_subplots
 
 from common.paths import intermediate_dir, outputs_dir
 from common.plotting import write_html
-from common.smooth import trend_traces
+from common.smooth import mark_change, trend_traces
 
 OUT = outputs_dir("time_use")
 AGE_AT_GRADE = {8: 14, 10: 16, 12: 18}
@@ -146,6 +146,7 @@ def expectations():
     style(fig, "What US 12th graders expect of marriage and children", 460)
     fig.update_yaxes(title_text="% of students", col=1)
     fig.update_xaxes(dtick=5, range=[2009, 2025])
+    mark_change(fig, 2020, "Paper to web<br>2019–21")
     write_html(fig, OUT / "mtf_expectations.html")
 
 

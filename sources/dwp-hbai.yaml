@@ -1,0 +1,19 @@
+id: dwp-hbai
+type: dataset
+title: Households Below Average Income, 1994/95-2024/25
+publisher: Department for Work and Pensions
+url: https://datacatalogue.ukdataservice.ac.uk/studies/study/5828
+scripts:
+- analysis/DWP/scripts/hbai_coupling_by_earnings.py
+- analysis/DWP/scripts/coupling_hbai_uk.py
+countries:
+- GBR_NP
+period:
+- 1994
+- 2024
+measurables:
+- share-in-couple
+factors:
+- income
+notes: UK Data Service study 5828, Safeguarded, so AI tools may not read the files. A person runs the first script and gives the
+  checked table (research/hbai-run.md). Coupling by own earnings, and couples with children by housing tenure.

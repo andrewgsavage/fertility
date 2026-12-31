@@ -22,6 +22,7 @@ Input (download into data/eurostat/ - not tracked in git):
 
 Outputs (analysis/eurostat/outputs/):
   coupling_by_employment_europe.html        couple share by status over time, men and women
+  employment_groups_share_europe.html       share of the population in each status over time
   coupling_by_employment_shift_share.html   2010 -> latest change split into mix vs within
   coupling_by_employment_shift_share.csv    the numbers behind the bar chart
 """
@@ -101,7 +102,9 @@ def shift_share(df, age="Y25-49"):
     return pd.DataFrame(out).round(2)
 
 
-def plot_lines(df, age="Y25-49"):
+def plot_lines(df, age="Y25-49", shares=False):
+    """Couple share by status, or with shares=True each status's percent of everyone, with a menu of countries."""
+    title = "Share of all people in each employment group" if shares else "Living in a couple by employment status"
     d = df[df.age == age]
     countries = [DEFAULT] + sorted(set(d.country) - {DEFAULT})
     fig = make_subplots(rows=1, cols=2, shared_yaxes=True, horizontal_spacing=0.05,
@@ -110,8 +113,9 @@ def plot_lines(df, age="Y25-49"):
     for c in countries:
         for j, sex in enumerate(SEXES):
             x = d[(d.country == c) & (d.sex == sex)].sort_values("year")
-            for g in ["POP", *GROUPS]:
-                y = 100 * x[f"cpl_{g}"] / x[f"pop_{g}"]
+            everyone = x[[f"pop_{g}" for g in GROUPS]].sum(axis=1, skipna=False)
+            for g in GROUPS if shares else ["POP", *GROUPS]:
+                y = 100 * (x[f"pop_{g}"] / everyone if shares else x[f"cpl_{g}"] / x[f"pop_{g}"])
                 name = "All" if g == "POP" else GROUPS[g]
                 fig.add_trace(go.Scatter(
                     x=x.year, y=y, mode="lines+markers", name=name, legendgroup=g,
@@ -122,12 +126,14 @@ def plot_lines(df, age="Y25-49"):
                 ), row=1, col=j + 1)
                 traces.append(c)
     buttons = [dict(label=c, method="update", args=[{"visible": [t == c for t in traces]},
-                                                     {"title.text": f"Living in a couple by employment status: {c}"}])
+                                                     {"title.text": f"{title}: {c}"}])
                for c in countries]
-    fig.update_yaxes(ticksuffix="%", title_text="% in a couple household", row=1, col=1)
+    fig.update_yaxes(ticksuffix="%", title_text="% of age group" if shares else "% in a couple household", row=1, col=1)
+    if shares:
+        fig.update_yaxes(range=[0, 100])
     fig.update_layout(
-        template="plotly_white", title=f"Living in a couple by employment status: {DEFAULT}",
-        updatemenus=[dict(buttons=buttons, direction="down", x=0, xanchor="left", y=1.18, yanchor="top")],
+        template="plotly_white", title=f"{title}: {DEFAULT}",
+        updatemenus=[dict(buttons=buttons, direction="down", x=1, xanchor="right", y=1.24, yanchor="top")],
         legend=dict(orientation="h", y=-0.12), margin=dict(t=110), hovermode="closest",
     )
     return fig
@@ -168,6 +174,7 @@ if __name__ == "__main__":
     ss = shift_share(df)
     ss.to_csv(OUT / "coupling_by_employment_shift_share.csv", index=False)
     write_html(plot_lines(df), OUT / "coupling_by_employment_europe.html")
+    write_html(plot_lines(df, shares=True), OUT / "employment_groups_share_europe.html")
     write_html(plot_shift(ss), OUT / "coupling_by_employment_shift_share.html")
     pd.set_option("display.width", 200)
     print(ss[["country", "sex", "year1", "couple_0", "couple_1", "change", "composition", "within",

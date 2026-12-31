@@ -10,7 +10,9 @@ Inputs (not tracked in git), data/NSO/coupling_by_income/:
   jilpt_0296_01.pdf  https://www.jil.go.jp/institute/siryo/2025/documents/0296_01.pdf (2022, table 1-3-1)
   ip1937.xlsx        https://www.insee.fr/fr/statistiques/6799089, data of figures 3a and 3c
 Outputs: analysis/NSO/outputs/marriage_by_income_japan.{csv,html}, marriage_by_income_japan_ages.html,
-  coupling_by_education_france.{csv,html}, coupling_by_education_france_2009.html
+  marriage_by_income_japan_by_year.html,
+  coupling_by_education_france.{csv,html}, coupling_by_education_france_2009.html,
+  coupling_by_education_france_by_year.html
 """
 
 import re
@@ -23,7 +25,7 @@ from plotly.subplots import make_subplots
 from pypdf import PdfReader
 
 from common.paths import data_dir, outputs_dir
-from common.plot_colors import PERIOD_RECENT_CAXIS, period_axis, period_color
+from common.plot_colors import NO_INCOME_LINE, PERIOD_RECENT_CAXIS, edu_colors, income_colors, period_axis, period_color
 from common.plotting import write_html
 
 D = data_dir("NSO") / "coupling_by_income"
@@ -142,6 +144,30 @@ def japan_charts(d):
     fig.update_xaxes(title_text="Own annual income, million yen", row=2)
     layout(fig, "Married, by own income and age", 110, -0.17)
     write_html(fig, OUT / "marriage_by_income_japan_ages.html")
+    by_year(d, ages)
+
+
+def by_year(d, ages):
+    """The same shares with a line per income band. A band has the same color in every panel."""
+    bands = ORDER[: ORDER.index(MAX_BAND["Men"]) + 1]
+    lines = {b: dict(color=c) for b, c in income_colors(bands).items()} | {"Not in work": NO_INCOME_LINE}
+    fig = make_subplots(rows=2, cols=3, shared_yaxes=True, horizontal_spacing=0.05, vertical_spacing=0.12,
+                        subplot_titles=[f"Japan, {s.lower()} {a}" for s in SEXES for a in ages])
+    for i, s in enumerate(SEXES):
+        for j, a in enumerate(ages):
+            top = (MAX_BAND if a == "30–34" else MAX_BAND_AGES)[s]
+            for n, b in enumerate([*reversed(bands), "Not in work"]):
+                x = d[(d.sex == s) & (d.age == a) & (d.group == b)].sort_values("year")
+                if b in bands and bands.index(b) > bands.index(top):
+                    continue
+                name = b if b == "Not in work" else f"¥{b} million"
+                fig.add_trace(go.Scatter(x=x.year, y=x.pct, name=b, legendgroup=b, legendrank=n, mode="lines+markers",
+                                         showlegend=s == "Men" and a == "30–34", line=dict(width=2, **lines[b]), marker=dict(size=6),
+                                         hovertemplate=f"{s} {a}, {name}, %{{x}}: %{{y:.1f}}%<extra></extra>"), row=i + 1, col=j + 1)
+    fig.update_xaxes(tickvals=[2002, 2007, 2012, 2017, 2022], ticktext=["2002", "", "2012", "", "2022"], range=[2001, 2023])
+    layout(fig, "Married, by year and own income", 40, 1)
+    fig.update_layout(legend=dict(orientation="v", x=1.02, y=1, title="Million yen"))
+    write_html(fig, OUT / "marriage_by_income_japan_by_year.html")
 
 
 FR_EDU = ["No diploma", "Lower secondary", "Vocational", "Baccalauréat", "2 years higher", "3+ years higher"]
@@ -177,6 +203,23 @@ def france_chart(f, who, title, name):
     write_html(fig, OUT / name)
 
 
+def france_by_year(f):
+    colors = edu_colors(FR_EDU)
+    groups = [(w, s) for w in ("Everyone", "Not immigrants") for s in SEXES]
+    fig = make_subplots(rows=2, cols=2, shared_yaxes=True, horizontal_spacing=0.05, vertical_spacing=0.13,
+                        subplot_titles=[f"France, {s.lower()} 30–39, {w.lower()}" for w, s in groups])
+    for n, (w, s) in enumerate(groups):
+        for i, e in enumerate(reversed(FR_EDU)):
+            x = f[(f.who == w) & (f.sex == s) & (f.edu == e)].sort_values("year")
+            fig.add_trace(go.Scatter(x=x.year, y=x.pct, name=e, legendgroup=e, legendrank=i, showlegend=n == 0, mode="lines+markers",
+                                     line=dict(color=colors[e], width=2), marker=dict(size=7),
+                                     hovertemplate=f"{s}, {w.lower()}, {e}, %{{x}}: %{{y:.1f}}%<extra></extra>"), row=n // 2 + 1, col=n % 2 + 1)
+    fig.update_xaxes(tickvals=[1990, 2009, 2019], range=[1988, 2021])
+    layout(fig, "Living with a partner, by year and education", 40, 1)
+    fig.update_layout(legend=dict(orientation="v", x=1.02, y=1, title="Highest diploma"))
+    write_html(fig, OUT / "coupling_by_education_france_by_year.html")
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     d = japan()
@@ -190,6 +233,7 @@ def main():
     france_chart(f, "Everyone", "Living with a partner, by education", "coupling_by_education_france.html")
     france_chart(f, "Not immigrants", "Living with a partner, by education, people who are not immigrants",
                  "coupling_by_education_france_2009.html")
+    france_by_year(f)
     print(f.pivot_table(index=["who", "sex", "edu"], columns="year", values="pct", sort=False))
 
 

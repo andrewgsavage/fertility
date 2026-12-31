@@ -1,0 +1,18 @@
+id: uk-time-use-survey
+type: dataset
+title: United Kingdom Time Use Survey, 2000-01 and 2014-15
+publisher: UK Data Service
+url: https://datacatalogue.ukdataservice.ac.uk/studies/study/8128
+scripts:
+- analysis/UKDS/scripts/time_use_company.py
+- analysis/UKDS/scripts/charts_uk.py
+countries:
+- GBR_NP
+period:
+- 2000
+- 2015
+factors:
+- partnership-formation
+no_measurable: Reports time or meetings with friends; no measurable in the vocabulary fits.
+notes: UK Data Service studies 4504 and 8128, Safeguarded, so AI tools may not read the files. A person runs run_ukds.py and gives the checked
+  table (research/ukds-run.md). Time alone and with others by age.

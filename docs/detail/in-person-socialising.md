@@ -353,7 +353,7 @@ Minutes on the diary day when someone was present, during any activity, so time 
 
 A partner is a husband, wife or unmarried partner in the same household. Boyfriends and girlfriends who live elsewhere have no category of their own, and may be recorded as friends.
 
-By age, dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), fitted separately before and after 2020. With only five years after 2020, that part of the line still follows single years closely. On the log scale the line is fitted to the logs, every panel covers the same ratio from bottom to top, and people aged 15–19 are left out of the partner panel because almost none live with one.
+By age, dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), run across the missing 2020. With only five years after 2020, that part of the line still follows single years closely. On the log scale the line is fitted to the logs, every panel covers the same ratio from bottom to top, and people aged 15–19 are left out of the partner panel because almost none live with one.
 
 Bars are 95% intervals that ignore the survey's design, so the true ones are probably wider. Single years are noisy, above all in recent years, when the samples are smaller. The tables pool several years.
 
@@ -644,6 +644,71 @@ Daily meeting has fallen in almost every European country. The OECD calls the fa
 Italy has yearly figures, which show when this happened. The share of 25–34-year-olds who see friends every day has halved since 2010, and almost two-thirds of the fall came before Covid. Going to discos recovered after the pandemic, but daily meeting did not.
 
 People are meeting less often more than they are losing touch. At 25–34 the share of Italians who see friends at least weekly fell from 81% to 70%. Across 19 European countries, the share of 25–44-year-olds who meet people socially every week slipped only from 65% to 62%.
+
+### United Kingdom
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/ukds/time_with_others_uk.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Women and men
+```{raw} html
+<iframe src="../_static/ukds/time_with_others_by_sex_uk.html" style="width: 100%; height: 780px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**People they know from outside the household, minutes a day**
+
+| Age | 2000–01 | 2014–15 | Change | Women, change | Men, change |
+|---|--:|--:|--:|--:|--:|
+| 16–19 | 238 | 180 | −58 ± 26 | −64 ± 36 | −51 ± 37 |
+| 20–24 | 214 | 162 | −52 ± 23 | −69 ± 31 | −34 ± 34 |
+| 25–29 | 184 | 115 | −69 ± 20 | −59 ± 25 | −79 ± 31 |
+| 30–34 | 163 | 112 | −51 ± 17 | −57 ± 24 | −44 ± 24 |
+| 35–39 | 145 | 109 | −36 ± 17 | −39 ± 24 | −32 ± 25 |
+| 40–44 | 138 | 115 | −23 ± 17 | −19 ± 24 | −27 ± 24 |
+
+**Adults they live with, minutes a day**
+
+| Age | 2000–01 | 2014–15 | Change | Women, change | Men, change |
+|---|--:|--:|--:|--:|--:|
+| 16–19 | 233 | 209 | −24 ± 25 | −27 ± 33 | −21 ± 37 |
+| 20–24 | 229 | 188 | −41 ± 25 | −29 ± 33 | −50 ± 39 |
+| 25–29 | 267 | 233 | −34 ± 29 | −37 ± 37 | −31 ± 45 |
+| 30–34 | 291 | 279 | −12 ± 24 | +12 ± 32 | −34 ± 35 |
+| 35–39 | 266 | 320 | +54 ± 26 | +66 ± 35 | +42 ± 39 |
+| 40–44 | 304 | 296 | −8 ± 26 | +4 ± 35 | −21 ± 38 |
+
+**Alone, minutes a day**
+
+| Age | 2000–01 | 2014–15 | Change | Women, change | Men, change |
+|---|--:|--:|--:|--:|--:|
+| 16–19 | 116 | 202 | +86 ± 19 | +77 ± 24 | +95 ± 29 |
+| 20–24 | 141 | 210 | +70 ± 21 | +39 ± 22 | +95 ± 35 |
+| 25–29 | 144 | 188 | +44 ± 20 | +56 ± 24 | +32 ± 31 |
+| 30–34 | 128 | 173 | +46 ± 18 | +34 ± 22 | +55 ± 27 |
+| 35–39 | 133 | 186 | +54 ± 20 | +51 ± 24 | +55 ± 31 |
+| 40–44 | 166 | 215 | +48 ± 21 | +49 ± 24 | +48 ± 35 |
+:::
+
+:::{tab-item} Notes
+```{note}
+[United Kingdom Time Use Survey 2000](https://datacatalogue.ukdataservice.ac.uk/studies/study/4504) and [2014–2015](https://datacatalogue.ukdataservice.ac.uk/studies/study/8128), UK Data Service study numbers 4504 and 8128. People fill in a diary in ten-minute steps and mark who they were with.
+
+Sleep, paid work and study are left out of both years, because in 2000 people weren't asked who they were with during them. Time with more than one kind of company counts under each, and time with only children or strangers is in none of the three. People they know from outside the household include relatives.
+
+Bars and margins are 95% intervals, which allow for unequal weights and people with more than one diary day, but not for the clustered sample, so they are too narrow.
+```
+:::
+
+::::
+
+Young adults in the UK spent less time with friends, relatives and others from outside their household in 2014–15 than in 2000–01, and more time alone. The fall was about a third at 25–34, or an hour a day. Time with the adults they live with did not rise to replace it at these ages. With only two surveys, this can't show how much of the change came after 2010.
 
 ## Did phones cause it?
 

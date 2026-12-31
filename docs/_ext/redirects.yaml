@@ -3,6 +3,8 @@ background/family-transitions: steps/index
 background/abortion-by-age: detail/abortion-by-age
 background/first-vs-second-birth: background/conditional-birth-rates
 detail/abortion-share: detail/abortion-by-age
+detail/coupling-by-employment: detail/coupling-by-employment-and-income
+detail/coupling-by-income: detail/coupling-by-employment-and-income
 detail/marriage-and-children-expectations: detail/wanting-to-marry
 factors/abortion-by-age: detail/abortion-by-age
 factors/country-comparison-first-births: comparisons/country-comparison-first-births
@@ -10,8 +12,8 @@ factors/country-comparison: comparisons/country-comparison
 factors/country-detail: comparisons/country-detail
 factors/country-timelines: detail/country-timelines
 factors/couples-vs-births-per-couple: detail/couples-vs-births-per-couple
-factors/coupling-by-employment: detail/coupling-by-employment
-factors/coupling-by-income: detail/coupling-by-income
+factors/coupling-by-employment: detail/coupling-by-employment-and-income
+factors/coupling-by-income: detail/coupling-by-employment-and-income
 factors/education-age-curves: detail/birth-rates-by-education
 factors/education-childlessness: detail/education-childlessness
 factors/family-support-value: detail/family-support-value

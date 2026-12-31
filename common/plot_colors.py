@@ -1,7 +1,8 @@
 """Shared color conventions for charts: cohort-basis charts (one line per
 birth cohort) use reversed Viridis, period-basis charts (one line per
 calendar year) use Plasma, and lines by age use Thermal on a fixed age axis.
-Buckets of cohorts or years take the color at their midpoint. Birth order,
+Buckets of cohorts or years take the color at their midpoint. Income,
+earnings and wealth groups use YlGnBu, light to dark. Birth order,
 sex, education and living arrangement have fixed categorical colors.
 See .claude/plotting.md.
 """
@@ -156,6 +157,26 @@ def _hex(rgb):
     return f"#{r:02x}{g:02x}{b:02x}"
 
 
+# --- Income, earnings and wealth ----------------------------------------------
+# Groups ranked by income, earnings or wealth, lowest lightest. YlGnBu's pale
+# yellow end is trimmed so every line shows on white. People with none aren't a step
+# on the scale: dotted grey.
+
+INCOME_COLORSCALE = "YlGnBu"
+INCOME_T = (0.38, 1.0)
+NO_INCOME_LINE = dict(color="#8c8c8c", dash="dot")
+
+
+def income_colors(labels):
+    """{label: color} for thirds, quarters, fifths or other ranked groups, ordered low to high."""
+    labels = list(labels)
+    if len(labels) < 2:
+        raise ValueError("expected at least 2 income groups")
+    t0, t1 = INCOME_T
+    steps = [t0 + (t1 - t0) * i / (len(labels) - 1) for i in range(len(labels))]
+    return dict(zip(labels, map(_hex, pc.sample_colorscale(INCOME_COLORSCALE, steps))))
+
+
 # --- Categories ---------------------------------------------------------------
 # Fixed colors for groupings that recur across pages. Keys are matched
 # case-insensitively by the lookup functions, so data labels can be passed as is.
@@ -203,10 +224,13 @@ def sex_color(sex):
 
 
 def edu_colors(labels):
-    """{label: color} for education labels ordered low to high (2, 3 or 4 levels)."""
+    """{label: color} for education labels ordered low to high. Five or more are blended between the four colors."""
     labels = list(labels)
     scale = {2: [EDU_LOW, EDU_HIGH], 3: [EDU_LOW, EDU_LOWER_MID, EDU_HIGH],
              4: [EDU_LOW, EDU_LOWER_MID, EDU_UPPER_MID, EDU_HIGH]}.get(len(labels))
     if scale is None:
-        raise ValueError(f"expected 2-4 education levels, got {len(labels)}")
+        if len(labels) < 2:
+            raise ValueError(f"expected at least 2 education levels, got {len(labels)}")
+        stops = [[i / 3, c] for i, c in enumerate((EDU_LOW, EDU_LOWER_MID, EDU_UPPER_MID, EDU_HIGH))]
+        scale = map(_hex, pc.sample_colorscale(stops, [i / (len(labels) - 1) for i in range(len(labels))]))
     return dict(zip(labels, scale))

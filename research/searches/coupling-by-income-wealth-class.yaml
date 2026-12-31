@@ -7,11 +7,11 @@ answer: >-
   Best series: Japan, share of men and women married by own income band and 5-year age, Employment Status
   Survey, tabulated by JILPT (men 30-34 for 2002, 2007, 2012, 2017 and 2022). US by parental income tercile, cohorts 1970-1990
   (Bloome and Ang 2020). France by education (1990, 1999, 2019) and occupational class (1990-2008/9). US own
-  earnings are already charted from ACS. No trend by wealth or housing tenure found. France also by education for non-immigrants, 2009 and 2019.
+  earnings are already charted from ACS. UK by own earnings from Households Below Average Income (1997/98-2024/25, person-run table). Great Britain by own wealth from the Wealth and Assets Survey (2010-2022, person-run table). France also by education for non-immigrants, 2009 and 2019.
 factors: [partnership-formation]
 measurables: [share-in-couple]
-pages: [docs/detail/coupling-by-income.md]
-sources: [jilpt-employment-status-marriage-by-income, insee-premiere-1937-couples, bloome-2020-marriage-union-formation]
+pages: [docs/detail/coupling-by-employment-and-income.md]
+sources: [dwp-hbai, ons-wealth-and-assets, jilpt-employment-status-marriage-by-income, insee-premiere-1937-couples, bloome-2020-marriage-union-formation]
 countries: [JPN, USA, FRATNP, FIN, SWE, GBR, KOR]
 attempts:
   - date: 2026-12-28

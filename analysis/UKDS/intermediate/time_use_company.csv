@@ -1,0 +1,217 @@
+period,sex,age,breakdown,group,measure,unit,value,se,n,suppressed
+2000-2001,Both,16-19,all,All,alone,minutes a day,116.2,5.5,530,False
+2000-2001,Both,16-19,all,All,known_others,minutes a day,238.4,8.6,530,False
+2000-2001,Both,16-19,all,All,household_adults,minutes a day,232.6,8.3,530,False
+2000-2001,Both,20-24,all,All,alone,minutes a day,140.6,6.4,640,False
+2000-2001,Both,20-24,all,All,known_others,minutes a day,213.6,7.7,640,False
+2000-2001,Both,20-24,all,All,household_adults,minutes a day,229.0,8.7,640,False
+2000-2001,Both,25-29,all,All,alone,minutes a day,144.4,6.8,660,False
+2000-2001,Both,25-29,all,All,known_others,minutes a day,183.6,7.7,660,False
+2000-2001,Both,25-29,all,All,household_adults,minutes a day,267.1,11.4,660,False
+2000-2001,Both,30-34,all,All,alone,minutes a day,127.9,5.7,880,False
+2000-2001,Both,30-34,all,All,known_others,minutes a day,163.0,6.1,880,False
+2000-2001,Both,30-34,all,All,household_adults,minutes a day,290.7,8.1,880,False
+2000-2001,Both,35-39,all,All,alone,minutes a day,132.7,6.0,870,False
+2000-2001,Both,35-39,all,All,known_others,minutes a day,145.4,6.0,870,False
+2000-2001,Both,35-39,all,All,household_adults,minutes a day,266.0,8.1,870,False
+2000-2001,Both,40-44,all,All,alone,minutes a day,166.4,6.8,770,False
+2000-2001,Both,40-44,all,All,known_others,minutes a day,137.7,5.7,770,False
+2000-2001,Both,40-44,all,All,household_adults,minutes a day,303.9,9.0,770,False
+2000-2001,Men,16-19,all,All,alone,minutes a day,117.4,7.8,260,False
+2000-2001,Men,16-19,all,All,known_others,minutes a day,226.1,12.6,260,False
+2000-2001,Men,16-19,all,All,household_adults,minutes a day,233.3,12.7,260,False
+2000-2001,Men,20-24,all,All,alone,minutes a day,147.2,10.5,250,False
+2000-2001,Men,20-24,all,All,known_others,minutes a day,201.7,10.8,250,False
+2000-2001,Men,20-24,all,All,household_adults,minutes a day,224.4,14.1,250,False
+2000-2001,Men,25-29,all,All,alone,minutes a day,171.9,10.9,300,False
+2000-2001,Men,25-29,all,All,known_others,minutes a day,191.0,11.9,300,False
+2000-2001,Men,25-29,all,All,household_adults,minutes a day,238.4,18.3,300,False
+2000-2001,Men,30-34,all,All,alone,minutes a day,129.9,9.4,380,False
+2000-2001,Men,30-34,all,All,known_others,minutes a day,154.0,9.0,380,False
+2000-2001,Men,30-34,all,All,household_adults,minutes a day,294.4,12.3,380,False
+2000-2001,Men,35-39,all,All,alone,minutes a day,143.3,9.5,410,False
+2000-2001,Men,35-39,all,All,known_others,minutes a day,131.9,8.3,410,False
+2000-2001,Men,35-39,all,All,household_adults,minutes a day,260.6,11.7,410,False
+2000-2001,Men,40-44,all,All,alone,minutes a day,171.7,10.9,340,False
+2000-2001,Men,40-44,all,All,known_others,minutes a day,126.5,8.3,340,False
+2000-2001,Men,40-44,all,All,household_adults,minutes a day,284.7,12.5,340,False
+2000-2001,Women,16-19,all,All,alone,minutes a day,115.1,7.8,280,False
+2000-2001,Women,16-19,all,All,known_others,minutes a day,250.2,11.7,280,False
+2000-2001,Women,16-19,all,All,household_adults,minutes a day,231.9,10.7,280,False
+2000-2001,Women,20-24,all,All,alone,minutes a day,134.6,7.4,380,False
+2000-2001,Women,20-24,all,All,known_others,minutes a day,224.5,10.8,380,False
+2000-2001,Women,20-24,all,All,household_adults,minutes a day,233.2,10.7,380,False
+2000-2001,Women,25-29,all,All,alone,minutes a day,117.8,7.9,360,False
+2000-2001,Women,25-29,all,All,known_others,minutes a day,176.3,9.7,360,False
+2000-2001,Women,25-29,all,All,household_adults,minutes a day,294.9,13.7,360,False
+2000-2001,Women,30-34,all,All,alone,minutes a day,126.0,6.6,500,False
+2000-2001,Women,30-34,all,All,known_others,minutes a day,171.6,8.4,500,False
+2000-2001,Women,30-34,all,All,household_adults,minutes a day,287.1,10.5,500,False
+2000-2001,Women,35-39,all,All,alone,minutes a day,122.7,7.2,460,False
+2000-2001,Women,35-39,all,All,known_others,minutes a day,158.1,8.7,460,False
+2000-2001,Women,35-39,all,All,household_adults,minutes a day,271.1,11.2,460,False
+2000-2001,Women,40-44,all,All,alone,minutes a day,161.3,8.1,430,False
+2000-2001,Women,40-44,all,All,known_others,minutes a day,148.5,7.8,430,False
+2000-2001,Women,40-44,all,All,household_adults,minutes a day,322.5,12.7,430,False
+2000-2001,Both,16-19,all,All,any_alone,percent,75.0,1.8,530,False
+2000-2001,Both,16-19,all,All,any_known_others,percent,83.4,1.5,530,False
+2000-2001,Both,16-19,all,All,any_household_adults,percent,88.8,1.2,530,False
+2000-2001,Both,20-24,all,All,any_alone,percent,77.8,1.6,640,False
+2000-2001,Both,20-24,all,All,any_known_others,percent,81.3,1.4,640,False
+2000-2001,Both,20-24,all,All,any_household_adults,percent,79.7,1.6,640,False
+2000-2001,Both,25-29,all,All,any_alone,percent,72.6,1.7,660,False
+2000-2001,Both,25-29,all,All,any_known_others,percent,75.0,1.5,660,False
+2000-2001,Both,25-29,all,All,any_household_adults,percent,74.8,1.7,660,False
+2000-2001,Both,30-34,all,All,any_alone,percent,72.0,1.4,880,False
+2000-2001,Both,30-34,all,All,any_known_others,percent,73.5,1.3,880,False
+2000-2001,Both,30-34,all,All,any_household_adults,percent,78.6,1.4,880,False
+2000-2001,Both,35-39,all,All,any_alone,percent,70.9,1.6,870,False
+2000-2001,Both,35-39,all,All,any_known_others,percent,69.9,1.5,870,False
+2000-2001,Both,35-39,all,All,any_household_adults,percent,77.1,1.6,870,False
+2000-2001,Both,40-44,all,All,any_alone,percent,79.8,1.3,770,False
+2000-2001,Both,40-44,all,All,any_known_others,percent,70.1,1.5,770,False
+2000-2001,Both,40-44,all,All,any_household_adults,percent,80.7,1.5,770,False
+2000-2001,Men,16-19,all,All,any_alone,percent,76.8,2.4,260,False
+2000-2001,Men,16-19,all,All,any_known_others,percent,81.9,2.2,260,False
+2000-2001,Men,16-19,all,All,any_household_adults,percent,90.1,1.7,260,False
+2000-2001,Men,20-24,all,All,any_alone,percent,79.8,2.6,250,False
+2000-2001,Men,20-24,all,All,any_known_others,percent,80.5,2.2,250,False
+2000-2001,Men,20-24,all,All,any_household_adults,percent,81.6,2.4,250,False
+2000-2001,Men,25-29,all,All,any_alone,percent,79.8,2.3,300,False
+2000-2001,Men,25-29,all,All,any_known_others,percent,74.1,2.3,300,False
+2000-2001,Men,25-29,all,All,any_household_adults,percent,71.4,2.7,300,False
+2000-2001,Men,30-34,all,All,any_alone,percent,75.6,2.0,380,False
+2000-2001,Men,30-34,all,All,any_known_others,percent,68.7,2.1,380,False
+2000-2001,Men,30-34,all,All,any_household_adults,percent,81.8,2.1,380,False
+2000-2001,Men,35-39,all,All,any_alone,percent,73.9,2.3,410,False
+2000-2001,Men,35-39,all,All,any_known_others,percent,66.9,2.2,410,False
+2000-2001,Men,35-39,all,All,any_household_adults,percent,76.2,2.5,410,False
+2000-2001,Men,40-44,all,All,any_alone,percent,81.6,1.9,340,False
+2000-2001,Men,40-44,all,All,any_known_others,percent,66.8,2.3,340,False
+2000-2001,Men,40-44,all,All,any_household_adults,percent,79.2,2.3,340,False
+2000-2001,Women,16-19,all,All,any_alone,percent,73.3,2.6,280,False
+2000-2001,Women,16-19,all,All,any_known_others,percent,84.8,2.0,280,False
+2000-2001,Women,16-19,all,All,any_household_adults,percent,87.5,1.8,280,False
+2000-2001,Women,20-24,all,All,any_alone,percent,75.8,2.0,380,False
+2000-2001,Women,20-24,all,All,any_known_others,percent,82.0,1.8,380,False
+2000-2001,Women,20-24,all,All,any_household_adults,percent,78.0,2.2,380,False
+2000-2001,Women,25-29,all,All,any_alone,percent,65.6,2.4,360,False
+2000-2001,Women,25-29,all,All,any_known_others,percent,75.8,2.0,360,False
+2000-2001,Women,25-29,all,All,any_household_adults,percent,78.0,2.2,360,False
+2000-2001,Women,30-34,all,All,any_alone,percent,68.6,1.9,500,False
+2000-2001,Women,30-34,all,All,any_known_others,percent,78.0,1.6,500,False
+2000-2001,Women,30-34,all,All,any_household_adults,percent,75.6,1.9,500,False
+2000-2001,Women,35-39,all,All,any_alone,percent,68.0,2.2,460,False
+2000-2001,Women,35-39,all,All,any_known_others,percent,72.7,2.2,460,False
+2000-2001,Women,35-39,all,All,any_household_adults,percent,78.0,2.0,460,False
+2000-2001,Women,40-44,all,All,any_alone,percent,78.1,1.8,430,False
+2000-2001,Women,40-44,all,All,any_known_others,percent,73.2,1.9,430,False
+2000-2001,Women,40-44,all,All,any_household_adults,percent,82.2,1.9,430,False
+2014-2015,Both,16-19,all,All,alone,minutes a day,202.4,8.0,410,False
+2014-2015,Both,16-19,all,All,known_others,minutes a day,180.4,10.0,410,False
+2014-2015,Both,16-19,all,All,household_adults,minutes a day,208.6,9.5,410,False
+2014-2015,Both,20-24,all,All,alone,minutes a day,210.1,8.9,450,False
+2014-2015,Both,20-24,all,All,known_others,minutes a day,161.9,8.8,450,False
+2014-2015,Both,20-24,all,All,household_adults,minutes a day,188.0,9.6,450,False
+2014-2015,Both,25-29,all,All,alone,minutes a day,188.5,7.5,520,False
+2014-2015,Both,25-29,all,All,known_others,minutes a day,114.7,6.6,520,False
+2014-2015,Both,25-29,all,All,household_adults,minutes a day,233.4,9.5,520,False
+2014-2015,Both,30-34,all,All,alone,minutes a day,173.4,7.0,590,False
+2014-2015,Both,30-34,all,All,known_others,minutes a day,112.2,6.1,590,False
+2014-2015,Both,30-34,all,All,household_adults,minutes a day,278.6,9.1,590,False
+2014-2015,Both,35-39,all,All,alone,minutes a day,186.3,8.1,530,False
+2014-2015,Both,35-39,all,All,known_others,minutes a day,109.3,6.5,530,False
+2014-2015,Both,35-39,all,All,household_adults,minutes a day,319.7,10.6,530,False
+2014-2015,Both,40-44,all,All,alone,minutes a day,214.9,8.4,600,False
+2014-2015,Both,40-44,all,All,known_others,minutes a day,114.9,6.5,600,False
+2014-2015,Both,40-44,all,All,household_adults,minutes a day,295.7,9.7,600,False
+2014-2015,Men,16-19,all,All,alone,minutes a day,212.7,12.7,180,False
+2014-2015,Men,16-19,all,All,known_others,minutes a day,174.8,14.0,180,False
+2014-2015,Men,16-19,all,All,household_adults,minutes a day,212.6,14.0,180,False
+2014-2015,Men,20-24,all,All,alone,minutes a day,242.6,14.5,220,False
+2014-2015,Men,20-24,all,All,known_others,minutes a day,167.6,13.3,220,False
+2014-2015,Men,20-24,all,All,household_adults,minutes a day,174.0,13.7,220,False
+2014-2015,Men,25-29,all,All,alone,minutes a day,204.0,11.6,210,False
+2014-2015,Men,25-29,all,All,known_others,minutes a day,112.0,10.2,210,False
+2014-2015,Men,25-29,all,All,household_adults,minutes a day,207.2,13.6,210,False
+2014-2015,Men,30-34,all,All,alone,minutes a day,185.2,10.2,280,False
+2014-2015,Men,30-34,all,All,known_others,minutes a day,109.8,8.4,280,False
+2014-2015,Men,30-34,all,All,household_adults,minutes a day,260.1,12.9,280,False
+2014-2015,Men,35-39,all,All,alone,minutes a day,198.2,12.5,240,False
+2014-2015,Men,35-39,all,All,known_others,minutes a day,99.5,9.6,240,False
+2014-2015,Men,35-39,all,All,household_adults,minutes a day,302.4,16.2,240,False
+2014-2015,Men,40-44,all,All,alone,minutes a day,219.3,13.9,250,False
+2014-2015,Men,40-44,all,All,known_others,minutes a day,99.7,8.8,250,False
+2014-2015,Men,40-44,all,All,household_adults,minutes a day,263.7,14.9,250,False
+2014-2015,Women,16-19,all,All,alone,minutes a day,191.8,9.5,220,False
+2014-2015,Women,16-19,all,All,known_others,minutes a day,186.1,14.2,220,False
+2014-2015,Women,16-19,all,All,household_adults,minutes a day,204.6,12.8,220,False
+2014-2015,Women,20-24,all,All,alone,minutes a day,173.4,8.6,230,False
+2014-2015,Women,20-24,all,All,known_others,minutes a day,155.4,11.3,230,False
+2014-2015,Women,20-24,all,All,household_adults,minutes a day,203.8,13.3,230,False
+2014-2015,Women,25-29,all,All,alone,minutes a day,174.2,9.6,310,False
+2014-2015,Women,25-29,all,All,known_others,minutes a day,117.3,8.5,310,False
+2014-2015,Women,25-29,all,All,household_adults,minutes a day,257.5,12.8,310,False
+2014-2015,Women,30-34,all,All,alone,minutes a day,160.5,9.3,320,False
+2014-2015,Women,30-34,all,All,known_others,minutes a day,114.9,8.9,320,False
+2014-2015,Women,30-34,all,All,household_adults,minutes a day,298.8,12.7,320,False
+2014-2015,Women,35-39,all,All,alone,minutes a day,174.0,10.2,290,False
+2014-2015,Women,35-39,all,All,known_others,minutes a day,119.4,8.6,290,False
+2014-2015,Women,35-39,all,All,household_adults,minutes a day,337.5,13.7,290,False
+2014-2015,Women,40-44,all,All,alone,minutes a day,210.6,9.5,350,False
+2014-2015,Women,40-44,all,All,known_others,minutes a day,129.5,9.3,350,False
+2014-2015,Women,40-44,all,All,household_adults,minutes a day,326.3,12.3,350,False
+2014-2015,Both,16-19,all,All,any_alone,percent,,,410,True
+2014-2015,Both,16-19,all,All,any_known_others,percent,73.4,2.0,410,False
+2014-2015,Both,16-19,all,All,any_household_adults,percent,88.2,1.5,410,False
+2014-2015,Both,20-24,all,All,any_alone,percent,,,450,True
+2014-2015,Both,20-24,all,All,any_known_others,percent,68.8,2.2,450,False
+2014-2015,Both,20-24,all,All,any_household_adults,percent,74.7,2.0,450,False
+2014-2015,Both,25-29,all,All,any_alone,percent,,,520,True
+2014-2015,Both,25-29,all,All,any_known_others,percent,62.8,2.0,520,False
+2014-2015,Both,25-29,all,All,any_household_adults,percent,82.6,1.7,520,False
+2014-2015,Both,30-34,all,All,any_alone,percent,84.1,1.4,590,False
+2014-2015,Both,30-34,all,All,any_known_others,percent,58.8,1.9,590,False
+2014-2015,Both,30-34,all,All,any_household_adults,percent,84.6,1.4,590,False
+2014-2015,Both,35-39,all,All,any_alone,percent,,,530,True
+2014-2015,Both,35-39,all,All,any_known_others,percent,60.4,2.0,530,False
+2014-2015,Both,35-39,all,All,any_household_adults,percent,88.3,1.5,530,False
+2014-2015,Both,40-44,all,All,any_alone,percent,90.1,1.1,600,False
+2014-2015,Both,40-44,all,All,any_known_others,percent,60.7,1.9,600,False
+2014-2015,Both,40-44,all,All,any_household_adults,percent,84.7,1.6,600,False
+2014-2015,Men,16-19,all,All,any_alone,percent,,,180,True
+2014-2015,Men,16-19,all,All,any_known_others,percent,74.7,3.0,180,False
+2014-2015,Men,16-19,all,All,any_household_adults,percent,89.3,2.1,180,False
+2014-2015,Men,20-24,all,All,any_alone,percent,,,220,True
+2014-2015,Men,20-24,all,All,any_known_others,percent,69.1,3.1,220,False
+2014-2015,Men,20-24,all,All,any_household_adults,percent,70.8,3.1,220,False
+2014-2015,Men,25-29,all,All,any_alone,percent,,,210,True
+2014-2015,Men,25-29,all,All,any_known_others,percent,65.5,3.0,210,False
+2014-2015,Men,25-29,all,All,any_household_adults,percent,81.7,2.6,210,False
+2014-2015,Men,30-34,all,All,any_alone,percent,87.5,1.8,280,False
+2014-2015,Men,30-34,all,All,any_known_others,percent,59.4,2.8,280,False
+2014-2015,Men,30-34,all,All,any_household_adults,percent,84.5,2.1,280,False
+2014-2015,Men,35-39,all,All,any_alone,percent,,,240,True
+2014-2015,Men,35-39,all,All,any_known_others,percent,57.1,3.0,240,False
+2014-2015,Men,35-39,all,All,any_household_adults,percent,85.9,2.4,240,False
+2014-2015,Men,40-44,all,All,any_alone,percent,91.0,1.6,250,False
+2014-2015,Men,40-44,all,All,any_known_others,percent,56.1,2.9,250,False
+2014-2015,Men,40-44,all,All,any_household_adults,percent,80.9,2.6,250,False
+2014-2015,Women,16-19,all,All,any_alone,percent,91.3,1.8,220,False
+2014-2015,Women,16-19,all,All,any_known_others,percent,72.0,2.6,220,False
+2014-2015,Women,16-19,all,All,any_household_adults,percent,87.1,2.2,220,False
+2014-2015,Women,20-24,all,All,any_alone,percent,90.9,1.8,230,False
+2014-2015,Women,20-24,all,All,any_known_others,percent,68.4,3.0,230,False
+2014-2015,Women,20-24,all,All,any_household_adults,percent,79.0,2.5,230,False
+2014-2015,Women,25-29,all,All,any_alone,percent,86.9,1.8,310,False
+2014-2015,Women,25-29,all,All,any_known_others,percent,60.4,2.6,310,False
+2014-2015,Women,25-29,all,All,any_household_adults,percent,83.5,2.1,310,False
+2014-2015,Women,30-34,all,All,any_alone,percent,80.5,2.1,320,False
+2014-2015,Women,30-34,all,All,any_known_others,percent,58.2,2.5,320,False
+2014-2015,Women,30-34,all,All,any_household_adults,percent,84.6,1.9,320,False
+2014-2015,Women,35-39,all,All,any_alone,percent,83.9,1.9,290,False
+2014-2015,Women,35-39,all,All,any_known_others,percent,63.7,2.5,290,False
+2014-2015,Women,35-39,all,All,any_household_adults,percent,90.8,1.7,290,False
+2014-2015,Women,40-44,all,All,any_alone,percent,89.2,1.5,350,False
+2014-2015,Women,40-44,all,All,any_known_others,percent,65.1,2.3,350,False
+2014-2015,Women,40-44,all,All,any_household_adults,percent,88.5,1.8,350,False

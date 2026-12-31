@@ -36,6 +36,12 @@ NOT_ENTRY_POINTS = {
     "analysis/google_trends/scripts/height_surgery.py",  # downloads data; not part of regenerating outputs
     "analysis/time_use/scripts/mtf_yearly_percentages.py",  # run by a person, on ICPSR files agents may not open
     "analysis/ONS/scripts/lfs_household_living_arrangements.py",  # run by a person, on UK Data Service files
+    "analysis/DWP/scripts/hbai_coupling_by_earnings.py",  # run by a person, on UK Data Service files
+    "analysis/UKDS/scripts/run_ukds.py",  # run by a person, on UK Data Service files
+    "analysis/UKDS/scripts/restricted_tables.py",  # imported by run_ukds.py's scripts
+    "analysis/UKDS/scripts/ukhls_transitions.py",  # run through run_ukds.py
+    "analysis/UKDS/scripts/was_coupling_by_wealth.py",  # run through run_ukds.py
+    "analysis/UKDS/scripts/time_use_company.py",  # run through run_ukds.py
     "analysis/time_use/scripts/mtf_series.py",  # imported by the chart scripts
     "analysis/time_use/scripts/fetch_socialising.py",  # downloads data; not part of regenerating outputs
     "analysis/time_use/scripts/fetch_adult_socialising.py",  # downloads data; not part of regenerating outputs
