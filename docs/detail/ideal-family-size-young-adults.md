@@ -484,6 +484,8 @@ More married women without children now plan to have none. Between 2015 and 2020
 :::{tab-item} Notes
 ```{note}
 Ministry of Data and Statistics (formerly Statistics Korea), Population and Housing Census sample form, a 20% sample of households: [2025 release](https://mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=8), table 11 and annex tables 4–6, and [2020 release](https://kiri.or.kr/PDF/weeklytrend/20211206/trend20211206_8.pdf), tables 6 and 7, which also gives 2015. 2025 shares and means are calculated from the published counts, with three or more planned children counted as three; they match the published means for women in their 30s and 40s. Childless women planning none by age are calculated from the counts in KOSIS tables [DT_1PF1509](https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PF1509) (2015), [DT_1PF2009](https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PF2009) (2020) and [DT_1PF2509](https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PF2509) (2025); 20–24 is 19–24 in 2025, and all ages is 15–49, or 19–49 in 2025. Ever-married includes divorced and widowed. Until 2020 only ever-married women were asked. In 2025 the item covered plans or intentions of everyone aged 19–49, and even women aged 45–49 reported more plans than in 2020. For all ever-married women aged 15–49, expected children were [1.91 in 2005 and 1.96 in 2010](https://www.korea.kr/news/policyNewsView.do?newsId=148720159), then 1.83 in 2015 and 1.68 in 2020; no age split was found for 2010. The vertical axis of the expected children chart doesn't start at zero.
+
+Ages 45–49 are in the tables only.
 ```
 :::
 
@@ -529,6 +531,8 @@ The survey began in 2019, so it can't show whether this contributed to the fall 
 :::{tab-item} Notes
 ```{note}
 Ministry of Health and Welfare, survey of the living conditions of women aged 15–64: [2019](https://www.mohw.gov.tw/dl-70424-2b1fccec-cca9-4201-817a-f4cbee2f6078.html), tables 2-3 and 7, and [2024](https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html), tables 4 and 9; about 15,100 women in each. The question asks for the ideal number of children, with "don't want children" as one answer. The base is all women, including mothers. Both rounds were mainly face to face, with paper forms left for some respondents in 2019 and web forms in 2024. The survey began in 2019. An earlier labour force survey supplement asked only married or cohabiting women, so it can't extend the series back.
+
+Ages 45 and over are in the tables only.
 ```
 :::
 
