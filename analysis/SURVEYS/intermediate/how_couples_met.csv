@@ -1,0 +1,162 @@
+source,country,start,end,way,share,n
+ggs,Finland,1990,1994,Online dating,2.5,
+ggs,Finland,1995,1999,Online dating,4.3,
+ggs,Finland,2000,2004,Online dating,5.1,
+ggs,Finland,2005,2009,Online dating,7.1,
+ggs,Finland,2010,2014,Online dating,11.0,
+ggs,Finland,2015,2019,Online dating,19.4,
+ggs,Finland,2020,2023,Online dating,40.2,
+ggs,Norway,1990,1994,Online dating,0.8,
+ggs,Norway,1995,1999,Online dating,1.8,
+ggs,Norway,2000,2004,Online dating,4.0,
+ggs,Norway,2005,2009,Online dating,10.1,
+ggs,Norway,2010,2014,Online dating,13.6,
+ggs,Norway,2015,2019,Online dating,22.7,
+ggs,Norway,2020,2023,Online dating,28.5,
+ggs,Netherlands,1990,1994,Online dating,1.4,
+ggs,Netherlands,1995,1999,Online dating,2.0,
+ggs,Netherlands,2000,2004,Online dating,6.3,
+ggs,Netherlands,2005,2009,Online dating,11.1,
+ggs,Netherlands,2010,2014,Online dating,9.3,
+ggs,Netherlands,2015,2019,Online dating,18.0,
+ggs,Netherlands,2020,2023,Online dating,25.4,
+ggs,UK,1990,1994,Online dating,1.1,
+ggs,UK,1995,1999,Online dating,2.2,
+ggs,UK,2000,2004,Online dating,4.9,
+ggs,UK,2005,2009,Online dating,7.6,
+ggs,UK,2010,2014,Online dating,10.2,
+ggs,UK,2015,2019,Online dating,22.2,
+ggs,UK,2020,2023,Online dating,26.2,
+ggs,France,1990,1994,Online dating,1.6,
+ggs,France,1995,1999,Online dating,1.7,
+ggs,France,2000,2004,Online dating,4.7,
+ggs,France,2005,2009,Online dating,13.6,
+ggs,France,2010,2014,Online dating,14.7,
+ggs,France,2015,2019,Online dating,13.9,
+ggs,France,2020,2023,Online dating,24.2,
+ggs,Estonia,1990,1994,Online dating,0.3,
+ggs,Estonia,1995,1999,Online dating,1.4,
+ggs,Estonia,2000,2004,Online dating,4.5,
+ggs,Estonia,2005,2009,Online dating,7.7,
+ggs,Estonia,2010,2014,Online dating,7.2,
+ggs,Estonia,2015,2019,Online dating,12.1,
+ggs,Estonia,2020,2023,Online dating,20.9,
+ggs,Denmark,1990,1994,Online dating,1.3,
+ggs,Denmark,1995,1999,Online dating,1.1,
+ggs,Denmark,2000,2004,Online dating,4.1,
+ggs,Denmark,2005,2009,Online dating,8.4,
+ggs,Denmark,2010,2014,Online dating,8.7,
+ggs,Denmark,2015,2019,Online dating,19.3,
+ggs,Denmark,2020,2023,Online dating,19.6,
+ggs,Austria,1990,1994,Online dating,0.8,
+ggs,Austria,1995,1999,Online dating,0.3,
+ggs,Austria,2000,2004,Online dating,3.5,
+ggs,Austria,2005,2009,Online dating,4.7,
+ggs,Austria,2010,2014,Online dating,7.3,
+ggs,Austria,2015,2019,Online dating,11.8,
+ggs,Austria,2020,2023,Online dating,17.6,
+ggs,Germany,1990,1994,Online dating,0.3,
+ggs,Germany,1995,1999,Online dating,0.5,
+ggs,Germany,2000,2004,Online dating,1.8,
+ggs,Germany,2005,2009,Online dating,4.2,
+ggs,Germany,2010,2014,Online dating,5.7,
+ggs,Germany,2015,2019,Online dating,11.6,
+ggs,Germany,2020,2023,Online dating,15.9,
+ggs,Croatia,1990,1994,Online dating,0,
+ggs,Croatia,1995,1999,Online dating,1.1,
+ggs,Croatia,2000,2004,Online dating,2.1,
+ggs,Croatia,2005,2009,Online dating,2.8,
+ggs,Croatia,2010,2014,Online dating,7.1,
+ggs,Croatia,2015,2019,Online dating,11.3,
+ggs,Croatia,2020,2023,Online dating,15.4,
+ggs,Czechia,1990,1994,Online dating,2.2,
+ggs,Czechia,1995,1999,Online dating,2.6,
+ggs,Czechia,2000,2004,Online dating,5.1,
+ggs,Czechia,2005,2009,Online dating,6.2,
+ggs,Czechia,2010,2014,Online dating,7.5,
+ggs,Czechia,2015,2019,Online dating,12.9,
+ggs,Czechia,2020,2023,Online dating,11.6,
+finland,Finland,1990,1999,Online,3.6,
+finland,Finland,1990,1999,Friends or family,22.6,
+finland,Finland,1990,1999,Work or study,23.8,
+finland,Finland,1990,1999,Bar or nightlife,33.4,
+finland,Finland,2000,2009,Online,17.0,
+finland,Finland,2000,2009,Friends or family,22.9,
+finland,Finland,2000,2009,Work or study,22.3,
+finland,Finland,2000,2009,Bar or nightlife,25.3,
+finland,Finland,2010,2019,Online,31.2,
+finland,Finland,2010,2019,Friends or family,21.9,
+finland,Finland,2010,2019,Work or study,21.7,
+finland,Finland,2010,2019,Bar or nightlife,12.9,
+finland,Finland,2020,2024,Online,47.0,
+finland,Finland,2020,2024,Friends or family,16.1,
+finland,Finland,2020,2024,Work or study,19.8,
+finland,Finland,2020,2024,Bar or nightlife,5.5,
+swiss,Switzerland,1995,1999,Online,1.4,1431
+swiss,Switzerland,1995,1999,Friends or family,35.0,1431
+swiss,Switzerland,1995,1999,Work or study,26.9,1431
+swiss,Switzerland,1995,1999,Bar or nightlife,16.7,1431
+swiss,Switzerland,2000,2004,Online,5.9,1856
+swiss,Switzerland,2000,2004,Friends or family,35.7,1856
+swiss,Switzerland,2000,2004,Work or study,22.3,1856
+swiss,Switzerland,2000,2004,Bar or nightlife,18.4,1856
+swiss,Switzerland,2005,2009,Online,10.6,1757
+swiss,Switzerland,2005,2009,Friends or family,32.7,1757
+swiss,Switzerland,2005,2009,Work or study,23.3,1757
+swiss,Switzerland,2005,2009,Bar or nightlife,15.6,1757
+swiss,Switzerland,2010,2014,Online,13.7,1521
+swiss,Switzerland,2010,2014,Friends or family,32.1,1521
+swiss,Switzerland,2010,2014,Work or study,21.0,1521
+swiss,Switzerland,2010,2014,Bar or nightlife,16.9,1521
+swiss,Switzerland,2015,2018,Online,20.5,956
+swiss,Switzerland,2015,2018,Friends or family,29.5,956
+swiss,Switzerland,2015,2018,Work or study,18.5,956
+swiss,Switzerland,2015,2018,Bar or nightlife,15.2,956
+swiss2023,Switzerland,2019,2023,Online,26.9,
+swiss2023,Switzerland,2019,2023,Friends or family,29.8,
+swiss2023,Switzerland,2019,2023,Work or study,18.8,
+swiss2023,Switzerland,2019,2023,Bar or nightlife,8.1,
+japan,Japan,1987,1992,Friends or family,22.3,1525
+japan,Japan,1987,1992,Work or study,46.9,1525
+japan,Japan,1987,1992,Arranged or matchmaker,15.2,1525
+japan,Japan,1992,1997,Friends or family,27.0,1304
+japan,Japan,1992,1997,Work or study,48.6,1304
+japan,Japan,1992,1997,Arranged or matchmaker,9.7,1304
+japan,Japan,1997,2002,Friends or family,29.2,1488
+japan,Japan,1997,2002,Work or study,47.0,1488
+japan,Japan,1997,2002,Arranged or matchmaker,6.9,1488
+japan,Japan,2000,2005,Friends or family,30.9,1076
+japan,Japan,2000,2005,Work or study,45.3,1076
+japan,Japan,2000,2005,Arranged or matchmaker,6.4,1076
+japan,Japan,2005,2010,Friends or family,29.7,1136
+japan,Japan,2005,2010,Work or study,45.4,1136
+japan,Japan,2005,2010,Arranged or matchmaker,5.2,1136
+japan,Japan,2010,2015,Friends or family,30.8,894
+japan,Japan,2010,2015,Work or study,43.7,894
+japan,Japan,2010,2015,Arranged or matchmaker,6.4,894
+japan,Japan,2016,2021,Online,11.0,718
+japan,Japan,2016,2021,Friends or family,24.9,718
+japan,Japan,2016,2021,Work or study,43.3,718
+japan,Japan,2016,2021,Arranged or matchmaker,8.9,718
+japan,Japan,2020,2025,Online,20.2,570
+japan,Japan,2020,2025,Friends or family,20.2,570
+japan,Japan,2020,2025,Work or study,39.6,570
+japan,Japan,2020,2025,Arranged or matchmaker,8.8,570
+oii,Germany,1997,2010,Online,29.0,
+oii,Sweden,1997,2010,Online,28.3,
+oii,Denmark,1997,2010,Online,26.1,
+oii,Netherlands,1997,2010,Online,26.1,
+oii,France,1997,2010,Online,26.1,
+oii,Norway,1997,2010,Online,23.5,
+oii,Austria,1997,2010,Online,23.2,
+oii,Belgium,1997,2010,Online,23.1,
+oii,UK,1997,2010,Online,22.6,
+oii,Brazil,1997,2010,Online,22.5,
+oii,Finland,1997,2010,Online,22.0,
+oii,Spain,1997,2010,Online,21.9,
+oii,Portugal,1997,2010,Online,18.2,
+oii,Japan,1997,2010,Online,17.4,
+oii,Switzerland,1997,2010,Online,16.8,
+oii,Italy,1997,2010,Online,16.1,
+oii,Ireland,1997,2010,Online,15.7,
+oii,Greece,1997,2010,Online,15.5,

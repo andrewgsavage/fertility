@@ -6,6 +6,7 @@ url: https://dam-api.bfs.admin.ch/hub/api/dam/assets/32646267/master
 oa: gold
 scripts:
 - analysis/SURVEYS/scripts/no_partner.py
+- analysis/SURVEYS/scripts/how_couples_met.py
 countries:
 - CHE
 period:
@@ -15,5 +16,6 @@ factors:
 - partnership-formation
 measurables:
 - share-in-couple
+- how-couples-met
 notes: No partner, partner outside the household, partner in the household. 2018 is asset 10467788; 2013 is figure G3.1 of the 2017 report on families in Switzerland.
 accessed: '2026-12-30'

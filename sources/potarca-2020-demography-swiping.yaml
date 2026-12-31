@@ -23,6 +23,9 @@ notes: Imported from research/factor-evidence; findings are from abstracts only 
   Published in PLOS ONE.
 measurables:
 - share-in-couple
+- how-couples-met
+scripts:
+- analysis/SURVEYS/scripts/how_couples_met.py
 countries:
 - CHE
 period:

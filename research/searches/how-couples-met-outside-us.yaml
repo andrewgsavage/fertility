@@ -15,8 +15,23 @@ countries:
 - ITA
 - CAN
 - GBR_NP
+- NOR
+- EST
+- DNK
+- AUT
+- HRV
+- CZE
 pages:
+- docs/detail/how-couples-meet.md
 - docs/factors/dating-apps.md
+sources:
+- perelli-harris-2025-how-we-met
+- kowal-2025-meeting-partners-online
+- hogan-2011-global-shift
+- vaestoliitto-family-barometer-2024
+- potarca-2020-demography-swiping
+- bfs-efg-relationship-status
+- ipss-jnfs
 attempts:
 - date: 2026-11-24
   tried: pairfam (Germany), and Swiss and Dutch how-couples-meet series
@@ -39,6 +54,7 @@ attempts:
   url: https://vaestoliitto.fi/uploads/sites/1/2025/04/423b473c-tahdotko-netti-korjattu.pdf
   outcome: found
   why: Web panel, ages 18-79, surviving relationships only. Read from chart labels by a subagent.
+    Checked 2026-12-31 from the vector lines, bars in the 2020s are 5.5%, not 4% as the report's text says.
 - date: 2026-12-30
   tried: Perelli-Harris, Kuang and Berrington, GGS II, 11 countries, figure 1
   url: https://ipc2025.popconf.org/uploads/251212
@@ -81,11 +97,48 @@ attempts:
   tried: Spain CIS, Australia HILDA and AIFS, Sweden, Norway, German FReDA in German
   outcome: nothing-found
   why: One search each, so not settled.
+- date: 2026-12-31
+  tried: Perelli-Harris, Kuang and Berrington, GGS II, 11 countries, figure 1, vector lines
+  url: https://ipc2025.popconf.org/uploads/251212
+  outcome: found
+  why: Exact values for seven periods from 1990-94 to 2020-23. Online dating only, so no other ways of meeting.
+- date: 2026-12-31
+  tried: Hogan, Dutton and Li 2011 (SSRN 1763884), Oxford Internet Institute copy
+  url: https://www.oii.ox.ac.uk/wp-content/uploads/old-docs/Me-MySpouse_GlobalReport.pdf
+  outcome: partial
+  why: 18 countries, couples since 1997 only, no trend by country. Opt-in online panel of people with home internet, unweighted.
+- date: 2026-12-31
+  tried: Potârcă 2020, Swiss 2018 survey, supplement table S2
+  url: https://doi.org/10.1371/journal.pone.0243733
+  outcome: found
+  why: Every way of meeting by single year met, 1995 to 2017-18.
+- date: 2026-12-31
+  tried: France INED page again, ined.fr and the Wayback copy
+  outcome: blocked
+  why: ined.fr returns 503; the Wayback Machine returns 429 to scripts. The GGS chart has the same figure for France (24%).
+  retry: ined.fr after mid-January 2027, for the other ways of meeting.
+- date: 2026-12-31
+  tried: Lampard 2020, Natsal-3, where co-resident couples in Britain first met (10.1177/1360780419895524)
+  url: https://wrap.warwick.ac.uk/131685/3/WRAP-meeting-online-offline-patterns-trends-couples-Lampard-2020.pdf
+  outcome: blocked
+  why: Has the British trend to 2010-12. Warwick's repository timed out twice; core.ac.uk/download/286271476.pdf shows a bot check.
+    Abstract read only, through OpenAlex. It says meeting online largely replaced pubs and public places.
+  retry: The user downloads the PDF in a browser.
+- date: 2026-12-31
+  tried: Natsal-4 and Understanding Society for Britain, web searches
+  outcome: nothing-found
+  why: 'One search each, so not settled. Wordings: Natsal-4 met most recent partner online dating app percentage; Understanding
+    Society how did you meet partner online dating question. Only published pages searched, not the restricted files.'
+- date: 2026-12-31
+  tried: Kowal et al. 2025, 50 countries, full text and public data
+  url: https://osf.io/uzf37
+  outcome: found
+  why: Relationship length and online or not for 6,646 people, so shares by start year and region. Too few per country. Online
+    panels; Europe comes out far above the Generations and Gender Survey in 2010-14. ScienceDirect PDF links return 403 to
+    scripts, but the article page opens in Chrome.
 next:
-- Potârcă 2020, Swiss 2018 survey (PLOS ONE).
-- Natsal-4 and Understanding Society for Britain.
-- Digitise the GGS II chart.
-answer: 'Met online: Japan 20.2% of couples married in the five years to 2025 (11.0% to 2021, when it became an
-  answer); Finland 47% of current relationships begun in the 2020s, 17% in the 2000s; Switzerland 27% of relationships
-  begun in the five years to 2023; France 24% of first partners moving in 2020-24. Eleven GGS countries are charted
-  in a conference paper. All cover couples that formed.'
+- Lampard 2020 full text, for Britain before 2012 by way of meeting. Online shares are quoted in Kowal et al. 2025.
+- INED's Erfi 2 tables for France, all ways of meeting.
+answer: 'All ways of meeting by period: Switzerland 1995-2023, Finland by decade, Japan by survey 1992-2025. Online dating only,
+  1990-94 to 2020-23: 11 European countries. Six world regions, 2000-09 to 2020-23, from online panels. All are charted on the page with the US. Online rose in every country; it
+  replaced mostly bars in Finland and Switzerland, and friends and family in Japan. All cover couples that formed.'
