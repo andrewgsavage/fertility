@@ -130,8 +130,37 @@ attempts:
     tried: "Web and OpenAlex searches for papers on mode effects in NSFG intentions"
     outcome: nothing-found
     why: "Wordings: 'mode effect web redesign fertility intentions comparability'; 'intended childlessness data quality web mode'; 'fertility intentions survey mode web face-to-face'; 'zero intended parity'; 'voluntary childlessness trends'; 'intend to remain childless'. No reviewed paper found."
+  - date: 2026-12-31
+    tried: "Pew toplines and dataset pages for HAVEKIDS1: Waves 37 (30 July-12 August 2018), 98 (18-24 October 2021) and 133 (7-27 August 2023)"
+    url: https://www.pewresearch.org/american-trends-panel-datasets/
+    outcome: partial
+    why: "Files identified, not downloaded: each needs a Pew login. Same wording and answers in all three. In 2018 and 2021 it was asked of non-parent women 18-49 and men 18-59, so keep under 50. The panel has its own agreement, shown on the dataset page after login: no mention of AI, but the files can't be shared with any other individual or entity, so a person has to run the script."
+    retry: "A person follows research/pew-atp-run.md."
+  - date: 2026-12-31
+    tried: "NSFG 2015-17 to 2024-25 female and male files (held), INTENT at 18-29 by FTFMODE, to match Pew's youngest age band"
+    url: https://ftp.cdc.gov/pub/Health_Statistics/NCHS/NSFG/
+    outcome: found
+    why: "Childless not intending any, design standard errors in brackets. Women 2017-19 19.8 (1.7); 2022-23 37.4 (1.8), face to face 24.3 (3.2), web 41.6 (2.3); 2024-25 37.3 (1.5). Men 16.8 (1.3); 28.7 (1.8), 22.0 (3.2), 31.4 (2.1); 28.2 (1.8). In survey_nsfg_intend_none_18_29.csv."
+  - date: 2026-12-31
+    tried: "Other Pew American Trends Panel waves with HAVEKIDS1 or a like question, from the wave list (to Wave 169, April-May 2025)"
+    url: https://www.pewresearch.org/american-trends-panel-datasets/
+    outcome: partial
+    why: "The 2023 topline gives only 2018 and 2021 as earlier dates. Wave 147 (2024) was screened to people already unlikely to have children. Wave 137 (October-November 2023) asks about wanting children; Wave 160 (January 2025) isn't public. Wave 150 (2024 profile survey) is the only later candidate, and its questions weren't seen. Searches for 'HAVEKIDS1' and 'unlikely to have kids 2025 2026' found no later topline."
+    retry: "Run Wave 150 through research/pew-atp-run.md, which says whether it has the question."
+  - date: 2026-12-31
+    tried: "Pew Waves 37 and 98, finished table from the person's run (analysis/SURVEYS/intermediate/pew_unlikely_children.csv)"
+    url: https://www.pewresearch.org/american-trends-panel-datasets/
+    outcome: partial
+    why: "Not too or not at all likely, non-parents, 2018 then 2021, standard errors for weighting only in brackets. Women 18-29 22.5 (4.6), 24.4 (3.6); men 18-29 26.7 (4.6), 32.3 (4.1); both sexes 30-49 52.9 (3.7), 63.1 (2.4). Totals match Pew's 37 and 44. No 2023 rows, so nothing after the 2022 NSFG redesign."
+    retry: "See the next attempt."
+  - date: 2026-12-31
+    tried: "Pew public files for Waves 133 (2023) and 150 (2024), run by a person"
+    url: https://www.pewresearch.org/dataset/american-trends-panel-wave-133/
+    outcome: lacks-it
+    why: "No variable named HAVEKIDS1 in either, although Pew published 2023 totals from Wave 133. No variable label has the question's wording either."
+    retry: "Ask info@pewresearch.org for 2023 by age and sex."
 next:
-  - Pew American Trends Panel datasets for 2018, 2021 and 2023 (free account), HAVEKIDS1 by sex for 18-29.
+  - Ask Pew for Wave 133 (2023) HAVEKIDS1 by sex for 18-29, which isn't in the public file, then compare with survey_nsfg_intend_none_18_29.csv.
   - NSFG male files by FTFMODE.
   - NCHS Study Design report in a browser, for the cancelled mode experiment.
   - Add Health and Monitoring the Future panel question lists.
