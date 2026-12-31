@@ -1,0 +1,21 @@
+id: liu-mu-2022-mate-selection-china
+type: paper
+title: 'Mate selection in China: Trends and determinants'
+authors:
+- Liu, H.
+- Mu, Z.
+year: 2022
+doi: 10.1111/fare.12718
+oa: green
+oa_url: https://muzheng.net/uploads/3/5/7/5/35758716/mate_selection_in_china_july11_2022.pdf
+local:
+- data/SURVEYS/how-couples-met/
+countries: [CHN]
+period: [1950, 2014]
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+notes: Published in Family Relations. China Family Panel Studies 2010, 2012 and 2014, 32,164 first marriages. Self-initiated
+  marriages about 20% before 1980 and about half by the early 2010s; 0.37% met online.
+accessed: '2026-12-31'

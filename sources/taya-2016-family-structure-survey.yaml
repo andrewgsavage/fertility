@@ -1,0 +1,21 @@
+id: taya-2016-family-structure-survey
+type: report
+title: Türkiye Aile Yapısı İleri İstatistik Analizi 2018 (Family Structure Survey, advanced analysis)
+authors:
+- Ministry of Family (Turkey)
+year: 2018
+publisher: Ministry of Family, Turkey
+url: https://www.aile.gov.tr/media/35869/taya-18_turkce_kitap.pdf
+local:
+- data/SURVEYS/how-couples-met/
+countries: [TUR]
+period: [1957, 2016]
+scripts:
+- analysis/SURVEYS/scripts/how_couples_met.py
+factors:
+- dating-apps
+measurables:
+- how-couples-met
+notes: Table 3.13 (p. 116), where women met their husband, by period of marriage. Family and relatives, neighbours, school,
+  work, friends, internet and other. 35,475 people aged 15 and over interviewed in person in 2016.
+accessed: '2026-12-31'
