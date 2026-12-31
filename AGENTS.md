@@ -139,6 +139,7 @@ When revising existing text for style, cut, reorder and reword, but don't add cl
 - Open with the general trend or the question, in one to three sentences. No "Part of X" line, list of related pages, or scope and comparability caveats first.
 - Describe patterns across age, education, cohort or groups of countries. Don't go through countries one by one; the chart and Data tab do that.
 - Cover exceptions with accurate qualifiers ("almost all", "generally", "mostly"). Name one only if it has its own explanation or changes the conclusion. If several countries differ in the same way, describe them as a second group with its own trend.
+- Keep a qualifier to a word or two ("around", "most", "generally"). Don't add which countries or data a claim covers when the chart or note shows it: "around half of couples", not "about half of couples in most countries with data". Spell out the scope only if a reader would otherwise draw the wrong conclusion.
 - Use a number only when its size matters to the argument: usually none or one per sentence, rounded. Put intervals, robustness checks and other variants in the Data or Notes tab, but say in the prose if one undermines the finding.
 - Follow each trend with why it happens or what it implies, when the data or a cited source supports it. Use plain connectives (because, so, consequently, however). Say "suggests" or "appears" for inference.
 - If a reader needs a measure explained, say in a sentence what it means, and why it is used over the usual one. A worked example is fine. Put formulas and construction in the note.

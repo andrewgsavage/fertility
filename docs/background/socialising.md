@@ -4,119 +4,124 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Young people spend much less time with friends than they did in 2010. The decline is seen among both teenagers and adults. Seeing fewer people gives those who are single fewer chances to meet someone, so this may be part of why [fewer young people are in couples](coupling.md).
+A long term trend, dating back before 2000 in developed countries, is a decline in the time people spend socialising. Somewhere around 2010 the decline sped up. For context, facebook was released in 2004, the iphone was released in 2007 and tinder was released in 2012, though each will have some lag before they become commonplace.
 
-## Teenagers
+Before online dating, these social interactions led to most relationships. With fewer people meeting friends, going to bars or parties, fewer relationships form. The resulting effect is twofold; there's less children born out of fewer relationships, then in later years people have less dating or relationship experience, making navigating dating and relationships more difficult than it was for previous cohorts. Generations of Americans who dated less as teenagers [appear more likely to have no partner](../detail/teenage-dating-couples-and-births.md) in their early twenties.
 
-American teenagers see friends, go out, go to parties and date much less than they did in 2010. The decline sped up around 2012 at ages 14, 16 and 18 together, and most of it came before Covid. The share of 18-year-olds who ever go on dates fell from 70% in 2010 to under half.
-
-Dating fell alongside every other way of spending time together. This suggests teenagers date less mainly because they spend less time together in general.
-
-Trends in [other countries](../detail/teenagers-going-out-and-dating.md) are more varied. Teenagers go out in the evening less than around 2010 in Ireland, Iceland and Spain. In Norway evenings with friends have partly recovered among younger teenagers and show no fall among older ones since 2015. Dating has fallen in Hong Kong and British Columbia and slightly among Japanese university students, but shows no clear fall among high school pupils in Japan or Seoul.
+```{warning}
+In the chart by country, the figures for Finland and Spain are from web panels, so people who use the internet little are missing and the share who met online is probably too high.
+```
 
 ::::{tab-set}
 
 :::{tab-item} United States
 ```{raw} html
-<iframe src="../_static/time_use/twenge_by_survey_year_since_2000.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/hcmst/how_couples_meet_us.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
-:::{tab-item} Other countries
+:::{tab-item} By country
 ```{raw} html
-<iframe src="../_static/time_use/school_combined_since_2000.html" style="width: 100%; height: 620px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/surveys/how_couples_met_by_country.html" style="width: 100%; height: 1080px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Data
-**United States, % of students**
+**United States, % of couples**
 
-| Survey year | Friends: 8th | 10th | 12th | Parties: 8th | 10th | 12th | Going out: 8th | 10th | 12th | Dating: 8th | 10th | 12th |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 2000 | 46 | 47 | 46 | 76 | 79 | 71 | 63 | 66 | 77 | 52 | 68 | 79 |
-| 2005 | 44 | 43 | 43 | 71 | 73 | 70 | 59 | 63 | 75 | 48 | 63 | 73 |
-| 2010 | 41 | 38 | 44 | 70 | 72 | 65 | 58 | 62 | 73 | 48 | 64 | 70 |
-| 2013 | 33 | 31 | 36 | 65 | 65 | 59 | 52 | 54 | 68 | 40 | 56 | 62 |
-| 2015 | 30 | 27 | 32 | 63 | 59 | 55 | 49 | 50 | 64 | 35 | 49 | 56 |
-| 2017 | 26 | 26 | 28 | 60 | 57 | 50 | 45 | 48 | 61 | 29 | 45 | 52 |
-| 2018 | *35* | *36* | *39* | 59 | 57 | 48 | 41 | 45 | 59 | 27 | 44 | 50 |
-| 2019 | *34* | *34* | *36* | 60 | 57 | 49 | 43 | 45 | 59 | 30 | 46 | 49 |
-| 2020 | *30* | *33* | *35* | 54 | 58 | 50 | 41 | 43 | 54 | 30 | 47 | 47 |
-| 2021 | *29* | *27* | *30* | 46 | 45 | 40 | 39 | 41 | 54 | 20 | 34 | 42 |
-| 2022 | *35* | *33* | *32* | 55 | 55 | 46 | 41 | 44 | 56 | 26 | 40 | 45 |
-| 2023 | *35* | *30* | *33* | 58 | 54 | 43 | 41 | 43 | 56 | 27 | 41 | 44 |
-| 2024 | *31* | *31* | *36* | 59 | 54 | 44 | 39 | 40 | 54 | 27 | 41 | 46 |
-| 2025 | – | – | – | – | – | – | – | – | – | – | – | 46 |
+| Met | Before 1960 | 1960–69 | 1970–79 | 1980–89 | 1990–99 | 2000–04 | 2005–09 | 2010–14 | 2015–17 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Online (all kinds) | 0 | 1 | 1 | 0 | 2 | 12 | 16 | 21 | 34 |
+| Dating site or app | 0 | 0 | 0 | 0 | 0 | 5 | 5 | 12 | 19 |
+| Through friends | 38 | 31 | 35 | 26 | 26 | 29 | 28 | 26 | 21 |
+| Through family | 21 | 22 | 22 | 16 | 15 | 14 | 10 | 11 | 6 |
+| Work | 2 | 13 | 17 | 24 | 22 | 16 | 14 | 13 | 10 |
+| Bar or restaurant | 16 | 14 | 17 | 21 | 17 | 15 | 16 | 18 | 23 |
+| College | 3 | 7 | 11 | 6 | 7 | 6 | 10 | 7 | 4 |
+| Church | 7 | 5 | 8 | 6 | 6 | 7 | 6 | 5 | 3 |
 
-Friends in italics: from 2018, when the answers changed. Don't compare them with earlier years.
+**By country**
 
-**Out in the evening several times a week (% of students, boys and girls averaged)**
-
-| Ireland | 2002 | 2006 | 2010 | 2014 | 2018 | 2022 |
-|---|--:|--:|--:|--:|--:|--:|
-| Ages 15–17 | 38 | 39 | 34 | 30 | 26 | 24 |
-
-| Iceland | 2000 | 2006 | 2009 | 2012 | 2014 | 2016 | 2018 | 2020 |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Ages 14–16 | 51 | 41 | 34 | 27 | 25 | 22 | 22 | 23 |
-
-| Norway | 2010–2012 | 2011–2013 | 2012–2014 | 2013–2015 | 2014–2016 | 2015–2017 | 2016–2018 | 2017–2019 | 2018–2020 | 2021 | 2022–2024 | 2023–2025 |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Lower secondary | 41 | 38 | 36 | 34 | 31 | 30 | 30 | 31 | 31 | 34 | 36 | 35 |
-| Upper secondary | – | – | – | – | 40 | 40 | 40 | 39 | 40 | 38 | 43 | 42 |
-
-| Spain | 2006 | 2008 | 2010 | 2012 | 2014 | 2016 | 2019 | 2021 | 2023 | 2025 |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Ages 14–18 | 34 | 39 | 30 | 28 | 27 | 28 | 24 | 28 | 25 | 25 |
-
-**Have dated (% of students, boys and girls averaged)**
-
-| Hong Kong | 2001 | 2006 | 2011 | 2016 | 2021 |
-|---|--:|--:|--:|--:|--:|
-| Form 3 and above | 57 | 62 | 51 | 47 | 35 |
-| Forms 1–2 | 33 | 49 | 28 | 22 | 17 |
-
-| Japan | 2005 | 2011 | 2017 |
-|---|--:|--:|--:|
-| High school | 61 | 57 | 58 |
-| University | 80 | 76 | 71 |
-
-| South Korea | 2004 | 2007 | 2010 | 2013 | 2021 |
-|---|--:|--:|--:|--:|--:|
-| Seoul high school | 59 | 56 | 60 | 46 | 56 |
-
-| Canada | 2008 | 2013 | 2018 | 2023 |
-|---|--:|--:|--:|--:|
-| British Columbia | 57 | 39 | 43 | 42 |
+| Country | Period | Online | Friends or family | Work or study | Bar or nightlife | Arranged or matchmaker |
+|---|---|--:|--:|--:|--:|--:|
+| United States | 1990–99 | 2% | 35% | 37% | 17% | – |
+| United States | 2000–04 | 12% | 36% | 33% | 12% | – |
+| United States | 2005–09 | 16% | 30% | 34% | 11% | – |
+| United States | 2010–14 | 21% | 32% | 28% | 12% | – |
+| United States | 2015–17 | 34% | 22% | 20% | 11% | – |
+| United Kingdom | 1990–99 | 0.4% | 25% | 32% | 22% | 4% |
+| United Kingdom | 2000–03 | 2.5% | 22% | 35% | 21% | 4% |
+| United Kingdom | 2004–07 | 7% | 23% | 30% | 20% | 4% |
+| United Kingdom | 2008–12 | 11% | 26% | 32% | 16% | 2% |
+| Switzerland | 1995–99 | 1% | 35% | 27% | 17% | – |
+| Switzerland | 2000–04 | 6% | 36% | 22% | 18% | – |
+| Switzerland | 2005–09 | 11% | 33% | 23% | 16% | – |
+| Switzerland | 2010–14 | 14% | 32% | 21% | 17% | – |
+| Switzerland | 2015–18 | 20% | 30% | 18% | 15% | – |
+| Switzerland | 2019–23 | 27% | 30% | 19% | 8% | – |
+| Finland | 1990–99 | 4% | 23% | 24% | 33% | – |
+| Finland | 2000–09 | 17% | 23% | 22% | 25% | – |
+| Finland | 2010–19 | 31% | 22% | 22% | 13% | – |
+| Finland | 2020–24 | 47% | 16% | 20% | 6% | – |
+| Netherlands | 1998–03 | 2% | 21% | 22% | 37% | – |
+| Netherlands | 2003–08 | 10% | 19% | 22% | 35% | – |
+| Netherlands | 2008–13 | 13% | 21% | 22% | 32% | – |
+| Spain | 1990–99 | 2% | 31% | 27% | 27% | – |
+| Spain | 2000–09 | 20% | 28% | 21% | 19% | – |
+| Spain | 2010–20 | 30% | 25% | 20% | 13% | – |
+| Italy | 2000–09 | 0.4% | 32% | 17% | 9% | – |
+| Italy | 2010–16 | 2.5% | 33% | 21% | 8% | – |
+| Turkey | 1987–96 | 0.2% | 64% | 6% | – | – |
+| Turkey | 1997–06 | 0.5% | 62% | 14% | – | – |
+| Turkey | 2007–16 | 2.2% | 60% | 22% | – | – |
+| Japan | 1987–92 | – | 22% | 47% | – | 15% |
+| Japan | 1992–97 | – | 27% | 49% | – | 10% |
+| Japan | 1997–02 | – | 29% | 47% | – | 7% |
+| Japan | 2000–05 | – | 31% | 45% | – | 6% |
+| Japan | 2005–10 | – | 30% | 45% | – | 5% |
+| Japan | 2010–15 | – | 31% | 44% | – | 6% |
+| Japan | 2016–21 | 11% | 25% | 43% | – | 9% |
+| Japan | 2020–25 | 20% | 20% | 40% | – | 9% |
+| Singapore | 2012 | 7% | 32% | 51% | – | – |
+| Singapore | 2016 | 13% | 27% | 46% | – | – |
+| Singapore | 2021 | 29% | 18% | 37% | – | – |
 :::
 
 :::{tab-item} Notes
 ```{note}
-United States: Monitoring the Future, a yearly survey of US students, 2000–2024. From 2010 in 12th grade and from 2015 in 8th and 10th, percentages were calculated from the survey's [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35) with its weights ([studies used](../detail/in-person-socialising.md#monitoring-the-future-studies)). Earlier values are read from the charts in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170), and for dating from a [2020 MAST Center brief](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf). Dating in 12th grade in 2025 is from a chart by [The Nuance Pill](https://nuancepill.substack.com/p/teen-data-and-the-sex-recession).
+Every survey asks people in a couple how they met, so couples that split before the survey are missing. Definitions differ, so compare trends within a country and not levels between countries. Points are drawn at the middle of each period.
 
-Friends from 2018: the answer "Every day" was added above "Almost every day", and the share jumped by 9 to 10 points in every grade that year, so later years are a separate series (dotted).
+United States: [How Couples Meet and Stay Together](https://data.stanford.edu/hcmst2017) 2017 wave (Rosenfeld, Thomas and Hausen; weighted, n = 3,341 couples), by year met. Answers overlap. Only 92 couples met before 1960. In the chart by country couples who met online are counted only as online, because many also name the bar or restaurant where they first met in person; the United States tab counts every answer. Met online: 0.0% of couples formed in the 1980s, 2.2% in the 1990s.
 
-The 2020 survey stopped in March, with about a quarter of the usual 12th graders. The 2021 survey fell in the pandemic. Part of the fall in dating may be wording, because newer generations may use different terms for it.
+United Kingdom: [Lampard 2020](https://doi.org/10.1177/1360780419895524), table 1, from Natsal-3, a random-sample survey of Britain in 2010–12, by year the couple moved in together, n = 907–1,280 per period. Read in the [accepted version](https://web.archive.org/web/20220117042756/http://wrap.warwick.ac.uk/131685/3/WRAP-meeting-online-offline-patterns-trends-couples-Lampard-2020.pdf). Past relationships are missing for people with three or more later partners. Arranged or matchmaker includes agencies and adverts. Meeting at work fell from 23% to 16% between 2000–03 and 2008–12, but meeting at school, college or university rose from 12% to 15%, and the chart adds these together. Neighbours aren't shown.
 
-Outside the US, questions and age groups differ, so levels can't be compared between countries. Where a survey reports boys and girls separately, the figure is their simple average. All are samples of pupils in school. Surveys from 2021 and 2022 followed or overlapped pandemic closures.
+Switzerland: Families and Generations Survey, by year met. To 2018, different-sex couples from the 2018 survey ([Potârcă 2020](https://doi.org/10.1371/journal.pone.0243733), table S2), with single years pooled by number of couples. 2019–23 is relationships begun in the five years before the [2023 survey](https://dam-api.bfs.admin.ch/hub/api/dam/assets/32646267/master) (chart G3), so the last step also crosses two surveys. Bar or nightlife includes concerts and local festivals. Work or study includes school.
 
-Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBSC_Ireland_Trends_Report_1998-2022.pdf), 2002–2022, table A27. Iceland: Rannsóknir og greining, [Ungt fólk 2020](https://rannsoknir.is/wp-content/uploads/2020/10/Ungt-folk-8.-10.-bekkur-2020.pdf), 2000–2020, figures 30 and 31, from the February 2020 survey, before the pandemic closures, grades 9–10; the question is about being out after 10 pm, not about friends. Norway: [Ungdata 2025](https://kudos.dfo.no/dokument/468b9766-a8fd-4c22-a6ea-1465a866004b/filer/f2fb4c50-a075-4701-a17e-2bdd4f379d61.pdf), page 14, overlapping three-year periods plotted at their middle year; out with friends for most of the evening; the first period covers fewer municipalities, and upper secondary is nationally representative only from 2014–16. Spain: Ministry of Health, [ESTUDES 2025](https://pnsd.sanidad.gob.es/profesionales/sistemasInformacion/sistemaInformacion/pdf/2025/ESTUDES_2025_Informe_nacional_df.pdf), 2006–2025, table 75, how often pupils went out at night in the last 12 months, boys and girls together; the answers published for 2012 add to 97%.
+Finland: [Family Barometer 2024](https://vaestoliitto.fi/uploads/sites/1/2025/04/423b473c-tahdotko-netti-korjattu.pdf) (Väestöliitto), figure 8, by decade the relationship began, ages 18–79, n = 3,738, from web panels, weighted. Read from the chart's lines. Its text gives about 4% for bars in the 2020s, against 5.5% in the chart.
 
-Hong Kong: Family Planning Association, [Youth Sexuality Study 2016](https://www.famplan.org.hk/fpahk/Research/YSS2016Report.pdf), 2001–2016, and [2021 briefing](https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf); the school structure changed between 2011 and 2016. Japan: Japanese Association for Sex Education youth survey, 2005–2011 from a [Ministry of Justice table](https://www.moj.go.jp/content/001144893.pdf). That table repeats the male figures for high school girls in 2005 and 2011 and apparently for university women in 2011, so these, and all 2017 figures, were read off a [published chart](https://president.jp/articles/-/59430) to within about a point. South Korea: Aha Sexuality Education and Counseling Center for Youth, [fifth Seoul survey](https://ahacenter.kr/wp-content/uploads/2023/06/2021-%EC%B2%AD%EC%86%8C%EB%85%84-%EC%84%B1%EB%AC%B8%ED%99%94-%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC-.pdf), high school pupils, 2004–2021, table 3-2-2-6. From 2013 past and current dating were asked separately and are added here; 2021 has only 441 pupils and leaves out teenagers not in school, whom earlier rounds included. Canada: McCreary Centre Society, British Columbia Adolescent Health Survey, grades 7–12, reports for [2013](https://www.mcs.bc.ca/pdf/From_Hastings_Street_To_Haida_Gwaii.pdf) (with 2008), [2018](https://www.mcs.bc.ca/pdf/balance_and_connection.pdf) and [2023](https://mcs.bc.ca/pdf/2023_bcahs_the_big_picture.pdf); dating or romantic relationship in the past year.
+Netherlands: [Statistics Netherlands 2014](https://web.archive.org/web/20141113195849/http://www.cbs.nl/en-GB/menu/themas/bevolking/publicaties/artikelen/archief/2014/2014-4087-wm.htm) (archived copy). Couples, married or not, by when they moved in together: the five years to 2003, 2008 and 2013. Read from the chart, to within half a point. Bar or nightlife includes holidays and other recreation, so its level is higher than elsewhere. Friends or family includes neighbours.
+
+Spain: [YouGov 2020](https://yougov.com/es-es/articulos/27902-el-30-de-los-espanoles-conoce-su-pareja-online), 7,021 people with a partner, from its online panel, by when they met. Read from the chart, to within half a point. The numbers in each decade aren't given.
+
+Italy: [Arosio 2022](https://doi.org/10.19044/esipreprint.11.2022.p347) (preprint), table 1, from Istat's 2016 Family, Social Subjects and Life Cycle survey (home interviews). First marriages by year of marriage, so couples who live together unmarried are missing. Bar or nightlife is "disco". About a third met in places not shown, mostly in the street, on holiday or in the neighbourhood.
+
+Turkey: [Family Structure Survey 2016](https://www.aile.gov.tr/media/35869/taya-18_turkce_kitap.pdf) (Ministry of Family), table 3.13, women by year of marriage. The survey interviewed 35,475 people aged 15 and over in person. Family and relatives fell from 56% to 39% and friends rose from 7% to 21%, which the chart adds together. Neighbours (30% to 16%) aren't shown. Online is "internet and other", so it is an upper limit.
+
+Japan: [17th National Fertility Survey](https://www.ipss.go.jp/ps-doukou/j/db_17/17GaiyoBaseData/JNFS17gaiyoFigure5-3.csv) (IPSS), figure 5-3, first marriages of the five years before each survey, 1992–2025, n = 570 in 2025. Online became an answer in 2021. From 2002 to 2015, 0.4–1.4% met "through media". Friends or family is friends and siblings; introductions by relatives or a boss count as arranged. Matchmaker is marriage agencies, including online ones.
+
+Singapore: [Marriage and Parenthood Survey 2021](https://www.strategygroup.gov.sg/media-centre/press-releases/marriage-and-parenthood-survey-2021/), annex B, chart 10. Never-married residents aged 21–45 who were dating, by survey year (2012, 2016 and 2021), so the timing of changes between surveys isn't known and some couples may not last. The 2016 report describes the same 2012 and 2016 figures as singles who are or had been in a serious relationship. Only the five most common answers are published. The fifth, social activities and places of leisure, rose from 4% to 9%. The 2021 survey ran from February to June, during Covid restrictions.
 ```
 :::
 
 ::::
 
+More couples now meet online, and in general fewer meet through friends, family or in a bar. These are shares of the couples that formed, so they don't show whether [dating apps](../factors/dating-apps.md) have made up for the couples who no longer meet in person.
+
 ## Adults
 
-People in their twenties began to see friends less at about the same time as teenagers. Americans aged 20–29 now spend about half as much time with friends as they did in the early 2010s. In their thirties the fall is clear only from about 2017. The fall is [at least as large among those without a partner](../detail/in-person-socialising.md#young-adults-stopped-at-the-same-time-including-single-people), who have fewer chances to meet someone as a result.
+The reduction in socialising can be seen in survey results. Seeing friends every day has become far less common, while seeing friends weekly has become slightly less common.
 
-Socialising has also fallen among young adults in most other countries with data. Since about 2010 it has fallen by two-fifths or more among people in their late twenties and thirties in Canada, Japan and South Korea. Daily meeting with friends has fallen in almost every European country since 2010, by over a quarter at 16–24 and nearly half at 25–34 on average. In Italy the share of 25–34-year-olds who see friends every day has halved, although most still see them every week. This suggests people are meeting less often more than they are losing touch.
-
-A second European survey, which also counts relatives and colleagues, shows the same pattern. Daily meeting at 15–24 has fallen by about a third since 2010, but the share who meet people at least weekly by under a tenth. However, at 25–44 it shows a smaller fall, of about a sixth in daily meeting, and little change before the pandemic. How far socialising has fallen among European adults over 25 is therefore less certain than the fall among the young.
-
-The decline is older than smartphones in several countries. Socialising was already falling in the 2000s in Norway, Japan and South Korea. Phones may therefore have [sped up the decline](../detail/in-person-socialising.md#did-phones-cause-it), but they did not start it there.
+Younger people socialise more and have seen the largest absolute reductions in these surveys.
 
 ::::{tab-set}
 
@@ -268,7 +273,159 @@ Italy: Istat, [Aspects of Daily Life](https://esploradati.istat.it/databrowser/)
 
 ::::
 
-## What this means for births
+## School Students
+
+The reduction in socialising is also seen in school students in some but not all countries.
+
+::::{tab-set}
+
+:::{tab-item} United States
+```{raw} html
+<iframe src="../_static/time_use/twenge_by_survey_year_since_2000.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Other countries
+```{raw} html
+<iframe src="../_static/time_use/school_evenings_since_2000.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**United States, % of students**
+
+| Survey year | Friends: 8th | 10th | 12th | Parties: 8th | 10th | 12th | Going out: 8th | 10th | 12th |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| 2000 | 46 | 47 | 46 | 76 | 79 | 71 | 63 | 66 | 77 |
+| 2005 | 44 | 43 | 43 | 71 | 73 | 70 | 59 | 63 | 75 |
+| 2010 | 41 | 38 | 44 | 70 | 72 | 65 | 58 | 62 | 73 |
+| 2013 | 33 | 31 | 36 | 65 | 65 | 59 | 52 | 54 | 68 |
+| 2015 | 30 | 27 | 32 | 63 | 59 | 55 | 49 | 50 | 64 |
+| 2017 | 26 | 26 | 28 | 60 | 57 | 50 | 45 | 48 | 61 |
+| 2018 | *35* | *36* | *39* | 59 | 57 | 48 | 41 | 45 | 59 |
+| 2019 | *34* | *34* | *36* | 60 | 57 | 49 | 43 | 45 | 59 |
+| 2020 | *30* | *33* | *35* | 54 | 58 | 50 | 41 | 43 | 54 |
+| 2021 | *29* | *27* | *30* | 46 | 45 | 40 | 39 | 41 | 54 |
+| 2022 | *35* | *33* | *32* | 55 | 55 | 46 | 41 | 44 | 56 |
+| 2023 | *35* | *30* | *33* | 58 | 54 | 43 | 41 | 43 | 56 |
+| 2024 | *31* | *31* | *36* | 59 | 54 | 44 | 39 | 40 | 54 |
+
+Friends in italics: from 2018, when the answers changed. Don't compare them with earlier years.
+
+**Out in the evening several times a week (% of students, boys and girls averaged)**
+
+| Ireland | 2002 | 2006 | 2010 | 2014 | 2018 | 2022 |
+|---|--:|--:|--:|--:|--:|--:|
+| Ages 15–17 | 38 | 39 | 34 | 30 | 26 | 24 |
+
+| Iceland | 2000 | 2006 | 2009 | 2012 | 2014 | 2016 | 2018 | 2020 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| Ages 14–16 | 51 | 41 | 34 | 27 | 25 | 22 | 22 | 23 |
+
+| Norway | 2010–2012 | 2011–2013 | 2012–2014 | 2013–2015 | 2014–2016 | 2015–2017 | 2016–2018 | 2017–2019 | 2018–2020 | 2021 | 2022–2024 | 2023–2025 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Lower secondary | 41 | 38 | 36 | 34 | 31 | 30 | 30 | 31 | 31 | 34 | 36 | 35 |
+| Upper secondary | – | – | – | – | 40 | 40 | 40 | 39 | 40 | 38 | 43 | 42 |
+
+| Spain | 2006 | 2008 | 2010 | 2012 | 2014 | 2016 | 2019 | 2021 | 2023 | 2025 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Ages 14–18 | 34 | 39 | 30 | 28 | 27 | 28 | 24 | 28 | 25 | 25 |
+:::
+
+:::{tab-item} Notes
+```{note}
+United States: Monitoring the Future, a yearly survey of US students, 2000–2024. From 2010 in 12th grade and from 2015 in 8th and 10th, percentages were calculated from the survey's [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35) with its weights ([studies used](../detail/in-person-socialising.md#monitoring-the-future-studies)). Earlier values are read from the charts in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170).
+
+Friends from 2018: the answer "Every day" was added above "Almost every day", and the share jumped by 9 to 10 points in every grade that year, so later years are a separate series (dotted).
+
+The 2020 survey stopped in March, with about a quarter of the usual 12th graders. The 2021 survey fell in the pandemic.
+
+Outside the US, questions and age groups differ, so levels can't be compared between countries. Where a survey reports boys and girls separately, the figure is their simple average. All are samples of pupils in school. Surveys from 2021 and 2022 followed or overlapped pandemic closures.
+
+Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBSC_Ireland_Trends_Report_1998-2022.pdf), 2002–2022, table A27. Iceland: Rannsóknir og greining, [Ungt fólk 2020](https://rannsoknir.is/wp-content/uploads/2020/10/Ungt-folk-8.-10.-bekkur-2020.pdf), 2000–2020, figures 30 and 31, from the February 2020 survey, before the pandemic closures, grades 9–10; the question is about being out after 10 pm, not about friends. Norway: [Ungdata 2025](https://kudos.dfo.no/dokument/468b9766-a8fd-4c22-a6ea-1465a866004b/filer/f2fb4c50-a075-4701-a17e-2bdd4f379d61.pdf), page 14, overlapping three-year periods plotted at their middle year; out with friends for most of the evening; the first period covers fewer municipalities, and upper secondary is nationally representative only from 2014–16. Spain: Ministry of Health, [ESTUDES 2025](https://pnsd.sanidad.gob.es/profesionales/sistemasInformacion/sistemaInformacion/pdf/2025/ESTUDES_2025_Informe_nacional_df.pdf), 2006–2025, table 75, how often pupils went out at night in the last 12 months, boys and girls together; the answers published for 2012 add to 97%.
+```
+:::
+
+::::
+
+### Dating
+
+This carries through into dating habits. The share of American 18-year-olds who ever go on dates fell from 70% in 2010 to under half. Dating fell alongside every other way of spending time together, which suggests teenagers date less mainly because they spend less time together in general.
+
+Dating has also fallen in Hong Kong and British Columbia, and slightly among Japanese university students. However, it shows no clear fall among high school pupils in Japan or Seoul.
+
+::::{tab-set}
+
+:::{tab-item} United States
+```{raw} html
+<iframe src="../_static/time_use/us_dating_since_2000.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Other countries
+```{raw} html
+<iframe src="../_static/time_use/school_dating_since_2000.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**United States, % of students who ever go on dates**
+
+| Survey year | 8th | 10th | 12th |
+|---|--:|--:|--:|
+| 2000 | 52 | 68 | 79 |
+| 2005 | 48 | 63 | 73 |
+| 2010 | 48 | 64 | 70 |
+| 2013 | 40 | 56 | 62 |
+| 2015 | 35 | 49 | 56 |
+| 2017 | 29 | 45 | 52 |
+| 2018 | 27 | 44 | 50 |
+| 2019 | 30 | 46 | 49 |
+| 2020 | 30 | 47 | 47 |
+| 2021 | 20 | 34 | 42 |
+| 2022 | 26 | 40 | 45 |
+| 2023 | 27 | 41 | 44 |
+| 2024 | 27 | 41 | 46 |
+| 2025 | – | – | 46 |
+
+**Have dated (% of students, boys and girls averaged)**
+
+| Hong Kong | 2001 | 2006 | 2011 | 2016 | 2021 |
+|---|--:|--:|--:|--:|--:|
+| Form 3 and above | 57 | 62 | 51 | 47 | 35 |
+| Forms 1–2 | 33 | 49 | 28 | 22 | 17 |
+
+| Japan | 2005 | 2011 | 2017 |
+|---|--:|--:|--:|
+| High school | 61 | 57 | 58 |
+| University | 80 | 76 | 71 |
+
+| South Korea | 2004 | 2007 | 2010 | 2013 | 2021 |
+|---|--:|--:|--:|--:|--:|
+| Seoul high school | 59 | 56 | 60 | 46 | 56 |
+
+| Canada | 2008 | 2013 | 2018 | 2023 |
+|---|--:|--:|--:|--:|
+| British Columbia | 57 | 39 | 43 | 42 |
+:::
+
+:::{tab-item} Notes
+```{note}
+United States: Monitoring the Future, a yearly survey of US students, 2000–2024, and 2025 in 12th grade. From 2010 in 12th grade and from 2015 in 8th and 10th, percentages were calculated from the survey's [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35) with its weights ([studies used](../detail/in-person-socialising.md#monitoring-the-future-studies)). Earlier values are read from the charts in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170) and a [2020 MAST Center brief](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf). Dating in 12th grade in 2025 is from a chart by [The Nuance Pill](https://nuancepill.substack.com/p/teen-data-and-the-sex-recession).
+
+The 2020 survey stopped in March, with about a quarter of the usual 12th graders. The 2021 survey fell in the pandemic. Part of the fall in dating may be wording, because newer generations may use different terms for it.
+
+Outside the US, questions and age groups differ, so levels can't be compared between countries. Where a survey reports boys and girls separately, the figure is their simple average. All are samples of pupils in school. Surveys from 2021 and 2022 followed or overlapped pandemic closures.
+
+Hong Kong: Family Planning Association, [Youth Sexuality Study 2016](https://www.famplan.org.hk/fpahk/Research/YSS2016Report.pdf), 2001–2016, and [2021 briefing](https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf); the school structure changed between 2011 and 2016. Japan: Japanese Association for Sex Education youth survey, 2005–2011 from a [Ministry of Justice table](https://www.moj.go.jp/content/001144893.pdf). That table repeats the male figures for high school girls in 2005 and 2011 and apparently for university women in 2011, so these, and all 2017 figures, were read off a [published chart](https://president.jp/articles/-/59430) to within about a point. South Korea: Aha Sexuality Education and Counseling Center for Youth, [fifth Seoul survey](https://ahacenter.kr/wp-content/uploads/2023/06/2021-%EC%B2%AD%EC%86%8C%EB%85%84-%EC%84%B1%EB%AC%B8%ED%99%94-%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC-.pdf), high school pupils, 2004–2021, table 3-2-2-6. From 2013 past and current dating were asked separately and are added here; 2021 has only 441 pupils and leaves out teenagers not in school, whom earlier rounds included. Canada: McCreary Centre Society, British Columbia Adolescent Health Survey, grades 7–12, reports for [2013](https://www.mcs.bc.ca/pdf/From_Hastings_Street_To_Haida_Gwaii.pdf) (with 2008), [2018](https://www.mcs.bc.ca/pdf/balance_and_connection.pdf) and [2023](https://mcs.bc.ca/pdf/2023_bcahs_the_big_picture.pdf); dating or romantic relationship in the past year.
+```
+:::
+
+::::
+
+## Conclusions
+
+The decline is older than smartphones in several countries. Socialising was already falling in the 2000s in Norway, Japan and South Korea. Phones may therefore have [sped up the decline](../detail/in-person-socialising.md#did-phones-cause-it), but they did not start it there.
 
 Less socialising probably contributed to the fall in births under 25, but it did not start it. Births to Americans in their early twenties began to fall around 2008, about four years before teenagers started meeting less. [Most of the births that no longer happen](../detail/teenage-dating-couples-and-births.md#the-births-that-no-longer-happen-were-mostly-unplanned) at these ages in the US were unplanned, which fits with fewer dates and short relationships.
 
