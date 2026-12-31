@@ -1,0 +1,25 @@
+survey,country,year,sex,age_low,age_high,measure,denominator,value,unit,n,weighted,source_url,locator
+Natsal 2010–12,GBR,2011,female,16,24,Definitely don't want children,"no live birth, ever had vaginal sex, not pregnant",3.0,percent,718,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2010–12,GBR,2011,female,16,24,Not sure,"no live birth, ever had vaginal sex, not pregnant",32.3,percent,718,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2010–12,GBR,2011,female,16,24,Definitely want children,"no live birth, ever had vaginal sex, not pregnant",64.7,percent,718,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,16,24,Definitely don't want children,"no live birth, ever had vaginal sex, not pregnant",7.3,percent,304,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,16,24,Not sure,"no live birth, ever had vaginal sex, not pregnant",38.6,percent,304,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,16,24,Definitely want children,"no live birth, ever had vaginal sex, not pregnant",54.2,percent,304,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2010–12,GBR,2011,female,25,34,Definitely don't want children,"no live birth, ever had vaginal sex, not pregnant",4.4,percent,526,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2010–12,GBR,2011,female,25,34,Not sure,"no live birth, ever had vaginal sex, not pregnant",24.0,percent,526,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2010–12,GBR,2011,female,25,34,Definitely want children,"no live birth, ever had vaginal sex, not pregnant",71.6,percent,526,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,25,34,Definitely don't want children,"no live birth, ever had vaginal sex, not pregnant",16.6,percent,379,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,25,34,Not sure,"no live birth, ever had vaginal sex, not pregnant",35.6,percent,379,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,25,34,Definitely want children,"no live birth, ever had vaginal sex, not pregnant",47.8,percent,379,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2010–12,GBR,2011,female,35,44,Definitely don't want children,"no live birth, ever had vaginal sex, not pregnant",30.5,percent,223,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2010–12,GBR,2011,female,35,44,Not sure,"no live birth, ever had vaginal sex, not pregnant",29.7,percent,223,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2010–12,GBR,2011,female,35,44,Definitely want children,"no live birth, ever had vaginal sex, not pregnant",39.8,percent,223,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,35,44,Definitely don't want children,"no live birth, ever had vaginal sex, not pregnant",34.3,percent,304,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,35,44,Not sure,"no live birth, ever had vaginal sex, not pregnant",29.7,percent,304,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,35,44,Definitely want children,"no live birth, ever had vaginal sex, not pregnant",36.0,percent,304,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2010–12,GBR,2011,female,16,44,Definitely don't want children,"no live birth, ever had vaginal sex, not pregnant",7.7,percent,1467,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2010–12,GBR,2011,female,16,44,Not sure,"no live birth, ever had vaginal sex, not pregnant",28.9,percent,1467,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2010–12,GBR,2011,female,16,44,Definitely want children,"no live birth, ever had vaginal sex, not pregnant",63.4,percent,1467,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,16,44,Definitely don't want children,"no live birth, ever had vaginal sex, not pregnant",16.6,percent,843,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,16,44,Not sure,"no live birth, ever had vaginal sex, not pregnant",35.5,percent,843,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2
+Natsal 2022–24,GBR,2023,female,16,44,Definitely want children,"no live birth, ever had vaginal sex, not pregnant",47.8,percent,843,yes,https://doi.org/10.1016/S0140-6736(26)01551-5,figure 2

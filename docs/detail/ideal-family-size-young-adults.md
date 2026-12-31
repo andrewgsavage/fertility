@@ -319,6 +319,43 @@ Teenagers in a separate school survey show the same trend, so the jump is unlike
 
 ::::
 
+### United Kingdom
+
+Fewer young women in Britain are sure they want children. Among those aged 25–34 without any, the share who definitely want them fell from almost three-quarters in 2010–12 to under half in 2022–24. Some of this was a shift to being unsure, but the share who definitely don't want children also rose, from 4% to 17%. The trend is the same but smaller at 16–24, and there was little change at 35–44.
+
+This suggests that weaker preferences for having children contributed to the fall in first births among women under 35. However, the later survey had a much lower response rate and too many graduates and never-married women, so part of the change may come from who took part.
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/natsal_wanting_children.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Women with no live birth, %**
+
+| Age | Definitely don't want, 2010–12 | Definitely don't want, 2022–24 | Not sure, 2010–12 | Not sure, 2022–24 | Definitely want, 2010–12 | Definitely want, 2022–24 |
+|---|--:|--:|--:|--:|--:|--:|
+| 16–24 | 3.0 | 7.3 | 32.3 | 38.6 | 64.7 | 54.2 |
+| 25–34 | 4.4 | 16.6 | 24.0 | 35.6 | 71.6 | 47.8 |
+| 35–44 | 30.5 | 34.3 | 29.7 | 29.7 | 39.8 | 36.0 |
+| 16–44 | 7.7 | 16.6 | 28.9 | 35.5 | 63.4 | 47.8 |
+:::
+
+:::{tab-item} Notes
+```{note}
+National Surveys of Sexual Attitudes and Lifestyles, Natsal-3 (September 2010 to August 2012) and Natsal-4 (September 2022 to April 2024), from [Pathak et al. 2026](https://doi.org/10.1016/S0140-6736(26)01551-5), figure 2. There is no survey between them, so the timing of the change isn't known. Britain, without Northern Ireland. Women who have had vaginal sex, have had no live birth and aren't pregnant; weighted. More young women had never had sex by 2022–24, and they are left out. "Not sure" is "do not know" in the paper. The questionnaires ([Natsal-3](https://www.natsal.ac.uk/natsal/wp-content/uploads/2023/03/Natsal-3-final-questionnaire_technical-report-appendix-b.pdf), [Natsal-4](https://www.natsal.ac.uk/natsal/wp-content/uploads/2025/12/Natsal-4-PAF-and-CATI-Long-Questionnaire.pdf)) offer both "might like children in the future, I'm not sure yet" and "don't know", and count adoption and IVF as ways of having children.
+
+The rise in definitely not wanting children is statistically clear at 16–44 (age-adjusted odds ratio 1.66, 95% interval 1.28–2.16) and at 25–34 (2.54, 1.60–4.04). The unadjusted odds ratios from the shares above are larger, about 2.4 and 4.3, so adjusting for age accounts for part of the rise. Intervals for the shares are in the paper's appendix, which was not read. The samples are 1,467 and 843 women. The paper prints 304 women in 2022–24 at both 16–24 and 35–44, which doesn't match its total, so one is probably a misprint.
+
+The response rate was 58% in 2010–12 and 24% in 2022–24, when part of the sample came from an existing survey panel answering by telephone or online. The authors got similar results without the panel. The over-representation of graduates and never-married people is described in [Muschialli et al. 2026](https://doi.org/10.1136/sextrans-2026-056955). Natsal-1 (1990–91), Natsal-2 (1999–2001) and Natsal-COVID (2020–21) didn't ask whether people want children.
+```
+:::
+
+::::
+
 ### Japan
 
 The share of never-married Japanese women aged 18–34 who expect to marry but want no children stayed between 3% and 7% from 1982 to 2015, then roughly doubled by 2021, to 13%. Men's rose more steadily over the same period. Their average desired number also fell after 2010. It fell further among all never-married young adults, who now want about 1.5 children, because the growing group who never intend to marry want almost none.

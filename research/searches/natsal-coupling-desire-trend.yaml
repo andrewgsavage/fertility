@@ -5,23 +5,26 @@ question: >-
   outcome grid's desire cells (issue #89)?
 status: partial
 answer: >-
-  Not for desire, and not independently for coupling. Natsal-4's questionnaire has no
-  fertility-intention topic (reproductive health covers pregnancies, contraception and fertility
-  tracking). Natsal-4's weights are calibrated to APS 2022 cohabiting status within sex, so its
+  Yes for wanting a first child: Pathak et al. 2026 (Lancet) gives definitely want, don't know and definitely
+  don't want children among women with no live birth, 2010-12 and 2022-24, by age (16-24, 25-34, 35-44).
+  This corrects the 2026-12-03 finding, from the technical report's topic list, that Natsal-4 has no
+  fertility-intention question. Nothing on wanting a couple. Both waves ask parents whether they want more children,
+  but only Natsal-3's answers are published, for women with and without children together. Not independent
+  for coupling: Natsal-4's weights are calibrated to APS 2022 cohabiting status within sex, so its
   weighted couple shares partly reproduce the APS, which the grid already uses; Natsal-3 was
-  calibrated on age, sex and region only. The gap and the reasons are noted on the UK outcome grid.
+  calibrated on age, sex and region only. Charted on the young adults' family size page.
   Sex and partner series from Natsal were already in the repo (survey-data-uk-ireland.yaml).
 factors: [partnership-formation]
-measurables: [share-in-couple]
+measurables: [share-in-couple, fertility-intentions]
 countries: [GBR]
-pages: [docs/uk/outcome-grid.md, research/sex-and-partnership-surveys.md]
+pages: [docs/uk/outcome-grid.md, docs/detail/ideal-family-size-young-adults.md, research/sex-and-partnership-surveys.md]
 attempts:
   - date: 2026-12-03
     tried: Natsal-4 technical report (NatCen), section 3.2 questionnaire topics (table 3.1) and section 3.1.4 questionnaire changes
     url: https://www.natsal.ac.uk/researchers/natsal-4/
-    outcome: lacks-it
+    outcome: unreliable
     why: >-
-      Topics are health, family and learning about sex, contraception, sexual experience and
+      Wrong conclusion, corrected 2026-12-31 (see Pathak 2026 below): the topic list omits the question. Topics are health, family and learning about sex, contraception, sexual experience and
       practices, partners, reproductive health, STIs, sexual function and wellbeing, attitudes and
       demographics. No fertility-intention or wanting-children topic; the only fertility item added
       after piloting is use of fertility-tracking devices. Local copy in data/SURVEYS/natsal-4.
@@ -41,9 +44,43 @@ attempts:
     why: >-
       Mentions later entry into cohabiting relationships only as background; tables 1 and 2 give
       no relationship status by age and no fertility intentions.
+  - date: 2026-12-31
+    tried: Pathak et al. 2026 Lancet, Reproductive health in women in Britain from 2010 to 2024, full text and figure 2
+    url: https://doi.org/10.1016/S0140-6736(26)01551-5
+    outcome: found
+    why: >-
+      Open access, but HTTP 403 to scripts; read in Chrome. Women 16-44 who have had vaginal sex, no live birth,
+      not pregnant. Definitely want / don't know / definitely don't want, 2010-12 then 2022-24, from figure 2's labels.
+      16-24 64.7/32.3/3.0 then 54.2/38.6/7.3; 25-34 71.6/24.0/4.4 then 47.8/35.6/16.6;
+      35-44 39.8/29.7/30.5 then 36.0/29.7/34.3; all 63.4/28.9/7.7 then 47.8/35.5/16.6. Unweighted n 718, 526, 223
+      then 304, 379, 304. Odds ratio for definitely not, 25-34, 2.54 (1.60-4.04). Intervals on the shares and the
+      question wording are in the appendix (pp 14, 28), not downloaded. The printed 304 at both 16-24 and 35-44 doesn't add up to 843.
+      Response rate 58% then 24%, and part of Natsal-4 is a probability panel.
+  - date: 2026-12-31
+    tried: Natsal-3 and Natsal-4 questionnaires on natsal.ac.uk (FertInt; FertIntNone, FertIntMore)
+    url: https://www.natsal.ac.uk/natsal-4-summary/methodology-questionnaires/
+    outcome: partial
+    why: >-
+      Same five answers in both. FertInt asks everyone about (more) children; Natsal-4 asks people without and
+      with children separately, only if they have had sex. FertWhy (Natsal-3) asks why those wanting children aren't trying,
+      including no suitable partner. No published Natsal-4 table for parents or men found.
+  - date: 2026-12-31
+    tried: Natsal-3 reference tables 53 and 54, attitude to having children, by age
+    url: https://www.natsal.ac.uk/natsal/wp-content/uploads/2023/03/Natsal-3-Reference-tables.pdf
+    outcome: partial
+    why: >-
+      2010-12 only, people with and without children together. Women definitely not wanting (more), 4% at 16-24,
+      18% at 25-34, 60% at 35-44.
+  - date: 2026-12-31
+    tried: Questionnaires for Natsal-1, Natsal-2 and Natsal-COVID waves 1 and 2
+    url: https://www.natsal.ac.uk/researchers/
+    outcome: lacks-it
+    why: >-
+      None asks whether people want children. Natsal-1 (scans, read by eye) and Natsal-2 both ask how important having
+      children is to a successful marriage, and the ideal lifestyle now and in five years, including living with a partner,
+      so 1990 to 2000 could be compared, but not after 2010. Results were not looked up.
 next:
-  - Natsal-3 questionnaire, to confirm it has no fertility-intention item (not checked).
-  - Natsal-4 reproductive-health papers (infertility and help-seeking, as in Natsal-3's Datta et al. 2016), when published, for the ability side.
+  - Pathak 2026 appendix (PDF on the article page), pp 14, 28 and 31-33, for intervals, question wording and comparability.
   - UK Generations and Gender Survey 2022-23 or Understanding Society for intentions to have another child.
 notes: >-
   For coupling the ONS LFS/APS series on the outcome grid remains the better source; Natsal-4 adds
