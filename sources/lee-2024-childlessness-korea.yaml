@@ -1,0 +1,43 @@
+id: lee-2024-childlessness-korea
+type: paper
+title: 'Childlessness in Korea: Role of education, marriage postponement, and marital childlessness'
+authors:
+- Lee, M.
+- Zeman, K.
+year: 2024
+doi: 10.4054/DemRes.2024.51.21
+oa: gold
+oa_url: https://www.demographic-research.org/volumes/vol51/21/51-21.pdf
+countries:
+- KOR
+period:
+- 2005
+- 2020
+factors:
+- education
+measurables:
+- childlessness
+- marriage
+findings:
+- factor: partnership-formation
+  measure: ppr-0-1
+  verdict: supports
+  tick: 'yes'
+  direction: '-'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'Korean censuses, women aged 40, 1965 and 1980 cohorts: childless 7.2% to 26.7%, up 19.5 points: 14.2
+    from more women never marrying, 2.8 from later marriage, 2.4 from more childlessness at a given marriage
+    age. The 1965 cohort comes from a 2% sample.'
+- factor: education
+  measure: ppr-0-1
+  verdict: no-evidence
+  tick: '?'
+  direction: '0'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: Changes in education composition explain none of the rise in never marrying and -0.6 points of the
+    19.5-point rise in childlessness at 40. By education, childlessness was 6.6% (low) and 8.4% (high) for
+    women born 1965, and 30.0% and 25.0% for those born 1980, so the gradient reversed.
+notes: Full text swept. Women never married or in a first marriage; divorced, separated and widowed excluded.
+  Two cohorts only. Published in Demographic Research.

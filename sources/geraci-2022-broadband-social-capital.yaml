@@ -1,0 +1,36 @@
+id: geraci-2022-broadband-social-capital
+type: paper
+title: Broadband Internet and social capital
+authors:
+- Geraci, A.
+- Nardotto, M.
+- Reggiani, T.
+- Sabatini, F.
+year: 2022
+doi: 10.1016/j.jpubeco.2021.104578
+oa: green
+oa_url: https://arxiv.org/pdf/1810.04575
+countries:
+- GBR_NP
+period:
+- 1997
+- 2008
+factors:
+- smartphones
+measurables: []
+no_measurable: Measures time with friends and civic participation, which are not in the vocabulary.
+findings:
+- factor: smartphones
+  measure: share-in-couple
+  verdict: no-evidence
+  tick: '?'
+  direction: '0'
+  basis: fulltext
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'British Household Panel, before and after broadband by distance to the telephone exchange: no detectable
+    effect on meeting friends at least once or twice a week (-0.09 points per km, SE 0.10; mean 87%), talking
+    to neighbours or trust. Broadband cut cinema-going and membership of organisations. All ages, mean 49,
+    no results by age; home broadband, before smartphones. Partnering not tested.'
+notes: Full text swept, in the 2018 working paper (arXiv 1810.04575); the published version may differ. The
+  measure of meeting friends is coarse, so a fall among people who still meet weekly would not show. Published
+  in Journal of Public Economics.

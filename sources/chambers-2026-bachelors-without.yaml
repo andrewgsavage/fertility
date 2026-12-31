@@ -1,0 +1,31 @@
+id: chambers-2026-bachelors-without
+type: paper
+title: 'Bachelors Without Bachelor''s: Gender Gaps in Education and Declining Marriage Rates'
+authors:
+- Chambers, C.
+- Goldman, B.
+- Winkelmann, J.
+year: 2026
+doi: 10.3386/w35179
+oa: green
+oa_url: https://doi.org/10.3386/w35179
+countries:
+- USA
+factors:
+- left-behind-young-men
+- education
+measurables:
+- marriage
+- male-earnings
+findings:
+- factor: left-behind-young-men
+  measure: share-in-couple
+  verdict: supports
+  tick: '?'
+  direction: '-'
+  basis: abstract
+  ref: research/searches/ggd-world-posts.yaml
+  note: 'US cohorts and areas: the share of non-college men who earn above the national median and are not
+    married to college women has more than halved. Education gaps in marriage are smaller where non-college
+    men have less joblessness and incarceration.'
+notes: Abstract only.

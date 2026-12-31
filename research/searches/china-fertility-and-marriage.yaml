@@ -107,9 +107,11 @@ attempts:
   - date: 2026-12-23
     tried: Decomposition of China's TFR 1990-2020 (Scientific Reports 2024)
     url: https://doi.org/10.1038/s41598-024-79999-4
-    outcome: blocked
-    why: Redirects scripts to a sign-in host; the Europe PMC API timed out partway twice (PMC11567968).
-    retry: Europe PMC full-text API again, or a browser.
+    outcome: found
+    why: >-
+      Blocked on 2026-12-23; the PDF downloaded by script on 2026-12-31 and the results were read. TFR 2.250 to 1.296
+      in 1990-2020: fewer married women -0.862, more students -0.213, marital fertility +0.121. Its 2020 marital
+      fertility (3.103) looks implausible. In sources/ as chen-2024-decomposition-china.
   - date: 2026-12-23
     tried: Human Fertility Collection, China
     url: https://www.fertilitydata.org/Country/Country?code=CHN
