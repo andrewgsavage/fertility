@@ -1,0 +1,25 @@
+id: ni-bhrolchain-2012-educational-enrolment
+type: paper
+title: Fertility postponement is largely due to rising educational enrolment
+authors:
+- Ní Bhrolcháin, M.
+- Beaujouan, É.
+year: 2012
+doi: 10.1080/00324728.2012.697569
+oa: bronze
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3479627/
+countries:
+- GBR_NP
+- FRATNP
+period:
+- 1980
+- 1999
+factors:
+- education
+measurables:
+- mab1
+- educational-attainment
+notes: Population Studies 66(3). Read in part for the projection models page, so no findings recorded. First-birth
+  rates by time since leaving education shifted less than rates by age. Period shown is the British comparison;
+  French data start earlier.
+accessed: 2027-01-01

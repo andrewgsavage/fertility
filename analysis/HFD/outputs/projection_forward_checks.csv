@@ -1,0 +1,606 @@
+problem,code,method,kind,outcome,year,lead,value,reference,past_miss_lo,past_miss_hi
+TFR below 0.7,EST,trend,all,tfr,2029,5,0.6844,1.1779,0.4315,0.9636
+TFR below 0.7,EST,trend,all,tfr,2030,6,0.6844,1.1779,0.3923,0.9895
+TFR below 0.7,EST,trend,all,tfr,2031,7,0.6844,1.1779,0.3838,1.0167
+TFR below 0.7,EST,trend,all,tfr,2032,8,0.6844,1.1779,0.3505,1.0339
+TFR below 0.7,EST,trend,all,tfr,2033,9,0.6844,1.1779,0.321,1.0566
+TFR below 0.7,EST,trend,all,tfr,2034,10,0.6844,1.1779,0.312,1.073
+TFR below 0.7,KOR,trend,all,tfr,2027,3,0.6825,0.749,0.5209,0.8431
+TFR below 0.7,KOR,trend,all,tfr,2028,4,0.6603,0.749,0.4515,0.8788
+TFR below 0.7,KOR,trend,all,tfr,2029,5,0.6383,0.749,0.3854,0.9175
+TFR below 0.7,KOR,trend,all,tfr,2030,6,0.6383,0.749,0.3462,0.9434
+TFR below 0.7,KOR,trend,all,tfr,2031,7,0.6383,0.749,0.3377,0.9706
+TFR below 0.7,KOR,trend,all,tfr,2032,8,0.6383,0.749,0.3044,0.9878
+TFR below 0.7,KOR,trend,all,tfr,2033,9,0.6383,0.749,0.2749,1.0104
+TFR below 0.7,KOR,trend,all,tfr,2034,10,0.6383,0.749,0.2659,1.0269
+TFR below 0.7,KOR,average,all,tfr,2029,5,0.6936,0.749,0.4785,0.8948
+TFR below 0.7,KOR,average,all,tfr,2030,6,0.6936,0.749,0.4497,0.9152
+TFR below 0.7,KOR,average,all,tfr,2031,7,0.6936,0.749,0.4184,0.9373
+TFR below 0.7,KOR,average,all,tfr,2032,8,0.6936,0.749,0.3823,0.9625
+TFR below 0.7,KOR,average,all,tfr,2033,9,0.6936,0.749,0.3543,0.9839
+TFR below 0.7,KOR,average,all,tfr,2034,10,0.6936,0.749,0.3328,0.9976
+TFR changes by over 20% from the latest,CAN,trend,all,tfr,2028,5,0.9907,1.2581,0.7378,1.2699
+TFR changes by over 20% from the latest,CAN,trend,all,tfr,2029,6,0.9907,1.2581,0.6986,1.2958
+TFR changes by over 20% from the latest,CAN,trend,all,tfr,2030,7,0.9907,1.2581,0.6901,1.323
+TFR changes by over 20% from the latest,CAN,trend,all,tfr,2031,8,0.9907,1.2581,0.6568,1.3402
+TFR changes by over 20% from the latest,CAN,trend,all,tfr,2032,9,0.9907,1.2581,0.6274,1.3629
+TFR changes by over 20% from the latest,CAN,trend,all,tfr,2033,10,0.9907,1.2581,0.6184,1.3793
+TFR changes by over 20% from the latest,POL,trend,all,tfr,2027,4,0.8965,1.1585,0.6877,1.115
+TFR changes by over 20% from the latest,POL,trend,all,tfr,2028,5,0.8314,1.1585,0.5785,1.1106
+TFR changes by over 20% from the latest,POL,trend,all,tfr,2029,6,0.8314,1.1585,0.5393,1.1365
+TFR changes by over 20% from the latest,POL,trend,all,tfr,2030,7,0.8314,1.1585,0.5308,1.1637
+TFR changes by over 20% from the latest,POL,trend,all,tfr,2031,8,0.8314,1.1585,0.4975,1.1809
+TFR changes by over 20% from the latest,POL,trend,all,tfr,2032,9,0.8314,1.1585,0.4681,1.2036
+TFR changes by over 20% from the latest,POL,trend,all,tfr,2033,10,0.8314,1.1585,0.4591,1.22
+TFR changes by over 20% from the latest,EST,trend,all,tfr,2027,3,0.8776,1.1779,0.716,1.0382
+TFR changes by over 20% from the latest,EST,trend,all,tfr,2028,4,0.7803,1.1779,0.5714,0.9988
+TFR changes by over 20% from the latest,EST,trend,all,tfr,2029,5,0.6844,1.1779,0.4315,0.9636
+TFR changes by over 20% from the latest,EST,trend,all,tfr,2030,6,0.6844,1.1779,0.3923,0.9895
+TFR changes by over 20% from the latest,EST,trend,all,tfr,2031,7,0.6844,1.1779,0.3838,1.0167
+TFR changes by over 20% from the latest,EST,trend,all,tfr,2032,8,0.6844,1.1779,0.3505,1.0339
+TFR changes by over 20% from the latest,EST,trend,all,tfr,2033,9,0.6844,1.1779,0.321,1.0566
+TFR changes by over 20% from the latest,EST,trend,all,tfr,2034,10,0.6844,1.1779,0.312,1.073
+TFR changes by over 20% from the latest,EST,schmertmann,all,tfr,2031,7,0.9315,1.1779,0.6869,1.2028
+TFR changes by over 20% from the latest,EST,schmertmann,all,tfr,2032,8,0.912,1.1779,0.6495,1.2113
+TFR changes by over 20% from the latest,EST,schmertmann,all,tfr,2033,9,0.8963,1.1779,0.6004,1.2038
+TFR changes by over 20% from the latest,EST,schmertmann,all,tfr,2034,10,0.8835,1.1779,0.5655,1.2276
+TFR changes by over 20% from the latest,EST,average,all,tfr,2030,6,0.9395,1.1779,0.6956,1.1611
+TFR changes by over 20% from the latest,EST,average,all,tfr,2031,7,0.9313,1.1779,0.656,1.1749
+TFR changes by over 20% from the latest,EST,average,all,tfr,2032,8,0.9247,1.1779,0.6134,1.1936
+TFR changes by over 20% from the latest,EST,average,all,tfr,2033,9,0.9195,1.1779,0.5802,1.2098
+TFR changes by over 20% from the latest,EST,average,all,tfr,2034,10,0.9152,1.1779,0.5544,1.2192
+TFR changes by over 20% from the latest,SWE,trend,all,tfr,2029,5,1.1404,1.4336,0.8875,1.4196
+TFR changes by over 20% from the latest,SWE,trend,all,tfr,2030,6,1.1404,1.4336,0.8483,1.4455
+TFR changes by over 20% from the latest,SWE,trend,all,tfr,2031,7,1.1404,1.4336,0.8398,1.4727
+TFR changes by over 20% from the latest,SWE,trend,all,tfr,2032,8,1.1404,1.4336,0.8065,1.4899
+TFR changes by over 20% from the latest,SWE,trend,all,tfr,2033,9,1.1404,1.4336,0.7771,1.5126
+TFR changes by over 20% from the latest,SWE,trend,all,tfr,2034,10,1.1404,1.4336,0.768,1.529
+"Birth rate under 2 per 1,000 or under a third of the latest",KOR,trend,all,rate_20_24,2027,3,0.0019,0.0037,0.0,0.0109
+"Birth rate under 2 per 1,000 or under a third of the latest",KOR,trend,all,rate_20_24,2028,4,0.0013,0.0037,0.0,0.0141
+"Birth rate under 2 per 1,000 or under a third of the latest",KOR,trend,all,rate_20_24,2029,5,0.0007,0.0037,0.0,0.0172
+"Birth rate under 2 per 1,000 or under a third of the latest",KOR,trend,all,rate_20_24,2030,6,0.0007,0.0037,0.0,0.0166
+"Birth rate under 2 per 1,000 or under a third of the latest",KOR,trend,all,rate_20_24,2031,7,0.0007,0.0037,0.0,0.0158
+"Birth rate under 2 per 1,000 or under a third of the latest",KOR,trend,all,rate_20_24,2032,8,0.0007,0.0037,0.0,0.0156
+"Birth rate under 2 per 1,000 or under a third of the latest",KOR,trend,all,rate_20_24,2033,9,0.0007,0.0037,0.0,0.0155
+"Birth rate under 2 per 1,000 or under a third of the latest",KOR,trend,all,rate_20_24,2034,10,0.0007,0.0037,0.0,0.0147
+Childlessness 7+ points from the last observed cohort,IRL,trend,q1,childless_40,2031,9,0.2451,0.1717,0.2315,0.2609
+Childlessness 7+ points from the last observed cohort,IRL,trend,q1,childless_40,2032,10,0.2546,0.1717,0.237,0.273
+Childlessness 7+ points from the last observed cohort,IRL,schmertmann,q1,childless_40,2030,8,0.2709,0.1717,0.2567,0.2831
+Childlessness 7+ points from the last observed cohort,IRL,schmertmann,q1,childless_40,2031,9,0.3008,0.1717,0.2812,0.3118
+Childlessness 7+ points from the last observed cohort,IRL,schmertmann,q1,childless_40,2032,10,0.3295,0.1717,0.3028,0.3384
+Childlessness 7+ points from the last observed cohort,IRL,average,q1,childless_40,2030,8,0.2456,0.1717,0.2325,0.2538
+Childlessness 7+ points from the last observed cohort,IRL,average,q1,childless_40,2031,9,0.2593,0.1717,0.2416,0.2686
+Childlessness 7+ points from the last observed cohort,IRL,average,q1,childless_40,2032,10,0.2735,0.1717,0.252,0.2845
+Childlessness 7+ points from the last observed cohort,CAN,freeze,q1,childless_40,2032,9,0.3117,0.2383,0.2895,0.3184
+Childlessness 7+ points from the last observed cohort,CAN,freeze,q1,childless_40,2033,10,0.3201,0.2383,0.2924,0.3282
+Childlessness 7+ points from the last observed cohort,CAN,trend,q1,childless_40,2031,8,0.31,0.2383,0.2993,0.3228
+Childlessness 7+ points from the last observed cohort,CAN,trend,q1,childless_40,2032,9,0.3225,0.2383,0.3088,0.3382
+Childlessness 7+ points from the last observed cohort,CAN,trend,q1,childless_40,2033,10,0.3349,0.2383,0.3173,0.3533
+Childlessness 7+ points from the last observed cohort,CAN,schmertmann,q1,childless_40,2031,8,0.3088,0.2383,0.2946,0.321
+Childlessness 7+ points from the last observed cohort,CAN,schmertmann,q1,childless_40,2032,9,0.3282,0.2383,0.3086,0.3392
+Childlessness 7+ points from the last observed cohort,CAN,schmertmann,q1,childless_40,2033,10,0.3486,0.2383,0.3219,0.3575
+Childlessness 7+ points from the last observed cohort,CAN,average,q1,childless_40,2032,9,0.3208,0.2383,0.3031,0.3301
+Childlessness 7+ points from the last observed cohort,CAN,average,q1,childless_40,2033,10,0.3345,0.2383,0.313,0.3455
+Childlessness 7+ points from the last observed cohort,ESP,freeze,q1,childless_40,2031,8,0.3566,0.2858,0.3391,0.362
+Childlessness 7+ points from the last observed cohort,ESP,freeze,q1,childless_40,2032,9,0.3668,0.2858,0.3446,0.3736
+Childlessness 7+ points from the last observed cohort,ESP,freeze,q1,childless_40,2033,10,0.3737,0.2858,0.3459,0.3818
+Childlessness 7+ points from the last observed cohort,ESP,trend,q1,childless_40,2030,7,0.3565,0.2858,0.3484,0.367
+Childlessness 7+ points from the last observed cohort,ESP,trend,q1,childless_40,2031,8,0.373,0.2858,0.3624,0.3858
+Childlessness 7+ points from the last observed cohort,ESP,trend,q1,childless_40,2032,9,0.3892,0.2858,0.3756,0.405
+Childlessness 7+ points from the last observed cohort,ESP,trend,q1,childless_40,2033,10,0.4026,0.2858,0.385,0.421
+Childlessness 7+ points from the last observed cohort,ESP,schmertmann,q1,childless_40,2030,7,0.3774,0.2858,0.3685,0.3888
+Childlessness 7+ points from the last observed cohort,ESP,schmertmann,q1,childless_40,2031,8,0.4094,0.2858,0.3951,0.4215
+Childlessness 7+ points from the last observed cohort,ESP,schmertmann,q1,childless_40,2032,9,0.4409,0.2858,0.4213,0.4519
+Childlessness 7+ points from the last observed cohort,ESP,schmertmann,q1,childless_40,2033,10,0.469,0.2858,0.4423,0.4779
+Childlessness 7+ points from the last observed cohort,ESP,average,q1,childless_40,2030,7,0.3597,0.2858,0.3498,0.3664
+Childlessness 7+ points from the last observed cohort,ESP,average,q1,childless_40,2031,8,0.3796,0.2858,0.3666,0.3878
+Childlessness 7+ points from the last observed cohort,ESP,average,q1,childless_40,2032,9,0.399,0.2858,0.3813,0.4083
+Childlessness 7+ points from the last observed cohort,ESP,average,q1,childless_40,2033,10,0.4151,0.2858,0.3936,0.4261
+Childlessness 7+ points from the last observed cohort,NLD,freeze,q1,childless_40,2033,10,0.2505,0.1767,0.2228,0.2586
+Childlessness 7+ points from the last observed cohort,NLD,trend,q1,childless_40,2032,9,0.2595,0.1767,0.2458,0.2752
+Childlessness 7+ points from the last observed cohort,NLD,trend,q1,childless_40,2033,10,0.2723,0.1767,0.2547,0.2907
+Childlessness 7+ points from the last observed cohort,NLD,schmertmann,q1,childless_40,2032,9,0.253,0.1767,0.2334,0.264
+Childlessness 7+ points from the last observed cohort,NLD,schmertmann,q1,childless_40,2033,10,0.2738,0.1767,0.2471,0.2827
+Childlessness 7+ points from the last observed cohort,NLD,average,q1,childless_40,2032,9,0.252,0.1767,0.2343,0.2614
+Childlessness 7+ points from the last observed cohort,NLD,average,q1,childless_40,2033,10,0.2655,0.1767,0.244,0.2765
+Childlessness 7+ points from the last observed cohort,CHE,freeze,q1,childless_40,2034,10,0.2889,0.2187,0.2611,0.297
+Childlessness 7+ points from the last observed cohort,CHE,trend,q1,childless_40,2032,8,0.2993,0.2187,0.2887,0.3121
+Childlessness 7+ points from the last observed cohort,CHE,trend,q1,childless_40,2033,9,0.3122,0.2187,0.2986,0.328
+Childlessness 7+ points from the last observed cohort,CHE,trend,q1,childless_40,2034,10,0.3268,0.2187,0.3092,0.3452
+Childlessness 7+ points from the last observed cohort,CHE,average,q1,childless_40,2033,9,0.297,0.2187,0.2793,0.3064
+Childlessness 7+ points from the last observed cohort,CHE,average,q1,childless_40,2034,10,0.3078,0.2187,0.2863,0.3188
+Childlessness 7+ points from the last observed cohort,EST,freeze,q1,childless_40,2030,6,0.2451,0.1603,0.2353,0.2486
+Childlessness 7+ points from the last observed cohort,EST,freeze,q1,childless_40,2031,7,0.2566,0.1603,0.2435,0.2611
+Childlessness 7+ points from the last observed cohort,EST,freeze,q1,childless_40,2032,8,0.2737,0.1603,0.2562,0.2791
+Childlessness 7+ points from the last observed cohort,EST,freeze,q1,childless_40,2033,9,0.2871,0.1603,0.2649,0.2938
+Childlessness 7+ points from the last observed cohort,EST,freeze,q1,childless_40,2034,10,0.2949,0.1603,0.2672,0.303
+Childlessness 7+ points from the last observed cohort,EST,trend,q1,childless_40,2030,6,0.2529,0.1603,0.247,0.2608
+Childlessness 7+ points from the last observed cohort,EST,trend,q1,childless_40,2031,7,0.2703,0.1603,0.2621,0.2807
+Childlessness 7+ points from the last observed cohort,EST,trend,q1,childless_40,2032,8,0.2956,0.1603,0.285,0.3084
+Childlessness 7+ points from the last observed cohort,EST,trend,q1,childless_40,2033,9,0.3189,0.1603,0.3053,0.3347
+Childlessness 7+ points from the last observed cohort,EST,trend,q1,childless_40,2034,10,0.3377,0.1603,0.3201,0.3561
+Childlessness 7+ points from the last observed cohort,EST,schmertmann,q1,childless_40,2030,6,0.2565,0.1603,0.2512,0.2661
+Childlessness 7+ points from the last observed cohort,EST,schmertmann,q1,childless_40,2031,7,0.2747,0.1603,0.2658,0.286
+Childlessness 7+ points from the last observed cohort,EST,schmertmann,q1,childless_40,2032,8,0.2975,0.1603,0.2833,0.3097
+Childlessness 7+ points from the last observed cohort,EST,schmertmann,q1,childless_40,2033,9,0.3216,0.1603,0.302,0.3326
+Childlessness 7+ points from the last observed cohort,EST,schmertmann,q1,childless_40,2034,10,0.3456,0.1603,0.3189,0.3545
+Childlessness 7+ points from the last observed cohort,EST,average,q1,childless_40,2030,6,0.2515,0.1603,0.2444,0.2569
+Childlessness 7+ points from the last observed cohort,EST,average,q1,childless_40,2031,7,0.2672,0.1603,0.2573,0.2739
+Childlessness 7+ points from the last observed cohort,EST,average,q1,childless_40,2032,8,0.2889,0.1603,0.2759,0.2971
+Childlessness 7+ points from the last observed cohort,EST,average,q1,childless_40,2033,9,0.3092,0.1603,0.2915,0.3186
+Childlessness 7+ points from the last observed cohort,EST,average,q1,childless_40,2034,10,0.3261,0.1603,0.3045,0.3371
+Childlessness 7+ points from the last observed cohort,FIN,freeze,q1,childless_40,2031,7,0.3291,0.2499,0.316,0.3336
+Childlessness 7+ points from the last observed cohort,FIN,freeze,q1,childless_40,2032,8,0.3376,0.2499,0.3202,0.343
+Childlessness 7+ points from the last observed cohort,FIN,freeze,q1,childless_40,2033,9,0.3498,0.2499,0.3275,0.3565
+Childlessness 7+ points from the last observed cohort,FIN,freeze,q1,childless_40,2034,10,0.3604,0.2499,0.3326,0.3685
+Childlessness 7+ points from the last observed cohort,FIN,trend,q1,childless_40,2031,7,0.3329,0.2499,0.3248,0.3434
+Childlessness 7+ points from the last observed cohort,FIN,trend,q1,childless_40,2032,8,0.3439,0.2499,0.3333,0.3568
+Childlessness 7+ points from the last observed cohort,FIN,trend,q1,childless_40,2033,9,0.3596,0.2499,0.346,0.3754
+Childlessness 7+ points from the last observed cohort,FIN,trend,q1,childless_40,2034,10,0.3749,0.2499,0.3573,0.3933
+Childlessness 7+ points from the last observed cohort,FIN,schmertmann,q1,childless_40,2031,7,0.3293,0.2499,0.3204,0.3406
+Childlessness 7+ points from the last observed cohort,FIN,schmertmann,q1,childless_40,2032,8,0.3431,0.2499,0.3288,0.3552
+Childlessness 7+ points from the last observed cohort,FIN,schmertmann,q1,childless_40,2033,9,0.3681,0.2499,0.3485,0.3791
+Childlessness 7+ points from the last observed cohort,FIN,schmertmann,q1,childless_40,2034,10,0.3918,0.2499,0.3651,0.4007
+Childlessness 7+ points from the last observed cohort,FIN,average,q1,childless_40,2031,7,0.3304,0.2499,0.3206,0.3372
+Childlessness 7+ points from the last observed cohort,FIN,average,q1,childless_40,2032,8,0.3415,0.2499,0.3285,0.3497
+Childlessness 7+ points from the last observed cohort,FIN,average,q1,childless_40,2033,9,0.3592,0.2499,0.3414,0.3685
+Childlessness 7+ points from the last observed cohort,FIN,average,q1,childless_40,2034,10,0.3757,0.2499,0.3541,0.3867
+Childlessness 7+ points from the last observed cohort,ISL,freeze,q1,childless_40,2034,10,0.1918,0.1163,0.164,0.1999
+Childlessness 7+ points from the last observed cohort,ISL,trend,q1,childless_40,2033,9,0.1935,0.1163,0.1799,0.2093
+Childlessness 7+ points from the last observed cohort,ISL,trend,q1,childless_40,2034,10,0.2368,0.1163,0.2192,0.2552
+Childlessness 7+ points from the last observed cohort,ISL,schmertmann,q1,childless_40,2032,8,0.193,0.1163,0.1788,0.2052
+Childlessness 7+ points from the last observed cohort,ISL,schmertmann,q1,childless_40,2033,9,0.2091,0.1163,0.1895,0.2201
+Childlessness 7+ points from the last observed cohort,ISL,schmertmann,q1,childless_40,2034,10,0.2508,0.1163,0.2241,0.2597
+Childlessness 7+ points from the last observed cohort,ISL,average,q1,childless_40,2033,9,0.19,0.1163,0.1723,0.1993
+Childlessness 7+ points from the last observed cohort,ISL,average,q1,childless_40,2034,10,0.2264,0.1163,0.2049,0.2374
+Childlessness 7+ points from the last observed cohort,JPN,freeze,q1,childless_40,2033,9,0.3719,0.301,0.3497,0.3787
+Childlessness 7+ points from the last observed cohort,JPN,freeze,q1,childless_40,2034,10,0.3775,0.301,0.3498,0.3856
+Childlessness 7+ points from the last observed cohort,JPN,trend,q1,childless_40,2032,8,0.3847,0.301,0.374,0.3975
+Childlessness 7+ points from the last observed cohort,JPN,trend,q1,childless_40,2033,9,0.3971,0.301,0.3834,0.4128
+Childlessness 7+ points from the last observed cohort,JPN,trend,q1,childless_40,2034,10,0.4081,0.301,0.3905,0.4265
+Childlessness 7+ points from the last observed cohort,JPN,schmertmann,q1,childless_40,2032,8,0.3711,0.301,0.3569,0.3833
+Childlessness 7+ points from the last observed cohort,JPN,schmertmann,q1,childless_40,2033,9,0.3757,0.301,0.3561,0.3867
+Childlessness 7+ points from the last observed cohort,JPN,schmertmann,q1,childless_40,2034,10,0.3833,0.301,0.3566,0.3922
+Childlessness 7+ points from the last observed cohort,JPN,average,q1,childless_40,2032,8,0.3735,0.301,0.3604,0.3817
+Childlessness 7+ points from the last observed cohort,JPN,average,q1,childless_40,2033,9,0.3816,0.301,0.3638,0.3909
+Childlessness 7+ points from the last observed cohort,JPN,average,q1,childless_40,2034,10,0.3897,0.301,0.3681,0.4007
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_40,2028,4,0.3662,0.2912,0.3616,0.3682
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_40,2029,5,0.3909,0.2912,0.3841,0.3934
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_40,2030,6,0.4097,0.2912,0.4,0.4133
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_40,2031,7,0.4266,0.2912,0.4135,0.4311
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_40,2032,8,0.4425,0.2912,0.4251,0.4479
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_40,2033,9,0.455,0.2912,0.4327,0.4617
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_40,2034,10,0.4633,0.2912,0.4356,0.4714
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_45,2029,5,0.2704,0.1995,0.2685,0.2707
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_45,2030,6,0.2844,0.1995,0.2812,0.2848
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_45,2031,7,0.3008,0.1995,0.2959,0.3015
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_45,2032,8,0.3168,0.1995,0.3099,0.3176
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_45,2033,9,0.3401,0.1995,0.3308,0.3408
+Childlessness 7+ points from the last observed cohort,KOR,freeze,q1,childless_45,2034,10,0.3631,0.1995,0.3504,0.3634
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_40,2028,4,0.3663,0.2912,0.3628,0.3701
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_40,2029,5,0.3913,0.2912,0.3869,0.397
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_40,2030,6,0.4111,0.2912,0.4051,0.419
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_40,2031,7,0.4298,0.2912,0.4217,0.4403
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_40,2032,8,0.4488,0.2912,0.4382,0.4616
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_40,2033,9,0.4663,0.2912,0.4527,0.482
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_40,2034,10,0.4817,0.2912,0.4641,0.5001
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_45,2029,5,0.2702,0.1995,0.2687,0.2713
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_45,2030,6,0.2842,0.1995,0.2822,0.2859
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_45,2031,7,0.3009,0.1995,0.2979,0.3037
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_45,2032,8,0.3172,0.1995,0.3131,0.3211
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_45,2033,9,0.3408,0.1995,0.3355,0.3455
+Childlessness 7+ points from the last observed cohort,KOR,trend,q1,childless_45,2034,10,0.3642,0.1995,0.3573,0.3702
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_40,2028,4,0.3663,0.2912,0.3629,0.369
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_40,2029,5,0.3911,0.2912,0.3864,0.3952
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_40,2030,6,0.4104,0.2912,0.4033,0.4158
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_40,2031,7,0.4282,0.2912,0.4183,0.435
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_40,2032,8,0.4456,0.2912,0.4326,0.4538
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_40,2033,9,0.4606,0.2912,0.4429,0.47
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_40,2034,10,0.4725,0.2912,0.451,0.4835
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_45,2029,5,0.2703,0.1995,0.2687,0.271
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_45,2030,6,0.2843,0.1995,0.2819,0.2853
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_45,2031,7,0.3008,0.1995,0.2975,0.3026
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_45,2032,8,0.317,0.1995,0.3123,0.3194
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_45,2033,9,0.3405,0.1995,0.3342,0.3438
+Childlessness 7+ points from the last observed cohort,KOR,average,q1,childless_45,2034,10,0.3637,0.1995,0.3552,0.3672
+Childlessness 7+ points from the last observed cohort,NOR,freeze,q1,childless_40,2032,8,0.2296,0.1538,0.2122,0.235
+Childlessness 7+ points from the last observed cohort,NOR,freeze,q1,childless_40,2033,9,0.2385,0.1538,0.2163,0.2452
+Childlessness 7+ points from the last observed cohort,NOR,freeze,q1,childless_40,2034,10,0.2437,0.1538,0.2159,0.2518
+Childlessness 7+ points from the last observed cohort,NOR,trend,q1,childless_40,2031,7,0.2297,0.1538,0.2215,0.2401
+Childlessness 7+ points from the last observed cohort,NOR,trend,q1,childless_40,2032,8,0.2447,0.1538,0.2341,0.2575
+Childlessness 7+ points from the last observed cohort,NOR,trend,q1,childless_40,2033,9,0.2572,0.1538,0.2435,0.2729
+Childlessness 7+ points from the last observed cohort,NOR,trend,q1,childless_40,2034,10,0.2662,0.1538,0.2486,0.2847
+Childlessness 7+ points from the last observed cohort,NOR,schmertmann,q1,childless_40,2031,7,0.2267,0.1538,0.2178,0.2381
+Childlessness 7+ points from the last observed cohort,NOR,schmertmann,q1,childless_40,2032,8,0.2468,0.1538,0.2326,0.259
+Childlessness 7+ points from the last observed cohort,NOR,schmertmann,q1,childless_40,2033,9,0.2661,0.1538,0.2465,0.2772
+Childlessness 7+ points from the last observed cohort,NOR,schmertmann,q1,childless_40,2034,10,0.2835,0.1538,0.2568,0.2924
+Childlessness 7+ points from the last observed cohort,NOR,average,q1,childless_40,2031,7,0.2249,0.1538,0.215,0.2316
+Childlessness 7+ points from the last observed cohort,NOR,average,q1,childless_40,2032,8,0.2404,0.1538,0.2273,0.2486
+Childlessness 7+ points from the last observed cohort,NOR,average,q1,childless_40,2033,9,0.254,0.1538,0.2362,0.2633
+Childlessness 7+ points from the last observed cohort,NOR,average,q1,childless_40,2034,10,0.2645,0.1538,0.243,0.2755
+Childlessness 7+ points from the last observed cohort,PRT,trend,q1,childless_40,2032,8,0.2247,0.1443,0.214,0.2375
+Childlessness 7+ points from the last observed cohort,PRT,trend,q1,childless_40,2033,9,0.2333,0.1443,0.2196,0.249
+Childlessness 7+ points from the last observed cohort,PRT,trend,q1,childless_40,2034,10,0.2385,0.1443,0.2209,0.2569
+Childlessness 7+ points from the last observed cohort,PRT,schmertmann,q1,childless_40,2031,7,0.216,0.1443,0.2071,0.2274
+Childlessness 7+ points from the last observed cohort,PRT,schmertmann,q1,childless_40,2032,8,0.2292,0.1443,0.2149,0.2413
+Childlessness 7+ points from the last observed cohort,PRT,schmertmann,q1,childless_40,2033,9,0.2383,0.1443,0.2187,0.2493
+Childlessness 7+ points from the last observed cohort,PRT,schmertmann,q1,childless_40,2034,10,0.2454,0.1443,0.2187,0.2543
+Childlessness 7+ points from the last observed cohort,PRT,average,q1,childless_40,2032,8,0.2169,0.1443,0.2039,0.2251
+Childlessness 7+ points from the last observed cohort,PRT,average,q1,childless_40,2033,9,0.2237,0.1443,0.2059,0.233
+Childlessness 7+ points from the last observed cohort,PRT,average,q1,childless_40,2034,10,0.2277,0.1443,0.2061,0.2387
+Childlessness 7+ points from the last observed cohort,SWE,freeze,q1,childless_40,2034,10,0.2564,0.1835,0.2287,0.2645
+Childlessness 7+ points from the last observed cohort,SWE,trend,q1,childless_40,2032,8,0.2588,0.1835,0.2482,0.2716
+Childlessness 7+ points from the last observed cohort,SWE,trend,q1,childless_40,2033,9,0.2711,0.1835,0.2574,0.2868
+Childlessness 7+ points from the last observed cohort,SWE,trend,q1,childless_40,2034,10,0.2821,0.1835,0.2645,0.3005
+Childlessness 7+ points from the last observed cohort,SWE,schmertmann,q1,childless_40,2033,9,0.2729,0.1835,0.2532,0.2839
+Childlessness 7+ points from the last observed cohort,SWE,schmertmann,q1,childless_40,2034,10,0.2888,0.1835,0.2621,0.2977
+Childlessness 7+ points from the last observed cohort,SWE,average,q1,childless_40,2033,9,0.2648,0.1835,0.247,0.2741
+Childlessness 7+ points from the last observed cohort,SWE,average,q1,childless_40,2034,10,0.2758,0.1835,0.2542,0.2868
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_40,2028,4,0.4084,0.3188,0.4037,0.4103
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_40,2029,5,0.4224,0.3188,0.4156,0.4249
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_40,2030,6,0.442,0.3188,0.4322,0.4455
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_40,2031,7,0.4558,0.3188,0.4426,0.4602
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_40,2032,8,0.4663,0.3188,0.4489,0.4717
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_40,2033,9,0.4747,0.3188,0.4525,0.4814
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_40,2034,10,0.4797,0.3188,0.452,0.4878
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_45,2030,6,0.3116,0.2284,0.3085,0.3121
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_45,2031,7,0.3325,0.2284,0.3276,0.3332
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_45,2032,8,0.361,0.2284,0.3541,0.3617
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_45,2033,9,0.381,0.2284,0.3717,0.3817
+Childlessness 7+ points from the last observed cohort,TWN,freeze,q1,childless_45,2034,10,0.3941,0.2284,0.3814,0.3945
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_40,2028,4,0.4119,0.3188,0.4085,0.4157
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_40,2029,5,0.4293,0.3188,0.425,0.435
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_40,2030,6,0.4542,0.3188,0.4483,0.4621
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_40,2031,7,0.475,0.3188,0.4668,0.4854
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_40,2032,8,0.4936,0.3188,0.4829,0.5064
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_40,2033,9,0.5107,0.3188,0.4971,0.5265
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_40,2034,10,0.5247,0.3188,0.5071,0.5431
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_45,2030,6,0.3109,0.2284,0.3088,0.3125
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_45,2031,7,0.3319,0.2284,0.329,0.3347
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_45,2032,8,0.3612,0.2284,0.3571,0.3651
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_45,2033,9,0.3832,0.2284,0.3778,0.3879
+Childlessness 7+ points from the last observed cohort,TWN,trend,q1,childless_45,2034,10,0.3995,0.2284,0.3926,0.4055
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_40,2028,4,0.4135,0.3188,0.4114,0.4183
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_40,2029,5,0.4283,0.3188,0.425,0.4356
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_40,2030,6,0.4527,0.3188,0.4473,0.4622
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_40,2031,7,0.4759,0.3188,0.467,0.4873
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_40,2032,8,0.4983,0.3188,0.4841,0.5105
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_40,2033,9,0.5208,0.3188,0.5012,0.5318
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_40,2034,10,0.5362,0.3188,0.5095,0.5451
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_45,2029,5,0.3002,0.2284,0.2992,0.3019
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_45,2030,6,0.3139,0.2284,0.3123,0.3164
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_45,2031,7,0.3354,0.2284,0.3334,0.3398
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_45,2032,8,0.3662,0.2284,0.3639,0.3723
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_45,2033,9,0.3898,0.2284,0.3862,0.3989
+Childlessness 7+ points from the last observed cohort,TWN,schmertmann,q1,childless_45,2034,10,0.4033,0.2284,0.3983,0.4151
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_40,2028,4,0.4112,0.3188,0.4079,0.414
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_40,2029,5,0.4267,0.3188,0.4219,0.4308
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_40,2030,6,0.4496,0.3188,0.4425,0.455
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_40,2031,7,0.4689,0.3188,0.459,0.4756
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_40,2032,8,0.4861,0.3188,0.473,0.4943
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_40,2033,9,0.5021,0.3188,0.4844,0.5114
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_40,2034,10,0.5135,0.3188,0.492,0.5245
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_45,2030,6,0.3122,0.2284,0.3098,0.3132
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_45,2031,7,0.3333,0.2284,0.3299,0.3351
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_45,2032,8,0.3628,0.2284,0.3581,0.3652
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_45,2033,9,0.3847,0.2284,0.3784,0.388
+Childlessness 7+ points from the last observed cohort,TWN,average,q1,childless_45,2034,10,0.399,0.2284,0.3905,0.4025
+Childlessness 7+ points from the last observed cohort,USA,freeze,q1,childless_40,2031,7,0.2241,0.1537,0.2109,0.2285
+Childlessness 7+ points from the last observed cohort,USA,freeze,q1,childless_40,2032,8,0.2324,0.1537,0.2149,0.2378
+Childlessness 7+ points from the last observed cohort,USA,freeze,q1,childless_40,2033,9,0.24,0.1537,0.2178,0.2467
+Childlessness 7+ points from the last observed cohort,USA,freeze,q1,childless_40,2034,10,0.2476,0.1537,0.2198,0.2557
+Childlessness 7+ points from the last observed cohort,USA,trend,q1,childless_40,2031,7,0.2273,0.1537,0.2192,0.2378
+Childlessness 7+ points from the last observed cohort,USA,trend,q1,childless_40,2032,8,0.2382,0.1537,0.2276,0.251
+Childlessness 7+ points from the last observed cohort,USA,trend,q1,childless_40,2033,9,0.2491,0.1537,0.2354,0.2648
+Childlessness 7+ points from the last observed cohort,USA,trend,q1,childless_40,2034,10,0.2603,0.1537,0.2427,0.2787
+Childlessness 7+ points from the last observed cohort,USA,schmertmann,q1,childless_40,2031,7,0.2297,0.1537,0.2208,0.2411
+Childlessness 7+ points from the last observed cohort,USA,schmertmann,q1,childless_40,2032,8,0.2425,0.1537,0.2283,0.2546
+Childlessness 7+ points from the last observed cohort,USA,schmertmann,q1,childless_40,2033,9,0.2551,0.1537,0.2355,0.2661
+Childlessness 7+ points from the last observed cohort,USA,schmertmann,q1,childless_40,2034,10,0.267,0.1537,0.2403,0.2759
+Childlessness 7+ points from the last observed cohort,USA,average,q1,childless_40,2031,7,0.227,0.1537,0.2172,0.2338
+Childlessness 7+ points from the last observed cohort,USA,average,q1,childless_40,2032,8,0.2377,0.1537,0.2246,0.2459
+Childlessness 7+ points from the last observed cohort,USA,average,q1,childless_40,2033,9,0.2481,0.1537,0.2304,0.2574
+Childlessness 7+ points from the last observed cohort,USA,average,q1,childless_40,2034,10,0.2583,0.1537,0.2368,0.2693
+Childlessness 7+ points from the last observed cohort,UK_ONS,trend,q1,childless_40,2033,9,0.2772,0.198,0.2636,0.293
+Childlessness 7+ points from the last observed cohort,UK_ONS,trend,q1,childless_40,2034,10,0.285,0.198,0.2674,0.3034
+Childlessness 7+ points from the last observed cohort,UK_ONS,average,q1,childless_40,2033,9,0.2689,0.198,0.2512,0.2782
+Childlessness 7+ points from the last observed cohort,UK_ONS,average,q1,childless_40,2034,10,0.2748,0.198,0.2533,0.2858
+Past-miss range below children the cohort already has,BEL,freeze,all,children_25,2031,9,0.1752,0.0007,0.0007,0.1707
+Past-miss range below children the cohort already has,IRL,freeze,all,children_25,2031,9,0.1607,0.0006,0.0006,0.1562
+Past-miss range below children the cohort already has,IRL,schmertmann,all,children_25,2031,9,0.1027,0.0006,0.0006,0.1252
+Past-miss range below children the cohort already has,AUT,freeze,all,children_25,2032,9,0.1696,0.0005,0.0005,0.1651
+Past-miss range below children the cohort already has,CAN,freeze,all,children_25,2031,8,0.136,0.0025,0.0025,0.1354
+Past-miss range below children the cohort already has,CAN,freeze,all,children_25,2032,9,0.1361,0.0009,0.0009,0.1315
+Past-miss range below children the cohort already has,CAN,trend,all,children_25,2032,9,0.0768,0.0009,0.0009,0.1658
+Past-miss range below children the cohort already has,CAN,schmertmann,all,children_25,2032,9,0.085,0.0009,0.0009,0.1075
+Past-miss range below children the cohort already has,CAN,average,all,children_25,2032,9,0.0993,0.0009,0.0009,0.1256
+Past-miss range below children the cohort already has,ESP,freeze,all,children_25,2030,7,0.1236,0.0066,0.0066,0.1251
+Past-miss range below children the cohort already has,ESP,freeze,all,children_25,2031,8,0.123,0.0029,0.0029,0.1224
+Past-miss range below children the cohort already has,ESP,freeze,all,children_25,2032,9,0.123,0.0011,0.0011,0.1184
+Past-miss range below children the cohort already has,ESP,schmertmann,all,children_25,2032,9,0.0927,0.0011,0.0011,0.1152
+Past-miss range below children the cohort already has,ESP,average,all,children_25,2032,9,0.1034,0.0011,0.0011,0.1297
+Past-miss range below children the cohort already has,ITA,freeze,all,children_25,2030,7,0.1077,0.0029,0.0029,0.1093
+Past-miss range below children the cohort already has,ITA,freeze,all,children_25,2031,8,0.1077,0.001,0.001,0.1071
+Past-miss range below children the cohort already has,ITA,freeze,all,children_25,2032,9,0.1076,0.0001,0.0001,0.1031
+Past-miss range below children the cohort already has,ITA,trend,all,children_25,2032,9,0.0754,0.0001,0.0001,0.1644
+Past-miss range below children the cohort already has,ITA,schmertmann,all,children_25,2031,8,0.082,0.001,0.001,0.105
+Past-miss range below children the cohort already has,ITA,schmertmann,all,children_25,2032,9,0.0774,0.0001,0.0001,0.0999
+Past-miss range below children the cohort already has,ITA,average,all,children_25,2032,9,0.0868,0.0001,0.0001,0.1131
+Past-miss range below children the cohort already has,NLD,freeze,all,children_25,2030,7,0.1083,0.0022,0.0022,0.1098
+Past-miss range below children the cohort already has,NLD,freeze,all,children_25,2031,8,0.1082,0.0008,0.0008,0.1075
+Past-miss range below children the cohort already has,NLD,freeze,all,children_25,2032,9,0.1082,0.0003,0.0003,0.1036
+Past-miss range below children the cohort already has,NLD,trend,all,children_25,2032,9,0.0812,0.0003,0.0003,0.1703
+Past-miss range below children the cohort already has,NLD,schmertmann,all,children_25,2031,8,0.082,0.0008,0.0008,0.105
+Past-miss range below children the cohort already has,NLD,schmertmann,all,children_25,2032,9,0.0779,0.0003,0.0003,0.1004
+Past-miss range below children the cohort already has,NLD,average,all,children_25,2032,9,0.0891,0.0003,0.0003,0.1154
+Past-miss range below children the cohort already has,POL,trend,all,children_25,2032,9,0.0819,0.0007,0.0007,0.1709
+Past-miss range below children the cohort already has,CHE,freeze,all,children_25,2030,6,0.0935,0.0034,0.0034,0.0979
+Past-miss range below children the cohort already has,CHE,freeze,all,children_25,2031,7,0.0935,0.0012,0.0012,0.0951
+Past-miss range below children the cohort already has,CHE,freeze,all,children_25,2032,8,0.0938,0.0004,0.0004,0.0931
+Past-miss range below children the cohort already has,CHE,freeze,all,children_25,2033,9,0.0938,0.0002,0.0002,0.0893
+Past-miss range below children the cohort already has,CHE,trend,all,children_25,2033,9,0.0701,0.0002,0.0002,0.1592
+Past-miss range below children the cohort already has,CHE,schmertmann,all,children_25,2031,7,0.0713,0.0012,0.0012,0.0922
+Past-miss range below children the cohort already has,CHE,schmertmann,all,children_25,2032,8,0.0673,0.0004,0.0004,0.0902
+Past-miss range below children the cohort already has,CHE,schmertmann,all,children_25,2033,9,0.0636,0.0002,0.0002,0.0861
+Past-miss range below children the cohort already has,CHE,average,all,children_25,2032,8,0.0773,0.0004,0.0004,0.1033
+Past-miss range below children the cohort already has,CHE,average,all,children_25,2033,9,0.0758,0.0002,0.0002,0.1021
+Past-miss range below children the cohort already has,EST,freeze,all,children_25,2033,9,0.166,0.0002,0.0002,0.1615
+Past-miss range below children the cohort already has,EST,trend,all,children_25,2033,9,0.0746,0.0002,0.0002,0.1636
+Past-miss range below children the cohort already has,FIN,freeze,all,children_25,2032,8,0.1458,0.0007,0.0007,0.1451
+Past-miss range below children the cohort already has,FIN,freeze,all,children_25,2033,9,0.1458,0.0001,0.0001,0.1412
+Past-miss range below children the cohort already has,ISL,freeze,all,children_50,2025,1,2.2121,2.2121,2.2121,2.2122
+Past-miss range below children the cohort already has,ISL,trend,all,children_50,2025,1,2.2121,2.2121,2.2121,2.2122
+Past-miss range below children the cohort already has,ISL,schmertmann,all,children_50,2025,1,2.2121,2.2121,2.2121,2.2122
+Past-miss range below children the cohort already has,ISL,average,all,children_50,2025,1,2.2121,2.2121,2.2121,2.2122
+Past-miss range below children the cohort already has,JPN,freeze,all,children_25,2030,6,0.0844,0.0038,0.0038,0.0888
+Past-miss range below children the cohort already has,JPN,freeze,all,children_25,2031,7,0.0844,0.0016,0.0016,0.086
+Past-miss range below children the cohort already has,JPN,freeze,all,children_25,2032,8,0.0844,0.0006,0.0006,0.0838
+Past-miss range below children the cohort already has,JPN,freeze,all,children_25,2033,9,0.0844,0.0002,0.0002,0.0799
+Past-miss range below children the cohort already has,JPN,trend,all,children_25,2031,7,0.0409,0.0016,0.0016,0.1159
+Past-miss range below children the cohort already has,JPN,trend,all,children_25,2032,8,0.0365,0.0006,0.0006,0.1191
+Past-miss range below children the cohort already has,JPN,trend,all,children_25,2033,9,0.0338,0.0002,0.0002,0.1228
+Past-miss range below children the cohort already has,JPN,schmertmann,all,children_25,2030,6,0.0642,0.0038,0.0038,0.083
+Past-miss range below children the cohort already has,JPN,schmertmann,all,children_25,2031,7,0.0588,0.0016,0.0016,0.0797
+Past-miss range below children the cohort already has,JPN,schmertmann,all,children_25,2032,8,0.0538,0.0006,0.0006,0.0767
+Past-miss range below children the cohort already has,JPN,schmertmann,all,children_25,2033,9,0.0491,0.0002,0.0002,0.0716
+Past-miss range below children the cohort already has,JPN,average,all,children_25,2031,7,0.0614,0.0016,0.0016,0.0859
+Past-miss range below children the cohort already has,JPN,average,all,children_25,2032,8,0.0582,0.0006,0.0006,0.0843
+Past-miss range below children the cohort already has,JPN,average,all,children_25,2033,9,0.0558,0.0002,0.0002,0.0821
+Past-miss range below children the cohort already has,KOR,freeze,all,children_25,2026,2,0.022,0.0117,0.0117,0.0251
+Past-miss range below children the cohort already has,KOR,freeze,all,children_25,2027,3,0.0202,0.0064,0.0064,0.0246
+Past-miss range below children the cohort already has,KOR,freeze,all,children_25,2028,4,0.02,0.0036,0.0036,0.0251
+Past-miss range below children the cohort already has,KOR,freeze,all,children_25,2029,5,0.0203,0.002,0.002,0.0263
+Past-miss range below children the cohort already has,KOR,freeze,all,children_25,2030,6,0.0204,0.001,0.001,0.0248
+Past-miss range below children the cohort already has,KOR,freeze,all,children_25,2031,7,0.0203,0.0005,0.0005,0.0219
+Past-miss range below children the cohort already has,KOR,freeze,all,children_25,2032,8,0.0203,0.0002,0.0002,0.0197
+Past-miss range below children the cohort already has,KOR,freeze,all,children_25,2033,9,0.0204,0.0001,0.0001,0.0158
+Past-miss range below children the cohort already has,KOR,freeze,all,children_30,2033,9,0.1219,0.0036,0.0036,0.1636
+Past-miss range below children the cohort already has,KOR,freeze,all,children_30,2034,10,0.1222,0.002,0.002,0.1588
+Past-miss range below children the cohort already has,KOR,trend,all,children_25,2027,3,0.0164,0.0064,0.0064,0.0321
+Past-miss range below children the cohort already has,KOR,trend,all,children_25,2028,4,0.0137,0.0036,0.0036,0.0403
+Past-miss range below children the cohort already has,KOR,trend,all,children_25,2029,5,0.0112,0.002,0.002,0.0519
+Past-miss range below children the cohort already has,KOR,trend,all,children_25,2030,6,0.0087,0.001,0.001,0.067
+Past-miss range below children the cohort already has,KOR,trend,all,children_25,2031,7,0.0067,0.0005,0.0005,0.0816
+Past-miss range below children the cohort already has,KOR,trend,all,children_25,2032,8,0.0053,0.0002,0.0002,0.0879
+Past-miss range below children the cohort already has,KOR,trend,all,children_25,2033,9,0.0045,0.0001,0.0001,0.0935
+Past-miss range below children the cohort already has,KOR,trend,all,children_30,2031,7,0.0634,0.0117,0.0117,0.1426
+Past-miss range below children the cohort already has,KOR,trend,all,children_30,2032,8,0.0551,0.0064,0.0064,0.1537
+Past-miss range below children the cohort already has,KOR,trend,all,children_30,2033,9,0.0502,0.0036,0.0036,0.1705
+Past-miss range below children the cohort already has,KOR,trend,all,children_30,2034,10,0.047,0.002,0.002,0.1893
+Past-miss range below children the cohort already has,KOR,average,all,children_25,2027,3,0.0183,0.0064,0.0064,0.0253
+Past-miss range below children the cohort already has,KOR,average,all,children_25,2028,4,0.0168,0.0036,0.0036,0.028
+Past-miss range below children the cohort already has,KOR,average,all,children_25,2029,5,0.0157,0.002,0.002,0.0327
+Past-miss range below children the cohort already has,KOR,average,all,children_25,2030,6,0.0145,0.001,0.001,0.0356
+Past-miss range below children the cohort already has,KOR,average,all,children_25,2031,7,0.0135,0.0005,0.0005,0.038
+Past-miss range below children the cohort already has,KOR,average,all,children_25,2032,8,0.0128,0.0002,0.0002,0.0389
+Past-miss range below children the cohort already has,KOR,average,all,children_25,2033,9,0.0124,0.0001,0.0001,0.0387
+Past-miss range below children the cohort already has,KOR,average,all,children_30,2032,8,0.0886,0.0064,0.0064,0.1621
+Past-miss range below children the cohort already has,KOR,average,all,children_30,2033,9,0.0861,0.0036,0.0036,0.1742
+Past-miss range below children the cohort already has,KOR,average,all,children_30,2034,10,0.0846,0.002,0.002,0.1836
+Past-miss range below children the cohort already has,NOR,freeze,all,children_25,2031,7,0.1126,0.001,0.001,0.1142
+Past-miss range below children the cohort already has,NOR,freeze,all,children_25,2032,8,0.1124,0.0002,0.0002,0.1118
+Past-miss range below children the cohort already has,NOR,freeze,all,children_25,2033,9,0.1126,0.0001,0.0001,0.1081
+Past-miss range below children the cohort already has,NOR,trend,all,children_25,2033,9,0.0862,0.0001,0.0001,0.1752
+Past-miss range below children the cohort already has,NOR,schmertmann,all,children_25,2033,9,0.0888,0.0001,0.0001,0.1113
+Past-miss range below children the cohort already has,NOR,average,all,children_25,2033,9,0.0958,0.0001,0.0001,0.1221
+Past-miss range below children the cohort already has,PRT,freeze,all,children_25,2033,9,0.178,0.0018,0.0018,0.1734
+Past-miss range below children the cohort already has,SWE,freeze,all,children_25,2032,8,0.1304,0.0006,0.0006,0.1297
+Past-miss range below children the cohort already has,SWE,freeze,all,children_25,2033,9,0.1302,0.0001,0.0001,0.1257
+Past-miss range below children the cohort already has,SWE,trend,all,children_25,2032,8,0.0694,0.0006,0.0006,0.152
+Past-miss range below children the cohort already has,SWE,trend,all,children_25,2033,9,0.0646,0.0001,0.0001,0.1537
+Past-miss range below children the cohort already has,SWE,schmertmann,all,children_25,2032,8,0.0848,0.0006,0.0006,0.1078
+Past-miss range below children the cohort already has,SWE,schmertmann,all,children_25,2033,9,0.0777,0.0001,0.0001,0.1002
+Past-miss range below children the cohort already has,SWE,average,all,children_25,2033,9,0.0909,0.0001,0.0001,0.1171
+Past-miss range below children the cohort already has,TWN,freeze,all,children_25,2030,6,0.0908,0.0076,0.0076,0.0952
+Past-miss range below children the cohort already has,TWN,freeze,all,children_25,2031,7,0.0903,0.0035,0.0035,0.0919
+Past-miss range below children the cohort already has,TWN,freeze,all,children_25,2032,8,0.0901,0.0016,0.0016,0.0894
+Past-miss range below children the cohort already has,TWN,freeze,all,children_25,2033,9,0.0901,0.0005,0.0005,0.0855
+Past-miss range below children the cohort already has,TWN,trend,all,children_25,2032,8,0.0678,0.0016,0.0016,0.1504
+Past-miss range below children the cohort already has,TWN,trend,all,children_25,2033,9,0.0658,0.0005,0.0005,0.1549
+Past-miss range below children the cohort already has,TWN,schmertmann,all,children_25,2031,7,0.0733,0.0035,0.0035,0.0941
+Past-miss range below children the cohort already has,TWN,schmertmann,all,children_25,2032,8,0.0703,0.0016,0.0016,0.0933
+Past-miss range below children the cohort already has,TWN,schmertmann,all,children_25,2033,9,0.0674,0.0005,0.0005,0.0899
+Past-miss range below children the cohort already has,TWN,average,all,children_25,2032,8,0.0761,0.0016,0.0016,0.1021
+Past-miss range below children the cohort already has,TWN,average,all,children_25,2033,9,0.0744,0.0005,0.0005,0.1007
+Past-miss range below children the cohort already has,DNK,freeze,all,children_25,2031,6,0.0887,0.0017,0.0017,0.0931
+Past-miss range below children the cohort already has,DNK,freeze,all,children_25,2032,7,0.089,0.0009,0.0009,0.0906
+Past-miss range below children the cohort already has,DNK,freeze,all,children_25,2033,8,0.0888,0.0002,0.0002,0.0881
+Past-miss range below children the cohort already has,DNK,freeze,all,children_25,2034,9,0.0887,0.0,0.0,0.0842
+Past-miss range below children the cohort already has,DNK,trend,all,children_25,2032,7,0.0521,0.0009,0.0009,0.127
+Past-miss range below children the cohort already has,DNK,trend,all,children_25,2033,8,0.0486,0.0002,0.0002,0.1312
+Past-miss range below children the cohort already has,DNK,trend,all,children_25,2034,9,0.0469,0.0,0.0,0.136
+Past-miss range below children the cohort already has,DNK,schmertmann,all,children_25,2032,7,0.0645,0.0009,0.0009,0.0853
+Past-miss range below children the cohort already has,DNK,schmertmann,all,children_25,2033,8,0.0596,0.0002,0.0002,0.0825
+Past-miss range below children the cohort already has,DNK,schmertmann,all,children_25,2034,9,0.0551,0.0,0.0,0.0776
+Past-miss range below children the cohort already has,DNK,average,all,children_25,2032,7,0.0685,0.0009,0.0009,0.093
+Past-miss range below children the cohort already has,DNK,average,all,children_25,2033,8,0.0657,0.0002,0.0002,0.0917
+Past-miss range below children the cohort already has,DNK,average,all,children_25,2034,9,0.0636,0.0,0.0,0.0899
+Past-miss range above the share still childless at the jump-off,BEL,freeze,q1,childless_25,2031,9,0.8805,0.9993,0.8884,0.9993
+Past-miss range above the share still childless at the jump-off,BEL,freeze,q1,childless_25,2032,10,0.8804,0.9998,0.8899,0.9998
+Past-miss range above the share still childless at the jump-off,IRL,freeze,q1,childless_25,2030,8,0.8914,0.9984,0.897,0.9984
+Past-miss range above the share still childless at the jump-off,IRL,freeze,q1,childless_25,2031,9,0.8915,0.9995,0.8994,0.9995
+Past-miss range above the share still childless at the jump-off,IRL,freeze,q1,childless_25,2032,10,0.8915,0.9998,0.901,0.9998
+Past-miss range above the share still childless at the jump-off,IRL,trend,q1,childless_25,2032,10,0.9272,0.9998,0.84,0.9998
+Past-miss range above the share still childless at the jump-off,IRL,schmertmann,q1,childless_25,2031,9,0.9093,0.9995,0.8776,0.9995
+Past-miss range above the share still childless at the jump-off,IRL,schmertmann,q1,childless_25,2032,10,0.9118,0.9998,0.8736,0.9998
+Past-miss range above the share still childless at the jump-off,AUT,freeze,q1,childless_25,2032,9,0.8791,0.9995,0.8869,0.9995
+Past-miss range above the share still childless at the jump-off,AUT,freeze,q1,childless_25,2033,10,0.8789,0.9998,0.8884,0.9998
+Past-miss range above the share still childless at the jump-off,AUT,schmertmann,q1,childless_25,2033,10,0.8925,0.9998,0.8543,0.9998
+Past-miss range above the share still childless at the jump-off,CAN,freeze,q1,childless_25,2030,7,0.9075,0.9944,0.9114,0.9944
+Past-miss range above the share still childless at the jump-off,CAN,freeze,q1,childless_25,2031,8,0.9079,0.9976,0.9135,0.9976
+Past-miss range above the share still childless at the jump-off,CAN,freeze,q1,childless_25,2032,9,0.9079,0.9991,0.9157,0.9991
+Past-miss range above the share still childless at the jump-off,CAN,freeze,q1,childless_25,2033,10,0.9078,0.9997,0.9173,0.9997
+Past-miss range above the share still childless at the jump-off,CAN,trend,q1,childless_25,2032,9,0.9404,0.9991,0.8576,0.9991
+Past-miss range above the share still childless at the jump-off,CAN,trend,q1,childless_25,2033,10,0.9427,0.9997,0.8555,0.9997
+Past-miss range above the share still childless at the jump-off,CAN,schmertmann,q1,childless_25,2031,8,0.9242,0.9976,0.897,0.9976
+Past-miss range above the share still childless at the jump-off,CAN,schmertmann,q1,childless_25,2032,9,0.9276,0.9991,0.896,0.9991
+Past-miss range above the share still childless at the jump-off,CAN,schmertmann,q1,childless_25,2033,10,0.9309,0.9997,0.8927,0.9997
+Past-miss range above the share still childless at the jump-off,CAN,average,q1,childless_25,2032,9,0.9253,0.9991,0.9079,0.9991
+Past-miss range above the share still childless at the jump-off,CAN,average,q1,childless_25,2033,10,0.9271,0.9997,0.9109,0.9997
+Past-miss range above the share still childless at the jump-off,ESP,freeze,q1,childless_25,2030,7,0.9109,0.9938,0.9148,0.9938
+Past-miss range above the share still childless at the jump-off,ESP,freeze,q1,childless_25,2031,8,0.9114,0.9972,0.9171,0.9972
+Past-miss range above the share still childless at the jump-off,ESP,freeze,q1,childless_25,2032,9,0.9115,0.9989,0.9193,0.9989
+Past-miss range above the share still childless at the jump-off,ESP,freeze,q1,childless_25,2033,10,0.9114,0.9996,0.9209,0.9996
+Past-miss range above the share still childless at the jump-off,ESP,trend,q1,childless_25,2033,10,0.9332,0.9996,0.846,0.9996
+Past-miss range above the share still childless at the jump-off,ESP,schmertmann,q1,childless_25,2031,8,0.9212,0.9972,0.8941,0.9972
+Past-miss range above the share still childless at the jump-off,ESP,schmertmann,q1,childless_25,2032,9,0.9234,0.9989,0.8918,0.9989
+Past-miss range above the share still childless at the jump-off,ESP,schmertmann,q1,childless_25,2033,10,0.9256,0.9996,0.8874,0.9996
+Past-miss range above the share still childless at the jump-off,ESP,average,q1,childless_25,2033,10,0.9234,0.9996,0.9072,0.9996
+Past-miss range above the share still childless at the jump-off,ITA,freeze,first,childless_25,2030,7,0.935,0.9984,0.9321,0.9984
+Past-miss range above the share still childless at the jump-off,ITA,freeze,first,childless_25,2031,8,0.935,0.9994,0.9368,0.9994
+Past-miss range above the share still childless at the jump-off,ITA,freeze,first,childless_25,2032,9,0.935,0.9999,0.9394,0.9999
+Past-miss range above the share still childless at the jump-off,ITA,trend,first,childless_25,2031,8,0.9487,0.9994,0.8924,0.9994
+Past-miss range above the share still childless at the jump-off,ITA,trend,first,childless_25,2032,9,0.9499,0.9999,0.8854,0.9999
+Past-miss range above the share still childless at the jump-off,ITA,average,first,childless_25,2031,8,0.9418,0.9994,0.9197,0.9994
+Past-miss range above the share still childless at the jump-off,ITA,average,first,childless_25,2032,9,0.9425,0.9999,0.9214,0.9999
+Past-miss range above the share still childless at the jump-off,NLD,freeze,q1,childless_25,2030,7,0.9181,0.9979,0.922,0.9979
+Past-miss range above the share still childless at the jump-off,NLD,freeze,q1,childless_25,2031,8,0.9182,0.9992,0.9239,0.9992
+Past-miss range above the share still childless at the jump-off,NLD,freeze,q1,childless_25,2032,9,0.9182,0.9997,0.9261,0.9997
+Past-miss range above the share still childless at the jump-off,NLD,freeze,q1,childless_25,2033,10,0.9182,0.9999,0.9277,0.9999
+Past-miss range above the share still childless at the jump-off,NLD,trend,q1,childless_25,2033,10,0.9367,0.9999,0.8495,0.9999
+Past-miss range above the share still childless at the jump-off,NLD,schmertmann,q1,childless_25,2032,9,0.922,0.9997,0.8904,0.9997
+Past-miss range above the share still childless at the jump-off,NLD,schmertmann,q1,childless_25,2033,10,0.9232,0.9999,0.8849,0.9999
+Past-miss range above the share still childless at the jump-off,NLD,average,q1,childless_25,2033,10,0.926,0.9999,0.9098,0.9999
+Past-miss range above the share still childless at the jump-off,POL,trend,first,childless_25,2032,9,0.9333,0.9993,0.8688,0.9993
+Past-miss range above the share still childless at the jump-off,CHE,freeze,q1,childless_25,2030,6,0.9271,0.9967,0.9275,0.9967
+Past-miss range above the share still childless at the jump-off,CHE,freeze,q1,childless_25,2031,7,0.9271,0.9988,0.931,0.9988
+Past-miss range above the share still childless at the jump-off,CHE,freeze,q1,childless_25,2032,8,0.9269,0.9996,0.9325,0.9996
+Past-miss range above the share still childless at the jump-off,CHE,freeze,q1,childless_25,2033,9,0.9268,0.9998,0.9347,0.9998
+Past-miss range above the share still childless at the jump-off,CHE,freeze,q1,childless_25,2034,10,0.9269,1.0,0.9364,1.0
+Past-miss range above the share still childless at the jump-off,CHE,trend,q1,childless_25,2033,9,0.9407,0.9998,0.858,0.9998
+Past-miss range above the share still childless at the jump-off,CHE,trend,q1,childless_25,2034,10,0.9411,1.0,0.8539,1.0
+Past-miss range above the share still childless at the jump-off,CHE,average,q1,childless_25,2033,9,0.9338,0.9998,0.9163,0.9998
+Past-miss range above the share still childless at the jump-off,CHE,average,q1,childless_25,2034,10,0.934,1.0,0.9178,1.0
+Past-miss range above the share still childless at the jump-off,EST,freeze,q1,childless_25,2033,9,0.8794,0.9998,0.8873,0.9998
+Past-miss range above the share still childless at the jump-off,EST,freeze,q1,childless_25,2034,10,0.8796,0.9999,0.8891,0.9999
+Past-miss range above the share still childless at the jump-off,EST,trend,q1,childless_25,2033,9,0.944,0.9998,0.8612,0.9998
+Past-miss range above the share still childless at the jump-off,EST,trend,q1,childless_25,2034,10,0.9479,0.9999,0.8607,0.9999
+Past-miss range above the share still childless at the jump-off,EST,schmertmann,q1,childless_25,2033,9,0.9063,0.9998,0.8747,0.9998
+Past-miss range above the share still childless at the jump-off,EST,schmertmann,q1,childless_25,2034,10,0.9128,0.9999,0.8746,0.9999
+Past-miss range above the share still childless at the jump-off,EST,average,q1,childless_25,2034,10,0.9134,0.9999,0.8972,0.9999
+Past-miss range above the share still childless at the jump-off,FIN,freeze,q1,childless_25,2032,8,0.8972,0.9993,0.9028,0.9993
+Past-miss range above the share still childless at the jump-off,FIN,freeze,q1,childless_25,2033,9,0.8972,0.9999,0.9051,0.9999
+Past-miss range above the share still childless at the jump-off,FIN,freeze,q1,childless_25,2034,10,0.8972,1.0,0.9067,1.0
+Past-miss range above the share still childless at the jump-off,FIN,schmertmann,q1,childless_25,2034,10,0.9022,1.0,0.8639,1.0
+Past-miss range above the share still childless at the jump-off,HRV,freeze,q1,childless_25,2034,10,0.866,0.9997,0.8755,0.9997
+Past-miss range above the share still childless at the jump-off,ISL,schmertmann,q1,childless_25,2034,10,0.8954,1.0,0.8572,1.0
+Past-miss range above the share still childless at the jump-off,JPN,freeze,q1,childless_25,2030,6,0.9381,0.9964,0.9386,0.9964
+Past-miss range above the share still childless at the jump-off,JPN,freeze,q1,childless_25,2031,7,0.9381,0.9984,0.942,0.9984
+Past-miss range above the share still childless at the jump-off,JPN,freeze,q1,childless_25,2032,8,0.9381,0.9994,0.9438,0.9994
+Past-miss range above the share still childless at the jump-off,JPN,freeze,q1,childless_25,2033,9,0.9381,0.9998,0.946,0.9998
+Past-miss range above the share still childless at the jump-off,JPN,freeze,q1,childless_25,2034,10,0.9381,0.9999,0.9476,0.9999
+Past-miss range above the share still childless at the jump-off,JPN,trend,q1,childless_25,2030,6,0.9623,0.9964,0.9115,0.9964
+Past-miss range above the share still childless at the jump-off,JPN,trend,q1,childless_25,2031,7,0.9667,0.9984,0.905,0.9984
+Past-miss range above the share still childless at the jump-off,JPN,trend,q1,childless_25,2032,8,0.9699,0.9994,0.8991,0.9994
+Past-miss range above the share still childless at the jump-off,JPN,trend,q1,childless_25,2033,9,0.9721,0.9998,0.8893,0.9998
+Past-miss range above the share still childless at the jump-off,JPN,trend,q1,childless_25,2034,10,0.9733,0.9999,0.8861,0.9999
+Past-miss range above the share still childless at the jump-off,JPN,schmertmann,q1,childless_25,2031,7,0.9441,0.9984,0.9194,0.9984
+Past-miss range above the share still childless at the jump-off,JPN,schmertmann,q1,childless_25,2032,8,0.9459,0.9994,0.9188,0.9994
+Past-miss range above the share still childless at the jump-off,JPN,schmertmann,q1,childless_25,2033,9,0.9476,0.9998,0.916,0.9998
+Past-miss range above the share still childless at the jump-off,JPN,schmertmann,q1,childless_25,2034,10,0.9493,0.9999,0.911,0.9999
+Past-miss range above the share still childless at the jump-off,JPN,average,q1,childless_25,2031,7,0.9496,0.9984,0.9318,0.9984
+Past-miss range above the share still childless at the jump-off,JPN,average,q1,childless_25,2032,8,0.9513,0.9994,0.9333,0.9994
+Past-miss range above the share still childless at the jump-off,JPN,average,q1,childless_25,2033,9,0.9526,0.9998,0.9352,0.9998
+Past-miss range above the share still childless at the jump-off,JPN,average,q1,childless_25,2034,10,0.9536,0.9999,0.9374,0.9999
+Past-miss range above the share still childless at the jump-off,KOR,freeze,q1,childless_25,2026,2,0.9826,0.9902,0.9811,0.9902
+Past-miss range above the share still childless at the jump-off,KOR,freeze,q1,childless_25,2027,3,0.984,0.9944,0.9824,0.9944
+Past-miss range above the share still childless at the jump-off,KOR,freeze,q1,childless_25,2028,4,0.9842,0.9967,0.9826,0.9967
+Past-miss range above the share still childless at the jump-off,KOR,freeze,q1,childless_25,2029,5,0.9839,0.9982,0.9828,0.9982
+Past-miss range above the share still childless at the jump-off,KOR,freeze,q1,childless_25,2030,6,0.9838,0.9991,0.9842,0.9991
+Past-miss range above the share still childless at the jump-off,KOR,freeze,q1,childless_25,2031,7,0.9838,0.9995,0.9877,0.9995
+Past-miss range above the share still childless at the jump-off,KOR,freeze,q1,childless_25,2032,8,0.9838,0.9998,0.9895,0.9998
+Past-miss range above the share still childless at the jump-off,KOR,freeze,q1,childless_25,2033,9,0.9838,0.9999,0.9917,0.9999
+Past-miss range above the share still childless at the jump-off,KOR,freeze,q1,childless_25,2034,10,0.9838,1.0,0.9933,1.0
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_25,2027,3,0.9868,0.9944,0.9755,0.9944
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_25,2028,4,0.9887,0.9967,0.9678,0.9967
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_25,2029,5,0.9905,0.9982,0.9558,0.9982
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_25,2030,6,0.9924,0.9991,0.9416,0.9991
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_25,2031,7,0.9939,0.9995,0.9322,0.9995
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_25,2032,8,0.9951,0.9998,0.9242,0.9998
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_25,2033,9,0.9958,0.9999,0.9131,0.9999
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_25,2034,10,0.9962,1.0,0.909,1.0
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_30,2031,7,0.9546,0.9902,0.9167,0.9902
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_30,2032,8,0.9606,0.9944,0.9131,0.9944
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_30,2033,9,0.9641,0.9967,0.9054,0.9967
+Past-miss range above the share still childless at the jump-off,KOR,trend,q1,childless_30,2034,10,0.9663,0.9982,0.8982,0.9982
+Past-miss range above the share still childless at the jump-off,KOR,average,q1,childless_25,2027,3,0.9854,0.9944,0.9796,0.9944
+Past-miss range above the share still childless at the jump-off,KOR,average,q1,childless_25,2028,4,0.9865,0.9967,0.9782,0.9967
+Past-miss range above the share still childless at the jump-off,KOR,average,q1,childless_25,2029,5,0.9872,0.9982,0.9748,0.9982
+Past-miss range above the share still childless at the jump-off,KOR,average,q1,childless_25,2030,6,0.9881,0.9991,0.9727,0.9991
+Past-miss range above the share still childless at the jump-off,KOR,average,q1,childless_25,2031,7,0.9889,0.9995,0.9711,0.9995
+Past-miss range above the share still childless at the jump-off,KOR,average,q1,childless_25,2032,8,0.9895,0.9998,0.9714,0.9998
+Past-miss range above the share still childless at the jump-off,KOR,average,q1,childless_25,2033,9,0.9898,0.9999,0.9724,0.9999
+Past-miss range above the share still childless at the jump-off,KOR,average,q1,childless_25,2034,10,0.99,1.0,0.9738,1.0
+Past-miss range above the share still childless at the jump-off,KOR,average,q1,childless_30,2034,10,0.9373,0.9982,0.8942,0.9982
+Past-miss range above the share still childless at the jump-off,NOR,freeze,q1,childless_25,2031,7,0.9138,0.999,0.9177,0.999
+Past-miss range above the share still childless at the jump-off,NOR,freeze,q1,childless_25,2032,8,0.9139,0.9998,0.9195,0.9998
+Past-miss range above the share still childless at the jump-off,NOR,freeze,q1,childless_25,2033,9,0.9137,0.9999,0.9216,0.9999
+Past-miss range above the share still childless at the jump-off,NOR,freeze,q1,childless_25,2034,10,0.9137,0.9999,0.9232,0.9999
+Past-miss range above the share still childless at the jump-off,NOR,trend,q1,childless_25,2034,10,0.9293,0.9999,0.8421,0.9999
+Past-miss range above the share still childless at the jump-off,NOR,schmertmann,q1,childless_25,2033,9,0.9131,0.9999,0.8815,0.9999
+Past-miss range above the share still childless at the jump-off,NOR,schmertmann,q1,childless_25,2034,10,0.9137,0.9999,0.8754,0.9999
+Past-miss range above the share still childless at the jump-off,NOR,average,q1,childless_25,2034,10,0.9189,0.9999,0.9027,0.9999
+Past-miss range above the share still childless at the jump-off,PRT,freeze,q1,childless_25,2034,10,0.86,0.9993,0.8696,0.9993
+Past-miss range above the share still childless at the jump-off,SWE,freeze,q1,childless_25,2032,8,0.9033,0.9994,0.909,0.9994
+Past-miss range above the share still childless at the jump-off,SWE,freeze,q1,childless_25,2033,9,0.9035,0.9999,0.9114,0.9999
+Past-miss range above the share still childless at the jump-off,SWE,freeze,q1,childless_25,2034,10,0.9035,1.0,0.913,1.0
+Past-miss range above the share still childless at the jump-off,SWE,trend,q1,childless_25,2033,9,0.945,0.9999,0.8623,0.9999
+Past-miss range above the share still childless at the jump-off,SWE,trend,q1,childless_25,2034,10,0.947,1.0,0.8598,1.0
+Past-miss range above the share still childless at the jump-off,SWE,schmertmann,q1,childless_25,2032,8,0.9233,0.9994,0.8962,0.9994
+Past-miss range above the share still childless at the jump-off,SWE,schmertmann,q1,childless_25,2033,9,0.9271,0.9999,0.8955,0.9999
+Past-miss range above the share still childless at the jump-off,SWE,schmertmann,q1,childless_25,2034,10,0.9306,1.0,0.8924,1.0
+Past-miss range above the share still childless at the jump-off,SWE,average,q1,childless_25,2034,10,0.9271,1.0,0.9109,1.0
+Past-miss range above the share still childless at the jump-off,TWN,freeze,q1,childless_25,2030,6,0.9354,0.9931,0.9359,0.9931
+Past-miss range above the share still childless at the jump-off,TWN,freeze,q1,childless_25,2031,7,0.936,0.9968,0.9399,0.9968
+Past-miss range above the share still childless at the jump-off,TWN,freeze,q1,childless_25,2032,8,0.9361,0.9984,0.9418,0.9984
+Past-miss range above the share still childless at the jump-off,TWN,freeze,q1,childless_25,2033,9,0.9362,0.9995,0.9441,0.9995
+Past-miss range above the share still childless at the jump-off,TWN,freeze,q1,childless_25,2034,10,0.9361,0.9998,0.9457,0.9998
+Past-miss range above the share still childless at the jump-off,TWN,trend,q1,childless_25,2032,8,0.9507,0.9984,0.8798,0.9984
+Past-miss range above the share still childless at the jump-off,TWN,trend,q1,childless_25,2033,9,0.9522,0.9995,0.8695,0.9995
+Past-miss range above the share still childless at the jump-off,TWN,trend,q1,childless_25,2034,10,0.9531,0.9998,0.866,0.9998
+Past-miss range above the share still childless at the jump-off,TWN,schmertmann,q1,childless_25,2031,7,0.9419,0.9968,0.9172,0.9968
+Past-miss range above the share still childless at the jump-off,TWN,schmertmann,q1,childless_25,2032,8,0.943,0.9984,0.9159,0.9984
+Past-miss range above the share still childless at the jump-off,TWN,schmertmann,q1,childless_25,2033,9,0.9443,0.9995,0.9126,0.9995
+Past-miss range above the share still childless at the jump-off,TWN,schmertmann,q1,childless_25,2034,10,0.9454,0.9998,0.9072,0.9998
+Past-miss range above the share still childless at the jump-off,TWN,average,q1,childless_25,2032,8,0.9433,0.9984,0.9253,0.9984
+Past-miss range above the share still childless at the jump-off,TWN,average,q1,childless_25,2033,9,0.9442,0.9995,0.9268,0.9995
+Past-miss range above the share still childless at the jump-off,TWN,average,q1,childless_25,2034,10,0.9449,0.9998,0.9287,0.9998
+Past-miss range above the share still childless at the jump-off,DNK,freeze,q1,childless_25,2031,6,0.9304,0.9984,0.9308,0.9984
+Past-miss range above the share still childless at the jump-off,DNK,freeze,q1,childless_25,2032,7,0.93,0.9991,0.9339,0.9991
+Past-miss range above the share still childless at the jump-off,DNK,freeze,q1,childless_25,2033,8,0.9302,0.9998,0.9359,0.9998
+Past-miss range above the share still childless at the jump-off,DNK,freeze,q1,childless_25,2034,9,0.9303,1.0,0.9382,1.0
+Past-miss range above the share still childless at the jump-off,DNK,freeze,q1,childless_25,2035,10,0.9302,1.0,0.9397,1.0
+Past-miss range above the share still childless at the jump-off,DNK,trend,q1,childless_25,2033,8,0.9587,0.9998,0.8878,0.9998
+Past-miss range above the share still childless at the jump-off,DNK,trend,q1,childless_25,2034,9,0.9601,1.0,0.8774,1.0
+Past-miss range above the share still childless at the jump-off,DNK,trend,q1,childless_25,2035,10,0.9607,1.0,0.8736,1.0
+Past-miss range above the share still childless at the jump-off,DNK,schmertmann,q1,childless_25,2033,8,0.9389,0.9998,0.9118,0.9998
+Past-miss range above the share still childless at the jump-off,DNK,schmertmann,q1,childless_25,2034,9,0.9408,1.0,0.9092,1.0
+Past-miss range above the share still childless at the jump-off,DNK,schmertmann,q1,childless_25,2035,10,0.942,1.0,0.9037,1.0
+Past-miss range above the share still childless at the jump-off,DNK,average,q1,childless_25,2033,8,0.9426,0.9998,0.9246,0.9998
+Past-miss range above the share still childless at the jump-off,DNK,average,q1,childless_25,2034,9,0.9437,1.0,0.9263,1.0
+Past-miss range above the share still childless at the jump-off,DNK,average,q1,childless_25,2035,10,0.9443,1.0,0.9281,1.0
+Fewer children per woman than women with a child,NLD,schmertmann,all,children_25,2032,9,0.0779,0.078,0.0003,0.1004
+Fewer children per woman than women with a child,JPN,schmertmann,all,children_25,2032,8,0.0538,0.0541,0.0006,0.0767
+Fewer children per woman than women with a child,JPN,schmertmann,all,children_25,2033,9,0.0491,0.0524,0.0002,0.0716
+Fewer children per woman than women with a child,DNK,schmertmann,all,children_25,2033,8,0.0596,0.0611,0.0002,0.0825
+Fewer children per woman than women with a child,DNK,schmertmann,all,children_25,2034,9,0.0551,0.0592,0.0,0.0776

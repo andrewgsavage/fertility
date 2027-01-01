@@ -7,5 +7,6 @@ How long couples wait for a first child, how many stop at one, and how many have
 
 ../union-to-first-birth
 ../one-and-done
+../projections
 ../past-childlessness
 ```

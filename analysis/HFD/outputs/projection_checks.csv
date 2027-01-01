@@ -1,0 +1,32 @@
+check,n,countries,largest,at,mean_abs,published_rounding
+"Frozen TFR v tfrRR, every possible jump-off",2354,34,-0.00053,ESP 1935,0.000247,0.0005
+"Sum of rates v tfrRR, every country-year",2354,34,-0.00053,ESP 1935,0.000247,0.0005
+Children per woman at 25 v ccfrVH,1999,34,-0.00052,FRATNP 1936,0.000248,0.0005
+Children per woman at 30 v ccfrVH,1829,34,-0.00052,NLD 1993,0.000251,0.0005
+Children per woman at 35 v ccfrVH,1659,34,0.00053,FRATNP 1983,0.000249,0.0005
+Children per woman at 40 v ccfrVH,1490,32,-0.00053,SVK 1961,0.000249,0.0005
+Children per woman at 45 v ccfrVH,1331,31,0.00052,CHE 1933,0.000245,0.0005
+Children per woman at 50 v ccfrVH,1176,31,-0.00053,LTU 1968,0.000244,0.0005
+"Completed fertility: children at 50 v tfrVH CCF, which sums to the last age observed, 50 or over",1176,31,-0.00404,ESP 1916,0.000308,0.0005
+"Children per woman added from 45 to 50, all cohorts",1176,31,0.03045,SWE 1876,0.002814,
+"Children per woman added from 45 to 50, cohorts from 1960",385,31,0.01193,ISL 1972,0.003007,
+"Childless at 25, 1 - summed rates v ccfrVHbo",1307,31,-0.00051,CAN 1971,0.000243,0.0005
+"Childless at 25, product of (1 - cohort q1x) v ccfrVHbo",1210,31,-0.009848,RUS 1993,0.000654,0.0005
+"Childless at 25, women by parity v ccfrVHbo",1004,30,0.052519,PRT 1966,0.00284,0.0005
+"Childless at 30, 1 - summed rates v ccfrVHbo",1152,31,0.00052,SWE 1958,0.000253,0.0005
+"Childless at 30, product of (1 - cohort q1x) v ccfrVHbo",1055,31,0.003693,BGR 1963,0.000459,0.0005
+"Childless at 30, women by parity v ccfrVHbo",944,30,0.065964,PRT 1962,0.003575,0.0005
+"Childless at 35, 1 - summed rates v ccfrVHbo",997,30,-0.00052,LTU 1976,0.000252,0.0005
+"Childless at 35, product of (1 - cohort q1x) v ccfrVHbo",900,30,0.003185,BGR 1963,0.00034,0.0005
+"Childless at 35, women by parity v ccfrVHbo",874,30,0.069304,PRT 1958,0.004319,0.0005
+"Childless at 40, 1 - summed rates v ccfrVHbo",848,27,0.00051,PRT 1945,0.000258,0.0005
+"Childless at 40, product of (1 - cohort q1x) v ccfrVHbo",751,27,0.00337,BGR 1963,0.000304,0.0005
+"Childless at 40, women by parity v ccfrVHbo",785,27,0.069054,PRT 1958,0.004325,0.0005
+"Childless at 45, 1 - summed rates v ccfrVHbo",717,25,0.00052,CAN 1946,0.00026,0.0005
+"Childless at 45, product of (1 - cohort q1x) v ccfrVHbo",620,25,0.003877,BGR 1963,0.000314,0.0005
+"Childless at 45, women by parity v ccfrVHbo",686,25,0.084546,PRT 1946,0.004655,0.0005
+Cohort outcomes when given the actual later all rates,6777,34,-0.038235,ISL children_25 2000 2007,0.001046,
+Cohort outcomes when given the actual later first rates,5375,32,0.028535,ISL childless_25 2000 2007,0.000752,
+Cohort outcomes when given the actual later q1 rates,5126,30,0.023532,PRT childless_40 2000 2007,0.000785,
+"First births per woman implied by actual q1x, 5-year age groups",6085,30,-0.003201,PRT first_35_39 2000 2001,3.7e-05,
+Births before 15 per woman (most that could be missed),2373,34,0.01328,BGR 1994,0.00077,

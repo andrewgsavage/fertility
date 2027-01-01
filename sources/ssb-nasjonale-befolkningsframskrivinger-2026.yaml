@@ -1,0 +1,17 @@
+id: ssb-nasjonale-befolkningsframskrivinger-2026
+type: dataset
+title: "Nasjonale befolkningsframskrivinger 2026 (Rapporter 2026/21)"
+publisher: "Statistics Norway (SSB)"
+url: https://www.ssb.no/befolkning/befolkningsframskrivinger/artikler/nasjonale-befolkningsframskrivinger-2026
+oa: gold
+local:
+- data/projections/
+countries:
+- NOR
+period:
+- 2025
+- 2100
+measurables:
+- tfr
+notes: "Fertility section 2.3 read. Rates by year in StatBank 14743; earlier rounds in 14285, 13603, 12885, 11671, 11171 and 08828."
+accessed: 2027-01-01

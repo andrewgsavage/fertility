@@ -1,0 +1,26 @@
+id: potancokova-2020-projecting-births
+type: paper
+title: Projecting future births with fertility differentials reflecting women’s educational and migrant characteristics
+authors:
+- Potančoková, M.
+- Marois, G.
+year: 2020
+doi: 10.1553/populationyearbook2020.res02
+oa: gold
+oa_url: https://austriaca.at/0xc1aa5576_0x003bbdcd.pdf
+countries:
+- unknown
+regions:
+- europe
+period:
+- 2015
+- 2060
+factors:
+- education
+measurables:
+- tfr
+- births
+- educational-attainment
+notes: Vienna Yearbook of Population Research 18. Methods and results read. Microsimulation for 28 EU countries;
+  full-time students have much lower odds of a birth. Scenarios only, with no accuracy test.
+accessed: 2027-01-01

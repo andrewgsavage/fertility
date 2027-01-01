@@ -1,0 +1,22 @@
+id: duerst-2024-calibrating-forecast-paths
+type: paper
+title: 'Calibrating probabilistic forecast paths on past forecast errors: an application to the Finnish Total Fertility
+  Rate'
+authors:
+- Duerst, R.
+- Schöley, J.
+- Hellstrand, J.
+- Myrskylä, M.
+year: 2024
+doi: 10.4054/mpidr-wp-2024-016
+oa: gold
+oa_url: https://www.demogr.mpg.de/papers/working/wp-2024-016.pdf
+countries:
+- FIN
+- SWE
+- NOR
+measurables:
+- tfr
+notes: MPIDR working paper WP-2024-016. Full text read. Sets forecast intervals from past errors. Nominal 95% intervals
+  covered 87% at 1-5 years, against 40% for uncalibrated constant rates (Table 5).
+accessed: 2027-01-01

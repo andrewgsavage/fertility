@@ -1,0 +1,26 @@
+id: eurostat-europop
+type: dataset
+title: "EUROPOP population projections: assumed age-specific fertility rates (proj_25naasfr, proj_23naasfr, proj_19naasfr)"
+publisher: "Eurostat"
+url: https://ec.europa.eu/eurostat/databrowser/view/proj_25naasfr/default/table
+oa: gold
+local:
+- data/projections/
+countries:
+- FRA
+- DEU
+- ITA
+- ESP
+- NLD
+- DNK
+- NOR
+- SWE
+- FIN
+period:
+- 2015
+- 2100
+measurables:
+- tfr
+- asfr
+notes: "Rounds EUROPOP2019, 2023 and 2025 from the Eurostat API; EUROPOP2015 and 2018 from the DBnomics mirror. Metadata pages read; the methodology article was unavailable on 2027-01-01."
+accessed: 2027-01-01

@@ -1,0 +1,19 @@
+id: destatis-16-kbv
+type: dataset
+title: "16. koordinierte Bevölkerungsvorausberechnung: Annahmen und Ergebnisse"
+publisher: "Statistisches Bundesamt (Destatis)"
+url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsvorausberechnung/annahmen_ergebnisse_16te_kBv.html
+oa: gold
+local:
+- data/projections/
+countries:
+- DEU
+period:
+- 2024
+- 2070
+measurables:
+- tfr
+- completed-fertility
+- childlessness
+notes: "Base 31 December 2024. Most yearly values are only charted."
+accessed: 2027-01-01

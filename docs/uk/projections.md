@@ -1,5 +1,7 @@
 # Projections
 
+The same comparison for other countries, with projections from simple models, is on [Projections for the next 10 years](../detail/projections.md).
+
 ## Expert Advice
 
 Every few years ONS resets its future fertility assumptions, combining updated data with advice from a panel of academic experts to forecast future fertility. The table below shows the expert advice given, with quotes in the following tabs.

@@ -1,0 +1,18 @@
+id: kor-population-projections-2025
+type: dataset
+title: "Population Projections for Korea: 2025-2075 (press release)"
+publisher: "Ministry of Data and Statistics, Republic of Korea"
+url: https://mods.go.kr/boardDownload.es?bid=207&list_no=448251&seq=1
+oa: gold
+local:
+- data/projections/
+countries:
+- KOR
+period:
+- 1970
+- 2075
+measurables:
+- tfr
+- completed-fertility
+notes: "In Korean. Table 2-10 has the assumed TFR. The 2010-, 2015-, 2017- and 2022-based releases are on the same board (bid=207); the 2020-based PDF has no readable text layer."
+accessed: 2027-01-01

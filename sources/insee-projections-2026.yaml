@@ -1,0 +1,19 @@
+id: insee-projections-2026
+type: dataset
+title: "Projections de population 2026 pour la France: méthode et hypothèses (Documents de travail 2026-22)"
+publisher: "INSEE"
+url: https://www.insee.fr/fr/statistiques/9187761
+oa: gold
+local:
+- data/projections/
+countries:
+- FRA
+period:
+- 1962
+- 2070
+measurables:
+- tfr
+- asfr
+- completed-fertility
+notes: "Read with Insee Première 2108 and the scenario workbooks."
+accessed: 2027-01-01

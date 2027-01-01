@@ -1,0 +1,17 @@
+id: wittgenstein-wic2023
+type: dataset
+title: "WIC2023 population and human capital projections (IIASA WP-24-003)"
+publisher: "IIASA and Wittgenstein Centre"
+url: https://pure.iiasa.ac.at/19487/1/WP-24-003.pdf
+oa: gold
+local:
+- data/projections/
+countries:
+- all
+period:
+- 2020
+- 2100
+measurables:
+- tfr
+notes: "Fertility section 2.4 read. Figures from the data explorer, version 3, scenario SSP2. Title and authors not checked against the record."
+accessed: 2027-01-01
