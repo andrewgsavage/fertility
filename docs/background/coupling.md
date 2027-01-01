@@ -232,7 +232,7 @@ Although England and Wales and the US both have fewer young women in couples tha
 
 In England and Wales most of the fall is from women in couples having fewer children. Their birth rate fell by about a quarter from 2010 to 2019. The birth rate outside couples fell by a similar proportion, but most births are to women in couples so this contributes less.
 
-In the US, by contrast, most of the fall at 20–24 is in births to women not in a couple, whose birth rate fell by more than a third over the same years.
+In the US, by contrast, most of the fall at 20–24 is in births to women not in a couple, whose birth rate fell by more than a third over the same years. From the mid-30s, however, US birth rates have risen among women both in and out of couples.
 
 Births per coupled woman also fall when couples form later, as a woman in a couple at a given age has then been in it for less time. Part of the fall in births per couple is therefore a result of later coupling ([Fewer couples or fewer births per couple](../detail/couples-vs-births-per-couple.md)).
 
@@ -247,6 +247,18 @@ Births per coupled woman also fall when couples form later, as a woman in a coup
 :::{tab-item} Log scale
 ```{raw} html
 <iframe src="../_static/hfd/births_by_union_young_log.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} US by single age
+```{raw} html
+<iframe src="../_static/acs/births_by_union_age_us.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} US % in a couple by age
+```{raw} html
+<iframe src="../_static/acs/coupled_by_age_us.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -266,11 +278,55 @@ Births per coupled woman also fall when couples form later, as a woman in a coup
 | US 20–24 | 2008–2024 | 24 → 20 | 202 → 131 | 62 → 26 |
 | US 25–29 | 2008–2024 | 51 → 47 | 177 → 144 | 66 → 38 |
 | England and Wales 15–29 | 2010–2024 | 34 → 30 | 154 → 108 | 24 → 13 |
+
+**US, births per 1,000 women in a couple, by single age**
+
+| Age | 2008–2010 | 2013–2015 | 2017–2019 | 2022–2024 |
+|---|--:|--:|--:|--:|
+| 20 | 230 | 190 | 172 | 126 |
+| 22 | 203 | 174 | 160 | 135 |
+| 25 | 165 | 152 | 139 | 134 |
+| 27 | 166 | 157 | 149 | 144 |
+| 30 | 157 | 153 | 155 | 148 |
+| 32 | 143 | 143 | 145 | 146 |
+| 35 | 103 | 103 | 110 | 118 |
+| 37 | 73 | 75 | 77 | 89 |
+| 40 | 36 | 35 | 38 | 46 |
+
+**US, births per 1,000 women not in a couple, by single age**
+
+| Age | 2008–2010 | 2013–2015 | 2017–2019 | 2022–2024 |
+|---|--:|--:|--:|--:|
+| 20 | 54 | 41 | 31 | 19 |
+| 22 | 63 | 52 | 40 | 29 |
+| 25 | 63 | 50 | 46 | 38 |
+| 27 | 63 | 54 | 50 | 44 |
+| 30 | 49 | 48 | 49 | 44 |
+| 32 | 47 | 47 | 48 | 44 |
+| 35 | 34 | 32 | 37 | 38 |
+| 37 | 26 | 28 | 32 | 32 |
+| 40 | 14 | 15 | 19 | 25 |
+
+**US, % of women in a couple, by single age**
+
+| Age | 2008–2010 | 2013–2015 | 2017–2019 | 2022–2024 |
+|---|--:|--:|--:|--:|
+| 20 | 11 | 9 | 9 | 9 |
+| 22 | 23 | 19 | 18 | 20 |
+| 25 | 42 | 36 | 34 | 38 |
+| 27 | 50 | 46 | 45 | 48 |
+| 30 | 59 | 56 | 55 | 56 |
+| 32 | 63 | 61 | 61 | 61 |
+| 35 | 65 | 63 | 63 | 65 |
+| 37 | 67 | 65 | 65 | 67 |
+| 40 | 66 | 64 | 65 | 67 |
 :::
 
 :::{tab-item} Notes
 ```{note}
 US: American Community Survey [1-year PUMS](https://www2.census.gov/programs-surveys/acs/data/pums/) person records, every year 2008–2024; 2020 is the Census Bureau's [experimental release](https://www.census.gov/programs-surveys/acs/data/experimental-data/2020-1-year-pums.html), with experimental weights for pandemic nonresponse, so it is less comparable with other years; births = gave birth in the past 12 months; couple = married with spouse present, or the household reference person or her unmarried partner, which misses cohabiting couples where neither partner is the householder. ACS birth rates at 20–24 run 5–14% below the vital-statistics rates (NCHS births via the [Human Fertility Database](https://www.humanfertility.org/)), so the ACS fall there is slightly steeper (−45% against −40%, 2010–2024); at 25–29 they are within 8% either way. England and Wales: ONS [birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations), tables 6 and 10; couple births = within marriage or civil partnership, or jointly registered by parents at the same address; couple shares from ONS [living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements) (Labour Force Survey), which gives one group under 30 (18–29 in 2025), 2002–2025. Couple status is at the survey or registration, not at conception. In England and Wales most of the fewer-couples part comes after 2019 (−1 per 1,000 for 2010–2019, −5 for 2010–2024), when Labour Force Survey response fell; ONS suspended the accredited status of LFS-based estimates in November 2023, so part of that may be survey error. US 2020, and England and Wales from 2020 in the series that use the LFS couple share, are dotted.
+
+The charts by single age pool three years of the American Community Survey for each line, because single ages are noisy. Age is at the survey, so births in the past 12 months were at the same age or a year younger. The 2022–2024 line covers the years after the experimental 2020 release, which no line uses. All births are counted, as the survey doesn't record birth order.
 
 The split: fewer couples = change in the share in a couple × the gap between coupled and uncoupled birth rates; births per coupled (uncoupled) woman = change in that rate × the share in (not in) a couple. Shares and rates are means of the two years, so the parts sum to the change.
 ```
