@@ -1,4 +1,4 @@
-# Births by Intention in the Philippines, Colombia and Turkey
+# Births by intention in the Philippines, Colombia and Turkey
 
 ```{warning}
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
@@ -6,8 +6,13 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 Births under 30 fell in all three countries, but the trends in intended and unintended births differ. Intended births mostly fell as fewer women were in unions, except in Colombia. The largest falls in unintended births at 20–29 were in the Philippines to 2017 and Turkey from 2003 to 2013. In these periods there were much smaller changes in unions and contraception.
 
-Intended means wanted at the time; unintended means wanted later or not at all. [US Births by Intention Since 1992](us-births-by-intention-since-1992.md) has the same split for the US.
+Intended means wanted at the time; unintended means wanted later or not at all.
 
+## Which births fell, by country
+
+::::{tab-set}
+
+:::{tab-item} Data
 | Country | Years | Under 20 | 20–24 | 25–29 |
 |---|---|---|---|---|
 | US | 2003–09 to 2012–18 | Mostly unintended | Mostly unintended | Intended |
@@ -15,16 +20,17 @@ Intended means wanted at the time; unintended means wanted later or not at all. 
 | Philippines | 2017 to 2022 | Mostly intended | Mostly intended | Mostly intended |
 | Colombia | 2005 to 2015 | Mostly intended | Both | Mostly unintended |
 | Turkey | 2003 to 2013 | Mostly intended | Unintended | Unintended, with intended births rising |
+:::
 
+:::{tab-item} Notes
 ```{note}
-Summary of the sections below and of [Were the Lost US Births Wanted?](us-unintended-births.md). The countries have several Demographic and Health Surveys (DHS). Rich countries other than the US publish no such series by age that a [search](../searches.md) could open.
+Summary of the sections below and of [US births by intention](us-births-by-intention-since-1992.md). The countries have several Demographic and Health Surveys (DHS). Rich countries other than the US publish no such series by age that a [search](../searches.md) could open.
 ```
+:::
+
+::::
 
 ## Philippines
-
-At 20–24 unintended births fell first, followed by both kinds, with intended births making up most of the later fall. The share of births that were unintended fell until 2013 and has been stable since. This is similar to the US, where the decline was mostly in unintended births until 2012–18 and mostly in intended ones since.
-
-Under 20, births changed little until 2017 and then halved, with intended births falling more.
 
 ::::{tab-set}
 
@@ -81,13 +87,11 @@ Under 20, 2017 to 2022: births 47 to 25 per 1,000, intended 32 to 14, unintended
 
 ::::
 
+At 20–24 unintended births fell first, followed by both kinds, with intended births making up most of the later fall. The share of births that were unintended fell until 2013 and has been stable since. This is similar to the US, where the decline was mostly in unintended births until 2012–18 and mostly in intended ones since.
+
+Under 20, births changed little until 2017 and then halved, with intended births falling more.
+
 ### Sex and contraception
-
-From 2017 to 2022 the fall in births at 20–24 matches the fall in unions, as births per woman in a union changed little. More women had never had sex. At the other ages births fell somewhat faster than unions.
-
-From 2003 to 2017 the trends in unions, sex and contraception do not explain the fall in unintended births at 20–29. The share of women having sex and using no method fell by much less than unintended births did.
-
-**Fewer unions appear to explain most of the recent fall, but not the earlier one.**
 
 ::::{tab-set}
 
@@ -187,9 +191,11 @@ Births are for the three years before each survey and these are at the survey, s
 
 ::::
 
-## Colombia
+From 2017 to 2022 the fall in births at 20–24 matches the fall in unions, as births per woman in a union changed little. More women had never had sex. At the other ages births fell somewhat faster than unions.
 
-Since 2005 the older the women, the more of the fall was in unintended births. Under 20 it was nearly all in intended births, so that by 2015 two thirds of births were unintended, against less than a third in 1990. At 20–24 both kinds fell equally, and at 25–29 unintended births fell most. This is the reverse of the US pattern by age.
+From 2003 to 2017 the share of women at 20–29 having sex and using no method fell by much less than unintended births did.
+
+## Colombia
 
 ::::{tab-set}
 
@@ -243,11 +249,9 @@ Planning status of births in the three years before each survey, including curre
 
 ::::
 
+Since 2005 the older the women, the more of the fall was in unintended births. Under 20 it was nearly all in intended births, so that by 2015 two thirds of births were unintended, against less than a third in 1990. At 20–24 both kinds fell equally, and at 25–29 unintended births fell most. This is the reverse of the US pattern by age.
+
 ### Sex and contraception
-
-Contraceptive use rose at every age from 2005 to 2015, but more women had sex as well, so the share having sex without a method fell only a little. At 20–24 this fall is similar to the fall in unintended births. At 25–29 it is far too small, and under 20 unintended births barely fell although contraceptive use rose by half. The share in a union hardly changed, so it does not explain the fall in intended births.
-
-By 2025 fewer women were having sex or in a union. If births follow unions as they did in the Philippines, intended births may have fallen further, but the 2025 births by intention haven't been published.
 
 ::::{tab-set}
 
@@ -341,11 +345,11 @@ Births are for the three years before each survey and these are at the survey, s
 
 ::::
 
+Contraceptive use rose at every age from 2005 to 2015, but more women had sex as well, so the share having sex without a method fell only a little. At 20–24 this fall is similar to the fall in unintended births. At 25–29 it is far smaller, and under 20 unintended births barely fell although contraceptive use rose by half. The share in a union hardly changed.
+
+By 2025 fewer women were having sex or in a union. The 2025 births by intention haven't been published.
+
 ## Turkey
-
-At 20–24 intended births fell first, from 1998 to 2003, and unintended births then fell until 2013. At 25–29 unintended births fell over the same years while intended births rose, so births overall hardly changed. Under 20 both kinds fell in step. Births in 2018 look like 2013 under 25, and are slightly higher at 25–29.
-
-This is the opposite order to the US and the Philippines.
 
 ::::{tab-set}
 
@@ -399,11 +403,9 @@ Per 1,000. At 20–24: intended 124 (1998), 94 (2003), 99 (2013); unintended 39,
 
 ::::
 
+At 20–24 intended births fell first, from 1998 to 2003, and unintended births then fell until 2013. At 25–29 unintended births fell over the same years while intended births rose, so births overall hardly changed. Under 20 both kinds fell in step. Births in 2018 look like 2013 under 25, and are slightly higher at 25–29.
+
 ### Marriage and contraception
-
-From 1998 to 2003 births at 20–24 fell because there were fewer marriages, as births per married woman didn't change. From 2003 to 2013 unintended births fell sharply while contraceptive use did not rise and marriage changed little, so neither explains the decline.
-
-From 2013 to 2018 marriage kept falling at 20–24 but births didn't. However, this is based on one survey with few married women at that age.
 
 ::::{tab-set}
 
@@ -497,6 +499,6 @@ At 20–24. 1998 to 2003: married 59% to 49%, intended births −24%, births per
 
 ::::
 
-## What this means for the decline
+From 1998 to 2003 there were fewer marriages and fewer births at 20–24, while births per married woman didn't change. From 2003 to 2013 unintended births fell sharply while contraceptive use did not rise and marriage changed little.
 
-Fewer unions account for most of the falls in intended births in the Philippines and Turkey. This suggests the decline in wanted births there is mainly a decline in couples. In both countries unintended births at 20–29 fell by a third or more in some periods without a matching change in sex, unions or contraceptive use. As in the US, this could be a result of more consistent use of methods or more abortion, which DHS does not measure well enough to separate. **The type of births that declined therefore differs between countries, and fewer unions explain only some of the decline.**
+From 2013 to 2018 marriage kept falling at 20–24 but births didn't. However, this is based on one survey with few married women at that age.

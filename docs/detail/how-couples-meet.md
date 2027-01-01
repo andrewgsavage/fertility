@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Couples increasingly meet online in almost every country with data, and generally less through friends, family, work and bars. A third of US couples formed in 2015–17 met online, as did almost half of Finnish couples formed since 2020 and a fifth of Japanese couples married in 2020–25. Whether apps changed how many couples form is on [Dating apps](../factors/dating-apps.md).
+Couples increasingly meet online in almost every country with data, and generally less through friends, family, work and bars. A third of US couples formed in 2015–17 met online, as did almost half of Finnish couples formed since 2020 and a fifth of Japanese couples married in 2020–25. These surveys only cover couples that did form.
 
 ## Ways of meeting
 
@@ -193,11 +193,11 @@ South Korea (Data tab): [2024 Family and Fertility Survey](https://www.kihasa.re
 
 Meeting online has replaced different ways of meeting in each country. In Finland it has mostly replaced bars, where a quarter of couples formed in the 2000s met but only about one in twenty of those formed in the 2020s. In Spain bars and nightclubs have also declined most, from a quarter of couples formed in the 1990s to one in eight in the 2010s. In Switzerland bars have also declined most since 2010. In the United Kingdom pubs and clubs declined most between the early 2000s and 2008–12, as did going out and holidays in the Netherlands up to 2013. In Japan and Singapore meeting through friends or family has declined by over a third since the early 2010s, while in the United States friends and family and work and study have declined about equally.
 
-Work and study have declined less in most countries than in the United States and Singapore. In the Netherlands their share was stable up to 2013, and in Japan they are still the most common way to meet, at about 40% of marriages. This suggests meeting online mostly replaces places people went to in their free time and introductions by others, and replaces daily contact with colleagues and classmates more slowly.
+Work and study have declined less in most countries than in the United States and Singapore. In the Netherlands their share was stable up to 2013, and in Japan they are still the most common way to meet, at about 40% of marriages.
 
 Poland and Sweden each have one survey by age, which shows the same trend. In Poland a quarter of people aged 18–24 with a partner met them online, compared to one in ten of those aged 40–44, and almost none of the youngest met in a bar or nightclub. In Sweden about a quarter of people under 50 met their current or latest partner online, compared to one in twenty of those aged 65 and over. In both countries friends are about as common an answer at every age.
 
-Italy, Turkey and South Korea are exceptions, as meeting online was still rare there in the latest data. In Italy only 2.5% of couples who married in 2010–16 had met online, although this may have risen since. In Turkey the share was about 2% at most in 2007–16. Meeting through family and neighbours has declined there too, but it was replaced by meeting through friends, work and study. China had a similar change, as couples who met without an introduction rose from about a fifth of marriages around 1980 to about half in the early 2010s. In South Korea under 3% of people aged 19–49 with a partner in 2024 had met them online, and this was about the same among those aged 19–24, whose relationships must be recent. Most were introduced by friends, colleagues or relatives. However, births per woman and the share of women aged 25–34 in a couple have both fallen by about two-fifths [in South Korea](../country-data/south-korea.md) since 2010. This shows a large decline can happen without couples moving to meeting online.
+Italy, Turkey and South Korea are exceptions, as meeting online was still rare there in the latest data. In Italy only 2.5% of couples who married in 2010–16 had met online, although this may have risen since. In Turkey the share was about 2% at most in 2007–16. Meeting through family and neighbours has declined there too, but it was replaced by meeting through friends, work and study. China had a similar change, as couples who met without an introduction rose from about a fifth of marriages around 1980 to about half in the early 2010s. In South Korea under 3% of people aged 19–49 with a partner in 2024 had met them online, and this was about the same among those aged 19–24, whose relationships must be recent. Most were introduced by friends, colleagues or relatives.
 
 ## Meeting online in Europe
 
@@ -313,8 +313,6 @@ People came from online panels, with quotas for age, sex and urban or rural area
 
 ::::
 
-Meeting online has also become more common outside Europe and the United States. Among couples in Latin America, East and South-East Asia, and Africa and Turkey, the share who met online at least doubled between those formed in 2010–14 and those formed since 2020. The rise is therefore not limited to rich countries.
+Meeting online has also become more common outside Europe and the United States. Among couples in Latin America, East and South-East Asia, and Africa and Turkey, the share who met online at least doubled between those formed in 2010–14 and those formed since 2020.
 
 However, the levels are less reliable than the trend, because everyone surveyed belongs to an online panel. In Europe this survey gives almost 30% for couples formed in 2010–14 with no rise since, whereas the household surveys above rise from about a tenth.
-
-All of these surveys only cover couples that did form. They show that the way couples meet has changed, but can't show whether more people failed to meet anyone.

@@ -5,10 +5,7 @@ The data shown on this page uses different classifiers for education levels, for
 Some countries' data includes women in education in their counts, others do not. For these reasons data is often not comparable across countries.
 ```
 
-Births per woman by education and more countries are on [Education: evidence by country](education-by-country.md), and whether education explains the decline is on [Education](../factors/education.md). Childlessness is on [Childlessness rates by education](education-childlessness.md).
-
 ## Birth rates against year and education
-
 
 The general trends in countries that have seen significant fertility declines since the 2010s are:
 - Birth rates at 20–29 fell across all education levels. The declines in percentage terms during the early 20s are generally as big as, or larger than those in the late 20s.
@@ -218,9 +215,9 @@ Taiwan: Ministry of the Interior household-register open data: births by mother'
 
 ::::
 
-## How much of the US fall is due to education?
+## United States: births and the education mix
 
-Birth rates can fall because young women stay in school longer or more of them have degrees, without any change within an education group. US data can test this because one survey records births, education and school enrolment for the same women.
+One US survey records births, education and school enrolment for the same women, so the fall can be split into changes in who is in each education group and changes in the rates within them.
 
 - All of the fall in US births per woman since 2010 is below age 25. The rates of women aged 25–29 also fell, but births at 35–44 rose by as much, so the total at 25–44 did not change.
 - Births per woman fell at every education level among women not in school, the least among graduates. Graduates' rates fell the most at 25–34, but other women have more of their births in their early 20s, when rates fell the most.

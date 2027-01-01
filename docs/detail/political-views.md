@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Young women are further left than young men in the US and in just over half of European countries, but the gap opened at very different times. Whether it affects coupling or births is on [Political divide between young men and women](../factors/political-divide-between-young-men-and-women.md).
+Young women are further left than young men in the US and in just over half of European countries, but the gap opened at very different times.
 
 ## United States
 
@@ -37,7 +37,7 @@ Until 2017–20 the gap between young women and men was small and changed sign s
 
 ## Europe
 
-The claim that "a new global gender divide" has opened is only true in part of Europe. Among people in their twenties, men and women place themselves at almost the same point on the left–right scale in 14 of 32 countries. In 7, mostly in north-western and central Europe, women have been further left since the 1990s, so the gap cannot by itself explain a decline that began around 2010. In the other 11, including the UK, France, Spain and most of the Nordic countries, it has emerged or widened. In Estonia, Finland and Sweden the gap has widened since the 2010s, which is closer to the timing of the fertility decline than in the US.
+The claim that "a new global gender divide" has opened is only true in part of Europe. Among people in their twenties, men and women place themselves at almost the same point on the left–right scale in 14 of 32 countries. In 7, mostly in north-western and central Europe, women have been further left since the 1990s. In the other 11, including the UK, France, Spain and most of the Nordic countries, it has emerged or widened. In Estonia, Finland and Sweden the gap has widened since the 2010s.
 
 Among under-30s pooled across countries, the gap grew only among those [without a degree](../research/ft-birth-rates-everywhere.md).
 
@@ -47,4 +47,4 @@ Groups of countries: [Nennstiel & Hudde 2025](https://doi.org/10.1093/esr/jcaf02
 
 ## South Korea
 
-South Korea has one of the widest gaps. In the 2022 election 63% of men and 26% of women aged 19–29 voted for the conservative candidate ([Lee 2024](https://doi.org/10.1093/sp/jxae016)). However, the gap may be partly a result of the marriage squeeze. In a survey experiment, telling unmarried men about it raised their resistance to gender equality ([Mo & You 2025](https://carnegieendowment.org/research/2025/04/the-fight-over-gender-equality-in-south-korea)).
+South Korea has one of the widest gaps. In the 2022 election 63% of men and 26% of women aged 19–29 voted for the conservative candidate ([Lee 2024](https://doi.org/10.1093/sp/jxae016)).

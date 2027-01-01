@@ -168,7 +168,7 @@ girls and boys expecting to marry are the same, and all students are within 2 po
 percentage, students with a valid answer (`n`), students given the question (`asked`) and questionnaire forms.
 
 The in-person socialising page (`docs/detail/in-person-socialising.md`) uses the yearly table, through
-`analysis/time_use/scripts/mtf_series.py`, and lists the 25 studies. `docs/detail/wanting-to-marry.md`
+`analysis/time_use/scripts/mtf_series.py`, and lists the 25 studies. `docs/detail/marriage.md`
 uses the breakdowns by sex and links to that list. Still to do once it is published: send ICPSR the
 citation (icpsrbibliography@umich.edu). After a new year's files are run, copy the new CSVs over the old ones, rerun the
 chart scripts and add the new studies to the page's list.

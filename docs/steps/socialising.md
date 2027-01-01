@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Adults [see friends](../background/socialising.md#adults) less than in 2010 at every age under 40. In the US and Canada the decline is about as large among [people without a partner](../detail/in-person-socialising.md#young-adults-stopped-at-the-same-time-including-single-people), so they have fewer chances to meet someone.
+Adults [see friends](../background/socialising.md#adults) less than in 2010 at every age under 40. In the US and Canada the decline is about as large among [people without a partner](../detail/in-person-socialising.md#united-states-time-with-friends-a-partner-or-alone), so they have fewer chances to meet someone.
 
 ::::{tab-set}
 
@@ -16,7 +16,7 @@ Adults [see friends](../background/socialising.md#adults) less than in 2010 at e
 
 :::{tab-item} Notes
 ```{note}
-Men and women, with or without a partner unless labelled. The measures differ, so compare changes, not levels. Bands of 15–24 and 16–24 are shown under 20–24, and 35–44 under 35–39. A dash marks an age with no data. Surveys from 2020 to 2022 may still reflect the pandemic. [No study was found](../detail/in-person-socialising.md#what-it-means-for-couples-and-births) that tests whether never-married adults who see friends less are less likely to find a partner.
+Men and women, with or without a partner unless labelled. The measures differ, so compare changes, not levels. Bands of 15–24 and 16–24 are shown under 20–24, and 35–44 under 35–39. A dash marks an age with no data. Surveys from 2020 to 2022 may still reflect the pandemic. [No study was found](../factors/partnership-formation.md#less-socialising-and-dating) that tests whether never-married adults who see friends less are less likely to find a partner.
 
 United States: Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/), minutes a day when a friend was present, except during sleep, personal care, paid work and classes, mean of 2023–2025 ÷ mean of 2009–2011. No partner means no spouse or partner at home.
 

@@ -1,14 +1,14 @@
-# Education and work
+# Education
 
-Births, childlessness and coupling by education, and young people's work.
+Births, childlessness, coupling and work by education.
 
 ```{toctree}
 :maxdepth: 1
 
 ../birth-rates-by-education
 ../education-by-country
-../education-childlessness
-../sex-and-coupling-by-education
+../past-childlessness
+../coupling-by-education
+../partner-matching
 ../young-peoples-work
-../more-education-charts
 ```

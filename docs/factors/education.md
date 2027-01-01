@@ -22,7 +22,7 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 If rising education were the main cause, birth rates at each education level would have stayed the same while more women moved into the higher levels, where births are later and fewer. Instead, in many countries rates at a given age fell by similar proportions at every level ([Education](../background/education-age-curves.md)). In several central, eastern and southern European countries graduates' rates mostly fell, while those of less educated women held or rose.
 
-In the US, more women having degrees explains about 15% of the fall in births across the 20s ([Birth rates by age and education](../detail/birth-rates-by-education.md#how-much-of-the-us-fall-is-due-to-education)). Rising education matters more in lower-income countries. Where fertility fell most, it accounts for about three-tenths of the decline, and falls within education levels for about two-thirds ([Education: evidence by country](../detail/education-by-country.md#lower-income-countries-dhs-surveys)).
+In the US, more women having degrees explains about 15% of the fall in births across the 20s ([Birth rates by age and education](../detail/birth-rates-by-education.md#united-states-births-and-the-education-mix)). Rising education matters more in lower-income countries. Where fertility fell most, it accounts for about three-tenths of the decline, and falls within education levels for about two-thirds ([Birth rates and education by country](../detail/education-by-country.md#lower-income-countries-dhs-surveys)).
 
 ## Across countries, 2010–2019
 
@@ -49,6 +49,10 @@ Change 2010–2019 by country, share of women aged 25–34 with a degree (Eurost
 Education affects when women have children more than how many they have. Swedish women who left school 11 months later had their first child about five months later, but completed family size did not change ([Skirbekk et al. 2004](https://doi.org/10.1353/dem.2004.0028)). In Belgium, 40 to 50% of the fall in births by age 25 between women born in 1946–50 and in 1951–75 is attributable to rising education ([Neels 2010](https://doi.org/10.1553/populationyearbook2010s77)).
 
 This suggests part of the fall in births at young ages is a delay caused by longer education. The other studies are graded in the [causal analysis](causal-analysis.md).
+
+## Does education cause it?
+
+[Coupling](../detail/coupling-by-education.md) has fallen at least as much among people without degrees in the US, the UK, the rest of Europe, Japan and Brazil, men especially. This suggests longer education explains little of the fall in coupling since 2010. In China it accounts for part of the fall in marriage among women in their twenties.
 
 ```{note}
 Both studies' figures are from their abstracts. The Swedish study compares women born in December and January, who start school a year apart. Its cohorts, and Belgium's, had their children before the 2010s.

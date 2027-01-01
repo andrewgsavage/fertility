@@ -8,7 +8,7 @@ If couples at 30–44 split more often, or found new partners less often, second
 
 ## Findings
 
-The trends behind these are on [Divorce, separation and lone parent rates](../detail/divorce-and-separation.md).
+The trends behind these are on [No partner, divorce and lone parents](../detail/no-partner.md#divorced-or-separated-by-country).
 
 - Divorce and separation among women who have ever married fell in most rich countries, including the UK and the US, and divorce rates fell in most of Europe. In Latin America, Asia and Africa separation mostly rose.
 - In England & Wales there are fewer separated women without a partner, because fewer marry and those who do divorce less. Those whose marriage ends are less likely to be cohabiting with a new partner than before.
@@ -39,4 +39,4 @@ Second births per woman with one child at 30–44 rose between 2010 and 2019 in 
 
 ## Related pages
 
-Studies on union dissolution, repartnering and completed fertility are on [Studies of partnership and fertility](../detail/partnership-studies.md). The share in a couple by age is on [Coupling](../background/coupling.md) and [Coupling and motherhood](../background/coupling.md#couples-and-mothers), and the second+ child row is set out on the [Outcome grid](outcome-grid.md).
+Studies on union dissolution, repartnering and completed fertility are on [Studies of partnership and fertility](../research/partnership-studies.md). The share in a couple by age is on [Coupling](../background/coupling.md) and [Coupling and motherhood](../background/coupling.md#couples-and-mothers), and the second+ child row is set out on the [Outcome grid](outcome-grid.md).

@@ -1,10 +1,10 @@
-# Country Timelines
+# Young birth rates and policy dates by country
 
 ```{warning}
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Changes in the trend of young fertility rarely coincide with family policies. In most of Western Europe, the US and Canada the decline starts in 2008–2010, around the 2008 crash. First births and all births mostly start declining in the same years and at similar speeds. Averages over every policy change are on [Policy and the state](../factors/policy-and-the-state.md).
+In most of Western Europe, the US and Canada the decline in young fertility starts in 2008–2010, around the 2008 crash. First births and all births mostly start declining in the same years and at similar speeds. Changes in the trend rarely coincide with family policies.
 
 ::::{tab-set}
 
@@ -403,6 +403,4 @@ Poland's 500+, paid for second and later children from 2016, is the clearest cas
 
 In other countries policies were often followed by declines, or were introduced after the trend had already changed. New or larger payments in 2019–2020 were followed by the steepest declines here, in Czechia and Romania. Spain's birth payment ended three years after its rates started falling, and Finland's daycare limit and its reversal both came during a continuous decline. In Singapore the birth payment was raised four times from 2009, yet rates at 20–24 fell by about 6% every year and the decline at 25–29 steepened after 2016.
 
-Limits on births are a different kind of policy, because lifting one lets couples have children they already wanted. China's fertility was stable while its limits were eased in 2014 and 2016, but fell by about 10% a year from 2017. Allowing a third child in 2021 did not slow the decline.
-
-**Policies did not set the timing of the decline.** Their effects may still be real, because a change in the rate has to be large to appear here. On average cash expansions were followed by an improvement of a fifth to under a half of the typical yearly fall at 20–29, but dates picked at random can give as much ([Child benefits](../factors/child-benefits.md)).
+Limits on births are a different kind of policy. China's fertility was stable while its limits were eased in 2014 and 2016, but fell by about 10% a year from 2017. Allowing a third child in 2021 did not slow the decline.

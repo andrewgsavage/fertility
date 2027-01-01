@@ -4,15 +4,11 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Among people who are over 35 in 2026, ideal family size stayed above two in most European countries and the US, while actual family size is below the ideal. Ideals fell in some European countries and rose in others, so lower ideals can't be a general explanation for the decline.
+Among people who are over 35 in 2026, ideal family size stayed above two in most European countries and the US, while actual family size is below the ideal. Ideals fell in some European countries and rose in others.
 
 People over 35 in 2026 were born before about 1991; [Ideal family size](../factors/ideal-family-size.md) covers those born since. An age band or cohort that spans both goes by its midpoint.
 
 ## Ideal and actual children in Europe
-
-The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) finds the gap between ideal and actual children widened in seven of eight countries between 2011 and 2020/23, driven mainly by fewer actual births rather than lower ideals.
-
-This fall in actual births isn't seen in population data. The mean number of children of women aged 40–54 hardly changed, whereas the report's surveys have it falling from 2.10 to 1.66 in the UK. Measured against population data, the gap narrowed in five of the eight countries, and ideals fell in six. **The widening gap is an artefact of the survey figures.**
 
 ::::{tab-set}
 
@@ -61,9 +57,11 @@ Figure 2 of the report: women aged 40–54, 2011 and 2020/23; its UK gap widened
 
 ::::
 
-## Ideal and actual children in the US
+The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) finds the gap between ideal and actual children widened in seven of eight countries between 2011 and 2020/23, driven mainly by fewer actual births rather than lower ideals.
 
-US women's ideal fell from the 1970s to the 1990s and has been stable since. Their actual number of children fell much further, so women who used to have more children than their ideal now have slightly fewer. The gap is small, and is similar in survey and population data.
+This fall in actual births isn't seen in population data. The mean number of children of women aged 40–54 hardly changed, whereas the report's surveys have it falling from 2.10 to 1.66 in the UK. Measured against population data, the gap narrowed in five of the eight countries, and ideals fell in six. **The widening gap is an artefact of the survey figures.**
+
+## Ideal and actual children in the US
 
 ::::{tab-set}
 
@@ -103,9 +101,9 @@ Women aged 40–54. Ideal 2.9 in 1972–76, 2.3 in 1993–96, then 2.4–2.6. Ac
 
 ::::
 
-## United States by birth cohort
+US women's ideal fell from the 1970s to the 1990s and has been stable since. Their actual number of children fell much further, so women who used to have more children than their ideal now have slightly fewer. The gap is small, and is similar in survey and population data.
 
-US cohorts born 1975–89 do not give consistently lower ideals than those born 1965–74 at the same age. Ideals vary between cohorts with no clear trend, and at 30–34 have stayed between 2.4 and 2.6. [Those born since 1990](ideal-family-size-young-adults.md#united-states) are similar, so lower ideals don't appear to explain the US decline in fertility.
+## United States by birth cohort
 
 ::::{tab-set}
 
@@ -153,10 +151,13 @@ Women at 18–24: born 1965–79 2.56–2.63, 1985–89 2.75, 1990–94 2.96, 19
 
 ::::
 
+US cohorts born 1975–89 do not give consistently lower ideals than those born 1965–74 at the same age. Ideals vary between cohorts with no clear trend, and at 30–34 have stayed between 2.4 and 2.6. [Those born since 1990](ideal-family-size-young-adults.md#united-states) are similar.
+
 ## Women in their late 20s and 30s in Europe
 
-There is no common trend in ideals at these ages between 2011 and 2020–23. They rose in Germany, Austria and the Czech Republic, and fell in Finland, Denmark and Estonia. This is also seen among [women under 30](ideal-family-size-young-adults.md#europe).
+::::{tab-set}
 
+:::{tab-item} Data
 | Country | Ideal 25–39, 2011 | GGS-II years | Ideal 30–39 |
 |---|--:|---|--:|
 | Germany | 2.04 | 2021–22 | 2.32 |
@@ -170,30 +171,43 @@ There is no common trend in ideals at these ages between 2011 and 2020–23. The
 | Finland | 2.47 | 2021–22 | 2.10 |
 | Moldova | | 2020 | 2.79 |
 | United Kingdom | 2.27 | 2022–23 | 2.20 |
+:::
 
+:::{tab-item} Notes
 ```{note}
 Women only. 2011: Eurobarometer, from M R Testa, [Family sizes in Europe: evidence from the 2011 Eurobarometer survey](https://www.oeaw.ac.at/fileadmin/subsites/Institute/VID/PDF/Publications/EDRP/edrp_2012_02.pdf), European Demographic Research Papers 2012/2, Table A.2.2 (personal ideal: "for you personally, what would be the ideal number of children you would like to have or would have liked to have had?"). 2020–23: Generations and Gender Survey round 2, from C Friedrich & M Bujard, [Intended, ideal, and actual fertility in 11 European countries](https://www.bib.bund.de/Publikation/2025/pdf/Intended-ideal-and-actual-fertility-in-11-European-countries-Evidence-on-fertility-gaps-in-different-age-groups-from-the-Generations-and-Gender-Survey.pdf), BiB Working Paper 2/2025, Table 1 (weighted; "don't know" answers, 5–16% of women, excluded).
 
 Women aged 25–39 in 2011 were born about 1972–86; women aged 30–39 in 2020–23 about 1980–93, so the youngest of them are under 35 in 2026. The two surveys differ in age range, mode and question routing.
 ```
+:::
+
+::::
+
+There is no common trend in ideals at these ages between 2011 and 2020–23. They rose in Germany, Austria and the Czech Republic, and fell in Finland, Denmark and Estonia. This is also seen among [women under 30](ideal-family-size-young-adults.md#europe).
 
 ## Finland
 
-Finland has the longest series. The ideal number of children fell sharply in the 2010s and partly recovered by 2021–22, and each cohort from those born in the early 1970s to the 1980s gave a lower ideal at age 30. Changing preferences therefore appear to have contributed to the decline. The fall among [younger adults](ideal-family-size-young-adults.md#finland) is also marked.
+::::{tab-set}
 
+:::{tab-item} Data
 | Year | 2001 | 2006 | 2007 | 2011 | 2015 | 2018 | 2021 | 2022 |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | Ideal, ages 20–45 | 2.28 | 2.39 | 2.45 | 2.27 | 1.99 | 1.75 | 2.05 | 2.0 |
+:::
 
+:::{tab-item} Notes
 ```{note}
 Väestöliitto [Family Barometer 2022 presentation](https://www.vaestoliitto.fi/uploads/2023/01/c3394884-kuka-haluaa-lapsia-2020-luvulla-julkaisuesitys.pdf), slide 13: personal ideal number of children, calculated for 20–45-year-olds with at most three children ("korkeintaan kolmilapsisille"). The survey years mix cohorts; the 20–45-year-olds of 2022 were born about 1977–2002. Cohort figures: K Golovina et al., [Birth cohort changes in fertility ideals](https://doi.org/10.1093/esr/jcad048), European Sociological Review 40(2), 2024, Family Barometers 2007, 2008, 2010, 2014, 2015 and 2018, ages 20–45; values for age 30 and age 25 are from the article text.
 
 Family Barometer, ages 20–45: 2.45 (2007), 1.75 (2018), 2.05 (2021), 2.0 (2022). Women's mean ideal at age 30, pooled 2007–2018: born 1970–74 2.4, 1975–79 2.2, 1980–89 1.9. Ideal of no children at 25: born 1975–79 2% of women and 4% of men.
 ```
+:::
+
+::::
+
+Finland has the longest series. The ideal number of children fell sharply in the 2010s and partly recovered by 2021–22, and each cohort from those born in the early 1970s to the 1980s gave a lower ideal at age 30. The fall among [younger adults](ideal-family-size-young-adults.md#finland) is also marked.
 
 ## Ideal and actual children in DHS countries
-
-In most DHS countries women have had more children than the average ideal. The ideal is above actual births in only a few countries, in two groups: some of the highest-fertility countries in Africa, and low-fertility countries such as Armenia and Ukraine.
 
 ::::{tab-set}
 
@@ -213,15 +227,25 @@ Women aged 45–49 have had more children than the average ideal in 74 of 86 cou
 
 ::::
 
+In most DHS countries women have had more children than the average ideal. The ideal is above actual births in only a few countries, in two groups: some of the highest-fertility countries in Africa, and low-fertility countries such as Armenia and Ukraine.
+
 ## Other sources
 
+::::{tab-set}
+
+:::{tab-item} Data
 | Source | Coverage | Measure |
 |---|---|---|
 | [Gallup](https://news.gallup.com/poll/694640/americans-ideal-family-size-remains-above-two-children.aspx) | US adults, 1936–2025 | Mean ideal number of children for a family: 3.6 in 1936, 2.8 in 1973, between 2.4 and 2.7 since, 2.7 in 2018, 2023 and 2025 |
 | [Fallesen et al. 2022](https://www.demogr.mpg.de/en/publications_databases_6118/publications_1904/mpidr_working_papers/research_note_comparing_ideal_family_size_with_observed_and_forecasted_completed_cohort_fertility_in_denmark_and_norway_7394) (MPIDR WP-2022-031) | Denmark and Norway, women by birth cohort | Generations and Gender Survey ideal family size against observed and forecast completed cohort fertility; gap stable in Denmark, widening in Norway |
 | OECD Family Database, indicator SF2.2 | EU countries, 2011 | Ideal and intended against actual number of children, from Eurobarometer |
 | Japanese National Fertility Survey ([IPSS](https://www.ipss.go.jp/)) | Japan, married couples, 1977–2025 | Ideal, intended and actual number of children |
+:::
 
+:::{tab-item} Notes
 ```{note}
 Gallup figures are from Gallup's September 2025 release. The Fallesen et al. findings are from the working paper's abstract. The OECD SF2.2 indicator and the IPSS survey reports were not read for this page.
 ```
+:::
+
+::::

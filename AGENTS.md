@@ -14,10 +14,10 @@ Put each docs page in the section whose question it answers:
 
 - `docs/background/`: what happened. The overall argument, drawing on Detail.
 - `docs/factors/`: why it might have happened. One page per row of the table in `docs/factors/index.md`: the mechanism, which outcomes it should affect, whether the evidence supports it, and links to Detail. A chart belongs here only if it tests the factor's link to coupling or births.
-- `docs/detail/`: what the data shows, by topic rather than by factor. Pages sit directly in `docs/detail/`; each topic's `index.md` lists them. Descriptive trends go here.
+- `docs/detail/`: the data available on each topic and the trends it shows. Leave what caused a trend, and what it means for births, to Factors: no "What this shows", "Did phones cause it?" or similar sections. Titles and headings name the data ("Teenagers, United States"), not a question or conclusion. Pages sit directly in `docs/detail/`; each topic's `index.md` lists them, and a page can be listed under two or more topics. Studies without data to chart go in Research.
 - `docs/research/`: unfinished work. Move a page to Detail once it has findings.
 
-A chart that fits no page's argument goes on its topic's `docs/detail/more-<topic>-charts.md`, with its Data and Notes tabs and a line on why it isn't used, not in Research. Add a new page of that kind to `LAST` in `docs/_ext/country_pages.py`. When moving or renaming a page, add its old name to `docs/_ext/redirects.yaml`.
+Before adding a Detail page, check whether an existing one covers the same data, and add a section there instead. When moving or renaming a page, add its old name to `docs/_ext/redirects.yaml`.
 
 When an agent writes a new docs page (`docs/**/*.md`), put this warning directly under the page title:
 
@@ -39,7 +39,7 @@ Eurostat [household composition table](https://ec.europa.eu/eurostat/databrowser
 ```
 ````
 
-Put a chart, its data table and its `{note}` in one `tab-set`: a tab per chart, then a `Data` tab with the table(s) and a `Notes` tab with the `{note}`. Leave out `Data` when there's no table. If the chart has variants (by age, ratio vs level), give each its own tab and put all their tables in the one `Data` tab, under a bold label per variant. Findings prose goes outside the tab-set, except findings about one variant, which stay in that variant's tab. Coverage caveats go in the `{note}`, not the chart tab. A table with no chart stays in the body with its `{note}` directly below it.
+Put a chart, its data table and its `{note}` in one `tab-set`: a tab per chart, then a `Data` tab with the table(s) and a `Notes` tab with the `{note}`. Leave out `Data` when there's no table. If the chart has variants (by age, ratio vs level), give each its own tab and put all their tables in the one `Data` tab, under a bold label per variant. Findings prose goes outside the tab-set, except findings about one variant, which stay in that variant's tab. Coverage caveats go in the `{note}`, not the chart tab. A table with no chart stays in the body with its `{note}` directly below it, except on Detail pages, where it goes in a tab-set of its own with a `Data` and a `Notes` tab.
 
 `````
 ::::{tab-set}
@@ -150,10 +150,10 @@ When revising existing text for style, cut, reorder and reword, but don't add cl
 - Follow each trend with why it happens or what it implies, when the data or a cited source supports it. Use plain connectives (because, so, consequently, however). Say "suggests" or "appears" for inference.
 - If a reader needs a measure explained, say in a sentence what it means, and why it is used over the usual one. A worked example is fine. Put formulas and construction in the note.
 - When discussing a report or expert claim, quote it, test it against the data, and say plainly whether it holds. Check whether the result comes from the choice of measure, age band, axis or base.
-- End a section with what the evidence means for the fertility decline, if it supports a conclusion. One sentence is enough; don't end on a list of what the data can't show or suggested next steps.
+- Outside Detail, end a section with what the evidence means for the fertility decline, if it supports a conclusion. One sentence is enough; don't end on a list of what the data can't show or suggested next steps.
 - Use plain paragraphs, or a short list of parallel trends. Don't start every paragraph or bullet with a bold claim; keep bold for the main conclusion. Avoid semicolon chains and strings of parenthesised figures.
 - Be brief: for a typical chart, two to five sentences or three to five bullets. Leave out findings that don't change the reader's understanding.
-- On Detail pages (`docs/detail/`), keep only the points a reader needs: one to three short paragraphs per section, about 150 words at most outside the tabs, giving the main finding, what it implies and any exception that changes the conclusion. Move method details, secondary figures and robustness checks to the Data or Notes tab, and cut side points, repeats of another section, and studies that only confirm a finding already made. Keep warnings to what the reader must know to avoid being misled. Example: `docs/detail/past-childlessness.md`.
+- On Detail pages (`docs/detail/`), keep only the points a reader needs: one to three short paragraphs per section, about 150 words at most outside the tabs, giving the main finding and any exception that changes it. Leave what it implies about causes or births to Factors. Move method details, secondary figures and robustness checks to the Data or Notes tab, and cut side points, repeats of another section, and studies that only confirm a finding already made. Keep warnings to what the reader must know to avoid being misled. Example: `docs/detail/no-partner.md`.
 - Before writing what a source says, quoted or paraphrased, reread the passage in the source itself (page, PDF or transcript), not your notes, a summary, a search snippet or a subagent's report. Keep its subject and scope: "dating is the most cited reason short men are unhappy with their height" is not "dating apps are the main reason for surgery". If the source gives no evidence for the claim, say so on the page. If you can't open the source, say in the `{note}` that it was read second-hand and where.
 - Check every general claim against all the data before writing it. If it fails, change the qualifier instead of adding a list of exceptions.
 - When adding a country to a page, update the general statement if needed; don't append a paragraph about that country.

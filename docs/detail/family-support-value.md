@@ -1,4 +1,4 @@
-# Value of Family Support per Child
+# Value of family support per child
 
 ```{warning}
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
@@ -7,8 +7,6 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 Most rich countries spend more on each child than they did in 2010, yet fertility has fallen in most of them. Amounts here are in purchasing power parity (PPP) dollars, which adjust for prices, so a dollar buys about the same in each country. They count what the state pays, which is less than a child costs to raise.
 
 ## Spending per child
-
-At 2019 rates the typical OECD country spends about $130,000 on each child from birth to 18, up from $106,000 at 2010 rates. This covers birth grants, child benefits, leave pay, tax breaks and services such as childcare.
 
 ::::{tab-set}
 
@@ -221,15 +219,15 @@ Child benefits are also weighted by what each extra child adds to family benefit
 
 ::::
 
-Most of the growth was in childcare. Spending on childcare and early education rose in almost every country, and in about two thirds it rose more than any other type. Child benefits barely changed in the typical country and fell in about half, with Poland, Canada and Lithuania the main exceptions. Leave pay generally rose a little. This means support increasingly helps parents work, and in many countries it added little to a family's income.
+At 2019 rates the typical OECD country spends about $130,000 on each child from birth to 18, up from $106,000 at 2010 rates. This covers birth grants, child benefits, leave pay, tax breaks and services such as childcare.
+
+Most of the growth was in childcare. Spending on childcare and early education rose in almost every country, and in about two thirds it rose more than any other type. Child benefits barely changed in the typical country and fell in about half, with Poland, Canada and Lithuania the main exceptions. Leave pay generally rose a little.
 
 Child benefits often favour later children. First children are a little under half of all children in most countries, but in 11 of the 27 with benefit rates a later child brings in at least a quarter more than a first. The gap is widest in France, Estonia, Latvia and Slovenia, whose benefits rise steeply with family size. The estimate can't show whether the same is true of leave, childcare or most tax breaks.
 
 Countries that raised spending faster between 2010 and 2019 tended to have slightly smaller declines in fertility. However, so did countries whose economies grew faster, and these are often the same countries. There are also large exceptions. South Korea tripled its spending per child from a very low level and had the steepest decline of all, while fertility in Finland and Norway fell by over a fifth despite spending that was already among the highest.
 
 ## Cash policies since 2010
-
-This is what the changes since 2010 are worth to a family whose child was born in 2025, added up from birth to 18.
 
 ::::{tab-set}
 
@@ -332,24 +330,32 @@ Older benefits whose value inflation has eroded are not subtracted, so totals ov
 
 ::::
 
-Most of the new money goes to larger families. In nine of the 16 countries a third child gained more than a first, often several times as much, and in Belarus only the third counts. However, the decline in births has mostly been in [first births](../comparisons/country-comparison-first-births.md), so much of this support reaches people who have already started a family.
+Most of the new money goes to larger families. In nine of the 16 countries a third child gained more than a first, often several times as much, and in Belarus only the third counts.
 
 The extra for a third child comes from different payments in each country. It comes through child allowances in Estonia and Japan, tax breaks and housing in Hungary, and birth payments in Belarus, Serbia and Singapore. Allowances for the first years of life usually pay the same for every child. Only in Russia did a first child gain more than a third.
 
-Large payments have not prevented declines. Poland's changes are worth almost $100,000 per child, by far the most for a first child, and its fertility is now lower than before they began. Finland's changes are worth about $1,000 and its decline was much steeper, so the money may have reduced the decline. However, across these countries the correlation is too weak to tell from chance.
+Poland's changes are worth almost $100,000 per child, by far the most for a first child. Finland's are worth about $1,000.
 
 ## Cost of an extra birth
 
-The cost to the state of each extra birth is much higher than the payment itself, because the payment also goes to every family that would have had the child anyway. If a benefit raises births by 5%, about 20 families are paid for each extra birth.
+::::{tab-set}
 
+:::{tab-item} Data
 | Policy | Cost per extra birth | As published | Study |
 |---|--:|---|---|
 | Australia, Baby Bonus (2004) | about $60,000 | A$50,000 | [e61 2025](https://e61.in/wp-content/uploads/2025/09/RN_BabyBonus.pdf) |
 | Russia, maternity capital (2007) | about $135,000 | US$50,000 | [Sorvachev and Yakovlev 2020](https://docs.iza.org/dp13019.pdf) |
 | Poland, Family 500+ (2016) | about $1.1 million | US$389,000 | [Gromadzki 2024](https://docs.iza.org/dp17456.pdf) |
+:::
 
+:::{tab-item} Notes
 ```{note}
 Converted from national currency at the PPP rate for household consumption in the policy's first year, then to 2024 dollars with US consumer prices. PPP amounts are higher than the published US dollar amounts because prices in Poland and Russia are lower than in the US. The published US dollar figures are taken as market-rate dollars. Methods differ: the Australian and Russian studies estimate larger effects on births than most others, which lowers the cost, and one-off payments are cheaper than 18 years of monthly ones.
 ```
+:::
 
-A one-off payment looks far cheaper per extra birth than a monthly benefit. However, this is based on three studies with different methods, and some of the extra births may only have come earlier. **Raising births through [cash](../factors/child-benefits.md) alone therefore appears possible but expensive, and the amounts paid so far have not been enough to offset the decline.**
+::::
+
+The cost to the state of each extra birth is much higher than the payment itself, because the payment also goes to every family that would have had the child anyway. If a benefit raises births by 5%, about 20 families are paid for each extra birth.
+
+A one-off payment looks far cheaper per extra birth than a monthly benefit. However, this is based on three studies with different methods, and some of the extra births may only have come earlier.

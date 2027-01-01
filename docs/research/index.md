@@ -7,5 +7,7 @@ Work in progress, not yet moved to another section.
 
 policy/index
 reports-tested/index
+partnership-studies
+assortative-mating-and-fertility
 coupling-sources-to-add
 ```
