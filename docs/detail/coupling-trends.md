@@ -39,7 +39,7 @@ Fewer young adults live with a partner than in 2010, in almost all countries wit
 ```{note}
 FT analysis of ILO harmonised labour force microdata ([ILO data explorer](https://rshiny.ilo.org/dataexplorer5/)), [Arab Barometer](https://www.arabbarometer.org/survey-data/), [Demographic and Health Surveys](https://dhsprogram.com/) and national statistics agencies. Both sexes; 25–34 only.
 
-Values read from the chart data of the FT's [The relationship recession is going global](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) (John Burn-Murdoch, 11 January 2025), people aged 25–34 married or cohabiting. Countries with falls under 2.5 points: Germany, the Netherlands, Poland, Algeria, Bangladesh, Pakistan, Cambodia and Kenya. The US TFR split uses the American Community Survey, following [Lyman Stone](https://ifstudies.org/blog/no-ring-no-baby).
+Values read from the chart data of the FT's [The relationship recession is going global](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) (John Burn-Murdoch, 11 January 2025), people aged 25–34 married or cohabiting. Countries with falls under 2.5 points: Germany, the Netherlands, Poland, Algeria, Bangladesh, Pakistan, Cambodia and Kenya. The US TFR split uses the American Community Survey, following [Lyman Stone](https://ifstudies.org/blog/no-ring-no-baby). In 1960–1980 most of the US fall was fewer births among couples (−35.7%, against −14.0% from fewer couples). In 2000–2022 fewer couples accounted for −14.5% and fewer births among couples −2.5%.
 ```
 :::
 
@@ -96,17 +96,17 @@ The share of 25–34-year-olds in a couple fell after 2010 in all 41 countries w
 
 Share living with a spouse or cohabiting partner. Registers for Denmark, Finland and the Netherlands and population estimates for Canada give single years of age; the US Census Bureau's CPS tables give 18–24 and 25–34 only, and Spain's household survey five-year groups. Both sexes is the mean of the women's and men's shares. Denmark and the US match the FT to within 2 points in every year, so those are the FT's sources. Finland's register is a steady 4 points below the FT, the Netherlands 2–9 points below and Canada's estimates about 3 points below in 2010 and 2016, so for those the FT probably used survey data.
 
-Spain's two surveys are within 3 points of each other for women in 2018. The household survey is 1 point below the FT in 2013 and 2 above it in 2020, for both sexes at 25–34. The [2021 census](https://ine.es/censos2021/censos2021_meto.pdf) isn't used: it finds couples in administrative records, which miss unmarried couples without a shared child, and counts 20.1 million people living with a partner against 22.7 million in the 2020 household survey.
+Spain's two surveys are within 3 points of each other for women in 2018. The household survey is 1 point below the FT in 2013 and 2 above it in 2020, for both sexes at 25–34. The [2021 census](https://ine.es/censos2021/censos2021_meto.pdf) isn't used: it finds couples in administrative records, which miss unmarried couples without a shared child, and counts 20.1 million people living with a partner against 22.7 million in the 2020 household survey. Coupling fell throughout the 2010s, though less steeply than in the FT's series.
 
-Canada's estimates are interpolated between censuses every five years, so they don't show year-to-year changes. They are cut at 2016: the published figures for 2017–2022 hold the 2016 shares almost constant (49.0% of women aged 25–29 in 2021), but the [2021 census](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810012501) shows a fall (50.5% in 2016 to 47.0%). The estimates are 1–2 points below the census because they adjust for people it missed.
+Canada's estimates are interpolated between censuses every five years, so they don't show year-to-year changes. They are cut at 2016: the published figures for 2017–2022 hold the 2016 shares almost constant (49.0% of women aged 25–29 in 2021), but the [2021 census](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810012501) shows a fall (50.5% in 2016 to 47.0%). The estimates are 1–2 points below the census because they adjust for people it missed. Most of the fall among women in their late 20s came before 2010, and cohabitation grew too slowly to replace the marriages lost.
 ```
 :::
 
 ::::
 
-The national sources show the same trends as the FT, although the levels differ in Finland, the Netherlands and Canada. In Canada most of the fall among women in their late 20s came before 2010, and cohabitation grew too slowly to replace the marriages lost.
+The national sources show the same trends as the FT, although the levels differ in Finland, the Netherlands and Canada.
 
-In Spain coupling fell throughout the 2010s, though less steeply than in the FT's series. By 2025 only just over half of women aged 30–34 lived with a partner, down from almost four-fifths in 1999. The share also fell among women aged 35–39, including after 2018, which suggests that couples are not only forming later.
+In Spain only just over half of women aged 30–34 lived with a partner by 2025, down from almost four-fifths in 1999. The share also fell among women aged 35–39, including after 2018, which suggests that couples are not only forming later.
 
 ## By sex and age band
 

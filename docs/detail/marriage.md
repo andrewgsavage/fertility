@@ -43,7 +43,7 @@ Fewer young adults marry than in 2010. In Japan and the US most unmarried people
 
 :::{tab-item} Notes
 ```{note}
-Rates per 1,000 women, 2000–2025 (England and Wales to 2023). Latest is the mean of the last three years. The rates are defined differently, so levels aren't comparable between countries.
+Rates per 1,000 women, 2000–2025 (England and Wales to 2023). Latest is the mean of the last three years. The rates are defined differently, so levels aren't comparable between countries. In England and Wales rates have fallen only slightly at 30–39. South Korea's have recovered since 2023 at 25–39.
 
 - First marriages per 1,000 never-married women: Statistics Finland [121u](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ssaaty/121u.px/) and Statistics Norway [05736](https://www.ssb.no/en/statbank/table/05736). Opposite-sex marriages only. Finland changed its concept of marriage in 2017.
 - First and later marriages per 1,000 women never married, divorced or widowed: ONS [Marriages in England and Wales](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/marriagecohabitationandcivilpartnerships/datasets/marriagesinenglandandwales2013), 2023 edition, table 5a. Marriages to men only. Weddings were restricted in 2020 and 2021, and 2021 is in the latest three years.
@@ -56,9 +56,7 @@ Rates per 1,000 women, 2000–2025 (England and Wales to 2023). Latest is the me
 
 Marriage rates have fallen by a third or more among women in their 20s in Finland, Norway, England and Wales, Japan and South Korea. The decline is strongest at 20–24, where rates have fallen by at least half.
 
-In Finland, Norway and Japan the rates also fell in the 30s, so the marriages missed in the 20s have not been made up at later ages. In England and Wales they have fallen only slightly at 30–39.
-
-In contrast, marriage rates in South Korea have risen at 30–39, which suggests that part of its decline is later marriage. Its rates have also recovered since 2023 at 25–39.
+In Finland, Norway and Japan the rates also fell in the 30s, so the marriages missed in the 20s have not been made up at later ages. In contrast, marriage rates in South Korea have risen at 30–39, which suggests that part of its decline is later marriage.
 
 ## Married or cohabiting
 
@@ -230,17 +228,17 @@ Between 2000 and 2020 women's age at first marriage rose by more than the age at
 
 :::{tab-item} Notes
 ```{note}
-National Institute of Population and Social Security Research, [Japanese National Fertility Survey](https://www.ipss.go.jp/ps-doukou/j/doukou16/doukou16_gaiyo.asp), rounds 8–16 (1982–2021), from the published count tables on [e-Stat](https://www.e-stat.go.jp/), and round 17 (June 2025) from its [summary report](https://www.ipss.go.jp/ps-doukou/j/doukou17/JNFS17gaiyo.pdf), figures 1-1, 1-2 and 2-2, which stop at age 34. Answer "I intend to marry some day", against "I never intend to marry"; unknown answers stay in the base. Unweighted. Ages 35 and over were not asked before 1992. The 2021 round was moved from 2020 because of the pandemic; the authors' comment on social conditions is in the round 16 report, section 1.1.
+National Institute of Population and Social Security Research, [Japanese National Fertility Survey](https://www.ipss.go.jp/ps-doukou/j/doukou16/doukou16_gaiyo.asp), rounds 8–16 (1982–2021), from the published count tables on [e-Stat](https://www.e-stat.go.jp/), and round 17 (June 2025) from its [summary report](https://www.ipss.go.jp/ps-doukou/j/doukou17/JNFS17gaiyo.pdf), figures 1-1, 1-2 and 2-2, which stop at age 34. Answer "I intend to marry some day", against "I never intend to marry"; unknown answers stay in the base. Unweighted. Ages 35 and over were not asked before 1992. The 2021 round was moved from 2020 because of the pandemic; the authors' comment on social conditions is in the round 16 report, section 1.1. The authors suggested that conditions during the pandemic may have played a part in the 2021 fall. Among women aged 30–34 the share was higher in 2010 than in 1982.
 
-Don't want a partner: never-married people with no fiancé, boyfriend, girlfriend or friend of the opposite sex they are seeing, who answered that they don't particularly want to go out with anyone of the opposite sex, as a share of all never-married people. The question was first asked in this form in 2010, and covers opposite-sex partners only. Those who gave no answer (1–8% of the never-married) count as having no partner but not as not wanting one. The response rate in 2025 was 43%.
+Don't want a partner: never-married people with no fiancé, boyfriend, girlfriend or friend of the opposite sex they are seeing, who answered that they don't particularly want to go out with anyone of the opposite sex, as a share of all never-married people. The question was first asked in this form in 2010, and covers opposite-sex partners only. Those who gave no answer (1–8% of the never-married) count as having no partner but not as not wanting one. The response rate in 2025 was 43%. At 30–34 the share without a partner who don't want one reached two in five for both sexes in 2025. Among men aged 25–29 they account for only about half of the growth in the share without a partner. The share of women who are single and looking has barely changed or fallen.
 ```
 :::
 
 ::::
 
-The share of never-married Japanese who intend to marry some day hardly changed between 2002 and 2015, at almost nine in ten of those aged 18–34. However, it fell in every age group in 2021, when the survey's authors suggested that conditions during the pandemic may have played a part. It fell again at every age under 35 in 2025, to about three in four overall.
+The share of never-married Japanese who intend to marry some day hardly changed between 2002 and 2015, at almost nine in ten of those aged 18–34. However, the share fell in every age group in 2021 and again at every age under 35 in 2025, to about three in four overall.
 
-The desire for a partner declined earlier. Between 2010 and 2025 the share of never-married women aged 25–29 who had no partner and didn't want one nearly doubled, to about a third, and at 30–34 it reached two in five for both sexes. Among women, they account for most of the growth in the share without a partner, while the share who are single and looking has barely changed or fallen. Among men aged 25–29 they account for only about half. Some may have stopped wanting a partner after failing to find one, which the survey can't separate.
+The desire for a partner declined earlier. Between 2010 and 2025 the share of never-married women aged 25–29 who had no partner and didn't want one nearly doubled, to about a third. Among women, they account for most of the growth in the share without a partner. Some may have stopped wanting a partner after failing to find one, which the survey can't separate.
 
 ## Expecting to marry, United States
 
@@ -328,7 +326,7 @@ Adults: CDC NCHS [National Survey of Family Growth](https://www.cdc.gov/nchs/nsf
 
 Fewer American teenagers expect to marry, and the decline is strongest among girls. In 2010–12 girls in their last year of school were more likely than boys to expect to marry. By 2022–24 they were less likely, after a fall from 84% to 67%. Most of the change was towards having no idea, although more girls also expect not to marry. [Pepin & Cohen 2024](https://doi.org/10.1177/23780231241241035) find the same in this survey to 2022.
 
-Among adults the change before 2019 was mainly in how certain women were. About nine in ten never-married people in their twenties still thought they would marry in 2017–19, but fewer women in their early twenties and early thirties said "definitely". No comparable question has been asked since, so it is not known whether adults have seen the same trend as teenagers.
+Among adults the change before 2019 was mainly in how certain women were. About nine in ten never-married people in their twenties still thought they would marry in 2017–19, but fewer women in their early twenties and early thirties said "definitely". No comparable question has been asked since.
 
 ## US teenagers: marriage and children
 
@@ -355,7 +353,7 @@ Among adults the change before 2019 was mainly in how certain women were. About 
 ```{note}
 Monitoring the Future [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35), 12th grade, 2010–2024, weighted ([studies used](teenagers-going-out-and-dating.md#monitoring-the-future-studies)). Table: years pooled by number of answers. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), fitted across the move from paper to web in 2019–2021 because it has no single break year.
 
-Expect to marry: "Getting married" as the most likely choice in the long run, against no idea and not getting married; students already married are left out. Very likely to want children: if they married; students who already have a child are left out. Pew's article gives 61% of girls and 74% of boys expecting to marry in 2023, the same as here, and 48% of all students very likely to want children, against 47% here. Want no children: the number they would choose if they could have exactly the number they wanted, counting "don't know" in the total.
+Expect to marry: "Getting married" as the most likely choice in the long run, against no idea and not getting married; students already married are left out. Very likely to want children: if they married; students who already have a child are left out. Pew's article gives 61% of girls and 74% of boys expecting to marry in 2023, the same as here, and 48% of all students very likely to want children, against 47% here. Want no children: the number they would choose if they could have exactly the number they wanted, counting "don't know" in the total. [Pew Research Center](https://www.pewresearch.org/short-reads/2025/11/14/12th-grade-girls-are-less-likely-than-boys-to-say-they-want-to-get-married-someday/) also found girls becoming less likely than boys to expect to marry between 1993 and 2023. The gap between girls and boys in being very likely to want children is small, and Pew found none it could be sure of in 2023. The fall in expecting to marry began before the pandemic and sped up after 2019.
 
 About 2,000 students a year answered each question until 2019, and 500 to 800 from 2020, split between girls and boys, so single years since then can be several points out. Girls' fall in expecting to marry from 2010–12 to 2022–24 is 17 points, give or take 4; boys' is 5, give or take 4. Answers "Other" and "Prefer not to answer" to the question on sex were added in recent years and are left out.
 ```
@@ -363,9 +361,9 @@ About 2,000 students a year answered each question until 2019, and 500 to 800 fr
 
 ::::
 
-Most American teenagers in their last year at school still expect to marry, and about half say they are very likely to want children. Both shares have fallen since 2010, mainly among girls for marriage. The decline began before the pandemic and sped up after 2019, while boys' expectations fell only slightly. [Pew Research Center](https://www.pewresearch.org/short-reads/2025/11/14/12th-grade-girls-are-less-likely-than-boys-to-say-they-want-to-get-married-someday/) found the same reversal in this survey between 1993 and 2023.
+Most American teenagers in their last year at school still expect to marry, and about half say they are very likely to want children. Both shares have fallen since 2010, mainly among girls for marriage.
 
-Fewer of either sex now say they are very likely to want children. About one girl in seven would choose to have none, up from about one in thirty, and the rise among boys was roughly half as large. The gap between girls and boys in being very likely to want children is small, and Pew found none it could be sure of in 2023.
+Fewer of either sex now say they are very likely to want children. About one girl in seven would choose to have none, up from about one in thirty, and the rise among boys was roughly half as large.
 
 ## Intentions to marry, South Korea
 
@@ -402,11 +400,11 @@ Fewer of either sex now say they are very likely to want children. About one gir
 
 :::{tab-item} Notes
 ```{note}
-Chart: Statistics Korea Social Survey, 2008–2024, as tabulated by KIHASA, [occasional report 2026-01](https://www.kihasa.re.kr/api/kihasa/file/download?seq=35307), Table 3-3. A view of marriage in general, asked of everyone, married or not, so it isn't the respondent's own intention.
+Chart: Statistics Korea Social Survey, 2008–2024, as tabulated by KIHASA, [occasional report 2026-01](https://www.kihasa.re.kr/api/kihasa/file/download?seq=35307), Table 3-3. A view of marriage in general, asked of everyone, married or not, so it isn't the respondent's own intention. Views have recovered slightly since 2018 among those in their twenties and thirties, but not among people in their fifties.
 
-Lee, Brzozowska & Sobotka use the national fertility surveys of 1991, 2005, 2009, 2015 and 2018, unweighted. The 1991 question was worded differently, and partners weren't asked about in 2015.
+Lee, Brzozowska & Sobotka use the national fertility surveys of 1991, 2005, 2009, 2015 and 2018, unweighted. The 1991 question was worded differently, and partners weren't asked about in 2015. In 2018, 74% of women with a partner intended to marry, compared to 36% of those without. In 2009 that gap was about 12 points.
 
-Intentions from 2021: KIHASA Family and Fertility Survey, [2021](https://www.kihasa.re.kr/api/kihasa/file/download?seq=20672), Table 4-22, and [2024](https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627), Table 4-19, ages 19–49. The base includes divorced and widowed people, so it can't be joined to the earlier series. Government polls: Presidential Committee on Ageing Society and Population Policy, from press reports of the [first two](https://www.newsis.com/view/NISX20241014_0002918693) and [fifth](https://www.segye.com/newsView/20260507510826) rounds. The Youth Life Survey (ages 19–34, 75% to 63%) was also read only in a [press report](https://www.etoday.co.kr/news/view/2451643).
+Intentions from 2021: KIHASA Family and Fertility Survey, [2021](https://www.kihasa.re.kr/api/kihasa/file/download?seq=20672), Table 4-22, and [2024](https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627), Table 4-19, ages 19–49. The base includes divorced and widowed people, so it can't be joined to the earlier series. Government polls: Presidential Committee on Ageing Society and Population Policy, from press reports of the [first two](https://www.newsis.com/view/NISX20241014_0002918693) and [fifth](https://www.segye.com/newsView/20260507510826) rounds. The Youth Life Survey (ages 19–34, 75% to 63%) was also read only in a [press report](https://www.etoday.co.kr/news/view/2451643). The government polls cover unmarried people aged 25–49 and rise from 61% in early 2024 to 67% in 2026.
 
 Ages 50 and over are in the table only.
 ```
@@ -414,11 +412,11 @@ Ages 50 and over are in the table only.
 
 ::::
 
-Korea saw the sharpest decline. Over 70% of never-married people aged 20–29 intended to marry in every survey from 1991 to 2015, but only 49% of women and 62% of men did in 2018 ([Lee, Brzozowska & Sobotka 2024](https://doi.org/10.1080/17441730.2024.2428026)). The decline was mostly among people without a partner. In 2018, 74% of women with a partner intended to marry, compared to 36% of those without. In 2009 that gap was about 12 points.
+Korea saw the sharpest decline. Over 70% of never-married people aged 20–29 intended to marry in every survey from 1991 to 2015, but only 49% of women and 62% of men did in 2018 ([Lee, Brzozowska & Sobotka 2024](https://doi.org/10.1080/17441730.2024.2428026)). The decline was mostly among people without a partner.
 
-Intentions may have recovered since. Between 2021 and 2024 the share of people without a spouse who intend to marry rose from 51% to 62%, at every age and for both sexes, in two surveys that asked the same question. Government polls of unmarried people aged 25–49 also show a rise, from 61% in early 2024 to 67% in 2026. However, the Youth Life Survey reportedly fell between 2022 and 2024, so the recovery isn't certain.
+Intentions may have recovered since. Between 2021 and 2024 the share of people without a spouse who intend to marry rose from 51% to 62%, at every age and for both sexes. However, another survey reportedly fell between 2022 and 2024, so the recovery isn't certain.
 
-What adults of all ages think people *should* do also changed fast. In 2010 most people in their twenties said that one must, or had better, marry; by 2018 a third did. Views have recovered slightly since then among those in their twenties and thirties, but not among people in their fifties.
+What adults of all ages think people *should* do also changed fast. In 2010 most people in their twenties said that one must, or had better, marry; by 2018 a third did.
 
 ## Intentions to marry, other countries
 
@@ -439,13 +437,13 @@ What adults of all ages think people *should* do also changed fast. In 2010 most
 
 :::{tab-item} Notes
 ```{note}
-Hong Kong: Family Planning Association, [Youth Sexuality Study 2021](https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf), slide 30; the 2021 base is Form 1–6 and earlier years may be Form 3–6. Taiwan: Ministry of Health and Welfare, Women's Living Conditions Survey [2019](https://mohw.gov.tw/dl-68408-75843f04-fb76-4a48-87e8-d46a98e39e57.html), Table 2-2, and [2024](https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html), Table 3; includes remarriage. The 2024 survey added separated women and web answers, and doesn't itself compare the two years. Singapore: [Marriage and Parenthood Survey 2021](https://www.strategygroup.gov.sg/media-centre/press-releases/marriage-and-parenthood-survey-2021/). Hungary: those who would rather or definitely like to, as a share of those who gave an answer. [Magyar Fiatalok 2020](https://unp.hu/hir_docs/227_magyar_fiatalok_2020_web.pdf), Figure 5, for 2012–2020 (76% in 2016 and in 2020), and [Magyar Fiatalok 2024](https://real.mtak.hu/249663/1/MagyarFiatalok2024_13-50.pdf), Table 1, whose three age groups under 30 are combined here by sample size. The 2020 report's bars for 2012 and 2016 appear to be swapped: the [2016 survey's own volume](https://www.mek.oszk.hu/18600/18654/18654.pdf) (p. 44) and a [later one](https://mek.oszk.hu/23200/23269/23269.pdf) (p. 195) give them the other way round, which is the order used here. People who didn't answer fell from 18% in 2012 to 6% in 2020; without excluding them the share rises from 63% to 71%. Netherlands: Statistics Netherlands, [Relatie en gezin aan het begin van de 21ste eeuw](https://www.cbs.nl/-/media/imported/documents/2009/44/2009-b70-pub.pdf), p. 17; 80% of women in 2008. The survey was repeated in 2013, when a [majority of people in their twenties](https://www.cbs.nl/-/media/_pdf/2019/29/opvattingen-over-trouwen-samenwonen-en-scheiden.pdf) still wanted to marry, but no share was found. Italy: earlier rounds in 2015 and 2021 covered only school pupils, and no marriage figure from them was found. In Britain, YouGov found 40% of unmarried adults wanting to marry in [2022](https://yougov.com/en-gb/articles/42967-do-britons-still-want-get-married) and 42% in a [later survey](https://yougov.com/en-gb/articles/55442-the-yougov-big-survey-on-weddings-how-do-britons-feel-about-weddings), with different answer options. Italy: Istat, [Bambini e ragazzi 2023](https://www.istat.it/it/files/2024/05/Bambini-e-ragazzi-2023.pdf), pp. 7–8.
+Hong Kong: Family Planning Association, [Youth Sexuality Study 2021](https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf), slide 30; the 2021 base is Form 1–6 and earlier years may be Form 3–6. Taiwan: Ministry of Health and Welfare, Women's Living Conditions Survey [2019](https://mohw.gov.tw/dl-68408-75843f04-fb76-4a48-87e8-d46a98e39e57.html), Table 2-2, and [2024](https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html), Table 3; includes remarriage. The 2024 survey added separated women and web answers, and doesn't itself compare the two years. Singapore: [Marriage and Parenthood Survey 2021](https://www.strategygroup.gov.sg/media-centre/press-releases/marriage-and-parenthood-survey-2021/). Hungary: those who would rather or definitely like to, as a share of those who gave an answer. [Magyar Fiatalok 2020](https://unp.hu/hir_docs/227_magyar_fiatalok_2020_web.pdf), Figure 5, for 2012–2020 (76% in 2016 and in 2020), and [Magyar Fiatalok 2024](https://real.mtak.hu/249663/1/MagyarFiatalok2024_13-50.pdf), Table 1, whose three age groups under 30 are combined here by sample size. The 2020 report's bars for 2012 and 2016 appear to be swapped: the [2016 survey's own volume](https://www.mek.oszk.hu/18600/18654/18654.pdf) (p. 44) and a [later one](https://mek.oszk.hu/23200/23269/23269.pdf) (p. 195) give them the other way round, which is the order used here. People who didn't answer fell from 18% in 2012 to 6% in 2020; without excluding them the share rises from 63% to 71%. Netherlands: Statistics Netherlands, [Relatie en gezin aan het begin van de 21ste eeuw](https://www.cbs.nl/-/media/imported/documents/2009/44/2009-b70-pub.pdf), p. 17; 80% of women in 2008. The survey was repeated in 2013, when a [majority of people in their twenties](https://www.cbs.nl/-/media/_pdf/2019/29/opvattingen-over-trouwen-samenwonen-en-scheiden.pdf) still wanted to marry, but no share was found. Italy: earlier rounds in 2015 and 2021 covered only school pupils, and no marriage figure from them was found. In Britain, YouGov found 40% of unmarried adults wanting to marry in [2022](https://yougov.com/en-gb/articles/42967-do-britons-still-want-get-married) and 42% in a [later survey](https://yougov.com/en-gb/articles/55442-the-yougov-big-survey-on-weddings-how-do-britons-feel-about-weddings), with different answer options. Italy: Istat, [Bambini e ragazzi 2023](https://www.istat.it/it/files/2024/05/Bambini-e-ragazzi-2023.pdf), pp. 7–8. In Hungary those who definitely wanted to marry fell from 40% to 28% between 2012 and 2020. The Dutch survey stops too early to show a change since 2010.
 ```
 :::
 
 ::::
 
-Similar trends are seen in other East Asian surveys, and in Hong Kong girls' plans changed more than boys'. In Hungary the decline came later. About three-quarters of unmarried people aged 15–29 who gave an answer wanted to marry in 2012, 2016 and 2020, but only 65% did in 2024. Certainty declined earlier, as those who definitely wanted to marry fell from 40% to 28% between 2012 and 2020. The other repeated European survey found, in the Netherlands, stops too early to show a change since 2010.
+Similar trends are seen in other East Asian surveys, and in Hong Kong girls' plans changed more than boys'. In Hungary the decline came later. About three-quarters of unmarried people aged 15–29 who gave an answer wanted to marry in 2012, 2016 and 2020, but only 65% did in 2024.
 
 ## Intentions to marry by age
 

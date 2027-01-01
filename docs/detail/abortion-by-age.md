@@ -466,6 +466,7 @@ DHSC [temporary approval of home use](https://www.gov.uk/government/publications
 
 ## Sources and coverage
 
+```{note}
 - Abortions: Eurostat [demo_fabort](https://ec.europa.eu/eurostat/databrowser/view/demo_fabort/default/table) (legally induced abortions by age of woman), replaced by national statistics where they exist:
   - England & Wales: DHSC [abortion statistics](https://www.gov.uk/government/collections/abortion-statistics-in-england-and-wales), residents, 2004–2023 (2014 tables for 2004–2012, 2023 tables for 2013–2023). DHSC has not yet published 2024.
   - Scotland: Public Health Scotland [terminations by health board and age](https://www.opendata.nhs.scot/dataset/termination-of-pregnancy-in-scotland), Scottish residents, 2000–2025.
@@ -479,3 +480,4 @@ DHSC [temporary approval of home use](https://www.gov.uk/government/publications
 - Age groups are Under 20, 20–24, 25–29, 30–34 and 35+, because DHSC publishes 35 and over as one group. Abortions or births of unknown age are spread across the known groups in proportion. Country-years missing an age group, or with 10% or more of abortions of unknown age, are left out (this drops Armenia, Moldova, Montenegro and Ukraine).
 - Countries report abortions to their own residents differently, and abortions done abroad or with pills obtained outside the health system aren't counted. Poland's near-zero figures reflect its law, not an absence of abortion; Albania's figures look too low to be complete.
 - Not covered: Denmark after 2014 (its register has moved to an interactive databank with no download), Belgium after 2011, France 2008–2013 (missing from Eurostat; France's own open data starts in 2016), Ireland, Austria, Greece after 2003 and Northern Ireland. Canada publishes abortions by age, but in groups (17 and under, 18–24) that don't match the ones here.
+```

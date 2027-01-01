@@ -92,7 +92,7 @@ The last four columns are changes in percentage points.
 
 :::{tab-item} Notes
 ```{note}
-Ages 25–34, except Austria (25–29) and South Korea (19–34). With parents means no partner in the home. Other is lone parents, people sharing or with other relatives, and residents of institutions where the source counts them. Lines are cut where the method changed. Changes run from 2010, or the first year after it, to the latest year. Levels are not strictly comparable between countries.
+Ages 25–34, except Austria (25–29) and South Korea (19–34). With parents means no partner in the home. Other is lone parents, people sharing or with other relatives, and residents of institutions where the source counts them. Lines are cut where the method changed. Changes run from 2010, or the first year after it, to the latest year. Levels are not strictly comparable between countries. In Italy women more often stay with their parents and men more often live alone. Slovenia is the only country where coupling rose for both sexes, and fewer young adults there live with their parents.
 
 Registers and censuses: Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/); CBS [37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table); Statistics Sweden [HushallT07](https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101S/HushallT07); Statistics Slovenia [05E3002S](https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05E3002S.px); INSEE [MEN7](https://www.insee.fr/fr/statistiques/2053587) (each year is a five-year average; same-sex couples counted from 2013, new household form from 2018); Statistics Canada [98-10-0134](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810013401); Stats NZ [CEN23_FHH_036](https://explore.data.stats.govt.nz/vis?df[ds]=ds-nsiws-disseminate&df[id]=CEN23_FHH_036&df[ag]=STATSNZ&df[vs]=1.0) (administrative data fill more gaps in 2018 and 2023); CSO Ireland [F3059](https://data.cso.ie/table/F3059) and related tables (no full split published for 2022); ONS censuses 2011 and 2021 for England and Wales; Japan [Population Census](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521); [South Korea census](https://eiec.kdi.re.kr/policy/materialView.do?num=245134) (register-based from 2015; with a partner means a couple household).
 
@@ -106,11 +106,9 @@ Changes that cross a change of method: Italy and Spain (2021), Austria (2021), M
 
 ::::
 
-The countries with the largest falls in coupling mostly saw more young adults living with their parents. In Spain, the share living with a partner fell by about 13 points between 2010 and 2025, and the share living with their parents rose by about 11. Peru, Mexico and Singapore followed the same pattern, as did Canada, New Zealand and the Netherlands with smaller falls.
+The countries with the largest falls in coupling mostly saw more young adults living with their parents. In Spain, the share living with a partner fell by about 13 points between 2010 and 2025, and the share living with their parents rose by about 11.
 
-In Finland, Japan and France the fall is matched mostly by living alone. In Japan living with parents also fell, so young adults increasingly leave home without moving in with a partner. In Italy the two sexes differ, as women more often stay with their parents and men more often live alone.
-
-Slovenia is the only country where coupling rose for both sexes, and fewer young adults there live with their parents.
+In Finland, Japan and France the fall is matched mostly by living alone. In Japan living with parents also fell, so young adults increasingly leave home without moving in with a partner.
 
 ## Finland, the Netherlands and the US by age
 
@@ -266,13 +264,13 @@ Eurostat [persons by household composition](https://ec.europa.eu/eurostat/databr
 
 Region figures are unweighted means of both sexes, 2010 to 2019. Finland is the only Nordic country that passes the consistency check.
 
-Italy after 2019: Istat, Aspects of Daily Life, [public-use files](https://www.istat.it/dati/microdati/ad-uso-pubblico/) ([CC BY 4.0](https://www.istat.it/note-legali/)), averages of 2013–14 and 2023–24. These files can differ slightly from published figures, and Istat isn't responsible for this analysis.
+Italy after 2019: Istat, Aspects of Daily Life, [public-use files](https://www.istat.it/dati/microdati/ad-uso-pubblico/) ([CC BY 4.0](https://www.istat.it/note-legali/)), averages of 2013–14 and 2023–24. These files can differ slightly from published figures, and Istat isn't responsible for this analysis. The share of women aged 18–24 living with a partner fell by half between 2013 and 2024, from 7% to 3%, and nine in ten now live with their parents.
 ```
 :::
 
 ::::
 
-At 18–24 coupling fell in Western and Southern Europe and more young adults stayed with their parents. The rise in living with parents was larger than the fall in coupling, so some who would otherwise have lived alone or shared also stayed at home. In Italy the share of women aged 18–24 living with a partner fell by half between 2013 and 2024, from 7% to 3%, and nine in ten now live with their parents. In contrast, in Central and Eastern Europe coupling at 18–24 did not fall and fewer lived with their parents.
+At 18–24 coupling fell in Western and Southern Europe and more young adults stayed with their parents. The rise in living with parents was larger than the fall in coupling, so some who would otherwise have lived alone or shared also stayed at home. In contrast, in Central and Eastern Europe coupling at 18–24 did not fall and fewer lived with their parents.
 
 ## Age at leaving home
 
@@ -305,7 +303,7 @@ At 18–24 coupling fell in Western and Southern Europe and more young adults st
 
 :::{tab-item} Notes
 ```{note}
-Eurostat [average age of young people leaving the parental household](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women; Eurostat [demo_find](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table), total fertility rate. Earlier pattern: Billari, F.C. and Kohler, H.-P. (2002), [*Patterns of Lowest-Low Fertility in Europe*](https://www.demogr.mpg.de/papers/working/wp-2002-040.pdf), MPIDR Working Paper WP-2002-040, Figure 6. 0.065 fewer children per extra year of leaving age in 2005 (r = -0.75), slope zero in 2024 (r = -0.02); in the 28 countries with data in every year from 2010 to 2024, r from -0.71 to -0.07. Region tables are unweighted country means. Leaving age is estimated from the Labour Force Survey and has series breaks in some countries; Sweden's series is noisy, dropping to about 17.6 in 2019-20. Leaving-age series start in 2009 for Sweden, 2010 for Denmark and 2021 for Norway, and the UK series ends in 2019 (2018 for the scatter).
+Eurostat [average age of young people leaving the parental household](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women; Eurostat [demo_find](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table), total fertility rate. Earlier pattern: Billari, F.C. and Kohler, H.-P. (2002), [*Patterns of Lowest-Low Fertility in Europe*](https://www.demogr.mpg.de/papers/working/wp-2002-040.pdf), MPIDR Working Paper WP-2002-040, Figure 6. 0.065 fewer children per extra year of leaving age in 2005 (r = -0.75), slope zero in 2024 (r = -0.02); in the 28 countries with data in every year from 2010 to 2024, r from -0.71 to -0.07. Region tables are unweighted country means. Leaving age is estimated from the Labour Force Survey and has series breaks in some countries; Sweden's series is noisy, dropping to about 17.6 in 2019-20. Leaving-age series start in 2009 for Sweden, 2010 for Denmark and 2021 for Norway, and the UK series ends in 2019 (2018 for the scatter). In Southern Europe people left even later and fertility fell by less, and in much of Central and Eastern Europe they left earlier, with smaller falls.
 
 The TFR and mean age at first birth both mix women born decades apart. The comparison by birth cohort is on [Leaving Home](../factors/leaving-home.md#following-cohorts).
 ```
@@ -313,7 +311,7 @@ The TFR and mean age at first birth both mix women born decades apart. The compa
 
 ::::
 
-In 2005 countries where women left home later had fewer children per woman, but by 2024 there was no correlation. Fertility fell in the countries where people leave home early, while leaving ages stayed different. In Finland, Denmark, France and the Netherlands people still leave home at 21–23, and fertility fell by 0.36–0.62 children per woman. In Southern Europe people left even later and fertility fell by less, and in much of Central and Eastern Europe they left earlier, with smaller falls.
+In 2005 countries where women left home later had fewer children per woman, but by 2024 there was no correlation. Fertility fell in the countries where people leave home early, while leaving ages stayed different. In Finland, Denmark, France and the Netherlands people still leave home at 21–23, and fertility fell by 0.36–0.62 children per woman.
 
 ### Against age at first birth
 
@@ -346,7 +344,7 @@ In 2005 countries where women left home later had fewer children per woman, but 
 
 :::{tab-item} Notes
 ```{note}
-Eurostat [average age of young people leaving the parental household](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women; Eurostat [demo_find](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table), mean age of women at birth of first child. r between -0.25 and +0.17 from 2002 to 2024, +0.01 in 2024; leaving age from 20.8 (Finland) to 29.8 (Croatia), first birth from 26.9 (Bulgaria) to 31.9 (Italy). Region tables are unweighted country means; the gap is between two averages, not the time for individual women. Leaving age is estimated from the Labour Force Survey and has series breaks in some countries; Sweden's series is noisy, dropping to about 17.6 in 2019-20. Leaving-age series start in 2009 for Sweden, 2010 for Denmark and 2021 for Norway, and the UK series ends in 2019 (2018 for the scatter).
+Eurostat [average age of young people leaving the parental household](https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table) (yth_demo_030), women; Eurostat [demo_find](https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table), mean age of women at birth of first child. r between -0.25 and +0.17 from 2002 to 2024, +0.01 in 2024; leaving age from 20.8 (Finland) to 29.8 (Croatia), first birth from 26.9 (Bulgaria) to 31.9 (Italy). Region tables are unweighted country means; the gap is between two averages, not the time for individual women. Leaving age is estimated from the Labour Force Survey and has series breaks in some countries; Sweden's series is noisy, dropping to about 17.6 in 2019-20. Leaving-age series start in 2009 for Sweden, 2010 for Denmark and 2021 for Norway, and the UK series ends in 2019 (2018 for the scatter). Dalla Zuanna, [*The banquet of Aeolus*](https://doi.org/10.4054/DemRes.2001.4.5) (2001), found the same for Italy in the 1990s: women's age at first birth was the same as in the UK and France, where people left home early. He argued the problem was how few women went on to have a first, second or third child, with late home-leaving often ending in never marrying or having children. In Canada the share of women who had left home by 25 changed little between 2001 and 2017 while [motherhood by 30 fell](union-to-first-birth.md#canada-first-partner-and-first-child).
 ```
 :::
 

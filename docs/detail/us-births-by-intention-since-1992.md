@@ -368,13 +368,13 @@ All abortions are counted as ending unintended pregnancies, so unintended pregna
 
 Guttmacher's birth rates are within 5% of the HFD rates used here in 2003 and 2016.
 
-Abortions per 100 births and abortions at 20–24: 27.5 (2005), 24.6 (2016), 28.2 (2020); abortions per 1,000 women 24.1 (2016) and 24.8 (2020). At 25–29, with the abortion share held fixed, unintended births would have changed by −9% (−19 to +4).
+Abortions per 100 births and abortions at 20–24: 27.5 (2005), 24.6 (2016), 28.2 (2020); abortions per 1,000 women 24.1 (2016) and 24.8 (2020). At 25–29, with the abortion share held fixed, unintended births would have changed by −9% (−19 to +4). The abortion share at 20–24 has risen since 2016, as abortions rose slightly while births kept falling. The births here stop in 2018, so they cover little of that rise.
 ```
 :::
 
 ::::
 
-Abortions under 25 fell as fast as unintended births, so the share of unintended pregnancies ending in abortion stayed the same. At 25–29 abortions fell while unintended births were stable, so fewer unintended pregnancies ended in abortion. The abortion share at 20–24 has risen since 2016, as abortions rose slightly while births kept falling.
+Abortions under 25 fell as fast as unintended births, so the share of unintended pregnancies ending in abortion stayed the same. At 25–29 abortions fell while unintended births were stable, so fewer unintended pregnancies ended in abortion.
 
 ### All pregnancies since 2018
 
@@ -564,9 +564,9 @@ At 20–24 the pill fell throughout, while implants and IUDs rose only after 200
 
 :::{tab-item} Notes
 ```{note}
-[NSFG](https://www.cdc.gov/nchs/nsfg/) public-use files, female respondents. Method is the most effective one used in the month of interview. Women are placed first as pregnant, postpartum or trying, then sterile, never had sex, no sex in three months, then by method, so some method users (for example pill users who have never had sex) are not under a method here. Method shares for 2017–19 computed the NCHS way equal [NCHS Data Brief 388](https://www.cdc.gov/nchs/products/databriefs/db388.htm) exactly (pill 19.5% and 21.6%, condom 5.1% and 10.4%, LARC 5.8% and 13.7% at 15–19 and 20–29).
+[NSFG](https://www.cdc.gov/nchs/nsfg/) public-use files, female respondents. Method is the most effective one used in the month of interview. Women are placed first as pregnant, postpartum or trying, then sterile, never had sex, no sex in three months, then by method, so some method users (for example pill users who have never had sex) are not under a method here. Method shares for 2017–19 computed the NCHS way equal [NCHS Data Brief 388](https://www.cdc.gov/nchs/products/databriefs/db388.htm) exactly (pill 19.5% and 21.6%, condom 5.1% and 10.4%, LARC 5.8% and 13.7% at 15–19 and 20–29). At 20–24 the share using no method did not fall, and withdrawal and other less effective methods rose. Since 2022 the share of women under 30 using implants and IUDs has stopped rising, while use of the pill has kept falling.
 
-Frequency: weighted mean times in four weeks, all women, capped at 60 (2,077, 738 and 803 women).
+Frequency: weighted mean times in four weeks, all women, capped at 60 (2,077, 738 and 803 women). Among women who had ever had sex, the share having sex in the past three months barely changed by 2015–19. Women had sex less often from 2017–19 on, which isn't in the risk calculation in the next section.
 
 2022–23 and 2024–25 are drawn after a gap because about three-quarters of interviews were by web, where earlier rounds were all in person, and response rates were much lower. The [User's Guide](https://cdc.gov/nchs/data/nsfg/guidefaqs/NSFG-2022-2023-UsersGuide-revJuly2025.pdf) urges caution in comparing them with earlier rounds. They have 606–895 women per age group and round. Any-method use in 2022–23 equals [NCHS Data Brief 539](https://www.cdc.gov/nchs/products/databriefs/db539.htm) within 0.1 points (54.3% at 15–49, 25.5% at 15–19, 52.4% at 20–29).
 
@@ -578,13 +578,9 @@ Times had sex in four weeks at 20–24: 5.8 (2006–10), 5.4 (2015–17), 4.1 (2
 
 ::::
 
-Implants and IUDs rose sharply at every age while the pill and condoms fell. At 20–24 women changed methods, but no more of them used one, as the share using no method did not fall and withdrawal and other less effective methods rose.
+Implants and IUDs rose sharply at every age while the pill and condoms fell. At 20–24 women changed methods, but no more of them used one. Fewer women had ever had sex, but the change by 2015–19 was small, and the share trying to conceive at 20–24 didn't fall. Overall, sex and contraception changed far less than unintended births did.
 
-Fewer women had ever had sex, but the change by 2015–19 was small. Among those who had, the share having sex in the past three months barely changed. Women had sex less often from 2017–19 on.
-
-The share trying to conceive at 20–24 didn't fall by 2015–19, although fewer were in a couple.
-
-Since 2022 the share of women under 30 using implants and IUDs has stopped rising, while use of the pill has kept falling. The share who had never had sex jumped, nearly doubling at 20–24. However, most interviews moved to the web in 2022, and at least part of this jump comes from the survey, as some women who have given birth are recorded as never having had sex.
+Since 2022 the share who had never had sex jumped, nearly doubling at 20–24. However, most interviews moved to the web in 2022, and at least part of this jump comes from the survey, as some women who have given birth are recorded as never having had sex.
 
 ## Predicted risk of an unintended pregnancy
 

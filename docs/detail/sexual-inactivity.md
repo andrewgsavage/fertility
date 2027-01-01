@@ -625,9 +625,9 @@ More young US adults had no sex in the past year in 2021–24 than in 2009–12,
 ```{note}
 The total change is split into the fall in the share in couples times the gap between couples and singles, and the change within each group times its size, averaging the two dates. US couples are married or cohabiting, so singles include people with a partner they don't live with.
 
-US: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files 2002, 2006–10, 2011–15 and 2015–19, opposite-sex partners and vaginal intercourse, weighted; 95% intervals from bootstrap replicates over strata and clusters. 2011–15 and 2015–19 each pool two files. Rounds from 2022–23 are left out (new design). Frequency is capped at 60.
+US: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files 2002, 2006–10, 2011–15 and 2015–19, opposite-sex partners and vaginal intercourse, weighted; 95% intervals from bootstrap replicates over strata and clusters. 2011–15 and 2015–19 each pool two files. Rounds from 2022–23 are left out (new design). Frequency is capped at 60. Since 2006–10 the rise in the total is clear only at 25–34; at 18–24 the share in couples fell, but the total rise is within sampling error. Among women aged 18–24 in couples the average frequency was stable near 10 times in four weeks until 2011–15 and then fell to under 8.
 
-France: CSF [2024 report](https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf), p. 23, no intervals. It doesn't define a couple there or print the share in one, which is solved from the couple, single and overall figures (women 18–29: 70.9% in 2006, 62.9% in 2023). The split starts in 2006 because the solved share for 1992 is 13–16 points lower at 18–29. French frequency: [Bajos et al. 2026](https://doi.org/10.1111/psrh.70078), table 4, 11.0 times in 2006 and 7.9 in 2023 for partnered women 18–29; the 2006 question differed.
+France: CSF [2024 report](https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf), p. 23, no intervals. It doesn't define a couple there or print the share in one, which is solved from the couple, single and overall figures (women 18–29: 70.9% in 2006, 62.9% in 2023). The split starts in 2006 because the solved share for 1992 is 13–16 points lower at 18–29. French frequency: [Bajos et al. 2026](https://doi.org/10.1111/psrh.70078), table 4, 11.0 times in 2006 and 7.9 in 2023 for partnered women 18–29; the 2006 question differed. Over all ages 18–69 couples added about two points to the total.
 
 The General Social Survey wasn't used: its cohabitation items run on different ballots and wordings over time.
 ```
@@ -637,9 +637,9 @@ The General Social Survey wasn't used: its cohabitation items run on different b
 
 More young people have had no sexual partner in the past year. This is almost entirely because fewer live in couples and fewer singles have a partner.
 
-- Under 35, couples changed the total by less than a point in both countries. Over all ages 18–69 in France they added about two points, so the trend is different among older couples.
-- Singles and the share in couples explain the rest. In the US since 2006–10 the rise is clear only at 25–34, where most of it is singles for both sexes. At 18–24 the share in couples fell, but the total rise is within sampling error. In France most of the rise is less sex among singles for young men and fewer couples for young women.
-- Couples may still be having sex less often. Among US women aged 18–24 in couples the average was stable near 10 times in four weeks until 2011–15 and then fell to under 8, whereas other ages show no clear decline. The average also fell among partnered French women aged 18–29.
+- Under 35, couples changed the total by less than a point in the US and France. Singles and the share in couples explain the rest.
+- In the US most of the rise at 25–34 is among singles. In France most of it is less sex among singles for young men and fewer couples for young women.
+- Couples may still be having sex less often. The average fell among US women aged 18–24 in couples and among partnered French women aged 18–29, whereas other ages in the US show no clear decline.
 
 ## By education
 
@@ -704,7 +704,7 @@ The [General Social Survey](https://gss.norc.org/) has too few respondents per g
 
 ::::
 
-At 25–34 graduates are more likely never to have had sex, which is expected if longer education delays it. However, the increase since 2006–10 is clear only among people without a degree. More have never had sex, and more had no partner in the past year. Being single more often explains only part of this, because among singles the share with no partner also rose for those without a degree. This narrows the gap, because graduates started with more inactivity. The difference between the two groups' changes is within the sampling error, and for men it depends on the baseline (see Notes), so the rise may be similar among graduates.
+At 25–34 graduates are more likely never to have had sex, which is expected if longer education delays it. However, the increase since 2006–10 is clear only among people without a degree. More have never had sex, and more had no partner in the past year, including among singles. The difference between the two groups' changes is within the sampling error, so the rise may be similar among graduates.
 
 ### Finland, upper secondary students
 

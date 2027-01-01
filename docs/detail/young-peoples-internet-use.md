@@ -242,7 +242,7 @@ Columns are hours online outside school on a school day.
 ```{note}
 OECD, [PISA 2018 student file](https://webfs.oecd.org/pisa2022/index.html), own calculation with student weights; bars are 95% intervals. The countries are the eight that asked both questions, with 3,750 to 27,448 students each. One survey round, so there is no trend over time.
 
-Adjusted figures give each group the same mix of sex, social background, school year and schools. Students are compared within their own school.
+Adjusted figures give each group the same mix of sex, social background, school year and schools. Students are compared within their own school. Those online for over 6 hours are also generally no more likely to spend no days with friends than those online for 1–2 hours, with Bulgaria the only clear exception.
 
 The friends question is "How many days a week do you usually spend time with your friends right after school?" It doesn't say in person, so time together online may be counted. Answers go up to 6 days, but only to 5 in Ireland and Spain, so levels can't be compared between countries. Grouping students by time online on weekend days gives a smaller gap, which is statistically clear only in Georgia, Hong Kong, Ireland, Serbia and Spain. Leaving out students who gave the highest number of days, the gap shrinks to between 0 and 0.4 days, so much of it comes from students who gave the highest answer to both questions. Some of them may tick high answers in general.
 ```
@@ -250,7 +250,7 @@ The friends question is "How many days a week do you usually spend time with you
 
 ::::
 
-In all eight countries with data, 15-year-olds online for over 6 hours on a school day spend more days a week with friends after school than those online for 1–2 hours, by about half a day. This holds when students are compared with others in the same school, of the same sex and with similar family backgrounds. They are also generally no more likely to spend no days with friends, with Bulgaria the only clear exception.
+In all eight countries with data, 15-year-olds online for over 6 hours on a school day spend more days a week with friends after school than those online for 1–2 hours, by about half a day. This holds when students are compared with others in the same school, of the same sex and with similar family backgrounds.
 
 ## Life satisfaction at 15
 

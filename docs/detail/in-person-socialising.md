@@ -164,7 +164,7 @@ By age, dots are single years and lines a local linear fit (tricube weights reac
 
 Bars are 95% intervals that ignore the survey's design, so the true ones are probably wider. Single years are noisy, above all in recent years, when the samples are smaller. The tables pool several years.
 
-Birth year is survey year minus age, so it can be a year out. Each point pools up to 3 birth years. Only birth years that the survey followed through every age in the group are shown, because time with friends falls quickly with age and people seen only at the younger ages would look more sociable. People move between living with and without a partner as they age. The line for people aged 20–24 with a partner rests on small samples and is noisy.
+Birth year is survey year minus age, so it can be a year out. Each point pools up to 3 birth years. Only birth years that the survey followed through every age in the group are shown, because time with friends falls quickly with age and people seen only at the younger ages would look more sociable. People move between living with and without a partner as they age. The line for people aged 20–24 with a partner rests on small samples and is noisy. For those born around 2000 the decline came at younger ages. Those living without a partner at 20–24 spend about half as long with friends as people born in the late 1980s did.
 ```
 :::
 
@@ -172,7 +172,7 @@ Birth year is survey year minus age, so it can be a year out. Each point pools u
 
 People in their twenties began to see friends less from around 2013, at the same time as teenagers, and had lost about as much by 2019. For people in their thirties the fall is clear only from about 2017. It was at least as large for single people.
 
-People born around 1990 had as much time with friends at 20–24 as those born in the mid-1980s, but over a third less by 30–34. For those born around 2000 the decline came at younger ages. Those living without a partner at 20–24 spend about half as long with friends as people born in the late 1980s did.
+People born around 1990 had as much time with friends at 20–24 as those born in the mid-1980s, but over a third less by 30–34.
 
 ## United States: evenings out since the 1970s
 
@@ -314,7 +314,7 @@ Time alone has risen by far more than socialising has fallen. Most of the rise a
 :::{tab-item} Notes
 
 ```{note}
-Statistics Canada General Social Survey (Time Use) 2010 and 2015 and Time Use Survey 2022, [public-use files](https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm). Minutes on the diary day, averaged over everyone, with sleep, rest and personal care left out in every year. The files' own totals of time alone include sleep in 2015 and 2022 but not in 2010, so they can't be compared. Time with friends counts any activity, with friends from outside the household. "Everyone" is in the Data tab only. People aged 15–24 living with a partner are too few to show.
+Statistics Canada General Social Survey (Time Use) 2010 and 2015 and Time Use Survey 2022, [public-use files](https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm). Minutes on the diary day, averaged over everyone, with sleep, rest and personal care left out in every year. The files' own totals of time alone include sleep in 2015 and 2022 but not in 2010, so they can't be compared. Time with friends counts any activity, with friends from outside the household. "Everyone" is in the Data tab only. People aged 15–24 living with a partner are too few to show. Only those aged 15–24 spent more of their free time alone. The gap in time with friends at 25–34 between people with and without a partner at home narrowed from over an hour to under half an hour.
 
 The share of people aged 25–34 with no partner at home rose from 38% to 44%, which adds slightly to time alone for the whole age group. Only three years are available, so the timing of changes between them isn't known.
 
@@ -325,9 +325,9 @@ In 2022 most people could answer online, and the survey ran from July 2022 to Ju
 
 ::::
 
-Canadians aged 25–34 spent about an hour more a day alone in 2022 than in 2010, a smaller rise than in the US. Almost all of it was time spent working alone. Outside work they spent about as much time alone as before. Only those aged 15–24 spent more of their free time alone.
+Canadians aged 25–34 spent about an hour more a day alone in 2022 than in 2010, a smaller rise than in the US. Almost all of it was time spent working alone.
 
-However, time with friends halved at 25–34. It fell most among those with no partner at home, from over two hours a day to about one, so the gap with people living with a partner narrowed from over an hour to under half an hour.
+However, time with friends halved at 25–34. It fell most among those with no partner at home, from over two hours a day to about one.
 
 ## Other countries
 
@@ -604,35 +604,29 @@ Some of this contact has moved online. South Koreans in their twenties spend 15 
 ```{note}
 Every day, by country: EU Statistics on Income and Living Conditions, Eurostat [hlth_ds020](https://ec.europa.eu/eurostat/databrowser/view/hlth_ds020/default/table) (2006) and [ilc_scp09](https://ec.europa.eu/eurostat/databrowser/view/ilc_scp09/default/table) (2015, 2022), share getting together with friends every day in a usual year. The 2006 figures cover people without an activity limitation, which slightly raises them against later years. Averages quoted are unweighted, over the 25 countries with all three years. Albania and Turkey have no 2015 figure and are in the table only.
 
-Several times a week and at least weekly, by country: [European Social Survey](https://www.europeansocialsurvey.org/), rounds 1–11, 2002–2024, meeting friends, relatives or colleagues socially, from the [Atlas of Social Attitudes](https://www.atlasofsocialattitudes.eu/). It gives no sample sizes or intervals, and only these age bands. Countries joined different rounds, and Romania is left out because it has one. The tables average the rounds in each period: 3 to 5, 6 to 9, and 11.
+Several times a week and at least weekly, by country: [European Social Survey](https://www.europeansocialsurvey.org/), rounds 1–11, 2002–2024, meeting friends, relatives or colleagues socially, from the [Atlas of Social Attitudes](https://www.atlasofsocialattitudes.eu/). It gives no sample sizes or intervals, and only these age bands. Countries joined different rounds, and Romania is left out because it has one. The tables average the rounds in each period: 3 to 5, 6 to 9, and 11. This survey counts relatives and colleagues as well as friends. Its average fall in daily meeting is about a quarter to a third since 2006. Between 2006–2011 and 2023–24 meeting several times a week fell from 76% to 68% on average at 15–24, in almost all countries and mostly before the pandemic, and from 45% to 41% at 25–44.
 
 On these charts, dots are the survey's values. The line is a smoothed trend (a local linear fit, with weights reaching zero four survey intervals either side). It is fitted separately before and after 2020, and stretches with fewer than five rounds are joined instead.
 
 In round 10 (2021–22) Austria, Germany, Latvia, Poland, Spain and Sweden used web and paper questionnaires in place of interviews ([note for data users](https://www.europeansocialsurvey.org/sites/default/files/2023-06/ESS10_note_for_data_users.pdf)), so their figures for that round may not be comparable with the others. The round is left out of the tables and the averages, which are unweighted over the 22 countries with figures in all three periods. Daily meeting in the two surveys is compared over the 16 countries with figures in both at each end: 51% to 38% at 16–24 and 22% to 14% at 25–34 (Eurostat, 2006 to 2022), 44% to 30% at 15–24 and 20% to 15% at 25–44 (European Social Survey, round 3 to round 11).
 
-Italy, every year: Istat, [Aspects of Daily Life](https://esploradati.istat.it/databrowser/) survey, meeting friends in spare time and going to discos and dance halls, 2001–2025, with no survey in 2004. At least once a week adds up every day, more than once a week and once a week. Levels are lower than in the EU survey, which asks a different question. By whether they live with a partner: [public-use files](https://www.istat.it/dati/microdati/ad-uso-pubblico/) of the same survey, 2013–2024 ([CC BY 4.0](https://www.istat.it/note-legali/)), 820–1,640 people with a partner and 1,300–3,100 without in each year, with 95% intervals. These files can differ slightly from published figures, and Istat isn't responsible for this analysis.
+Italy, every year: Istat, [Aspects of Daily Life](https://esploradati.istat.it/databrowser/) survey, meeting friends in spare time and going to discos and dance halls, 2001–2025, with no survey in 2004. At least once a week adds up every day, more than once a week and once a week. Levels are lower than in the EU survey, which asks a different question. By whether they live with a partner: [public-use files](https://www.istat.it/dati/microdati/ad-uso-pubblico/) of the same survey, 2013–2024 ([CC BY 4.0](https://www.istat.it/note-legali/)), 820–1,640 people with a partner and 1,300–3,100 without in each year, with 95% intervals. These files can differ slightly from published figures, and Istat isn't responsible for this analysis. Going to discos recovered after the pandemic, but daily meeting did not. At 25–34 the share who see friends at least weekly fell from 81% to 70%.
 
-Nineteen countries: European Social Survey, rounds 5 (2010) and 11 (2023), at least once a week. The average is unweighted, over the countries in rounds 5, 9 and 11.
+Nineteen countries: European Social Survey, rounds 5 (2010) and 11 (2023), at least once a week. The average is unweighted, over the countries in rounds 5, 9 and 11. The share of 25–44-year-olds who meet people every week slipped from 65% to 62%.
 
 Estonia's jump in 2022 (9% to 37% at 25–34) is too large to be believable and is probably a change in coding or method. The 2022 survey followed the pandemic.
 
-OECD average: OECD, [Social Connections and Loneliness in OECD Countries](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=141) (2025), figure 4.5, panel A, p. 139 ([data](https://stat.link/6enya2)), from the EU Statistics on Income and Living Conditions. The 2006 figure is from the text on the same page, which gives it for ages 16–24 only. The 21 countries are Austria, Belgium, Czechia, Denmark, Estonia, Finland, France, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, the Netherlands, Norway, Poland, Portugal, Slovakia, Slovenia and Spain. All changes in daily meeting from 2015 to 2022 are statistically significant. Ages 50 and over are in the table only.
+OECD average: OECD, [Social Connections and Loneliness in OECD Countries](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=141) (2025), figure 4.5, panel A, p. 139 ([data](https://stat.link/6enya2)), from the EU Statistics on Income and Living Conditions. The 2006 figure is from the text on the same page, which gives it for ages 16–24 only. The 21 countries are Austria, Belgium, Czechia, Denmark, Estonia, Finland, France, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, the Netherlands, Norway, Poland, Portugal, Slovakia, Slovenia and Spain. All changes in daily meeting from 2015 to 2022 are statistically significant. Ages 50 and over are in the table only. The OECD's comment on the fall at 16–24 is on p. 138.
 ```
 :::
 
 ::::
 
-Daily meeting has fallen in almost every European country. The OECD calls the fall at 16–24 ["the steepest drop observed across all age groups"](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=140) (p. 138), but that is true only in percentage points. Relative to where each group started, older ages fell at least as much, so this is not only a change among the young.
+Daily meeting has fallen in almost every European country. The OECD calls the fall at 16–24 ["the steepest drop observed across all age groups"](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=140), but that is true only in percentage points. Relative to where each group started, older ages fell at least as much.
 
-Italy has yearly figures, which show when this happened. The share of 25–34-year-olds who see friends every day has halved since 2010, and almost two-thirds of the fall came before Covid. Since 2013 the share has roughly halved both among those living with a partner and among those without one.
+Italy's yearly figures show that almost two-thirds of the fall at 25–34 since 2010 came before Covid. The share has roughly halved both among those living with a partner and among those without one since 2013.
 
-People are meeting less often more than they are losing touch. At 25–34 the share of Italians who see friends at least weekly fell from 81% to 70%. Across 19 European countries, the share of 25–44-year-olds who meet people socially every week slipped only from 65% to 62%.
-
-The charts of meeting several times a week or at least weekly come from a different survey, which counts relatives and colleagues as well as friends. It shows a similar average fall in daily meeting, of about a quarter to a third since 2006. Meeting several times a week fell by much less, which suggests that many people who used to meet others daily now do so several times a week.
-
-This fall is widest among the young. The share of 15–24-year-olds who meet people several times a week was lower in 2023–24 than in 2006–2011 in almost all countries, falling from 76% to 68% on average. Most of this fall came before the pandemic.
-
-At 25–44 the average fell from 45% to 41%, and about a third of countries had no fall.
+People are meeting less often more than they are losing touch. Meeting several times a week fell by much less than daily meeting. This fall is general among teenagers and people in their early twenties, but at 25–44 about a third of countries had no fall.
 
 ## United Kingdom
 
@@ -702,19 +696,17 @@ At 25–44 the average fell from 45% to 41%, and about a third of countries had 
 ```{note}
 [United Kingdom Time Use Survey 2000](https://datacatalogue.ukdataservice.ac.uk/studies/study/4504) and [2014–2015](https://datacatalogue.ukdataservice.ac.uk/studies/study/8128), UK Data Service study numbers 4504 and 8128. People fill in a diary in ten-minute steps and mark who they were with.
 
-Sleep, paid work and study are left out of both years, because in 2000 people weren't asked who they were with during them. Time with more than one kind of company counts under each, and time with only children or strangers is in none of the three. People they know from outside the household include relatives.
+Sleep, paid work and study are left out of both years, because in 2000 people weren't asked who they were with during them. Time with more than one kind of company counts under each, and time with only children or strangers is in none of the three. People they know from outside the household include relatives. Time with the adults they live with did not rise to replace the fall at 25–34.
 
 Bars and margins are 95% intervals, which allow for unequal weights and people with more than one diary day, but not for the clustered sample, so they are too narrow.
 
-UK Time Use Surveys, [2000–01](https://datacatalogue.ukdataservice.ac.uk/studies/study/4504) and [2014–15](https://datacatalogue.ukdataservice.ac.uk/studies/study/8128), UK Data Service study numbers 4504 and 8128. Couples are those with no one else aged 15 or over at home, so the adults they live with are their partner. The 2014–15 diary also has a column for a partner alone, which gives 303 minutes instead of 341 for these couples. The 2000–01 diary has no such column, so the wider one is used for both years. Couples in their 20s and single people in their 30s are left out because too few were surveyed in one of the years. Intervals are 95%.
+UK Time Use Surveys, [2000–01](https://datacatalogue.ukdataservice.ac.uk/studies/study/4504) and [2014–15](https://datacatalogue.ukdataservice.ac.uk/studies/study/8128), UK Data Service study numbers 4504 and 8128. Couples are those with no one else aged 15 or over at home, so the adults they live with are their partner. The 2014–15 diary also has a column for a partner alone, which gives 303 minutes instead of 341 for these couples. The 2000–01 diary has no such column, so the wider one is used for both years. Couples in their 20s and single people in their 30s are left out because too few were surveyed in one of the years. Intervals are 95%. Couples spent about as much time with each other in both surveys.
 ```
 :::
 
 ::::
 
-Young adults in the UK spent less time with friends, relatives and others from outside their household in 2014–15 than in 2000–01, and more time alone. The fall was about a third at 25–34, or an hour a day. Time with the adults they live with did not rise to replace it at these ages. With only two surveys, this can't show how much of the change came after 2010.
-
-The same trend is seen among single people in their 20s and couples in their 30s, so it doesn't come from fewer people living with a partner. Couples spent about as much time with each other in both surveys.
+Young adults in the UK spent less time with friends, relatives and others from outside their household in 2014–15 than in 2000–01, and more time alone. The fall was about a third at 25–34, or an hour a day. The same trend is seen among single people in their 20s and couples in their 30s, so it doesn't come from fewer people living with a partner. With only two surveys, this can't show how much of the change came after 2010.
 
 ### How often people meet
 
@@ -770,15 +762,13 @@ United Kingdom: [European Social Survey](https://www.europeansocialsurvey.org/),
 
 England: Department for Culture, Media and Sport, [Community Life Survey](https://www.gov.uk/government/collections/community-life-survey), reference tables, 2013/14–2021/22, online and paper answers. Tables by age were found from 2017/18 only. Bars and brackets are 95% intervals. For all adults, intervals are shown for 2021/22 only. Years run from April to March, so 2020/21 was largely spent under Covid restrictions. Later surveys aren't shown because the questions changed in 2023/24.
 
-Both surveys count relatives as well as friends.
+Both surveys count relatives as well as friends. The share who meet people at least once a week fell by about half as much in percentage terms as the share who meet several times a week between 2006–2010 and 2012–2018. In England it was about the same at 25–34 in 2021/22 as in 2017/18, after a dip in the pandemic.
 ```
 :::
 
 ::::
 
-People in the UK meet others less often than they did in the late 2000s. The share of 15–24-year-olds who meet friends, relatives or colleagues several times a week fell from about three-quarters in 2006–2010 to under two-thirds in 2012–2018, and was lower again after the pandemic. At 25–44 it fell from 42% to 35%, a similar fall in percentage terms, but has changed little since 2012.
-
-The share who meet people at least once a week fell by about half as much in percentage terms between the same years. In England it was about the same at 25–34 in 2021/22 as in 2017/18, after a dip in the pandemic.
+People in the UK meet others less often than they did in the late 2000s. The share of 15–24-year-olds who meet friends, relatives or colleagues several times a week fell from about three-quarters in 2006–2010 to under two-thirds in 2012–2018, and was lower again after the pandemic. At 25–44 it fell from 42% to 35%, but has changed little since 2012, and most people still see others every week.
 
 ### Socialising since 2020
 
@@ -841,7 +831,7 @@ The share who meet people at least once a week fell by about half as much in per
 ```{note}
 Office for National Statistics [Time use in the UK](https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/timeuseintheuk), March 2026 edition, from the Online Time Use Survey. The March 2023, September 2023 and March 2024 editions give the same figures for the surveys they cover.
 
-Averages include people who did none of the activity that day. Only the main activity is counted, so socialising over a meal may be recorded as eating. The category "socialising, spending time with friends, family, neighbours and colleagues" is published for all adults together, not by age.
+Averages include people who did none of the activity that day. Only the main activity is counted, so socialising over a meal may be recorded as eating. The category "socialising, spending time with friends, family, neighbours and colleagues" is published for all adults together, not by age. Time on entertainment, socialising and other free time together fell by about a sixth at 25–44 between March 2022 and March 2026. Among all adults, about two-thirds of the fall in this category was in watching TV and none was in socialising, which suggests that the fall at 25–44 was also mostly in TV.
 
 The line breaks after March 2021: until then some diaries were completed with a telephone interviewer and the survey covered Great Britain only. From March 2022 all are completed online and Northern Ireland is included. Ages are 18 and over until March 2024 and 16 and over from March 2025, so 18–24 is 16–24 in the last two surveys.
 
@@ -853,4 +843,4 @@ Bars and brackets are 95% intervals. Each survey since 2022 has 3,090 to 5,793 d
 
 ::::
 
-Outside the lockdowns, adults of all ages have spent about half an hour a day on socialising as their main activity, and this has not changed since 2022. Time on entertainment, socialising and other free time together fell by about a sixth at 25–44 between March 2022 and March 2026. Among all adults, about two-thirds of the fall in this category was in watching TV and none was in socialising.
+Outside the lockdowns, adults of all ages have spent about half an hour a day on socialising as their main activity, and this has not changed since 2022.

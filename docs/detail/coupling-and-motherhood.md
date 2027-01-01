@@ -243,13 +243,13 @@ With a child, England and Wales: ONS [childbearing for women born in different y
 
 In a couple, United Kingdom: Quarterly Labour Force Survey household datasets, April–June 2000–2025, as in the [chart by 5-year age](coupling-trends.md#under-40-by-5-year-age-united-kingdom). England and Wales has nearly 90% of the UK's population, so the difference in area should matter little. First contact moved from face to face to telephone in 2020 and fewer people took part, so recent years are less certain. ONS publishes its own figures for couples under 30 only as one 16–29 group.
 
-The ratio is not the share of couples with a child, because some mothers don't live with a partner. The second table gives that share, from the Labour Force Survey: women living with a child of theirs or their partner's who is under 16, or 16–18 in full-time education.
+The ratio is not the share of couples with a child, because some mothers don't live with a partner. The second table gives that share, from the Labour Force Survey: women living with a child of theirs or their partner's who is under 16, or 16–18 in full-time education. At 25–29 about a third of women in a couple live with a child, down from almost half.
 ```
 :::
 
 ::::
 
-The share of women with a child has fallen much more than the share in a couple. At 25–29 the share with a child fell by about a third between 2009–11 and 2023–25, while the share in a couple fell by less than a tenth. At 20–24 both fell substantially, but motherhood fell further. Women in a couple have become much less likely to have a child: at 25–29 about a third live with one, down from almost half.
+The share of women with a child has fallen much more than the share in a couple. At 25–29 the share with a child fell by about a third between 2009–11 and 2023–25, while the share in a couple fell by less than a tenth. At 20–24 both fell substantially, but motherhood fell further.
 
 (couples-living-with-children-by-age)=
 ## Couples living with children, by age

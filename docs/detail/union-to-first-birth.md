@@ -4,13 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Couples are taking longer to have a first child after moving in together, where there is data over time. Around 1990 the median was about 4 years in Northern and Western Europe and the US, 3 in Italy and Spain and 2 in Central and Eastern Europe. It has since grown in Japan, South Korea, the UK, France and the US when measured from the start of cohabitation to first birth (in Japan and South Korea, from the start of married life).
+Couples are taking longer to have a first child after moving in together, where there is data over time. Around 1990 the median was about 4 years in Northern and Western Europe and the US, 3 in Italy and Spain and 2 in Central and Eastern Europe. It has since grown in Japan, South Korea, the UK, France and the US.
 
-- In the US, the UK, France and Canada the age couples first move in together has barely risen or risen slowly, while first births have moved later.
-- Fewer births are conceived before marriage, which come soon after the couple moves in. This accounts for some of the rise in Japan.
-- More first births happen within cohabitation. Marriage now often comes after the first birth, so measuring from marriage makes the gap look shorter than it is.
-
-The US also shows an opposite trend. More women become pregnant within the first years of a first premarital cohabitation. This covers cohabitations before marriage only, up to 2006–2010.
+First births have moved later while, in the US, the UK, France and Canada, the age couples first move in together has barely risen or risen slowly. In Japan some of the rise is because fewer births are conceived before marriage.
 
 ## Time from union to first child, around 1990
 
@@ -225,7 +221,7 @@ Canadian women are about as likely to have moved in with a partner by age 30 as 
 :::{tab-item} Notes
 
 ```{note}
-Statistics Canada [General Social Survey](https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm) (Family) public-use files, 2001, 2006, 2011 and 2017, people aged 30–34 at the interview looking back, 827–1,296 women and 633–961 men in each year. The timing of changes between the four surveys isn't known. A partner is a spouse or common-law partner lived with. A separation includes the death of a partner, which is rare at this age. People with a missing date are left out (1–4% in each year).
+Statistics Canada [General Social Survey](https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm) (Family) public-use files, 2001, 2006, 2011 and 2017, people aged 30–34 at the interview looking back, 827–1,296 women and 633–961 men in each year. The timing of changes between the four surveys isn't known. A partner is a spouse or common-law partner lived with. A separation includes the death of a partner, which is rare at this age. People with a missing date are left out (1–4% in each year). The share of women who had no child and had been through a separation rose by about 3 points from 2001 to 2017. Between 2011 and 2017 more women had separated or had never lived with a partner, although these changes are within the margin of error.
 
 The surveys include too many mothers, so women are reweighted to the share of mothers by 30 in the [Human Fertility Database](https://www.humanfertility.org/) (ccfrVHbo) for the same birth years. This assumes the survey has the right mix among women without a child. Before reweighting, those still with a first partner rose from 17% to 25%. There is no such register for men, so fathers are probably overstated. Intervals are 95% and allow for the survey weights but not the rest of the design.
 ```
@@ -234,9 +230,9 @@ The surveys include too many mothers, so women are reweighted to the share of mo
 
 ::::
 
-The share of women who had no child and were still with their first partner at 30 rose from about 20% in 2001 to 30% in 2017, which accounts for most of the fall in motherhood. The share who had no child and had been through a separation rose by about 3 points.
+The share of women who had no child and were still with their first partner at 30 rose from about 20% in 2001 to 30% in 2017, which accounts for most of the fall in motherhood.
 
-However, most of this change came before 2011. Between 2011 and 2017 motherhood by 30 continued to fall, while the share still with a first partner stopped rising. More women had separated or had never lived with a partner, although these changes are within the margin of error.
+However, most of this change came before 2011. Between 2011 and 2017 motherhood by 30 continued to fall, while the share still with a first partner stopped rising.
 
 ## First births within cohabitation
 
@@ -262,7 +258,7 @@ Europe: Perelli-Harris, Sigle-Rushton, Kreyenfeld, Lappegård, Berghammer & Keiz
 
 ::::
 
-In the 1970s few first births in Europe were within cohabitation. By the early 2000s they were over half in Norway and France, and about a quarter to a third in the UK and the Netherlands, while still rare in Italy. The US rose from 9% before 1985 to about a quarter. Moving in together also leads to marriage less often than it used to in the UK, and most US marriages now follow cohabitation.
+In the 1970s few first births in Europe were within cohabitation. By the early 2000s they were over half in Norway and France, and about a quarter to a third in the UK and the Netherlands, while still rare in Italy. The US rose from 9% before 1985 to about a quarter.
 
 Intervals measured from marriage therefore cover a shrinking and more selected share of first births. Marriage remains a reasonable proxy for coupling where nearly all births are within marriage, such as Japan and South Korea.
 
@@ -291,16 +287,14 @@ Intervals measured from marriage therefore cover a shrinking and more selected s
 ```{note}
 US: Manning, Brown & Payne (2014), Two decades of stability and change in age at first union formation, Journal of Marriage and Family 76(2), [working-paper version](https://www.bgsu.edu/content/dam/BGSU/college-of-arts-and-sciences/NCFMR/documents/WP/Wp-13-06.pdf), Table 1A: women's median age at first cohabitation and at first union, by period the union began (NSFH 1987–88, NSFG 1995, 2002, 2006–2010). Age at first birth: [Human Fertility Database](https://www.humanfertility.org/) period mean age at first birth (MAB1), averaged over the same years. That is a mean among mothers set against a median, so the US gap is approximate. France: Costemalle (2016), [Changes in family and partnership life courses](https://epc2016.eaps.nl/papers/160656), European Population Conference (INED-INSEE EPIC survey, 2013–14): gap between median age at first cohabitation and median age at first birth, men and women whose first cohabitation began before 30. The paper gives the gap for unions begun 1978–84 and "20 years later", plotted at 1998–2004, and not the ages. UK: Chao, Blom, Berrington & Perelli-Harris (2020), [How partnerships have changed in the UK over the last 30 years](https://eprints.soton.ac.uk/439249/), ESRC Centre for Population Change Policy Briefing 50 (Understanding Society partnership histories): women's median age at first cohabitation, 21 for partnerships begun in 1980 and 22 in 2009, in whole years. Age at first birth: ONS [Births by parents' characteristics](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsbyparentscharacteristics), 2022 workbook, Table 4, standardised mean age of mother at first birth, England and Wales; before 2013 ONS estimates birth order for births outside marriage. Japan: MHLW (as in the Japan and S Korea chart), wives' mean age at first marriage, counted at the wedding or the start of living together, whichever came first, for marriages registered that year, against mean age at first birth. FFS: Andersson & Philipov (2002), [Demographic Research 7(4)](https://doi.org/10.4054/DemRes.2002.7.4), Tables 6 and 8, women's median age at first union and at first becoming a parent, in whole years. The parenthood median counts all women, including those who stay childless, so it sits above a mean among mothers.
 
-Dashed lines are first births 2 and 4 years after first cohabitation. US, median age at first cohabitation 22.8 (1984–88) and 21.8 (2006–10), mean age at first birth 24.1 and 25.8, gap 1.3 and 4.0 years (2.2 and 3.6 from first union of either kind), median age at first marriage 22.9 and 25.9. UK, cohabitation 21 (1980) and 22 (2009), first birth (England and Wales) 24.7 and 27.6, gap 3.7 and 5.6, marriage 22 and 28. France, gap between medians 3 years (unions begun 1978–84) and 4.5 twenty years later; with a child three years after moving in 52% and 36% (1999–2005); median first cohabitation 22.6 for people born 1948–57 and 24.1 for 1968–77. Finland, mothers by 30: 56% (born early 1970s), 47% (born 1985–89); curves only, so not plotted. Japan covers married couples, gap about 1 year in 1975 and 2019.
+Dashed lines are first births 2 and 4 years after first cohabitation. US, median age at first cohabitation 22.8 (1984–88) and 21.8 (2006–10), mean age at first birth 24.1 and 25.8, gap 1.3 and 4.0 years (2.2 and 3.6 from first union of either kind), median age at first marriage 22.9 and 25.9. UK, cohabitation 21 (1980) and 22 (2009), first birth (England and Wales) 24.7 and 27.6, gap 3.7 and 5.6, marriage 22 and 28. France, gap between medians 3 years (unions begun 1978–84) and 4.5 twenty years later; with a child three years after moving in 52% and 36% (1999–2005); median first cohabitation 22.6 for people born 1948–57 and 24.1 for 1968–77. Finland, mothers by 30: 56% (born early 1970s), 47% (born 1985–89); curves only, so not plotted. Japan covers married couples, gap about 1 year in 1975 and 2019. In Finland half of women born in the 1970s and 1980s had moved in with a partner by 22–23 ([Rahnu & Jalovaara 2023](https://doi.org/10.1016/j.alcr.2023.100548)).
 ```
 
 :::
 
 ::::
 
-In the US, the UK and France the start of coupling has moved far less than first births, so the gap has grown to about 4–5.5 years. Age at marriage has risen quickly and now tracks age at first birth, which hides this.
-
-Finland saw the same trend. Half of women born in the 1970s and 1980s had moved in with a partner by 22–23, while fewer became mothers by 30 ([Rahnu & Jalovaara 2023](https://doi.org/10.1016/j.alcr.2023.100548)). In Japan age at marriage and first birth rose together, with little change in the gap between the two.
+In the US, the UK and France the start of coupling has moved far less than first births, so the gap has grown to about 4–5.5 years. Age at marriage has risen quickly and now tracks age at first birth, which hides this. In Japan age at marriage and first birth rose together, with little change in the gap between the two.
 
 ## Age at first marriage against age at first birth
 
