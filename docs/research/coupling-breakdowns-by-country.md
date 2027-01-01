@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-[Coupling rates by employment and income](../detail/coupling-by-employment-and-income.md) shows coupling by own earnings, own wealth and employment for the UK and US. The same page now has Mexico, Peru and Argentina by earnings and employment, and both can be repeated for Brazil, Chile and Colombia from open survey files. The breakdown by own wealth can be repeated for the US. For Europe, Australia and Canada they need registered data, or a check of what the open files contain.
+[Coupling rates by employment and income](../detail/coupling-by-employment-and-income.md) shows coupling by own earnings, own wealth and employment for the UK and US. The same page now has Mexico, Peru and Argentina by earnings and employment, and both can be repeated for Brazil, Chile and Colombia from open survey files. The US also has own wealth. For Europe, Australia and Canada they need registered data, or a check of what the open files contain.
 
 | Country | Own earnings | Own wealth | Employment, narrow ages | Source and years | Access |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 | Brazil | Possible | Not in this source | Possible | PNAD 2004–2015, PNAD Continua 2012–2025 | Open |
 | Chile | Possible | Not in this source | Possible | CASEN, every two to five years, 2006–2024 | Open |
 | Colombia | Possible | Not in this source | Possible | GEIH, yearly, 2010–2024 | Open |
-| United States | Done | Possible | Done | SIPP, reference years from 2013 | Open |
+| United States | Done | Done | Done | American Community Survey, 2008–2024; SIPP for wealth, 2013–2024 | Open |
 | Germany | Possible with registration | Possible with registration | Possible with registration | SOEP; wealth in 2002, 2007, 2012 and 2017 | Contract with a research institution; no AI tools |
 | Australia | Possible with registration | Not checked | Possible with registration | HILDA, yearly from 2001 | Approved researchers |
 | Netherlands | Not checked | Possible with registration, sample size not checked | Not checked | DNB Household Survey, yearly from 1993 | Registration |
@@ -33,16 +33,15 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 Latin America: the partner definitions are those on [Living arrangements](../detail/living-arrangements.md) and include cohabiting couples. PNAD Continua and PNAD identify partners differently, so they can't be joined into one line. ENIGH began a new series in 2016. GEIH and EPH use one quarter of each year.
 
-United States: the Census Bureau's [Survey of Income and Program Participation](https://www.census.gov/programs-surveys/sipp.html) has person-level net worth (`TNETWORTH`) in the [2014 panel](https://www2.census.gov/programs-surveys/sipp/data/datasets/2014/w1/2014SIPP_Metadata_Assets.pdf) and in the [2023 file](https://api.census.gov/data/2023/sipp/variables/TNETWORTH.json), and the person number of an unmarried partner in the files for 2022–2025. The earlier files' partner variable wasn't checked. The [Survey of Consumer Finances](https://www.federalreserve.gov/econres/scfindex.htm) records wealth for the couple together, so it can't be used.
+United States: the Census Bureau's [Survey of Income and Program Participation](https://www.census.gov/programs-surveys/sipp.html) has each person's net worth and partner for December 2013 to December 2024. Its 2008 panel has net worth for households only, so the series can't start earlier. Under half of households have answered since 2019. The [Survey of Consumer Finances](https://www.federalreserve.gov/econres/scfindex.htm) records wealth for the couple together, so it can't be used.
 
 Terms: [SOEP access](https://www.diw.de/en/diw_01.c.601584.en/data_access.html) and [AI policy](https://www.diw.de/en/diw_01.c.1019277.en/soep_ai_and_llm_use_policy.html); [Luxembourg Income Study eligibility](https://www.lisdatacenter.org/data-access/lissy/eligibility/). The rules for HILDA, the DNB survey, Eurostat microdata and the Household Finance and Consumption Survey were read second-hand, in search results. No rule on AI tools was found for these four or for the Luxembourg Income Study. Eurostat's open EU-SILC files are [synthetic](https://ec.europa.eu/eurostat/web/microdata/public-microdata/statistics-on-income-and-living-conditions), so they can't be used for results.
 ```
 
 ## What to build next
 
-1. **United States, by own wealth.** This would test whether the fall in Great Britain among people with little wealth is also seen in the US.
-2. **Brazil, Chile and Colombia, by own earnings and employment.** These can use the same method as Mexico, Peru and Argentina. Coupling has fallen less in Brazil and Chile.
-3. **Luxembourg Income Study, by own earnings.** One registration would cover several high-income countries. Its terms on AI tools need to be confirmed first, and SOEP's ban on them also covers the German files there.
+1. **Brazil, Chile and Colombia, by own earnings and employment.** These can use the same method as Mexico, Peru and Argentina. Coupling has fallen less in Brazil and Chile.
+2. **Luxembourg Income Study, by own earnings.** One registration would cover several high-income countries. Its terms on AI tools need to be confirmed first, and SOEP's ban on them also covers the German files there.
 
 | Country | Men 25–34 in a couple, first year | Latest | People in the smallest group, latest year |
 |---|--:|--:|--:|

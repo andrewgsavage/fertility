@@ -186,6 +186,103 @@ The share of people living with a partner fell at every age from 20 to 39 betwee
 
 Changes in employment do not explain the decline. Unemployment fell after 2010, which should have raised coupling, but among men coupling fell within every employment group at every age. Unemployed men are a small group, so most of the decline comes from men in full-time work.
 
+### By wealth
+
+```{warning}
+Fewer than half of the households asked have answered this survey since 2019. The share living with a partner falls by about 6 points more than in the American Community Survey, so the falls below are probably overstated. The growing difference between wealth groups is more certain.
+```
+
+::::{tab-set}
+
+:::{tab-item} By year
+```{raw} html
+<iframe src="../_static/nso/coupling_by_wealth_us.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Living with a partner, average of three years, United States**
+
+| | Wealth | 2013–15 | 2022–24 | Change, points |
+|---|---|--:|--:|--:|
+| Women 20–24 | Lowest third | 24.7% | 17.0% | −7.8 ± 3.8 |
+| Women 20–24 | Middle third | 19.9% | 15.7% | −4.2 ± 4.2 |
+| Women 20–24 | Highest third | 26.7% | 23.1% | −3.5 ± 4.9 |
+| Women 25–29 | Lowest third | 51.9% | 44.0% | −7.9 ± 5.5 |
+| Women 25–29 | Middle third | 47.1% | 50.3% | +3.1 ± 5.8 |
+| Women 25–29 | Highest third | 67.6% | 58.6% | −9.0 ± 5.9 |
+| Women 30–34 | Lowest third | 60.4% | 49.8% | −10.6 ± 5.1 |
+| Women 30–34 | Middle third | 66.9% | 58.4% | −8.5 ± 5.5 |
+| Women 30–34 | Highest third | 80.2% | 81.1% | +1.0 ± 4.6 |
+| Women 35–39 | Lowest third | 58.3% | 54.0% | −4.3 ± 5.1 |
+| Women 35–39 | Middle third | 68.8% | 72.0% | +3.2 ± 5.2 |
+| Women 35–39 | Highest third | 81.9% | 82.1% | +0.2 ± 4.3 |
+| Men 20–24 | Lowest third | 13.8% | 8.4% | −5.4 ± 2.9 |
+| Men 20–24 | Middle third | 10.9% | 9.5% | −1.4 ± 3.5 |
+| Men 20–24 | Highest third | 17.9% | 17.9% | +0.1 ± 4.4 |
+| Men 25–29 | Lowest third | 37.3% | 27.7% | −9.6 ± 6.0 |
+| Men 25–29 | Middle third | 38.8% | 34.8% | −4.0 ± 5.9 |
+| Men 25–29 | Highest third | 54.1% | 50.9% | −3.3 ± 5.6 |
+| Men 30–34 | Lowest third | 48.9% | 34.0% | −14.9 ± 5.6 |
+| Men 30–34 | Middle third | 65.6% | 57.6% | −7.9 ± 5.6 |
+| Men 30–34 | Highest third | 75.6% | 72.6% | −3.0 ± 5.0 |
+| Men 35–39 | Lowest third | 60.4% | 46.9% | −13.5 ± 5.9 |
+| Men 35–39 | Middle third | 74.9% | 68.5% | −6.4 ± 5.4 |
+| Men 35–39 | Highest third | 81.0% | 77.0% | −4.0 ± 4.6 |
+
+**Growth in the gap between the highest and lowest thirds, 2013–15 to 2022–24, both sexes, points**
+
+| Wealth counted | Ages 20–29 | Ages 30–39 |
+|---|--:|--:|
+| Own net worth | +3.7 ± 3.8 | +9.3 ± 4.0 |
+| Without the home | +2.4 ± 3.7 | +7.2 ± 4.0 |
+| Without student debt | +2.9 ± 3.8 | +9.1 ± 4.0 |
+| Without the home or student debt | +2.5 ± 3.7 | +7.9 ± 4.2 |
+| Average of the two partners' net worth | +8.8 ± 4.5 | +9.9 ± 4.0 |
+| Own net worth, first interviews only, from 2013 | +3.2 ± 5.5 | +7.5 ± 5.1 |
+
+**Who is in each third, 2022–24**
+
+| | Wealth | Owes more than they own | Exactly zero | Student debt | Degree | Owns the home |
+|---|---|--:|--:|--:|--:|--:|
+| Men 25–29 | Lowest third | 52% | 24% | 32% | 27% | 3% |
+| Men 25–29 | Middle third | 0% | 0% | 14% | 30% | 8% |
+| Men 25–29 | Highest third | 0% | 0% | 18% | 53% | 49% |
+| Men 30–34 | Lowest third | 46% | 20% | 31% | 27% | 4% |
+| Men 30–34 | Middle third | 0% | 0% | 16% | 37% | 22% |
+| Men 30–34 | Highest third | 0% | 0% | 16% | 65% | 70% |
+| Women 25–29 | Lowest third | 71% | 16% | 49% | 38% | 4% |
+| Women 25–29 | Middle third | 0% | 0% | 17% | 40% | 8% |
+| Women 25–29 | Highest third | 0% | 0% | 20% | 67% | 46% |
+| Women 30–34 | Lowest third | 61% | 21% | 41% | 32% | 6% |
+| Women 30–34 | Middle third | 0% | 0% | 16% | 40% | 20% |
+| Women 30–34 | Highest third | 0% | 0% | 18% | 72% | 72% |
+:::
+
+:::{tab-item} Notes
+```{note}
+US Census Bureau, [Survey of Income and Program Participation](https://www.census.gov/programs-surveys/sipp/data/datasets.html), public-use files from the 2014 panel to 2025, which ask about December of the year before. A partner is a spouse or unmarried partner in the same household in December. The smallest group has about 260 people.
+
+Wealth is a person's own net worth on 31 December. The thirds are within each age band, sex and year, so they hold a person's rank and not a fixed amount, and each is a third of the population by definition. People with exactly zero, up to 22% of an age group, are split between the thirds in proportion.
+
+Joint wealth is counted once for a couple ([2014 panel guide](https://www2.census.gov/programs-surveys/sipp/tech-documentation/methodology/2014-SIPP-Panel-Users-Guide.pdf)). Spouses each get half of what they hold jointly, unmarried partners report their own share, and a home or vehicle is divided equally among its owners. This means couples don't rank higher by construction.
+
+The lines are smoothed (local linear fit over four years either side) and the dots are the actual values. They break at 2017, when a new sample began and some [questions](https://www.census.gov/programs-surveys/sipp/tech-documentation/user-notes/2018-usernotes/2018-chg-asset-quest.html) and the [filling of missing answers](https://www.census.gov/programs-surveys/sipp/tech-documentation/user-notes/2018-usernotes/2018-mod-bas-impute-ass-var.html) changed. The years before are joined. Most interviews have been by telephone since March 2020, which affects the figures for 2019 onwards. The table's margins are 95% intervals from the survey's replicate weights.
+
+People are interviewed yearly for up to four years, so many are in more than one year's figures. The sample loses people between interviews, and the share with a partner in their twenties falls within the 2014 panel and rises again with the new sample in 2017. This suggests that those who move in with someone are more likely to be lost. The data table also gives the gap among people at their first interview only.
+
+About [70%](https://www2.census.gov/programs-surveys/sipp/tech-documentation/source-accuracy-statements/2014/sipp-2014-SA-statement-wv1-wv4-public.pdf) of households answered in 2014, [58%](https://www2.census.gov/programs-surveys/sipp/tech-documentation/source-accuracy-statements/2018/sipp-2018-SA-20-JAN22.pdf) in 2018 and between [37%](https://www2.census.gov/programs-surveys/sipp/tech-documentation/source-accuracy-statements/2022/SIPP-2022-SA-27-JUN23.pdf) and [49%](https://www2.census.gov/programs-surveys/sipp/tech-documentation/source-accuracy-statements/2021/sipp-2021-SA-07-SEP22.pdf) in each year from 2019 to 2025. The Census Bureau [advises caution](https://www.census.gov/programs-surveys/sipp/tech-documentation/user-notes/2022-usernotes/2022-insuff-geog-cov-unit-nonresp.html) because this is below its quality standards. In 2013–15 the share with a partner was 2 to 10 points above the American Community Survey, which misses some unmarried couples, and in 2022–24 it was between 3 points below and 4 above. The survey's fall is therefore larger by 2 points for women aged 35–39 and by 5 to 8 points for the other groups. At 25–34 it was 1 to 2 points above the Current Population Survey in 2013–15, and in 2022 was 5 points below it for men and 2 for women.
+
+The 2008 panel of this survey isn't used. It gives net worth for households only and doesn't separate student loans from other debts.
+```
+:::
+
+::::
+
+Among people in their thirties, coupling has generally fallen most among those with the least wealth and little among the wealthiest third. At 30–34 the gap between them has grown by about 12 points for both sexes, as it has in [Great Britain](#by-wealth-1). Under 30 the gap has not clearly grown, and among women aged 25–29 coupling fell as much in the wealthiest third as in the poorest.
+
+Student debt does not explain this, as the gap grew by about as much when it is left out. This suggests that people without savings have become less likely to set up home together by their thirties, though some of the gap may be because couples can save more easily than single people.
+
 ## United Kingdom
 
 ```{warning}
