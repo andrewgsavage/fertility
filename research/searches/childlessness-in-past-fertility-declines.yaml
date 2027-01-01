@@ -1,0 +1,132 @@
+id: childlessness-in-past-fertility-declines
+question: Papers on how childlessness came about in earlier fertility declines (women born around 1900, and the
+  1960s-70s decline), with surveys from the 1960s on of how many wanted or expected no children.
+status: partial
+answer: Childlessness reached about 20-25% for women born around 1900, through non-marriage and childlessness within
+  marriage, and the literature reads most of it as postponement rather than an early wish for none. No survey of
+  wishes covers that period. In the US, 4.0% of wives 18-39 expected no children in 1960, 3.1% in 1967 and 5.4%
+  in 1976, while the share of ever-married women 25-29 with no children went from 11.7% (1965) to 21.1% (1975).
+  Dutch approval of choosing childlessness rose from 23% (1965) to 79% (1980). No series of own wishes from the
+  1960s was found outside the US.
+factors:
+- ideal-family-size
+- partnership-formation
+- economic-uncertainty
+measurables:
+- childlessness
+- fertility-intentions
+- ideal-children
+countries:
+- USA
+- NLD
+- GBR
+- DEUTNP
+- JPN
+sources:
+- morgan-1991-childlessness
+- tolnay-1982-childlessness-transitional
+- van-bavel-2010-childless-couples
+- rowland-1998-childlessness
+- sobotka-2017-childlessness-europe
+- frejka-2017-childlessness-us
+- census-1978-american-fertility
+- noordhuizen-2010-acceptance-childlessness
+- rybinska-2019-childless-expectations
+- abma-2006-childlessness-older-women
+- blake-1979-zero-preferred
+- poston-1977-trends-childlessness
+- heaton-1999-remain-childless
+- rindfuss-1988-first-births
+attempts:
+- date: 2027-01-01
+  tried: Census Bureau P23-70, Perspectives on American Fertility (1978), tables 1-4 and 3-3
+  url: https://www2.census.gov/library/publications/1978/demographics/p23-070.pdf
+  outcome: found
+  why: Lifetime births expected by wives 18-39, 1960, 1967, 1971 and 1976, including none. Scanned text with rows
+    out of line; not by age for zero.
+- date: 2027-01-01
+  tried: Census Bureau P23-36, Fertility Indicators 1970
+  url: https://www2.census.gov/library/publications/1971/demographics/p23-036.pdf
+  outcome: partial
+  why: Childless by age and cohort from 1880; keyword search found no share expecting none.
+- date: 2027-01-01
+  tried: Census Bureau P-20 reports 248, 265, 277, 308, 341 and 378 (births expected, 1972-1981)
+  outcome: blocked
+  why: HTTP 404 at guessed addresses on www.census.gov; on www2.census.gov only 248, 265, 341 and 378 were tried,
+    also 404.
+  retry: Find the real links from the census.gov P-20 series list.
+- date: 2027-01-01
+  tried: June 1976 CPS report on ERIC (ED139729)
+  url: https://files.eric.ed.gov/fulltext/ED139729.pdf
+  outcome: partial
+  why: Has births expected by age and marital status, but the scan's text is garbled.
+  retry: Read the page images, tables 1 to 11.
+- date: 2027-01-01
+  tried: Miller 1977, What's happening to U.S. family size? (PubMed abstract)
+  url: https://pubmed.ncbi.nlm.nih.gov/12335169/
+  outcome: partial
+  why: Says wives expecting no children rose from 1.3% (1967) to 4.1% (1975), without giving the age group, and
+    doesn't match P23-70 for wives 18-39. Probably wives 18-24; not confirmed.
+- date: 2027-01-01
+  tried: Kreyenfeld and Konietzka eds. 2017, Childlessness in Europe, full PDF
+  url: https://link.springer.com/content/pdf/10.1007/978-3-319-44667-7.pdf
+  outcome: found
+  why: Chapters 1, 2, 3 and 8 cover women born from 1900 and US voluntary childlessness from 1973-76.
+- date: 2027-01-01
+  tried: Van Bavel and Kok 2010, full text at KU Leuven
+  url: https://lirias.kuleuven.be/retrieve/57e77b08-a272-4806-b91e-dd0581819e2f
+  outcome: found
+- date: 2027-01-01
+  tried: Rowland 1998 working paper, ANU
+  url: https://openresearch-repository.anu.edu.au/bitstream/1885/41466/4/73.pdf
+  outcome: found
+- date: 2027-01-01
+  tried: Morgan 1991, Tolnay and Guest 1982, Blake 1979, Poston and Gotard 1977, Heaton et al. 1999
+  outcome: partial
+  why: Abstracts only, through OpenAlex; no open copy listed there.
+  retry: Library access.
+- date: 2027-01-01
+  tried: Ni Bhrolchain and Beaujouan 2011, fertility intentions in Britain 1979-2007
+  url: https://austriaca.at/0xc1aa5576%200x002a70f6.pdf
+  outcome: partial
+  why: Full text searched by keyword. About uncertainty; childless women 20-24 and older for 1991-2007. No trend
+    in the share intending none found.
+- date: 2027-01-01
+  tried: Ni Bhrolchain, Beaujouan and Berrington, Population Trends 141
+  url: https://eprints.soton.ac.uk/187557/1/05-poptrends141-bhrolchain.pdf
+  outcome: blocked
+  why: HTTP 403 to curl.
+  retry: Open in a browser.
+- date: 2027-01-01
+  tried: Kiernan 1989, Who remains childless?, and a Southampton thesis on 1930s British marital fertility
+  url: https://eprints.soton.ac.uk/465552/
+  outcome: blocked
+  why: '404 for the copy of Kiernan, 403 for the thesis. Search summary only: 17% of couples married in 1925 had
+    no children (1946 Family Census).'
+  retry: Open the thesis in a browser.
+- date: 2027-01-01
+  tried: Dorbritz 2008 (Demographic Research 19-17) and BiB review of childlessness research, Germany
+  url: https://www.demographic-research.org/volumes/vol19/17/19-17.pdf
+  outcome: partial
+  why: 'Dorbritz: 16.6% of West German and 5.8% of East German women 20-39 wanted no children in the 2003 survey,
+    one date. Keyword search of the review found no series of wishes from the 1960s-80s.'
+- date: 2027-01-01
+  tried: Web searches for European or Japanese surveys of wanting no children before 1990
+  outcome: nothing-found
+  why: 'Wordings: ''intention to remain childless Netherlands Germany Britain 1960s 1970s 1980s survey no children
+    ideal wish''; ''ideal family size zero children Gallup Europe Eurobarometer 1979 1989''; ''keine Kinder gewuenscht
+    Kinderwunsch Trend''; ''Japan National Fertility Survey couples intending no children 1977 to 2021''.'
+- date: 2027-01-01
+  tried: Web search for 1965 National Fertility Study, share of wives wanting none
+  outcome: nothing-found
+  why: Only the study's archive pages and later reviews. Poston and Cruz 2016 quote Whelpton et al. 1966 that voluntary
+    childlessness was 'nearly extinct'.
+  retry: Ryder and Westoff, Reproduction in the United States 1965, at muse.jhu.edu/book/51111; microdata at Princeton
+    OPR.
+next:
+- Ryder and Westoff 1971 for the 1965 share of wives wanting none, by age.
+- National Fertility Survey 1965, 1970 and 1975 files at oprdata.princeton.edu/Archive/nfs (check the terms first).
+- P-20 reports for women 18-24 expecting none, including single women.
+- Japanese National Fertility Survey reports from 1977 for couples intending none.
+notes: US childless women wanting none from 2002 are in young-women-intending-no-children and childless-wanting-none-us.
+  The P23-70 share is of wives, not childless women, so it can't be joined to those.
