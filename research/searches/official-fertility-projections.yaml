@@ -1,0 +1,126 @@
+id: official-fertility-projections
+question: >-
+  What do official agencies assume for fertility over the next 10 years (TFR by year, rates by age, completed
+  fertility by birth year), why, and what did their earlier rounds assume?
+status: partial
+answer: >-
+  Latest rounds found for the UN, Eurostat, Wittgenstein Centre, IHME (2050 only), UK, US (Social Security and Census),
+  Japan, South Korea, France, Germany, Italy, Spain, Netherlands, Norway, Sweden, Finland and Canada, with earlier rounds
+  for most. Figures in research/projections/agency_tfr.csv, methods in research/projections/agencies.md. Denmark was not
+  reached and the US CBO was read only in the press.
+measurables: [tfr, asfr, completed-fertility, childlessness]
+countries: [all]
+sources: [un-wpp-2024, gbd-2024-global-fertility, eurostat-europop, wittgenstein-wic2023, ssa-trustees-report, census-np2023, ipss-population-projections-2023, kor-population-projections-2025, insee-projections-2026, destatis-16-kbv, istat-projections-2025-base, ine-proyecciones-2026, cbs-bevolkingsprognose-2026, ssb-nasjonale-befolkningsframskrivinger-2026, scb-befolkningsframskrivning-2026, statfin-vaestoennuste-2024, statcan-projections-2025-2075]
+attempts:
+  - date: 2027-01-01
+    tried: UN WPP 2024 files, and the WPP 2010, 2012, 2015 and 2019 archive Excel zips
+    url: https://population.un.org/wpp/downloads
+    outcome: found
+    why: 2012 to 2019 have the UN's annual interpolation; 2010 has 5-year periods. The 2022 zip is 6.9 GB, so the 2022 round came from the PPgp/wpp2022 GitHub package. The next revision is postponed to 11 July 2027.
+  - date: 2027-01-01
+    tried: Eurostat assumed fertility tables proj_25naasfr, proj_23naasfr and proj_19naasfr
+    url: https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/proj_25naasfr?format=SDMX-CSV
+    outcome: found
+    why: proj_18naasfr, proj_15naasfr, proj_13naasfr, proj_10 and proj_08 return 404.
+  - date: 2027-01-01
+    tried: EUROPOP2015 and 2018 on the DBnomics mirror
+    url: https://api.db.nomics.world/v22/series/Eurostat/proj_15naasfr
+    outcome: partial
+    why: proj_15naasfr and proj_18naasfr are there; proj_13, proj_10 and proj_08 are not. Third-party copy.
+  - date: 2027-01-01
+    tried: Eurostat methodology article on population projections
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Population_projections_in_the_EU_-_methodology
+    outcome: blocked
+    why: Returned a short page without the article. How the 2034 fertility level is set was not read.
+    retry: Open the article in a browser.
+  - date: 2027-01-01
+    tried: US Social Security Trustees reports 2010, 2015, 2020, 2025 and 2026 on govinfo
+    url: https://www.govinfo.gov/content/pkg/CDOC-119hdoc163/pdf/CDOC-119hdoc163.pdf
+    outcome: found
+    why: ssa.gov returns 403 to scripts. The PDFs give every fifth year; the year-by-year tables are only on ssa.gov.
+  - date: 2027-01-01
+    tried: US CBO Demographic Outlook 2026 to 2056
+    url: https://www.cbo.gov/publication/61879
+    outcome: blocked
+    why: 403 to scripts. Press reports give 1.58 in 2026 and 1.53 in 2036.
+    retry: A person opens the page in a browser and downloads the data file.
+  - date: 2027-01-01
+    tried: US Census projections 2012, 2014, 2017 and 2023, rates by age and methodology statements
+    url: https://www2.census.gov/programs-surveys/popproj/datasets/
+    outcome: found
+    why: TFR is published for 2017; for other rounds it is the sum of the single-year rates for all women.
+  - date: 2027-01-01
+    tried: Japan IPSS 2023, 2017 and 2012 projections
+    url: https://www.mhlw.go.jp/content/12501000/001225953.pdf
+    outcome: found
+    why: ipss.go.jp returns 403 to scripts. The health ministry hosts the full 2023 report (Table 4-1, each year) and the 2012 summary, which has only a few years in text. Actual TFR for 2022 to 2025 is in the ministry's 2025 vital statistics summary.
+  - date: 2027-01-01
+    tried: South Korea population projections, 2010- to 2025-based press releases
+    url: https://mods.go.kr/board.es?mid=a10301010000&bid=207
+    outcome: found
+    why: Board 207 lists every round as PDF. The 2020-based PDF has a garbled text layer, so five of its values come from the 2022-based release. KOSIS was not used.
+  - date: 2027-01-01
+    tried: INSEE projections 2010, 2016, 2021 and 2026
+    url: https://www.insee.fr/fr/statistiques/9187761
+    outcome: found
+    why: Workbooks for 2021 and 2026 have rates by age and completed fertility by birth year. The 2026 central workbook returned HTTP 500; other scenarios with central fertility have the same sheet.
+  - date: 2027-01-01
+    tried: Destatis coordinated projections 12 (2009), 13 (2015), 14 (2019), 15 (2022) and 16 (2025)
+    url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsvorausberechnung/annahmen_ergebnisse_16te_kBv.html
+    outcome: partial
+    why: Assumptions are in text with few yearly values; the paths are charts. The 14th projection PDF downloaded damaged and a copy of its assumptions chapter has most numbers missing from the text.
+  - date: 2027-01-01
+    tried: Istat projections base 2025, indicators and method note
+    url: https://demo.istat.it/data/previsioni/Indicatori-Ripartizioni.zip
+    outcome: partial
+    why: Latest round found. Earlier rounds were not looked for.
+  - date: 2027-01-01
+    tried: INE Proyecciones de Población 2026-2076, tables and method
+    url: https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36655.csv
+    outcome: partial
+    why: Latest round found. The API lists only the latest round; only the method document was read for 2022-2072.
+  - date: 2027-01-01
+    tried: CBS StatLine projection tables, 2010 to 2026 rounds
+    url: https://opendata.cbs.nl/ODataCatalog/Tables
+    outcome: found
+    why: Every round stays online, by year and by birth year. Search the catalogue for "rognose" and "erncijfers".
+  - date: 2027-01-01
+    tried: Statistics Norway report 2026/21 and StatBank fertility tables for the 2011 to 2026 rounds
+    url: https://www.ssb.no/en/statbank/table/14743
+    outcome: found
+    why: The 2012 and 2014 tables (09485 and 10216) did not download.
+  - date: 2027-01-01
+    tried: Statistics Sweden assumed fertility tables, 2009 to 2026 rounds
+    url: https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0401/
+    outcome: found
+    why: The API is slow. The long-run method is in the 2024 report, not read.
+  - date: 2027-01-01
+    tried: Statistics Finland projection documentation and releases
+    url: https://stat.fi/en/statistics/documentation/vaenn
+    outcome: found
+    why: Constant rates stated for 2015, 2018, 2019, 2021 and 2024. The 2009 and 2012 releases opened do not state the rate.
+  - date: 2027-01-01
+    tried: Statistics Denmark, table FRDK226 and the projection documentation
+    url: https://www.dst.dk/da/Statistik/dokumentation/statistikdokumentation/befolkningsfremskrivning/indhold
+    outcome: blocked
+    why: dst.dk, rss.dst.dk and api.statbank.dk timed out. Search results only.
+    retry: Try again from another connection or in a browser.
+  - date: 2027-01-01
+    tried: Statistics Canada projections 2025 to 2075
+    url: https://publications.gc.ca/collections/collection_2026/statcan/172000032026002-eng.pdf
+    outcome: found
+    why: www150.statcan.gc.ca returns 403 to scripts. The government publications site shows an archive notice first, with a link to the PDF. Values for 2029/30 and 2049/50 only.
+  - date: 2027-01-01
+    tried: Wittgenstein Centre data explorer, version 3, TFR for SSP2
+    url: https://dataexplorer.wittgensteincentre.org/wcde-data/wcde-v3-batch/2/tfr.rds
+    outcome: found
+    why: 5-year periods. Method in IIASA WP-24-003.
+  - date: 2027-01-01
+    tried: IHME GBD 2021 fertility forecasts by country and year
+    url: https://ghdx.healthdata.org/record/ihme-data/global-fertility-1950-2100
+    outcome: partial
+    why: The guessed data page returns 404. The paper's Table 1 gives 2021, 2050 and 2100 only.
+    retry: Find the dataset through the GHDx search page.
+next: >-
+  A person could download the CBO data file, Social Security's year-by-year tables and Denmark's FRDK226. Earlier Istat and
+  INE rounds are still to look for.

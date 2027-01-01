@@ -1,0 +1,18 @@
+id: scb-befolkningsframskrivning-2026
+type: dataset
+title: "Sveriges framtida befolkning 2026-2070"
+publisher: "Statistics Sweden (SCB)"
+url: https://www.scb.se/publikation/60112
+oa: gold
+local:
+- data/projections/
+countries:
+- SWE
+period:
+- 1970
+- 2070
+measurables:
+- tfr
+- asfr
+notes: "Fertility chapter read. Rates by year in tables BefProgFruktTot09 to BefProgFruktTotNb. Long-run method is in the 2024 report, which was not read."
+accessed: 2027-01-01

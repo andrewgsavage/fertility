@@ -1,0 +1,20 @@
+id: hellstrand-2020-finland-low-fertility
+type: paper
+title: 'All-time low period fertility in Finland: Demographic drivers, tempo effects, and cohort implications'
+authors:
+- Hellstrand, J.
+- Nisén, J.
+- Myrskylä, M.
+year: 2020
+doi: 10.1080/00324728.2020.1750677
+oa: hybrid
+oa_url: https://www.tandfonline.com/doi/pdf/10.1080/00324728.2020.1750677
+countries:
+- FIN
+measurables:
+- tfr
+- completed-fertility
+- cond-asfr-1
+notes: Population Studies 74. Method and forecast sections read in MPIDR working paper 2019-006. Source of the non-parametric
+  method that adds past changes in rates, seen in any HFD country since 1975, to the latest rates.
+accessed: 2027-01-01

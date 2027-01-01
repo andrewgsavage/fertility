@@ -1,0 +1,195 @@
+id: fertility-projection-models
+question: Which published models project fertility 5 and 10 years ahead from HFD data, how accurate has each been,
+  and does adding education help?
+status: partial
+answer: Extending the last five years of change in each age-specific rate for five years, then holding it constant,
+  ranks first of 20 methods for completing cohort fertility, ahead of constant rates (Bohk-Ewald et al. 2018). Evidence
+  on the 2010s decline is thin, and no test was found for childlessness or for education in low-fertility countries.
+  Specifications are in research/projections/models.md.
+factors:
+- education
+measurables:
+- tfr
+- asfr
+- completed-fertility
+- childlessness
+- ppr-0-1
+countries:
+- all
+sources:
+- bohk-ewald-2018-forecast-accuracy
+- myrskyla-2013-cohort-forecasts
+- schmertmann-2014-bayesian-forecasting
+- ellison-2026-parity-information
+- ellison-2023-bayesian-parity
+- alkema-2011-probabilistic-tfr
+- sobotka-2011-postponement-recuperation
+- shang-2020-model-averaging
+- duerst-2024-calibrating-forecast-paths
+- ciganda-2026-neural-forecasting
+- hellstrand-2020-finland-low-fertility
+- hellstrand-2025-growing-divergences
+- beck-2024-more-education
+- vollset-2020-population-scenarios
+- gbd-2024-global-fertility
+- liu-2024-tfr-sdg
+- ni-bhrolchain-2012-educational-enrolment
+- neels-2024-economic-cycles
+- potancokova-2020-projecting-births
+attempts:
+- date: 2027-01-01
+  tried: OpenAlex and web searches for short-term forecasts of TFR and age-specific rates, accuracy comparisons
+    ("forecast accuracy", "out-of-sample", "model averaging", "damped trend", "exponential smoothing")
+  url: https://doi.org/10.1186/s41118-020-00099-y
+  outcome: partial
+  why: Found Shang and Booth 2020 for age-specific rates at 5 and 10 years, ending 2011. No damped-trend test found.
+- date: 2027-01-01
+  tried: Bohk-Ewald, Li and Myrskylä 2018, full text and SI Appendix through PubMed Central and Europe PMC
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6140540/
+  outcome: found
+- date: 2027-01-01
+  tried: Bohk-Ewald et al. 2018 PDF and appendix on pnas.org
+  url: https://www.pnas.org/doi/pdf/10.1073/pnas.1722364115
+  outcome: blocked
+  why: HTTP 403 to scripts.
+  retry: Use the Europe PMC supplementaryFiles zip for PMC6140540, about 28 MB and slow.
+- date: 2027-01-01
+  tried: Bohk-Ewald et al. R code
+  url: https://github.com/fertility-forecasting/validate-forecast-methods
+  outcome: partial
+  why: Has freeze, Myrskylä, de Beer, Lee and Hyndman-Ullah; not Schmertmann, the UN Bayesian model, Sobotka or
+    Kohler-Ortega.
+- date: 2027-01-01
+  tried: Myrskylä, Goldstein and Cheng 2013 as MPIDR working paper 2012-014
+  url: https://www.demogr.mpg.de/papers/working/wp-2012-014.pdf
+  outcome: found
+- date: 2027-01-01
+  tried: Schmertmann et al. 2014 as MPIDR working paper 2012-003
+  url: https://www.demogr.mpg.de/papers/working/wp-2012-003.pdf
+  outcome: found
+- date: 2027-01-01
+  tried: Ellison, Bijak and Dodd 2026 published version
+  url: https://doi.org/10.1215/00703370-12530362
+  outcome: blocked
+  why: Publisher page returned 403.
+  retry: Open in a browser; it is listed as open access.
+- date: 2027-01-01
+  tried: Ellison, Bijak and Dodd 2026 preprint on Zenodo
+  url: https://doi.org/10.5281/zenodo.10535104
+  outcome: partial
+  why: Four countries only; the published version has 16.
+- date: 2027-01-01
+  tried: Ellison, Dodd and Forster 2020, JRSS A and the Southampton repository
+  url: https://doi.org/10.1111/rssa.12566
+  outcome: blocked
+  why: Publisher 403; the repository shows a bot check. Abstract read through OpenAlex.
+  retry: Open the repository copy in a browser.
+- date: 2027-01-01
+  tried: Citations of Bohk-Ewald et al. 2018 and papers from 2020 on, for tests on the 2010s decline
+  url: https://doi.org/10.4054/mpidr-wp-2024-016
+  outcome: partial
+  why: Only the Ellison preprint has forecasts from 2010 and 2015. Duerst 2024 covers the TFR in three Nordic countries.
+- date: 2027-01-01
+  tried: Recuperation and postponement projection ("recuperation index", "postponement and recuperation", "relational
+    model cohort fertility")
+  url: https://www.comparativepopulationstudies.de/index.php/CPoS/article/download/86/85
+  outcome: partial
+  why: Sobotka et al. 2011 gives the method. No accuracy test found; Bohk-Ewald et al. coded it but left it out
+    of the main comparison.
+- date: 2027-01-01
+  tried: Hellstrand, Nisén and Myrskylä 2020 as MPIDR working paper 2019-006, non-parametric recuperation method
+  url: https://www.demogr.mpg.de/papers/working/wp-2019-006.pdf
+  outcome: found
+- date: 2027-01-01
+  tried: Hellstrand et al. 2021, published version in Demography
+  url: https://doi.org/10.1215/00703370-9373618
+  outcome: blocked
+  why: HTTP 403. MPIDR working paper 2020-007 read instead.
+  retry: Use the working paper or open in a browser.
+- date: 2027-01-01
+  tried: Parity-specific, first-birth and childlessness projections ("forecasting childlessness", "parity progression
+    ratio projection", "first birth hazard projection", "fertility by birth order forecast")
+  url: https://www.demogr.mpg.de/papers/working/wp-2025-029.pdf
+  outcome: partial
+  why: Hellstrand et al. 2025 projects childlessness from first-birth probabilities. No test against later outcomes
+    found for recent cohorts.
+- date: 2027-01-01
+  tried: Morgan and Chen 1992, Predicting childlessness for recent cohorts of American women
+  url: https://doi.org/10.1016/0169-2070(92)90059-i
+  outcome: blocked
+  why: Paywalled, no abstract in OpenAlex.
+  retry: Library access.
+- date: 2027-01-01
+  tried: Forecasting cohort childlessness, Bayesian model on HFD first-birth rates, US cohorts 1950-1992 (IUSSP
+    conference)
+  url: https://iussp.org/en/event/paper/forecasting-cohort-childlessness-bayesian-modeling-based-historical-patterns-human
+  outcome: partial
+  why: Abstract only; no paper or accuracy figures.
+- date: 2027-01-01
+  tried: Shang, Carioli and Abel 2016, forecasting fertility by age and birth order from HFD
+  url: https://openresearch-repository.anu.edu.au/items/638faba3-86f5-46e8-94c3-37ae4a4bf53c
+  outcome: blocked
+  why: 'Repository copy is request-only (401). Abstract read: auto-ARIMA against functional time series, 23 countries.'
+  retry: Request a copy or library access.
+- date: 2027-01-01
+  tried: Alkema et al. 2011 through PubMed Central
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3367999/
+  outcome: found
+- date: 2027-01-01
+  tried: Ciganda et al. 2026, neural and spline TFR forecasts
+  url: https://arxiv.org/abs/2605.23858
+  outcome: found
+- date: 2027-01-01
+  tried: Accuracy of official TFR projections, Statistics Norway 1996-2018
+  url: https://journal.fi/fypr/article/view/109057
+  outcome: partial
+  why: Describes the direction of errors; figures are in charts.
+- date: 2027-01-01
+  tried: Does Fertility Stabilize At Low Levels? NBER working paper 35824
+  url: https://doi.org/10.3386/w35824
+  outcome: blocked
+  why: 'PDF returned 403. Abstract read: no systematic rebound from low fertility.'
+  retry: Open in a browser.
+- date: 2027-01-01
+  tried: de Beer 1985 and 1989, age-cohort ARIMA model
+  url: https://doi.org/10.1007/BF01796790
+  outcome: blocked
+  why: The 1989 article returned a web page instead of a PDF. Specification taken from Bohk-Ewald et al. appendix
+    and code.
+  retry: Library access.
+- date: 2027-01-01
+  tried: Education in projections, covariate models ("mean years of schooling covariate", "accounting for women's
+    education", "female attainment and met need")
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11439461/
+  outcome: found
+- date: 2027-01-01
+  tried: IHME fertility forecasts, Vollset 2020 and GBD 2021, main texts
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11122687/
+  outcome: partial
+  why: Appendices with knots, coefficients and the 2020 comparison not read. Skill is not split by education or
+    income level.
+- date: 2027-01-01
+  tried: Education in projections, separate rates by group ("education-specific fertility projection", "multistate
+    by education", "microsimulation education fertility")
+  url: https://doi.org/10.1553/populationyearbook2020.res02
+  outcome: partial
+  why: Wittgenstein Centre, EU microsimulation and an African model found. No accuracy test in low-fertility countries.
+- date: 2027-01-01
+  tried: Education in projections, time since leaving education ("school enrolment and age at first birth", "time
+    since leaving education", "end of education clock forecast")
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10980675/
+  outcome: partial
+  why: Britain and France 2012, Belgium 2024. Neither tests forecasts out of sample.
+- date: 2027-01-01
+  tried: Does education improve fertility forecast accuracy ("education improves forecast", "out-of-sample" with
+    education) in low-fertility countries
+  outcome: nothing-found
+  why: Three wordings in OpenAlex and web search. The only with-and-without test is Liu and Raftery 2024, for higher-fertility
+    countries.
+- date: 2027-01-01
+  tried: 'Coverage and access of education data: Eurostat edat_lfse_03, Wittgenstein explorer 3.0, Barro-Lee, IHME,
+    OECD'
+  url: https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table
+  outcome: partial
+  why: Coverage checked, data not downloaded. OECD age detail, and whether IHME needs an account, not settled.
+next: Read the published Ellison et al. 2026 (16 countries) and Morgan and Chen 1992.

@@ -1,0 +1,19 @@
+id: ipss-population-projections-2023
+type: dataset
+title: "Population Projections for Japan: 2021 to 2070 (2023 projection)"
+publisher: "National Institute of Population and Social Security Research (IPSS)"
+url: https://www.mhlw.go.jp/content/12501000/001225953.pdf
+oa: gold
+local:
+- data/projections/
+countries:
+- JPN
+period:
+- 2020
+- 2070
+measurables:
+- tfr
+- completed-fertility
+- childlessness
+notes: "In Japanese. Read from the health ministry copy; Table 4-1 on PDF p. 49 has the assumed TFR for each year."
+accessed: 2027-01-01

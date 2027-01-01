@@ -1,0 +1,21 @@
+id: ciganda-2026-neural-forecasting
+type: paper
+title: Anticipating Continued Global Fertility Decline via Neural Forecasting
+authors:
+- Ciganda, D.
+- Morini, F.
+- Piriz, F.
+- Schubert, H.
+- Basellini, U.
+- Myrskylä, M.
+year: 2026
+doi: 10.48550/arXiv.2605.23858
+oa: green
+oa_url: https://arxiv.org/pdf/2605.23858
+countries:
+- all
+measurables:
+- tfr
+notes: 'Preprint, version 2; appendices read in part. TFR only, 144 populations, forecasts from 1995, 2000 and 2006.
+  The UN model is 0.08 births per woman too high on average from a TFR below 1.5 (p. 12). Code: github.com/FaMori/NeuralTFR.'
+accessed: 2027-01-01

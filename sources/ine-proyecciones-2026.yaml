@@ -1,0 +1,17 @@
+id: ine-proyecciones-2026
+type: dataset
+title: "Proyecciones de Población 2026-2076: Indicador Coyuntural de Fecundidad (table 36655)"
+publisher: "INE"
+url: https://www.ine.es/jaxiT3/Tabla.htm?t=36655
+oa: gold
+local:
+- data/projections/
+countries:
+- ESP
+period:
+- 2026
+- 2075
+measurables:
+- tfr
+notes: "Method document read."
+accessed: 2027-01-01

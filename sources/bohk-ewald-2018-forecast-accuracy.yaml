@@ -1,0 +1,26 @@
+id: bohk-ewald-2018-forecast-accuracy
+type: paper
+title: Forecast accuracy hardly improves with method complexity when completing cohort fertility
+authors:
+- Bohk-Ewald, C.
+- Li, P.
+- Myrskylä, M.
+year: 2018
+doi: 10.1073/pnas.1722364115
+oa: hybrid
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6140540/
+countries:
+- unknown
+regions:
+- multi
+period:
+- 1891
+- 2013
+measurables:
+- completed-fertility
+- asfr
+notes: 'Proceedings of the National Academy of Sciences 115(37). Full text and SI Appendix read. Compares 20 methods
+  for completing cohort fertility in 29 HFD countries and 201 UN countries. Only four consistently beat holding
+  rates constant; the five-year trend of Myrskylä et al. 2013 ranks first. Ages 30-39 at forecast, forecasts from
+  1990: mean error 0.60% against 1.13% for freezing (Table S34). Data end in 2013. Code: github.com/fertility-forecasting/validate-forecast-methods.'
+accessed: 2027-01-01
