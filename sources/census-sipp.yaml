@@ -1,0 +1,25 @@
+id: census-sipp
+type: dataset
+title: Survey of Income and Program Participation (SIPP), public-use files, 2014 panel to 2025
+publisher: US Census Bureau
+url: https://www.census.gov/programs-surveys/sipp/data/datasets.html
+oa: gold
+local:
+- data/SIPP/
+scripts:
+- analysis/NSO/scripts/sipp_extract.py
+- analysis/NSO/scripts/coupling_by_wealth_us.py
+countries:
+- USA
+period:
+- 2013
+- 2024
+measurables:
+- share-in-couple
+factors:
+- income
+notes: Open and in the public domain. Each file asks about the year before. Person-level net worth (TNETWORTH) on 31 December,
+  partners by month (EPNSPOUS_EHC, EPNCOHAB_EHC) and 240 replicate weights in every file from the 2014 panel. The 2008 panel
+  has net worth for households only, and no separate question on student loans. Household response was about 70% in the
+  first interview of the 2014 panel and 37-49% in every file from 2019.
+accessed: 2027-01-01
