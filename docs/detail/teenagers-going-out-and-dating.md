@@ -608,55 +608,60 @@ In two surveys, fewer people aged 20–24 have a partner elsewhere in the 2020s 
 
 From 2015 to 2024, about two-thirds to three-quarters of the fall in births at 20–22 was among women not living with a partner.
 
-## Europe: meeting friends daily and births at 20–29
+## Europe: meeting friends daily and birth rates at 20–29
 
 ::::{tab-set}
 
 :::{tab-item} Chart
 ```{raw} html
-<iframe src="../_static/time_use/friends_vs_births.html" style="width: 100%; height: 580px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/time_use/friends_vs_births.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Data
-| Country | Change in daily meeting, 16–24 (points) | Births per woman at 20–29: 2006 | 2022 |
-|---|--:|--:|--:|
-| Austria | −9 | 0.72 | 0.57 |
-| Belgium | −12 | 0.95 | 0.62 |
-| Bulgaria | −2 | 0.87 | 0.90 |
-| Cyprus | −32 | 0.79 | 0.55 |
-| Czechia | −15 | 0.74 | 0.74 |
-| Denmark | −21 | 0.85 | 0.58 |
-| Estonia | +4 | 0.89 | 0.61 |
-| Finland | −36 | 0.87 | 0.50 |
-| France | +6 | 1.00 | 0.74 |
-| Greece | −16 | 0.63 | 0.41 |
-| Hungary | −16 | 0.69 | 0.69 |
-| Ireland | −17 | 0.64 | 0.40 |
-| Italy | −18 | 0.55 | 0.38 |
-| Latvia | −19 | 0.85 | 0.68 |
-| Lithuania | −35 | 0.81 | 0.59 |
-| Luxembourg | −39 | 0.76 | 0.40 |
-| Malta | −33 | 0.69 | 0.37 |
-| Netherlands | −17 | 0.73 | 0.51 |
-| Norway | −24 | 0.94 | 0.53 |
-| Poland | −13 | 0.74 | 0.63 |
-| Portugal | −14 | 0.64 | 0.46 |
-| Slovakia | −2 | 0.71 | 0.76 |
-| Slovenia | −16 | 0.69 | 0.72 |
-| Spain | −24 | 0.48 | 0.32 |
-| Sweden | −23 | 0.81 | 0.58 |
+| Country | Meet friends daily, 16–24 (%): 2006 | 2015 | 2022 | Births per 1,000 women aged 20–29: 2006 | 2015 | 2022 |
+|---|--:|--:|--:|--:|--:|--:|
+| Austria | 32 | 25 | 24 | 72 | 64 | 57 |
+| Belgium | 51 | 53 | 39 | 95 | 78 | 62 |
+| Bulgaria | 67 | 51 | 65 | 87 | 86 | 90 |
+| Croatia | – | 72 | 62 | 84 | 68 | 65 |
+| Cyprus | 87 | 72 | 54 | 79 | 52 | 55 |
+| Czechia | 53 | 43 | 38 | 74 | 71 | 74 |
+| Denmark | 41 | 27 | 20 | 85 | 72 | 58 |
+| Estonia | 49 | 38 | 52 | 89 | 75 | 61 |
+| Finland | 62 | 48 | 26 | 87 | 72 | 50 |
+| France | 39 | 43 | 45 | 100 | 89 | 74 |
+| Greece | 77 | 77 | 61 | 63 | 47 | 41 |
+| Hungary | 52 | 52 | 36 | 68 | 61 | 68 |
+| Ireland | 50 | 59 | 33 | 64 | 60 | 40 |
+| Italy | 57 | 43 | 39 | 55 | 48 | 38 |
+| Latvia | 41 | 26 | 22 | 85 | 83 | 68 |
+| Lithuania | 66 | 30 | 31 | 81 | 83 | 59 |
+| Luxembourg | 71 | 53 | 32 | 76 | 53 | 40 |
+| Malta | 52 | 46 | 19 | 69 | 57 | 37 |
+| Montenegro | – | 59 | 42 | 103 | 92 | 83 |
+| Netherlands | 39 | 30 | 22 | 73 | 65 | 51 |
+| Norway | 62 | 42 | 37 | 94 | 76 | 53 |
+| Poland | 37 | 17 | 24 | 74 | 68 | 63 |
+| Portugal | 71 | 70 | 57 | 64 | 50 | 46 |
+| Romania | – | 30 | 30 | 81 | 86 | 91 |
+| Serbia | – | 56 | 62 | 86 | 75 | 76 |
+| Slovakia | 51 | 54 | 49 | 71 | 66 | 76 |
+| Slovenia | 51 | 40 | 35 | 69 | 75 | 72 |
+| Spain | 59 | 58 | 35 | 48 | 41 | 32 |
+| Sweden | 45 | 41 | 22 | 81 | 77 | 58 |
+| Switzerland | – | 32 | 19 | 61 | 54 | 43 |
 :::
 
 :::{tab-item} Notes
 ```{note}
-Daily meeting: as in the Europe chart on the [in-person socialising page](in-person-socialising.md#europe). Births per woman at 20–29: sum of single-year rates from Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table). 25 countries. The correlation is 0.52, or 0.60 without Estonia. It is 0.4 or lower at 25–34, and about zero at 16–24 for 2006–2015 alone.
+Daily meeting: as in the Europe chart on the [in-person socialising page](in-person-socialising.md#europe). Births per 1,000 women aged 20–29: average of the ten single-year rates from Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table). The surveys were in 2006, 2015 and 2022, so the timing of changes between them isn't known, and the 2022 survey followed the pandemic. The 2006 figures cover people without an activity limitation, which slightly raises them against later years. The chart has the 29 countries with data in both 2015 and 2022, five of them without 2006. Estonia is in the table but not the chart, because its jump in daily meeting in 2022 is probably a change in coding or method. The correlation between the change in daily meeting (points) and the change in birth rates (%) is 0.45 for 2015–2022 and about zero for 2006–2015. At 25–34 it is 0.18 for 2015–2022.
 ```
 :::
 
 ::::
 
-Countries where young people stopped meeting daily also tended to have larger falls in births at 20–29. The correlation is moderate and is absent for 2006–2015.
+From 2015 to 2022 daily meeting and birth rates at 20–29 both fell in about two-thirds of the countries. Birth rates generally fell more where daily meeting fell more, but the correlation is moderate and is absent for 2006–2015.
 
 ## Monitoring the Future studies
 
