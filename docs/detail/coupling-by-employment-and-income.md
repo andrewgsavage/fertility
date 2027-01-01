@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If young adults couple less because they can't afford to, coupling should have fallen mainly among people out of work or on low incomes, or because there are more of them. In Europe, Japan and the US coupling has generally fallen furthest among men without a job or on low incomes. However, it has also fallen among men in full-time work and on middle or high earnings, and changes in employment explain little of the decline.
+If young adults couple less because they can't afford to, coupling should have fallen mainly among people out of work or on low incomes, or because there are more of them. In Europe, Japan and the US coupling has generally fallen furthest among men without a job or on low incomes. In Mexico and Peru it has fallen among men at almost every level of earnings. However, it has also fallen among men in full-time work and on middle or high earnings, and changes in employment explain little of the decline.
 
 ## Europe
 
@@ -542,6 +542,243 @@ Groups with a year or round missing from either period are not in the table. Men
 The share of men aged 25–34 living with a child has fallen since 2010 in every earnings group, including the highest earners. Most of the fall came after 2019, except at 25–29 among men in the lowest third or with no earnings, where most of it came earlier. This suggests that low earnings are not the main reason fewer young men are fathers. By wealth, the falls under 35 are mostly in the lower two thirds, and there is no clear change among the wealthiest third.
 
 Among women aged 25–29 the fall is largest for those in the lowest third or with no earnings. However, women often work less after having a child, so having children is partly the cause of their low earnings. At 20–24 the share living with a child has more than halved among women with no earnings, from 35% to 15%. This group includes students, so part of that fall could come from a change in who is in it. At 35–39 women in the highest third are more likely to live with a child than in 2010, which suggests that high earners are having children later.
+
+## Mexico, Peru and Argentina
+
+```{warning}
+In Mexico and Argentina more women have earnings of their own than in 2010. The change is largest in Mexico, where the share of women aged 30–39 with none fell from about 46% to 33%. Part of the trend within each group of women there can therefore come from a change in who is in it. The groups of men aged 25–39 have changed size much less.
+```
+
+::::{tab-set}
+
+:::{tab-item} By earnings
+```{raw} html
+<iframe src="../_static/nso/coupling_by_earnings_latam.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By employment
+```{raw} html
+<iframe src="../_static/nso/coupling_by_employment_latam.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share in each earnings group
+```{raw} html
+<iframe src="../_static/nso/earnings_groups_share_latam.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share in each employment group
+```{raw} html
+<iframe src="../_static/nso/employment_groups_share_latam.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Living with a partner, by own earnings**
+
+| Men | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Mexico | No earnings | 8 → 2% (−5 ± 2) | 22 → 13% (−9 ± 6) | 32 → 27% (−5 ± 9) | 56 → 30% (−26 ± 10) |
+| Mexico | Lowest third | 29 → 15% (−14 ± 4) | 57 → 43% (−14 ± 5) | 75 → 60% (−15 ± 4) | 79 → 64% (−14 ± 4) |
+| Mexico | Middle third | 39 → 28% (−10 ± 5) | 65 → 46% (−19 ± 5) | 79 → 62% (−16 ± 4) | 84 → 75% (−8 ± 4) |
+| Mexico | Highest third | 43 → 32% (−11 ± 5) | 54 → 51% (−3 ± 5) | 77 → 65% (−12 ± 5) | 85 → 76% (−8 ± 4) |
+| Mexico | All | 29 → 19% (−10 ± 2) | 54 → 43% (−11 ± 3) | 73 → 60% (−13 ± 3) | 81 → 70% (−11 ± 2) |
+| Peru | No earnings | 6 → 2% (−3 ± 1) | 17 → 11% (−7 ± 3) | 33 → 26% (−7 ± 6) | 42 → 46% (+4 ± 7) |
+| Peru | Lowest third | 19 → 12% (−6 ± 3) | 47 → 34% (−13 ± 3) | 68 → 56% (−12 ± 3) | 72 → 67% (−6 ± 3) |
+| Peru | Middle third | 23 → 12% (−11 ± 3) | 47 → 37% (−11 ± 4) | 64 → 56% (−8 ± 4) | 74 → 67% (−7 ± 3) |
+| Peru | Highest third | 26 → 22% (−4 ± 4) | 43 → 36% (−7 ± 4) | 63 → 56% (−7 ± 4) | 78 → 70% (−8 ± 3) |
+| Peru | All | 17 → 10% (−6 ± 1) | 41 → 31% (−10 ± 2) | 62 → 53% (−9 ± 2) | 72 → 66% (−7 ± 2) |
+| Argentina | No earnings | 4 → 4% (0 ± 2) | 18 → 11% (−7 ± 5) | 35 → 21% (−13 ± 8) | 42 → 33% (−9 ± 11) |
+| Argentina | Lowest third | 21 → 11% (−9 ± 5) | 41 → 34% (−7 ± 6) | 64 → 58% (−6 ± 6) | 72 → 65% (−7 ± 6) |
+| Argentina | Middle third | 20 → 20% (0 ± 6) | 50 → 49% (−1 ± 6) | 69 → 67% (−2 ± 6) | 81 → 71% (−10 ± 6) |
+| Argentina | Highest third | 27 → 29% (+2 ± 7) | 51 → 51% (0 ± 7) | 72 → 69% (−3 ± 6) | 82 → 74% (−8 ± 6) |
+| Argentina | All | 15 → 12% (−3 ± 2) | 43 → 35% (−8 ± 3) | 65 → 56% (−9 ± 3) | 76 → 65% (−11 ± 3) |
+
+| Women | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Mexico | No earnings | 46 → 31% (−15 ± 3) | 74 → 63% (−11 ± 3) | 83 → 79% (−4 ± 3) | 87 → 81% (−7 ± 3) |
+| Mexico | Lowest third | 35 → 29% (−6 ± 6) | 62 → 49% (−12 ± 6) | 72 → 64% (−8 ± 5) | 74 → 66% (−8 ± 5) |
+| Mexico | Middle third | 24 → 20% (−4 ± 5) | 36 → 29% (−7 ± 6) | 45 → 42% (−4 ± 6) | 59 → 49% (−9 ± 6) |
+| Mexico | Highest third | 20 → 20% (+1 ± 5) | 34 → 37% (+3 ± 6) | 48 → 48% (−1 ± 6) | 55 → 58% (+3 ± 6) |
+| Mexico | All | 37 → 27% (−10 ± 2) | 58 → 48% (−10 ± 3) | 68 → 61% (−8 ± 2) | 74 → 65% (−9 ± 2) |
+| Peru | No earnings | 36 → 20% (−15 ± 2) | 63 → 55% (−8 ± 3) | 79 → 75% (−4 ± 2) | 82 → 79% (−3 ± 2) |
+| Peru | Lowest third | 34 → 25% (−9 ± 4) | 58 → 48% (−10 ± 4) | 70 → 62% (−8 ± 4) | 73 → 66% (−7 ± 4) |
+| Peru | Middle third | 21 → 11% (−10 ± 4) | 40 → 25% (−15 ± 4) | 49 → 43% (−6 ± 4) | 57 → 50% (−8 ± 4) |
+| Peru | Highest third | 17 → 14% (−3 ± 4) | 29 → 22% (−6 ± 4) | 46 → 39% (−7 ± 5) | 62 → 49% (−13 ± 4) |
+| Peru | All | 30 → 19% (−12 ± 2) | 51 → 41% (−10 ± 2) | 64 → 58% (−6 ± 2) | 71 → 64% (−7 ± 2) |
+| Argentina | No earnings | 30 → 18% (−12 ± 3) | 61 → 51% (−11 ± 5) | 77 → 67% (−10 ± 5) | 85 → 80% (−5 ± 4) |
+| Argentina | Lowest third | 27 → 24% (−3 ± 7) | 44 → 42% (−2 ± 7) | 58 → 58% (−1 ± 7) | 62 → 61% (−1 ± 7) |
+| Argentina | Middle third | 19 → 14% (−4 ± 6) | 40 → 40% (+1 ± 7) | 57 → 57% (0 ± 7) | 65 → 68% (+4 ± 6) |
+| Argentina | Highest third | 14 → 23% (+9 ± 7) | 46 → 50% (+4 ± 8) | 62 → 62% (0 ± 7) | 72 → 70% (−2 ± 7) |
+| Argentina | All | 26 → 18% (−8 ± 2) | 51 → 44% (−7 ± 3) | 66 → 59% (−7 ± 3) | 73 → 68% (−5 ± 3) |
+
+**Share of all people in each earnings group**
+
+| Men | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Mexico | No earnings | 28 → 27% (−1 ± 2) | 12 → 11% (−2 ± 2) | 8 → 6% (−2 ± 1) | 6 → 5% (−1 ± 1) |
+| Mexico | Lowest third | 24 → 24% (0 ± 2) | 29 → 30% (+1 ± 2) | 31 → 31% (+1 ± 3) | 32 → 32% (0 ± 3) |
+| Mexico | Middle third | 24 → 25% (+1 ± 2) | 29 → 29% (0 ± 2) | 31 → 31% (0 ± 3) | 31 → 32% (0 ± 3) |
+| Mexico | Highest third | 24 → 24% (0 ± 2) | 29 → 30% (+1 ± 2) | 30 → 31% (+1 ± 3) | 31 → 32% (0 ± 3) |
+| Peru | No earnings | 34 → 39% (+5 ± 2) | 17 → 19% (+2 ± 2) | 9 → 11% (+2 ± 1) | 7 → 9% (+2 ± 1) |
+| Peru | Lowest third | 22 → 20% (−2 ± 1) | 28 → 27% (−1 ± 2) | 30 → 30% (−1 ± 2) | 31 → 30% (−1 ± 2) |
+| Peru | Middle third | 22 → 20% (−2 ± 1) | 28 → 27% (−1 ± 2) | 30 → 30% (−1 ± 2) | 31 → 30% (−1 ± 2) |
+| Peru | Highest third | 22 → 20% (−2 ± 1) | 28 → 27% (−1 ± 2) | 30 → 30% (−1 ± 2) | 31 → 30% (−1 ± 2) |
+| Argentina | No earnings | 38 → 44% (+6 ± 3) | 15 → 18% (+3 ± 2) | 9 → 10% (+1 ± 2) | 7 → 8% (+1 ± 2) |
+| Argentina | Lowest third | 22 → 20% (−2 ± 2) | 30 → 29% (−1 ± 3) | 33 → 31% (−2 ± 3) | 35 → 32% (−3 ± 3) |
+| Argentina | Middle third | 21 → 18% (−3 ± 2) | 30 → 30% (0 ± 3) | 30 → 31% (+1 ± 3) | 27 → 32% (+4 ± 3) |
+| Argentina | Highest third | 19 → 18% (−1 ± 2) | 26 → 24% (−2 ± 3) | 29 → 28% (−1 ± 3) | 31 → 28% (−2 ± 3) |
+
+| Women | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Mexico | No earnings | 55 → 50% (−5 ± 2) | 45 → 38% (−8 ± 2) | 47 → 34% (−13 ± 2) | 45 → 32% (−13 ± 2) |
+| Mexico | Lowest third | 15 → 17% (+2 ± 2) | 18 → 21% (+3 ± 2) | 18 → 22% (+4 ± 2) | 18 → 23% (+4 ± 2) |
+| Mexico | Middle third | 15 → 17% (+2 ± 2) | 18 → 21% (+2 ± 2) | 18 → 22% (+4 ± 2) | 18 → 23% (+4 ± 2) |
+| Mexico | Highest third | 15 → 16% (+2 ± 2) | 18 → 21% (+3 ± 2) | 18 → 22% (+4 ± 2) | 18 → 23% (+5 ± 2) |
+| Peru | No earnings | 53 → 53% (0 ± 2) | 42 → 39% (−2 ± 2) | 39 → 38% (−1 ± 2) | 36 → 36% (0 ± 2) |
+| Peru | Lowest third | 16 → 16% (0 ± 1) | 19 → 20% (+1 ± 2) | 20 → 21% (0 ± 2) | 21 → 21% (0 ± 2) |
+| Peru | Middle third | 16 → 16% (0 ± 1) | 19 → 20% (+1 ± 2) | 20 → 21% (0 ± 2) | 21 → 21% (0 ± 2) |
+| Peru | Highest third | 16 → 16% (0 ± 1) | 19 → 20% (+1 ± 2) | 20 → 21% (0 ± 2) | 21 → 21% (0 ± 2) |
+| Argentina | No earnings | 61 → 57% (−4 ± 3) | 42 → 36% (−6 ± 3) | 38 → 33% (−5 ± 3) | 36 → 25% (−10 ± 3) |
+| Argentina | Lowest third | 14 → 15% (+1 ± 2) | 20 → 22% (+2 ± 3) | 21 → 23% (+1 ± 3) | 22 → 27% (+5 ± 3) |
+| Argentina | Middle third | 13 → 16% (+2 ± 2) | 20 → 22% (+2 ± 3) | 22 → 24% (+2 ± 3) | 22 → 25% (+3 ± 3) |
+| Argentina | Highest third | 12 → 13% (+1 ± 2) | 17 → 20% (+3 ± 2) | 19 → 21% (+2 ± 3) | 20 → 23% (+3 ± 3) |
+
+**Living with a partner, by employment**
+
+| Men | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Mexico | Employed full-time | 40 → 28% (−12 ± 3) | 60 → 48% (−12 ± 3) | 77 → 64% (−14 ± 3) | 84 → 73% (−11 ± 2) |
+| Mexico | Employed part-time | 20 → 11% (−9 ± 6) | 49 → 36% (−12 ± 10) | 68 → 49% (−19 ± 9) | 70 → 66% (−5 ± 9) |
+| Mexico | Unemployed | 18 → 4% (−14 ± 6) | 28 → 16% (−11 ± 9) | 46 → 26% (−20 ± 13) | 63 → 26% (−38 ± 14) |
+| Mexico | Not in labour force, in education | 2 → 0% (−2 ± 1) | – | – | – |
+| Mexico | Not in labour force, not in education | 10 → 3% (−6 ± 7) | 10 → 10% (0 ± 9) | – | – |
+| Mexico | All | 29 → 19% (−10 ± 2) | 54 → 43% (−11 ± 3) | 73 → 60% (−13 ± 3) | 81 → 70% (−11 ± 2) |
+| Peru | Employed full-time | 24 → 17% (−7 ± 2) | 47 → 37% (−10 ± 2) | 66 → 57% (−8 ± 2) | 75 → 69% (−7 ± 2) |
+| Peru | Employed part-time | 11 → 7% (−4 ± 2) | 33 → 25% (−8 ± 5) | 55 → 40% (−15 ± 6) | 65 → 59% (−6 ± 6) |
+| Peru | Unemployed | 7 → 5% (−2 ± 4) | 21 → 13% (−7 ± 8) | 35 → 31% (−4 ± 13) | 46 → 43% (−3 ± 15) |
+| Peru | Not in labour force, in education | 1 → 0% (−1 ± 1) | 5 → 3% (−2 ± 4) | – | – |
+| Peru | Not in labour force, not in education | 9 → 3% (−6 ± 3) | 20 → 9% (−10 ± 6) | 32 → 23% (−9 ± 9) | 35 → 38% (+4 ± 11) |
+| Peru | All | 17 → 10% (−6 ± 1) | 41 → 31% (−10 ± 2) | 62 → 53% (−9 ± 2) | 72 → 66% (−7 ± 2) |
+| Argentina | Employed full-time | 26 → 24% (−3 ± 4) | 51 → 44% (−7 ± 4) | 69 → 63% (−6 ± 3) | 80 → 70% (−10 ± 3) |
+| Argentina | Employed part-time | 10 → 9% (−1 ± 4) | 31 → 30% (−2 ± 6) | 57 → 42% (−15 ± 7) | 64 → 57% (−6 ± 8) |
+| Argentina | Unemployed | 6 → 8% (+2 ± 5) | 31 → 15% (−16 ± 10) | 51 → 39% (−12 ± 14) | 62 → 43% (−19 ± 16) |
+| Argentina | Not in labour force, in education | 1 → 1% (0 ± 1) | 5 → 6% (+1 ± 5) | – | – |
+| Argentina | Not in labour force, not in education | 4 → 4% (−1 ± 4) | 13 → 10% (−3 ± 8) | 24 → 16% (−8 ± 12) | 25 → 19% (−6 ± 14) |
+| Argentina | All | 15 → 12% (−3 ± 2) | 43 → 35% (−8 ± 3) | 65 → 56% (−9 ± 3) | 76 → 65% (−11 ± 3) |
+
+| Women | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Mexico | Employed full-time | 21 → 21% (0 ± 4) | 36 → 34% (−3 ± 4) | 48 → 45% (−3 ± 4) | 57 → 54% (−3 ± 4) |
+| Mexico | Employed part-time | 40 → 29% (−10 ± 7) | 58 → 52% (−6 ± 6) | 70 → 68% (−2 ± 6) | 77 → 71% (−6 ± 5) |
+| Mexico | Unemployed | 11 → 8% (−3 ± 7) | 22 → 10% (−11 ± 11) | – | – |
+| Mexico | Not in labour force, in education | 7 → 5% (−2 ± 3) | 42 → 18% (−24 ± 13) | – | – |
+| Mexico | Not in labour force, not in education | 67 → 56% (−11 ± 4) | 80 → 72% (−8 ± 3) | 84 → 80% (−4 ± 3) | 88 → 82% (−6 ± 3) |
+| Mexico | All | 37 → 27% (−10 ± 2) | 58 → 48% (−10 ± 3) | 68 → 61% (−8 ± 2) | 74 → 65% (−9 ± 2) |
+| Peru | Employed full-time | 22 → 16% (−7 ± 2) | 40 → 29% (−11 ± 3) | 54 → 47% (−7 ± 3) | 64 → 55% (−9 ± 3) |
+| Peru | Employed part-time | 34 → 22% (−13 ± 3) | 60 → 49% (−11 ± 4) | 72 → 63% (−9 ± 3) | 77 → 66% (−10 ± 3) |
+| Peru | Unemployed | 20 → 11% (−9 ± 6) | 35 → 32% (−2 ± 9) | 52 → 60% (+9 ± 11) | 65 → 67% (+2 ± 12) |
+| Peru | Not in labour force, in education | 3 → 3% (−1 ± 2) | 12 → 13% (+1 ± 8) | – | – |
+| Peru | Not in labour force, not in education | 57 → 39% (−18 ± 4) | 72 → 63% (−9 ± 4) | 80 → 77% (−3 ± 3) | 81 → 78% (−2 ± 3) |
+| Peru | All | 30 → 19% (−12 ± 2) | 51 → 41% (−10 ± 2) | 64 → 58% (−6 ± 2) | 71 → 64% (−7 ± 2) |
+| Argentina | Employed full-time | 20 → 18% (−2 ± 5) | 40 → 41% (+1 ± 5) | 56 → 52% (−4 ± 5) | 64 → 64% (−1 ± 5) |
+| Argentina | Employed part-time | 20 → 20% (0 ± 5) | 47 → 40% (−7 ± 6) | 63 → 57% (−6 ± 5) | 68 → 63% (−5 ± 5) |
+| Argentina | Unemployed | 21 → 14% (−7 ± 7) | 38 → 24% (−14 ± 10) | 48 → 46% (−2 ± 13) | 65 → 69% (+4 ± 14) |
+| Argentina | Not in labour force, in education | 7 → 7% (0 ± 2) | 29 → 34% (+5 ± 9) | 56 → 64% (+7 ± 15) | – |
+| Argentina | Not in labour force, not in education | 61 → 39% (−22 ± 6) | 78 → 65% (−14 ± 6) | 85 → 75% (−10 ± 5) | 89 → 83% (−6 ± 4) |
+| Argentina | All | 26 → 18% (−8 ± 2) | 51 → 44% (−7 ± 3) | 66 → 59% (−7 ± 3) | 73 → 68% (−5 ± 3) |
+
+**Share of all people in each employment group**
+
+| Men | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Mexico | Employed full-time | 61 → 62% (+1 ± 2) | 79 → 82% (+3 ± 2) | 83 → 87% (+4 ± 2) | 85 → 88% (+3 ± 2) |
+| Mexico | Employed part-time | 10 → 11% (+1 ± 1) | 9 → 7% (−2 ± 2) | 9 → 7% (−2 ± 2) | 10 → 7% (−2 ± 2) |
+| Mexico | Unemployed | 9 → 5% (−3 ± 1) | 7 → 4% (−2 ± 1) | 5 → 3% (−2 ± 1) | 4 → 2% (−1 ± 1) |
+| Mexico | Not in labour force, in education | 17 → 18% (+1 ± 2) | 2 → 3% (+1 ± 1) | 0 → 0% (0 ± 1) | 0 → 0% (0 ± 1) |
+| Mexico | Not in labour force, not in education | 4 → 4% (0 ± 1) | 3 → 3% (+1 ± 1) | 3 → 3% (0 ± 1) | 2 → 3% (0 ± 1) |
+| Peru | Employed full-time | 58 → 50% (−8 ± 2) | 75 → 72% (−3 ± 2) | 82 → 81% (−1 ± 2) | 84 → 83% (−1 ± 2) |
+| Peru | Employed part-time | 17 → 17% (0 ± 1) | 13 → 12% (−1 ± 1) | 11 → 10% (−1 ± 1) | 11 → 11% (0 ± 1) |
+| Peru | Unemployed | 5 → 5% (0 ± 1) | 4 → 5% (+1 ± 1) | 2 → 3% (0 ± 1) | 2 → 2% (0 ± 1) |
+| Peru | Not in labour force, in education | 12 → 18% (+5 ± 1) | 4 → 4% (−1 ± 1) | 0 → 1% (0 ± 1) | 0 → 0% (0 ± 1) |
+| Peru | Not in labour force, not in education | 7 → 10% (+3 ± 1) | 4 → 7% (+3 ± 1) | 4 → 5% (+2 ± 1) | 3 → 4% (+1 ± 1) |
+| Argentina | Employed full-time | 46 → 39% (−8 ± 3) | 70 → 62% (−9 ± 3) | 79 → 73% (−6 ± 3) | 81 → 76% (−5 ± 3) |
+| Argentina | Employed part-time | 16 → 20% (+3 ± 2) | 15 → 21% (+5 ± 2) | 12 → 18% (+6 ± 2) | 13 → 16% (+4 ± 2) |
+| Argentina | Unemployed | 12 → 10% (−2 ± 2) | 6 → 7% (+1 ± 1) | 4 → 4% (0 ± 1) | 4 → 4% (0 ± 1) |
+| Argentina | Not in labour force, in education | 18 → 23% (+5 ± 2) | 5 → 5% (0 ± 1) | 1 → 1% (0 ± 1) | 0 → 1% (0 ± 1) |
+| Argentina | Not in labour force, not in education | 7 → 8% (+1 ± 1) | 3 → 5% (+2 ± 1) | 3 → 4% (+1 ± 1) | 3 → 4% (+1 ± 1) |
+
+| Women | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Mexico | Employed full-time | 30 → 35% (+5 ± 2) | 38 → 46% (+8 ± 2) | 36 → 47% (+11 ± 2) | 36 → 48% (+12 ± 2) |
+| Mexico | Employed part-time | 12 → 15% (+3 ± 2) | 14 → 16% (+1 ± 2) | 16 → 19% (+3 ± 2) | 19 → 20% (+2 ± 2) |
+| Mexico | Unemployed | 4 → 4% (0 ± 1) | 3 → 3% (−1 ± 1) | 2 → 1% (−1 ± 1) | 2 → 2% (0 ± 1) |
+| Mexico | Not in labour force, in education | 18 → 21% (+3 ± 2) | 3 → 4% (+1 ± 1) | 1 → 1% (0 ± 1) | 0 → 1% (0 ± 1) |
+| Mexico | Not in labour force, not in education | 37 → 25% (−11 ± 2) | 42 → 32% (−10 ± 2) | 45 → 32% (−13 ± 2) | 43 → 29% (−14 ± 2) |
+| Peru | Employed full-time | 38 → 34% (−4 ± 2) | 47 → 48% (+1 ± 2) | 48 → 48% (0 ± 2) | 51 → 50% (−1 ± 2) |
+| Peru | Employed part-time | 21 → 20% (−1 ± 1) | 23 → 19% (−4 ± 2) | 25 → 22% (−3 ± 2) | 26 → 23% (−3 ± 2) |
+| Peru | Unemployed | 6 → 7% (+1 ± 1) | 4 → 5% (0 ± 1) | 3 → 4% (+2 ± 1) | 2 → 3% (+1 ± 1) |
+| Peru | Not in labour force, in education | 12 → 19% (+7 ± 1) | 3 → 3% (0 ± 1) | 1 → 1% (0 ± 1) | 0 → 0% (0 ± 1) |
+| Peru | Not in labour force, not in education | 23 → 20% (−2 ± 2) | 23 → 25% (+2 ± 2) | 24 → 25% (+1 ± 2) | 21 → 24% (+3 ± 2) |
+| Argentina | Employed full-time | 21 → 21% (+1 ± 2) | 35 → 36% (+1 ± 3) | 37 → 37% (0 ± 3) | 38 → 43% (+5 ± 3) |
+| Argentina | Employed part-time | 19 → 23% (+3 ± 2) | 24 → 29% (+5 ± 3) | 26 → 31% (+5 ± 3) | 28 → 32% (+4 ± 3) |
+| Argentina | Unemployed | 11 → 10% (−1 ± 2) | 7 → 6% (−2 ± 1) | 5 → 6% (+1 ± 1) | 4 → 5% (0 ± 1) |
+| Argentina | Not in labour force, in education | 26 → 29% (+3 ± 2) | 7 → 9% (+1 ± 2) | 3 → 4% (0 ± 1) | 1 → 2% (+1 ± 1) |
+| Argentina | Not in labour force, not in education | 23 → 17% (−6 ± 2) | 26 → 21% (−5 ± 2) | 29 → 23% (−6 ± 3) | 29 → 19% (−10 ± 3) |
+
+**Change in the share with a partner, points**
+
+| Shift-share | | Change | Employment mix | Within groups | of which full-time employed |
+|---|---|--:|--:|--:|--:|
+| Mexico | Men 20–24 | −9.7 | +0.1 | −9.8 | −7.4 |
+| Mexico | Men 25–29 | −11.2 | +0.3 | −11.5 | −9.8 |
+| Mexico | Men 30–34 | −13.1 | +0.9 | −14.0 | −11.6 |
+| Mexico | Men 35–39 | −11.0 | +0.5 | −11.5 | −9.7 |
+| Mexico | Women 20–24 | −10.1 | −4.7 | −5.4 | −0.1 |
+| Mexico | Women 25–29 | −9.8 | −3.8 | −6.1 | −1.2 |
+| Mexico | Women 30–34 | −7.5 | −3.9 | −3.6 | −1.2 |
+| Mexico | Women 35–39 | −8.7 | −3.6 | −5.1 | −1.4 |
+| Peru | Men 20–24 | −6.4 | −1.4 | −5.0 | −3.5 |
+| Peru | Men 25–29 | −10.1 | −0.8 | −9.3 | −7.3 |
+| Peru | Men 30–34 | −9.4 | −0.6 | −8.9 | −6.8 |
+| Peru | Men 35–39 | −6.7 | −0.5 | −6.2 | −5.6 |
+| Peru | Women 20–24 | −11.6 | −1.9 | −9.6 | −2.5 |
+| Peru | Women 25–29 | −10.0 | −0.2 | −9.8 | −5.2 |
+| Peru | Women 30–34 | −6.2 | −0.2 | −6.0 | −3.4 |
+| Peru | Women 35–39 | −7.2 | +0.3 | −7.5 | −4.4 |
+| Argentina | Men 20–24 | −2.8 | −1.6 | −1.2 | −1.2 |
+| Argentina | Men 25–29 | −7.7 | −1.9 | −5.8 | −4.4 |
+| Argentina | Men 30–34 | −8.8 | −1.2 | −7.6 | −4.6 |
+| Argentina | Men 35–39 | −11.0 | −1.1 | −9.9 | −8.1 |
+| Argentina | Women 20–24 | −7.9 | −2.2 | −5.6 | −0.3 |
+| Argentina | Women 25–29 | −6.7 | −1.3 | −5.4 | +0.2 |
+| Argentina | Women 30–34 | −6.9 | −1.3 | −5.6 | −1.5 |
+| Argentina | Women 35–39 | −5.1 | −2.0 | −3.1 | −0.3 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Statistics offices' household surveys: Mexico, INEGI [ENIGH](https://www.inegi.org.mx/programas/enigh/nc/2024/), every two years, 2008–2024; Peru, INEI [ENAHO](https://proyectos.inei.gob.pe/microdatos/), yearly, 2008–2025; Argentina, INDEC [EPH](https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos), third quarter (second in 2014), 2003–2025 without 2007 and 2015, 31 urban areas only. A partner is a husband, wife or cohabiting partner in the same household, including couples living with parents or other relatives. In 2008 Mexico's partner is worked out from relationships to the head of household.
+
+The table compares 2010 with 2024 in Mexico, and the averages of 2009–11 and 2023–25 in Peru and Argentina. Margins are 95% intervals, which allow for unequal weights but not for the clustered samples, so they are too narrow. Groups with fewer than 50 people in a year are left out of the charts, and those with fewer than 100 in either period out of the table.
+
+Earnings are a person's own, from wages and self-employment in all jobs: a quarterly average over the last six months in Mexico, a yearly amount in Peru and last month's in Argentina. Pay in kind isn't counted. The thirds are of people with earnings, within each age band, sex and year, so they hold a person's rank and not a fixed amount. No earnings includes unpaid family workers. In Argentina, the statistics office filled in missing earnings up to 2014. Since 2016 it has left them blank, for 10–19% of workers aged 20–39 depending on the year, and the figures by earnings use its weights for this.
+
+Full-time is 35 hours or more a week over all jobs, and workers with no hours recorded are counted as full-time. In education means enrolled in Mexico and Argentina. In Peru it means that studying was a person's main activity in the last week, asked only of people without work. Mexico's 2012 file doesn't say who was looking for work, so 2012 is missing by employment. Employment mix is the part of the change from groups growing or shrinking, and within groups is the part from each group's share with a partner changing.
+
+Lines by earnings and employment are smoothed (local linear fit over 4 surveys either side), with dots for the actual values. They are cut before 2016, when Mexico's survey began a new series and Argentina's was relaunched. Interviews in 2020 were by telephone in Argentina and partly by telephone in Peru, from the dotted line, which affects the shares in work that year.
+```
+:::
+
+::::
+
+Coupling among men aged 25–39 has fallen by around 7 to 13 percentage points since 2010 in Mexico, Peru and Argentina. In Mexico and Peru it fell among men at almost every level of earnings, and generally more among those in the lowest third than in the highest. In Argentina it fell among low-earning men under 35 but appears to have changed little among those in the middle and highest thirds, while at 35–39 it fell at every level.
+
+Changes in employment explain little of this. At 25–39 most of the decline comes from men in full-time work, who are less likely to live with a partner than men in full-time work were in 2010. This suggests that a lack of work is not the main cause of the decline, as in the US. However, low pay may explain part of it, because coupling has generally fallen more among low earners than high earners.
+
+Among women in their early twenties, coupling fell most among those with no earnings. Women in the highest third were about as likely to have a partner as in 2010 in Mexico and Argentina, but less likely in Peru. In Mexico, between about two-fifths and a half of women's decline comes from changes in employment, mainly because fewer are out of the labour force. Women often stop work when they marry or have children, so this doesn't show that working makes women less likely to have a partner.
 
 ## Japan
 

@@ -116,7 +116,7 @@ def rule_partner(d, inlaw_code=True):
 def finish(d):
     d = d.reset_index(drop=True)
     d["size"] = d.groupby("hh").hh.transform("size")
-    keep = ["sex", "age", "w", "rel", "partner", "parent", "size"] + [c for c in ("rpartner", "rparent") if c in d]
+    keep = ["sex", "age", "w", "rel", "partner", "parent", "size"] + [c for c in ("rpartner", "rparent", "pid") if c in d]
     d = d[d.age.between(18, 39) & d.sex.isin([1, 2]) & (d.w > 0)][keep].copy()
     for c in keep:
         if d[c].dtype == bool:
@@ -220,7 +220,7 @@ def mex(y):
         t.columns = [re.sub(r"\W", "", c.lower()).replace("ï", "") for c in t.columns]
         return t
 
-    USE = {"folioviv", "ïfolioviv", "foliohog", "parentesco", "sexo", "edad", "madre_hog", "padre_hog", "pareja_hog", "id_madre",
+    USE = {"folioviv", "ïfolioviv", "foliohog", "numren", "parentesco", "sexo", "edad", "madre_hog", "padre_hog", "pareja_hog", "id_madre",
            "id_padre", "id_pareja", "edocony", "edo_conyug", "factor", "factor_hog"}
     t = table("p")
     t["hh"] = t.folioviv.str.strip().str.lstrip("0") + "-" + t.foliohog.str.strip()
@@ -232,6 +232,7 @@ def mex(y):
     t = t.rename(columns={"id_madre": "madre_hog", "id_padre": "padre_hog", "id_pareja": "pareja_hog",
                           "edocony": "edo_conyug"})
     d = pd.DataFrame({"hh": t.hh, "sex": num(t.sexo), "age": num(t.edad), "w": num(t.factor)})
+    d["pid"] = t.hh + "-" + num(t.numren).astype(int).astype(str)
     d["rel"] = enigh_rel(num(t.parentesco).fillna(0).astype(int))
     d["mar"] = num(t.edo_conyug).isin([1, 2])  # lives with partner in a union; married
     d["rpartner"], d["rparent"] = rule_partner(d), rule_parents(d)
@@ -286,15 +287,15 @@ EPH = "https://www.indec.gob.ar/ftp/cuadros/menusuperior/eph/"
 CH03 = {1: "head", 2: "spouse", 3: "child", 4: "inlaw", 5: "grandchild", 6: "parent", 8: "sibling"}
 
 
-def arg(y):
-    use = ["CODUSU", "NRO_HOGAR", "CH03", "CH04", "CH06", "CH07", "PONDERA"]
+def arg_raw(y, use):
+    """Columns of the individual file as stripped text; those a year's file lacks are left out."""
     if y <= 2014:
         n = f"t{2 if y == 2014 else 3}{y % 100:02d}_dbf.zip"
         z = zipfile.ZipFile(get(EPH + n, ROOT / "arg" / n))
         tmp = ROOT / "arg" / f"tmp_{y}.dbf"
         tmp.write_bytes(z.read(next(m for m in z.namelist() if m.lower().startswith("ind") and m.lower().endswith("dbf"))))
         try:
-            raw = read_dbf(tmp, set(use))
+            raw = read_dbf(tmp, set(use) - ({"PONDIIO"} if y <= 2014 else set()))
             t = pd.DataFrame({k: pd.Series(np.asarray(v)).map(lambda b: b.decode("latin-1") if isinstance(b, bytes) else b)
                               for k, v in raw.items()})
             del raw
@@ -305,8 +306,13 @@ def arg(y):
                                 ROOT / "arg" / f"EPH_{y}.zip"))
         t = pd.read_csv(z.open(next(m for m in z.namelist() if "individual" in m.lower())), sep=";", dtype=str,
                         encoding="latin-1", usecols=use)
-    t = t.apply(lambda s: s.astype(str).str.strip())
+    return t.apply(lambda s: s.astype(str).str.strip())
+
+
+def arg(y):
+    t = arg_raw(y, ["CODUSU", "NRO_HOGAR", "COMPONENTE", "CH03", "CH04", "CH06", "CH07", "PONDERA"])
     d = pd.DataFrame({"hh": t.CODUSU + "/" + t.NRO_HOGAR, "sex": num(t.CH04), "age": num(t.CH06), "w": num(t.PONDERA)})
+    d["pid"] = d.hh + "/" + num(t.COMPONENTE).astype(int).astype(str)
     d["rel"] = num(t.CH03).map(CH03).fillna("other")
     d["mar"] = num(t.CH07).isin([1, 2])
     d["partner"], d["parent"] = rule_partner(d), rule_parents(d)
@@ -379,6 +385,7 @@ def per(y):
     t = t[((a == 1) & (b == 2)) | ((a == 2) & (c == 1))]  # INEI's usual residents
     d = pd.DataFrame({"hh": t.conglome + "/" + t.vivienda + "/" + t.hogar, "sex": num(t.p207), "age": num(t.p208a),
                       "w": num(t.facpob07.str.replace(",", "."))})
+    d["pid"] = d.hh + "/" + t.codperso
     d["rel"] = num(t.p203).map(P203).fillna("other")
     d["mar"] = num(t.p209).isin([1, 2])
     d["partner"], d["parent"] = rule_partner(d), rule_parents(d)
