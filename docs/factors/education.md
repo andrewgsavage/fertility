@@ -50,13 +50,15 @@ Education affects when women have children more than how many they have. Swedish
 
 This suggests part of the fall in births at young ages is a delay caused by longer education. The other studies are graded in the [causal analysis](causal-analysis.md).
 
+```{note}
+Both studies' figures are from their abstracts. The Swedish study compares women born in December and January, who start school a year apart. Its cohorts, and Belgium's, had their children before the 2010s.
+```
+
 ## Does education cause it?
 
 [Coupling](../detail/coupling-by-education.md) has fallen at least as much among people without degrees in the US, the UK, the rest of Europe, Japan and Brazil, men especially. This suggests longer education explains little of the fall in coupling since 2010. In China it accounts for part of the fall in marriage among women in their twenties.
 
-```{note}
-Both studies' figures are from their abstracts. The Swedish study compares women born in December and January, who start school a year apart. Its cohorts, and Belgium's, had their children before the 2010s.
-```
+[Virtanen et al. 2024](https://www.etla.fi/wp-content/uploads/ETLA-Working-Papers-116.pdf) compare Finnish applicants just above and just below admission cutoffs. Gaining a place in further education raised women's chance of finding a partner or having children, and men's effects were near zero. Enrolment may still delay partnering, but this is the opposite of education permanently reducing it.
 
 ## Findings in the source registry
 

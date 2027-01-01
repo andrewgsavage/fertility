@@ -163,17 +163,11 @@ Homogamy means partners have the same education level, hypergamy means the man h
 
 :::{tab-item} Notes
 ```{note}
-Korea's homogamy figures differ (51%→79% vs 56%→64%) because of different education categories
-and age ranges; neither series was checked in the original.
+Korea's homogamy figures differ (51%→79% vs 56%→64%) because of different education categories and age ranges; neither series was checked in the original.
 
-H = ln(hypergamous / hypogamous couples) among heterogamous couples. ESS rounds 1–9, three
-education levels (ISCED 0–2 / 3–4 / 5+). Ratio column = hypogamous couples per hypergamous couple
-(my calculation, e^−H).
+[Erát 2021](https://doi.org/10.4054/DemRes.2021.44.7). H = ln(hypergamous / hypogamous couples) among couples with different education. ESS rounds 1–9, three education levels (ISCED 0–2 / 3–4 / 5+). The ratio column is hypogamous couples per hypergamous couple, calculated here as e^−H. The correlation of H with the female-advantage index across country-cohorts is −0.88 (Fig. 4).
 
-- UK is not monotonic: −0.12, +0.16, +0.21, −0.09, −0.27, −0.33, −0.34 across the seven cohorts.
-  Hypogamy already slightly outnumbered hypergamy in the oldest UK cohort.
-- Sweden, Finland, Ireland, Estonia, Lithuania and Ukraine were already hypogamy-dominant in the
-  oldest cohort. In Sweden the ratio narrowed.
+The UK is not monotonic: −0.12, +0.16, +0.21, −0.09, −0.27, −0.33, −0.34 across the seven cohorts. Sweden, Finland, Ireland, Estonia, Lithuania and Ukraine were already hypogamy-dominant in the oldest cohort, and in Sweden the ratio narrowed.
 ```
 :::
 
