@@ -1,0 +1,19 @@
+id: shang-2020-model-averaging
+type: paper
+title: 'Synergy in fertility forecasting: improving forecast accuracy through model averaging'
+authors:
+- Shang, H. L.
+- Booth, H.
+year: 2020
+doi: 10.1186/s41118-020-00099-y
+oa: gold
+oa_url: https://genus.springeropen.com/track/pdf/10.1186/s41118-020-00099-y
+countries:
+- unknown
+regions:
+- multi
+measurables:
+- asfr
+notes: Genus 76:27. Full text read. 17 countries, tested on 1992-2011, 1 to 20 years ahead. Mean absolute error
+  of a random walk 0.0059 at 5 years and 0.0107 at 10; a drift fitted to the whole series is worse (Table 2).
+accessed: 2027-01-01

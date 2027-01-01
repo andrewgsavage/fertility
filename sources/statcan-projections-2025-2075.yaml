@@ -1,0 +1,17 @@
+id: statcan-projections-2025-2075
+type: dataset
+title: "Population Projections for Canada (2025 to 2075): Technical Report on Methodology and Assumptions"
+publisher: "Statistics Canada"
+url: https://publications.gc.ca/collections/collection_2026/statcan/172000032026002-eng.pdf
+oa: gold
+local:
+- data/projections/
+countries:
+- CAN
+period:
+- 2000
+- 2075
+measurables:
+- tfr
+notes: "Fertility section 5 read, with Table 2 of the main report (172000032026001). Read on publications.gc.ca because www150.statcan.gc.ca blocks scripts."
+accessed: 2027-01-01

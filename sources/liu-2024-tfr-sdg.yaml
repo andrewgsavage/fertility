@@ -1,0 +1,21 @@
+id: liu-2024-tfr-sdg
+type: paper
+title: Bayesian projections of total fertility rate conditional on the United Nations sustainable development goals
+authors:
+- Liu, D. H.
+- Raftery, A. E.
+year: 2024
+doi: 10.1214/23-aoas1793
+oa: bronze
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11439461/
+countries:
+- all
+factors:
+- education
+measurables:
+- tfr
+- educational-attainment
+notes: The Annals of Applied Statistics 18(1). Model and validation read in the PMC manuscript; supplement not read.
+  Adding education, contraception and GDP to the UN model left the error for 2015-20 about the same (RMSE 0.1234
+  with forecast covariates, 0.1215 without; Table 6). 97 countries; not applied where the TFR is below 2.1.
+accessed: 2027-01-01

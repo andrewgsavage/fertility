@@ -1,0 +1,17 @@
+id: istat-projections-2025-base
+type: dataset
+title: "Previsioni della popolazione residente, base 1.1.2025: indicatori"
+publisher: "Istat"
+url: https://demo.istat.it/
+oa: gold
+local:
+- data/projections/
+countries:
+- ITA
+period:
+- 2025
+- 2080
+measurables:
+- tfr
+notes: "Median and intervals. Method note read."
+accessed: 2027-01-01

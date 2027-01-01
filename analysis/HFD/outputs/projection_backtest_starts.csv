@@ -1,0 +1,2135 @@
+comparison,outcome,lead,code,first_jump,last_jump,jump_years
+all births,children_25,5,AUT,1961,2018,58
+all births,children_25,5,BEL,1957,2017,61
+all births,children_25,5,BGR,1957,2016,60
+all births,children_25,5,BLR,1974,2013,40
+all births,children_25,5,CAN,1931,2018,88
+all births,children_25,5,CHE,1942,2019,78
+all births,children_25,5,CHL,2002,2015,14
+all births,children_25,5,CZE,1960,2016,57
+all births,children_25,5,DEUTNP,1966,2012,47
+all births,children_25,5,DNK,1926,2020,95
+all births,children_25,5,ESP,1932,2018,87
+all births,children_25,5,EST,1969,2019,51
+all births,children_25,5,FIN,1949,2019,71
+all births,children_25,5,FRATNP,1956,2018,63
+all births,children_25,5,GBRTENW,1948,2017,70
+all births,children_25,5,HRV,2011,2019,9
+all births,children_25,5,HUN,1960,2015,56
+all births,children_25,5,IRL,1980,2017,38
+all births,children_25,5,ISL,1970,2019,50
+all births,children_25,5,ITA,1964,2018,55
+all births,children_25,5,JPN,1957,2019,63
+all births,children_25,5,KOR,2010,2019,10
+all births,children_25,5,LTU,1969,2015,47
+all births,children_25,5,NLD,1960,2018,59
+all births,children_25,5,NOR,1977,2019,43
+all births,children_25,5,POL,1981,2018,38
+all births,children_25,5,PRT,1950,2019,70
+all births,children_25,5,RUS,1969,2013,45
+all births,children_25,5,SVK,1960,2009,50
+all births,children_25,5,SVN,1993,2014,22
+all births,children_25,5,SWE,1901,2019,119
+all births,children_25,5,TWN,1986,2019,34
+all births,children_25,5,UKR,1969,2008,40
+all births,children_25,5,USA,1943,2019,77
+all births,children_25,10,AUT,1961,2013,53
+all births,children_25,10,BEL,1957,2012,56
+all births,children_25,10,BGR,1957,2011,55
+all births,children_25,10,BLR,1974,2008,35
+all births,children_25,10,CAN,1931,2013,83
+all births,children_25,10,CHE,1942,2014,73
+all births,children_25,10,CHL,2002,2010,9
+all births,children_25,10,CZE,1960,2011,52
+all births,children_25,10,DEUTNP,1966,2007,42
+all births,children_25,10,DNK,1926,2015,90
+all births,children_25,10,ESP,1932,2013,82
+all births,children_25,10,EST,1969,2014,46
+all births,children_25,10,FIN,1949,2014,66
+all births,children_25,10,FRATNP,1956,2013,58
+all births,children_25,10,GBRTENW,1948,2012,65
+all births,children_25,10,HRV,2011,2014,4
+all births,children_25,10,HUN,1960,2010,51
+all births,children_25,10,IRL,1980,2012,33
+all births,children_25,10,ISL,1970,2014,45
+all births,children_25,10,ITA,1964,2013,50
+all births,children_25,10,JPN,1957,2014,58
+all births,children_25,10,KOR,2010,2014,5
+all births,children_25,10,LTU,1969,2010,42
+all births,children_25,10,NLD,1960,2013,54
+all births,children_25,10,NOR,1977,2014,38
+all births,children_25,10,POL,1981,2013,33
+all births,children_25,10,PRT,1950,2014,65
+all births,children_25,10,RUS,1969,2008,40
+all births,children_25,10,SVK,1960,2004,45
+all births,children_25,10,SVN,1993,2009,17
+all births,children_25,10,SWE,1901,2014,114
+all births,children_25,10,TWN,1986,2014,29
+all births,children_25,10,UKR,1969,2003,35
+all births,children_25,10,USA,1943,2014,72
+all births,children_30,5,AUT,1966,2018,53
+all births,children_30,5,BEL,1962,2017,56
+all births,children_30,5,BGR,1962,2016,55
+all births,children_30,5,BLR,1979,2013,35
+all births,children_30,5,CAN,1936,2018,83
+all births,children_30,5,CHE,1947,2019,73
+all births,children_30,5,CHL,2007,2015,9
+all births,children_30,5,CZE,1965,2016,52
+all births,children_30,5,DEUTNP,1971,2012,42
+all births,children_30,5,DNK,1931,2020,90
+all births,children_30,5,ESP,1937,2018,82
+all births,children_30,5,EST,1974,2019,46
+all births,children_30,5,FIN,1954,2019,66
+all births,children_30,5,FRATNP,1961,2018,58
+all births,children_30,5,GBRTENW,1953,2017,65
+all births,children_30,5,HRV,2016,2019,4
+all births,children_30,5,HUN,1965,2015,51
+all births,children_30,5,IRL,1985,2017,33
+all births,children_30,5,ISL,1975,2019,45
+all births,children_30,5,ITA,1969,2018,50
+all births,children_30,5,JPN,1962,2019,58
+all births,children_30,5,KOR,2015,2019,5
+all births,children_30,5,LTU,1974,2015,42
+all births,children_30,5,NLD,1965,2018,54
+all births,children_30,5,NOR,1982,2019,38
+all births,children_30,5,POL,1986,2018,33
+all births,children_30,5,PRT,1955,2019,65
+all births,children_30,5,RUS,1974,2013,40
+all births,children_30,5,SVK,1965,2009,45
+all births,children_30,5,SVN,1998,2014,17
+all births,children_30,5,SWE,1906,2019,114
+all births,children_30,5,TWN,1991,2019,29
+all births,children_30,5,UKR,1974,2008,35
+all births,children_30,5,USA,1948,2019,72
+all births,children_30,10,AUT,1966,2013,48
+all births,children_30,10,BEL,1962,2012,51
+all births,children_30,10,BGR,1962,2011,50
+all births,children_30,10,BLR,1979,2008,30
+all births,children_30,10,CAN,1936,2013,78
+all births,children_30,10,CHE,1947,2014,68
+all births,children_30,10,CHL,2007,2010,4
+all births,children_30,10,CZE,1965,2011,47
+all births,children_30,10,DEUTNP,1971,2007,37
+all births,children_30,10,DNK,1931,2015,85
+all births,children_30,10,ESP,1937,2013,77
+all births,children_30,10,EST,1974,2014,41
+all births,children_30,10,FIN,1954,2014,61
+all births,children_30,10,FRATNP,1961,2013,53
+all births,children_30,10,GBRTENW,1953,2012,60
+all births,children_30,10,HUN,1965,2010,46
+all births,children_30,10,IRL,1985,2012,28
+all births,children_30,10,ISL,1975,2014,40
+all births,children_30,10,ITA,1969,2013,45
+all births,children_30,10,JPN,1962,2014,53
+all births,children_30,10,LTU,1974,2010,37
+all births,children_30,10,NLD,1965,2013,49
+all births,children_30,10,NOR,1982,2014,33
+all births,children_30,10,POL,1986,2013,28
+all births,children_30,10,PRT,1955,2014,60
+all births,children_30,10,RUS,1974,2008,35
+all births,children_30,10,SVK,1965,2004,40
+all births,children_30,10,SVN,1998,2009,12
+all births,children_30,10,SWE,1906,2014,109
+all births,children_30,10,TWN,1991,2014,24
+all births,children_30,10,UKR,1974,2003,30
+all births,children_30,10,USA,1948,2014,67
+all births,children_35,5,AUT,1971,2018,48
+all births,children_35,5,BEL,1967,2017,51
+all births,children_35,5,BGR,1967,2016,50
+all births,children_35,5,BLR,1984,2013,30
+all births,children_35,5,CAN,1941,2018,78
+all births,children_35,5,CHE,1952,2019,68
+all births,children_35,5,CHL,2012,2015,4
+all births,children_35,5,CZE,1970,2016,47
+all births,children_35,5,DEUTNP,1976,2012,37
+all births,children_35,5,DNK,1936,2020,85
+all births,children_35,5,ESP,1942,2018,77
+all births,children_35,5,EST,1979,2019,41
+all births,children_35,5,FIN,1959,2019,61
+all births,children_35,5,FRATNP,1966,2018,53
+all births,children_35,5,GBRTENW,1958,2017,60
+all births,children_35,5,HUN,1970,2015,46
+all births,children_35,5,IRL,1990,2017,28
+all births,children_35,5,ISL,1980,2019,40
+all births,children_35,5,ITA,1974,2018,45
+all births,children_35,5,JPN,1967,2019,53
+all births,children_35,5,LTU,1979,2015,37
+all births,children_35,5,NLD,1970,2018,49
+all births,children_35,5,NOR,1987,2019,33
+all births,children_35,5,POL,1991,2018,28
+all births,children_35,5,PRT,1960,2019,60
+all births,children_35,5,RUS,1979,2013,35
+all births,children_35,5,SVK,1970,2009,40
+all births,children_35,5,SVN,2003,2014,12
+all births,children_35,5,SWE,1911,2019,109
+all births,children_35,5,TWN,1996,2019,24
+all births,children_35,5,UKR,1979,2008,30
+all births,children_35,5,USA,1953,2019,67
+all births,children_35,10,AUT,1971,2013,43
+all births,children_35,10,BEL,1967,2012,46
+all births,children_35,10,BGR,1967,2011,45
+all births,children_35,10,BLR,1984,2008,25
+all births,children_35,10,CAN,1941,2013,73
+all births,children_35,10,CHE,1952,2014,63
+all births,children_35,10,CZE,1970,2011,42
+all births,children_35,10,DEUTNP,1976,2007,32
+all births,children_35,10,DNK,1936,2015,80
+all births,children_35,10,ESP,1942,2013,72
+all births,children_35,10,EST,1979,2014,36
+all births,children_35,10,FIN,1959,2014,56
+all births,children_35,10,FRATNP,1966,2013,48
+all births,children_35,10,GBRTENW,1958,2012,55
+all births,children_35,10,HUN,1970,2010,41
+all births,children_35,10,IRL,1990,2012,23
+all births,children_35,10,ISL,1980,2014,35
+all births,children_35,10,ITA,1974,2013,40
+all births,children_35,10,JPN,1967,2014,48
+all births,children_35,10,LTU,1979,2010,32
+all births,children_35,10,NLD,1970,2013,44
+all births,children_35,10,NOR,1987,2014,28
+all births,children_35,10,POL,1991,2013,23
+all births,children_35,10,PRT,1960,2014,55
+all births,children_35,10,RUS,1979,2008,30
+all births,children_35,10,SVK,1970,2004,35
+all births,children_35,10,SVN,2003,2009,7
+all births,children_35,10,SWE,1911,2014,104
+all births,children_35,10,TWN,1996,2014,19
+all births,children_35,10,UKR,1979,2003,25
+all births,children_35,10,USA,1953,2014,62
+all births,children_40,5,AUT,1976,2018,43
+all births,children_40,5,BEL,1972,2017,46
+all births,children_40,5,BGR,1972,2016,45
+all births,children_40,5,BLR,1989,2013,25
+all births,children_40,5,CAN,1946,2018,73
+all births,children_40,5,CHE,1957,2019,63
+all births,children_40,5,CZE,1975,2016,42
+all births,children_40,5,DEUTNP,1981,2012,32
+all births,children_40,5,DNK,1941,2020,80
+all births,children_40,5,ESP,1947,2018,72
+all births,children_40,5,EST,1984,2019,36
+all births,children_40,5,FIN,1964,2019,56
+all births,children_40,5,FRATNP,1971,2018,48
+all births,children_40,5,GBRTENW,1963,2017,55
+all births,children_40,5,HUN,1975,2015,41
+all births,children_40,5,IRL,1995,2017,23
+all births,children_40,5,ISL,1985,2019,35
+all births,children_40,5,ITA,1979,2018,40
+all births,children_40,5,JPN,1972,2019,48
+all births,children_40,5,LTU,1984,2015,32
+all births,children_40,5,NLD,1975,2018,44
+all births,children_40,5,NOR,1992,2019,28
+all births,children_40,5,POL,1996,2018,23
+all births,children_40,5,PRT,1965,2019,55
+all births,children_40,5,RUS,1984,2013,30
+all births,children_40,5,SVK,1975,2009,35
+all births,children_40,5,SVN,2008,2014,7
+all births,children_40,5,SWE,1916,2019,104
+all births,children_40,5,TWN,2001,2019,19
+all births,children_40,5,UKR,1984,2008,25
+all births,children_40,5,USA,1958,2019,62
+all births,children_40,10,AUT,1976,2013,38
+all births,children_40,10,BEL,1972,2012,41
+all births,children_40,10,BGR,1972,2011,40
+all births,children_40,10,BLR,1989,2008,20
+all births,children_40,10,CAN,1946,2013,68
+all births,children_40,10,CHE,1957,2014,58
+all births,children_40,10,CZE,1975,2011,37
+all births,children_40,10,DEUTNP,1981,2007,27
+all births,children_40,10,DNK,1941,2015,75
+all births,children_40,10,ESP,1947,2013,67
+all births,children_40,10,EST,1984,2014,31
+all births,children_40,10,FIN,1964,2014,51
+all births,children_40,10,FRATNP,1971,2013,43
+all births,children_40,10,GBRTENW,1963,2012,50
+all births,children_40,10,HUN,1975,2010,36
+all births,children_40,10,IRL,1995,2012,18
+all births,children_40,10,ISL,1985,2014,30
+all births,children_40,10,ITA,1979,2013,35
+all births,children_40,10,JPN,1972,2014,43
+all births,children_40,10,LTU,1984,2010,27
+all births,children_40,10,NLD,1975,2013,39
+all births,children_40,10,NOR,1992,2014,23
+all births,children_40,10,POL,1996,2013,18
+all births,children_40,10,PRT,1965,2014,50
+all births,children_40,10,RUS,1984,2008,25
+all births,children_40,10,SVK,1975,2004,30
+all births,children_40,10,SVN,2008,2009,2
+all births,children_40,10,SWE,1916,2014,99
+all births,children_40,10,TWN,2001,2014,14
+all births,children_40,10,UKR,1984,2003,20
+all births,children_40,10,USA,1958,2014,57
+all births,children_45,5,AUT,1981,2018,38
+all births,children_45,5,BEL,1977,2017,41
+all births,children_45,5,BGR,1977,2016,40
+all births,children_45,5,BLR,1994,2013,20
+all births,children_45,5,CAN,1951,2018,68
+all births,children_45,5,CHE,1962,2019,58
+all births,children_45,5,CZE,1980,2016,37
+all births,children_45,5,DEUTNP,1986,2012,27
+all births,children_45,5,DNK,1946,2020,75
+all births,children_45,5,ESP,1952,2018,67
+all births,children_45,5,EST,1989,2019,31
+all births,children_45,5,FIN,1969,2019,51
+all births,children_45,5,FRATNP,1976,2018,43
+all births,children_45,5,GBRTENW,1968,2017,50
+all births,children_45,5,HUN,1980,2015,36
+all births,children_45,5,IRL,2000,2017,18
+all births,children_45,5,ISL,1990,2019,30
+all births,children_45,5,ITA,1984,2018,35
+all births,children_45,5,JPN,1977,2019,43
+all births,children_45,5,LTU,1989,2015,27
+all births,children_45,5,NLD,1980,2018,39
+all births,children_45,5,NOR,1997,2019,23
+all births,children_45,5,POL,2001,2018,18
+all births,children_45,5,PRT,1970,2019,50
+all births,children_45,5,RUS,1989,2013,25
+all births,children_45,5,SVK,1980,2009,30
+all births,children_45,5,SVN,2013,2014,2
+all births,children_45,5,SWE,1921,2019,99
+all births,children_45,5,TWN,2006,2019,14
+all births,children_45,5,UKR,1989,2008,20
+all births,children_45,5,USA,1963,2019,57
+all births,children_45,10,AUT,1981,2013,33
+all births,children_45,10,BEL,1977,2012,36
+all births,children_45,10,BGR,1977,2011,35
+all births,children_45,10,BLR,1994,2008,15
+all births,children_45,10,CAN,1951,2013,63
+all births,children_45,10,CHE,1962,2014,53
+all births,children_45,10,CZE,1980,2011,32
+all births,children_45,10,DEUTNP,1986,2007,22
+all births,children_45,10,DNK,1946,2015,70
+all births,children_45,10,ESP,1952,2013,62
+all births,children_45,10,EST,1989,2014,26
+all births,children_45,10,FIN,1969,2014,46
+all births,children_45,10,FRATNP,1976,2013,38
+all births,children_45,10,GBRTENW,1968,2012,45
+all births,children_45,10,HUN,1980,2010,31
+all births,children_45,10,IRL,2000,2012,13
+all births,children_45,10,ISL,1990,2014,25
+all births,children_45,10,ITA,1984,2013,30
+all births,children_45,10,JPN,1977,2014,38
+all births,children_45,10,LTU,1989,2010,22
+all births,children_45,10,NLD,1980,2013,34
+all births,children_45,10,NOR,1997,2014,18
+all births,children_45,10,POL,2001,2013,13
+all births,children_45,10,PRT,1970,2014,45
+all births,children_45,10,RUS,1989,2008,20
+all births,children_45,10,SVK,1980,2004,25
+all births,children_45,10,SWE,1921,2014,94
+all births,children_45,10,TWN,2006,2014,9
+all births,children_45,10,UKR,1989,2003,15
+all births,children_45,10,USA,1963,2014,52
+all births,children_50,5,AUT,1986,2018,33
+all births,children_50,5,BEL,1982,2017,36
+all births,children_50,5,BGR,1982,2016,35
+all births,children_50,5,BLR,1999,2013,15
+all births,children_50,5,CAN,1956,2018,63
+all births,children_50,5,CHE,1967,2019,53
+all births,children_50,5,CZE,1985,2016,32
+all births,children_50,5,DEUTNP,1991,2012,22
+all births,children_50,5,DNK,1951,2020,70
+all births,children_50,5,ESP,1957,2018,62
+all births,children_50,5,EST,1994,2019,26
+all births,children_50,5,FIN,1974,2019,46
+all births,children_50,5,FRATNP,1981,2018,38
+all births,children_50,5,GBRTENW,1973,2017,45
+all births,children_50,5,HUN,1985,2015,31
+all births,children_50,5,IRL,2005,2017,13
+all births,children_50,5,ISL,1995,2019,25
+all births,children_50,5,ITA,1989,2018,30
+all births,children_50,5,JPN,1982,2019,38
+all births,children_50,5,LTU,1994,2015,22
+all births,children_50,5,NLD,1985,2018,34
+all births,children_50,5,NOR,2002,2019,18
+all births,children_50,5,POL,2006,2018,13
+all births,children_50,5,PRT,1975,2019,45
+all births,children_50,5,RUS,1994,2013,20
+all births,children_50,5,SVK,1985,2009,25
+all births,children_50,5,SWE,1926,2019,94
+all births,children_50,5,TWN,2011,2019,9
+all births,children_50,5,UKR,1994,2008,15
+all births,children_50,5,USA,1968,2019,52
+all births,children_50,10,AUT,1986,2013,28
+all births,children_50,10,BEL,1982,2012,31
+all births,children_50,10,BGR,1982,2011,30
+all births,children_50,10,BLR,1999,2008,10
+all births,children_50,10,CAN,1956,2013,58
+all births,children_50,10,CHE,1967,2014,48
+all births,children_50,10,CZE,1985,2011,27
+all births,children_50,10,DEUTNP,1991,2007,17
+all births,children_50,10,DNK,1951,2015,65
+all births,children_50,10,ESP,1957,2013,57
+all births,children_50,10,EST,1994,2014,21
+all births,children_50,10,FIN,1974,2014,41
+all births,children_50,10,FRATNP,1981,2013,33
+all births,children_50,10,GBRTENW,1973,2012,40
+all births,children_50,10,HUN,1985,2010,26
+all births,children_50,10,IRL,2005,2012,8
+all births,children_50,10,ISL,1995,2014,20
+all births,children_50,10,ITA,1989,2013,25
+all births,children_50,10,JPN,1982,2014,33
+all births,children_50,10,LTU,1994,2010,17
+all births,children_50,10,NLD,1985,2013,29
+all births,children_50,10,NOR,2002,2014,13
+all births,children_50,10,POL,2006,2013,8
+all births,children_50,10,PRT,1975,2014,40
+all births,children_50,10,RUS,1994,2008,15
+all births,children_50,10,SVK,1985,2004,20
+all births,children_50,10,SWE,1926,2014,89
+all births,children_50,10,TWN,2011,2014,4
+all births,children_50,10,UKR,1994,2003,10
+all births,children_50,10,USA,1968,2014,47
+all births,tfr,5,AUT,1956,2018,63
+all births,tfr,5,BEL,1952,2017,66
+all births,tfr,5,BGR,1952,2016,65
+all births,tfr,5,BLR,1969,2013,45
+all births,tfr,5,CAN,1926,2018,93
+all births,tfr,5,CHE,1937,2019,83
+all births,tfr,5,CHL,1997,2015,19
+all births,tfr,5,CZE,1955,2016,62
+all births,tfr,5,DEUTNP,1961,2012,52
+all births,tfr,5,DNK,1921,2020,100
+all births,tfr,5,ESP,1927,2018,92
+all births,tfr,5,EST,1964,2019,56
+all births,tfr,5,FIN,1944,2019,76
+all births,tfr,5,FRATNP,1951,2018,68
+all births,tfr,5,GBRTENW,1943,2017,75
+all births,tfr,5,HRV,2006,2019,14
+all births,tfr,5,HUN,1955,2015,61
+all births,tfr,5,IRL,1960,2017,58
+all births,tfr,5,ISL,1965,2019,55
+all births,tfr,5,ITA,1959,2018,60
+all births,tfr,5,JPN,1952,2019,68
+all births,tfr,5,KOR,2005,2019,15
+all births,tfr,5,LTU,1964,2015,52
+all births,tfr,5,NLD,1955,2018,64
+all births,tfr,5,NOR,1972,2019,48
+all births,tfr,5,POL,1976,2018,43
+all births,tfr,5,PRT,1945,2019,75
+all births,tfr,5,RUS,1964,2013,50
+all births,tfr,5,SVK,1955,2009,55
+all births,tfr,5,SVN,1988,2014,27
+all births,tfr,5,SWE,1896,2019,124
+all births,tfr,5,TWN,1981,2019,39
+all births,tfr,5,UKR,1964,2008,45
+all births,tfr,5,USA,1938,2019,82
+all births,tfr,10,AUT,1956,2013,58
+all births,tfr,10,BEL,1952,2012,61
+all births,tfr,10,BGR,1952,2011,60
+all births,tfr,10,BLR,1969,2008,40
+all births,tfr,10,CAN,1926,2013,88
+all births,tfr,10,CHE,1937,2014,78
+all births,tfr,10,CHL,1997,2010,14
+all births,tfr,10,CZE,1955,2011,57
+all births,tfr,10,DEUTNP,1961,2007,47
+all births,tfr,10,DNK,1921,2015,95
+all births,tfr,10,ESP,1927,2013,87
+all births,tfr,10,EST,1964,2014,51
+all births,tfr,10,FIN,1944,2014,71
+all births,tfr,10,FRATNP,1951,2013,63
+all births,tfr,10,GBRTENW,1943,2012,70
+all births,tfr,10,HRV,2006,2014,9
+all births,tfr,10,HUN,1955,2010,56
+all births,tfr,10,IRL,1960,2012,53
+all births,tfr,10,ISL,1965,2014,50
+all births,tfr,10,ITA,1959,2013,55
+all births,tfr,10,JPN,1952,2014,63
+all births,tfr,10,KOR,2005,2014,10
+all births,tfr,10,LTU,1964,2010,47
+all births,tfr,10,NLD,1955,2013,59
+all births,tfr,10,NOR,1972,2014,43
+all births,tfr,10,POL,1976,2013,38
+all births,tfr,10,PRT,1945,2014,70
+all births,tfr,10,RUS,1964,2008,45
+all births,tfr,10,SVK,1955,2004,50
+all births,tfr,10,SVN,1988,2009,22
+all births,tfr,10,SWE,1896,2014,119
+all births,tfr,10,TWN,1981,2014,34
+all births,tfr,10,UKR,1964,2003,40
+all births,tfr,10,USA,1938,2014,77
+"all births, longest",children_25,5,AUT,1961,2018,58
+"all births, longest",children_25,5,BEL,1957,2017,61
+"all births, longest",children_25,5,BGR,1957,2016,60
+"all births, longest",children_25,5,BLR,1974,2013,40
+"all births, longest",children_25,5,CAN,1931,2018,88
+"all births, longest",children_25,5,CHE,1942,2019,78
+"all births, longest",children_25,5,CHL,2002,2015,14
+"all births, longest",children_25,5,CZE,1960,2016,57
+"all births, longest",children_25,5,DEUTNP,1966,2012,47
+"all births, longest",children_25,5,DNK,1926,2020,95
+"all births, longest",children_25,5,ESP,1932,2018,87
+"all births, longest",children_25,5,EST,1969,2019,51
+"all births, longest",children_25,5,FIN,1949,2019,71
+"all births, longest",children_25,5,FRATNP,1956,2018,63
+"all births, longest",children_25,5,GBRTENW,1948,2017,70
+"all births, longest",children_25,5,HRV,2011,2019,9
+"all births, longest",children_25,5,HUN,1960,2015,56
+"all births, longest",children_25,5,IRL,1980,2017,38
+"all births, longest",children_25,5,ISL,1970,2019,50
+"all births, longest",children_25,5,ITA,1964,2018,55
+"all births, longest",children_25,5,JPN,1957,2019,63
+"all births, longest",children_25,5,KOR,2010,2019,10
+"all births, longest",children_25,5,LTU,1969,2015,47
+"all births, longest",children_25,5,NLD,1960,2018,59
+"all births, longest",children_25,5,NOR,1977,2019,43
+"all births, longest",children_25,5,POL,1981,2018,38
+"all births, longest",children_25,5,PRT,1950,2019,70
+"all births, longest",children_25,5,RUS,1969,2013,45
+"all births, longest",children_25,5,SVK,1960,2009,50
+"all births, longest",children_25,5,SVN,1993,2014,22
+"all births, longest",children_25,5,SWE,1901,2019,119
+"all births, longest",children_25,5,TWN,1986,2019,34
+"all births, longest",children_25,5,UKR,1969,2008,40
+"all births, longest",children_25,5,USA,1943,2019,77
+"all births, longest",children_25,10,AUT,1961,2013,53
+"all births, longest",children_25,10,BEL,1957,2012,56
+"all births, longest",children_25,10,BGR,1957,2011,55
+"all births, longest",children_25,10,BLR,1974,2008,35
+"all births, longest",children_25,10,CAN,1931,2013,83
+"all births, longest",children_25,10,CHE,1942,2014,73
+"all births, longest",children_25,10,CHL,2002,2010,9
+"all births, longest",children_25,10,CZE,1960,2011,52
+"all births, longest",children_25,10,DEUTNP,1966,2007,42
+"all births, longest",children_25,10,DNK,1926,2015,90
+"all births, longest",children_25,10,ESP,1932,2013,82
+"all births, longest",children_25,10,EST,1969,2014,46
+"all births, longest",children_25,10,FIN,1949,2014,66
+"all births, longest",children_25,10,FRATNP,1956,2013,58
+"all births, longest",children_25,10,GBRTENW,1948,2012,65
+"all births, longest",children_25,10,HRV,2011,2014,4
+"all births, longest",children_25,10,HUN,1960,2010,51
+"all births, longest",children_25,10,IRL,1980,2012,33
+"all births, longest",children_25,10,ISL,1970,2014,45
+"all births, longest",children_25,10,ITA,1964,2013,50
+"all births, longest",children_25,10,JPN,1957,2014,58
+"all births, longest",children_25,10,KOR,2010,2014,5
+"all births, longest",children_25,10,LTU,1969,2010,42
+"all births, longest",children_25,10,NLD,1960,2013,54
+"all births, longest",children_25,10,NOR,1977,2014,38
+"all births, longest",children_25,10,POL,1981,2013,33
+"all births, longest",children_25,10,PRT,1950,2014,65
+"all births, longest",children_25,10,RUS,1969,2008,40
+"all births, longest",children_25,10,SVK,1960,2004,45
+"all births, longest",children_25,10,SVN,1993,2009,17
+"all births, longest",children_25,10,SWE,1901,2014,114
+"all births, longest",children_25,10,TWN,1986,2014,29
+"all births, longest",children_25,10,UKR,1969,2003,35
+"all births, longest",children_25,10,USA,1943,2014,72
+"all births, longest",children_30,5,AUT,1966,2018,53
+"all births, longest",children_30,5,BEL,1962,2017,56
+"all births, longest",children_30,5,BGR,1962,2016,55
+"all births, longest",children_30,5,BLR,1979,2013,35
+"all births, longest",children_30,5,CAN,1936,2018,83
+"all births, longest",children_30,5,CHE,1947,2019,73
+"all births, longest",children_30,5,CHL,2007,2015,9
+"all births, longest",children_30,5,CZE,1965,2016,52
+"all births, longest",children_30,5,DEUTNP,1971,2012,42
+"all births, longest",children_30,5,DNK,1931,2020,90
+"all births, longest",children_30,5,ESP,1937,2018,82
+"all births, longest",children_30,5,EST,1974,2019,46
+"all births, longest",children_30,5,FIN,1954,2019,66
+"all births, longest",children_30,5,FRATNP,1961,2018,58
+"all births, longest",children_30,5,GBRTENW,1953,2017,65
+"all births, longest",children_30,5,HRV,2016,2019,4
+"all births, longest",children_30,5,HUN,1965,2015,51
+"all births, longest",children_30,5,IRL,1985,2017,33
+"all births, longest",children_30,5,ISL,1975,2019,45
+"all births, longest",children_30,5,ITA,1969,2018,50
+"all births, longest",children_30,5,JPN,1962,2019,58
+"all births, longest",children_30,5,KOR,2015,2019,5
+"all births, longest",children_30,5,LTU,1974,2015,42
+"all births, longest",children_30,5,NLD,1965,2018,54
+"all births, longest",children_30,5,NOR,1982,2019,38
+"all births, longest",children_30,5,POL,1986,2018,33
+"all births, longest",children_30,5,PRT,1955,2019,65
+"all births, longest",children_30,5,RUS,1974,2013,40
+"all births, longest",children_30,5,SVK,1965,2009,45
+"all births, longest",children_30,5,SVN,1998,2014,17
+"all births, longest",children_30,5,SWE,1906,2019,114
+"all births, longest",children_30,5,TWN,1991,2019,29
+"all births, longest",children_30,5,UKR,1974,2008,35
+"all births, longest",children_30,5,USA,1948,2019,72
+"all births, longest",children_30,10,AUT,1966,2013,48
+"all births, longest",children_30,10,BEL,1962,2012,51
+"all births, longest",children_30,10,BGR,1962,2011,50
+"all births, longest",children_30,10,BLR,1979,2008,30
+"all births, longest",children_30,10,CAN,1936,2013,78
+"all births, longest",children_30,10,CHE,1947,2014,68
+"all births, longest",children_30,10,CHL,2007,2010,4
+"all births, longest",children_30,10,CZE,1965,2011,47
+"all births, longest",children_30,10,DEUTNP,1971,2007,37
+"all births, longest",children_30,10,DNK,1931,2015,85
+"all births, longest",children_30,10,ESP,1937,2013,77
+"all births, longest",children_30,10,EST,1974,2014,41
+"all births, longest",children_30,10,FIN,1954,2014,61
+"all births, longest",children_30,10,FRATNP,1961,2013,53
+"all births, longest",children_30,10,GBRTENW,1953,2012,60
+"all births, longest",children_30,10,HUN,1965,2010,46
+"all births, longest",children_30,10,IRL,1985,2012,28
+"all births, longest",children_30,10,ISL,1975,2014,40
+"all births, longest",children_30,10,ITA,1969,2013,45
+"all births, longest",children_30,10,JPN,1962,2014,53
+"all births, longest",children_30,10,LTU,1974,2010,37
+"all births, longest",children_30,10,NLD,1965,2013,49
+"all births, longest",children_30,10,NOR,1982,2014,33
+"all births, longest",children_30,10,POL,1986,2013,28
+"all births, longest",children_30,10,PRT,1955,2014,60
+"all births, longest",children_30,10,RUS,1974,2008,35
+"all births, longest",children_30,10,SVK,1965,2004,40
+"all births, longest",children_30,10,SVN,1998,2009,12
+"all births, longest",children_30,10,SWE,1906,2014,109
+"all births, longest",children_30,10,TWN,1991,2014,24
+"all births, longest",children_30,10,UKR,1974,2003,30
+"all births, longest",children_30,10,USA,1948,2014,67
+"all births, longest",children_35,5,AUT,1971,2018,48
+"all births, longest",children_35,5,BEL,1967,2017,51
+"all births, longest",children_35,5,BGR,1967,2016,50
+"all births, longest",children_35,5,BLR,1984,2013,30
+"all births, longest",children_35,5,CAN,1941,2018,78
+"all births, longest",children_35,5,CHE,1952,2019,68
+"all births, longest",children_35,5,CHL,2012,2015,4
+"all births, longest",children_35,5,CZE,1970,2016,47
+"all births, longest",children_35,5,DEUTNP,1976,2012,37
+"all births, longest",children_35,5,DNK,1936,2020,85
+"all births, longest",children_35,5,ESP,1942,2018,77
+"all births, longest",children_35,5,EST,1979,2019,41
+"all births, longest",children_35,5,FIN,1959,2019,61
+"all births, longest",children_35,5,FRATNP,1966,2018,53
+"all births, longest",children_35,5,GBRTENW,1958,2017,60
+"all births, longest",children_35,5,HUN,1970,2015,46
+"all births, longest",children_35,5,IRL,1990,2017,28
+"all births, longest",children_35,5,ISL,1980,2019,40
+"all births, longest",children_35,5,ITA,1974,2018,45
+"all births, longest",children_35,5,JPN,1967,2019,53
+"all births, longest",children_35,5,LTU,1979,2015,37
+"all births, longest",children_35,5,NLD,1970,2018,49
+"all births, longest",children_35,5,NOR,1987,2019,33
+"all births, longest",children_35,5,POL,1991,2018,28
+"all births, longest",children_35,5,PRT,1960,2019,60
+"all births, longest",children_35,5,RUS,1979,2013,35
+"all births, longest",children_35,5,SVK,1970,2009,40
+"all births, longest",children_35,5,SVN,2003,2014,12
+"all births, longest",children_35,5,SWE,1911,2019,109
+"all births, longest",children_35,5,TWN,1996,2019,24
+"all births, longest",children_35,5,UKR,1979,2008,30
+"all births, longest",children_35,5,USA,1953,2019,67
+"all births, longest",children_35,10,AUT,1971,2013,43
+"all births, longest",children_35,10,BEL,1967,2012,46
+"all births, longest",children_35,10,BGR,1967,2011,45
+"all births, longest",children_35,10,BLR,1984,2008,25
+"all births, longest",children_35,10,CAN,1941,2013,73
+"all births, longest",children_35,10,CHE,1952,2014,63
+"all births, longest",children_35,10,CZE,1970,2011,42
+"all births, longest",children_35,10,DEUTNP,1976,2007,32
+"all births, longest",children_35,10,DNK,1936,2015,80
+"all births, longest",children_35,10,ESP,1942,2013,72
+"all births, longest",children_35,10,EST,1979,2014,36
+"all births, longest",children_35,10,FIN,1959,2014,56
+"all births, longest",children_35,10,FRATNP,1966,2013,48
+"all births, longest",children_35,10,GBRTENW,1958,2012,55
+"all births, longest",children_35,10,HUN,1970,2010,41
+"all births, longest",children_35,10,IRL,1990,2012,23
+"all births, longest",children_35,10,ISL,1980,2014,35
+"all births, longest",children_35,10,ITA,1974,2013,40
+"all births, longest",children_35,10,JPN,1967,2014,48
+"all births, longest",children_35,10,LTU,1979,2010,32
+"all births, longest",children_35,10,NLD,1970,2013,44
+"all births, longest",children_35,10,NOR,1987,2014,28
+"all births, longest",children_35,10,POL,1991,2013,23
+"all births, longest",children_35,10,PRT,1960,2014,55
+"all births, longest",children_35,10,RUS,1979,2008,30
+"all births, longest",children_35,10,SVK,1970,2004,35
+"all births, longest",children_35,10,SVN,2003,2009,7
+"all births, longest",children_35,10,SWE,1911,2014,104
+"all births, longest",children_35,10,TWN,1996,2014,19
+"all births, longest",children_35,10,UKR,1979,2003,25
+"all births, longest",children_35,10,USA,1953,2014,62
+"all births, longest",children_40,5,AUT,1976,2018,43
+"all births, longest",children_40,5,BEL,1972,2017,46
+"all births, longest",children_40,5,BGR,1972,2016,45
+"all births, longest",children_40,5,BLR,1989,2013,25
+"all births, longest",children_40,5,CAN,1946,2018,73
+"all births, longest",children_40,5,CHE,1957,2019,63
+"all births, longest",children_40,5,CZE,1975,2016,42
+"all births, longest",children_40,5,DEUTNP,1981,2012,32
+"all births, longest",children_40,5,DNK,1941,2020,80
+"all births, longest",children_40,5,ESP,1947,2018,72
+"all births, longest",children_40,5,EST,1984,2019,36
+"all births, longest",children_40,5,FIN,1964,2019,56
+"all births, longest",children_40,5,FRATNP,1971,2018,48
+"all births, longest",children_40,5,GBRTENW,1963,2017,55
+"all births, longest",children_40,5,HUN,1975,2015,41
+"all births, longest",children_40,5,IRL,1995,2017,23
+"all births, longest",children_40,5,ISL,1985,2019,35
+"all births, longest",children_40,5,ITA,1979,2018,40
+"all births, longest",children_40,5,JPN,1972,2019,48
+"all births, longest",children_40,5,LTU,1984,2015,32
+"all births, longest",children_40,5,NLD,1975,2018,44
+"all births, longest",children_40,5,NOR,1992,2019,28
+"all births, longest",children_40,5,POL,1996,2018,23
+"all births, longest",children_40,5,PRT,1965,2019,55
+"all births, longest",children_40,5,RUS,1984,2013,30
+"all births, longest",children_40,5,SVK,1975,2009,35
+"all births, longest",children_40,5,SVN,2008,2014,7
+"all births, longest",children_40,5,SWE,1916,2019,104
+"all births, longest",children_40,5,TWN,2001,2019,19
+"all births, longest",children_40,5,UKR,1984,2008,25
+"all births, longest",children_40,5,USA,1958,2019,62
+"all births, longest",children_40,10,AUT,1976,2013,38
+"all births, longest",children_40,10,BEL,1972,2012,41
+"all births, longest",children_40,10,BGR,1972,2011,40
+"all births, longest",children_40,10,BLR,1989,2008,20
+"all births, longest",children_40,10,CAN,1946,2013,68
+"all births, longest",children_40,10,CHE,1957,2014,58
+"all births, longest",children_40,10,CZE,1975,2011,37
+"all births, longest",children_40,10,DEUTNP,1981,2007,27
+"all births, longest",children_40,10,DNK,1941,2015,75
+"all births, longest",children_40,10,ESP,1947,2013,67
+"all births, longest",children_40,10,EST,1984,2014,31
+"all births, longest",children_40,10,FIN,1964,2014,51
+"all births, longest",children_40,10,FRATNP,1971,2013,43
+"all births, longest",children_40,10,GBRTENW,1963,2012,50
+"all births, longest",children_40,10,HUN,1975,2010,36
+"all births, longest",children_40,10,IRL,1995,2012,18
+"all births, longest",children_40,10,ISL,1985,2014,30
+"all births, longest",children_40,10,ITA,1979,2013,35
+"all births, longest",children_40,10,JPN,1972,2014,43
+"all births, longest",children_40,10,LTU,1984,2010,27
+"all births, longest",children_40,10,NLD,1975,2013,39
+"all births, longest",children_40,10,NOR,1992,2014,23
+"all births, longest",children_40,10,POL,1996,2013,18
+"all births, longest",children_40,10,PRT,1965,2014,50
+"all births, longest",children_40,10,RUS,1984,2008,25
+"all births, longest",children_40,10,SVK,1975,2004,30
+"all births, longest",children_40,10,SVN,2008,2009,2
+"all births, longest",children_40,10,SWE,1916,2014,99
+"all births, longest",children_40,10,TWN,2001,2014,14
+"all births, longest",children_40,10,UKR,1984,2003,20
+"all births, longest",children_40,10,USA,1958,2014,57
+"all births, longest",children_45,5,AUT,1981,2018,38
+"all births, longest",children_45,5,BEL,1977,2017,41
+"all births, longest",children_45,5,BGR,1977,2016,40
+"all births, longest",children_45,5,BLR,1994,2013,20
+"all births, longest",children_45,5,CAN,1951,2018,68
+"all births, longest",children_45,5,CHE,1962,2019,58
+"all births, longest",children_45,5,CZE,1980,2016,37
+"all births, longest",children_45,5,DEUTNP,1986,2012,27
+"all births, longest",children_45,5,DNK,1946,2020,75
+"all births, longest",children_45,5,ESP,1952,2018,67
+"all births, longest",children_45,5,EST,1989,2019,31
+"all births, longest",children_45,5,FIN,1969,2019,51
+"all births, longest",children_45,5,FRATNP,1976,2018,43
+"all births, longest",children_45,5,GBRTENW,1968,2017,50
+"all births, longest",children_45,5,HUN,1980,2015,36
+"all births, longest",children_45,5,IRL,2000,2017,18
+"all births, longest",children_45,5,ISL,1990,2019,30
+"all births, longest",children_45,5,ITA,1984,2018,35
+"all births, longest",children_45,5,JPN,1977,2019,43
+"all births, longest",children_45,5,LTU,1989,2015,27
+"all births, longest",children_45,5,NLD,1980,2018,39
+"all births, longest",children_45,5,NOR,1997,2019,23
+"all births, longest",children_45,5,POL,2001,2018,18
+"all births, longest",children_45,5,PRT,1970,2019,50
+"all births, longest",children_45,5,RUS,1989,2013,25
+"all births, longest",children_45,5,SVK,1980,2009,30
+"all births, longest",children_45,5,SVN,2013,2014,2
+"all births, longest",children_45,5,SWE,1921,2019,99
+"all births, longest",children_45,5,TWN,2006,2019,14
+"all births, longest",children_45,5,UKR,1989,2008,20
+"all births, longest",children_45,5,USA,1963,2019,57
+"all births, longest",children_45,10,AUT,1981,2013,33
+"all births, longest",children_45,10,BEL,1977,2012,36
+"all births, longest",children_45,10,BGR,1977,2011,35
+"all births, longest",children_45,10,BLR,1994,2008,15
+"all births, longest",children_45,10,CAN,1951,2013,63
+"all births, longest",children_45,10,CHE,1962,2014,53
+"all births, longest",children_45,10,CZE,1980,2011,32
+"all births, longest",children_45,10,DEUTNP,1986,2007,22
+"all births, longest",children_45,10,DNK,1946,2015,70
+"all births, longest",children_45,10,ESP,1952,2013,62
+"all births, longest",children_45,10,EST,1989,2014,26
+"all births, longest",children_45,10,FIN,1969,2014,46
+"all births, longest",children_45,10,FRATNP,1976,2013,38
+"all births, longest",children_45,10,GBRTENW,1968,2012,45
+"all births, longest",children_45,10,HUN,1980,2010,31
+"all births, longest",children_45,10,IRL,2000,2012,13
+"all births, longest",children_45,10,ISL,1990,2014,25
+"all births, longest",children_45,10,ITA,1984,2013,30
+"all births, longest",children_45,10,JPN,1977,2014,38
+"all births, longest",children_45,10,LTU,1989,2010,22
+"all births, longest",children_45,10,NLD,1980,2013,34
+"all births, longest",children_45,10,NOR,1997,2014,18
+"all births, longest",children_45,10,POL,2001,2013,13
+"all births, longest",children_45,10,PRT,1970,2014,45
+"all births, longest",children_45,10,RUS,1989,2008,20
+"all births, longest",children_45,10,SVK,1980,2004,25
+"all births, longest",children_45,10,SWE,1921,2014,94
+"all births, longest",children_45,10,TWN,2006,2014,9
+"all births, longest",children_45,10,UKR,1989,2003,15
+"all births, longest",children_45,10,USA,1963,2014,52
+"all births, longest",children_50,5,AUT,1986,2018,33
+"all births, longest",children_50,5,BEL,1982,2017,36
+"all births, longest",children_50,5,BGR,1982,2016,35
+"all births, longest",children_50,5,BLR,1999,2013,15
+"all births, longest",children_50,5,CAN,1956,2018,63
+"all births, longest",children_50,5,CHE,1967,2019,53
+"all births, longest",children_50,5,CZE,1985,2016,32
+"all births, longest",children_50,5,DEUTNP,1991,2012,22
+"all births, longest",children_50,5,DNK,1951,2020,70
+"all births, longest",children_50,5,ESP,1957,2018,62
+"all births, longest",children_50,5,EST,1994,2019,26
+"all births, longest",children_50,5,FIN,1974,2019,46
+"all births, longest",children_50,5,FRATNP,1981,2018,38
+"all births, longest",children_50,5,GBRTENW,1973,2017,45
+"all births, longest",children_50,5,HUN,1985,2015,31
+"all births, longest",children_50,5,IRL,2005,2017,13
+"all births, longest",children_50,5,ISL,1995,2019,25
+"all births, longest",children_50,5,ITA,1989,2018,30
+"all births, longest",children_50,5,JPN,1982,2019,38
+"all births, longest",children_50,5,LTU,1994,2015,22
+"all births, longest",children_50,5,NLD,1985,2018,34
+"all births, longest",children_50,5,NOR,2002,2019,18
+"all births, longest",children_50,5,POL,2006,2018,13
+"all births, longest",children_50,5,PRT,1975,2019,45
+"all births, longest",children_50,5,RUS,1994,2013,20
+"all births, longest",children_50,5,SVK,1985,2009,25
+"all births, longest",children_50,5,SWE,1926,2019,94
+"all births, longest",children_50,5,TWN,2011,2019,9
+"all births, longest",children_50,5,UKR,1994,2008,15
+"all births, longest",children_50,5,USA,1968,2019,52
+"all births, longest",children_50,10,AUT,1986,2013,28
+"all births, longest",children_50,10,BEL,1982,2012,31
+"all births, longest",children_50,10,BGR,1982,2011,30
+"all births, longest",children_50,10,BLR,1999,2008,10
+"all births, longest",children_50,10,CAN,1956,2013,58
+"all births, longest",children_50,10,CHE,1967,2014,48
+"all births, longest",children_50,10,CZE,1985,2011,27
+"all births, longest",children_50,10,DEUTNP,1991,2007,17
+"all births, longest",children_50,10,DNK,1951,2015,65
+"all births, longest",children_50,10,ESP,1957,2013,57
+"all births, longest",children_50,10,EST,1994,2014,21
+"all births, longest",children_50,10,FIN,1974,2014,41
+"all births, longest",children_50,10,FRATNP,1981,2013,33
+"all births, longest",children_50,10,GBRTENW,1973,2012,40
+"all births, longest",children_50,10,HUN,1985,2010,26
+"all births, longest",children_50,10,IRL,2005,2012,8
+"all births, longest",children_50,10,ISL,1995,2014,20
+"all births, longest",children_50,10,ITA,1989,2013,25
+"all births, longest",children_50,10,JPN,1982,2014,33
+"all births, longest",children_50,10,LTU,1994,2010,17
+"all births, longest",children_50,10,NLD,1985,2013,29
+"all births, longest",children_50,10,NOR,2002,2014,13
+"all births, longest",children_50,10,POL,2006,2013,8
+"all births, longest",children_50,10,PRT,1975,2014,40
+"all births, longest",children_50,10,RUS,1994,2008,15
+"all births, longest",children_50,10,SVK,1985,2004,20
+"all births, longest",children_50,10,SWE,1926,2014,89
+"all births, longest",children_50,10,TWN,2011,2014,4
+"all births, longest",children_50,10,UKR,1994,2003,10
+"all births, longest",children_50,10,USA,1968,2014,47
+"all births, longest",tfr,5,AUT,1956,2018,63
+"all births, longest",tfr,5,BEL,1952,2017,66
+"all births, longest",tfr,5,BGR,1952,2016,65
+"all births, longest",tfr,5,BLR,1969,2013,45
+"all births, longest",tfr,5,CAN,1926,2018,93
+"all births, longest",tfr,5,CHE,1937,2019,83
+"all births, longest",tfr,5,CHL,1997,2015,19
+"all births, longest",tfr,5,CZE,1955,2016,62
+"all births, longest",tfr,5,DEUTNP,1961,2012,52
+"all births, longest",tfr,5,DNK,1921,2020,100
+"all births, longest",tfr,5,ESP,1927,2018,92
+"all births, longest",tfr,5,EST,1964,2019,56
+"all births, longest",tfr,5,FIN,1944,2019,76
+"all births, longest",tfr,5,FRATNP,1951,2018,68
+"all births, longest",tfr,5,GBRTENW,1943,2017,75
+"all births, longest",tfr,5,HRV,2006,2019,14
+"all births, longest",tfr,5,HUN,1955,2015,61
+"all births, longest",tfr,5,IRL,1960,2017,58
+"all births, longest",tfr,5,ISL,1965,2019,55
+"all births, longest",tfr,5,ITA,1959,2018,60
+"all births, longest",tfr,5,JPN,1952,2019,68
+"all births, longest",tfr,5,KOR,2005,2019,15
+"all births, longest",tfr,5,LTU,1964,2015,52
+"all births, longest",tfr,5,NLD,1955,2018,64
+"all births, longest",tfr,5,NOR,1972,2019,48
+"all births, longest",tfr,5,POL,1976,2018,43
+"all births, longest",tfr,5,PRT,1945,2019,75
+"all births, longest",tfr,5,RUS,1964,2013,50
+"all births, longest",tfr,5,SVK,1955,2009,55
+"all births, longest",tfr,5,SVN,1988,2014,27
+"all births, longest",tfr,5,SWE,1896,2019,124
+"all births, longest",tfr,5,TWN,1981,2019,39
+"all births, longest",tfr,5,UKR,1964,2008,45
+"all births, longest",tfr,5,USA,1938,2019,82
+"all births, longest",tfr,10,AUT,1956,2013,58
+"all births, longest",tfr,10,BEL,1952,2012,61
+"all births, longest",tfr,10,BGR,1952,2011,60
+"all births, longest",tfr,10,BLR,1969,2008,40
+"all births, longest",tfr,10,CAN,1926,2013,88
+"all births, longest",tfr,10,CHE,1937,2014,78
+"all births, longest",tfr,10,CHL,1997,2010,14
+"all births, longest",tfr,10,CZE,1955,2011,57
+"all births, longest",tfr,10,DEUTNP,1961,2007,47
+"all births, longest",tfr,10,DNK,1921,2015,95
+"all births, longest",tfr,10,ESP,1927,2013,87
+"all births, longest",tfr,10,EST,1964,2014,51
+"all births, longest",tfr,10,FIN,1944,2014,71
+"all births, longest",tfr,10,FRATNP,1951,2013,63
+"all births, longest",tfr,10,GBRTENW,1943,2012,70
+"all births, longest",tfr,10,HRV,2006,2014,9
+"all births, longest",tfr,10,HUN,1955,2010,56
+"all births, longest",tfr,10,IRL,1960,2012,53
+"all births, longest",tfr,10,ISL,1965,2014,50
+"all births, longest",tfr,10,ITA,1959,2013,55
+"all births, longest",tfr,10,JPN,1952,2014,63
+"all births, longest",tfr,10,KOR,2005,2014,10
+"all births, longest",tfr,10,LTU,1964,2010,47
+"all births, longest",tfr,10,NLD,1955,2013,59
+"all births, longest",tfr,10,NOR,1972,2014,43
+"all births, longest",tfr,10,POL,1976,2013,38
+"all births, longest",tfr,10,PRT,1945,2014,70
+"all births, longest",tfr,10,RUS,1964,2008,45
+"all births, longest",tfr,10,SVK,1955,2004,50
+"all births, longest",tfr,10,SVN,1988,2009,22
+"all births, longest",tfr,10,SWE,1896,2014,119
+"all births, longest",tfr,10,TWN,1981,2014,34
+"all births, longest",tfr,10,UKR,1964,2003,40
+"all births, longest",tfr,10,USA,1938,2014,77
+"all births, with Bayesian",children_25,5,AUT,1985,2018,34
+"all births, with Bayesian",children_25,5,BEL,1981,2017,37
+"all births, with Bayesian",children_25,5,BGR,1981,2016,36
+"all births, with Bayesian",children_25,5,BLR,1998,2013,16
+"all births, with Bayesian",children_25,5,CAN,1965,2018,54
+"all births, with Bayesian",children_25,5,CHE,1966,2019,54
+"all births, with Bayesian",children_25,5,CZE,1984,2016,33
+"all births, with Bayesian",children_25,5,DEUTNP,1990,2012,23
+"all births, with Bayesian",children_25,5,DNK,1965,2020,56
+"all births, with Bayesian",children_25,5,ESP,1965,2018,54
+"all births, with Bayesian",children_25,5,EST,1993,2019,27
+"all births, with Bayesian",children_25,5,FIN,1973,2019,47
+"all births, with Bayesian",children_25,5,FRATNP,1980,2018,39
+"all births, with Bayesian",children_25,5,GBRTENW,1972,2017,46
+"all births, with Bayesian",children_25,5,HUN,1984,2015,32
+"all births, with Bayesian",children_25,5,IRL,2004,2017,14
+"all births, with Bayesian",children_25,5,ISL,1994,2019,26
+"all births, with Bayesian",children_25,5,ITA,1988,2018,31
+"all births, with Bayesian",children_25,5,JPN,1981,2019,39
+"all births, with Bayesian",children_25,5,LTU,1993,2015,23
+"all births, with Bayesian",children_25,5,NLD,1984,2018,35
+"all births, with Bayesian",children_25,5,NOR,2001,2019,19
+"all births, with Bayesian",children_25,5,POL,2005,2018,14
+"all births, with Bayesian",children_25,5,PRT,1974,2019,46
+"all births, with Bayesian",children_25,5,RUS,1993,2013,21
+"all births, with Bayesian",children_25,5,SVK,1984,2009,26
+"all births, with Bayesian",children_25,5,SWE,1965,2019,55
+"all births, with Bayesian",children_25,5,TWN,2010,2019,10
+"all births, with Bayesian",children_25,5,UKR,1993,2008,16
+"all births, with Bayesian",children_25,5,USA,1967,2019,53
+"all births, with Bayesian",children_25,10,AUT,1985,2013,29
+"all births, with Bayesian",children_25,10,BEL,1981,2012,32
+"all births, with Bayesian",children_25,10,BGR,1981,2011,31
+"all births, with Bayesian",children_25,10,BLR,1998,2008,11
+"all births, with Bayesian",children_25,10,CAN,1965,2013,49
+"all births, with Bayesian",children_25,10,CHE,1966,2014,49
+"all births, with Bayesian",children_25,10,CZE,1984,2011,28
+"all births, with Bayesian",children_25,10,DEUTNP,1990,2007,18
+"all births, with Bayesian",children_25,10,DNK,1965,2015,51
+"all births, with Bayesian",children_25,10,ESP,1965,2013,49
+"all births, with Bayesian",children_25,10,EST,1993,2014,22
+"all births, with Bayesian",children_25,10,FIN,1973,2014,42
+"all births, with Bayesian",children_25,10,FRATNP,1980,2013,34
+"all births, with Bayesian",children_25,10,GBRTENW,1972,2012,41
+"all births, with Bayesian",children_25,10,HUN,1984,2010,27
+"all births, with Bayesian",children_25,10,IRL,2004,2012,9
+"all births, with Bayesian",children_25,10,ISL,1994,2014,21
+"all births, with Bayesian",children_25,10,ITA,1988,2013,26
+"all births, with Bayesian",children_25,10,JPN,1981,2014,34
+"all births, with Bayesian",children_25,10,LTU,1993,2010,18
+"all births, with Bayesian",children_25,10,NLD,1984,2013,30
+"all births, with Bayesian",children_25,10,NOR,2001,2014,14
+"all births, with Bayesian",children_25,10,POL,2005,2013,9
+"all births, with Bayesian",children_25,10,PRT,1974,2014,41
+"all births, with Bayesian",children_25,10,RUS,1993,2008,16
+"all births, with Bayesian",children_25,10,SVK,1984,2004,21
+"all births, with Bayesian",children_25,10,SWE,1965,2014,50
+"all births, with Bayesian",children_25,10,TWN,2010,2014,5
+"all births, with Bayesian",children_25,10,UKR,1993,2003,11
+"all births, with Bayesian",children_25,10,USA,1967,2014,48
+"all births, with Bayesian",children_30,5,AUT,1985,2018,34
+"all births, with Bayesian",children_30,5,BEL,1981,2017,37
+"all births, with Bayesian",children_30,5,BGR,1981,2016,36
+"all births, with Bayesian",children_30,5,BLR,1998,2013,16
+"all births, with Bayesian",children_30,5,CAN,1965,2018,54
+"all births, with Bayesian",children_30,5,CHE,1966,2019,54
+"all births, with Bayesian",children_30,5,CZE,1984,2016,33
+"all births, with Bayesian",children_30,5,DEUTNP,1990,2012,23
+"all births, with Bayesian",children_30,5,DNK,1965,2020,56
+"all births, with Bayesian",children_30,5,ESP,1965,2018,54
+"all births, with Bayesian",children_30,5,EST,1993,2019,27
+"all births, with Bayesian",children_30,5,FIN,1973,2019,47
+"all births, with Bayesian",children_30,5,FRATNP,1980,2018,39
+"all births, with Bayesian",children_30,5,GBRTENW,1972,2017,46
+"all births, with Bayesian",children_30,5,HUN,1984,2015,32
+"all births, with Bayesian",children_30,5,IRL,2004,2017,14
+"all births, with Bayesian",children_30,5,ISL,1994,2019,26
+"all births, with Bayesian",children_30,5,ITA,1988,2018,31
+"all births, with Bayesian",children_30,5,JPN,1981,2019,39
+"all births, with Bayesian",children_30,5,LTU,1993,2015,23
+"all births, with Bayesian",children_30,5,NLD,1984,2018,35
+"all births, with Bayesian",children_30,5,NOR,2001,2019,19
+"all births, with Bayesian",children_30,5,POL,2005,2018,14
+"all births, with Bayesian",children_30,5,PRT,1974,2019,46
+"all births, with Bayesian",children_30,5,RUS,1993,2013,21
+"all births, with Bayesian",children_30,5,SVK,1984,2009,26
+"all births, with Bayesian",children_30,5,SWE,1965,2019,55
+"all births, with Bayesian",children_30,5,TWN,2010,2019,10
+"all births, with Bayesian",children_30,5,UKR,1993,2008,16
+"all births, with Bayesian",children_30,5,USA,1967,2019,53
+"all births, with Bayesian",children_30,10,AUT,1985,2013,29
+"all births, with Bayesian",children_30,10,BEL,1981,2012,32
+"all births, with Bayesian",children_30,10,BGR,1981,2011,31
+"all births, with Bayesian",children_30,10,BLR,1998,2008,11
+"all births, with Bayesian",children_30,10,CAN,1965,2013,49
+"all births, with Bayesian",children_30,10,CHE,1966,2014,49
+"all births, with Bayesian",children_30,10,CZE,1984,2011,28
+"all births, with Bayesian",children_30,10,DEUTNP,1990,2007,18
+"all births, with Bayesian",children_30,10,DNK,1965,2015,51
+"all births, with Bayesian",children_30,10,ESP,1965,2013,49
+"all births, with Bayesian",children_30,10,EST,1993,2014,22
+"all births, with Bayesian",children_30,10,FIN,1973,2014,42
+"all births, with Bayesian",children_30,10,FRATNP,1980,2013,34
+"all births, with Bayesian",children_30,10,GBRTENW,1972,2012,41
+"all births, with Bayesian",children_30,10,HUN,1984,2010,27
+"all births, with Bayesian",children_30,10,IRL,2004,2012,9
+"all births, with Bayesian",children_30,10,ISL,1994,2014,21
+"all births, with Bayesian",children_30,10,ITA,1988,2013,26
+"all births, with Bayesian",children_30,10,JPN,1981,2014,34
+"all births, with Bayesian",children_30,10,LTU,1993,2010,18
+"all births, with Bayesian",children_30,10,NLD,1984,2013,30
+"all births, with Bayesian",children_30,10,NOR,2001,2014,14
+"all births, with Bayesian",children_30,10,POL,2005,2013,9
+"all births, with Bayesian",children_30,10,PRT,1974,2014,41
+"all births, with Bayesian",children_30,10,RUS,1993,2008,16
+"all births, with Bayesian",children_30,10,SVK,1984,2004,21
+"all births, with Bayesian",children_30,10,SWE,1965,2014,50
+"all births, with Bayesian",children_30,10,TWN,2010,2014,5
+"all births, with Bayesian",children_30,10,UKR,1993,2003,11
+"all births, with Bayesian",children_30,10,USA,1967,2014,48
+"all births, with Bayesian",children_35,5,AUT,1985,2018,34
+"all births, with Bayesian",children_35,5,BEL,1981,2017,37
+"all births, with Bayesian",children_35,5,BGR,1981,2016,36
+"all births, with Bayesian",children_35,5,BLR,1998,2013,16
+"all births, with Bayesian",children_35,5,CAN,1965,2018,54
+"all births, with Bayesian",children_35,5,CHE,1966,2019,54
+"all births, with Bayesian",children_35,5,CZE,1984,2016,33
+"all births, with Bayesian",children_35,5,DEUTNP,1990,2012,23
+"all births, with Bayesian",children_35,5,DNK,1965,2020,56
+"all births, with Bayesian",children_35,5,ESP,1965,2018,54
+"all births, with Bayesian",children_35,5,EST,1993,2019,27
+"all births, with Bayesian",children_35,5,FIN,1973,2019,47
+"all births, with Bayesian",children_35,5,FRATNP,1980,2018,39
+"all births, with Bayesian",children_35,5,GBRTENW,1972,2017,46
+"all births, with Bayesian",children_35,5,HUN,1984,2015,32
+"all births, with Bayesian",children_35,5,IRL,2004,2017,14
+"all births, with Bayesian",children_35,5,ISL,1994,2019,26
+"all births, with Bayesian",children_35,5,ITA,1988,2018,31
+"all births, with Bayesian",children_35,5,JPN,1981,2019,39
+"all births, with Bayesian",children_35,5,LTU,1993,2015,23
+"all births, with Bayesian",children_35,5,NLD,1984,2018,35
+"all births, with Bayesian",children_35,5,NOR,2001,2019,19
+"all births, with Bayesian",children_35,5,POL,2005,2018,14
+"all births, with Bayesian",children_35,5,PRT,1974,2019,46
+"all births, with Bayesian",children_35,5,RUS,1993,2013,21
+"all births, with Bayesian",children_35,5,SVK,1984,2009,26
+"all births, with Bayesian",children_35,5,SWE,1965,2019,55
+"all births, with Bayesian",children_35,5,TWN,2010,2019,10
+"all births, with Bayesian",children_35,5,UKR,1993,2008,16
+"all births, with Bayesian",children_35,5,USA,1967,2019,53
+"all births, with Bayesian",children_35,10,AUT,1985,2013,29
+"all births, with Bayesian",children_35,10,BEL,1981,2012,32
+"all births, with Bayesian",children_35,10,BGR,1981,2011,31
+"all births, with Bayesian",children_35,10,BLR,1998,2008,11
+"all births, with Bayesian",children_35,10,CAN,1965,2013,49
+"all births, with Bayesian",children_35,10,CHE,1966,2014,49
+"all births, with Bayesian",children_35,10,CZE,1984,2011,28
+"all births, with Bayesian",children_35,10,DEUTNP,1990,2007,18
+"all births, with Bayesian",children_35,10,DNK,1965,2015,51
+"all births, with Bayesian",children_35,10,ESP,1965,2013,49
+"all births, with Bayesian",children_35,10,EST,1993,2014,22
+"all births, with Bayesian",children_35,10,FIN,1973,2014,42
+"all births, with Bayesian",children_35,10,FRATNP,1980,2013,34
+"all births, with Bayesian",children_35,10,GBRTENW,1972,2012,41
+"all births, with Bayesian",children_35,10,HUN,1984,2010,27
+"all births, with Bayesian",children_35,10,IRL,2004,2012,9
+"all births, with Bayesian",children_35,10,ISL,1994,2014,21
+"all births, with Bayesian",children_35,10,ITA,1988,2013,26
+"all births, with Bayesian",children_35,10,JPN,1981,2014,34
+"all births, with Bayesian",children_35,10,LTU,1993,2010,18
+"all births, with Bayesian",children_35,10,NLD,1984,2013,30
+"all births, with Bayesian",children_35,10,NOR,2001,2014,14
+"all births, with Bayesian",children_35,10,POL,2005,2013,9
+"all births, with Bayesian",children_35,10,PRT,1974,2014,41
+"all births, with Bayesian",children_35,10,RUS,1993,2008,16
+"all births, with Bayesian",children_35,10,SVK,1984,2004,21
+"all births, with Bayesian",children_35,10,SWE,1965,2014,50
+"all births, with Bayesian",children_35,10,TWN,2010,2014,5
+"all births, with Bayesian",children_35,10,UKR,1993,2003,11
+"all births, with Bayesian",children_35,10,USA,1967,2014,48
+"all births, with Bayesian",children_40,5,AUT,1985,2018,34
+"all births, with Bayesian",children_40,5,BEL,1981,2017,37
+"all births, with Bayesian",children_40,5,BGR,1981,2016,36
+"all births, with Bayesian",children_40,5,BLR,1998,2013,16
+"all births, with Bayesian",children_40,5,CAN,1965,2018,54
+"all births, with Bayesian",children_40,5,CHE,1966,2019,54
+"all births, with Bayesian",children_40,5,CZE,1984,2016,33
+"all births, with Bayesian",children_40,5,DEUTNP,1990,2012,23
+"all births, with Bayesian",children_40,5,DNK,1965,2020,56
+"all births, with Bayesian",children_40,5,ESP,1965,2018,54
+"all births, with Bayesian",children_40,5,EST,1993,2019,27
+"all births, with Bayesian",children_40,5,FIN,1973,2019,47
+"all births, with Bayesian",children_40,5,FRATNP,1980,2018,39
+"all births, with Bayesian",children_40,5,GBRTENW,1972,2017,46
+"all births, with Bayesian",children_40,5,HUN,1984,2015,32
+"all births, with Bayesian",children_40,5,IRL,2004,2017,14
+"all births, with Bayesian",children_40,5,ISL,1994,2019,26
+"all births, with Bayesian",children_40,5,ITA,1988,2018,31
+"all births, with Bayesian",children_40,5,JPN,1981,2019,39
+"all births, with Bayesian",children_40,5,LTU,1993,2015,23
+"all births, with Bayesian",children_40,5,NLD,1984,2018,35
+"all births, with Bayesian",children_40,5,NOR,2001,2019,19
+"all births, with Bayesian",children_40,5,POL,2005,2018,14
+"all births, with Bayesian",children_40,5,PRT,1974,2019,46
+"all births, with Bayesian",children_40,5,RUS,1993,2013,21
+"all births, with Bayesian",children_40,5,SVK,1984,2009,26
+"all births, with Bayesian",children_40,5,SWE,1965,2019,55
+"all births, with Bayesian",children_40,5,TWN,2010,2019,10
+"all births, with Bayesian",children_40,5,UKR,1993,2008,16
+"all births, with Bayesian",children_40,5,USA,1967,2019,53
+"all births, with Bayesian",children_40,10,AUT,1985,2013,29
+"all births, with Bayesian",children_40,10,BEL,1981,2012,32
+"all births, with Bayesian",children_40,10,BGR,1981,2011,31
+"all births, with Bayesian",children_40,10,BLR,1998,2008,11
+"all births, with Bayesian",children_40,10,CAN,1965,2013,49
+"all births, with Bayesian",children_40,10,CHE,1966,2014,49
+"all births, with Bayesian",children_40,10,CZE,1984,2011,28
+"all births, with Bayesian",children_40,10,DEUTNP,1990,2007,18
+"all births, with Bayesian",children_40,10,DNK,1965,2015,51
+"all births, with Bayesian",children_40,10,ESP,1965,2013,49
+"all births, with Bayesian",children_40,10,EST,1993,2014,22
+"all births, with Bayesian",children_40,10,FIN,1973,2014,42
+"all births, with Bayesian",children_40,10,FRATNP,1980,2013,34
+"all births, with Bayesian",children_40,10,GBRTENW,1972,2012,41
+"all births, with Bayesian",children_40,10,HUN,1984,2010,27
+"all births, with Bayesian",children_40,10,IRL,2004,2012,9
+"all births, with Bayesian",children_40,10,ISL,1994,2014,21
+"all births, with Bayesian",children_40,10,ITA,1988,2013,26
+"all births, with Bayesian",children_40,10,JPN,1981,2014,34
+"all births, with Bayesian",children_40,10,LTU,1993,2010,18
+"all births, with Bayesian",children_40,10,NLD,1984,2013,30
+"all births, with Bayesian",children_40,10,NOR,2001,2014,14
+"all births, with Bayesian",children_40,10,POL,2005,2013,9
+"all births, with Bayesian",children_40,10,PRT,1974,2014,41
+"all births, with Bayesian",children_40,10,RUS,1993,2008,16
+"all births, with Bayesian",children_40,10,SVK,1984,2004,21
+"all births, with Bayesian",children_40,10,SWE,1965,2014,50
+"all births, with Bayesian",children_40,10,TWN,2010,2014,5
+"all births, with Bayesian",children_40,10,UKR,1993,2003,11
+"all births, with Bayesian",children_40,10,USA,1967,2014,48
+"all births, with Bayesian",children_45,5,AUT,1985,2018,34
+"all births, with Bayesian",children_45,5,BEL,1981,2017,37
+"all births, with Bayesian",children_45,5,BGR,1981,2016,36
+"all births, with Bayesian",children_45,5,BLR,1998,2013,16
+"all births, with Bayesian",children_45,5,CAN,1965,2018,54
+"all births, with Bayesian",children_45,5,CHE,1966,2019,54
+"all births, with Bayesian",children_45,5,CZE,1984,2016,33
+"all births, with Bayesian",children_45,5,DEUTNP,1990,2012,23
+"all births, with Bayesian",children_45,5,DNK,1965,2020,56
+"all births, with Bayesian",children_45,5,ESP,1965,2018,54
+"all births, with Bayesian",children_45,5,EST,1993,2019,27
+"all births, with Bayesian",children_45,5,FIN,1973,2019,47
+"all births, with Bayesian",children_45,5,FRATNP,1980,2018,39
+"all births, with Bayesian",children_45,5,GBRTENW,1972,2017,46
+"all births, with Bayesian",children_45,5,HUN,1984,2015,32
+"all births, with Bayesian",children_45,5,IRL,2004,2017,14
+"all births, with Bayesian",children_45,5,ISL,1994,2019,26
+"all births, with Bayesian",children_45,5,ITA,1988,2018,31
+"all births, with Bayesian",children_45,5,JPN,1981,2019,39
+"all births, with Bayesian",children_45,5,LTU,1993,2015,23
+"all births, with Bayesian",children_45,5,NLD,1984,2018,35
+"all births, with Bayesian",children_45,5,NOR,2001,2019,19
+"all births, with Bayesian",children_45,5,POL,2005,2018,14
+"all births, with Bayesian",children_45,5,PRT,1974,2019,46
+"all births, with Bayesian",children_45,5,RUS,1993,2013,21
+"all births, with Bayesian",children_45,5,SVK,1984,2009,26
+"all births, with Bayesian",children_45,5,SWE,1965,2019,55
+"all births, with Bayesian",children_45,5,TWN,2010,2019,10
+"all births, with Bayesian",children_45,5,UKR,1993,2008,16
+"all births, with Bayesian",children_45,5,USA,1967,2019,53
+"all births, with Bayesian",children_45,10,AUT,1985,2013,29
+"all births, with Bayesian",children_45,10,BEL,1981,2012,32
+"all births, with Bayesian",children_45,10,BGR,1981,2011,31
+"all births, with Bayesian",children_45,10,BLR,1998,2008,11
+"all births, with Bayesian",children_45,10,CAN,1965,2013,49
+"all births, with Bayesian",children_45,10,CHE,1966,2014,49
+"all births, with Bayesian",children_45,10,CZE,1984,2011,28
+"all births, with Bayesian",children_45,10,DEUTNP,1990,2007,18
+"all births, with Bayesian",children_45,10,DNK,1965,2015,51
+"all births, with Bayesian",children_45,10,ESP,1965,2013,49
+"all births, with Bayesian",children_45,10,EST,1993,2014,22
+"all births, with Bayesian",children_45,10,FIN,1973,2014,42
+"all births, with Bayesian",children_45,10,FRATNP,1980,2013,34
+"all births, with Bayesian",children_45,10,GBRTENW,1972,2012,41
+"all births, with Bayesian",children_45,10,HUN,1984,2010,27
+"all births, with Bayesian",children_45,10,IRL,2004,2012,9
+"all births, with Bayesian",children_45,10,ISL,1994,2014,21
+"all births, with Bayesian",children_45,10,ITA,1988,2013,26
+"all births, with Bayesian",children_45,10,JPN,1981,2014,34
+"all births, with Bayesian",children_45,10,LTU,1993,2010,18
+"all births, with Bayesian",children_45,10,NLD,1984,2013,30
+"all births, with Bayesian",children_45,10,NOR,2001,2014,14
+"all births, with Bayesian",children_45,10,POL,2005,2013,9
+"all births, with Bayesian",children_45,10,PRT,1974,2014,41
+"all births, with Bayesian",children_45,10,RUS,1993,2008,16
+"all births, with Bayesian",children_45,10,SVK,1984,2004,21
+"all births, with Bayesian",children_45,10,SWE,1965,2014,50
+"all births, with Bayesian",children_45,10,TWN,2010,2014,5
+"all births, with Bayesian",children_45,10,UKR,1993,2003,11
+"all births, with Bayesian",children_45,10,USA,1967,2014,48
+"all births, with Bayesian",children_50,5,AUT,1986,2018,33
+"all births, with Bayesian",children_50,5,BEL,1982,2017,36
+"all births, with Bayesian",children_50,5,BGR,1982,2016,35
+"all births, with Bayesian",children_50,5,BLR,1999,2013,15
+"all births, with Bayesian",children_50,5,CAN,1965,2018,54
+"all births, with Bayesian",children_50,5,CHE,1967,2019,53
+"all births, with Bayesian",children_50,5,CZE,1985,2016,32
+"all births, with Bayesian",children_50,5,DEUTNP,1991,2012,22
+"all births, with Bayesian",children_50,5,DNK,1965,2020,56
+"all births, with Bayesian",children_50,5,ESP,1965,2018,54
+"all births, with Bayesian",children_50,5,EST,1994,2019,26
+"all births, with Bayesian",children_50,5,FIN,1974,2019,46
+"all births, with Bayesian",children_50,5,FRATNP,1981,2018,38
+"all births, with Bayesian",children_50,5,GBRTENW,1973,2017,45
+"all births, with Bayesian",children_50,5,HUN,1985,2015,31
+"all births, with Bayesian",children_50,5,IRL,2005,2017,13
+"all births, with Bayesian",children_50,5,ISL,1995,2019,25
+"all births, with Bayesian",children_50,5,ITA,1989,2018,30
+"all births, with Bayesian",children_50,5,JPN,1982,2019,38
+"all births, with Bayesian",children_50,5,LTU,1994,2015,22
+"all births, with Bayesian",children_50,5,NLD,1985,2018,34
+"all births, with Bayesian",children_50,5,NOR,2002,2019,18
+"all births, with Bayesian",children_50,5,POL,2006,2018,13
+"all births, with Bayesian",children_50,5,PRT,1975,2019,45
+"all births, with Bayesian",children_50,5,RUS,1994,2013,20
+"all births, with Bayesian",children_50,5,SVK,1985,2009,25
+"all births, with Bayesian",children_50,5,SWE,1965,2019,55
+"all births, with Bayesian",children_50,5,TWN,2011,2019,9
+"all births, with Bayesian",children_50,5,UKR,1994,2008,15
+"all births, with Bayesian",children_50,5,USA,1968,2019,52
+"all births, with Bayesian",children_50,10,AUT,1986,2013,28
+"all births, with Bayesian",children_50,10,BEL,1982,2012,31
+"all births, with Bayesian",children_50,10,BGR,1982,2011,30
+"all births, with Bayesian",children_50,10,BLR,1999,2008,10
+"all births, with Bayesian",children_50,10,CAN,1965,2013,49
+"all births, with Bayesian",children_50,10,CHE,1967,2014,48
+"all births, with Bayesian",children_50,10,CZE,1985,2011,27
+"all births, with Bayesian",children_50,10,DEUTNP,1991,2007,17
+"all births, with Bayesian",children_50,10,DNK,1965,2015,51
+"all births, with Bayesian",children_50,10,ESP,1965,2013,49
+"all births, with Bayesian",children_50,10,EST,1994,2014,21
+"all births, with Bayesian",children_50,10,FIN,1974,2014,41
+"all births, with Bayesian",children_50,10,FRATNP,1981,2013,33
+"all births, with Bayesian",children_50,10,GBRTENW,1973,2012,40
+"all births, with Bayesian",children_50,10,HUN,1985,2010,26
+"all births, with Bayesian",children_50,10,IRL,2005,2012,8
+"all births, with Bayesian",children_50,10,ISL,1995,2014,20
+"all births, with Bayesian",children_50,10,ITA,1989,2013,25
+"all births, with Bayesian",children_50,10,JPN,1982,2014,33
+"all births, with Bayesian",children_50,10,LTU,1994,2010,17
+"all births, with Bayesian",children_50,10,NLD,1985,2013,29
+"all births, with Bayesian",children_50,10,NOR,2002,2014,13
+"all births, with Bayesian",children_50,10,POL,2006,2013,8
+"all births, with Bayesian",children_50,10,PRT,1975,2014,40
+"all births, with Bayesian",children_50,10,RUS,1994,2008,15
+"all births, with Bayesian",children_50,10,SVK,1985,2004,20
+"all births, with Bayesian",children_50,10,SWE,1965,2014,50
+"all births, with Bayesian",children_50,10,TWN,2011,2014,4
+"all births, with Bayesian",children_50,10,UKR,1994,2003,10
+"all births, with Bayesian",children_50,10,USA,1968,2014,47
+"all births, with Bayesian",tfr,5,AUT,1985,2018,34
+"all births, with Bayesian",tfr,5,BEL,1981,2017,37
+"all births, with Bayesian",tfr,5,BGR,1981,2016,36
+"all births, with Bayesian",tfr,5,BLR,1998,2013,16
+"all births, with Bayesian",tfr,5,CAN,1965,2018,54
+"all births, with Bayesian",tfr,5,CHE,1966,2019,54
+"all births, with Bayesian",tfr,5,CZE,1984,2016,33
+"all births, with Bayesian",tfr,5,DEUTNP,1990,2012,23
+"all births, with Bayesian",tfr,5,DNK,1965,2020,56
+"all births, with Bayesian",tfr,5,ESP,1965,2018,54
+"all births, with Bayesian",tfr,5,EST,1993,2019,27
+"all births, with Bayesian",tfr,5,FIN,1973,2019,47
+"all births, with Bayesian",tfr,5,FRATNP,1980,2018,39
+"all births, with Bayesian",tfr,5,GBRTENW,1972,2017,46
+"all births, with Bayesian",tfr,5,HUN,1984,2015,32
+"all births, with Bayesian",tfr,5,IRL,2004,2017,14
+"all births, with Bayesian",tfr,5,ISL,1994,2019,26
+"all births, with Bayesian",tfr,5,ITA,1988,2018,31
+"all births, with Bayesian",tfr,5,JPN,1981,2019,39
+"all births, with Bayesian",tfr,5,LTU,1993,2015,23
+"all births, with Bayesian",tfr,5,NLD,1984,2018,35
+"all births, with Bayesian",tfr,5,NOR,2001,2019,19
+"all births, with Bayesian",tfr,5,POL,2005,2018,14
+"all births, with Bayesian",tfr,5,PRT,1974,2019,46
+"all births, with Bayesian",tfr,5,RUS,1993,2013,21
+"all births, with Bayesian",tfr,5,SVK,1984,2009,26
+"all births, with Bayesian",tfr,5,SWE,1965,2019,55
+"all births, with Bayesian",tfr,5,TWN,2010,2019,10
+"all births, with Bayesian",tfr,5,UKR,1993,2008,16
+"all births, with Bayesian",tfr,5,USA,1967,2019,53
+"all births, with Bayesian",tfr,10,AUT,1985,2013,29
+"all births, with Bayesian",tfr,10,BEL,1981,2012,32
+"all births, with Bayesian",tfr,10,BGR,1981,2011,31
+"all births, with Bayesian",tfr,10,BLR,1998,2008,11
+"all births, with Bayesian",tfr,10,CAN,1965,2013,49
+"all births, with Bayesian",tfr,10,CHE,1966,2014,49
+"all births, with Bayesian",tfr,10,CZE,1984,2011,28
+"all births, with Bayesian",tfr,10,DEUTNP,1990,2007,18
+"all births, with Bayesian",tfr,10,DNK,1965,2015,51
+"all births, with Bayesian",tfr,10,ESP,1965,2013,49
+"all births, with Bayesian",tfr,10,EST,1993,2014,22
+"all births, with Bayesian",tfr,10,FIN,1973,2014,42
+"all births, with Bayesian",tfr,10,FRATNP,1980,2013,34
+"all births, with Bayesian",tfr,10,GBRTENW,1972,2012,41
+"all births, with Bayesian",tfr,10,HUN,1984,2010,27
+"all births, with Bayesian",tfr,10,IRL,2004,2012,9
+"all births, with Bayesian",tfr,10,ISL,1994,2014,21
+"all births, with Bayesian",tfr,10,ITA,1988,2013,26
+"all births, with Bayesian",tfr,10,JPN,1981,2014,34
+"all births, with Bayesian",tfr,10,LTU,1993,2010,18
+"all births, with Bayesian",tfr,10,NLD,1984,2013,30
+"all births, with Bayesian",tfr,10,NOR,2001,2014,14
+"all births, with Bayesian",tfr,10,POL,2005,2013,9
+"all births, with Bayesian",tfr,10,PRT,1974,2014,41
+"all births, with Bayesian",tfr,10,RUS,1993,2008,16
+"all births, with Bayesian",tfr,10,SVK,1984,2004,21
+"all births, with Bayesian",tfr,10,SWE,1965,2014,50
+"all births, with Bayesian",tfr,10,TWN,2010,2014,5
+"all births, with Bayesian",tfr,10,UKR,1993,2003,11
+"all births, with Bayesian",tfr,10,USA,1967,2014,48
+first births,childless_25,5,AUT,1996,2018,23
+first births,childless_25,5,BEL,2006,2017,12
+first births,childless_25,5,BGR,1982,2016,35
+first births,childless_25,5,BLR,1994,2013,20
+first births,childless_25,5,CAN,1979,2018,40
+first births,childless_25,5,CHE,2005,2019,15
+first births,childless_25,5,CHL,1997,2015,19
+first births,childless_25,5,CZE,1955,2016,62
+first births,childless_25,5,DNK,1991,2020,30
+first births,childless_25,5,ESP,1996,2018,23
+first births,childless_25,5,EST,1984,2019,36
+first births,childless_25,5,FIN,1992,2019,28
+first births,childless_25,5,HRV,2006,2019,14
+first births,childless_25,5,HUN,1975,2015,41
+first births,childless_25,5,IRL,2005,2017,13
+first births,childless_25,5,JPN,2003,2019,17
+first births,childless_25,5,KOR,2005,2019,15
+first births,childless_25,5,LTU,1984,2015,32
+first births,childless_25,5,NLD,1985,2018,34
+first births,childless_25,5,NOR,1990,2019,30
+first births,childless_25,5,POL,2006,2017,12
+first births,childless_25,5,PRT,1996,2019,24
+first births,childless_25,5,RUS,1994,2013,20
+first births,childless_25,5,SVK,1955,2009,55
+first births,childless_25,5,SVN,1996,2014,19
+first births,childless_25,5,SWE,1975,2019,45
+first births,childless_25,5,TWN,2011,2019,9
+first births,childless_25,5,UKR,1984,2008,25
+first births,childless_25,5,UK_ONS,1969,2019,51
+first births,childless_25,5,USA,1968,2019,52
+first births,childless_25,10,AUT,1996,2013,18
+first births,childless_25,10,BEL,2006,2012,7
+first births,childless_25,10,BGR,1982,2011,30
+first births,childless_25,10,BLR,1994,2008,15
+first births,childless_25,10,CAN,1979,2013,35
+first births,childless_25,10,CHE,2005,2014,10
+first births,childless_25,10,CHL,1997,2010,14
+first births,childless_25,10,CZE,1955,2011,57
+first births,childless_25,10,DNK,1991,2015,25
+first births,childless_25,10,ESP,1996,2013,18
+first births,childless_25,10,EST,1984,2014,31
+first births,childless_25,10,FIN,1992,2014,23
+first births,childless_25,10,HRV,2006,2014,9
+first births,childless_25,10,HUN,1975,2010,36
+first births,childless_25,10,IRL,2005,2012,8
+first births,childless_25,10,JPN,2003,2014,12
+first births,childless_25,10,KOR,2005,2014,10
+first births,childless_25,10,LTU,1984,2010,27
+first births,childless_25,10,NLD,1985,2013,29
+first births,childless_25,10,NOR,1990,2014,25
+first births,childless_25,10,POL,2006,2013,8
+first births,childless_25,10,PRT,1996,2014,19
+first births,childless_25,10,RUS,1994,2008,15
+first births,childless_25,10,SVK,1955,2004,50
+first births,childless_25,10,SVN,1996,2009,14
+first births,childless_25,10,SWE,1975,2014,40
+first births,childless_25,10,TWN,2011,2014,4
+first births,childless_25,10,UKR,1984,2003,20
+first births,childless_25,10,USA,1968,2014,47
+first births,childless_30,5,AUT,1996,2018,23
+first births,childless_30,5,BEL,2006,2017,12
+first births,childless_30,5,BGR,1982,2016,35
+first births,childless_30,5,BLR,1994,2013,20
+first births,childless_30,5,CAN,1979,2018,40
+first births,childless_30,5,CHE,2005,2019,15
+first births,childless_30,5,CHL,1997,2015,19
+first births,childless_30,5,CZE,1955,2016,62
+first births,childless_30,5,DNK,1991,2020,30
+first births,childless_30,5,ESP,1996,2018,23
+first births,childless_30,5,EST,1984,2019,36
+first births,childless_30,5,FIN,1992,2019,28
+first births,childless_30,5,HRV,2006,2019,14
+first births,childless_30,5,HUN,1975,2015,41
+first births,childless_30,5,IRL,2005,2017,13
+first births,childless_30,5,JPN,2003,2019,17
+first births,childless_30,5,KOR,2005,2019,15
+first births,childless_30,5,LTU,1984,2015,32
+first births,childless_30,5,NLD,1985,2018,34
+first births,childless_30,5,NOR,1990,2019,30
+first births,childless_30,5,POL,2006,2017,12
+first births,childless_30,5,PRT,1996,2019,24
+first births,childless_30,5,RUS,1994,2013,20
+first births,childless_30,5,SVK,1955,2009,55
+first births,childless_30,5,SVN,1996,2014,19
+first births,childless_30,5,SWE,1975,2019,45
+first births,childless_30,5,TWN,2011,2019,9
+first births,childless_30,5,UKR,1984,2008,25
+first births,childless_30,5,UK_ONS,1969,2019,51
+first births,childless_30,5,USA,1968,2019,52
+first births,childless_30,10,AUT,1996,2013,18
+first births,childless_30,10,BEL,2006,2012,7
+first births,childless_30,10,BGR,1982,2011,30
+first births,childless_30,10,BLR,1994,2008,15
+first births,childless_30,10,CAN,1979,2013,35
+first births,childless_30,10,CHE,2005,2014,10
+first births,childless_30,10,CHL,1997,2010,14
+first births,childless_30,10,CZE,1955,2011,57
+first births,childless_30,10,DNK,1991,2015,25
+first births,childless_30,10,ESP,1996,2013,18
+first births,childless_30,10,EST,1984,2014,31
+first births,childless_30,10,FIN,1992,2014,23
+first births,childless_30,10,HRV,2006,2014,9
+first births,childless_30,10,HUN,1975,2010,36
+first births,childless_30,10,IRL,2005,2012,8
+first births,childless_30,10,JPN,2003,2014,12
+first births,childless_30,10,KOR,2005,2014,10
+first births,childless_30,10,LTU,1984,2010,27
+first births,childless_30,10,NLD,1985,2013,29
+first births,childless_30,10,NOR,1990,2014,25
+first births,childless_30,10,POL,2006,2013,8
+first births,childless_30,10,PRT,1996,2014,19
+first births,childless_30,10,RUS,1994,2008,15
+first births,childless_30,10,SVK,1955,2004,50
+first births,childless_30,10,SVN,1996,2009,14
+first births,childless_30,10,SWE,1975,2014,40
+first births,childless_30,10,TWN,2011,2014,4
+first births,childless_30,10,UKR,1984,2003,20
+first births,childless_30,10,UK_ONS,1969,2014,46
+first births,childless_30,10,USA,1968,2014,47
+first births,childless_35,5,AUT,1996,2018,23
+first births,childless_35,5,BEL,2006,2017,12
+first births,childless_35,5,BGR,1982,2016,35
+first births,childless_35,5,BLR,1994,2013,20
+first births,childless_35,5,CAN,1979,2018,40
+first births,childless_35,5,CHE,2005,2019,15
+first births,childless_35,5,CHL,1997,2015,19
+first births,childless_35,5,CZE,1955,2016,62
+first births,childless_35,5,DNK,1991,2020,30
+first births,childless_35,5,ESP,1996,2018,23
+first births,childless_35,5,EST,1984,2019,36
+first births,childless_35,5,FIN,1992,2019,28
+first births,childless_35,5,HRV,2006,2019,14
+first births,childless_35,5,HUN,1975,2015,41
+first births,childless_35,5,IRL,2005,2017,13
+first births,childless_35,5,JPN,2003,2019,17
+first births,childless_35,5,KOR,2005,2019,15
+first births,childless_35,5,LTU,1984,2015,32
+first births,childless_35,5,NLD,1985,2018,34
+first births,childless_35,5,NOR,1990,2019,30
+first births,childless_35,5,POL,2006,2017,12
+first births,childless_35,5,PRT,1996,2019,24
+first births,childless_35,5,RUS,1994,2013,20
+first births,childless_35,5,SVK,1955,2009,55
+first births,childless_35,5,SVN,1996,2014,19
+first births,childless_35,5,SWE,1975,2019,45
+first births,childless_35,5,TWN,2011,2019,9
+first births,childless_35,5,UKR,1984,2008,25
+first births,childless_35,5,UK_ONS,1969,2019,51
+first births,childless_35,5,USA,1968,2019,52
+first births,childless_35,10,AUT,1996,2013,18
+first births,childless_35,10,BEL,2006,2012,7
+first births,childless_35,10,BGR,1982,2011,30
+first births,childless_35,10,BLR,1994,2008,15
+first births,childless_35,10,CAN,1979,2013,35
+first births,childless_35,10,CHE,2005,2014,10
+first births,childless_35,10,CHL,1997,2010,14
+first births,childless_35,10,CZE,1955,2011,57
+first births,childless_35,10,DNK,1991,2015,25
+first births,childless_35,10,ESP,1996,2013,18
+first births,childless_35,10,EST,1984,2014,31
+first births,childless_35,10,FIN,1992,2014,23
+first births,childless_35,10,HRV,2006,2014,9
+first births,childless_35,10,HUN,1975,2010,36
+first births,childless_35,10,IRL,2005,2012,8
+first births,childless_35,10,JPN,2003,2014,12
+first births,childless_35,10,KOR,2005,2014,10
+first births,childless_35,10,LTU,1984,2010,27
+first births,childless_35,10,NLD,1985,2013,29
+first births,childless_35,10,NOR,1990,2014,25
+first births,childless_35,10,POL,2006,2013,8
+first births,childless_35,10,PRT,1996,2014,19
+first births,childless_35,10,RUS,1994,2008,15
+first births,childless_35,10,SVK,1955,2004,50
+first births,childless_35,10,SVN,1996,2009,14
+first births,childless_35,10,SWE,1975,2014,40
+first births,childless_35,10,TWN,2011,2014,4
+first births,childless_35,10,UKR,1984,2003,20
+first births,childless_35,10,UK_ONS,1969,2014,46
+first births,childless_35,10,USA,1968,2014,47
+first births,childless_40,5,AUT,1996,2018,23
+first births,childless_40,5,BEL,2006,2017,12
+first births,childless_40,5,BGR,1982,2016,35
+first births,childless_40,5,BLR,1994,2013,20
+first births,childless_40,5,CAN,1979,2018,40
+first births,childless_40,5,CHE,2005,2019,15
+first births,childless_40,5,CHL,1997,2015,19
+first births,childless_40,5,CZE,1955,2016,62
+first births,childless_40,5,DNK,1991,2020,30
+first births,childless_40,5,ESP,1996,2018,23
+first births,childless_40,5,EST,1984,2019,36
+first births,childless_40,5,FIN,1992,2019,28
+first births,childless_40,5,HRV,2006,2019,14
+first births,childless_40,5,HUN,1975,2015,41
+first births,childless_40,5,IRL,2005,2017,13
+first births,childless_40,5,JPN,2003,2019,17
+first births,childless_40,5,KOR,2005,2019,15
+first births,childless_40,5,LTU,1984,2015,32
+first births,childless_40,5,NLD,1985,2018,34
+first births,childless_40,5,NOR,1990,2019,30
+first births,childless_40,5,POL,2006,2017,12
+first births,childless_40,5,PRT,1996,2019,24
+first births,childless_40,5,RUS,1994,2013,20
+first births,childless_40,5,SVK,1955,2009,55
+first births,childless_40,5,SVN,1996,2014,19
+first births,childless_40,5,SWE,1975,2019,45
+first births,childless_40,5,TWN,2011,2019,9
+first births,childless_40,5,UKR,1984,2008,25
+first births,childless_40,5,UK_ONS,1969,2019,51
+first births,childless_40,5,USA,1968,2019,52
+first births,childless_40,10,AUT,1996,2013,18
+first births,childless_40,10,BEL,2006,2012,7
+first births,childless_40,10,BGR,1982,2011,30
+first births,childless_40,10,BLR,1994,2008,15
+first births,childless_40,10,CAN,1979,2013,35
+first births,childless_40,10,CHE,2005,2014,10
+first births,childless_40,10,CHL,1997,2010,14
+first births,childless_40,10,CZE,1955,2011,57
+first births,childless_40,10,DNK,1991,2015,25
+first births,childless_40,10,ESP,1996,2013,18
+first births,childless_40,10,EST,1984,2014,31
+first births,childless_40,10,FIN,1992,2014,23
+first births,childless_40,10,HRV,2006,2014,9
+first births,childless_40,10,HUN,1975,2010,36
+first births,childless_40,10,IRL,2005,2012,8
+first births,childless_40,10,JPN,2003,2014,12
+first births,childless_40,10,KOR,2005,2014,10
+first births,childless_40,10,LTU,1984,2010,27
+first births,childless_40,10,NLD,1985,2013,29
+first births,childless_40,10,NOR,1990,2014,25
+first births,childless_40,10,POL,2006,2013,8
+first births,childless_40,10,PRT,1996,2014,19
+first births,childless_40,10,RUS,1994,2008,15
+first births,childless_40,10,SVK,1955,2004,50
+first births,childless_40,10,SVN,1996,2009,14
+first births,childless_40,10,SWE,1975,2014,40
+first births,childless_40,10,TWN,2011,2014,4
+first births,childless_40,10,UKR,1984,2003,20
+first births,childless_40,10,UK_ONS,1969,2014,46
+first births,childless_40,10,USA,1968,2014,47
+first births,childless_45,5,AUT,1996,2018,23
+first births,childless_45,5,BEL,2006,2017,12
+first births,childless_45,5,BGR,1982,2016,35
+first births,childless_45,5,BLR,1994,2013,20
+first births,childless_45,5,CAN,1979,2018,40
+first births,childless_45,5,CHE,2005,2019,15
+first births,childless_45,5,CHL,1997,2015,19
+first births,childless_45,5,CZE,1955,2016,62
+first births,childless_45,5,DNK,1991,2020,30
+first births,childless_45,5,ESP,1996,2018,23
+first births,childless_45,5,EST,1984,2019,36
+first births,childless_45,5,FIN,1992,2019,28
+first births,childless_45,5,HRV,2006,2019,14
+first births,childless_45,5,HUN,1975,2015,41
+first births,childless_45,5,IRL,2005,2017,13
+first births,childless_45,5,JPN,2003,2019,17
+first births,childless_45,5,KOR,2005,2019,15
+first births,childless_45,5,LTU,1984,2015,32
+first births,childless_45,5,NLD,1985,2018,34
+first births,childless_45,5,NOR,1990,2019,30
+first births,childless_45,5,POL,2006,2017,12
+first births,childless_45,5,PRT,1996,2019,24
+first births,childless_45,5,RUS,1994,2013,20
+first births,childless_45,5,SVK,1955,2009,55
+first births,childless_45,5,SVN,1996,2014,19
+first births,childless_45,5,SWE,1975,2019,45
+first births,childless_45,5,TWN,2011,2019,9
+first births,childless_45,5,UKR,1984,2008,25
+first births,childless_45,5,UK_ONS,1969,2019,51
+first births,childless_45,5,USA,1968,2019,52
+first births,childless_45,10,AUT,1996,2013,18
+first births,childless_45,10,BEL,2006,2012,7
+first births,childless_45,10,BGR,1982,2011,30
+first births,childless_45,10,BLR,1994,2008,15
+first births,childless_45,10,CAN,1979,2013,35
+first births,childless_45,10,CHE,2005,2014,10
+first births,childless_45,10,CHL,1997,2010,14
+first births,childless_45,10,CZE,1955,2011,57
+first births,childless_45,10,DNK,1991,2015,25
+first births,childless_45,10,ESP,1996,2013,18
+first births,childless_45,10,EST,1984,2014,31
+first births,childless_45,10,FIN,1992,2014,23
+first births,childless_45,10,HRV,2006,2014,9
+first births,childless_45,10,HUN,1975,2010,36
+first births,childless_45,10,IRL,2005,2012,8
+first births,childless_45,10,JPN,2003,2014,12
+first births,childless_45,10,KOR,2005,2014,10
+first births,childless_45,10,LTU,1984,2010,27
+first births,childless_45,10,NLD,1985,2013,29
+first births,childless_45,10,NOR,1990,2014,25
+first births,childless_45,10,POL,2006,2013,8
+first births,childless_45,10,PRT,1996,2014,19
+first births,childless_45,10,RUS,1994,2008,15
+first births,childless_45,10,SVK,1955,2004,50
+first births,childless_45,10,SVN,1996,2009,14
+first births,childless_45,10,SWE,1975,2014,40
+first births,childless_45,10,TWN,2011,2014,4
+first births,childless_45,10,UKR,1984,2003,20
+first births,childless_45,10,UK_ONS,1969,2014,46
+first births,childless_45,10,USA,1968,2014,47
+"first births, two routes",childless_25,5,AUT,1995,2018,24
+"first births, two routes",childless_25,5,BEL,2005,2017,13
+"first births, two routes",childless_25,5,BGR,1981,2016,36
+"first births, two routes",childless_25,5,BLR,1993,2013,21
+"first births, two routes",childless_25,5,CAN,1978,2018,41
+"first births, two routes",childless_25,5,CHE,2004,2019,16
+"first births, two routes",childless_25,5,CHL,1996,2015,20
+"first births, two routes",childless_25,5,CZE,1954,2016,63
+"first births, two routes",childless_25,5,DNK,1990,2020,31
+"first births, two routes",childless_25,5,ESP,1995,2018,24
+"first births, two routes",childless_25,5,EST,1983,2019,37
+"first births, two routes",childless_25,5,FIN,1991,2019,29
+"first births, two routes",childless_25,5,HRV,2005,2019,15
+"first births, two routes",childless_25,5,HUN,1974,2015,42
+"first births, two routes",childless_25,5,IRL,2004,2017,14
+"first births, two routes",childless_25,5,JPN,2002,2019,18
+"first births, two routes",childless_25,5,KOR,2004,2019,16
+"first births, two routes",childless_25,5,LTU,1983,2015,33
+"first births, two routes",childless_25,5,NLD,1984,2018,35
+"first births, two routes",childless_25,5,NOR,1989,2019,31
+"first births, two routes",childless_25,5,POL,2005,2017,13
+"first births, two routes",childless_25,5,PRT,1995,2019,25
+"first births, two routes",childless_25,5,RUS,1993,2013,21
+"first births, two routes",childless_25,5,SVK,1954,2009,56
+"first births, two routes",childless_25,5,SVN,1995,2014,20
+"first births, two routes",childless_25,5,SWE,1974,2019,46
+"first births, two routes",childless_25,5,TWN,2010,2019,10
+"first births, two routes",childless_25,5,UKR,1983,2008,26
+"first births, two routes",childless_25,5,UK_ONS,1968,2019,52
+"first births, two routes",childless_25,5,USA,1967,2019,53
+"first births, two routes",childless_25,10,AUT,1995,2013,19
+"first births, two routes",childless_25,10,BEL,2005,2012,8
+"first births, two routes",childless_25,10,BGR,1981,2011,31
+"first births, two routes",childless_25,10,BLR,1993,2008,16
+"first births, two routes",childless_25,10,CAN,1978,2013,36
+"first births, two routes",childless_25,10,CHE,2004,2014,11
+"first births, two routes",childless_25,10,CHL,1996,2010,15
+"first births, two routes",childless_25,10,CZE,1954,2011,58
+"first births, two routes",childless_25,10,DNK,1990,2015,26
+"first births, two routes",childless_25,10,ESP,1995,2013,19
+"first births, two routes",childless_25,10,EST,1983,2014,32
+"first births, two routes",childless_25,10,FIN,1991,2014,24
+"first births, two routes",childless_25,10,HRV,2005,2014,10
+"first births, two routes",childless_25,10,HUN,1974,2010,37
+"first births, two routes",childless_25,10,IRL,2004,2012,9
+"first births, two routes",childless_25,10,JPN,2002,2014,13
+"first births, two routes",childless_25,10,KOR,2004,2014,11
+"first births, two routes",childless_25,10,LTU,1983,2010,28
+"first births, two routes",childless_25,10,NLD,1984,2013,30
+"first births, two routes",childless_25,10,NOR,1989,2014,26
+"first births, two routes",childless_25,10,POL,2005,2013,9
+"first births, two routes",childless_25,10,PRT,1995,2014,20
+"first births, two routes",childless_25,10,RUS,1993,2008,16
+"first births, two routes",childless_25,10,SVK,1954,2004,51
+"first births, two routes",childless_25,10,SVN,1995,2009,15
+"first births, two routes",childless_25,10,SWE,1974,2014,41
+"first births, two routes",childless_25,10,TWN,2010,2014,5
+"first births, two routes",childless_25,10,UKR,1983,2003,21
+"first births, two routes",childless_25,10,USA,1967,2014,48
+"first births, two routes",childless_30,5,AUT,1995,2018,24
+"first births, two routes",childless_30,5,BEL,2005,2017,13
+"first births, two routes",childless_30,5,BGR,1981,2016,36
+"first births, two routes",childless_30,5,BLR,1993,2013,21
+"first births, two routes",childless_30,5,CAN,1978,2018,41
+"first births, two routes",childless_30,5,CHE,2004,2019,16
+"first births, two routes",childless_30,5,CHL,1996,2015,20
+"first births, two routes",childless_30,5,CZE,1954,2016,63
+"first births, two routes",childless_30,5,DNK,1990,2020,31
+"first births, two routes",childless_30,5,ESP,1995,2018,24
+"first births, two routes",childless_30,5,EST,1983,2019,37
+"first births, two routes",childless_30,5,FIN,1991,2019,29
+"first births, two routes",childless_30,5,HRV,2005,2019,15
+"first births, two routes",childless_30,5,HUN,1974,2015,42
+"first births, two routes",childless_30,5,IRL,2004,2017,14
+"first births, two routes",childless_30,5,JPN,2002,2019,18
+"first births, two routes",childless_30,5,KOR,2004,2019,16
+"first births, two routes",childless_30,5,LTU,1983,2015,33
+"first births, two routes",childless_30,5,NLD,1984,2018,35
+"first births, two routes",childless_30,5,NOR,1989,2019,31
+"first births, two routes",childless_30,5,POL,2005,2017,13
+"first births, two routes",childless_30,5,PRT,1995,2019,25
+"first births, two routes",childless_30,5,RUS,1993,2013,21
+"first births, two routes",childless_30,5,SVK,1954,2009,56
+"first births, two routes",childless_30,5,SVN,1995,2014,20
+"first births, two routes",childless_30,5,SWE,1974,2019,46
+"first births, two routes",childless_30,5,TWN,2010,2019,10
+"first births, two routes",childless_30,5,UKR,1983,2008,26
+"first births, two routes",childless_30,5,UK_ONS,1968,2019,52
+"first births, two routes",childless_30,5,USA,1967,2019,53
+"first births, two routes",childless_30,10,AUT,1995,2013,19
+"first births, two routes",childless_30,10,BEL,2005,2012,8
+"first births, two routes",childless_30,10,BGR,1981,2011,31
+"first births, two routes",childless_30,10,BLR,1993,2008,16
+"first births, two routes",childless_30,10,CAN,1978,2013,36
+"first births, two routes",childless_30,10,CHE,2004,2014,11
+"first births, two routes",childless_30,10,CHL,1996,2010,15
+"first births, two routes",childless_30,10,CZE,1954,2011,58
+"first births, two routes",childless_30,10,DNK,1990,2015,26
+"first births, two routes",childless_30,10,ESP,1995,2013,19
+"first births, two routes",childless_30,10,EST,1983,2014,32
+"first births, two routes",childless_30,10,FIN,1991,2014,24
+"first births, two routes",childless_30,10,HRV,2005,2014,10
+"first births, two routes",childless_30,10,HUN,1974,2010,37
+"first births, two routes",childless_30,10,IRL,2004,2012,9
+"first births, two routes",childless_30,10,JPN,2002,2014,13
+"first births, two routes",childless_30,10,KOR,2004,2014,11
+"first births, two routes",childless_30,10,LTU,1983,2010,28
+"first births, two routes",childless_30,10,NLD,1984,2013,30
+"first births, two routes",childless_30,10,NOR,1989,2014,26
+"first births, two routes",childless_30,10,POL,2005,2013,9
+"first births, two routes",childless_30,10,PRT,1995,2014,20
+"first births, two routes",childless_30,10,RUS,1993,2008,16
+"first births, two routes",childless_30,10,SVK,1954,2004,51
+"first births, two routes",childless_30,10,SVN,1995,2009,15
+"first births, two routes",childless_30,10,SWE,1974,2014,41
+"first births, two routes",childless_30,10,TWN,2010,2014,5
+"first births, two routes",childless_30,10,UKR,1983,2003,21
+"first births, two routes",childless_30,10,UK_ONS,1968,2014,47
+"first births, two routes",childless_30,10,USA,1967,2014,48
+"first births, two routes",childless_35,5,AUT,1995,2018,24
+"first births, two routes",childless_35,5,BEL,2005,2017,13
+"first births, two routes",childless_35,5,BGR,1981,2016,36
+"first births, two routes",childless_35,5,BLR,1993,2013,21
+"first births, two routes",childless_35,5,CAN,1978,2018,41
+"first births, two routes",childless_35,5,CHE,2004,2019,16
+"first births, two routes",childless_35,5,CHL,1996,2015,20
+"first births, two routes",childless_35,5,CZE,1954,2016,63
+"first births, two routes",childless_35,5,DNK,1990,2020,31
+"first births, two routes",childless_35,5,ESP,1995,2018,24
+"first births, two routes",childless_35,5,EST,1983,2019,37
+"first births, two routes",childless_35,5,FIN,1991,2019,29
+"first births, two routes",childless_35,5,HRV,2005,2019,15
+"first births, two routes",childless_35,5,HUN,1974,2015,42
+"first births, two routes",childless_35,5,IRL,2004,2017,14
+"first births, two routes",childless_35,5,JPN,2002,2019,18
+"first births, two routes",childless_35,5,KOR,2004,2019,16
+"first births, two routes",childless_35,5,LTU,1983,2015,33
+"first births, two routes",childless_35,5,NLD,1984,2018,35
+"first births, two routes",childless_35,5,NOR,1989,2019,31
+"first births, two routes",childless_35,5,POL,2005,2017,13
+"first births, two routes",childless_35,5,PRT,1995,2019,25
+"first births, two routes",childless_35,5,RUS,1993,2013,21
+"first births, two routes",childless_35,5,SVK,1954,2009,56
+"first births, two routes",childless_35,5,SVN,1995,2014,20
+"first births, two routes",childless_35,5,SWE,1974,2019,46
+"first births, two routes",childless_35,5,TWN,2010,2019,10
+"first births, two routes",childless_35,5,UKR,1983,2008,26
+"first births, two routes",childless_35,5,UK_ONS,1968,2019,52
+"first births, two routes",childless_35,5,USA,1967,2019,53
+"first births, two routes",childless_35,10,AUT,1995,2013,19
+"first births, two routes",childless_35,10,BEL,2005,2012,8
+"first births, two routes",childless_35,10,BGR,1981,2011,31
+"first births, two routes",childless_35,10,BLR,1993,2008,16
+"first births, two routes",childless_35,10,CAN,1978,2013,36
+"first births, two routes",childless_35,10,CHE,2004,2014,11
+"first births, two routes",childless_35,10,CHL,1996,2010,15
+"first births, two routes",childless_35,10,CZE,1954,2011,58
+"first births, two routes",childless_35,10,DNK,1990,2015,26
+"first births, two routes",childless_35,10,ESP,1995,2013,19
+"first births, two routes",childless_35,10,EST,1983,2014,32
+"first births, two routes",childless_35,10,FIN,1991,2014,24
+"first births, two routes",childless_35,10,HRV,2005,2014,10
+"first births, two routes",childless_35,10,HUN,1974,2010,37
+"first births, two routes",childless_35,10,IRL,2004,2012,9
+"first births, two routes",childless_35,10,JPN,2002,2014,13
+"first births, two routes",childless_35,10,KOR,2004,2014,11
+"first births, two routes",childless_35,10,LTU,1983,2010,28
+"first births, two routes",childless_35,10,NLD,1984,2013,30
+"first births, two routes",childless_35,10,NOR,1989,2014,26
+"first births, two routes",childless_35,10,POL,2005,2013,9
+"first births, two routes",childless_35,10,PRT,1995,2014,20
+"first births, two routes",childless_35,10,RUS,1993,2008,16
+"first births, two routes",childless_35,10,SVK,1954,2004,51
+"first births, two routes",childless_35,10,SVN,1995,2009,15
+"first births, two routes",childless_35,10,SWE,1974,2014,41
+"first births, two routes",childless_35,10,TWN,2010,2014,5
+"first births, two routes",childless_35,10,UKR,1983,2003,21
+"first births, two routes",childless_35,10,UK_ONS,1968,2014,47
+"first births, two routes",childless_35,10,USA,1967,2014,48
+"first births, two routes",childless_40,5,AUT,1995,2018,24
+"first births, two routes",childless_40,5,BEL,2005,2017,13
+"first births, two routes",childless_40,5,BGR,1981,2016,36
+"first births, two routes",childless_40,5,BLR,1993,2013,21
+"first births, two routes",childless_40,5,CAN,1978,2018,41
+"first births, two routes",childless_40,5,CHE,2004,2019,16
+"first births, two routes",childless_40,5,CHL,1996,2015,20
+"first births, two routes",childless_40,5,CZE,1954,2016,63
+"first births, two routes",childless_40,5,DNK,1990,2020,31
+"first births, two routes",childless_40,5,ESP,1995,2018,24
+"first births, two routes",childless_40,5,EST,1983,2019,37
+"first births, two routes",childless_40,5,FIN,1991,2019,29
+"first births, two routes",childless_40,5,HRV,2005,2019,15
+"first births, two routes",childless_40,5,HUN,1974,2015,42
+"first births, two routes",childless_40,5,IRL,2004,2017,14
+"first births, two routes",childless_40,5,JPN,2002,2019,18
+"first births, two routes",childless_40,5,KOR,2004,2019,16
+"first births, two routes",childless_40,5,LTU,1983,2015,33
+"first births, two routes",childless_40,5,NLD,1984,2018,35
+"first births, two routes",childless_40,5,NOR,1989,2019,31
+"first births, two routes",childless_40,5,POL,2005,2017,13
+"first births, two routes",childless_40,5,PRT,1995,2019,25
+"first births, two routes",childless_40,5,RUS,1993,2013,21
+"first births, two routes",childless_40,5,SVK,1954,2009,56
+"first births, two routes",childless_40,5,SVN,1995,2014,20
+"first births, two routes",childless_40,5,SWE,1974,2019,46
+"first births, two routes",childless_40,5,TWN,2010,2019,10
+"first births, two routes",childless_40,5,UKR,1983,2008,26
+"first births, two routes",childless_40,5,UK_ONS,1968,2019,52
+"first births, two routes",childless_40,5,USA,1967,2019,53
+"first births, two routes",childless_40,10,AUT,1995,2013,19
+"first births, two routes",childless_40,10,BEL,2005,2012,8
+"first births, two routes",childless_40,10,BGR,1981,2011,31
+"first births, two routes",childless_40,10,BLR,1993,2008,16
+"first births, two routes",childless_40,10,CAN,1978,2013,36
+"first births, two routes",childless_40,10,CHE,2004,2014,11
+"first births, two routes",childless_40,10,CHL,1996,2010,15
+"first births, two routes",childless_40,10,CZE,1954,2011,58
+"first births, two routes",childless_40,10,DNK,1990,2015,26
+"first births, two routes",childless_40,10,ESP,1995,2013,19
+"first births, two routes",childless_40,10,EST,1983,2014,32
+"first births, two routes",childless_40,10,FIN,1991,2014,24
+"first births, two routes",childless_40,10,HRV,2005,2014,10
+"first births, two routes",childless_40,10,HUN,1974,2010,37
+"first births, two routes",childless_40,10,IRL,2004,2012,9
+"first births, two routes",childless_40,10,JPN,2002,2014,13
+"first births, two routes",childless_40,10,KOR,2004,2014,11
+"first births, two routes",childless_40,10,LTU,1983,2010,28
+"first births, two routes",childless_40,10,NLD,1984,2013,30
+"first births, two routes",childless_40,10,NOR,1989,2014,26
+"first births, two routes",childless_40,10,POL,2005,2013,9
+"first births, two routes",childless_40,10,PRT,1995,2014,20
+"first births, two routes",childless_40,10,RUS,1993,2008,16
+"first births, two routes",childless_40,10,SVK,1954,2004,51
+"first births, two routes",childless_40,10,SVN,1995,2009,15
+"first births, two routes",childless_40,10,SWE,1974,2014,41
+"first births, two routes",childless_40,10,TWN,2010,2014,5
+"first births, two routes",childless_40,10,UKR,1983,2003,21
+"first births, two routes",childless_40,10,UK_ONS,1968,2014,47
+"first births, two routes",childless_40,10,USA,1967,2014,48
+"first births, two routes",childless_45,5,AUT,1995,2018,24
+"first births, two routes",childless_45,5,BEL,2005,2017,13
+"first births, two routes",childless_45,5,BGR,1981,2016,36
+"first births, two routes",childless_45,5,BLR,1993,2013,21
+"first births, two routes",childless_45,5,CAN,1978,2018,41
+"first births, two routes",childless_45,5,CHE,2004,2019,16
+"first births, two routes",childless_45,5,CHL,1996,2015,20
+"first births, two routes",childless_45,5,CZE,1954,2016,63
+"first births, two routes",childless_45,5,DNK,1990,2020,31
+"first births, two routes",childless_45,5,ESP,1995,2018,24
+"first births, two routes",childless_45,5,EST,1983,2019,37
+"first births, two routes",childless_45,5,FIN,1991,2019,29
+"first births, two routes",childless_45,5,HRV,2005,2019,15
+"first births, two routes",childless_45,5,HUN,1974,2015,42
+"first births, two routes",childless_45,5,IRL,2004,2017,14
+"first births, two routes",childless_45,5,JPN,2002,2019,18
+"first births, two routes",childless_45,5,KOR,2004,2019,16
+"first births, two routes",childless_45,5,LTU,1983,2015,33
+"first births, two routes",childless_45,5,NLD,1984,2018,35
+"first births, two routes",childless_45,5,NOR,1989,2019,31
+"first births, two routes",childless_45,5,POL,2005,2017,13
+"first births, two routes",childless_45,5,PRT,1995,2019,25
+"first births, two routes",childless_45,5,RUS,1993,2013,21
+"first births, two routes",childless_45,5,SVK,1954,2009,56
+"first births, two routes",childless_45,5,SVN,1995,2014,20
+"first births, two routes",childless_45,5,SWE,1974,2019,46
+"first births, two routes",childless_45,5,TWN,2010,2019,10
+"first births, two routes",childless_45,5,UKR,1983,2008,26
+"first births, two routes",childless_45,5,UK_ONS,1968,2019,52
+"first births, two routes",childless_45,5,USA,1967,2019,53
+"first births, two routes",childless_45,10,AUT,1995,2013,19
+"first births, two routes",childless_45,10,BEL,2005,2012,8
+"first births, two routes",childless_45,10,BGR,1981,2011,31
+"first births, two routes",childless_45,10,BLR,1993,2008,16
+"first births, two routes",childless_45,10,CAN,1978,2013,36
+"first births, two routes",childless_45,10,CHE,2004,2014,11
+"first births, two routes",childless_45,10,CHL,1996,2010,15
+"first births, two routes",childless_45,10,CZE,1954,2011,58
+"first births, two routes",childless_45,10,DNK,1990,2015,26
+"first births, two routes",childless_45,10,ESP,1995,2013,19
+"first births, two routes",childless_45,10,EST,1983,2014,32
+"first births, two routes",childless_45,10,FIN,1991,2014,24
+"first births, two routes",childless_45,10,HRV,2005,2014,10
+"first births, two routes",childless_45,10,HUN,1974,2010,37
+"first births, two routes",childless_45,10,IRL,2004,2012,9
+"first births, two routes",childless_45,10,JPN,2002,2014,13
+"first births, two routes",childless_45,10,KOR,2004,2014,11
+"first births, two routes",childless_45,10,LTU,1983,2010,28
+"first births, two routes",childless_45,10,NLD,1984,2013,30
+"first births, two routes",childless_45,10,NOR,1989,2014,26
+"first births, two routes",childless_45,10,POL,2005,2013,9
+"first births, two routes",childless_45,10,PRT,1995,2014,20
+"first births, two routes",childless_45,10,RUS,1993,2008,16
+"first births, two routes",childless_45,10,SVK,1954,2004,51
+"first births, two routes",childless_45,10,SVN,1995,2009,15
+"first births, two routes",childless_45,10,SWE,1974,2014,41
+"first births, two routes",childless_45,10,TWN,2010,2014,5
+"first births, two routes",childless_45,10,UKR,1983,2003,21
+"first births, two routes",childless_45,10,UK_ONS,1968,2014,47
+"first births, two routes",childless_45,10,USA,1967,2014,48
+"first births, with Bayesian",childless_25,5,AUT,2018,2018,1
+"first births, with Bayesian",childless_25,5,BGR,1990,2016,27
+"first births, with Bayesian",childless_25,5,BLR,1998,2013,16
+"first births, with Bayesian",childless_25,5,CAN,1990,2018,29
+"first births, with Bayesian",childless_25,5,CZE,1990,2016,27
+"first births, with Bayesian",childless_25,5,DNK,2002,2020,19
+"first births, with Bayesian",childless_25,5,ESP,2009,2018,10
+"first births, with Bayesian",childless_25,5,EST,1993,2019,27
+"first births, with Bayesian",childless_25,5,FIN,2016,2019,4
+"first births, with Bayesian",childless_25,5,HUN,1990,2015,26
+"first births, with Bayesian",childless_25,5,IRL,2005,2017,13
+"first births, with Bayesian",childless_25,5,JPN,2003,2019,17
+"first births, with Bayesian",childless_25,5,LTU,2004,2015,12
+"first births, with Bayesian",childless_25,5,NLD,1990,2018,29
+"first births, with Bayesian",childless_25,5,NOR,2001,2019,19
+"first births, with Bayesian",childless_25,5,POL,2006,2017,12
+"first births, with Bayesian",childless_25,5,PRT,1996,2019,24
+"first births, with Bayesian",childless_25,5,RUS,1994,2013,20
+"first births, with Bayesian",childless_25,5,SVK,1990,2009,20
+"first births, with Bayesian",childless_25,5,SWE,2004,2019,16
+"first births, with Bayesian",childless_25,5,TWN,2011,2019,9
+"first births, with Bayesian",childless_25,5,UKR,1993,2008,16
+"first births, with Bayesian",childless_25,5,USA,1990,2019,30
+"first births, with Bayesian",childless_25,10,BGR,1990,2011,22
+"first births, with Bayesian",childless_25,10,BLR,1998,2008,11
+"first births, with Bayesian",childless_25,10,CAN,1990,2013,24
+"first births, with Bayesian",childless_25,10,CZE,1990,2011,22
+"first births, with Bayesian",childless_25,10,DNK,2002,2015,14
+"first births, with Bayesian",childless_25,10,ESP,2009,2013,5
+"first births, with Bayesian",childless_25,10,EST,1993,2014,22
+"first births, with Bayesian",childless_25,10,HUN,1990,2010,21
+"first births, with Bayesian",childless_25,10,IRL,2005,2012,8
+"first births, with Bayesian",childless_25,10,JPN,2003,2014,12
+"first births, with Bayesian",childless_25,10,LTU,2004,2010,7
+"first births, with Bayesian",childless_25,10,NLD,1990,2013,24
+"first births, with Bayesian",childless_25,10,NOR,2001,2014,14
+"first births, with Bayesian",childless_25,10,POL,2006,2013,8
+"first births, with Bayesian",childless_25,10,PRT,1996,2014,19
+"first births, with Bayesian",childless_25,10,RUS,1994,2008,15
+"first births, with Bayesian",childless_25,10,SVK,1990,2004,15
+"first births, with Bayesian",childless_25,10,SWE,2004,2014,11
+"first births, with Bayesian",childless_25,10,TWN,2011,2014,4
+"first births, with Bayesian",childless_25,10,UKR,1993,2003,11
+"first births, with Bayesian",childless_25,10,USA,1990,2014,25
+"first births, with Bayesian",childless_30,5,AUT,2018,2018,1
+"first births, with Bayesian",childless_30,5,BGR,1990,2016,27
+"first births, with Bayesian",childless_30,5,BLR,1998,2013,16
+"first births, with Bayesian",childless_30,5,CAN,1990,2018,29
+"first births, with Bayesian",childless_30,5,CZE,1990,2016,27
+"first births, with Bayesian",childless_30,5,DNK,2002,2020,19
+"first births, with Bayesian",childless_30,5,ESP,2009,2018,10
+"first births, with Bayesian",childless_30,5,EST,1993,2019,27
+"first births, with Bayesian",childless_30,5,FIN,2016,2019,4
+"first births, with Bayesian",childless_30,5,HUN,1990,2015,26
+"first births, with Bayesian",childless_30,5,IRL,2005,2017,13
+"first births, with Bayesian",childless_30,5,JPN,2003,2019,17
+"first births, with Bayesian",childless_30,5,LTU,2004,2015,12
+"first births, with Bayesian",childless_30,5,NLD,1990,2018,29
+"first births, with Bayesian",childless_30,5,NOR,2001,2019,19
+"first births, with Bayesian",childless_30,5,POL,2006,2017,12
+"first births, with Bayesian",childless_30,5,PRT,1996,2019,24
+"first births, with Bayesian",childless_30,5,RUS,1994,2013,20
+"first births, with Bayesian",childless_30,5,SVK,1990,2009,20
+"first births, with Bayesian",childless_30,5,SWE,2004,2019,16
+"first births, with Bayesian",childless_30,5,TWN,2011,2019,9
+"first births, with Bayesian",childless_30,5,UKR,1993,2008,16
+"first births, with Bayesian",childless_30,5,USA,1990,2019,30
+"first births, with Bayesian",childless_30,10,BGR,1990,2011,22
+"first births, with Bayesian",childless_30,10,BLR,1998,2008,11
+"first births, with Bayesian",childless_30,10,CAN,1990,2013,24
+"first births, with Bayesian",childless_30,10,CZE,1990,2011,22
+"first births, with Bayesian",childless_30,10,DNK,2002,2015,14
+"first births, with Bayesian",childless_30,10,ESP,2009,2013,5
+"first births, with Bayesian",childless_30,10,EST,1993,2014,22
+"first births, with Bayesian",childless_30,10,HUN,1990,2010,21
+"first births, with Bayesian",childless_30,10,IRL,2005,2012,8
+"first births, with Bayesian",childless_30,10,JPN,2003,2014,12
+"first births, with Bayesian",childless_30,10,LTU,2004,2010,7
+"first births, with Bayesian",childless_30,10,NLD,1990,2013,24
+"first births, with Bayesian",childless_30,10,NOR,2001,2014,14
+"first births, with Bayesian",childless_30,10,POL,2006,2013,8
+"first births, with Bayesian",childless_30,10,PRT,1996,2014,19
+"first births, with Bayesian",childless_30,10,RUS,1994,2008,15
+"first births, with Bayesian",childless_30,10,SVK,1990,2004,15
+"first births, with Bayesian",childless_30,10,SWE,2004,2014,11
+"first births, with Bayesian",childless_30,10,TWN,2011,2014,4
+"first births, with Bayesian",childless_30,10,UKR,1993,2003,11
+"first births, with Bayesian",childless_30,10,USA,1990,2014,25
+"first births, with Bayesian",childless_35,5,AUT,2018,2018,1
+"first births, with Bayesian",childless_35,5,BGR,1990,2016,27
+"first births, with Bayesian",childless_35,5,BLR,1998,2013,16
+"first births, with Bayesian",childless_35,5,CAN,1990,2018,29
+"first births, with Bayesian",childless_35,5,CZE,1990,2016,27
+"first births, with Bayesian",childless_35,5,DNK,2002,2020,19
+"first births, with Bayesian",childless_35,5,ESP,2009,2018,10
+"first births, with Bayesian",childless_35,5,EST,1993,2019,27
+"first births, with Bayesian",childless_35,5,FIN,2016,2019,4
+"first births, with Bayesian",childless_35,5,HUN,1990,2015,26
+"first births, with Bayesian",childless_35,5,IRL,2005,2017,13
+"first births, with Bayesian",childless_35,5,JPN,2003,2019,17
+"first births, with Bayesian",childless_35,5,LTU,2004,2015,12
+"first births, with Bayesian",childless_35,5,NLD,1990,2018,29
+"first births, with Bayesian",childless_35,5,NOR,2001,2019,19
+"first births, with Bayesian",childless_35,5,POL,2006,2017,12
+"first births, with Bayesian",childless_35,5,PRT,1996,2019,24
+"first births, with Bayesian",childless_35,5,RUS,1994,2013,20
+"first births, with Bayesian",childless_35,5,SVK,1990,2009,20
+"first births, with Bayesian",childless_35,5,SWE,2004,2019,16
+"first births, with Bayesian",childless_35,5,TWN,2011,2019,9
+"first births, with Bayesian",childless_35,5,UKR,1993,2008,16
+"first births, with Bayesian",childless_35,5,USA,1990,2019,30
+"first births, with Bayesian",childless_35,10,BGR,1990,2011,22
+"first births, with Bayesian",childless_35,10,BLR,1998,2008,11
+"first births, with Bayesian",childless_35,10,CAN,1990,2013,24
+"first births, with Bayesian",childless_35,10,CZE,1990,2011,22
+"first births, with Bayesian",childless_35,10,DNK,2002,2015,14
+"first births, with Bayesian",childless_35,10,ESP,2009,2013,5
+"first births, with Bayesian",childless_35,10,EST,1993,2014,22
+"first births, with Bayesian",childless_35,10,HUN,1990,2010,21
+"first births, with Bayesian",childless_35,10,IRL,2005,2012,8
+"first births, with Bayesian",childless_35,10,JPN,2003,2014,12
+"first births, with Bayesian",childless_35,10,LTU,2004,2010,7
+"first births, with Bayesian",childless_35,10,NLD,1990,2013,24
+"first births, with Bayesian",childless_35,10,NOR,2001,2014,14
+"first births, with Bayesian",childless_35,10,POL,2006,2013,8
+"first births, with Bayesian",childless_35,10,PRT,1996,2014,19
+"first births, with Bayesian",childless_35,10,RUS,1994,2008,15
+"first births, with Bayesian",childless_35,10,SVK,1990,2004,15
+"first births, with Bayesian",childless_35,10,SWE,2004,2014,11
+"first births, with Bayesian",childless_35,10,TWN,2011,2014,4
+"first births, with Bayesian",childless_35,10,UKR,1993,2003,11
+"first births, with Bayesian",childless_35,10,USA,1990,2014,25
+"first births, with Bayesian",childless_40,5,AUT,2018,2018,1
+"first births, with Bayesian",childless_40,5,BGR,1990,2016,27
+"first births, with Bayesian",childless_40,5,BLR,1998,2013,16
+"first births, with Bayesian",childless_40,5,CAN,1990,2018,29
+"first births, with Bayesian",childless_40,5,CZE,1990,2016,27
+"first births, with Bayesian",childless_40,5,DNK,2002,2020,19
+"first births, with Bayesian",childless_40,5,ESP,2009,2018,10
+"first births, with Bayesian",childless_40,5,EST,1993,2019,27
+"first births, with Bayesian",childless_40,5,FIN,2016,2019,4
+"first births, with Bayesian",childless_40,5,HUN,1990,2015,26
+"first births, with Bayesian",childless_40,5,IRL,2005,2017,13
+"first births, with Bayesian",childless_40,5,JPN,2003,2019,17
+"first births, with Bayesian",childless_40,5,LTU,2004,2015,12
+"first births, with Bayesian",childless_40,5,NLD,1990,2018,29
+"first births, with Bayesian",childless_40,5,NOR,2001,2019,19
+"first births, with Bayesian",childless_40,5,POL,2006,2017,12
+"first births, with Bayesian",childless_40,5,PRT,1996,2019,24
+"first births, with Bayesian",childless_40,5,RUS,1994,2013,20
+"first births, with Bayesian",childless_40,5,SVK,1990,2009,20
+"first births, with Bayesian",childless_40,5,SWE,2004,2019,16
+"first births, with Bayesian",childless_40,5,TWN,2011,2019,9
+"first births, with Bayesian",childless_40,5,UKR,1993,2008,16
+"first births, with Bayesian",childless_40,5,USA,1990,2019,30
+"first births, with Bayesian",childless_40,10,BGR,1990,2011,22
+"first births, with Bayesian",childless_40,10,BLR,1998,2008,11
+"first births, with Bayesian",childless_40,10,CAN,1990,2013,24
+"first births, with Bayesian",childless_40,10,CZE,1990,2011,22
+"first births, with Bayesian",childless_40,10,DNK,2002,2015,14
+"first births, with Bayesian",childless_40,10,ESP,2009,2013,5
+"first births, with Bayesian",childless_40,10,EST,1993,2014,22
+"first births, with Bayesian",childless_40,10,HUN,1990,2010,21
+"first births, with Bayesian",childless_40,10,IRL,2005,2012,8
+"first births, with Bayesian",childless_40,10,JPN,2003,2014,12
+"first births, with Bayesian",childless_40,10,LTU,2004,2010,7
+"first births, with Bayesian",childless_40,10,NLD,1990,2013,24
+"first births, with Bayesian",childless_40,10,NOR,2001,2014,14
+"first births, with Bayesian",childless_40,10,POL,2006,2013,8
+"first births, with Bayesian",childless_40,10,PRT,1996,2014,19
+"first births, with Bayesian",childless_40,10,RUS,1994,2008,15
+"first births, with Bayesian",childless_40,10,SVK,1990,2004,15
+"first births, with Bayesian",childless_40,10,SWE,2004,2014,11
+"first births, with Bayesian",childless_40,10,TWN,2011,2014,4
+"first births, with Bayesian",childless_40,10,UKR,1993,2003,11
+"first births, with Bayesian",childless_40,10,USA,1990,2014,25
+"first births, with Bayesian",childless_45,5,AUT,2018,2018,1
+"first births, with Bayesian",childless_45,5,BGR,1990,2016,27
+"first births, with Bayesian",childless_45,5,BLR,1998,2013,16
+"first births, with Bayesian",childless_45,5,CAN,1990,2018,29
+"first births, with Bayesian",childless_45,5,CZE,1990,2016,27
+"first births, with Bayesian",childless_45,5,DNK,2002,2020,19
+"first births, with Bayesian",childless_45,5,ESP,2009,2018,10
+"first births, with Bayesian",childless_45,5,EST,1993,2019,27
+"first births, with Bayesian",childless_45,5,FIN,2016,2019,4
+"first births, with Bayesian",childless_45,5,HUN,1990,2015,26
+"first births, with Bayesian",childless_45,5,IRL,2005,2017,13
+"first births, with Bayesian",childless_45,5,JPN,2003,2019,17
+"first births, with Bayesian",childless_45,5,LTU,2004,2015,12
+"first births, with Bayesian",childless_45,5,NLD,1990,2018,29
+"first births, with Bayesian",childless_45,5,NOR,2001,2019,19
+"first births, with Bayesian",childless_45,5,POL,2006,2017,12
+"first births, with Bayesian",childless_45,5,PRT,1996,2019,24
+"first births, with Bayesian",childless_45,5,RUS,1994,2013,20
+"first births, with Bayesian",childless_45,5,SVK,1990,2009,20
+"first births, with Bayesian",childless_45,5,SWE,2004,2019,16
+"first births, with Bayesian",childless_45,5,TWN,2011,2019,9
+"first births, with Bayesian",childless_45,5,UKR,1993,2008,16
+"first births, with Bayesian",childless_45,5,USA,1990,2019,30
+"first births, with Bayesian",childless_45,10,BGR,1990,2011,22
+"first births, with Bayesian",childless_45,10,BLR,1998,2008,11
+"first births, with Bayesian",childless_45,10,CAN,1990,2013,24
+"first births, with Bayesian",childless_45,10,CZE,1990,2011,22
+"first births, with Bayesian",childless_45,10,DNK,2002,2015,14
+"first births, with Bayesian",childless_45,10,ESP,2009,2013,5
+"first births, with Bayesian",childless_45,10,EST,1993,2014,22
+"first births, with Bayesian",childless_45,10,HUN,1990,2010,21
+"first births, with Bayesian",childless_45,10,IRL,2005,2012,8
+"first births, with Bayesian",childless_45,10,JPN,2003,2014,12
+"first births, with Bayesian",childless_45,10,LTU,2004,2010,7
+"first births, with Bayesian",childless_45,10,NLD,1990,2013,24
+"first births, with Bayesian",childless_45,10,NOR,2001,2014,14
+"first births, with Bayesian",childless_45,10,POL,2006,2013,8
+"first births, with Bayesian",childless_45,10,PRT,1996,2014,19
+"first births, with Bayesian",childless_45,10,RUS,1994,2008,15
+"first births, with Bayesian",childless_45,10,SVK,1990,2004,15
+"first births, with Bayesian",childless_45,10,SWE,2004,2014,11
+"first births, with Bayesian",childless_45,10,TWN,2011,2014,4
+"first births, with Bayesian",childless_45,10,UKR,1993,2003,11
+"first births, with Bayesian",childless_45,10,USA,1990,2014,25

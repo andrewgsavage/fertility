@@ -1,0 +1,28 @@
+id: first-births-by-partnership-nld
+question: >-
+  First births in the Netherlands by mother's age and whether she lives with a partner (not only whether
+  she is married), yearly from 2010 or earlier, for first-birth rates in and outside couples.
+status: partial
+countries: [NLD]
+answer: >-
+  No open CBS table found. Births are split by legal marital status only, which puts cohabiting mothers
+  with those not living with a partner.
+next:
+  - Ask CBS for a custom table of first births by household position, or check its articles on births to lone mothers.
+attempts:
+  - date: 2027-01-01
+    tried: CBS StatLine 37744ned, live births by mother's age, marital status and birth order, 1950-2025
+    outcome: partial
+    why: Married or not married only. Cohabiting mothers can't be separated from those without a partner.
+  - date: 2027-01-01
+    tried: CBS StatLine 37422ned and 85722NED, births key figures
+    outcome: lacks-it
+    why: Totals by mother's marital status (married, not married), not by partner in the household.
+  - date: 2027-01-01
+    tried: CBS StatLine 81019ned, live births by father's age and birth order
+    outcome: lacks-it
+    why: No split by partnership.
+  - date: 2027-01-01
+    tried: CBS open data catalogue, table titles with geboorte, levendgebor, moeder, vruchtbaarheid, huishoudenspositie, relatievorm or samenwon
+    outcome: nothing-found
+    why: No title combines births with household position. Titles only; table contents were opened for the three attempts above. CBS articles and microdata not searched.

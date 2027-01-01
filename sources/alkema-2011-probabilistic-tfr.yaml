@@ -1,0 +1,22 @@
+id: alkema-2011-probabilistic-tfr
+type: paper
+title: Probabilistic Projections of the Total Fertility Rate for All Countries
+authors:
+- Alkema, L.
+- Raftery, A. E.
+- Gerland, P.
+- Clark, S. J.
+- Pelletier, F.
+- Buettner, T.
+- Heilig, G. K.
+year: 2011
+doi: 10.1007/s13524-011-0040-5
+oa: bronze
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3367999/
+countries:
+- all
+measurables:
+- tfr
+notes: Demography 48(3). Read as the PMC manuscript, without its tables or online resource. Basis of the UN projections.
+  Five-year periods; after the decline the TFR moves towards 2.1. Later UN versions use country-specific levels.
+accessed: 2027-01-01

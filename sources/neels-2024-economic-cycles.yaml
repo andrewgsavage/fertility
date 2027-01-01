@@ -1,0 +1,27 @@
+id: neels-2024-economic-cycles
+type: paper
+title: 'Economic Cycles and Entry into Parenthood: Is the Association Changing and Does it Affect Macro-Level Trends?
+  Micro-Level Hazard and Simulation Models of Belgian Fertility Trends, 1960–2010'
+authors:
+- Neels, K.
+- Marynissen, L.
+- Wood, J.
+year: 2024
+doi: 10.1007/s10680-024-09695-6
+oa: hybrid
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10980675/
+countries:
+- BEL
+period:
+- 1960
+- 2010
+factors:
+- education
+measurables:
+- mab1
+- ppr-0-1
+- educational-attainment
+notes: European Journal of Population 40. Read in part for the projection models page, so no findings recorded.
+  Hazard model of first births with enrolment, education level, time since leaving education and unemployment. Fit
+  is checked on the estimation years, not out of sample.
+accessed: 2027-01-01

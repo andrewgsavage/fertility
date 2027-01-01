@@ -1,0 +1,43 @@
+Past-miss ranges (past_miss_lo, past_miss_hi)
+Projected value less the 90th and the 10th percentile of the model's signed errors (projected minus actual) at the same number of years ahead,
+all countries pooled, from jump-offs since 1990. The start year was chosen after seeing the backtest results: 10 or more countries have childlessness
+data by about 1990, and it leaves out the baby boom. They describe how far these models missed before and are not probabilities.
+projection_past_miss_coverage.csv gives how often ranges built the same way, from errors known at the time, held what happened.
+
+Models
+Freeze, trend, Bayesian completion, and their equal-weight average. A fourth model, which drew past 10-year changes at random (Hellstrand et al. 2020),
+was dropped after the backtest had been seen.
+The Bayesian model needs about 35 years of data, so the average has two members in these countries:
+all births: Croatia, South Korea
+childlessness: Belgium, Croatia, England & Wales, Italy, Poland, South Korea, Switzerland
+
+Limits on the past-miss ranges, for display
+Children per woman: not below the children the cohort already had at the last observation. Childless: not above the share still childless then, nor below 0.
+TFR and birth rates: not below 0. past_miss_lo_raw and past_miss_hi_raw have no limits. Ends moved by a limit:
+                    ranges  lower_end  upper_end  average_ranges  average_lower  average_upper
+measure                                                                                       
+birth rates by age    5400       1091          0            1380            270              0
+childless by 25        816          0        159             222              0             29
+childless by 30        825          0          5             225              0              1
+childless by 35        810          0          0             220              0              0
+childless by 40        795          0          0             215              0              0
+childless by 45        780          0          0             210              0              0
+children by 25         810        117          0             207             23              0
+children by 30         900          9          0             230              3              0
+children by 35         900          0          0             230              0              0
+children by 40         897          0          0             229              0              0
+children by 45         867          0          0             219              0              0
+children by 50         840          4          0             210              1              0
+tfr                    900          0          0             230              0              0
+
+Countries
+Only those whose HFD series reaches 2022 or later. The rest are in the backtest.
+
+HFD rates are today's revised series, not those available in the jump-off years.
+
+freeze: Freeze
+trend: 5-year trend, then freeze
+schmertmann: Bayesian completion
+average: Average of the models
+trendls: 5-year trend by regression
+naive: Last cohort observed, unchanged

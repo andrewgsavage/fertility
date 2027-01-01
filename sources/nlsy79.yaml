@@ -1,0 +1,13 @@
+id: nlsy79
+type: dataset
+title: National Longitudinal Survey of Youth 1979, public-use file, rounds 1-30 (1979-2022)
+publisher: U.S. Bureau of Labor Statistics
+year: 2024
+url: https://www.nlsinfo.org/accessing-data-cohorts
+countries:
+- USA
+measurables:
+- fertility-intentions
+- childlessness
+notes: Born 1957-64, 6,283 women. Number of children wanted asked of all in 1979 and 1982; number (more) expected
+  in 1979, 1982-86, 1988, 1990, 1992 and every two years 1994-2012. Weighted childlessness is close to birth records.

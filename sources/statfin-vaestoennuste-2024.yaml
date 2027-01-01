@@ -1,0 +1,17 @@
+id: statfin-vaestoennuste-2024
+type: dataset
+title: "Population projection 2024"
+publisher: "Statistics Finland"
+url: https://stat.fi/en/statistics/vaenn
+oa: gold
+local:
+- data/projections/
+countries:
+- FIN
+period:
+- 2024
+- 2070
+measurables:
+- tfr
+notes: "Documentation read. Birth rates are held constant. 2015, 2018, 2019 and 2021 releases also read."
+accessed: 2027-01-01

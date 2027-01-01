@@ -1,0 +1,22 @@
+id: myrskyla-2013-cohort-forecasts
+type: paper
+title: 'New Cohort Fertility Forecasts for the Developed World: Rises, Falls, and Reversals'
+authors:
+- Myrskylä, M.
+- Goldstein, J. R.
+- Cheng, Y. A.
+year: 2013
+doi: 10.1111/j.1728-4457.2013.00572.x
+oa: closed
+oa_url: https://www.demogr.mpg.de/papers/working/wp-2012-014.pdf
+countries:
+- unknown
+regions:
+- multi
+measurables:
+- completed-fertility
+- asfr
+notes: Population and Development Review 39(1). Read as MPIDR working paper 2012-014 (revised 2013); the journal
+  version was not compared. 37 countries. Extends the last five years of change in each age-specific rate for five
+  years, then holds rates constant; used from age 30.
+accessed: 2027-01-01

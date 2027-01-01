@@ -1,0 +1,26 @@
+id: ellison-2026-parity-information
+type: paper
+title: Can Incorporating Parity Information Improve the Reliability of Completed Cohort Fertility Projections? Insights
+  From a Bayesian Generalized Additive Model Approach
+authors:
+- Ellison, J.
+- Bijak, J.
+- Dodd, E.
+year: 2026
+doi: 10.1215/00703370-12530362
+oa: gold
+oa_url: https://doi.org/10.5281/zenodo.10535104
+countries:
+- unknown
+regions:
+- multi
+measurables:
+- completed-fertility
+- asfr
+- ppr-0-1
+- ppr-1-2plus
+notes: Demography 63(2), 453-481, 16 countries. Only the Zenodo preprint was read, which covers Canada, Czechia,
+  England and Wales and the Netherlands; the publisher page returned 403. In the preprint the parity model has the
+  lowest errors overall, but the five-year trend and freezing do better on some measures for later forecast years
+  (p. 15).
+accessed: 2027-01-01

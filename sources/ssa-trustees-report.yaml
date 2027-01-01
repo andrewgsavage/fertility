@@ -1,0 +1,17 @@
+id: ssa-trustees-report
+type: dataset
+title: "The 2026 Annual Report of the Board of Trustees of the Federal OASI and DI Trust Funds"
+publisher: "US Social Security Administration"
+url: https://www.govinfo.gov/content/pkg/CDOC-119hdoc163/pdf/CDOC-119hdoc163.pdf
+oa: gold
+local:
+- data/projections/
+countries:
+- USA
+period:
+- 1940
+- 2100
+measurables:
+- tfr
+notes: "Table V.A1 and the fertility assumptions text read, and the same table in the 2010, 2015, 2020 and 2025 reports. Read on govinfo.gov because ssa.gov blocks scripts."
+accessed: 2027-01-01

@@ -1,0 +1,28 @@
+id: vollset-2020-population-scenarios
+type: paper
+title: 'Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to
+  2100: a forecasting analysis for the Global Burden of Disease Study'
+authors:
+- Vollset, S. E.
+- Goren, E.
+- Yuan, C. W.
+- Murray, C. J. L.
+year: 2020
+doi: 10.1016/S0140-6736(20)30677-2
+oa: hybrid
+oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7561721/
+countries:
+- all
+period:
+- 2017
+- 2100
+factors:
+- education
+measurables:
+- completed-fertility
+- tfr
+- educational-attainment
+notes: The Lancet. 24 authors, first three and last listed. Fertility method read; appendices not read. Completed
+  cohort fertility modelled from average years of schooling at 25 and met need for contraception. The comparison
+  with UN-type models is in an unread appendix.
+accessed: 2027-01-01
