@@ -4,9 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Childlessness at young ages has risen in all countries with data, but the education group with the largest rise varies by country. In the Nordic countries childlessness rises most among the least educated. Among graduates it is stable by 40, so their fall in births is so far mostly later births. In South Korea it has also risen most among women with less education. In the US and Estonia it rises most in the middle of the education range, and in the UK among non-graduates at 25–29.
+Childlessness at young ages has risen in all countries with data, but the education group with the largest rise varies by country. In the Nordic countries and South Korea childlessness rises most among women with less education. In the US and Estonia it rises most in the middle of the education range, and in the UK among non-graduates at 25–29.
 
-Women whose births fell after 2010 have mostly not reached 40, so it is too early to tell how much of the rise is delay.
+Among Nordic graduates childlessness is stable by 40, so their fall in births is so far mostly later births. However, women whose births fell after 2010 have mostly not reached 40, so it is too early to tell how much of the rise is delay.
 
 ## Nordic countries
 
@@ -106,9 +106,7 @@ Statistics Estonia, register-based: [RV096](https://andmed.stat.ee/en/stat/RV096
 
 ## South Korea, census data
 
-Childlessness at 40 has risen steeply at every education level, and most among women who did not go to college. Among women born in 1965 the less educated were slightly less often childless, but among those born in 1980 they were more often childless. Most of the rise in both groups is because more women never marry.
-
-More women going to college explains none of the rise, although graduates were once less likely to marry. This suggests that whatever has reduced marriage affects women at all education levels. However, the less educated group has halved as a share of women, so part of its larger rise may come from a change in who is in it.
+Childlessness at 40 has risen steeply at every education level, and most among women who did not go to college. Most of the rise in both groups is because more women never marry. More women going to college explains none of the rise, which suggests that whatever has reduced marriage affects women at all education levels. However, the less educated group has halved as a share of women, so part of its larger rise may come from a change in who is in it.
 
 In contrast, [first-birth rates by the mid-30s](education-by-country.md#south-korea-cohort-study) fell most among university graduates. This suggests part of the graduates' fall was later first births.
 
@@ -130,7 +128,7 @@ In contrast, [first-birth rates by the mid-30s](education-by-country.md#south-ko
 
 At 25–29 childlessness rose much more for non-graduates in percentage points, but the share with a child fell by a similar proportion in both groups. At 30–34 it rose for non-graduates and barely changed for graduates. However, there are [problems with this data](../uk/childlessness-by-education.md).
 
-At 40 childlessness is highest for the most educated in all three countries, which is the opposite of the Nordic countries. These women had most of their children before the decline, so this says little about the later fall in first births. In England and Wales first-birth rates at 15–29 have since fallen by about a third for the low-educated and risen for the high-educated ([Kulu et al. 2025](https://doi.org/10.1080/00324728.2025.2491354), on [Education vs Fertility](../uk/education-vs-fertility.md)).
+At 40 childlessness is highest for the most educated in all three countries, which is the opposite of the Nordic countries. These women had most of their children before the decline, so this says little about the later fall in first births.
 
 ::::{tab-set}
 
@@ -170,7 +168,7 @@ Ages 25–39: Resolution Foundation, [Bye Bye Baby](https://www.resolutionfounda
 
 Age 40: Kuang, Berrington & Falkingham (2024), [Demographic Research 51(36)](https://www.demographic-research.org/volumes/vol51/36/51-36.pdf), Figure 5, digitised to about 0.5 points: ONS, Scottish and Northern Ireland Longitudinal Studies, women born 1956–78 (Northern Ireland 1965–78). Education groups are low, medium and high (degree). The 2010s fall in first births is after most of these women's twenties.
 
-2010 to 2023, ages 25–29: non-graduates 36% to 53% (share with a child −27%), graduates 78% to 85% (−32%). Ages 30–34: non-graduates 20% to 26%, graduates 44% to 45%. At 40, England and Wales, born 1975–78 (reached 40 in 2015–18): high 26%, low 16%. Kulu et al.: 2010–14 to 2015–17.
+2010 to 2023, ages 25–29: non-graduates 36% to 53% (share with a child −27%), graduates 78% to 85% (−32%). Ages 30–34: non-graduates 20% to 26%, graduates 44% to 45%. At 40, England and Wales, born 1975–78 (reached 40 in 2015–18): high 26%, low 16%. Kulu et al.: 2010–14 to 2015–17. In England and Wales first-birth rates at 15–29 fell by about a third for the low-educated and rose for the high-educated ([Kulu et al. 2025](https://doi.org/10.1080/00324728.2025.2491354), on [Education vs Fertility](../uk/education-vs-fertility.md)).
 ```
 :::
 

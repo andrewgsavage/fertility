@@ -174,21 +174,17 @@ Where coupling rose, such as Poland, Sweden and the Baltics, part of the rise ma
 ```{note}
 US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/programs-surveys/acs/microdata/access.html) person files, 2008–2024, weighted, without group quarters (prisons, barracks, dorms). The lines break at 2020, which has only an experimental file. "In a couple" is married with the spouse living in the household, or a householder living with an unmarried partner, or that partner, including same-sex couples. Unmarried couples living in a parent's or another person's home are missed, so the level is below Current Population Survey (CPS) estimates.
 
-At 25–34 the couple share rises by nearly 2 points between 2019 and 2021. The CPS ([Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html)) does not confirm this: it has 54.8% of men in a couple in 2010, 49.9% in 2019 and 50.3% in 2023, and 62.8%, 60.1% and 59.1% of women. The relationship question was reworded in 2019.
+At 25–34 the couple share rises by nearly 2 points between 2019 and 2021. The CPS ([Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html)) does not confirm this: it has 54.8% of men in a couple in 2010, 49.9% in 2019 and 50.3% in 2023, and 62.8%, 60.1% and 59.1% of women. The relationship question was reworded in 2019. Coupling appears to have partly recovered since 2019 among people in their twenties in this survey, but not at 30–34.
 
-Full-time is usual hours of 35 or more. "In education" is enrolled in the last 3 months. Earnings are wages plus self-employment income over the previous 12 months, ranked into quintiles within each year, sex and age band, so each quintile is a fifth of the population by definition. People with no earnings are in the bottom quintile, or split at random between the lowest two where they are more than a fifth of the group. Employment mix is the part of the change from groups growing or shrinking, and within groups is the part from each group's couple share changing. Unemployment was high in 2010 after the recession.
+Full-time is usual hours of 35 or more. "In education" is enrolled in the last 3 months. Earnings are wages plus self-employment income over the previous 12 months, ranked into quintiles within each year, sex and age band, so each quintile is a fifth of the population by definition. People with no earnings are in the bottom quintile, or split at random between the lowest two where they are more than a fifth of the group. Employment mix is the part of the change from groups growing or shrinking, and within groups is the part from each group's couple share changing. Unemployment was high in 2010 after the recession. From age 25 the fall in men's coupling to 2019 was largest among the unemployed. Among women in their thirties it fell most in the second and third fifths of earnings and rose slightly in the highest. By family background, [Bloome and Ang (2020)](https://doi.org/10.1007/s13524-020-00910-7) project that the share of Black and White women who ever marry by 40 will fall by 12 points between those born in 1970 and in 1990 if their parents' income was in the top third, and by 26 points if it was lower. Part of this is a move to cohabitation.
 ```
 :::
 
 ::::
 
-The share of people living with a partner fell at every age from 20 to 39 between 2010 and 2019, and most among those aged 25–29. In this age group it fell among men at every level of earnings, by between 4 and 7 percentage points. At 30–34 the fall was larger the less men earned, and the share changed little among the highest-earning fifth. This suggests that high-earning men are moving in with a partner later, while low earners have also become less likely to have one by their early thirties. Among women in their thirties, coupling fell most in the second and third fifths of earnings and rose slightly in the highest.
+The share of people living with a partner fell at every age from 20 to 39 between 2010 and 2019, and most among those aged 25–29, where it fell among men at every level of earnings. At 30–34 the fall was larger the less men earned, and the share changed little among the highest-earning fifth. This suggests that high-earning men are moving in with a partner later, while low earners have also become less likely to have one by their early thirties.
 
-Changes in employment do not explain the decline. Unemployment fell after 2010, which should have raised coupling, but among men coupling fell within every employment group at every age. From age 25 the fall was largest among unemployed men. However, they are a small group, so most of the decline comes from men in full-time work.
-
-Coupling appears to have partly recovered since 2019 among people in their twenties in this survey, but not at 30–34. The Current Population Survey shows little or no recovery at 25–34.
-
-There is also a gap by family background. [Bloome and Ang (2020)](https://doi.org/10.1007/s13524-020-00910-7) project that the share of Black and White women who ever marry by 40 will fall by 12 points between those born in 1970 and in 1990 if their parents' income was in the top third, and by 26 points if it was lower. Part of this is a move to cohabitation.
+Changes in employment do not explain the decline. Unemployment fell after 2010, which should have raised coupling, but among men coupling fell within every employment group at every age. Unemployed men are a small group, so most of the decline comes from men in full-time work.
 
 ## United Kingdom
 
@@ -379,6 +375,8 @@ Coupling under 35 has fallen among people with little wealth, but not among the 
 ```{raw} html
 <iframe src="../_static/ukds/property_by_partner_gb.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+
+Few young people own a home without a partner. At 25–34 fewer than one in five people without a partner own property, against around half or more of those with one, and the gap has not narrowed since 2010.
 :::
 
 :::{tab-item} Data
@@ -423,7 +421,7 @@ Coupling under 35 has fallen among people with little wealth, but not among the 
 
 :::{tab-item} Notes
 ```{note}
-Kind of home: Department for Work and Pensions, [Households Below Average Income](https://datacatalogue.ukdataservice.ac.uk/studies/study/5828), UK Data Service study number 5828. Years are financial years, named by the first. 2020/21 is left out, and 2021/22 was collected by telephone. Someone else's home means not being in the householder's family: mostly living with parents, but also lodging or sharing. Owned includes homes with a mortgage. Groups with too few people in any of the three years are left out of the table. For men aged 25–29, applying the average coupling rate in each kind of home to the change in shares gives a fall of about 6 points, out of 7.5. Some years are missing from those rates. Between 2009–11 and 2022–24 coupling fell by 7.5 points in this survey and 3.2 in the Labour Force Survey for men aged 25–29, and by 3.7 and 2.4 for women. The cause of the difference isn't known. Lines are smoothed (local linear fit over 4 years either side), and dots are the actual values. Years with too few people are missing from the chart, and lines break at the longest gaps.
+Kind of home: Department for Work and Pensions, [Households Below Average Income](https://datacatalogue.ukdataservice.ac.uk/studies/study/5828), UK Data Service study number 5828. Years are financial years, named by the first. 2020/21 is left out, and 2021/22 was collected by telephone. Someone else's home means not being in the householder's family: mostly living with parents, but also lodging or sharing. Owned includes homes with a mortgage. Groups with too few people in any of the three years are left out of the table. For men aged 25–29, applying the average coupling rate in each kind of home to the change in shares gives a fall of about 6 points, out of 7.5. Some years are missing from those rates. Between 2009–11 and 2022–24 coupling fell by 7.5 points in this survey and 3.2 in the Labour Force Survey for men aged 25–29, and by 3.7 and 2.4 for women. The cause of the difference isn't known. Lines are smoothed (local linear fit over 4 years either side), and dots are the actual values. Years with too few people are missing from the chart, and lines break at the longest gaps. In the Labour Force Survey the share of men aged 25–29 living with their parents rose from 24% to 30%.
 
 Property: Office for National Statistics, [Wealth and Assets Survey](https://datacatalogue.ukdataservice.ac.uk/studies/study/7215), UK Data Service study number 7215. Owning means a person's own share of property is worth more than any mortgage on it, and includes second homes. The share with a partner is in the section by wealth.
 
@@ -433,13 +431,9 @@ Intervals are 95% and allow for unequal weights but not for the clustered sample
 
 ::::
 
-Among people who own or rent privately, about as many live with a partner as in 2010. The fall in coupling at 25–29 has come with fewer people having a home of their own. The share of men this age living in someone else's home, mostly with parents, rose from a third to about 41%. In this survey, the change in where men live accounts for most of the fall in their coupling.
-
-However, the survey probably overstates the size of these changes. Coupling among men aged 25–29 fell by 7.5 points here but only about 3 in the [Labour Force Survey](coupling-trends.md#under-40-by-5-year-age-united-kingdom), where the share living with their parents also rose, from 24% to 30%.
+Among people who own or rent privately, about as many live with a partner as in 2010. The fall in coupling at 25–29 has come with fewer people having a home of their own. The share of men this age living in someone else's home, mostly with parents, rose from a third to about 41%, which accounts for most of the fall in their coupling in this survey. However, the survey probably overstates the size of these changes, because coupling among men aged 25–29 fell by less than half as much in the [Labour Force Survey](coupling-trends.md#under-40-by-5-year-age-united-kingdom).
 
 This doesn't show which came first. People who can't afford to move out may find it harder to couple, but moving in with a partner is also one of the main reasons for leaving home.
-
-Few young people own a home without a partner. At 25–34 fewer than one in five people without a partner own property, against around half or more of those with one, and the gap has not narrowed since 2010.
 
 ### Living with a child
 
@@ -461,6 +455,8 @@ Few young people own a home without a partner. At 25–34 fewer than one in five
 ```{raw} html
 <iframe src="../_static/ukds/children_by_wealth_gb.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+
+Under 35 the falls among men are mostly in the lower two thirds, and there is no clear change among the wealthiest third.
 :::
 
 :::{tab-item} By wealth and birth year
@@ -525,7 +521,7 @@ Few young people own a home without a partner. At 25–34 fewer than one in five
 
 :::{tab-item} Notes
 ```{note}
-Department for Work and Pensions, [Households Below Average Income](https://datacatalogue.ukdataservice.ac.uk/studies/study/5828) (earnings), and Office for National Statistics, [Wealth and Assets Survey](https://datacatalogue.ukdataservice.ac.uk/studies/study/7215) (wealth). The groups, years, birth years, smoothing and intervals are as in the charts above, and so is the size of each earnings group.
+Department for Work and Pensions, [Households Below Average Income](https://datacatalogue.ukdataservice.ac.uk/studies/study/5828) (earnings), and Office for National Statistics, [Wealth and Assets Survey](https://datacatalogue.ukdataservice.ac.uk/studies/study/7215) (wealth). The groups, years, birth years, smoothing and intervals are as in the charts above, and so is the size of each earnings group. Most of the fall among men aged 25–34 came after 2019, except at 25–29 among men in the lowest third or with no earnings, where most of it came earlier. At 20–24 the share living with a child has more than halved among women with no earnings, from 35% to 15%. This group includes students, so part of that fall could come from a change in who is in it.
 
 The fall after 2019 is not only caused by the move to telephone interviews, because the [Labour Force Survey](coupling-trends.md#under-40-by-5-year-age-united-kingdom) shows it too. Between 2017–19 and 2022–24 the share with a child fell by about as much in both surveys at 25–29, but by 2 to 5 points more in the earnings survey at 30–39, so the falls at those ages may be overstated.
 
@@ -539,9 +535,9 @@ Groups with a year or round missing from either period are not in the table. Men
 
 ::::
 
-The share of men aged 25–34 living with a child has fallen since 2010 in every earnings group, including the highest earners. Most of the fall came after 2019, except at 25–29 among men in the lowest third or with no earnings, where most of it came earlier. This suggests that low earnings are not the main reason fewer young men are fathers. By wealth, the falls under 35 are mostly in the lower two thirds, and there is no clear change among the wealthiest third.
+The share of men aged 25–34 living with a child has fallen since 2010 in every earnings group, including the highest earners. This suggests that low earnings are not the main reason fewer young men are fathers.
 
-Among women aged 25–29 the fall is largest for those in the lowest third or with no earnings. However, women often work less after having a child, so having children is partly the cause of their low earnings. At 20–24 the share living with a child has more than halved among women with no earnings, from 35% to 15%. This group includes students, so part of that fall could come from a change in who is in it. At 35–39 women in the highest third are more likely to live with a child than in 2010, which suggests that high earners are having children later.
+Among women aged 25–29 the fall is largest for those in the lowest third or with no earnings. However, women often work less after having a child, so having children is partly the cause of their low earnings. At 35–39 women in the highest third are more likely to live with a child than in 2010, which suggests that high earners are having children later.
 
 ## Japan
 
@@ -655,15 +651,13 @@ Among women aged 25–29 the fall is largest for those in the lowest third or wi
 ```{note}
 Employment Status Survey (Statistics Bureau of Japan), tabulated by the Japan Institute for Labour Policy and Training: [2012](https://www.jil.go.jp/institute/siryo/2014/documents/0144.pdf) (table 1-5), [2017](https://www.jil.go.jp/institute/siryo/2019/documents/217.pdf) (table 1-5, and appendix table 1-1 for men 30–34 in 2002 and 2007) and [2022](https://www.jil.go.jp/institute/siryo/2025/documents/0296_01.pdf) (table 1-3-1). In Japanese. The surveys are five years apart and most groups have only three (2012, 2017 and 2022), so the timing of changes between them isn't known.
 
-Currently married, so cohabitation is not counted. People in education are left out. Income is a person's own, before any partner's. The bands are read here as covering people in work, because the shares married in them fit that group and not people without a job. They are in nominal yen, so a band holds people slightly lower in the income ranking in each later survey, which overstates the fall within bands. No sample sizes are given. Bands above 6 million yen for women, above 8 million for men aged 30–34, and above 6 million at other ages are not charted, because the shares jump between surveys.
+Currently married, so cohabitation is not counted. People in education are left out. Income is a person's own, before any partner's. The bands are read here as covering people in work, because the shares married in them fit that group and not people without a job. They are in nominal yen, so a band holds people slightly lower in the income ranking in each later survey, which overstates the fall within bands. No sample sizes are given. Bands above 6 million yen for women, above 8 million for men aged 30–34, and above 6 million at other ages are not charted, because the shares jump between surveys. From 2002 to 2012 marriage at 30–34 fell for men on under 2.5 million yen and changed little for those on 2.5–6 million.
 ```
 :::
 
 ::::
 
-The higher a man's income, the more likely he is to be married, and this gradient has steepened. From 2002 to 2012 marriage at 30–34 fell for men on under 2.5 million yen and changed little for those on 2.5–6 million. Since 2012 it has fallen for almost all of them, by about 15 points at 2–3 million and 6 points at 5–6 million.
-
-Lower incomes can't explain the fall since 2012, because the share married among all men in work fell by less than in most of the income bands. This can only happen if men moved into higher bands, though part of the move is wage inflation.
+The higher a man's income, the more likely he is to be married, and this gradient has steepened. Since 2012 marriage at 30–34 has fallen for almost all men with incomes up to 6 million yen, by about 15 points at 2–3 million and 6 points at 5–6 million. Lower incomes can't explain this fall, because the share married among all men in work fell by less than in most of the income bands. This can only happen if men moved into higher bands, though part of the move is wage inflation.
 
 Among women in work, marriage at 30–34 rose at every income up to 6 million yen. It still fell for women overall, because it fell steeply among those without a job and fewer women are without one. This suggests more women now keep working after they marry.
 

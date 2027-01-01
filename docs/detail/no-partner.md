@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer young adults [live with a partner](coupling-trends.md) than in 2010. They could still have a partner who lives elsewhere, in which case couples would be forming as before and moving in later. Four countries ask about both, and in all of them the share with no partner at all has risen.
+Fewer young adults [live with a partner](coupling-trends.md) than in 2010. They could still have a partner who lives elsewhere, in which case couples would be forming as before and moving in later. However, in all four countries that ask about both, the share with no partner at all has risen.
 
 ::::{tab-set}
 
@@ -105,16 +105,14 @@ Chile: National Youth Institute, [National Youth Survey](https://www.injuv.gob.c
 
 Canada: Statistics Canada [General Social Survey](https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm) (Family), 2001, 2011 and 2017, calculated from the public-use files, 1,144–2,390 people aged 25–34 of each sex in a round. The 2006 round is left out because it didn't ask people who had ever lived common-law about a partner elsewhere. The [2024 round](https://www150.statcan.gc.ca/n1/daily-quotidien/260126/dq260126a-eng.htm) has no public file.
 
-Values in brackets and bars are 95% intervals from the survey weights. They ignore clustering, so the true ones are probably wider.
+Values in brackets and bars are 95% intervals from the survey weights. They ignore clustering, so the true ones are probably wider. The rises in the share with no partner for Spanish men and Canadian women are within the margin of error.
+
+In the US, [two surveys](teenage-dating-couples-and-births.md#the-missing-partners-may-be-the-ones-who-live-elsewhere) also show more people aged 20–24 with no partner, although both moved mostly online at the same time.
 ```
 :::
 
 ::::
 
-- The share with no partner has risen among people in their late twenties and early thirties in all four countries. The rises for Spanish men and Canadian women are within the margin of error.
-- The share with a partner living elsewhere has changed little at these ages, while fewer live with a partner. Couples living apart therefore don't make up for the decline in living together.
-- Men are more likely than women to have no partner. In Chile about half of men aged 25–29 have none, against a third of women.
-
-In the US, [two surveys](teenage-dating-couples-and-births.md#the-missing-partners-may-be-the-ones-who-live-elsewhere) also show more people aged 20–24 with no partner, although both moved mostly online at the same time.
+The share with a partner living elsewhere has changed little in the late twenties and early thirties, while fewer live with a partner. Couples living apart therefore don't make up for the decline in living together. Men are more likely than women to have no partner.
 
 This suggests the fall in couples is mostly people not having a partner, and only partly couples waiting longer to move in. First births mostly follow [living together](union-to-first-birth.md), so fewer people reach the stage at which most have a first child.

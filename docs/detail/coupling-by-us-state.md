@@ -128,13 +128,13 @@ With the degree share held constant, each extra point of coupling goes with 0.3 
 ```{note}
 Sources and definitions as above; three years pooled at each end, without 2020. Lines and "at no change in coupling" are from regressions weighted by the number of women in 2010–2012.
 
-95% intervals of the correlation to 2022–2024 at 25–29: 0.17 to 0.74, or 0.31 to 0.84 weighted. It is 0.55 weighted without California, Texas, New York and Florida. At 20–24 and 30–34 the unweighted intervals include zero.
+95% intervals of the correlation to 2022–2024 at 25–29: 0.17 to 0.74, or 0.31 to 0.84 weighted. It is 0.55 weighted without California, Texas, New York and Florida. At 20–24 and 30–34 the unweighted intervals include zero. At 20–24 births fell by a third with almost no change in the share living with a partner.
 
 Each point of coupling lost at 25–29 goes with a further 1.7% fall in births (standard error 0.2), or 1.2% (0.2) with the change in the degree share and the starting birth rate held constant. Sampling error in the change in coupling makes these too small if anything. Using yearly data for 2010–2024 with state and year effects, it is 0.8% (0.25). In that yearly data births are linked at least as closely to coupling in the same year or a year later (0.8% each) as to coupling a year earlier (0.6%), so timing doesn't show which came first.
 
 Within women 25–34 without a degree the correlation is 0.38, and with a degree 0.17, taking coupling from one random half of the survey and births from the other so that shared sampling error can't create a link.
 
-The survey changed its relationship question in 2019, which affects the national trend in coupling but, if it affected states alike, not the comparison between them. Ethnicity and country of birth are tested in the next section. Moves between states are not controlled for.
+The survey changed its relationship question in 2019, which affects the national trend in coupling but, if it affected states alike, not the comparison between them. Ethnicity and country of birth are tested in the next section. Moves between states are not controlled for. In [England and Wales](../uk/coupling-by-area.md) areas that lost more couples did not see larger falls in births. States are larger than local authorities, so moves between areas may matter less, and the US figures cover births and couples over the same years.
 ```
 :::
 
@@ -142,9 +142,9 @@ The survey changed its relationship question in 2019, which affects the national
 
 At 25–29 births fell further where coupling fell further. This is seen without the largest states and after allowing for changes in education. At 20–24 and 30–34 the correlation is weak and comes largely from California, where both fell a lot.
 
-Fewer couples can account for only part of the national decline, and how much depends on the period. From 2010–2012 to 2017–2019 births at 25–29 fell 11%, but about 6% in a state with no change in coupling. Fewer couples could therefore account for about half if nothing else differed between states, but the next section shows that ethnicity and migration did. By 2022–2024 coupling had mostly recovered while births had fallen further, so fewer couples explain little of the later decline. At 20–24 births fell by a third with almost no change in the share living with a partner.
+Fewer couples can account for only part of the national decline. From 2010–2012 to 2017–2019 births at 25–29 fell 11%, but about 6% in a state with no change in coupling. Fewer couples could therefore account for about half if nothing else differed between states, but the next section shows that ethnicity and migration did. By 2022–2024 coupling had mostly recovered while births had fallen further, so fewer couples explain little of the later decline.
 
-This trend is not seen in [England and Wales](../uk/coupling-by-area.md), where areas that lost more couples did not see larger falls in births. States are larger than local authorities, so moves between areas may matter less, and the US figures cover births and couples over the same years. The correlation may not be causal, as couples also move in together because a baby is coming, and the same local conditions can reduce both.
+The correlation may not be causal, as couples also move in together because a baby is coming, and the same local conditions can reduce both. It is also not seen in [England and Wales](../uk/coupling-by-area.md).
 
 ## Is it ethnicity and country of birth?
 
