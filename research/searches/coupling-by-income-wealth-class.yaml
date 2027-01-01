@@ -357,8 +357,33 @@ attempts:
     outcome: blocked
     why: "404 by curl. Two web searches found population and age results only."
     retry: "Open in a browser, or a later INEI release."
+  - date: 2027-01-01
+    tried: "INDEC EPH quarterly microdata, Argentina, 2003-2026"
+    url: https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos
+    outcome: found
+    why: "All quarters except the first half of 2003, Q3 2007, all of 2014 but Q2, 2015 and Q1 2016. File names vary; the R package eph gives them. No area code, so cluster by dwelling."
+  - date: 2027-01-01
+    tried: "INEI ENAHO technical sheets, sampling design and errors"
+    url: https://proyectos.inei.gob.pe/microdatos/
+    outcome: partial
+    why: "Gives strata and conglomerates but no error formulas."
+  - date: 2027-01-01
+    tried: "IBGE PNAD Continua, first visits, 2012-2025"
+    url: https://ftp.ibge.gov.br/Trabalho_e_Rendimento/
+    outcome: found
+    why: "Own usual earnings, employment and survey design. No first visit for 2020-21."
+  - date: 2027-01-01
+    tried: "CASEN, Chile, 2006-2024 microdata"
+    url: https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen
+    outcome: found
+    why: "Open. Own earnings from all jobs, with missing amounts filled in by the ministry. The 2022 income results PDF returned 403 to curl."
+  - date: 2027-01-01
+    tried: "DANE GEIH sampling errors, Colombia: error relativo, coeficiente de variacion, diseno muestral segmentos conglomerados"
+    url: https://microdatos.dane.gov.co/index.php/catalog/819
+    outcome: nothing-found
+    why: "Two wordings searched. The files have no area code, so margins allow for clustering by home only."
+    retry: "Statistical annex and methodology DSO-GEIH-MET-001, not opened."
 next:
-  - Build Brazil, Chile and Colombia by own earnings and employment, as coupling_by_earnings_latam.py does for Mexico, Peru and Argentina.
   - Build Canada by own hourly wage and employment from the Labour Force Survey public files, monthly from 2006, open licence.
   - Build Spain by employment from the EPA microdata, using NCONY for the partner. Check for a break in 2021.
   - Luxembourg Income Study, own earnings in over 20 high-income countries. A person registers first and asks in writing about AI tools.

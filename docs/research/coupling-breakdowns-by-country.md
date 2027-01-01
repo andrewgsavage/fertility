@@ -16,26 +16,28 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 | Colombia | Done | Not in this source | Done | GEIH, yearly, 2010–2024 | Open |
 | United States | Done | Done | Done | American Community Survey, 2008–2024; SIPP for wealth, 2013–2024 | Open |
 | Germany | Possible with registration | Possible with registration | Possible with registration | SOEP; wealth in 2002, 2007, 2012 and 2017 | Contract with a research institution; no AI tools |
-| Australia | Possible with registration | Not checked | Possible with registration | HILDA, yearly from 2001 | Approved researchers |
-| Netherlands | Not checked | Possible with registration, sample size not checked | Not checked | DNB Household Survey, yearly from 1993 | Registration |
-| Other EU countries | Possible with registration | Household only | Possible with registration | EU-SILC, EU-LFS; Household Finance and Consumption Survey for wealth | Recognised research institutions |
-| Several high-income countries | Possible with registration | Not checked | Possible with registration | Luxembourg Income Study | Registration; free for students and for researchers in contributing countries, including the UK |
-| Italy | Not checked | Not checked | Not checked | Bank of Italy household survey, to 2022 | Open |
+| Australia | Possible with registration | Partly: bank accounts, pensions and personal debts only | Possible with registration | HILDA, yearly from 2001; wealth every four years, 2002–2022 | Approved researchers |
+| Netherlands | Not checked | Not usable: joint assets are reported by one partner, and the sample is small | Not checked | DNB Household Survey, yearly from 1993 | Registration |
+| Other EU countries | Possible with registration | Household only | Possible with registration | EU-SILC, EU-LFS; Household Finance and Consumption Survey for wealth, 2010–2023 | Recognised research institutions; application to the ECB for wealth |
+| Several high-income countries | Possible with registration | Household only | Possible with registration | Luxembourg Income Study, over 20 high-income countries with a year near 2010 and one from 2021 | Registration; free for students and for researchers in contributing countries, including the UK |
+| Italy | Possible, small sample | Household only, except who owns the home | Possible, small sample | Bank of Italy household survey, to 2022 | Open, research use |
 | Canada | Not checked | Not checked | Not checked | Canadian Income Survey, public file | Open |
 | Japan | Done, married only | Not checked | Not checked | Employment Status Survey, every five years, 2002–2022 | Published tables |
-| South Korea | Above or below average only | Not checked | Not checked | Population Dynamics Panel, 2015–2024 | Published tables, not read |
+| South Korea | Above or below average pay, marriage only, at 31–32 | Not checked | Not checked | Population Dynamics Panel, 2015, 2020 and 2021 | Published tables |
 | Finland | Entry to couples only, by income quartile | Not found | Not checked | Hellstrand 2022, 2001–2018 | Published charts |
 | Norway, Sweden | Not possible from published tables | Not possible from published tables | Not possible from published tables | StatBank and Statistikdatabasen | Open |
-| Denmark | Not checked | Not checked | Not checked | StatBank | Site didn't respond |
+| Denmark | Not checked | Not checked | Not checked | StatBank | Site didn't respond from scripts or a browser |
 
 ```{note}
 **Possible** means that own earnings or wealth, employment, age, sex and a partner in the household were each found in the files, their record layout or the producer's variable list. **Possible with registration** rests on documentation, not on the files. **Not checked** means the variables or years weren't confirmed.
 
-Latin America: the partner definitions are those on [Living arrangements](../detail/living-arrangements.md) and include cohabiting couples. PNAD Continua and PNAD identify partners differently, so they can't be joined into one line. ENIGH began a new series in 2016. GEIH and EPH use one quarter of each year.
+Latin America: the partner definitions are those on [Living arrangements](../detail/living-arrangements.md) and include cohabiting couples. PNAD Continua and PNAD identify partners differently, so they can't be joined into one line. ENIGH began a new series in 2016. GEIH uses one quarter of each year.
 
 United States: the Census Bureau's [Survey of Income and Program Participation](https://www.census.gov/programs-surveys/sipp.html) has each person's net worth and partner for December 2013 to December 2024. Its 2008 panel has net worth for households only, so the series can't start earlier. Under half of households have answered since 2019. The [Survey of Consumer Finances](https://www.federalreserve.gov/econres/scfindex.htm) records wealth for the couple together, so it can't be used.
 
-Terms: [SOEP access](https://www.diw.de/en/diw_01.c.601584.en/data_access.html) and [AI policy](https://www.diw.de/en/diw_01.c.1019277.en/soep_ai_and_llm_use_policy.html); [Luxembourg Income Study eligibility](https://www.lisdatacenter.org/data-access/lissy/eligibility/). The rules for HILDA, the DNB survey, Eurostat microdata and the Household Finance and Consumption Survey were read second-hand, in search results. No rule on AI tools was found for these four or for the Luxembourg Income Study. Eurostat's open EU-SILC files are [synthetic](https://ec.europa.eu/eurostat/web/microdata/public-microdata/statistics-on-income-and-living-conditions), so they can't be used for results.
+Terms: [SOEP access](https://www.diw.de/en/diw_01.c.601584.en/data_access.html) and [AI policy](https://www.diw.de/en/diw_01.c.1019277.en/soep_ai_and_llm_use_policy.html); [Luxembourg Income Study eligibility](https://www.lisdatacenter.org/data-access/lissy/eligibility/). The US Panel Study of Income Dynamics [bars AI tools](https://simba.isr.umich.edu/u/conduse.aspx). The Household Finance and Consumption Survey [bars passing data to third parties](https://www.ecb.europa.eu/home/pdf/research/hfcn/access_form_leadresearchersurname_researchersurname.pdf) without the ECB's permission. HILDA's guidelines haven't been read, so any rule on AI tools is unknown. The public pages of the Luxembourg Income Study have no rule on them, but its registration agreement hasn't been read. The rules for Eurostat microdata were read second-hand, in search results. Eurostat's open EU-SILC files are [synthetic](https://ec.europa.eu/eurostat/web/microdata/public-microdata/statistics-on-income-and-living-conditions), so they can't be used for results.
+
+Luxembourg Income Study: a partner includes cohabiting partners, except in South Korea.
 ```
 
 ## What to build next

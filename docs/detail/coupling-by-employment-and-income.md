@@ -1108,7 +1108,7 @@ Full-time is 35 hours or more a week over all jobs, or in the main job in Chile,
 
 Coupling among men aged 25–39 has fallen by around 4 to 8 percentage points in Brazil since 2012 and by around 6 points in Colombia since 2010. In Chile it has fallen less, by around 3 points since 2011.
 
-In Brazil and Chile it has generally fallen more among men with low earnings than among men with high earnings, and high earners in Chile are about as likely to have a partner as in 2011. Colombia is the exception. Coupling there has fallen most among middle and high earners aged 25–34 and has changed little among low earners of the same age. However, most of this difference appeared only after the survey was redesigned. Low pay may therefore explain part of the decline in Brazil and Chile, but there is no sign of this in Colombia.
+In Brazil and Chile it has generally fallen more among men with low earnings than among men with high earnings, and high earners in Chile are about as likely to have a partner as in 2011. Colombia is the exception. Coupling there has fallen most among middle and high earners aged 25–34 and has changed little among low earners of the same age. However, about half of this difference appeared only after the survey was redesigned in 2022. Low pay may therefore explain part of the decline in Brazil and Chile, but there is no sign of this in Colombia.
 
 In all three countries most of the decline among men aged 25–39 comes from men in full-time work being less likely to have a partner. Changes in employment explain little of it.
 
