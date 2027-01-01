@@ -362,21 +362,15 @@ Birth records: [Human Fertility Database](https://www.humanfertility.org/), one 
 
 ## Women born since 1985
 
-Women born since the mid-1990s expect none more often than earlier generations did. Among childless women aged 18–23, about 8% expected none in 2004–12 and 16% did in 2016–20. At 24–29 the rise is smaller and less certain.
+Women born since the mid-1990s expect none more often than earlier generations did. Among childless women aged 18–23, about 8% expected none in 2004–12 and 16% did in 2016–20. At 24–29 the rise is smaller and less certain. Among all women born in 1995–99, about 13% had no children and expected none at 18–23, compared with 5–8% of each earlier generation.
 
 Women born in the 1980s and early 1990s had answered much as older generations did. **This suggests the women whose birth rates fell in the early 2010s were mostly postponing, and that expecting none has become more common only in the generation after them.** It isn't yet known whether these younger women will change their minds as often.
 
 ```{warning}
-This survey covers the children of US women born in 1957–64, so it isn't a sample of everyone their age. Later-born women in it had older mothers. However, the rise is about as large among women whose mothers were the same age at their birth.
+The expectations of women born since 1980 come from a survey of the children of US women born in 1957–64, so it isn't a sample of everyone their age. Later-born women in it had older mothers. However, the rise is about as large among women whose mothers were the same age at their birth.
 ```
 
 ::::{tab-set}
-
-:::{tab-item} By year
-```{raw} html
-<iframe src="../_static/nlsy/nlscya_expect_none_by_year.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
 
 :::{tab-item} By birth year
 ```{raw} html
@@ -384,7 +378,48 @@ This survey covers the children of US women born in 1957–64, so it isn't a sam
 ```
 :::
 
+:::{tab-item} All women
+```{raw} html
+<iframe src="../_static/nlsy/nlscya_all_women.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By year
+```{raw} html
+<iframe src="../_static/nlsy/nlscya_expect_none_by_year.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} Data
+**All women by children and expectations, % (95% interval)**
+
+| Born | Age | No children, expecting none | No children, expecting children or don't know | Has children | Childless women who answered |
+|---|---|--:|--:|--:|--:|
+| 1957–64 | 18–20 | 5.6 (4.8–6.6) | 76.2 | 18.2 | 2,142 |
+| 1957–64 | 21–23 | 5.2 (4.5–6.0) | 59.4 | 35.4 | 3,107 |
+| 1957–64 | 24–26 | 6.2 (5.5–7.0) | 43.4 | 50.4 | 2,784 |
+| 1957–64 | 27–29 | 7.2 (6.5–8.0) | 29.4 | 63.4 | 1,880 |
+| 1957–64 | 30–32 | 9.1 (8.4–9.9) | 17.9 | 73.0 | 1,361 |
+| 1957–64 | 33–35 | 10.3 (9.5–11.1) | 10.8 | 78.9 | 981 |
+| 1957–64 | 36–38 | 12.0 (11.3–12.6) | 5.7 | 82.3 | 767 |
+| 1980–84 | 18–20 | 8.1 (6.4–10.3) | 75.5 | 16.4 | 809 |
+| 1980–84 | 21–23 | 6.3 (4.9–8.3) | 61.2 | 32.5 | 614 |
+| 1980–84 | 24–26 | 6.7 (5.0–8.8) | 47.4 | 45.9 | 456 |
+| 1980–84 | 27–29 | 6.1 (4.4–8.3) | 35.6 | 58.3 | 333 |
+| 1980–84 | 30–32 | 7.0 (4.6–10.1) | 23.2 | 69.8 | 125 |
+| 1980–84 | 33–35 | 8.3 (6.6–10.2) | 13.4 | 78.3 | 192 |
+| 1980–84 | 36–38 | 8.6 (6.6–10.6) | 8.2 | 83.2 | 115 |
+| 1985–89 | 18–20 | 6.4 (4.9–8.2) | 79.4 | 14.2 | 900 |
+| 1985–89 | 21–23 | 6.5 (4.9–8.5) | 63.7 | 29.8 | 701 |
+| 1985–89 | 24–26 | 6.2 (4.7–8.0) | 51.6 | 42.2 | 556 |
+| 1985–89 | 27–29 | 7.5 (5.9–9.5) | 38.5 | 54.0 | 461 |
+| 1985–89 | 30–32 | 9.2 (6.7–12.2) | 25.3 | 65.5 | 181 |
+| 1990–94 | 18–20 | 6.9 (5.0–9.4) | 81.4 | 11.7 | 684 |
+| 1990–94 | 21–23 | 7.8 (6.0–10.1) | 67.6 | 24.6 | 620 |
+| 1990–94 | 24–26 | 8.0 (6.3–10.2) | 56.4 | 35.6 | 546 |
+| 1995–99 | 18–20 | 13.2 (9.9–17.3) | 79.2 | 7.6 | 375 |
+| 1995–99 | 21–23 | 12.6 (9.3–16.8) | 69.6 | 17.8 | 343 |
+
 **Childless women expecting none, by year, % (95% interval)**
 
 | Year | Aged 18–23 | Women | Aged 24–29 | Women |
@@ -422,6 +457,8 @@ This survey covers the children of US women born in 1957–64, so it isn't a sam
 :::{tab-item} Notes
 ```{note}
 [NLSY79 Child and Young Adult](https://www.nlsinfo.org/accessing-data-cohorts), public-use file, 2000–2020, every two years. Young adults were asked how many (more) children they expected to have. Weighted, with intervals allowing for sisters in the survey. Women who answered "don't know" are left out: 2–4% of childless women aged 18–23 up to 2016 and 4–6% after.
+
+All women: the share with no children is from birth records for all US women ([Human Fertility Database](https://www.humanfertility.org/), one minus first births per woman, averaged over the birth years and ages in each band). The survey only splits childless women by whether they expect none, which assumes that childless women outside it answer alike. "Don't know" stays in the total here, so the shares expecting none are slightly lower than in the other charts. Women born in 1957–64 are from the National Longitudinal Survey of Youth 1979. Intervals cover the survey only. Each panel stops at the last age everyone in the group had reached by 2020.
 
 By year: lines are smoothed with a local linear fit reaching four surveys either side, and the dots are the actual values. In 2018 a first question offering "none" was dropped, and women gave a number directly. The share had already risen to 15% in 2016.
 

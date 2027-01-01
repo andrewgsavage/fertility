@@ -2,16 +2,19 @@
 
 Input: data_dir("NLSCYA")/nlscya_all_1979-2020.zip and its .sdf (common/nls.py).
 Expected (more) children: every two years 1994-2020, of young adults. None is answer 2 at Q12-172 (to 2016) or 0 at Q12-174.
-Childless: no first birth by the month of the interview. Intervals allow for sisters.
+Childless: no first birth by the month of the interview. In nlscya_all_women.html the share childless is from HFD birth records for all US
+women, and the survey only splits childless women by their answer. Intervals allow for sisters.
 The mothers were born in 1957-64, so the older the daughter, the younger her mother was at her birth.
 
-Outputs (analysis/NLSY/outputs/): nlscya_expect_none_by_year.html, nlscya_expect_none_by_birth.html, nlscya_childless_expectations.csv.
+Outputs (analysis/NLSY/outputs/): nlscya_expect_none_by_year.html, nlscya_expect_none_by_birth.html,
+nlscya_all_women.html, nlscya_childless_expectations.csv.
 """
 
 import re
 
 import pandas as pd
 import plotly.graph_objects as go
+from plotly.subplots import make_subplots
 
 import nlsy79_wanting_none as nlsy79
 from common.hfd import age_to_int, read_hfd
@@ -64,6 +67,45 @@ def long(d):
     return t[t.ok & (t.age > 0) & (t.weight > 0) & t.childless.notna()]
 
 
+STACK = [("No children, expecting none", "#d62728"), ("No children, expecting children or don't know", "#1f77b4"), ("Has children", "#d9d9d9")]
+
+
+def birth_records():
+    """Share of US women with a first birth by each exact age, by birth year."""
+    h = read_hfd("ccfrVHbo.txt", ["code", "cohort", "age", "all", "first", "b2", "b3", "b4", "b5"])
+    h["age"] = age_to_int(h.age)
+    return h[h.code == "USA"].set_index(["cohort", "age"])["first"]
+
+
+def all_women(t, h, lo, hi, ages):
+    """Per age band: % of all women childless (birth records), and split by the % of childless women expecting none, "don't know" in the base."""
+    out = []
+    for a in ages:
+        g = t[t.birth.between(lo, hi) & t.age.between(a, a + 2) & (t.childless == 1) & (t.none.notna() | (t.unsure == 1))].sort_values("year")
+        g = g.assign(x=g.none.fillna(0))
+        childless = 100 * (1 - sum(w * h[c, a + i] for c in range(lo, hi + 1) for i, w in enumerate((1, 2, 2, 1))) / 6 / (hi - lo + 1))
+        none, low, high, n = share(g, "x")
+        out.append((f"{a}–{a + 2}", a + 1.5, childless, *(childless * v / 100 for v in (none, low, high)), n))
+    return pd.DataFrame(out, columns=["ages", "mid", "childless", "none", "low", "high", "women"]).round(1)
+
+
+def stack_figure(parts):
+    fig = make_subplots(2, 3, subplot_titles=[f"Born {b}" for b in parts], shared_yaxes=True, horizontal_spacing=0.04, vertical_spacing=0.16)
+    for i, (born, d) in enumerate(parts.items()):
+        ys = (d.none, d.childless - d.none, 100 - d.childless)
+        for (name, color), y in zip(STACK, ys):
+            fig.add_trace(go.Scatter(x=d.mid, y=y.round(1), name=name, legendgroup=name, showlegend=i == 0, mode="lines", stackgroup="all",
+                                     line=dict(color=color, width=1), text=d.ages, hovertemplate=name + ", %{text}: %{y}%<extra></extra>"),
+                          i // 3 + 1, i % 3 + 1)
+    fig.update_layout(template="plotly_white", title="United States: all women by children and expectations, by birth year", margin=dict(t=90, b=120),
+                      legend=dict(orientation="h", x=0, y=-0.14))
+    fig.update_xaxes(range=[19, 39], dtick=5, tick0=20, showticklabels=True)
+    fig.update_xaxes(title_text="Age", row=2)
+    fig.update_yaxes(range=[0, 100], dtick=20)
+    fig.update_yaxes(title_text="% of all women", col=1)
+    return fig
+
+
 def main():
     d = women()
     t = long(d)
@@ -94,6 +136,22 @@ def main():
         nlsy79.points(fig, b, f"Born {lo}–{hi}", color)
     write_html(fig, OUT / "nlscya_expect_none_by_birth.html")
 
+    h = birth_records()
+    o = nlsy79.long(nlsy79.women())
+    o = o[o.childless.notna()].assign(birth=lambda x: 1960, unsure=lambda x: (x.expect == -2).astype(float))
+    span = {(lo, hi): range(18, {1980: 37, 1985: 31, 1990: 25, 1995: 22}[lo], 3) for lo, hi in COHORTS[1:]}
+    parts = {"1957–64": None} | {f"{lo}–{str(hi)[2:]}": all_women(t, h, lo, hi, ages) for (lo, hi), ages in span.items()}
+    base = all_women(o, h, 1960, 1960, range(18, 37, 3))
+    for i, a in enumerate(range(18, 37, 3)):  # childless share over all the birth years 1957-64, not 1960 alone
+        c = 100 * (1 - sum(w * h[y, a + j] for y in range(1957, 1965) for j, w in enumerate((1, 2, 2, 1))) / 6 / 8)
+        base.loc[i, ["none", "low", "high"]] = (base.loc[i, ["none", "low", "high"]].astype(float) * c / base.childless[i]).round(1)
+        base.loc[i, "childless"] = round(c, 1)
+    parts["1957–64"] = base
+    write_html(stack_figure(parts), OUT / "nlscya_all_women.html")
+    for born, p in parts.items():
+        rows += [(born, v.ages, "all women: childless, birth records", v.childless, None, None, None) for v in p.itertuples()]
+        rows += [(born, v.ages, "all women: childless, expecting none", v.none, v.low, v.high, v.women) for v in p.itertuples()]
+
     # answer at 18-26 and childlessness 10-14 years later, beside women born 1957-64
     both = nlsy79.long(nlsy79.women())
     for who, x, first, end in (("born 1980–90", t, (2006, 2008), (2018, 2020)), ("born 1957–64", both[both.childless.notna()], (1984, 1985), (1996, 1998))):
@@ -115,9 +173,6 @@ def main():
     for m in ("none", "childless"):
         print(m); print(s[s.measure == m].pivot(index="ages", columns="born", values="txt").to_string())
 
-    h = read_hfd("ccfrVHbo.txt", ["code", "cohort", "age", "all", "first", "b2", "b3", "b4", "b5"])
-    h["age"] = age_to_int(h.age)
-    h = h[h.code == "USA"].set_index(["cohort", "age"])["first"]
     print("birth records, childless at exact ages 20, 23, 26, 29, 32, 35")
     for lo, hi in COHORTS:
         print(lo, [round(float(100 * (1 - pd.Series([h.get((c, a), float("nan")) for c in range(lo, hi + 1)]).mean())), 1) for a in (20, 23, 26, 29, 32, 35)])
