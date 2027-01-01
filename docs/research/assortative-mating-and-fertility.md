@@ -27,50 +27,9 @@ Both tertiary: highest second and third birth rates in EU-SILC (13 country group
 
 ## 1. Trends in couple education composition
 
-### Shares by country (descriptive)
+### By country
 
-| Country | Data | Period / cohort | Homogamy | Hypergamy | Hypogamy | Source |
-|---|---|---|---|---|---|---|
-| US | NSFG, PSID, CPS, census | marriages 1950s → 2005–09 | rose (not quantified here) | — | ~35% → >60% of *heterogamous* couples; ~20% (early 1970s) → >30% of *all* marriages | Schwartz & Han 2014, Fig. 1 + text |
-| Europe, 27 countries | ESS 2002–18 pooled, age 25–55 | born <1955 → 1980+ | largest type throughout | hyper:hypo 1.51 → 0.62 | hypo:hyper 0.66 → 1.62 | Erát 2021, Table A-5 |
-| Spain | LFS (EPA), woman 20–44 | 2002 → 2018 | both high: 22.2% → 33.3% | declined | 25.4% → 36.8% | Bueno & García-Román 2020, Fig. 1A |
-| Austria / Bulgaria / France | GGS wave 1, woman ≤45 | ~2004–05 | 66% / 73% / 55% | 23% / 9% / 21% | 11% / 19% / 24% | Osiewalska 2017, Table 1 |
-| Finland | registers, women b. 1969–90, unions 1985–2009 | share of couple-time | 53% | 15% | 31% | Nitsche, Trimarchi & Jalovaara 2022, Table 1 |
-| Japan | census, wife 30–39 | 1980 → 2010 | fell | rose to 2000, fell after | rose to 20% by 2010 | Fukuda, Yoda & Mogi 2021 (IPSS WP version), Fig. 3 |
-| South Korea | census, couples 25–45 | 1960 → 2015 → 2020 | 55.8% → 63.6% → 62.6% | 41.3% → 23.1% → 22.1% | 3.0% → 13.2% → 15.3% | Park & Kim 2025 appendix — **search snippet only, not opened** |
-| South Korea | census | 1980 → 2015 | 51% → 79% | — | — | Shin et al. 2017, as cited in Raymo & Park 2020 (not read) |
-| China (urban) | CGSS, first marriages 2000–08 | — | 57.7% | 28.2% | 14.1% (derived) | Qian & Qian 2014, Table 2 |
-| China | CHFS 2017 | born 1970–74 → 1990–94 | ~50%, flat | −11 pp | ≈ +11 pp | Huang et al. 2025, descriptive section |
-
-```{note}
-Korea's homogamy figures differ (51%→79% vs 56%→64%) because of different education categories and age ranges; neither series was checked in the original.
-```
-
-### Europe by country: hypergamy index (Erát 2021, Table A-5)
-
-In most of these countries hypergamous couples outnumbered hypogamous ones in the oldest cohort. In the youngest the reverse is true almost everywhere.
-
-| Country | H, born <1955 | Hypo per hyper | H, born 1980+ | Hypo per hyper |
-|---|---|---|---|---|
-| Europe pooled (27) | +0.41 | 0.66 | −0.48 | 1.62 |
-| United Kingdom | −0.12 | 1.13 | −0.34 | 1.40 |
-| France | +0.34 | 0.71 | −0.58 | 1.79 |
-| Netherlands | +0.87 | 0.42 | −0.51 | 1.67 |
-| Germany | +1.45 | 0.23 | +0.37 | 0.69 |
-| Austria | +1.04 | 0.35 | +0.17 | 0.84 |
-| Switzerland | +1.50 | 0.22 | +0.26 | 0.77 |
-| Italy | +0.08 | 0.92 | −0.87 | 2.39 |
-| Spain | +1.23 | 0.29 | −0.86 | 2.36 |
-| Poland | +0.17 | 0.84 | −1.45 | 4.26 |
-| Sweden | −0.75 | 2.12 | −0.39 | 1.48 |
-| Norway | +0.37 | 0.69 | −0.70 | 2.01 |
-| Finland | −0.23 | 1.26 | −0.63 | 1.88 |
-
-```{note}
-[Erát 2021](https://doi.org/10.4054/DemRes.2021.44.7). H = ln(hypergamous / hypogamous couples) among couples with different education. ESS rounds 1–9, three education levels (ISCED 0–2 / 3–4 / 5+). The ratio column is hypogamous couples per hypergamous couple, calculated here as e^−H. The correlation of H with the female-advantage index across country-cohorts is −0.88 (Fig. 4).
-
-The UK is not monotonic: −0.12, +0.16, +0.21, −0.09, −0.27, −0.33, −0.34 across the seven cohorts. Sweden, Finland, Ireland, Estonia, Lithuania and Ukraine were already hypogamy-dominant in the oldest cohort, and in Sweden the ratio narrowed.
-```
+The shares by country and the hypergamy index (Erát 2021) are on [Pairing by education](../detail/partner-matching.md#relative-education-of-couples-by-country-published-studies).
 
 ### Global (Esteve et al. 2016)
 
@@ -181,9 +140,9 @@ The second paragraph is an inference from the studies above, not a finding of a 
 
 ## Data in this repo
 
-[Partner matching by education](partner-matching.md) computes US couple shares (ACS microdata, 2008–2024; woman more educated in 25.3% of couples with the woman aged 25–39 in 2024, less educated in 12.3%) and single men per single woman by education for the US, 30 European countries and England & Wales (2021 census).
+[Pairing by education](../detail/partner-matching.md) computes US couple shares (ACS microdata, 2008–2024; woman more educated in 25.3% of couples with the woman aged 25–39 in 2024, less educated in 12.3%) and single men per single woman by education for the US, 30 European countries and England & Wales (2021 census).
 
-[Educational sorting of couples](education-sorting.md) tests whether there are fewer mixed couples than education change implies, in the US (GSS 1972–2024, ACS 2008–2024) and 17 European countries including the UK (ESS 2002–2024).
+[Educational sorting of couples](../detail/partner-matching.md#mixed-couples-compared-with-the-number-expected) tests whether there are fewer mixed couples than education change implies, in the US (GSS 1972–2024, ACS 2008–2024) and 17 European countries including the UK (ESS 2002–2024).
 
 ## Gaps
 

@@ -11,7 +11,7 @@ answer: >-
   at 20-39 elsewhere is single surveys.
 factors: [partnership-formation, smartphones, social-media]
 countries: [USA, JPN, KOR, AUS, DEU]
-pages: [docs/detail/in-person-socialising.md, docs/detail/wanting-to-marry.md]
+pages: [docs/detail/in-person-socialising.md, docs/detail/marriage.md]
 sources: [gss, ipss-jnfs]
 attempts:
   - date: 2026-12-29

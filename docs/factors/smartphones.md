@@ -8,7 +8,7 @@ Young fertility did not start declining when smartphones spread. In the West it 
 
 ## Proposed mechanism
 
-Screen time displaces in-person socialising, so young adults meet fewer potential partners. [In-person socialising](../detail/in-person-socialising.md) has fallen in almost every country with data, although in several it was falling before smartphones. The [time 15-year-olds spend online](../detail/young-peoples-internet-use.md#time-online-at-15) outside school rose by over half between 2012 and 2018. However, [those online longest don't see friends less](../detail/young-peoples-internet-use.md#do-teenagers-who-are-online-longest-see-friends-less), so any effect would have to work on whole age groups or through something other than each person's own screen time.
+Screen time displaces in-person socialising, so young adults meet fewer potential partners. [In-person socialising](../detail/in-person-socialising.md) has fallen in almost every country with data, although in several it was falling before smartphones. The [time 15-year-olds spend online](../detail/young-peoples-internet-use.md#time-online-at-15) outside school rose by over half between 2012 and 2018. However, [those online longest don't see friends less](../detail/young-peoples-internet-use.md#time-online-and-seeing-friends-at-15), so any effect would have to work on whole age groups or through something other than each person's own screen time. Sociable teenagers may use phones to arrange and continue their social lives, which would hide some replacement. [Twenge, Spitzberg and Campbell](https://doi.org/10.1177/0265407519836170) found the same contrast in the US, where time with friends fell as digital media use grew, but teenagers who used social media more also saw friends more.
 
 ## Where it acts
 
@@ -125,7 +125,19 @@ This suggests the decline had already started when smartphones spread. They coul
 
 ## Causal evidence
 
-Two US working papers use the staggered arrival of the technology, and both find fewer births to teenagers but not to women aged 25–29. [Myers and Hooper](https://doi.org/10.3386/w35310) compare areas by AT&T coverage while it was the only network selling the iPhone, and also find falls at 20–24 and 30–44. [Hudson and Moscoso Boedo](https://papers.ssrn.com/abstract=6676839) use the arrival of faster home broadband, not phones. See [in-person socialising](../detail/in-person-socialising.md#did-phones-cause-it) and the [causal analysis](causal-analysis.md).
+Two US working papers use the staggered arrival of the technology, and both find fewer births to teenagers but not to women aged 25–29. [Myers and Hooper](https://doi.org/10.3386/w35310) compare areas by AT&T coverage while it was the only network selling the iPhone, and also find falls at 20–24 and 30–44. [Hudson and Moscoso Boedo](https://papers.ssrn.com/abstract=6676839) use the arrival of faster home broadband, not phones. The studies are graded in the [causal analysis](causal-analysis.md).
+
+American teenagers started meeting less when smartphones spread. However, socialising was falling long before then in Norway, Canada, Japan and South Korea, and [time alone](https://doi.org/10.1007/s11205-020-02304-z) was rising in Finland. Studies comparing places with more and less access disagree on whether it displaces time together:
+
+- Where fibre internet spread in Spain, [more teenage girls](https://doi.org/10.1016/j.jhealeco.2025.103014) said they often preferred going online to time with family and friends. There was no clear effect for boys.
+- Where broadband spread faster in Norway, [13–16-year-olds met friends less often](https://papers.ssrn.com/abstract=6676839).
+- In 26 mostly European countries from 2002 to 2010, [evenings out](https://doi.org/10.1007/s00038-018-1182-7) did not fall more where online contact grew most.
+
+This suggests phones sped up an existing decline.
+
+```{note}
+Spain: Arenas-Arroyo and colleagues, read in the [2022 working paper](https://docs.iza.org/dp15728.pdf); school survey of 14–18-year-olds, 2014–2018, and the authors advise caution about these results. Norway and US counties: Hudson and Moscoso Boedo, from notes on the abstract and introduction of the October 2026 version, made for the [FT page](../research/ft-birth-rates-everywhere.md). iPhone: Myers and Hooper, abstract only; areas compared by AT&T coverage, and births fell again at 30–44. Finland: abstract only; the authors also link time alone to ageing and people living alone. Europe: de Looze and colleagues, results and discussion read.
+```
 
 ## Findings in the source registry
 

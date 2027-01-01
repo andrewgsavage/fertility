@@ -4,198 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Around 2012, American teenagers of every age began to see friends, go to parties and date much less. Young adults did so at the same time, including those without a partner. Studies disagree on whether phones helped to cause it. Most of these teenagers are now in their twenties and having far fewer children than earlier generations did.
+Adults see friends less than they did in 2010 in most countries with data, and spend more time alone. People in their twenties have seen some of the largest falls.
 
-**The collapse in social life probably helped to keep births falling among people under 25, mostly through fewer unplanned pregnancies and not fewer couples living together. It did not start the decline, which began about four years earlier in the US.** The evidence for this is on [Teenage dating, couples and births](teenage-dating-couples-and-births.md), and the link from socialising to fewer pregnancies is inferred.
-
-## Teenagers stopped meeting, all at once
-
-::::{tab-set}
-
-:::{tab-item} Lexis by year: change in points
-```{raw} html
-<iframe src="../_static/time_use/twenge_lexis_change.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lexis by birth year: change in points
-```{raw} html
-<iframe src="../_static/time_use/twenge_lexis_birth_change.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lexis by year: log change
-```{raw} html
-<iframe src="../_static/time_use/twenge_lexis_change_relative.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lexis by birth year: log change
-```{raw} html
-<iframe src="../_static/time_use/twenge_lexis_birth_change_relative.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lexis by year: level
-```{raw} html
-<iframe src="../_static/time_use/twenge_lexis.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lexis by birth year: level
-```{raw} html
-<iframe src="../_static/time_use/twenge_lexis_birth.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lines by birth year
-```{raw} html
-<iframe src="../_static/time_use/twenge_by_birth_year.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Lines by year
-```{raw} html
-<iframe src="../_static/time_use/twenge_by_survey_year.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-**By birth year (% of students)**
-
-| Birth year | Friends: 8th | 10th | 12th | Parties: 8th | 10th | 12th | Going out: 8th | 10th | 12th | Dating: 8th | 10th | 12th |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 1960 | – | – | 52 | – | – | 73 | – | – | 81 | – | – | 86 |
-| 1970 | – | – | 51 | – | – | 76 | – | – | 80 | – | – | 86 |
-| 1980 | 49 | 49 | 46 | 74 | 79 | 72 | 63 | 70 | 77 | 48 | 69 | 80 |
-| 1985 | 46 | 46 | 44 | 76 | 77 | 70 | 63 | 67 | 76 | 52 | 67 | 75 |
-| 1990 | 45 | 44 | 43 | 71 | 74 | 68 | 59 | 64 | 75 | 49 | 65 | 72 |
-| 1993 | 43 | 40 | 38 | 71 | 72 | 63 | 59 | 63 | 70 | 50 | 64 | 66 |
-| 1995 | 42 | 36 | 36 | 70 | 70 | 59 | 59 | 60 | 68 | 50 | 62 | 62 |
-| 1997 | 37 | 31 | 32 | 69 | 65 | 55 | 56 | 54 | 64 | 47 | 56 | 56 |
-| 1999 | 33 | 27 | 28 | 65 | 59 | 50 | 52 | 50 | 61 | 40 | 49 | 52 |
-| 2001 | 30 | 26 | *36* | 63 | 57 | 49 | 49 | 48 | 59 | 35 | 45 | 49 |
-| 2003 | 26 | *34* | *30* | 60 | 57 | 40 | 45 | 45 | 54 | 29 | 46 | 42 |
-| 2005 | *34* | *27* | *33* | 60 | 45 | 43 | 43 | 41 | 56 | 30 | 34 | 44 |
-| 2007 | *29* | *30* | – | 46 | 54 | – | 39 | 43 | – | 20 | 41 | 46 |
-| 2009 | *35* | – | – | 58 | – | – | 41 | – | – | 27 | – | – |
-| 2010 | *31* | – | – | 59 | – | – | 39 | – | – | 27 | – | – |
-
-**By survey year (% of students)**
-
-| Survey year | Friends: 8th | 10th | 12th | Parties: 8th | 10th | 12th | Going out: 8th | 10th | 12th | Dating: 8th | 10th | 12th |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 1976 | – | – | 52 | – | – | 71 | – | – | 80 | – | – | 85 |
-| 1985 | – | – | 47 | – | – | 74 | – | – | 79 | – | – | 88 |
-| 1991 | 53 | 52 | 47 | 75 | 79 | 71 | 63 | 68 | 78 | 52 | 72 | 86 |
-| 1995 | 49 | 47 | 46 | 75 | 78 | 70 | 64 | 69 | 78 | 50 | 71 | 83 |
-| 2000 | 46 | 47 | 46 | 76 | 79 | 71 | 63 | 66 | 77 | 52 | 68 | 79 |
-| 2005 | 44 | 43 | 43 | 71 | 73 | 70 | 59 | 63 | 75 | 48 | 63 | 73 |
-| 2010 | 41 | 38 | 44 | 70 | 72 | 65 | 58 | 62 | 73 | 48 | 64 | 70 |
-| 2013 | 33 | 31 | 36 | 65 | 65 | 59 | 52 | 54 | 68 | 40 | 56 | 62 |
-| 2015 | 30 | 27 | 32 | 63 | 59 | 55 | 49 | 50 | 64 | 35 | 49 | 56 |
-| 2017 | 26 | 26 | 28 | 60 | 57 | 50 | 45 | 48 | 61 | 29 | 45 | 52 |
-| 2018 | *35* | *36* | *39* | 59 | 57 | 48 | 41 | 45 | 59 | 27 | 44 | 50 |
-| 2019 | *34* | *34* | *36* | 60 | 57 | 49 | 43 | 45 | 59 | 30 | 46 | 49 |
-| 2020 | *30* | *33* | *35* | 54 | 58 | 50 | 41 | 43 | 54 | 30 | 47 | 47 |
-| 2021 | *29* | *27* | *30* | 46 | 45 | 40 | 39 | 41 | 54 | 20 | 34 | 42 |
-| 2022 | *35* | *33* | *32* | 55 | 55 | 46 | 41 | 44 | 56 | 26 | 40 | 45 |
-| 2023 | *35* | *30* | *33* | 58 | 54 | 43 | 41 | 43 | 56 | 27 | 41 | 44 |
-| 2024 | *31* | *31* | *36* | 59 | 54 | 44 | 39 | 40 | 54 | 27 | 41 | 46 |
-| 2025 | – | – | – | – | – | – | – | – | – | – | – | 46 |
-
-Friends in italics: from 2018, when the answers changed. Don't compare them with earlier years.
-:::
-
-:::{tab-item} Notes
-```{note}
-Monitoring the Future, a yearly survey of US students, 1976–2024 (8th and 10th grades from 1991). From 2010 in 12th grade and from 2015 in 8th and 10th, percentages were calculated from the survey's [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35) with its weights; the studies are [listed below](#monitoring-the-future-studies). Earlier values are as charted in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170), figures reproduced by [Alice Evans](https://www.ggd.world/p/the-global-collapse-of-coupling-and). Those were read off the images, so they are accurate to a few tenths of a point. In the years both cover, the two differ by at most 1.8 points, and by under 1 on average. The article is paywalled; its abstract, table 1 and supplementary tables were read.
-
-Dating: students who go out with a date at all, from a question on how often they do so now, not whether they ever have. As charted from Child Trends' tables in a [2020 MAST Center brief](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf). Its 12th-grade line before 1991 looks drawn through only a few years.
-
-Dating in 12th grade in 2025 is from a chart by [The Nuance Pill](https://nuancepill.substack.com/p/teen-data-and-the-sex-recession) (mean of boys and girls).
-
-Friends from 2018: the answer "Every day" was added above "Almost every day". Both are counted, but the share jumped by 9 to 10 points in every grade that year, so later years are a separate series, left out of the Lexis charts.
-
-The 2020 survey stopped in March, with about a quarter of the usual 12th graders. The 2021 survey fell in the pandemic, and many 12th graders were not shown the friends and parties questions.
-
-In the charts with a line per grade, dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side). The questionnaire moved from paper to tablet and then web between 2019 and 2021. Lines are fitted across that change, because it has no single break year. It is marked on the chart by survey year only, because it falls at a different birth year in each grade.
-
-Friends: gets together with friends almost every day. Parties: once a month or more. Going out: twice a week or more. Birth year is survey year minus 14, 16 or 18, which is right to within about a year.
-
-Fit was tested by regressing each activity on grade plus either survey year or birth year, 1991–2024 (friends to 2017), using years and birth years with at least two grades (98 values each, 77 for friends). Typical error by survey year and by birth year: friends 1.4 and 1.4 points, parties 1.8 and 3.0, going out 1.2 and 1.8, dating 2.6 and 3.9. Age, year and birth year can't be fully separated, because any two fix the third.
-
-The Lexis charts start in 1991, when all three grades are covered. Each band is one grade, drawn two years tall. Log change is the logarithm of each value's ratio to the same grade's 2010 value, so a halving and a doubling are the same distance from zero.
-```
-:::
-
-::::
-
-[Twenge, Spitzberg and Campbell](https://doi.org/10.1177/0265407519836170) describe the decline as a difference between generations. If so, it would have started with the youngest and reached older teenagers a few years later. Instead all three grades changed almost together, between 2012 and 2014. Most activities have since been stable at the lower level.
-
-The share of 12th graders who ever go on dates fell from 70% in 2010 to about 45% since 2022. Part of this may be wording, because [newer generations may use different terms](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf) for dating.
-
-### Dating was caught up in a wider retreat
-
-::::{tab-set}
-
-:::{tab-item} By survey year
-```{raw} html
-<iframe src="../_static/time_use/twenge_how_often.html" style="width: 100%; height: 1170px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} By birth year
-```{raw} html
-<iframe src="../_static/time_use/twenge_how_often_birth.html" style="width: 100%; height: 1170px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-| Activity | Grade | 1980–1984 | 1990–1994 | 2000–2004 | 2010 | 2013 | 2017 |
-|---|---|--:|--:|--:|--:|--:|--:|
-| Go on dates, times a week | 8th | – | 0.43 | 0.43 | 0.43 | 0.31 | 0.20 |
-| Go on dates, times a week | 10th | – | 0.76 | 0.66 | 0.61 | 0.47 | 0.37 |
-| Go on dates, times a week | 12th | 1.28 | 1.28 | 1.10 | 0.89 | 0.72 | 0.66 |
-| Get together with friends, times a year | 8th | – | 180 | 165 | 154 | 133 | 112 |
-| Get together with friends, times a year | 10th | – | 179 | 166 | 150 | 130 | 114 |
-| Get together with friends, times a year | 12th | 178 | 174 | 169 | 163 | 142 | 120 |
-| Go to parties, times a year | 8th | – | 45 | 46 | 44 | 39 | 34 |
-| Go to parties, times a year | 10th | – | 49 | 49 | 44 | 37 | 31 |
-| Go to parties, times a year | 12th | 44 | 43 | 44 | 41 | 35 | 28 |
-| Go out, times a week | 8th | – | 2.45 | 2.38 | 2.25 | 2.02 | 1.72 |
-| Go out, times a week | 10th | – | 2.45 | 2.38 | 2.26 | 1.95 | 1.74 |
-| Go out, times a week | 12th | 2.67 | 2.69 | 2.73 | 2.62 | 2.38 | 2.13 |
-| Ride in a car for fun, times a year | 8th | – | 112 | 111 | 97 | 90 | 80 |
-| Ride in a car for fun, times a year | 10th | – | 133 | 133 | 110 | 96 | 94 |
-| Ride in a car for fun, times a year | 12th | 126 | 123 | 128 | 115 | 99 | 101 |
-| Go to the movies, times a year | 8th | – | 27 | 29 | 23 | 20 | 18 |
-| Go to the movies, times a year | 10th | – | 20 | 21 | 18 | 16 | 14 |
-| Go to the movies, times a year | 12th | 20 | 19 | 20 | 17 | 15 | 16 |
-| Go to a shopping mall, times a year | 8th | – | 62 | 53 | 38 | 36 | 32 |
-| Go to a shopping mall, times a year | 10th | – | 51 | 44 | 31 | 28 | 27 |
-| Go to bars, times a year | 12th | 23 | 17 | 19 | 17 | 12 | 9 |
-| Go to parties, hours a week | Entering college | – | 5.0 | 4.4 | 3.2 | 2.4 | 2.1 (2016) |
-| Socialize with friends, hours a week | Entering college | – | 12.9 | 12.8 | 10.9 | 9.7 | 9.1 (2016) |
-:::
-
-:::{tab-item} Notes
-```{note}
-Table 1 of [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170): means from Monitoring the Future, 1976–2017 (8th and 10th grades from 1991), and from a survey of students entering college, who report on their last year in high school, 1985–2016. Years before 2010 are averages over several years, plotted at the middle of the period. For 8th and 10th grade the first average covers 1991–1994. Birth year is survey year minus the usual age in each grade (14, 16 and 18, and 18 for students entering college), so it can be a year out.
-
-The authors estimated the means from answers given in ranges, so the levels are approximate and the trends are more reliable.
-```
-:::
-
-::::
-
-Every activity in the table has declined since 2010, including drives and films. This suggests less dating is a result of teenagers spending less time together in general, so explanations specific to relationships are unlikely to be the main reason. [Ball and colleagues](https://doi.org/10.1016/j.socscimed.2022.115616) name less unstructured time with friends as a common cause of falls in teenage smoking, drinking, early sex and crime.
-
-```{note}
-Ball and colleagues: abstract only, because the publisher's page could not be opened.
-```
-
-## Young adults stopped at the same time, including single people
+## United States: time with friends, a partner or alone
 
 ::::{tab-set}
 
@@ -359,11 +170,11 @@ Birth year is survey year minus age, so it can be a year out. Each point pools u
 
 ::::
 
-People in their twenties began to see friends less at the same time as teenagers, from around 2013, and had lost about as much by 2019. For people in their thirties the fall is clear only from about 2017. It was at least as large for single people, who therefore appear to have fewer chances to meet someone.
+People in their twenties began to see friends less from around 2013, at the same time as teenagers, and had lost about as much by 2019. For people in their thirties the fall is clear only from about 2017. It was at least as large for single people.
 
-This suggests people started meeting less as adults, instead of carrying over habits from their teens. People born around 1990 had as much time with friends at 20–24 as those born in the mid-1980s, but over a third less by 30–34.
+People born around 1990 had as much time with friends at 20–24 as those born in the mid-1980s, but over a third less by 30–34.
 
-### Evenings out in the United States since the 1970s
+## United States: evenings out since the 1970s
 
 ::::{tab-set}
 
@@ -409,7 +220,7 @@ Interviews were in person or by phone until 2018. From 2021 about two-thirds of 
 
 From the 1970s to the early 2010s about two in five people in their twenties spent an evening with friends every week. By 2016–18 only a third did, while people in their thirties hardly changed. Any further fall since is unclear, because it appears only among those who answered online.
 
-### Time alone in the United States
+## United States: time alone
 
 ::::{tab-set}
 
@@ -437,13 +248,9 @@ Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/).
 
 ::::
 
-Time alone has risen by far more than socialising has fallen. Most of the rise at 25–34 came after 2019, so remote work and the pandemic probably matter more than phones at that age.
+Time alone has risen by far more than socialising has fallen. Most of the rise at 25–34 came after 2019.
 
-### Time alone in Canada
-
-Canadians aged 25–34 spent about an hour more a day alone in 2022 than in 2010, a smaller rise than in the US. Almost all of it was time spent working alone, probably because more people worked from home.
-
-However, time with friends halved at 25–34. It fell most among those with no partner at home, from over two hours a day to about one. This leaves them with less of the time in which they might meet a partner through friends.
+## Canada: time alone
 
 ::::{tab-set}
 
@@ -518,7 +325,11 @@ In 2022 most people could answer online, and the survey ran from July 2022 to Ju
 
 ::::
 
-### Other countries
+Canadians aged 25–34 spent about an hour more a day alone in 2022 than in 2010, a smaller rise than in the US. Almost all of it was time spent working alone.
+
+However, time with friends halved at 25–34. It fell most among those with no partner at home, from over two hours a day to about one.
+
+## Other countries
 
 ::::{tab-set}
 
@@ -608,9 +419,9 @@ The measures differ, so levels can't be compared between countries. The Dutch se
 
 Socialising has declined among adults as well as teenagers in most of these countries. Since about 2010 it has fallen by two-fifths or more among people in their late twenties and thirties in Canada, Japan and South Korea. In South Korea most of this came before Covid. In Canada and Japan much of it came between 2015–16 and 2021–22, so part may be an effect of the pandemic.
 
-Some of this contact has moved online. South Koreans in their twenties spend 15 minutes a day less socialising face to face than in 2009, but only 5 minutes less once calls, messages and social networks are included. In the Netherlands, where the question includes messages, there has been little change among adults. Messages may keep friendships going, but they are less likely to introduce people to someone new.
+Some of this contact has moved online. South Koreans in their twenties spend 15 minutes a day less socialising face to face than in 2009, but only 5 minutes less once calls, messages and social networks are included. In the Netherlands, where the question includes messages, there has been little change among adults.
 
-### Europe
+## Europe
 
 ::::{tab-set}
 
@@ -813,11 +624,13 @@ OECD average: OECD, [Social Connections and Loneliness in OECD Countries](https:
 
 Daily meeting has fallen in almost every European country. The OECD calls the fall at 16–24 ["the steepest drop observed across all age groups"](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=140), but that is true only in percentage points. Relative to where each group started, older ages fell at least as much.
 
-Italy's yearly figures show that almost two-thirds of the fall at 25–34 since 2010 came before Covid. The share has roughly halved both among those living with a partner and among those without one since 2013, which suggests that changes in who has a partner don't explain the decline.
+Italy's yearly figures show that almost two-thirds of the fall at 25–34 since 2010 came before Covid. The share has roughly halved both among those living with a partner and among those without one since 2013.
 
 People are meeting less often more than they are losing touch. Meeting several times a week fell by much less than daily meeting. This fall is general among teenagers and people in their early twenties, but at 25–44 about a third of countries had no fall.
 
-### United Kingdom
+## United Kingdom
+
+### Time with others, 2000–01 and 2014–15
 
 ::::{tab-set}
 
@@ -866,23 +679,8 @@ People are meeting less often more than they are losing touch. Meeting several t
 | 30–34 | 128 | 173 | +46 ± 18 | +34 ± 22 | +55 ± 27 |
 | 35–39 | 133 | 186 | +54 ± 20 | +51 ± 24 | +55 ± 31 |
 | 40–44 | 166 | 215 | +48 ± 21 | +49 ± 24 | +48 ± 35 |
-:::
 
-:::{tab-item} Notes
-```{note}
-[United Kingdom Time Use Survey 2000](https://datacatalogue.ukdataservice.ac.uk/studies/study/4504) and [2014–2015](https://datacatalogue.ukdataservice.ac.uk/studies/study/8128), UK Data Service study numbers 4504 and 8128. People fill in a diary in ten-minute steps and mark who they were with.
-
-Sleep, paid work and study are left out of both years, because in 2000 people weren't asked who they were with during them. Time with more than one kind of company counts under each, and time with only children or strangers is in none of the three. People they know from outside the household include relatives. Time with the adults they live with did not rise to replace the fall at 25–34.
-
-Bars and margins are 95% intervals, which allow for unequal weights and people with more than one diary day, but not for the clustered sample, so they are too narrow.
-```
-:::
-
-::::
-
-Young adults in the UK spent less time with friends, relatives and others from outside their household in 2014–15 than in 2000–01, and more time alone. The fall was about a third at 25–34, or an hour a day. The same trend is seen among single people in their 20s and couples in their 30s, so it doesn't come from fewer people living with a partner. With only two surveys, this can't show how much of the change came after 2010.
-
-**Minutes a day, without sleep, work and study**
+**By age and partnership, minutes a day, without sleep, work and study**
 
 | | With | 2000–01 | 2014–15 | Change |
 |---|---|--:|--:|--:|
@@ -892,12 +690,25 @@ Young adults in the UK spent less time with friends, relatives and others from o
 | 30–39, with a partner | People they know from outside the household | 138 | 97 | −41 ± 13 |
 | 30–39, with a partner | Adults they live with | 332 | 341 | +10 ± 19 |
 | 30–39, with a partner | Alone | 103 | 147 | +44 ± 13 |
+:::
 
+:::{tab-item} Notes
 ```{note}
+[United Kingdom Time Use Survey 2000](https://datacatalogue.ukdataservice.ac.uk/studies/study/4504) and [2014–2015](https://datacatalogue.ukdataservice.ac.uk/studies/study/8128), UK Data Service study numbers 4504 and 8128. People fill in a diary in ten-minute steps and mark who they were with.
+
+Sleep, paid work and study are left out of both years, because in 2000 people weren't asked who they were with during them. Time with more than one kind of company counts under each, and time with only children or strangers is in none of the three. People they know from outside the household include relatives. Time with the adults they live with did not rise to replace the fall at 25–34.
+
+Bars and margins are 95% intervals, which allow for unequal weights and people with more than one diary day, but not for the clustered sample, so they are too narrow.
+
 UK Time Use Surveys, [2000–01](https://datacatalogue.ukdataservice.ac.uk/studies/study/4504) and [2014–15](https://datacatalogue.ukdataservice.ac.uk/studies/study/8128), UK Data Service study numbers 4504 and 8128. Couples are those with no one else aged 15 or over at home, so the adults they live with are their partner. The 2014–15 diary also has a column for a partner alone, which gives 303 minutes instead of 341 for these couples. The 2000–01 diary has no such column, so the wider one is used for both years. Couples in their 20s and single people in their 30s are left out because too few were surveyed in one of the years. Intervals are 95%. Couples spent about as much time with each other in both surveys.
 ```
+:::
 
-#### How often people meet
+::::
+
+Young adults in the UK spent less time with friends, relatives and others from outside their household in 2014–15 than in 2000–01, and more time alone. The fall was about a third at 25–34, or an hour a day. The same trend is seen among single people in their 20s and couples in their 30s, so it doesn't come from fewer people living with a partner. With only two surveys, this can't show how much of the change came after 2010.
+
+### How often people meet
 
 ::::{tab-set}
 
@@ -959,7 +770,7 @@ Both surveys count relatives as well as friends. The share who meet people at le
 
 People in the UK meet others less often than they did in the late 2000s. The share of 15–24-year-olds who meet friends, relatives or colleagues several times a week fell from about three-quarters in 2006–2010 to under two-thirds in 2012–2018, and was lower again after the pandemic. At 25–44 it fell from 42% to 35%, but has changed little since 2012, and most people still see others every week.
 
-#### Since 2020
+### Socialising since 2020
 
 ::::{tab-set}
 
@@ -1032,61 +843,4 @@ Bars and brackets are 95% intervals. Each survey since 2022 has 3,090 to 5,793 d
 
 ::::
 
-Outside the lockdowns, adults of all ages have spent about half an hour a day on socialising as their main activity, and this has not changed since 2022. For adults as a whole, there is therefore no sign that socialising has kept falling since the pandemic.
-
-## Did phones cause it?
-
-American teenagers started meeting less when smartphones spread. However, socialising was falling long before then in Norway, Canada, Japan and South Korea, and [time alone](https://doi.org/10.1007/s11205-020-02304-z) was rising in Finland. Studies comparing places or people with more and less access disagree:
-
-- **For:** where fibre internet spread in Spain, [more teenage girls](https://doi.org/10.1016/j.jhealeco.2025.103014) said they often preferred going online to time with family and friends. There was no clear effect for boys.
-- **For:** where broadband spread faster in Norway, [13–16-year-olds met friends less often](https://papers.ssrn.com/abstract=6676839). In US counties it lowered teen births, with no response at 25–34.
-- **For, on births only:** early [access to the iPhone](https://doi.org/10.3386/w35310) in the US cut births by 2–9% at 15–19 and 1.5–7% at 20–24, but not at 25–29.
-- **Against:** in 26 mostly European countries from 2002 to 2010, [evenings out](https://doi.org/10.1007/s00038-018-1182-7) did not fall more where online contact grew most.
-
-This suggests phones sped up an existing decline.
-
-```{note}
-Spain: Arenas-Arroyo and colleagues, read in the [2022 working paper](https://docs.iza.org/dp15728.pdf); school survey of 14–18-year-olds, 2014–2018, and the authors advise caution about these results. Norway and US counties: Hudson and Moscoso Boedo, from notes on the abstract and introduction of the October 2026 version, made for the [FT page](../research/ft-birth-rates-everywhere.md). iPhone: Myers and Hooper, abstract only; areas compared by AT&T coverage, and births fell again at 30–44. Finland: abstract only; the authors also link time alone to ageing and people living alone. Europe: de Looze and colleagues, results and discussion read.
-```
-
-## What it means for couples and births
-
-Generations that dated less as teenagers live with a partner about as often in their early twenties, but more of them appear to have no partner at all. Births fell mostly among women not living with a partner. [Teenage dating, couples and births](teenage-dating-couples-and-births.md) has the charts and evidence.
-
-Adults without a partner now see friends much less, and in several countries [more adults have no partner](no-partner.md). However, no study was found that tests whether never-married adults who see friends less are less likely to find a partner. The link from less socialising to fewer couples is therefore plausible but untested.
-
-```{note}
-Among [divorced people in the Netherlands](https://doi.org/10.1353/sof.2003.0052) the number of social contacts made no difference to finding a partner, while going out more helped women but not men.
-```
-
-## Monitoring the Future studies
-
-The survey files used on this page, from the Inter-university Consortium for Political and Social Research (ICPSR).
-
-:::{dropdown} 25 studies
-- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2011). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2010. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR30985.v1](https://doi.org/10.3886/ICPSR30985.v1)
-- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2012). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2011. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR34409.v2](https://doi.org/10.3886/ICPSR34409.v2)
-- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2013). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2012. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR34861.v3](https://doi.org/10.3886/ICPSR34861.v3)
-- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2014). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2013. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR35218.v2](https://doi.org/10.3886/ICPSR35218.v2)
-- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Miech, Richard A. (2015). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2014. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR36263.v3](https://doi.org/10.3886/ICPSR36263.v3)
-- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Miech, Richard A. (2016). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2015. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR36408.v1](https://doi.org/10.3886/ICPSR36408.v1)
-- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Miech, Richard A. (2017). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2016. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR36798.v1](https://doi.org/10.3886/ICPSR36798.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2018). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2017. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37182.v1](https://doi.org/10.3886/ICPSR37182.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2019). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2018. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37416.v1](https://doi.org/10.3886/ICPSR37416.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2020). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2019. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37841.v1](https://doi.org/10.3886/ICPSR37841.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2021). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2020. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38156.v1](https://doi.org/10.3886/ICPSR38156.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2022). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2021. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38503.v1](https://doi.org/10.3886/ICPSR38503.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2023). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2022. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38882.v1](https://doi.org/10.3886/ICPSR38882.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Patrick, Megan E. (2024). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2023. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR39172.v1](https://doi.org/10.3886/ICPSR39172.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Patrick, Megan E.; O'Malley, Patrick M. (2025). Monitoring the Future: A Continuing Study of American Youth (12th-Grade Survey), 2024. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR39444.v2](https://doi.org/10.3886/ICPSR39444.v2)
-- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Miech, Richard A (2016). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2015. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR36407.v1](https://doi.org/10.3886/ICPSR36407.v1)
-- Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Miech, Richard A (2017). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2016. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR36799.v1](https://doi.org/10.3886/ICPSR36799.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2018). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2017. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37183.v1](https://doi.org/10.3886/ICPSR37183.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E. (2019). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2018. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37415.v1](https://doi.org/10.3886/ICPSR37415.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2020). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2019. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR37842.v1](https://doi.org/10.3886/ICPSR37842.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2021). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2020. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38189.v1](https://doi.org/10.3886/ICPSR38189.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2022). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2021. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38502.v1](https://doi.org/10.3886/ICPSR38502.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Bachman, Jerald G.; O'Malley, Patrick M.; Schulenberg, John E.; Patrick, Megan E. (2023). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2022. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR38883.v1](https://doi.org/10.3886/ICPSR38883.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Patrick, Megan E. (2024). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2023. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR39171.v1](https://doi.org/10.3886/ICPSR39171.v1)
-- Miech, Richard A.; Johnston, Lloyd D.; Patrick, Megan E.; O'Malley, Patrick M. (2025). Monitoring the Future: A Continuing Study of American Youth (8th- and 10th-Grade Surveys), 2024. Inter-university Consortium for Political and Social Research [distributor]. [doi.org/10.3886/ICPSR39445.v2](https://doi.org/10.3886/ICPSR39445.v2)
-:::
+Outside the lockdowns, adults of all ages have spent about half an hour a day on socialising as their main activity, and this has not changed since 2022.

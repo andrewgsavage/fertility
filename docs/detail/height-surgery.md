@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Some adults pay to have their leg bones cut and slowly pulled apart to become taller. If dating apps made height matter more in finding a partner, more people might want this painful operation. Google searches for it have about doubled since the 2010s, but almost all of the rise came after 2019, several years after the apps spread.
+Some adults pay to have their leg bones cut and slowly pulled apart to become taller. Google searches for it have about doubled since the 2010s, and almost all of the rise came after 2019. The operation is still rare.
 
 ## Search interest
 
@@ -56,11 +56,12 @@ The Hinge height filter was read second-hand, in The Week, which cites the BBC. 
 
 Interest was stable worldwide from 2010 to 2018, then rose in every place shown. It grew faster than interest in rhinoplasty, so a general rise in cosmetic surgery explains only part of it.
 
-The timing of searches gives little evidence that dating apps were the trigger. [Tinder reached the US and UK](../factors/dating-apps.md) in 2012–13, and searches there did not change much for about five years afterwards. A slower effect remains possible as apps let users select on height, which Hinge [already does](https://theweek.com/culture-life/does-tinders-new-height-filter-spell-doom-for-short-kings).
+## Number of operations
 
-## How many people have it
+::::{tab-set}
 
-Searches show curiosity, and no official count of operations was found for any country. The figures that exist suggest it is rare.
+:::{tab-item} Data
+**Counts of patients and operations**
 
 | Source | Count | Covers |
 |---|---|---|
@@ -68,15 +69,7 @@ Searches show curiosity, and no official count of operations was found for any c
 | [Japanese health insurance claims](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177182.html) | 495 bone lengthenings in 2014, 305 in 2024 | Insured operations, excluding fingers and toes |
 | [Systematic review](https://boneandjoint.org.uk/Article/10.1302/2046-3758.97.BJR-2019-0379.R1) | 795 cosmetic patients | 11 published studies, to 2019 |
 
-```{note}
-The US records are inpatients only, leave out patients who had thigh and shin bones lengthened together or whose technique was unclear, grouped by first diagnosis; short stature is not always cosmetic. The review adds up study samples, so it is not a yearly rate; its patients had a mean age of 26, with 1.6 men per woman. The Japanese figures (NDB Open Data, procedure K058, fiscal years) count claims, not people, include arms, and leave out operations paid for privately, as cosmetic ones normally are. The 2024 release excludes publicly funded claims. Counts under 10 are hidden. Press figures for whole countries were left out: they appear to repeat the BBC's per-clinic figures below as national totals. Clinics' estimates for the whole world were left out because they give no source. In Japan at least two-thirds of operations in 2014 and over four-fifths in 2024 were at ages 5–19.
-```
-
-Japan's figures show the trend in ordinary medical lengthening, which fell by over a third in ten years and was mostly done on children and teenagers. Growth in cosmetic lengthening among adults would not appear in insurance records like these, so clinics' own figures are the main evidence for it.
-
-### Signs that operations are rising
-
-The surgeons who do it say demand is growing. Michael Assayag of Sinai Hospital in Baltimore [said in 2023](https://www.thenationalnews.com/world/us-news/2023/06/07/leg-lengthening-grows-in-international-popularity-as-a-cosmetic-surgery/) that inquiries had gone from two a week in 2017 to as many as five a day. The figures reported over the years for the Florida clinic of another surgeon, Dror Paley, support the claim of growth:
+**One US clinic**
 
 | Period | Height operations at Paley's clinic | Source |
 |---|--:|---|
@@ -84,42 +77,28 @@ The surgeons who do it say demand is growing. Michael Assayag of Sinai Hospital 
 | May 2018 – October 2019 | 57 patients in 17 months, one type of nail only | [Clinic's case series](https://paleyinstitute.org/wp-content/uploads/2024/03/Stryde-Weight-bearing-Internal-Lengthening-Nail.pdf) |
 | 2023 | About 100 a year | [The National](https://www.thenationalnews.com/world/us-news/2023/06/07/leg-lengthening-grows-in-international-popularity-as-a-cosmetic-surgery/) |
 | 2025 | 155 | [New York Times](https://www.nytimes.com/2026/02/17/us/height-surgery-limb-lengthening-men-health.html) |
+:::
 
+:::{tab-item} Notes
 ```{note}
+The US records are inpatients only, leave out patients who had thigh and shin bones lengthened together or whose technique was unclear, grouped by first diagnosis; short stature is not always cosmetic. The review adds up study samples, so it is not a yearly rate; its patients had a mean age of 26, with 1.6 men per woman. The Japanese figures (NDB Open Data, procedure K058, fiscal years) count claims, not people, include arms, and leave out operations paid for privately, as cosmetic ones normally are. The 2024 release excludes publicly funded claims. Counts under 10 are hidden. Press figures for whole countries were left out: they appear to repeat the BBC's per-clinic figures below as national totals. Clinics' estimates for the whole world were left out because they give no source. In Japan at least two-thirds of operations in 2014 and over four-fifths in 2024 were at ages 5–19.
+
 All are the clinic's or its surgeons' own figures, not independent counts, and surgeons who sell the operation gain from saying it is popular. The 2025 figure covers all of Paley's clinics. The case series counts only patients given the Stryde nail who had finished treatment, so it understates the total. One clinic's growth may partly be patients moving from other clinics. In 2023 Paley said most of the clinic's lengthening was still medical.
 
 Other US surgeons: Assayag now sees about 45 height patients a year, and four US clinics told the New York Times that interest had grown over the past decade. Shahab Mahboubian in California [expected to do 50 height operations in 2023](https://www.nbcnews.com/health/mens-health/leg-lengthening-surgery-gains-popularity-men-seeking-taller-rcna79819), against 20 in 2020, when the pandemic may have held numbers down. The Medlife Crisis video [Breaking Your Legs To Get More Dates](https://www.youtube.com/watch?v=QBbsbJZQd9w) appears to use the same figures but presents the 50 as operations already done.
 
 Other countries: in the BBC's 2020 report leading centres in the US, Germany and South Korea did 100 to 200 operations a year, those in Spain, India, Turkey and Italy 20 to 40, and in the UK the figure was about 15. Several centres doing 100 to 200 each could take the world total above a thousand. One South Korean clinic [counted 1,022 height patients](https://www.eduyonhap.com/news/view.php?no=10436) between January 2002 and August 2012, close to 100 a year. China [warned against the operation in 2006](https://www.npr.org/2006/10/12/6252472/chinese-government-warns-against-height-surgery).
 ```
+:::
+
+::::
+
+Japan's figures show the trend in ordinary medical lengthening, which fell by over a third in ten years and was mostly done on children and teenagers. Growth in cosmetic lengthening among adults would not appear in insurance records like these, so clinics' own figures are the main evidence for it.
+
+The surgeons who do it say demand is growing. Michael Assayag of Sinai Hospital in Baltimore [said in 2023](https://www.thenationalnews.com/world/us-news/2023/06/07/leg-lengthening-grows-in-international-popularity-as-a-cosmetic-surgery/) that inquiries had gone from two a week in 2017 to as many as five a day. The figures reported over the years for the Florida clinic of another surgeon, Dror Paley, support the claim of growth:
 
 The rise is not confined to the US. In 2020 the BBC [asked clinics around the world](https://www.bbc.co.uk/news/world-55146906), and almost all reported a yearly increase. However, it put the world total only at "hundreds" a year.
 
 However, high numbers are not new in East Asia. A Beijing clinic was doing [150 leg-lengthenings a year by 2004](https://doi.org/10.1016/s0140-6736(04)15832-7), some of them medical but more and more of them cosmetic. The report says the surgery can help people find marriage partners, so the motive may also be older than dating apps.
 
 Part of the growth may come from easier surgery. Precice, a nail placed inside the bone instead of an external frame, [went on sale in 2011](https://www.orthoworld.com/nuvasive-specialized-orthopedics-hits-10-000-implant-milestone-wi), and a surgeon in New York [has seen a boom since then](https://www.nytimes.com/2026/02/17/us/height-surgery-limb-lengthening-men-health.html).
-
-### Is dating the reason?
-
-No survey was found that asks height patients how much dating matters. A [review of studies](https://boneandjoint.org.uk/Article/10.1302/2046-3758.97.BJR-2019-0379.R1) says most people who seek the surgery report that family or peers commented on their height in childhood, which suggests the feeling often starts long before dating. Hair transplants are the nearest comparison, because they are also mostly done on men. Their surgeons say patients mainly want to be more attractive, and then to look younger at work.
-
-| Reason patients gave for a hair transplant | Surgeons naming it as common |
-|---|--:|
-| Be or feel more attractive | 90% |
-| Look younger to compete at work | 63% |
-| Look better for an event, such as a wedding | 59% |
-| Spouse wanted them to look younger | 36% |
-| Getting divorced | 25% |
-| Protect the scalp from the sun | 12% |
-
-```{note}
-International Society of Hair Restoration Surgery, [2025 Practice Census](https://ishrs.org/wp-content/uploads/2025/05/report-2025-ishrs-practice-census_05-12-25-final.pdf), answers from 169 surgeons, who could pick several reasons. These are shares of surgeons, not of patients. Dating was not among the reasons reported, so the survey cannot show how common it is. Men were 85% of surgical patients. The only relationship reasons reported are about an existing one, a spouse who wanted the change or a divorce.
-
-The finding on childhood comments was read second-hand, in the review; the earlier study it cites was not opened.
-```
-
-Wanting to be more attractive may include wanting to date, so dating could still be a cause. However, work and existing relationships appear to matter too, so dating apps should not be assumed to be the main cause.
-
-### What it means for births
-
-Even with this growth, the operation is too rare to have changed birth rates directly. However, it is painful, slow and expensive, so there is probably a larger group who feel held back by their height but don't have surgery. The rise may be a sign of that pressure, but there is no evidence that the pressure reduced births.

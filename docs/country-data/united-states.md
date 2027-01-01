@@ -8,7 +8,7 @@ The US fertility rate was at replacement level as recently as 2007, which is hig
 
 The decline is mostly among young women. Women under 25 account for about 85% of the net decline since 2010. The teenage birth rate fell by two thirds, and the rate at 20–24 by four tenths. Rates at 25–29 fell too, by a fifth, but rising rates from age 35 offset about half of that.
 
-- Many of these births were unplanned. Between 2003–09 and 2012–18, [unintended births](../detail/us-unintended-births.md) made up about nine tenths of the fall at 15–19 and two thirds at 20–24, but none of it at 25–29. Almost all of the fall under 25 is due to fewer pregnancies, as [abortions](../detail/young-pregnancies.md) explain little of it.
+- Many of these births were unplanned. Between 2003–09 and 2012–18, [unintended births](../detail/us-births-by-intention-since-1992.md) made up about nine tenths of the fall at 15–19 and two thirds at 20–24, but none of it at 25–29. Almost all of the fall under 25 is due to fewer pregnancies, as [abortions](../detail/abortion-by-age.md#fewer-pregnancies-or-more-abortions) explain little of it.
 - Most of the decline since 2008 is in births to [women not in a couple](../detail/couples-vs-births-per-couple.md), and fewer couples explain only a small part. The birth rate of unmarried women aged 20–24 fell from 70 to 43 per 1,000 between 2010 and 2024.
 - First, second and later births have all fallen, by 13–18% per woman aged 15–44 to 2024. However, women reaching 40 have [as many children as in 2010](../background/fewer-or-smaller-families.md), about two.
 

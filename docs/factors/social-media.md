@@ -42,6 +42,8 @@ r = 0.27 across 29 countries.
 
 Countries with a larger rise in use between 2011 and 2019 had smaller declines in fertility at 20–29, mostly because of Central and Eastern Europe. This is the opposite of what the mechanism predicts, so there is no evidence here that social media caused the decline. However, national averages can't rule out an effect on individuals.
 
+[Life satisfaction at 15](../detail/young-peoples-internet-use.md#life-satisfaction-at-15) fell from 2015 as teenagers spent more time online. However, it recovered after 2022 while more of them spent over an hour a day on social networks, so time on social networks alone can't explain the trend.
+
 ## Causal evidence
 
 No study with a readable causal test was found for this factor. See the [causal analysis](causal-analysis.md).

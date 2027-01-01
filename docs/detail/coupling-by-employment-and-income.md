@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If young adults couple less because they can't afford to, coupling should have fallen mainly among people out of work or on low incomes, or because there are more of them. In Europe, Japan and the US coupling has generally fallen furthest among men without a job or on low incomes. However, it has also fallen among men in full-time work and on middle or high earnings, and changes in employment explain little of the decline.
+In Europe, Japan and the US coupling has generally fallen furthest among men without a job or on low incomes. However, it has also fallen among men in full-time work and on middle or high earnings.
 
 ## Europe
 
@@ -68,7 +68,7 @@ The shift-share splits the change from 2010 to 2025 in two (to 2024 for Luxembou
 
 ::::
 
-Men's couple share at 25–49 fell in about half of European countries between 2010 and 2025. Fewer men were without a job in 2025 in most countries, so unemployment does not explain the decline. Coupling generally fell further among men without a job, but they are a small group, so most of the decline comes from employed men.
+Men's couple share at 25–49 fell in about half of European countries between 2010 and 2025. Coupling generally fell further among men without a job, but they are a small group and fewer men were in it by 2025, so most of the decline comes from employed men.
 
 Where coupling rose, such as Poland, Sweden and the Baltics, part of the rise may be young couples moving out of shared homes, which this measure counts as new couples.
 
@@ -184,9 +184,11 @@ Full-time is usual hours of 35 or more. "In education" is enrolled in the last 3
 
 The share of people living with a partner fell at every age from 20 to 39 between 2010 and 2019, and most among those aged 25–29, where it fell among men at every level of earnings. At 30–34 the fall was larger the less men earned, and the share changed little among the highest-earning fifth. This suggests that high-earning men are moving in with a partner later, while low earners have also become less likely to have one by their early thirties.
 
-Changes in employment do not explain the decline. Unemployment fell after 2010, which should have raised coupling, but among men coupling fell within every employment group at every age. Unemployed men are a small group, so most of the decline comes from men in full-time work.
+Unemployment fell after 2010, but among men coupling fell within every employment group at every age. Unemployed men are a small group, so most of the decline comes from men in full-time work.
 
 ## United Kingdom
+
+### By earnings
 
 ```{warning}
 The earnings groups change size, so part of a trend within a group can come from a change in who is in it. The share of people with no earnings fell between 2009–11 and 2022–24 at 25–39, from 30% to about 25% of women and from 17% to 13% of men. At 20–24 it rose in the 2000s, most of all among men. The thirds are shares of earners, so who is in them changes too.
@@ -288,7 +290,7 @@ Coupling fell further between 2007–2015 and 2017 onwards in this survey than i
 
 ::::
 
-The more a man earns, the more likely he is to live with a partner. However, coupling has fallen since 2010 among high earners in their twenties too, by about as many percentage points as among low earners or more. The share of people with no earnings has also fallen at 25–39. This suggests that low earnings are not the main cause of the decline in the UK.
+The more a man earns, the more likely he is to live with a partner. However, coupling has fallen since 2010 among high earners in their twenties too, by about as many percentage points as among low earners or more. The share of people with no earnings has also fallen at 25–39.
 
 Women aged 35–39 in the highest third were less likely to have a partner than those in the lowest third in the early 2000s, and are now more likely to. Women often earn less after having children, so this doesn't show that higher earnings lead to a partner.
 
@@ -353,7 +355,7 @@ The share with a partner at 20–39 matches the [Labour Force Survey](coupling-t
 
 ::::
 
-Coupling under 35 has fallen among people with little wealth, but not among the wealthiest third. By 30–34 the gap between them has grown by over 10 points for both sexes. This suggests that people without savings find it harder to set up home together, though some of the gap may be because couples can save more easily than single people.
+Coupling under 35 has fallen among people with little wealth, but not among the wealthiest third. By 30–34 the gap between them has grown by over 10 points for both sexes. Some of the gap may be because couples can save more easily than single people.
 
 ### By housing
 
@@ -432,8 +434,6 @@ Intervals are 95% and allow for unequal weights but not for the clustered sample
 ::::
 
 Among people who own or rent privately, about as many live with a partner as in 2010. The fall in coupling at 25–29 has come with fewer people having a home of their own. The share of men this age living in someone else's home, mostly with parents, rose from a third to about 41%, which accounts for most of the fall in their coupling in this survey. However, the survey probably overstates the size of these changes, because coupling among men aged 25–29 fell by less than half as much in the [Labour Force Survey](coupling-trends.md#under-40-by-5-year-age-united-kingdom).
-
-This doesn't show which came first. People who can't afford to move out may find it harder to couple, but moving in with a partner is also one of the main reasons for leaving home.
 
 ### Living with a child
 
@@ -535,7 +535,7 @@ Groups with a year or round missing from either period are not in the table. Men
 
 ::::
 
-The share of men aged 25–34 living with a child has fallen since 2010 in every earnings group, including the highest earners. This suggests that low earnings are not the main reason fewer young men are fathers.
+The share of men aged 25–34 living with a child has fallen since 2010 in every earnings group, including the highest earners.
 
 Among women aged 25–29 the fall is largest for those in the lowest third or with no earnings. However, women often work less after having a child, so having children is partly the cause of their low earnings. At 35–39 women in the highest third are more likely to live with a child than in 2010, which suggests that high earners are having children later.
 
@@ -657,70 +657,6 @@ Currently married, so cohabitation is not counted. People in education are left 
 
 ::::
 
-The higher a man's income, the more likely he is to be married, and this gradient has steepened. Since 2012 marriage at 30–34 has fallen for almost all men with incomes up to 6 million yen, by about 15 points at 2–3 million and 6 points at 5–6 million. Lower incomes can't explain this fall, because the share married among all men in work fell by less than in most of the income bands. This can only happen if men moved into higher bands, though part of the move is wage inflation.
+The higher a man's income, the more likely he is to be married, and this gradient has steepened. Since 2012 marriage at 30–34 has fallen for almost all men with incomes up to 6 million yen, by about 15 points at 2–3 million and 6 points at 5–6 million. The share married among all men in work fell by less than in most of the income bands. This can only happen if men moved into higher bands, though part of the move is wage inflation.
 
 Among women in work, marriage at 30–34 rose at every income up to 6 million yen. It still fell for women overall, because it fell steeply among those without a job and fewer women are without one. This suggests more women now keep working after they marry.
-
-## France, by education
-
-::::{tab-set}
-
-:::{tab-item} By year
-```{raw} html
-<iframe src="../_static/nso/coupling_by_education_france_by_year.html" style="width: 100%; height: 720px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} By education, 2009 and 2019
-```{raw} html
-<iframe src="../_static/nso/coupling_by_education_france_2009.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} By education, 1990 and 2019
-```{raw} html
-<iframe src="../_static/nso/coupling_by_education_france.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-**Living with a partner, ages 30–39, people who are not immigrants (%)**
-
-| Education | Women 2009 | Women 2019 | Men 2009 | Men 2019 |
-|---|--:|--:|--:|--:|
-| No diploma | 60 | 52 | 57 | 51 |
-| Lower secondary | 71 | 63 | 62 | 58 |
-| Vocational | 72 | 67 | 70 | 66 |
-| Baccalauréat | 73 | 71 | 70 | 68 |
-| 2 years higher | 76 | 75 | 73 | 71 |
-| 3+ years higher | 74 | 74 | 72 | 72 |
-
-**Living with a partner, ages 30–39, everyone (%)**
-
-| Education | Women 1990 | Women 2019 | Men 1990 | Men 2019 |
-|---|--:|--:|--:|--:|
-| No diploma | 77 | 62 | 66 | 56 |
-| Lower secondary | 83 | 65 | 78 | 60 |
-| Vocational | 83 | 68 | 82 | 66 |
-| Baccalauréat | 80 | 71 | 80 | 68 |
-| 2 years higher | 77 | 75 | 81 | 71 |
-| 3+ years higher | 72 | 74 | 79 | 71 |
-:::
-
-:::{tab-item} Notes
-```{note}
-INSEE, [Insee Première 1937](https://www.insee.fr/fr/statistiques/6799089) (2023), figures 3a and 3c, from the censuses of 1990, 2009 and 2019. In French. Married or cohabiting couples sharing a main home; France without Mayotte. Each figure is the average of the shares at single ages 30 to 39, so a change in the age mix doesn't affect it. Education is the highest diploma held.
-
-The chart by year has only two census years for each group, 1990 and 2019 for everyone and 2009 and 2019 for people who are not immigrants, so it shows the overall change but not when it happened.
-
-The 2009 figures are published only for immigrants and non-immigrants separately. An immigrant is a person born abroad without French nationality. Coupling varies little with education among immigrants, and many people without a diploma are immigrants, so the gap by education is narrower for everyone together.
-```
-:::
-
-::::
-
-In 1990 women with the most education were the least likely to live with a partner. By 2019 this had reversed, because coupling fell steeply among women with little education and was stable among the most educated. Coupling fell in every group of men, but furthest among those with a vocational or lower secondary diploma. [Other countries](sex-and-coupling-by-education.md) are on a separate page.
-
-## What this shows
-
-In most of these series men with low income or little education are more likely to be single than they were, and the gap with other men has widened. This makes affordability a plausible cause of part of the decline. However, coupling also fell among men on middle and high incomes, so it can't be the only cause. It is also not clear whether a job makes a man more likely to find a partner or a partner makes him more likely to work.

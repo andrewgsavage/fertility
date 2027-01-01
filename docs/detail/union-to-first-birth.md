@@ -8,8 +8,6 @@ Couples are taking longer to have a first child after moving in together, where 
 
 First births have moved later while, in the US, the UK, France and Canada, the age couples first move in together has barely risen or risen slowly. In Japan some of the rise is because fewer births are conceived before marriage.
 
-With a lag of 2–5 years, a fall in coupling takes years to appear in first births. On [Coupling and motherhood](../background/coupling.md#couples-and-mothers) the end-of-range panels are therefore the fairer comparison almost everywhere. The middle-of-range panels increasingly understate motherhood as the lag grows, which can look like couples having fewer children.
-
 ## Time from union to first child, around 1990
 
 ::::{tab-set}
@@ -142,11 +140,9 @@ The survey loses people over time, and by 2021–2025 its share living with a pa
 
 Childless couples in the UK have become less likely to have a first child in a given year. In 2009–11 about 14% of childless women aged 25–29 living with a partner had a child within a year, against 9% in 2021–25, with most of the fall after 2018–20. The chance also appears to have fallen at 30–34, though for women that fall is within the margin of error.
 
-A separate survey shows the same trend at 25–29. In the Labour Force Survey, the share of women in a couple who live with a child fell from 47% to 34% between 2009–11 and 2024–26. This suggests that first births at these ages have fallen partly because couples wait longer, as well as because fewer people live with a partner.
+A separate survey shows the same trend at 25–29. In the Labour Force Survey, the share of women in a couple who live with a child fell from 47% to 34% between 2009–11 and 2024–26.
 
 ## Canada: first partner and first child
-
-Canadian women are about as likely to have moved in with a partner by age 30 as they were in the early 2000s, but much less likely to have had a child. Among women in their early 30s, just over 80% had lived with a partner by 30 in both 2001 and 2017, while the share with a child by then fell from more than half to about 40%. This suggests that the decline in motherhood by 30 came mostly from women who had already lived with a partner. However, the share who had moved in with a partner by 25 fell from about 60% to 50%, so later coupling also contributed.
 
 ::::{tab-set}
 
@@ -189,11 +185,9 @@ People are compared at the same age because those interviewed in their early 20s
 
 ::::
 
-### Waiting longer or breaking up
+Canadian women are about as likely to have moved in with a partner by age 30 as they were in the early 2000s, but much less likely to have had a child. Among women in their early 30s, just over 80% had lived with a partner by 30 in both 2001 and 2017, while the share with a child by then fell from more than half to about 40%. The share who had moved in with a partner by 25 fell from about 60% to 50%.
 
-Most of the women who no longer have a child by 30 are still with the first partner they lived with. The share of women who had no child and were still with their first partner at 30 rose from about 20% in 2001 to 30% in 2017, which accounts for most of the fall in motherhood, while break-ups explain a smaller part. This suggests couples are mainly waiting longer to have a child.
-
-However, most of this change came before 2011. Between 2011 and 2017 motherhood by 30 continued to fall, while the share still with a first partner stopped rising.
+### Women without a child by 30, by partner history
 
 ::::{tab-set}
 
@@ -236,31 +230,11 @@ The surveys include too many mothers, so women are reweighted to the share of mo
 
 ::::
 
-(couples-living-with-children-by-age)=
-## Couples living with children, by age
+The share of women who had no child and were still with their first partner at 30 rose from about 20% in 2001 to 30% in 2017, which accounts for most of the fall in motherhood.
 
-Among women in a couple, the share living with a child fell under 30 in all three countries with data. In Japan it was stable at 30–34 and rose at 35–39, so couples had children later. In South Korea it fell at those ages too, so fewer couples had a child at all. In New Zealand it fell slowly in the 30s.
-
-| Country | Census | 20–24 | 25–29 | 30–34 | 35–39 |
-|---|---|---|---|---|---|
-| New Zealand | 2013 | 32% | 48% | 71% | 85% |
-| | 2018 | 26% | 44% | 70% | 85% |
-| | 2023 | 22% | 39% | 66% | 83% |
-| Japan | 2005 | 63% | 61% | 75% | 84% |
-| | 2010 | 63% | 61% | 74% | 82% |
-| | 2020 | 56% | 54% | 75% | 85% |
-| South Korea | 2010 | 54% | 57% | 81% | 93% |
-| | 2020 | 51% | 48% | 68% | 86% |
-
-```{note}
-Women in a couple living with at least one child, as a share of women in a couple with or without children. Stats NZ [CEN23_FHH_036](https://explore.data.stats.govt.nz/vis?df[ds]=ds-nsiws-disseminate&df[id]=CEN23_FHH_036&df[ag]=STATSNZ&df[vs]=1.0), parent and spouse or partner against spouse or partner only, including de facto couples; counts randomly rounded. Statistics Bureau of Japan census on [e-Stat](https://www.e-stat.go.jp/), tables 02000 (2005), 01500 (2010) and 13-1 (2020), women who are household head or spouse in couple-and-children against couple-only households, nuclear households only; 2020 includes a few married women heading lone-parent households. KOSIS census tables [DT_1IN1009](https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1IN1009) (2010, 10% sample) and [DT_1PM2005](https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PM2005) (2020, registers), married women in couple-and-unmarried-children against couple-only households, excluding extended households. Children of any age, so couples whose children have left home count as without. EU censuses, Canada (10-year ages only), England and Wales (2011 only) and Australia have no comparable table.
-
-South Korea fell by 13 points at 30–34 and 7 at 35–39. Japan barely moved between 2005 and 2010. These shares include couples who never have a child.
-```
+However, most of this change came before 2011. Between 2011 and 2017 motherhood by 30 continued to fall, while the share still with a first partner stopped rising.
 
 ## First births within cohabitation
-
-Where couples have children without marrying, marriage is a poor marker for the start of a couple.
 
 ::::{tab-set}
 
@@ -286,7 +260,7 @@ Europe: Perelli-Harris, Sigle-Rushton, Kreyenfeld, Lappegård, Berghammer & Keiz
 
 In the 1970s few first births in Europe were within cohabitation. By the early 2000s they were over half in Norway and France, and about a quarter to a third in the UK and the Netherlands, while still rare in Italy. The US rose from 9% before 1985 to about a quarter.
 
-Consequently intervals measured from marriage cover a shrinking and more selected share of first births. Marriage remains a reasonable proxy for coupling where nearly all births are within marriage, such as Japan and South Korea.
+Intervals measured from marriage therefore cover a shrinking and more selected share of first births. Marriage remains a reasonable proxy for coupling where nearly all births are within marriage, such as Japan and South Korea.
 
 ## Age at first cohabitation against age at first birth
 
@@ -322,8 +296,6 @@ Dashed lines are first births 2 and 4 years after first cohabitation. US, median
 
 In the US, the UK and France the start of coupling has moved far less than first births, so the gap has grown to about 4–5.5 years. Age at marriage has risen quickly and now tracks age at first birth, which hides this. In Japan age at marriage and first birth rose together, with little change in the gap between the two.
 
-This suggests first births are delayed because couples wait longer once together, as well as because people couple later.
-
 ## Age at first marriage against age at first birth
 
 ::::{tab-set}
@@ -355,13 +327,3 @@ Each arrow is the country's linear trend from 1990 to its latest year. Sweden's 
 :::
 
 ::::
-
-## Other studies
-
-| Study | Data | Finding |
-|---|---|---|
-| Copen, Daniels & Mosher 2013, [First premarital cohabitation in the United States](https://www.cdc.gov/nchs/data/nhsr/nhsr064.pdf), National Health Statistics Reports 64, Table 4 | US NSFG 1995, 2002, 2006–2010, women 15–44 | Probability of a pregnancy (ending in a live birth) within 1 year of first premarital cohabitation: 0.15, 0.18, 0.19; within 2 years: 0.26, 0.29, 0.31. 25% within 1 year for women who began cohabiting before 20 against 8% for those who began at 30–44, and 33% with no high-school diploma against 5% with a bachelor's degree. |
-| Aassve, Billari & Spéder 2006, [Societal transition, policy changes and family formation: evidence from Hungary](https://doi.org/10.1007/s10680-005-7434-2), European Journal of Population 22(2): 127–152 | Hungary GGS, survivor functions for first union and first birth | Long delay in first union and first birth in the youngest cohorts, with strong period effects after 1990. From the abstract. |
-| [From union formation to first birth: the role of age at first cohabitation](https://shs.cairn.info/journal-population-2022-3-page-411?lang=en), Population 77(3), 2022 | France, EPIC survey, cohorts 1948–1970 | Among those who become parents, the interval from first cohabitation to first birth gets shorter as age at first union rises, especially from 32. Read from the abstract. |
-| Winkler-Dworak, Beaujouan, Di Giulio & Spielauer 2021, [Simulating family life courses](https://doi.org/10.4054/DemRes.2021.44.1), Demographic Research 44(1), Appendix | Retrospective histories, Italy, Great Britain, Norway and Sweden, women born since 1940 | First-birth rates depend less on how long the union has lasted in later cohorts: "the timing of parenthood and partnership formation has become less connected". Married women have higher first-birth rates than cohabiting women. |
-| Holland 2013, [Love, marriage, then the baby carriage?](https://doi.org/10.4054/DemRes.2013.29.11), Demographic Research 29(11) | Swedish registers, women born 1950–1977 | Marriages that follow a conception or birth have declined across cohorts, and marriages after the children ("capstone") are emerging. Marriage timing, not union-to-birth intervals. From the abstract. |

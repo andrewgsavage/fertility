@@ -16,7 +16,7 @@ Change since about 2010 in each step, for women of each age now. A place counts 
 
 School pupils: surveys in the US, Hong Kong, Japan, South Korea (Seoul), Ireland, Iceland, Canada and Norway, two to five per arrow, compared by birth cohort; from 30, wanting to marry is Japan only. Sources are on [School](school.md). No data follows the same people from school into couples, so the two rows are not joined.
 
-Sees friends: men and women, with or without a partner, in the US, Canada, Japan, South Korea, Italy, Norway and Sweden, and the median of 24 European countries, which include the last three. The arrow on to In a couple is dashed because seeing friends may affect who meets a partner, which [has not been tested](../detail/in-person-socialising.md#what-it-means-for-couples-and-births). Sources are on [Socialising](socialising.md).
+Sees friends: men and women, with or without a partner, in the US, Canada, Japan, South Korea, Italy, Norway and Sweden, and the median of 24 European countries, which include the last three. The arrow on to In a couple is dashed because seeing friends may affect who meets a partner, which [has not been tested](../factors/partnership-formation.md#less-socialising-and-dating). Sources are on [Socialising](socialising.md).
 
 Education: the share of women with high (tertiary) education in the US, Denmark, Finland, Norway, China and Japan, and the median of 13 European countries. The colour is mixed, and the arrow on to In a couple dashed, because its effect on coupling differs between countries and ages. Sources are on [Education](education.md).
 

@@ -20,7 +20,7 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 ## Does the timing fit?
 
-In the US the gap opened between 2016 and 2022, after births had started falling around 2010. In Europe there is no gap in almost half of countries, and in some others it is older than the decline in births. In Estonia, Finland and Sweden the gap has widened since the 2010s, at a similar time to the decline. The trends are on [Political views of young men and women](../detail/political-views.md).
+In the US the gap opened between 2016 and 2022, after births had started falling around 2010. In Europe there is no gap in almost half of countries, and in some others it is older than the decline in births. In Estonia, Finland and Sweden the gap has widened since the 2010s, at a similar time to the decline. South Korea has one of the widest gaps, which may be partly a result of fewer men finding a wife. In a survey experiment, telling unmarried men about the marriage squeeze raised their resistance to gender equality ([Mo & You 2025](https://carnegieendowment.org/research/2025/04/the-fight-over-gender-equality-in-south-korea)). The trends are on [Political views of young men and women](../detail/political-views.md).
 
 ## Does it make partners harder to match?
 
