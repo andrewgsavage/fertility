@@ -6,7 +6,7 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 A long term trend, dating back before 2000 in developed countries, is a decline in the time people spend socialising. Somewhere around 2010 the decline sped up. For context, facebook was released in 2004, the iphone was released in 2007 and tinder was released in 2012, though each will have some lag before they become commonplace.
 
-Before online dating, these social interactions led to most relationships. With fewer people meeting friends, going to bars or parties, fewer relationships form. The resulting effect is twofold; there's less children born out of fewer relationships, then in later years people have less dating or relationship experience, making navigating dating and relationships more difficult than it was for previous cohorts. Generations of Americans who dated less as teenagers [appear more likely to have no partner](../detail/teenage-dating-couples-and-births.md) in their early twenties.
+Before online dating, these social interactions led to most relationships. With fewer people meeting friends, going to bars or parties, fewer relationships form. The resulting effect is twofold; there's less children born out of fewer relationships, then in later years people have less dating or relationship experience, making navigating dating and relationships more difficult than it was for previous cohorts. These newer cohorts [appear less likely to have a partner](../detail/teenagers-going-out-and-dating.md#united-states-partners-at-2024) in their 20s.
 
 ```{warning}
 In the United States, many couples who met online also name the bar or restaurant where they first met in person. Counting them as meeting in a bar makes it look like this has become more common, reaching 23% of couples formed in 2015–17. The charts here leave them out of bars, which gives 11%. The figures for 2018–22 are from only 127 couples, so the share who met online (42%) has a margin of error of about 11 points.
@@ -337,7 +337,7 @@ Friends in italics: from 2018, when the answers changed. Don't compare them with
 
 :::{tab-item} Notes
 ```{note}
-United States: Monitoring the Future, a yearly survey of US students, 2000–2024. From 2010 in 12th grade and from 2015 in 8th and 10th, percentages were calculated from the survey's [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35) with its weights ([studies used](../detail/in-person-socialising.md#monitoring-the-future-studies)). Earlier values are read from the charts in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170).
+United States: Monitoring the Future, a yearly survey of US students, 2000–2024. From 2010 in 12th grade and from 2015 in 8th and 10th, percentages were calculated from the survey's [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35) with its weights ([studies used](../detail/teenagers-going-out-and-dating.md#monitoring-the-future-studies)). Earlier values are read from the charts in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170).
 
 Friends from 2018: the answer "Every day" was added above "Almost every day", and the share jumped by 9 to 10 points in every grade that year, so later years are a separate series (dotted).
 
@@ -410,7 +410,7 @@ This carries through into dating habits.
 
 :::{tab-item} Notes
 ```{note}
-United States: Monitoring the Future, a yearly survey of US students, 2000–2024, and 2025 in 12th grade. From 2010 in 12th grade and from 2015 in 8th and 10th, percentages were calculated from the survey's [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35) with its weights ([studies used](../detail/in-person-socialising.md#monitoring-the-future-studies)). Earlier values are read from the charts in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170) and a [2020 MAST Center brief](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf). Dating in 12th grade in 2025 is from a chart by [The Nuance Pill](https://nuancepill.substack.com/p/teen-data-and-the-sex-recession).
+United States: Monitoring the Future, a yearly survey of US students, 2000–2024, and 2025 in 12th grade. From 2010 in 12th grade and from 2015 in 8th and 10th, percentages were calculated from the survey's [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35) with its weights ([studies used](../detail/teenagers-going-out-and-dating.md#monitoring-the-future-studies)). Earlier values are read from the charts in [Twenge, Spitzberg and Campbell 2019](https://doi.org/10.1177/0265407519836170) and a [2020 MAST Center brief](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf). Dating in 12th grade in 2025 is from a chart by [The Nuance Pill](https://nuancepill.substack.com/p/teen-data-and-the-sex-recession).
 
 The 2020 survey stopped in March, with about a quarter of the usual 12th graders. The 2021 survey fell in the pandemic. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side). The questionnaire moved from paper to tablet and then web between 2019 and 2021. Lines are fitted across that change, because it has no single break year. Part of the fall in dating may be wording, because newer generations may use different terms for it.
 
@@ -424,8 +424,6 @@ Hong Kong: Family Planning Association, [Youth Sexuality Study 2016](https://www
 
 ## Conclusions
 
-The decline is older than smartphones in several countries. Socialising was already falling in the 2000s in Norway, Japan and South Korea. Phones may therefore have [sped up the decline](../detail/in-person-socialising.md#did-phones-cause-it), but they did not start it there.
+The reduction in time spent socialising has likely led to fewer relationships forming, especially at younger ages.
 
-Less socialising probably contributed to the fall in births under 25, but it did not start it. Births to Americans in their early twenties began to fall around 2008, about four years before teenagers started meeting less. [Most of the births that no longer happen](../detail/teenage-dating-couples-and-births.md#the-births-that-no-longer-happen-were-mostly-unplanned) at these ages in the US were unplanned, which fits with fewer dates and short relationships.
-
-From the late twenties the link would run mostly through fewer couples. This is plausible, but no study was found that tests whether single adults who see friends less are less likely to find a partner.
+The reduction in socialising occurred in similar years across most age groups. Teenagers often get hand-me-down phones, so they would be expected to lag behind older groups if this was related to smartphones.

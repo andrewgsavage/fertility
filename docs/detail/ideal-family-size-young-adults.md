@@ -4,11 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most young adults in rich countries still want about two children, but a growing minority want none. Average ideals fell in some countries and not in others. Whether this explains the fall in births is on [Ideal family size](../factors/ideal-family-size.md).
+Most young adults in rich countries still want about two children, but a growing minority want none. Average ideals fell in some countries and not in others.
 
 ## Ideals of adults born since about 1990
-
-Older people, and the gap between ideal and actual children, are on [Family size ideals of people over 35](ideal-family-size-over-35.md).
 
 ### United States
 
@@ -108,7 +106,7 @@ France: M Bouchet-Valat & L Toulemon, [Les Français·es veulent moins d'enfants
 
 ### Finland
 
-In Finland women's average ideal at age 30 fell in each cohort from those born in the early 1970s to the 1980s, and the share of 25-year-olds whose ideal is no children rose from very low levels among those born in the late 1970s to about a fifth of women and a quarter of men born in the early 1990s. By 2018 the average ideal of people in their twenties was below two. This suggests changing preferences contributed to Finland's decline. The series for all [20–45-year-olds](ideal-family-size-over-35.md#finland) partly recovered by 2021–22.
+In Finland women's average ideal at age 30 fell in each cohort from those born in the early 1970s to the 1980s, and the share of 25-year-olds whose ideal is no children rose from very low levels among those born in the late 1970s to about a fifth of women and a quarter of men born in the early 1990s. By 2018 the average ideal of people in their twenties was below two. The series for all [20–45-year-olds](ideal-family-size-over-35.md#finland) partly recovered by 2021–22.
 
 ```{note}
 2018 by age: V Berg, [Lapsilukuihanteet ... Suomessa 2018](https://www.vaestoliitto.fi/uploads/2020/12/bb15d079-venlaberg_lapsilukuihanteet_160518_julk.pdf), Väestöliitto, n = 2,638 aged 20–59: ages 20–29 1.84, childless 1.70. Cohort figures: K Golovina et al., [Birth cohort changes in fertility ideals](https://doi.org/10.1093/esr/jcad048), European Sociological Review 40(2), 2024, Family Barometers 2007, 2008, 2010, 2014, 2015 and 2018, from the article text. Women's mean ideal at 30: born 1970–74 2.4, 1975–79 2.2, 1980–89 1.9. Ideal of no children at 25: born 1975–79 2% of women and 4% of men, born 1990–94 21% and 26%.
@@ -116,9 +114,9 @@ In Finland women's average ideal at age 30 fell in each cohort from those born i
 
 ### Russia
 
-In Russia the number of children women say they want fell at every age between 2012 and 2022, and most among those under 30, where it dropped by about 0.3. The question asks how many they would have if they had all the conditions they need. This suggests that young women want smaller families, as well as any change in what they can afford.
+In Russia the number of children women say they want fell at every age between 2012 and 2022, and most among those under 30, where it dropped by about 0.3. The question asks how many they would have if they had all the conditions they need.
 
-Few want none, about 2% in both 2017 and 2022. Births fell by a similar amount, from about 1.7 to 1.4 per woman, which suggests lower preferences contributed. However, births rose until 2015 while desired numbers were already lower by 2017.
+Few want none, about 2% in both 2017 and 2022. Births fell by a similar amount, from about 1.7 to 1.4 per woman. Births rose until 2015, while desired numbers were already lower by 2017.
 
 ::::{tab-set}
 
@@ -173,7 +171,7 @@ Rosstat, sample survey of reproductive plans (RPN): 2012 from T Gudkova, [Reprod
 
 Ideals have hardly changed since 2010 in most of the lower-income countries that have been surveyed more than once. Women in most of sub-Saharan Africa still want four or more children, compared to about two in South Asia and Colombia.
 
-Births fell in almost all of these countries over the same years, typically by about 0.7 per woman. This suggests that the decline there comes mainly from women having fewer births than before for a given ideal, for example through later marriage or more contraception. Falling ideals may have contributed in a few countries, such as Nigeria, Angola, Burundi and Timor-Leste.
+Births fell in almost all of these countries over the same years, typically by about 0.7 per woman. Ideals fell more in a few countries, such as Nigeria, Angola, Burundi and Timor-Leste.
 
 ::::{tab-set}
 
@@ -281,7 +279,7 @@ CDC NCHS [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) publ
 
 ::::
 
-### Does the jump come from the survey?
+### By interview method, United States
 
 Among US childless women aged 18–29, the share not intending children rose from 20% to 37% between 2017–19 and 2022–23. However, it was only 24% among those still interviewed face to face, and the American Family Survey, which has always been online, found no change over the same years. This suggests that much of the jump comes from the new design.
 
@@ -378,7 +376,7 @@ Teenagers in a separate school survey show a similar trend, so the jump is unlik
 
 Fewer young women in Britain are sure they want children. Among those aged 25–34 without any, the share who definitely want them fell from almost three-quarters in 2010–12 to under half in 2022–24, and the share who definitely don't rose from 4% to 17%. The trend is the same but smaller at 16–24.
 
-This suggests that weaker preferences for having children contributed to the fall in first births among women under 35. However, the later survey had a much lower response rate and too many graduates and never-married women, so part of the change may come from who took part.
+The later survey had a much lower response rate and too many graduates and never-married women, so part of the change may come from who took part.
 
 ::::{tab-set}
 
@@ -596,8 +594,6 @@ Ages 45–49 are in the tables only. In their thirties more than half of never-m
 
 In Taiwan the share of women who don't want children rose at every age between 2019 and 2024, and most among the youngest, from just under a third to almost half of those aged 15–24. However, the share also rose among women past childbearing age. This suggests that some of the change is in how people see having children in general, or in how the survey was answered.
 
-The survey began in 2019, so it can't show whether this contributed to the fall in births during the 2010s. It suggests childlessness will rise if these women don't change their minds.
-
 ::::{tab-set}
 
 :::{tab-item} Chart
@@ -641,7 +637,7 @@ Ages 45 and over are in the tables only. Part of the rise is women changing thei
 
 ### Austria
 
-In Austria the rise is mostly among the youngest women. The share of women aged 20–24 who have no child and want none was 13% in 2012 and 2016 and 22% in 2021, while at older ages it changed much less. The average number wanted, counting children already born, also fell only at 20–24. Most Austrian women have their first child later than that, so the change can't explain much of the fall in births up to 2021, but it could lower births later if it lasts. This is based on one survey round, taken during the pandemic.
+In Austria the rise is mostly among the youngest women. The share of women aged 20–24 who have no child and want none was 13% in 2012 and 2016 and 22% in 2021, while at older ages it changed much less. The average number wanted, counting children already born, also fell only at 20–24. This is based on one survey round, taken during the pandemic.
 
 ::::{tab-set}
 
@@ -698,7 +694,7 @@ Statistik Austria, [childbearing preferences](https://www.statistik.at/en/statis
 
 Wanting none has become more common among childless Spanish women at every age under 40, but not at the same time. Under 25 the share doubled between 1999 and 2018, to almost a fifth, and has barely changed since. Among those in their thirties it rose sharply only after 2018, reaching two-fifths at 35–39 by 2025.
 
-More women in their thirties were also childless by 2025, and most of that increase is among those who neither want nor intend children. This suggests that not wanting children explains more of the recent childlessness at these ages than being unable to have wanted ones. However, women who reach their late thirties without a child may come to say they didn't want one.
+More women in their thirties were also childless by 2025, and most of that increase is among those who neither want nor intend children. However, women who reach their late thirties without a child may come to say they didn't want one.
 
 ::::{tab-set}
 
@@ -848,7 +844,7 @@ Teenagers: public-use file of Istat's Bambini e ragazzi survey, 2023, answered o
 
 In France the share of young adults who intend to have no children has roughly tripled since 2005. By 2024 it had reached about one in eight women and one in seven men aged 18–29. More of them also intend to have only one child, while the share intending three or more has almost halved. Half still intend to have two. The average intended by women under 30 consequently fell from 2.5 to 1.9.
 
-This is seen in every social group. However, intentions tend to overstate the number of children people go on to have. Women aged 25–34 in 2005 had about half a child fewer than they had wanted, so births to today's young adults may fall below 1.9 per woman.
+This is seen in every social group. However, intentions tend to overstate the number of children people go on to have. Women aged 25–34 in 2005 had about half a child fewer than they had wanted.
 
 ::::{tab-set}
 
@@ -880,8 +876,6 @@ M Bouchet-Valat & L Toulemon, [People in France want fewer children](https://shs
 ### Estonia
 
 In Estonia very few women wanted no children in 2004, about 1% at every age. Among women in their late teens and early twenties the share had risen to 3% by 2014, and in a different survey in 2021–22 it was about 9%. The rise reduces with age, and there is almost none among women around 40, so the trend is seen in younger generations only.
-
-Most of the fall in births came later, from about 1.6 per woman in 2021 to 1.2 in 2024. The rise in wanting none was before the steepest part of the decline, so it may have contributed. However, at under a tenth of young women it is too small to explain a fall of that size alone.
 
 ::::{tab-set}
 
@@ -965,7 +959,7 @@ INEGI, [Encuesta Nacional de la Dinámica Demográfica](https://www.inegi.org.mx
 
 In Peru ideals hardly changed until about 2015, then fell among women in their teens and twenties. The share of those aged 15–24 whose ideal is to have no children went from about 2% in 2010 to 9–10% in 2025. However, most of the fall in the average ideal of women under 30 comes from those who still want children but want fewer of them.
 
-Births follow a similar timeline. They were stable until about 2016, then fell from about 2.5 to 1.7 per woman by 2025, while the average ideal of women under 30 fell by only about a third of a child. Lower ideals can therefore account for only part of the fall, and they may partly be a response to seeing smaller families.
+Births were stable until about 2016. They then fell from about 2.5 to 1.7 per woman by 2025, while the average ideal of women under 30 fell by only about a third of a child.
 
 ::::{tab-set}
 
@@ -1064,7 +1058,7 @@ INEI, Encuesta Demográfica y de Salud Familiar (ENDES), 2009–2025, open micro
 
 In Bolivia the number of children women consider ideal has fallen at every age since 2008. It fell by 0.6–0.7 among those under 25, who now want one or two. Part of this is more women wanting no children, and since 2016 the increase has been largest among the young. About a quarter of all women aged 20–24 now want none, up from a sixth, while the share has hardly changed from age 35.
 
-Births fell over the same years, from 2.9 per woman in the 2016 survey to 2.1 in 2023. Women in their early twenties now have an ideal of about 1.5, well below that, which suggests that births may fall further as they replace older women who wanted more.
+Births fell over the same years, from 2.9 per woman in the 2016 survey to 2.1 in 2023. Women in their early twenties now have an ideal of about 1.5, well below that.
 
 ::::{tab-set}
 
@@ -1122,7 +1116,7 @@ Instituto Nacional de Estadística (INE), demographic and health surveys: ENDSA 
 
 In Ecuador few young women without children said in 2012 that they didn't want any, but the share had more than tripled by 2018. It rose from about 3% to 16% among those aged 20–24 and by a similar amount at 25–29, while the share who wanted a child fell and the share undecided hardly changed. Three-quarters of childless women in their twenties still wanted a child.
 
-The change was specific to women without children. Among all women in a couple the share who wanted no more children was 57% in both surveys. Births fell from 3.0 to 2.2 per woman over the same years. However, too few women wanted no children for this to explain much of that decline.
+The change was specific to women without children. Among all women in a couple the share who wanted no more children was 57% in both surveys. Births fell from 3.0 to 2.2 per woman over the same years.
 
 ::::{tab-set}
 
@@ -1169,7 +1163,7 @@ Instituto Nacional de Estadística y Censos (INEC), ENSANUT [2012](https://www.e
 
 In Chile the number of children adults want fell at every age between 2009 and 2024, and most among those under 35, by about 0.75. In 2009 young adults wanted a little over two, and now they want about one and a half. About a fifth of those under 35 want none, although there is no earlier figure to compare this with.
 
-Births fell by almost as much, from about 1.9 to 1.1 per woman, so lower desire could account for much of the decline if people act on it. However, desire may also have fallen because having children became harder or less common, and two surveys can't show which came first.
+Births fell by almost as much, from about 1.9 to 1.1 per woman.
 
 ::::{tab-set}
 
@@ -1245,6 +1239,9 @@ Melbourne Institute, [20th HILDA Statistical Report](https://melbourneinstitute.
 
 Surveys elsewhere mostly point the same way, though most have only one or two comparable points, and several rises coincide with a move from interviews to online answers. The increases are generally largest among people in their teens and twenties. Across the EU, by contrast, about 4% of women of childbearing age in 2006, and at most 8% of women aged 15–24 in 2011, gave no children as their personal ideal.
 
+::::{tab-set}
+
+:::{tab-item} Data
 | Country | Survey | Group | Earlier | Later |
 |---|---|---|--:|--:|
 | Finland | Family Barometers | Women aged 25, ideal is no children | 2% (born 1975–79) | 21% (born 1990–94) |
@@ -1260,7 +1257,12 @@ Surveys elsewhere mostly point the same way, though most have only one or two co
 | China | General Social Survey | Ages 18–24, want no children | 5% (2012) | 32% (2023) |
 | EU-25 | Eurobarometer | Women of childbearing age, personal ideal is no children | 4% (2006) | |
 | Europe, 8 countries | Eurobarometer | Women 15–24, personal ideal is no children | 0–8% (2011) | |
+:::
 
+:::{tab-item} Notes
 ```{note}
 Finland: Golovina et al. 2024, as in the Finland note above. US: Pew Research Center, [The experiences of U.S. adults who don't have children](https://www.pewresearch.org/social-trends/2024/07/25/the-experiences-of-u-s-adults-who-dont-have-children/) (2024), and [2021 short read](https://www.pewresearch.org/short-reads/2021/11/19/growing-share-of-childless-adults-in-u-s-dont-expect-to-ever-have-children/) (44% in 2021); "not too" or "not at all likely", both sexes. Korea: KIHASA, [2024 Family and Fertility Survey](https://www.kihasa.re.kr/api/kihasa/file/download?seq=29627), Table 5-25, respondents without a spouse (96% never married); men 30.0%, both sexes at 19–24 26.0%, 25–29 29.3%, 30–34 30.6%; mean planned children of those planning any 1.54. The 2021 survey asked plans only of those ever married. 2015 and 2018: [2018 fertility survey](https://www.kihasa.re.kr/api/kihasa/file/download?seq=21989), Table 12-4; a further 9% and 13% didn't know. A government poll of childless people aged 25–49 found 33% intending to have a child in March 2024 and [42% in 2026](https://www.segye.com/newsView/20260507510826), read in press reports. EU-25 2006: M R Testa, [Childbearing preferences and family issues in Europe](https://www.austriaca.at/0xc1aa5576%200x0017f0e8.pdf), Vienna Yearbook of Population Research 2007 (Special Eurobarometer 253; Austria 11%); the full Eurobarometer report has country values by age but was not reached. Europe 2011: M R Testa, [Family sizes in Europe](https://www.oeaw.ac.at/fileadmin/subsites/Institute/VID/PDF/Publications/EDRP/edrp_2012_02.pdf) (2012), Table A.2.6, read from the page image: Finland 8%, Austria, Germany and the Netherlands 6%, Czechia and the UK 3%, Denmark 2%, Estonia 0%, with 44–97 respondents per country. Canada: Laplante & Blouin 2026, [Demographic Research 55(12)](https://doi.org/10.4054/DemRes.2026.55.12), Table 1; 33% in 2017, and the 2021 figure comes from a different survey during the pandemic. Switzerland: Federal Statistical Office, [Families and Generations Survey 2023](https://dam-api.bfs.admin.ch/hub/api/dam/assets/36207052/master); telephone only until 2018 and mixed since, which the office calls only partly comparable. Croatia: Friedrich-Ebert-Stiftung, [Youth Study Croatia 2024](https://collections.fes.de/publikationen/download/pdf/1572125), p. 25; face to face in 2018, online panel in 2024. Sweden: Lai, Neyer & Andersson 2026, [Comparative Population Studies](https://www.comparativepopulationstudies.de/index.php/CPoS/article/download/760/455/3254), Table A2; telephone, then web. Poland: CBOS, [2013](https://www.cbos.pl/SPISKOM.POL/2013/K_029_13.PDF) (299 childless women; 13% no and 10% don't know) and [2023](https://www.cbos.pl/SPISKOM.POL/2023/K_003_23.PDF); 22% in 2017. Among all women aged 18–29 the share not planning a child fell back in 2024, so the 2022 figure may be unusually high. China: Xu 2026, [preprint](https://doi.org/10.21203/rs.3.rs-8921502/v1) using the Chinese General Social Survey, not peer reviewed; women 47% in 2023, and the author warns of sample bias in 2021. The Chinese study, which finds that almost half of women aged 18–24 wanted no children in 2023, has not been peer reviewed. The Korean surveys before 2024 asked how many children unmarried women would like if circumstances allowed, and few said none, though the share rose between 2015 and 2018.
 ```
+:::
+
+::::

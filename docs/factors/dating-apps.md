@@ -83,11 +83,32 @@ The first-birth age rose in every country shown while the EU share of 25–49-ye
 
 ### US young adults
 
-More young US adults had [no sex in the past year](../detail/sexual-inactivity-and-births.md#no-sex-in-the-past-year-us) in 2021–24 than in 2009–12, especially women. This doesn't isolate apps from other causes.
+More young US adults had [no sex in the past year](../detail/sexual-inactivity.md#no-sex-in-the-past-year-us) in 2021–24 than in 2009–12, especially women. This doesn't isolate apps from other causes.
 
 ### Pressure over height
 
-Searches for [height surgery](../detail/height-surgery.md) have about doubled since the 2010s. However, almost all of the rise came after 2019, several years after the apps arrived.
+Searches for [height surgery](../detail/height-surgery.md) have about doubled since the 2010s. However, almost all of the rise came after 2019, several years after the apps arrived. A slower effect remains possible as apps let users select on height. Hinge [already lets users filter by it](https://theweek.com/culture-life/does-tinders-new-height-filter-spell-doom-for-short-kings), and Tinder [began testing a height preference](https://techcrunch.com/2025/05/29/tinder-tests-letting-users-set-a-height-preference) in May 2025, after most of the rise.
+
+No survey was found that asks height patients how much dating matters. A [review of studies](https://boneandjoint.org.uk/Article/10.1302/2046-3758.97.BJR-2019-0379.R1) says most people who seek the surgery report that family or peers commented on their height in childhood, which suggests the feeling often starts long before dating. Hair transplants are the nearest comparison, because they are also mostly done on men. Their surgeons say patients mainly want to be more attractive, and then to look younger at work. The only relationship reasons reported are about an existing one, a spouse who wanted the change or a divorce, and fewer surgeons name them.
+
+| Reason patients gave for a hair transplant | Surgeons naming it as common |
+|---|--:|
+| Be or feel more attractive | 90% |
+| Look younger to compete at work | 63% |
+| Look better for an event, such as a wedding | 59% |
+| Spouse wanted them to look younger | 36% |
+| Getting divorced | 25% |
+| Protect the scalp from the sun | 12% |
+
+```{note}
+International Society of Hair Restoration Surgery, [2025 Practice Census](https://ishrs.org/wp-content/uploads/2025/05/report-2025-ishrs-practice-census_05-12-25-final.pdf), answers from 169 surgeons, who could pick several reasons. These are shares of surgeons, not of patients. Dating was not among the reasons reported, so the survey cannot show how common it is. Men were 85% of surgical patients.
+
+The finding on childhood comments was read second-hand, in the review; the earlier study it cites was not opened.
+```
+
+Wanting to be more attractive may include wanting to date, so dating could still be a cause. However, work and existing relationships appear to matter too, so dating apps should not be assumed to be the main cause.
+
+The operation is too rare to have changed birth rates directly. The rise may be a sign of a larger group who feel held back by their height, but there is no evidence that this pressure reduced births.
 
 ## Causal evidence
 

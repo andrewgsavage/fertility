@@ -1,4 +1,8 @@
-# Sexual inactivity rates
+# Sexual activity
+
+```{warning}
+This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
+```
 
 Surveys on sex are sporadic. In general they show the following trends since the early 2010s:
 
@@ -481,6 +485,467 @@ France: [Bajos et al. 2026](https://doi.org/10.1111/psrh.70078), table 3: ACSF 1
 Finland, adults: FINSEX 1971–2015, [Väestöliitto](https://www.vaestoliitto.fi/artikkelit/ketka-haluavat-paljon-seksia/) charts 1 and 2. The charts print no values, so figures are read off the image, to within about 2 points. Sample sizes and response are not given there. No round after 2015 was found.
 
 Sweden is left out because its past-year question was reworded. The last two waves of the British and French surveys span 2020, so a pandemic effect can't be told from a longer trend.
+```
+:::
+
+::::
+
+## No sex in the past year, US
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/gss/young_adults_no_sex_us.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Pooled years | No sex, 18–29: men | women | Never married, 25–29: men | women |
+|---|--:|--:|--:|--:|
+| 1989–92 | 15.1% | 13.4% | 47.0% | 32.5% |
+| 2009–12 | 16.2% | 12.7% | 72.4% | 49.1% |
+| 2021–24 | 21.0% | 22.3% | 69.2% | 61.8% |
+:::
+
+:::{tab-item} Notes
+```{note}
+[General Social Survey](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip) 1972–2024 file, pooled in four-year windows, weighted. In 2012 the sex-frequency item is coded inapplicable for all 405 respondents (all ages) with no partner in the past year; they are counted here as having had no sex. Groups have 90–716 respondents. From 2021 many interviews are by web.
+
+No sex: men 16.2% (2009–12) to 21.0% (2021–24), women 12.7% to 22.3%. Groups are small, so changes of a few points aren't reliable.
+```
+:::
+
+::::
+
+More young US adults had no sex in the past year in 2021–24 than in 2009–12, especially women.
+
+## Couples and singles
+
+::::{tab-set}
+
+:::{tab-item} No partner, US
+```{raw} html
+<iframe src="../_static/surveys/couples_singles_us.html" style="width: 100%; height: 620px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share in couples, US
+```{raw} html
+<iframe src="../_static/surveys/couples_singles_us_share.html" style="width: 100%; height: 620px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Frequency, US
+```{raw} html
+<iframe src="../_static/surveys/couples_singles_us_frequency.html" style="width: 100%; height: 620px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} No sex, France
+```{raw} html
+<iframe src="../_static/surveys/couples_singles_france.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**US, change in no opposite-sex partner in the past year, 2006–10 to 2015–19 (points)**
+
+| Sex | Age | Total change | Share in couples | Among singles | Among couples |
+|---|---|--:|--:|--:|--:|
+| Women | 18–24 | +1.6 (−3.0 to 6.0) | +1.7 (0.4 to 3.3) | −0.3 (−4.7 to 4.0) | +0.2 (−0.4 to 1.0) |
+| Women | 25–34 | +2.5 (0.1 to 4.9) | +0.7 (−0.2 to 1.7) | +2.0 (0.0 to 3.9) | −0.2 (−0.8 to 0.3) |
+| Women | 35–44 | +1.7 (−0.4 to 3.8) | +0.7 (−0.5 to 1.8) | +0.8 (−1.0 to 2.4) | +0.2 (−0.6 to 1.1) |
+| Men | 18–24 | +4.5 (0.0 to 9.2) | +2.6 (1.3 to 4.0) | +2.1 (−2.9 to 6.5) | −0.2 (−0.5 to 0.1) |
+| Men | 25–34 | +4.3 (1.6 to 6.9) | +1.3 (0.2 to 2.4) | +3.3 (1.1 to 5.5) | −0.3 (−0.9 to 0.3) |
+| Men | 35–44 | −0.7 (−3.2 to 1.9) | −0.6 (−1.7 to 0.8) | 0.0 (−1.9 to 1.8) | −0.1 (−0.9 to 0.8) |
+
+**US, the same from 2002**
+
+| Sex | Age | Total change | Share in couples | Among singles | Among couples |
+|---|---|--:|--:|--:|--:|
+| Women | 18–24 | +4.7 (0.5 to 8.7) | +2.7 (1.1 to 4.4) | +1.7 (−2.3 to 5.4) | +0.3 (−0.3 to 1.1) |
+| Women | 25–34 | +1.4 (−1.1 to 3.6) | +1.1 (0.1 to 2.0) | +1.2 (−0.6 to 3.1) | −0.9 (−1.5 to −0.3) |
+| Women | 35–44 | −0.5 (−3.2 to 2.3) | +1.1 (−0.1 to 2.4) | −0.2 (−2.0 to 1.6) | −1.4 (−2.7 to −0.3) |
+| Men | 18–24 | +7.3 (2.9 to 11.7) | +2.6 (1.1 to 4.0) | +4.9 (0.4 to 9.0) | −0.2 (−0.5 to 0.1) |
+| Men | 25–34 | +4.0 (0.9 to 6.9) | +3.1 (1.6 to 4.4) | +0.6 (−1.7 to 3.1) | +0.3 (−0.2 to 0.9) |
+| Men | 35–44 | −2.6 (−5.7 to 0.5) | −1.6 (−3.0 to −0.2) | 0.0 (−1.9 to 1.9) | −1.0 (−2.4 to 0.4) |
+
+**US, change in no vaginal intercourse in the past four weeks, 2006–10 to 2015–19 (points)**
+
+| Sex | Age | Total change | Share in couples | Among singles | Among couples |
+|---|---|--:|--:|--:|--:|
+| Women | 18–24 | +1.7 (−2.0 to 5.8) | +2.3 (0.5 to 4.6) | −1.1 (−4.7 to 2.9) | +0.4 (−0.6 to 1.6) |
+| Women | 25–34 | +0.8 (−2.2 to 4.3) | +1.2 (−0.3 to 2.9) | +0.6 (−1.7 to 2.8) | −1.0 (−2.1 to 0.2) |
+| Women | 35–44 | +3.3 (0.1 to 6.5) | +1.1 (−0.8 to 3.0) | +0.7 (−1.0 to 2.3) | +1.6 (0.1 to 3.1) |
+| Men | 18–24 | +4.8 (0.2 to 9.2) | +3.9 (1.9 to 6.0) | +0.8 (−3.5 to 5.2) | +0.1 (−0.4 to 0.7) |
+| Men | 25–34 | +6.5 (2.8 to 10.1) | +2.0 (0.3 to 3.8) | +3.5 (1.0 to 5.9) | +1.0 (−0.4 to 2.3) |
+| Men | 35–44 | +1.4 (−2.4 to 4.9) | −0.9 (−2.5 to 1.1) | 0.0 (−1.7 to 1.6) | +2.3 (0.1 to 4.5) |
+
+**US levels**
+
+| Sex | Age | Round | Married or cohabiting | No partner, couples | No partner, singles | Times in four weeks, couples |
+|---|---|---|--:|--:|--:|--:|
+| Women | 18–24 | 2002 | 32.0% | 1.5% | 33.6% | 10.0 |
+| Women | 18–24 | 2006–10 | 28.7% | 1.8% | 36.5% | 9.4 |
+| Women | 18–24 | 2011–15 | 29.3% | 2.8% | 35.8% | 9.8 |
+| Women | 18–24 | 2015–19 | 23.8% | 2.6% | 36.0% | 7.6 |
+| Women | 25–34 | 2002 | 67.2% | 2.6% | 27.9% | 7.0 |
+| Women | 25–34 | 2006–10 | 66.0% | 1.5% | 25.9% | 7.4 |
+| Women | 25–34 | 2011–15 | 65.9% | 2.4% | 27.7% | 7.1 |
+| Women | 25–34 | 2015–19 | 63.4% | 1.2% | 31.4% | 7.0 |
+| Women | 35–44 | 2002 | 72.5% | 4.6% | 38.8% | 6.3 |
+| Women | 35–44 | 2006–10 | 71.3% | 2.3% | 35.2% | 6.3 |
+| Women | 35–44 | 2011–15 | 70.2% | 3.0% | 40.3% | 6.0 |
+| Women | 35–44 | 2015–19 | 69.3% | 2.6% | 38.1% | 5.9 |
+| Men | 18–24 | 2002 | 21.1% | 1.6% | 33.5% | 9.9 |
+| Men | 18–24 | 2006–10 | 20.7% | 1.4% | 36.8% | 9.5 |
+| Men | 18–24 | 2011–15 | 18.6% | 1.2% | 35.6% | 9.3 |
+| Men | 18–24 | 2015–19 | 13.8% | 0.4% | 39.4% | 9.1 |
+| Men | 25–34 | 2002 | 66.8% | 0.6% | 31.8% | 6.9 |
+| Men | 25–34 | 2006–10 | 61.7% | 1.6% | 25.3% | 6.8 |
+| Men | 25–34 | 2011–15 | 61.1% | 0.7% | 27.3% | 7.6 |
+| Men | 25–34 | 2015–19 | 57.1% | 1.1% | 33.5% | 6.4 |
+| Men | 35–44 | 2002 | 71.1% | 2.9% | 35.9% | 5.1 |
+| Men | 35–44 | 2006–10 | 74.2% | 1.6% | 35.9% | 5.4 |
+| Men | 35–44 | 2011–15 | 75.6% | 2.8% | 35.1% | 6.0 |
+| Men | 35–44 | 2015–19 | 75.9% | 1.5% | 35.9% | 5.9 |
+
+**France, change in no sex in the past year, 2006 to 2023 (points)**
+
+| Sex | Age | Total change | Share in couples | Among singles | Among couples |
+|---|---|--:|--:|--:|--:|
+| Women | 18–29 | +6.1 | +3.3 | +2.3 | +0.5 |
+| Women | 18–69 | +5.7 | +3.0 | +0.9 | +1.8 |
+| Men | 18–29 | +11.2 | +2.2 | +8.2 | +0.8 |
+| Men | 18–69 | +7.5 | +2.5 | +2.9 | +2.2 |
+:::
+
+:::{tab-item} Notes
+```{note}
+The total change is split into the fall in the share in couples times the gap between couples and singles, and the change within each group times its size, averaging the two dates. US couples are married or cohabiting, so singles include people with a partner they don't live with.
+
+US: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files 2002, 2006–10, 2011–15 and 2015–19, opposite-sex partners and vaginal intercourse, weighted; 95% intervals from bootstrap replicates over strata and clusters. 2011–15 and 2015–19 each pool two files. Rounds from 2022–23 are left out (new design). Frequency is capped at 60. Since 2006–10 the rise in the total is clear only at 25–34; at 18–24 the share in couples fell, but the total rise is within sampling error. Among women aged 18–24 in couples the average frequency was stable near 10 times in four weeks until 2011–15 and then fell to under 8.
+
+France: CSF [2024 report](https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf), p. 23, no intervals. It doesn't define a couple there or print the share in one, which is solved from the couple, single and overall figures (women 18–29: 70.9% in 2006, 62.9% in 2023). The split starts in 2006 because the solved share for 1992 is 13–16 points lower at 18–29. French frequency: [Bajos et al. 2026](https://doi.org/10.1111/psrh.70078), table 4, 11.0 times in 2006 and 7.9 in 2023 for partnered women 18–29; the 2006 question differed. Over all ages 18–69 couples added about two points to the total.
+
+The General Social Survey wasn't used: its cohabitation items run on different ballots and wordings over time.
+```
+:::
+
+::::
+
+More young people have had no sexual partner in the past year. This is almost entirely because fewer live in couples and fewer singles have a partner.
+
+- Under 35, couples changed the total by less than a point in the US and France. Singles and the share in couples explain the rest.
+- In the US most of the rise at 25–34 is among singles. In France most of it is less sex among singles for young men and fewer couples for young women.
+- Couples may still be having sex less often. The average fell among US women aged 18–24 in couples and among partnered French women aged 18–29, whereas other ages in the US show no clear decline.
+
+## By education
+
+### United States
+
+::::{tab-set}
+
+:::{tab-item} Never had sex, no partner
+```{raw} html
+<iframe src="../_static/surveys/sex_by_education_us.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Among singles
+```{raw} html
+<iframe src="../_static/surveys/sex_by_education_us_singles.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Never had sex**
+
+| | | 2002 | 2006–10 | 2011–15 | 2015–19 | Change 2006–10 to 2015–19 (95% interval) |
+|---|---|--:|--:|--:|--:|--:|
+| Women | No degree | 2.0% | 1.9% | 2.0% | 4.5% | +2.6 (+0.8 to +4.3) |
+| Women | Degree | 3.9% | 5.9% | 5.4% | 6.1% | +0.2 (−2.2 to +2.7) |
+| Women | Difference | | | | | +2.3 (−0.9 to +5.5) |
+| Men | No degree | 3.4% | 2.1% | 3.2% | 4.0% | +1.9 (+0.5 to +3.5) |
+| Men | Degree | 4.4% | 7.5% | 5.7% | 8.0% | +0.6 (−3.0 to +4.2) |
+| Men | Difference | | | | | +1.4 (−2.5 to +5.0) |
+
+**No partner in past year**
+
+| | | 2002 | 2006–10 | 2011–15 | 2015–19 | Change 2006–10 to 2015–19 (95% interval) |
+|---|---|--:|--:|--:|--:|--:|
+| Women | No degree | 10.0% | 8.4% | 10.2% | 11.9% | +3.5 (+0.9 to +6.1) |
+| Women | Degree | 12.8% | 12.5% | 12.8% | 12.8% | +0.3 (−3.2 to +3.9) |
+| Women | Difference | | | | | +3.1 (−1.6 to +7.1) |
+| Men | No degree | 9.7% | 9.0% | 10.6% | 14.1% | +5.1 (+2.3 to +8.1) |
+| Men | Degree | 14.3% | 15.1% | 12.0% | 16.6% | +1.5 (−3.4 to +6.6) |
+| Men | Difference | | | | | +3.6 (−1.9 to +9.2) |
+
+**No partner in past year, among singles**
+
+| | | 2002 | 2006–10 | 2011–15 | 2015–19 | Change 2006–10 to 2015–19 (95% interval) |
+|---|---|--:|--:|--:|--:|--:|
+| Women | No degree | 23.9% | 20.8% | 22.8% | 29.5% | +8.7 (+2.0 to +14.5) |
+| Women | Degree | 37.5% | 37.5% | 40.6% | 35.0% | −2.5 (−11.0 to +7.0) |
+| Women | Difference | | | | | +11.2 (−0.5 to +20.3) |
+| Men | No degree | 28.2% | 21.2% | 26.2% | 31.5% | +10.3 (+4.1 to +16.8) |
+| Men | Degree | 40.7% | 34.9% | 30.1% | 37.1% | +2.2 (−7.3 to +11.4) |
+| Men | Difference | | | | | +8.1 (−1.7 to +19.0) |
+:::
+
+:::{tab-item} Notes
+```{note}
+[National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files, 2002 to 2017–19, ages 25–34, weighted; 2011–15 and 2015–19 each pool two files. Degree is a bachelor's or more. Never had sex is vaginal intercourse; no partner in the past year counts opposite-sex partners and includes people who have never had sex. Singles are neither married nor cohabiting. Bars are 95% bootstrap intervals; 208–542 graduates per sex among singles in each period. The 2022–23 survey is mostly online and not comparable. Measured from 2002 instead of 2006–10, never having had sex rose more among graduate men (+3.7 points, interval +0.4 to +7.3) than among other men (+0.7), and the rise in no partner is significant only for men without a degree.
+
+The [General Social Survey](https://gss.norc.org/) has too few respondents per group to test this.
+```
+:::
+
+::::
+
+At 25–34 graduates are more likely never to have had sex, which is expected if longer education delays it. However, the increase since 2006–10 is clear only among people without a degree. More have never had sex, and more had no partner in the past year, including among singles. The difference between the two groups' changes is within the sampling error, so the rise may be similar among graduates.
+
+### Finland, upper secondary students
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/sex_by_school_track_finland.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| | Track | 2010 | 2019 | 2025 | Change 2010–25 |
+|---|---|--:|--:|--:|--:|
+| Girls | Vocational | 70% | 63% | 56% | −14 |
+| Girls | General | 44% | 39% | 34% | −10 |
+| Boys | Vocational | 56% | 50% | 46% | −10 |
+| Boys | General | 37% | 37% | 33% | −4 |
+:::
+
+:::{tab-item} Notes
+```{note}
+THL [School Health Promotion study](https://sotkanet.fi), Sotkanet indicators 3147 and 3152, years 1 and 2 of upper secondary (about 16–18). Vocational from 2008. Students in the two tracks differ in age and background, and the share choosing each can change.
+```
+:::
+
+::::
+
+Vocational students are more likely to have had sex than general ones, and the share fell in both tracks. The fall was larger in percentage points among vocational students, but about the same in percentage terms among girls.
+
+### Other countries
+
+::::{tab-set}
+
+:::{tab-item} Data
+| Source | Finding |
+|---|---|
+| [Ghaznavi et al. 2019](https://doi.org/10.1186/s12889-019-6677-5), Japan 2010, ages 25–39 | Women with an undergraduate degree were more often without heterosexual experience than those with high school or less (odds ratio 1.6; graduate studies 2.4). Men with one were less often so (0.7). |
+| [Ueda & Mercer 2019](https://doi.org/10.1136/bmjopen-2019-030708), Britain 2010–12, ages 16–74 | Men with qualifications were generally less often sexually inexperienced, or single and inactive. Women with further education were more often inexperienced, but less often single and inactive. The top group includes students. |
+| [Ueda et al. 2020](https://doi.org/10.1001/jamanetworkopen.2020.3833), US 2000–18, ages 18–44 | Education was not associated with sexual inactivity after adjusting for age. Students had two to three times the odds of inactivity. |
+:::
+
+:::{tab-item} Notes
+```{note}
+Published estimates from single surveys or pooled years, so none shows how the gap has changed.
+```
+:::
+
+::::
+
+In Japan and Britain, women with higher education have less sexual experience, but men do not. In the US being a student matters more than having the degree.
+
+## Sexually active and births
+
+### Births per sexually active woman, US and England and Wales
+
+::::{tab-set}
+
+:::{tab-item} Sexually active, US
+```{raw} html
+<iframe src="../_static/surveys/sex_active_us.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Births, US
+```{raw} html
+<iframe src="../_static/surveys/sex_active_us_births.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+Implied columns are the change in births if births per sexually active woman had stayed the same.
+
+**US, 2006–10 to 2015–19**
+
+| Age | Births | First births | Ever had sex | Partner in past year | Sex in past four weeks |
+|---|--:|--:|--:|--:|--:|
+| 15–19 | −54% | −53% | −3% (−14 to 9) | −4% (−16 to 9) | −4% (−20 to 15) |
+| 20–24 | −30% | −26% | −2% (−7 to 3) | −4% (−10 to 2) | −5% (−11 to 2) |
+| 25–29 | −12% | −10% | −4% (−6 to −1) | −5% (−8 to −2) | −4% (−9 to 1) |
+
+**US, 2002 to 2015–19**
+
+| Age | Births | First births | Ever had sex | Partner in past year | Sex in past four weeks |
+|---|--:|--:|--:|--:|--:|
+| 15–19 | −57% | −55% | −11% (−21 to 1) | −10% (−22 to 2) | −15% (−29 to 1) |
+| 20–24 | −33% | −25% | −3% (−8 to 2) | −5% (−10 to 1) | −8% (−14 to 0) |
+| 25–29 | −15% | −12% | −5% (−7 to −2) | −4% (−8 to −1) | −10% (−15 to −6) |
+
+**England & Wales, women under 25**
+
+| | Change |
+|---|--:|
+| Births, 2011 to 2023 | −51% |
+| Pregnancies, 2011 to 2023 | −30% |
+| Births, 2013 to 2022 | −39% |
+| First births, 2013 to 2022 | −26% |
+| Implied by ever had sex, 2010–12 to 2022–24 | −23% (−30 to −17) |
+:::
+
+:::{tab-item} Notes
+```{note}
+Births per woman are the share sexually active times births per active woman; the implied change is the first factor alone. It overstates if women who became inactive were less likely to conceive than active women their age, and leaves out active women having sex less often.
+
+US: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) as above, women; births from the [Human Fertility Database](https://www.humanfertility.org), about a year after the interviews (2003, 2007–10 and 2016–19).
+
+England & Wales: births and abortions as on [Fewer pregnancies or more abortions](abortion-by-age.md#fewer-pregnancies-or-more-abortions), per woman aged 15–24; first births from the Human Fertility Database, which starts in 2013. Never had sex is [Natsal](https://doi.org/10.1016/S0140-6736(26)01766-6) women aged 16–24 in Britain, and the interval covers the 2022–24 survey only. Natsal-4 gives one figure for 16–24, so the rise may be among the youngest, who have few pregnancies. Pregnancies at 20–24 were 76 per 1,000 in 2019 and 77 in 2023.
+```
+:::
+
+::::
+
+Since 2006–10 US births under 25 fell far more than the share of women sexually active. If births per sexually active woman had stayed the same, births at 15–24 would have fallen by at most 5%. At 25–29 the same calculation gives about a third of the fall in births. In England and Wales the share of young women who have never had sex rose much further.
+
+### Share sexually active, by country
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/sex_vs_births.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Ages and measure | Survey | Share active | Change | Births | Births per 1,000 | Change | Upper limit carried |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| US, 14–18, sex in past 3 months | 2011 → 2023 | 34% → 22% | −37% | 2011 → 2023 | 18.0 → 7.0 | −61% | 60% |
+| US, 20–24, partner in past year | 2006–10 → 2017–19 | 80% → 73% | −9% | 2008 → 2018 | 101.8 → 66.6 | −35% | 26% |
+| US, 25–29, partner in past year | 2006–10 → 2017–19 | 90% → 84% | −7% | 2008 → 2018 | 115.2 → 97.6 | −15% | 44% |
+| Britain, 16–24, ever had sex | 2010–12 → 2022–24 | 81% → 62% | −23% | 2011 → 2022 | 50.2 → 26.8 | −47% | 50% |
+| Netherlands, 21–24, ever had sex | 2012 → 2023 | 88% → 73% | −17% | 2012 → 2023 | 38.6 → 22.7 | −41% | 41% |
+| Germany, 17–20, ever had sex | 2019 → 2025 | 70% → 50% | −28% | 2019 → 2024 | 12.8 → 10.6 | −17% | all |
+| Sweden, 16–29, ever had sex | 2015 → 2023 | 86% → 78% | −9% | 2015 → 2023 | 56.8 → 39.3 | −31% | 30% |
+| Finland, 16–18, ever had sex | 2010 → 2025 | 57% → 45% | −21% | 2010 → 2024 | 5.5 → 1.9 | −65% | 32% |
+| France, 18–29, sex in past year | 2006 → 2023 | 86% → 80% | −7% | 2006 → 2023 | 86.2 → 56.4 | −35% | 20% |
+:::
+
+:::{tab-item} Notes
+```{note}
+Share active and births per 1,000 women at the same ages. Upper limit carried = percentage fall in the share active divided by percentage fall in births, i.e. the fall that would follow if births per sexually active woman hadn't changed, as a share of the actual fall. It treats every woman who isn't sexually active as if she would otherwise have had a child at the average rate, and leaves out less frequent sex in couples.
+
+Sexual activity: the surveys in [Never had sex](#never-had-sex) and [Less sex in a year](#less-sex-in-a-year); women, except the Netherlands and Germany (both sexes). Finland is the unweighted mean of the two upper secondary tracks; its survey runs to 2025 and births to 2024. US 14–18 is the share with intercourse in the past three months, [YRBS](https://www.cdc.gov/yrbs/data/index.html). Britain's share is set against UK births, which end in 2022.
+
+Births: [Human Fertility Database](https://www.humanfertility.org); Germany, Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table), 2024. The US 20–24 and 25–29 shares carry sampling error of a few points, so their ceilings are the least certain.
+```
+:::
+
+::::
+
+### Childlessness, US
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/surveys/sex_cohorts_childless.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**NSFG, women: never had sex and childless**
+
+| Age | Never had sex, 2006–10 | 2017–19 | Childless, 2006–10 | 2017–19 |
+|---|--:|--:|--:|--:|
+| 20–24 | 13.7% | 17.8% | 70.3% | 82.4% |
+| 25–29 | 4.2% | 7.2% | 45.1% | 56.7% |
+| 30–34 | 2.2% | 2.5% | 23.3% | 30.5% |
+:::
+
+:::{tab-item} Notes
+```{note}
+[National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files, women, weighted. Childless is no live birth.
+```
+:::
+
+::::
+
+### Teen births across countries
+
+::::{tab-set}
+
+:::{tab-item} Girls
+```{raw} html
+<iframe src="../_static/surveys/hbsc_vs_teen_births_girls.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Boys
+```{raw} html
+<iframe src="../_static/surveys/hbsc_vs_teen_births_boys.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Country | Births per 1,000 aged 15–19, 2014 | 2022 | Change |
+|---|--:|--:|--:|
+| Albania | 20.9 | 9.8 | -53% |
+| Armenia | 24.7 | 13.8 | -44% |
+| Austria | 7.4 | 3.9 | -47% |
+| Belgium (Flemish) | 4.8 | 3.3 | -31% |
+| Belgium (French) | 9.9 | 5.8 | -42% |
+| Bulgaria | 41.9 | 38.7 | -8% |
+| Canada | 10.0 | 4.3 | -57% |
+| Croatia | 10.4 | 7.1 | -31% |
+| Czechia | 11.9 | 7.2 | -39% |
+| Denmark | 3.6 | 1.2 | -68% |
+| England | 15.4 | 8.7 | -44% |
+| Estonia | 15.6 | 5.1 | -67% |
+| Finland | 7.2 | 3.3 | -55% |
+| France | 9.9 | 6.3 | -36% |
+| Germany | 7.8 | 5.9 | -25% |
+| Greece | 8.1 | 7.4 | -9% |
+| Hungary | 23.4 | 16.8 | -28% |
+| Iceland | 7.6 | 3.1 | -60% |
+| Ireland | 8.6 | 3.3 | -62% |
+| Israel | 11.8 | 8.1 | -31% |
+| Italy | 5.7 | 2.8 | -51% |
+| Latvia | 19.9 | 8.7 | -56% |
+| Lithuania | 13.3 | 6.0 | -55% |
+| Luxembourg | 5.7 | 2.8 | -50% |
+| Malta | 13.1 | 10.0 | -24% |
+| Netherlands | 3.7 | 2.1 | -42% |
+| North Macedonia | 17.9 | 14.0 | -22% |
+| Poland | 13.1 | 6.1 | -54% |
+| Portugal | 9.1 | 6.1 | -33% |
+| Romania | 36.2 | 31.8 | -12% |
+| Scotland | 15.7 | 7.2 | -54% |
+| Slovakia | 23.7 | 24.8 | +5% |
+| Slovenia | 5.0 | 3.3 | -34% |
+| Spain | 8.1 | 4.6 | -43% |
+| Sweden | 5.0 | 2.0 | -60% |
+| Switzerland | 2.9 | 1.4 | -51% |
+| Wales | 19.0 | 10.1 | -47% |
+:::
+
+:::{tab-item} Notes
+```{note}
+Had sex: Health Behaviour in School-aged Children, [data browser](https://data-browser.hbsc.org/), 15-year-olds, 2014 and 2022. Whole percentages, no sample sizes, two years only. Rounding adds about 0.4 points of error to a change; sampling error can't be computed from the published figures and is probably larger.
+
+Births at 15–19: Eurostat [demo_frate](https://ec.europa.eu/eurostat/databrowser/view/demo_frate/default/table), and [demo_r_frate2](https://ec.europa.eu/eurostat/databrowser/view/demo_r_frate2/default/table) for Flanders and Wallonia (set against the Flemish and French school systems, without Brussels). England and Wales: [Nomis birth rates](https://www.nomisweb.co.uk/datasets/lebirthrates), under 20. Scotland and Canada: [Human Fertility Database](https://www.humanfertility.org). Armenia and Israel: [Human Fertility Collection](https://www.fertilitydata.org), Israel 2021 in place of 2022. 37 countries and regions. Moldova is left out because its rates change population base between the years. Population re-estimates and refugee arrivals affect some rates (Albania, Germany). Contraception, abortion and sex at 16–19 aren't measured here.
 ```
 :::
 

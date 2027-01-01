@@ -4,11 +4,11 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Studies disagree on how much of the fall in fertility is due to fewer couples. In Europe, lower fertility within couples explains more of the recent fall than fewer couples. In East Asia, less [marriage](marriage.md) is now the main cause. However, more married women in South Korea are also childless at 40, about half of which is because they married later. The cross-country studies put the effect of fewer couples at about 0.1–0.3 children per woman. These are studies that relate marriage, cohabitation or partnering to fertility, read from abstracts unless noted.
+Studies disagree on how much of the fall in fertility is due to fewer couples. In Europe, lower fertility within couples explains more of the recent fall than fewer couples. In East Asia, less [marriage](../detail/marriage.md) is now the main cause. However, more married women in South Korea are also childless at 40, about half of which is because they married later. The cross-country studies put the effect of fewer couples at about 0.1–0.3 children per woman. These are studies that relate marriage, cohabitation or partnering to fertility, read from abstracts unless noted.
 
 ## Decompositions: fewer couples or fewer births per couple
 
-The same split, computed here for the US, England and Wales and the HFD countries with coupling data, is on [Fewer couples or fewer births per couple](couples-vs-births-per-couple.md).
+The same split, computed here for the US, England and Wales and the HFD countries with coupling data, is on [Fewer couples or fewer births per couple](../detail/couples-vs-births-per-couple.md).
 
 | Study | Data | Finding |
 |---|---|---|
@@ -58,6 +58,24 @@ These natural experiments test whether men's earnings change marriage and fertil
 | Autor, Dorn & Hanson 2019, *When work disappears*, American Economic Review: Insights 1(2): 161–178, [10.1257/aeri.20180010](https://doi.org/10.1257/aeri.20180010) | US local labour markets, China import competition, 1990–2014 | Trade shocks cut young men's employment and earnings relative to women's, and reduced marriage and fertility; the share of single mothers rose. |
 | Kearney & Wilson 2018, *Male earnings, marriageable men, and nonmarital fertility*, Review of Economics and Statistics 100(4): 678–690, [10.1162/rest_a_00739](https://doi.org/10.1162/rest_a_00739) | US fracking boom | Wages and jobs for non-college men rose; marital and non-marital births rose, marriage did not. |
 
+## Marriage decline in East Asia
+
+| Study | Data | Finding |
+|---|---|---|
+| Yoo 2026, *Tracking the decline of first marriage in South Korea*, Demographic Research 54(3): 71–86, [10.4054/DemRes.2026.54.3](https://doi.org/10.4054/DemRes.2026.54.3) | Korean vital statistics 1993–2023, tempo-adjusted proportion ever married | First marriage fell for both sexes, and not only through later marriage; men's levels are lower and more sensitive to timing shifts. The 2020 dip was mostly fewer international marriages. |
+| Retherford, Ogawa & Matsukura 2001, *Late marriage and less marriage in Japan*, Population and Development Review 27(1): 65–102, [10.1111/j.1728-4457.2001.00065.x](https://doi.org/10.1111/j.1728-4457.2001.00065.x) | Japan 1975–1995 | Singulate mean age at marriage rose from 24.5 to 27.7 (women) and 27.6 to 30.7 (men); projected never-married rose from about 5% to 15% (women) and 6% to 22% (men). |
+| Raymo, Park, Xie & Yeung 2015, *Marriage and family in East Asia*, Annual Review of Sociology 41: 471–492, [10.1146/annurev-soc-073014-112428](https://doi.org/10.1146/annurev-soc-073014-112428) | Later and less marriage and childbearing in China, Japan, Korea and Taiwan, with little change in family expectations. |
+
+## Couple to first birth
+
+| Study | Data | Finding |
+|---|---|---|
+| Copen, Daniels & Mosher 2013, [First premarital cohabitation in the United States](https://www.cdc.gov/nchs/data/nhsr/nhsr064.pdf), National Health Statistics Reports 64, Table 4 | US NSFG 1995, 2002, 2006–2010, women 15–44 | Probability of a pregnancy (ending in a live birth) within 1 year of first premarital cohabitation: 0.15, 0.18, 0.19; within 2 years: 0.26, 0.29, 0.31. 25% within 1 year for women who began cohabiting before 20 against 8% for those who began at 30–44, and 33% with no high-school diploma against 5% with a bachelor's degree. |
+| Aassve, Billari & Spéder 2006, [Societal transition, policy changes and family formation: evidence from Hungary](https://doi.org/10.1007/s10680-005-7434-2), European Journal of Population 22(2): 127–152 | Hungary GGS, survivor functions for first union and first birth | Long delay in first union and first birth in the youngest cohorts, with strong period effects after 1990. From the abstract. |
+| [From union formation to first birth: the role of age at first cohabitation](https://shs.cairn.info/journal-population-2022-3-page-411?lang=en), Population 77(3), 2022 | France, EPIC survey, cohorts 1948–1970 | Among those who become parents, the interval from first cohabitation to first birth gets shorter as age at first union rises, especially from 32. Read from the abstract. |
+| Winkler-Dworak, Beaujouan, Di Giulio & Spielauer 2021, [Simulating family life courses](https://doi.org/10.4054/DemRes.2021.44.1), Demographic Research 44(1), Appendix | Retrospective histories, Italy, Great Britain, Norway and Sweden, women born since 1940 | First-birth rates depend less on how long the union has lasted in later cohorts: "the timing of parenthood and partnership formation has become less connected". Married women have higher first-birth rates than cohabiting women. |
+| Holland 2013, [Love, marriage, then the baby carriage?](https://doi.org/10.4054/DemRes.2013.29.11), Demographic Research 29(11) | Swedish registers, women born 1950–1977 | Marriages that follow a conception or birth have declined across cohorts, and marriages after the children ("capstone") are emerging. Marriage timing, not union-to-birth intervals. From the abstract. |
+
 ## Frameworks and reviews
 
 | Study | Content |
@@ -80,7 +98,15 @@ Sources linked from the FT article and the Resolution Foundation report, as they
 | Stone 2025, [How Western dreams became demographic nightmares](https://lymanstone.substack.com/p/how-western-dreams-became-demographic) | Claims fertility below desires is mainly due to delayed marriage and coupling. |
 | Eurostat, [household composition statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Household_composition_statistics) | EU 2025: 20.2% of men and 12.2% of women aged 25–54 living as single adults without children, up from 16.5% and 10.1% in 2016. |
 | [GSMA Mobile Gender Gap](https://www.gsma.com/r/gender-gap/) | Mobile internet use by sex and region; the FT's explanation, not coupling data. See [smartphones](../factors/smartphones.md). |
-| Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) | Figure 7 numbers on [Coupling rates over time](coupling-trends.md). Also: 6% of non-graduates aged 25–29 living with parents are cohabiting or married, against 68% of private renters and 89% of homeowners; a third of the 1989–90 cohort not trying for children at 32 said they had no suitable partner. |
+| Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) | Figure 7 numbers on [Coupling rates over time](../detail/coupling-trends.md). Also: 6% of non-graduates aged 25–29 living with parents are cohabiting or married, against 68% of private renters and 89% of homeowners; a third of the 1989–90 cohort not trying for children at 32 said they had no suitable partner. |
+
+Sources on marriage:
+
+| Source | What it has |
+|---|---|
+| [Pew 2010](https://www.pewresearch.org/social-trends/2010/11/18/ii-overview/) | Share of US adults married: 72% in 1960, 52% in 2008. All adults, not 25–34. |
+| Wilcox & Wang 2017, [The marriage divide](https://ifstudies.org/blog/the-marriage-divide-how-and-why-working-class-families-are-more-fragile-today) (IFS) | US ages 18–55: 39% of working-class adults married; about 60% of poor, 50% of working-class and 40% of middle/upper-class adults single. Cross-section, no trend. |
+| Evans 2023, [A unified theory of marriage](https://www.ggd.world/p/a-unified-theory-of-marriage) | Qualitative argument (religion, companionship, women's finances); no coupling data. |
 
 ## Studies by outcome
 

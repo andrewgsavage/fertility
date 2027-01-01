@@ -36,8 +36,6 @@ SRC = re.compile(r'src="(?:\.\./)*_static/([\w-]+)/([^"?#]+\.html)[^"]*"')
 HEADING = re.compile(r"^(#{1,6})\s+(.*?)\s*$")
 LINK = re.compile(r"(\]\()([^)\s]+)(\))")
 TABLE_ROW = re.compile(r"^\s*\|.*\|\s*$")
-# Pages whose charts are repeats or leftovers come last, so another page's copy is used first.
-LAST = ("detail/more-coupling-charts", "detail/more-education-charts")
 
 
 def page_isos():
@@ -79,8 +77,7 @@ def _pages():
     order = list(dict.fromkeys(_toctree("index")))
     rest = sorted(p.relative_to(DOCS).with_suffix("").as_posix() for p in DOCS.rglob("*.md") if "_build" not in p.parts)
     order += [d for d in rest if d not in order]
-    order = [d for d in order if not d.startswith("country-data/")]
-    return [d for d in order if d not in LAST] + [d for d in order if d in LAST]
+    return [d for d in order if not d.startswith("country-data/")]
 
 
 def _unfenced(lines):

@@ -1,10 +1,10 @@
-# Country Timelines
+# Young birth rates and policy dates by country
 
 ```{warning}
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Changes in the trend of young fertility rarely coincide with family policies. In most of Western Europe, the US and Canada the decline starts in 2008–2010, around the 2008 crash. First births and all births mostly start declining in the same years and at similar speeds.
+In most of Western Europe, the US and Canada the decline in young fertility starts in 2008–2010, around the 2008 crash. First births and all births mostly start declining in the same years and at similar speeds. Changes in the trend rarely coincide with family policies.
 
 ::::{tab-set}
 
@@ -400,5 +400,3 @@ Each rate is fitted with straight segments of log ASFR joined at up to two break
 ::::
 
 Poland's 500+, paid for second and later children from 2016, is the clearest case of births rising after a policy. Births at 25–29 rose while first births were stable. In other countries policies were often followed by declines, or were introduced after the trend had already changed.
-
-**Policies did not set the timing of the decline.** Their effects may still be real, because a change in the rate has to be large to appear here. [On average](../factors/policy-and-the-state.md) cash expansions were followed by an improvement of a fifth to under a half of the typical yearly fall at 20–29, but dates picked at random can give as much ([Child benefits](../factors/child-benefits.md)).

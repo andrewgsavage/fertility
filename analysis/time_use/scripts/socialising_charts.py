@@ -1,4 +1,4 @@
-"""Charts for docs/detail/in-person-socialising.md, docs/background/socialising.md, wanting-to-marry.md and
+"""Charts for docs/detail/in-person-socialising.md, docs/background/socialising.md, marriage.md and
 teenagers-going-out-and-dating.md, from fetch_socialising.py, fetch_adult_socialising.py, digitise_twenge.py, digitise_dating.py and
 mtf_yearly_percentages.py. intermediate/twenge_2019_table1.csv holds the means of table 1 of Twenge et al. 2019, typed in
 from the article. intermediate/school_surveys.csv holds percentages typed in from the reports of school surveys outside
@@ -10,6 +10,7 @@ Outputs: twenge_lexis.html, twenge_lexis_change.html, twenge_lexis_birth.html,
 twenge_lexis_birth_change.html, twenge_lexis_change_relative.html, twenge_lexis_birth_change_relative.html,
 twenge_by_birth_year.html, twenge_by_survey_year.html, socialising_by_country.html (and both with _since_2000),
 twenge_how_often.html, twenge_how_often_birth.html, mtf_expectations.html, us_alone_gaming.html, europe_daily_friends.html,
+europe_daily_friends_arrows.html,
 oecd_daily_friends.html, friends_vs_births.html, school_evenings_out.html, school_dating.html, school_loneliness.html,
 school_friends_none.html, school_friends_days.html (from pisa_friends.py), school_evenings_since_2000.html, school_dating_since_2000.html,
 us_dating_since_2000.html.
@@ -26,6 +27,7 @@ from common.paths import intermediate_dir, outputs_dir
 from common.plot_colors import age_color, age_on_scale
 from common.plotting import write_html, y_limits_switch
 from common.smooth import mark_change, trend_traces
+from common.trend_arrows import write_trend_arrows
 
 OUT = outputs_dir("time_use")
 AGE_AT_GRADE = {8: 14, 10: 16, 12: 18}
@@ -35,7 +37,16 @@ YOUNG, OLDER, TEEN = "#d62728", "#1f77b4", "#2ca02c"
 MEASURES = {"friends": "See friends<br>almost every day", "parties": "Go to parties<br>at least monthly",
             "going_out": "Go out at least<br>twice a week", "dating": "Ever go<br>on dates"}
 
-BELOW = {"Czechia", "Netherlands", "Spain"}  # labels that would overlap a neighbour's
+# Groups for the arrow charts of European countries
+REGIONS = {
+    "Nordic": ("#1f77b4", ["Denmark", "Finland", "Iceland", "Norway", "Sweden"]),
+    "Western": ("#2ca02c", ["Austria", "Belgium", "France", "Germany", "Ireland", "Luxembourg", "Netherlands",
+                            "Switzerland", "United Kingdom"]),
+    "Southern": ("#d62728", ["Cyprus", "Greece", "Italy", "Malta", "Portugal", "Spain"]),
+    "Central & Eastern": ("#9467bd", ["Bulgaria", "Croatia", "Czechia", "Estonia", "Hungary", "Latvia", "Lithuania",
+                                      "Poland", "Romania", "Slovakia", "Slovenia", "Ukraine"]),
+    "Balkans": ("#8c564b", ["Montenegro", "North Macedonia", "Serbia"]),
+}
 
 
 def style(fig, title, height):
@@ -308,21 +319,65 @@ def oecd():
     write_html(fig, OUT / "oecd_daily_friends.html")
 
 
+def arrow_series(values, x, y, min_points):
+    """Series for write_trend_arrows from {country: (years, x values, y values)}, coloured by region.
+    Countries with fewer than min_points complete years since 2010 are left out."""
+    series = []
+    for region, (color, countries) in REGIONS.items():
+        for c in countries:
+            if c not in values:
+                continue
+            years, xs, ys = values[c]
+            if sum(yr >= 2010 and pd.notna(u) and pd.notna(v) for yr, u, v in zip(years, xs, ys)) >= min_points:
+                series.append({"name": c, "group": region, "color": color, "years": list(years),
+                               "x": {x: list(xs)}, "y": {y: list(ys)}})
+    return series
+
+
+def around(values):
+    """Axis range around the values, out to the next 10."""
+    v = [u for u in values if pd.notna(u)]
+    return [10 * math.floor(min(v) / 10), 10 * math.ceil(max(v) / 10)]
+
+
+def age_arrows(values, title, ages, path, min_points):
+    """Arrow chart of a share at a younger age (x) against an older one (y), by country, on equal scales."""
+    series = arrow_series(values, "younger", "older", min_points)
+    write_trend_arrows(path, series, {"younger": f"Ages {ages[0]}"}, {"older": f"Ages {ages[1]}"}, title=title,
+                       min_points=min_points, x_fmt=".0f", y_fmt=".0f", x_suffix="%", y_suffix="%", equal=True,
+                       layout=dict(height=760, legend=dict(orientation="h", y=-0.1),
+                                   **{f"{ax}axis_range": around([v for s in series for v in s[ax][k]])
+                                      for ax, k in (("x", "younger"), ("y", "older"))}))
+    return [s["name"] for s in series]
+
+
+def europe_arrows(d):
+    """Daily meeting at 16–24 against 25–34: arrows from 2015 to 2022, 2006 to 2015 lighter."""
+    e = d[(d.measure == "daily_friends") & (d.country != "Estonia")]
+    values = {c: (p.index, p["16–24"], p["25–34"])
+              for c, g in e.groupby("country") for p in [g.pivot(index="year", columns="age", values="value")]}
+    print("daily arrows:", age_arrows(values, "Meeting friends every day, by age, 2015 to 2022 (lighter lines: 2006 to 2015)",
+                                      ("16–24", "25–34"), OUT / "europe_daily_friends_arrows.html", 2))
+
+
 def births():
-    f = pd.read_csv(OUT / "friends_vs_births.csv", index_col=0)
-    x = f["friends_16–24_2022"] - f["friends_16–24_2006"]
-    y = 100 * (f.births_2022 / f.births_2006 - 1)
-    k = x.notna() & y.notna()
-    fig = go.Figure(go.Scatter(x=x[k].round(1), y=y[k].round(1), text=f.index[k], mode="markers+text",
-                               textposition=["bottom center" if c in BELOW else "top center" for c in f.index[k]], textfont=dict(size=10), marker=dict(size=8, color=YOUNG)))
-    style(fig, "Meeting friends daily and births at 20–29, change 2006–2022", 560)
-    fig.update_layout(hovermode="closest")
-    fig.update_xaxes(title_text="Change in share of 16–24s meeting friends daily (percentage points)")
-    fig.update_yaxes(title_text="Change in births per woman at 20–29 (%)")
-    write_html(fig, OUT / "friends_vs_births.html")
-    for drop in ([], ["Estonia"], ["Estonia", "Turkey"], ["Estonia", "Finland"]):
-        j = k & ~f.index.isin(drop)
-        print("without", drop, "n", j.sum(), "r", round(x[j].corr(y[j]), 2))
+    """Arrows from 2015, the first survey after 2010, to 2022, with 2006 to 2015 as the lighter line."""
+    f = pd.read_csv(OUT / "friends_vs_births.csv", index_col=0).drop("Estonia")  # 2022 share looks like a coding change
+    years = [2006, 2015, 2022]
+    values = {c: (years, [r[f"friends_16–24_{y}"] for y in years], [100 * r[f"births_{y}"] for y in years])  # sum of ten single-year rates to a mean per 1,000
+              for c, r in f.iterrows()}
+    series = arrow_series(values, "friends", "births", min_points=2)
+    write_trend_arrows(
+        OUT / "friends_vs_births.html", series, {"friends": "% of 16–24s meeting friends every day"},
+        {"births": "Births per 1,000 women aged 20–29"}, min_points=2, y_fmt=".0f", x_fmt=".0f", x_suffix="%",
+        title="Meeting friends daily and birth rates at 20–29, 2015 to 2022 (lighter lines: 2006 to 2015)",
+        layout=dict(height=680, legend=dict(orientation="h", y=-0.12)))
+    for a, b in ((2006, 2015), (2015, 2022), (2006, 2022)):
+        for age in ("16–24", "25–34"):
+            x = f[f"friends_{age}_{b}"] - f[f"friends_{age}_{a}"]
+            y = f[f"births_{b}"] / f[f"births_{a}"] - 1
+            k = x.notna() & y.notna()
+            print(a, b, age, "n", k.sum(), "r", round(x[k].corr(y[k]), 2), "both fell", (k & (x < 0) & (y < 0)).sum())
 
 
 def school_surveys(measure, title, panels, cols, xrange, height, path):
@@ -442,6 +497,7 @@ def main():
     by_country(d, since=2000)
     us(d)
     europe(d)
+    europe_arrows(d)
     oecd()
     births()
     school_surveys("evenings", "Teenagers out in the evening several times a week", [

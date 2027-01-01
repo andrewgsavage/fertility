@@ -1,14 +1,12 @@
-# One and done: are one-child families rising?
+# One-child families
 
 ```{warning}
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-In many countries the share of families with an only child is said to have risen since the 2000s. Whether it has depends on the measure.
+Families with one child at home are not a larger share than in 2010 in most of Europe. In England and Wales more mothers have had only one child by 45 than in 2010.
 
-The BBC [reported](https://www.bbc.co.uk/news/articles/cwyv7211jljo) in December 2025 that families with one dependent child "made up 44% of all families in England and Wales". This counts children living at home, so a family counts as one-child before a second birth and after older siblings leave home. On this measure the one-child share has been within a few points of 45% for three decades and is lower now than in 2012.
-
-[Children ever born](../background/fewer-or-smaller-families.md) show the change more clearly. The share of mothers in England & Wales with one child at 45 rose from 17% in 2010 to 22% in 2025.
+## United Kingdom: families with dependent children
 
 ::::{tab-set}
 
@@ -41,7 +39,13 @@ ONS [Families and households in the UK: 2025](https://www.ons.gov.uk/peoplepopul
 
 ::::
 
-Across Europe, the share of households with dependent children that have one child has not risen since 2010. This suggests the measure hides the rise in one-child mothers, because of children leaving home and the gaps between births.
+The one-child share has been within a few points of 45% for three decades and is lower now than in 2012, while families with three or more fell from about 17% to 14%.
+
+This counts children living at home who are under 16, or 16–18 and in education, so a family counts as one-child before a second birth and after older siblings leave home. Children ever born show a different trend ([Family size](../background/fewer-or-smaller-families.md)). The share of mothers in England & Wales with one child at 45 rose from 17% in 2010 to 22% in 2025.
+
+The BBC [reported](https://www.bbc.co.uk/news/articles/cwyv7211jljo) in December 2025 that families with one dependent child "made up 44% of all families in England and Wales". This counts children living at home, so a family counts as one-child before a second birth and after older siblings leave home. On this measure the one-child share has been within a few points of 45% for three decades and is lower now than in 2012.
+
+## Europe: households with dependent children
 
 ::::{tab-set}
 
@@ -99,10 +103,13 @@ Eurostat [lfst_hhnhtych](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhn
 
 ::::
 
-## Second children in Canada
+Across Europe, the share of households with dependent children that have one child has not risen since 2010.
 
-Canadian mothers are as likely as before to go on to a second child. About 60% of those who had a first child between 2008 and 2012 had another within four years, much the same as in the early 1990s. This suggests that the decline in births in Canada comes mainly from fewer or later first births.
+## Canada: second children
 
+::::{tab-set}
+
+:::{tab-item} Data
 | First child born | Second child within 4 years, % |
 |---|--:|
 | 1987–1991 | 58 (±3) |
@@ -110,7 +117,14 @@ Canadian mothers are as likely as before to go on to a second child. About 60% o
 | 1997–2001 | 57 (±4) |
 | 2002–2006 | 61 (±4) |
 | 2008–2012 | 62 (±5) |
+:::
 
+:::{tab-item} Notes
 ```{note}
 Statistics Canada [General Social Survey](https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm) (Family) public-use files, 2001, 2006, 2011 and 2017, about 680–1,140 mothers in each period, from the survey that followed it. Birth dates are worked out from ages, so periods are approximate. The surveys include too many mothers compared with birth registers. Intervals are 95% and allow for the survey weights but not the rest of the design.
 ```
+:::
+
+::::
+
+Canadian mothers are as likely as before to go on to a second child. About 60% of those who had a first child between 2008 and 2012 had another within four years, much the same as in the early 1990s.

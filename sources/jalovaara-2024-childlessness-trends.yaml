@@ -28,7 +28,7 @@ findings:
   tick: '?'
   direction: mixed
   basis: fulltext
-  ref: docs/detail/education-childlessness.md
+  ref: docs/detail/past-childlessness.md
   note: 'FIN (total population registers, women born in Finland, 1987-2022): education is positively associated
     with childlessness at 30; at 40 and 45 the association has shifted from positive to negative. Childlessness
     at 35 rose at every level over the last decade.'

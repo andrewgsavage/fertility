@@ -10,7 +10,17 @@ Childbearing almost always happens after young adults leave their parental home,
 
 F.C. Billari and H.-P. Kohler, [*Patterns of Lowest-Low Fertility in Europe*](https://www.demogr.mpg.de/papers/working/wp-2002-040.pdf), MPIDR Working Paper WP-2002-040, 2002, p.26.
 
-In the 2000s, countries where women left home later had lower total fertility rates (TFR), but this correlation has since disappeared. Leaving age has almost no correlation with age at first birth. Both charts are on [Leaving home and fertility over time](../detail/leaving-home-over-time.md).
+In the 2000s, countries where women left home later had lower total fertility rates (TFR), but this correlation has since disappeared. Leaving age has almost no correlation with age at first birth. Both charts are on [Living arrangements and leaving home](../detail/living-arrangements.md#age-at-leaving-home).
+
+This is because fertility fell in the countries where people leave home early, such as Finland, Denmark, France and the Netherlands, while leaving ages stayed different. Nordic women leave home almost 9 years before the average first birth, and Southern European women about 2.5 years before. This suggests leaving home late shortens the gap between moving out and having a first child, and has little effect on when that child is born.
+
+> The direct effect is not as important as it might seem.
+
+G. Dalla Zuanna, [*The banquet of Aeolus: A familistic interpretation of Italy's lowest low fertility*](https://doi.org/10.4054/DemRes.2001.4.5), Demographic Research 4(5), 2001, p.147.
+
+Dalla Zuanna made this point for Italy in the 1990s. Italian women's age at first birth was the same as in the UK and France, where people left home early. He argued the problem was how few women went on to have a first, second or third child, with late home-leaving often ending in never marrying or having children.
+
+The same is seen over time in Canada, where the share of women who had left home by 25 changed little between 2001 and 2017 while [motherhood by 30 fell](../detail/union-to-first-birth.md#canada-first-partner-and-first-child). Coupling also fell [whether young adults stayed home or lived alone](../detail/living-arrangements.md), so staying in the parental home can't be a general explanation for the decline.
 
 ## Following cohorts
 

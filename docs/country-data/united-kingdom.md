@@ -10,7 +10,7 @@ About half of the decline since 2010 is at ages under 25 and most of the rest is
 
 - Second and later births have fallen much more than first births. Since 2013, second births per woman are down by more than a quarter and third and later births by over 40%, compared to 6% for first births. Third births were already falling at a similar pace before the [two-child benefit limit](../detail/country-timelines.md) of 2017.
 - [Fewer births per couple](../detail/couples-vs-births-per-couple.md) account for about three quarters of the fall to 2024, and fewer couples for about a tenth. Some of this may be later coupling, which leaves couples of a given age with less time together.
-- More pregnancies end in abortion. At 20–24 the [share rose from 29% to 51%](../detail/young-pregnancies.md) between 2011 and 2023, which explains over half of the fall in births at that age.
+- More pregnancies end in abortion. At 20–24 the [share rose from 29% to 51%](../detail/abortion-by-age.md#fewer-pregnancies-or-more-abortions) between 2011 and 2023, which explains over half of the fall in births at that age.
 - Births to UK-born mothers fell by 29% between 2010 and 2025, while births to mothers born abroad rose by 11%.
 
 Much of the fall in motherhood is a result of delay. The share of women childless at 30 rose from 46% to 59%, but at 40 it has [barely changed](../background/fewer-or-smaller-families.md), and a childless woman of 30 is [as likely as in 2005](../hfd/motherhood-probability.md) to become a mother. This suggests fewer second and third births may have a larger long-term effect on family size.

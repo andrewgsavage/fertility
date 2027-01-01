@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-More women have high education than in 2010 in almost all of these countries. The share with at least medium education was already high in most of them, so it has changed much less. In China the growing number of university graduates accounts for about half of the [fall in marriage](../detail/sex-and-coupling-by-education.md#east-asia-and-brazil) among women in their late 20s, because graduates marry later. However, in the US [graduates in their 30s](../detail/sex-and-coupling-by-education.md#united-states) are more likely to be in a couple, so having more of them slightly raised coupling at those ages.
+More women have high education than in 2010 in almost all of these countries. The share with at least medium education was already high in most of them, so it has changed much less. In China the growing number of university graduates accounts for about half of the [fall in marriage](../detail/coupling-by-education.md#east-asia-and-brazil) among women in their late 20s, because graduates marry later. However, in the US [graduates in their 30s](../detail/coupling-by-education.md#united-states) are more likely to be in a couple, so having more of them slightly raised coupling at those ages.
 
 ::::{tab-set}
 

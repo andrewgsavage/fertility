@@ -5,10 +5,7 @@ The data shown on this page uses different classifiers for education levels, for
 Some countries' data includes women in education in their counts, others do not. For these reasons data is often not comparable across countries.
 ```
 
-Births per woman by education and more countries are on [Education: evidence by country](education-by-country.md), and whether education explains the decline is on [Education](../factors/education.md). Childlessness is on [Childlessness rates by education](education-childlessness.md).
-
 ## Birth rates against year and education
-
 
 The general trends in countries that have seen significant fertility declines since the 2010s are:
 - Birth rates at 20–29 fell across all education levels. The declines in percentage terms during the early 20s are generally as big as, or larger than those in the late 20s.
@@ -218,9 +215,29 @@ Taiwan: Ministry of the Interior household-register open data: births by mother'
 
 ::::
 
-## How much of the US fall is due to education?
+## United States: birth rates by birth year (Lexis)
 
-Birth rates can fall because young women stay in school longer or more of them have degrees, without any change within an education group. US data can test this because one survey records births, education and school enrolment for the same women.
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/eurostat/education_lexis_us_birth.html" style="width: 100%; height: 1420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Notes
+```{note}
+US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 2008, 2010, 2012, 2015, 2017, 2019, 2022 and 2024, weighted. Years between surveys are interpolated in a straight line at each age. Women enrolled in school are left out, so the group without a diploma is a selected one at young ages. Graduates are shown from age 21.
+
+A birth is one reported in the past 12 months, and rates are 3-year moving averages across age. Birth year is survey year minus age, so it can be a year out. Education is at the survey, so women can move to a higher group as they age, and a group is not exactly the same women along a birth year.
+```
+:::
+
+::::
+
+## United States: births and the education mix
+
+One US survey records births, education and school enrolment for the same women, so the fall can be split into changes in who is in each education group and changes in the rates within them.
 
 - All of the fall in US births per woman since 2010 is below age 25. The rates of women aged 25–29 also fell, but births at 35–44 rose by as much.
 - Staying in school longer does not explain the fall at 20–24. The share enrolled did not rise, and birth rates fell both for women in school and at every education level for women who had left.

@@ -62,7 +62,7 @@ See the [country comparison](../comparisons/country-comparison.md) for all facto
 
 ## Housing conditions and coupling or births, across countries
 
-How overcrowding, housing costs and ownership changed is on [Young adults' housing conditions](../detail/housing-conditions.md).
+How overcrowding, housing costs and ownership changed is on [Young people's work and housing](../detail/young-peoples-work.md#overcrowding-and-housing-costs).
 
 Overcrowding rose where the share of women with a child by 30 fell most. However, this is mostly a difference between East and West. Overcrowding fell and births declined less in post-communist countries, and within either group there is little correlation. Cost overburden shows a similar but weaker trend.
 
@@ -104,7 +104,7 @@ UK fertility does not follow house prices. TFR rose through the 2000s as prices 
 
 Falling real prices since 2022 don't mean housing got cheaper to buy or rent. Interest rates rose, so monthly payments on a new loan rose even as prices fell, and rents rose faster than inflation. House *prices* are therefore not the main cause of the UK decline since 2022, but housing *costs* could be.
 
-In the UK, births to young couples have fallen among those who own as well as those who rent privately ([Couples with children by housing](../detail/couples-vs-births-per-couple.md#couples-with-children-by-housing-united-kingdom)). This suggests that being unable to buy doesn't explain the whole decline.
+In the UK, births to young couples have fallen among those who own as well as those who rent privately ([Couples with children by housing](../detail/couples-vs-births-per-couple.md#couples-with-children-by-housing-united-kingdom)). This suggests that being unable to buy doesn't explain the whole decline. However, fewer young couples own than in the 2000s, and couples may buy because they plan a child, so the gap between owners and renters is not the effect of owning.
 
 ## House size
 

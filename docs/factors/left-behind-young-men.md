@@ -20,13 +20,13 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 ## Young men's education and work
 
-More young women than men have degrees in all countries with data, and the gap has widened since 2000 in most. In contrast, men's NEET rate (not in employment, education or training) is below women's in almost all countries and fell in most ([Young people's work and qualifications](../detail/young-peoples-work.md)). This suggests a growing education gap, but no rise in the share of young men outside work and study.
+More young women than men have degrees in all countries with data, and the gap has widened since 2000 in most. In contrast, men's NEET rate (not in employment, education or training) is below women's in almost all countries and fell in most ([Young people's work and housing](../detail/young-peoples-work.md)). This suggests a growing education gap, but no rise in the share of young men outside work and study.
 
 ## Coupling by employment status
 
 Coupling fell among both employed and non-employed men, and changes in employment explain little of the decline ([Coupling rates by employment and income](../detail/coupling-by-employment-and-income.md)).
 
-In the US there are fewer single men without a degree for each single graduate woman than in 2008 ([Partner matching by education](../detail/partner-matching.md)).
+In the US there are fewer single men without a degree for each single graduate woman than in 2008 ([Pairing by education](../detail/partner-matching.md)). There are also fewer graduate men than graduate women among singles, so a preference for a partner with a degree could leave some women without one. However, this does not explain the fall in coupling in the US since 2008. Among everyone aged 25–39, in a couple or not, there are as many graduate men for each graduate woman as in 2008. Coupling fell about twice as much among women without a degree, for whom men became more plentiful.
 
 ## Labour market activity and first births: Sweden
 
