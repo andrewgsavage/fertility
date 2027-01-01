@@ -11,7 +11,7 @@ answer: >-
 factors: [partnership-formation]
 measurables: [share-in-couple]
 pages: [docs/detail/coupling-by-employment-and-income.md, docs/research/coupling-breakdowns-by-country.md]
-sources: [census-sipp, inegi-enigh, inei-enaho-microdata, indec-eph-microdata, dwp-hbai, ons-wealth-and-assets, jilpt-employment-status-marriage-by-income, insee-premiere-1937-couples, bloome-2020-marriage-union-formation]
+sources: [census-sipp, statcan-lfs-pumf, ine-epa-microdata, ibge-pnad-microdata, casen-microdata, dane-geih-microdata, inegi-enigh, inei-enaho-microdata, indec-eph-microdata, dwp-hbai, ons-wealth-and-assets, jilpt-employment-status-marriage-by-income, insee-premiere-1937-couples, bloome-2020-marriage-union-formation]
 countries: [ESP, JPN, USA, FRATNP, FIN, SWE, NOR, DNK, GBR, KOR, DEUTNP, NLD, ITA, CAN, AUS, MEX, PER, ARG, BRA, CHL, COL]
 attempts:
   - date: 2026-12-28
@@ -383,7 +383,15 @@ attempts:
     outcome: nothing-found
     why: "Two wordings searched. The files have no area code, so margins allow for clustering by home only."
     retry: "Statistical annex and methodology DSO-GEIH-MET-001, not opened."
+  - date: 2027-01-01
+    tried: "Canada Labour Force Survey public files, yearly zips 2006-2025"
+    url: https://www150.statcan.gc.ca/n1/pub/71m0001x/2021001/hist/2010-CSV.zip
+    outcome: found
+    why: "These download by script although the catalogue page returns 403. Charted by hourly wage and employment. Change at 30-34 in 2011-21 is smaller than in the census."
+  - date: 2027-01-01
+    tried: "INE, measured effect of the 2021 changes to the EPA"
+    url: https://www.ine.es/inebaseDYN/epa30308/docs/medida_efecto_epa_cambios2021.pdf
+    outcome: found
+    why: "No relevant effect on the main estimates. The share with a partner wasn't tested."
 next:
-  - Build Canada by own hourly wage and employment from the Labour Force Survey public files, monthly from 2006, open licence.
-  - Build Spain by employment from the EPA microdata, using NCONY for the partner. Check for a break in 2021.
   - Luxembourg Income Study, own earnings in over 20 high-income countries. A person registers first and asks in writing about AI tools.

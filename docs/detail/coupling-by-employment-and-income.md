@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If young adults couple less because they can't afford to, coupling should have fallen mainly among people out of work or on low incomes, or because there are more of them. In Europe, Japan, the US, Brazil and Chile coupling has generally fallen furthest among men without a job or on low incomes. In Mexico and Peru it has fallen among men at almost every level of earnings, and in Colombia mostly among middle and high earners. However, it has also fallen among men in full-time work and on middle or high earnings, and changes in employment explain little of the decline.
+If young adults couple less because they can't afford to, coupling should have fallen mainly among people out of work or on low incomes, or because there are more of them. In Europe, Japan, the US, Canada, Brazil and Chile coupling has generally fallen furthest among men without a job or on low incomes. In Mexico and Peru it has fallen among men at almost every level of earnings, and in Colombia mostly among middle and high earners. However, it has also fallen among men in full-time work and on middle or high earnings, and changes in employment explain little of the decline.
 
 ## Europe
 
@@ -282,6 +282,149 @@ The 2008 panel of this survey isn't used. It gives net worth for households only
 Among people in their thirties, coupling has generally fallen most among those with the least wealth and little among the wealthiest third. At 30–34 the gap between them has grown by about 12 points for both sexes, as it has in [Great Britain](#by-wealth-1). Under 30 the gap has not clearly grown, and among women aged 25–29 coupling fell as much in the wealthiest third as in the poorest.
 
 Student debt does not explain this, as the gap grew by about as much when it is left out. This suggests that people without savings have become less likely to set up home together by their thirties, though some of the gap may be because couples can save more easily than single people.
+
+## Canada
+
+```{warning}
+This survey probably understates the decline at 30–34 and overstates it among people in their twenties. Between 2011 and 2021 the share living with a partner at 30–34 fell by about 5 points among men and 3 among women in the census, but by 2 among men and not at all among women in this survey.
+```
+
+::::{tab-set}
+
+:::{tab-item} By wage
+```{raw} html
+<iframe src="../_static/nso/coupling_by_wage_canada.html" style="width: 100%; height: 740px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By employment
+```{raw} html
+<iframe src="../_static/nso/coupling_by_employment_canada.html" style="width: 100%; height: 740px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share in each wage group
+```{raw} html
+<iframe src="../_static/nso/wage_groups_share_canada.html" style="width: 100%; height: 740px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share in each employment group
+```{raw} html
+<iframe src="../_static/nso/employment_groups_share_canada.html" style="width: 100%; height: 740px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Living with a partner, by own hourly wage**
+
+| Men | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| No job | 7 → 4% (−3 ± 1) | 27 → 18% (−9 ± 2) | 43 → 36% (−7 ± 3) | 53 → 45% (−8 ± 3) |
+| Self-employed | 21 → 16% (−5 ± 6) | 48 → 40% (−8 ± 5) | 70 → 65% (−6 ± 4) | 79 → 78% (−1 ± 3) |
+| Lowest-paid third | 8 → 5% (−3 ± 1) | 36 → 27% (−10 ± 2) | 57 → 50% (−7 ± 2) | 67 → 64% (−3 ± 2) |
+| Middle third | 15 → 8% (−7 ± 2) | 46 → 36% (−9 ± 2) | 66 → 61% (−5 ± 2) | 75 → 72% (−3 ± 2) |
+| Highest-paid third | 21 → 14% (−7 ± 2) | 51 → 42% (−9 ± 3) | 72 → 69% (−3 ± 2) | 81 → 81% (0 ± 2) |
+| All | 13 → 8% (−5 ± 1) | 41 → 32% (−9 ± 1) | 62 → 57% (−5 ± 1) | 72 → 70% (−2 ± 1) |
+
+| Women | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| No job | 23 → 12% (−11 ± 2) | 56 → 48% (−8 ± 3) | 72 → 68% (−4 ± 2) | 76 → 75% (−1 ± 2) |
+| Self-employed | 37 → 18% (−19 ± 8) | 65 → 54% (−10 ± 6) | 79 → 72% (−7 ± 4) | 82 → 80% (−2 ± 3) |
+| Lowest-paid third | 18 → 11% (−8 ± 2) | 49 → 41% (−8 ± 2) | 67 → 65% (−2 ± 2) | 72 → 74% (+1 ± 2) |
+| Middle third | 24 → 15% (−9 ± 2) | 54 → 47% (−7 ± 3) | 69 → 68% (−1 ± 2) | 74 → 74% (0 ± 2) |
+| Highest-paid third | 29 → 18% (−11 ± 2) | 57 → 49% (−8 ± 3) | 73 → 73% (−1 ± 2) | 77 → 82% (+4 ± 2) |
+| All | 24 → 14% (−10 ± 1) | 54 → 46% (−8 ± 1) | 71 → 69% (−2 ± 1) | 76 → 76% (+1 ± 1) |
+
+**Share of all people in each wage group**
+
+| Men | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| No job | 31 → 31% (0 ± 1) | 19 → 18% (−1 ± 1) | 15 → 12% (−3 ± 1) | 14 → 11% (−3 ± 1) |
+| Self-employed | 3 → 3% (−1 ± 1) | 8 → 6% (−1 ± 1) | 12 → 10% (−2 ± 1) | 15 → 13% (−2 ± 1) |
+| Lowest-paid third | 24 → 23% (0 ± 1) | 25 → 26% (+1 ± 1) | 25 → 26% (+2 ± 1) | 24 → 26% (+2 ± 1) |
+| Middle third | 21 → 22% (+1 ± 1) | 24 → 25% (0 ± 1) | 25 → 26% (+1 ± 1) | 23 → 25% (+2 ± 1) |
+| Highest-paid third | 21 → 21% (0 ± 1) | 24 → 25% (+1 ± 1) | 24 → 26% (+2 ± 1) | 23 → 25% (+2 ± 1) |
+
+| Women | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| No job | 30 → 31% (0 ± 1) | 24 → 20% (−4 ± 1) | 24 → 20% (−4 ± 1) | 24 → 20% (−4 ± 1) |
+| Self-employed | 2 → 2% (0 ± 1) | 5 → 4% (−1 ± 1) | 7 → 7% (0 ± 1) | 9 → 9% (−1 ± 1) |
+| Lowest-paid third | 24 → 24% (0 ± 1) | 25 → 26% (+1 ± 1) | 23 → 25% (+1 ± 1) | 22 → 24% (+2 ± 1) |
+| Middle third | 23 → 22% (−1 ± 1) | 23 → 25% (+2 ± 1) | 23 → 24% (+2 ± 1) | 22 → 24% (+1 ± 1) |
+| Highest-paid third | 21 → 22% (+1 ± 1) | 24 → 25% (+2 ± 1) | 23 → 24% (+1 ± 1) | 22 → 24% (+2 ± 1) |
+
+**Living with a partner, by employment**
+
+| Men | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| Employed full-time | 19 → 12% (−7 ± 1) | 47 → 37% (−9 ± 1) | 67 → 62% (−5 ± 1) | 76 → 74% (−2 ± 1) |
+| Employed part-time | 7 → 6% (−1 ± 1) | 30 → 24% (−6 ± 3) | 53 → 48% (−6 ± 4) | 63 → 64% (+1 ± 4) |
+| Unemployed | 10 → 5% (−5 ± 2) | 30 → 23% (−7 ± 4) | 48 → 41% (−7 ± 5) | 60 → 53% (−7 ± 5) |
+| Not in labour force, in education | 5 → 3% (−1 ± 1) | 23 → 15% (−8 ± 5) | 49 → 39% (−10 ± 9) | 65 → 60% (−5 ± 11) |
+| Not in labour force, not in education | 9 → 5% (−4 ± 2) | 27 → 16% (−11 ± 4) | 35 → 30% (−5 ± 5) | 41 → 37% (−5 ± 5) |
+| All | 13 → 8% (−5 ± 1) | 41 → 32% (−9 ± 1) | 62 → 57% (−5 ± 1) | 72 → 70% (−2 ± 1) |
+
+| Women | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| Employed full-time | 30 → 18% (−11 ± 2) | 54 → 47% (−7 ± 2) | 69 → 68% (0 ± 1) | 73 → 76% (+3 ± 1) |
+| Employed part-time | 18 → 11% (−7 ± 1) | 54 → 42% (−11 ± 3) | 75 → 70% (−5 ± 2) | 81 → 79% (−2 ± 2) |
+| Unemployed | 22 → 13% (−9 ± 4) | 47 → 42% (−5 ± 5) | 64 → 61% (−3 ± 5) | 68 → 69% (+1 ± 5) |
+| Not in labour force, in education | 11 → 6% (−5 ± 2) | 38 → 35% (−3 ± 6) | 65 → 61% (−4 ± 7) | 68 → 75% (+7 ± 7) |
+| Not in labour force, not in education | 43 → 23% (−19 ± 4) | 68 → 57% (−11 ± 3) | 77 → 73% (−4 ± 3) | 80 → 77% (−3 ± 2) |
+| All | 24 → 14% (−10 ± 1) | 54 → 46% (−8 ± 1) | 71 → 69% (−2 ± 1) | 76 → 76% (+1 ± 1) |
+
+**Share of all people in each employment group**
+
+| Men | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| Employed full-time | 48 → 45% (−3 ± 1) | 71 → 70% (0 ± 1) | 77 → 79% (+2 ± 1) | 79 → 81% (+3 ± 1) |
+| Employed part-time | 22 → 24% (+3 ± 1) | 11 → 12% (+1 ± 1) | 8 → 9% (+1 ± 1) | 7 → 8% (0 ± 1) |
+| Unemployed | 11 → 9% (−2 ± 1) | 8 → 7% (−1 ± 1) | 7 → 5% (−2 ± 1) | 6 → 4% (−2 ± 1) |
+| Not in labour force, in education | 14 → 15% (+1 ± 1) | 5 → 4% (−1 ± 1) | 2 → 2% (−1 ± 1) | 2 → 1% (−1 ± 1) |
+| Not in labour force, not in education | 6 → 7% (+1 ± 1) | 5 → 7% (+1 ± 1) | 6 → 5% (0 ± 1) | 6 → 6% (0 ± 1) |
+
+| Women | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| Employed full-time | 35 → 33% (−3 ± 1) | 56 → 60% (+4 ± 1) | 56 → 62% (+6 ± 1) | 54 → 61% (+6 ± 1) |
+| Employed part-time | 34 → 37% (+2 ± 1) | 20 → 20% (0 ± 1) | 20 → 18% (−2 ± 1) | 22 → 20% (−2 ± 1) |
+| Unemployed | 7 → 7% (0 ± 1) | 6 → 6% (0 ± 1) | 5 → 5% (0 ± 1) | 5 → 4% (−1 ± 1) |
+| Not in labour force, in education | 14 → 17% (+2 ± 1) | 5 → 4% (−1 ± 1) | 3 → 2% (−1 ± 1) | 2 → 2% (0 ± 1) |
+| Not in labour force, not in education | 9 → 7% (−2 ± 1) | 13 → 10% (−3 ± 1) | 15 → 12% (−3 ± 1) | 16 → 13% (−2 ± 1) |
+
+**Change in the share with a partner, points**
+
+| | Change | Employment mix | Within groups | of which full-time employed |
+|---|--:|--:|--:|--:|
+| Men 20–24 | −4.7 | −0.3 | −4.4 | −3.2 |
+| Men 25–29 | −8.9 | −0.0 | −8.9 | −6.7 |
+| Men 30–34 | −4.9 | +0.5 | −5.4 | −4.0 |
+| Men 35–39 | −1.8 | +0.5 | −2.3 | −1.7 |
+| Women 20–24 | −9.9 | −0.7 | −9.2 | −3.8 |
+| Women 25–29 | −8.1 | −0.2 | −7.9 | −3.9 |
+| Women 30–34 | −2.2 | −0.2 | −2.0 | −0.3 |
+| Women 35–39 | +1.0 | −0.1 | +1.1 | +1.7 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Statistics Canada [Labour Force Survey public use files](https://www150.statcan.gc.ca/n1/pub/71m0001x/71m0001x2021001-eng.htm), every month of 2006–2025. People living on reserves, full-time members of the armed forces and people in institutions are left out. A partner is a husband, wife or common-law partner. The files give marital status and not who lives in the home, so a few married people living apart are counted. The comparison with the census uses table [98-10-0137](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810013701).
+
+Wages are the usual hourly wage before tax in the main job, and cover employees only. The thirds are of employees within each age band, sex and month, so they hold a person's rank and not a fixed amount. They rank pay per hour and not yearly earnings, so a part-time worker can be in the highest third. No job includes unemployed people and those not in the labour force. Self-employed includes unpaid family workers.
+
+Full-time is 35 hours or more a week over all jobs. In education means a full-time or part-time student. Employment mix is the part of the change from groups growing or shrinking, and within groups is the part from each group's share with a partner changing.
+
+The table compares the averages of 2009–11 and 2023–25. Margins are 95% intervals. Homes stay in the survey for six months and the files don't link a person's interviews, so the margins count six records as one person. They don't allow for clustering by area. Weights follow the 2021 census from 2011 and an earlier census before that, with no visible jump. Lines are smoothed (local linear fit over 4 years either side), with dots for the actual values. Most information comes from one member of the household, and more people lost work in 2020 because of Covid-19.
+```
+:::
+
+::::
+
+Coupling among men aged 25–29 has fallen by around 9 percentage points since 2010 at every level of pay. At older ages it has fallen mostly among men with low pay or no job. At 35–39 the highest-paid men are as likely to have a partner as in 2010, while men without a job are about 8 points less likely. This suggests that well-paid men are moving in with a partner later, as in the US, while men with low pay or no job have also become less likely to have one by their thirties.
+
+Among women coupling has also fallen most in their twenties, at every level of pay. However, women aged 35–39 are about as likely to have a partner as in 2010, and the highest-paid are more likely.
+
+Changes in employment explain almost none of the decline. Most of it among men comes from men in full-time work being less likely to have a partner.
 
 ## United Kingdom
 
@@ -635,6 +778,99 @@ Groups with a year or round missing from either period are not in the table. Men
 The share of men aged 25–34 living with a child has fallen since 2010 in every earnings group, including the highest earners. This suggests that low earnings are not the main reason fewer young men are fathers.
 
 Among women aged 25–29 the fall is largest for those in the lowest third or with no earnings. However, women often work less after having a child, so having children is partly the cause of their low earnings. At 35–39 women in the highest third are more likely to live with a child than in 2010, which suggests that high earners are having children later.
+
+## Spain
+
+```{warning}
+Unemployment was very high in Spain in 2010 and has since about halved. The people who are unemployed now may therefore be less like other workers than those who were unemployed then, which could account for part of the larger fall in coupling among them.
+```
+
+::::{tab-set}
+
+:::{tab-item} By employment
+```{raw} html
+<iframe src="../_static/nso/coupling_by_employment_spain.html" style="width: 100%; height: 740px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share in each employment group
+```{raw} html
+<iframe src="../_static/nso/employment_groups_share_spain.html" style="width: 100%; height: 740px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Living with a partner, by employment**
+
+| Men | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| Employed full-time | 10 → 5% (−5 ± 2) | 32 → 22% (−10 ± 2) | 62 → 50% (−12 ± 2) | 76 → 64% (−12 ± 2) |
+| Employed part-time | 5 → 3% (−3 ± 2) | 20 → 14% (−6 ± 4) | 46 → 40% (−5 ± 7) | 62 → 58% (−4 ± 7) |
+| Unemployed | 7 → 2% (−5 ± 2) | 26 → 14% (−12 ± 3) | 51 → 34% (−17 ± 5) | 63 → 47% (−16 ± 5) |
+| Not in labour force, in education | 0 → 0% (0 ± 1) | 3 → 3% (0 ± 3) | – | – |
+| Not in labour force, not in education | 4 → 2% (−1 ± 2) | 18 → 13% (−4 ± 5) | 31 → 25% (−5 ± 6) | 38 → 37% (−1 ± 6) |
+| All | 6 → 2% (−3 ± 1) | 28 → 19% (−9 ± 2) | 57 → 46% (−11 ± 2) | 71 → 61% (−10 ± 2) |
+
+| Women | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| Employed full-time | 21 → 10% (−10 ± 3) | 45 → 33% (−11 ± 2) | 67 → 57% (−10 ± 2) | 73 → 67% (−6 ± 2) |
+| Employed part-time | 16 → 7% (−9 ± 3) | 48 → 29% (−19 ± 4) | 76 → 61% (−15 ± 4) | 84 → 74% (−10 ± 3) |
+| Unemployed | 20 → 7% (−13 ± 3) | 46 → 31% (−16 ± 5) | 68 → 58% (−10 ± 5) | 76 → 66% (−11 ± 4) |
+| Not in labour force, in education | 2 → 1% (−1 ± 1) | 14 → 11% (−4 ± 5) | 58 → 53% (−5 ± 13) | – |
+| Not in labour force, not in education | 40 → 20% (−20 ± 5) | 67 → 47% (−20 ± 5) | 85 → 74% (−11 ± 4) | 89 → 76% (−12 ± 3) |
+| All | 16 → 6% (−10 ± 1) | 47 → 33% (−14 ± 2) | 71 → 60% (−11 ± 2) | 78 → 69% (−9 ± 1) |
+
+**Share of all people in each employment group**
+
+| Men | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| Employed full-time | 31 → 31% (−1 ± 2) | 59 → 63% (+4 ± 2) | 71 → 76% (+5 ± 1) | 74 → 80% (+6 ± 1) |
+| Employed part-time | 9 → 14% (+6 ± 1) | 8 → 11% (+3 ± 1) | 5 → 8% (+3 ± 1) | 4 → 6% (+2 ± 1) |
+| Unemployed | 27 → 13% (−14 ± 1) | 23 → 12% (−11 ± 1) | 18 → 9% (−9 ± 1) | 16 → 7% (−9 ± 1) |
+| Not in labour force, in education | 26 → 33% (+6 ± 1) | 5 → 6% (+1 ± 1) | – | – |
+| Not in labour force, not in education | 7 → 9% (+2 ± 1) | 6 → 8% (+3 ± 1) | 5 → 7% (+2 ± 1) | 5 → 6% (+1 ± 1) |
+
+| Women | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|
+| Employed full-time | 23 → 20% (−4 ± 1) | 49 → 52% (+3 ± 2) | 51 → 58% (+7 ± 2) | 47 → 56% (+9 ± 2) |
+| Employed part-time | 16 → 20% (+4 ± 1) | 16 → 19% (+3 ± 1) | 17 → 17% (0 ± 1) | 19 → 19% (0 ± 1) |
+| Unemployed | 22 → 12% (−10 ± 1) | 19 → 12% (−8 ± 1) | 16 → 10% (−7 ± 1) | 16 → 9% (−6 ± 1) |
+| Not in labour force, in education | 29 → 39% (+10 ± 2) | 4 → 5% (+1 ± 1) | 1 → 2% (+1 ± 1) | – |
+| Not in labour force, not in education | 9 → 9% (0 ± 1) | 11 → 13% (+1 ± 1) | 14 → 13% (−1 ± 1) | 17 → 14% (−3 ± 1) |
+
+**Change in the share with a partner, points**
+
+| | Change | Employment mix | Within groups | of which full-time employed |
+|---|--:|--:|--:|--:|
+| Men 20–24 | −3.4 | −0.4 | −3.1 | −1.6 |
+| Men 25–29 | −9.0 | +0.0 | −9.1 | −6.1 |
+| Men 30–34 | −11.5 | +0.3 | −11.8 | −8.8 |
+| Men 35–39 | −10.4 | +0.8 | −11.2 | −9.1 |
+| Women 20–24 | −9.7 | −1.5 | −8.2 | −2.2 |
+| Women 25–29 | −13.9 | +0.0 | −14.0 | −5.6 |
+| Women 30–34 | −10.9 | −0.3 | −10.6 | −5.3 |
+| Women 35–39 | −8.6 | −0.5 | −8.2 | −3.0 |
+:::
+
+:::{tab-item} Notes
+```{note}
+INE [Encuesta de Población Activa](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176918&menu=resultados&idp=1254735976595) microdata, second and fourth quarters of 2005–2025 pooled. People in institutions are left out. A partner is a husband, wife or cohabiting partner in the same home, whoever else lives there. The files have no information on pay.
+
+Full-time is usual hours of 35 or more in the main job, or the person's own answer where hours vary or aren't known. In education means formal education in the last four weeks, including students on holiday. Employment mix is the part of the change from groups growing or shrinking, and within groups is the part from each group's share with a partner changing.
+
+The table compares the averages of 2009–11 and 2023–25. Margins are 95% intervals. Most homes are in both quarters of a year and the files don't link them, so the margins count two records as one person. They don't allow for clustering by area, so they are probably too narrow. Groups with fewer than about 50 people in a year are left out of the charts, and those with fewer than 100 in either period out of the table.
+
+Lines are smoothed (local linear fit over 4 years either side), with dots for the actual values. The dotted line marks 2021, when the questionnaire and sample design changed. First interviews had moved from visits to telephone in March 2020. INE [found no relevant effect](https://www.ine.es/inebaseDYN/epa30308/docs/medida_efecto_epa_cambios2021.pdf) on its main estimates, but didn't test the share with a partner. From 2024 the weights follow the 2021 census.
+```
+:::
+
+::::
+
+Coupling has fallen by around 9 to 14 percentage points since 2010 among both men and women aged 25–39. Among men the decline is about as large at 35–39 as at 25–29, which suggests that it is not only a delay.
+
+Unemployment has about halved since 2010, which should have raised coupling among men. However, coupling has fallen in almost every employment group, and most of the decline among men comes from men in full-time work. This suggests that a lack of work is not the main cause of the decline, although coupling has fallen furthest among unemployed men.
+
+Among women coupling has fallen more among those working part-time or outside the labour force than among those in full-time work. More women now work full-time, so part of this can come from a change in who is in each group.
 
 ## Mexico, Peru and Argentina
 
