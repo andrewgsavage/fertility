@@ -11,9 +11,9 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 | Mexico | Done | Not in this source | Done | ENIGH, every two years, 2008–2024 | Open |
 | Peru | Done | Not in this source | Done | ENAHO, yearly, 2008–2025 | Open |
 | Argentina (31 urban areas) | Done | Not in this source | Done | EPH, yearly, 2003–2025 | Open |
-| Brazil | Possible | Not in this source | Possible | PNAD 2004–2015, PNAD Continua 2012–2025 | Open |
-| Chile | Possible | Not in this source | Possible | CASEN, every two to five years, 2006–2024 | Open |
-| Colombia | Possible | Not in this source | Possible | GEIH, yearly, 2010–2024 | Open |
+| Brazil | Done | Not in this source | Done | PNAD 2004–2015, PNAD Continua 2012–2025 | Open |
+| Chile | Done | Not in this source | Done | CASEN, every two to five years, 2006–2024 | Open |
+| Colombia | Done | Not in this source | Done | GEIH, yearly, 2010–2024 | Open |
 | United States | Done | Done | Done | American Community Survey, 2008–2024; SIPP for wealth, 2013–2024 | Open |
 | Germany | Possible with registration | Possible with registration | Possible with registration | SOEP; wealth in 2002, 2007, 2012 and 2017 | Contract with a research institution; no AI tools |
 | Australia | Possible with registration | Not checked | Possible with registration | HILDA, yearly from 2001 | Approved researchers |
@@ -40,8 +40,7 @@ Terms: [SOEP access](https://www.diw.de/en/diw_01.c.601584.en/data_access.html) 
 
 ## What to build next
 
-1. **Brazil, Chile and Colombia, by own earnings and employment.** These can use the same method as Mexico, Peru and Argentina. Coupling has fallen less in Brazil and Chile.
-2. **Luxembourg Income Study, by own earnings.** One registration would cover several high-income countries. Its terms on AI tools need to be confirmed first, and SOEP's ban on them also covers the German files there.
+1. **Luxembourg Income Study, by own earnings.** One registration would cover several high-income countries. Its terms on AI tools need to be confirmed first, and SOEP's ban on them also covers the German files there.
 
 | Country | Men 25–34 in a couple, first year | Latest | People in the smallest group, latest year |
 |---|--:|--:|--:|

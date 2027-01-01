@@ -22,7 +22,8 @@ living_arrangements_latam_other.csv. Employment, earnings and design come from:
              2012 (VD4001, VD4002, VD4019, VD4031, V3002; design Estrato, UPA).
   Chile      CASEN 2006-2024 (activ, asiste, ytrabajocor: monthly earnings from all jobs with the ministry's
              imputations; hours in the main job; design varstrat and varunit, estrato and segmento before 2011)
-  Colombia   DANE GEIH, July-September 2010-2024 without 2021 (OCI, DSI, INGLABO monthly earnings, P6800 + P7045 usual
+  Colombia   DANE GEIH, July-September 2010-2024 without 2021 (OCI, DSI, INGLABO monthly earnings, none for
+             unpaid workers by P6430, P6800 + P7045 usual
              hours, P6170 school). Design: dwelling (DIRECTORIO) within department and urban or rural area, as the files
              have no area code.
 
@@ -263,7 +264,7 @@ def colombia(y):
         for m in z.namelist():
             low = (prefix + m).lower()
             if m.lower().endswith(".zip"):
-                if any(q in low for q in lat.Q3):
+                if any(q in low for q in lat.Q3) and not re.match("dta|dat|sav", low.split("/")[-1]):  # up to 2 GB unpacked
                     yield from walk(zipfile.ZipFile(io.BytesIO(z.read(m))), prefix + m + "/")
             elif low.endswith(".csv") and any(q in low for q in lat.Q3):
                 yield low, z, m
@@ -284,9 +285,9 @@ def colombia(y):
                 t["pid"] = t.directorio.str.strip() + "/" + t.secuencia_p.str.strip() + "/" + t.hogar.str.strip() + "/" + t.orden.str.strip()
                 return t
 
-            t = table("who", {"p6020", "p3271", "p6040", "p6050", "p6070", "p6170", "fex_c", "fex_c18", "dpto", "clase"})
-            work = table("work", {"oci", "inglabo", "p6800", "p7045"}).set_index("pid")
-            out = table("no", {"dsi"}).set_index("pid")
+            t = table("who", {"p6020", "p3271", "p6040", "p6050", "p6070", "p6170", "fex_c", "fex_c18", "dpto", "clase", "dsi"})
+            work = table("work", {"oci", "inglabo", "p6430", "p6800", "p7045"}).set_index("pid")
+            jobless = t if "dsi" in t else table("no", {"dsi"})  # in the persons file to 2020
             assert t.pid.is_unique and work.index.is_unique, f"{y} {month}"
             w = t["fex_c18" if "fex_c18" in t else "fex_c"]
             d = pd.DataFrame({"pid": month[0:2] + "/" + t.pid, "hh": t.pid.str.rsplit("/", n=1).str[0],
@@ -297,9 +298,10 @@ def colombia(y):
             d["partner"] = lat.rule_partner(d, inlaw_code=False)
             j = work.reindex(t.pid)
             d["employed"] = t.pid.isin(work.index[num(work.oci).eq(1)]).to_numpy()
-            d["unemployed"] = t.pid.isin(out.index[num(out.dsi).eq(1)]).to_numpy()
+            d["unemployed"] = t.pid.isin(jobless.pid[num(jobless.dsi).eq(1)]).to_numpy()
             d["hours"] = (num(j.p6800).where(lambda h: h < 999).fillna(0) + num(j.p7045).where(lambda h: h < 999).fillna(0)).to_numpy()
-            pay = num(j.inglabo.str.replace(",", "."))
+            unpaid = num(j.p6430).isin([6] if y >= 2022 else [6, 7])  # left blank in INGLABO
+            pay = num(j.inglabo.str.replace(",", ".")).mask(unpaid, 0.0)
             d["earnings"] = np.where(d.employed, pay.to_numpy(), 0.0)  # missing where the person didn't say
             d["round"], d["stratum"] = month[0:2], t.dpto.str.strip() + "-" + t.clase.str.strip()
             d["psu"] = month[0:2] + "/" + t.directorio.str.strip()

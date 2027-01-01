@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-If young adults couple less because they can't afford to, coupling should have fallen mainly among people out of work or on low incomes, or because there are more of them. In Europe, Japan and the US coupling has generally fallen furthest among men without a job or on low incomes. In Mexico and Peru it has fallen among men at almost every level of earnings. However, it has also fallen among men in full-time work and on middle or high earnings, and changes in employment explain little of the decline.
+If young adults couple less because they can't afford to, coupling should have fallen mainly among people out of work or on low incomes, or because there are more of them. In Europe, Japan, the US, Brazil and Chile coupling has generally fallen furthest among men without a job or on low incomes. In Mexico and Peru it has fallen among men at almost every level of earnings, and in Colombia mostly among middle and high earners. However, it has also fallen among men in full-time work and on middle or high earnings, and changes in employment explain little of the decline.
 
 ## Europe
 
@@ -874,6 +874,245 @@ Changes in employment explain little of this. At 25–39 most of the decline com
 In Peru the share of people aged 20–39 with a partner fell from about half in 2010 to under two-fifths in 2025. A second national survey, of women only, shows a similar decline since 2019.
 
 Among women in their early twenties, coupling fell most among those with no earnings. Women in the highest third are at least as likely to have a partner as in 2010 in Mexico and Argentina, but less likely in Peru. In Mexico, almost half of women's decline comes from changes in employment, mainly because fewer are out of the labour force. Women often stop work when they marry or have children, so this doesn't show that working makes women less likely to have a partner.
+
+## Brazil, Chile and Colombia
+
+```{warning}
+More women have earnings of their own in Brazil and Chile than in the first year compared. The change is largest in Chile, where the share of women aged 35–39 with none fell from 38% to 25%. Part of the trend within each group of women there can therefore come from a change in who is in it. Colombia's survey was redesigned in 2022, and much of its decline appears between 2019 and 2022, so the redesign may have added to it.
+```
+
+::::{tab-set}
+
+:::{tab-item} By earnings
+```{raw} html
+<iframe src="../_static/nso/coupling_by_earnings_latam_brazil_chile_colombia.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By employment
+```{raw} html
+<iframe src="../_static/nso/coupling_by_employment_latam_brazil_chile_colombia.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share in each earnings group
+```{raw} html
+<iframe src="../_static/nso/earnings_groups_share_latam_brazil_chile_colombia.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share in each employment group
+```{raw} html
+<iframe src="../_static/nso/employment_groups_share_latam_brazil_chile_colombia.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Living with a partner, by own earnings**
+
+| Men | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Brazil | No earnings | 11 → 8% (−4 ± 2) | 27 → 21% (−6 ± 3) | 46 → 31% (−15 ± 4) | 53 → 43% (−9 ± 4) |
+| Brazil | Lowest third | 29 → 24% (−5 ± 2) | 54 → 46% (−7 ± 3) | 68 → 59% (−10 ± 2) | 74 → 65% (−9 ± 2) |
+| Brazil | Middle third | 30 → 24% (−6 ± 3) | 55 → 51% (−5 ± 3) | 71 → 69% (−2 ± 3) | 80 → 73% (−7 ± 3) |
+| Brazil | Highest third | 32 → 34% (+3 ± 3) | 55 → 55% (0 ± 4) | 74 → 69% (−4 ± 3) | 83 → 75% (−9 ± 3) |
+| Brazil | All | 25 → 22% (−3 ± 1) | 50 → 46% (−4 ± 2) | 68 → 61% (−7 ± 2) | 76 → 68% (−8 ± 1) |
+| Chile | No earnings | 5 → 3% (−2 ± 2) | 13 → 12% (−2 ± 5) | 20 → 23% (+3 ± 7) | 30 → 32% (+2 ± 8) |
+| Chile | Lowest third | 19 → 12% (−7 ± 4) | 39 → 31% (−8 ± 5) | 51 → 46% (−5 ± 5) | 62 → 56% (−7 ± 5) |
+| Chile | Middle third | 22 → 22% (0 ± 5) | 44 → 43% (−1 ± 6) | 65 → 59% (−6 ± 6) | 69 → 66% (−3 ± 7) |
+| Chile | Highest third | 30 → 25% (−4 ± 6) | 40 → 45% (+5 ± 7) | 61 → 65% (+4 ± 6) | 72 → 71% (−1 ± 6) |
+| Chile | All | 15 → 11% (−4 ± 2) | 35 → 33% (−2 ± 3) | 55 → 52% (−3 ± 3) | 64 → 61% (−3 ± 4) |
+| Colombia | No earnings | 7 → 7% (−1 ± 1) | 21 → 18% (−3 ± 3) | 37 → 33% (−4 ± 4) | 52 → 46% (−6 ± 5) |
+| Colombia | Lowest third | 27 → 27% (+1 ± 3) | 52 → 51% (0 ± 3) | 63 → 62% (−1 ± 3) | 69 → 65% (−4 ± 3) |
+| Colombia | Middle third | 31 → 32% (+1 ± 3) | 57 → 48% (−9 ± 3) | 70 → 64% (−6 ± 3) | 74 → 69% (−5 ± 3) |
+| Colombia | Highest third | 34 → 30% (−3 ± 3) | 51 → 40% (−10 ± 3) | 68 → 57% (−11 ± 3) | 74 → 69% (−5 ± 3) |
+| Colombia | All | 23 → 21% (−2 ± 1) | 48 → 42% (−6 ± 2) | 63 → 57% (−6 ± 2) | 70 → 65% (−6 ± 2) |
+
+| Women | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Brazil | No earnings | 46 → 38% (−9 ± 2) | 70 → 60% (−11 ± 2) | 77 → 69% (−8 ± 2) | 80 → 70% (−10 ± 2) |
+| Brazil | Lowest third | 35 → 32% (−3 ± 3) | 58 → 48% (−10 ± 3) | 66 → 56% (−10 ± 3) | 68 → 60% (−8 ± 3) |
+| Brazil | Middle third | 34 → 38% (+3 ± 5) | 55 → 58% (+4 ± 4) | 65 → 65% (0 ± 3) | 66 → 70% (+3 ± 3) |
+| Brazil | Highest third | 32 → 45% (+14 ± 4) | 51 → 59% (+8 ± 4) | 66 → 70% (+4 ± 3) | 70 → 73% (+4 ± 3) |
+| Brazil | All | 40 → 37% (−3 ± 2) | 61 → 56% (−5 ± 2) | 70 → 65% (−5 ± 1) | 73 → 68% (−4 ± 2) |
+| Chile | No earnings | 25 → 16% (−9 ± 3) | 56 → 45% (−11 ± 6) | 74 → 68% (−7 ± 4) | 82 → 74% (−8 ± 4) |
+| Chile | Lowest third | 26 → 17% (−10 ± 5) | 41 → 40% (−1 ± 6) | 49 → 53% (+4 ± 5) | 57 → 57% (0 ± 6) |
+| Chile | Middle third | 27 → 25% (−2 ± 7) | 44 → 43% (−1 ± 8) | 50 → 53% (+3 ± 6) | 52 → 60% (+8 ± 5) |
+| Chile | Highest third | 22 → 30% (+8 ± 6) | 50 → 47% (−3 ± 6) | 56 → 65% (+8 ± 7) | 63 → 72% (+9 ± 6) |
+| Chile | All | 25 → 19% (−6 ± 2) | 50 → 44% (−6 ± 4) | 60 → 60% (0 ± 3) | 67 → 66% (−1 ± 3) |
+| Colombia | No earnings | 43 → 38% (−5 ± 2) | 68 → 63% (−4 ± 2) | 74 → 72% (−1 ± 2) | 78 → 75% (−4 ± 2) |
+| Colombia | Lowest third | 39 → 36% (−3 ± 4) | 56 → 47% (−9 ± 3) | 62 → 53% (−10 ± 3) | 63 → 55% (−8 ± 3) |
+| Colombia | Middle third | 31 → 30% (−1 ± 4) | 43 → 42% (−1 ± 4) | 50 → 49% (−1 ± 4) | 55 → 49% (−6 ± 3) |
+| Colombia | Highest third | 25 → 28% (+3 ± 4) | 41 → 37% (−4 ± 4) | 49 → 51% (+2 ± 4) | 53 → 60% (+8 ± 4) |
+| Colombia | All | 38 → 35% (−3 ± 1) | 56 → 51% (−5 ± 1) | 62 → 59% (−3 ± 1) | 65 → 62% (−4 ± 2) |
+
+**Share of all people in each earnings group**
+
+| Men | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Brazil | No earnings | 27 → 26% (−1 ± 2) | 16 → 14% (−2 ± 1) | 12 → 11% (−1 ± 1) | 11 → 10% (−1 ± 1) |
+| Brazil | Lowest third | 25 → 29% (+4 ± 1) | 30 → 30% (0 ± 1) | 31 → 36% (+4 ± 2) | 30 → 35% (+4 ± 1) |
+| Brazil | Middle third | 26 → 20% (−6 ± 1) | 27 → 33% (+6 ± 2) | 30 → 24% (−5 ± 1) | 30 → 26% (−4 ± 2) |
+| Brazil | Highest third | 22 → 24% (+2 ± 1) | 27 → 23% (−4 ± 2) | 27 → 29% (+1 ± 2) | 28 → 28% (+1 ± 2) |
+| Chile | No earnings | 45 → 54% (+8 ± 3) | 20 → 23% (+3 ± 3) | 10 → 12% (+2 ± 2) | 9 → 9% (−1 ± 2) |
+| Chile | Lowest third | 21 → 16% (−5 ± 2) | 28 → 26% (−2 ± 3) | 30 → 33% (+2 ± 3) | 30 → 30% (0 ± 3) |
+| Chile | Middle third | 15 → 15% (−1 ± 2) | 26 → 27% (+1 ± 3) | 30 → 27% (−3 ± 3) | 31 → 30% (0 ± 3) |
+| Chile | Highest third | 18 → 15% (−3 ± 2) | 27 → 25% (−2 ± 4) | 30 → 28% (−2 ± 3) | 30 → 30% (+1 ± 3) |
+| Colombia | No earnings | 32 → 37% (+5 ± 1) | 16 → 17% (+1 ± 1) | 11 → 13% (+1 ± 1) | 10 → 12% (+2 ± 1) |
+| Colombia | Lowest third | 24 → 22% (−2 ± 1) | 30 → 34% (+4 ± 2) | 32 → 40% (+7 ± 2) | 32 → 39% (+6 ± 2) |
+| Colombia | Middle third | 23 → 23% (0 ± 1) | 27 → 23% (−4 ± 1) | 28 → 20% (−8 ± 1) | 29 → 22% (−7 ± 2) |
+| Colombia | Highest third | 21 → 19% (−3 ± 1) | 27 → 25% (−1 ± 1) | 29 → 28% (0 ± 2) | 29 → 28% (−1 ± 2) |
+
+| Women | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Brazil | No earnings | 48 → 43% (−6 ± 2) | 41 → 35% (−6 ± 2) | 38 → 33% (−5 ± 1) | 38 → 32% (−6 ± 1) |
+| Brazil | Lowest third | 22 → 28% (+5 ± 1) | 20 → 23% (+2 ± 1) | 21 → 23% (+1 ± 1) | 22 → 23% (+1 ± 1) |
+| Brazil | Middle third | 13 → 15% (+3 ± 1) | 20 → 21% (+1 ± 1) | 21 → 24% (+3 ± 1) | 20 → 24% (+3 ± 1) |
+| Brazil | Highest third | 17 → 14% (−2 ± 1) | 18 → 21% (+3 ± 1) | 20 → 20% (+1 ± 1) | 19 → 21% (+2 ± 1) |
+| Chile | No earnings | 64 → 63% (−2 ± 2) | 43 → 35% (−8 ± 4) | 36 → 27% (−10 ± 3) | 38 → 25% (−13 ± 3) |
+| Chile | Lowest third | 12 → 13% (+1 ± 2) | 19 → 26% (+7 ± 3) | 21 → 25% (+3 ± 3) | 23 → 25% (+2 ± 3) |
+| Chile | Middle third | 11 → 12% (+1 ± 2) | 19 → 17% (−2 ± 2) | 21 → 24% (+3 ± 2) | 19 → 25% (+7 ± 2) |
+| Chile | Highest third | 12 → 12% (+1 ± 2) | 18 → 22% (+3 ± 3) | 21 → 24% (+3 ± 3) | 20 → 24% (+4 ± 3) |
+| Colombia | No earnings | 59 → 59% (0 ± 1) | 46 → 42% (−4 ± 1) | 41 → 38% (−3 ± 1) | 40 → 37% (−3 ± 2) |
+| Colombia | Lowest third | 14 → 14% (0 ± 1) | 18 → 22% (+4 ± 1) | 20 → 23% (+3 ± 1) | 21 → 22% (+1 ± 1) |
+| Colombia | Middle third | 14 → 15% (0 ± 1) | 18 → 17% (−1 ± 1) | 20 → 19% (0 ± 1) | 20 → 21% (+1 ± 1) |
+| Colombia | Highest third | 13 → 13% (0 ± 1) | 18 → 19% (+1 ± 1) | 19 → 20% (+1 ± 1) | 20 → 21% (+1 ± 1) |
+
+**Living with a partner, by employment**
+
+| Men | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Brazil | Employed full-time | 31 → 28% (−3 ± 2) | 55 → 51% (−4 ± 2) | 72 → 66% (−6 ± 2) | 80 → 71% (−8 ± 2) |
+| Brazil | Employed part-time | 18 → 20% (+2 ± 3) | 43 → 44% (+1 ± 5) | 62 → 56% (−6 ± 5) | 72 → 63% (−8 ± 5) |
+| Brazil | Unemployed | 16 → 11% (−5 ± 3) | 34 → 24% (−9 ± 6) | 55 → 37% (−17 ± 8) | 65 → 52% (−13 ± 8) |
+| Brazil | Not in labour force, in education | 3 → 2% (−1 ± 2) | 10 → 11% (+1 ± 8) | – | – |
+| Brazil | Not in labour force, not in education | 14 → 9% (−5 ± 3) | 26 → 21% (−6 ± 4) | 42 → 29% (−13 ± 5) | 47 → 40% (−7 ± 5) |
+| Brazil | All | 25 → 22% (−3 ± 1) | 50 → 46% (−4 ± 2) | 68 → 61% (−7 ± 2) | 76 → 68% (−8 ± 1) |
+| Chile | Employed full-time | 25 → 23% (−3 ± 3) | 44 → 42% (−2 ± 4) | 60 → 58% (−3 ± 4) | 68 → 66% (−3 ± 4) |
+| Chile | Employed part-time | 13 → 11% (−2 ± 6) | 24 → 25% (+1 ± 8) | 45 → 44% (−1 ± 10) | 63 → 53% (−10 ± 9) |
+| Chile | Unemployed | 13 → 6% (−6 ± 8) | 25 → 18% (−7 ± 9) | 32 → 31% (0 ± 10) | 47 → 41% (−6 ± 12) |
+| Chile | Not in labour force, in education | 2 → 2% (0 ± 1) | 5 → 5% (0 ± 5) | – | – |
+| Chile | Not in labour force, not in education | 5 → 4% (−1 ± 4) | 13 → 12% (−1 ± 8) | 17 → 19% (+2 ± 10) | 19 → 24% (+5 ± 8) |
+| Chile | All | 15 → 11% (−4 ± 2) | 35 → 33% (−2 ± 3) | 55 → 52% (−3 ± 3) | 64 → 61% (−3 ± 4) |
+| Colombia | Employed full-time | 31 → 32% (0 ± 2) | 54 → 48% (−6 ± 2) | 67 → 61% (−6 ± 2) | 73 → 68% (−5 ± 2) |
+| Colombia | Employed part-time | 15 → 13% (−1 ± 4) | 33 → 34% (+1 ± 6) | 49 → 48% (−1 ± 6) | 62 → 58% (−4 ± 7) |
+| Colombia | Unemployed | 12 → 11% (0 ± 3) | 24 → 20% (−4 ± 4) | 43 → 38% (−5 ± 6) | 59 → 48% (−11 ± 7) |
+| Colombia | Not in labour force, in education | 1 → 1% (0 ± 1) | 11 → 3% (−7 ± 5) | 12 → 16% (+4 ± 10) | – |
+| Colombia | Not in labour force, not in education | 6 → 10% (+4 ± 3) | 10 → 19% (+8 ± 5) | 20 → 23% (+4 ± 7) | 29 → 35% (+6 ± 9) |
+| Colombia | All | 23 → 21% (−2 ± 1) | 48 → 42% (−6 ± 2) | 63 → 57% (−6 ± 2) | 70 → 65% (−6 ± 2) |
+
+| Women | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Brazil | Employed full-time | 33 → 39% (+6 ± 3) | 53 → 55% (+2 ± 2) | 64 → 64% (+1 ± 2) | 66 → 68% (+2 ± 2) |
+| Brazil | Employed part-time | 37 → 30% (−7 ± 4) | 63 → 55% (−8 ± 4) | 73 → 62% (−11 ± 4) | 75 → 67% (−8 ± 3) |
+| Brazil | Unemployed | 29 → 26% (−3 ± 5) | 49 → 42% (−7 ± 6) | 57 → 52% (−5 ± 6) | 64 → 54% (−10 ± 7) |
+| Brazil | Not in labour force, in education | 18 → 11% (−7 ± 3) | 51 → 44% (−7 ± 8) | 67 → 63% (−4 ± 9) | 80 → 65% (−16 ± 10) |
+| Brazil | Not in labour force, not in education | 63 → 54% (−9 ± 3) | 78 → 66% (−11 ± 3) | 81 → 72% (−9 ± 2) | 82 → 73% (−9 ± 3) |
+| Brazil | All | 40 → 37% (−3 ± 2) | 61 → 56% (−5 ± 2) | 70 → 65% (−5 ± 1) | 73 → 68% (−4 ± 2) |
+| Chile | Employed full-time | 25 → 29% (+4 ± 4) | 46 → 44% (−1 ± 5) | 51 → 57% (+6 ± 4) | 56 → 64% (+7 ± 4) |
+| Chile | Employed part-time | 25 → 16% (−9 ± 6) | 43 → 40% (−3 ± 7) | 57 → 58% (+1 ± 10) | 62 → 62% (0 ± 7) |
+| Chile | Unemployed | 19 → 16% (−3 ± 7) | 31 → 32% (+1 ± 12) | 54 → 51% (−2 ± 13) | 59 → 54% (−5 ± 20) |
+| Chile | Not in labour force, in education | 6 → 6% (0 ± 2) | 20 → 20% (+1 ± 10) | – | – |
+| Chile | Not in labour force, not in education | 49 → 39% (−10 ± 6) | 70 → 61% (−8 ± 6) | 78 → 73% (−4 ± 4) | 84 → 78% (−6 ± 3) |
+| Chile | All | 25 → 19% (−6 ± 2) | 50 → 44% (−6 ± 4) | 60 → 60% (0 ± 3) | 67 → 66% (−1 ± 3) |
+| Colombia | Employed full-time | 30 → 31% (+2 ± 2) | 43 → 41% (−2 ± 2) | 52 → 50% (−2 ± 2) | 55 → 54% (−2 ± 2) |
+| Colombia | Employed part-time | 42 → 34% (−8 ± 4) | 63 → 52% (−11 ± 4) | 67 → 59% (−9 ± 4) | 69 → 63% (−6 ± 4) |
+| Colombia | Unemployed | 30 → 29% (−1 ± 3) | 49 → 41% (−8 ± 4) | 55 → 53% (−1 ± 5) | 60 → 53% (−7 ± 5) |
+| Colombia | Not in labour force, in education | 15 → 11% (−4 ± 3) | 45 → 38% (−7 ± 8) | 66 → 60% (−6 ± 12) | 87 → 62% (−25 ± 14) |
+| Colombia | Not in labour force, not in education | 65 → 64% (−1 ± 3) | 79 → 78% (−1 ± 2) | 80 → 79% (−1 ± 2) | 82 → 81% (−2 ± 2) |
+| Colombia | All | 38 → 35% (−3 ± 1) | 56 → 51% (−5 ± 1) | 62 → 59% (−3 ± 1) | 65 → 62% (−4 ± 2) |
+
+**Share of all people in each employment group**
+
+| Men | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Brazil | Employed full-time | 65 → 63% (−2 ± 2) | 76 → 77% (+1 ± 1) | 80 → 80% (−1 ± 1) | 80 → 80% (0 ± 1) |
+| Brazil | Employed part-time | 10 → 11% (+1 ± 1) | 9 → 10% (+1 ± 1) | 8 → 9% (+1 ± 1) | 9 → 10% (0 ± 1) |
+| Brazil | Unemployed | 9 → 7% (−2 ± 1) | 6 → 4% (−2 ± 1) | 4 → 4% (−1 ± 1) | 3 → 3% (0 ± 1) |
+| Brazil | Not in labour force, in education | 7 → 7% (0 ± 1) | 1 → 2% (0 ± 0) | – | – |
+| Brazil | Not in labour force, not in education | 9 → 11% (+2 ± 1) | 7 → 8% (+1 ± 1) | 6 → 7% (0 ± 1) | 7 → 7% (0 ± 1) |
+| Chile | Employed full-time | 45 → 34% (−12 ± 3) | 69 → 66% (−3 ± 3) | 81 → 79% (−2 ± 2) | 83 → 81% (−1 ± 2) |
+| Chile | Employed part-time | 9 → 11% (+2 ± 2) | 10 → 10% (0 ± 2) | 8 → 9% (+1 ± 2) | 8 → 9% (+1 ± 2) |
+| Chile | Unemployed | 9 → 12% (+2 ± 2) | 6 → 10% (+3 ± 2) | 5 → 6% (+1 ± 1) | 4 → 5% (+1 ± 1) |
+| Chile | Not in labour force, in education | 27 → 34% (+7 ± 3) | 9 → 7% (−2 ± 2) | – | – |
+| Chile | Not in labour force, not in education | 9 → 9% (0 ± 2) | 5 → 7% (+2 ± 1) | 5 → 5% (0 ± 2) | 5 → 4% (−1 ± 1) |
+| Colombia | Employed full-time | 62 → 57% (−6 ± 2) | 79 → 77% (−2 ± 1) | 84 → 83% (−2 ± 1) | 86 → 84% (−2 ± 1) |
+| Colombia | Employed part-time | 10 → 9% (−1 ± 1) | 8 → 7% (−1 ± 1) | 6 → 6% (0 ± 1) | 6 → 6% (0 ± 1) |
+| Colombia | Unemployed | 13 → 12% (−1 ± 1) | 9 → 9% (0 ± 1) | 6 → 7% (+1 ± 1) | 5 → 6% (+1 ± 1) |
+| Colombia | Not in labour force, in education | 10 → 16% (+6 ± 1) | 2 → 3% (+1 ± 0) | 0 → 1% (0 ± 0) | – |
+| Colombia | Not in labour force, not in education | 4 → 6% (+2 ± 1) | 2 → 4% (+2 ± 1) | 3 → 4% (+1 ± 1) | 2 → 4% (+1 ± 1) |
+
+| Women | | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|---|--:|--:|--:|--:|
+| Brazil | Employed full-time | 40 → 44% (+5 ± 2) | 46 → 52% (+6 ± 2) | 46 → 53% (+6 ± 2) | 45 → 54% (+8 ± 2) |
+| Brazil | Employed part-time | 14 → 14% (0 ± 1) | 15 → 14% (−1 ± 1) | 17 → 15% (−2 ± 1) | 20 → 16% (−4 ± 1) |
+| Brazil | Unemployed | 10 → 8% (−2 ± 1) | 8 → 6% (−1 ± 1) | 6 → 5% (−1 ± 1) | 5 → 4% (0 ± 1) |
+| Brazil | Not in labour force, in education | 10 → 11% (+1 ± 1) | 4 → 3% (0 ± 1) | 2 → 2% (0 ± 0) | 2 → 1% (0 ± 0) |
+| Brazil | Not in labour force, not in education | 27 → 23% (−4 ± 1) | 28 → 25% (−3 ± 1) | 28 → 26% (−2 ± 1) | 29 → 25% (−4 ± 1) |
+| Chile | Employed full-time | 25 → 22% (−3 ± 2) | 44 → 48% (+4 ± 3) | 49 → 57% (+8 ± 3) | 45 → 58% (+13 ± 3) |
+| Chile | Employed part-time | 9 → 13% (+5 ± 2) | 11 → 15% (+4 ± 2) | 13 → 15% (+1 ± 2) | 14 → 15% (+1 ± 2) |
+| Chile | Unemployed | 10 → 12% (+2 ± 2) | 7 → 10% (+2 ± 2) | 5 → 7% (+2 ± 1) | 5 → 6% (0 ± 2) |
+| Chile | Not in labour force, in education | 30 → 38% (+7 ± 3) | 7 → 8% (+1 ± 1) | – | – |
+| Chile | Not in labour force, not in education | 26 → 15% (−12 ± 2) | 31 → 19% (−12 ± 3) | 30 → 20% (−11 ± 3) | 35 → 20% (−14 ± 3) |
+| Colombia | Employed full-time | 33 → 33% (+1 ± 1) | 44 → 49% (+5 ± 1) | 48 → 52% (+4 ± 2) | 47 → 52% (+5 ± 2) |
+| Colombia | Employed part-time | 13 → 10% (−3 ± 1) | 15 → 11% (−3 ± 1) | 16 → 13% (−3 ± 1) | 19 → 14% (−5 ± 1) |
+| Colombia | Unemployed | 16 → 13% (−3 ± 1) | 13 → 11% (−1 ± 1) | 10 → 9% (−1 ± 1) | 9 → 8% (−1 ± 1) |
+| Colombia | Not in labour force, in education | 12 → 19% (+7 ± 1) | 3 → 4% (+1 ± 1) | 1 → 1% (0 ± 0) | 1 → 1% (0 ± 0) |
+| Colombia | Not in labour force, not in education | 25 → 24% (−1 ± 1) | 26 → 24% (−2 ± 1) | 25 → 25% (0 ± 1) | 25 → 26% (+1 ± 1) |
+
+**Change in the share with a partner, points**
+
+| Shift-share | | Change | Employment mix | Within groups | of which full-time employed |
+|---|---|--:|--:|--:|--:|
+| Brazil | Men 20–24 | −2.8 | −0.3 | −2.5 | −1.8 |
+| Brazil | Men 25–29 | −4.0 | +0.1 | −4.1 | −3.4 |
+| Brazil | Men 30–34 | −6.8 | −0.1 | −6.6 | −4.5 |
+| Brazil | Men 35–39 | −8.3 | +0.1 | −8.4 | −6.7 |
+| Brazil | Women 20–24 | −2.7 | −0.8 | −1.9 | +2.3 |
+| Brazil | Women 25–29 | −4.7 | −0.5 | −4.1 | +0.8 |
+| Brazil | Women 30–34 | −4.6 | −0.2 | −4.4 | +0.3 |
+| Brazil | Women 35–39 | −4.3 | −0.6 | −3.8 | +0.8 |
+| Chile | Men 20–24 | −4.4 | −2.2 | −2.2 | −1.1 |
+| Chile | Men 25–29 | −2.2 | −0.5 | −1.7 | −1.1 |
+| Chile | Men 30–34 | −2.9 | −0.5 | −2.4 | −2.2 |
+| Chile | Men 35–39 | −2.8 | +0.2 | −3.1 | −2.1 |
+| Chile | Women 20–24 | −6.3 | −4.0 | −2.2 | +1.0 |
+| Chile | Women 25–29 | −5.9 | −3.1 | −2.9 | −0.5 |
+| Chile | Women 30–34 | −0.4 | −2.4 | +2.0 | +3.3 |
+| Chile | Women 35–39 | −1.3 | −3.0 | +1.6 | +3.7 |
+| Colombia | Men 20–24 | −1.7 | −1.9 | +0.2 | +0.1 |
+| Colombia | Men 25–29 | −5.7 | −0.9 | −4.8 | −4.6 |
+| Colombia | Men 30–34 | −6.1 | −0.7 | −5.4 | −5.1 |
+| Colombia | Men 35–39 | −5.8 | −0.7 | −5.1 | −4.4 |
+| Colombia | Women 20–24 | −3.1 | −1.7 | −1.4 | +0.6 |
+| Colombia | Women 25–29 | −5.1 | −1.1 | −4.0 | −1.1 |
+| Colombia | Women 30–34 | −3.0 | −0.4 | −2.6 | −1.0 |
+| Colombia | Women 35–39 | −3.5 | −0.4 | −3.1 | −0.9 |
+:::
+
+:::{tab-item} Notes
+```{note}
+National household surveys: Brazil, IBGE [PNAD and PNAD Contínua](https://ftp.ibge.gov.br/Trabalho_e_Rendimento/), 2004, 2006, 2008, 2009 and 2011, then first visits in 2012, 2014, 2016, 2018, 2019 and 2022–2025; Chile, Ministry of Social Development [CASEN](https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen), 2006, 2009, 2011, 2013, 2015, 2017, 2022 and 2024; Colombia, DANE [GEIH](https://microdatos.dane.gov.co/index.php/catalog/819), July to September of 2010–2024 without 2021. A partner is a husband, wife or cohabiting partner in the same household, including couples living with parents or other relatives.
+
+Lines are cut where figures aren't comparable. Brazil replaced its survey in 2012, and the new one identifies partners only from relationships to the head of household. Both surveys ran in 2012, when the new one put the share with a partner 1 to 3 points higher, depending on age and sex. Chile's sample was redrawn and Colombia's survey redesigned in 2022. Colombia's share with a partner fell by 1 to 4 points between 2018–19 and 2022–23, depending on age and sex, and how much of this is real isn't known. Chile's 2020 survey was a short telephone interview and isn't used.
+
+The table compares 2012 with 2025 in Brazil, 2011 with 2024 in Chile, and the averages of 2010–12 and 2022–24 in Colombia. Margins and the bars on the charts are 95% intervals that allow for unequal weights, strata and clustering by survey area. Colombia's files don't identify areas, so its margins allow only for clustering by home and are probably too narrow. Groups with fewer than 50 people in a year are left out of the charts, and those with fewer than 100 in either period out of the table.
+
+Earnings are a person's own, from all jobs, per month: usual earnings in Brazil, and in Chile the ministry's figure, which fills in missing amounts and includes earnings of some people without work when interviewed. The thirds are of people with earnings, within each age band, sex and year (month in Colombia), so they hold a person's rank and not a fixed amount. People with the same earnings are kept together, and up to a fifth of earners are paid exactly the same round amount or minimum wage, so the thirds are uneven and their sizes jump between years. No earnings includes unpaid family workers. Workers whose earnings weren't recorded are left out of the figures by earnings: 1–4% in Brazil's older survey and 1–6% in Colombia. In Colombia in 2020 it was 26%, so that year is missing by earnings.
+
+Full-time is 35 hours or more a week over all jobs, or in the main job in Chile, and workers with no hours recorded are counted as full-time. In education means attending school or university. Employment mix is the part of the change from groups growing or shrinking, and within groups is the part from each group's share with a partner changing.
+```
+:::
+
+::::
+
+Coupling among men aged 25–39 has fallen by around 4 to 8 percentage points in Brazil since 2012 and by around 6 points in Colombia since 2010. In Chile it has fallen less, by around 3 points since 2011.
+
+In Brazil and Chile it has generally fallen more among men with low earnings than among men with high earnings, and high earners in Chile are about as likely to have a partner as in 2011. Colombia is the exception. Coupling there has fallen most among middle and high earners aged 25–34 and has changed little among low earners of the same age. However, most of this difference appeared only after the survey was redesigned. Low pay may therefore explain part of the decline in Brazil and Chile, but there is no sign of this in Colombia.
+
+In all three countries most of the decline among men aged 25–39 comes from men in full-time work being less likely to have a partner. Changes in employment explain little of it.
+
+Coupling has generally fallen among women with no earnings, while women in the highest third are generally at least as likely to have a partner as before. In Brazil, high earners were less likely than low earners to have a partner at 25–29 in 2012, and are now more likely.
 
 ## Japan
 

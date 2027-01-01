@@ -45,12 +45,19 @@ EARNINGS = ["No earnings", "Lowest third", "Middle third", "Highest third"]
 COLORS = {**dict(zip(EMPLOYMENT, ["#1f77b4", "#2ca02c", "#d62728", "#9467bd", "#ff7f0e"])),
           **income_colors(EARNINGS[1:]), "No earnings": NO_INCOME_LINE["color"]}
 YEARS = {"Mexico": list(range(2008, 2025, 2)), "Peru": list(range(2008, 2026)),
-         "Argentina": [y for y in range(2003, 2026) if y != 2015]}
+         "Argentina": [y for y in range(2003, 2026) if y != 2015],
+         "Brazil, PNAD": [2004, 2006, 2008, 2009, 2011, 2012], "Brazil": [2012, 2014, 2016, 2018, 2019, 2022, 2023, 2024, 2025],
+         "Chile": [2006, 2009, 2011, 2013, 2015, 2017, 2022, 2024],
+         "Colombia": [y for y in range(2010, 2025) if y != 2021]}
+NO_EARNINGS = {("Colombia", 2020)}  # missing for 26% of workers
 PERIODS = {"Mexico": ([2010], [2024]), "Peru": ([2009, 2010, 2011], [2023, 2024, 2025]),
-           "Argentina": ([2009, 2010, 2011], [2023, 2024, 2025])}
+           "Argentina": ([2009, 2010, 2011], [2023, 2024, 2025]),
+           "Brazil": ([2012], [2025]), "Chile": ([2011], [2024]), "Colombia": ([2010, 2011, 2012], [2022, 2023, 2024])}
 # relaunched survey; new series; new area codes and a 2.5-point rise
-BREAKS = {"Argentina": (2016,), "Mexico": (2016,), "Peru": (2015,)}
-SETS = {"": ["Mexico", "Peru", "Argentina"]}
+BREAKS = {"Argentina": (2016,), "Mexico": (2016,), "Peru": (2015,),
+          "Brazil": (2012,), "Chile": (2022,), "Colombia": (2022,)}  # other survey; new sample; redesigned survey
+SETS = {"": ["Mexico", "Peru", "Argentina"], "_brazil_chile_colombia": ["Brazil", "Chile", "Colombia"]}
+SMOOTHED = {""}  # the others have too few years between breaks
 PHONE = {"Peru", "Argentina"}  # 2020 interviews wholly or partly by telephone
 MIN_N = 50  # people in a group in a year
 TABLE_N = 100  # people in a group in each period
@@ -74,6 +81,8 @@ def load(country, years):
             e = e.sort_values("earnings", kind="stable")
             below = (e.w_earnings.cumsum() - e.w_earnings).groupby(e.earnings).transform("min") / e.w_earnings.sum()
             d.loc[e.index, "third"] = np.array(EARNINGS[1:], dtype=object)[(below * 3).astype(int).clip(0, 2)]
+        if (country, y) in NO_EARNINGS:
+            d["third"] = None
         frames.append(d.drop(columns=["hours", "student", "earnings", "round"]).assign(year=y))
     return pd.concat(frames, ignore_index=True)
 
@@ -97,7 +106,8 @@ def estimates(d):
         if "employment" in a and a.employment.notna().all():
             parts.append(("employment", a.employment, a, "w"))
         k = a[a.third.notna() & (a.w_earnings > 0)]
-        parts.append(("earnings", k.third, k, "w_earnings"))
+        if len(k):
+            parts.append(("earnings", k.third, k, "w_earnings"))
         for breakdown, group, base, weight in parts:
             w, y = base[weight].to_numpy(), base.year.to_numpy()
             total = pd.Series(w).groupby(y).transform("sum").to_numpy()
@@ -153,7 +163,7 @@ def shift_share(m):
 
 
 # ---------------------------------------------------------------- charts
-def plot(t, countries, breakdown, order, y, title, ytitle, top, phone_y=0):
+def plot(t, countries, breakdown, order, y, title, ytitle, top, phone_y=0, smooth=True):
     fig = make_subplots(rows=3, cols=4, shared_yaxes=True, shared_xaxes=True, vertical_spacing=0.07,
                         horizontal_spacing=0.025,
                         subplot_titles=[f"{c}, {b.replace('-', '–')}" for c in countries for b in BANDS])
@@ -168,15 +178,16 @@ def plot(t, countries, breakdown, order, y, title, ytitle, top, phone_y=0):
                         x = x[x.n >= MIN_N]
                     dash = NO_INCOME_LINE["dash"] if g == "No earnings" else None
                     hover = f"{c}, {sex.lower()} {b}, {g.lower()}, %{{x}}: %{{y:.1f}}%<extra></extra>"
-                    if y == "couple_rate":  # noisy enough to smooth, by noise(); the shares of people aren't
+                    if y == "couple_rate" and smooth:  # noisy enough to smooth, by noise(); the shares of people aren't
                         traces = trend_traces(x.year, x[y], name=g, color=COLORS[g], showlegend=i == j == 0,
                                               breaks=BREAKS[c], hovertemplate=hover, dash=dash)
                     else:
-                        x = x.set_index("year")[y]
+                        x = x.set_index("year")[[y, "couple_se"]]
                         for b0 in BREAKS[c]:
                             x.loc[b0 - 0.5] = np.nan  # cuts the line
                         x = x.sort_index()
-                        traces = [go.Scatter(x=x.index, y=x, name=g, legendgroup=g, showlegend=i == j == 0,
+                        bars = dict(array=1.96 * x.couple_se, thickness=0.8, width=0) if y == "couple_rate" else None
+                        traces = [go.Scatter(x=x.index, y=x[y], error_y=bars, name=g, legendgroup=g, showlegend=i == j == 0,
                                              mode="lines+markers", marker_size=4, line=dict(color=COLORS[g], width=1.8, dash=dash),
                                              hovertemplate=hover)]
                     for tr in traces:
@@ -254,10 +265,13 @@ if __name__ == "__main__":
     shift_share(m).round(2).to_csv(OUT / "coupling_by_earnings_latam_shift_share.csv", index=False)
     for end, countries in SETS.items():
         noise(t[t.country.isin(countries)])
+        # Brazil's older survey up to 2011, then the newer one
+        shown = t[~((t.country == "Brazil, PNAD") & (t.year == 2012))].replace({"country": {"Brazil, PNAD": "Brazil"}})
         for breakdown, order, k, name, title, ytitle, top in (
                 ("earnings", EARNINGS, "couple_rate", "coupling_by_earnings", "Living with a partner, by own earnings", "% with a partner", 100),
                 ("earnings", EARNINGS, "share", "earnings_groups_share", "Share of all people in each earnings group", "% of age group", 80),
                 ("employment", EMPLOYMENT, "couple_rate", "coupling_by_employment", "Living with a partner, by employment", "% with a partner", 100),
                 ("employment", EMPLOYMENT, "share", "employment_groups_share", "Share of all people in each employment group", "% of age group", 100)):
-            fig = plot(t, countries, breakdown, order, k, title, ytitle, top, {("share", 80): 105, ("share", 100): 60}.get((k, top), 0))
+            fig = plot(shown, countries, breakdown, order, k, title, ytitle, top, {("share", 80): 105, ("share", 100): 103}.get((k, top), 0),
+                       end in SMOOTHED)
             write_html(fig, OUT / f"{name}_latam{end}.html")
