@@ -4,9 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer people aged 25–34 live with a partner than in 2010 in almost every country with data. Where they live instead differs. In Spain, Peru, Mexico and Singapore more live with their parents, while in Finland, Japan and France more live alone.
-
-The fall itself is on [Coupling](../background/coupling.md) and home-leaving ages are on [Leaving home](../factors/leaving-home.md).
+[Fewer people aged 25–34 live with a partner](../background/coupling.md) than in 2010 in almost every country with data. Where they live instead differs. In Spain, Peru, Mexico and Singapore more live with their parents, while in Finland, Japan and France more live alone.
 
 ## Ages 25–34 by country
 
@@ -94,7 +92,7 @@ The last four columns are changes in percentage points.
 
 :::{tab-item} Notes
 ```{note}
-Ages 25–34, except Austria (25–29) and South Korea (19–34). With parents means no partner in the home. Other is lone parents, people sharing or with other relatives, and residents of institutions where the source counts them. Lines are cut where the method changed. Changes run from 2010, or the first year after it, to the latest year. Levels are not strictly comparable between countries.
+Ages 25–34, except Austria (25–29) and South Korea (19–34). With parents means no partner in the home. Other is lone parents, people sharing or with other relatives, and residents of institutions where the source counts them. Lines are cut where the method changed. Changes run from 2010, or the first year after it, to the latest year. Levels are not strictly comparable between countries. In Italy women more often stay with their parents and men more often live alone. Slovenia is the only country where coupling rose for both sexes, and fewer young adults there live with their parents.
 
 Registers and censuses: Statistics Finland [12c6](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__perh/statfin_perh_pxt_12c6.px/); CBS [37620](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37620/table); Statistics Sweden [HushallT07](https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101S/HushallT07); Statistics Slovenia [05E3002S](https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05E3002S.px); INSEE [MEN7](https://www.insee.fr/fr/statistiques/2053587) (each year is a five-year average; same-sex couples counted from 2013, new household form from 2018); Statistics Canada [98-10-0134](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810013401); Stats NZ [CEN23_FHH_036](https://explore.data.stats.govt.nz/vis?df[ds]=ds-nsiws-disseminate&df[id]=CEN23_FHH_036&df[ag]=STATSNZ&df[vs]=1.0) (administrative data fill more gaps in 2018 and 2023); CSO Ireland [F3059](https://data.cso.ie/table/F3059) and related tables (no full split published for 2022); ONS censuses 2011 and 2021 for England and Wales; Japan [Population Census](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521); [South Korea census](https://eiec.kdi.re.kr/policy/materialView.do?num=245134) (register-based from 2015; with a partner means a couple household).
 
@@ -108,11 +106,9 @@ Changes that cross a change of method: Italy and Spain (2021), Austria (2021), M
 
 ::::
 
-The countries with the largest falls in coupling mostly saw more young adults living with their parents. In Spain, the share living with a partner fell by about 13 points between 2010 and 2025, and the share living with their parents rose by about 11. Peru, Mexico and Singapore followed the same pattern, as did Canada, New Zealand and the Netherlands with smaller falls. This suggests that in these countries fewer young adults form a household of their own, in addition to fewer forming a couple.
+The countries with the largest falls in coupling mostly saw more young adults living with their parents. In Spain, the share living with a partner fell by about 13 points between 2010 and 2025, and the share living with their parents rose by about 11. This suggests that in these countries fewer young adults form a household of their own, in addition to fewer forming a couple.
 
-In Finland, Japan and France the fall is matched mostly by living alone. In Japan living with parents also fell, so young adults increasingly leave home without moving in with a partner. In Italy the two sexes differ, as women more often stay with their parents and men more often live alone.
-
-Slovenia is the only country where coupling rose for both sexes, and fewer young adults there live with their parents.
+In Finland, Japan and France the fall is matched mostly by living alone. In Japan living with parents also fell, so young adults increasingly leave home without moving in with a partner.
 
 Coupling fell whether young adults stayed home or lived alone. It follows that staying in the parental home can't be a general explanation for the decline.
 
@@ -256,7 +252,7 @@ Eurostat [persons by household composition](https://ec.europa.eu/eurostat/databr
 
 Region figures are unweighted means of both sexes, 2010 to 2019. Finland is the only Nordic country that passes the consistency check.
 
-Italy after 2019: Istat, Aspects of Daily Life, [public-use files](https://www.istat.it/dati/microdati/ad-uso-pubblico/) ([CC BY 4.0](https://www.istat.it/note-legali/)), averages of 2013–14 and 2023–24. These files can differ slightly from published figures, and Istat isn't responsible for this analysis.
+Italy after 2019: Istat, Aspects of Daily Life, [public-use files](https://www.istat.it/dati/microdati/ad-uso-pubblico/) ([CC BY 4.0](https://www.istat.it/note-legali/)), averages of 2013–14 and 2023–24. These files can differ slightly from published figures, and Istat isn't responsible for this analysis. The share of women aged 18–24 living with a partner fell by half between 2013 and 2024, from 7% to 3%, and nine in ten now live with their parents.
 ```
 :::
 
@@ -272,6 +268,6 @@ Change from 2010 to 2019, percentage points:
 | Nordic | FI | −3.8 | +0.4 | +5.7 | −2.3 |
 | Türkiye | TR | −3.4 | +6.7 | +1.2 | −4.5 |
 
-At 18–24 coupling fell in Western and Southern Europe and more young adults stayed with their parents. The rise in living with parents was larger than the fall in coupling, so some who would otherwise have lived alone or shared also stayed at home. In Italy the share of women aged 18–24 living with a partner fell by half between 2013 and 2024, from 7% to 3%, and nine in ten now live with their parents. In contrast, in Central and Eastern Europe coupling at 18–24 did not fall and fewer lived with their parents.
+At 18–24 coupling fell in Western and Southern Europe and more young adults stayed with their parents. The rise in living with parents was larger than the fall in coupling, so some who would otherwise have lived alone or shared also stayed at home. In contrast, in Central and Eastern Europe coupling at 18–24 did not fall and fewer lived with their parents.
 
 Staying at home suggests a barrier to forming a household. However, people may also stay home because they have no partner, or not partner because they stay home.

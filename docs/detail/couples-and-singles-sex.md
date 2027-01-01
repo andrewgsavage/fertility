@@ -4,15 +4,13 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-More young people have had no sexual partner in the past year. This is almost entirely because fewer live in couples and fewer singles have a partner. Couples having no sex at all adds very little to the rise.
-
-This adds to [Sexual inactivity rates](sexual-inactivity.md) and [Less sex and births](../background/sex-vs-births.md).
+More young people have had [no sexual partner](sexual-inactivity.md) in the past year. This is almost entirely because fewer live in couples and fewer singles have a partner. Couples having no sex at all adds very little to the rise.
 
 ## Couples and singles
 
-- Under 35, couples changed the total by less than a point in both countries. Over all ages 18–69 in France they added about two points, so the trend is different among older couples.
-- Singles and the share in couples explain the rest. In the US since 2006–10 the rise is clear only at 25–34, where most of it is singles for both sexes. At 18–24 the share in couples fell, but the total rise is within sampling error. In France most of the rise is less sex among singles for young men and fewer couples for young women.
-- Couples may still be having sex less often. Among US women aged 18–24 in couples the average was stable near 10 times in four weeks until 2011–15 and then fell to under 8, whereas other ages show no clear decline. The average also fell among partnered French women aged 18–29.
+- Under 35, couples changed the total by less than a point in the US and France. Singles and the share in couples explain the rest.
+- In the US most of the rise at 25–34 is among singles. In France most of it is less sex among singles for young men and fewer couples for young women.
+- Couples may still be having sex less often. The average fell among US women aged 18–24 in couples and among partnered French women aged 18–29, whereas other ages in the US show no clear decline.
 
 **Fewer couples is already counted as part of [coupling](../factors/partnership-formation.md), so only less sex among singles, and less frequent sex in couples, could be separate causes of fewer births.** Less sex among singles could also be a reason fewer people become couples.
 
@@ -119,9 +117,9 @@ This adds to [Sexual inactivity rates](sexual-inactivity.md) and [Less sex and b
 ```{note}
 The total change is split into the fall in the share in couples times the gap between couples and singles, and the change within each group times its size, averaging the two dates. US couples are married or cohabiting, so singles include people with a partner they don't live with.
 
-US: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files 2002, 2006–10, 2011–15 and 2015–19, opposite-sex partners and vaginal intercourse, weighted; 95% intervals from bootstrap replicates over strata and clusters. 2011–15 and 2015–19 each pool two files. Rounds from 2022–23 are left out (new design). Frequency is capped at 60.
+US: [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/) public-use files 2002, 2006–10, 2011–15 and 2015–19, opposite-sex partners and vaginal intercourse, weighted; 95% intervals from bootstrap replicates over strata and clusters. 2011–15 and 2015–19 each pool two files. Rounds from 2022–23 are left out (new design). Frequency is capped at 60. Since 2006–10 the rise in the total is clear only at 25–34; at 18–24 the share in couples fell, but the total rise is within sampling error. Among women aged 18–24 in couples the average frequency was stable near 10 times in four weeks until 2011–15 and then fell to under 8.
 
-France: CSF [2024 report](https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf), p. 23, no intervals. It doesn't define a couple there or print the share in one, which is solved from the couple, single and overall figures (women 18–29: 70.9% in 2006, 62.9% in 2023). The split starts in 2006 because the solved share for 1992 is 13–16 points lower at 18–29. French frequency: [Bajos et al. 2026](https://doi.org/10.1111/psrh.70078), table 4, 11.0 times in 2006 and 7.9 in 2023 for partnered women 18–29; the 2006 question differed.
+France: CSF [2024 report](https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf), p. 23, no intervals. It doesn't define a couple there or print the share in one, which is solved from the couple, single and overall figures (women 18–29: 70.9% in 2006, 62.9% in 2023). The split starts in 2006 because the solved share for 1992 is 13–16 points lower at 18–29. French frequency: [Bajos et al. 2026](https://doi.org/10.1111/psrh.70078), table 4, 11.0 times in 2006 and 7.9 in 2023 for partnered women 18–29; the 2006 question differed. Over all ages 18–69 couples added about two points to the total.
 
 The General Social Survey wasn't used: its cohabitation items run on different ballots and wordings over time.
 ```
@@ -131,7 +129,7 @@ The General Social Survey wasn't used: its cohabitation items run on different b
 
 ## Women sexually active and births
 
-Since 2006–10 US births under 25 fell far more than the share of women sexually active. Less sex explains a fall of at most 5% at 15–24, and possibly none. At 25–29 it explains about a third of the fall in births. England and Wales could be different, because the share of young women who have never had sex rose much further there. **Less sex therefore appears to be a minor cause of the US decline under 25, and explains less than half of the fall in births in England and Wales.**
+Since 2006–10 US births under 25 fell far more than the share of women sexually active. [Less sex](../background/sex-vs-births.md) explains a fall of at most 5% at 15–24, and possibly none. At 25–29 it explains about a third of the fall in births. England and Wales could be different, because the share of young women who have never had sex rose much further there. **Less sex therefore appears to be a minor cause of the US decline under 25, and explains less than half of the fall in births in England and Wales.**
 
 ::::{tab-set}
 

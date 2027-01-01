@@ -10,7 +10,7 @@ American teenagers [date much less](in-person-socialising.md) than they did befo
 
 ## Do teenagers who don't date form fewer couples?
 
-As individuals, yes. In a US study of people who were teenagers in the mid-1990s, those who had [no relationship in adolescence](https://doi.org/10.1111/j.1533-8525.2009.01142.x) had about 40% lower odds of having lived with a partner by 18–25, and those [in a relationship at the end of high school](https://doi.org/10.1111/j.1741-3737.2007.00442.x) moved in or married sooner. Some people may simply be less interested in relationships at every age. But if dating less is the cause, generations that dated less should form fewer couples.
+As individuals, yes. In a US study of people who were teenagers in the mid-1990s, those who had [no relationship in adolescence](https://doi.org/10.1111/j.1533-8525.2009.01142.x) had about 40% lower odds of having lived with a partner by 18–25. Some people may simply be less interested in relationships at every age. But if dating less is the cause, generations that dated less should form fewer couples.
 
 ```{warning}
 Don't read the dating lines as the share who have ever dated by each age. The survey asks different students at each age whether they go on dates now. Dating was falling so fast for people born from about 1993 to 1997 that the usual rise between 16 and 18 disappears.
@@ -129,7 +129,7 @@ Births: US Census Bureau [American Community Survey 1-year PUMS](https://www.cen
 
 All women: births and couples for 2006 to 2024, every year, including women in school.
 
-Couples: the same survey, women living with a husband, or with an unmarried partner where one of the two is the household's reference person. Couples living in someone else's home, such as with parents, are missed, so the shares are too low: the Current Population Survey ([Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html)), which counts them, has 20% of women aged 18–24 in a couple in 2023 against 15% here, and 59% against 54% at 25–34. From 2019 to 2021 the share here rose by 1 to 3 points at 18–34, which the Current Population Survey does not show; the relationship question changed in 2019, and response was low in 2020. By education, the survey years and women covered are the same as for births. 2020 is the Census Bureau's [experimental release](https://www.census.gov/programs-surveys/acs/data/experimental-data/2020-1-year-pums.html).
+Couples: the same survey, women living with a husband, or with an unmarried partner where one of the two is the household's reference person. Couples living in someone else's home, such as with parents, are missed, so the shares are too low: the Current Population Survey ([Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html)), which counts them, has 20% of women aged 18–24 in a couple in 2023 against 15% here, and 59% against 54% at 25–34. From 2019 to 2021 the share here rose by 1 to 3 points at 18–34, which the Current Population Survey does not show; the relationship question changed in 2019, and response was low in 2020. By education, the survey years and women covered are the same as for births. 2020 is the Census Bureau's [experimental release](https://www.census.gov/programs-surveys/acs/data/experimental-data/2020-1-year-pums.html). It shows a small further fall in couples, about what less dating would cause if the whole link were causal.
 
 Dating: Monitoring the Future, as on the [in-person socialising page](in-person-socialising.md) ([studies used](in-person-socialising.md#monitoring-the-future-studies)). It covers boys and girls together, and all students whatever education they went on to, so the high school and some college charts carry the same dating lines.
 
@@ -137,7 +137,7 @@ College hours: students entering college, reporting on their last year in high s
 
 Couples and births: applying the 2024 share living with a partner to the 2008 birth rates in the table lowers births at 20–22 by about a tenth, an eighth of the actual fall in the high school group and a ninth in the some college group.
 
-Expected effect of dating on couples: the odds ratio of 0.58 for ever having cohabited in [Meier and Allen](https://doi.org/10.1111/j.1533-8525.2009.01142.x), applied to a couple share of about 25% at 20–22, with 12th-grade dating falling from 70% to 46%, gives about 2 points. This assumes that the whole association is causal and that ever cohabiting stands for living with a partner now.
+Expected effect of dating on couples: the odds ratio of 0.58 for ever having cohabited in [Meier and Allen](https://doi.org/10.1111/j.1533-8525.2009.01142.x), applied to a couple share of about 25% at 20–22, with 12th-grade dating falling from 70% to 46%, gives about 2 points. This assumes that the whole association is causal and that ever cohabiting stands for living with a partner now. Another study found that those [in a relationship at the end of high school](https://doi.org/10.1111/j.1741-3737.2007.00442.x) moved in or married sooner.
 
 The charts start with people born in 1980. In each log chart equal slopes are equal percentage changes, in every panel. The college hours panel covers a wider ratio, so it is taller. In the "5 years earlier" charts, dating at 13–19 is drawn at 18–24 for the same birth year. Births are smoothed over neighbouring ages and years, and dating over neighbouring years within each grade. Dating between ages 14, 16 and 18 is interpolated. The Data tab gives values without this smoothing.
 ```
@@ -145,7 +145,7 @@ The charts start with people born in 1980. In each log chart equal slopes are eq
 
 ::::
 
-This is hardly seen in the data so far. The share of women living with a partner at 20–22 has been roughly level for those born since about 1993, although dating dropped most after that, and they have not fallen behind by 25 either. The Current Population Survey shows a small further fall, about what less dating would cause if the whole link were causal.
+This is hardly seen in the data so far. The share of women living with a partner at 20–22 has been roughly level for those born since about 1993, although dating dropped most after that, and they have not fallen behind by 25 either.
 
 Fewer shared homes therefore cannot be how less dating lowered births by much. [Alice Evans](https://www.ggd.world/p/the-global-collapse-of-coupling-and) calls the decline of coupling the major factor in falling births, but at 20–22 it accounts for only about an eighth of the fall since 2008.
 
@@ -238,9 +238,7 @@ Fewer dates and short relationships would mean fewer unplanned pregnancies. [Few
 
 ## How much can it explain?
 
-Less dating explains how births kept falling better than how the decline began. Births in the early twenties started to fall around 2008, four years before teenagers started meeting less. This suggests something else, such as the recession, started it.
-
-It also explains little of the trend in the late twenties. Births at 26–28 barely changed between women born in 1990 and in 1996, although dating had already fallen. This suggests women are having children later, more than having fewer.
+Less dating explains how births kept falling better than how the decline began. Births in the early twenties started to fall around 2008, four years before teenagers started meeting less. It also explains little of the trend in the late twenties, as births at 26–28 barely changed between women born in 1990 and in 1996, although dating had already fallen.
 
 ::::{tab-set}
 
@@ -288,6 +286,6 @@ Daily meeting: as in the Europe chart on the [in-person socialising page](in-per
 
 ::::
 
-Across Europe, countries where young people stopped meeting daily also tended to have larger falls in births at 20–29. The correlation is moderate, is absent for 2006–2015, and cannot show which caused which.
+Across Europe, countries where young people stopped meeting daily also tended to have larger falls in births at 20–29. However, the correlation is moderate, is absent for 2006–2015, and cannot show which caused which.
 
-The generations that dated least, born after 2000, have not reached their late twenties. If they don't catch up on births, the decline in teenagers' social lives will have had a much larger effect than it appears to have now. Fewer 12th graders also [expect marriage and children](wanting-to-marry.md#us-teenagers-marriage-and-children), girls especially.
+The generations that dated least, born after 2000, have not reached their late twenties. If they don't catch up on births, the decline in teenagers' social lives will have had a much larger effect than it appears to have now.

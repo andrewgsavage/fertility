@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-In Europe many children are born outside marriage, so later marriage does not by itself mean later births. In East Asia less marriage is the main recent cause of falling fertility ([Tan, Cui & Uchikoshi 2025](https://doi.org/10.1080/21620555.2025.2480296)). [Partnership formation](../factors/partnership-formation.md) counts married and cohabiting couples together, and [Marriage intentions](wanting-to-marry.md) covers whether unmarried people still intend to marry.
+In Europe many children are born outside marriage, so later marriage does not by itself mean later births. In East Asia less marriage is the main recent cause of falling fertility ([Tan, Cui & Uchikoshi 2025](https://doi.org/10.1080/21620555.2025.2480296)).
 
 ## Age at first marriage and first birth
 
@@ -46,9 +46,7 @@ Mean age of women at first marriage and of mothers at first birth. These are per
 
 Marriage rates have fallen by a third or more among women in their 20s in Finland, Norway, England and Wales, Japan and South Korea. The decline is strongest at 20–24, where rates have fallen by at least half.
 
-In Finland, Norway and Japan the rates also fell in the 30s, so the marriages missed in the 20s have not been made up at later ages. In England and Wales they have fallen only slightly at 30–39.
-
-In contrast, marriage rates in South Korea have risen at 30–39, which suggests that part of its decline is later marriage. Its rates have also recovered since 2023 at 25–39.
+In Finland, Norway and Japan the rates also fell in the 30s, so the marriages missed in the 20s have not been made up at later ages. In contrast, marriage rates in South Korea have risen at 30–39, which suggests that part of its decline is later marriage.
 
 Few births in Japan and South Korea are outside marriage, so lower marriage rates lead almost directly to fewer births. In Finland and Norway around half or more of births are outside marriage, so a fall in marriage rates says less about births there.
 
@@ -87,7 +85,7 @@ Few births in Japan and South Korea are outside marriage, so lower marriage rate
 
 :::{tab-item} Notes
 ```{note}
-Rates per 1,000 women, 2000–2025 (England and Wales to 2023). Latest is the mean of the last three years. The rates are defined differently, so levels aren't comparable between countries.
+Rates per 1,000 women, 2000–2025 (England and Wales to 2023). Latest is the mean of the last three years. The rates are defined differently, so levels aren't comparable between countries. In England and Wales rates have fallen only slightly at 30–39. South Korea's have recovered since 2023 at 25–39.
 
 - First marriages per 1,000 never-married women: Statistics Finland [121u](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ssaaty/121u.px/) and Statistics Norway [05736](https://www.ssb.no/en/statbank/table/05736). Opposite-sex marriages only. Finland changed its concept of marriage in 2017.
 - First and later marriages per 1,000 women never married, divorced or widowed: ONS [Marriages in England and Wales](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/marriagecohabitationandcivilpartnerships/datasets/marriagesinenglandandwales2013), 2023 edition, table 5a. Marriages to men only. Weddings were restricted in 2020 and 2021, and 2021 is in the latest three years.

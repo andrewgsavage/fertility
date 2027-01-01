@@ -6,17 +6,16 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 
 In most Western countries, there are now more couples where the woman has more education than her partner than the reverse, because more women have degrees. This trend appears to have little effect on births within couples. It is more likely to affect fertility through who stays single: less educated men, and women without degrees in the US.
 
-Homogamy means partners have the same education level, hypergamy means the man has more and hypogamy means the woman has more. The shares depend heavily on the number of education levels used, so trends should be compared within a study rather than levels across studies. Researched 2026-11-19 for Europe, the UK, the US and East Asia.
+Homogamy means partners have the same education level, hypergamy means the man has more and hypogamy means the woman has more. The shares depend heavily on the number of education levels used, so trends should be compared within a study rather than levels across studies.
 
 ## Bottom line
 
 - The change from hypergamy to hypogamy follows the gender gap in education in almost all countries. Couples with the same level remain the largest type everywhere.
 - Highly educated women in the West are partnering as much as before. Fewer less educated men have a partner, and in the US fewer women without degrees do.
 - In Japan and Korea, a shortage of suitable partners explains a minority of the fall in marriage for university women, and more for women with junior-college degrees and less educated Korean men.
-- Couples where both have degrees start later but have the highest second and third birth rates, and couples with a less educated partner the lowest. Which of the two has more education mostly doesn't matter.
-- Hypogamous couples are more often childless in more gender-traditional settings such as Austria and Bulgaria, but not in France.
+- Couples where both have degrees start later but have the highest second and third birth rates. Which of the two has more education mostly doesn't matter.
 
-All evidence on births within couples is descriptive and covers people already in a union. No study splits the decline in fertility into changes in who couples with whom and changes in births for each kind of couple. The only causal evidence on fewer unions is about men's earnings (Autor, Dorn & Hanson 2019).
+All evidence on births within couples is descriptive and covers people already in a union.
 
 ::::{dropdown} Figures
 US: among couples with different education, the hypogamous share went from about 35% (marriages of the early 1950s) to over 60% (2005–09). Europe (27 countries, ESS): 1.5 hypergamous couples per hypogamous one (born before 1955) to 1.6 hypogamous per hypergamous (born 1980+); hypogamy outnumbers hypergamy in 23 of 27 countries, with Germany, Austria, Switzerland and Slovakia the laggards. Japan: hypogamy 20% of couples (wife 30–39) by 2010. Urban China (marriages 2000–08): hypergamy 28%, hypogamy 14%.
@@ -43,14 +42,13 @@ Both tertiary: highest second and third birth rates in EU-SILC (13 country group
 | China (urban) | CGSS, first marriages 2000–08 | — | 57.7% | 28.2% | 14.1% (derived) | Qian & Qian 2014, Table 2 |
 | China | CHFS 2017 | born 1970–74 → 1990–94 | ~50%, flat | −11 pp | ≈ +11 pp | Huang et al. 2025, descriptive section |
 
-Korea's homogamy figures differ (51%→79% vs 56%→64%) because of different education categories
-and age ranges; neither series was checked in the original.
+```{note}
+Korea's homogamy figures differ (51%→79% vs 56%→64%) because of different education categories and age ranges; neither series was checked in the original.
+```
 
 ### Europe by country: hypergamy index (Erát 2021, Table A-5)
 
-H = ln(hypergamous / hypogamous couples) among heterogamous couples. ESS rounds 1–9, three
-education levels (ISCED 0–2 / 3–4 / 5+). Ratio column = hypogamous couples per hypergamous couple
-(my calculation, e^−H).
+In most of these countries hypergamous couples outnumbered hypogamous ones in the oldest cohort. In the youngest the reverse is true almost everywhere.
 
 | Country | H, born <1955 | Hypo per hyper | H, born 1980+ | Hypo per hyper |
 |---|---|---|---|---|
@@ -68,54 +66,43 @@ education levels (ISCED 0–2 / 3–4 / 5+). Ratio column = hypogamous couples p
 | Norway | +0.37 | 0.69 | −0.70 | 2.01 |
 | Finland | −0.23 | 1.26 | −0.63 | 1.88 |
 
-- Correlation of H with the female-advantage index across country-cohorts: r = −0.88 (Fig. 4).
-- UK is not monotonic: −0.12, +0.16, +0.21, −0.09, −0.27, −0.33, −0.34 across the seven cohorts.
-  Hypogamy already slightly outnumbered hypergamy in the oldest UK cohort.
-- Sweden, Finland, Ireland, Estonia, Lithuania and Ukraine were already hypogamy-dominant in the
-  oldest cohort. In Sweden the ratio narrowed.
+```{note}
+[Erát 2021](https://doi.org/10.4054/DemRes.2021.44.7). H = ln(hypergamous / hypogamous couples) among couples with different education. ESS rounds 1–9, three education levels (ISCED 0–2 / 3–4 / 5+). The ratio column is hypogamous couples per hypergamous couple, calculated here as e^−H. The correlation of H with the female-advantage index across country-cohorts is −0.88 (Fig. 4).
+
+The UK is not monotonic: −0.12, +0.16, +0.21, −0.09, −0.27, −0.33, −0.34 across the seven cohorts. Sweden, Finland, Ireland, Estonia, Lithuania and Ukraine were already hypogamy-dominant in the oldest cohort, and in Sweden the ratio narrowed.
+```
 
 ### Global (Esteve et al. 2016)
 
-- IPUMS-International census microdata plus DHS, EU-LFS, EU-SILC, GGS and Korean census: 420
-  samples, 120 countries, 1960–2011, 89% of world population.
-- In 2010, women aged 25–29 had higher college attainment than men in 139 countries (86% of world
-  population).
-- Fig. 2: the share of heterogamous couples in which the woman has more education rises almost in
-  lockstep with the female educational advantage index, within countries over time (Argentina,
-  France, Indonesia, Kenya, South Korea, US named). The paper gives no table of shares; numbers
-  are only in figures.
-- Esteve, García-Román & Permanyer 2012 (56 countries, IPUMS, age 25–34) is the predecessor.
-  Described in Erát 2021 and Van Bavel et al. 2018.
+The same trend is seen worldwide. The share of mixed couples in which the woman has more education rises almost in lockstep with women's educational advantage. In 2010, women aged 25–29 had higher college attainment than men in 139 countries, with 86% of the world's population.
+
+```{note}
+[Esteve et al. 2016](https://doi.org/10.1111/padr.12012): IPUMS-International census microdata plus DHS, EU-LFS, EU-SILC, GGS and Korean census, 420 samples, 120 countries, 1960–2011, 89% of world population. The finding on shares is from Fig. 2, within countries over time (Argentina, France, Indonesia, Kenya, South Korea, US named). The paper gives no table of shares; numbers are only in figures. Esteve, García-Román & Permanyer 2012 (56 countries, age 25–34) is the predecessor, described in Erát 2021 and Van Bavel et al. 2018.
+```
 
 ### UK specifically
 
-- Gap. No UK census- or UKHLS-based trend series in shares was found. The UK numbers here are
-  the ESS cohort index above (small samples per cohort) and the Esteve global figures, which
-  include UK samples but don't tabulate them.
-- Chan & Halpin (ISER WP 2000-12, BHPS marital histories) model entry into hypo-, homo- and
-  hypergamous first marriage. Their abstract says cohort, age and education participation have
-  strong effects. **Abstract only.**
+No UK trend in couple shares from the census or the UK Household Longitudinal Study was found. The UK numbers here are the European Social Survey index above, from small samples per cohort.
+
+```{note}
+Esteve et al. include UK samples but don't tabulate them. Chan & Halpin (ISER WP 2000-12, BHPS marital histories) model entry into hypo-, homo- and hypergamous first marriage. Their abstract says cohort, age and education participation have strong effects; only the abstract was read.
+```
 
 ### Is the shift preference change or composition?
 
-- Grow & Van Bavel 2015 (agent-based model, 12 European countries, cohorts 1921–2012, validated
-  on ESS 2010/2012): the move from hypergamy to hypogamy is reproduced **with fixed preferences**
-  (similar education, high earnings prospects, women prefer slightly older men). Composition
-  drives the trend; preferences drive the level of homogamy. Removing the earnings-prospects
-  preference raises simulated homogamy from 71% to 79%.
-- Fukuda et al. (Japan) find hypogamy rising in log-linear odds too, net of marginals, so not
-  composition alone. Much of the rise is junior-college wives with high-school husbands.
-- Qian 2016 (US, cited in Van Bavel et al. 2018; not read): in most US couples where the wife has
-  more education, the husband still earns more. Women stopped marrying up in education before they
-  stopped marrying up in earnings.
+The change in who has degrees appears to drive most of the trend. A simulation of 12 European countries reproduces the move from hypergamy to hypogamy [with fixed preferences](https://doi.org/10.1371/journal.pone.0127806). However, in Japan hypogamy has risen by more than the change in education alone implies, much of it among junior-college wives with high-school husbands.
+
+```{note}
+Grow & Van Bavel 2015: agent-based model, cohorts 1921–2012, validated on ESS 2010/2012. The fixed preferences are for similar education and high earnings prospects, and women prefer slightly older men. Removing the earnings-prospects preference raises simulated homogamy from 71% to 79%.
+
+Japan: Fukuda et al., log-linear odds net of marginals. US: Qian 2016 (cited in Van Bavel et al. 2018; not read) finds that in most couples where the wife has more education, the husband still earns more. Women stopped marrying up in education before they stopped marrying up in earnings.
+```
 
 ## 2. Does the reversed gender gap reduce partnering?
 
 ### Marriage-market composition counterfactuals (descriptive accounting, not causal)
 
-Method: hold availability ratios (unmarried men and women by age × education) at the earlier
-period's values and recompute synthetic-cohort ever-married curves. Share of the observed decline
-"due to" composition = 1 − counterfactual decline / observed decline.
+In Korea composition explains most of the fall in marriage for men with a high-school education, but little of it for university women in either Japan or Korea.
 
 | Country | Data | Group | Observed change | Share of decline from composition | Source |
 |---|---|---|---|---|---|
@@ -130,12 +117,11 @@ period's values and recompute synthetic-cohort ever-married curves. Share of the
 | US, cohorts 1930 → 1980 | CPS, ACS, Census–tax linked data | College women | Married at 45: 77.7% → 71.0% (−6.7 pp) | Holding 1930 pairing patterns: −16.7 pp. 10 pp offset by marrying high-earning non-college men | Chambers, Goldman & Winkelmann 2026 (NBER WP, not peer-reviewed) |
 | | | Non-college women | 78.7% → 52.4% | Pool of above-median-earning non-college men not married to college women fell >50% | same |
 
-- Korea: international marriage kept the share of men without high school married by 45 about
-  10 pp higher than it would otherwise have been (Raymo & Park 2020).
-- Japan: university women adjusted their pairing patterns less than junior-college women did.
-- US cross-area (Chambers et al.): a 1 SD (7.6 pp) lower employment rate of non-college men goes
-  with 4.2 pp lower marriage for non-college women and 2.4 pp for college women. This is a
-  correlation.
+```{note}
+Method: hold availability ratios (unmarried men and women by age × education) at the earlier period's values and recompute synthetic-cohort ever-married curves. Share of the observed decline "due to" composition = 1 − counterfactual decline / observed decline.
+
+Korea: international marriage kept the share of men without high school married by 45 about 10 pp higher than it would otherwise have been (Raymo & Park 2020). Japan: university women adjusted their pairing patterns less than junior-college women did. US cross-area (Chambers et al.): a 1 SD (7.6 pp) lower employment rate of non-college men goes with 4.2 pp lower marriage for non-college women and 2.4 pp for college women. This is a correlation.
+```
 
 ### Causal or quasi-causal designs
 
@@ -148,19 +134,17 @@ period's values and recompute synthetic-cohort ever-married curves. Share of the
 | Huang, Tani, Xu & Zhu 2025, China | 1999 higher-education expansion, urban vs rural hukou, 2SLS, CHFS 2017 | OLS: each year of schooling −1.1 pp married. 2SLS: expansion-induced education *raises* women's marriage | yes |
 | De Hauw, Grow & Van Bavel 2017, 28 European countries | ESS 1–6, multilevel, cohort trends controlled | Reversal not associated with more singlehood among highly educated women. Low-educated women and men became more likely single | no; via Van Bavel et al. 2018 |
 
-Disagreement: Qian & Qian 2014 (urban CGSS 2000s, descriptive) find marriage rises with education
-for men and falls for women, especially after 30, and attribute this to persistent hypergamy norms.
-Huang et al.'s IV estimate goes the other way. Both may hold: education itself raises marriage
-chances, while the gender-skewed pool at the top still leaves older tertiary women unmatched.
+Studies of China disagree on whether education lowers women's marriage. Both may hold, as education itself may raise marriage chances, while the gender-skewed pool at the top still leaves older tertiary women unmatched.
 
-Simulation: Grow & Van Bavel 2015 reports couple types among the married. It does not report how
-much non-marriage the reversal creates. No simulation of a pure singlehood effect was found.
+In the US and Canada college women are now as likely or more likely to marry than other women. In Europe this had also reversed by 2010 in the UK and Ireland, but not in Southern Europe.
 
-Van Bavel et al. 2018 review: in the US and Canada the education gradient in women's marriage
-reversed (college women now as likely or more likely to marry). In Europe by 2010 it had reversed
-in the UK and Ireland, was positive in Sweden and Finland before 1995, and stayed negative in
-Southern Europe. The negative gradient is linked to agreement with "men have more right to a job"
-(Bertrand et al. 2016, cited there).
+```{note}
+China: Qian & Qian 2014 (urban CGSS 2000s, descriptive) find marriage rises with education for men and falls for women, especially after 30, and attribute this to persistent hypergamy norms. Huang et al.'s IV estimate goes the other way.
+
+Education gradient in women's marriage: Van Bavel et al. 2018 review. It was positive in Sweden and Finland before 1995. The negative gradient is linked to agreement with "men have more right to a job" (Bertrand et al. 2016, cited there).
+
+Grow & Van Bavel 2015 reports couple types among the married, not how much non-marriage the reversal creates. No simulation of a pure singlehood effect was found.
+```
 
 ## 3. Couple education type and births
 
@@ -175,38 +159,25 @@ Southern Europe. The negative gradient is linked to agreement with "men have mor
 | Nitsche 2024 | US, NLSY79, white women in first marriage (1,067 couples first-birth risk set; 1,295 second) | Cox with competing risk of dissolution | Both college highest; "large-distance" couples (one ≤12 yrs, other 16+) lowest. Gap partly mediated by family income | Combinations of college and some-college higher than no-college couples. Low-resource hypo- and hypergamous couples lower | College woman + some-college man higher than reference; no-college man with some-college woman lower |
 | Lim 2021 | South Korea, KLIPS 1998–2017, married women | Discrete-time hazards | Husband's college degree and standard job predict first and second births; wife's standard job negative | Same | Pairings not modelled directly |
 
-- Andersson, Nitsche, Trimarchi & Jalovaara (2026, *Demography*; Finland, women b. 1969–75):
-  completed cohort fertility comes mostly from births in hypogamous or homogamous unions and
-  unions with at least one tertiary-educated partner. **Abstract only.**
-- East Asia: no Japanese or Korean study of births by couple pairing was found. Two 2025 Chinese
-  CFPS papers (Qing 2025, doi 10.1186/s40711-025-00246-y; Dang & Liu 2025, *PLoS ONE*,
-  doi 10.1371/journal.pone.0326733) reportedly find lower second-child probability or intentions
-  as the wife's educational advantage grows. **Seen only in search snippets; not verified.**
-- US "Kearney" work in this repo (fracking, falling fertility puzzle) is about male earnings and
-  overall decline, not couple pairing.
-- Caveats shared by all: conditional on being in a union; current partner, not the partner at
-  first birth (GGS, EU-SILC); short panels can't separate tempo from quantum (Nitsche 2018 says so
-  explicitly); education measured once.
+Couples where both have degrees generally have the highest second and third birth rates. Hypogamous and hypergamous couples mostly have similar numbers of children, but hypogamous couples are more often childless in Austria and Bulgaria.
+
+```{note}
+All of these are conditional on being in a union. GGS and EU-SILC give the current partner, not the partner at first birth, education is measured once, and short panels can't separate tempo from quantum (Nitsche 2018 says so explicitly).
+
+Andersson, Nitsche, Trimarchi & Jalovaara (2026; Finland, women b. 1969–75): completed cohort fertility comes mostly from births in hypogamous or homogamous unions and unions with at least one tertiary-educated partner. Only the abstract was read.
+
+No Japanese or Korean study of births by couple pairing was found. Two 2025 Chinese CFPS papers ([Qing 2025](https://doi.org/10.1186/s40711-025-00246-y); [Dang & Liu 2025](https://doi.org/10.1371/journal.pone.0326733)) reportedly find lower second-child probability or intentions as the wife's educational advantage grows. They were seen only in search snippets and not verified.
+```
 
 ## 4. How much of the decline does couple composition explain?
 
-- **Not found.** No study decomposes period or cohort fertility decline into changes in couple
-  education composition vs changes in pairing-specific fertility.
-- Closest pieces:
-  - Andersson et al. 2026 decompose Finnish cohort fertility *levels* by couple pairing (one set
-    of cohorts, no change over time). Abstract only.
-  - Raymo & Iwasawa (Japan) and Raymo & Park (Korea) decompose the *marriage* decline (table in
-    section 2). Because almost all births in Japan and Korea are marital, these are the nearest
-    estimates of a pairing-composition effect on fertility, but neither converts them to births.
-  - Chambers et al. 2026 (US): without the 10 pp of adaptation (college women marrying non-college
-    men), college women's marriage at 45 would have fallen 16.7 pp instead of 6.7 pp.
-  - Autor, Dorn & Hanson 2019: causal effect of male earnings shocks on births. This is the
-    marriageable-men channel, not education ratios per se.
-- Inference (not from a paper): in Finland and Spain hypo- and hypergamous couples at similar
-  education levels have about the same fertility, so the shift between them is unlikely to account
-  for much decline. Any effect runs through who stays unpartnered, and through more both-tertiary
-  couples, who have more later births but start later. In Austria and Bulgaria the shift could
-  plausibly lower fertility, but nobody has quantified it.
+**No study splits the decline in fertility into changes in who couples with whom and changes in births for each kind of couple.** The nearest estimates are for marriage in Japan and Korea, in the section on partnering, because almost all births there are within marriage.
+
+In Finland and Spain hypo- and hypergamous couples at similar education levels have about the same fertility, so the shift between them is unlikely to account for much of the decline. This suggests any effect comes from who stays without a partner, and from more couples where both have degrees, who have more later births but start later. In Austria and Bulgaria the shift could plausibly lower fertility, but nobody has quantified it.
+
+```{note}
+The second paragraph is an inference from the studies above, not a finding of a paper. Andersson et al. 2026 decompose Finnish cohort fertility levels by couple pairing, for one set of cohorts with no change over time (abstract only). Chambers et al. 2026 (US): without the 10 pp of adaptation (college women marrying non-college men), college women's marriage at 45 would have fallen 16.7 pp instead of 6.7 pp. Autor, Dorn & Hanson 2019 give the causal effect of male earnings shocks on births, which is not about education ratios.
+```
 
 ## Data in this repo
 
@@ -216,15 +187,9 @@ Southern Europe. The negative gradient is linked to agreement with "men have mor
 
 ## Gaps
 
-1. UK: no published trend in couple-type shares from census or UKHLS found. Could be computed
-   from UKHLS partner records or the census microdata samples in IPUMS.
-2. Japan, Korea, Taiwan: no births-by-pairing study found. Taiwan not covered at all.
-3. Esteve et al. 2012 and De Hauw et al. 2017 findings here come via Erát 2021 and Van Bavel et
-   al. 2018, not the papers themselves.
-4. Nitsche et al. 2018 read as the 2015 working paper (Families and Societies WP 38). The
-   published *Demography* version may differ in detail.
-5. Park & Kim 2025 (Korea six-decade series) numbers are from a search snippet of the online
-   appendix. Verify against the appendix before use.
+```{note}
+Taiwan is not covered. Findings of Esteve et al. 2012 and De Hauw et al. 2017 come via Erát 2021 and Van Bavel et al. 2018, not the papers themselves. Nitsche et al. 2018 was read as the 2015 working paper (Families and Societies WP 38), and the published version may differ in detail. Park & Kim 2025 numbers are from a search snippet of the online appendix and have not been verified against it.
+```
 
 ## Sources
 
@@ -259,20 +224,3 @@ Southern Europe. The negative gradient is linked to agreement with "men have mor
 | Andersson, Nitsche, Trimarchi & Jalovaara (2026), "Cohort Fertility and Couple Educational Pairing", *Demography*, [doi:10.1215/00703370-12628005](https://doi.org/10.1215/00703370-12628005) ([2024 conference abstract](https://www.oeaw.ac.at/fileadmin/subsites/Institute/VID/PDF/Conferences/2024_Delayed_Reproduction/Abstracts/S4-5FT_Andersson.pdf)) | Finnish registers, women b. 1969–75; CFR decomposition | CFR mostly from hypogamous/homogamous unions | abstract only |
 | Lim (2021), "Socioeconomic differentials in fertility in South Korea", *Demographic Research* 44(39):941–978, [doi:10.4054/DemRes.2021.44.39](https://doi.org/10.4054/DemRes.2021.44.39) ([PDF](https://www.demographic-research.org/volumes/vol44/39/44-39.pdf)) | KLIPS 1998–2017; discrete-time hazards | Husband's education and job security predict births | abstract + skim |
 | Chan & Halpin (2000), "Who marries whom in Great Britain?", ISER WP 2000-12 ([record](https://www.iser.essex.ac.uk/research/publications/publication-503305)) | BHPS marital histories; competing risks | Cohort shifts in hypo/homo/hypergamous marriage | abstract only |
-
-### Already in `sources/` (matched by DOI)
-
-- `esteve-2016-end-hypergamy.yaml` — 10.1111/padr.12012
-- `autor-2019-work-disappears.yaml` — 10.1257/aeri.20180010
-- `kearney-2018-male-earnings.yaml` — 10.1162/rest_a_00739
-- `van-bavel-2013-reversal-gender.yaml` — 10.1553/populationyearbook2012s127 (Van Bavel's
-  Vienna Yearbook paper; not cited above but covers the same topic)
-
-### New (no YAML yet)
-
-Esteve et al. 2012; Erát 2021; Van Bavel, Schwartz & Esteve 2018; De Hauw, Grow & Van Bavel
-2017; Grow & Van Bavel 2015; Schwartz & Han 2014; Fukuda, Yoda & Mogi 2021; Park & Kim 2025;
-Raymo & Iwasawa 2005; Raymo & Park 2020; Qian & Qian 2014; Huang et al. 2025; Chambers, Goldman &
-Winkelmann 2026; Bertrand, Kamenica & Pan 2015; Pestel 2021; Nitsche et al. 2018; Nitsche et al.
-2021; Nitsche, Trimarchi & Jalovaara 2022; Dribe & Stanfors 2010; Osiewalska 2017; Bueno &
-García-Román 2020 and 2021; Nitsche 2024; Andersson et al. 2026; Lim 2021; Chan & Halpin 2000.
