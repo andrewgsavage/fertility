@@ -1,0 +1,132 @@
+id: childless-expectations-panels
+question: Papers following childless people's expectations over their lives, like Rybinska and Morgan 2019, and
+  panel data on which the same analysis could be run.
+status: partial
+answer: The US NLSY79 underlies most such papers (Hayford 2009, Gemmill 2019, Verweij and Keizer 2023). The German
+  pairfam panel and Dutch LISS panel have been used in similar ways. NLSY79 asked expected children in most rounds
+  from 1979 to 2012. NLSY97 (born 1980-84) asked nearly everyone in 2009, 2015, 2019 and 2023, and a quarter of
+  the sample in 2001. Both can be downloaded without a login. UK panels (BHPS, Understanding Society, 1970 cohort)
+  ask about expected children, but the files can't be given to AI tools.
+factors:
+- ideal-family-size
+- partnership-formation
+measurables:
+- fertility-intentions
+- childlessness
+countries:
+- USA
+- DEUTNP
+- NLD
+- AUS
+- GBR
+sources:
+- rybinska-2019-childless-expectations
+- gemmill-2019-some-to-none
+- verweij-2023-childless-men
+- singh-2026-fluidity-timing-intentions
+- hayford-2009-evolution-expectations
+- ozoruc-2025-big-five-expectations
+- chen-2021-catch-up-expectations
+- nlsy79
+- nlsy97
+- nlscya
+- berrington-2017-childlessness-uk
+- ivanova-2025-societal-pessimism
+- buhr-2017-give-up-children
+attempts:
+- date: &id001 2027-01-01
+  tried: OpenAlex works citing and similar to Rybinska and Morgan 2019
+  outcome: found
+  why: Gave the papers listed under sources, and others on Germany, Italy, Britain, Canada and New Zealand that
+    were not read.
+- date: *id001
+  tried: NLSY79 topical guide, fertility section
+  url: https://www.nlsinfo.org/content/cohorts/nlsy79/topical-guide/marriage-and-children/fertility
+  outcome: found
+  why: Expected number of children asked in 1979, 1982-86, 1988, 1990, 1992 and 1994-2012, then dropped.
+- date: *id001
+  tried: NLSY97 topical guide, for expected children
+  url: https://www.nlsinfo.org/content/cohorts/nlsy97/topical-guide/marriage-and-children/introduction
+  outcome: partial
+  why: The marriage and children, and attitudes, introductions don't say which rounds asked it; guessed addresses
+    for a fertility page gave 404. Chen and Gok 2021 use NLSY97 expectations at 20-24 and about 30. Settled by the
+    codebook, next entry.
+- date: *id001
+  tried: NLSY public-use files
+  url: https://www.nlsinfo.org/accessing-data-cohorts
+  outcome: found
+  why: nlsy97_all_1997-2023.zip (475 MB) downloaded to data/NLSY97 and its codebook read; nlsy79_all_1979-2022.zip
+    (450 MB) downloaded to data/NLSY79. No licence, user agreement or rule on AI tools found on nlsinfo.org; bls.gov gives
+    403.
+- date: *id001
+  tried: Web searches for HILDA (Australia) and LISS (Netherlands) papers on expectation trajectories
+  outcome: partial
+  why: 'LISS: Ozoruc 2025 and Ivanova 2025 on people without children. HILDA: studies of expected children, none
+    found following only childless people. Access terms not checked for either.'
+- date: &id002 2027-01-01
+  tried: NLSY97 codebook, number of (more) children expected
+  url: https://nlsinfo.org/cohort-data/nlsy97_all_1997-2023.zip
+  outcome: found
+  why: YFER-5300B in 2001 (sample group 2, about a quarter); YFER-4863 in 2009, 2015, 2019 and 2023 for all, with
+    small catch-up groups in 2010 and 2011. Not asked in 2013, 2017 or 2021. Percent chance of a child in 5 years
+    and ever is asked in the same rounds.
+- date: *id002
+  tried: 'UK panels: which waves of BHPS and Understanding Society ask expected children'
+  url: https://www.understandingsociety.ac.uk/?p=197565
+  outcome: partial
+  why: 'Variable pages (LCHMOR, LCHMORN) give 403 to scripts. Search summaries only: a yes/no then a number in BHPS
+    wave 5 and Understanding Society wave 10, for women 16-45 and men 16-64, and likelihood within 3 years in wave
+    15. Full list of waves not seen.'
+  retry: Open the variable pages in a browser.
+- date: *id002
+  tried: Berrington 2004 (Population Trends) and ESRC working paper 109, UK childless intentions
+  url: https://eprints.soton.ac.uk/34148/1/BerringtonPopTrends2004.pdf
+  outcome: blocked
+  why: 'HTTP 403 to curl. Search summary: Berrington follows women''s intentions over time in BHPS.'
+  retry: Open in a browser.
+- date: 2027-01-01
+  tried: NLSY79 codebook, number of children wanted
+  url: https://www.nlsinfo.org/accessing-data-cohorts
+  outcome: found
+  why: FER-1B asked of everyone in 1979 and 1982 only. NLSY97 has no question on children wanted.
+- date: 2027-01-01
+  tried: Share of childless people expecting none by age, as in Rybinska and Morgan table 4, in the papers already found
+  outcome: partial
+  why: 'Usable: Berrington 2017 (UK, childless at 30 followed to 42), Ivanova 2025 (LISS, first interview, all ages
+    together), Buhr and Huinink 2017 (pairfam, 35-37 followed 4-6 years), Gemmill 2019 (21 and 33, permanently childless
+    only). Verweij and Keizer 2023 (US men) and Singh 2026 (pairfam) give no shares by age in the text.'
+- date: 2027-01-01
+  tried: NLSY79 Child and Young Adult, number of children expected
+  url: https://www.nlsinfo.org/accessing-data-cohorts
+  outcome: found
+  why: Asked every two years 1994-2020 (Q12-172 and Q12-174; Q12-174 only in 2018 and 2020). No login and no rule on AI
+    tools found. Covers children of US women born 1957-64, so older ages over-represent children of young mothers.
+    Downloaded to data/NLSCYA and used.
+- date: 2027-01-01
+  tried: LISS panel, Netherlands, access terms and questions
+  url: https://www.lissdata.nl/faq
+  outcome: partial
+  why: Free, but each user signs a statement and may not pass the data on. No AI rule found, though the 2025 preservation
+    policy mentions limits without giving them. cfYYx128 (expects children) is in all 18 waves, 2008-2025.
+  retry: A person signs up and runs the script.
+- date: 2027-01-01
+  tried: pairfam and FReDA, Germany, access terms and questions
+  url: https://www.freda-panel.de/FReDA/DE/Daten/Pairfam-Studie/Daten/pairfam_datenzugang.html
+  outcome: partial
+  why: Needs a signed contract and a university or research institute. A search extract of GESIS's page says online
+    generative AI is prohibited; the page itself gave 403. frt26 (realistic number of children) is in pairfam waves 1 and 3-14.
+  retry: Open the GESIS terms in a browser.
+- date: 2027-01-01
+  tried: HILDA, Australia, access terms
+  url: https://ada.edu.au
+  outcome: blocked
+  why: Archive closed (503) until 4 January 2027; Melbourne Institute gives 403. Needs an application.
+  retry: After 4 January 2027, read the Longitudinal Studies Data Access and Use Guidelines V7.0.
+- date: 2027-01-01
+  tried: PSID Transition into Adulthood, conditions of use
+  url: https://simba.isr.umich.edu/u/conduse.aspx
+  outcome: blocked
+  why: 403. A search extract says AI and language model use with PSID data is prohibited; registration needed.
+next:
+- Ask info@lissdata.nl whether AI tools may be used with LISS data.
+- Rybinska 2021, Trends in Intentions to Remain Childless in the United States, 10.1007/s11113-020-09604-9.

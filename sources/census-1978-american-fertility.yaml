@@ -1,0 +1,17 @@
+id: census-1978-american-fertility
+type: report
+title: Perspectives on American Fertility
+authors:
+- U.S. Bureau of the Census
+year: 1978
+url: https://www2.census.gov/library/publications/1978/demographics/p23-070.pdf
+countries:
+- USA
+measurables:
+- fertility-intentions
+- childlessness
+notes: 'Current Population Reports P23-70. Table 3-3, wives 18-39 expecting no children in their lifetime:
+  4.0% in 1960, 3.1% 1967, 4.2% 1971, 5.4% 1976; the 1960 and 1976 figures are confirmed in the text, the other
+  two are read from a scan whose row labels are out of line. Base is wives who reported an expectation, so
+  single women and the undecided are left out. Table 1-4, ever-married women 25-29 with no children: 27.7%
+  in 1940, 21.1% 1950, 12.6% 1960, 11.7% 1965, 15.8% 1970, 21.1% 1975.'
