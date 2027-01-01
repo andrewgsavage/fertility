@@ -286,7 +286,7 @@ The gap has grown by about as much when student debt is left out. Some of it may
 ## Canada
 
 ```{warning}
-This survey probably understates the decline at 30–34 and overstates it among people in their twenties. Between 2011 and 2021 the share living with a partner at 30–34 fell by about 5 points among men and 3 among women in the census, but by 2 among men and not at all among women in this survey.
+This survey probably understates the decline at 30–34 and overstates it among people in their twenties. Between 2011 and 2021 the share living with a partner at 30–34 fell by about 6 points among men and 3 among women in the census, but by 2 among men and not at all among women in this survey.
 ```
 
 ::::{tab-set}
