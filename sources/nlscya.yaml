@@ -1,0 +1,13 @@
+id: nlscya
+type: dataset
+title: NLSY79 Child and Young Adult, public-use file, 1979-2020
+publisher: U.S. Bureau of Labor Statistics
+year: 2025
+url: https://www.nlsinfo.org/accessing-data-cohorts
+countries:
+- USA
+measurables:
+- fertility-intentions
+- childlessness
+notes: 'Children of the NLSY79 women, born from 1970. Number of (more) children expected asked of young adults every
+  two years 1994-2020. Not a sample of a whole birth cohort: the earlier the birth year, the younger the mother.'

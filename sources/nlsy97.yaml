@@ -1,0 +1,13 @@
+id: nlsy97
+type: dataset
+title: National Longitudinal Survey of Youth 1997, public-use file, rounds 1-21 (1997-2023)
+publisher: U.S. Bureau of Labor Statistics
+year: 2026
+url: https://www.nlsinfo.org/accessing-data-cohorts
+countries:
+- USA
+measurables:
+- fertility-intentions
+- childlessness
+notes: Born 1980-84, 8,984 people, 4,385 women. Expected number of (more) children asked of all in 2009, 2015, 2019
+  and 2023, and of a quarter in 2001. Childless share in 2023 is about 5 points above birth records.
