@@ -54,7 +54,9 @@ Temporary employees (fixed-term or agency contracts) as a share of all employees
 
 The correlation across countries is moderate. Over time within countries it is weak. Poland's first births came later as temporary contracts became common, but Spain's temporary share fell sharply while first births kept getting later. The correlation across countries may be a result of other differences, such as long education or late home-leaving in southern Europe.
 
-How the temporary share changed in each country is on [Young people's work and housing](../detail/young-peoples-work.md). Coupling rates by employment are on [Coupling rates by employment and income](../detail/coupling-by-employment-and-income.md).
+How the temporary share changed in each country is on [Young people's work and housing](../detail/young-peoples-work.md).
+
+A lack of work does not explain the decline in coupling either. In [Spain](../detail/coupling-by-employment-and-income.md#spain) unemployment among men aged 25–39 has about halved since 2010, which should have raised coupling. However, coupling has fallen by around 9 to 14 percentage points, and most of the decline among men comes from men in full-time work. This is also seen in the US, Canada and Latin America.
 
 ## Across countries, 2010–2019
 

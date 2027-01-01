@@ -1,0 +1,13 @@
+id: statcan-lfs-pumf
+type: dataset
+title: Labour Force Survey public use microdata file, 71M0001X
+publisher: Statistics Canada
+url: https://www150.statcan.gc.ca/n1/pub/71m0001x/71m0001x2021001-eng.htm
+local:
+- data/NSO/lfs_canada/
+scripts:
+- analysis/NSO/scripts/coupling_by_employment_canada_spain.py
+countries:
+- CAN
+measurables:
+- share-in-couple
