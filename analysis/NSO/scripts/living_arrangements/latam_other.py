@@ -287,12 +287,25 @@ EPH = "https://www.indec.gob.ar/ftp/cuadros/menusuperior/eph/"
 CH03 = {1: "head", 2: "spouse", 3: "child", 4: "inlaw", 5: "grandchild", 6: "parent", 8: "sibling"}
 
 
-def arg_raw(y, use):
-    """Columns of the individual file as stripped text; those a year's file lacks are left out."""
+def arg_quarter(y, q):
+    """Path of one quarter's file. The third quarters from 2016 have shorter names, kept from the first download."""
     if y <= 2014:
-        n = f"t{2 if y == 2014 else 3}{y % 100:02d}_dbf.zip"
-        z = zipfile.ZipFile(get(EPH + n, ROOT / "arg" / n))
-        tmp = ROOT / "arg" / f"tmp_{y}.dbf"
+        n = f"t{q}{y % 100:02d}_dbf.zip"
+        return get(EPH + n, ROOT / "arg" / n)
+    n = f"EPH_usu_{q}_Trim_{y}_txt.zip"
+    n = {(2016, 2): "EPH_usu_2doTrim_2016_txt.zip", (2016, 3): "EPH_usu_3erTrim_2016_txt.zip",
+         (2016, 4): "EPH_usu_4toTrim_2016_txt.zip", (2017, 1): "EPH_usu_1er_Trim_2017_txt.zip"}.get((y, q), n)
+    return get(EPH + n, ROOT / "arg" / (f"EPH_{y}.zip" if q == 3 else n))
+
+
+def arg_raw(y, use, q=None):
+    """Columns of the individual file as stripped text; those a year's file lacks are left out.
+    q: quarter; the living-arrangements series uses the third (the second in 2014)."""
+    q = q or (2 if y == 2014 else 3)
+    path = arg_quarter(y, q)
+    if y <= 2014:
+        z = zipfile.ZipFile(path)
+        tmp = ROOT / "arg" / f"tmp_{y}_{q}.dbf"
         tmp.write_bytes(z.read(next(m for m in z.namelist() if m.lower().startswith("ind") and m.lower().endswith("dbf"))))
         try:
             raw = read_dbf(tmp, set(use) - ({"PONDIIO"} if y <= 2014 else set()))
@@ -302,15 +315,14 @@ def arg_raw(y, use):
         finally:
             tmp.unlink()
     else:
-        z = zipfile.ZipFile(get(EPH + ("EPH_usu_3erTrim_2016_txt.zip" if y == 2016 else f"EPH_usu_3_Trim_{y}_txt.zip"),
-                                ROOT / "arg" / f"EPH_{y}.zip"))
-        t = pd.read_csv(z.open(next(m for m in z.namelist() if "individual" in m.lower())), sep=";", dtype=str,
+        z = zipfile.ZipFile(path)
+        t = pd.read_csv(z.open(next(m for m in z.namelist() if re.search("individual|personas", m.lower()))), sep=";", dtype=str,
                         encoding="latin-1", usecols=use)
     return t.apply(lambda s: s.astype(str).str.strip())
 
 
-def arg(y):
-    t = arg_raw(y, ["CODUSU", "NRO_HOGAR", "COMPONENTE", "CH03", "CH04", "CH06", "CH07", "PONDERA"])
+def arg(y, q=None):
+    t = arg_raw(y, ["CODUSU", "NRO_HOGAR", "COMPONENTE", "CH03", "CH04", "CH06", "CH07", "PONDERA"], q)
     d = pd.DataFrame({"hh": t.CODUSU + "/" + t.NRO_HOGAR, "sex": num(t.CH04), "age": num(t.CH06), "w": num(t.PONDERA)})
     d["pid"] = d.hh + "/" + num(t.COMPONENTE).astype(int).astype(str)
     d["rel"] = num(t.CH03).map(CH03).fillna("other")
