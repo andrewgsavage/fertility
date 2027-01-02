@@ -18,6 +18,8 @@ docs-host = "python common/docs_host.py"
 page-bundle = "python common/page_bundle.py"
 # List worktrees (merged? dirty? docs-host running?) and stale PRs; --stop-servers, --remove to clean up.
 tidy = "python common/tidy.py"
+# Move used raw data to the HDD (G:/fertility_data), leaving a link in data/; no arguments lists folder sizes.
+archive-data = "python common/archive_data.py"
 # AGENTS.md rules a script can test, plus sources-check and searches-check (`--all`: style rules on every page).
 check = "python common/check.py"
 sources-check = "python sources/sources.py"

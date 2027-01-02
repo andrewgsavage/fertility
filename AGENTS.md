@@ -108,6 +108,8 @@ Pages in `docs/country-data/` fill themselves: ` ```{country-data} ITA ` pulls i
 
 Reach raw downloads through `common.paths.data_dir("<folder>")`, never `REPO / "data" / "<folder>"`. It points at the main checkout's `data/<folder>/`, which every worktree shares, so a file downloaded once is there for all of them.
 
+`data/` is on a small SSD. Once a large download has been used and its outputs are made, suggest moving it to the HDD with `pixi run archive-data <folder>` (`pixi run archive-data` lists sizes). It leaves a link, so paths stay the same: never write `G:/fertility_data` in a script, and don't delete a linked folder in `data/`, which can delete the archived files. Don't archive a folder another session is using.
+
 Survey files from the UK Data Service and ICPSR can't be given to AI tools. Never open them, list their folder or run a script on them, including their codebooks. A person runs the script and gives you the finished table: follow `research/restricted-data.md`, and check a new provider's terms there before planning to use its microdata.
 
 Before committing, run `pixi run check` and fix what it reports. It tests the rules above that a script can (chart files exist, every page is in a toctree, AI warning on new pages, charts and notes in tab-sets, warnings above tab-sets, no script names or chart descriptions in notes, `data_dir()`) on pages changed on the branch, so editing an older page means bringing it up to these rules. `pixi run check --all` lists every page that breaks them.
