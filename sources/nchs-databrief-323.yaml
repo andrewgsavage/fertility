@@ -1,0 +1,18 @@
+id: nchs-databrief-323
+type: report
+title: "Trends in Fertility and Mother's Age at First Birth Among Rural and Metropolitan Counties: United States, 2007–2017"
+authors:
+- Ely, D. M.
+- Hamilton, B. E.
+year: 2018
+publisher: National Center for Health Statistics (CDC)
+url: https://www.cdc.gov/nchs/products/databriefs/db323.htm
+countries:
+- USA
+period:
+- 2007
+- 2017
+measurables:
+- tfr
+notes: "Total fertility rate by rural, small or medium metro and large metro county each year (figure 1 data table), and by race and Hispanic origin in 2007 and 2017. No shares of women."
+accessed: 2027-01-02

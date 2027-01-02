@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Coupling has mostly fallen at least as much among people without a degree as among graduates. The main exceptions are Chinese women in their late twenties, among whom graduates fell furthest, and Taiwanese men in their thirties.
-
 ## United States
 
 ::::{tab-set}
@@ -71,9 +69,9 @@ US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/
 
 ::::
 
-Coupling fell in every education group between 2010 and 2024, but furthest among people with the least education. The gap with graduates is wider than in 2010 at almost every age. The rising share with a degree pushed coupling up, because graduates couple more, so without it the fall would have been larger.
+The rising share with a degree pushed coupling up, because graduates couple more, so without it the fall would have been larger.
 
-However, fewer people now have high school or less, so those who remain are probably more disadvantaged than in 2010. This would lower that group's couple share without anyone's chances changing, and these data can't separate the two.
+Fewer people now have high school or less, so those who remain are probably more disadvantaged than in 2010. This would lower that group's couple share without anyone's chances changing, and these data can't separate the two.
 
 ## United Kingdom
 
@@ -176,10 +174,6 @@ ONS [Census 2021 custom dataset](https://www.ons.gov.uk/datasets/create), Englan
 
 ::::
 
-Coupling has fallen most since 2010 among women aged 20–24 without a degree who aren't full-time students, from 38% to 24%. Among graduate women of this age it fell by about 5 points.
-
-Coupling at 25–29 has fallen since 2010 almost entirely among people without a degree. The share of them living with a partner fell by about 9 points for men and 7 for women, while the share of graduates changed by less than 2. In their 30s graduate women have become more likely to live with a partner and other women less likely.
-
 The growing number of graduates explains almost none of the fall at 25–29, because the two groups had similar rates. However, the share with a degree rose from about a third to about half, so people without one are now a smaller and probably more disadvantaged group. Most of their decline also came after 2022, when fewer people were answering the survey, so its size is uncertain.
 
 ### Living with parents, alone or with a child
@@ -257,10 +251,6 @@ Lines are smoothed (local linear fit, 4 years either side) and dots are the year
 :::
 
 ::::
-
-Young people without a degree have become much more likely to live with their parents. Among women aged 20–24 without a degree the share rose from 36% to 54%. Among men aged 25–29 without a degree the share rose from about a quarter in 2009–11 to 39% in 2024–26, more than the fall in living with a partner. The rise was only 3 points among graduates. Living alone has changed little or become less common, which suggests that the fall in coupling at 25–29 is linked to leaving home later or moving back.
-
-The share living with a child has also fallen in the 20s, mostly among people without a degree. Among women aged 20–24 without one it fell from about a third to 18%. Among graduate women it has risen at 30–39, so graduates are having children later. Among people without a degree there is no similar rise at 30–34 to make up for the fall.
 
 ### By highest qualification
 
@@ -399,20 +389,12 @@ Few people born abroad have parents to live with in the UK. Among men aged 25–
 
 ::::
 
-At 25–29, the lower the qualification, the larger the changes. Almost half of men aged 25–29 with GCSEs as their highest qualification now live with their parents, up from under a third in 2009–11. Coupling has also fallen most among people with GCSEs. For men the fall is at 25–29 only, so they appear to be coupling later. For women it is about 8 points at every age from 25 to 39.
-
-Living alone has not become clearly more common at any level. This suggests the fall in coupling among people with lower qualifications has led to more living with parents.
-
-The share living with a child at 25–29 has also fallen most among people with GCSEs. Among men in this group it is down by about a third. At 30–39 it has changed little for people with GCSEs, while it has risen for women with degrees.
-
-At 20–24 the divide is between women with a degree and all others. Living with parents rose by about 14 to 17 points among women with GCSEs or A levels, and by about 4 among graduates, so more than half of women with A levels or similar now live with their parents.
-
-However, the group with GCSEs has shrunk to about one in eight people and may be more disadvantaged than it was in 2010. Part of the change may come from who is in it.
+The group with GCSEs has shrunk to about one in eight people and may be more disadvantaged than it was in 2010. Part of the change may come from who is in it.
 
 ## Living with parents, alone or with a child in 17 countries
 
 ```{warning}
-The groups have changed size since 2010, so part of each trend can come from who is in them. In Mexico, Colombia, Brazil, Chile and Honduras the share of women aged 25–34 without upper secondary education fell by 16 to 22 percentage points, so those who remain are probably more disadvantaged. The share with tertiary education rose by 24 points in Chile, 15 in Colombia, 14 in Puerto Rico and 12 in Brazil, and by 9 points in only eight years in Armenia.
+The groups have changed size since 2010, so part of each trend can come from who is in them. In Mexico, Colombia, Brazil, Chile and Honduras the share of women aged 25–34 without upper secondary education fell by 16 to 22 percentage points, so those who remain are probably more disadvantaged. The share with tertiary education rose by 24 points in Chile, 15 in Colombia, 12 in Puerto Rico and 12 in Brazil, and by 9 points in only eight years in Armenia.
 
 Guatemala's figures for people with tertiary education rest on about 120 people of each sex in 2010–11 and 130 to 320 a year later, so they are only a rough guide.
 ```
@@ -452,8 +434,6 @@ Guatemala's figures for people with tertiary education rest on about 120 people 
 :::{tab-item} Data
 Percentages, with the change in points in brackets.
 
-C:\Users\A\repos\fertility\.claude\worktrees\canada-2017-public-file-902b8e\analysis\NSO\scripts\living_arrangements_by_education.py:105: RuntimeWarning: invalid value encountered in scalar divide
-  var = lambda t: (t[m] * (100 - t[m]) / t.n_eff).sum() / len(t) ** 2
 **Women aged 25–34**
 
 | Country | Education | With parents | Alone | With a partner | With a child | Share of group |
@@ -464,9 +444,9 @@ C:\Users\A\repos\fertility\.claude\worktrees\canada-2017-public-file-902b8e\anal
 | Canada | Below upper secondary | 9 → 15 (+5 ± 1) | 5 → 7 (+2 ± 1) | 56 → 48 (−7 ± 2) | 66 → 58 (−8 ± 2) | 8 → 6 (−2) |
 | Canada | Upper secondary | 11 → 16 (+5 ± 1) | 7 → 9 (+1 ± 1) | 61 → 53 (−8 ± 1) | 56 → 46 (−11 ± 1) | 29 → 27 (−2) |
 | Canada | Tertiary | 13 → 16 (+3 ± 1) | 11 → 12 (+1 ± 0) | 61 → 58 (−3 ± 1) | 40 → 32 (−8 ± 1) | 63 → 68 (+4) |
-| Puerto Rico | Below upper secondary | 29 → 31 (+2 ± 9) | 2 → 4 (+2 ± 3) | 33 → 22 (−11 ± 8) | 65 → 51 (−14 ± 9) | 13 → 4 (−10) |
-| Puerto Rico | Upper secondary | 30 → 31 (+2 ± 3) | 2 → 4 (+2 ± 1) | 38 → 32 (−6 ± 3) | 69 → 58 (−10 ± 3) | 41 → 36 (−4) |
-| Puerto Rico | Tertiary | 34 → 38 (+5 ± 3) | 5 → 6 (+2 ± 1) | 43 → 38 (−6 ± 3) | 51 → 40 (−12 ± 3) | 46 → 60 (+14) |
+| Puerto Rico | Below upper secondary | 25 → 31 (+6 ± 8) | 1 → 4 (+3 ± 3) | 37 → 22 (−15 ± 8) | 69 → 51 (−17 ± 9) | 11 → 4 (−7) |
+| Puerto Rico | Upper secondary | 26 → 31 (+5 ± 3) | 2 → 4 (+2 ± 1) | 42 → 32 (−10 ± 3) | 72 → 58 (−14 ± 3) | 41 → 36 (−5) |
+| Puerto Rico | Tertiary | 30 → 38 (+9 ± 3) | 4 → 6 (+2 ± 1) | 47 → 38 (−9 ± 3) | 53 → 40 (−14 ± 3) | 48 → 60 (+12) |
 | Spain | Below upper secondary | 21 → 27 (+6 ± 2) | 3 → 5 (+1 ± 1) | 68 → 57 (−11 ± 2) | 58 → 53 (−5 ± 2) | 29 → 20 (−9) |
 | Spain | Upper secondary | 23 → 33 (+9 ± 2) | 5 → 7 (+2 ± 1) | 63 → 50 (−13 ± 2) | 43 → 35 (−8 ± 2) | 25 → 21 (−4) |
 | Spain | Tertiary | 33 → 44 (+11 ± 1) | 8 → 11 (+2 ± 1) | 53 → 41 (−13 ± 1) | 26 → 15 (−11 ± 1) | 46 → 59 (+13) |
@@ -503,6 +483,9 @@ C:\Users\A\repos\fertility\.claude\worktrees\canada-2017-public-file-902b8e\anal
 | Argentina | Below upper secondary | 18 → 23 (+5 ± 4) | 2 → 1 (0 ± 1) | 66 → 60 (−6 ± 4) | – | 30 → 23 (−7) |
 | Argentina | Upper secondary | 31 → 32 (+1 ± 3) | 5 → 5 (0 ± 1) | 54 → 49 (−5 ± 3) | – | 46 → 56 (+11) |
 | Argentina | Tertiary | 25 → 27 (+2 ± 4) | 11 → 11 (0 ± 3) | 56 → 50 (−6 ± 4) | – | 24 → 21 (−3) |
+| Georgia, earlier survey | Below upper secondary | 26 → 38 (+12 ± 9) | 0 → 0 (0 ± 0) | 70 → 58 (−12 ± 9) | 73 → 74 (+1 ± 9) | 6 → 5 (−1) |
+| Georgia, earlier survey | Upper secondary | 27 → 22 (−5 ± 3) | 0 → 0 (0 ± 0) | 69 → 72 (+3 ± 3) | 74 → 80 (+6 ± 3) | 47 → 50 (+3) |
+| Georgia, earlier survey | Tertiary | 35 → 31 (−4 ± 4) | 2 → 1 (0 ± 1) | 57 → 63 (+6 ± 4) | 59 → 65 (+6 ± 4) | 47 → 45 (−1) |
 | Georgia | Below upper secondary | 20 → 23 (+3 ± 6) | 0 → 0 (0 ± 1) | 74 → 67 (−7 ± 6) | 81 → 80 (−2 ± 5) | 7 → 6 (−1) |
 | Georgia | Upper secondary | 20 → 21 (+1 ± 2) | 0 → 1 (+1 ± 0) | 75 → 73 (−3 ± 2) | 79 → 76 (−3 ± 2) | 48 → 49 (+1) |
 | Georgia | Tertiary | 29 → 39 (+10 ± 3) | 1 → 1 (0 ± 1) | 64 → 52 (−12 ± 3) | 62 → 51 (−11 ± 3) | 45 → 45 (0) |
@@ -520,9 +503,9 @@ C:\Users\A\repos\fertility\.claude\worktrees\canada-2017-public-file-902b8e\anal
 | Canada | Below upper secondary | 24 → 30 (+7 ± 2) | 11 → 13 (+2 ± 1) | 47 → 38 (−9 ± 2) | 36 → 28 (−8 ± 2) | 11 → 8 (−3) |
 | Canada | Upper secondary | 20 → 26 (+6 ± 1) | 13 → 13 (+1 ± 1) | 51 → 44 (−8 ± 1) | 33 → 25 (−8 ± 1) | 40 → 40 (−1) |
 | Canada | Tertiary | 20 → 22 (+2 ± 1) | 15 → 15 (0 ± 1) | 52 → 46 (−6 ± 1) | 26 → 18 (−8 ± 1) | 49 → 52 (+3) |
-| Puerto Rico | Below upper secondary | 51 → 58 (+8 ± 8) | 4 → 6 (+3 ± 4) | 31 → 22 (−9 ± 7) | 31 → 21 (−11 ± 6) | 20 → 6 (−14) |
-| Puerto Rico | Upper secondary | 49 → 49 (+1 ± 3) | 4 → 7 (+3 ± 1) | 35 → 30 (−5 ± 3) | 32 → 24 (−7 ± 3) | 50 → 48 (−2) |
-| Puerto Rico | Tertiary | 40 → 50 (+10 ± 4) | 8 → 8 (0 ± 2) | 44 → 32 (−12 ± 4) | 33 → 19 (−14 ± 3) | 30 → 46 (+16) |
+| Puerto Rico | Below upper secondary | 48 → 58 (+10 ± 8) | 4 → 6 (+2 ± 4) | 35 → 22 (−13 ± 7) | 34 → 21 (−13 ± 6) | 17 → 6 (−11) |
+| Puerto Rico | Upper secondary | 44 → 49 (+5 ± 3) | 5 → 7 (+2 ± 2) | 41 → 30 (−10 ± 3) | 36 → 24 (−11 ± 3) | 51 → 48 (−2) |
+| Puerto Rico | Tertiary | 38 → 50 (+12 ± 4) | 8 → 8 (+1 ± 2) | 46 → 32 (−15 ± 4) | 34 → 19 (−15 ± 3) | 32 → 46 (+13) |
 | Spain | Below upper secondary | 37 → 46 (+9 ± 2) | 8 → 10 (+2 ± 1) | 46 → 35 (−12 ± 2) | 29 → 21 (−9 ± 1) | 41 → 28 (−12) |
 | Spain | Upper secondary | 37 → 49 (+12 ± 2) | 10 → 10 (+1 ± 1) | 46 → 33 (−12 ± 2) | 24 → 15 (−9 ± 1) | 25 → 25 (0) |
 | Spain | Tertiary | 43 → 52 (+9 ± 1) | 11 → 14 (+2 ± 1) | 40 → 30 (−10 ± 1) | 16 → 7 (−9 ± 1) | 34 → 47 (+12) |
@@ -559,6 +542,9 @@ C:\Users\A\repos\fertility\.claude\worktrees\canada-2017-public-file-902b8e\anal
 | Argentina | Below upper secondary | 29 → 37 (+8 ± 3) | 3 → 4 (+1 ± 1) | 64 → 53 (−11 ± 4) | – | 38 → 30 (−8) |
 | Argentina | Upper secondary | 38 → 39 (+1 ± 3) | 6 → 11 (+5 ± 2) | 47 → 41 (−6 ± 3) | – | 47 → 55 (+8) |
 | Argentina | Tertiary | 31 → 30 (−1 ± 5) | 13 → 18 (+5 ± 4) | 50 → 46 (−4 ± 5) | – | 15 → 15 (0) |
+| Georgia, earlier survey | Below upper secondary | 48 → 46 (−3 ± 9) | 1 → 1 (0 ± 2) | 49 → 51 (+2 ± 9) | 45 → 49 (+3 ± 9) | 7 → 6 (−1) |
+| Georgia, earlier survey | Upper secondary | 40 → 43 (+2 ± 3) | 1 → 1 (−1 ± 1) | 57 → 54 (−3 ± 3) | 48 → 48 (0 ± 3) | 50 → 55 (+5) |
+| Georgia, earlier survey | Tertiary | 42 → 45 (+3 ± 5) | 2 → 2 (0 ± 1) | 54 → 52 (−3 ± 5) | 44 → 45 (+1 ± 5) | 43 → 39 (−4) |
 | Georgia | Below upper secondary | 44 → 57 (+13 ± 6) | 1 → 0 (−1 ± 1) | 50 → 37 (−13 ± 6) | 46 → 34 (−12 ± 6) | 8 → 6 (−2) |
 | Georgia | Upper secondary | 42 → 49 (+7 ± 2) | 1 → 2 (+1 ± 1) | 53 → 46 (−7 ± 2) | 47 → 41 (−7 ± 2) | 56 → 61 (+5) |
 | Georgia | Tertiary | 45 → 53 (+8 ± 4) | 2 → 2 (0 ± 1) | 50 → 41 (−9 ± 4) | 42 → 32 (−10 ± 3) | 36 → 33 (−3) |
@@ -569,36 +555,26 @@ C:\Users\A\repos\fertility\.claude\worktrees\canada-2017-public-file-902b8e\anal
 
 :::{tab-item} Notes
 ```{note}
-US Census Bureau [American Community Survey](https://www2.census.gov/programs-surveys/acs/data/pums/) microdata, 2008–2024 without 2020, which covers Puerto Rico, a US territory, separately; INE Spain [Encuesta de Población Activa](https://www.ine.es/ftp/microdatos/epa/datos_2t10.zip) microdata, second and fourth quarters, 2005–2026; INSEE census [individual files](https://www.insee.fr/fr/statistiques/8590183), 2011, 2016 and 2022, each pooling five years; Statistics Canada census [public-use files](https://www150.statcan.gc.ca/n1/pub/98m0001x/2023001/cen21_ind_98m0001x_part_rec21.zip), 2011, 2016 and 2021; Istat [Aspetti della vita quotidiana](https://www.istat.it/microdati/aspetti-della-vita-quotidiana/) public-use files, 2013–2024. Microdata from Mexico [ENIGH](https://www.inegi.org.mx/programas/enigh/nc/2024/), 2010–2024; Peru [ENAHO](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/966-Modulo05.zip), 2008–2025; Argentina [EPH](https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos), 2003–2025, 31 urban areas; Ecuador [ENEMDU](https://www.ecuadorencifras.gob.ec/enemdu-2021/), 2014–2025 without 2020; Guatemala [ENEI](https://datos.ine.gob.gt/dataset), 2010–2021 without 2012 and 2020; Honduras [EPHPM](https://ine.gob.hn/wp-content/uploads/2025/09/Spss_2001_2011.zip), 2008–2011 and 2018–2025 without 2020; Colombia [GEIH](https://microdatos.dane.gov.co/index.php/catalog/819), July–September 2010–2024; Brazil [PNAD and PNAD Contínua](https://ftp.ibge.gov.br/Trabalho_e_Rendimento/), 2008–2025; Chile [CASEN](https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen), 2006–2024; Georgia [Labour Force Survey](https://geostat.ge/en/modules/categories/130), 2017–2025; Armenia [Labour Force Survey](https://www.armstat.am/en/?nid=212), 2014–2024.
+US Census Bureau [American Community Survey](https://www2.census.gov/programs-surveys/acs/data/pums/) microdata, 2008–2024 without 2020, which covers Puerto Rico, a US territory, separately; INE Spain [Encuesta de Población Activa](https://www.ine.es/ftp/microdatos/epa/datos_2t10.zip) microdata, second and fourth quarters, 2005–2026; INSEE census [individual files](https://www.insee.fr/fr/statistiques/8590183), 2011, 2016 and 2022, each pooling five years; Statistics Canada census [public-use files](https://www150.statcan.gc.ca/n1/pub/98m0001x/2023001/cen21_ind_98m0001x_part_rec21.zip), 2011, 2016 and 2021; Istat [Aspetti della vita quotidiana](https://www.istat.it/microdati/aspetti-della-vita-quotidiana/) public-use files, 2013–2024. Microdata from Mexico [ENIGH](https://www.inegi.org.mx/programas/enigh/nc/2024/), 2010–2024; Peru [ENAHO](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/966-Modulo05.zip), 2008–2025; Argentina [EPH](https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos), 2003–2025, 31 urban areas; Ecuador [ENEMDU](https://www.ecuadorencifras.gob.ec/enemdu-2021/), 2014–2025 without 2020; Guatemala [ENEI](https://datos.ine.gob.gt/dataset), 2010–2021 without 2012 and 2020; Honduras [EPHPM](https://ine.gob.hn/wp-content/uploads/2025/09/Spss_2001_2011.zip), 2008–2011 and 2018–2025 without 2020; Colombia [GEIH](https://microdatos.dane.gov.co/index.php/catalog/819), July–September 2010–2024; Brazil [PNAD and PNAD Contínua](https://ftp.ibge.gov.br/Trabalho_e_Rendimento/), 2008–2025; Chile [CASEN](https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen), 2006–2024; Georgia [Integrated Household Survey](https://geostat.ge/en/modules/categories/128), 2009–2016, and [Labour Force Survey](https://geostat.ge/en/modules/categories/130), 2017–2025; Armenia [Labour Force Survey](https://www.armstat.am/en/?nid=212), 2014–2024.
 
 Education is the highest level completed. Upper secondary includes unfinished tertiary courses. Tertiary includes short courses such as US associate degrees and Canadian college diplomas of a year or more. In Mexico, Guatemala and Honduras it means at least four years of university passed, because the files don't show degrees. Students in Honduras are counted by the level they attend, below tertiary. Vocational college counts as upper secondary in Georgia and Armenia. Armenian household members who are away count as living at home. In 2017, 13% of Georgians aged 25–34 had no main interview and are left out, against 2 to 5% in later years checked. People living in institutions or student halls are left out. With parents means no partner in the home. People living with other relatives, with housemates or as a lone parent without their own parents are in none of the first three charts.
 
 With a child is under 18, except Spain (under 16), and France and Canada (any age). In Peru, Argentina, Colombia, Brazil, Ecuador, Guatemala, Honduras and Armenia the files don't show whose child is whose for everyone in every year, and the Italian figures were not worked out.
 
-Changes in the table run from the mean of 2009–11 to the mean of the latest three years, except the US (latest 2022–24), France (2011 to 2022), Italy (2013 to 2022–24), Mexico (2010 to 2024), Brazil (2012 to 2025), Chile (2009 and 2011 to 2024), Canada (2011 to 2021), Puerto Rico (2008–10 to 2021–24), Honduras (2010–11 to 2023–25), Guatemala (2010–11 to 2019 and 2021) Ecuador (2018–19 to 2023–25), Georgia (2017–19 to 2023–25) and Armenia (2014–16 to 2022–24). Those ranges of years are pooled, because the samples are small, and so are Puerto Rico's and Honduras's other points. The ± figures are 95% intervals that allow for the weights but not for clustering, so they are somewhat too narrow. The US and French samples are large enough to leave them out. Points from fewer than 100 people are not shown.
+Changes in the table run from the mean of 2009–11 to the mean of the latest three years, except the US (latest 2022–24), France (2011 to 2022), Italy (2013 to 2022–24), Mexico (2010 to 2024), Brazil (2012 to 2025), Chile (2009 and 2011 to 2024), Canada (2011 to 2021), Puerto Rico (2010–12 to 2021–24), Honduras (2010–11 to 2023–25), Guatemala (2010–11 to 2019 and 2021), Ecuador (2018–19 to 2023–25), Georgia (2017–19 to 2023–25, and 2009–11 to 2014–16 in the earlier survey) and Armenia (2014–16 to 2022–24). Those ranges of years are pooled, because the samples are small, and so are Puerto Rico's and Honduras's other points. The ± figures are 95% intervals that allow for the weights but not for clustering, so they are somewhat too narrow. The US and French samples are large enough to leave them out. Points from fewer than 100 people are not shown.
 
-Lines are cut where the survey changed: Brazil (2012), Mexico and Argentina (2016), Spain (2021), Colombia and Chile (2022), and Ecuador (2018, when the sample was cut by almost half and the share of men with a partner fell by 9 points in a year, and 2021, when it moved from December to all months). Canada's 2011 figures are from the voluntary National Household Survey. Italy publishes ages 25–34 as one group from 2014, so its panel is empty or a single point at other ages. Its survey has up to 8 points fewer people in couples than the Italian Labour Force Survey in 2021 and 2022, but is within 2 points in 2013 and 2024. Georgia's and Armenia's figures were not checked against published ones, except that Armenia's 2014 share with a partner is 2 points above the 2011 census for men and 6 for women. All education levels together, the other countries match the figures on [living arrangements](living-arrangements.md), except that the US and France leave out institutions here.
+Lines are cut where the survey changed: Puerto Rico (2010, when the weights [moved to the 2010 census](https://www.census.gov/programs-surveys/acs/technical-documentation/user-notes/2011-05.html) and the share of men aged 25–34 with a partner rose by 13 points in a year), Brazil (2012), Mexico and Argentina (2016), Georgia (2017), Spain (2021), Colombia and Chile (2022), and Ecuador (2018, when the sample was cut by almost half and the share of men with a partner fell by 9 points in a year, and 2021, when it moved from December to all months). Canada's 2011 figures are from the voluntary National Household Survey. Italy publishes ages 25–34 as one group from 2014, so its panel is empty or a single point at other ages. Its survey has up to 8 points fewer people in couples than the Italian Labour Force Survey in 2021 and 2022, but is within 2 points in 2013 and 2024. Georgia's earlier survey doesn't record who is whose partner or child, so these are worked out from relationship to the head, marital status, sex and age. The same method on the Labour Force Survey gives shares within 1 point of its own records for partners and children and 2 for parents. At ages 25–29 and 30–34 the earlier survey's share married or cohabiting in 2014 is 4 to 6 points below the [2014 census](https://www.un.org/development/desa/pd/data/world-marriage-data) for men and 2 to 6 for women. Armenia's 2014 share with a partner is 2 points above the 2011 census for men and 6 for women. All education levels together, the other countries match the figures on [living arrangements](living-arrangements.md), except that the US and France leave out institutions here.
 ```
 :::
 
 ::::
-
-As in the UK, more young adults without tertiary education live with their parents than around 2010 in most of these countries. In the US, Canada, France, Mexico and Argentina the rise was largest among men without upper secondary education. In Spain, Peru and Puerto Rico it was also large among men with tertiary education.
-
-Brazil is the main exception. Living with parents fell by about 10 points among people with tertiary education, and more of them now live with a partner. Coupling fell at almost every level of education elsewhere. Living alone has risen slightly in most groups, so it accounts for less of the fall in coupling than living with parents does in Spain, Peru, the US and Canada.
-
-In Georgia coupling fell most among women with tertiary education, from 64% to 52% in six years, compared with about 3 points among those with upper secondary. In Armenia it fell only among men.
-
-People with tertiary education are the least likely to live with their parents in the US, as are men in Canada, but the most likely in Italy and most of Latin America.
-
-The share living with a child fell at every level of education in the eight countries with data.
 
 ### GLAD database, 63 countries
 
 ```{warning}
 The groups have changed size quickly in some countries, so part of each trend can come from who is in them. The share of women aged 25–34 without secondary education fell by 31 points in Vietnam between 2009 and 2019, 28 in Palestine between 2007 and 2017, and 18 in Iran between 2006 and 2011. In much of Africa under 5% of people have a degree, so graduates there are a small and unusual group.
 
-The database finds fewer people living with their parents than national surveys in Mexico, Peru and Puerto Rico, by up to 8 to 14 points, so the shares with parents may also be too low in other countries.
+Most of these figures come from censuses, which can differ from household surveys. Peru's 2017 census has 30% of men aged 25–34 living with their parents and 7% alone, compared with 42% and 3% in the national survey. The shares with parents may therefore be lower here than a survey would give in other countries too.
 ```
 
 ::::{tab-set}
@@ -843,19 +819,17 @@ People living in institutions are left out. With parents means no partner in the
 
 In the censuses, below secondary includes people who finished lower secondary school, secondary means upper secondary completed, and university means a degree, so college or technical courses without a degree count as secondary. In the Labour Force Survey the top level is all tertiary education. Austria's lines are cut in 2014, when a new classification moved its five-year vocational diplomas from secondary to tertiary. Education is unknown for 12% of people in Suriname, 8% in Zambia, about 6% in Sudan and 5% or less elsewhere.
 
-Compared with the national sources used above, GLAD is within about 3 points for the US (to 2015), Spain in 2005 and 2010, and the French census. It has fewer people living with their parents in Mexico (by up to 8 points), Peru (12) and Puerto Rico (14), and up to 10 points fewer in the US in 2020, so its shares may be too low in other censuses. Couples are up to 6 points higher than the French census in the Labour Force Survey.
+All education levels together, GLAD's shares living with parents at ages 25–34 are within 1 point of the American Community Survey for the US in 2010 and 2015 and Puerto Rico in 2010, and within 3 points of Mexico's household survey in 2010 and 2015. In 2020 Mexico's census is 4 points below the [survey](https://www.inegi.org.mx/programas/enigh/nc/2020/), which ran from August to November 2020, but within 1 point of the 2018 survey. By education the gaps reach 8 points in Mexico, partly because the samples are small.
+
+In Peru the gap is 7 points in 2007 and 8 (women) to 12 (men) in 2017. It doesn't come from definitions, because counting absent members or leaving out grandchildren moves the survey's figures by 1 point or less. The census itself records more people aged 25–34 in a union than the survey (57% compared with 50% of men in 2017) and about twice as many living alone. Which is closer to the truth isn't known.
+
+GLAD's samples for the US in 2020 and Puerto Rico in 2015 and 2020, which are not charted, don't show the parents of people who have a child in the home, so they put 5 to 10 points too few women with their parents. Among people without children they are within 1 point of the American Community Survey. Bangladesh may have the same problem, as 5% of women there are recorded with a child and other relatives but no parent. Couples are up to 6 points higher than the French census in the Labour Force Survey.
 
 Countries are drawn by year only if the years come from the same kind of source and every group has at least 250 people from 2005 on. This leaves out Croatia, Czechia, Estonia, Latvia, Lithuania, Luxembourg and Slovenia. South Africa, Uruguay and Indonesia have one census each, because their other years are surveys with very different levels. Belgium, Fiji and Nigeria are left out for breaks or small samples, and the Labour Force Survey for 2000 because its samples are small and its levels differ. Groups under 100 people are not shown.
 ```
 :::
 
 ::::
-
-In most countries in Asia, Africa and Latin America, people aged 25–34 with a degree are more likely to live with their parents and less likely to live with a partner than people without secondary education. Among women the typical difference is around 17 points for living with parents and 19 points for living with a partner. South Africa, Botswana and Belarus are exceptions, as are men in Russia. In these, graduates are less likely to live with their parents and at least as likely to live with a partner.
-
-Living with parents has risen among men without secondary education in most countries with more than one year, by 11 points in Vietnam between 2009 and 2019. Among men with a degree it rose in about half of them, and fell in Palestine and Cambodia.
-
-Living alone is rare in Asia, at no more than about 3% of women at any level of education. It is more common among graduates in Southern and East Africa.
 
 ### Europe, census 2021
 
@@ -971,12 +945,6 @@ Eurostat has no table for the 2011 census with education, so these figures show 
 
 ::::
 
-At 25–29, women with tertiary education are more likely to live with their parents than women without upper secondary education in almost all countries. The difference is largest in Southern Europe, at around 30 to 40 points in Italy, Spain, Portugal and Greece, and close to zero in the Nordic countries, France, Germany and the Netherlands. In most of these countries women with tertiary education are also more likely to live alone.
-
-By 30–34 this has mostly reversed for living with a partner. People with tertiary education are then the more likely to have a partner at home in most countries, especially in Northern Europe and Poland. In Italy, Greece, Spain and Portugal women with tertiary education are still less likely to, which suggests they start living with a partner later.
-
-Among men aged 30–34, those without upper secondary education are more likely to live with their parents than those with tertiary education in most countries.
-
 ### Ireland, living with parents
 
 ```{warning}
@@ -1021,8 +989,6 @@ Central Statistics Office, [people living with their parents](https://data.cso.i
 :::
 
 ::::
-
-More people in Ireland aged 25–34 live with their parents than in 2011 at every level of education. Among women the increase was similar at each level. Among men it was largest for those with upper secondary education, who were as likely to live with their parents in 2022 as men with less education. Men with tertiary education remain the least likely to, while the level of education makes little difference among women.
 
 ### Germany, ages 25–49
 
@@ -1078,8 +1044,6 @@ The [2011 and 2022 censuses](https://ergebnisse.zensus2022.de/datenbank/online/)
 :::
 
 ::::
-
-In Germany women with tertiary education are more likely to live in a couple, and in a couple with children, than around 2010. Among women with less education there has been little change. In contrast, more men live alone at every level of education, by around 3 to 5 percentage points. Men without upper secondary education are the most likely to live alone and the least likely to live in a couple.
 
 ### Europe, 28 countries pooled
 
@@ -1163,11 +1127,7 @@ Comparisons with Eurostat: living with parents at 25–34, [ilc_lvps08](https://
 
 ::::
 
-Across Europe, more people aged 25–34 without tertiary education live alone than in 2010–12. The rise was smaller among people with tertiary education in this survey. However, the larger EU Labour Force Survey shows living alone rising by similar amounts at every education level at ages 25–49, so the difference between levels may not be real.
-
-The share living with a partner fell among men with upper secondary education at 25–29 and 35–39, and changed little among people with tertiary education. The share living with a child fell most among women with upper secondary education, by about 10 points at both 25–29 and 30–34.
-
-At 25–29, women with tertiary education are more likely to live with their parents than women with less education, as in Spain and Italy. This difference has almost gone by 30–34.
+The rise in living alone was smaller among people with tertiary education in this survey. However, the larger EU Labour Force Survey shows living alone rising by similar amounts at every education level at ages 25–49, so the difference between levels may not be real.
 
 ### Europe by region
 
@@ -1255,13 +1215,181 @@ Living with parents is compared with Eurostat [ilc_lvps08](https://ec.europa.eu/
 
 ::::
 
-The fall in living with a partner is mainly in the Nordic countries and Western Europe, among people with upper secondary education. At 25–34 it fell by about 8 points in the Nordic countries for both sexes, and by about 6 among Western men. In Southern and Eastern Europe there has been no clear change at any level of education.
+## United States, by race, ethnicity and birthplace
 
-In the Nordic countries, living alone rose in this group by about as much as living with a partner fell. Living alone also rose among people with upper secondary education in Eastern Europe and among men in Southern Europe.
+Part of the rise in living with parents among Hispanic adults comes from more of them being US-born, because US-born adults are about twice as likely to live with their parents. The rest is a rise within each birthplace group.
 
-The share living with a child fell among people with upper secondary education in every region. The fall was largest among women in Eastern Europe, at about 14 points, although their share with a partner barely changed.
+::::{tab-set}
 
-Women with tertiary education are much more likely to live with their parents than the least educated only in Southern Europe, by about 14 points.
+:::{tab-item} With parents
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_us_origin_parents.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a partner
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_us_origin_partner.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By birthplace
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_us_birthplace.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Shares
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_us_origin_share.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Women aged 25–34, by race, ethnicity and education**
+
+| Group | Education | With parents | With a partner |
+|---|---|--:|--:|
+| Hispanic | All | 16 → 21 (+5 ± 0) | 55 → 51 (−4 ± 1) |
+| Hispanic | Below upper secondary | 10 → 15 (+5 ± 1) | 59 → 53 (−6 ± 1) |
+| Hispanic | Upper secondary | 18 → 23 (+5 ± 1) | 53 → 50 (−4 ± 1) |
+| Hispanic | Tertiary | 19 → 21 (+2 ± 1) | 54 → 53 (−1 ± 1) |
+| Black | All | 20 → 24 (+3 ± 1) | 28 → 27 (−1 ± 1) |
+| Black | Below upper secondary | 20 → 23 (+3 ± 2) | 20 → 22 (+2 ± 2) |
+| Black | Upper secondary | 21 → 24 (+3 ± 1) | 27 → 25 (−2 ± 1) |
+| Black | Tertiary | 20 → 24 (+4 ± 1) | 35 → 31 (−3 ± 1) |
+| White | All | 12 → 12 (0 ± 0) | 62 → 63 (+1 ± 0) |
+| White | Below upper secondary | 19 → 21 (+1 ± 1) | 53 → 52 (−1 ± 2) |
+| White | Upper secondary | 15 → 16 (+1 ± 0) | 60 → 60 (−1 ± 1) |
+| White | Tertiary | 9 → 10 (0 ± 0) | 64 → 65 (+1 ± 0) |
+| Asian | All | 15 → 18 (+2 ± 1) | 60 → 57 (−3 ± 1) |
+| Asian | Below upper secondary | 15 → 15 (−1 ± 3) | 64 → 65 (+1 ± 4) |
+| Asian | Upper secondary | 20 → 23 (+4 ± 2) | 57 → 54 (−3 ± 2) |
+| Asian | Tertiary | 14 → 17 (+3 ± 1) | 61 → 57 (−4 ± 1) |
+
+**Men aged 25–34, by race, ethnicity and education**
+
+| Group | Education | With parents | With a partner |
+|---|---|--:|--:|
+| Hispanic | All | 19 → 27 (+9 ± 0) | 48 → 43 (−5 ± 1) |
+| Hispanic | Below upper secondary | 13 → 21 (+8 ± 1) | 48 → 45 (−4 ± 1) |
+| Hispanic | Upper secondary | 23 → 31 (+8 ± 1) | 47 → 41 (−6 ± 1) |
+| Hispanic | Tertiary | 20 → 25 (+4 ± 1) | 48 → 46 (−2 ± 1) |
+| Black | All | 29 → 31 (+2 ± 1) | 36 → 31 (−5 ± 1) |
+| Black | Below upper secondary | 39 → 38 (−1 ± 3) | 27 → 25 (−2 ± 2) |
+| Black | Upper secondary | 30 → 33 (+3 ± 1) | 36 → 30 (−6 ± 1) |
+| Black | Tertiary | 20 → 24 (+5 ± 1) | 41 → 35 (−6 ± 2) |
+| White | All | 17 → 18 (+1 ± 0) | 54 → 54 (−1 ± 0) |
+| White | Below upper secondary | 26 → 29 (+3 ± 1) | 50 → 44 (−5 ± 1) |
+| White | Upper secondary | 20 → 22 (+2 ± 0) | 53 → 50 (−2 ± 0) |
+| White | Tertiary | 12 → 13 (+1 ± 0) | 57 → 58 (+1 ± 0) |
+| Asian | All | 24 → 26 (+2 ± 1) | 42 → 39 (−3 ± 1) |
+| Asian | Below upper secondary | 32 → 31 (−1 ± 4) | 38 → 38 (−1 ± 4) |
+| Asian | Upper secondary | 34 → 38 (+4 ± 2) | 36 → 33 (−3 ± 2) |
+| Asian | Tertiary | 19 → 21 (+2 ± 1) | 45 → 41 (−4 ± 1) |
+
+**By birthplace**
+
+| Group | Born | Women, with parents | Men, with parents | Share of all women aged 25–34 |
+|---|---|--:|--:|--:|
+| Hispanic | In the US | 21 → 25 (+4 ± 1) | 28 → 33 (+5 ± 1) | 10 → 15 |
+| Hispanic | Abroad | 11 → 14 (+3 ± 1) | 11 → 17 (+5 ± 1) | 9 → 7 |
+| Black | In the US | 21 → 25 (+4 ± 1) | 30 → 32 (+2 ± 1) | 12 → 12 |
+| Black | Abroad | 17 → 17 (0 ± 2) | 18 → 19 (+1 ± 2) | 1 → 2 |
+| White | In the US | 12 → 12 (0 ± 0) | 17 → 18 (+1 ± 0) | 56 → 50 |
+| White | Abroad | 9 → 10 (+1 ± 1) | 14 → 14 (0 ± 1) | 3 → 2 |
+| Asian | In the US | 25 → 27 (+2 ± 1) | 35 → 37 (+2 ± 2) | 2 → 3 |
+| Asian | Abroad | 12 → 12 (0 ± 1) | 19 → 18 (−1 ± 1) | 5 → 5 |
+:::
+
+:::{tab-item} Notes
+```{note}
+US Census Bureau [American Community Survey](https://www2.census.gov/programs-surveys/acs/data/pums/) microdata, 2008–2024 without 2014 and 2020. Living arrangements and education are defined as in the [17-country charts](#living-with-parents-alone-or-with-a-child-in-17-countries), and the totals match them.
+
+Hispanic people can be of any race, and the other groups exclude them. Asian includes Pacific Islander. People of two or more or other races are left out of the charts. The survey's race question [was revised in 2020](https://www.census.gov/programs-surveys/acs/guidance/comparing-acs-data/2021.html), and the group left out grew from 3% to 6% of women, so some people counted as White, Black or Asian before would not be now. Adding that group to the White one leaves its change since 2009–11 at less than 1 point for women.
+
+Changes in the tables run from the mean of 2009–11 to the mean of 2022–24, with 95% intervals that allow for the weights but not for clustering, so they are somewhat too narrow. Keeping the 2009–11 mix of origin, birthplace, education and age would leave the national rise in living with parents about 0.4 points smaller, at 1.7 points for women and 2.7 for men.
+```
+:::
+
+::::
+
+## United States, by size of area
+
+::::{tab-set}
+
+:::{tab-item} With parents
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_us_metro_size_parents.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a partner
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_us_metro_size_partner.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Shares
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_us_metro_size_share.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Women aged 25–34, by size of area and education**
+
+| Education | Area | With parents | With a partner | Share of group |
+|---|---|--:|--:|--:|
+| All | Outside metropolitan areas | 14 → 13 (−1 ± 0) | 61 → 64 (+2 ± 1) | 13 → 12 |
+| All | Under 1 million | 14 → 14 (0 ± 0) | 57 → 58 (+1 ± 1) | 29 → 29 |
+| All | 1 to 5 million | 15 → 16 (0 ± 0) | 54 → 54 (+1 ± 0) | 32 → 33 |
+| All | 5 million or more | 20 → 22 (+2 ± 0) | 47 → 46 (−1 ± 1) | 27 → 26 |
+| Below upper secondary | Outside metropolitan areas | 16 → 17 (0 ± 2) | 54 → 54 (0 ± 3) | 14 → 15 |
+| Below upper secondary | Under 1 million | 16 → 18 (+2 ± 1) | 50 → 50 (0 ± 2) | 29 → 31 |
+| Below upper secondary | 1 to 5 million | 17 → 19 (+2 ± 2) | 47 → 47 (0 ± 2) | 28 → 29 |
+| Below upper secondary | 5 million or more | 17 → 20 (+4 ± 2) | 48 → 44 (−4 ± 2) | 28 → 26 |
+| Upper secondary | Outside metropolitan areas | 15 → 15 (−1 ± 1) | 58 → 59 (+1 ± 1) | 16 → 16 |
+| Upper secondary | Under 1 million | 16 → 17 (+1 ± 1) | 53 → 53 (0 ± 1) | 31 → 32 |
+| Upper secondary | 1 to 5 million | 19 → 20 (+1 ± 1) | 49 → 48 (−1 ± 1) | 30 → 31 |
+| Upper secondary | 5 million or more | 24 → 27 (+3 ± 1) | 43 → 40 (−3 ± 1) | 24 → 22 |
+| Tertiary | Outside metropolitan areas | 11 → 10 (−2 ± 1) | 69 → 71 (+2 ± 1) | 10 → 9 |
+| Tertiary | Under 1 million | 11 → 11 (0 ± 0) | 63 → 63 (+1 ± 1) | 26 → 26 |
+| Tertiary | 1 to 5 million | 12 → 13 (+1 ± 0) | 59 → 59 (0 ± 1) | 34 → 35 |
+| Tertiary | 5 million or more | 18 → 19 (+1 ± 1) | 50 → 50 (−1 ± 1) | 30 → 29 |
+
+**Men aged 25–34, by size of area and education**
+
+| Education | Area | With parents | With a partner | Share of group |
+|---|---|--:|--:|--:|
+| All | Outside metropolitan areas | 20 → 19 (−1 ± 1) | 55 → 56 (+1 ± 1) | 13 → 12 |
+| All | Under 1 million | 19 → 20 (+1 ± 0) | 51 → 51 (−1 ± 1) | 29 → 29 |
+| All | 1 to 5 million | 20 → 21 (+1 ± 0) | 47 → 46 (−1 ± 0) | 32 → 33 |
+| All | 5 million or more | 26 → 28 (+3 ± 0) | 41 → 40 (−1 ± 1) | 27 → 26 |
+| Below upper secondary | Outside metropolitan areas | 24 → 24 (0 ± 2) | 51 → 50 (−1 ± 2) | 15 → 15 |
+| Below upper secondary | Under 1 million | 23 → 25 (+2 ± 1) | 48 → 45 (−2 ± 2) | 28 → 30 |
+| Below upper secondary | 1 to 5 million | 25 → 28 (+4 ± 2) | 42 → 38 (−4 ± 2) | 28 → 29 |
+| Below upper secondary | 5 million or more | 22 → 29 (+6 ± 2) | 41 → 36 (−5 ± 2) | 29 → 26 |
+| Upper secondary | Outside metropolitan areas | 21 → 21 (−1 ± 1) | 54 → 54 (0 ± 1) | 16 → 16 |
+| Upper secondary | Under 1 million | 22 → 24 (+1 ± 1) | 49 → 48 (−1 ± 1) | 31 → 32 |
+| Upper secondary | 1 to 5 million | 24 → 27 (+3 ± 1) | 44 → 41 (−3 ± 1) | 30 → 31 |
+| Upper secondary | 5 million or more | 32 → 36 (+4 ± 1) | 37 → 35 (−3 ± 1) | 23 → 22 |
+| Tertiary | Outside metropolitan areas | 15 → 14 (−1 ± 1) | 61 → 62 (+1 ± 1) | 9 → 8 |
+| Tertiary | Under 1 million | 13 → 14 (+2 ± 1) | 56 → 56 (0 ± 1) | 26 → 26 |
+| Tertiary | 1 to 5 million | 13 → 14 (+1 ± 0) | 52 → 52 (0 ± 1) | 35 → 37 |
+| Tertiary | 5 million or more | 20 → 23 (+3 ± 1) | 44 → 45 (+1 ± 1) | 30 → 30 |
+:::
+
+:::{tab-item} Notes
+```{note}
+US Census Bureau [American Community Survey](https://www2.census.gov/programs-surveys/acs/data/pums/) microdata, 2012–2024 without 2014 and 2020. The survey's areas were redrawn in 2012, so earlier years are left out. Changes in the tables run from the mean of 2012–13 to the mean of 2022–24, with 95% intervals that don't allow for clustering.
+
+The survey gives areas of 100,000 or more people. Each is placed in the metropolitan area that contains its central point, using the Census Bureau's [2024 map](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer) for all years. Areas that straddle a boundary are therefore placed wholly on one side. Metropolitan areas are grouped by their population in 2012–13 and stay in that group. A metropolitan area includes its suburbs and commuter towns.
+```
+:::
+
+::::
+
 
 ## Long run, United Kingdom and United States
 
@@ -1282,8 +1410,6 @@ UK: without a degree 71.1% (1992) to 56.4% (2019), graduates 66.3% to 61.2%. Res
 :::
 
 ::::
-
-People without a degree used to couple more than graduates in both countries, and now couple less. The share fell for both groups, but further for those without a degree. In the US it fell from 70% (1980) to 49% (2024), compared to 67% to 58% for graduates.
 
 ## Europe
 
@@ -1343,7 +1469,7 @@ National studies find the same shift with better data. In Finland, registers sho
 
 ::::
 
-In the EU the gap has widened since 2010, because the least educated fell furthest and people with tertiary education were roughly stable or rose. This is seen in most countries and for both sexes. Some of it is probably because the least educated are a smaller and more selected group, and tertiary-educated people in this wide age band are older than in 2010.
+Some of the widening of the gap since 2010 is probably because the least educated are a smaller and more selected group, and tertiary-educated people in this wide age band are older than in 2010.
 
 ### Ever lived with a partner
 
@@ -1690,14 +1816,6 @@ Lexis charts: a smooth surface over birth year and single year of age, fitted se
 
 ::::
 
-At 30–34, women with upper secondary education have become less likely to have ever lived with a partner since 2010, while the share among women with tertiary education has not changed. Their shares are now about the same. In Western Europe the share also fell among women with the least education. At 25–29, women with tertiary education are still the least likely to have lived with a partner. By birth year, women with upper secondary education are reaching the same share at older ages, while for women with tertiary education the ages have changed little.
-
-At 35–39 there has been no clear change among women in any education group, and over 90% have lived with a partner.
-
-Among men, the share fell at 25–29 for those with upper secondary education, and at 35–39 for those without tertiary education.
-
-Among women aged 30–34 and men aged 25–29 with upper secondary education, separation has not clearly risen, so the fall comes from fewer people having started living with a partner by these ages. Among women with at least upper secondary education born up to the early 1980s, fewer had done so by 25 than in older groups, but around 90% still had by 35.
-
 ### Ever lived with children
 
 ```{warning}
@@ -1859,14 +1977,6 @@ The countries, education groups, adjustment, intervals, Lexis smoothing and peop
 
 ::::
 
-The share of people who have ever lived with children has fallen since 2010 in almost all age and education groups. At 30–34 it fell most among women with upper secondary education, from 76% to 65%, and by about half as much among women with tertiary education. Women with tertiary education are still the least likely to have lived with children at every age.
-
-The share also fell among women who have lived with a partner, by a similar number of points. For women with tertiary education aged 30–34, the share who have ever lived with a partner did not change, so their whole fall is among those who have. Among women with upper secondary education, both fell.
-
-Men show a similar fall. At 35–39 it is largest among those with upper secondary education.
-
-By birth year, each share is reached at older ages among people born later, except among the least educated under about 25.
-
 ## France
 
 ::::{tab-set}
@@ -1924,8 +2034,6 @@ The 2009 figures are published only for immigrants and non-immigrants separately
 :::
 
 ::::
-
-In 1990 women with the most education were the least likely to live with a partner. By 2019 this had reversed, because coupling fell steeply among women with little education and was stable among the most educated. Coupling fell in every group of men, but furthest among those with a vocational or lower secondary diploma.
 
 ## East Asia and Brazil
 
@@ -2069,7 +2177,5 @@ Brazil: IBGE census tables [3105](https://sidra.ibge.gov.br/tabela/3105) (2010) 
 :::
 
 ::::
-
-In Japan marriage fell mainly among people without a university degree, and graduate women married as much in 2020 as in 2010. Brazil saw a similar trend. In China marriage fell in every group, but more for graduates among women and more for the least educated among men. In Taiwan graduate women fell no further than others, but graduate men in their thirties did.
 
 Having more graduates matters most for Chinese women in their late twenties. Graduates there marry much later and their share more than doubled, which accounts for about half of the fall. In other countries the changing mix mostly explains little.

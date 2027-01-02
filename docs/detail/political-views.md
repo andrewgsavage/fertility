@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Young women are further left than young men in the US and in just over half of European countries, but the gap opened at very different times.
-
 ## United States
 
 ::::{tab-set}
@@ -33,7 +31,7 @@ Young women are further left than young men in the US and in just over half of E
 
 ::::
 
-Until 2017–20 the gap between young women and men was small and changed sign several times. In 2021–24 it was clearly wider, as young women's liberal share rose and young men's was stable. The survey can only date the start of the gap to between 2016 and 2022, because few young people were interviewed in 2018 and 2021 was the first year by web. The gap is far smaller at older ages, so this trend is recent and specific to the young.
+The survey can only date the start of the gap to between 2016 and 2022, because few young people were interviewed in 2018 and 2021 was the first year by web.
 
 ## Europe
 

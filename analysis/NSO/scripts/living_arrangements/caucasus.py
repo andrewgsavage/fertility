@@ -7,6 +7,11 @@
                medium = upper secondary or vocational education (codes 6 to 9); high = higher professional, bachelor's or above (10 to 13).
                Households are interviewed in several quarters: n counts people, and the sum of squared weights adds up each
                person's weights first. Files before 2020 have no household number across quarters, so they use the 2020 ratios.
+  Georgia IHS  Geostat Integrated Household Survey, 2009-2016  https://geostat.ge/en/modules/categories/128  (zips in geo_ihs/)
+               Another survey, so its level can differ from the Labour Force Survey's: never measure a change across 2016/2017.
+               It has no family numbers, and to 2011 one code for children and children-in-law (used throughout), so families() finds couples and children
+               by relationship, marital status, sex and age. --check runs the same rule on the Labour Force Survey.
+               Members away for 3 months or more or who have left are dropped. Codes for education change in 2011.
   Armenia      Armstat Labour Force Survey, 2014-2024  https://www.armstat.am/en/?nid=212  (arm/lfs/<year>)
                medium = secondary, vocational or middle vocational (college) education; high = a degree.
                Members who are away stay in the household in every year, because the files to 2017 don't mark them.
@@ -26,6 +31,8 @@ Yearly sums are cached in data/NSO/living_arrangements/by_education_caucasus/.
 """
 
 import sys
+import tempfile
+import zipfile
 
 import numpy as np
 import pandas as pd
@@ -38,9 +45,9 @@ from common.paths import outputs_dir
 ROOT = lat.ROOT
 CACHE = ROOT / "by_education_caucasus"
 OUT = outputs_dir("NSO")
-YEARS = {"Georgia": range(2017, 2026), "Armenia": range(2014, 2025), "Armenia ILCS": [y for y in range(2004, 2026) if y not in (2008, 2009)]}
+YEARS = {"Georgia": range(2017, 2026), "Georgia IHS": range(2009, 2017), "Armenia": range(2014, 2025), "Armenia ILCS": [y for y in range(2004, 2026) if y not in (2008, 2009)]}
 # First and latest years in the table: three years together, as in the 15-country table
-BASE = {"Georgia": [2017, 2018, 2019], "Armenia": [2014, 2015, 2016], "Armenia ILCS": [2010, 2011]}
+BASE = {"Georgia": [2017, 2018, 2019], "Georgia IHS": [2009, 2010, 2011], "Armenia": [2014, 2015, 2016], "Armenia ILCS": [2010, 2011]}
 MIN_N = 100
 GEO_REL = {1: "head", 2: "spouse", 3: "child", 4: "inlaw", 5: "parent", 7: "sibling", 8: "grandchild"}
 ILCS_REL = {1: "head", 2: "spouse", 3: "child", 4: "inlaw", 5: "grandchild", 6: "parent"}  # 6 includes parents-in-law
@@ -97,6 +104,71 @@ def georgia(y):
     out["kid"] = me.isin(set(who("Mother")[young]) | set(who("Father")[young]))
     out["person"] = (d.DiaryID.astype(str) if "DiaryID" in d else d.UID) + "/" + d.MemberNo.astype(int).astype(str)
     return done(out)
+
+
+GENERATION = {1: 1, 2: 1, 3: 2, 4: 0, 5: 1, 6: 3}  # relationship codes of the Integrated Household Survey; 7 and over: not known
+
+
+def families(d):
+    """Couples and children from hh, sex, age, mar, ever (married) and code: 1 head, 2 spouse, 3 child or child-in-law,
+    4 parent or grandparent, 5 sibling, 6 grandchild, 7 and over others. Adds rel, partner and kid."""
+    d = d.reset_index(drop=True)
+    sex, age, code, gen = d.sex.to_numpy(), d.age.to_numpy(), d.code.to_numpy(), d.code.map(GENERATION).to_numpy()
+    mate, kid = {}, np.zeros(len(d), bool)
+    for rows in d.groupby("hh").indices.values():
+        heads = [[i for i in rows if code[i] == c] for c in (1, 2)]
+        if all(heads):
+            mate[heads[0][0]], mate[heads[1][0]] = heads[1][0], heads[0][0]
+        free = [i for i in rows if d.mar[i] and age[i] >= 15 and i not in mate]
+        # first within a generation, then with relatives whose generation isn't given, closest in age first
+        for known in (True, False):
+            pairs = sorted((abs(age[i] - age[j] - 3), i, j) for i in free for j in free if sex[i] == 1 and sex[j] == 2
+                           and ((gen[i] == gen[j]) if known else (np.isnan(gen[i]) or np.isnan(gen[j]))) and abs(age[i] - age[j]) <= 25)
+            for _, i, j in pairs:
+                if i not in mate and j not in mate:
+                    mate[i], mate[j] = j, i
+        for c in (i for i in rows if age[i] < 18 and code[i] not in (1, 2, 9)):
+            if code[c] in (3, 6):
+                up = [i for i in rows if gen[i] == gen[c] - 1 and code[i] != 5]
+            else:  # other relatives: children of siblings, grandchildren and relatives
+                up = [i for i in rows if d.ever[i] and code[i] >= 5]
+            up = [i for i in up if 14 <= age[i] - age[c] <= 50]
+            best = min(up, key=lambda i: (not d.ever[i], sex[i] == 1, abs(age[i] - age[c] - 25)), default=None)
+            if best is not None:
+                kid[[i for i in (best, mate.get(best)) if i is not None]] = True
+    d["partner"], d["kid"] = d.index.isin(list(mate)), kid
+    d["rel"] = d.code.map({1: "head", 2: "spouse", 3: "child", 4: "parent", 5: "sibling", 6: "grandchild"})
+    return d
+
+
+def georgia_ihs(y):
+    with zipfile.ZipFile(ROOT / "geo_ihs" / f"{y}-DB_eng.zip") as z, tempfile.TemporaryDirectory() as tmp:
+        def table(part, use):
+            path = z.extract(next(n for n in z.namelist() if n.lower().endswith(part + ".sav")), tmp)
+            return pyreadstat.read_sav(path, usecols=use)[0]
+        ids = ["UID", "MemberNo"]
+        t = match(table("tblshinda02", [*ids, "Relations", "Gender", "Age", "Education", "MaritalStatus", "NotPresentNow", "Changes"]),
+                  table("personal_weights", [*ids, "P_Weights"]))
+        h = table("sysschedule", ["UID", "DiaryID"])
+    t["diary"] = t.UID.map(h.set_index(h.UID.astype("int64").astype(str)).DiaryID)
+    t = t[t.NotPresentNow.isna() & ~t.Changes.isin([3, 4, 5, 6, 7])]  # away, moved or dead
+    e = t.Education.where(t.Education.between(1, 7 if y <= 2010 else 11))
+    edu = lat.level(e.where(e != 7, 0), [3, 4, 5], [6]) if y <= 2010 else lat.level(e, [5, 6, 7], [8, 9, 10, 11])
+    return done(families(pd.DataFrame({
+        "hh": t.UID, "sex": t.Gender.map({1: 2, 2: 1}), "age": t.Age, "w": t.P_Weights, "code": t.Relations.replace({31: 3, 32: 3, 41: 4, 42: 4}).fillna(9), "edu": edu,
+        "mar": t.MaritalStatus.isin([1, 2]), "ever": t.MaritalStatus.isin([1, 2, 4, 5] + [6] * (y == 2009)),
+        "person": t.diary.astype(str) + "/" + t.MemberNo.astype(int).astype(str)}).reset_index(drop=True)))
+
+
+def georgia_by_rule(y):
+    """The Labour Force Survey read with families(), to test it against the survey's family numbers."""
+    d = sav(f"geo/{y}", "demogra", ["UID", "MemberNo", "Relationship", "Sex", "Age", "Marital_Status"])
+    x = georgia(y)
+    d = families(pd.DataFrame({"hh": d.UID, "sex": d.Sex.map({1: 2, 2: 1}), "age": d.Age, "code": d.Relationship.map({1: 1, 2: 2, 3: 3, 4: 3, 5: 4, 6: 4, 7: 5, 8: 6, 9: 7, 10: 8}).fillna(9),
+                               "mar": d.Marital_Status.isin([1, 2]), "ever": d.Marital_Status.isin([1, 2, 4, 5])}))
+    d["parent"], d["size"] = lat.rule_parents(d), d.groupby("hh").hh.transform("size")
+    d["cat"] = lat.categories(d)
+    return x, d
 
 
 def match(a, b):
@@ -156,7 +228,7 @@ def sums(d):
     return s.reset_index()
 
 
-READ = {"Georgia": georgia, "Armenia": armenia, "Armenia ILCS": armenia_ilcs}
+READ = {"Georgia": georgia, "Georgia IHS": georgia_ihs, "Armenia": armenia, "Armenia ILCS": armenia_ilcs}
 
 
 def yearly():
@@ -208,6 +280,10 @@ def change(d):
 
 
 def check():
+    for y in YEARS["Georgia"][:4]:  # families() against the family numbers
+        x, d = georgia_by_rule(y)
+        pct = lambda t, a: (100 * t[a].assign(parents=t["cat"] == "parents", partner=t["cat"] == "partner").groupby("sex")[["partner", "parents", "kid"]].mean()).round(1).to_dict()
+        print(f"Georgia {y}, unweighted, numbers {pct(x, x.years.between(25, 34))} rule {pct(d, d.age.between(25, 34))}")
     for c, years in YEARS.items():
         for y in years:
             d = READ[c](y)

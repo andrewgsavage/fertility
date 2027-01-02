@@ -12,6 +12,7 @@ When couples have a first child, how many have none or one, and births by group.
 ../us-births-by-intention-since-1992
 ../births-by-intention-philippines-colombia-turkey
 ../birth-rates-by-education
+../birth-rates-by-us-group
 ../education-by-country
 ../past-childlessness
 ../one-and-done

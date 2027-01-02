@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-In Europe, Japan, the US, Canada, Brazil and Chile coupling has generally fallen furthest among men without a job or on low incomes. In Mexico and Peru it has fallen among men at almost every level of earnings, and in Colombia mostly among middle and high earners. In most countries it has also fallen among men in full-time work.
-
 ## Europe
 
 ::::{tab-set}
@@ -67,8 +65,6 @@ The shift-share splits the change from 2010 to 2025 in two (to 2024 for Luxembou
 :::
 
 ::::
-
-Men's couple share at 25–49 fell in about half of European countries between 2010 and 2025. Coupling generally fell further among men without a job, but they are a small group and fewer men were in it by 2025, so most of the decline comes from employed men.
 
 Where coupling rose, such as Poland, Sweden and the Baltics, part of the rise may be young couples moving out of shared homes, which this measure counts as new couples.
 
@@ -182,9 +178,7 @@ Full-time is usual hours of 35 or more. "In education" is enrolled in the last 3
 
 ::::
 
-The share of people living with a partner fell at every age from 20 to 39 between 2010 and 2019, and most among those aged 25–29, where it fell among men at every level of earnings. At 30–34 the fall was larger the less men earned, and the share changed little among the highest-earning fifth. This suggests that high-earning men are moving in with a partner later, while low earners have also become less likely to have one by their early thirties.
-
-Unemployment fell after 2010, but among men coupling fell within every employment group at every age. Unemployed men are a small group, so most of the decline comes from men in full-time work.
+Unemployed men are a small group, so most of the decline in coupling among men comes from men in full-time work.
 
 ### By wealth
 
@@ -279,9 +273,7 @@ The 2008 panel of this survey isn't used. It gives net worth for households only
 
 ::::
 
-Among people in their thirties, coupling has generally fallen most among those with the least wealth and little among the wealthiest third. At 30–34 the gap between them has grown by about 12 points for both sexes, as it has in [Great Britain](#by-wealth-1). Under 30 the gap has not clearly grown, and among women aged 25–29 coupling fell as much in the wealthiest third as in the poorest.
-
-The gap has grown by about as much when student debt is left out. Some of it may be because couples can save more easily than single people.
+Some of the gap between wealth groups may be because couples can save more easily than single people.
 
 ## Canada
 
@@ -420,11 +412,7 @@ The table compares the averages of 2009–11 and 2023–25. Margins are 95% inte
 
 ::::
 
-Coupling among men aged 25–29 has fallen by around 9 percentage points since 2010 at every level of pay. At older ages it has fallen mostly among men with low pay or no job. At 35–39 the highest-paid men are as likely to have a partner as in 2010, while men without a job are about 8 points less likely.
-
-Among women coupling has also fallen most in their twenties, at every level of pay. However, women aged 35–39 are about as likely to have a partner as in 2010, and the highest-paid are more likely.
-
-Most of the decline among men comes from men in full-time work being less likely to have a partner. The size of each employment group has changed little among men.
+Most of the decline among men comes from men in full-time work being less likely to have a partner.
 
 ## United Kingdom
 
@@ -530,9 +518,7 @@ Coupling fell further between 2007–2015 and 2017 onwards in this survey than i
 
 ::::
 
-The more a man earns, the more likely he is to live with a partner. However, coupling has fallen since 2010 among high earners in their twenties too, by about as many percentage points as among low earners or more. The share of people with no earnings has also fallen at 25–39.
-
-Women aged 35–39 in the highest third were less likely to have a partner than those in the lowest third in the early 2000s, and are now more likely to. Women often earn less after having children, so this doesn't show that higher earnings lead to a partner.
+Women often earn less after having children, so this doesn't show that higher earnings lead to a partner.
 
 ### By wealth
 
@@ -595,7 +581,7 @@ The share with a partner at 20–39 matches the [Labour Force Survey](coupling-t
 
 ::::
 
-Coupling under 35 has fallen among people with little wealth, but not among the wealthiest third. By 30–34 the gap between them has grown by over 10 points for both sexes. Some of the gap may be because couples can save more easily than single people.
+Some of the gap between wealth groups may be because couples can save more easily than single people.
 
 ### By housing
 
@@ -617,8 +603,6 @@ Coupling under 35 has fallen among people with little wealth, but not among the 
 ```{raw} html
 <iframe src="../_static/ukds/property_by_partner_gb.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-
-Few young people own a home without a partner. At 25–34 fewer than one in five people without a partner own property, against around half or more of those with one, and the gap has not narrowed since 2010.
 :::
 
 :::{tab-item} Data
@@ -673,7 +657,7 @@ Intervals are 95% and allow for unequal weights but not for the clustered sample
 
 ::::
 
-Among people who own or rent privately, about as many live with a partner as in 2010. The fall in coupling at 25–29 has come with fewer people having a home of their own. The share of men this age living in someone else's home, mostly with parents, rose from a third to about 41%, which accounts for most of the fall in their coupling in this survey. However, the survey probably overstates the size of these changes, because coupling among men aged 25–29 fell by less than half as much in the [Labour Force Survey](coupling-trends.md#under-40-by-5-year-age-united-kingdom).
+The rise in the share of men aged 25–29 living in someone else's home, mostly with parents, accounts for most of the fall in their coupling in this survey. However, the survey probably overstates the size of these changes, because coupling among men aged 25–29 fell by less than half as much in the [Labour Force Survey](coupling-trends.md#under-40-by-5-year-age-united-kingdom).
 
 ### Living with a child
 
@@ -695,8 +679,6 @@ Among people who own or rent privately, about as many live with a partner as in 
 ```{raw} html
 <iframe src="../_static/ukds/children_by_wealth_gb.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-
-Under 35 the falls among men are mostly in the lower two thirds, and there is no clear change among the wealthiest third.
 :::
 
 :::{tab-item} By wealth and birth year
@@ -775,9 +757,7 @@ Groups with a year or round missing from either period are not in the table. Men
 
 ::::
 
-The share of men aged 25–34 living with a child has fallen since 2010 in every earnings group, including the highest earners.
-
-Among women aged 25–29 the fall is largest for those in the lowest third or with no earnings. However, women often work less after having a child, so having children is partly the cause of their low earnings. At 35–39 women in the highest third are more likely to live with a child than in 2010, which suggests that high earners are having children later.
+Women often work less after having a child, so having children is partly the cause of low earnings among women.
 
 ## Spain
 
@@ -866,11 +846,9 @@ Lines are smoothed (local linear fit over 4 years either side), with dots for th
 
 ::::
 
-Coupling has fallen by around 9 to 14 percentage points since 2010 among both men and women aged 25–39. Among men the decline is about as large at 35–39 as at 25–29.
+Most of the decline among men comes from men in full-time work.
 
-Coupling has fallen furthest among unemployed men. However, unemployment among men has about halved since 2010, and most of the decline among men comes from men in full-time work.
-
-Among women coupling has fallen more among those working part-time or outside the labour force than among those in full-time work. More women now work full-time, so part of this can come from a change in who is in each group.
+More women now work full-time, so part of the larger fall among women working part-time or outside the labour force can come from a change in who is in each group.
 
 ## Mexico, Peru and Argentina
 
@@ -1103,13 +1081,11 @@ Lines by earnings and employment are smoothed (local linear fit over 4 surveys e
 
 ::::
 
-Coupling among men aged 25–39 has fallen by around 7 to 13 percentage points since 2010 in Mexico, Peru and Argentina. It has generally fallen more among low earners than high earners, but most groups of middle and high earners are also less likely to live with a partner than in 2010. The exception is Argentina, where coupling has changed little among middle and high earners in their late twenties.
+Little of the decline among men comes from changes in the share of men in work. At 25–39 most of the decline comes from men in full-time work, who are less likely to live with a partner than men in full-time work were in 2010.
 
-Little of this comes from changes in the share of men in work. At 25–39 most of the decline comes from men in full-time work, who are less likely to live with a partner than men in full-time work were in 2010.
+In Peru a second national survey, of women only, shows a similar decline since 2019.
 
-In Peru the share of people aged 20–39 with a partner fell from about half in 2010 to under two-fifths in 2025. A second national survey, of women only, shows a similar decline since 2019.
-
-Among women in their early twenties, coupling fell most among those with no earnings. Women in the highest third are at least as likely to have a partner as in 2010 in Mexico and Argentina, but less likely in Peru. In Mexico, almost half of women's decline comes from changes in employment, mainly because fewer are out of the labour force.
+In Mexico, almost half of women's decline comes from changes in employment, mainly because fewer are out of the labour force.
 
 ## Brazil, Chile and Colombia
 
@@ -1342,13 +1318,9 @@ Full-time is 35 hours or more a week over all jobs, or in the main job in Chile,
 
 ::::
 
-Coupling among men aged 25–39 has fallen by around 4 to 8 percentage points in Brazil since 2012 and by around 6 points in Colombia since 2010. In Chile it has fallen less, by around 3 points since 2011.
-
-In Brazil and Chile it has generally fallen more among men with low earnings than among men with high earnings, and high earners in Chile are about as likely to have a partner as in 2011. Colombia is the exception. Coupling there has fallen most among middle and high earners aged 25–34 and has changed little among low earners of the same age. However, about half of this difference appeared only after the survey was redesigned in 2022.
+About half of the difference in Colombia between low earners and middle and high earners among men aged 25–34 appeared only after the survey was redesigned in 2022.
 
 In all three countries most of the decline among men aged 25–39 comes from men in full-time work being less likely to have a partner.
-
-Coupling has generally fallen among women with no earnings, while women in the highest third are generally at least as likely to have a partner as before. In Brazil, high earners were less likely than low earners to have a partner at 25–29 in 2012, and are now more likely.
 
 ## Japan
 
@@ -1468,6 +1440,6 @@ Currently married, so cohabitation is not counted. People in education are left 
 
 ::::
 
-The higher a man's income, the more likely he is to be married, and this gradient has steepened. Since 2012 marriage at 30–34 has fallen for almost all men with incomes up to 6 million yen, by about 15 points at 2–3 million and 6 points at 5–6 million. The share married among all men in work fell by less than in most of the income bands. This can only happen if men moved into higher bands, though part of the move is wage inflation.
+The share married among all men in work fell by less than in most of the income bands. This can only happen if men moved into higher bands, though part of the move is wage inflation.
 
-Among women in work, marriage at 30–34 rose at every income up to 6 million yen. It still fell for women overall, because it fell steeply among those without a job and fewer women are without one. This suggests more women now keep working after they marry.
+Marriage at 30–34 rose among women in work at every income up to 6 million yen. It still fell for women overall, because it fell steeply among those without a job and fewer women are without one.

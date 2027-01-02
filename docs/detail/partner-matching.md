@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-More women than men have degrees, and there are now more couples where the woman has more education than her partner than the reverse. Once the change in education is accounted for, people are mostly not pairing more with their own education level.
+Once the change in education is accounted for, people are mostly not pairing more with their own education level.
 
 ## US couples: relative education and age gap
 
@@ -37,11 +37,11 @@ Hypogamous couples per hypergamous couple: 1.6 in 2008, 2.1 in 2024. Cohabiting 
 
 ::::
 
-Couples where the woman is more educated (hypogamy) outnumber those where the man is (hypergamy), and increasingly so. Most of this shift happened before 2008. Couples with the same level of education are slowly becoming more common, which is explained by changes in education alone ([Educational sorting of couples](#mixed-couples-compared-with-the-number-expected)). Cohabiting couples are more often hypogamous than married ones.
-
-The age gap between partners is narrowing slowly.
+Couples with the same level of education are slowly becoming more common, which is explained by changes in education alone ([Educational sorting of couples](#mixed-couples-compared-with-the-number-expected)).
 
 ## US singles: men per woman by education
+
+The surplus of single men is among those without a degree, and it is growing because there are fewer single women without a degree for each of them.
 
 ::::{tab-set}
 
@@ -77,10 +77,6 @@ Single: not living with a spouse or cohabiting partner, so includes people livin
 
 ::::
 
-The number of single graduate women grew much faster than the number of single men without a degree, so the ratio fell. Among graduates, single women slightly outnumber single men, with no trend.
-
-The surplus of single men is among those without a degree, and it is growing because there are fewer single women without a degree for each of them. Among everyone aged 25–39, in a couple or not, there are as many graduate men for each graduate woman as in 2008.
-
 ## Europe and England and Wales, 2021
 
 ::::{tab-set}
@@ -115,10 +111,6 @@ Tertiary: ISCED 5–8 (US: associate degree or more; England and Wales: level 4 
 :::
 
 ::::
-
-Single men without a degree outnumber single graduate women in almost all European countries, and single graduate men are generally fewer than single graduate women. Men aged 25–39 are single more often than women everywhere, consistent with men partnering later and with younger women.
-
-Men with the lowest education rarely outnumber single graduate women. In most countries the excess single men have upper-secondary education.
 
 ## Relative education of couples by country, published studies
 
@@ -173,8 +165,6 @@ The UK is not monotonic: −0.12, +0.16, +0.21, −0.09, −0.27, −0.33, −0.
 
 ::::
 
-Couples with the same level of education are the largest type in almost all the countries here. Among the rest, couples where the woman has more education outnumber the reverse in most European countries for people born since 1980, with Germany, Austria and Switzerland as exceptions.
-
 ## Mixed couples compared with the number expected
 
 The measure is the number of mixed-education couples divided by the number there would be if people still paired the way they used to. For example, 0.91 means 9% fewer mixed couples than expected.
@@ -207,8 +197,6 @@ More sorting at one level can offset less at another, and the number of levels m
 :::
 
 ::::
-
-Any extra pairing within the same level is a few percent, and depends on where the line between levels is drawn. In the US, married couples saw a rise in same-level pairs mainly among people with 12 or 13–15 years of school, and little among graduates.
 
 ### US married couples, 1972–2024
 
@@ -259,8 +247,6 @@ Four levels: 1.00 in 1972–78, 0.99 in 1990–98, 0.91 in 2021–24, about 2 po
 :::
 
 ::::
-
-On four levels mixed couples have become slightly less common than expected, nearly all since the 1990s. On the degree line they have not.
 
 The rise in same-level couples is mostly among people who finished high school or have some college. Couples where both are graduates are only slightly above expected, so graduates are not increasingly marrying each other.
 
@@ -327,7 +313,7 @@ Without imputed answers, 2024: mixed couples +1.5% on three levels (0.3–2.4%),
 
 ::::
 
-Mixed couples have been at or slightly above expected since 2008, so sorting has not risen. This depends on leaving out imputed answers, which became far more common over the period and make mixed couples look more common than they are. The size of the change is a few percent either way.
+The result depends on leaving out imputed answers, which became far more common over the period and make mixed couples look more common than they are.
 
 ### Including singles: US, 2008 and 2024
 
@@ -378,10 +364,6 @@ Three levels, 2024: expected 14.8 million same-level and 8.6 million mixed coupl
 :::
 
 ::::
-
-Counting people who stay single, there are fewer same-level and mixed couples than the 2008 trend would give. The shortfall is largest where neither partner has a degree, while graduate couples are as expected.
-
-Graduate women pairing with men with high school or less are more common than expected, and graduate men pairing with women with some college are less common.
 
 ### Europe, 2002–04 to 2018–23
 
@@ -454,4 +436,4 @@ Mean of 17 countries, three levels: 0.99 in 2014–16, 0.95 in 2018–23 (0.92�
 
 ::::
 
-Mixed couples in Europe became slightly less common than expected on three levels, mostly after 2014–16, but not on the tertiary line. Part of this may come from a change in how education was coded, as the change since 2010–12 is smaller. Few countries differ clearly from no change.
+Part of the change in mixed couples on three levels may come from a change in how education was coded, as the change since 2010–12 is smaller.

@@ -4,9 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-In rich countries birth rates over 25 fell at least as much for graduates as for women with less education, in most countries with consistent data. Below 25, rates fell sharply among women without a degree, who have most of the births at that age. In Korea, Mexico and Brazil the fall was also largest among graduates, whereas in lower-income countries and Uruguay it was largest among the least educated.
-
-Graduates have their children later, so a delay first appears as a fall in their annual rates. In the Nordic countries completed family size is falling most among the least educated, because more of them stay [childless](past-childlessness.md#by-education).
+Graduates have their children later, so a delay first appears as a fall in their annual rates.
 
 ## United States, since 2010
 
@@ -58,9 +56,7 @@ Births per woman at 25–44, 2010 to 2024: graduates 1.52 to 1.42 (−7%), less 
 
 ::::
 
-At 25–44 only graduates had fewer births per woman in 2024 than in 2010. Their rates fell at 25–34 and recovered only partly after 35. For women without a degree, falls at 25–29 were offset by rises after 35. Consequently graduates went from a higher rate than women with a high-school diploma or some college to about the same one.
-
-Most of the US fall was at younger ages than this. Births under 25, school enrolment and the education mix are on [Birth rates by age and education](birth-rates-by-education.md#united-states-births-and-the-education-mix).
+Births under 25, school enrolment and the education mix are on [Birth rates by age and education](birth-rates-by-education.md#united-states-births-and-the-education-mix).
 
 ## United States: birth certificates
 
@@ -101,8 +97,6 @@ Birth certificates: NCHS [natality public-use files](https://www.cdc.gov/nchs/da
 :::
 
 ::::
-
-Birth certificates show the same trend, but stronger. At 25–44 graduates' births fell while those of women with a high-school diploma or less rose slightly. At 20–24 rates fell for every group without a degree.
 
 ## Europe, 2015 to the latest year
 
@@ -153,8 +147,6 @@ Births at 25–44 fell by 10% or more in seven countries; tertiary had the large
 
 ::::
 
-Tertiary-educated women had the largest fall in over half of the countries where births fell most. The exceptions are mixed, and some have breaks in how mothers' education is coded (marked †).
-
 ## Nordic countries, register data
 
 ::::{tab-set}
@@ -201,8 +193,6 @@ Ages 20–24, without a degree: −38% to −57%. Sweden's least educated: 133 t
 
 ::::
 
-Where births and women both come from registers, tertiary-educated women's rate at 25–44 fell about as much as or more than that of the least educated in all four Nordic countries. At 20–24 rates fell by about 40% or more for women without a degree. The least educated started from a higher rate, so they lost the most births in absolute terms. Rates by age are on [Birth rates by age and education](birth-rates-by-education.md).
-
 ## Estonia, register data
 
 ::::{tab-set}
@@ -239,8 +229,6 @@ Statistics Estonia, register-based: [RV142U](https://andmed.stat.ee/en/stat/RV14
 
 ::::
 
-Births per woman at 25–44 fell by about 30% at every education level in Estonia, mostly after 2021. At 20–24 the falls were larger still.
-
 ## Nordic register studies
 
 ::::{tab-set}
@@ -261,7 +249,7 @@ Norway: register data, multistate model of education and births; the period spli
 
 ::::
 
-Register studies link each woman's births to her education in the same records, so they avoid breaks in coding. They find the fall in annual rates was spread across education levels, but completed family size is falling most among the least educated.
+Register studies link each woman's births to her education in the same records, so they avoid breaks in coding.
 
 ## South Korea, cohort study
 
@@ -295,7 +283,7 @@ Odds of a first birth, women born 1980–84 against 1960–64: −39% high schoo
 
 ::::
 
-Korea has no published births by mother's education. A survey-based study finds the fall in first births was largest among university graduates, whose odds of a first birth fell by two-thirds between women born in 1960–64 and 1980–84, against over a third for the rest. Graduates are also a growing share of women. The youngest cohort was 34–38 when surveyed, so part of this is delay. By 40, [childlessness has risen most among women with less education](past-childlessness.md#south-korea-census-data).
+Korea has no published births by mother's education, so these figures come from a survey-based study. Graduates are also a growing share of women. The youngest cohort was 34–38 when surveyed, so part of the fall is delay. By 40, [childlessness has risen most among women with less education](past-childlessness.md#south-korea-census-data).
 
 ## Lower-income countries, DHS surveys
 
@@ -377,9 +365,7 @@ DHS Program [API](https://api.dhsprogram.com/), indicator FE_FRTR_W_TFR (TFR for
 
 ::::
 
-Since around 2010 the fall in lower-income countries has been mostly among the least educated, who had the most children. The rate of women with secondary schooling or more has generally changed little. This group has also grown, taking in women who would earlier have left school after primary, which may hold up its rate.
-
-More women have also moved into the lower-fertility, more educated group. Where the TFR fell most, falls within groups account for about two-thirds of the fall and rising education for about three-tenths.
+Women with secondary schooling or more are a growing group, taking in women who would earlier have left school after primary, which may hold up its rate.
 
 ## Mexico and Brazil, registered births
 
@@ -465,7 +451,7 @@ Mexico, 2015 to 2024: 25–44 −43% some university, −34% primary or less, �
 
 ::::
 
-In both countries the fall since the mid-2010s was largest among graduates. In Mexico rates fell by about a third or more at every level at 25–44. In Brazil they fell only for graduates at 25–44, and the overall fall at 20–24 is larger than within any group because more young women have finished secondary school.
+In Brazil the overall fall at 20–24 is larger than within any group because more young women have finished secondary school.
 
 ## Uruguay, 2016–2021
 
@@ -489,6 +475,6 @@ Uruguay's TFR: 2.0 in 2015, 1.4 in 2021; least educated 2.7 to 1.8, most educate
 
 ::::
 
-Uruguay saw its largest fall among the least educated, at the youngest ages, so the gap in TFR between the most and least educated halved. [Cabella et al. (2024)](https://www.demographic-research.org/articles/volume/50/16) find falls within each education group drove the decline, and that rising education added little to it. First births by age are on [Birth rates everywhere](../research/ft-birth-rates-everywhere.md#uruguay-first-births-by-age-20162021).
+[Cabella et al. (2024)](https://www.demographic-research.org/articles/volume/50/16) find falls within each education group drove the decline, and that rising education added little to it. First births by age are on [Birth rates everywhere](../research/ft-birth-rates-everywhere.md#uruguay-first-births-by-age-20162021).
 
-Births to mothers with primary schooling fell by more than half while births to university graduates rose slightly. These are counts, so they also reflect fewer women with only primary schooling.
+The births in the table are counts, so they also reflect fewer women with only primary schooling.

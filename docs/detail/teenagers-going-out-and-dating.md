@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Around 2012, American teenagers of every age began to see friends, go to parties and date much less. School surveys in other countries show similar trends in many places but not all, and much of the fall in going out came before most teenagers had smartphones.
-
 ## United States: friends, parties and dating
 
 ::::{tab-set}
@@ -129,7 +127,7 @@ The Lexis charts start in 1991, when all three grades are covered. Each band is 
 
 ::::
 
-All three school grades changed almost together, between 2012 and 2014, and most activities have since been stable at the lower level. The share of 12th graders who ever go on dates fell from 70% in 2010 to about 45% since 2022. Part of this may be wording, because [newer generations may use different terms](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf) for dating.
+Part of the fall in dating may be wording, because [newer generations may use different terms](https://dibbleinstitute.org/wp-new/wp-content/uploads/2020/05/Trends-in-Relationship-Formation-and-Stability-in-the-United-States.pdf) for it.
 
 ## United States: how often teenagers go out
 
@@ -184,8 +182,6 @@ The authors estimated the means from answers given in ranges, so the levels are 
 :::
 
 ::::
-
-Every activity in the table has declined since 2010, including drives and films.
 
 ## Evenings out and dating by country
 
@@ -295,11 +291,6 @@ New Zealand is not charted: [Ball's thesis](https://hdl.handle.net/10523/9603) s
 
 ::::
 
-- Evenings out had mostly been falling since before smartphones. In Iceland the share of pupils often out late roughly halved between 2000 and 2012, and has barely changed since 2016.
-- Teenagers in Britain also go out less often. In England the share of 14–15-year-olds who met friends at least a few times a week fell from about two thirds in 2006 to two fifths in 2017.
-- The trend has reversed in some places. Among Norwegians aged about 13–16, evenings with friends fell until about 2017 and have since recovered around half of the loss.
-- Teenage dating has declined in some countries, but not all. It fell steadily in Hong Kong after 2006 and among Japanese university students, but not among Japanese high school pupils.
-
 ## Friends after school
 
 ::::{tab-set}
@@ -350,8 +341,6 @@ Between 1% and 18% of students didn't answer, and this share changed between rou
 
 ::::
 
-More 15-year-olds in most of these countries spend no days a week with friends after school than in 2018. The share rose among both boys and girls in five of the six countries, but fell in Ireland. The average number of days changed little, by at most about a fifth of a day. This suggests that a growing minority of teenagers don't see friends after school, while most see them about as often as before.
-
 ## Loneliness at school
 
 ::::{tab-set}
@@ -388,7 +377,7 @@ It covers feeling lonely at school only. The countries are those with evenings-o
 
 ::::
 
-The share of teenagers who feel lonely at school rose between 2012 and 2015 in all of these countries except Japan and South Korea, where it changed little. However, most countries moved the survey from paper to computer in 2015, so part of the rise may come from the change of method. Loneliness has since levelled off or fallen, and in 2025 it was about the same as in 2015 or lower everywhere except Ireland, where it was slightly higher.
+Most countries moved the survey from paper to computer in 2015, so part of the rise in loneliness between 2012 and 2015 may come from the change of method.
 
 ## United States: dating, couples and births by birth year
 
@@ -525,8 +514,6 @@ The charts start with people born in 1980. In each log chart equal slopes are eq
 
 ::::
 
-The share of women living with a partner at 20–22 has been roughly level for those born since about 1993, although dating dropped most after that, and they have not fallen behind by 25 either. Births at 20–22 fell for the same birth years, while births at 26–28 barely changed between women born in 1990 and in 1996.
-
 ## United States: partners at 20–24
 
 ::::{tab-set}
@@ -604,7 +591,7 @@ Births to women without a partner at home: per 1,000 women aged 20–24, 44 in 2
 
 ::::
 
-In two surveys, fewer people aged 20–24 have a partner elsewhere in the 2020s than before, and more have no partner at all. The size of the change is uncertain, because both moved mostly online in 2021–22, and in one of them women interviewed in person show little change.
+The size of the change in partners is uncertain, because both surveys moved mostly online in 2021–22, and in one of them women interviewed in person show little change.
 
 From 2015 to 2024, about two-thirds to three-quarters of the fall in births at 20–22 was among women not living with a partner.
 
@@ -660,8 +647,6 @@ Daily meeting: as in the Europe chart on the [in-person socialising page](in-per
 :::
 
 ::::
-
-From 2015 to 2022 daily meeting and birth rates at 20–29 both fell in about two-thirds of the countries. Birth rates generally fell more where daily meeting fell more, but the correlation is moderate and is absent for 2006–2015.
 
 ## Monitoring the Future studies
 

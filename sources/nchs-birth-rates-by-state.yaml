@@ -12,7 +12,8 @@ period:
 - 2024
 scripts:
 - analysis/NCHS/scripts/birth_rates_by_state_us.py
+- analysis/NCHS/scripts/births_by_race_area_rent_us.py
 measurables:
 - asfr
-notes: "Table 12 (2009-2015), 8 (2016-2023) or 6 (2024) of each year's report, by place of residence. PDFs download by script. Rates for 2011-2019 use population estimates made before the 2020 census."
+notes: "Table 12 (2009-2015), 8 (2016-2023) or 6 (2024) of each year's report, by place of residence. PDFs download by script. Rates for 2011-2019 use population estimates made before the 2020 census. Rates by race and Hispanic origin: table 8 of the 2015 report (1989-2015, bridged race) and table 2 of the 2024 report (2016-2024, single race)."
 accessed: 2026-12-29

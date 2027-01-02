@@ -1,0 +1,33 @@
+id: us-birth-rates-by-race-area-rent
+question: US birth rates over time by race and Hispanic origin, birthplace, rural or metropolitan area, and rent
+countries: [USA]
+status: partial
+answer: >-
+  Registered rates by race and Hispanic origin for 2000-2024 (break in 2016), births per woman by type of county for 2007-2017 (no ages), and rates by age and state for 2009-2024.
+  Birthplace only from the ACS, whose trends don't match registrations.
+pages: [docs/detail/birth-rates-by-us-group.md, docs/factors/housing.md]
+sources: [nchs-birth-rates-by-state, nchs-databrief-323, census-acs-pums]
+attempts:
+  - date: 2027-01-02
+    tried: "NCHS Births Final Data 2015 table 8 and 2024 table 2, birth rates by age, race and Hispanic origin"
+    url: https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf
+    outcome: found
+    why: Bridged race to 2015, single race from 2016. Asian to 2015 is in table 4 and includes Hispanic women and Pacific Islanders.
+  - date: 2027-01-02
+    tried: NCHS Data Brief 323, total fertility rate by rural and metropolitan county, 2007-2017
+    url: https://www.cdc.gov/nchs/products/databriefs/db323.htm
+    outcome: found
+    why: Births per woman only, no rates by age. Ends in 2017 and has no shares of women.
+  - date: 2027-01-02
+    tried: ACS 1-year PUMS, births in the past 12 months by race, birthplace and size of metropolitan area, 2010-2013, 2017-2019, 2021-2024
+    url: https://www2.census.gov/programs-surveys/acs/data/pums/
+    outcome: partial
+    why: >-
+      Trends differ from registrations. 2010-12 to 2022-24, White -5% against -13%, Black -11% against -18%, Hispanic -18% against -14%.
+      By area it has births rising 3% outside metropolitan areas, while registrations fell 12% in the 16 states with at least 35% of people outside them. Used for birthplace only.
+  - date: 2027-01-02
+    tried: ACS table B25064, median gross rent by state, 2010-2012 and 2022-2024, from data.census.gov's table lookup
+    url: https://data.census.gov/table/ACSDT1Y2024.B25064
+    outcome: found
+next:
+  - CDC WONDER natality by county urbanization, to extend the rural and metropolitan rates past 2017 (needs the user to accept its terms).

@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Births under 30 fell in all three countries, but the trends in intended and unintended births differ. Intended births mostly fell as fewer women were in unions, except in Colombia. The largest falls in unintended births at 20–29 were in the Philippines to 2017 and Turkey from 2003 to 2013. In these periods there were much smaller changes in unions and contraception.
-
 Intended means wanted at the time; unintended means wanted later or not at all.
 
 ## Which births fell, by country
@@ -86,10 +84,6 @@ Under 20, 2017 to 2022: births 47 to 25 per 1,000, intended 32 to 14, unintended
 :::
 
 ::::
-
-At 20–24 unintended births fell first, followed by both kinds, with intended births making up most of the later fall. The share of births that were unintended fell until 2013 and has been stable since. This is similar to the US, where the decline was mostly in unintended births until 2012–18 and mostly in intended ones since.
-
-Under 20, births changed little until 2017 and then halved, with intended births falling more.
 
 ### Sex and contraception
 
@@ -191,10 +185,6 @@ Births are for the three years before each survey and these are at the survey, s
 
 ::::
 
-From 2017 to 2022 the fall in births at 20–24 matches the fall in unions, as births per woman in a union changed little. More women had never had sex. At the other ages births fell somewhat faster than unions.
-
-From 2003 to 2017 the share of women at 20–29 having sex and using no method fell by much less than unintended births did.
-
 ## Colombia
 
 ::::{tab-set}
@@ -248,8 +238,6 @@ Planning status of births in the three years before each survey, including curre
 :::
 
 ::::
-
-Since 2005 the older the women, the more of the fall was in unintended births. Under 20 it was nearly all in intended births, so that by 2015 two thirds of births were unintended, against less than a third in 1990. At 20–24 both kinds fell equally, and at 25–29 unintended births fell most. This is the reverse of the US pattern by age.
 
 ### Sex and contraception
 
@@ -345,9 +333,7 @@ Births are for the three years before each survey and these are at the survey, s
 
 ::::
 
-Contraceptive use rose at every age from 2005 to 2015, but more women had sex as well, so the share having sex without a method fell only a little. At 20–24 this fall is similar to the fall in unintended births. At 25–29 it is far smaller, and under 20 unintended births barely fell although contraceptive use rose by half. The share in a union hardly changed.
-
-By 2025 fewer women were having sex or in a union. The 2025 births by intention haven't been published.
+The 2025 births by intention haven't been published.
 
 ## Turkey
 
@@ -402,8 +388,6 @@ Per 1,000. At 20–24: intended 124 (1998), 94 (2003), 99 (2013); unintended 39,
 :::
 
 ::::
-
-At 20–24 intended births fell first, from 1998 to 2003, and unintended births then fell until 2013. At 25–29 unintended births fell over the same years while intended births rose, so births overall hardly changed. Under 20 both kinds fell in step. Births in 2018 look like 2013 under 25, and are slightly higher at 25–29.
 
 ### Marriage and contraception
 
@@ -498,7 +482,3 @@ At 20–24. 1998 to 2003: married 59% to 49%, intended births −24%, births per
 :::
 
 ::::
-
-From 1998 to 2003 there were fewer marriages and fewer births at 20–24, while births per married woman didn't change. From 2003 to 2013 unintended births fell sharply while contraceptive use did not rise and marriage changed little.
-
-From 2013 to 2018 marriage kept falling at 20–24 but births didn't. However, this is based on one survey with few married women at that age.

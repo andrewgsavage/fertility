@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most of the fall in US births under 25 between 2003–09 and 2012–18 was in births the mother hadn't wanted at the time, while at 25–29 it was intended births that fell. Since 2018 most of the fall at 20–24 has been in intended births, and more pregnancies end in abortion.
-
 Births wanted at the time are called intended; births wanted later (mistimed) or not at all (unwanted) are unintended.
 
 ## Births by intention
@@ -88,10 +86,6 @@ Not used: NSFG 1988 needs a separate pregnancy file for the intention of each bi
 
 ::::
 
-- Under 20, unintended births fell throughout, and faster after 2003–09. Intended births fell by about half before 2003–09 and not measurably since.
-- At 20–24, unintended births were stable until 2003–09 and then fell by a third. Intended births fell by about a fifth in each period.
-- At 25–29, little changed until 2003–09. Intended births have fallen since, and unintended births have not changed measurably.
-
 ### 2003–09 to 2012–18
 
 ::::{tab-set}
@@ -167,12 +161,6 @@ Unintended births' part of the fall in the birth rate: under 20, 92% (95% interv
 
 ::::
 
-The older the women, the less of the fall was in unintended births:
-
-- Under 20, nearly all of the fall was in unintended births, almost all of them births the mother wanted later.
-- At 20–24 both kinds fell, but unintended births fell about twice as fast and probably make up more than half of the fall, though the share is uncertain.
-- At 25–29 the fall was in intended births, and unintended births did not change measurably.
-
 ### Since 2018
 
 ::::{tab-set}
@@ -236,7 +224,7 @@ The older the women, the less of the fall was in unintended births:
 
 :::{tab-item} Notes
 ```{note}
-[NSFG](https://www.cdc.gov/nchs/nsfg/) 2022–23 and 2024–25 public-use files (5,586 and 5,782 women), pooled with half weight each; birth rates from the [Human Fertility Database](https://www.humanfertility.org/). Births in 2019–24 are those in the three calendar years before the interview year (67, 292 and 495 births at 15–19, 20–24 and 25–29). Births in 2012–18 were described 4 to 13 years later in the 2022–25 interviews. The shares compared in the text count all births in 2012–18 reported in each group of interviews, so up to 7 years after the birth in 2015–19; the Data tab's 2015–19 row counts the usual three years.
+[NSFG](https://www.cdc.gov/nchs/nsfg/) 2022–23 and 2024–25 public-use files (5,586 and 5,782 women), pooled with half weight each; birth rates from the [Human Fertility Database](https://www.humanfertility.org/). Births in 2019–24 are those in the three calendar years before the interview year (67, 292 and 495 births at 15–19, 20–24 and 25–29). Births in 2012–18 were described 4 to 13 years later in the 2022–25 interviews. The shares compared count all births in 2012–18 reported in each group of interviews, so up to 7 years after the birth in 2015–19; the Data tab's 2015–19 row counts the usual three years.
 
 From 2022 most interviews were by web (76% in 2024–25) and the overall response rate was 29.3% in 2024–25. The [User's Guide](https://www.cdc.gov/nchs/data/nsfg/usingthensfg/2024-2025-NSFG-UsersGuide.pdf) says differences from earlier rounds mix real change, measurement and nonresponse, and that 2022–23 and 2024–25 can be compared and combined. The time since birth also differs between the two interview groups, so the comparison doesn't separate web interviewing from longer recall; that also affects the 2012–18 to 2019–24 comparison within the new rounds.
 
@@ -247,8 +235,6 @@ Change in unintended births at 20–24, −14% (−29 to +3), includes no change
 :::
 
 ::::
-
-Births under 25 kept falling after 2018. At 20–24 about three quarters of the fall was in intended births, whereas in the years before most of it was in unintended births. Under 20 the fall was still mostly in unintended births, and at 25–29 it was in intended ones. However, the share of births that were intended hasn't changed measurably at any age.
 
 The new interviews can't be joined to the old ones. Mothers interviewed in 2022–25 described the same 2012–18 births differently from mothers interviewed in 2015–19, with more of them intended and fewer wanted later. Only births described in the same interviews are compared here.
 
@@ -322,10 +308,6 @@ Abortion share of unintended pregnancies at 20–24: 52% (1992–94), 42% (2003�
 
 ::::
 
-Before 2003–09 unintended pregnancies at 20–24 fell only because abortions did, as unintended births were stable. Fewer unintended pregnancies therefore ended in abortion. After 2003–09 abortions and unintended births fell together, and the share ending in abortion stayed the same.
-
-Under 20, abortions also fell faster than unintended births before 2003–09, and at the same pace after.
-
 ### 2003–09 to 2012–18, and abortions to 2020
 
 ::::{tab-set}
@@ -373,8 +355,6 @@ Abortions per 100 births and abortions at 20–24: 27.5 (2005), 24.6 (2016), 28.
 :::
 
 ::::
-
-Abortions under 25 fell as fast as unintended births, so the share of unintended pregnancies ending in abortion stayed the same. At 25–29 abortions fell while unintended births were stable, so fewer unintended pregnancies ended in abortion.
 
 ### All pregnancies since 2018
 
@@ -469,9 +449,7 @@ Pregnancies are births plus abortions. Abortions as a share of pregnancies, 2012
 
 ::::
 
-Abortions almost stopped falling after about 2017 while births did not, so abortions have become a larger share of pregnancies at every age. The turn appears in provider counts up to 2020, and so doesn't depend on the estimates used for later years.
-
-The type of birth that declined differs by age. At 20–24 the share of pregnancies that were intended births fell, while the share that were unintended births was stable. Under 20 the opposite is seen, and more unintended pregnancies ended in abortion, although unintended pregnancies themselves also fell. At 20–24 and 25–29 unintended pregnancies did not change measurably.
+The end of the fall in abortions after about 2017 appears in provider counts up to 2020, and so doesn't depend on the estimates used for later years.
 
 ## Sex and contraception
 
@@ -517,8 +495,6 @@ Predicted risk: at 20–24, −1% (−12 to +12) before 2006–10 and +6% (−9 
 :::
 
 ::::
-
-At 20–24 the pill fell throughout, while implants and IUDs rose only after 2002. The share of 15–19-year-olds who had never had sex rose mostly before 2006–10.
 
 ### Since 2006–10
 
@@ -578,9 +554,7 @@ Times had sex in four weeks at 20–24: 5.8 (2006–10), 5.4 (2015–17), 4.1 (2
 
 ::::
 
-Implants and IUDs rose sharply at every age while the pill and condoms fell. At 20–24 women changed methods, but no more of them used one. Fewer women had ever had sex, but the change by 2015–19 was small, and the share trying to conceive at 20–24 didn't fall. Overall, sex and contraception changed far less than unintended births did.
-
-Since 2022 the share who had never had sex jumped, nearly doubling at 20–24. However, most interviews moved to the web in 2022, and at least part of this jump comes from the survey, as some women who have given birth are recorded as never having had sex.
+Most interviews moved to the web in 2022, and at least part of the jump since then in the share who had never had sex comes from the survey, as some women who have given birth are recorded as never having had sex.
 
 ## Predicted risk of an unintended pregnancy
 
@@ -622,6 +596,4 @@ Status and births are measured in different ways, so the gap also reflects repor
 
 ::::
 
-Each woman's risk is predicted from whether she is having sex and which method she uses, holding each method's failure rate fixed. At 20–24 the predicted risk didn't change measurably while unintended births fell by a third. Under 20 it fell only slightly, against more than half for unintended births. At 25–29 it fell a little, where unintended births did not.
-
-Going back to 1995, predicted risk at 20–24 didn't change measurably in either period. Under 20 it fell by about two thirds as much as unintended pregnancies before 2006–10, but by only a fifth as much after.
+Each woman's risk is predicted from whether she is having sex and which method she uses, holding each method's failure rate fixed.

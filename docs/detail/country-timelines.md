@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-In most of Western Europe, the US and Canada the decline in young fertility starts in 2008–2010, around the 2008 crash. First births and all births mostly start declining in the same years and at similar speeds. Changes in the trend rarely coincide with family policies.
-
 ::::{tab-set}
 
 :::{tab-item} Nordic
@@ -398,5 +396,3 @@ Each rate is fitted with straight segments of log ASFR joined at up to two break
 :::
 
 ::::
-
-Poland's 500+, paid for second and later children from 2016, is the clearest case of births rising after a policy. Births at 25–29 rose while first births were stable. In other countries policies were often followed by declines, or were introduced after the trend had already changed.

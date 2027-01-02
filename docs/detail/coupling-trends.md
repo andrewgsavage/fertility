@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer young adults live with a partner than in 2010, in almost all countries with data. The decline is strongest at the youngest ages, and in some countries is smaller or absent in the 30s, so part of it is couples forming later.
-
 ## Ages 25–34, by country
 
 ::::{tab-set}
@@ -44,8 +42,6 @@ Values read from the chart data of the FT's [The relationship recession is going
 :::
 
 ::::
-
-The share of 25–34-year-olds in a couple fell after 2010 in all 41 countries with data, with large falls in places as different as South Korea, Jordan, Türkiye and Mexico. In a few, such as Germany, Poland and Pakistan, the falls are small.
 
 ## By single year of age, national sources
 
@@ -104,13 +100,7 @@ Canada's estimates are interpolated between censuses every five years, so they d
 
 ::::
 
-The national sources show the same trends as the FT, although the levels differ in Finland, the Netherlands and Canada.
-
-In Spain only just over half of women aged 30–34 lived with a partner by 2025, down from almost four-fifths in 1999. The share also fell among women aged 35–39, including after 2018, which suggests that couples are not only forming later.
-
 ## By sex and age band
-
-Men couple later than women, so fewer of them live with a partner at 25–34. The share fell for both sexes in almost all countries.
 
 ::::{tab-set}
 
@@ -150,8 +140,6 @@ Married or in a union, 10-year age bands. Surveys in Europe, the US, Canada and 
 ::::
 
 ## By 5-year age, long run
-
-The decline goes back well before 2010 in many countries, and is largest in East Asia.
 
 ::::{tab-set}
 
@@ -220,8 +208,6 @@ Living in a couple: married, civil partnered or cohabiting. The other dotted lin
 
 ::::
 
-At 30–44 the share in a couple is stable or slightly up, with cohabitation replacing marriage.
-
 ## Under 40 by 5-year age, United Kingdom
 
 ::::{tab-set}
@@ -269,5 +255,3 @@ Living with parents: never married, with no partner or child of their own in the
 :::
 
 ::::
-
-The share of people in their 20s living with a partner has fallen since 2010, and the decline is strongest at 20–24, where it fell by over a third for both sexes. At 30–34 it has barely changed, and at 35–39 it has risen slightly. This suggests that much of the decline in the UK is couples forming later. More people in their 20s live with their parents instead, and this rise is at least as large as the fall in coupling.

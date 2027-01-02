@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-About one in five women born around 1900 in Europe and the US never had a child, as many as among women born around 1970 in several countries. The share halved for women born in the 1930s and 1940s, then rose again. Since 2010 childlessness at young ages has risen in all countries with data, but the education group with the largest rise varies by country.
-
 ## Childlessness by birth year
 
 ::::{tab-set}
@@ -42,8 +40,6 @@ United States: birth years 1870–1915 from the [Census Bureau](https://www2.cen
 :::
 
 ::::
-
-Childlessness was already common among US women born in the 1870s, decades before the depression of the 1930s.
 
 ## Women born around 1900
 
@@ -88,8 +84,6 @@ Women at 40, 2010 to 2022: low 21% to 32%, upper secondary 20% to 24%, tertiary 
 
 ::::
 
-In 2010 the most educated women were the most often childless at 30, 35 and 40. By 2022 it was the least educated at 35 and over. At 40 childlessness rose by half for the least educated and did not change for graduates. At 35 it rose at every level.
-
 ### Nordic countries, by birth cohort
 
 ::::{tab-set}
@@ -113,8 +107,6 @@ Denmark, basic against higher tertiary: gap of about 4 to 20 points. Women born 
 :::
 
 ::::
-
-Forecasts for five countries show childlessness rising most among women with basic education in every country, and staying about flat for those with the highest education. In Denmark the total barely changes, but the gap between the two groups widens fivefold.
 
 From 2008 to 2014 first-birth risks fell by similar amounts across education levels. After 2014 they fell faster for the least educated, by 15–25 points more than for graduates in Finland, Sweden and Norway ([Comolli et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7676408), native-born women). In Norway childlessness is predicted to almost double between women born around 1970 and 1988, with women without degrees contributing most ([Beck, Hellstrand & Myrskylä 2024](https://www.demogr.mpg.de/papers/working/wp-2024-009.pdf)).
 
@@ -153,8 +145,6 @@ Statistics Estonia, register-based: [RV096](https://andmed.stat.ee/en/stat/RV096
 
 ::::
 
-Childlessness at 25–34 rose at every level, most for women with upper secondary education. At 35–44 the rises were small.
-
 ### Germany, by age
 
 ::::{tab-set}
@@ -185,8 +175,6 @@ Destatis, [Frauen nach Zahl der geborenen Kinder](https://www.destatis.de/DE/The
 
 ::::
 
-Childlessness has risen among women in Germany in their 20s and early 30s. Between 2012 and 2022 the share of women aged 25–29 without a child rose from 68% to 74%. At 35–44 it has barely changed since 2012, at about a quarter of women aged 35–39 and a fifth of those aged 40–44.
-
 ### South Korea, census data
 
 ::::{tab-set}
@@ -211,7 +199,7 @@ Childlessness has risen among women in Germany in their 20s and early 30s. Betwe
 
 ::::
 
-Childlessness at 40 has risen steeply at every education level, and most among women who did not go to college. Most of the rise in both groups is because more women never marry. More women going to college explains none of the rise. However, the less educated group has halved as a share of women, so part of its larger rise may come from a change in who is in it.
+More women going to college explains none of the rise in childlessness at 40. However, the less educated group has halved as a share of women, so part of its larger rise may come from a change in who is in it.
 
 In contrast, [first-birth rates by the mid-30s](education-by-country.md#south-korea-cohort-study) fell most among university graduates.
 
@@ -261,9 +249,9 @@ Age 40: Kuang, Berrington & Falkingham (2024), [Demographic Research 51(36)](htt
 
 ::::
 
-At 25–29 childlessness rose much more for non-graduates in percentage points, but the share with a child fell by a similar proportion in both groups. At 30–34 it rose for non-graduates and barely changed for graduates. However, there are [problems with this data](../uk/childlessness-by-education.md).
+There are [problems with the data for ages 25–39](../uk/childlessness-by-education.md).
 
-At 40 childlessness is highest for the most educated in all three countries, which is the opposite of the Nordic countries. These women had most of their children before the decline, so this says little about the later fall in first births.
+The women in the chart at 40 had most of their children before the decline, so it says little about the later fall in first births.
 
 ### United States
 
@@ -315,7 +303,7 @@ Children ever born: Census Bureau [Fertility of Women in the United States](http
 
 ::::
 
-Childlessness at 30–39 rose at every level, most for high-school graduates and least for women with no diploma. Children per woman fell by about a tenth in every group. At 40–50 there is no change yet, as those women had most of their children before 2010.
+Women aged 40–50 had most of their children before 2010.
 
 ## Expecting no children
 
@@ -369,8 +357,6 @@ Read only as abstract: Morgan 1991. Dutch couples: Van Bavel and Kok 2010, 2,896
 
 ::::
 
-In the US the share of married women in their late twenties with no children almost doubled between 1965 and 1975, while the share of wives expecting none rose by only one or two percentage points. By their early forties more women had come to expect none: about a tenth of US women aged 40–44 in 1995, almost twice the share of wives who expected none when these women were in their early twenties.
-
 ### US women born in 1957–64, by age
 
 ::::{tab-set}
@@ -416,7 +402,7 @@ Rybińska and Morgan 2019, table 4, use the same survey, with missing answers fi
 
 ::::
 
-Among US women born in 1957–64, half had no children at 24–26, but only 6% of all women had none and expected none. By 45–47 this had risen to 15%. Almost all the childless women had [changed their answer](https://pmc.ncbi.nlm.nih.gov/articles/PMC6659743/) at some point.
+Almost all the childless women had [changed their answer](https://pmc.ncbi.nlm.nih.gov/articles/PMC6659743/) at some point.
 
 ### US women born in 1957–64: wanted number in 1982 and births
 
@@ -459,10 +445,6 @@ Few women wanted none, so the differences between age groups could be chance.
 :::
 
 ::::
-
-The same women were asked in 1982, at 17–25, how many children they wanted. Of those without children, 9% wanted none. Just over half of these women never had a child, compared with a fifth of those who wanted children.
-
-However, so few wanted none that four in five of the women who stayed childless had wanted children in 1982.
 
 Partners are part of why expectations change. Among [US men](https://doi.org/10.1007/s43545-023-00642-6) who stayed childless, changes in marriage often came before changes in expectations. In [Germany](https://doi.org/10.1553/p-9jb3-a3h3), people in their thirties who stayed single or separated were more likely to become unsure or stop wanting a child.
 
@@ -511,9 +493,7 @@ Born 1980–84: National Longitudinal Survey of Youth 1997. These women were 38�
 
 ::::
 
-Expecting none when young was often not final. Among US women born in 1957–64, 60% of those who expected none at 18–20 went on to have a child. This fell to about a third at 24–26, a sixth at 30–32 and almost none by the late thirties.
-
-About one in nine mothers had expected none at some point, and most of them had changed their minds before the birth. Over a quarter of the women who expected children at 24–26 never had one.
+About one in nine mothers had expected none at some point, and most of them had changed their minds before the birth.
 
 ### US women born in 1980–84
 
@@ -622,10 +602,6 @@ Birth records: [Human Fertility Database](https://www.humanfertility.org/), one 
 
 ::::
 
-Women born in 1980–84 were in their late twenties and thirties as birth rates fell after 2010. At each age, fewer of the childless women expected none than in the generation born in 1957–64: about a quarter at 30–32, compared with a third.
-
-They had their first child later, but by 40 about as many had become mothers.
-
 ### US women born since 1985
 
 ```{warning}
@@ -732,10 +708,6 @@ Still childless: women born in 1957–64 were asked in 1984–85 and followed to
 
 ::::
 
-Women born since the mid-1990s expect none more often than earlier generations did. Among childless women aged 18–23, about 8% expected none in 2004–12 and 16% did in 2016–20. At 24–29 the rise is smaller and less certain. Among all women born in 1995–99, about 13% had no children and expected none at 18–23, compared with 5–8% of each earlier generation.
-
-Women born in the 1980s and early 1990s had answered much as older generations did.
-
 ### Other surveys that follow childless people
 
 ::::{tab-set}
@@ -772,8 +744,6 @@ Columns give the earlier answer: expecting or intending none, don't know, or chi
 
 ::::
 
-Around 30, only a minority of childless people in other surveys expect or intend none too.
-
-The answers are a strong guide to what follows. Around three quarters of those who expected or intended none were still childless 12 to 14 years later, compared with about a third of those who expected or intended a child. However, far more people expected a child, so over half of the women who stayed childless, in the UK and the older US generation, had expected or intended one at about 30.
+Over half of the women who stayed childless, in the UK and the older US generation, had expected or intended a child at about 30.
 
 In [Germany](https://pmc.ncbi.nlm.nih.gov/articles/PMC6241073/), childless people first interviewed at 35–37 were asked every year for four to six years. About one in six expected none every time, a third never did, and half changed their answer.

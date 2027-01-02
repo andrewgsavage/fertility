@@ -4,12 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Surveys on sex are sporadic. In general they show the following trends since the early 2010s:
-
-- Fewer young people have ever had sex.
-- Fewer young people have had sex in the last year.
-- Young people are having sex less often.
-
 ## Never had sex
 
 ::::{tab-set}
@@ -518,8 +512,6 @@ No sex: men 16.2% (2009–12) to 21.0% (2021–24), women 12.7% to 22.3%. Groups
 
 ::::
 
-More young US adults had no sex in the past year in 2021–24 than in 2009–12, especially women.
-
 ## Couples and singles
 
 ::::{tab-set}
@@ -635,11 +627,10 @@ The General Social Survey wasn't used: its cohabitation items run on different b
 
 ::::
 
-More young people have had no sexual partner in the past year. This is almost entirely because fewer live in couples and fewer singles have a partner.
+The rise in young people with no sexual partner in the past year is almost entirely because fewer live in couples and fewer singles have a partner.
 
 - Under 35, couples changed the total by less than a point in the US and France. Singles and the share in couples explain the rest.
 - In the US most of the rise at 25–34 is among singles. In France most of it is less sex among singles for young men and fewer couples for young women.
-- Couples may still be having sex less often. The average fell among US women aged 18–24 in couples and among partnered French women aged 18–29, whereas other ages in the US show no clear decline.
 
 ## By education
 
@@ -704,7 +695,7 @@ The [General Social Survey](https://gss.norc.org/) has too few respondents per g
 
 ::::
 
-At 25–34 graduates are more likely never to have had sex, which is expected if longer education delays it. However, the increase since 2006–10 is clear only among people without a degree. More have never had sex, and more had no partner in the past year, including among singles. The difference between the two groups' changes is within the sampling error, so the rise may be similar among graduates.
+The difference between the changes among people with and without a degree since 2006–10 is within the sampling error, so the rise may be similar among graduates.
 
 ### Finland, upper secondary students
 
@@ -733,8 +724,6 @@ THL [School Health Promotion study](https://sotkanet.fi), Sotkanet indicators 31
 
 ::::
 
-Vocational students are more likely to have had sex than general ones, and the share fell in both tracks. The fall was larger in percentage points among vocational students, but about the same in percentage terms among girls.
-
 ### Other countries
 
 ::::{tab-set}
@@ -755,11 +744,11 @@ Published estimates from single surveys or pooled years, so none shows how the g
 
 ::::
 
-In Japan and Britain, women with higher education have less sexual experience, but men do not. In the US being a student matters more than having the degree.
-
 ## Sexually active and births
 
 ### Births per sexually active woman, US and England and Wales
+
+Since 2006–10, if births per sexually active woman in the US had stayed the same, births at 15–24 would have fallen by at most 5%. At 25–29 the same calculation gives about a third of the fall in births.
 
 ::::{tab-set}
 
@@ -817,7 +806,7 @@ England & Wales: births and abortions as on [Fewer pregnancies or more abortions
 
 ::::
 
-Since 2006–10 US births under 25 fell far more than the share of women sexually active. If births per sexually active woman had stayed the same, births at 15–24 would have fallen by at most 5%. At 25–29 the same calculation gives about a third of the fall in births. In England and Wales the share of young women who have never had sex rose much further.
+If births per sexually active woman had stayed the same, US births at 15–24 would have fallen by at most 5% since 2006–10. At 25–29 the same calculation gives about a third of the fall in births.
 
 ### Share sexually active, by country
 

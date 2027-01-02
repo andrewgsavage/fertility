@@ -13,8 +13,9 @@ scripts:
 - analysis/NSO/scripts/living_arrangements_by_education_glad.py
 notes: >-
   CC BY 4.0. Described in Galeano et al. 2025, Scientific Data, doi 10.1038/s41597-025-05787-y. Counts of people by living arrangement, sex, five-year age, marital status and
-  education from IPUMS International censuses and the EU Labour Force Survey, private households only. CORESIDENCE_GLAD_2025.Rda is 84 MB and unpacks to 3.3 GB. Fewer people live
-  with their parents than in national surveys in Mexico, Peru and Puerto Rico.
+  education from IPUMS International censuses and the EU Labour Force Survey, private households only. CORESIDENCE_GLAD_2025.Rda is 84 MB and unpacks to 3.3 GB. Parents are not
+  flagged for people with a child in the home in US 2020 and Puerto Rico 2015 and 2020, which are five-year samples. Peru's censuses have 7-12 points fewer people with their parents than ENAHO,
+  which definitions don't explain.
 accessed: 2027-01-02
 countries:
 - ARM

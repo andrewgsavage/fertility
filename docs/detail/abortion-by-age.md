@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-The share of pregnancies ending in abortion has risen in some countries since 2010 and been stable or falling in others. Most of the fall in births at 20–24 since 2011 comes from fewer pregnancies in almost all countries with data. Britain is the exception, as about half of its fall comes from more pregnancies ending in abortion.
-
 ## Share of pregnancies ending in abortion
 
 ::::{tab-set}
@@ -100,7 +98,6 @@ Counting a known pregnancy as a live birth or an induced abortion, the birth rat
 ```{raw} html
 <iframe src="../_static/eurostat/young_pregnancy_rates.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-In England & Wales the pregnancy rate at 20–24 stopped falling after 2021, whereas in Sweden and Japan it kept falling to 2024.
 :::
 
 :::{tab-item} Data
@@ -290,14 +287,6 @@ England & Wales, all ages, 2010 to 2022: births 723,165 to 605,479, abortions 18
 :::
 
 ::::
-
-Since 2011 fewer pregnancies explain nearly all of the fall in births at 20–34 in the typical country. In Britain about half or more of it is due to a higher share of pregnancies ending in abortion.
-
-Since 2019 the trend has changed in Western Europe. A rising abortion share explains about half or more of the fall in several countries, and in England & Wales all of it, as the pregnancy rate at 20–24 did not fall. In Central and Eastern Europe and the US it is still mostly fewer pregnancies.
-
-Under 20, abortion explains more of the fall in the Nordics and Britain, but fewer pregnancies are the larger part everywhere births fell.
-
-In parts of Central and Eastern Europe the abortion share fell, which offset some of the fall in pregnancies. In Romania, for example, the birth rate fell much less than the pregnancy rate.
 
 ## All pregnancies by age
 

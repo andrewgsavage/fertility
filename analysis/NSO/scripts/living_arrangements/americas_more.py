@@ -39,7 +39,8 @@ HND_REL = {1: "head", 2: "spouse", 3: "child", 4: "child", 5: "parent", 6: "sibl
 # Years put together under one, where a year has about 100 people or fewer with tertiary education
 HONDURAS = {2008: [2008, 2009], 2010: [2010, 2011], 2018: [2018, 2019], 2021: [2021, 2022], 2024: [2023, 2024, 2025]}
 GUATEMALA = {2010: [2010, 2011], **{y: [y] for y in (*range(2013, 2020), 2021)}}
-PUERTO_RICO = {2009: [2008, 2009, 2010], 2012: [2011, 2012, 2013], 2015: [2014, 2015, 2016], 2018: [2017, 2018, 2019], 2023: [2021, 2022, 2023, 2024]}
+# Cut at 2010, when the weights moved to the 2010 census: men aged 25-34 fell by 14% and their share with a partner rose by 13 points in a year
+PUERTO_RICO = {2009: [2008, 2009], 2011: [2010, 2011, 2012], 2014: [2013, 2014, 2015], 2018: [2016, 2017, 2018, 2019], 2023: [2021, 2022, 2023, 2024]}
 
 
 def canada(y):

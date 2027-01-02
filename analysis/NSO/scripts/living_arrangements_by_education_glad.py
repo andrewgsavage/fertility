@@ -18,6 +18,9 @@ Left out of the lines:
 
 --check compares GLAD with living_arrangements_by_education.csv. Writes analysis/NSO/outputs/living_arrangements_by_education_glad.csv and
 _{parents,alone,partner,share,one_year}.html, and prints the docs' tables.
+
+Not usable for living with parents: US 2020 and Puerto Rico 2015 and 2020. Their sample sizes fit five-year ACS files, and people with a child in
+the home almost never have a parent flagged (2-3% of them, 30-34% in the samples before); the parents seem to be counted as other relatives.
 """
 
 import sys

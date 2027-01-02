@@ -4,11 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most of the first births missing among women in their 20s are projected to be forgone by age 40, with a smaller part delayed. Total fertility also falls slightly in every country over the next 10 years in an average of three simple models. However, models like these missed the fall of the 2010s.
-
 ## Birth rates
 
-Birth rates are projected to keep falling for women in their 20s, while rates at 35–39 fall only slightly. This means later births don't replace those lost at younger ages, so the total fertility rate (TFR) falls by around 8% over 10 years in the typical country. Most of this fall comes in the first five years, because the models stop or slow recent trends after that.
+Most of the projected fall in the total fertility rate (TFR) comes in the first five years, because the models stop or slow recent trends after that.
 
 ::::{tab-set}
 
@@ -98,7 +96,7 @@ Bulgaria, Chile, Czechia, Hungary and Lithuania are left out because their data 
 
 ## Women without children
 
-In the typical country about 19% of women born in the early 1980s had no child by 40. This is projected to rise to about 28% for those born in the early 1990s, and to about half in South Korea and Taiwan. Most of the rise would happen even if first-birth rates stopped falling, because women now around 30 are already much more likely to be childless than earlier cohorts were.
+Most of the projected rise would happen even if first-birth rates stopped falling, because women now around 30 are already much more likely to be childless than earlier cohorts were.
 
 Women born in the early 1990s were 11 percentage points more likely to be childless at 30 than those born ten years earlier. The average has 9 of those points remaining at 40, so **most of the missing first births are forgone and only about an eighth are delayed.** If rates stayed at their latest level, about 30% would be delayed.
 
@@ -219,7 +217,7 @@ Estonia's low values for women born around 1960 look like an error in the source
 
 ## Children per woman
 
-Women born in the early 1990s are projected to have about 0.3 fewer children by 40 than those born ten years earlier. Completed fertility changes less so far, because most women reaching 45 in the next 10 years had their children before or during the 2010s.
+Completed fertility changes less so far than children by 40, because most women reaching 45 in the next 10 years had their children before or during the 2010s.
 
 ::::{tab-set}
 
@@ -271,9 +269,7 @@ Lines and the average are from three models. Latest rates held: each age keeps i
 
 ## How accurate the models have been
 
-No model foresaw the 2010s. Ten years later, projections made from 2010 on were about 0.2 too high for TFR, whichever model was used. This is not unusual, as projections from the 1960s and early 1970s missed the end of the baby boom by about twice as much.
-
-Complex methods do little better than holding rates at their latest level, which gave the smallest TFR errors since 1990. However, any of the models is much more reliable than assuming a cohort will match the last one.
+Any of the models is much more reliable than assuming a cohort will match the last one.
 
 ::::{tab-set}
 
@@ -420,9 +416,7 @@ Rates published since are from Eurostat [demo_find](https://ec.europa.eu/eurosta
 
 ## What official agencies assume
 
-Most official projections assume fertility will rise by 2035, where our average falls. The most common reason given is that postponed births will be made up later. The Office for National Statistics, for example, expects a [recuperation in fertility](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/methodologies/nationalpopulationprojectionsfertilityassumptions2024based) as women have children at older ages. In contrast, France's agency assumes a further fall, and says the low number of children by 30 among women born in 1990 and 1995 [suggests the catch-up may not continue](https://www.insee.fr/fr/statistiques/9187761).
-
-Past official projections have almost always been too high. Of 92 compared after five years, 86 were above the actual rate, and national agencies did no better than assuming the rate would stay the same.
+The most common reason agencies give for assuming fertility will rise by 2035 is that postponed births will be made up later. The Office for National Statistics, for example, expects a [recuperation in fertility](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/methodologies/nationalpopulationprojectionsfertilityassumptions2024based) as women have children at older ages. In contrast, France's agency assumes a further fall, and says the low number of children by 30 among women born in 1990 and 1995 [suggests the catch-up may not continue](https://www.insee.fr/fr/statistiques/9187761).
 
 ::::{tab-set}
 

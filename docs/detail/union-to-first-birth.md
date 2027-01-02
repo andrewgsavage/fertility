@@ -4,10 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Couples are taking longer to have a first child after moving in together, where there is data over time. Around 1990 the median was about 4 years in Northern and Western Europe and the US, 3 in Italy and Spain and 2 in Central and Eastern Europe. It has since grown in Japan, South Korea, the UK, France and the US.
-
-First births have moved later while, in the US, the UK, France and Canada, the age couples first move in together has barely risen or risen slowly. In Japan some of the rise is because fewer births are conceived before marriage.
-
 ## Time from union to first child, around 1990
 
 ::::{tab-set}
@@ -103,6 +99,8 @@ Japan, mean time from moving in to a first marital birth: 1.55 years in 1975, 1.
 
 ::::
 
+In Japan some of the rise is because fewer births are conceived before marriage.
+
 ## Childless couples having a first child, United Kingdom
 
 ::::{tab-set}
@@ -138,9 +136,7 @@ The survey loses people over time, and by 2021–2025 its share living with a pa
 
 ::::
 
-Childless couples in the UK have become less likely to have a first child in a given year. In 2009–11 about 14% of childless women aged 25–29 living with a partner had a child within a year, against 9% in 2021–25, with most of the fall after 2018–20. The chance also appears to have fallen at 30–34, though for women that fall is within the margin of error.
-
-A separate survey shows the same trend at 25–29. In the Labour Force Survey, the share of women in a couple who live with a child fell from 47% to 34% between 2009–11 and 2024–26.
+In the Labour Force Survey, a separate survey, the share of women aged 25–29 in a couple who live with a child fell from 47% to 34% between 2009–11 and 2024–26.
 
 ## Canada: first partner and first child
 
@@ -184,8 +180,6 @@ People are compared at the same age because those interviewed in their early 20s
 :::
 
 ::::
-
-Canadian women are about as likely to have moved in with a partner by age 30 as they were in the early 2000s, but much less likely to have had a child. Among women in their early 30s, just over 80% had lived with a partner by 30 in both 2001 and 2017, while the share with a child by then fell from more than half to about 40%. The share who had moved in with a partner by 25 fell from about 60% to 50%.
 
 ### Women without a child by 30, by partner history
 
@@ -232,8 +226,6 @@ The surveys include too many mothers, so women are reweighted to the share of mo
 
 The share of women who had no child and were still with their first partner at 30 rose from about 20% in 2001 to 30% in 2017, which accounts for most of the fall in motherhood.
 
-However, most of this change came before 2011. Between 2011 and 2017 motherhood by 30 continued to fall, while the share still with a first partner stopped rising.
-
 ## First births within cohabitation
 
 ::::{tab-set}
@@ -258,9 +250,7 @@ Europe: Perelli-Harris, Sigle-Rushton, Kreyenfeld, Lappegård, Berghammer & Keiz
 
 ::::
 
-In the 1970s few first births in Europe were within cohabitation. By the early 2000s they were over half in Norway and France, and about a quarter to a third in the UK and the Netherlands, while still rare in Italy. The US rose from 9% before 1985 to about a quarter.
-
-Intervals measured from marriage therefore cover a shrinking and more selected share of first births. Marriage remains a reasonable proxy for coupling where nearly all births are within marriage, such as Japan and South Korea.
+Intervals measured from marriage cover a shrinking and more selected share of first births. Marriage remains a reasonable proxy for coupling where nearly all births are within marriage, such as Japan and South Korea.
 
 ## Age at first cohabitation against age at first birth
 
@@ -293,8 +283,6 @@ Dashed lines are first births 2 and 4 years after first cohabitation. US, median
 :::
 
 ::::
-
-In the US, the UK and France the start of coupling has moved far less than first births, so the gap has grown to about 4–5.5 years. Age at marriage has risen quickly and now tracks age at first birth, which hides this. In Japan age at marriage and first birth rose together, with little change in the gap between the two.
 
 ## Age at first marriage against age at first birth
 

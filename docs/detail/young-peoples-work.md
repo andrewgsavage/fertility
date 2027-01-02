@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-More young women than young men now have degrees almost everywhere, while fewer young men are out of work and study than in the early 2010s in most countries. Temporary contracts have no common trend, as they became much more common in some countries and rarer in others.
-
 ## Young men's education and NEET rates
 
 ::::{tab-set}
@@ -40,15 +38,13 @@ More young women than young men now have degrees almost everywhere, while fewer 
 ```{note}
 Eurostat [attainment by sex and age](https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table) (edat_lfse_03; 38 countries, 1992–2025) and [NEET rates](https://ec.europa.eu/eurostat/databrowser/view/lfsi_neet_a/default/table) (lfsi_neet_a; 37 countries, 2003–2025, most from 2013 or later).
 
-Tertiary-educated share of 25–34s (women minus men); NEET rate of 15–29s by sex. Women were ahead in tertiary attainment in 29 of 32 countries in 2005 and all 35 in 2024; Finland's gap was already about 16 points in 2000. Men's NEET rate was below women's in 30 of 35 countries in 2024.
+Tertiary-educated share of 25–34s (women minus men); rate not in employment, education or training (NEET) of 15–29s by sex. Women were ahead in tertiary attainment in 29 of 32 countries in 2005 and all 35 in 2024; Finland's gap was already about 16 points in 2000. Men's NEET rate was below women's in 30 of 35 countries in 2024.
 
 Both are from the EU Labour Force Survey. In the degrees chart, dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), cut at the breaks in series Eurostat marks; stretches of fewer than five years are joined instead. NEET rates are joined, because almost all their series have fewer than 20 years.
 ```
 :::
 
 ::::
-
-More young women than men have degrees in all countries with data, and the gap has widened since 2000 in most. In contrast, men's NEET rate (not in employment, education or training) is below women's in almost all countries and fell in most.
 
 NEET rates are not split by education here, so the least educated men may fare worse.
 
@@ -84,8 +80,6 @@ Eurostat [temporary employees by age](https://ec.europa.eu/eurostat/databrowser/
 
 ::::
 
-Spain's temporary share fell sharply after 2010, while Poland's rose from very low to one of the highest during the 2000s.
-
 ## Overcrowding and housing costs
 
 ::::{tab-set}
@@ -106,8 +100,6 @@ Overcrowding at 25–29: from 2.0% (Cyprus) to 50.1% (Romania) in the latest yea
 
 ::::
 
-Overcrowding among young adults fell steeply in the post-communist countries and rose in parts of northern Europe, as well as Spain and Germany. Housing cost overburden fell slightly in the typical country, although it rose in some such as Greece, Norway and Finland.
-
 ## Owning and renting
 
 ::::{tab-set}
@@ -127,5 +119,3 @@ Owner-occupation at 25–34: Switzerland 19.5% (2024), Slovakia 92.3%. Change 20
 :::
 
 ::::
-
-Owner-occupation among 25–34-year-olds fell slightly in the typical country, with a large fall in Finland and rises in Ireland and Hungary. It ranges from about a fifth in Switzerland to over nine in ten in Slovakia.

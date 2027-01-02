@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Families with one child at home are not a larger share than in 2010 in most of Europe. In England and Wales more mothers have had only one child by 45 than in 2010.
-
 ## United Kingdom: families with dependent children
 
 ::::{tab-set}
@@ -39,11 +37,9 @@ ONS [Families and households in the UK: 2025](https://www.ons.gov.uk/peoplepopul
 
 ::::
 
-The one-child share has been within a few points of 45% for three decades and is lower now than in 2012, while families with three or more fell from about 17% to 14%.
+Children ever born show a different trend ([Family size](../background/fewer-or-smaller-families.md)). The share of mothers in England & Wales with one child at 45 rose from 17% in 2010 to 22% in 2025.
 
-This counts children living at home who are under 16, or 16–18 and in education, so a family counts as one-child before a second birth and after older siblings leave home. Children ever born show a different trend ([Family size](../background/fewer-or-smaller-families.md)). The share of mothers in England & Wales with one child at 45 rose from 17% in 2010 to 22% in 2025.
-
-The BBC [reported](https://www.bbc.co.uk/news/articles/cwyv7211jljo) in December 2025 that families with one dependent child "made up 44% of all families in England and Wales". This counts children living at home, so a family counts as one-child before a second birth and after older siblings leave home. On this measure the one-child share has been within a few points of 45% for three decades and is lower now than in 2012.
+The BBC [reported](https://www.bbc.co.uk/news/articles/cwyv7211jljo) in December 2025 that families with one dependent child "made up 44% of all families in England and Wales". This counts children living at home, so a family counts as one-child before a second birth and after older siblings leave home.
 
 ## Europe: households with dependent children
 
@@ -103,8 +99,6 @@ Eurostat [lfst_hhnhtych](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhn
 
 ::::
 
-Across Europe, the share of households with dependent children that have one child has not risen since 2010.
-
 ## Canada: second children
 
 ::::{tab-set}
@@ -126,5 +120,3 @@ Statistics Canada [General Social Survey](https://www150.statcan.gc.ca/n1/pub/45
 :::
 
 ::::
-
-Canadian mothers are as likely as before to go on to a second child. About 60% of those who had a first child between 2008 and 2012 had another within four years, much the same as in the early 1990s.

@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer people aged 25–34 live with a partner than in 2010 in almost every country with data. Where they live instead differs. In Spain, Peru, Mexico and Singapore more live with their parents, while in Finland, Japan and France more live alone.
-
 ## Ages 25–34 by country
 
 ::::{tab-set}
@@ -106,10 +104,6 @@ Changes that cross a change of method: Italy and Spain (2021), Austria (2021), M
 
 ::::
 
-The countries with the largest falls in coupling mostly saw more young adults living with their parents. In Spain, the share living with a partner fell by about 13 points between 2010 and 2025, and the share living with their parents rose by about 11.
-
-In Finland, Japan and France the fall is matched mostly by living alone. In Japan living with parents also fell, so young adults increasingly leave home without moving in with a partner.
-
 ## Finland, the Netherlands and the US by age
 
 ::::{tab-set}
@@ -147,8 +141,6 @@ In Finland, Japan and France the fall is matched mostly by living alone. In Japa
 
 ::::
 
-In Finland the fall in coupling is matched by a rise in living alone for both sexes at both ages. In the Netherlands and the US it is matched mostly by living with parents, especially for women aged 18–24.
-
 ### By single year of age
 
 ::::{tab-set}
@@ -170,8 +162,6 @@ Netherlands: living with parents peaks at +13.5 points for women aged 23 and +8.
 :::
 
 ::::
-
-In the Netherlands the rise in living with parents is largest in the early to mid 20s and small from 30, where it is about the same as the rise in living alone. In Finland living alone rose at every age, most in the early 20s.
 
 ## Living alone, Germany
 
@@ -202,8 +192,6 @@ German census database: tables [1000X-4005](https://ergebnisse.zensus2022.de/dat
 :::
 
 ::::
-
-Living alone became more common in Germany between 2011 and 2022 at every age from 20 to 44, for both women and men. The rise is 2 to 4 points, and largest in the 20s. Men live alone more often than women from age 25, and about twice as often at 35–44.
 
 ## Living with parents across Europe
 
@@ -266,8 +254,6 @@ Eurostat [young adults living with their parents](https://ec.europa.eu/eurostat/
 
 ::::
 
-Among people aged 25–34, living with parents rose in most of Western and Southern Europe, and by about 15 points in Spain. It fell in most of Central and Eastern Europe, where the shares were high in 2010. Poland and Croatia are exceptions, with increases for both sexes.
-
 ## Across Europe, 18–24
 
 ::::{tab-set}
@@ -301,8 +287,6 @@ Italy after 2019: Istat, Aspects of Daily Life, [public-use files](https://www.i
 :::
 
 ::::
-
-At 18–24 coupling fell in Western and Southern Europe and more young adults stayed with their parents. The rise in living with parents was larger than the fall in coupling, so some who would otherwise have lived alone or shared also stayed at home. In contrast, in Central and Eastern Europe coupling at 18–24 did not fall and fewer lived with their parents.
 
 ## Age at leaving home
 
@@ -343,8 +327,6 @@ The TFR and mean age at first birth both mix women born decades apart. The compa
 
 ::::
 
-In 2005 countries where women left home later had fewer children per woman, but by 2024 there was no correlation. Fertility fell in the countries where people leave home early, while leaving ages stayed different. In Finland, Denmark, France and the Netherlands people still leave home at 21–23, and fertility fell by 0.36–0.62 children per woman.
-
 ### Against age at first birth
 
 ::::{tab-set}
@@ -381,5 +363,3 @@ Eurostat [average age of young people leaving the parental household](https://ec
 :::
 
 ::::
-
-Women's leaving age has almost no correlation with mothers' mean age at first birth. Leaving ages differ by 9 years across countries, while age at first birth differs by 5. Nordic women leave home almost 9 years before the average first birth, and Southern European women about 2.5 years before.

@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Couples increasingly meet online in almost every country with data, and generally less through friends, family, work and bars. A third of US couples formed in 2015–17 met online, as did almost half of Finnish couples formed since 2020 and a fifth of Japanese couples married in 2020–25. These surveys only cover couples that did form.
-
 ## Ways of meeting
 
 ```{warning}
@@ -191,12 +189,6 @@ South Korea (Data tab): [2024 Family and Fertility Survey](https://www.kihasa.re
 
 ::::
 
-Meeting online has replaced different ways of meeting in each country. In Finland, Spain and Switzerland bars have declined most. In Japan and Singapore meeting through friends or family has declined by over a third since the early 2010s, while in the United States friends and family and work and study have declined about equally.
-
-Work and study have declined less in most countries than in the United States and Singapore.
-
-Italy, Turkey and South Korea are exceptions, as meeting online was still rare there in the latest data. In South Korea under 3% of people aged 19–49 with a partner in 2024 had met them online.
-
 ## Meeting online in Europe
 
 ```{warning}
@@ -216,7 +208,7 @@ The 2010 survey of 18 countries was funded by a dating company, and only covers 
 <iframe src="../_static/surveys/met_online_18_countries_2010.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-This survey shows couples already met online in large numbers before Tinder. However, its shares are high compared to household surveys. In Italy it gives 16%, whereas a household survey finds that about 1% of couples married in 2000–16 met online.
+This survey's shares are high compared to household surveys. In Italy it gives 16%, whereas a household survey finds that about 1% of couples married in 2000–16 met online.
 :::
 
 :::{tab-item} Data
@@ -272,9 +264,7 @@ Britain 2004–12: [Lampard 2020](https://doi.org/10.1177/1360780419895524), tab
 
 ::::
 
-The share of first partners who met through online dating rose in all 11 countries after 2010, and more than doubled in nine of them. In France, the Netherlands, Denmark and Estonia it had hardly changed between 2005–09 and 2010–14, and growth resumed only after dating apps arrived in about 2013. The latest period includes the Covid lockdowns, which closed most other places to meet, so part of the last rise may be temporary.
-
-Even so, over 70% of first partners who moved in together since 2020 met some other way in every country except Finland, where 60% did. Most European couples therefore still meet offline.
+The latest period includes the Covid lockdowns, which closed most other places to meet, so part of the last rise may be temporary.
 
 ## Meeting online in 50 countries
 
@@ -311,6 +301,4 @@ People came from online panels, with quotas for age, sex and urban or rural area
 
 ::::
 
-Meeting online has also become more common outside Europe and the United States. Among couples in Latin America, East and South-East Asia, and Africa and Turkey, the share who met online at least doubled between those formed in 2010–14 and those formed since 2020.
-
-However, the levels are less reliable than the trend, because everyone surveyed belongs to an online panel. In Europe this survey gives almost 30% for couples formed in 2010–14 with no rise since, whereas the household surveys above rise from about a tenth.
+In Europe this survey gives almost 30% for couples formed in 2010–14 with no rise since, whereas the household surveys above rise from about a tenth.
