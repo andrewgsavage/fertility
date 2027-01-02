@@ -1,0 +1,22 @@
+id: geostat-lfs-microdata
+type: dataset
+title: Labour Force Survey, microdata
+publisher: National Statistics Office of Georgia (Geostat)
+url: https://geostat.ge/en/modules/categories/130
+local:
+- data/NSO/living_arrangements/geo/
+period:
+- 2017
+- 2025
+scripts:
+- analysis/NSO/scripts/living_arrangements/caucasus.py
+notes: >-
+  SPSS files, four quarters a year. Sex is 1 = female. Parents' person numbers stop at age 24. A household number across quarters
+  only from 2020. Weights and education are in separate files, and the household number is text in some files.
+accessed: 2027-01-02
+countries:
+- GEO
+measurables:
+- share-in-couple
+- leaving-home-timing
+- educational-attainment

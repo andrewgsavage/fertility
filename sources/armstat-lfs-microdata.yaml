@@ -1,0 +1,22 @@
+id: armstat-lfs-microdata
+type: dataset
+title: Labour Force Survey, anonymised microdata by household member
+publisher: Statistical Committee of the Republic of Armenia (Armstat)
+url: https://www.armstat.am/en/?nid=212
+local:
+- data/NSO/living_arrangements/arm/lfs/
+period:
+- 2014
+- 2024
+scripts:
+- analysis/NSO/scripts/living_arrangements/caucasus.py
+notes: >-
+  Education is B15 to 2017 and B7 from 2018. Five-year ages from 2021. 2014 has weights for three quarters. No household number before 2018:
+  a household starts at member number 1. Members who are away are marked only from 2018. No code for cohabiting.
+accessed: 2027-01-02
+countries:
+- ARM
+measurables:
+- share-in-couple
+- leaving-home-timing
+- educational-attainment

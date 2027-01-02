@@ -1,5 +1,5 @@
-"""Charts of where people aged 25-39 live by education in ten countries, from living_arrangements_by_education.csv
-(living_arrangements/by_education.py, run that first): with parents, alone, with a partner, with a child, and the share of
+"""Charts of where people aged 25-39 live by education in 17 countries, from living_arrangements_by_education.csv
+(living_arrangements/by_education.py, run that first) and, for Georgia and Armenia, ..._caucasus.csv (living_arrangements/caucasus.py): with parents, alone, with a partner, with a child, and the share of
 people at each level. One panel per country; a dropdown picks sex and age.
 
 Points from fewer than MIN_N people are left out. All the charts are treated alike: lines join the values. Under half the
@@ -22,20 +22,22 @@ from common.plotting import write_html
 from common.smooth import noise_ratio
 
 OUT = outputs_dir("NSO")
-COUNTRIES = ["US", "Spain", "France", "Italy", "Mexico", "Peru", "Argentina", "Colombia", "Brazil", "Chile"]
+COUNTRIES = ["US", "Canada", "Puerto Rico", "Spain", "France", "Italy", "Mexico", "Guatemala", "Honduras", "Colombia", "Ecuador", "Peru", "Brazil",
+             "Chile", "Argentina", "Georgia", "Armenia"]
 LEVELS = {"low": "Below upper secondary", "medium": "Upper secondary", "high": "Tertiary"}
 COLORS = edu_colors(LEVELS.values())
 TITLES = {"parents": "Living with parents", "alone": "Living alone", "partner": "Living with a partner", "kid": "Living with a child",
           "share": "Share at each level of education"}
 GROUPS = [(s, a) for a in ("25-34", "25-29", "30-34", "35-39") for s in ("Women", "Men")]
-BREAKS = {"Spain": [2021], "Argentina": [2016], "Colombia": [2022], "Brazil": [2012], "Chile": [2022], "Mexico": [2016]}
-BASE = {"Brazil": [2012], "Italy": [2013], "Chile": [2009, 2011], "France": [2011], "Mexico": [2010]}
-LAST = {"Brazil": 1, "France": 1, "Chile": 1, "Mexico": 1}  # survey years averaged at the end, otherwise 3
+BREAKS = {"Spain": [2021], "Argentina": [2016], "Colombia": [2022], "Brazil": [2012], "Chile": [2022], "Mexico": [2016], "Ecuador": [2018, 2021]}
+BASE = {"Georgia": [2017, 2018, 2019], "Armenia": [2014, 2015, 2016], "Canada": [2011], "Puerto Rico": [2009], "Guatemala": [2010], "Honduras": [2010], "Ecuador": [2018, 2019], "Brazil": [2012], "Italy": [2013], "Chile": [2009, 2011], "France": [2011], "Mexico": [2010]}
+LAST = {"Brazil": 1, "France": 1, "Chile": 1, "Mexico": 1, "Canada": 1, "Puerto Rico": 1, "Honduras": 1, "Guatemala": 2}  # survey years averaged at the end, otherwise 3
 MIN_N = 100
 
 
 def load():
-    d = pd.read_csv(OUT / "living_arrangements_by_education.csv")
+    more = pd.read_csv(OUT / "living_arrangements_by_education_caucasus.csv")
+    d = pd.concat([pd.read_csv(OUT / "living_arrangements_by_education.csv"), more[more.country.isin(["Georgia", "Armenia"])]], ignore_index=True)
     measures = ["partner", "parents", "alone", "kid"]
     d.loc[d.n < MIN_N, measures] = np.nan
     d.loc[d.country == "Brazil", "kid"] = np.nan  # only the survey that ended in 2012 shows whose children are whose
@@ -59,7 +61,7 @@ def plot(d, measure):
     where = [c for c in COUNTRIES if d[d.country == c][measure].notna().any()]
     cols = 4 if len(where) > 6 else 3
     rows = -(-len(where) // cols)
-    fig = make_subplots(rows=rows, cols=cols, subplot_titles=where, horizontal_spacing=0.045, vertical_spacing=0.3 / cols / rows * 2)
+    fig = make_subplots(rows=rows, cols=cols, subplot_titles=where, horizontal_spacing=0.045, vertical_spacing=55 / (230 * rows + 10))
     data = {g: [line(d, c, *g, e, measure) for c in where for e in LEVELS] for g in GROUPS}
     i = 0
     for k, c in enumerate(where):
@@ -86,7 +88,7 @@ def plot(d, measure):
                       legend=dict(orientation="h", x=0.2, y=1 + 34 / (height - 140), yanchor="bottom"),
                       updatemenus=[dict(buttons=buttons, active=0, x=0, xanchor="left", y=1 + 30 / (height - 140), yanchor="bottom"),
                                    dict(type="buttons", direction="right", buttons=limits, active=0, x=1, xanchor="right", font_size=11,
-                                        y=1 + 32 / (height - 140), yanchor="bottom")])
+                                        y=1 + 72 / (height - 140), yanchor="bottom")])
     return fig
 
 
@@ -109,7 +111,7 @@ def change(d):
 
 def table(t, age="25-34"):
     f = lambda r, m, ci=True: "–" if r[m] != r[m] or r[f"{m}_latest"] != r[f"{m}_latest"] else (
-        f"{r[m]:.0f} → {r[f'{m}_latest']:.0f} ({round(r[f'{m}_change']) or 0:+d}{f' ± {r[f'{m}_ci']:.0f}' if ci else ''})").replace("-", "−")
+        f"{r[m]:.0f} → {r[f'{m}_latest']:.0f} ({round(r[f'{m}_change']) or 0:+d}{f' ± {r[f'{m}_ci']:.0f}' if ci else ''})").replace("-", "−").replace("(+0", "(0")
     for s in ("Women", "Men"):
         print(f"**{s} aged {age.replace('-', '–')}**\n\n| Country | Education | With parents | Alone | With a partner | With a child | Share of group |\n|---|---|--:|--:|--:|--:|--:|")
         x = t[(t.sex == s) & (t.age == age)].set_index(["country", "edu"])

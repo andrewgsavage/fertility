@@ -41,6 +41,8 @@ attempts:
       From the household sample, ages 15 and over. Education categories differ. 2000S-4010 (BILBA5, vocational
       qualification in detail) is closer to the 2011 categories than the ISCED version in 2000S-4034, but splits
       bachelor, master and diploma where 2011 splits university and applied-sciences degrees.
+      Don't compare the two years: the 2022 table information says changes in method make the education variables
+      (vocational, school and ISCED) not comparable with 2011.
   - date: 2027-01-02
     tried: Education by household type, sex and 5-year age, 2000X-5012 (2011), and 2022 tables 2000S-2028, -2029, -2037, -2048, -2058, -2059
     outcome: partial

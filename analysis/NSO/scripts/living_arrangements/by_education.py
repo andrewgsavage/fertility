@@ -1,5 +1,6 @@
 """Where people aged 25-39 live (with a partner, with parents, alone) and whether with a child, by education, sex and year:
-US, Spain, France, Italy, Mexico, Peru, Argentina, Colombia, Brazil and Chile, from microdata.
+US, Canada, Puerto Rico, Spain, France, Italy, Mexico, Peru, Argentina, Colombia, Brazil, Chile, Ecuador, Guatemala and Honduras, from
+microdata.
 
 Education completed: low = below upper secondary, medium = upper secondary or post-secondary below tertiary, high = tertiary
 (ISCED 0-2, 3-4, 5-8). Living arrangements follow the scripts the other living arrangements outputs come from:
@@ -8,6 +9,7 @@ Education completed: low = below upper secondary, medium = upper secondary or po
   Spain      EPA, second and fourth quarters (south_east_europe.py); kid = father or mother of someone under 16 there
   France     census individual files INDREG 2011, 2016, 2022, people in households; kid = MOCO 22, 23, children of any age
   Italy      Aspetti della vita quotidiana, public-use files 2013-2024, 25-34 only
+  Canada, Puerto Rico, Ecuador, Guatemala, Honduras   americas_more.py
   The rest   latam_other.py (Mexico, Peru, Argentina, Colombia, Brazil, Chile); kid = child under 18 where the file shows whose
 Peru's education is in ENAHO module 500, which coupling_latam_extract.py downloads.
 
@@ -26,6 +28,7 @@ import zipfile
 import numpy as np
 import pandas as pd
 
+import americas_more as more
 import latam_other as lat
 from anglo import ACS_CODES
 from common.paths import data_dir, outputs_dir
@@ -49,9 +52,9 @@ def sums(d):
     return out.groupby(["sex", "age", "edu"]).sum(min_count=1).reset_index()
 
 
-def us(y):
+def us(y, path=None):
     parts = []
-    with zipfile.ZipFile(data_dir("ACS") / f"acs_pus_{y}.zip") as z:
+    with zipfile.ZipFile(path or data_dir("ACS") / f"acs_pus_{y}.zip") as z:
         for name in sorted(n for n in z.namelist() if n.lower().endswith(".csv")):
             with z.open(name) as f:
                 header = f.readline().decode().strip().split(",")
@@ -136,6 +139,11 @@ def italy(y):
                               "edu": get("istrmi", "istr").map({1: "high", 2: "high", 7: "medium", 9: "low", 10: "low"})}))
 
 
+def pooled(read, years):
+    """Several years of a small survey together, under one of them."""
+    return lambda y: pd.concat([read(v) for v in years[y]]).groupby(["sex", "age", "edu"]).sum(min_count=1).reset_index()
+
+
 def latin(key, fn):
     def read(y):
         full = fn(y)
@@ -175,6 +183,11 @@ READERS = {
     "Brazil": (latin("bra", lat.bra_pnad), [2008, 2009, 2011]),
     "Brazil, from 2012": (latin("bra_c", lat.bra_pnadc), list(lat.PNADC)),
     "Chile": (latin("chl", lat.chl), [2006, 2009, 2011, 2013, 2015, 2017, 2022, 2024]),
+    "Canada": (lambda y: sums(more.canada(y)), list(more.CANADA)),
+    "Ecuador": (latin("ecu", more.ecuador), [*range(2014, 2020), *range(2021, 2026)]),
+    "Guatemala": (pooled(latin("gtm", more.guatemala), more.GUATEMALA), list(more.GUATEMALA)),
+    "Honduras": (pooled(latin("hnd", more.honduras), more.HONDURAS), list(more.HONDURAS)),
+    "Puerto Rico": (pooled(lambda y: us(y, ROOT / "pri" / f"{y}.zip"), more.PUERTO_RICO), list(more.PUERTO_RICO)),
 }
 
 

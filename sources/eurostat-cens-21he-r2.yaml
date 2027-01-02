@@ -1,0 +1,20 @@
+id: eurostat-cens-21he-r2
+type: dataset
+title: Population by household status, age groups, educational attainment level and NUTS 2 region, Census 2021 (cens_21he_r2)
+publisher: Eurostat
+url: https://ec.europa.eu/eurostat/databrowser/view/cens_21he_r2/default/table
+oa: gold
+local:
+- data/NSO/living_arrangements/eurostat/
+period:
+- 2021
+- 2021
+scripts:
+- analysis/NSO/scripts/living_arrangements_by_education_census.py
+- analysis/NSO/scripts/living_arrangements/eurostat_census.py
+notes: Has people living alone, which cens_21fe_r2 (family status) lacks. Ireland records only 3-4% of women aged 25-29 as living alone.
+accessed: 2027-01-02
+regions:
+- europe
+measurables:
+- educational-attainment
