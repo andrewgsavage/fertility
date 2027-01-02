@@ -6,10 +6,13 @@ url: https://www.ine.es/ftp/microdatos/epa/
 local:
 - data/NSO/living_arrangements/
 scripts:
+- analysis/NSO/scripts/living_arrangements/by_education.py
+- analysis/NSO/scripts/living_arrangements_by_education.py
 - analysis/NSO/scripts/coupling_by_employment_canada_spain.py
 - analysis/NSO/scripts/living_arrangements/south_east_europe.py
 - analysis/NSO/scripts/living_arrangements_countries.py
 countries:
 - ESP
 measurables:
+- educational-attainment
 - share-in-couple

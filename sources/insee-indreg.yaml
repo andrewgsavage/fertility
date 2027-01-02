@@ -1,0 +1,22 @@
+id: insee-indreg
+type: dataset
+title: Census individual files by region (INDREG), 2011, 2016 and 2022
+publisher: INSEE
+url: https://www.insee.fr/fr/statistiques/8590183
+oa: gold
+local:
+- data/NSO/living_arrangements/
+countries:
+- FRATNP
+period:
+- 2011
+- 2022
+scripts:
+- analysis/NSO/scripts/living_arrangements/western.py
+- analysis/NSO/scripts/living_arrangements/by_education.py
+- analysis/NSO/scripts/living_arrangements_by_education.py
+measurables:
+- share-in-couple
+- educational-attainment
+notes: Each year pools five yearly surveys centred on it. MOCO is the living arrangement, DIPL (DIPL_15 in 2016) the highest diploma.
+accessed: '2026-12-30'

@@ -13,6 +13,8 @@ period:
 - 2008
 - 2024
 scripts:
+- analysis/NSO/scripts/living_arrangements/by_education.py
+- analysis/NSO/scripts/living_arrangements_by_education.py
 - analysis/NSO/scripts/coupling_by_education_us.py
 - analysis/ACS/scripts/acs_births_by_union.py
 - analysis/ACS/scripts/coupling_by_state_us.py

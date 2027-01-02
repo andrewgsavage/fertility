@@ -1,0 +1,22 @@
+id: istat-avq-public-use
+type: dataset
+title: Aspetti della vita quotidiana, public-use microdata files
+publisher: Istat
+url: https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+oa: gold
+local:
+- data/SURVEYS/istat-public-use/
+countries:
+- ITA
+period:
+- 2013
+- 2024
+scripts:
+- analysis/SURVEYS/scripts/istat_public_use.py
+- analysis/NSO/scripts/living_arrangements/by_education.py
+- analysis/NSO/scripts/living_arrangements_by_education.py
+measurables:
+- share-in-couple
+- educational-attainment
+notes: Ages 25-34 are one band from 2014. Education (ISTR, ISTRMI) is degree, diploma, lower secondary or primary. Place in the family nucleus is TIPNU2 and RPNUC2.
+accessed: '2026-12-30'

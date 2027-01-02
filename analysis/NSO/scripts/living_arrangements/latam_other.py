@@ -116,7 +116,7 @@ def rule_partner(d, inlaw_code=True):
 def finish(d):
     d = d.reset_index(drop=True)
     d["size"] = d.groupby("hh").hh.transform("size")
-    keep = ["sex", "age", "w", "rel", "partner", "parent", "size"] + [c for c in ("rpartner", "rparent", "pid") if c in d]
+    keep = ["sex", "age", "w", "rel", "partner", "parent", "size"] + [c for c in ("rpartner", "rparent", "pid", "edu", "kid") if c in d]
     d = d[d.age.between(18, 39) & d.sex.isin([1, 2]) & (d.w > 0)][keep].copy()
     for c in keep:
         if d[c].dtype == bool:
@@ -128,6 +128,18 @@ def pairs(hh, nuc, role):
     """True for the head (1) and spouse (2) of a nucleus that has both."""
     k = hh.astype(str) + "/" + nuc.astype(str)
     return (role.eq(1) & k.isin(k[role.eq(2)])) | (role.eq(2) & k.isin(k[role.eq(1)]))
+
+
+def level(codes, medium, high):
+    """Education completed, from a survey's codes: high (tertiary), medium (upper secondary), low; None if not stated.
+    Used by living_arrangements_by_education.py, which also uses kid: has a child under 18 in the home."""
+    return pd.Series(np.select([codes.isna(), codes.isin(high), codes.isin(medium)], [None, "high", "medium"], "low"), index=codes.index)
+
+
+def nucleus_kid(hh, nuc, role, children, age):
+    """Head or partner of a family nucleus that has a child under 18."""
+    k = hh.astype(str) + "/" + nuc.astype(str)
+    return role.isin([1, 2]) & k.isin(k[role.isin(children) & (age < 18)])
 
 
 # ---------------------------------------------------------------- Brazil
@@ -157,7 +169,7 @@ def bra_pnad(y):
     names = [n for n in z.namelist() if n.lower().endswith(".txt")]
     layout = z.read(next(n for n in names if re.search(r"input[ _]pes\d{4}", n.lower()))).decode("latin-1")
     pos = {m[2].upper(): (int(m[1]), int(m[3])) for m in re.finditer(r"@0*(\d+)\s+(V\w+)\s+\$?(\d+)\.", layout)}
-    cols = {k: pos[k] for k in ("V0102", "V0103", "V0302", "V8005", "V0401", "V0402", "V0403", "V0406", "V4729")}
+    cols = {k: pos[k] for k in ("V0102", "V0103", "V0302", "V8005", "V0401", "V0402", "V0403", "V0406", "V4729", "V4745") if k in pos}
     with z.open(next(n for n in names if re.search(r"/pes\d{4}\.txt$", n.lower()))) as f:
         t = fixed(f, cols)
     d = pd.DataFrame({"hh": t.V0102 + t.V0103, "sex": num(t.V0302).map({2: 1, 4: 2}), "age": num(t.V8005),
@@ -166,6 +178,9 @@ def bra_pnad(y):
     fam = num(t.V0402)
     d["partner"] = pairs(d.hh, t.V0403, fam)
     d["parent"] = t.V0406.eq("2") | fam.eq(3) | d.rel.eq("child")
+    if "V4745" in t:  # from 2007
+        d["edu"] = level(num(t.V4745).where(lambda c: c < 8), [5, 6], [7])
+    d["kid"] = nucleus_kid(d.hh, t.V0403, fam, [3], d.age)
     return finish(d)
 
 
@@ -177,8 +192,12 @@ def bra_pnadc(y):
     name = f"PNADC_{y}_visita1_{PNADC[y]}.zip"
     path = get(PNADC_DIR + name, ROOT / "bra" / name)  # about 180 MB; deleted once the extract is written
     z = zipfile.ZipFile(path)
+    layouts = (ROOT / "bra").glob("input_PNADC_*.txt")
+    layout = next(p for p in layouts if f"PNADC_{'2012_a_2014' if y <= 2014 else y}_" in p.name).read_text("latin-1")
+    m = re.search(r"@0*(\d+)\s+VD3004\s+\$?(\d+)\.", layout)
+    education = (int(m[1]), int(m[2]))
     cols = {"UPA": (12, 9), "V1008": (28, 2), "V1014": (30, 2), "V1032": (58, 15), "V2005": (92, 2),
-            "V2007": (94, 1), "V2009": (103, 3)}
+            "V2007": (94, 1), "V2009": (103, 3), "VD3004": education}
     with z.open(next(n for n in z.namelist() if n.lower().endswith(".txt"))) as f:
         t = fixed(f, cols)
     z.close()
@@ -186,6 +205,7 @@ def bra_pnadc(y):
     d["rel"] = num(t.V2005).map(V2005).fillna("other")
     d["mar"] = np.nan
     d["partner"], d["parent"] = rule_partner(d), rule_parents(d)
+    d["edu"] = level(num(t.VD3004), [5, 6], [7])
     out = finish(d)
     out.attrs["delete"] = path
     return out
@@ -221,7 +241,8 @@ def mex(y):
         return t
 
     USE = {"folioviv", "ïfolioviv", "foliohog", "numren", "parentesco", "sexo", "edad", "madre_hog", "padre_hog", "pareja_hog", "id_madre",
-           "id_padre", "id_pareja", "edocony", "edo_conyug", "factor", "factor_hog"}
+           "id_padre", "id_pareja", "edocony", "edo_conyug", "factor", "factor_hog", "nr_madre", "nr_padre",
+           "madre_id", "padre_id", "nivelaprob", "gradoaprob", "antec_esc"}
     t = table("p")
     t["hh"] = t.folioviv.str.strip().str.lstrip("0") + "-" + t.foliohog.str.strip()
     if "factor" not in t:
@@ -242,6 +263,14 @@ def mex(y):
     else:
         d["partner"], d["parent"] = d.rpartner, d.rparent
         d = d.drop(columns=["rpartner", "rparent"])
+    if "nivelaprob" in t:
+        lev, grade, before = num(t.nivelaprob), num(t.gradoaprob), num(t.antec_esc)
+        high = lev.isin([8, 9]) | (lev.eq(7) & (grade >= 4)) | (lev.isin([5, 6]) & before.ge(3) & (grade >= 2))
+        medium = lev.eq(7) | (lev.eq(4) & (grade >= 3)) | (lev.isin([5, 6]) & (before.ge(3) | (grade >= 3)))
+        d["edu"] = np.select([lev.isna(), high, medium], [None, "high", "medium"], "low")
+        young = t[d.age < 18]
+        ids = [num(young["nr_" + p if "nr_" + p in t else p + "_id"]) for p in ("madre", "padre")]
+        d["kid"] = d.pid.isin(pd.concat([young.hh[i.notna()] + "-" + i.dropna().astype(int).astype(str) for i in ids]))
     return finish(d)
 
 
@@ -263,7 +292,7 @@ def chl(y):
         src = path
     cols = ["folio", "pco1", "nucleo", "pco2", "sexo", "edad", "ecivil", "expr"] + (["h5_10"] if y >= 2022 else [])
     # 2006 and 2009 folios repeat across areas, so the dwelling id is part of the household key
-    cols += ["id_vivienda"]
+    cols += ["id_vivienda", "educc"]
     with pd.read_stata(src, columns=cols, convert_categoricals=False, chunksize=20000) as r:
         t = pd.concat(r, ignore_index=True)
     d = pd.DataFrame({"hh": t.id_vivienda.astype(str) + "/" + t.folio.astype(str), "sex": t.sexo, "age": t.edad,
@@ -274,6 +303,8 @@ def chl(y):
     role = t.pco2.replace({3: 2}) if new else t.pco2.where(t.pco2 <= 2)
     d["partner"], d["parent"] = pairs(d.hh, t.nucleo, role), rule_parents(d)
     d["rpartner"] = rule_partner(d)
+    d["edu"] = level(t.educc.where(t.educc.between(0, 6)), [4, 5], [6])
+    d["kid"] = nucleus_kid(d.hh, t.nucleo, role if new else t.pco2, [4, 5, 6] if new else [3, 4, 5], d.age)
     if y >= 2022:
         d["rparent"] = d.parent | t.h5_10.eq(1)  # asked only of some people; kept to check the rules
     out = finish(d)
@@ -322,12 +353,13 @@ def arg_raw(y, use, q=None):
 
 
 def arg(y, q=None):
-    t = arg_raw(y, ["CODUSU", "NRO_HOGAR", "COMPONENTE", "CH03", "CH04", "CH06", "CH07", "PONDERA"], q)
+    t = arg_raw(y, ["CODUSU", "NRO_HOGAR", "COMPONENTE", "CH03", "CH04", "CH06", "CH07", "PONDERA", "NIVEL_ED"], q)
     d = pd.DataFrame({"hh": t.CODUSU + "/" + t.NRO_HOGAR, "sex": num(t.CH04), "age": num(t.CH06), "w": num(t.PONDERA)})
     d["pid"] = d.hh + "/" + num(t.COMPONENTE).astype(int).astype(str)
     d["rel"] = num(t.CH03).map(CH03).fillna("other")
     d["mar"] = num(t.CH07).isin([1, 2])
     d["partner"], d["parent"] = rule_partner(d), rule_parents(d)
+    d["edu"] = level(num(t.NIVEL_ED).where(lambda c: c.between(1, 7)), [4, 5], [6])
     return finish(d)
 
 
@@ -350,7 +382,7 @@ def members(z, prefix=""):
 
 
 def col(y):
-    use = {"DIRECTORIO", "SECUENCIA_P", "HOGAR", "P6020", "P3271", "P6040", "P6050", "P6070", "P6071", "P6081", "P6083",
+    use = {"DIRECTORIO", "SECUENCIA_P", "HOGAR", "P6020", "P3271", "P6040", "P6050", "P6070", "P6071", "P6081", "P6083", "P6210", "P6220", "P3042", "P3043",
            "FEX_C", "FEX_C18"}
     parts = []
     for i, path in enumerate(sorted((data_dir("NSO") / "col").glob(GEIH[y]))):
@@ -372,6 +404,10 @@ def col(y):
     d["rel"] = num(t.P6050).map(P6050_NEW if y >= 2022 else P6050_OLD).fillna("other")
     d["mar"] = num(t.P6070).isin([1, 2, 3])
     d["partner"], d["parent"] = rule_partner(d, inlaw_code=False), rule_parents(d)
+    new = "P3043" in t
+    diploma, lev = num(t["P3043" if new else "P6220"]), num(t["P3042" if new else "P6210"])
+    d["edu"] = level(diploma.fillna(0).where(lev.between(1, 13 if new else 6) & diploma.fillna(0).lt(99)),
+                     [2, 3, 4] if new else [2], list(range(5, 11)) if new else [3, 4, 5])
     if "P6071" in t:  # person numbers, in the newer form only; kept to check the rules
         d["rpartner"] = num(t.P6071).eq(1)
         d["rparent"] = num(t.P6081).eq(1) | num(t.P6083).eq(1)

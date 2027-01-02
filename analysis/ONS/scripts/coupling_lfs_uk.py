@@ -3,7 +3,7 @@
 Reads analysis/ONS/intermediate/lfs_living_arrangements.csv, the disclosure-checked table a person makes with
 lfs_household_living_arrangements.py (research/lfs-household-run.md). The survey files themselves can't be given to
 AI tools. Writes outputs/coupling_lfs_uk_age.html, coupling_lfs_uk_education.html, one chart by degree for each of MEASURES,
-degree_share_lfs_uk.html and coupling_lfs_uk_change.csv (three-year means, 2009-11 and the latest three years, printed as the rows of the docs' tables).
+one by highest qualification for those and living with a partner (*_lfs_uk_level.html), degree_share_lfs_uk.html and coupling_lfs_uk_change.csv (three-year means, 2009-11 and the latest three years, printed as the rows of the docs' tables).
 """
 
 import numpy as np
@@ -33,7 +33,7 @@ MEASURES = {"parents": ("Living with parents", "parents_lfs_uk_education.html"),
 def load(measure="partner"):
     d = pd.read_csv(intermediate_dir("ONS") / "lfs_living_arrangements.csv")
     # The breakdowns by country of birth reuse the names Degree and No degree.
-    d = d[~d.breakdown.str.contains("born")]
+    d = d[~d.breakdown.str.contains("born") & (d.breakdown != "student")]
     return d[(d.measure == measure) & (d.year >= START) & d.age.isin(AGES)]
 
 
@@ -67,19 +67,28 @@ def by_age(d):
     return fig
 
 
+def education_ages(d, groups):
+    """The age groups with figures by education: 20-24 only once the table has it (people who aren't full-time students)."""
+    return [a for a in AGES if a != "20-24" or d[(d.age == a) & d.group.isin(groups)].percent.notna().any()]
+
+
 def by_education(d, title="Living with a partner", groups=EDUCATION, by="degree"):
-    ages = [a for a in AGES if a != "20-24"]
-    fig = make_subplots(rows=2, cols=3, subplot_titles=[f"{s} {a.replace('-', '–')}" for s in SEXES for a in ages],
+    ages = education_ages(d, groups)
+    fig = make_subplots(rows=2, cols=len(ages), subplot_titles=[f"{s} {a.replace('-', '–')}" for s in SEXES for a in ages],
                         horizontal_spacing=0.06, vertical_spacing=0.12)
     for i, sex in enumerate(SEXES, 1):
         for j, age in enumerate(ages, 1):
             for group, color in groups.items():
                 x = one(d, sex, age, group)
-                for t in trend(x, group, color, i == j == 1, f"{sex} {age}, {group.lower()}"):
+                if x.percent.notna().mean() < 0.5:  # blanked in most years because too few people are counted
+                    continue
+                for t in trend(x, group, color, (i, j) == (1, len(ages)), f"{sex} {age}, {group.lower()}"):
                     fig.add_trace(t, row=i, col=j)
     mark_change(fig, BREAK - 0.5, "By telephone")
-    finish(fig, f"{title} by {by}, United Kingdom", 680)
-    y_limits_switch(fig, y=1.06)
+    finish(fig, f"{title} by {by}, {'UK' if by == 'highest qualification' else 'United Kingdom'}", 680)  # long titles run under the buttons
+    if len(ages) > 3:
+        fig.update_xaxes(dtick=10, tickangle=0)
+    y_limits_switch(fig, y=1.06 if len(groups) < 5 else 1.13)  # above the longer legend
     return fig
 
 
@@ -95,7 +104,7 @@ def degree_share(d):
     s = (100 * n["Degree"] / n.sum(axis=1)).rename("percent").reset_index()
     fig = make_subplots(rows=1, cols=2, subplot_titles=SEXES, horizontal_spacing=0.07)
     for j, sex in enumerate(SEXES, 1):
-        for age in AGES[1:]:
+        for age in education_ages(d, EDUCATION):
             x = s[(s.sex == sex) & (s.age == age)].sort_values("year")
             for t in trend(x, age.replace("-", "–"), age_color(age), j == 1, f"{sex} {age}"):
                 fig.add_trace(t, row=1, col=j)
@@ -129,11 +138,12 @@ if __name__ == "__main__":
     fig, share = degree_share(d)
     write_html(fig, outputs_dir("ONS") / "degree_share_lfs_uk.html")
     print(share[share.year.isin([2000, 2010, d.year.max()])].round(0).to_string())
-    for measure, title in (("parents", "Living with parents"), ("partner", "Living with a partner")):
+    for measure, title, name in (("partner", "Living with a partner", "partner_lfs_uk_level.html"),
+                                 *((m, title, name.replace("_education", "_level")) for m, (title, name) in MEASURES.items())):
         m = load(measure)
         m = m[m.breakdown.isin(["level", "education"])]
         print(measure, "\n", change(m)[0].query("group in @LEVELS").to_string())
-        write_html(by_education(m, title, groups=LEVELS, by="highest qualification"), outputs_dir("ONS") / f"{measure}_lfs_uk_level.html")
+        write_html(by_education(m, title.replace("dependent ", ""), groups=LEVELS, by="highest qualification"), outputs_dir("ONS") / name)
     write_html(by_education(level_shares(), "Highest qualification", groups=dict(SHARES.values()), by="age"),
                outputs_dir("ONS") / "level_share_lfs_uk.html")
     for measure, (title, name) in MEASURES.items():
