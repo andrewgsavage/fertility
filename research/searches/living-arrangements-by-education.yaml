@@ -4,15 +4,15 @@ question: >-
   from about 2010, in countries other than the UK.
 status: partial
 answer: >-
-  No statistics office was found that publishes it, so it was computed from microdata for the US, Spain, France, Italy, Mexico, Peru,
-  Argentina, Colombia, Brazil and Chile (analysis/NSO/outputs/living_arrangements_by_education.csv), and for 28
-  European countries pooled from the European Social Survey. Nothing usable was found for
-  Canada, Germany, the Netherlands, the Nordic countries, Australia, Japan, South Korea or Taiwan.
+  Eurostat publishes it for the 2021 census (28 usable countries) and Ireland has living with parents for 2011, 2016 and 2022. Elsewhere it was computed from microdata for the US, Spain, France, Italy, Mexico, Peru,
+  Argentina, Colombia, Brazil, Chile, Canada, Ecuador, Guatemala, Honduras and Puerto Rico (analysis/NSO/outputs/living_arrangements_by_education.csv), and for 28
+  European countries pooled from the European Social Survey. The GLAD database adds 63 countries, 16 of them with two or more years (living_arrangements_by_education_glad.csv). Nothing usable was found for
+  Australia, South Korea or Taiwan, and only unmarried people for Japan.
 factors: [partnership-formation, leaving-home, education]
 measurables: [share-in-couple, leaving-home-timing, educational-attainment]
-countries: [USA, ESP, FRATNP, ITA, MEX, PER, ARG, COL, BRA, CHL, CAN, NLD, DEUTNP, AUS, JPN, KOR, TWN, SWE, FIN, NOR, DNK]
+countries: [USA, ESP, FRATNP, ITA, MEX, PER, ARG, COL, BRA, CHL, CAN, NLD, DEUTNP, AUS, JPN, KOR, TWN, IRL, ECU, GTM, HND, PRI, SWE, FIN, NOR, DNK, ARM, AUT, BEN, BFA, BGD, BGR, BLR, BOL, BWA, CMR, CRI, CUB, CYP, DOM, EGY, ETH, GHA, GIN, GRC, HUN, IDN, IND, IRN, KEN, KGZ, KHM, LAO, LBR, LSO, MAR, MLI, MMR, MOZ, MUS, MWI, NIC, NPL, PAN, PHL, POL, PRT, PSE, ROU, RUS, RWA, SDN, SEN, SLE, SLV, SSD, SUR, SVK, TGO, TTO, TZA, UGA, URY, VNM, ZAF, ZMB, ZWE]
 pages: [docs/detail/coupling-by-education.md]
-sources: [census-acs-pums, ine-epa-microdata, insee-indreg, istat-avq-public-use, inegi-enigh, inei-enaho-microdata, indec-eph-microdata, dane-geih-microdata, ibge-pnad-microdata, casen-microdata, ess-integrated]
+sources: [coresidence-glad, statcan-census-pumf-individuals, inec-enemdu-microdata, ine-guatemala-enei-microdata, ine-honduras-ephpm-microdata, eurostat-cens-21fe-r2, eurostat-cens-21he-r2, cso-ireland-f8045, census-acs-pums, ine-epa-microdata, insee-indreg, istat-avq-public-use, inegi-enigh, inei-enaho-microdata, indec-eph-microdata, dane-geih-microdata, ibge-pnad-microdata, casen-microdata, ess-integrated]
 attempts:
   - date: 2027-01-02
     tried: Microdata already used for living-arrangements.md (ACS, EPA, INDREG, ENIGH, ENAHO, EPH, GEIH, PNAD, PNAD Continua, CASEN), adding education
@@ -93,10 +93,199 @@ attempts:
     url: https://ec.europa.eu/eurostat/databrowser/view/lfst_hhinded/default/table
     outcome: partial
     why: Has living alone and in a couple by education and sex, but only for ages 25-49, and not living with parents. Break in 2021.
+  - date: 2027-01-02
+    tried: Eurostat cens_21fe_r2 (family status) and cens_21he_r2 (household status) by education, census 2021
+    url: https://ec.europa.eu/eurostat/databrowser/view/cens_21fe_r2/default/table
+    outcome: found
+    why: >-
+      31 countries, five-year ages, one year only. Couples aren't split by children. Latvia and Slovakia miss unmarried couples (22% and 18% of women
+      aged 25-29 are lone parents). Registers in Spain, Italy and Malta also undercount couples.
+  - date: 2027-01-02
+    tried: Eurostat Census Hub, 2011 census hypercubes 2.1 (household status) and 7.1 (family status) by education and five-year age
+    url: https://ec.europa.eu/CensusHub2/
+    outcome: blocked
+    why: Offline until 4 January 2027. Regulation 519/2010 requires both tables from every country, on nearly the same categories as 2021.
+    retry: After 4 January 2027.
+  - date: 2027-01-02
+    tried: CSO Ireland PxStat F8045 (living with parents by education and sex) over F8037 (population), censuses 2011, 2016 and 2022
+    url: https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/F8045/JSON-stat/2.0/en
+    outcome: partial
+    why: Living with parents only. Students are separate categories.
+  - date: 2027-01-02
+    tried: Statistics Sweden TAB5017 (life table, population by household type and education), 2012-2025
+    url: https://api.scb.se/OV0104/v2beta/api/v2/tables/TAB5017/metadata
+    outcome: partial
+    why: Swedish-born people aged 30 and over, as single, cohabiting or other. Nobody under 30 and no living with parents.
+  - date: 2027-01-02
+    tried: >-
+      National tables for Europe, CBS StatLine 85271NED and 83687NED, Statistics Norway 09692, StatFin (perh, vkour, asas), Statistics Estonia censuses,
+      Destatis Haushalte und Familien 2024, Austrian open census data
+    outcome: lacks-it
+    why: Education isn't crossed with both age and household position. StatFin, Estonia and Destatis were judged from table titles.
+  - date: 2027-01-02
+    tried: GUS Poland, Pokolenie gniazdownikow (2022)
+    outcome: partial
+    why: Education of people aged 25-34 who live with their parents, one year. Not a share of each education group.
+  - date: 2027-01-02
+    tried: EU-LFS public use files, 23 countries
+    outcome: unreliable
+    why: Eurostat says they aren't for drawing conclusions, and partner and parent fields are blank for Hungary in 2010-11.
+  - date: 2027-01-02
+    tried: Statistics Denmark StatBank, INE Portugal, Statbel open data, STATcube Austria, Mikrozensus Campus File 2010
+    outcome: blocked
+    why: Timeouts (Denmark, Portugal), a CAPTCHA (Belgium), a login (Austria) and registration (Germany).
+    retry: Open in the user's Chrome. A 2024 Danish release is said to have the education of people aged 30-44 living with parents.
+  - date: 2027-01-02
+    tried: Swiss STAT-TAB, about 280 population and education tables by title and variables
+    outcome: nothing-found
+    why: None crosses education with age and household position.
+  - date: 2027-01-02
+    tried: Japan, National Fertility Survey 2005, 2010 and 2015, unmarried people aged 18-34 living with or apart from parents by education (e-Stat 000007740113, 000014891088, 000031611226)
+    url: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031611226&fileKind=0
+    outcome: partial
+    why: >-
+      Unmarried people only. Multiplying by the census share unmarried by education gives all people for 2010, the only year with both. The 2020 census also has women by
+      number of children at home and education (000032201475), with education unknown for 18%. No table of living alone by education.
+  - date: 2027-01-02
+    tried: OECD adult skills survey (PIAAC) public-use files, Korea, Japan, Singapore and New Zealand
+    url: https://webfs.oecd.org/piaac/cy1-puf-data/CSV/
+    outcome: unreliable
+    why: No relationship to parents, and only 8-34 people per sex below upper secondary at 25-34 outside New Zealand. Two rounds.
+  - date: 2027-01-02
+    tried: Japan Cabinet Office youth survey 2022 and 2025 (e-Stat 000040044183, 000040450260)
+    outcome: partial
+    why: People living with the respondent by education, but ages 15-39 and both sexes together, with students included.
+  - date: 2027-01-02
+    tried: Taiwan health ministry women's surveys 2019 and 2024, and the contents list of China's 2020 census
+    outcome: lacks-it
+    why: Taiwan gives education only for ages 15-64 together. China has one-person households by age and sex only.
+  - date: 2027-01-02
+    tried: ABS data API and website, Stats NZ data API, KLI repository (Korea)
+    outcome: blocked
+    why: Errors 503, 404 without a key, and 403.
+    retry: Open in the user's Chrome, or an API key for Stats NZ.
+  - date: 2027-01-02
+    tried: 'SingStat search for living arrangement, qualification and household tables, and one web search for Hong Kong'
+    outcome: nothing-found
+    why: The Hong Kong search was a single English wording, so it is weak evidence.
+  - date: 2027-01-02
+    tried: Statistics Canada census public-use files, individuals, 2001, 2006, 2011 (National Household Survey), 2016 and 2021
+    url: https://www150.statcan.gc.ca/n1/pub/98m0001x/2023001/cen21_ind_98m0001x_part_rec21.zip
+    outcome: found
+    why: >-
+      Added to the page. Direct zips, 81-182 MB each (nhs11_ind_99m0001x_part_enm11.zip, cen16_ind_98m0001x_part_rec16.zip). CFSTAT gives living arrangement,
+      HDGREE education, AGEGRP five-year age, WEIGHT. The first 314,139 rows of 2021 matched the published census table within 0.4 points. The
+      hierarchical files lack education for 6-7% of people, mostly living with parents, so use the individuals files.
+  - date: 2027-01-02
+    tried: Ecuador, INEC ENEMDU microdata 2014-2025
+    url: https://www.ecuadorencifras.gob.ec/documentos/web-inec/EMPLEO/
+    outcome: found
+    why: >-
+      Added to the page. 1-18 MB a year; 2014, 2018 and 2025 opened. p04 relationship, p06 marital status, p10a and p10b education, fexp weight. Parents and
+      parents-in-law share a code. December files to 2019, annual files from 2021, and 2020 was partly by telephone.
+  - date: 2027-01-02
+    tried: Guatemala, INE ENEI microdata 2010-2019 and 2021
+    url: https://datos.ine.gob.gt/api/3/action/package_search?fq=groups:empleo&rows=200
+    outcome: found
+    why: Added to the page. 5-25 MB a file, about 2,500-3,800 people aged 25-34 a round and only 242 with tertiary education in 2010, so rounds need pooling.
+  - date: 2027-01-02
+    tried: Puerto Rico Community Survey public-use files, 2008-2024
+    url: https://www2.census.gov/programs-surveys/acs/data/pums/2023/1-Year/csv_ppr.zip
+    outcome: found
+    why: Added to the page. 4-7 MB a year, same variables as the ACS. About 2,600 people aged 25-34 a year, 150 of them below upper secondary, so years need pooling.
+  - date: 2027-01-02
+    tried: Honduras, INE EPHPM microdata 2001-2011, 2018, 2019 and 2021-2025
+    url: https://ine.gob.hn/wp-content/uploads/2025/09/Spss_2001_2011.zip
+    outcome: found
+    why: Added to the page. SPSS files, which need pyreadstat. Education is blank for 6-8% of people, and codes change in 2023. 2012-2017 only in an online tool.
+  - date: 2027-01-02
+    tried: Microdata for Uruguay (ECH), Costa Rica (ENAHO), Paraguay (EPHC), Dominican Republic (ENCFT, ENHOGAR) and El Salvador (EHPM)
+    outcome: blocked
+    why: Errors 403 (Uruguay, Costa Rica, Dominican Republic), timeouts (Paraguay) and a bot check (El Salvador).
+    retry: Open in the user's Chrome.
+  - date: 2027-01-02
+    tried: Bolivia, INE Encuesta de Hogares microdata 2012-2025
+    url: https://anda.ine.gob.bo/index.php/catalog
+    outcome: blocked
+    why: Every download page needs a free account.
+    retry: The user registers and downloads the files.
+  - date: 2027-01-02
+    tried: 'Panama, "microdatos Propósitos Múltiples" and "base de datos EPM EML relación con el jefe", and for the region "jóvenes que viven con sus padres por nivel educativo" and "emancipación residencial"'
+    outcome: nothing-found
+    why: No microdata link on INEC Panama's pages, and no published table by own education for any country.
+  - date: 2027-01-02
+    tried: CORESIDENCE Global Living Arrangements Database (GLAD), 107 countries, censuses and labour force surveys 1960-2021
+    url: https://zenodo.org/records/15655910
+    outcome: found
+    why: >-
+      Added to the page for 63 countries. CORESIDENCE_GLAD_2025.Rda (84 MB, 3.3 GB unpacked) is read as a stream by living_arrangements/glad_extract.py. Its "with children"
+      type includes lone parents living with their own parents. Against national sources it is within 3 points for the US to 2015, Spain to 2010 and the French census, but has up to
+      8-14 points fewer people with their parents in Mexico, Peru and Puerto Rico. Not used by year: South Africa 2007 and 2016, Uruguay 2006, Indonesia 2005 (surveys with different levels),
+      Belgium, Fiji, Nigeria, and small European samples.
+  - date: 2027-01-02
+    tried: Georgia, Geostat Labour Force Survey microdata, yearly 2017-2025
+    url: https://geostat.ge/en/modules/categories/130
+    outcome: found
+    why: Used. About 4,400 to 7,200 people aged 25-34 a year from 2020. Spouse numbers and the relationship rules agree for over 99%.
+  - date: 2027-01-02
+    tried: Georgia, Integrated Household Survey 2009-2016 and Households Income and Expenditure Survey 2017-2025 microdata
+    url: https://geostat.ge/en/modules/categories/128
+    outcome: partial
+    why: Listed, not downloaded or opened. 2009 20 MB, 2010 21 MB, 2011-2016 11 to 13 MB each (101 MB for 2009-2016); 2017-2025 12 to 16 MB each. Would take Georgia back to 2009.
+  - date: 2027-01-02
+    tried: Armenia, Armstat Labour Force Survey microdata, 2014-2024
+    url: https://www.armstat.am/en/?nid=212
+    outcome: found
+    why: Used. About 3,200 to 4,800 people aged 25-34 a year.
+  - date: 2027-01-02
+    tried: Armenia, Armstat Integrated Living Conditions Survey microdata, 2004-2025
+    url: https://www.armstat.am/en/?nid=206
+    outcome: unreliable
+    why: Lists members present only. Young men are missing in the early years (83 per 100 women in 2011, census 95), so men's partnerships look 8 points too high in 2011 and their fall too large.
+  - date: 2027-01-02
+    tried: Georgia 2014 census, marital status by sex and five-year age, by web search
+    url: https://geostat.ge/media/20624/3.-Population-Dynamics_ENGL-_print_F.pdf
+    outcome: nothing-found
+    why: One search. Census monographs on gender, youth and population dynamics came up but weren't opened, so absence isn't shown.
+  - date: 2027-01-02
+    tried: Israel, CBS Social Survey 2018 (living with parents by education, 25-34) and its table generator
+    url: https://www.cbs.gov.il/en/Pages/Social-Survey-Generator.aspx
+    outcome: blocked
+    why: The generator returned an error page. A search extract says better educated people lived with parents less, without figures.
+    retry: Open in the user's Chrome.
+  - date: 2027-01-02
+    tried: Ukraine household living conditions microdata, Stats SA, Philippines PSA, TurkStat and the Statistical Centre of Iran
+    outcome: blocked
+    why: Timeout (Ukraine), bot check (South Africa), 403 (Philippines), script-only page (Turkey) and host not found (Iran).
+    retry: Open in the user's Chrome.
+  - date: 2027-01-02
+    tried: Russia RLMS-HSE, South African General Household Survey (DataFirst), India PLFS
+    outcome: blocked
+    why: Each needs an account, and RLMS a signed agreement.
+    retry: The user registers and downloads the files.
+  - date: 2027-01-02
+    tried: UN Household Size and Composition 2026, DHS indicator API, ILOSTAT, Turkey Family Structure Survey 2016
+    outcome: lacks-it
+    why: The UN has no education, DHS has marital status only, ILOSTAT has no age with education and marital status, and the Turkish report has no living with parents by education.
+  - date: 2027-01-02
+    tried: >-
+      Published tables for Thailand, Vietnam, Indonesia and the Philippines, one English wording; Kazakhstan, one Russian wording
+    outcome: nothing-found
+    why: Too few wordings to establish absence. Malaysia, Egypt, Tunisia and Morocco weren't searched separately.
+  - date: 2027-01-02
+    tried: Germany's Zensus database 2011 and 2022, all table titles in 12 topics, guest access without login
+    url: https://ergebnisse.zensus2022.de/datenbank/online/
+    outcome: lacks-it
+    why: No 2022 table has age, education and household type. The 2011 ones (2000X-3065, 2000X-4047) have household type only, so children at home count under their parents' couple. Destatis says the education variables can't be compared between 2011 and 2022, which also rules out marriage by education (2000X-4039, 2000S-4010).
+  - date: 2027-01-02
+    tried: Eurostat lfst_hhinded, Germany, ages 25-49, 2006-2025
+    url: https://ec.europa.eu/eurostat/databrowser/view/lfst_hhinded/default/table
+    outcome: found
 next:
   - Korean census 2% samples (MDIS, registration) and the paper on living alone by education.
-  - IPUMS International census samples (registration) for other countries.
-  - Canadian census public-use files 2011, 2016 and 2021.
+  - IPUMS International census samples (registration) for censuses after those in GLAD, which stop at 2005-2019 depending on the country.
+  - Georgia's Household Survey 2009-2016 (101 MB), to start Georgia before 2017.
+  - Census Hub, 2011 tables by education, after 4 January 2027, to show change from 2011 to 2021.
 notes: >-
   The UK is in living-with-parents-by-education-uk, all education levels together in the living-arrangements-* entries, and coupling alone by education
   in sex-and-coupling-by-education.

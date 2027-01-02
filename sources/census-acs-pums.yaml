@@ -7,8 +7,10 @@ oa: gold
 local:
 - data/ACS/
 - data/NSO/acs_pums/
+- data/NSO/living_arrangements/pri/
 countries:
 - USA
+- PRI
 period:
 - 2008
 - 2024

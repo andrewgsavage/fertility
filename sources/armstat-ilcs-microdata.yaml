@@ -1,0 +1,23 @@
+id: armstat-ilcs-microdata
+type: dataset
+title: Household's Integrated Living Conditions Survey, anonymised microdata by household member
+publisher: Statistical Committee of the Republic of Armenia (Armstat)
+url: https://www.armstat.am/en/?nid=206
+local:
+- data/NSO/living_arrangements/arm/ilcs/
+period:
+- 2004
+- 2025
+scripts:
+- analysis/NSO/scripts/living_arrangements/caucasus.py
+notes: >-
+  Members present only. Used as a check, not charted: 83 men per 100 women aged 25-34 in 2011 (census 95) and 105 in 2025, so the early years
+  miss young men, probably single men working away, and overstate men's partnerships. No weights in the 2008 and 2009 member files. The education
+  labels in the 2008 and 2010 files don't match their codes, which are those of 2009.
+accessed: 2027-01-02
+countries:
+- ARM
+measurables:
+- share-in-couple
+- leaving-home-timing
+- educational-attainment

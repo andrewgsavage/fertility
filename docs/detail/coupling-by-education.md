@@ -409,29 +409,31 @@ At 20–24 the divide is between women with a degree and all others. Living with
 
 However, the group with GCSEs has shrunk to about one in eight people and may be more disadvantaged than it was in 2010. Part of the change may come from who is in it.
 
-## Living with parents, alone or with a child in ten countries
+## Living with parents, alone or with a child in 17 countries
 
 ```{warning}
-The groups have changed size since 2010, so part of each trend can come from who is in them. In Mexico, Colombia, Brazil and Chile the share of women aged 25–34 without upper secondary education fell by 16 to 22 percentage points, so those who remain are probably more disadvantaged. The share with tertiary education rose by 24 points in Chile, 15 in Colombia and 12 in Brazil.
+The groups have changed size since 2010, so part of each trend can come from who is in them. In Mexico, Colombia, Brazil, Chile and Honduras the share of women aged 25–34 without upper secondary education fell by 16 to 22 percentage points, so those who remain are probably more disadvantaged. The share with tertiary education rose by 24 points in Chile, 15 in Colombia, 14 in Puerto Rico and 12 in Brazil, and by 9 points in only eight years in Armenia.
+
+Guatemala's figures for people with tertiary education rest on about 120 people of each sex in 2010–11 and 130 to 320 a year later, so they are only a rough guide.
 ```
 
 ::::{tab-set}
 
 :::{tab-item} With parents
 ```{raw} html
-<iframe src="../_static/nso/living_arrangements_by_education_parents.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/nso/living_arrangements_by_education_parents.html" style="width: 100%; height: 1320px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Alone
 ```{raw} html
-<iframe src="../_static/nso/living_arrangements_by_education_alone.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/nso/living_arrangements_by_education_alone.html" style="width: 100%; height: 1320px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} With a partner
 ```{raw} html
-<iframe src="../_static/nso/living_arrangements_by_education_partner.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/nso/living_arrangements_by_education_partner.html" style="width: 100%; height: 1320px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
@@ -443,13 +445,15 @@ The groups have changed size since 2010, so part of each trend can come from who
 
 :::{tab-item} Share at each level
 ```{raw} html
-<iframe src="../_static/nso/living_arrangements_by_education_share.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+<iframe src="../_static/nso/living_arrangements_by_education_share.html" style="width: 100%; height: 1320px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 :::
 
 :::{tab-item} Data
 Percentages, with the change in points in brackets.
 
+C:\Users\A\repos\fertility\.claude\worktrees\canada-2017-public-file-902b8e\analysis\NSO\scripts\living_arrangements_by_education.py:105: RuntimeWarning: invalid value encountered in scalar divide
+  var = lambda t: (t[m] * (100 - t[m]) / t.n_eff).sum() / len(t) ** 2
 **Women aged 25–34**
 
 | Country | Education | With parents | Alone | With a partner | With a child | Share of group |
@@ -457,6 +461,12 @@ Percentages, with the change in points in brackets.
 | US | Below upper secondary | 15 → 19 (+4) | 2 → 4 (+2) | 52 → 48 (−3) | 72 → 60 (−11) | 11 → 6 (−5) |
 | US | Upper secondary | 17 → 20 (+3) | 5 → 7 (+1) | 53 → 50 (−3) | 64 → 53 (−11) | 45 → 40 (−5) |
 | US | Tertiary | 12 → 14 (+2) | 12 → 14 (+1) | 60 → 58 (−1) | 42 → 33 (−9) | 45 → 55 (+10) |
+| Canada | Below upper secondary | 9 → 15 (+5 ± 1) | 5 → 7 (+2 ± 1) | 56 → 48 (−7 ± 2) | 66 → 58 (−8 ± 2) | 8 → 6 (−2) |
+| Canada | Upper secondary | 11 → 16 (+5 ± 1) | 7 → 9 (+1 ± 1) | 61 → 53 (−8 ± 1) | 56 → 46 (−11 ± 1) | 29 → 27 (−2) |
+| Canada | Tertiary | 13 → 16 (+3 ± 1) | 11 → 12 (+1 ± 0) | 61 → 58 (−3 ± 1) | 40 → 32 (−8 ± 1) | 63 → 68 (+4) |
+| Puerto Rico | Below upper secondary | 29 → 31 (+2 ± 9) | 2 → 4 (+2 ± 3) | 33 → 22 (−11 ± 8) | 65 → 51 (−14 ± 9) | 13 → 4 (−10) |
+| Puerto Rico | Upper secondary | 30 → 31 (+2 ± 3) | 2 → 4 (+2 ± 1) | 38 → 32 (−6 ± 3) | 69 → 58 (−10 ± 3) | 41 → 36 (−4) |
+| Puerto Rico | Tertiary | 34 → 38 (+5 ± 3) | 5 → 6 (+2 ± 1) | 43 → 38 (−6 ± 3) | 51 → 40 (−12 ± 3) | 46 → 60 (+14) |
 | Spain | Below upper secondary | 21 → 27 (+6 ± 2) | 3 → 5 (+1 ± 1) | 68 → 57 (−11 ± 2) | 58 → 53 (−5 ± 2) | 29 → 20 (−9) |
 | Spain | Upper secondary | 23 → 33 (+9 ± 2) | 5 → 7 (+2 ± 1) | 63 → 50 (−13 ± 2) | 43 → 35 (−8 ± 2) | 25 → 21 (−4) |
 | Spain | Tertiary | 33 → 44 (+11 ± 1) | 8 → 11 (+2 ± 1) | 53 → 41 (−13 ± 1) | 26 → 15 (−11 ± 1) | 46 → 59 (+13) |
@@ -469,21 +479,36 @@ Percentages, with the change in points in brackets.
 | Mexico | Below upper secondary | 19 → 23 (+4 ± 2) | 0 → 1 (0 ± 0) | 70 → 62 (−7 ± 2) | 85 → 83 (−2 ± 2) | 62 → 41 (−22) |
 | Mexico | Upper secondary | 31 → 32 (+1 ± 4) | 1 → 2 (+1 ± 1) | 60 → 55 (−5 ± 4) | 73 → 70 (−3 ± 3) | 19 → 32 (+13) |
 | Mexico | Tertiary | 46 → 45 (−1 ± 4) | 3 → 4 (+1 ± 1) | 42 → 41 (−1 ± 4) | 42 → 37 (−6 ± 4) | 18 → 27 (+9) |
-| Peru | Below upper secondary | 15 → 15 (0 ± 2) | 0 → 0 (0 ± 0) | 74 → 70 (−4 ± 2) | – | 35 → 22 (−14) |
-| Peru | Upper secondary | 32 → 32 (0 ± 2) | 1 → 1 (0 ± 0) | 55 → 52 (−3 ± 2) | – | 38 → 45 (+7) |
-| Peru | Tertiary | 49 → 54 (+5 ± 3) | 2 → 3 (+1 ± 1) | 40 → 33 (−7 ± 3) | – | 27 → 33 (+7) |
-| Argentina | Below upper secondary | 18 → 23 (+5 ± 4) | 2 → 1 (0 ± 1) | 66 → 60 (−6 ± 4) | – | 30 → 23 (−7) |
-| Argentina | Upper secondary | 31 → 32 (+1 ± 3) | 5 → 5 (0 ± 1) | 54 → 49 (−5 ± 3) | – | 46 → 56 (+11) |
-| Argentina | Tertiary | 25 → 27 (+2 ± 4) | 11 → 11 (0 ± 3) | 56 → 50 (−6 ± 4) | – | 24 → 21 (−3) |
+| Guatemala | Below upper secondary | 20 → 23 (+3 ± 3) | 0 → 0 (0 ± 0) | 68 → 68 (0 ± 3) | – | 75 → 66 (−10) |
+| Guatemala | Upper secondary | 34 → 37 (+3 ± 5) | 1 → 0 (0 ± 1) | 54 → 52 (−3 ± 5) | – | 21 → 28 (+8) |
+| Guatemala | Tertiary | 43 → 55 (+12 ± 12) | 0 → 1 (+1 ± 2) | 50 → 37 (−13 ± 12) | – | 4 → 6 (+2) |
+| Honduras | Below upper secondary | 22 → 25 (+3 ± 2) | 0 → 1 (0 ± 0) | 62 → 59 (−3 ± 3) | – | 70 → 55 (−16) |
+| Honduras | Upper secondary | 41 → 44 (+2 ± 4) | 1 → 1 (0 ± 1) | 41 → 38 (−3 ± 4) | – | 24 → 34 (+9) |
+| Honduras | Tertiary | 51 → 55 (+4 ± 8) | 1 → 2 (+1 ± 2) | 35 → 31 (−4 ± 8) | – | 5 → 12 (+6) |
 | Colombia | Below upper secondary | 13 → 11 (−2 ± 1) | 1 → 1 (0 ± 0) | 70 → 65 (−5 ± 2) | – | 37 → 18 (−19) |
 | Colombia | Upper secondary | 25 → 18 (−6 ± 2) | 2 → 2 (+1 ± 1) | 57 → 56 (−1 ± 2) | – | 38 → 42 (+4) |
 | Colombia | Tertiary | 33 → 26 (−7 ± 2) | 4 → 7 (+4 ± 1) | 47 → 49 (+2 ± 2) | – | 25 → 40 (+15) |
+| Ecuador | Below upper secondary | 13 → 18 (+4 ± 2) | 0 → 0 (0 ± 0) | 74 → 61 (−12 ± 3) | – | 40 → 29 (−10) |
+| Ecuador | Upper secondary | 28 → 29 (+1 ± 2) | 1 → 1 (0 ± 0) | 58 → 52 (−5 ± 3) | – | 40 → 48 (+7) |
+| Ecuador | Tertiary | 42 → 48 (+6 ± 3) | 2 → 2 (0 ± 1) | 45 → 39 (−6 ± 3) | – | 20 → 23 (+3) |
+| Peru | Below upper secondary | 15 → 15 (0 ± 2) | 0 → 0 (0 ± 0) | 74 → 70 (−4 ± 2) | – | 35 → 22 (−14) |
+| Peru | Upper secondary | 32 → 32 (0 ± 2) | 1 → 1 (0 ± 0) | 55 → 52 (−3 ± 2) | – | 38 → 45 (+7) |
+| Peru | Tertiary | 49 → 54 (+5 ± 3) | 2 → 3 (+1 ± 1) | 40 → 33 (−7 ± 3) | – | 27 → 33 (+7) |
 | Brazil | Below upper secondary | 13 → 13 (0 ± 1) | 1 → 2 (+1 ± 0) | 73 → 62 (−11 ± 2) | – | 38 → 20 (−18) |
 | Brazil | Upper secondary | 24 → 19 (−5 ± 1) | 2 → 3 (+1 ± 0) | 64 → 61 (−3 ± 2) | – | 44 → 50 (+6) |
 | Brazil | Tertiary | 36 → 27 (−9 ± 2) | 4 → 6 (+2 ± 1) | 52 → 59 (+7 ± 2) | – | 18 → 29 (+12) |
 | Chile | Below upper secondary | 20 → 24 (+4 ± 3) | 0 → 1 (+1 ± 1) | 64 → 58 (−6 ± 4) | 82 → 75 (−7 ± 3) | 24 → 8 (−16) |
 | Chile | Upper secondary | 34 → 32 (−1 ± 2) | 1 → 2 (+1 ± 1) | 53 → 51 (−2 ± 2) | 68 → 64 (−4 ± 2) | 52 → 43 (−9) |
 | Chile | Tertiary | 35 → 31 (−4 ± 3) | 3 → 6 (+3 ± 1) | 53 → 52 (−1 ± 3) | 45 → 44 (−1 ± 3) | 24 → 48 (+24) |
+| Argentina | Below upper secondary | 18 → 23 (+5 ± 4) | 2 → 1 (0 ± 1) | 66 → 60 (−6 ± 4) | – | 30 → 23 (−7) |
+| Argentina | Upper secondary | 31 → 32 (+1 ± 3) | 5 → 5 (0 ± 1) | 54 → 49 (−5 ± 3) | – | 46 → 56 (+11) |
+| Argentina | Tertiary | 25 → 27 (+2 ± 4) | 11 → 11 (0 ± 3) | 56 → 50 (−6 ± 4) | – | 24 → 21 (−3) |
+| Georgia | Below upper secondary | 20 → 23 (+3 ± 6) | 0 → 0 (0 ± 1) | 74 → 67 (−7 ± 6) | 81 → 80 (−2 ± 5) | 7 → 6 (−1) |
+| Georgia | Upper secondary | 20 → 21 (+1 ± 2) | 0 → 1 (+1 ± 0) | 75 → 73 (−3 ± 2) | 79 → 76 (−3 ± 2) | 48 → 49 (+1) |
+| Georgia | Tertiary | 29 → 39 (+10 ± 3) | 1 → 1 (0 ± 1) | 64 → 52 (−12 ± 3) | 62 → 51 (−11 ± 3) | 45 → 45 (0) |
+| Armenia | Below upper secondary | – | – | – | – | 3 → 2 (−1) |
+| Armenia | Upper secondary | 18 → 18 (0 ± 2) | 0 → 1 (+1 ± 1) | 78 → 76 (−2 ± 2) | – | 61 → 53 (−7) |
+| Armenia | Tertiary | 34 → 29 (−5 ± 3) | 1 → 2 (+1 ± 1) | 61 → 64 (+3 ± 4) | – | 37 → 45 (+9) |
 
 **Men aged 25–34**
 
@@ -492,6 +517,12 @@ Percentages, with the change in points in brackets.
 | US | Below upper secondary | 21 → 27 (+6) | 5 → 6 (+2) | 46 → 42 (−5) | 43 → 35 (−8) | 14 → 8 (−6) |
 | US | Upper secondary | 23 → 27 (+4) | 10 → 11 (+1) | 49 → 44 (−5) | 37 → 29 (−8) | 50 → 48 (−3) |
 | US | Tertiary | 14 → 17 (+3) | 16 → 17 (+1) | 54 → 52 (−2) | 29 → 22 (−7) | 36 → 45 (+9) |
+| Canada | Below upper secondary | 24 → 30 (+7 ± 2) | 11 → 13 (+2 ± 1) | 47 → 38 (−9 ± 2) | 36 → 28 (−8 ± 2) | 11 → 8 (−3) |
+| Canada | Upper secondary | 20 → 26 (+6 ± 1) | 13 → 13 (+1 ± 1) | 51 → 44 (−8 ± 1) | 33 → 25 (−8 ± 1) | 40 → 40 (−1) |
+| Canada | Tertiary | 20 → 22 (+2 ± 1) | 15 → 15 (0 ± 1) | 52 → 46 (−6 ± 1) | 26 → 18 (−8 ± 1) | 49 → 52 (+3) |
+| Puerto Rico | Below upper secondary | 51 → 58 (+8 ± 8) | 4 → 6 (+3 ± 4) | 31 → 22 (−9 ± 7) | 31 → 21 (−11 ± 6) | 20 → 6 (−14) |
+| Puerto Rico | Upper secondary | 49 → 49 (+1 ± 3) | 4 → 7 (+3 ± 1) | 35 → 30 (−5 ± 3) | 32 → 24 (−7 ± 3) | 50 → 48 (−2) |
+| Puerto Rico | Tertiary | 40 → 50 (+10 ± 4) | 8 → 8 (0 ± 2) | 44 → 32 (−12 ± 4) | 33 → 19 (−14 ± 3) | 30 → 46 (+16) |
 | Spain | Below upper secondary | 37 → 46 (+9 ± 2) | 8 → 10 (+2 ± 1) | 46 → 35 (−12 ± 2) | 29 → 21 (−9 ± 1) | 41 → 28 (−12) |
 | Spain | Upper secondary | 37 → 49 (+12 ± 2) | 10 → 10 (+1 ± 1) | 46 → 33 (−12 ± 2) | 24 → 15 (−9 ± 1) | 25 → 25 (0) |
 | Spain | Tertiary | 43 → 52 (+9 ± 1) | 11 → 14 (+2 ± 1) | 40 → 30 (−10 ± 1) | 16 → 7 (−9 ± 1) | 34 → 47 (+12) |
@@ -504,46 +535,551 @@ Percentages, with the change in points in brackets.
 | Mexico | Below upper secondary | 23 → 29 (+6 ± 2) | 2 → 3 (+1 ± 1) | 71 → 63 (−8 ± 2) | 66 → 56 (−10 ± 2) | 62 → 41 (−21) |
 | Mexico | Upper secondary | 34 → 40 (+6 ± 4) | 3 → 5 (+2 ± 2) | 58 → 49 (−9 ± 4) | 52 → 40 (−12 ± 4) | 21 → 33 (+12) |
 | Mexico | Tertiary | 47 → 48 (+1 ± 4) | 4 → 7 (+3 ± 2) | 44 → 37 (−7 ± 4) | 33 → 23 (−10 ± 4) | 17 → 26 (+8) |
-| Peru | Below upper secondary | 24 → 35 (+11 ± 3) | 3 → 3 (0 ± 1) | 67 → 57 (−11 ± 3) | – | 27 → 17 (−11) |
-| Peru | Upper secondary | 41 → 45 (+4 ± 2) | 3 → 4 (+1 ± 1) | 49 → 44 (−4 ± 2) | – | 48 → 53 (+6) |
-| Peru | Tertiary | 50 → 59 (+9 ± 3) | 4 → 5 (+1 ± 1) | 39 → 28 (−11 ± 3) | – | 25 → 30 (+5) |
-| Argentina | Below upper secondary | 29 → 37 (+8 ± 3) | 3 → 4 (+1 ± 1) | 64 → 53 (−11 ± 4) | – | 38 → 30 (−8) |
-| Argentina | Upper secondary | 38 → 39 (+1 ± 3) | 6 → 11 (+5 ± 2) | 47 → 41 (−6 ± 3) | – | 47 → 55 (+8) |
-| Argentina | Tertiary | 31 → 30 (−1 ± 5) | 13 → 18 (+5 ± 4) | 50 → 46 (−4 ± 5) | – | 15 → 15 (0) |
+| Guatemala | Below upper secondary | 20 → 23 (+3 ± 3) | 1 → 1 (0 ± 1) | 74 → 74 (−1 ± 3) | – | 71 → 60 (−11) |
+| Guatemala | Upper secondary | 33 → 40 (+7 ± 5) | 2 → 2 (0 ± 2) | 59 → 54 (−5 ± 5) | – | 25 → 34 (+9) |
+| Guatemala | Tertiary | 41 → 58 (+18 ± 12) | 4 → 2 (−2 ± 5) | 50 → 35 (−15 ± 12) | – | 4 → 6 (+2) |
+| Honduras | Below upper secondary | 30 → 32 (+3 ± 3) | 1 → 2 (+1 ± 1) | 63 → 57 (−6 ± 3) | – | 76 → 62 (−14) |
+| Honduras | Upper secondary | 40 → 46 (+6 ± 5) | 1 → 2 (+1 ± 1) | 50 → 40 (−10 ± 5) | – | 19 → 30 (+11) |
+| Honduras | Tertiary | 48 → 46 (−2 ± 10) | 2 → 5 (+3 ± 3) | 40 → 34 (−5 ± 10) | – | 5 → 8 (+4) |
 | Colombia | Below upper secondary | 24 → 26 (+2 ± 2) | 4 → 6 (+2 ± 1) | 63 → 59 (−4 ± 2) | – | 43 → 25 (−18) |
 | Colombia | Upper secondary | 33 → 31 (−2 ± 2) | 5 → 9 (+4 ± 1) | 51 → 49 (−2 ± 2) | – | 38 → 45 (+7) |
 | Colombia | Tertiary | 37 → 35 (−1 ± 2) | 7 → 12 (+6 ± 1) | 46 → 41 (−4 ± 3) | – | 19 → 30 (+11) |
+| Ecuador | Below upper secondary | 24 → 27 (+3 ± 3) | 4 → 3 (0 ± 1) | 65 → 62 (−3 ± 3) | – | 38 → 28 (−10) |
+| Ecuador | Upper secondary | 38 → 37 (−1 ± 2) | 3 → 4 (0 ± 1) | 51 → 52 (+2 ± 2) | – | 46 → 53 (+6) |
+| Ecuador | Tertiary | 51 → 53 (+2 ± 4) | 4 → 5 (+1 ± 1) | 37 → 34 (−3 ± 4) | – | 16 → 20 (+4) |
+| Peru | Below upper secondary | 24 → 35 (+11 ± 3) | 3 → 3 (0 ± 1) | 67 → 57 (−11 ± 3) | – | 27 → 17 (−11) |
+| Peru | Upper secondary | 41 → 45 (+4 ± 2) | 3 → 4 (+1 ± 1) | 49 → 44 (−4 ± 2) | – | 48 → 53 (+6) |
+| Peru | Tertiary | 50 → 59 (+9 ± 3) | 4 → 5 (+1 ± 1) | 39 → 28 (−11 ± 3) | – | 25 → 30 (+5) |
 | Brazil | Below upper secondary | 25 → 26 (+1 ± 2) | 4 → 9 (+5 ± 1) | 64 → 58 (−6 ± 2) | – | 46 → 28 (−18) |
 | Brazil | Upper secondary | 31 → 30 (−1 ± 2) | 5 → 8 (+4 ± 1) | 58 → 53 (−4 ± 2) | – | 42 → 50 (+8) |
 | Brazil | Tertiary | 42 → 31 (−10 ± 3) | 7 → 13 (+6 ± 2) | 45 → 49 (+4 ± 3) | – | 13 → 22 (+10) |
 | Chile | Below upper secondary | 39 → 41 (+2 ± 4) | 3 → 4 (+1 ± 1) | 50 → 47 (−4 ± 4) | 46 → 39 (−6 ± 4) | 24 → 12 (−13) |
 | Chile | Upper secondary | 43 → 42 (−2 ± 2) | 5 → 7 (+2 ± 1) | 44 → 42 (−2 ± 2) | 38 → 32 (−6 ± 2) | 54 → 49 (−4) |
 | Chile | Tertiary | 36 → 36 (0 ± 4) | 11 → 13 (+2 ± 2) | 44 → 43 (−1 ± 4) | 27 → 23 (−4 ± 3) | 22 → 39 (+17) |
+| Argentina | Below upper secondary | 29 → 37 (+8 ± 3) | 3 → 4 (+1 ± 1) | 64 → 53 (−11 ± 4) | – | 38 → 30 (−8) |
+| Argentina | Upper secondary | 38 → 39 (+1 ± 3) | 6 → 11 (+5 ± 2) | 47 → 41 (−6 ± 3) | – | 47 → 55 (+8) |
+| Argentina | Tertiary | 31 → 30 (−1 ± 5) | 13 → 18 (+5 ± 4) | 50 → 46 (−4 ± 5) | – | 15 → 15 (0) |
+| Georgia | Below upper secondary | 44 → 57 (+13 ± 6) | 1 → 0 (−1 ± 1) | 50 → 37 (−13 ± 6) | 46 → 34 (−12 ± 6) | 8 → 6 (−2) |
+| Georgia | Upper secondary | 42 → 49 (+7 ± 2) | 1 → 2 (+1 ± 1) | 53 → 46 (−7 ± 2) | 47 → 41 (−7 ± 2) | 56 → 61 (+5) |
+| Georgia | Tertiary | 45 → 53 (+8 ± 4) | 2 → 2 (0 ± 1) | 50 → 41 (−9 ± 4) | 42 → 32 (−10 ± 3) | 36 → 33 (−3) |
+| Armenia | Below upper secondary | – | – | – | – | 6 → 3 (−3) |
+| Armenia | Upper secondary | 39 → 49 (+10 ± 3) | 0 → 1 (0 ± 0) | 59 → 48 (−11 ± 3) | – | 63 → 61 (−1) |
+| Armenia | Tertiary | 48 → 49 (+2 ± 4) | 2 → 3 (+1 ± 1) | 49 → 44 (−5 ± 4) | – | 31 → 35 (+5) |
 :::
 
 :::{tab-item} Notes
 ```{note}
-US Census Bureau [American Community Survey](https://www2.census.gov/programs-surveys/acs/data/pums/) microdata, 2008–2024 without 2020; INE Spain [Encuesta de Población Activa](https://www.ine.es/ftp/microdatos/epa/datos_2t10.zip) microdata, second and fourth quarters, 2005–2026; INSEE census [individual files](https://www.insee.fr/fr/statistiques/8590183), 2011, 2016 and 2022, each pooling five years; Istat [Aspetti della vita quotidiana](https://www.istat.it/microdati/aspetti-della-vita-quotidiana/) public-use files, 2013–2024. Microdata from Mexico [ENIGH](https://www.inegi.org.mx/programas/enigh/nc/2024/), 2010–2024; Peru [ENAHO](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/966-Modulo05.zip), 2008–2025; Argentina [EPH](https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos), 2003–2025, 31 urban areas; Colombia [GEIH](https://microdatos.dane.gov.co/index.php/catalog/819), July–September 2010–2024; Brazil [PNAD and PNAD Contínua](https://ftp.ibge.gov.br/Trabalho_e_Rendimento/), 2008–2025; Chile [CASEN](https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen), 2006–2024.
+US Census Bureau [American Community Survey](https://www2.census.gov/programs-surveys/acs/data/pums/) microdata, 2008–2024 without 2020, which covers Puerto Rico, a US territory, separately; INE Spain [Encuesta de Población Activa](https://www.ine.es/ftp/microdatos/epa/datos_2t10.zip) microdata, second and fourth quarters, 2005–2026; INSEE census [individual files](https://www.insee.fr/fr/statistiques/8590183), 2011, 2016 and 2022, each pooling five years; Statistics Canada census [public-use files](https://www150.statcan.gc.ca/n1/pub/98m0001x/2023001/cen21_ind_98m0001x_part_rec21.zip), 2011, 2016 and 2021; Istat [Aspetti della vita quotidiana](https://www.istat.it/microdati/aspetti-della-vita-quotidiana/) public-use files, 2013–2024. Microdata from Mexico [ENIGH](https://www.inegi.org.mx/programas/enigh/nc/2024/), 2010–2024; Peru [ENAHO](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/966-Modulo05.zip), 2008–2025; Argentina [EPH](https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos), 2003–2025, 31 urban areas; Ecuador [ENEMDU](https://www.ecuadorencifras.gob.ec/enemdu-2021/), 2014–2025 without 2020; Guatemala [ENEI](https://datos.ine.gob.gt/dataset), 2010–2021 without 2012 and 2020; Honduras [EPHPM](https://ine.gob.hn/wp-content/uploads/2025/09/Spss_2001_2011.zip), 2008–2011 and 2018–2025 without 2020; Colombia [GEIH](https://microdatos.dane.gov.co/index.php/catalog/819), July–September 2010–2024; Brazil [PNAD and PNAD Contínua](https://ftp.ibge.gov.br/Trabalho_e_Rendimento/), 2008–2025; Chile [CASEN](https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen), 2006–2024; Georgia [Labour Force Survey](https://geostat.ge/en/modules/categories/130), 2017–2025; Armenia [Labour Force Survey](https://www.armstat.am/en/?nid=212), 2014–2024.
 
-Education is the highest level completed. Upper secondary includes unfinished tertiary courses. Tertiary includes short courses such as US associate degrees. People living in institutions or student halls are left out. With parents means no partner in the home. People living with other relatives, with housemates or as a lone parent without their own parents are in none of the first three charts.
+Education is the highest level completed. Upper secondary includes unfinished tertiary courses. Tertiary includes short courses such as US associate degrees and Canadian college diplomas of a year or more. In Mexico, Guatemala and Honduras it means at least four years of university passed, because the files don't show degrees. Students in Honduras are counted by the level they attend, below tertiary. Vocational college counts as upper secondary in Georgia and Armenia. Armenian household members who are away count as living at home. In 2017, 13% of Georgians aged 25–34 had no main interview and are left out, against 2 to 5% in later years checked. People living in institutions or student halls are left out. With parents means no partner in the home. People living with other relatives, with housemates or as a lone parent without their own parents are in none of the first three charts.
 
-With a child is under 18, except Spain (under 16) and France (any age). In Peru, Argentina, Colombia and Brazil the files don't show whose child is whose in every year, and the Italian figures were not worked out.
+With a child is under 18, except Spain (under 16), and France and Canada (any age). In Peru, Argentina, Colombia, Brazil, Ecuador, Guatemala, Honduras and Armenia the files don't show whose child is whose for everyone in every year, and the Italian figures were not worked out.
 
-Changes in the table run from the mean of 2009–11 to the mean of the latest three years, except the US (latest 2022–24), France (2011 to 2022), Italy (2013 to 2022–24), Mexico (2010 to 2024), Brazil (2012 to 2025) and Chile (2009 and 2011 to 2024). The ± figures are 95% intervals that allow for the weights but not for clustering, so they are somewhat too narrow. The US and French samples are large enough to leave them out. Points from fewer than 100 people are not shown.
+Changes in the table run from the mean of 2009–11 to the mean of the latest three years, except the US (latest 2022–24), France (2011 to 2022), Italy (2013 to 2022–24), Mexico (2010 to 2024), Brazil (2012 to 2025), Chile (2009 and 2011 to 2024), Canada (2011 to 2021), Puerto Rico (2008–10 to 2021–24), Honduras (2010–11 to 2023–25), Guatemala (2010–11 to 2019 and 2021) Ecuador (2018–19 to 2023–25), Georgia (2017–19 to 2023–25) and Armenia (2014–16 to 2022–24). Those ranges of years are pooled, because the samples are small, and so are Puerto Rico's and Honduras's other points. The ± figures are 95% intervals that allow for the weights but not for clustering, so they are somewhat too narrow. The US and French samples are large enough to leave them out. Points from fewer than 100 people are not shown.
 
-Lines are cut where the survey changed: Brazil (2012), Mexico and Argentina (2016), Spain (2021), Colombia and Chile (2022). Italy publishes ages 25–34 as one group from 2014, so its panel is empty or a single point at other ages. Its survey has up to 8 points fewer people in couples than the Italian Labour Force Survey in 2021 and 2022, but is within 2 points in 2013 and 2024. All education levels together, the other countries match the figures on [living arrangements](living-arrangements.md), except that the US and France leave out institutions here.
+Lines are cut where the survey changed: Brazil (2012), Mexico and Argentina (2016), Spain (2021), Colombia and Chile (2022), and Ecuador (2018, when the sample was cut by almost half and the share of men with a partner fell by 9 points in a year, and 2021, when it moved from December to all months). Canada's 2011 figures are from the voluntary National Household Survey. Italy publishes ages 25–34 as one group from 2014, so its panel is empty or a single point at other ages. Its survey has up to 8 points fewer people in couples than the Italian Labour Force Survey in 2021 and 2022, but is within 2 points in 2013 and 2024. Georgia's and Armenia's figures were not checked against published ones, except that Armenia's 2014 share with a partner is 2 points above the 2011 census for men and 6 for women. All education levels together, the other countries match the figures on [living arrangements](living-arrangements.md), except that the US and France leave out institutions here.
 ```
 :::
 
 ::::
 
-As in the UK, more young adults without tertiary education live with their parents than around 2010 in most of these countries. In the US, France, Mexico and Argentina the rise was largest among men without upper secondary education. In Spain and Peru it was also large among people with tertiary education.
+As in the UK, more young adults without tertiary education live with their parents than around 2010 in most of these countries. In the US, Canada, France, Mexico and Argentina the rise was largest among men without upper secondary education. In Spain, Peru and Puerto Rico it was also large among men with tertiary education.
 
-Brazil is the main exception. Living with parents fell by about 10 points among people with tertiary education, and more of them now live with a partner. Coupling fell at almost every level of education elsewhere. Living alone has risen slightly in most groups, so it accounts for less of the fall in coupling than living with parents does in Spain, Peru and the US.
+Brazil is the main exception. Living with parents fell by about 10 points among people with tertiary education, and more of them now live with a partner. Coupling fell at almost every level of education elsewhere. Living alone has risen slightly in most groups, so it accounts for less of the fall in coupling than living with parents does in Spain, Peru, the US and Canada.
 
-People with tertiary education are the least likely to live with their parents in the US, but the most likely in Spain, Italy, Mexico, Peru, Brazil and Colombia.
+In Georgia coupling fell most among women with tertiary education, from 64% to 52% in six years, compared with about 3 points among those with upper secondary. In Armenia it fell only among men.
 
-The share living with a child fell at every level of education in the five countries with data.
+People with tertiary education are the least likely to live with their parents in the US, as are men in Canada, but the most likely in Italy and most of Latin America.
+
+The share living with a child fell at every level of education in the eight countries with data.
+
+### GLAD database, 63 countries
+
+```{warning}
+The groups have changed size quickly in some countries, so part of each trend can come from who is in them. The share of women aged 25–34 without secondary education fell by 31 points in Vietnam between 2009 and 2019, 28 in Palestine between 2007 and 2017, and 18 in Iran between 2006 and 2011. In much of Africa under 5% of people have a degree, so graduates there are a small and unusual group.
+
+The database finds fewer people living with their parents than national surveys in Mexico, Peru and Puerto Rico, by up to 8 to 14 points, so the shares with parents may also be too low in other countries.
+```
+
+::::{tab-set}
+
+:::{tab-item} With parents
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_glad_parents.html" style="width: 100%; height: 1090px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Alone
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_glad_alone.html" style="width: 100%; height: 1090px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a partner
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_glad_partner.html" style="width: 100%; height: 1090px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share at each level
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_glad_share.html" style="width: 100%; height: 1090px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} One year, 52 countries
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_glad_one_year.html" style="width: 100%; height: 1406px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+Percentages for people with education below secondary / secondary / university or tertiary.
+
+**Women aged 25–34, by year**
+
+| Country | Year | With parents | Alone | With a partner | Share at each level |
+|---|--:|--:|--:|--:|--:|
+| Cambodia | 2008 | 18 / 38 / 46 | 0 / 1 / 1 | 71 / 50 / 39 | 94 / 5 / 1 |
+| Cambodia | 2019 | 20 / 35 / 38 | 1 / 1 / 1 | 70 / 55 / 50 | 84 / 11 / 5 |
+| Iran | 2006 | 16 / 24 / 33 | 0 / 0 / 1 | 81 / 73 / 64 | 62 / 25 / 13 |
+| Iran | 2011 | 17 / 23 / 38 | 1 / 1 / 1 | 79 / 74 / 59 | 44 / 35 / 22 |
+| Laos | 2005 | 11 / 25 / 38 | 0 / 0 / 1 | 82 / 64 / 49 | 89 / 10 / 1 |
+| Laos | 2015 | 18 / 28 / 42 | 0 / 1 / 2 | 74 / 59 / 42 | 85 / 11 / 5 |
+| Palestine | 2007 | 15 / 16 / 25 | 0 / 0 / 0 | 83 / 81 / 73 | 60 / 24 / 16 |
+| Palestine | 2017 | 16 / 16 / 23 | 0 / 0 / 0 | 81 / 82 / 75 | 32 / 30 / 38 |
+| Vietnam | 2009 | 12 / 19 / 21 | 1 / 2 / 2 | 79 / 67 / 60 | 77 / 12 / 11 |
+| Vietnam | 2019 | 14 / 16 / 25 | 2 / 3 / 3 | 77 / 72 / 59 | 46 / 28 / 26 |
+| Austria | 2005 | 9 / 12 / 15 | 5 / 15 / 23 | 75 / 66 / 56 | 15 / 65 / 21 |
+| Austria | 2010 | 11 / 14 / 15 | 7 / 16 / 21 | 71 / 63 / 57 | 13 / 64 / 23 |
+| Austria | 2015 | 12 / 13 / 13 | 7 / 16 / 22 | 69 / 64 / 57 | 11 / 48 / 41 |
+| Bulgaria | 2005 | 18 / 23 / 32 | 1 / 2 / 4 | 75 / 71 / 58 | 22 / 47 / 31 |
+| Bulgaria | 2015 | 21 / 30 / 34 | 1 / 5 / 9 | 69 / 61 / 52 | 18 / 41 / 40 |
+| Cyprus | 2005 | 12 / 10 / 18 | 1 / 1 / 9 | 59 / 78 / 69 | 19 / 37 / 45 |
+| Cyprus | 2010 | 9 / 10 / 23 | 1 / 3 / 8 | 45 / 69 / 64 | 15 / 32 / 54 |
+| Cyprus | 2015 | 13 / 15 / 35 | 5 / 3 / 9 | 49 / 62 / 50 | 11 / 25 / 64 |
+| Germany | 2005 | 6 / 8 / 7 | 8 / 18 / 26 | 71 / 65 / 60 | 17 / 61 / 22 |
+| Germany | 2010 | 9 / 9 / 6 | 8 / 20 / 27 | 64 / 58 / 57 | 12 / 61 / 27 |
+| Germany | 2015 | 8 / 9 / 7 | 10 / 19 / 28 | 62 / 60 / 57 | 13 / 57 / 31 |
+| Greece | 2005 | 16 / 34 / 42 | 2 / 6 / 12 | 78 / 56 / 41 | 19 / 53 / 28 |
+| Greece | 2010 | 17 / 32 / 47 | 3 / 7 / 13 | 75 / 57 / 34 | 19 / 45 / 36 |
+| Greece | 2015 | 20 / 39 / 46 | 1 / 8 / 12 | 73 / 49 / 38 | 12 / 42 / 46 |
+| Hungary | 2005 | 17 / 23 / 30 | 1 / 3 / 10 | 74 / 67 / 55 | 14 / 63 / 23 |
+| Hungary | 2010 | 17 / 23 / 27 | 2 / 6 / 9 | 70 / 64 / 59 | 13 / 56 / 31 |
+| Hungary | 2015 | 20 / 24 / 25 | 2 / 6 / 11 | 67 / 63 / 59 | 13 / 48 / 38 |
+| Netherlands | 2005 | 6 / 5 / 3 | 9 / 17 / 24 | 73 / 72 / 70 | 19 / 47 / 34 |
+| Netherlands | 2010 | 6 / 5 / 3 | 9 / 15 / 20 | 73 / 73 / 74 | 15 / 42 / 43 |
+| Netherlands | 2015 | 10 / 7 / 4 | 10 / 17 / 21 | 66 / 70 / 70 | 12 / 38 / 50 |
+| Poland | 2006 | 23 / 23 / 31 | 1 / 1 / 7 | 64 / 70 / 57 | 7 / 60 / 33 |
+| Poland | 2010 | 28 / 20 / 26 | 1 / 1 / 6 | 62 / 72 / 63 | 5 / 50 / 45 |
+| Poland | 2015 | 36 / 22 / 22 | 1 / 2 / 7 | 51 / 67 / 67 | 4 / 43 / 53 |
+| Portugal | 2005 | 16 / 33 / 46 | 1 / 4 / 7 | 77 / 58 / 45 | 51 / 25 / 24 |
+| Portugal | 2010 | 21 / 28 / 44 | 2 / 3 / 8 | 68 / 63 / 43 | 40 / 27 / 32 |
+| Portugal | 2015 | 22 / 30 / 40 | 3 / 6 / 10 | 65 / 56 / 47 | 27 / 32 / 41 |
+| Romania | 2005 | 14 / 16 / 33 | 1 / 2 / 7 | 82 / 78 / 55 | 22 / 64 / 14 |
+| Romania | 2010 | 11 / 18 / 29 | 1 / 2 / 7 | 83 / 76 / 59 | 25 / 53 / 22 |
+| Romania | 2015 | 16 / 20 / 25 | 1 / 3 / 9 | 79 / 73 / 62 | 24 / 48 / 28 |
+| Slovakia | 2005 | 30 / 29 / 43 | 0 / 1 / 1 | 66 / 66 / 52 | 8 / 76 / 17 |
+| Slovakia | 2010 | 33 / 34 / 43 | 0 / 1 / 4 | 61 / 61 / 49 | 6 / 65 / 30 |
+| Slovakia | 2015 | 31 / 36 / 46 | 0 / 2 / 3 | 56 / 58 / 47 | 7 / 53 / 40 |
+
+**Women aged 25–34, one year only**
+
+| Country | Year | With parents | Alone | With a partner | Share at each level |
+|---|--:|--:|--:|--:|--:|
+| Armenia | 2011 | 26 / 25 / 34 | 1 / 1 / 1 | 66 / 68 / 58 | 4 / 64 / 31 |
+| Bangladesh | 2011 | 6 / 11 / 21 | 0 / 0 / 1 | 80 / 72 / 66 | 84 / 12 / 4 |
+| Belarus | 2009 | 34 / 24 / 26 | 3 / 2 / 5 | 50 / 63 / 61 | 3 / 60 / 37 |
+| Benin | 2013 | 10 / 29 / 24 | 1 / 4 / 3 | 71 / 45 / 49 | 93 / 6 / 2 |
+| Bolivia | 2012 | 12 / 22 / 37 | 3 / 4 / 5 | 55 / 48 / 36 | 52 / 32 / 17 |
+| Botswana | 2011 | 25 / 25 / 13 | 9 / 10 / 17 | 31 / 30 / 32 | 64 / 26 / 9 |
+| Burkina Faso | 2006 | 4 / 18 / 21 | 0 / 5 / 6 | 82 / 43 / 46 | 97 / 3 / 1 |
+| Cameroon | 2005 | 13 / 23 / 26 | 1 / 5 / 5 | 66 / 43 / 46 | 88 / 8 / 5 |
+| Costa Rica | 2011 | 18 / 30 / 38 | 1 / 2 / 4 | 66 / 54 / 47 | 54 / 20 / 26 |
+| Cuba | 2012 | 18 / 29 / 35 | 2 / 2 / 3 | 63 / 53 / 48 | 22 / 52 / 26 |
+| Dominican Republic | 2010 | 13 / 23 / 31 | 2 / 2 / 3 | 63 / 52 / 47 | 48 / 35 / 17 |
+| Egypt | 2006 | 9 / 13 / 28 | 0 / 0 / 0 | 83 / 81 / 67 | 48 / 37 / 15 |
+| El Salvador | 2007 | 22 / 35 / 46 | 1 / 1 / 3 | 58 / 48 / 40 | 70 / 24 / 6 |
+| Ethiopia | 2007 | 8 / 23 / 25 | 1 / 9 / 11 | 75 / 44 / 38 | 95 / 5 / 0 |
+| Ghana | 2010 | 18 / 30 / 35 | 3 / 9 / 10 | 51 / 35 / 32 | 81 / 17 / 2 |
+| Guinea | 2014 | 10 / 31 / 32 | 0 / 1 / 0 | 70 / 37 / 41 | 93 / 6 / 1 |
+| India | 2009 | 3 / 8 / 17 | 0 / 0 / 2 | 90 / 86 / 75 | 73 / 18 / 9 |
+| Indonesia | 2010 | 9 / 16 / 27 | 0 / 1 / 3 | 85 / 76 / 62 | 61 / 33 / 6 |
+| Kenya | 2009 | 10 / 13 / 17 | 2 / 6 / 11 | 60 / 53 / 44 | 72 / 26 / 2 |
+| Kyrgyzstan | 2009 | 20 / 15 / 20 | 1 / 1 / 2 | 66 / 73 / 64 | 10 / 70 / 20 |
+| Lesotho | 2006 | 20 / 27 / 25 | 4 / 10 / 12 | 55 / 43 / 46 | 82 / 16 / 2 |
+| Liberia | 2008 | 17 / 22 / 15 | 1 / 4 / 6 | 56 / 43 / 52 | 88 / 12 / 1 |
+| Malawi | 2008 | 6 / 14 / 11 | 1 / 2 / 6 | 76 / 63 / 53 | 91 / 9 / 0 |
+| Mali | 2009 | 7 / 27 / 33 | 0 / 3 / 2 | 77 / 47 / 45 | 97 / 2 / 1 |
+| Mauritius | 2011 | 14 / 27 / 45 | 0 / 1 / 2 | 80 / 68 / 50 | 66 / 23 / 10 |
+| Morocco | 2014 | 25 / 43 / 43 | 1 / 2 / 4 | 66 / 48 / 46 | 81 / 15 / 4 |
+| Mozambique | 2007 | 8 / 26 / 27 | 2 / 3 / 7 | 68 / 49 / 48 | 98 / 2 / 0 |
+| Myanmar | 2014 | 24 / 32 / 46 | 0 / 0 / 1 | 66 / 55 / 38 | 78 / 8 / 13 |
+| Nepal | 2011 | 5 / 11 / 22 | 0 / 1 / 2 | 68 / 62 / 60 | 76 / 20 / 4 |
+| Nicaragua | 2005 | 17 / 30 / 41 | 0 / 1 / 1 | 68 / 53 / 43 | 73 / 19 / 8 |
+| Panama | 2010 | 14 / 21 / 32 | 1 / 2 / 4 | 68 / 60 / 51 | 42 / 35 / 23 |
+| Philippines | 2010 | 11 / 19 / 37 | 0 / 1 / 1 | 81 / 71 / 52 | 28 / 49 / 23 |
+| Russia | 2010 | 28 / 25 / 29 | 3 / 4 / 6 | 53 / 56 / 53 | 6 / 52 / 42 |
+| Rwanda | 2012 | 14 / 25 / 19 | 1 / 3 / 4 | 72 / 50 / 55 | 91 / 7 / 2 |
+| Senegal | 2013 | 20 / 43 / 41 | 0 / 2 / 3 | 56 / 28 / 31 | 93 / 6 / 1 |
+| Sierra Leone | 2015 | 16 / 31 / 28 | 1 / 3 / 3 | 60 / 33 / 36 | 88 / 11 / 1 |
+| South Africa | 2011 | 25 / 30 / 19 | 5 / 6 / 11 | 38 / 37 / 50 | 48 / 45 / 8 |
+| South Sudan | 2008 | 12 / 24 / 22 | 1 / 1 / 1 | 51 / 45 / 39 | 98 / 1 / 0 |
+| Sudan | 2008 | 20 / 38 / 47 | 0 / 0 / 0 | 57 / 39 / 34 | 90 / 2 / 9 |
+| Suriname | 2012 | 17 / 31 / 45 | 2 / 2 / 3 | 53 / 46 / 34 | 59 / 34 / 7 |
+| Tanzania | 2012 | 10 / 15 / 21 | 2 / 6 / 6 | 60 / 48 / 40 | 87 / 9 / 4 |
+| Togo | 2010 | 5 / 11 / 7 | 2 / 9 / 6 | 68 / 32 / 38 | 95 / 4 / 1 |
+| Trinidad and Tobago | 2011 | 25 / 38 / 52 | 2 / 3 / 4 | 54 / 44 / 33 | 19 / 73 / 8 |
+| Uganda | 2014 | 10 / 17 / 21 | 2 / 6 / 7 | 70 / 54 / 46 | 87 / 9 / 4 |
+| Uruguay | 2011 | 16 / 25 / 21 | 2 / 7 / 12 | 69 / 58 / 59 | 58 / 33 / 9 |
+| Zambia | 2010 | 11 / 17 / 13 | 1 / 3 / 6 | 72 / 54 / 52 | 82 / 18 / 1 |
+| Zimbabwe | 2012 | 9 / 14 / 20 | 3 / 6 / 6 | 58 / 51 / 47 | 90 / 8 / 2 |
+
+**Men aged 25–34, by year**
+
+| Country | Year | With parents | Alone | With a partner | Share at each level |
+|---|--:|--:|--:|--:|--:|
+| Cambodia | 2008 | 16 / 33 / 45 | 1 / 1 / 2 | 76 / 52 / 35 | 87 / 11 / 2 |
+| Cambodia | 2019 | 23 / 37 / 38 | 1 / 2 / 2 | 68 / 51 / 47 | 79 / 14 / 7 |
+| Iran | 2006 | 21 / 32 / 34 | 1 / 1 / 2 | 77 / 65 / 62 | 58 / 28 / 13 |
+| Iran | 2011 | 25 / 35 / 43 | 1 / 1 / 2 | 72 / 63 / 53 | 47 / 35 / 18 |
+| Laos | 2005 | 13 / 21 / 32 | 0 / 0 / 1 | 82 / 68 / 52 | 82 / 16 / 3 |
+| Laos | 2015 | 21 / 27 / 36 | 0 / 1 / 2 | 72 / 60 / 49 | 80 / 14 / 6 |
+| Palestine | 2007 | 22 / 35 / 47 | 1 / 1 / 1 | 76 / 63 / 51 | 62 / 22 / 16 |
+| Palestine | 2017 | 24 / 29 / 35 | 1 / 1 / 1 | 73 / 69 / 63 | 45 / 29 / 26 |
+| Vietnam | 2009 | 20 / 30 / 28 | 1 / 2 / 4 | 74 / 59 / 56 | 76 / 14 / 10 |
+| Vietnam | 2019 | 31 / 32 / 35 | 3 / 4 / 5 | 60 / 57 / 53 | 53 / 26 / 21 |
+| Austria | 2005 | 24 / 26 / 22 | 17 / 20 / 23 | 55 / 50 / 49 | 11 / 71 / 19 |
+| Austria | 2010 | 20 / 27 / 22 | 21 / 23 / 25 | 53 / 47 / 47 | 11 / 70 / 19 |
+| Austria | 2015 | 24 / 26 / 22 | 20 / 21 / 25 | 47 / 49 / 44 | 9 / 55 / 36 |
+| Bulgaria | 2005 | 32 / 44 / 46 | 3 / 4 / 9 | 63 / 48 / 43 | 23 / 60 / 16 |
+| Bulgaria | 2015 | 43 / 54 / 49 | 3 / 10 / 17 | 51 / 33 / 27 | 17 / 58 / 25 |
+| Cyprus | 2005 | 25 / 26 / 32 | 4 / 4 / 7 | 50 / 63 / 58 | 20 / 42 / 38 |
+| Cyprus | 2010 | 25 / 28 / 33 | 4 / 7 / 14 | 55 / 51 / 47 | 19 / 39 / 42 |
+| Cyprus | 2015 | 42 / 41 / 48 | 10 / 8 / 13 | 42 / 47 / 37 | 14 / 41 / 45 |
+| Germany | 2005 | 17 / 19 / 12 | 25 / 29 / 32 | 54 / 49 / 53 | 15 / 62 / 23 |
+| Germany | 2010 | 21 / 18 / 10 | 28 / 31 / 31 | 45 / 46 / 54 | 12 / 65 / 23 |
+| Germany | 2015 | 19 / 18 / 11 | 30 / 32 / 34 | 43 / 44 / 49 | 13 / 58 / 29 |
+| Greece | 2005 | 48 / 57 / 52 | 8 / 9 / 17 | 38 / 30 / 27 | 26 / 52 / 22 |
+| Greece | 2010 | 44 / 57 / 54 | 8 / 11 / 16 | 38 / 28 / 25 | 30 / 45 / 26 |
+| Greece | 2015 | 49 / 62 / 58 | 11 / 11 / 17 | 31 / 24 / 21 | 20 / 46 / 34 |
+| Hungary | 2005 | 39 / 40 / 37 | 3 / 5 / 12 | 53 / 52 / 46 | 16 / 68 / 17 |
+| Hungary | 2010 | 38 / 42 / 37 | 5 / 8 / 15 | 52 / 47 / 43 | 14 / 65 / 21 |
+| Hungary | 2015 | 38 / 42 / 32 | 7 / 10 / 19 | 50 / 45 / 46 | 15 / 59 / 26 |
+| Netherlands | 2005 | 20 / 13 / 8 | 19 / 25 / 30 | 58 / 61 / 59 | 21 / 47 / 32 |
+| Netherlands | 2010 | 16 / 13 / 7 | 23 / 24 / 26 | 59 / 61 / 64 | 21 / 42 / 38 |
+| Netherlands | 2015 | 23 / 14 / 8 | 22 / 27 / 27 | 54 / 54 / 59 | 16 / 43 / 41 |
+| Poland | 2006 | 53 / 38 / 38 | 2 / 3 / 6 | 42 / 57 / 54 | 9 / 68 / 23 |
+| Poland | 2010 | 53 / 37 / 31 | 2 / 3 / 8 | 41 / 58 / 58 | 8 / 62 / 30 |
+| Poland | 2015 | 61 / 39 / 29 | 3 / 5 / 10 | 32 / 54 / 58 | 8 / 58 / 34 |
+| Portugal | 2005 | 35 / 51 / 52 | 3 / 5 / 7 | 59 / 41 / 39 | 63 / 23 / 14 |
+| Portugal | 2010 | 38 / 48 / 50 | 4 / 5 / 8 | 55 / 44 / 39 | 55 / 27 / 19 |
+| Portugal | 2015 | 39 / 45 / 49 | 6 / 10 / 11 | 51 / 42 / 35 | 40 / 35 / 25 |
+| Romania | 2005 | 40 / 34 / 38 | 3 / 4 / 8 | 54 / 60 / 51 | 20 / 68 / 13 |
+| Romania | 2010 | 42 / 38 / 41 | 3 / 6 / 9 | 51 / 53 / 47 | 23 / 58 / 19 |
+| Romania | 2015 | 42 / 41 / 37 | 6 / 7 / 11 | 47 / 46 / 47 | 24 / 53 / 23 |
+| Slovakia | 2005 | 47 / 46 / 52 | 1 / 2 / 3 | 49 / 50 / 43 | 7 / 78 / 16 |
+| Slovakia | 2010 | 54 / 55 / 50 | 0 / 2 / 5 | 43 / 41 / 42 | 6 / 75 / 18 |
+| Slovakia | 2015 | 58 / 58 / 60 | 2 / 4 / 4 | 38 / 36 / 33 | 7 / 69 / 23 |
+
+**Men aged 25–34, one year only**
+
+| Country | Year | With parents | Alone | With a partner | Share at each level |
+|---|--:|--:|--:|--:|--:|
+| Armenia | 2011 | 36 / 38 / 41 | 1 / 1 / 1 | 61 / 57 / 54 | 9 / 63 / 28 |
+| Bangladesh | 2011 | 16 / 27 / 32 | 1 / 1 / 2 | 75 / 57 / 47 | 77 / 16 / 7 |
+| Belarus | 2009 | 53 / 36 / 29 | 6 / 5 / 6 | 35 / 56 / 61 | 6 / 68 / 26 |
+| Benin | 2013 | 19 / 29 / 23 | 5 / 10 / 13 | 63 / 39 / 41 | 81 / 15 / 4 |
+| Bolivia | 2012 | 16 / 24 / 36 | 10 / 9 / 9 | 53 / 46 / 35 | 47 / 37 / 15 |
+| Botswana | 2011 | 21 / 19 / 13 | 19 / 19 / 27 | 25 / 26 / 27 | 67 / 24 / 10 |
+| Burkina Faso | 2006 | 12 / 14 / 11 | 4 / 18 / 22 | 69 / 33 / 36 | 91 / 6 / 2 |
+| Cameroon | 2005 | 17 / 21 / 26 | 8 / 11 / 12 | 53 / 38 / 33 | 80 / 13 / 7 |
+| Costa Rica | 2011 | 29 / 39 / 46 | 3 / 4 / 6 | 61 / 50 / 41 | 59 / 19 / 22 |
+| Cuba | 2012 | 34 / 39 / 46 | 8 / 6 / 5 | 47 / 44 / 39 | 32 / 51 / 16 |
+| Dominican Republic | 2010 | 26 / 33 / 37 | 7 / 6 / 5 | 50 / 48 / 45 | 61 / 29 / 10 |
+| Egypt | 2006 | 24 / 35 / 48 | 1 / 2 / 2 | 71 / 60 / 46 | 38 / 43 / 19 |
+| El Salvador | 2007 | 25 / 32 / 44 | 3 / 3 / 4 | 65 / 56 / 44 | 69 / 25 / 6 |
+| Ethiopia | 2007 | 15 / 23 / 19 | 4 / 19 / 26 | 73 / 35 / 29 | 91 / 8 / 1 |
+| Ghana | 2010 | 21 / 26 / 27 | 12 / 18 / 20 | 42 / 28 / 26 | 69 / 28 / 3 |
+| Guinea | 2014 | 27 / 31 / 28 | 2 / 4 / 4 | 47 / 24 / 31 | 80 / 17 / 3 |
+| India | 2009 | 12 / 21 / 29 | 2 / 3 / 7 | 82 / 72 / 58 | 60 / 27 / 13 |
+| Indonesia | 2010 | 21 / 25 / 30 | 2 / 3 / 5 | 69 / 62 / 56 | 57 / 37 / 6 |
+| Kenya | 2009 | 17 / 15 / 15 | 9 / 14 / 19 | 56 / 52 / 44 | 66 / 31 / 3 |
+| Kyrgyzstan | 2009 | 24 / 21 / 22 | 2 / 2 / 3 | 68 / 68 / 68 | 15 / 70 / 16 |
+| Lesotho | 2006 | 27 / 31 / 23 | 5 / 12 / 19 | 53 / 41 / 39 | 83 / 15 / 2 |
+| Liberia | 2008 | 19 / 17 / 17 | 5 / 9 / 12 | 46 / 40 / 37 | 77 / 22 / 1 |
+| Malawi | 2008 | 8 / 11 / 11 | 3 / 4 / 6 | 79 / 68 / 52 | 81 / 18 / 1 |
+| Mali | 2009 | 21 / 31 / 32 | 3 / 12 / 9 | 58 / 26 / 28 | 92 / 5 / 3 |
+| Mauritius | 2011 | 38 / 50 / 57 | 2 / 2 / 2 | 55 / 45 / 37 | 67 / 23 / 10 |
+| Morocco | 2014 | 44 / 55 / 46 | 2 / 4 / 9 | 46 / 31 / 35 | 78 / 18 / 4 |
+| Mozambique | 2007 | 9 / 18 / 19 | 4 / 6 / 11 | 77 / 55 / 50 | 95 / 4 / 1 |
+| Myanmar | 2014 | 24 / 34 / 38 | 1 / 1 / 2 | 68 / 54 / 46 | 80 / 12 / 8 |
+| Nepal | 2011 | 11 / 18 / 27 | 1 / 2 / 6 | 84 / 73 / 52 | 61 / 29 / 10 |
+| Nicaragua | 2005 | 22 / 30 / 37 | 1 / 2 / 2 | 68 / 59 / 51 | 77 / 16 / 7 |
+| Panama | 2010 | 23 / 27 / 35 | 6 / 5 / 6 | 58 / 56 / 45 | 51 / 35 / 14 |
+| Philippines | 2010 | 25 / 26 / 39 | 2 / 2 / 2 | 67 / 64 / 50 | 36 / 47 / 17 |
+| Russia | 2010 | 41 / 34 / 33 | 6 / 7 / 7 | 42 / 51 / 53 | 10 / 60 / 31 |
+| Rwanda | 2012 | 13 / 33 / 23 | 6 / 10 / 9 | 70 / 29 / 30 | 88 / 9 / 3 |
+| Senegal | 2013 | 39 / 43 / 37 | 3 / 6 / 10 | 31 / 16 / 21 | 88 / 10 / 2 |
+| Sierra Leone | 2015 | 23 / 25 / 20 | 4 / 8 / 11 | 42 / 30 / 30 | 74 / 22 / 3 |
+| South Africa | 2011 | 28 / 29 / 18 | 17 / 16 / 18 | 28 / 31 / 44 | 51 / 43 / 6 |
+| South Sudan | 2008 | 22 / 19 / 18 | 2 / 2 / 3 | 43 / 41 / 33 | 95 / 4 / 2 |
+| Sudan | 2008 | 30 / 46 / 49 | 2 / 1 / 2 | 46 / 26 / 20 | 88 / 2 / 10 |
+| Suriname | 2012 | 35 / 39 / 43 | 6 / 4 / 4 | 38 / 36 / 29 | 70 / 25 / 5 |
+| Tanzania | 2012 | 15 / 16 / 24 | 7 / 11 / 12 | 58 / 47 / 27 | 82 / 12 / 6 |
+| Togo | 2010 | 10 / 10 / 7 | 8 / 18 / 22 | 57 / 32 / 36 | 83 / 14 / 3 |
+| Trinidad and Tobago | 2011 | 41 / 46 / 57 | 8 / 6 / 6 | 35 / 34 / 29 | 25 / 70 / 5 |
+| Uganda | 2014 | 10 / 18 / 20 | 8 / 12 / 14 | 69 / 54 / 46 | 81 / 14 / 6 |
+| Uruguay | 2011 | 25 / 32 / 23 | 7 / 11 / 14 | 62 / 50 / 55 | 67 / 27 / 6 |
+| Zambia | 2010 | 13 / 15 / 11 | 3 / 5 / 10 | 70 / 54 / 51 | 70 / 29 / 1 |
+| Zimbabwe | 2012 | 12 / 14 / 16 | 8 / 10 / 12 | 62 / 57 / 49 | 84 / 12 / 4 |
+:::
+
+:::{tab-item} Notes
+```{note}
+[Global Living Arrangements Database](https://zenodo.org/records/15655910) (GLAD), described in [Galeano et al. 2025](https://doi.org/10.1038/s41597-025-05787-y), which groups census samples from IPUMS International and the EU Labour Force Survey. By year: censuses of Cambodia, Iran, Laos, Palestine and Vietnam, and the Labour Force Survey in 11 European countries, for 2005 (2006 in Poland), 2010 and 2015, without 2010 in Bulgaria. One year: the latest sample from 2005 on in 52 countries, all censuses except India's 2009 employment survey. The years are far apart, so the timing of changes between them isn't known.
+
+People living in institutions are left out. With parents means no partner in the home, and includes lone parents who live with their own parents. People living with other relatives, with housemates, or as a lone parent without their own parents are in none of the charts.
+
+In the censuses, below secondary includes people who finished lower secondary school, secondary means upper secondary completed, and university means a degree, so college or technical courses without a degree count as secondary. In the Labour Force Survey the top level is all tertiary education. Austria's lines are cut in 2014, when a new classification moved its five-year vocational diplomas from secondary to tertiary. Education is unknown for 12% of people in Suriname, 8% in Zambia, about 6% in Sudan and 5% or less elsewhere.
+
+Compared with the national sources used above, GLAD is within about 3 points for the US (to 2015), Spain in 2005 and 2010, and the French census. It has fewer people living with their parents in Mexico (by up to 8 points), Peru (12) and Puerto Rico (14), and up to 10 points fewer in the US in 2020, so its shares may be too low in other censuses. Couples are up to 6 points higher than the French census in the Labour Force Survey.
+
+Countries are drawn by year only if the years come from the same kind of source and every group has at least 250 people from 2005 on. This leaves out Croatia, Czechia, Estonia, Latvia, Lithuania, Luxembourg and Slovenia. South Africa, Uruguay and Indonesia have one census each, because their other years are surveys with very different levels. Belgium, Fiji and Nigeria are left out for breaks or small samples, and the Labour Force Survey for 2000 because its samples are small and its levels differ. Groups under 100 people are not shown.
+```
+:::
+
+::::
+
+In most countries in Asia, Africa and Latin America, people aged 25–34 with a degree are more likely to live with their parents and less likely to live with a partner than people without secondary education. Among women the typical difference is around 17 points for living with parents and 19 points for living with a partner. South Africa, Botswana and Belarus are exceptions, as are men in Russia. In these, graduates are less likely to live with their parents and at least as likely to live with a partner.
+
+Living with parents has risen among men without secondary education in most countries with more than one year, by 11 points in Vietnam between 2009 and 2019. Among men with a degree it rose in about half of them, and fell in Palestine and Cambodia.
+
+Living alone is rare in Asia, at no more than about 3% of women at any level of education. It is more common among graduates in Southern and East Africa.
+
+### Europe, census 2021
+
+```{warning}
+Countries that base their census on registers can miss unmarried couples. Spain, Italy and Malta have fewer people in couples than their labour force surveys, so their shares with a partner are too low, and their shares with parents, alone or as lone parents may be too high.
+```
+
+::::{tab-set}
+
+:::{tab-item} With parents
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_census_parents.html" style="width: 100%; height: 820px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Alone
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_census_alone.html" style="width: 100%; height: 820px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a partner
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_census_partner.html" style="width: 100%; height: 820px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share at each level
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_census_share.html" style="width: 100%; height: 820px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+Percentages for people with education below upper secondary / upper secondary / tertiary.
+
+**Women aged 25–29**
+
+| Country | With parents | Alone | With a partner | Share at each level |
+|---|--:|--:|--:|--:|
+| Austria | 13 / 18 / 24 | 9 / 17 / 22 | 60 / 52 / 43 | 14 / 43 / 44 |
+| Belgium | 16 / 20 / 25 | 12 / 13 / 16 | 54 / 57 / 53 | 21 / 30 / 49 |
+| Bulgaria | 10 / 21 / 30 | 11 / 10 / 13 | 54 / 52 / 50 | 16 / 35 / 49 |
+| Croatia | 27 / 39 / 54 | 2 / 4 / 10 | 55 / 46 / 29 | 3 / 46 / 51 |
+| Cyprus | 11 / 27 / 41 | 8 / 9 / 10 | 31 / 36 / 39 | 7 / 30 / 63 |
+| Czechia | 13 / 18 / 21 | 10 / 15 / 18 | 49 / 52 / 49 | 7 / 48 / 44 |
+| Denmark | 7 / 5 / 3 | 19 / 17 / 17 | 44 / 56 / 59 | 13 / 32 / 55 |
+| Estonia | 19 / 29 / 30 | 6 / 9 / 12 | 53 / 46 / 40 | 12 / 41 / 48 |
+| Finland | 5 / 6 / 4 | 21 / 28 / 28 | 47 / 53 / 60 | 12 / 48 / 40 |
+| France | 12 / 12 / 13 | 8 / 14 / 23 | 53 / 59 / 54 | 10 / 36 / 54 |
+| Germany | 11 / 15 / 12 | 13 / 20 / 23 | 59 / 56 / 55 | 14 / 46 / 40 |
+| Greece | 21 / 41 / 50 | 6 / 12 / 18 | 54 / 33 / 21 | 9 / 38 / 53 |
+| Hungary | 15 / 25 / 27 | 6 / 9 / 16 | 57 / 48 / 41 | 14 / 49 / 37 |
+| Iceland | 8 / 16 / 14 | 9 / 9 / 10 | 34 / 41 / 47 | 22 / 37 / 41 |
+| Ireland | 26 / 31 / 30 | – / – / – | 33 / 33 / 34 | 6 / 27 / 68 |
+| Italy | 26 / 53 / 67 | 9 / 10 / 13 | 41 / 25 / 14 | 14 / 47 / 39 |
+| Lithuania | 15 / 25 / 38 | 6 / 8 / 11 | 57 / 54 / 46 | 8 / 33 / 59 |
+| Luxembourg | 20 / 30 / 31 | 8 / 9 / 13 | 42 / 41 / 36 | 10 / 35 / 55 |
+| Malta | 18 / 36 / 41 | 19 / 8 / 11 | 20 / 31 / 25 | 20 / 29 / 51 |
+| Netherlands | 12 / 17 / 11 | 14 / 21 / 29 | 46 / 54 / 57 | 10 / 42 / 48 |
+| Norway | 14 / 14 / 17 | 26 / 24 / 32 | 45 / 52 / 47 | 17 / 22 / 61 |
+| Poland | 27 / 27 / 33 | 3 / 4 / 8 | 37 / 47 / 41 | 4 / 41 / 55 |
+| Portugal | 19 / 35 / 50 | 3 / 5 / 9 | 53 / 43 / 28 | 16 / 38 / 47 |
+| Romania | 10 / 21 / 30 | 10 / 9 / 18 | 58 / 56 / 45 | 20 / 45 / 35 |
+| Slovenia | 23 / 37 / 43 | 6 / 8 / 11 | 51 / 38 / 31 | 6 / 42 / 51 |
+| Spain | 27 / 43 / 59 | 5 / 7 / 8 | 36 / 26 / 17 | 24 / 20 / 56 |
+| Sweden | 10 / 12 / 8 | 15 / 21 / 22 | 52 / 53 / 57 | 11 / 43 / 46 |
+| Switzerland | 14 / 20 / 22 | 10 / 19 / 18 | 57 / 47 / 46 | 8 / 43 / 49 |
+
+**Men aged 25–29**
+
+| Country | With parents | Alone | With a partner | Share at each level |
+|---|--:|--:|--:|--:|
+| Austria | 25 / 32 / 32 | 18 / 23 / 24 | 36 / 34 / 31 | 17 / 50 / 33 |
+| Belgium | 32 / 35 / 35 | 24 / 18 / 18 | 34 / 40 / 40 | 29 / 38 / 33 |
+| Bulgaria | 27 / 47 / 45 | 15 / 15 / 21 | 41 / 30 / 29 | 15 / 52 / 33 |
+| Croatia | 56 / 64 / 66 | 4 / 6 / 11 | 28 / 24 / 17 | 4 / 64 / 32 |
+| Cyprus | 23 / 45 / 53 | 15 / 10 / 13 | 22 / 26 / 23 | 9 / 43 / 48 |
+| Czechia | 31 / 33 / 28 | 23 / 24 / 25 | 30 / 34 / 34 | 10 / 64 / 26 |
+| Denmark | 17 / 10 / 4 | 26 / 22 / 18 | 28 / 46 / 49 | 18 / 42 / 40 |
+| Estonia | 45 / 46 / 32 | 14 / 16 / 17 | 24 / 25 / 27 | 20 / 50 / 30 |
+| Finland | 10 / 12 / 6 | 35 / 39 / 34 | 30 / 41 / 51 | 16 / 57 / 26 |
+| France | 30 / 26 / 20 | 15 / 19 / 28 | 37 / 46 / 42 | 13 / 42 / 44 |
+| Germany | 23 / 27 / 20 | 26 / 26 / 27 | 38 / 38 / 43 | 18 / 50 / 32 |
+| Greece | 37 / 61 / 60 | 10 / 14 / 19 | 20 / 13 / 10 | 13 / 50 / 37 |
+| Hungary | 33 / 42 / 36 | 9 / 13 / 20 | 39 / 30 / 27 | 16 / 59 / 25 |
+| Iceland | 20 / 26 / 18 | 15 / 13 / 13 | 22 / 29 / 34 | 36 / 40 / 24 |
+| Ireland | 44 / 49 / 35 | – / – / – | 23 / 24 / 25 | 9 / 35 / 56 |
+| Italy | 46 / 66 / 73 | 19 / 15 / 16 | 16 / 11 / 6 | 19 / 54 / 27 |
+| Lithuania | 38 / 49 / 52 | 17 / 15 / 15 | 36 / 32 / 31 | 14 / 48 / 39 |
+| Luxembourg | 34 / 42 / 37 | 10 / 11 / 15 | 27 / 26 / 23 | 13 / 41 / 47 |
+| Malta | 22 / 45 / 44 | 20 / 12 / 13 | 10 / 15 / 13 | 31 / 33 / 36 |
+| Netherlands | 27 / 31 / 18 | 29 / 27 / 34 | 26 / 38 / 45 | 14 / 48 / 37 |
+| Norway | 26 / 22 / 23 | 43 / 36 / 39 | 24 / 37 / 34 | 24 / 36 / 41 |
+| Poland | 59 / 55 / 43 | 4 / 5 / 10 | 21 / 28 / 29 | 9 / 59 / 33 |
+| Portugal | 46 / 55 / 58 | 5 / 6 / 9 | 34 / 27 / 19 | 25 / 45 / 31 |
+| Romania | 32 / 48 / 43 | 18 / 12 / 22 | 34 / 32 / 30 | 23 / 54 / 23 |
+| Slovenia | 41 / 52 / 59 | 27 / 17 / 12 | 15 / 19 / 19 | 10 / 62 / 27 |
+| Spain | 48 / 60 / 67 | 7 / 8 / 8 | 18 / 14 / 11 | 34 / 24 / 42 |
+| Sweden | 21 / 19 / 12 | 26 / 30 / 28 | 29 / 39 / 42 | 16 / 54 / 30 |
+| Switzerland | 27 / 33 / 30 | 24 / 21 / 23 | 33 / 31 / 29 | 8 / 49 / 42 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Eurostat, population by [family status](https://ec.europa.eu/eurostat/databrowser/view/cens_21fe_r2/default/table) (cens_21fe_r2) and by [household status](https://ec.europa.eu/eurostat/databrowser/view/cens_21he_r2/default/table) (cens_21he_r2), age and education, census 2021, 28 countries. Shares are of all residents at each level, including people in institutions. People in a couple are not counted as living with parents, even if a parent is in the home. At 20–24 many people are still studying, and count at the level they have completed. The tables don't show whether couples have children at home.
+
+Latvia and Slovakia are left out because 22% and 18% of their women aged 25–29 are recorded as lone parents, against 9% or less elsewhere, which suggests unmarried couples were missed. Liechtenstein is too small. Ireland is left out of living alone, because its share is only 3 to 5% at 25–29 and many people are recorded as neither in a family nor alone. Education is unknown for 4 to 11% of people in Belgium, Cyprus, Czechia, Ireland, Norway, Poland and Sweden.
+
+Eurostat has no table for the 2011 census with education, so these figures show one year only. Countries are in order of the share among people with tertiary education.
+```
+:::
+
+::::
+
+At 25–29, women with tertiary education are more likely to live with their parents than women without upper secondary education in almost all countries. The difference is largest in Southern Europe, at around 30 to 40 points in Italy, Spain, Portugal and Greece, and close to zero in the Nordic countries, France, Germany and the Netherlands. In most of these countries women with tertiary education are also more likely to live alone.
+
+By 30–34 this has mostly reversed for living with a partner. People with tertiary education are then the more likely to have a partner at home in most countries, especially in Northern Europe and Poland. In Italy, Greece, Spain and Portugal women with tertiary education are still less likely to, which suggests they start living with a partner later.
+
+Among men aged 30–34, those without upper secondary education are more likely to live with their parents than those with tertiary education in most countries.
+
+### Ireland, living with parents
+
+```{warning}
+The share of people aged 25–34 whose education isn't known rose from about 13% in 2011 to 18% in 2022. They are left out, and are about half as likely to live with their parents as others, so the increase at each level is probably overstated. Among all women it was 7 points, and among all men 6. The group without upper secondary education also shrank, from 17% to 10% of men and from 10% to 6% of women.
+```
+
+::::{tab-set}
+
+:::{tab-item} Living with parents
+```{raw} html
+<iframe src="../_static/nso/living_with_parents_by_education_ireland.html" style="width: 100%; height: 450px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share at each level
+```{raw} html
+<iframe src="../_static/nso/living_with_parents_by_education_ireland_share.html" style="width: 100%; height: 450px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Group | Education | 2011 | 2016 | 2022 | Share of group, 2011 | 2022 |
+|---|---|--:|--:|--:|--:|--:|
+| Women 25–34 | Below upper secondary | 12% | 14% | 21% | 10% | 6% |
+| Women 25–34 | Upper secondary | 12% | 15% | 22% | 36% | 27% |
+| Women 25–34 | Tertiary | 12% | 16% | 20% | 54% | 68% |
+| Men 25–34 | Below upper secondary | 33% | 36% | 39% | 17% | 10% |
+| Men 25–34 | Upper secondary | 24% | 31% | 39% | 44% | 35% |
+| Men 25–34 | Tertiary | 16% | 21% | 25% | 38% | 55% |
+| Women 35–44 | Below upper secondary | 5% | 6% | 8% | 17% | 8% |
+| Women 35–44 | Upper secondary | 4% | 4% | 5% | 39% | 29% |
+| Women 35–44 | Tertiary | 2% | 3% | 4% | 44% | 63% |
+| Men 35–44 | Below upper secondary | 14% | 16% | 18% | 26% | 15% |
+| Men 35–44 | Upper secondary | 8% | 9% | 11% | 39% | 36% |
+| Men 35–44 | Tertiary | 4% | 4% | 6% | 36% | 50% |
+:::
+
+:::{tab-item} Notes
+```{note}
+Central Statistics Office, [people living with their parents](https://data.cso.ie/table/F8045) (F8045) and [population](https://data.cso.ie/table/F8037) (F8037) by education, age and sex, censuses 2011, 2016 and 2022. Tertiary includes higher certificates. Upper secondary includes technical and vocational courses, advanced certificates and apprenticeships. Students, 4 to 5% of people aged 25–34, are left out, as are people whose education isn't stated. The timing of changes between censuses isn't known.
+```
+:::
+
+::::
+
+More people in Ireland aged 25–34 live with their parents than in 2011 at every level of education. Among women the increase was similar at each level. Among men it was largest for those with upper secondary education, who were as likely to live with their parents in 2022 as men with less education. Men with tertiary education remain the least likely to, while the level of education makes little difference among women.
+
+### Germany, ages 25–49
+
+```{warning}
+The groups changed size. Upper secondary fell from 60% to 46–47% of each sex between 2009–11 and 2023–25 as tertiary education spread, and men without upper secondary education rose from 12% to 17%. Part of each trend can come from who is in the group, and from its age mix, because the age band is wide.
+```
+
+::::{tab-set}
+
+:::{tab-item} In a couple
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_germany_couple.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Alone
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_germany_alone.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} In a couple with children
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_germany_couple_child.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share at each level
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_germany_share.html" style="width: 100%; height: 460px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Group | Education | In a couple, 2009–11 | 2023–25 | Alone, 2009–11 | 2023–25 | In a couple with children, 2009–11 | 2023–25 | Share of group, 2009–11 | 2023–25 |
+|---|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| Women | Below upper secondary | 48% | 48% | 10% | 11% | 36% | 37% | 14% | 15% |
+| Women | Upper secondary | 55% | 56% | 14% | 15% | 37% | 39% | 60% | 47% |
+| Women | Tertiary | 59% | 63% | 20% | 19% | 38% | 41% | 25% | 38% |
+| Men | Below upper secondary | 43% | 41% | 27% | 32% | 32% | 31% | 12% | 17% |
+| Men | Upper secondary | 50% | 48% | 26% | 30% | 33% | 32% | 60% | 46% |
+| Men | Tertiary | 61% | 60% | 23% | 26% | 42% | 40% | 29% | 37% |
+:::
+
+:::{tab-item} Notes
+```{note}
+Eurostat [persons by household composition and educational attainment](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhinded/default/table) (lfst_hhinded; EU Labour Force Survey), Germany, 2006–2025. Ages 25–49 is the narrowest band published. People sharing a home with parents or other adults, including couples who do, count as "another type of household", so living with parents can't be separated. The [GLAD section](#glad-database-63-countries) has it for ages 25–34 in 2005, 2010 and 2015. Alone is one adult without resident children. Lone parents are in neither couples nor alone: about 1 in 10 women without upper secondary education and 1 in 20 with tertiary.
+
+Dots are the yearly values. Lines are a local linear fit (tricube weights reaching zero 4 years either side), fitted separately before and from 2020. Eurostat flags breaks in 2010, 2012, 2014, 2020 and 2021. In 2020 living alone dropped by up to 3 points and mostly returned in 2021.
+
+The [2011 and 2022 censuses](https://ergebnisse.zensus2022.de/datenbank/online/) aren't used, because the census office says their education variables can't be compared.
+```
+:::
+
+::::
+
+In Germany women with tertiary education are more likely to live in a couple, and in a couple with children, than around 2010. Among women with less education there has been little change. In contrast, more men live alone at every level of education, by around 3 to 5 percentage points. Men without upper secondary education are the most likely to live alone and the least likely to live in a couple.
 
 ### Europe, 28 countries pooled
 

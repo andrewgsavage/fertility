@@ -1,0 +1,21 @@
+id: inec-enemdu-microdata
+type: dataset
+title: Encuesta Nacional de Empleo, Desempleo y Subempleo (ENEMDU), microdata
+publisher: INEC, Ecuador
+url: https://www.ecuadorencifras.gob.ec/enemdu-2021/
+local:
+- data/NSO/living_arrangements/ecu/
+period:
+- 2014
+- 2025
+scripts:
+- analysis/NSO/scripts/living_arrangements/americas_more.py
+- analysis/NSO/scripts/living_arrangements/by_education.py
+notes: Not comparable across 2018 (sample almost halved, men with a partner down 9 points in a year) or 2021 (annual files). Parents and parents-in-law share a code.
+accessed: 2027-01-02
+countries:
+- ECU
+measurables:
+- share-in-couple
+- leaving-home-timing
+- educational-attainment
