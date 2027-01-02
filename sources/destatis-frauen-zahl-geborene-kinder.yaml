@@ -1,0 +1,13 @@
+id: destatis-frauen-zahl-geborene-kinder
+type: dataset
+title: 'Frauen nach Zahl der geborenen Kinder: Endergebnisse des Mikrozensus 2022'
+publisher: Destatis
+url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Geburten/Publikationen/Downloads-Geburten/statistischer-bericht-frauen-zahl-geborene-Kinder-endergebnisse-5126106229005.html
+local:
+- data/NSO/germany_children_born/
+scripts:
+- analysis/NSO/scripts/germany_census_childlessness.py
+countries:
+- DEUTNP
+measurables:
+- childlessness
