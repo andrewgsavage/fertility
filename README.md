@@ -25,6 +25,8 @@ The docs build only needs the tracked `analysis/*/outputs/`; raw data is needed 
 
 Raw inputs go in `data/<folder>/` (gitignored, not redistributed) in the **main checkout**. Git worktrees don't keep their own copy: `common.paths.data_dir()` resolves to the main checkout's folder, so a download made in any worktree lands there and outlives the worktree. Set `FERTILITY_DATA` to keep the folders elsewhere (`$FERTILITY_DATA/data/<folder>`). Scripts must reach raw data through `data_dir()`, never a path built by hand.
 
+To free space on the SSD once data has been used, `pixi run archive-data NSO/col` moves `data/NSO/col` to `G:/fertility_data/NSO/col` on the HDD and leaves a link in its place, so scripts read it at the same path. `pixi run archive-data` alone lists folders by size and what is archived, and `--restore` brings a folder back. Set `FERTILITY_ARCHIVE` to archive elsewhere.
+
 Where each dataset comes from is recorded in its `sources/<id>.yaml` entry (`url`, `local`, `scripts`); each script's docstring gives the exact download URL and the file name it expects.
 
 ## Layout and conventions

@@ -77,6 +77,8 @@ When data covers several years, the default chart (the first tab) should usually
 
 When a chart compares rates or averages between groups of any kind (education, income, employment, partnership, housing, number of children, migrant background, region), also show each group's share of the whole over time where the data allows, in its own tab after the main chart, with its figures in the `Data` tab. The whole is whatever the rate is out of: people, women, couples, mothers or births. This shows whether a trend comes from the groups changing size or from the rates within them. If the groups are equal by definition, such as wealth thirds, say so in the `{note}` instead of adding a flat chart. If a group's share changes noticeably, warn the reader that part of its trend can come from a change in who is in it, with the size of the change: in a `{warning}` above the charts where it could alter the conclusion, otherwise in the `{note}`. Age, sex, year and country don't need it unless the mix is part of the argument.
 
+Weight survey estimates with the weight the provider recommends for that question and period, including the shares in group-size charts. Use unweighted counts for `n` and minimum group sizes. Allow for the weights in confidence intervals. If only unweighted figures exist, say so in the `{note}`. For averages across countries, say whether countries count equally or by population.
+
 Order income, earnings and wealth groups from lowest to highest, with people who have none (no earnings, not in work) before the lowest: left to right in panels, legends, x axes and table columns, and top to bottom in vertical legends and table rows.
 
 On a line chart over time (survey year or birth year), draw a smoothed trend line with the actual values as faint dots in the same colour, instead of joining the points, in either of these cases.
@@ -107,6 +109,8 @@ Label contour lines consistently: the same levels labelled on every panel (all, 
 Pages in `docs/country-data/` fill themselves: ` ```{country-data} ITA ` pulls in every chart, table row and note in the docs that covers the country, so a new chart needs no edit there. Name countries in full in trace, panel, menu or row labels so `common/country_views.py` can find them. Only the findings and the national statistics files (`analysis/NSO/outputs/countries/`) are written per country, as `research/country-page-brief.md` describes.
 
 Reach raw downloads through `common.paths.data_dir("<folder>")`, never `REPO / "data" / "<folder>"`. It points at the main checkout's `data/<folder>/`, which every worktree shares, so a file downloaded once is there for all of them.
+
+`data/` is on a small SSD. Once a large download has been used and its outputs are made, suggest moving it to the HDD with `pixi run archive-data <folder>` (`pixi run archive-data` lists sizes). It leaves a link, so paths stay the same: never write `G:/fertility_data` in a script, and don't delete a linked folder in `data/`, which can delete the archived files. Don't archive a folder another session is using.
 
 Survey files from the UK Data Service and ICPSR can't be given to AI tools. Never open them, list their folder or run a script on them, including their codebooks. A person runs the script and gives you the finished table: follow `research/restricted-data.md`, and check a new provider's terms there before planning to use its microdata.
 

@@ -22,6 +22,9 @@ def _main_checkout(repo):
 # Raw downloads live in one place shared by the main checkout and all its worktrees, so they
 # are downloaded once and survive worktree cleanup. Set FERTILITY_DATA to keep them elsewhere.
 DATA_ROOT = pathlib.Path(os.environ["FERTILITY_DATA"]) if os.environ.get("FERTILITY_DATA") else _main_checkout(REPO)
+# Long-term storage on the HDD for data that has been used. common/archive_data.py moves folders there and leaves
+# a link in data/, so scripts never need this path.
+ARCHIVE_ROOT = pathlib.Path(os.environ.get("FERTILITY_ARCHIVE") or "G:/fertility_data")
 
 
 def data_dir(folder):
@@ -30,6 +33,8 @@ def data_dir(folder):
     The folder may not exist yet: scripts that download create it. But if its files are still in the
     <folder>/data/ layout from before issue #132, raise, or a new download would split them between the two."""
     new, old = DATA_ROOT / "data" / folder, DATA_ROOT / folder / "data"
+    if not new.exists() and (new.is_symlink() or new.is_junction()):
+        raise FileNotFoundError(f"{new} is archived in {ARCHIVE_ROOT}, which can't be reached: is the drive connected?")
     if not new.exists() and old.is_dir():
         raise FileNotFoundError(f"{new} doesn't exist, but {old} does: move it with `pixi run python common/move_data.py --move`")
     return new

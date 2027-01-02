@@ -98,14 +98,14 @@ def level_shares():
     return d.assign(group=d.measure.map({m: name for m, (name, _) in SHARES.items()}))
 
 
-def degree_share(d):
-    """Share with a degree of the people behind the chart by degree. Counts of people interviewed, rounded to 10, not weighted."""
-    n = d[d.group.isin(EDUCATION)].pivot_table(index=["sex", "age", "year"], columns="group", values="n")
-    s = (100 * n["Degree"] / n.sum(axis=1)).rename("percent").reset_index()
+def degree_share():
+    """Weighted share with a degree of the people behind the chart by degree, those with a known qualification level."""
+    s = level_shares()
+    s = s[(s.group == "Degree") & s.age.isin(AGES)]
     fig = make_subplots(rows=1, cols=2, subplot_titles=SEXES, horizontal_spacing=0.07)
     for j, sex in enumerate(SEXES, 1):
-        for age in education_ages(d, EDUCATION):
-            x = s[(s.sex == sex) & (s.age == age)].sort_values("year")
+        for age in [a for a in AGES if a in set(s.age)]:
+            x = one(s, sex, age, "Degree")
             for t in trend(x, age.replace("-", "–"), age_color(age), j == 1, f"{sex} {age}"):
                 fig.add_trace(t, row=1, col=j)
     mark_change(fig, BREAK - 0.5, "By telephone")
@@ -135,9 +135,9 @@ if __name__ == "__main__":
     print(last, "\n", t.to_string())
     write_html(by_age(d), outputs_dir("ONS") / "coupling_lfs_uk_age.html")
     write_html(by_education(d), outputs_dir("ONS") / "coupling_lfs_uk_education.html")
-    fig, share = degree_share(d)
+    fig, share = degree_share()
     write_html(fig, outputs_dir("ONS") / "degree_share_lfs_uk.html")
-    print(share[share.year.isin([2000, 2010, d.year.max()])].round(0).to_string())
+    print(share[share.year.isin([2000, 2010, d.year.max()])].pivot(index=["sex", "age"], columns="year", values="percent").to_string())
     for measure, title, name in (("partner", "Living with a partner", "partner_lfs_uk_level.html"),
                                  *((m, title, name.replace("_education", "_level")) for m, (title, name) in MEASURES.items())):
         m = load(measure)
