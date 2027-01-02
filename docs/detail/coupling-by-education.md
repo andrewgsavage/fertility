@@ -232,18 +232,18 @@ The growing number of graduates explains almost none of the fall at 25–29, bec
 | Men 35–39 | No degree | 7.3% → 9.9% | +2.5 ± 1.2 | 14.1% → 12.2% | −1.9 ± 1.4 | 56.0% → 59.0% | +3.0 ± 2.1 |
 | Men 35–39 | Degree | 3.3% → 3.2% | −0.1 ± 0.9 | 12.7% → 11.8% | −0.9 ± 1.7 | 56.8% → 58.7% | +1.9 ± 2.6 |
 
-**Share with a degree among people interviewed**
+**Share with a degree**
 
 | | 2000 | 2010 | 2026 |
 |---|--:|--:|--:|
-| Women 20–24 | 15% | 21% | 37% |
-| Women 25–29 | 22% | 34% | 56% |
-| Women 30–34 | 16% | 35% | 58% |
-| Women 35–39 | 15% | 29% | 59% |
-| Men 20–24 | 15% | 17% | 25% |
-| Men 25–29 | 24% | 31% | 49% |
-| Men 30–34 | 19% | 32% | 51% |
-| Men 35–39 | 18% | 30% | 50% |
+| Women 20–24 | 16% | 22% | 39% |
+| Women 25–29 | 23% | 36% | 55% |
+| Women 30–34 | 17% | 37% | 58% |
+| Women 35–39 | 15% | 30% | 59% |
+| Men 20–24 | 16% | 17% | 28% |
+| Men 25–29 | 25% | 32% | 51% |
+| Men 30–34 | 19% | 33% | 53% |
+| Men 35–39 | 19% | 31% | 51% |
 :::
 
 :::{tab-item} Notes
@@ -252,7 +252,7 @@ Office for National Statistics, Quarterly Labour Force Survey household datasets
 
 With parents means a never-married person with no partner or child of their own in the household. Ages 20–24 leave out full-time students. Students in halls of residence count as neither with parents nor alone. Dependent children are under 16, or 16–18 in full-time education, and include stepchildren. People living with other relatives, with housemates or as a lone parent are in neither of the first two groups. Among women aged 25–29 without a degree, living with parents rose by 7 points between 2009–11 and 2024–26, about as much as living with a partner fell. The share living with a child fell by 6 to 7 points among people without a degree and about 3 among graduates.
 
-Lines are smoothed (local linear fit, 4 years either side) and dots are the yearly values. The dotted line marks the change to first contact by telephone in 2020. The share with a degree is unweighted. It rose by about 20 points or more between 2010 and 2026 in every group from 25, and by less at 20–24, so part of each trend can come from a change in who is in it.
+Lines are smoothed (local linear fit, 4 years either side) and dots are the yearly values. The dotted line marks the change to first contact by telephone in 2020. The share with a degree is weighted, and is out of people whose qualification level is known. It rose by about 20 points or more between 2010 and 2026 in every group from 25, and by less at 20–24, so part of each trend can come from a change in who is in it.
 ```
 :::
 
