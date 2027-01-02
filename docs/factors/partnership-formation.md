@@ -42,6 +42,12 @@ See the [country comparison](../comparisons/country-comparison.md) for all facto
 
 How many couples go on to have a child, and when, is on [Couple to first birth](../detail/union-to-first-birth.md), including the share of women in a couple living with a child by age.
 
+## Fewer couples starting, or more separating
+
+The share of people in a couple can fall because fewer start living with a partner or because more separate. In the US separations among women under 35 [have not risen](../detail/coupling-trends.md#starting-to-live-with-a-partner-and-separating-united-states), including those from cohabiting partners. This suggests the fall in coupling there comes from fewer people starting to live with a partner, although the surveys disagree on how much that has fallen and when.
+
+In Finland both changed, as fewer couples have formed and more have separated [since around 2010](https://www.demographic-research.org/articles/volume/48/14), mostly among under-35s and the less educated. However, lower birth rates within couples explain about three quarters of the Finnish fall in first births, and [more separations only 6%](https://doi.org/10.1007/s10680-022-09605-8). **Separations therefore appear to explain little of the decline in births in either country.**
+
 ## Less socialising and dating
 
 Every social activity in the [US survey of teenagers](../detail/teenagers-going-out-and-dating.md) has declined since 2010, including drives and films. This suggests less dating is a result of teenagers spending less time together in general, so explanations specific to relationships are unlikely to be the main reason. [Ball and colleagues](https://doi.org/10.1016/j.socscimed.2022.115616) name less unstructured time with friends as a common cause of falls in teenage smoking, drinking, early sex and crime.

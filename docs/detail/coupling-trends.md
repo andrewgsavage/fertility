@@ -255,3 +255,68 @@ Living with parents: never married, with no partner or child of their own in the
 :::
 
 ::::
+
+## Starting to live with a partner and separating, United States
+
+```{warning}
+The fertility survey probably overstates the fall in women starting to live with a partner after 2017. Its share of women aged 20–24 in a couple fell from 35% in 2015–2017 to 22% in 2024–2025, while the much larger American Community Survey shows a rise from 18% in 2017 to 20% in 2024. Online interviews were added in 2022.
+```
+
+::::{tab-set}
+
+:::{tab-item} First partners, women
+```{raw} html
+<iframe src="../_static/surveys/nsfg_partner_starts_ends.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} All partners, women and men
+```{raw} html
+<iframe src="../_static/nso/sipp_partner_starts_ends.html" style="width: 100%; height: 520px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**First partners, women, per 100 a year (95% interval)**
+
+| Interviewed | Starting, 18–24 | Starting, 25–34 | Separating, 18–24 | Separating, 25–34 |
+|---|--:|--:|--:|--:|
+| 2006–2010 | 14.9 (±1.6) | 18.1 (±2.5) | 17.6 (±2.2) | 5.3 (±0.8) |
+| 2011–2013 | 15.5 (±2.4) | 17.4 (±3.4) | 16.5 (±2.7) | 6.5 (±1.4) |
+| 2013–2015 | 14.1 (±2.1) | 15.0 (±2.9) | 18.5 (±3.4) | 5.6 (±1.2) |
+| 2015–2017 | 13.8 (±2.5) | 17.1 (±3.9) | 17.6 (±3.7) | 5.3 (±1.1) |
+| 2017–2019 | 11.4 (±2.2) | 17.0 (±3.1) | 16.1 (±3.3) | 5.7 (±1.0) |
+| 2022–2023 | 8.8 (±1.5) | 11.7 (±2.2) | 14.1 (±3.8) | 4.5 (±1.0) |
+| 2024–2025 | 7.7 (±1.5) | 10.3 (±1.5) | 11.0 (±3.6) | 3.9 (±0.8) |
+
+**All partners, % changing from one December to the next (95% interval)**
+
+| | Age | 2013–2016 | 2017–2020 | 2020–2024 |
+|---|---|--:|--:|--:|
+| Starting | 20–24 | 4.0 (±0.6) | 4.1 (±0.8) | 3.5 (±0.9) |
+| Starting | 25–29 | 6.2 (±0.9) | 5.9 (±1.2) | 5.1 (±0.9) |
+| Starting | 30–34 | 6.2 (±1.1) | 6.1 (±1.4) | 5.4 (±1.3) |
+| Starting | 20–34 | 5.1 (±0.5) | 5.1 (±0.6) | 4.4 (±0.6) |
+| Starting, women | 20–34 | 5.9 (±0.7) | 5.9 (±0.9) | 5.0 (±0.8) |
+| Starting, men | 20–34 | 4.5 (±0.5) | 4.6 (±0.7) | 4.0 (±0.7) |
+| Stopping | 20–24 | 8.5 (±1.7) | 10.6 (±2.5) | 9.9 (±2.9) |
+| Stopping | 25–29 | 4.4 (±0.9) | 5.0 (±1.1) | 4.9 (±1.3) |
+| Stopping | 30–34 | 3.3 (±0.6) | 3.2 (±0.8) | 3.5 (±0.9) |
+| Stopping | 20–34 | 4.5 (±0.5) | 4.8 (±0.7) | 4.8 (±0.8) |
+| Stopping, women | 20–34 | 4.5 (±0.6) | 4.8 (±0.8) | 4.5 (±0.9) |
+| Stopping, men | 20–34 | 4.3 (±0.7) | 4.8 (±0.9) | 5.0 (±1.0) |
+:::
+
+:::{tab-item} Notes
+```{note}
+First partners: CDC [National Survey of Family Growth](https://www.cdc.gov/nchs/nsfg/index.htm), female files, 2006–2010 to 2024–2025, weighted. A partner is a husband or cohabiting male partner. Starting is per 100 women who have never lived with a partner, and separating per 100 couples still together, including the few ended by death. Each point covers the four calendar years before the interview and is placed at their middle, so neighbouring points overlap. Year of birth is estimated from age at interview. The 2024–2025 points rest on 86 separations at 18–24 and 172 at 25–34.
+
+Women report fewer separations the longer ago they were: women interviewed in 2006–2010 reported about 9 per 100 couples a year for the last two years and about 6 for five to six years before. Every round therefore covers the same four years, and rounds are not pooled by calendar year.
+
+All partners: Census Bureau [Survey of Income and Program Participation](https://www.census.gov/programs-surveys/sipp.html), the same people in two consecutive Decembers, 2013–2024, weighted, with intervals from replicate weights. Later partners count as well as first ones, and changes that reverse within the year are missed. December 2016 to 2017 can't be linked, because a new panel began. Between 21% and 68% of people were found again a year later, and people who moved are probably missing more often, so levels are too low.
+
+Comparison in the warning: [American Community Survey](https://www.census.gov/programs-surveys/acs), which counts cohabiting couples only if one of them is the householder, so its level is lower.
+```
+:::
+
+::::
