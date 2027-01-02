@@ -1,0 +1,71 @@
+id: germany-mikrozensus-microdata
+question: >-
+  Can this project get individual-level data from Germany's Mikrozensus (or census) for 2010 onwards, to
+  tabulate partnership, living arrangements and children by narrow age, sex and education?
+status: partial
+pages: [docs/detail/past-childlessness.md]
+sources: [destatis-frauen-zahl-geborene-kinder]
+answer: >-
+  Yearly files exist for 2010-2024, but only for universities and research institutes, under contract, at 225
+  euros or more per year of data. Nobody else can apply. The free files are a 2010 teaching file that its
+  publisher says can't give valid results, and public files for 1973, 1982, 1987, 1991 and 2001. A free public
+  file of the 2011 census also exists. No file was downloaded.
+countries: [DEU]
+attempts:
+  - date: 2027-01-02
+    tried: Mikrozensus Scientific Use File and other research access, Research Data Centres (FDZ)
+    url: https://www.forschungsdatenzentrum.de/de/haushalte/mikrozensus
+    outcome: blocked
+    why: >-
+      70% subsample of the 1% survey, down to Land; most years 1973-2024 and every year 1995-2024. Applicant must be
+      a university or institute doing independent research, based in the EU for files used off site; users must be
+      attached to it and sworn to statistical confidentiality. Files stay on its premises. 225 euros per survey
+      year, for up to three years of use (25 for doctoral students, 10 for students). Remote file 350, guest desk
+      350, submitted code 525.
+    retry: A partner at an EU university or institute applies and runs a script written here. First applications are checked for several weeks.
+  - date: 2027-01-02
+    tried: Mikrozensus Public Use Files 1973, 1982, 1987, 1991 and 2001
+    url: https://www.forschungsdatenzentrum.de/de/public-use-files
+    outcome: lacks-it
+    why: Free after registration, no affiliation stated, valid results possible, but nothing after 2001. Few variables, coarse categories.
+  - date: 2027-01-02
+    tried: Mikrozensus Campus Files 1976, 1998, 2002 and 2010
+    url: https://campus-file-fdz.nrw.de/
+    outcome: unreliable
+    why: Free after registration, made for teaching. The download portal says no valid analyses are possible with them.
+  - date: 2027-01-02
+    tried: Census 2011 Public Use File
+    url: https://www.forschungsdatenzentrum.de/de/public-use-files
+    outcome: partial
+    why: Free after registration. One date; contents not checked. May show a person's place in the family, which the census database doesn't.
+    retry: The user registers and downloads it.
+  - date: 2027-01-02
+    tried: IPUMS International sample list, Germany
+    url: https://international.ipums.org/international-action/samples
+    outcome: lacks-it
+    why: West Germany 1970 and 1987, East Germany 1971 and 1981 only.
+  - date: 2027-01-02
+    tried: GENESIS-Online 12612-0050 to -0052 (women by number of children, childless rate)
+    url: https://genesis.destatis.de/datenbank/online/
+    outcome: partial
+    why: Survey year 2022 only; -0052 by 5-year age, -0050 by birth year 1950-1992. No login needed through https://genesis.destatis.de/genesis/api/rest/tables/{code}/data.
+  - date: 2027-01-02
+    tried: Destatis Statistischer Bericht, women by number of children born, Mikrozensus 2022 (5126106229005), table 12612-02
+    url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Geburten/Publikationen/Downloads-Geburten/statistischer-bericht-frauen-zahl-geborene-Kinder-endergebnisse-5126106229005.html
+    outcome: found
+    why: Women without a child by 5-year age in 2008, 2012, 2016, 2018 and 2022. Whole percent. The data sheet and printed table differ by 1 point at 20-24 and 55-59 in 2022.
+  - date: 2027-01-02
+    tried: Women without a child by partnership and age, same volumes for 2012, 2018 and 2022
+    url: https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/DEHeft_derivate_00052995/5122203189014.pdf
+    outcome: unreliable
+    why: >-
+      Not comparable over time as read. Women aged 25-39 with a partner rise slightly from 2012 to 2022, while the census shows fewer in
+      couple households from 2011 to 2022. The 2012 tables treat women who didn't answer differently.
+next:
+  - "Childlessness by education from the published volumes: 2008 and 2012 by ISCED 97 (2015 volume, table 1.4), 2018 and 2022 by ISCED 2011 (tables 3.5 and 12612-10). Not charted."
+  - "A paid special tabulation from Destatis; price and terms not checked."
+notes: >-
+  The download portal's terms forbid passing even the absolutely anonymous files on to others, and don't mention
+  AI tools. Treat them like the files in research/restricted-data.md until the FDZ says otherwise.
+  forschungsdatenzentrum.de fails certificate checks in curl but opens in a browser. gesis.org returns 403 to scripts.
+  The Mikrozensus was redesigned in 2020, with a web questionnaire added.

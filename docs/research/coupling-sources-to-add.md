@@ -19,7 +19,7 @@ Sources of % of women with a child by age, for countries with coupling data but 
 
 | Source | Countries | Ages | Years | Access |
 |---|---|---|---|---|
-| Destatis Mikrozensus, [GENESIS 12612-0050 to -0052](https://genesis.destatis.de/datenbank/online?sequenz=statistikTabellen&selectionname=12612&language=en) | Germany | 5-year | 2008, 2012, 2016, 2018, 2022 | GENESIS-Online |
+| Destatis Mikrozensus, [women by number of children born](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Geburten/Publikationen/Downloads-Geburten/statistischer-bericht-frauen-zahl-geborene-Kinder-endergebnisse-5126106229005.html), table 12612-02 (charted on [Childlessness](../detail/past-childlessness.md#germany-by-age), not yet against coupling) | Germany | 5-year | 2008, 2012, 2016, 2018, 2022 | Free download |
 | [IPUMS International](https://international.ipums.org/) (children ever born) | France, Italy, Mexico, Brazil and most census countries | Single year | Census samples | Free registration |
 | HFD order-specific births (`asfrRRbo`) for Italy (2004–) and Germany (2009–) | Italy, Germany | Single year | Too few years to build cohort shares at 25–40; no parity exposures | Free registration |
 | National censuses (ABS, INEGI, IBGE, INSEE) | Australia, Mexico, Brazil, France | 5-year | Census years | Free |
