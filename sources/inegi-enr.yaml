@@ -14,6 +14,7 @@ period:
 scripts:
 - analysis/NSO/scripts/births_by_order_download.py
 - analysis/NSO/scripts/births_by_order_rates.py
+- analysis/NSO/scripts/births_by_partnership_latam.py
 measurables:
 - births
 notes: >-
