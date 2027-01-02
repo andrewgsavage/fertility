@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Today's young adults [went out](../detail/in-person-socialising.md) less as teenagers than those who were the same age in 2010. [Dating](../detail/teenagers-going-out-and-dating.md) fell in some countries, while the [desire to marry](../detail/wanting-to-marry.md) changed little.
+Today's young adults [went out](../detail/in-person-socialising.md) less as teenagers than those who were the same age in 2010. [Dating](../detail/teenagers-going-out-and-dating.md) fell in some countries, while the [desire to marry](../detail/marriage.md#intentions-to-marry-japan) changed little.
 
 ## To a couple
 
@@ -20,7 +20,7 @@ Today's young adults [went out](../detail/in-person-socialising.md) less as teen
 ```{note}
 Different pupils are asked each year, so these are birth cohorts, not the same people followed. Where surveys are several years apart, values between them are interpolated in a straight line. A dash marks an age with no survey early enough, and an empty space a measure with no data. Questions differ between places, so compare changes, not levels.
 
-United States: Monitoring the Future [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35), 12th grade, weighted ([studies used](../detail/in-person-socialising.md#monitoring-the-future-studies)); values before 2010 are read from published charts. Students are taken as 18, so 20–24 were asked in 2018–2022 and compared with 2004–2008, and so on. Expect to marry: girls, 84% in 2010–2012, 80% in 2013–2017 and 75% in 2018–2022; answers before 2010 have not been tabulated, so the base is 2010–2012. Dating (go out with a date at all), evenings out (two or more a week), parties (monthly or more) and seeing friends (almost daily): both sexes. Seeing friends stops at 2017 because an answer was added in 2018. Against 2010–2012, as for marriage, dating is 0.70 at 20–24 and 0.84 at 25–29. The 2020 and 2021 surveys were small.
+United States: Monitoring the Future [public files](https://www.icpsr.umich.edu/web/NAHDAP/series/35), 12th grade, weighted ([studies used](../detail/teenagers-going-out-and-dating.md#monitoring-the-future-studies)); values before 2010 are read from published charts. Students are taken as 18, so 20–24 were asked in 2018–2022 and compared with 2004–2008, and so on. Expect to marry: girls, 84% in 2010–2012, 80% in 2013–2017 and 75% in 2018–2022; answers before 2010 have not been tabulated, so the base is 2010–2012. Dating (go out with a date at all), evenings out (two or more a week), parties (monthly or more) and seeing friends (almost daily): both sexes. Seeing friends stops at 2017 because an answer was added in 2018. Against 2010–2012, as for marriage, dating is 0.70 at 20–24 and 0.84 at 25–29. The 2020 and 2021 surveys were small.
 
 Hong Kong: Family Planning Association, [Youth Sexuality Study 2016](https://www.famplan.org.hk/fpahk/Research/YSS2016Report.pdf) and [2021 briefing](https://www.famplan.org.hk/files/resources/research-studies/YSS2021Eng.pdf), girls, every five years, taken as 16.5. Plan to marry, with or without children: 94% in 2011, 92% in 2016, 80% in 2021; the base is 2011. The 2021 slide gives its base as Forms 1–6, but its earlier values match the Form 3–6 tables, so 2021 may include younger pupils. Dating: ever dated, Form 3 and above. The 2021 survey followed school closures and weighs most at 20–24.
 
@@ -38,7 +38,7 @@ Ireland: [HBSC Ireland trends report](https://www.drugsandalcohol.ie/43330/1/HBS
 
 ## To a first birth
 
-Fewer teenage girls [want children](../detail/wanting-to-marry.md#us-teenagers-marriage-and-children) and more [want none](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children).
+Fewer teenage girls [want children](../detail/marriage.md#us-teenagers-marriage-and-children) and more [want none](../detail/ideal-family-size-young-adults.md#young-women-who-want-no-children).
 
 ::::{tab-set}
 

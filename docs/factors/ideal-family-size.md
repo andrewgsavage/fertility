@@ -12,6 +12,15 @@ Smaller desired family size; children as one life option among many.
 
 What young adults want in each country is on [Family size ideals and intentions of young adults](../detail/ideal-family-size-young-adults.md), and older people's ideals are on [Family size ideals of people over 35](../detail/ideal-family-size-over-35.md).
 
+## Where lower ideals may have contributed
+
+- In Finland the ideal at age 30 fell in each cohort from those born in the early 1970s to the 1980s, and in Russia the number of children women under 30 want fell by a similar amount to births between 2012 and 2022. This suggests changing preferences contributed to both declines.
+- In Britain fewer childless women under 35 definitely want children than in 2010–12, which suggests weaker preferences contributed to the fall in first births. However, the later survey had a much lower response rate, so part of the change may come from who took part.
+- In Chile the number of children young adults want fell by almost as much as births. However, desire may also have fallen because having children became harder or less common.
+- In Peru, Ecuador and Estonia births fell by more than the change in ideals could explain.
+
+Childlessness can also reach a fifth of women while few want it when young, as among [women born around 1900](../detail/past-childlessness.md#women-born-around-1900). Most of the US women born in 1957–64 who stayed childless had wanted children. A rise in childlessness is therefore not evidence that young women have stopped wanting children. However, US women born since the mid-1990s expect none more often than earlier generations did, so this generation may more often be childless by early choice, in addition to those who postpone.
+
 ## Across 25 high-income countries
 
 Few young adults say the ideal family has no children, but the share rose between 2012 and 2022, from about 0.5% to 2% on average. It reached about 5% in Finland, France, the Netherlands and Spain, and barely changed in most of Eastern Europe. The average ideal fell by less than a tenth of a child. This question is about families in general, so it probably understates how many want no children themselves.
@@ -77,4 +86,4 @@ Births: change in the total fertility rate 2012–2023, [UN World Population Pro
 
 ::::
 
-More young women intending to have no children is the most plausible way that changing preferences contribute to the decline since 2010. However, the comparison across countries does not show that it did. Whether young adults still [want to marry](../detail/wanting-to-marry.md) has its own page.
+More young women intending to have no children is the most plausible way that changing preferences contribute to the decline since 2010. However, the comparison across countries does not show that it did. Whether young adults still [want to marry](../detail/marriage.md#intentions-to-marry-japan) has its own page.

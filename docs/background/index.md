@@ -29,4 +29,4 @@ sex-vs-births
 
 - Delayed or forgone: a page of its own. Births at 35 and over have made up little of the fall so far, but the youngest cohorts haven't reached 35.
 - Timing: when births turned in each country, as a section of [The 2010s Drop](explaining-the-2010s-drop.md).
-- Wanted or unwanted: [US births by intention](../detail/us-unintended-births.md), as a section of [Fewer Pregnancies or More Abortions](../detail/young-pregnancies.md).
+- Wanted or unwanted: [US births by intention](../detail/us-births-by-intention-since-1992.md), as a section of [Fewer Pregnancies or More Abortions](../detail/abortion-by-age.md#fewer-pregnancies-or-more-abortions).

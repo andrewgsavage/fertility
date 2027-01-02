@@ -10,9 +10,9 @@ answer: >-
   earnings are already charted from ACS. UK by own earnings from Households Below Average Income (1997/98-2024/25, person-run table). Great Britain by own wealth from the Wealth and Assets Survey (2010-2022, person-run table). France also by education for non-immigrants, 2009 and 2019.
 factors: [partnership-formation]
 measurables: [share-in-couple]
-pages: [docs/detail/coupling-by-employment-and-income.md]
-sources: [dwp-hbai, ons-wealth-and-assets, jilpt-employment-status-marriage-by-income, insee-premiere-1937-couples, bloome-2020-marriage-union-formation]
-countries: [JPN, USA, FRATNP, FIN, SWE, GBR, KOR]
+pages: [docs/detail/coupling-by-employment-and-income.md, docs/research/coupling-breakdowns-by-country.md]
+sources: [census-sipp, statcan-lfs-pumf, ine-epa-microdata, ibge-pnad-microdata, casen-microdata, dane-geih-microdata, inegi-enigh, inei-enaho-microdata, indec-eph-microdata, dwp-hbai, ons-wealth-and-assets, jilpt-employment-status-marriage-by-income, insee-premiere-1937-couples, bloome-2020-marriage-union-formation]
+countries: [ESP, JPN, USA, FRATNP, FIN, SWE, NOR, DNK, GBR, KOR, DEUTNP, NLD, ITA, CAN, AUS, MEX, PER, ARG, BRA, CHL, COL]
 attempts:
   - date: 2026-12-28
     tried: Population Europe, Why the Relationship Recession Affects our Well-Being in Europe (Rotkirch)
@@ -113,8 +113,285 @@ attempts:
     outcome: blocked
     why: Not published yet. The 2025 tables are out, but the microdata is scheduled for 21 January 2027.
     retry: From 21 January 2027, download it to data/ACS, extend YEARS in coupling_by_employment_us.py and run it with 2025.
+  - date: 2026-12-31
+    tried: "Open microdata already held for living arrangements: Mexico ENIGH, Peru ENAHO, Argentina EPH, Brazil PNAD and PNAD Continua, Chile CASEN, Colombia GEIH"
+    outcome: found
+    why: "Own earnings and employment confirmed in file headers or layouts: EPH ESTADO and P21; PNAD V4719, V4704 and V4805; PNADC VD4019 and VD4002; CASEN ytrabajocor and activ; GEIH INGLABO in Ocupados. ENIGH ing_tri by person and income type is in the separate ingresos file (jobs in trabajos), 2010 and 2024 read. ENAHO ocu500, i524a1, d529t and i530a are in Modulo05, 2010 and 2024 read; INEI needs the Windows curl.exe."
+  - date: 2026-12-31
+    tried: "SIPP person-level net worth TNETWORTH, with EPNCOHAB and EPNSPOUSE"
+    url: https://www2.census.gov/programs-surveys/sipp/data/datasets/2014/w1/2014SIPP_Metadata_Assets.pdf
+    outcome: found
+    why: "Own wealth in the 2014 panel (reference year 2013) and the 2022 and 2023 files. EPNCOHAB is in the 2022-2025 variable lists. Partner variable in earlier files not checked. The data API redirects without a key; the files under www2.census.gov are open."
+  - date: 2026-12-31
+    tried: "Survey of Consumer Finances codebook 2022"
+    url: https://www.federalreserve.gov/econres/files/codebk2022.txt
+    outcome: unreliable
+    why: "Wealth is recorded for the couple together, so couples rank higher by construction."
+  - date: 2026-12-31
+    tried: "Norway StatBank API, searches for cohabiting, marital status, couple and household type with income, wealth and employment"
+    url: https://data.ssb.no/api/pxwebapi/v2/tables
+    outcome: lacks-it
+    why: "Household income by household type only. Employed persons by household type (14651) starts in 2023."
+  - date: 2026-12-31
+    tried: "Sweden Statistikdatabasen API, income or employment with marital, household or family status"
+    url: https://statistikdatabasen.scb.se/api/v2/tables
+    outcome: lacks-it
+    why: "Household income by household type and age only. No persons by own income and couple status."
+  - date: 2026-12-31
+    tried: "Denmark StatBank API and website"
+    url: https://api.statbank.dk/v1/tables
+    outcome: blocked
+    why: "Connection timed out on three tries."
+    retry: "Try again later or from a browser."
+  - date: 2026-12-31
+    tried: "SOEP data access and AI policy (DIW)"
+    url: https://www.diw.de/en/diw_01.c.1019277.en/soep_ai_and_llm_use_policy.html
+    outcome: blocked
+    why: "Contract with an institution; individuals can't use the data. AI tools may not manage, process or analyse it. Personal wealth 2002, 2007, 2012 and 2017."
+    retry: "A person at a research institution runs the script and passes on the table, as research/restricted-data.md describes."
+  - date: 2026-12-31
+    tried: "HILDA access rules"
+    url: https://ada.edu.au/longitudinal-studies-data-access-and-use-guidelines/
+    outcome: blocked
+    why: "Approved researchers in government, universities and non-profits, with a signed deed. Read in search results only; no AI rule seen."
+    retry: "Application to the Australian Data Archive."
+  - date: 2026-12-31
+    tried: "Luxembourg Income Study eligibility and variable list"
+    url: https://www.lisdatacenter.org/data-access/lissy/eligibility/
+    outcome: blocked
+    why: "Registration needed. Has partner, marital, age and pilabour. What partner covers varies by country and wasn't checked. No AI rule found."
+    retry: "Register, then read the METIS notes on partner. Free for students and for researchers in contributing countries, including the UK."
+  - date: 2026-12-31
+    tried: "Eurostat EU-SILC and EU-LFS microdata"
+    url: https://ec.europa.eu/eurostat/web/microdata/public-microdata/statistics-on-income-and-living-conditions
+    outcome: blocked
+    why: "Scientific files are for recognised research entities. The open EU-SILC files are synthetic, and the open EU-LFS files have noise added."
+    retry: "Application through a recognised research entity."
+  - date: 2026-12-31
+    tried: "Household Finance and Consumption Survey (ECB)"
+    url: https://www.ecb.europa.eu/stats/ecb_surveys/hfcs/html/index.en.html
+    outcome: blocked
+    why: "Page did not load. Search results: access by application, data deleted within five years. Whether any wealth is recorded per person wasn't checked."
+    retry: "Open in a browser."
+  - date: 2026-12-31
+    tried: "DNB Household Survey, Netherlands"
+    url: https://www.dhsdata.nl
+    outcome: blocked
+    why: "Registration through Centerdata. Has an assets and liabilities questionnaire. Read in search results only; sample size at 25-34 not checked."
+    retry: "Register."
+  - date: 2026-12-31
+    tried: "Bank of Italy household survey (SHIW) microdata"
+    url: https://www.bancaditalia.it/statistiche/tematiche/indagini-famiglie-imprese/bilanci-famiglie/distribuzione-microdati
+    outcome: partial
+    why: "Open files to 2022, seen in search results; the pages gave 404 to curl. Cohabitation, own income and own wealth not confirmed. The 2020 sample was redesigned."
+    retry: "Read the documentation in a browser."
+  - date: 2026-12-31
+    tried: "Canadian Income Survey public use file"
+    url: https://www150.statcan.gc.ca/n1/en/catalogue/72M0003X
+    outcome: partial
+    why: "Public files exist for 2018 and 2021 at least. Common-law status, age bands and own earnings not confirmed. 403 to curl."
+    retry: "Read the record layout in a browser."
+  - date: 2026-12-31
+    tried: "Hellstrand 2022, Finland, text on income quartiles"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9127029/
+    outcome: partial
+    why: "Own annual income. Yearly transitions into and out of couples among the childless, not the share in a couple. The appendix chart was not read."
+  - date: 2026-12-31
+    tried: "Germany, wealth and couples' life satisfaction (SOEP)"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9550900/
+    outcome: lacks-it
+    why: "Studies people already in couples."
+  - date: 2026-12-31
+    tried: "Korea, Population Dynamics Panel 2015-2023, income (press reports)"
+    url: https://www.newsis.com/view/NISX20251216_0003442733
+    outcome: partial
+    why: "Married or not at 31-32, and marriage within three years, above or below average income. Papers disagree on some figures, so use the original tables."
+    retry: "Release and tables from the Ministry of Data and Statistics."
+  - date: 2027-01-01
+    tried: "Canada Labour Force Survey public file 71M0001X, 2010 and November 2026 codebooks"
+    url: https://www150.statcan.gc.ca/n1/pub/71m0001x/71m0001x2021001-eng.htm
+    outcome: found
+    why: "Monthly 2006-2026, open. age_12 (5-year), marstat (common-law separate), lfsstat, hrlyearn (employees only). 403 to curl, opens in a browser."
+  - date: 2027-01-01
+    tried: "Canadian Income Survey public file 72M0003X, SAS layouts for 2017, 2021 and 2022"
+    url: https://www150.statcan.gc.ca/n1/pub/72m0003x/72m0003x2024001-eng.htm
+    outcome: partial
+    why: "Own earnings (EARNG), common-law and 5-year ages from 25. Download 2017-2022 only; 2012-2016 listed as DVD orders, so nothing near 2010."
+    retry: "Order the 2012-2016 files from Statistics Canada."
+  - date: 2027-01-01
+    tried: "Canada SLID public file 75M0010X"
+    url: https://www150.statcan.gc.ca/n1/en/catalogue/75M0010X
+    outcome: partial
+    why: "Person file with income, labour and family variables. No download link found; years and variables not confirmed."
+    retry: "Ask Statistics Canada for the files, or read the SLID guides."
+  - date: 2027-01-01
+    tried: "Canada Survey of Financial Security public file 13M0006X"
+    url: https://www150.statcan.gc.ca/n1/en/catalogue/13M0006X
+    outcome: lacks-it
+    why: "Produced at the economic family level, 1999-2023. No own wealth."
+  - date: 2027-01-01
+    tried: "Spain EPA microdata, record layouts 2005, 2021 and 2026"
+    url: https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176918&menu=resultados&idp=1254735976595
+    outcome: found
+    why: "Employment (AOI), 5-year age, and NCONY, the partner's line number in the dwelling. 117,500 people a quarter. CC BY 4.0. No pay variable seen."
+  - date: 2027-01-01
+    tried: "Spain Survey of Household Finances (EFF), 2022 questionnaire and user guide"
+    url: https://app.bde.es/efs_www/documents?lang=EN
+    outcome: lacks-it
+    why: "Wealth is per household. Eight waves 2002-2022, registration. Own pay per member not checked."
+  - date: 2027-01-01
+    tried: "Bank of Italy household survey (SHIW), new statistics portal: 2022 file description, questionnaire, historical archive variable list"
+    url: https://statistiche.bancaditalia.it/accedi-ai-dati/dati-granulari-research-data-center/ibf-indagine-sui-bilanci-delle-famiglie-italiane
+    outcome: partial
+    why: "Own income, single-year age and cohabiting partner. Savings per family; owners of the home listed by person without shares. About 16,000 people of all ages. The old pages give 404."
+  - date: 2027-01-01
+    tried: "DNB Household Survey, 2010 and 2024 codebooks"
+    url: https://www.dhsdata.nl
+    outcome: unreliable
+    why: "Assets per person, but joint assets are reported by one member only. 2,787 people with asset totals in 2024, all ages. Registration."
+  - date: 2027-01-01
+    tried: "PSID conditions of use"
+    url: https://simba.isr.umich.edu/u/conduse.aspx
+    outcome: blocked
+    why: "AI tools are strictly prohibited and data can't go to third parties. Wealth is for the family unit, seen in search results only."
+    retry: "None while the AI ban stands, unless a person runs the script."
+  - date: 2027-01-01
+    tried: "ECB Household Finance and Consumption Survey, survey page and access form"
+    url: https://www.ecb.europa.eu/stats/ecb_surveys/hfcs/html/index.en.html
+    outcome: lacks-it
+    why: "Assets and debts are per household; only jobs, income and pension entitlements are per person. Application with ID and CV; no transfer to third parties. Opens in a browser."
+  - date: 2027-01-01
+    tried: "Denmark StatBank API, website and mobile site"
+    url: https://api.statbank.dk/v1/tables
+    outcome: blocked
+    why: "Timed out from curl, Chrome and web fetch. Search results show INDKP by own income, age and sex without family type, and INDKF by family type for families."
+    retry: "Another network, or a person opening INDKP and INDKF."
+  - date: 2027-01-01
+    tried: "Korea Population Dynamics Panel, releases for 2015-2023 and 2024"
+    url: https://www.mods.go.kr/board.es?mid=a10301020700&bid=0073
+    outcome: partial
+    why: "Never married by above or below average pay, men 32 and women 31-32, in 2015, 2020 and 2021, and marriage within three years. Marriage only; regular employees only. Replaces the press figures."
+  - date: 2027-01-01
+    tried: "Luxembourg Income Study, METIS notes on partner and relation, 39 countries"
+    url: https://www.lisdatacenter.org/frontend
+    outcome: partial
+    why: "partner includes cohabiting couples by definition; coded apart from spouses near 2010 and from 2021 in 23 high-income countries. South Korea spouses only; Philippines none. Net worth per household. No AI rule on public pages."
+    retry: "A person registers and asks LIS in writing about AI tools."
+  - date: 2027-01-01
+    tried: "IPUMS International, INCEARN availability and terms of use"
+    url: https://international.ipums.org/international-action/variables/INCEARN
+    outcome: lacks-it
+    why: "Near 2010 and in 2020 only for Mexico, the US and Puerto Rico, and nothing after 2020. No redistribution to third parties; AI not mentioned."
+  - date: 2027-01-01
+    tried: "HILDA User Manual Release 25, and DSS access page"
+    url: https://melbourneinstitute.unimelb.edu.au/hilda/for-data-users/user-manuals
+    outcome: blocked
+    why: "Bank accounts, superannuation and personal debts are per person; home, shares and business per household. Approved researchers only. Guidelines not read: the Australian Data Archive is closed until 4 January 2027."
+    retry: "From 4 January 2027, read the access and use guidelines on ada.edu.au for an AI rule."
+  - date: 2027-01-01
+    tried: "Azzollini, Breen and Nolan 2023, LIS working paper 856"
+    url: https://lisdatacenter.org/wps/liswps/856.pdf
+    outcome: lacks-it
+    why: "Earnings inequality and single-adult households in 28 OECD countries, 2016 wave only, ages 20-65. No share in a couple by own earnings over time."
+  - date: 2027-01-01
+    tried: "de Hoon, Keizer and Dykstra 2015, LIS working paper 642"
+    url: https://ideas.repec.org/p/lis/liswps/642.html
+    outcome: partial
+    why: "Married men earn 7% more than unmarried men on average, 29 countries. Earnings gap, not the share in a couple, and no trend. Abstract only."
+  - date: 2027-01-01
+    tried: "Kalmijn 2013, educational gradient in marriage, 25 European countries"
+    url: https://dare.uva.nl/id/29b70ecd-5fe9-44e6-9ffc-76c8400a4352
+    outcome: partial
+    why: "Married or cohabiting at 40-49 by education. Not by earnings, and no trend since 2010. Abstract only."
+  - date: 2027-01-01
+    tried: "Sturm and Van Bavel 2024, ever entering a cohabiting union by education, 28 countries"
+    url: https://www.demographic-research.org/articles/volume/51/43
+    outcome: partial
+    why: "European Social Survey 2002-2022, born 1960-1985, by education. Not by earnings. Abstract only."
+  - date: 2027-01-01
+    tried: "Hsu and Engelhardt 2024, unstable work and union formation, EU-SILC, 26 countries"
+    url: https://link.springer.com/article/10.1007/s10680-024-09698-3
+    outcome: partial
+    why: "Entry into unions after temporary work or unemployment, 2010-2019. Not the share in a couple over time. Search result only; the page returned a stub."
+    retry: "Open in a browser."
+  - date: 2027-01-01
+    tried: "Web searches for a cross-country trend in the share in a couple by own earnings"
+    outcome: nothing-found
+    why: "Wordings: living with partner by own earnings with LIS; relationship recession with harmonised microdata; men's earnings and union formation with EU-SILC; singlehood and partnership status with LIS; educational gradient in union; register income quartile and unpartnered men; unpartnered by labour earnings quantile."
+    retry: "Google Scholar citations of Kalmijn 2013 and of LIS working paper 642."
+  - date: 2027-01-01
+    tried: "SIPP public-use files, 2014 panel waves 1-4 and 2018-2025"
+    url: https://www2.census.gov/programs-surveys/sipp/data/datasets/
+    outcome: found
+    why: "Own net worth, December partner pointers and 240 replicate weights for December 2013 to December 2024. Falls about 6 points more than the ACS; response under 50% since 2019."
+    retry: "The 2026 file, for December 2025."
+  - date: 2027-01-01
+    tried: "SIPP 2008 panel, wave 7 asset topical module dictionary"
+    url: https://www2.census.gov/programs-surveys/sipp/tech-documentation/data-dictionaries/2008/sipp-2008-panel-wave-07-topical-module-data-dictionary.pdf
+    outcome: lacks-it
+    why: "Net worth is for the household, and student loans are included in other debts. The dictionaries for waves 4 and 10 were not read."
+  - date: 2027-01-01
+    tried: "SIPP user guides, source and accuracy statements and user notes"
+    url: https://www2.census.gov/programs-surveys/sipp/tech-documentation/
+    outcome: found
+    why: "Rules for joint assets, response rates, 2018 question and imputation changes, telephone interviewing from March 2020."
+  - date: 2027-01-01
+    tried: "ENAHO, Peru, 2008-2025, test of the fall after 2022"
+    url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1031-Modulo02.zip
+    outcome: found
+    why: "Real fall 2022-25. The sample was heavily renewed in 2020-21 with areas that had higher coupling, and all area codes changed in 2015. Foreign-born people are 1-1.5% of ages 20-39 and don't explain it."
+  - date: 2027-01-01
+    tried: "ENDES, Peru, 2009-2025, women 20-39 married or cohabiting"
+    url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1038-Modulo1635.zip
+    outcome: found
+    why: "Falls 5.4 points 2019-25, near ENAHO's 6.3, with no clear speed-up against 2015-19. Levels are 8-11 points above ENAHO's."
+  - date: 2027-01-01
+    tried: "INEI vital statistics 2022 and 2025 reports, registered marriages in Peru"
+    url: https://www.gob.pe/institucion/inei/informes-publicaciones/8974909-estadisticas-vitales-nacimientos-defunciones-matrimonios-y-divorcios-2025
+    outcome: found
+    why: "84,738 in 2019 and 63,036 in 2025. Most young couples cohabit, so weak evidence on coupling."
+    retry: "Annex for marriages by age."
+  - date: 2027-01-01
+    tried: "Peru 2025 census, marital status"
+    url: https://sistemas.inei.gob.pe/dir-segmentacion-ci/postcensal/prod/adjuntos/publicaciones/Presentacion_resultados.pdf
+    outcome: blocked
+    why: "404 by curl. Two web searches found population and age results only."
+    retry: "Open in a browser, or a later INEI release."
+  - date: 2027-01-01
+    tried: "INDEC EPH quarterly microdata, Argentina, 2003-2026"
+    url: https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos
+    outcome: found
+    why: "All quarters except the first half of 2003, Q3 2007, all of 2014 but Q2, 2015 and Q1 2016. File names vary; the R package eph gives them. No area code, so cluster by dwelling."
+  - date: 2027-01-01
+    tried: "INEI ENAHO technical sheets, sampling design and errors"
+    url: https://proyectos.inei.gob.pe/microdatos/
+    outcome: partial
+    why: "Gives strata and conglomerates but no error formulas."
+  - date: 2027-01-01
+    tried: "IBGE PNAD Continua, first visits, 2012-2025"
+    url: https://ftp.ibge.gov.br/Trabalho_e_Rendimento/
+    outcome: found
+    why: "Own usual earnings, employment and survey design. No first visit for 2020-21."
+  - date: 2027-01-01
+    tried: "CASEN, Chile, 2006-2024 microdata"
+    url: https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen
+    outcome: found
+    why: "Open. Own earnings from all jobs, with missing amounts filled in by the ministry. The 2022 income results PDF returned 403 to curl."
+  - date: 2027-01-01
+    tried: "DANE GEIH sampling errors, Colombia: error relativo, coeficiente de variacion, diseno muestral segmentos conglomerados"
+    url: https://microdatos.dane.gov.co/index.php/catalog/819
+    outcome: nothing-found
+    why: "Two wordings searched. The files have no area code, so margins allow for clustering by home only."
+    retry: "Statistical annex and methodology DSO-GEIH-MET-001, not opened."
+  - date: 2027-01-01
+    tried: "Canada Labour Force Survey public files, yearly zips 2006-2025"
+    url: https://www150.statcan.gc.ca/n1/pub/71m0001x/2021001/hist/2010-CSV.zip
+    outcome: found
+    why: "These download by script although the catalogue page returns 403. Charted by hourly wage and employment. Change at 30-34 in 2011-21 is smaller than in the census."
+  - date: 2027-01-01
+    tried: "INE, measured effect of the 2021 changes to the EPA"
+    url: https://www.ine.es/inebaseDYN/epa30308/docs/medida_efecto_epa_cambios2021.pdf
+    outcome: found
+    why: "No relevant effect on the main estimates. The share with a partner wasn't tested."
 next:
-  - US by wealth or housing tenure - Survey of Consumer Finances or PSID; ACS tenure is the household's, so it follows from living as a couple.
-  - UKHLS, HILDA, SOEP or EU-SILC microdata by own earnings (registration needed).
-  - Korea, Population Dynamics Panel release (Ministry of Data and Statistics), by income.
-  - Statistics Norway, Sweden and Denmark tables by income, not queried for income.
+  - Luxembourg Income Study, own earnings in over 20 high-income countries. A person registers first and asks in writing about AI tools.

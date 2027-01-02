@@ -1,14 +1,12 @@
-# Value of Family Support per Child
+# Value of family support per child
 
 ```{warning}
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most rich countries spend more on each child than they did in 2010, yet fertility has fallen in most of them. Amounts here are in purchasing power parity (PPP) dollars, which adjust for prices, so a dollar buys about the same in each country. They count what the state pays, which is less than a child costs to raise.
+Most rich countries spend more on each child than they did in 2010, yet fertility has fallen in most of them. Amounts here are in purchasing power parity (PPP) dollars, so a dollar buys about the same in each country. They count what the state pays, which is less than a child costs to raise.
 
 ## Spending per child
-
-At 2019 rates the typical OECD country spends about $130,000 on each child from birth to 18, up from $106,000 at 2010 rates. This covers birth grants, child benefits, leave pay, tax breaks and services such as childcare.
 
 ::::{tab-set}
 
@@ -28,6 +26,8 @@ At 2019 rates the typical OECD country spends about $130,000 on each child from 
 ```{raw} html
 <iframe src="../_static/oecd/spending_first_later.html" style="width: 100%; height: 850px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
+
+Child benefits often favour later children. In 11 of the 27 countries with benefit rates a later child brings in at least a quarter more than a first. The estimate can't show whether the same is true of leave, childcare or most tax breaks.
 :::
 
 :::{tab-item} By type and child
@@ -203,13 +203,13 @@ At 2019 rates the typical OECD country spends about $130,000 on each child from 
 ```{note}
 OECD Family Database [PF1.1](https://webfs.oecd.org/els-com/Family_Database/PF1_1_Public_spending_on_family_benefits.xlsx), public spending on family benefits as % of GDP; World Bank [GDP per head, PPP](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD); children under 18 from [UN World Population Prospects 2024](https://population.un.org/wpp/). 2024 dollars. Totals are 18 times one year's spending per child under 18, so they show what a childhood would receive if that year's spending lasted, not what any child actually received. Birth grants and leave pay are included, spread over all children, and count for slightly less than their full amount where births have fallen. 35 OECD countries with data for both years; typical country is the median. Spending exclusively on families: birth grants, child benefits, leave pay, childcare and early education, and tax breaks. Schools, health and housing are not included. Tax breaks were reported every other year at first and are filled between the years either side.
 
-2021 is in the table but not the chart, because one-off pandemic payments raise it, most of all in Chile. Total fertility rates from the same UN source. Rank correlation with the change in fertility 2010–2019: spending per child in 2010 −0.18, change in spending +0.33 (p about 0.05). GDP growth has the same correlation, +0.32. Luxembourg's figure includes benefits paid to cross-border workers. The OECD says the UK is probably underestimated in recent years because the tax part of its tax credits is no longer reported, so its fall is partly a change in the data.
+2021 is in the table but not the chart, because one-off pandemic payments raise it, most of all in Chile. Total fertility rates from the same UN source. Rank correlation with the change in fertility 2010–2019: spending per child in 2010 −0.18, change in spending +0.33 (p about 0.05). GDP growth has the same correlation, +0.32. Luxembourg's figure includes benefits paid to cross-border workers. The OECD says the UK is probably underestimated in recent years because the tax part of its tax credits is no longer reported, so its fall is partly a change in the data. Fertility in Finland and Norway fell by over a fifth despite spending that was already among the highest.
 
-**By type.** OECD Social Expenditure Database [family programmes](https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_FAM,1.0/all?startPeriod=2000), which add up to PF1.1's cash and services; tax breaks from PF1.1. 2000 to 2021–2023, depending on the country. Other covers one-off and birth grants, home help and accommodation, and the remaining cash and services. Luxembourg, up to about $307,000 for child benefits alone, is in the table only. Chile's 2020–2021 pandemic payments run off the top of the scale. A dash means nothing reported in either year. Bulgaria, Croatia and Romania are not in PF1.1, so their tax breaks are unknown.
+**By type.** OECD Social Expenditure Database [family programmes](https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_FAM,1.0/all?startPeriod=2000), which add up to PF1.1's cash and services; tax breaks from PF1.1. 2000 to 2021–2023, depending on the country. Other covers one-off and birth grants, home help and accommodation, and the remaining cash and services. Luxembourg, up to about $307,000 for child benefits alone, is in the table only. Chile's 2020–2021 pandemic payments run off the top of the scale. A dash means nothing reported in either year. Bulgaria, Croatia and Romania are not in PF1.1, so their tax breaks are unknown. In about two thirds of countries childcare and early education rose more than any other type. Poland, Canada and Lithuania are the main exceptions to the flat trend in child benefits. Leave pay generally rose a little.
 
 **First and later children.** An estimate for 2019: governments don't report spending by birth order. Each type is shared out by the birth order of the children it serves: all under 18 for child benefits, tax breaks and other support, ages 1–5 for childcare, and newborns for leave pay. Birth order is from the [Human Fertility Database](https://www.humanfertility.org/), or OECD [SF2.1](https://webfs.oecd.org/els-com/Family_Database/SF_2_1_Fertility_rates.xlsx) where it has no series, for births since 2000; years without data take the nearest one. The two amounts add up to the country's spending per child, so they depend on how many first and later children there are as well as on the rates.
 
-Child benefits are also weighted by what each extra child adds to family benefits in OECD [PF1.3](https://webfs.oecd.org/els-com/Family_Database/PF1_3_Family_Cash_Benefits.xlsx) (chart C): 2024 rates, two parents earning the median, one of them part-time, youngest child aged 6. Rates have changed since 2019 in some countries, such as Italy, Latvia and Estonia. In France the general allowance starts with the second child, but some of its spending reaches low-income families with one child, so its first-child amount is too low. South Korea pays the same for every child. Bulgaria, Chile, Croatia, Czechia, Portugal, Türkiye and the US have no child benefit split, because income tests distort the comparison or rates are missing. Hungary's tax breaks follow its statutory rates (HUF 10,000 a month with one child, 20,000 each with two, 33,000 each with three). Every other type is assumed to be worth the same for each child, so its split shows only the mix of children. Australia, Colombia, Israel, Mexico and New Zealand have no births by order here.
+Child benefits are also weighted by what each extra child adds to family benefits in OECD [PF1.3](https://webfs.oecd.org/els-com/Family_Database/PF1_3_Family_Cash_Benefits.xlsx) (chart C): 2024 rates, two parents earning the median, one of them part-time, youngest child aged 6. Rates have changed since 2019 in some countries, such as Italy, Latvia and Estonia. In France the general allowance starts with the second child, but some of its spending reaches low-income families with one child, so its first-child amount is too low. South Korea pays the same for every child. Bulgaria, Chile, Croatia, Czechia, Portugal, Türkiye and the US have no child benefit split, because income tests distort the comparison or rates are missing. Hungary's tax breaks follow its statutory rates (HUF 10,000 a month with one child, 20,000 each with two, 33,000 each with three). Every other type is assumed to be worth the same for each child, so its split shows only the mix of children. Australia, Colombia, Israel, Mexico and New Zealand have no births by order here. The gap between first and later children is widest in France, Estonia, Latvia and Slovenia, whose benefits rise steeply with family size. First children are a little under half of all children in most countries.
 
 **By type and child.** An estimate, 2010 to 2021–2022, of what one first, second or third child gets, unlike the split above, which divides up the total. Second and third children have their own line only where rates by child are known: child benefits (the same PF1.3 rates) and Hungary's tax breaks. Where all three get the same, the lines coincide. Faint lines are the average child, because no source gives the difference. The 2024 rates are held constant back to 2010, except where a reform changed them, so a split starts in 2013 in Slovenia, 2017 in Canada, 2018 in Estonia, Greece, Lithuania and South Korea, and 2020 in Poland, whose 500+ went mainly to second and later children in 2016–2019. Estonia (€60, €60 and €400 a month in 2018–2022) and Japan (equal in 2010–2011, then ¥15,000 rather than ¥10,000 a month for a third child aged 3–12) use national rates. Italy has only average lines, because its current rates began in 2022 and no source was found for how the earlier allowance differed by child. Latvia, whose rates also changed in 2022, is left out. Large-family supplements are counted for the whole of a third child's childhood, although families often lose them sooner, so the third child's line is too high and the others too low, most of all in Estonia, Hungary and Lithuania.
 
@@ -221,15 +221,13 @@ Child benefits are also weighted by what each extra child adds to family benefit
 
 ::::
 
-Most of the growth was in childcare. Spending on childcare and early education rose in almost every country, and in about two thirds it rose more than any other type. Child benefits barely changed in the typical country and fell in about half, with Poland, Canada and Lithuania the main exceptions. Leave pay generally rose a little. This means support increasingly helps parents work, and in many countries it added little to a family's income.
+At 2019 rates the typical OECD country spends about $130,000 on each child from birth to 18, up from $106,000 at 2010 rates. This covers birth grants, child benefits, leave pay, tax breaks and services such as childcare.
 
-Child benefits often favour later children. First children are a little under half of all children in most countries, but in 11 of the 27 with benefit rates a later child brings in at least a quarter more than a first. The gap is widest in France, Estonia, Latvia and Slovenia, whose benefits rise steeply with family size. The estimate can't show whether the same is true of leave, childcare or most tax breaks.
+Most of the growth was in childcare. Spending on childcare and early education rose in almost every country, while child benefits barely changed in the typical country and fell in about half.
 
-Countries that raised spending faster between 2010 and 2019 tended to have slightly smaller declines in fertility. However, so did countries whose economies grew faster, and these are often the same countries. There are also large exceptions. South Korea tripled its spending per child from a very low level and had the steepest decline of all, while fertility in Finland and Norway fell by over a fifth despite spending that was already among the highest.
+Countries that raised spending faster between 2010 and 2019 tended to have slightly smaller declines in fertility. However, so did countries whose economies grew faster, and these are often the same countries. There are also large exceptions, as South Korea tripled its spending per child from a very low level and had the steepest decline of all.
 
 ## Cash policies since 2010
-
-This is what the changes since 2010 are worth to a family whose child was born in 2025, added up from birth to 18.
 
 ::::{tab-set}
 
@@ -324,7 +322,7 @@ National changes to cash support, 2010–2025, at 2025 rates, in the 18 countrie
 
 Family: two parents on average earnings. The value of a second or third child is what the family gains by having it, including higher rates for older children. Payments only for low-income families, those lost only by high earners (France 2013–2015) and paid leave are left out. Leave pay depends on each parent's earnings and on how the parents share it, so it has no single value per child. France therefore has no entry, and Iran has none because no reliable amounts were found. Belarus's 2013 childcare allowance and Taiwan's 2014 birth benefit depend on wages and could not be valued.
 
-By type: birth payments include vouchers and grants that are paid in instalments, as for later children in Serbia. Allowances for the first years stop by age 5; child allowances run at least to age 7. Childcare, leave pay and general services are not valued by birth order, because no source splits them that way.
+By type: birth payments include vouchers and grants that are paid in instalments, as for later children in Serbia. Allowances for the first years stop by age 5; child allowances run at least to age 7. Childcare, leave pay and general services are not valued by birth order, because no source splits them that way. The extra for a third child comes through child allowances in Estonia and Japan, tax breaks and housing in Hungary, and birth payments in Belarus, Serbia and Singapore. Allowances for the first years of life usually pay the same for every child. In Belarus only the third child counts, and only in Russia did a first child gain more than a third.
 
 Older benefits whose value inflation has eroded are not subtracted, so totals overstate the real gain, most of all in Hungary, where the basic family allowance stayed fixed from 2008, and in Türkiye. Estonia: third child's allowance for 14 years, until the eldest of children born 2.5 years apart turns 19. Hungary: tax relief before the January 2026 doubling; home grant and loan write-off not in totals, but shown by type. Italy: average, as amounts depend on income. Rank correlation of the total with the change in fertility 2010–2023 across 16 countries: about +0.3 for each birth order, not distinguishable from zero.
 ```
@@ -332,24 +330,30 @@ Older benefits whose value inflation has eroded are not subtracted, so totals ov
 
 ::::
 
-Most of the new money goes to larger families. In nine of the 16 countries a third child gained more than a first, often several times as much, and in Belarus only the third counts. However, the decline in births has mostly been in [first births](../comparisons/country-comparison-first-births.md), so much of this support reaches people who have already started a family.
+Most of the new money goes to larger families. In nine of the 16 countries a third child gained more than a first, often several times as much.
 
-The extra for a third child comes from different payments in each country. It comes through child allowances in Estonia and Japan, tax breaks and housing in Hungary, and birth payments in Belarus, Serbia and Singapore. Allowances for the first years of life usually pay the same for every child. Only in Russia did a first child gain more than a third.
-
-Large payments have not prevented declines. Poland's changes are worth almost $100,000 per child, by far the most for a first child, and its fertility is now lower than before they began. Finland's changes are worth about $1,000 and its decline was much steeper, so the money may have reduced the decline. However, across these countries the correlation is too weak to tell from chance.
+Poland's changes are worth almost $100,000 per child, by far the most for a first child. Finland's are worth about $1,000.
 
 ## Cost of an extra birth
 
-The cost to the state of each extra birth is much higher than the payment itself, because the payment also goes to every family that would have had the child anyway. If a benefit raises births by 5%, about 20 families are paid for each extra birth.
+::::{tab-set}
 
+:::{tab-item} Data
 | Policy | Cost per extra birth | As published | Study |
 |---|--:|---|---|
 | Australia, Baby Bonus (2004) | about $60,000 | A$50,000 | [e61 2025](https://e61.in/wp-content/uploads/2025/09/RN_BabyBonus.pdf) |
 | Russia, maternity capital (2007) | about $135,000 | US$50,000 | [Sorvachev and Yakovlev 2020](https://docs.iza.org/dp13019.pdf) |
 | Poland, Family 500+ (2016) | about $1.1 million | US$389,000 | [Gromadzki 2024](https://docs.iza.org/dp17456.pdf) |
+:::
 
+:::{tab-item} Notes
 ```{note}
 Converted from national currency at the PPP rate for household consumption in the policy's first year, then to 2024 dollars with US consumer prices. PPP amounts are higher than the published US dollar amounts because prices in Poland and Russia are lower than in the US. The published US dollar figures are taken as market-rate dollars. Methods differ: the Australian and Russian studies estimate larger effects on births than most others, which lowers the cost, and one-off payments are cheaper than 18 years of monthly ones.
 ```
+:::
 
-A one-off payment looks far cheaper per extra birth than a monthly benefit. However, this is based on three studies with different methods, and some of the extra births may only have come earlier. **Raising births through [cash](../factors/child-benefits.md) alone therefore appears possible but expensive, and the amounts paid so far have not been enough to offset the decline.**
+::::
+
+The cost to the state of each extra birth is much higher than the payment itself, because the payment also goes to every family that would have had the child anyway. If a benefit raises births by 5%, about 20 families are paid for each extra birth.
+
+A one-off payment looks far cheaper per extra birth than a monthly benefit. However, this is based on three studies with different methods, and some of the extra births may only have come earlier.

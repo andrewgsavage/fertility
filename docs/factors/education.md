@@ -22,7 +22,7 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 If rising education were the main cause, birth rates at each education level would have stayed the same while more women moved into the higher levels, where births are later and fewer. Instead, in many countries rates at a given age fell by similar proportions at every level ([Education](../background/education-age-curves.md)). In several central, eastern and southern European countries graduates' rates mostly fell, while those of less educated women held or rose.
 
-In the US, more women having degrees explains about 15% of the fall in births across the 20s ([Birth rates by age and education](../detail/birth-rates-by-education.md#how-much-of-the-us-fall-is-due-to-education)). Rising education matters more in lower-income countries. Where fertility fell most, it accounts for about three-tenths of the decline, and falls within education levels for about two-thirds ([Education: evidence by country](../detail/education-by-country.md#lower-income-countries-dhs-surveys)).
+In the US, more women having degrees explains about 15% of the fall in births across the 20s ([Birth rates by age and education](../detail/birth-rates-by-education.md#united-states-births-and-the-education-mix)). Rising education matters more in lower-income countries. Where fertility fell most, it accounts for about three-tenths of the decline, and falls within education levels for about two-thirds ([Birth rates and education by country](../detail/education-by-country.md#lower-income-countries-dhs-surveys)).
 
 ## Across countries, 2010–2019
 
@@ -53,6 +53,12 @@ This suggests part of the fall in births at young ages is a delay caused by long
 ```{note}
 Both studies' figures are from their abstracts. The Swedish study compares women born in December and January, who start school a year apart. Its cohorts, and Belgium's, had their children before the 2010s.
 ```
+
+## Does education cause it?
+
+[Coupling](../detail/coupling-by-education.md) has fallen at least as much among people without degrees in the US, the UK, the rest of Europe, Japan and Brazil, men especially. This suggests longer education explains little of the fall in coupling since 2010. In China it accounts for part of the fall in marriage among women in their twenties.
+
+[Virtanen et al. 2024](https://www.etla.fi/wp-content/uploads/ETLA-Working-Papers-116.pdf) compare Finnish applicants just above and just below admission cutoffs. Gaining a place in further education raised women's chance of finding a partner or having children, and men's effects were near zero. Enrolment may still delay partnering, but this is the opposite of education permanently reducing it.
 
 ## Findings in the source registry
 

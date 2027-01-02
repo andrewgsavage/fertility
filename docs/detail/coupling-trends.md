@@ -4,9 +4,9 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer young adults live with a partner than in 2010, in almost all countries with data. The decline is strongest at the youngest ages, and in some countries is smaller or absent in the 30s, so part of it is couples forming later. How coupling relates to first births is on [Partnership formation](../factors/partnership-formation.md) and [Coupling](../background/coupling.md), and where people without a partner live instead is on [Living arrangements](living-arrangements.md).
+Fewer young adults live with a partner than in 2010, in almost all countries with data. The decline is strongest at the youngest ages, and in some countries is smaller or absent in the 30s, so part of it is couples forming later.
 
-## Coupling rate at 25–34, by country
+## Ages 25–34, by country
 
 ::::{tab-set}
 
@@ -39,7 +39,7 @@ Fewer young adults live with a partner than in 2010, in almost all countries wit
 ```{note}
 FT analysis of ILO harmonised labour force microdata ([ILO data explorer](https://rshiny.ilo.org/dataexplorer5/)), [Arab Barometer](https://www.arabbarometer.org/survey-data/), [Demographic and Health Surveys](https://dhsprogram.com/) and national statistics agencies. Both sexes; 25–34 only.
 
-Values read from the chart data of the FT's [The relationship recession is going global](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) (John Burn-Murdoch, 11 January 2025), people aged 25–34 married or cohabiting. Countries with falls under 2.5 points: Germany, the Netherlands, Poland, Algeria, Bangladesh, Pakistan, Cambodia and Kenya. The US TFR split uses the American Community Survey, following [Lyman Stone](https://ifstudies.org/blog/no-ring-no-baby).
+Values read from the chart data of the FT's [The relationship recession is going global](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) (John Burn-Murdoch, 11 January 2025), people aged 25–34 married or cohabiting. Countries with falls under 2.5 points: Germany, the Netherlands, Poland, Algeria, Bangladesh, Pakistan, Cambodia and Kenya. The US TFR split uses the American Community Survey, following [Lyman Stone](https://ifstudies.org/blog/no-ring-no-baby). In 1960–1980 most of the US fall was fewer births among couples (−35.7%, against −14.0% from fewer couples). In 2000–2022 fewer couples accounted for −14.5% and fewer births among couples −2.5%.
 ```
 :::
 
@@ -47,11 +47,7 @@ Values read from the chart data of the FT's [The relationship recession is going
 
 The share of 25–34-year-olds in a couple fell after 2010 in all 41 countries with data, with large falls in places as different as South Korea, Jordan, Türkiye and Mexico. In a few, such as Germany, Poland and Pakistan, the falls are small.
 
-The FT also splits the change in the US TFR into fewer couples and fewer births per couple. In 1960–1980 most of the fall was fewer births among couples (−35.7%, against −14.0% from fewer couples). In 2000–2022 it was the reverse, with fewer couples accounting for −14.5% and fewer births among couples −2.5%. [Fewer couples or fewer births per couple](couples-vs-births-per-couple.md) shows this split depends on how births outside couples are counted.
-
-## Coupling by single-year age, national sources
-
-National sources give single years of age for a few countries, and five-year groups for Spain, which avoids the 10-year bands that hide when couples form.
+## By single year of age, national sources
 
 ::::{tab-set}
 
@@ -100,87 +96,19 @@ National sources give single years of age for a few countries, and five-year gro
 
 Share living with a spouse or cohabiting partner. Registers for Denmark, Finland and the Netherlands and population estimates for Canada give single years of age; the US Census Bureau's CPS tables give 18–24 and 25–34 only, and Spain's household survey five-year groups. Both sexes is the mean of the women's and men's shares. Denmark and the US match the FT to within 2 points in every year, so those are the FT's sources. Finland's register is a steady 4 points below the FT, the Netherlands 2–9 points below and Canada's estimates about 3 points below in 2010 and 2016, so for those the FT probably used survey data.
 
-Spain's two surveys are within 3 points of each other for women in 2018. The household survey is 1 point below the FT in 2013 and 2 above it in 2020, for both sexes at 25–34. The [2021 census](https://ine.es/censos2021/censos2021_meto.pdf) isn't used: it finds couples in administrative records, which miss unmarried couples without a shared child, and counts 20.1 million people living with a partner against 22.7 million in the 2020 household survey.
+Spain's two surveys are within 3 points of each other for women in 2018. The household survey is 1 point below the FT in 2013 and 2 above it in 2020, for both sexes at 25–34. The [2021 census](https://ine.es/censos2021/censos2021_meto.pdf) isn't used: it finds couples in administrative records, which miss unmarried couples without a shared child, and counts 20.1 million people living with a partner against 22.7 million in the 2020 household survey. Coupling fell throughout the 2010s, though less steeply than in the FT's series.
 
-Canada's estimates are interpolated between censuses every five years, so they don't show year-to-year changes. They are cut at 2016: the published figures for 2017–2022 hold the 2016 shares almost constant (49.0% of women aged 25–29 in 2021), but the [2021 census](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810012501) shows a fall (50.5% in 2016 to 47.0%). The estimates are 1–2 points below the census because they adjust for people it missed.
+Canada's estimates are interpolated between censuses every five years, so they don't show year-to-year changes. They are cut at 2016: the published figures for 2017–2022 hold the 2016 shares almost constant (49.0% of women aged 25–29 in 2021), but the [2021 census](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810012501) shows a fall (50.5% in 2016 to 47.0%). The estimates are 1–2 points below the census because they adjust for people it missed. Most of the fall among women in their late 20s came before 2010, and cohabitation grew too slowly to replace the marriages lost.
 ```
 :::
 
 ::::
 
-The national sources show the same trends as the FT, although the levels differ in Finland, the Netherlands and Canada. In Canada most of the fall among women in their late 20s came before 2010, and cohabitation grew too slowly to replace the marriages lost.
+The national sources show the same trends as the FT, although the levels differ in Finland, the Netherlands and Canada.
 
-In Spain coupling fell throughout the 2010s, though less steeply than in the FT's series. By 2025 only just over half of women aged 30–34 lived with a partner, down from almost four-fifths in 1999. The share also fell among women aged 35–39, including after 2018, which suggests that couples are not only forming later. Fewer women have a partner to raise a child with even in their late 30s, whether because more never moved in with one or because more have separated.
+In Spain only just over half of women aged 30–34 lived with a partner by 2025, down from almost four-fifths in 1999. The share also fell among women aged 35–39, including after 2018, which suggests that couples are not only forming later.
 
-### Women in a couple and with a child, every age and year
-
-::::::{tab-set}
-
-:::::{tab-item} Denmark
-::::{tab-set}
-
-:::{tab-item} By birth cohort
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_ages_cohort_denmark.html" style="width: 100%; height: 620px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} By year
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_ages_denmark.html" style="width: 100%; height: 620px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-::::
-:::::
-
-:::::{tab-item} Finland
-::::{tab-set}
-
-:::{tab-item} By birth cohort
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_ages_cohort_finland.html" style="width: 100%; height: 620px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} By year
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_ages_finland.html" style="width: 100%; height: 620px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-::::
-:::::
-
-:::::{tab-item} Netherlands
-::::{tab-set}
-
-:::{tab-item} By birth cohort
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_ages_cohort_netherlands.html" style="width: 100%; height: 620px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} By year
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_ages_netherlands.html" style="width: 100%; height: 620px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-::::
-:::::
-
-:::::{tab-item} Notes
-```{note}
-Couples as above. % with a child: 100 minus childless women's share of all women at that age and year, from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`).
-
-Lines are the age by which 20%, 40% and 60% of women are in a couple (top) and have a child (bottom). Dotted lines mark calendar years on the cohort charts and birth cohorts on the year charts.
-```
-:::::
-
-::::::
-
-## Coupling by sex and age band
+## By sex and age band
 
 Men couple later than women, so fewer of them live with a partner at 25–34. The share fell for both sexes in almost all countries.
 
@@ -221,7 +149,7 @@ Married or in a union, 10-year age bands. Surveys in Europe, the US, Canada and 
 
 ::::
 
-## Coupling by 5-year age, long run
+## By 5-year age, long run
 
 The decline goes back well before 2010 in many countries, and is largest in East Asia.
 
@@ -261,7 +189,7 @@ Married or in a consensual union, 116 countries. Points are census, survey or re
 
 ::::
 
-## Living in a couple by age, England and Wales
+## By age, England and Wales
 
 ::::{tab-set}
 
@@ -292,9 +220,9 @@ Living in a couple: married, civil partnered or cohabiting. The other dotted lin
 
 ::::
 
-At 30–44 the share in a couple is stable or slightly up, with cohabitation replacing marriage. The FT's UK series (25–34) and the Resolution Foundation's (25–29) both fall. This suggests the UK decline is below age 30, which ONS publishes only as one 16–29 band. Survey records split by 5-year age confirm this.
+At 30–44 the share in a couple is stable or slightly up, with cohabitation replacing marriage.
 
-### Under 40 by 5-year age, United Kingdom
+## Under 40 by 5-year age, United Kingdom
 
 ::::{tab-set}
 
@@ -343,80 +271,3 @@ Living with parents: never married, with no partner or child of their own in the
 ::::
 
 The share of people in their 20s living with a partner has fallen since 2010, and the decline is strongest at 20–24, where it fell by over a third for both sexes. At 30–34 it has barely changed, and at 35–39 it has risen slightly. This suggests that much of the decline in the UK is couples forming later. More people in their 20s live with their parents instead, and this rise is at least as large as the fall in coupling.
-
-(coupling-ew-mothers)=
-### Couples and mothers under 30, England and Wales
-
-::::{tab-set}
-
-:::{tab-item} Chart
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_trends_ew.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Ratio over time
-```{raw} html
-<iframe src="../_static/nso/coupling_mothers_trends_ew_ratio.html" style="width: 100%; height: 420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Data
-**Women, three-year means**
-
-| Age | | 2009–11 | 2023–25 | Change |
-|---|---|--:|--:|--:|
-| 20–24 | In a couple (UK) | 29.1% | 18.9% | −35% |
-| 20–24 | With a child (England and Wales) | 21.2% | 10.3% | −52% |
-| 20–24 | Mothers per woman in a couple | 0.73 | 0.54 | |
-| 25–29 | In a couple (UK) | 60.4% | 56.3% | −7% |
-| 25–29 | With a child (England and Wales) | 42.6% | 29.3% | −31% |
-| 25–29 | Mothers per woman in a couple | 0.71 | 0.52 | |
-
-**Women living with a dependent child, United Kingdom, three-year means**
-
-| Age | | 2009–11 | 2023–25 | Change, points |
-|---|---|--:|--:|--:|
-| 20–24 | In a couple | 37.9% | 23.2% | −14.7 |
-| 20–24 | Not in a couple | 12.2% | 5.4% | −6.8 |
-| 25–29 | In a couple | 47.3% | 34.9% | −12.4 |
-| 25–29 | Not in a couple | 29.5% | 23.2% | −6.3 |
-:::
-
-:::{tab-item} Notes
-```{note}
-With a child, England and Wales: ONS [childbearing for women born in different years](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), table 3 (women by number of children, age and year of birth), 100 minus the share childless at each age in that year (year = year of birth + age; women aged *a* taken as the mean of exact ages *a* and *a* + 1), averaged over the five ages without population weights, 2000–2025.
-
-In a couple, United Kingdom: Quarterly Labour Force Survey household datasets, April–June 2000–2025, as in the [chart by 5-year age](#under-40-by-5-year-age-united-kingdom). England and Wales has nearly 90% of the UK's population, so the difference in area should matter little. First contact moved from face to face to telephone in 2020 and fewer people took part, so recent years are less certain. ONS publishes its own figures for couples under 30 only as one 16–29 group.
-
-The ratio is not the share of couples with a child, because some mothers don't live with a partner. The second table gives that share, from the Labour Force Survey: women living with a child of theirs or their partner's who is under 16, or 16–18 in full-time education.
-```
-:::
-
-::::
-
-The share of women with a child has fallen much more than the share in a couple. At 25–29 the share with a child fell by about a third between 2009–11 and 2023–25, while the share in a couple fell by less than a tenth. At 20–24 both fell substantially, but motherhood fell further. Women in a couple have become much less likely to have a child: at 25–29 about a third live with one, down from almost half. It follows that fewer couples explains part of the decline in motherhood at 20–24 and little of it at 25–29.
-
-## Coupling by education, UK and US
-
-US and European series by sex and age since 2002 are on [Sex and coupling by education](sex-and-coupling-by-education.md).
-
-::::{tab-set}
-
-:::{tab-item} Chart
-```{raw} html
-<iframe src="../_static/ft/ft_coupling_education.html" style="width: 100%; height: 440px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
-```
-:::
-
-:::{tab-item} Notes
-```{note}
-FT analysis of the UK Household Longitudinal Study, UK Family Resources Survey and US Current Population Survey. RF analysis of DWP Households Below Average Income.
-
-UK: without a degree 71.1% (1992) to 56.4% (2019), graduates 66.3% to 61.2%. Resolution Foundation Figure 7 (25–29): non-graduates 60% in 1998–99, 57% in 2010–11, 53% in 2023–24; graduates 54%, 63% (2010–11), 57%.
-```
-:::
-
-::::
-
-People without a degree used to couple more than graduates in both countries, and now couple less. The share fell for both groups, but further for those without a degree. In the US it fell from 70% (1980) to 49% (2024), compared to 67% to 58% for graduates. The Resolution Foundation's [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) shows the same trend for the UK at 25–29, because the share of graduates in a couple rose until 2010. Since then the report has it falling at least as much as for others, but the Labour Force Survey shows [almost all of the fall among people without a degree](sex-and-coupling-by-education.md).

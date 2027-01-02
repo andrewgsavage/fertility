@@ -22,7 +22,11 @@ Ticks from the [factors table](index.md): ✓ where the mechanism is proposed to
 
 A rising [abortion share](../detail/abortion-by-age.md) means more pregnancies end in abortion rather than a birth. This may not mean that access caused fewer births, since women could have avoided the same births through contraception. Since 2010 the share has risen in some countries where fertility fell and been stable or falling in others, while in England & Wales it rose at every age.
 
-The split between fewer pregnancies and more abortions is on [Fewer Pregnancies or More Abortions](../detail/young-pregnancies.md), and rates by age are on [Abortion Rates](../detail/abortion-by-age.md).
+The split between fewer pregnancies and more abortions, and rates by age, are on [Pregnancies and abortions](../detail/abortion-by-age.md).
+
+In England and Wales early medical abortion could be taken at home from 2020, and the share rose fastest in 2022, so easier access may have contributed there. In most other countries the factors that lowered births at 20–34 mostly affected the time before conception, so a single cause is unlikely to explain the decline in both Britain and the rest of Europe.
+
+The US decline at 20–24 appears to have had two stages ([US births by intention](../detail/us-births-by-intention-since-1992.md)). From about 2010 fewer women became pregnant unintentionally, while the share of those pregnancies ending in abortion stayed the same. Since 2018 fewer women have had births they intended and more pregnancies have ended in abortion.
 
 ## Causal evidence
 

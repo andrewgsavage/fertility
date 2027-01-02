@@ -1,15 +1,17 @@
-# Coupling rates
+# Couples and living arrangements
 
-How many people live with a partner, how that has changed, and how much of the fall in births it accounts for.
+How many people live with a partner, alone or with their parents, and who marries.
 
 ```{toctree}
 :maxdepth: 1
 
 ../coupling-trends
+../coupling-and-motherhood
 ../couples-vs-births-per-couple
+../coupling-by-education
+../coupling-by-employment-and-income
 ../coupling-by-us-state
-../couples-and-mothers-registers
-../divorce-and-separation
-../partnership-studies
-../more-coupling-charts
+../no-partner
+../living-arrangements
+../marriage
 ```

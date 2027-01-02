@@ -6,7 +6,7 @@ status: partial
 answer: >-
   NSFG microdata (US, 2002 to 2017-19) give the full split. The CSF 2024 report (France, p. 23) gives
   couples, singles and everyone for 18-29 and 18-69 but not the share in couples. Nothing for Britain.
-  Used on docs/detail/couples-and-singles-sex.md.
+  Used on docs/detail/sexual-inactivity.md.
 factors: [partnership-formation]
 measurables: [sexual-inactivity, share-in-couple]
 countries: [USA, FRATNP, GBR]

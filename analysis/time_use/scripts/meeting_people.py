@@ -3,7 +3,7 @@ and Community Life Survey 2013/14-2021/22 (England).
 
 Reads data/SURVEYS/socialising-dating-2026-12/ess_sclmeet_atlas_age.csv (export from atlasofsocialattitudes.eu) and the
 Community Life Survey reference tables in data/SURVEYS/community_life/ (gov.uk, collection "Community Life Survey").
-Writes outputs/meeting_several_europe.html, meeting_weekly_europe.html, meeting_weekly_uk.html, meeting_weekly_england.html,
+Writes outputs/meeting_several_europe.html, meeting_weekly_europe.html (and both with _arrows), meeting_weekly_uk.html, meeting_weekly_england.html,
 meeting_people.csv, meeting_people_europe.csv (averages of rounds, for the docs' table), europe_meeting_index_2010.html and
 europe_meeting_index_2010.csv (its averages). The index chart also reads outputs/socialising.csv (fetch_socialising.py) for Eurostat's survey.
 """
@@ -11,6 +11,7 @@ europe_meeting_index_2010.csv (its averages). The index chart also reads outputs
 import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
+from socialising_charts import age_arrows
 
 from common.paths import data_dir, outputs_dir
 from common.plot_colors import ALL_AGES_COLOR, age_color
@@ -106,6 +107,18 @@ def countries_chart(d, measure):
     return fig
 
 
+def countries_arrows(d, measure, path):
+    """Each country's trend since 2010 at 15-24 (x) and 25-44 (y), without round 10."""
+    d = d[d["round"] != 10]
+    values = {c: (p.index, p["15-24"], p["25-44"]) for c, g in d[d.measure == measure].groupby("country")
+              for p in [g.pivot_table(index="period", columns="age", values="value")]}
+    shown = age_arrows(values, f"Meeting friends, relatives or colleagues {measure.lower()},<br>by age: trend from 2010 to the latest survey",
+                       ("15–24", "25–44"), path, 3)
+    last = {c: values[c][0].max() for c in shown}
+    print(measure, "arrows:", len(shown), "left out:", sorted(set(values) - set(shown)),
+          "ending before 2023:", {c: y for c, y in last.items() if y < 2023})
+
+
 def indices():
     """{(row, column title): index by country (rows) and year}, 2010 = 100, for countries with every survey."""
     out = {}
@@ -194,6 +207,7 @@ if __name__ == "__main__":
     for measure, name in zip(FREQUENCIES, ("weekly", "several")):
         fig = countries_chart(a, measure)
         write_html(fig, out / f"meeting_{name}_europe.html", height=f"{fig.layout.height}px")
+        countries_arrows(a, measure, out / f"meeting_{name}_europe_arrows.html")
     data = indices()
     averages = pd.concat([v.mean().rename(f"{'younger' if k[0] == 1 else 'older'}: {k[1].replace('<br>', ' ')}") for k, v in data.items()], axis=1)
     averages.sort_index().round(1).to_csv(out / "europe_meeting_index_2010.csv", index_label="year")

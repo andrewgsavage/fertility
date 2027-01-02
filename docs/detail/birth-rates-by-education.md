@@ -5,10 +5,7 @@ The data shown on this page uses different classifiers for education levels, for
 Some countries' data includes women in education in their counts, others do not. For these reasons data is often not comparable across countries.
 ```
 
-Births per woman by education and more countries are on [Education: evidence by country](education-by-country.md), and whether education explains the decline is on [Education](../factors/education.md). Childlessness is on [Childlessness rates by education](education-childlessness.md).
-
 ## Birth rates against year and education
-
 
 The general trends in countries that have seen significant fertility declines since the 2010s are:
 - Birth rates at 20–29 fell across all education levels. The declines in percentage terms during the early 20s are generally as big as, or larger than those in the late 20s.
@@ -218,14 +215,33 @@ Taiwan: Ministry of the Interior household-register open data: births by mother'
 
 ::::
 
-## How much of the US fall is due to education?
+## United States: birth rates by birth year (Lexis)
 
-Birth rates can fall because young women stay in school longer or more of them have degrees, without any change within an education group. US data can test this because one survey records births, education and school enrolment for the same women.
+::::{tab-set}
 
-- All of the fall in US births per woman since 2010 is below age 25. The rates of women aged 25–29 also fell, but births at 35–44 rose by as much, so the total at 25–44 did not change.
-- Births per woman fell at every education level among women not in school, the least among graduates. Graduates' rates fell the most at 25–34, but other women have more of their births in their early 20s, when rates fell the most.
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/eurostat/education_lexis_us_birth.html" style="width: 100%; height: 1420px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Notes
+```{note}
+US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 2008, 2010, 2012, 2015, 2017, 2019, 2022 and 2024, weighted. Years between surveys are interpolated in a straight line at each age. Women enrolled in school are left out, so the group without a diploma is a selected one at young ages. Graduates are shown from age 21.
+
+A birth is one reported in the past 12 months, and rates are 3-year moving averages across age. Birth year is survey year minus age, so it can be a year out. Education is at the survey, so women can move to a higher group as they age, and a group is not exactly the same women along a birth year.
+```
+:::
+
+::::
+
+## United States: births and the education mix
+
+One US survey records births, education and school enrolment for the same women, so the fall can be split into changes in who is in each education group and changes in the rates within them.
+
+- All of the fall in US births per woman since 2010 is below age 25. The rates of women aged 25–29 also fell, but births at 35–44 rose by as much.
 - Staying in school longer does not explain the fall at 20–24. The share enrolled did not rise, and birth rates fell both for women in school and at every education level for women who had left.
-- More women having degrees explains about a quarter of the fall at 25–29, where the share of graduates rose from 35% to 45%. It explains under a tenth of the larger fall at 20–24, so about 15% of the fall across the 20s. At 30–39 graduates have the highest birth rates, so more degrees slightly raised births at those ages.
+- More women having degrees explains about a quarter of the fall at 25–29, and under a tenth of the larger fall at 20–24.
 
 Rising education is therefore a substantial part of the US fall in the late 20s, but most of the fall came from lower birth rates within every education group in their 20s.
 
@@ -313,7 +329,7 @@ Rising education is therefore a substantial part of the US fall in the late 20s,
 ```{note}
 US Census Bureau [American Community Survey 1-year PUMS](https://www.census.gov/programs-surveys/acs/microdata.html), 2008, 2010, 2012, 2015, 2017, 2019, 2022 and 2024, weighted. Births (FER), age and education (SCHL) as in the Notes tab above. Births per woman is the sum of single-year rates over the age range; single years such as 2022 are noisy. "Not in school" is no school or college attendance in the past 3 months (SCH = 1). The 18–44 totals sum the rates of women who had left school by each age, so they run above a TFR, and the no-diploma group at young ages is a selected group. The split between rates and education mix is a Kitagawa decomposition by single year of age over the four education groups.
 
-Changes are from 2010; percentages in the 2024 row are against 2010. Births per woman 2010 to 2024: 15–24 0.56 to 0.27 (−0.29), 25–44 1.42 in both years, made up of −0.11 at 25–29, no change at 30–34 and +0.10 at 35–44. Women not in school, 18–44: −21% less than high school, −18% high school, −17% some college, −12% graduates. Ages 20–24: share enrolled 46% to 42%; births per 1,000 −51% enrolled, −40% to −45% left school without a degree, −29% graduates. Split, 25–29: −0.08 rates, −0.03 mix of −0.11; 20–24: −0.18 rates, −0.015 mix of −0.195 (−0.010 if women in school are a group of their own). 20–29 together: −0.26 rates, −0.045 mix (15%) of −0.305. The mix adds +0.01 to +0.02 at 30–34 and at 35–39.
+Changes are from 2010; percentages in the 2024 row are against 2010. Births per woman 2010 to 2024: 15–24 0.56 to 0.27 (−0.29), 25–44 1.42 in both years, made up of −0.11 at 25–29, no change at 30–34 and +0.10 at 35–44. Women not in school, 18–44: −21% less than high school, −18% high school, −17% some college, −12% graduates. Ages 20–24: share enrolled 46% to 42%; births per 1,000 −51% enrolled, −40% to −45% left school without a degree, −29% graduates. Split, 25–29: −0.08 rates, −0.03 mix of −0.11; 20–24: −0.18 rates, −0.015 mix of −0.195 (−0.010 if women in school are a group of their own). 20–29 together: −0.26 rates, −0.045 mix (15%) of −0.305. The mix adds +0.01 to +0.02 at 30–34 and at 35–39. Births per woman fell the least among graduates. Graduates' rates fell the most at 25–34, but other women have more of their births in their early 20s, when rates fell the most. At 25–29 the share of graduates rose from 35% to 45%. At 30–39 graduates have the highest birth rates, so more degrees slightly raised births at those ages.
 ```
 :::
 

@@ -7,7 +7,7 @@ answer: Collected on the assortative-mating research page; some findings are sec
 factors: [partnership-formation, education]
 measurables: [share-in-couple, educational-attainment]
 countries: [KOR, all]
-pages: [docs/detail/assortative-mating-and-fertility.md]
+pages: [docs/research/assortative-mating-and-fertility.md]
 attempts:
   - date: 2026-11-24
     tried: Esteve, García-Román & Permanyer 2012 (56 countries, IPUMS)

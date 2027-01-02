@@ -1,14 +1,12 @@
-# One and done: are one-child families rising?
+# One-child families
 
 ```{warning}
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-In many countries the share of families with an only child is said to have risen since the 2000s, and groups have formed on social media around being "One and Done". Whether it has depends on the measure.
+Families with one child at home are not a larger share than in 2010 in most of Europe. In England and Wales more mothers have had only one child by 45 than in 2010.
 
-The BBC [reported](https://www.bbc.co.uk/news/articles/cwyv7211jljo) in December 2025 that families with one dependent child "made up 44% of all families in England and Wales". The figure reproduces exactly from the ONS families table, but for the UK, not England and Wales: 44.3% in 2024, up from 41.7% in 2000, with a peak of 47.1% in 2012.
-
-It counts children living at home who are under 16, or 16–18 and in education, so a family counts as one-child before a second birth and after older siblings leave home. On this measure the one-child share has been within a few points of 45% for three decades and is lower now than in 2012, while families with three or more fell from about 17% to 14%. Children ever born show the change more clearly ([Family size](../background/fewer-or-smaller-families.md)). The share of mothers in England & Wales with one child at 45 rose from 17% in 2010 to 22% in 2025.
+## United Kingdom: families with dependent children
 
 ::::{tab-set}
 
@@ -35,13 +33,19 @@ It counts children living at home who are under 16, or 16–18 and in education,
 
 :::{tab-item} Notes
 ```{note}
-ONS [Families and households in the UK: 2025](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/familiesandhouseholdsfamiliesandhouseholds), Table 3, 1996–2025, from the Labour Force Survey. Shares are families with that number of dependent children over all families with dependent children. A dependent child is under 16, or 16–18 and in full-time education, living with the parent; older children at home are not counted. Married, cohabiting and lone parent families are included; civil partner and same-sex cohabiting couples are in the total but not split by number of children. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side). The dotted line between 2019 and 2020 marks the move from face-to-face to telephone interviews. The survey was reweighted from 2021.
+ONS [Families and households in the UK: 2025](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/familiesandhouseholdsfamiliesandhouseholds), Table 3, 1996–2025, from the Labour Force Survey. Shares are families with that number of dependent children over all families with dependent children. A dependent child is under 16, or 16–18 and in full-time education, living with the parent; older children at home are not counted. Married, cohabiting and lone parent families are included; civil partner and same-sex cohabiting couples are in the total but not split by number of children. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side). The dotted line between 2019 and 2020 marks the move from face-to-face to telephone interviews. The survey was reweighted from 2021. The BBC's figure matches this table for the UK, not England and Wales: 44.3% in 2024, up from 41.7% in 2000, with a peak of 47.1% in 2012. Families with three or more fell from about 17% to 14%.
 ```
 :::
 
 ::::
 
-Across Europe, the share of households with dependent children that have one child has not risen since 2010. It rose in about a third of countries and fell in as many, and the EU average stayed near half. This suggests the measure hides the rise in one-child mothers, because of children leaving home and the gaps between births.
+The one-child share has been within a few points of 45% for three decades and is lower now than in 2012, while families with three or more fell from about 17% to 14%.
+
+This counts children living at home who are under 16, or 16–18 and in education, so a family counts as one-child before a second birth and after older siblings leave home. Children ever born show a different trend ([Family size](../background/fewer-or-smaller-families.md)). The share of mothers in England & Wales with one child at 45 rose from 17% in 2010 to 22% in 2025.
+
+The BBC [reported](https://www.bbc.co.uk/news/articles/cwyv7211jljo) in December 2025 that families with one dependent child "made up 44% of all families in England and Wales". This counts children living at home, so a family counts as one-child before a second birth and after older siblings leave home. On this measure the one-child share has been within a few points of 45% for three decades and is lower now than in 2012.
+
+## Europe: households with dependent children
 
 ::::{tab-set}
 
@@ -93,16 +97,19 @@ Across Europe, the share of households with dependent children that have one chi
 
 :::{tab-item} Notes
 ```{note}
-Eurostat [lfst_hhnhtych](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhnhtych/default/table) (EU Labour Force Survey), households with dependent children by number of children, 2006–2025. Shares are of households with one, two or three or more children. Eurostat counts households, not families, so a household with two families counts once. Its dependent children are under 15, or 15–24, economically inactive and living with a parent, a wider band than the ONS's under 16, or 16–18 in education. Sweden starts in 2010, Denmark in 2015 and Norway in 2021, and the UK ends in 2019. The survey changed under a new EU regulation in 2021, and some countries have breaks in other years, such as Sweden's dip in 2019. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), cut at the breaks in series Eurostat marks; stretches of fewer than five years are joined instead.
+Eurostat [lfst_hhnhtych](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhnhtych/default/table) (EU Labour Force Survey), households with dependent children by number of children, 2006–2025. Shares are of households with one, two or three or more children. Eurostat counts households, not families, so a household with two families counts once. Its dependent children are under 15, or 15–24, economically inactive and living with a parent, a wider band than the ONS's under 16, or 16–18 in education. Sweden starts in 2010, Denmark in 2015 and Norway in 2021, and the UK ends in 2019. The survey changed under a new EU regulation in 2021, and some countries have breaks in other years, such as Sweden's dip in 2019. Dots are single years and lines a local linear fit (tricube weights reaching zero 4 years either side), cut at the breaks in series Eurostat marks; stretches of fewer than five years are joined instead. The one-child share rose in about a third of countries and fell in as many, and the EU average stayed near half.
 ```
 :::
 
 ::::
 
-## Second children in Canada
+Across Europe, the share of households with dependent children that have one child has not risen since 2010.
 
-Canadian mothers are as likely as before to go on to a second child. About 60% of those who had a first child between 2008 and 2012 had another within four years, much the same as in the early 1990s. This suggests that the decline in births in Canada comes mainly from fewer or later first births.
+## Canada: second children
 
+::::{tab-set}
+
+:::{tab-item} Data
 | First child born | Second child within 4 years, % |
 |---|--:|
 | 1987–1991 | 58 (±3) |
@@ -110,7 +117,14 @@ Canadian mothers are as likely as before to go on to a second child. About 60% o
 | 1997–2001 | 57 (±4) |
 | 2002–2006 | 61 (±4) |
 | 2008–2012 | 62 (±5) |
+:::
 
+:::{tab-item} Notes
 ```{note}
 Statistics Canada [General Social Survey](https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm) (Family) public-use files, 2001, 2006, 2011 and 2017, about 680–1,140 mothers in each period, from the survey that followed it. Birth dates are worked out from ages, so periods are approximate. The surveys include too many mothers compared with birth registers. Intervals are 95% and allow for the survey weights but not the rest of the design.
 ```
+:::
+
+::::
+
+Canadian mothers are as likely as before to go on to a second child. About 60% of those who had a first child between 2008 and 2012 had another within four years, much the same as in the early 1990s.

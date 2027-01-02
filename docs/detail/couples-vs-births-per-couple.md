@@ -4,17 +4,15 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fertility can fall because there are fewer couples or because couples have fewer births. How much each contributes depends on how births outside couples are counted. The FT attributes most of the fall in the US since 2000 to fewer couples ([Coupling rates over time](coupling-trends.md)). When births outside couples are counted separately, most of the US fall is among women not in a couple, and fewer couples explain only a small part.
+Fertility can fall because there are fewer couples or because couples have fewer births. How much each contributes depends on how births outside couples are counted.
 
 ```{caution}
-"Births per coupled woman" is a poor measure of whether couples are having fewer children, because it ignores how long the couple has been together. When couples form later, a woman in a couple at a given age has on average been in that couple for fewer years, and first births typically come a few years after a union starts (see [Couple to first birth](union-to-first-birth.md)). So later coupling lowers births per coupled woman at younger ages even if every couple goes on to have the same number of children. The split books that effect as "fewer births per couple" rather than "fewer couples", so the couples part understates the role of partnering and the births-per-couple part overstates a change in couples' fertility. The US age pattern fits this: births per coupled woman fell under 30 and rose at 35 and over. Births per couple by years since the union began, or completed fertility of women who partnered, would separate the two effects; neither is in the published tables used here.
+"Births per coupled woman" is a poor measure of whether couples are having fewer children, because it ignores how long the couple has been together. First births typically come [a few years after a union starts](union-to-first-birth.md), so later coupling lowers births per coupled woman at younger ages even if every couple goes on to have the same number of children. The split therefore understates the role of partnering and overstates a change in couples' fertility.
 ```
 
-At each age, fertility is the share of women in a couple times births per coupled woman, plus the share not in a couple times births per uncoupled woman. The change splits into fewer couples, births per coupled woman and births per uncoupled woman.
+The split uses births by whether the mother lives in a couple for the US and England and Wales. Mexico and Colombia [are split the same way](#births-in-and-outside-couples-mexico-and-colombia) in their own section, and Norway, Iceland and Estonia publish it without the mother's age. For the other countries here every birth is counted as a couple's birth. This overstates the "fewer couples" part, because a woman not in a couple still has some births.
 
-The split uses births by whether the mother lives in a couple for the US and England and Wales. Mexico and Colombia [are split the same way](#births-in-and-outside-couples-mexico-and-colombia) in their own section, and Norway, Iceland and Estonia publish it without the mother's age. For the other countries here every birth is counted as a couple's birth. This overstates the "fewer couples" part, because each lost couple is counted as losing a couple's full birth rate, when a woman not in a couple still has some births.
-
-## Results
+## Split of the change in fertility
 
 ::::{tab-set}
 
@@ -24,23 +22,8 @@ The split uses births by whether the mother lives in a couple for the US and Eng
 ```
 :::
 
-:::{tab-item} Notes
-```{note}
-US: American Community Survey [1-year PUMS](https://www2.census.gov/programs-surveys/acs/data/pums/) person records, 2008 and 2024, women 15–50 by single year of age; births = gave birth in the past 12 months; couple = married with spouse present, or the household reference person or her unmarried partner. ACS births give a TFR of 2.19 in 2008 and 1.75 in 2024, above the vital-statistics rates. England and Wales: ONS [birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations) 2025 edition, table 6 (registration type by mother's age) and table 10 (rates, from which women by age); couple births = within marriage or civil partnership, or jointly registered by parents at the same address; couple shares from ONS [living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements) (LFS), which pools all ages under 30, so ages 15–29 are one group and 40+ births are set against women 40–44. Other countries: period ASFR from the [Human Fertility Database](https://www.humanfertility.org/); women's couple shares from national registers (Denmark, Finland, Netherlands; 5-year groups 15–49), ILOSTAT (15–24, 25–34, 35–44) or UN [World Marriage Data 2019](https://www.un.org/development/desa/pd/data/world-marriage-data) (5-year groups, census and survey years; sources for the same year averaged), in that order of preference; see [Coupling rates over time](coupling-trends.md). Years: latest year with both series, and the year nearest 2010 at least 5 years earlier; countries whose latest year is before 2010 are left out. "Other ages" is the change in fertility at ages outside the coupling groups.
-
-Shares and rates in each product are the means of the two years. Each part is summed over ages and shown as a % of the base-year TFR, as the FT did. US 2008–2024: TFR −19.9%; fewer couples −3.9 points, births per coupled woman −3.4, per uncoupled woman −12.6; with all births counted as couples', −10.1 and −9.9; births to women in a couple 69.4% to 76.6% of all births. England and Wales 2010–2024: TFR −26.6%; −2.5, −19.4 and −4.7; with all births counted as couples', −3.7 and −22.9. Shortcut countries, 2010 to latest, fewer couples as part of the fall: South Korea 39.1 of 38.8 points (births per coupled woman +0.3), Chile 19.0 of 25.4, Japan 9.2 of 13.3, the Netherlands 10.1 of 20.4 (10.3 births per coupled woman). Births per coupled woman: Finland 20.2 of 33.1, Canada 13.7 of 23.6, Denmark 10.6 of 19.5. UN census windows (2000s): in Bulgaria, Estonia and Ukraine TFR rose while the couple share fell (Bulgaria 2001–2011: −21.2 from fewer couples, +42.1 from births per couple).
-
-In England and Wales "same address" on a joint registration stands in for cohabitation, and married parents who live apart count as a couple. The ACS misses cohabiting couples where neither partner is the householder. LFS shares are for the year as a whole and registrations are by year of birth. ILOSTAT gives 10-year groups and ONS one group under 30. ACS births and the E&W pooled groups give TFRs that differ from the official ones (US 2024: 1.75 against about 1.6). UN couple shares can differ by 10–20 points for the same country and year.
-```
-:::
-
-::::
-
-- In the US most of the fall since 2008 is fewer births to women not in a couple. Counting every birth as a couple's birth more than doubles the part from fewer couples, to about half of the fall.
-- In England and Wales most of the fall is fewer births per coupled woman, however births are counted.
-- In South Korea, Chile and Japan fewer couples is the larger part, while in Finland, Canada and Denmark it is fewer births per coupled woman. The parts from fewer couples are upper bounds.
-
-### By age: US and England and Wales
+:::{tab-item} Data
+**By age, United States and England and Wales**
 
 | % of base-year TFR | US: fewer couples | US: per coupled woman | US: per uncoupled woman | E&W: fewer couples | E&W: per coupled woman | E&W: per uncoupled woman |
 |---|--:|--:|--:|--:|--:|--:|
@@ -53,16 +36,31 @@ In England and Wales "same address" on a joint registration stands in for cohabi
 | 40–44 | 0.0 | 1.5 | 0.4 | 0.1 | 0.1 | 0.2 |
 | 45–50 | 0.0 | 1.0 | 0.4 | | | |
 | **Total** | **−3.9** | **−3.4** | **−12.6** | **−2.5** | **−19.4** | **−4.7** |
+:::
 
+:::{tab-item} Notes
 ```{note}
+US: American Community Survey [1-year PUMS](https://www2.census.gov/programs-surveys/acs/data/pums/) person records, 2008 and 2024, women 15–50 by single year of age; births = gave birth in the past 12 months; couple = married with spouse present, or the household reference person or her unmarried partner. ACS births give a TFR of 2.19 in 2008 and 1.75 in 2024, above the vital-statistics rates. England and Wales: ONS [birth registrations](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations) 2025 edition, table 6 (registration type by mother's age) and table 10 (rates, from which women by age); couple births = within marriage or civil partnership, or jointly registered by parents at the same address; couple shares from ONS [living arrangements](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesbymaritalstatusandlivingarrangements) (LFS), which pools all ages under 30, so ages 15–29 are one group and 40+ births are set against women 40–44. Other countries: period ASFR from the [Human Fertility Database](https://www.humanfertility.org/); women's couple shares from national registers (Denmark, Finland, Netherlands; 5-year groups 15–49), ILOSTAT (15–24, 25–34, 35–44) or UN [World Marriage Data 2019](https://www.un.org/development/desa/pd/data/world-marriage-data) (5-year groups, census and survey years; sources for the same year averaged), in that order of preference; see [Coupling rates over time](coupling-trends.md). Years: latest year with both series, and the year nearest 2010 at least 5 years earlier; countries whose latest year is before 2010 are left out. "Other ages" is the change in fertility at ages outside the coupling groups.
+
+Shares and rates in each product are the means of the two years. Each part is summed over ages and shown as a % of the base-year TFR, as the FT did. US 2008–2024: TFR −19.9%; fewer couples −3.9 points, births per coupled woman −3.4, per uncoupled woman −12.6; with all births counted as couples', −10.1 and −9.9; births to women in a couple 69.4% to 76.6% of all births. England and Wales 2010–2024: TFR −26.6%; −2.5, −19.4 and −4.7; with all births counted as couples', −3.7 and −22.9. Shortcut countries, 2010 to latest, fewer couples as part of the fall: South Korea 39.1 of 38.8 points (births per coupled woman +0.3), Chile 19.0 of 25.4, Japan 9.2 of 13.3, the Netherlands 10.1 of 20.4 (10.3 births per coupled woman). Births per coupled woman: Finland 20.2 of 33.1, Canada 13.7 of 23.6, Denmark 10.6 of 19.5. UN census windows (2000s): in Bulgaria, Estonia and Ukraine TFR rose while the couple share fell (Bulgaria 2001–2011: −21.2 from fewer couples, +42.1 from births per couple). At each age, fertility is the share of women in a couple times births per coupled woman, plus the share not in a couple times births per uncoupled woman.
+
+In England and Wales "same address" on a joint registration stands in for cohabitation, and married parents who live apart count as a couple. The ACS misses cohabiting couples where neither partner is the householder. LFS shares are for the year as a whole and registrations are by year of birth. ILOSTAT gives 10-year groups and ONS one group under 30. ACS births and the E&W pooled groups give TFRs that differ from the official ones (US 2024: 1.75 against about 1.6). UN couple shares can differ by 10–20 points for the same country and year. These figures count co-residential couples only, and couple status at the survey or registration instead of at conception. Couples formed during a pregnancy therefore count as couples, and births to partners who live apart do not. Wide age groups also hide a shift towards later coupling within the group. Births per couple by years since the union began, or completed fertility of women who partnered, would separate later coupling from fewer births per couple; neither is in the published tables used here. Published decompositions are on [Partnership formation](../factors/partnership-formation.md).
+
 Same data as the chart. US single-year results summed to 5-year groups; base TFR 2.19 (2008, ACS). England and Wales base TFR 1.96 (2010, from pooled groups); its 40–44 row includes births at 45 and over.
 
 US: under 35 −25.7 points, 35 and over +5.8; births per coupled woman at 20–24 0.20 to 0.13 a year, per uncoupled woman 0.062 to 0.026. England and Wales: share in a couple at 35–39 73.6% to 79.4%; births per coupled woman 0.154 to 0.108 at 15–29 and 0.142 to 0.112 at 30–34.
+
+These figures count co-residential couples only, and couple status at the survey or registration instead of at conception. Couples formed during a pregnancy therefore count as couples, and births to partners who live apart do not. Wide age groups also hide a shift towards later coupling within the group.
 ```
+:::
+
+::::
+
+- In the US most of the fall since 2008 is fewer births to women not in a couple. Counting every birth as a couple's birth more than doubles the part from fewer couples, to about half of the fall.
+- In England and Wales most of the fall is fewer births per coupled woman, however births are counted.
+- In South Korea, Chile and Japan fewer couples is the larger part, while in Finland, Canada and Denmark it is fewer births per coupled woman. The parts from fewer couples are upper bounds.
 
 In the US the decline is all under 35, while rates rose at older ages. Births per coupled woman and births to uncoupled women both fell at young ages. In England and Wales more women aged 30–44 are in a couple than before, so fewer couples contribute only under 30, while births per coupled woman fell at all ages below 40.
-
-The decline is strongest at young ages in all parts, so some of it is births happening later. Later coupling also shortens the time couples have been together at a given age, so part of the fall in births per coupled woman is a result of later coupling.
 
 ## Births in and outside couples: Mexico and Colombia
 
@@ -182,9 +180,12 @@ Lines for the birth rates and for women with no partner are smoothed (local line
 
 ::::
 
-## Fewer couples or fewer mothers per couple
+## Women with a child per coupled woman
 
-Denmark, Finland and the Netherlands:
+::::{tab-set}
+
+:::{tab-item} Data
+**Denmark, Finland and the Netherlands, latest three years ÷ 2009–11**
 
 | Age | % with a child | % in a couple | Mothers per coupled woman | Share of fall from the ratio |
 |---|--:|--:|--:|--:|
@@ -193,13 +194,7 @@ Denmark, Finland and the Netherlands:
 | 30–34 | 0.87 | 0.94 | 0.92 | 40–61% |
 | 35–39 | 0.95 | 0.95 | 1.01 | – |
 
-```{note}
-Women in Denmark, Finland and the Netherlands. \% with a child from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`); \% in a couple from the national registers. Latest three years common to both sources (ending 2023–2025) ÷ 2009–2011, so coupling differs slightly from the chart on [Couples](../steps/couples.md), which uses each register's latest years. Columns are medians taken separately and do not multiply exactly. Share of fall is the range across the three countries, in logs. Not shown at 35–39, where the fall is small and absent in the Netherlands.
-
-Share of women with a child: −9.5 to −12.9 points at 25–29 and 0 to −5.1 at 35–39 (Denmark 82% to 78%, Finland 75% to 70%). First-birth rates at 35–39 are 1.03 of their 2009–11 level. Within-union fertility explains about three-quarters of Finland's first-birth decline since 2010 in Hellstrand et al.
-```
-
-Countries with census data:
+**Countries with census data, change between censuses**
 
 | Age | % with a child | % in a couple | Mothers per coupled woman | Share of fall from fewer couples |
 |---|--:|--:|--:|--:|
@@ -207,13 +202,8 @@ Countries with census data:
 | 25–34 (child by 30) | −26% | −6% | −19% | 24% |
 | 35–39 (child by 35) | −10% | −1% | −10% | 5% |
 
-```{note}
-Census coupling 2011 and 2021 (2010 and 2020 for Japan and South Korea, 2013 and 2018 for New Zealand) from the [country comparison](../comparisons/country-comparison.md), 12 or 13 countries where another series confirms the change; \% with a child from the matrix's with-a-child rows within two years of each census. Columns are medians of log changes taken separately; share of fall is the sum of coupling changes over the sum of with-a-child changes. At 20–24 Estonia's coupling fall is likely part artefact and Czechia rose.
+**Ratio by 30 and by 35, by country**
 
-Between 2001 and 2011 coupling changed by a median −3.8 points at 25–34 and mothers per coupled woman by a median 0.00.
-```
-
-:::{dropdown} Ratio by 30 and by 35, by country
 | Country (latest year) | Child by 30 ÷ couple 25–34, 2010 → latest | Child by 35 ÷ couple 25–34, 2010 → latest |
 |---|--:|--:|
 | S Korea (2024) | 0.86 → 0.54 | 1.51 → 1.79 |
@@ -228,13 +218,27 @@ Between 2001 and 2011 coupling changed by a median −3.8 points at 25–34 and 
 | Spain (2022) | 0.77 → 0.76 | 1.32 → 1.47 |
 | UK (2019) | 0.85 → 0.86 | 1.13 → 1.24 |
 | Chile (2020) | 1.42 → 1.49 | 1.70 → 1.84 |
+:::
 
+:::{tab-item} Notes
 ```{note}
+Women in Denmark, Finland and the Netherlands. \% with a child from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`); \% in a couple from the national registers. Latest three years common to both sources (ending 2023–2025) ÷ 2009–2011, so coupling differs slightly from the chart on [Couples](../steps/couples.md), which uses each register's latest years. Columns are medians taken separately and do not multiply exactly. Share of fall is the range across the three countries, in logs. Not shown at 35–39, where the fall is small and absent in the Netherlands.
+
+Share of women with a child: −9.5 to −12.9 points at 25–29 and 0 to −5.1 at 35–39 (Denmark 82% to 78%, Finland 75% to 70%). First-birth rates at 35–39 are 1.03 of their 2009–11 level. Within-union fertility explains about three-quarters of Finland's first-birth decline since 2010 in Hellstrand et al.
+
+Census coupling 2011 and 2021 (2010 and 2020 for Japan and South Korea, 2013 and 2018 for New Zealand) from the [country comparison](../comparisons/country-comparison.md), 12 or 13 countries where another series confirms the change; \% with a child from the matrix's with-a-child rows within two years of each census. Columns are medians of log changes taken separately; share of fall is the sum of coupling changes over the sum of with-a-child changes. At 20–24 Estonia's coupling fall is likely part artefact and Czechia rose.
+
+Between 2001 and 2011 coupling changed by a median −3.8 points at 25–34 and mothers per coupled woman by a median 0.00.
+
 \% with a child from the [Human Fertility Database](https://www.humanfertility.org/) (`exposRRpa`); UK from [ONS cohort tables](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/childbearingforwomenbornindifferentyearsreferencetable), England and Wales. Coupling from [ILOSTAT](https://ilostat.ilo.org/data/) (Canada, Chile, Japan, S Korea, Russia), national registers (Denmark, Finland, Netherlands), [CPS Table AD-3](https://www.census.gov/data/tables/time-series/demo/families/adults.html) (US) and the [FT](https://www.ft.com/content/43e2b4f6-5ab7-4c47-b9fd-d611c36dad74) (Spain, Poland, UK; both sexes). Year nearest 2010. Belarus omitted (starts 2016).
 
 By 30 the ratio fell in 9 of 12 countries; by 35 it rose in 6 and fell in 4. South Korea's fell by 0.32 by 30 and rose by 0.28 by 35. With ages matched, no age band in the three register countries rises by more than 0.05 relative to 2009–11.
 ```
 :::
+
+::::
+
+In the three countries with registers, the share of women aged 25–29 with a child fell to about two-thirds of its 2009–11 level, while the share in a couple fell to nine-tenths. In countries with census data fewer couples make up a larger part of the fall at 20–24 than at older ages.
 
 ## Couples with children by housing, United Kingdom
 
@@ -301,11 +305,3 @@ The line is smoothed (local linear fit over 4 years either side) and runs across
 ::::
 
 Young couples have become less likely to have a child whether they own or rent. At 25–29 the share of women in a couple with a child under 2 has fallen since 2010 among both owners and private renters, and the difference between the two falls is within the margin of error. For any dependent child, the fall among women at 25–34 is larger for owners.
-
-This suggests that being unable to buy a home doesn't explain the whole decline in births to young couples, because couples who did buy are also having fewer. However, fewer young couples own than in the 2000s, and those who still do may differ from the owners of 2010. Couples may also buy because they plan a child, so the gap between owners and renters is not the effect of owning.
-
-## Approximations
-
-These figures count co-residential couples only, and couple status at the survey or registration instead of at conception. Couples formed during a pregnancy therefore count as couples, and births to partners who live apart do not. Wide age groups also hide a shift towards later coupling within the group.
-
-How long couples take to have a first child is on [Couple to first birth](union-to-first-birth.md), and published decompositions are on [Partnership formation](../factors/partnership-formation.md).

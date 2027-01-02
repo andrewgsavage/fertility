@@ -19,6 +19,7 @@ Page style (changed pages, or all with --all):
   chart-notes      a tab-set with a chart has no Notes tab holding a {note}
   warning-place    a {warning} is inside a tab-set, where readers on another tab miss it
   note-script      a {note} names a script file
+  table-tabs       a table on a docs/detail/ page is not inside a tab-set
   chart-caption    text describes the marks or the controls ("Each line is", "Hover over",
                    "Use the dropdown") instead of stating findings
 
@@ -44,6 +45,7 @@ CAPTION_RE = re.compile(
     re.I,
 )
 STATIC_RE = re.compile(r"_static/([A-Za-z0-9_-]+)/([^\"')\s>]+)")
+TABLE_RE = re.compile(r"^\|[ :|-]+\|[ \t]*$", re.M)
 CHART_RE = re.compile(r"<iframe\b|^\s*!\[|^\s*[:`]{3,}\{(?:image|figure)\}", re.M)
 REPO_DATA_RE = re.compile(r"""REPO\s*/\s*["']([^"']+)["']\s*/\s*["']data["']"""
                           r"""|REPO\s*/\s*["']data["']\s*/\s*["']([^"']+)["']""")
@@ -177,6 +179,12 @@ def check_style(page, text, errors):
         ln = lineno(text, m.start()) - 1
         if not any(s < ln < e for s, e in tabsets):
             errors.append((page, ln + 1, "chart-tabs", "chart not inside a tab-set"))
+    if page.is_relative_to(DOCS / "detail"):
+        for m in TABLE_RE.finditer(text):
+            ln = lineno(text, m.start()) - 1
+            if not any(s < ln < e for s, e in tabsets):
+                errors.append((page, ln + 1, "table-tabs",
+                               "table not inside a tab-set: put it in a Data tab, with a Notes tab beside it"))
     # A tab-set nested in another (one tab per country, say) shares the outer one's Notes tab.
     outer = [(s, e) for s, e in tabsets if not any(os < s and e < oe for os, oe in tabsets)]
     for s, e in outer:

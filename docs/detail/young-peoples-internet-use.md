@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most 16–24-year-olds in Europe already used social networks by 2011, and mobile internet became nearly universal among them within the decade that followed. Teenagers have also spent more time online since 2012. Whether births turned as use spread is on [Smartphones](../factors/smartphones.md) and [Social media](../factors/social-media.md).
+Most 16–24-year-olds in Europe already used social networks by 2011, and mobile internet became nearly universal among them within the decade that followed. Teenagers have also spent more time online since 2012.
 
 ## Mobile internet
 
@@ -164,9 +164,9 @@ Averages in the text are unweighted, over the countries with every round: 26 for
 
 Time online outside school rose in every country with data between 2012 and 2018, on average from about 1¾ to 2¾ hours on a school day. This rise came after most teenagers in Europe already used social networks, which suggests that much of it was longer use by teenagers already online.
 
-Long hours of leisure on devices became less common between 2022 and 2025 in almost all countries. However, the share spending over an hour a day on social networks rose in every country with data, to about 80%. This suggests social networks are taking up more of teenagers' screen time, even as long hours become less common.
+Long hours of leisure on devices became less common between 2022 and 2025 in almost all countries. However, the share spending over an hour a day on social networks rose in every country with data, to about 80%.
 
-## Do teenagers who are online longest see friends less?
+## Time online and seeing friends at 15
 
 ::::{tab-set}
 
@@ -242,7 +242,7 @@ Columns are hours online outside school on a school day.
 ```{note}
 OECD, [PISA 2018 student file](https://webfs.oecd.org/pisa2022/index.html), own calculation with student weights; bars are 95% intervals. The countries are the eight that asked both questions, with 3,750 to 27,448 students each. One survey round, so there is no trend over time.
 
-Adjusted figures give each group the same mix of sex, social background, school year and schools. Students are compared within their own school.
+Adjusted figures give each group the same mix of sex, social background, school year and schools. Students are compared within their own school. Those online for over 6 hours are also generally no more likely to spend no days with friends than those online for 1–2 hours, with Bulgaria the only clear exception.
 
 The friends question is "How many days a week do you usually spend time with your friends right after school?" It doesn't say in person, so time together online may be counted. Answers go up to 6 days, but only to 5 in Ireland and Spain, so levels can't be compared between countries. Grouping students by time online on weekend days gives a smaller gap, which is statistically clear only in Georgia, Hong Kong, Ireland, Serbia and Spain. Leaving out students who gave the highest number of days, the gap shrinks to between 0 and 0.4 days, so much of it comes from students who gave the highest answer to both questions. Some of them may tick high answers in general.
 ```
@@ -250,9 +250,7 @@ The friends question is "How many days a week do you usually spend time with you
 
 ::::
 
-Teenagers who are online longest don't see their friends less. In all eight countries with data, 15-year-olds online for over 6 hours on a school day spend more days a week with friends after school than those online for 1–2 hours, by about half a day. This holds when students are compared with others in the same school, of the same sex and with similar family backgrounds. They are also generally no more likely to spend no days with friends, with Bulgaria the only clear exception.
-
-This doesn't support the idea that each teenager's screen time replaces time with friends. Sociable teenagers may use phones to arrange and continue their social lives, which would hide some replacement. Phones could also reduce socialising for a whole age group, including those who use them little, if fewer friends go out. [Twenge, Spitzberg and Campbell](https://doi.org/10.1177/0265407519836170) found the same contrast in the US, where time with friends fell as digital media use grew, but teenagers who used social media more also saw friends more.
+In all eight countries with data, 15-year-olds online for over 6 hours on a school day spend more days a week with friends after school than those online for 1–2 hours, by about half a day. This holds when students are compared with others in the same school, of the same sex and with similar family backgrounds.
 
 ## Life satisfaction at 15
 
@@ -292,5 +290,3 @@ Averages in the text are unweighted, over the 26 countries with all four rounds.
 ::::
 
 Teenagers became less satisfied with their lives between 2015 and 2022 in almost all countries, and girls' satisfaction fell about twice as much as boys'. It then rose in every country between 2022 and 2025, and is now close to its 2015 level on average.
-
-The decline from 2015 came as teenagers were spending more time online. However, satisfaction recovered after 2022 while more of them spent over an hour a day on social networks. It follows that time on social networks alone can't explain the trend, and the pandemic may account for part of the low point in 2022.
