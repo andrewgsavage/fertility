@@ -1,0 +1,613 @@
+country,year,age,status,share,n
+Mexico,2005,15–19,cohabiting,0.06703,1255
+Mexico,2005,15–19,married,0.05436,1211
+Mexico,2005,15–19,no partner,0.87861,19130
+Mexico,2005,20–24,cohabiting,0.15141,2422
+Mexico,2005,20–24,married,0.26295,4858
+Mexico,2005,20–24,no partner,0.58565,11629
+Mexico,2005,25–29,cohabiting,0.16913,2454
+Mexico,2005,25–29,married,0.47033,7812
+Mexico,2005,25–29,no partner,0.36054,6244
+Mexico,2005,30–34,cohabiting,0.1546,2217
+Mexico,2005,30–34,married,0.58715,9950
+Mexico,2005,30–34,no partner,0.25826,4483
+Mexico,2005,35–39,cohabiting,0.13539,1924
+Mexico,2005,35–39,married,0.6396,10341
+Mexico,2005,35–39,no partner,0.22501,3597
+Mexico,2005,40–44,cohabiting,0.12085,1474
+Mexico,2005,40–44,married,0.65695,9605
+Mexico,2005,40–44,no partner,0.2222,3316
+Mexico,2006,15–19,cohabiting,0.06492,1317
+Mexico,2006,15–19,married,0.05352,1136
+Mexico,2006,15–19,no partner,0.88156,19016
+Mexico,2006,20–24,cohabiting,0.159,2673
+Mexico,2006,20–24,married,0.24713,4793
+Mexico,2006,20–24,no partner,0.59387,11879
+Mexico,2006,25–29,cohabiting,0.17685,2554
+Mexico,2006,25–29,married,0.46301,7693
+Mexico,2006,25–29,no partner,0.36014,6408
+Mexico,2006,30–34,cohabiting,0.15974,2320
+Mexico,2006,30–34,married,0.58691,9911
+Mexico,2006,30–34,no partner,0.25335,4414
+Mexico,2006,35–39,cohabiting,0.13282,1887
+Mexico,2006,35–39,married,0.64402,10210
+Mexico,2006,35–39,no partner,0.22315,3733
+Mexico,2006,40–44,cohabiting,0.12147,1482
+Mexico,2006,40–44,married,0.64887,9630
+Mexico,2006,40–44,no partner,0.22966,3484
+Mexico,2007,15–19,cohabiting,0.06605,1352
+Mexico,2007,15–19,married,0.0486,1023
+Mexico,2007,15–19,no partner,0.88535,18774
+Mexico,2007,20–24,cohabiting,0.16488,2744
+Mexico,2007,20–24,married,0.23174,4361
+Mexico,2007,20–24,no partner,0.60339,11830
+Mexico,2007,25–29,cohabiting,0.18746,2657
+Mexico,2007,25–29,married,0.44394,7218
+Mexico,2007,25–29,no partner,0.3686,6396
+Mexico,2007,30–34,cohabiting,0.15948,2318
+Mexico,2007,30–34,married,0.58111,9443
+Mexico,2007,30–34,no partner,0.25941,4400
+Mexico,2007,35–39,cohabiting,0.14568,1975
+Mexico,2007,35–39,married,0.62651,10119
+Mexico,2007,35–39,no partner,0.22782,3717
+Mexico,2007,40–44,cohabiting,0.12688,1572
+Mexico,2007,40–44,married,0.63719,9507
+Mexico,2007,40–44,no partner,0.23593,3525
+Mexico,2008,15–19,cohabiting,0.07965,1515
+Mexico,2008,15–19,married,0.04523,946
+Mexico,2008,15–19,no partner,0.87511,18324
+Mexico,2008,20–24,cohabiting,0.18117,2881
+Mexico,2008,20–24,married,0.23176,4282
+Mexico,2008,20–24,no partner,0.58707,11322
+Mexico,2008,25–29,cohabiting,0.1926,2699
+Mexico,2008,25–29,married,0.43217,6846
+Mexico,2008,25–29,no partner,0.37524,6292
+Mexico,2008,30–34,cohabiting,0.17633,2380
+Mexico,2008,30–34,married,0.55926,8629
+Mexico,2008,30–34,no partner,0.26441,4247
+Mexico,2008,35–39,cohabiting,0.15421,2084
+Mexico,2008,35–39,married,0.60749,9612
+Mexico,2008,35–39,no partner,0.2383,3736
+Mexico,2008,40–44,cohabiting,0.12206,1641
+Mexico,2008,40–44,married,0.62926,9264
+Mexico,2008,40–44,no partner,0.24869,3609
+Mexico,2009,15–19,cohabiting,0.07306,1464
+Mexico,2009,15–19,married,0.04371,929
+Mexico,2009,15–19,no partner,0.88324,17791
+Mexico,2009,20–24,cohabiting,0.18159,2888
+Mexico,2009,20–24,married,0.22082,3924
+Mexico,2009,20–24,no partner,0.59759,11242
+Mexico,2009,25–29,cohabiting,0.19381,2735
+Mexico,2009,25–29,married,0.41934,6507
+Mexico,2009,25–29,no partner,0.38685,6267
+Mexico,2009,30–34,cohabiting,0.17796,2428
+Mexico,2009,30–34,married,0.54723,8300
+Mexico,2009,30–34,no partner,0.27481,4315
+Mexico,2009,35–39,cohabiting,0.14899,2087
+Mexico,2009,35–39,married,0.60309,9268
+Mexico,2009,35–39,no partner,0.24792,3655
+Mexico,2009,40–44,cohabiting,0.13267,1672
+Mexico,2009,40–44,married,0.62276,8739
+Mexico,2009,40–44,no partner,0.24458,3438
+Mexico,2010,15–19,cohabiting,0.08137,1581
+Mexico,2010,15–19,married,0.04496,909
+Mexico,2010,15–19,no partner,0.87367,17507
+Mexico,2010,20–24,cohabiting,0.1887,3180
+Mexico,2010,20–24,married,0.20929,3808
+Mexico,2010,20–24,no partner,0.60201,11347
+Mexico,2010,25–29,cohabiting,0.2129,2987
+Mexico,2010,25–29,married,0.4023,6302
+Mexico,2010,25–29,no partner,0.3848,6401
+Mexico,2010,30–34,cohabiting,0.18948,2591
+Mexico,2010,30–34,married,0.53838,7934
+Mexico,2010,30–34,no partner,0.27214,4286
+Mexico,2010,35–39,cohabiting,0.15846,2205
+Mexico,2010,35–39,married,0.6024,9089
+Mexico,2010,35–39,no partner,0.23914,3792
+Mexico,2010,40–44,cohabiting,0.13762,1683
+Mexico,2010,40–44,married,0.60905,8742
+Mexico,2010,40–44,no partner,0.25333,3634
+Mexico,2011,15–19,cohabiting,0.09732,1750
+Mexico,2011,15–19,married,0.04053,776
+Mexico,2011,15–19,no partner,0.86216,16884
+Mexico,2011,20–24,cohabiting,0.2023,3427
+Mexico,2011,20–24,married,0.20403,3635
+Mexico,2011,20–24,no partner,0.59367,11243
+Mexico,2011,25–29,cohabiting,0.21816,3125
+Mexico,2011,25–29,married,0.39833,6078
+Mexico,2011,25–29,no partner,0.38351,6281
+Mexico,2011,30–34,cohabiting,0.20403,2696
+Mexico,2011,30–34,married,0.512,7496
+Mexico,2011,30–34,no partner,0.28396,4276
+Mexico,2011,35–39,cohabiting,0.16161,2277
+Mexico,2011,35–39,married,0.59218,8696
+Mexico,2011,35–39,no partner,0.24621,3800
+Mexico,2011,40–44,cohabiting,0.14583,1802
+Mexico,2011,40–44,married,0.60361,8630
+Mexico,2011,40–44,no partner,0.25056,3567
+Mexico,2012,15–19,cohabiting,0.09885,1720
+Mexico,2012,15–19,married,0.04125,735
+Mexico,2012,15–19,no partner,0.8599,16290
+Mexico,2012,20–24,cohabiting,0.21304,3484
+Mexico,2012,20–24,married,0.19049,3361
+Mexico,2012,20–24,no partner,0.59647,10977
+Mexico,2012,25–29,cohabiting,0.23745,3351
+Mexico,2012,25–29,married,0.36519,5682
+Mexico,2012,25–29,no partner,0.39737,6398
+Mexico,2012,30–34,cohabiting,0.21062,2793
+Mexico,2012,30–34,married,0.5049,7184
+Mexico,2012,30–34,no partner,0.28448,4329
+Mexico,2012,35–39,cohabiting,0.17445,2328
+Mexico,2012,35–39,married,0.57645,8595
+Mexico,2012,35–39,no partner,0.2491,3723
+Mexico,2012,40–44,cohabiting,0.14292,1834
+Mexico,2012,40–44,married,0.60418,8599
+Mexico,2012,40–44,no partner,0.2529,3600
+Mexico,2013,15–19,cohabiting,0.09149,1621
+Mexico,2013,15–19,married,0.03784,642
+Mexico,2013,15–19,no partner,0.87067,16140
+Mexico,2013,20–24,cohabiting,0.21067,3409
+Mexico,2013,20–24,married,0.18413,3153
+Mexico,2013,20–24,no partner,0.60519,10833
+Mexico,2013,25–29,cohabiting,0.22697,3217
+Mexico,2013,25–29,married,0.36852,5694
+Mexico,2013,25–29,no partner,0.40451,6326
+Mexico,2013,30–34,cohabiting,0.2196,2930
+Mexico,2013,30–34,married,0.4859,7271
+Mexico,2013,30–34,no partner,0.2945,4336
+Mexico,2013,35–39,cohabiting,0.18323,2481
+Mexico,2013,35–39,married,0.57049,8583
+Mexico,2013,35–39,no partner,0.24628,3750
+Mexico,2013,40–44,cohabiting,0.14948,1872
+Mexico,2013,40–44,married,0.60011,8559
+Mexico,2013,40–44,no partner,0.25041,3667
+Mexico,2014,15–19,cohabiting,0.09122,1588
+Mexico,2014,15–19,married,0.03421,600
+Mexico,2014,15–19,no partner,0.87457,15948
+Mexico,2014,20–24,cohabiting,0.22625,3699
+Mexico,2014,20–24,married,0.18073,3152
+Mexico,2014,20–24,no partner,0.59302,10882
+Mexico,2014,25–29,cohabiting,0.24614,3556
+Mexico,2014,25–29,married,0.3549,5635
+Mexico,2014,25–29,no partner,0.39896,6234
+Mexico,2014,30–34,cohabiting,0.21463,3008
+Mexico,2014,30–34,married,0.49289,7582
+Mexico,2014,30–34,no partner,0.29247,4436
+Mexico,2014,35–39,cohabiting,0.19175,2592
+Mexico,2014,35–39,married,0.56798,8876
+Mexico,2014,35–39,no partner,0.24027,3809
+Mexico,2014,40–44,cohabiting,0.15657,2129
+Mexico,2014,40–44,married,0.59301,9033
+Mexico,2014,40–44,no partner,0.25042,3866
+Mexico,2015,15–19,cohabiting,0.09321,1572
+Mexico,2015,15–19,married,0.03078,550
+Mexico,2015,15–19,no partner,0.87601,15760
+Mexico,2015,20–24,cohabiting,0.22923,3734
+Mexico,2015,20–24,married,0.18264,3052
+Mexico,2015,20–24,no partner,0.58813,10729
+Mexico,2015,25–29,cohabiting,0.25544,3705
+Mexico,2015,25–29,married,0.34289,5320
+Mexico,2015,25–29,no partner,0.40166,6362
+Mexico,2015,30–34,cohabiting,0.22544,3142
+Mexico,2015,30–34,married,0.4861,7465
+Mexico,2015,30–34,no partner,0.28846,4298
+Mexico,2015,35–39,cohabiting,0.19284,2724
+Mexico,2015,35–39,married,0.54973,8387
+Mexico,2015,35–39,no partner,0.25743,3827
+Mexico,2015,40–44,cohabiting,0.14747,2088
+Mexico,2015,40–44,married,0.59312,8720
+Mexico,2015,40–44,no partner,0.25941,3857
+Mexico,2016,15–19,cohabiting,0.09491,1568
+Mexico,2016,15–19,married,0.02615,453
+Mexico,2016,15–19,no partner,0.87895,15454
+Mexico,2016,20–24,cohabiting,0.23497,3543
+Mexico,2016,20–24,married,0.17192,2765
+Mexico,2016,20–24,no partner,0.59311,10088
+Mexico,2016,25–29,cohabiting,0.25779,3768
+Mexico,2016,25–29,married,0.33866,5157
+Mexico,2016,25–29,no partner,0.40355,6207
+Mexico,2016,30–34,cohabiting,0.2405,3297
+Mexico,2016,30–34,married,0.46143,6808
+Mexico,2016,30–34,no partner,0.29807,4285
+Mexico,2016,35–39,cohabiting,0.19866,2711
+Mexico,2016,35–39,married,0.53891,8074
+Mexico,2016,35–39,no partner,0.26244,3805
+Mexico,2016,40–44,cohabiting,0.16419,2142
+Mexico,2016,40–44,married,0.57531,8379
+Mexico,2016,40–44,no partner,0.2605,3823
+Mexico,2017,15–19,cohabiting,0.09299,1548
+Mexico,2017,15–19,married,0.02129,360
+Mexico,2017,15–19,no partner,0.88572,15406
+Mexico,2017,20–24,cohabiting,0.23164,3653
+Mexico,2017,20–24,married,0.16715,2586
+Mexico,2017,20–24,no partner,0.60122,10295
+Mexico,2017,25–29,cohabiting,0.27424,3931
+Mexico,2017,25–29,married,0.32152,5026
+Mexico,2017,25–29,no partner,0.40424,6277
+Mexico,2017,30–34,cohabiting,0.24702,3312
+Mexico,2017,30–34,married,0.4565,6551
+Mexico,2017,30–34,no partner,0.29648,4211
+Mexico,2017,35–39,cohabiting,0.20432,2731
+Mexico,2017,35–39,married,0.54459,7606
+Mexico,2017,35–39,no partner,0.25108,3635
+Mexico,2017,40–44,cohabiting,0.16917,2389
+Mexico,2017,40–44,married,0.56841,8323
+Mexico,2017,40–44,no partner,0.26242,3899
+Mexico,2018,15–19,cohabiting,0.09175,1531
+Mexico,2018,15–19,married,0.01965,325
+Mexico,2018,15–19,no partner,0.88861,15425
+Mexico,2018,20–24,cohabiting,0.23505,3508
+Mexico,2018,20–24,married,0.15463,2407
+Mexico,2018,20–24,no partner,0.61033,10441
+Mexico,2018,25–29,cohabiting,0.28609,4079
+Mexico,2018,25–29,married,0.31274,4857
+Mexico,2018,25–29,no partner,0.40117,6327
+Mexico,2018,30–34,cohabiting,0.25153,3435
+Mexico,2018,30–34,married,0.4471,6354
+Mexico,2018,30–34,no partner,0.30137,4491
+Mexico,2018,35–39,cohabiting,0.20499,2752
+Mexico,2018,35–39,married,0.52315,7355
+Mexico,2018,35–39,no partner,0.27186,3714
+Mexico,2018,40–44,cohabiting,0.17137,2379
+Mexico,2018,40–44,married,0.56128,8076
+Mexico,2018,40–44,no partner,0.26735,3874
+Mexico,2019,15–19,cohabiting,0.08883,1497
+Mexico,2019,15–19,married,0.01633,277
+Mexico,2019,15–19,no partner,0.89484,16199
+Mexico,2019,20–24,cohabiting,0.24417,3707
+Mexico,2019,20–24,married,0.14093,2243
+Mexico,2019,20–24,no partner,0.61489,10822
+Mexico,2019,25–29,cohabiting,0.2875,4172
+Mexico,2019,25–29,married,0.29123,4481
+Mexico,2019,25–29,no partner,0.42127,6709
+Mexico,2019,30–34,cohabiting,0.26064,3677
+Mexico,2019,30–34,married,0.42878,6289
+Mexico,2019,30–34,no partner,0.31058,4651
+Mexico,2019,35–39,cohabiting,0.21292,3010
+Mexico,2019,35–39,married,0.51979,7344
+Mexico,2019,35–39,no partner,0.26729,3911
+Mexico,2019,40–44,cohabiting,0.17905,2515
+Mexico,2019,40–44,married,0.5376,7981
+Mexico,2019,40–44,no partner,0.28336,4078
+Mexico,2020,15–19,cohabiting,0.08567,998
+Mexico,2020,15–19,married,0.0097,125
+Mexico,2020,15–19,no partner,0.90463,11609
+Mexico,2020,20–24,cohabiting,0.22489,2528
+Mexico,2020,20–24,married,0.11945,1305
+Mexico,2020,20–24,no partner,0.65566,8183
+Mexico,2020,25–29,cohabiting,0.30221,3143
+Mexico,2020,25–29,married,0.27093,3011
+Mexico,2020,25–29,no partner,0.42686,5122
+Mexico,2020,30–34,cohabiting,0.26709,2839
+Mexico,2020,30–34,married,0.4257,4495
+Mexico,2020,30–34,no partner,0.3072,3631
+Mexico,2020,35–39,cohabiting,0.22928,2400
+Mexico,2020,35–39,married,0.49324,5202
+Mexico,2020,35–39,no partner,0.27748,3014
+Mexico,2020,40–44,cohabiting,0.20075,1983
+Mexico,2020,40–44,married,0.51341,5435
+Mexico,2020,40–44,no partner,0.28584,3101
+Mexico,2021,15–19,cohabiting,0.08285,1398
+Mexico,2021,15–19,married,0.01042,184
+Mexico,2021,15–19,no partner,0.90673,16392
+Mexico,2021,20–24,cohabiting,0.22258,3805
+Mexico,2021,20–24,married,0.10272,1738
+Mexico,2021,20–24,no partner,0.67469,11916
+Mexico,2021,25–29,cohabiting,0.30124,4806
+Mexico,2021,25–29,married,0.25182,4228
+Mexico,2021,25–29,no partner,0.44694,7405
+Mexico,2021,30–34,cohabiting,0.28418,4320
+Mexico,2021,30–34,married,0.37564,5822
+Mexico,2021,30–34,no partner,0.34017,5283
+Mexico,2021,35–39,cohabiting,0.23785,3633
+Mexico,2021,35–39,married,0.4759,7214
+Mexico,2021,35–39,no partner,0.28625,4393
+Mexico,2021,40–44,cohabiting,0.20192,2965
+Mexico,2021,40–44,married,0.50828,7815
+Mexico,2021,40–44,no partner,0.2898,4373
+Mexico,2022,15–19,cohabiting,0.08098,1196
+Mexico,2022,15–19,married,0.0081,156
+Mexico,2022,15–19,no partner,0.91092,15549
+Mexico,2022,20–24,cohabiting,0.2287,3530
+Mexico,2022,20–24,married,0.09984,1504
+Mexico,2022,20–24,no partner,0.67146,11230
+Mexico,2022,25–29,cohabiting,0.31058,4476
+Mexico,2022,25–29,married,0.2438,3772
+Mexico,2022,25–29,no partner,0.44562,7016
+Mexico,2022,30–34,cohabiting,0.29257,4128
+Mexico,2022,30–34,married,0.36758,5260
+Mexico,2022,30–34,no partner,0.33984,5041
+Mexico,2022,35–39,cohabiting,0.24408,3390
+Mexico,2022,35–39,married,0.46226,6510
+Mexico,2022,35–39,no partner,0.29366,4171
+Mexico,2022,40–44,cohabiting,0.20722,2869
+Mexico,2022,40–44,married,0.50413,7232
+Mexico,2022,40–44,no partner,0.28865,4277
+Mexico,2023,15–19,cohabiting,0.06646,1150
+Mexico,2023,15–19,married,0.00763,119
+Mexico,2023,15–19,no partner,0.92591,16413
+Mexico,2023,20–24,cohabiting,0.2277,3705
+Mexico,2023,20–24,married,0.08674,1447
+Mexico,2023,20–24,no partner,0.68556,12216
+Mexico,2023,25–29,cohabiting,0.31141,4734
+Mexico,2023,25–29,married,0.22639,3638
+Mexico,2023,25–29,no partner,0.4622,7581
+Mexico,2023,30–34,cohabiting,0.30055,4712
+Mexico,2023,30–34,married,0.35188,5670
+Mexico,2023,30–34,no partner,0.34757,5560
+Mexico,2023,35–39,cohabiting,0.27371,3923
+Mexico,2023,35–39,married,0.42628,6551
+Mexico,2023,35–39,no partner,0.30001,4536
+Mexico,2023,40–44,cohabiting,0.21361,3178
+Mexico,2023,40–44,married,0.488,7394
+Mexico,2023,40–44,no partner,0.29839,4540
+Mexico,2024,15–19,cohabiting,0.07016,1106
+Mexico,2024,15–19,married,0.00705,118
+Mexico,2024,15–19,no partner,0.92279,16506
+Mexico,2024,20–24,cohabiting,0.21813,3554
+Mexico,2024,20–24,married,0.08474,1273
+Mexico,2024,20–24,no partner,0.69713,12130
+Mexico,2024,25–29,cohabiting,0.30144,4657
+Mexico,2024,25–29,married,0.22207,3456
+Mexico,2024,25–29,no partner,0.47649,7365
+Mexico,2024,30–34,cohabiting,0.30924,4794
+Mexico,2024,30–34,married,0.34595,5454
+Mexico,2024,30–34,no partner,0.34481,5590
+Mexico,2024,35–39,cohabiting,0.2628,4037
+Mexico,2024,35–39,married,0.4367,6653
+Mexico,2024,35–39,no partner,0.3005,4541
+Mexico,2024,40–44,cohabiting,0.22511,3312
+Mexico,2024,40–44,married,0.47228,7363
+Mexico,2024,40–44,no partner,0.3026,4546
+Colombia,2010,15–19,cohabiting,0.13926,1284
+Colombia,2010,15–19,married,0.00702,63
+Colombia,2010,15–19,no partner,0.85372,9260
+Colombia,2010,20–24,cohabiting,0.35173,3077
+Colombia,2010,20–24,married,0.06382,588
+Colombia,2010,20–24,no partner,0.58445,6114
+Colombia,2010,25–29,cohabiting,0.44046,3695
+Colombia,2010,25–29,married,0.16106,1476
+Colombia,2010,25–29,no partner,0.39848,3959
+Colombia,2010,30–34,cohabiting,0.41169,3285
+Colombia,2010,30–34,married,0.25727,2026
+Colombia,2010,30–34,no partner,0.33104,3011
+Colombia,2010,35–39,cohabiting,0.39814,2780
+Colombia,2010,35–39,married,0.29903,2155
+Colombia,2010,35–39,no partner,0.30283,2467
+Colombia,2010,40–44,cohabiting,0.3515,2503
+Colombia,2010,40–44,married,0.34051,2471
+Colombia,2010,40–44,no partner,0.30799,2721
+Colombia,2011,15–19,cohabiting,0.13582,1268
+Colombia,2011,15–19,married,0.00842,71
+Colombia,2011,15–19,no partner,0.85576,9286
+Colombia,2011,20–24,cohabiting,0.34799,3175
+Colombia,2011,20–24,married,0.0614,552
+Colombia,2011,20–24,no partner,0.59061,6224
+Colombia,2011,25–29,cohabiting,0.45854,3749
+Colombia,2011,25–29,married,0.15237,1410
+Colombia,2011,25–29,no partner,0.3891,4027
+Colombia,2011,30–34,cohabiting,0.4272,3302
+Colombia,2011,30–34,married,0.24569,2033
+Colombia,2011,30–34,no partner,0.32711,3034
+Colombia,2011,35–39,cohabiting,0.39091,2702
+Colombia,2011,35–39,married,0.29618,2115
+Colombia,2011,35–39,no partner,0.31292,2563
+Colombia,2011,40–44,cohabiting,0.33456,2432
+Colombia,2011,40–44,married,0.35502,2407
+Colombia,2011,40–44,no partner,0.31041,2603
+Colombia,2012,15–19,cohabiting,0.12849,1190
+Colombia,2012,15–19,married,0.00548,60
+Colombia,2012,15–19,no partner,0.86603,8936
+Colombia,2012,20–24,cohabiting,0.36552,3107
+Colombia,2012,20–24,married,0.06171,566
+Colombia,2012,20–24,no partner,0.57277,5986
+Colombia,2012,25–29,cohabiting,0.43648,3609
+Colombia,2012,25–29,married,0.16101,1340
+Colombia,2012,25–29,no partner,0.40251,3896
+Colombia,2012,30–34,cohabiting,0.42587,3233
+Colombia,2012,30–34,married,0.22799,1798
+Colombia,2012,30–34,no partner,0.34614,3036
+Colombia,2012,35–39,cohabiting,0.42032,2710
+Colombia,2012,35–39,married,0.28093,1930
+Colombia,2012,35–39,no partner,0.29875,2448
+Colombia,2012,40–44,cohabiting,0.36427,2487
+Colombia,2012,40–44,married,0.34152,2311
+Colombia,2012,40–44,no partner,0.29421,2519
+Colombia,2013,15–19,cohabiting,0.12763,1183
+Colombia,2013,15–19,married,0.00513,54
+Colombia,2013,15–19,no partner,0.86724,8564
+Colombia,2013,20–24,cohabiting,0.36611,3012
+Colombia,2013,20–24,married,0.05698,516
+Colombia,2013,20–24,no partner,0.57691,5920
+Colombia,2013,25–29,cohabiting,0.44109,3456
+Colombia,2013,25–29,married,0.15425,1282
+Colombia,2013,25–29,no partner,0.40466,3663
+Colombia,2013,30–34,cohabiting,0.43173,3288
+Colombia,2013,30–34,married,0.22793,1894
+Colombia,2013,30–34,no partner,0.34034,3018
+Colombia,2013,35–39,cohabiting,0.41522,2584
+Colombia,2013,35–39,married,0.27515,1906
+Colombia,2013,35–39,no partner,0.30963,2408
+Colombia,2013,40–44,cohabiting,0.35425,2291
+Colombia,2013,40–44,married,0.33742,2088
+Colombia,2013,40–44,no partner,0.30833,2425
+Colombia,2014,15–19,cohabiting,0.13931,1183
+Colombia,2014,15–19,married,0.00577,40
+Colombia,2014,15–19,no partner,0.85492,8808
+Colombia,2014,20–24,cohabiting,0.35745,3236
+Colombia,2014,20–24,married,0.04944,510
+Colombia,2014,20–24,no partner,0.59311,6385
+Colombia,2014,25–29,cohabiting,0.44454,3642
+Colombia,2014,25–29,married,0.1492,1248
+Colombia,2014,25–29,no partner,0.40625,3956
+Colombia,2014,30–34,cohabiting,0.44574,3467
+Colombia,2014,30–34,married,0.21283,1866
+Colombia,2014,30–34,no partner,0.34143,3066
+Colombia,2014,35–39,cohabiting,0.39816,2794
+Colombia,2014,35–39,married,0.28408,1975
+Colombia,2014,35–39,no partner,0.31776,2750
+Colombia,2014,40–44,cohabiting,0.37139,2469
+Colombia,2014,40–44,married,0.32478,2065
+Colombia,2014,40–44,no partner,0.30383,2455
+Colombia,2015,15–19,cohabiting,0.12991,1203
+Colombia,2015,15–19,married,0.00585,61
+Colombia,2015,15–19,no partner,0.86424,8568
+Colombia,2015,20–24,cohabiting,0.37223,3234
+Colombia,2015,20–24,married,0.05171,463
+Colombia,2015,20–24,no partner,0.57606,6125
+Colombia,2015,25–29,cohabiting,0.45684,3656
+Colombia,2015,25–29,married,0.13201,1190
+Colombia,2015,25–29,no partner,0.41115,3916
+Colombia,2015,30–34,cohabiting,0.44018,3544
+Colombia,2015,30–34,married,0.21111,1854
+Colombia,2015,30–34,no partner,0.34871,3119
+Colombia,2015,35–39,cohabiting,0.39739,2893
+Colombia,2015,35–39,married,0.27588,2009
+Colombia,2015,35–39,no partner,0.32673,2738
+Colombia,2015,40–44,cohabiting,0.37518,2426
+Colombia,2015,40–44,married,0.30246,2023
+Colombia,2015,40–44,no partner,0.32236,2435
+Colombia,2016,15–19,cohabiting,0.13777,1125
+Colombia,2016,15–19,married,0.00459,32
+Colombia,2016,15–19,no partner,0.85764,8453
+Colombia,2016,20–24,cohabiting,0.38541,3237
+Colombia,2016,20–24,married,0.04332,436
+Colombia,2016,20–24,no partner,0.57127,6074
+Colombia,2016,25–29,cohabiting,0.45614,3746
+Colombia,2016,25–29,married,0.13338,1202
+Colombia,2016,25–29,no partner,0.41048,4032
+Colombia,2016,30–34,cohabiting,0.43866,3434
+Colombia,2016,30–34,married,0.21539,1820
+Colombia,2016,30–34,no partner,0.34595,3043
+Colombia,2016,35–39,cohabiting,0.42608,2943
+Colombia,2016,35–39,married,0.26561,1928
+Colombia,2016,35–39,no partner,0.30831,2695
+Colombia,2016,40–44,cohabiting,0.38882,2376
+Colombia,2016,40–44,married,0.29198,1883
+Colombia,2016,40–44,no partner,0.3192,2448
+Colombia,2017,15–19,cohabiting,0.13004,1061
+Colombia,2017,15–19,married,0.0048,21
+Colombia,2017,15–19,no partner,0.86516,8026
+Colombia,2017,20–24,cohabiting,0.35794,3068
+Colombia,2017,20–24,married,0.05566,397
+Colombia,2017,20–24,no partner,0.5864,5959
+Colombia,2017,25–29,cohabiting,0.4717,3720
+Colombia,2017,25–29,married,0.12639,1097
+Colombia,2017,25–29,no partner,0.40192,3971
+Colombia,2017,30–34,cohabiting,0.4532,3330
+Colombia,2017,30–34,married,0.21099,1618
+Colombia,2017,30–34,no partner,0.33581,2968
+Colombia,2017,35–39,cohabiting,0.41853,3025
+Colombia,2017,35–39,married,0.26019,1993
+Colombia,2017,35–39,no partner,0.32128,2805
+Colombia,2017,40–44,cohabiting,0.37426,2430
+Colombia,2017,40–44,married,0.29492,1866
+Colombia,2017,40–44,no partner,0.33083,2402
+Colombia,2018,15–19,cohabiting,0.15001,992
+Colombia,2018,15–19,married,0.00446,29
+Colombia,2018,15–19,no partner,0.84553,7705
+Colombia,2018,20–24,cohabiting,0.35749,2865
+Colombia,2018,20–24,married,0.04079,353
+Colombia,2018,20–24,no partner,0.60172,6071
+Colombia,2018,25–29,cohabiting,0.46769,3672
+Colombia,2018,25–29,married,0.12342,984
+Colombia,2018,25–29,no partner,0.40889,4029
+Colombia,2018,30–34,cohabiting,0.45601,3265
+Colombia,2018,30–34,married,0.20648,1602
+Colombia,2018,30–34,no partner,0.3375,2934
+Colombia,2018,35–39,cohabiting,0.43125,3036
+Colombia,2018,35–39,married,0.24325,1850
+Colombia,2018,35–39,no partner,0.3255,2817
+Colombia,2018,40–44,cohabiting,0.36527,2412
+Colombia,2018,40–44,married,0.28006,1793
+Colombia,2018,40–44,no partner,0.35467,2519
+Colombia,2019,15–19,cohabiting,0.14219,990
+Colombia,2019,15–19,married,0.00118,14
+Colombia,2019,15–19,no partner,0.85663,7559
+Colombia,2019,20–24,cohabiting,0.38396,3041
+Colombia,2019,20–24,married,0.03075,290
+Colombia,2019,20–24,no partner,0.58529,6031
+Colombia,2019,25–29,cohabiting,0.46273,3639
+Colombia,2019,25–29,married,0.11383,909
+Colombia,2019,25–29,no partner,0.42343,4007
+Colombia,2019,30–34,cohabiting,0.46087,3324
+Colombia,2019,30–34,married,0.20957,1530
+Colombia,2019,30–34,no partner,0.32956,2951
+Colombia,2019,35–39,cohabiting,0.43233,3039
+Colombia,2019,35–39,married,0.25132,1791
+Colombia,2019,35–39,no partner,0.31635,2692
+Colombia,2019,40–44,cohabiting,0.37596,2428
+Colombia,2019,40–44,married,0.28547,1900
+Colombia,2019,40–44,no partner,0.33857,2554
+Colombia,2020,15–19,cohabiting,0.13962,575
+Colombia,2020,15–19,married,0.0042,10
+Colombia,2020,15–19,no partner,0.85618,4847
+Colombia,2020,20–24,cohabiting,0.40032,1839
+Colombia,2020,20–24,married,0.03254,149
+Colombia,2020,20–24,no partner,0.56714,3744
+Colombia,2020,25–29,cohabiting,0.49125,2434
+Colombia,2020,25–29,married,0.10293,518
+Colombia,2020,25–29,no partner,0.40582,2687
+Colombia,2020,30–34,cohabiting,0.50433,2315
+Colombia,2020,30–34,married,0.17309,836
+Colombia,2020,30–34,no partner,0.32258,1960
+Colombia,2020,35–39,cohabiting,0.43213,1925
+Colombia,2020,35–39,married,0.24937,1090
+Colombia,2020,35–39,no partner,0.3185,1778
+Colombia,2020,40–44,cohabiting,0.37878,1640
+Colombia,2020,40–44,married,0.28367,1178
+Colombia,2020,40–44,no partner,0.33755,1714
+Colombia,2022,15–19,cohabiting,0.12917,998
+Colombia,2022,15–19,married,0.00339,18
+Colombia,2022,15–19,no partner,0.86745,8455
+Colombia,2022,20–24,cohabiting,0.36453,3186
+Colombia,2022,20–24,married,0.02353,221
+Colombia,2022,20–24,no partner,0.61194,6367
+Colombia,2022,25–29,cohabiting,0.47858,4211
+Colombia,2022,25–29,married,0.08621,796
+Colombia,2022,25–29,no partner,0.43522,4826
+Colombia,2022,30–34,cohabiting,0.45377,3852
+Colombia,2022,30–34,married,0.17498,1410
+Colombia,2022,30–34,no partner,0.37125,3711
+Colombia,2022,35–39,cohabiting,0.42,3409
+Colombia,2022,35–39,married,0.24361,1866
+Colombia,2022,35–39,no partner,0.33639,3292
+Colombia,2022,40–44,cohabiting,0.38422,2970
+Colombia,2022,40–44,married,0.27658,2016
+Colombia,2022,40–44,no partner,0.3392,3198
+Colombia,2023,15–19,cohabiting,0.12178,876
+Colombia,2023,15–19,married,0.0029,23
+Colombia,2023,15–19,no partner,0.87532,8068
+Colombia,2023,20–24,cohabiting,0.36854,2790
+Colombia,2023,20–24,married,0.02462,190
+Colombia,2023,20–24,no partner,0.60683,6062
+Colombia,2023,25–29,cohabiting,0.45208,3704
+Colombia,2023,25–29,married,0.07936,613
+Colombia,2023,25–29,no partner,0.46856,4502
+Colombia,2023,30–34,cohabiting,0.47014,3751
+Colombia,2023,30–34,married,0.1608,1240
+Colombia,2023,30–34,no partner,0.36906,3645
+Colombia,2023,35–39,cohabiting,0.42227,3178
+Colombia,2023,35–39,married,0.2264,1655
+Colombia,2023,35–39,no partner,0.35133,3301
+Colombia,2023,40–44,cohabiting,0.38136,2900
+Colombia,2023,40–44,married,0.27661,1988
+Colombia,2023,40–44,no partner,0.34203,3130
+Colombia,2024,15–19,cohabiting,0.11035,731
+Colombia,2024,15–19,married,0.00258,17
+Colombia,2024,15–19,no partner,0.88707,7501
+Colombia,2024,20–24,cohabiting,0.33414,2380
+Colombia,2024,20–24,married,0.02308,177
+Colombia,2024,20–24,no partner,0.64278,5724
+Colombia,2024,25–29,cohabiting,0.45538,3314
+Colombia,2024,25–29,married,0.07385,594
+Colombia,2024,25–29,no partner,0.47077,4356
+Colombia,2024,30–34,cohabiting,0.47658,3545
+Colombia,2024,30–34,married,0.14528,1096
+Colombia,2024,30–34,no partner,0.37814,3561
+Colombia,2024,35–39,cohabiting,0.42795,3166
+Colombia,2024,35–39,married,0.22845,1544
+Colombia,2024,35–39,no partner,0.3436,3175
+Colombia,2024,40–44,cohabiting,0.3831,2773
+Colombia,2024,40–44,married,0.2627,1780
+Colombia,2024,40–44,no partner,0.3542,3073

@@ -1,0 +1,1177 @@
+country,year,age,status,births
+Colombia,2008,15–19,cohabiting,106960
+Colombia,2008,15–19,married,6123
+Colombia,2008,15–19,no partner,43978
+Colombia,2008,15–19,not stated,3417
+Colombia,2008,20–24,cohabiting,143758
+Colombia,2008,20–24,married,25599
+Colombia,2008,20–24,no partner,33319
+Colombia,2008,20–24,not stated,4195
+Colombia,2008,25–29,cohabiting,102749
+Colombia,2008,25–29,married,40148
+Colombia,2008,25–29,no partner,17951
+Colombia,2008,25–29,not stated,3050
+Colombia,2008,30–34,cohabiting,56223
+Colombia,2008,30–34,married,32774
+Colombia,2008,30–34,no partner,9398
+Colombia,2008,30–34,not stated,1867
+Colombia,2008,35–39,cohabiting,29349
+Colombia,2008,35–39,married,18863
+Colombia,2008,35–39,no partner,5294
+Colombia,2008,35–39,not stated,1026
+Colombia,2008,40–44,cohabiting,8272
+Colombia,2008,40–44,married,5187
+Colombia,2008,40–44,no partner,1717
+Colombia,2008,40–44,not stated,307
+Colombia,2008,other,cohabiting,7756
+Colombia,2008,other,married,1237
+Colombia,2008,other,no partner,3724
+Colombia,2008,other,not stated,1212
+Colombia,2009,15–19,cohabiting,105355
+Colombia,2009,15–19,married,5402
+Colombia,2009,15–19,no partner,43207
+Colombia,2009,15–19,not stated,3443
+Colombia,2009,20–24,cohabiting,142609
+Colombia,2009,20–24,married,23632
+Colombia,2009,20–24,no partner,32219
+Colombia,2009,20–24,not stated,4211
+Colombia,2009,25–29,cohabiting,101897
+Colombia,2009,25–29,married,37756
+Colombia,2009,25–29,no partner,16830
+Colombia,2009,25–29,not stated,3147
+Colombia,2009,30–34,cohabiting,57283
+Colombia,2009,30–34,married,32309
+Colombia,2009,30–34,no partner,9222
+Colombia,2009,30–34,not stated,1813
+Colombia,2009,35–39,cohabiting,28523
+Colombia,2009,35–39,married,17564
+Colombia,2009,35–39,no partner,4919
+Colombia,2009,35–39,not stated,999
+Colombia,2009,40–44,cohabiting,8149
+Colombia,2009,40–44,married,4933
+Colombia,2009,40–44,no partner,1579
+Colombia,2009,40–44,not stated,289
+Colombia,2009,other,cohabiting,6944
+Colombia,2009,other,married,1008
+Colombia,2009,other,no partner,3539
+Colombia,2009,other,not stated,994
+Colombia,2010,15–19,cohabiting,97953
+Colombia,2010,15–19,married,4706
+Colombia,2010,15–19,no partner,41516
+Colombia,2010,15–19,not stated,3132
+Colombia,2010,20–24,cohabiting,133365
+Colombia,2010,20–24,married,21028
+Colombia,2010,20–24,no partner,30664
+Colombia,2010,20–24,not stated,3721
+Colombia,2010,25–29,cohabiting,95185
+Colombia,2010,25–29,married,35219
+Colombia,2010,25–29,no partner,15533
+Colombia,2010,25–29,not stated,2785
+Colombia,2010,30–34,cohabiting,55253
+Colombia,2010,30–34,married,31570
+Colombia,2010,30–34,no partner,8676
+Colombia,2010,30–34,not stated,1697
+Colombia,2010,35–39,cohabiting,26638
+Colombia,2010,35–39,married,16324
+Colombia,2010,35–39,no partner,4595
+Colombia,2010,35–39,not stated,885
+Colombia,2010,40–44,cohabiting,7629
+Colombia,2010,40–44,married,4485
+Colombia,2010,40–44,no partner,1434
+Colombia,2010,40–44,not stated,248
+Colombia,2010,other,cohabiting,5721
+Colombia,2010,other,married,774
+Colombia,2010,other,no partner,3195
+Colombia,2010,other,not stated,696
+Colombia,2011,15–19,cohabiting,101639
+Colombia,2011,15–19,married,4262
+Colombia,2011,15–19,no partner,41505
+Colombia,2011,15–19,not stated,2789
+Colombia,2011,20–24,cohabiting,138085
+Colombia,2011,20–24,married,20364
+Colombia,2011,20–24,no partner,29911
+Colombia,2011,20–24,not stated,3441
+Colombia,2011,25–29,cohabiting,97682
+Colombia,2011,25–29,married,34137
+Colombia,2011,25–29,no partner,14890
+Colombia,2011,25–29,not stated,2566
+Colombia,2011,30–34,cohabiting,58486
+Colombia,2011,30–34,married,32809
+Colombia,2011,30–34,no partner,8579
+Colombia,2011,30–34,not stated,1572
+Colombia,2011,35–39,cohabiting,27643
+Colombia,2011,35–39,married,16612
+Colombia,2011,35–39,no partner,4509
+Colombia,2011,35–39,not stated,762
+Colombia,2011,40–44,cohabiting,7942
+Colombia,2011,40–44,married,4548
+Colombia,2011,40–44,no partner,1354
+Colombia,2011,40–44,not stated,249
+Colombia,2011,other,cohabiting,4533
+Colombia,2011,other,married,472
+Colombia,2011,other,no partner,3056
+Colombia,2011,other,not stated,1102
+Colombia,2012,15–19,cohabiting,105863
+Colombia,2012,15–19,married,3962
+Colombia,2012,15–19,no partner,42960
+Colombia,2012,15–19,not stated,3105
+Colombia,2012,20–24,cohabiting,143570
+Colombia,2012,20–24,married,19794
+Colombia,2012,20–24,no partner,30012
+Colombia,2012,20–24,not stated,3819
+Colombia,2012,25–29,cohabiting,98485
+Colombia,2012,25–29,married,32606
+Colombia,2012,25–29,no partner,14554
+Colombia,2012,25–29,not stated,2838
+Colombia,2012,30–34,cohabiting,60377
+Colombia,2012,30–34,married,32585
+Colombia,2012,30–34,no partner,8412
+Colombia,2012,30–34,not stated,1856
+Colombia,2012,35–39,cohabiting,28077
+Colombia,2012,35–39,married,16207
+Colombia,2012,35–39,no partner,4105
+Colombia,2012,35–39,not stated,896
+Colombia,2012,40–44,cohabiting,8062
+Colombia,2012,40–44,married,4314
+Colombia,2012,40–44,no partner,1280
+Colombia,2012,40–44,not stated,246
+Colombia,2012,other,cohabiting,4344
+Colombia,2012,other,married,419
+Colombia,2012,other,no partner,3023
+Colombia,2012,other,not stated,1064
+Colombia,2013,15–19,cohabiting,100859
+Colombia,2013,15–19,married,3584
+Colombia,2013,15–19,no partner,40442
+Colombia,2013,15–19,not stated,3553
+Colombia,2013,20–24,cohabiting,140219
+Colombia,2013,20–24,married,18593
+Colombia,2013,20–24,no partner,29669
+Colombia,2013,20–24,not stated,4002
+Colombia,2013,25–29,cohabiting,96819
+Colombia,2013,25–29,married,31089
+Colombia,2013,25–29,no partner,14245
+Colombia,2013,25–29,not stated,2650
+Colombia,2013,30–34,cohabiting,59926
+Colombia,2013,30–34,married,32336
+Colombia,2013,30–34,no partner,8234
+Colombia,2013,30–34,not stated,1813
+Colombia,2013,35–39,cohabiting,28041
+Colombia,2013,35–39,married,16297
+Colombia,2013,35–39,no partner,4104
+Colombia,2013,35–39,not stated,891
+Colombia,2013,40–44,cohabiting,7653
+Colombia,2013,40–44,married,4106
+Colombia,2013,40–44,no partner,1209
+Colombia,2013,40–44,not stated,246
+Colombia,2013,other,cohabiting,4084
+Colombia,2013,other,married,432
+Colombia,2013,other,no partner,3074
+Colombia,2013,other,not stated,665
+Colombia,2014,15–19,cohabiting,99025
+Colombia,2014,15–19,married,3333
+Colombia,2014,15–19,no partner,38583
+Colombia,2014,15–19,not stated,3090
+Colombia,2014,20–24,cohabiting,143842
+Colombia,2014,20–24,married,18245
+Colombia,2014,20–24,no partner,29449
+Colombia,2014,20–24,not stated,3939
+Colombia,2014,25–29,cohabiting,101785
+Colombia,2014,25–29,married,31598
+Colombia,2014,25–29,no partner,14116
+Colombia,2014,25–29,not stated,2575
+Colombia,2014,30–34,cohabiting,62601
+Colombia,2014,30–34,married,33567
+Colombia,2014,30–34,no partner,8238
+Colombia,2014,30–34,not stated,1713
+Colombia,2014,35–39,cohabiting,29681
+Colombia,2014,35–39,married,17586
+Colombia,2014,35–39,no partner,4284
+Colombia,2014,35–39,not stated,881
+Colombia,2014,40–44,cohabiting,7485
+Colombia,2014,40–44,married,4080
+Colombia,2014,40–44,no partner,1194
+Colombia,2014,40–44,not stated,229
+Colombia,2014,other,cohabiting,4134
+Colombia,2014,other,married,372
+Colombia,2014,other,no partner,3114
+Colombia,2014,other,not stated,398
+Colombia,2015,15–19,cohabiting,93419
+Colombia,2015,15–19,married,3186
+Colombia,2015,15–19,no partner,35900
+Colombia,2015,15–19,not stated,3474
+Colombia,2015,20–24,cohabiting,140215
+Colombia,2015,20–24,married,17356
+Colombia,2015,20–24,no partner,28618
+Colombia,2015,20–24,not stated,4454
+Colombia,2015,25–29,cohabiting,103220
+Colombia,2015,25–29,married,31328
+Colombia,2015,25–29,no partner,14611
+Colombia,2015,25–29,not stated,3089
+Colombia,2015,30–34,cohabiting,63216
+Colombia,2015,30–34,married,33632
+Colombia,2015,30–34,no partner,8451
+Colombia,2015,30–34,not stated,1982
+Colombia,2015,35–39,cohabiting,30331
+Colombia,2015,35–39,married,18502
+Colombia,2015,35–39,no partner,4490
+Colombia,2015,35–39,not stated,902
+Colombia,2015,40–44,cohabiting,7612
+Colombia,2015,40–44,married,4068
+Colombia,2015,40–44,no partner,1259
+Colombia,2015,40–44,not stated,273
+Colombia,2015,other,cohabiting,3768
+Colombia,2015,other,married,348
+Colombia,2015,other,no partner,2875
+Colombia,2015,other,not stated,420
+Colombia,2016,15–19,cohabiting,90394
+Colombia,2016,15–19,married,2664
+Colombia,2016,15–19,no partner,33547
+Colombia,2016,15–19,not stated,3630
+Colombia,2016,20–24,cohabiting,140407
+Colombia,2016,20–24,married,15780
+Colombia,2016,20–24,no partner,27788
+Colombia,2016,20–24,not stated,4603
+Colombia,2016,25–29,cohabiting,104090
+Colombia,2016,25–29,married,29110
+Colombia,2016,25–29,no partner,14528
+Colombia,2016,25–29,not stated,3337
+Colombia,2016,30–34,cohabiting,62558
+Colombia,2016,30–34,married,31145
+Colombia,2016,30–34,no partner,8207
+Colombia,2016,30–34,not stated,2058
+Colombia,2016,35–39,cohabiting,30493
+Colombia,2016,35–39,married,17975
+Colombia,2016,35–39,no partner,4507
+Colombia,2016,35–39,not stated,970
+Colombia,2016,40–44,cohabiting,7501
+Colombia,2016,40–44,married,3954
+Colombia,2016,40–44,no partner,1176
+Colombia,2016,40–44,not stated,218
+Colombia,2016,other,cohabiting,3517
+Colombia,2016,other,married,374
+Colombia,2016,other,no partner,2657
+Colombia,2016,other,not stated,333
+Colombia,2017,15–19,cohabiting,90004
+Colombia,2017,15–19,married,2531
+Colombia,2017,15–19,no partner,32402
+Colombia,2017,15–19,not stated,3697
+Colombia,2017,20–24,cohabiting,142876
+Colombia,2017,20–24,married,14834
+Colombia,2017,20–24,no partner,27493
+Colombia,2017,20–24,not stated,4889
+Colombia,2017,25–29,cohabiting,108502
+Colombia,2017,25–29,married,28272
+Colombia,2017,25–29,no partner,14566
+Colombia,2017,25–29,not stated,3581
+Colombia,2017,30–34,cohabiting,64896
+Colombia,2017,30–34,married,30207
+Colombia,2017,30–34,no partner,8080
+Colombia,2017,30–34,not stated,2198
+Colombia,2017,35–39,cohabiting,33062
+Colombia,2017,35–39,married,18290
+Colombia,2017,35–39,no partner,4571
+Colombia,2017,35–39,not stated,1172
+Colombia,2017,40–44,cohabiting,7842
+Colombia,2017,40–44,married,4083
+Colombia,2017,40–44,no partner,1231
+Colombia,2017,40–44,not stated,288
+Colombia,2017,other,cohabiting,3731
+Colombia,2017,other,married,332
+Colombia,2017,other,no partner,2777
+Colombia,2017,other,not stated,297
+Colombia,2018,15–19,cohabiting,86860
+Colombia,2018,15–19,married,2226
+Colombia,2018,15–19,no partner,30161
+Colombia,2018,15–19,not stated,3976
+Colombia,2018,20–24,cohabiting,140741
+Colombia,2018,20–24,married,12872
+Colombia,2018,20–24,no partner,27077
+Colombia,2018,20–24,not stated,5778
+Colombia,2018,25–29,cohabiting,110545
+Colombia,2018,25–29,married,26373
+Colombia,2018,25–29,no partner,15111
+Colombia,2018,25–29,not stated,4476
+Colombia,2018,30–34,cohabiting,65378
+Colombia,2018,30–34,married,28231
+Colombia,2018,30–34,no partner,8296
+Colombia,2018,30–34,not stated,2868
+Colombia,2018,35–39,cohabiting,33110
+Colombia,2018,35–39,married,17788
+Colombia,2018,35–39,no partner,4591
+Colombia,2018,35–39,not stated,1388
+Colombia,2018,40–44,cohabiting,8327
+Colombia,2018,40–44,married,3974
+Colombia,2018,40–44,no partner,1316
+Colombia,2018,40–44,not stated,366
+Colombia,2018,other,cohabiting,3557
+Colombia,2018,other,married,346
+Colombia,2018,other,no partner,2613
+Colombia,2018,other,not stated,770
+Colombia,2019,15–19,cohabiting,84303
+Colombia,2019,15–19,married,2085
+Colombia,2019,15–19,no partner,27393
+Colombia,2019,15–19,not stated,4382
+Colombia,2019,20–24,cohabiting,140864
+Colombia,2019,20–24,married,11403
+Colombia,2019,20–24,no partner,26534
+Colombia,2019,20–24,not stated,6107
+Colombia,2019,25–29,cohabiting,112534
+Colombia,2019,25–29,married,24369
+Colombia,2019,25–29,no partner,15337
+Colombia,2019,25–29,not stated,4211
+Colombia,2019,30–34,cohabiting,67722
+Colombia,2019,30–34,married,26460
+Colombia,2019,30–34,no partner,8212
+Colombia,2019,30–34,not stated,2645
+Colombia,2019,35–39,cohabiting,33529
+Colombia,2019,35–39,married,17076
+Colombia,2019,35–39,no partner,4498
+Colombia,2019,35–39,not stated,1318
+Colombia,2019,40–44,cohabiting,8409
+Colombia,2019,40–44,married,3967
+Colombia,2019,40–44,no partner,1261
+Colombia,2019,40–44,not stated,360
+Colombia,2019,other,cohabiting,3135
+Colombia,2019,other,married,307
+Colombia,2019,other,no partner,2248
+Colombia,2019,other,not stated,1991
+Colombia,2020,15–19,cohabiting,80634
+Colombia,2020,15–19,married,1824
+Colombia,2020,15–19,no partner,24820
+Colombia,2020,15–19,not stated,3394
+Colombia,2020,20–24,cohabiting,141937
+Colombia,2020,20–24,married,9868
+Colombia,2020,20–24,no partner,25251
+Colombia,2020,20–24,not stated,5174
+Colombia,2020,25–29,cohabiting,115358
+Colombia,2020,25–29,married,21927
+Colombia,2020,25–29,no partner,14780
+Colombia,2020,25–29,not stated,3965
+Colombia,2020,30–34,cohabiting,68193
+Colombia,2020,30–34,married,24379
+Colombia,2020,30–34,no partner,7998
+Colombia,2020,30–34,not stated,2584
+Colombia,2020,35–39,cohabiting,33702
+Colombia,2020,35–39,married,15783
+Colombia,2020,35–39,no partner,4237
+Colombia,2020,35–39,not stated,1468
+Colombia,2020,40–44,cohabiting,8711
+Colombia,2020,40–44,married,3944
+Colombia,2020,40–44,no partner,1170
+Colombia,2020,40–44,not stated,566
+Colombia,2020,other,cohabiting,3090
+Colombia,2020,other,married,341
+Colombia,2020,other,no partner,2036
+Colombia,2020,other,not stated,2268
+Colombia,2021,15–19,cohabiting,80035
+Colombia,2021,15–19,married,1932
+Colombia,2021,15–19,no partner,22370
+Colombia,2021,15–19,not stated,3404
+Colombia,2021,20–24,cohabiting,138675
+Colombia,2021,20–24,married,9086
+Colombia,2021,20–24,no partner,23034
+Colombia,2021,20–24,not stated,4581
+Colombia,2021,25–29,cohabiting,115906
+Colombia,2021,25–29,married,20133
+Colombia,2021,25–29,no partner,14503
+Colombia,2021,25–29,not stated,3477
+Colombia,2021,30–34,cohabiting,70253
+Colombia,2021,30–34,married,23160
+Colombia,2021,30–34,no partner,7987
+Colombia,2021,30–34,not stated,2212
+Colombia,2021,35–39,cohabiting,34403
+Colombia,2021,35–39,married,15006
+Colombia,2021,35–39,no partner,4246
+Colombia,2021,35–39,not stated,1308
+Colombia,2021,40–44,cohabiting,9151
+Colombia,2021,40–44,married,3923
+Colombia,2021,40–44,no partner,1237
+Colombia,2021,40–44,not stated,487
+Colombia,2021,other,cohabiting,3270
+Colombia,2021,other,married,306
+Colombia,2021,other,no partner,2120
+Colombia,2021,other,not stated,709
+Colombia,2022,15–19,cohabiting,69768
+Colombia,2022,15–19,married,1631
+Colombia,2022,15–19,no partner,19630
+Colombia,2022,15–19,not stated,2948
+Colombia,2022,20–24,cohabiting,124311
+Colombia,2022,20–24,married,8134
+Colombia,2022,20–24,no partner,20741
+Colombia,2022,20–24,not stated,3836
+Colombia,2022,25–29,cohabiting,109934
+Colombia,2022,25–29,married,19154
+Colombia,2022,25–29,no partner,14246
+Colombia,2022,25–29,not stated,2988
+Colombia,2022,30–34,cohabiting,69410
+Colombia,2022,30–34,married,23325
+Colombia,2022,30–34,no partner,7879
+Colombia,2022,30–34,not stated,1980
+Colombia,2022,35–39,cohabiting,33520
+Colombia,2022,35–39,married,14762
+Colombia,2022,35–39,no partner,4212
+Colombia,2022,35–39,not stated,1066
+Colombia,2022,40–44,cohabiting,9138
+Colombia,2022,40–44,married,3897
+Colombia,2022,40–44,no partner,1228
+Colombia,2022,40–44,not stated,426
+Colombia,2022,other,cohabiting,2903
+Colombia,2022,other,married,249
+Colombia,2022,other,no partner,1857
+Colombia,2022,other,not stated,452
+Colombia,2023,15–19,cohabiting,57645
+Colombia,2023,15–19,married,1487
+Colombia,2023,15–19,no partner,16798
+Colombia,2023,15–19,not stated,2687
+Colombia,2023,20–24,cohabiting,108518
+Colombia,2023,20–24,married,7053
+Colombia,2023,20–24,no partner,18838
+Colombia,2023,20–24,not stated,3932
+Colombia,2023,25–29,cohabiting,99339
+Colombia,2023,25–29,married,17113
+Colombia,2023,25–29,no partner,12954
+Colombia,2023,25–29,not stated,3186
+Colombia,2023,30–34,cohabiting,65288
+Colombia,2023,30–34,married,21740
+Colombia,2023,30–34,no partner,7625
+Colombia,2023,30–34,not stated,2175
+Colombia,2023,35–39,cohabiting,31085
+Colombia,2023,35–39,married,13916
+Colombia,2023,35–39,no partner,3953
+Colombia,2023,35–39,not stated,1292
+Colombia,2023,40–44,cohabiting,8324
+Colombia,2023,40–44,married,3708
+Colombia,2023,40–44,no partner,1156
+Colombia,2023,40–44,not stated,535
+Colombia,2023,other,cohabiting,2586
+Colombia,2023,other,married,241
+Colombia,2023,other,no partner,1740
+Colombia,2023,other,not stated,635
+Colombia,2024,15–19,cohabiting,46672
+Colombia,2024,15–19,married,1204
+Colombia,2024,15–19,no partner,14018
+Colombia,2024,15–19,not stated,2898
+Colombia,2024,20–24,cohabiting,93324
+Colombia,2024,20–24,married,6318
+Colombia,2024,20–24,no partner,16513
+Colombia,2024,20–24,not stated,4401
+Colombia,2024,25–29,cohabiting,87728
+Colombia,2024,25–29,married,15610
+Colombia,2024,25–29,no partner,11589
+Colombia,2024,25–29,not stated,3537
+Colombia,2024,30–34,cohabiting,58320
+Colombia,2024,30–34,married,19868
+Colombia,2024,30–34,no partner,7043
+Colombia,2024,30–34,not stated,2530
+Colombia,2024,35–39,cohabiting,27285
+Colombia,2024,35–39,married,12616
+Colombia,2024,35–39,no partner,3554
+Colombia,2024,35–39,not stated,1589
+Colombia,2024,40–44,cohabiting,7284
+Colombia,2024,40–44,married,3374
+Colombia,2024,40–44,no partner,1029
+Colombia,2024,40–44,not stated,729
+Colombia,2024,other,cohabiting,2053
+Colombia,2024,other,married,215
+Colombia,2024,other,no partner,1538
+Colombia,2024,other,not stated,1062
+Mexico,2000,15–19,cohabiting,135366
+Mexico,2000,15–19,married,158858
+Mexico,2000,15–19,no partner,48113
+Mexico,2000,15–19,not stated,9112
+Mexico,2000,20–24,cohabiting,204594
+Mexico,2000,20–24,married,390028
+Mexico,2000,20–24,no partner,60071
+Mexico,2000,20–24,not stated,16014
+Mexico,2000,25–29,cohabiting,144901
+Mexico,2000,25–29,married,397575
+Mexico,2000,25–29,no partner,35318
+Mexico,2000,25–29,not stated,14007
+Mexico,2000,30–34,cohabiting,80680
+Mexico,2000,30–34,married,246413
+Mexico,2000,30–34,no partner,18984
+Mexico,2000,30–34,not stated,8829
+Mexico,2000,35–39,cohabiting,39602
+Mexico,2000,35–39,married,105786
+Mexico,2000,35–39,no partner,9461
+Mexico,2000,35–39,not stated,4306
+Mexico,2000,40–44,cohabiting,11110
+Mexico,2000,40–44,married,26257
+Mexico,2000,40–44,no partner,2649
+Mexico,2000,40–44,not stated,1232
+Mexico,2000,other,cohabiting,5519
+Mexico,2000,other,married,6925
+Mexico,2000,other,no partner,4070
+Mexico,2000,other,not stated,3910
+Mexico,2001,15–19,cohabiting,137429
+Mexico,2001,15–19,married,141620
+Mexico,2001,15–19,no partner,47008
+Mexico,2001,15–19,not stated,14102
+Mexico,2001,20–24,cohabiting,206350
+Mexico,2001,20–24,married,351643
+Mexico,2001,20–24,no partner,58478
+Mexico,2001,20–24,not stated,25898
+Mexico,2001,25–29,cohabiting,146552
+Mexico,2001,25–29,married,366863
+Mexico,2001,25–29,no partner,34591
+Mexico,2001,25–29,not stated,24006
+Mexico,2001,30–34,cohabiting,82220
+Mexico,2001,30–34,married,232786
+Mexico,2001,30–34,no partner,18900
+Mexico,2001,30–34,not stated,15611
+Mexico,2001,35–39,cohabiting,39820
+Mexico,2001,35–39,married,99097
+Mexico,2001,35–39,no partner,9207
+Mexico,2001,35–39,not stated,7281
+Mexico,2001,40–44,cohabiting,11122
+Mexico,2001,40–44,married,23521
+Mexico,2001,40–44,no partner,2636
+Mexico,2001,40–44,not stated,1898
+Mexico,2001,other,cohabiting,5362
+Mexico,2001,other,married,6359
+Mexico,2001,other,no partner,3887
+Mexico,2001,other,not stated,4635
+Mexico,2002,15–19,cohabiting,140699
+Mexico,2002,15–19,married,130391
+Mexico,2002,15–19,no partner,47890
+Mexico,2002,15–19,not stated,15789
+Mexico,2002,20–24,cohabiting,211664
+Mexico,2002,20–24,married,333146
+Mexico,2002,20–24,no partner,59452
+Mexico,2002,20–24,not stated,29895
+Mexico,2002,25–29,cohabiting,150741
+Mexico,2002,25–29,married,352460
+Mexico,2002,25–29,no partner,34312
+Mexico,2002,25–29,not stated,28036
+Mexico,2002,30–34,cohabiting,86760
+Mexico,2002,30–34,married,231961
+Mexico,2002,30–34,no partner,19086
+Mexico,2002,30–34,not stated,18552
+Mexico,2002,35–39,cohabiting,40363
+Mexico,2002,35–39,married,97051
+Mexico,2002,35–39,no partner,9222
+Mexico,2002,35–39,not stated,8202
+Mexico,2002,40–44,cohabiting,11166
+Mexico,2002,40–44,married,22806
+Mexico,2002,40–44,no partner,2657
+Mexico,2002,40–44,not stated,2057
+Mexico,2002,other,cohabiting,5452
+Mexico,2002,other,married,5896
+Mexico,2002,other,no partner,3369
+Mexico,2002,other,not stated,5484
+Mexico,2003,15–19,cohabiting,143380
+Mexico,2003,15–19,married,118330
+Mexico,2003,15–19,no partner,49561
+Mexico,2003,15–19,not stated,12605
+Mexico,2003,20–24,cohabiting,218181
+Mexico,2003,20–24,married,315871
+Mexico,2003,20–24,no partner,63315
+Mexico,2003,20–24,not stated,22447
+Mexico,2003,25–29,cohabiting,151597
+Mexico,2003,25–29,married,338590
+Mexico,2003,25–29,no partner,37041
+Mexico,2003,25–29,not stated,20023
+Mexico,2003,30–34,cohabiting,88625
+Mexico,2003,30–34,married,230715
+Mexico,2003,30–34,no partner,20694
+Mexico,2003,30–34,not stated,13549
+Mexico,2003,35–39,cohabiting,40313
+Mexico,2003,35–39,married,96519
+Mexico,2003,35–39,no partner,9905
+Mexico,2003,35–39,not stated,6117
+Mexico,2003,40–44,cohabiting,11031
+Mexico,2003,40–44,married,22510
+Mexico,2003,40–44,no partner,2787
+Mexico,2003,40–44,not stated,1569
+Mexico,2003,other,cohabiting,5183
+Mexico,2003,other,married,5376
+Mexico,2003,other,no partner,2974
+Mexico,2003,other,not stated,4358
+Mexico,2004,15–19,cohabiting,147418
+Mexico,2004,15–19,married,110802
+Mexico,2004,15–19,no partner,50106
+Mexico,2004,15–19,not stated,16730
+Mexico,2004,20–24,cohabiting,225214
+Mexico,2004,20–24,married,293940
+Mexico,2004,20–24,no partner,64049
+Mexico,2004,20–24,not stated,32245
+Mexico,2004,25–29,cohabiting,153945
+Mexico,2004,25–29,married,319539
+Mexico,2004,25–29,no partner,37012
+Mexico,2004,25–29,not stated,29229
+Mexico,2004,30–34,cohabiting,92339
+Mexico,2004,30–34,married,227407
+Mexico,2004,30–34,no partner,21205
+Mexico,2004,30–34,not stated,20503
+Mexico,2004,35–39,cohabiting,41725
+Mexico,2004,35–39,married,94235
+Mexico,2004,35–39,no partner,10160
+Mexico,2004,35–39,not stated,8741
+Mexico,2004,40–44,cohabiting,11041
+Mexico,2004,40–44,married,21602
+Mexico,2004,40–44,no partner,2805
+Mexico,2004,40–44,not stated,1994
+Mexico,2004,other,cohabiting,5247
+Mexico,2004,other,married,5031
+Mexico,2004,other,no partner,2897
+Mexico,2004,other,not stated,4823
+Mexico,2005,15–19,cohabiting,153585
+Mexico,2005,15–19,married,105761
+Mexico,2005,15–19,no partner,51592
+Mexico,2005,15–19,not stated,14498
+Mexico,2005,20–24,cohabiting,231088
+Mexico,2005,20–24,married,281731
+Mexico,2005,20–24,no partner,64743
+Mexico,2005,20–24,not stated,25582
+Mexico,2005,25–29,cohabiting,160058
+Mexico,2005,25–29,married,308705
+Mexico,2005,25–29,no partner,37374
+Mexico,2005,25–29,not stated,23202
+Mexico,2005,30–34,cohabiting,96009
+Mexico,2005,30–34,married,227645
+Mexico,2005,30–34,no partner,22082
+Mexico,2005,30–34,not stated,16313
+Mexico,2005,35–39,cohabiting,42865
+Mexico,2005,35–39,married,95511
+Mexico,2005,35–39,no partner,10735
+Mexico,2005,35–39,not stated,7023
+Mexico,2005,40–44,cohabiting,11334
+Mexico,2005,40–44,married,21068
+Mexico,2005,40–44,no partner,2958
+Mexico,2005,40–44,not stated,1681
+Mexico,2005,other,cohabiting,5401
+Mexico,2005,other,married,4797
+Mexico,2005,other,no partner,2802
+Mexico,2005,other,not stated,5296
+Mexico,2006,15–19,cohabiting,160379
+Mexico,2006,15–19,married,99613
+Mexico,2006,15–19,no partner,52511
+Mexico,2006,15–19,not stated,15050
+Mexico,2006,20–24,cohabiting,244538
+Mexico,2006,20–24,married,271452
+Mexico,2006,20–24,no partner,66135
+Mexico,2006,20–24,not stated,25734
+Mexico,2006,25–29,cohabiting,167513
+Mexico,2006,25–29,married,300547
+Mexico,2006,25–29,no partner,38365
+Mexico,2006,25–29,not stated,21918
+Mexico,2006,30–34,cohabiting,100721
+Mexico,2006,30–34,married,226561
+Mexico,2006,30–34,no partner,22746
+Mexico,2006,30–34,not stated,15191
+Mexico,2006,35–39,cohabiting,45759
+Mexico,2006,35–39,married,96625
+Mexico,2006,35–39,no partner,10870
+Mexico,2006,35–39,not stated,6794
+Mexico,2006,40–44,cohabiting,12003
+Mexico,2006,40–44,married,21353
+Mexico,2006,40–44,no partner,3041
+Mexico,2006,40–44,not stated,1639
+Mexico,2006,other,cohabiting,5474
+Mexico,2006,other,married,4291
+Mexico,2006,other,no partner,2882
+Mexico,2006,other,not stated,5268
+Mexico,2007,15–19,cohabiting,177250
+Mexico,2007,15–19,married,98357
+Mexico,2007,15–19,no partner,56608
+Mexico,2007,15–19,not stated,17167
+Mexico,2007,20–24,cohabiting,262107
+Mexico,2007,20–24,married,261313
+Mexico,2007,20–24,no partner,69521
+Mexico,2007,20–24,not stated,28630
+Mexico,2007,25–29,cohabiting,179275
+Mexico,2007,25–29,married,291696
+Mexico,2007,25–29,no partner,40016
+Mexico,2007,25–29,not stated,24262
+Mexico,2007,30–34,cohabiting,106807
+Mexico,2007,30–34,married,221927
+Mexico,2007,30–34,no partner,23555
+Mexico,2007,30–34,not stated,16874
+Mexico,2007,35–39,cohabiting,49675
+Mexico,2007,35–39,married,97374
+Mexico,2007,35–39,no partner,11452
+Mexico,2007,35–39,not stated,7715
+Mexico,2007,40–44,cohabiting,12467
+Mexico,2007,40–44,married,20858
+Mexico,2007,40–44,no partner,3113
+Mexico,2007,40–44,not stated,1849
+Mexico,2007,other,cohabiting,6022
+Mexico,2007,other,married,4156
+Mexico,2007,other,no partner,3026
+Mexico,2007,other,not stated,4879
+Mexico,2008,15–19,cohabiting,188146
+Mexico,2008,15–19,married,94308
+Mexico,2008,15–19,no partner,63658
+Mexico,2008,15–19,not stated,25020
+Mexico,2008,20–24,cohabiting,267618
+Mexico,2008,20–24,married,246119
+Mexico,2008,20–24,no partner,76574
+Mexico,2008,20–24,not stated,40157
+Mexico,2008,25–29,cohabiting,182495
+Mexico,2008,25–29,married,276295
+Mexico,2008,25–29,no partner,46631
+Mexico,2008,25–29,not stated,33148
+Mexico,2008,30–34,cohabiting,108453
+Mexico,2008,30–34,married,211302
+Mexico,2008,30–34,no partner,27702
+Mexico,2008,30–34,not stated,22810
+Mexico,2008,35–39,cohabiting,50327
+Mexico,2008,35–39,married,96685
+Mexico,2008,35–39,no partner,13536
+Mexico,2008,35–39,not stated,10477
+Mexico,2008,40–44,cohabiting,12244
+Mexico,2008,40–44,married,19757
+Mexico,2008,40–44,no partner,3570
+Mexico,2008,40–44,not stated,2479
+Mexico,2008,other,cohabiting,6017
+Mexico,2008,other,married,3690
+Mexico,2008,other,no partner,3557
+Mexico,2008,other,not stated,5758
+Mexico,2009,15–19,cohabiting,189015
+Mexico,2009,15–19,married,83289
+Mexico,2009,15–19,no partner,72907
+Mexico,2009,15–19,not stated,43862
+Mexico,2009,20–24,cohabiting,257421
+Mexico,2009,20–24,married,217183
+Mexico,2009,20–24,no partner,90093
+Mexico,2009,20–24,not stated,72649
+Mexico,2009,25–29,cohabiting,176177
+Mexico,2009,25–29,married,244921
+Mexico,2009,25–29,no partner,58524
+Mexico,2009,25–29,not stated,60496
+Mexico,2009,30–34,cohabiting,103644
+Mexico,2009,30–34,married,187821
+Mexico,2009,30–34,no partner,35725
+Mexico,2009,30–34,not stated,40659
+Mexico,2009,35–39,cohabiting,49173
+Mexico,2009,35–39,married,89341
+Mexico,2009,35–39,no partner,17427
+Mexico,2009,35–39,not stated,19599
+Mexico,2009,40–44,cohabiting,12022
+Mexico,2009,40–44,married,18714
+Mexico,2009,40–44,no partner,4371
+Mexico,2009,40–44,not stated,4320
+Mexico,2009,other,cohabiting,6099
+Mexico,2009,other,married,3410
+Mexico,2009,other,no partner,4439
+Mexico,2009,other,not stated,9616
+Mexico,2010,15–19,cohabiting,220469
+Mexico,2010,15–19,married,83329
+Mexico,2010,15–19,no partner,63012
+Mexico,2010,15–19,not stated,23320
+Mexico,2010,20–24,cohabiting,304027
+Mexico,2010,20–24,married,225572
+Mexico,2010,20–24,no partner,73685
+Mexico,2010,20–24,not stated,37509
+Mexico,2010,25–29,cohabiting,206565
+Mexico,2010,25–29,married,258494
+Mexico,2010,25–29,no partner,43396
+Mexico,2010,25–29,not stated,30957
+Mexico,2010,30–34,cohabiting,120412
+Mexico,2010,30–34,married,197463
+Mexico,2010,30–34,no partner,25955
+Mexico,2010,30–34,not stated,20826
+Mexico,2010,35–39,cohabiting,58706
+Mexico,2010,35–39,married,95521
+Mexico,2010,35–39,no partner,13559
+Mexico,2010,35–39,not stated,10063
+Mexico,2010,40–44,cohabiting,13457
+Mexico,2010,40–44,married,19664
+Mexico,2010,40–44,no partner,3407
+Mexico,2010,40–44,not stated,2344
+Mexico,2010,other,cohabiting,7004
+Mexico,2010,other,married,3310
+Mexico,2010,other,no partner,3362
+Mexico,2010,other,not stated,4927
+Mexico,2011,15–19,cohabiting,237136
+Mexico,2011,15–19,married,81326
+Mexico,2011,15–19,no partner,62521
+Mexico,2011,15–19,not stated,18344
+Mexico,2011,20–24,cohabiting,325317
+Mexico,2011,20–24,married,217821
+Mexico,2011,20–24,no partner,74491
+Mexico,2011,20–24,not stated,29096
+Mexico,2011,25–29,cohabiting,220335
+Mexico,2011,25–29,married,250032
+Mexico,2011,25–29,no partner,45661
+Mexico,2011,25–29,not stated,23296
+Mexico,2011,30–34,cohabiting,127568
+Mexico,2011,30–34,married,191330
+Mexico,2011,30–34,no partner,27378
+Mexico,2011,30–34,not stated,15685
+Mexico,2011,35–39,cohabiting,63303
+Mexico,2011,35–39,married,95219
+Mexico,2011,35–39,no partner,14407
+Mexico,2011,35–39,not stated,7875
+Mexico,2011,40–44,cohabiting,14347
+Mexico,2011,40–44,married,19287
+Mexico,2011,40–44,no partner,3479
+Mexico,2011,40–44,not stated,1907
+Mexico,2011,other,cohabiting,8369
+Mexico,2011,other,married,3930
+Mexico,2011,other,no partner,3383
+Mexico,2011,other,not stated,4651
+Mexico,2012,15–19,cohabiting,246549
+Mexico,2012,15–19,married,74977
+Mexico,2012,15–19,no partner,62905
+Mexico,2012,15–19,not stated,20054
+Mexico,2012,20–24,cohabiting,342907
+Mexico,2012,20–24,married,210504
+Mexico,2012,20–24,no partner,75126
+Mexico,2012,20–24,not stated,32209
+Mexico,2012,25–29,cohabiting,225653
+Mexico,2012,25–29,married,238996
+Mexico,2012,25–29,no partner,44594
+Mexico,2012,25–29,not stated,26035
+Mexico,2012,30–34,cohabiting,130399
+Mexico,2012,30–34,married,184956
+Mexico,2012,30–34,no partner,26752
+Mexico,2012,30–34,not stated,17811
+Mexico,2012,35–39,cohabiting,62096
+Mexico,2012,35–39,married,89654
+Mexico,2012,35–39,no partner,13905
+Mexico,2012,35–39,not stated,8606
+Mexico,2012,40–44,cohabiting,15196
+Mexico,2012,40–44,married,19460
+Mexico,2012,40–44,no partner,3765
+Mexico,2012,40–44,not stated,2154
+Mexico,2012,other,cohabiting,6803
+Mexico,2012,other,married,2692
+Mexico,2012,other,no partner,3292
+Mexico,2012,other,not stated,3540
+Mexico,2013,15–19,cohabiting,246707
+Mexico,2013,15–19,married,69446
+Mexico,2013,15–19,no partner,63822
+Mexico,2013,15–19,not stated,19808
+Mexico,2013,20–24,cohabiting,350420
+Mexico,2013,20–24,married,199923
+Mexico,2013,20–24,no partner,76820
+Mexico,2013,20–24,not stated,31431
+Mexico,2013,25–29,cohabiting,229522
+Mexico,2013,25–29,married,227702
+Mexico,2013,25–29,no partner,45571
+Mexico,2013,25–29,not stated,25126
+Mexico,2013,30–34,cohabiting,132522
+Mexico,2013,30–34,married,178014
+Mexico,2013,30–34,no partner,27426
+Mexico,2013,30–34,not stated,17332
+Mexico,2013,35–39,cohabiting,62127
+Mexico,2013,35–39,married,86787
+Mexico,2013,35–39,no partner,14234
+Mexico,2013,35–39,not stated,8553
+Mexico,2013,40–44,cohabiting,15462
+Mexico,2013,40–44,married,19252
+Mexico,2013,40–44,no partner,3927
+Mexico,2013,40–44,not stated,2232
+Mexico,2013,other,cohabiting,6975
+Mexico,2013,other,married,2508
+Mexico,2013,other,no partner,3494
+Mexico,2013,other,not stated,3373
+Mexico,2014,15–19,cohabiting,239217
+Mexico,2014,15–19,married,60971
+Mexico,2014,15–19,no partner,63352
+Mexico,2014,15–19,not stated,19049
+Mexico,2014,20–24,cohabiting,350418
+Mexico,2014,20–24,married,188842
+Mexico,2014,20–24,no partner,77802
+Mexico,2014,20–24,not stated,30767
+Mexico,2014,25–29,cohabiting,229893
+Mexico,2014,25–29,married,217552
+Mexico,2014,25–29,no partner,47423
+Mexico,2014,25–29,not stated,24577
+Mexico,2014,30–34,cohabiting,134557
+Mexico,2014,30–34,married,174134
+Mexico,2014,30–34,no partner,28462
+Mexico,2014,30–34,not stated,16693
+Mexico,2014,35–39,cohabiting,62801
+Mexico,2014,35–39,married,84543
+Mexico,2014,35–39,no partner,14931
+Mexico,2014,35–39,not stated,8330
+Mexico,2014,40–44,cohabiting,16039
+Mexico,2014,40–44,married,19037
+Mexico,2014,40–44,no partner,3991
+Mexico,2014,40–44,not stated,2227
+Mexico,2014,other,cohabiting,6911
+Mexico,2014,other,married,2347
+Mexico,2014,other,no partner,3235
+Mexico,2014,other,not stated,3226
+Mexico,2015,15–19,cohabiting,226838
+Mexico,2015,15–19,married,50129
+Mexico,2015,15–19,no partner,62583
+Mexico,2015,15–19,not stated,21068
+Mexico,2015,20–24,cohabiting,344049
+Mexico,2015,20–24,married,177533
+Mexico,2015,20–24,no partner,78405
+Mexico,2015,20–24,not stated,36171
+Mexico,2015,25–29,cohabiting,234318
+Mexico,2015,25–29,married,208503
+Mexico,2015,25–29,no partner,48658
+Mexico,2015,25–29,not stated,29434
+Mexico,2015,30–34,cohabiting,136113
+Mexico,2015,30–34,married,167261
+Mexico,2015,30–34,no partner,29610
+Mexico,2015,30–34,not stated,19975
+Mexico,2015,35–39,cohabiting,62722
+Mexico,2015,35–39,married,81637
+Mexico,2015,35–39,no partner,15300
+Mexico,2015,35–39,not stated,10185
+Mexico,2015,40–44,cohabiting,16070
+Mexico,2015,40–44,married,18454
+Mexico,2015,40–44,no partner,4248
+Mexico,2015,40–44,not stated,2793
+Mexico,2015,other,cohabiting,6328
+Mexico,2015,other,married,1913
+Mexico,2015,other,no partner,3384
+Mexico,2015,other,not stated,4140
+Mexico,2016,15–19,cohabiting,221424
+Mexico,2016,15–19,married,37635
+Mexico,2016,15–19,no partner,62320
+Mexico,2016,15–19,not stated,20402
+Mexico,2016,20–24,cohabiting,335840
+Mexico,2016,20–24,married,160007
+Mexico,2016,20–24,no partner,77172
+Mexico,2016,20–24,not stated,34027
+Mexico,2016,25–29,cohabiting,236266
+Mexico,2016,25–29,married,196615
+Mexico,2016,25–29,no partner,49870
+Mexico,2016,25–29,not stated,28255
+Mexico,2016,30–34,cohabiting,137880
+Mexico,2016,30–34,married,160318
+Mexico,2016,30–34,no partner,30258
+Mexico,2016,30–34,not stated,19121
+Mexico,2016,35–39,cohabiting,63739
+Mexico,2016,35–39,married,78870
+Mexico,2016,35–39,no partner,15538
+Mexico,2016,35–39,not stated,9528
+Mexico,2016,40–44,cohabiting,15807
+Mexico,2016,40–44,married,18137
+Mexico,2016,40–44,no partner,4334
+Mexico,2016,40–44,not stated,2560
+Mexico,2016,other,cohabiting,5894
+Mexico,2016,other,married,1960
+Mexico,2016,other,no partner,3079
+Mexico,2016,other,not stated,3000
+Mexico,2017,15–19,cohabiting,227703
+Mexico,2017,15–19,married,29365
+Mexico,2017,15–19,no partner,65535
+Mexico,2017,15–19,not stated,16910
+Mexico,2017,20–24,cohabiting,331319
+Mexico,2017,20–24,married,148644
+Mexico,2017,20–24,no partner,77257
+Mexico,2017,20–24,not stated,27499
+Mexico,2017,25–29,cohabiting,244643
+Mexico,2017,25–29,married,191094
+Mexico,2017,25–29,no partner,51564
+Mexico,2017,25–29,not stated,23037
+Mexico,2017,30–34,cohabiting,142739
+Mexico,2017,30–34,married,155744
+Mexico,2017,30–34,no partner,31235
+Mexico,2017,30–34,not stated,15507
+Mexico,2017,35–39,cohabiting,66063
+Mexico,2017,35–39,married,77318
+Mexico,2017,35–39,no partner,16220
+Mexico,2017,35–39,not stated,7815
+Mexico,2017,40–44,cohabiting,16368
+Mexico,2017,40–44,married,17496
+Mexico,2017,40–44,no partner,4479
+Mexico,2017,40–44,not stated,2268
+Mexico,2017,other,cohabiting,6310
+Mexico,2017,other,married,2108
+Mexico,2017,other,no partner,3239
+Mexico,2017,other,not stated,2788
+Mexico,2018,15–19,cohabiting,216239
+Mexico,2018,15–19,married,23709
+Mexico,2018,15–19,no partner,60853
+Mexico,2018,15–19,not stated,16110
+Mexico,2018,20–24,cohabiting,318344
+Mexico,2018,20–24,married,132521
+Mexico,2018,20–24,no partner,72383
+Mexico,2018,20–24,not stated,26997
+Mexico,2018,25–29,cohabiting,245024
+Mexico,2018,25–29,married,180508
+Mexico,2018,25–29,no partner,49631
+Mexico,2018,25–29,not stated,24025
+Mexico,2018,30–34,cohabiting,141397
+Mexico,2018,30–34,married,149237
+Mexico,2018,30–34,no partner,30238
+Mexico,2018,30–34,not stated,16325
+Mexico,2018,35–39,cohabiting,67464
+Mexico,2018,35–39,married,74785
+Mexico,2018,35–39,no partner,15778
+Mexico,2018,35–39,not stated,8395
+Mexico,2018,40–44,cohabiting,16759
+Mexico,2018,40–44,married,17033
+Mexico,2018,40–44,no partner,4449
+Mexico,2018,40–44,not stated,2288
+Mexico,2018,other,cohabiting,5666
+Mexico,2018,other,married,2000
+Mexico,2018,other,no partner,2932
+Mexico,2018,other,not stated,2577
+Mexico,2019,15–19,cohabiting,186856
+Mexico,2019,15–19,married,17770
+Mexico,2019,15–19,no partner,50759
+Mexico,2019,15–19,not stated,16985
+Mexico,2019,20–24,cohabiting,289612
+Mexico,2019,20–24,married,109391
+Mexico,2019,20–24,no partner,63745
+Mexico,2019,20–24,not stated,29310
+Mexico,2019,25–29,cohabiting,232476
+Mexico,2019,25–29,married,161882
+Mexico,2019,25–29,no partner,46072
+Mexico,2019,25–29,not stated,26223
+Mexico,2019,30–34,cohabiting,136656
+Mexico,2019,30–34,married,137020
+Mexico,2019,30–34,no partner,28352
+Mexico,2019,30–34,not stated,17514
+Mexico,2019,35–39,cohabiting,64773
+Mexico,2019,35–39,married,70703
+Mexico,2019,35–39,no partner,15081
+Mexico,2019,35–39,not stated,8694
+Mexico,2019,40–44,cohabiting,16315
+Mexico,2019,40–44,married,16174
+Mexico,2019,40–44,no partner,4321
+Mexico,2019,40–44,not stated,2202
+Mexico,2019,other,cohabiting,8342
+Mexico,2019,other,married,3184
+Mexico,2019,other,no partner,3253
+Mexico,2019,other,not stated,3785
+Mexico,2020,15–19,cohabiting,157739
+Mexico,2020,15–19,married,11445
+Mexico,2020,15–19,no partner,43793
+Mexico,2020,15–19,not stated,18113
+Mexico,2020,20–24,cohabiting,269320
+Mexico,2020,20–24,married,88144
+Mexico,2020,20–24,no partner,65348
+Mexico,2020,20–24,not stated,29270
+Mexico,2020,25–29,cohabiting,221275
+Mexico,2020,25–29,married,142512
+Mexico,2020,25–29,no partner,49274
+Mexico,2020,25–29,not stated,24624
+Mexico,2020,30–34,cohabiting,133266
+Mexico,2020,30–34,married,126136
+Mexico,2020,30–34,no partner,30624
+Mexico,2020,30–34,not stated,16762
+Mexico,2020,35–39,cohabiting,63397
+Mexico,2020,35–39,married,66284
+Mexico,2020,35–39,no partner,15670
+Mexico,2020,35–39,not stated,8638
+Mexico,2020,40–44,cohabiting,16045
+Mexico,2020,40–44,married,15254
+Mexico,2020,40–44,no partner,4393
+Mexico,2020,40–44,not stated,2284
+Mexico,2020,other,cohabiting,20841
+Mexico,2020,other,married,11080
+Mexico,2020,other,no partner,7189
+Mexico,2020,other,not stated,15528
+Mexico,2021,15–19,cohabiting,141867
+Mexico,2021,15–19,married,9071
+Mexico,2021,15–19,no partner,41497
+Mexico,2021,15–19,not stated,20515
+Mexico,2021,20–24,cohabiting,248589
+Mexico,2021,20–24,married,72127
+Mexico,2021,20–24,no partner,65062
+Mexico,2021,20–24,not stated,32618
+Mexico,2021,25–29,cohabiting,204212
+Mexico,2021,25–29,married,123480
+Mexico,2021,25–29,no partner,50353
+Mexico,2021,25–29,not stated,26849
+Mexico,2021,30–34,cohabiting,127297
+Mexico,2021,30–34,married,113164
+Mexico,2021,30–34,no partner,31848
+Mexico,2021,30–34,not stated,18175
+Mexico,2021,35–39,cohabiting,60384
+Mexico,2021,35–39,married,60253
+Mexico,2021,35–39,no partner,15750
+Mexico,2021,35–39,not stated,9687
+Mexico,2021,40–44,cohabiting,15504
+Mexico,2021,40–44,married,13853
+Mexico,2021,40–44,no partner,4205
+Mexico,2021,40–44,not stated,2616
+Mexico,2021,other,cohabiting,27312
+Mexico,2021,other,married,12748
+Mexico,2021,other,no partner,9429
+Mexico,2021,other,not stated,14058
+Mexico,2022,15–19,cohabiting,133418
+Mexico,2022,15–19,married,9357
+Mexico,2022,15–19,no partner,41168
+Mexico,2022,15–19,not stated,18000
+Mexico,2022,20–24,cohabiting,245163
+Mexico,2022,20–24,married,68546
+Mexico,2022,20–24,no partner,69361
+Mexico,2022,20–24,not stated,27124
+Mexico,2022,25–29,cohabiting,203811
+Mexico,2022,25–29,married,121418
+Mexico,2022,25–29,no partner,53547
+Mexico,2022,25–29,not stated,21394
+Mexico,2022,30–34,cohabiting,134017
+Mexico,2022,30–34,married,117155
+Mexico,2022,30–34,no partner,33742
+Mexico,2022,30–34,not stated,15159
+Mexico,2022,35–39,cohabiting,63607
+Mexico,2022,35–39,married,63034
+Mexico,2022,35–39,no partner,16471
+Mexico,2022,35–39,not stated,8145
+Mexico,2022,40–44,cohabiting,16345
+Mexico,2022,40–44,married,14738
+Mexico,2022,40–44,no partner,4353
+Mexico,2022,40–44,not stated,2310
+Mexico,2022,other,cohabiting,38097
+Mexico,2022,other,married,16624
+Mexico,2022,other,no partner,11372
+Mexico,2022,other,not stated,14524
+Mexico,2023,15–19,cohabiting,118977
+Mexico,2023,15–19,married,8695
+Mexico,2023,15–19,no partner,37938
+Mexico,2023,15–19,not stated,18047
+Mexico,2023,20–24,cohabiting,217221
+Mexico,2023,20–24,married,60741
+Mexico,2023,20–24,no partner,66250
+Mexico,2023,20–24,not stated,27980
+Mexico,2023,25–29,cohabiting,180258
+Mexico,2023,25–29,married,106505
+Mexico,2023,25–29,no partner,50704
+Mexico,2023,25–29,not stated,22443
+Mexico,2023,30–34,cohabiting,121213
+Mexico,2023,30–34,married,108406
+Mexico,2023,30–34,no partner,33028
+Mexico,2023,30–34,not stated,16391
+Mexico,2023,35–39,cohabiting,57459
+Mexico,2023,35–39,married,59208
+Mexico,2023,35–39,no partner,15999
+Mexico,2023,35–39,not stated,8724
+Mexico,2023,40–44,cohabiting,14849
+Mexico,2023,40–44,married,13713
+Mexico,2023,40–44,no partner,4101
+Mexico,2023,40–44,not stated,2545
+Mexico,2023,other,cohabiting,48466
+Mexico,2023,other,married,20940
+Mexico,2023,other,no partner,16660
+Mexico,2023,other,not stated,23728
+Mexico,2024,15–19,cohabiting,108079
+Mexico,2024,15–19,married,7141
+Mexico,2024,15–19,no partner,37005
+Mexico,2024,15–19,not stated,16114
+Mexico,2024,20–24,cohabiting,196380
+Mexico,2024,20–24,married,51382
+Mexico,2024,20–24,no partner,64873
+Mexico,2024,20–24,not stated,23939
+Mexico,2024,25–29,cohabiting,162764
+Mexico,2024,25–29,married,91416
+Mexico,2024,25–29,no partner,50479
+Mexico,2024,25–29,not stated,19543
+Mexico,2024,30–34,cohabiting,111745
+Mexico,2024,30–34,married,96473
+Mexico,2024,30–34,no partner,33251
+Mexico,2024,30–34,not stated,14612
+Mexico,2024,35–39,cohabiting,52688
+Mexico,2024,35–39,married,53501
+Mexico,2024,35–39,no partner,15827
+Mexico,2024,35–39,not stated,7891
+Mexico,2024,40–44,cohabiting,13261
+Mexico,2024,40–44,married,12606
+Mexico,2024,40–44,no partner,4155
+Mexico,2024,40–44,not stated,2241
+Mexico,2024,other,cohabiting,60564
+Mexico,2024,other,married,25988
+Mexico,2024,other,no partner,22770
+Mexico,2024,other,not stated,24769

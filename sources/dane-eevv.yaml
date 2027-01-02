@@ -1,0 +1,25 @@
+id: dane-eevv
+type: dataset
+title: Estadísticas Vitales (EEVV), births microdata
+publisher: DANE
+url: https://microdatos.dane.gov.co/index.php/catalog/878
+oa: gold
+local:
+- data/NSO/col/
+countries:
+- COL
+period:
+- 1998
+- 2024
+scripts:
+- analysis/NSO/scripts/births_by_order_download.py
+- analysis/NSO/scripts/births_by_order_rates.py
+- analysis/NSO/scripts/colombia_fertility_by_education.py
+- analysis/NSO/scripts/births_by_partnership_latam.py
+measurables:
+- births
+notes: >-
+  One catalogue entry per release. Mother's age is in 5-year groups (EDAD_MADRE). EST_CIVM separates mothers
+  living with a partner (under two years, two years or more) from single, separated, widowed and married ones,
+  and was checked against the counts in DANE's 2019 report.
+accessed: 2027-01-02

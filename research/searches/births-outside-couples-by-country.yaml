@@ -1,0 +1,85 @@
+id: births-outside-couples-by-country
+question: >-
+  Which countries publish births by whether the mother lives with a partner (not only whether she is
+  married), ideally by mother's age and yearly from 2010 or earlier.
+status: partial
+countries: [NOR, ISL, EST, GBR_SCO, IRL, ESP, MEX, BRA, COL, AUS, FRA]
+answer: >-
+  By mother's age - Colombia and Mexico (birth microdata, married, consensual union and single) and Brazil
+  (TabNet, but single is unreliable). Scotland has sole and joint registrations by age. Norway, Iceland and
+  Estonia publish yearly counts to 2025 that separate single from cohabiting mothers, but the tables found
+  are not by mother's age.
+pages: [docs/detail/couples-vs-births-per-couple.md]
+sources: [inegi-enr, dane-eevv, inegi-enoe, dane-geih-microdata]
+next:
+  - Ask Statistics Norway for 05525 by mother's age.
+  - Read the Finnish register studies of births by union status (Hoem, Jalovaara and Muresan 2013, Demographic Research 28(14), and later work on 2000-2018).
+attempts:
+  - date: 2027-01-01
+    tried: Statistics Norway StatBank 05525 and 08451, live births by cohabitation status, and by birth order, 2002-2025
+    url: https://www.ssb.no/en/statbank/table/05525
+    outcome: partial
+    why: Married, cohabiting and single, yearly; not by mother's age.
+  - date: 2027-01-01
+    tried: Statistics Iceland MAN05104, births by order and marital status, 1951-2025
+    url: https://px.hagstofa.is/pxen/api/v1/en/Ibuar/Faeddirdanir/faeddir/faedingar/MAN05104.px
+    outcome: partial
+    why: Has parents in consensual union and parents not living together, but not by mother's age. MAN05204 has age but only married or not.
+  - date: 2027-01-01
+    tried: Estonia TAI SR55, women giving birth by marital status (registered marriage, cohabitation, single)
+    url: https://statistika.tai.ee/pxweb/en/Andmebaas/Andmebaas__01Rahvastik__02Synnid/SR55.px/
+    outcome: partial
+    why: Not by mother's age. Self-reported status in the birth register.
+  - date: 2027-01-01
+    tried: National Records of Scotland Vital Events Reference Tables 2024, Table 3.03, births outside marriage by mother's age and sole or joint registration, 1974-2024
+    url: https://www.nrscotland.gov.uk/publications/vital-events-reference-tables-2024
+    outcome: partial
+    why: Joint registrations are not split by same or different address in this table, so sole registration undercounts mothers without a partner at home.
+  - date: 2027-01-01
+    tried: CSO Ireland Vital Statistics Annual Report births tables and PxStat VSAS81, VSQ81
+    url: https://www.cso.ie/en/releasesandpublications/ep/p-vsar/vitalstatisticsannualreport2023/births2023
+    outcome: partial
+    why: Search results cite births outside marriage to parents at the same address; PxStat tables found are outside marriage only. The same-address table was not opened.
+  - date: 2027-01-01
+    tried: NISRA Registrar General Annual Report 2024, Section 3 births tables
+    url: https://www.nisra.gov.uk/publications/registrar-general-annual-report-2023-births
+    outcome: partial
+    why: Table 3.6a has mother's age by parents' marital status. No table mentioning sole registration or address was found.
+  - date: 2027-01-01
+    tried: INEGI ENR birth microdata, EDOCIV_MAD by EDAD_MADN, registration years 2010 and 2024
+    url: https://www.inegi.org.mx/contenidos/programas/natalidad/microdatos/2024/natalidad_base_datos_2024_dbf.zip
+    outcome: found
+    why: 1 single, 2 married, 3 consensual union, 9 not stated (codes matched to INEGI's published 2023 shares; the PDF dictionary would not open). Status is at registration, which can be after the birth. Not stated is 7-8%.
+  - date: 2027-01-01
+    tried: DANE Colombia birth microdata (data/NSO/col), EST_CIVM by EDAD_MADRE, 2014, 2019 and 2024
+    url: https://microdatos.dane.gov.co/index.php/catalog/878
+    outcome: found
+    why: 1 and 2 live with a partner for two years or more, or less, 5 single, 6 married. Codes 1, 2, 5 and 6 match the counts in DANE's 2019 report. Not stated is 2-4%.
+  - date: 2027-01-01
+    tried: Brazil DATASUS TabNet, births by mother's age and marital status, 2010, 2012 and 2024
+    url: http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sinasc/cnv/nvuf.def
+    outcome: unreliable
+    why: Consensual union goes from 2% of births (2010) to 24% (2012) to 14% (2024) while single stays at 41-62%, so many cohabiting mothers are probably recorded as single.
+  - date: 2027-01-01
+    tried: Statistics Norway table search (births with age, cohabit, marital)
+    url: https://data.ssb.no/api/v0/en/table/
+    outcome: nothing-found
+    why: 06990 has births by mother's age and 05525 by cohabitation status; no table title combines them.
+  - date: 2027-01-01
+    tried: INE Spain table 77168, births by mother's age and marital status
+    url: https://www.ine.es/jaxiT3/files/t/es/px/77168.px
+    outcome: partial
+    why: Married or not married only, per search results. Cohabitation is collected on the birth form, but no published table was found. INE tables 21152 and 21185 are a fertility survey, not births in a year.
+  - date: 2027-01-01
+    tried: ABS Births Australia, paternity acknowledged or not
+    outcome: partial
+    why: Shows whether a father is registered, not whether the parents live together. Read through search results only.
+  - date: 2027-01-01
+    tried: INSEE France birth registration tables, recognition by the father
+    outcome: lacks-it
+    why: Recognition by the father, with no variable for whether parents live together. File documentation read through search results only.
+  - date: 2027-01-02
+    tried: Women by age and partnership for birth rates - INEGI ENOE third quarter 2005-2024 (E_CON) and DANE GEIH July-September 2010-2024 (P6070)
+    url: https://www.inegi.org.mx/programas/enoe/15ymas/
+    outcome: found
+    why: Same statuses as the birth records. No 2021 for Colombia, whose file is on the older census frame.

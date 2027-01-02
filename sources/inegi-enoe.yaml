@@ -1,0 +1,23 @@
+id: inegi-enoe
+type: dataset
+title: Encuesta Nacional de Ocupación y Empleo (ENOE), microdata
+publisher: Instituto Nacional de Estadística y Geografía (INEGI), Mexico
+url: https://www.inegi.org.mx/programas/enoe/15ymas/
+oa: gold
+local:
+- data/NSO/mex/partnership/
+- data/NSO/mex_enoe/
+countries:
+- MEX
+period:
+- 2005
+- 2024
+scripts:
+- analysis/NSO/scripts/mexico_births_by_education.py
+- analysis/NSO/scripts/women_by_partnership_latam.py
+measurables:
+- share-in-couple
+notes: >-
+  Third quarter of each year. E_CON in the sociodemographic file gives consensual union, separated, divorced,
+  widowed, married and single. ENOE-N, partly by telephone, from the third quarter of 2020.
+accessed: 2027-01-02

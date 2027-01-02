@@ -12,7 +12,7 @@ Fertility can fall because there are fewer couples or because couples have fewer
 
 At each age, fertility is the share of women in a couple times births per coupled woman, plus the share not in a couple times births per uncoupled woman. The change splits into fewer couples, births per coupled woman and births per uncoupled woman.
 
-Only the US and England and Wales publish births by whether the mother lives in a couple. In other countries every birth has to be counted as a couple's birth. This overstates the "fewer couples" part, because each lost couple is counted as losing a couple's full birth rate, when a woman not in a couple still has some births.
+The split uses births by whether the mother lives in a couple for the US and England and Wales. Mexico and Colombia [are split the same way](#births-in-and-outside-couples-mexico-and-colombia) in their own section, and Norway, Iceland and Estonia publish it without the mother's age. For the other countries here every birth is counted as a couple's birth. This overstates the "fewer couples" part, because each lost couple is counted as losing a couple's full birth rate, when a woman not in a couple still has some births.
 
 ## Results
 
@@ -63,6 +63,124 @@ US: under 35 −25.7 points, 35 and over +5.8; births per coupled woman at 20–
 In the US the decline is all under 35, while rates rose at older ages. Births per coupled woman and births to uncoupled women both fell at young ages. In England and Wales more women aged 30–44 are in a couple than before, so fewer couples contribute only under 30, while births per coupled woman fell at all ages below 40.
 
 The decline is strongest at young ages in all parts, so some of it is births happening later. Later coupling also shortens the time couples have been together at a given age, so part of the fall in births per coupled woman is a result of later coupling.
+
+## Births in and outside couples: Mexico and Colombia
+
+In Mexico and Colombia most of the decline in fertility since 2010 is from women in couples having fewer children. Their birth rate fell at every age, and by over a third in their twenties in Mexico. This accounts for over half of the fall in both countries, as in England and Wales.
+
+Fewer women also live with a partner, mostly since 2019. This explains over a quarter of the fall in Mexico and about a fifth in Colombia.
+
+Birth rates among women with no partner have followed different trends. In Colombia they roughly halved, as they have among women in their 20s in the US. In Mexico they fell among women under 25 but hardly changed at 25–34. Births to mothers with no partner have therefore risen as a share of all births in Mexico, to about a fifth at 20–24, because couples are fewer and have fewer children.
+
+::::{tab-set}
+
+:::{tab-item} Birth rates
+```{raw} html
+<iframe src="../_static/nso/birth_rates_by_partnership_latam.html" style="width: 100%; height: 800px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Women with no partner
+```{raw} html
+<iframe src="../_static/nso/women_no_partner_share_latam.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share of births
+```{raw} html
+<iframe src="../_static/nso/births_no_partner_share_latam.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Number of births
+```{raw} html
+<iframe src="../_static/nso/births_by_partnership_latam.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Rates, 2010 → 2024**
+
+| Country | Age | Births per 1,000 women | % with no partner at home | Births per 1,000 women in a couple | Births per 1,000 women with no partner |
+|---|---|--:|--:|--:|--:|
+| Mexico | 15–19 | 79 → 37 | 87 → 92 | 521 → 359 | 16 → 10 |
+| Mexico | 20–24 | 135 → 73 | 60 → 70 | 298 → 191 | 27 → 22 |
+| Mexico | 25–29 | 120 → 73 | 38 → 48 | 179 → 116 | 27 → 25 |
+| Mexico | 30–34 | 87 → 58 | 27 → 34 | 110 → 76 | 24 → 23 |
+| Mexico | 35–39 | 46 → 31 | 24 → 30 | 55 → 39 | 15 → 14 |
+| Mexico | 40–44 | 12 → 8 | 25 → 30 | 14 → 10 | 4 → 4 |
+| Colombia | 15–19 | 70 → 33 | 85 → 89 | 341 → 228 | 24 → 9 |
+| Colombia | 20–24 | 97 → 56 | 58 → 64 | 195 → 135 | 28 → 12 |
+| Colombia | 25–29 | 80 → 52 | 40 → 47 | 119 → 88 | 21 → 11 |
+| Colombia | 30–34 | 57 → 39 | 33 → 38 | 77 → 58 | 16 → 9 |
+| Colombia | 35–39 | 31 → 22 | 30 → 34 | 40 → 31 | 10 → 5 |
+| Colombia | 40–44 | 9 → 7 | 31 → 35 | 11 → 9 | 3 → 2 |
+
+**Change in the birth rate 2010–2024, % of the 2010 rate**
+
+| Country | Age | Total | Fewer couples | Per woman in a couple | Per woman with no partner |
+|---|---|--:|--:|--:|--:|
+| Mexico | 15–19 | −53.9 | −26.4 | −20.7 | −6.8 |
+| Mexico | 20–24 | −46.0 | −15.5 | −27.7 | −2.7 |
+| Mexico | 25–29 | −39.6 | −9.2 | −29.9 | −0.5 |
+| Mexico | 30–34 | −33.5 | −5.8 | −27.3 | −0.4 |
+| Mexico | 35–39 | −31.5 | −4.4 | −26.0 | −1.1 |
+| Mexico | 40–44 | −29.5 | −3.4 | −24.8 | −1.3 |
+| Mexico | **15–44** | **−41.6** | **−12.6** | **−26.8** | **−2.2** |
+| Colombia | 15–19 | −52.5 | −12.8 | −20.9 | −18.8 |
+| Colombia | 20–24 | −42.2 | −8.7 | −24.0 | −9.6 |
+| Colombia | 25–29 | −35.3 | −7.9 | −21.9 | −5.6 |
+| Colombia | 30–34 | −31.4 | −4.6 | −22.4 | −4.4 |
+| Colombia | 35–39 | −27.5 | −3.7 | −19.0 | −4.7 |
+| Colombia | 40–44 | −26.1 | −4.2 | −16.7 | −5.3 |
+| Colombia | **15–44** | **−39.2** | **−8.1** | **−22.0** | **−9.1** |
+
+**Births to mothers with no partner at home, % of births at each age**
+
+| Country | Mother's age | 2000 | 2008 | 2010 | 2015 | 2019 | 2024 |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Mexico | 15–19 | 14.1 | 18.4 | 17.2 | 18.4 | 19.9 | 24.3 |
+| Mexico | 20–24 | 9.2 | 13.0 | 12.2 | 13.1 | 13.8 | 20.8 |
+| Mexico | 25–29 | 6.1 | 9.2 | 8.5 | 9.9 | 10.5 | 16.6 |
+| Mexico | 30–34 | 5.5 | 8.0 | 7.5 | 8.9 | 9.4 | 13.8 |
+| Mexico | 35–39 | 6.1 | 8.4 | 8.1 | 9.6 | 10.0 | 13.0 |
+| Mexico | 40–44 | 6.6 | 10.0 | 9.3 | 11.0 | 11.7 | 13.8 |
+| Colombia | 15–19 | – | 28.0 | 28.8 | 27.1 | 24.1 | 22.6 |
+| Colombia | 20–24 | – | 16.4 | 16.6 | 15.4 | 14.8 | 14.2 |
+| Colombia | 25–29 | – | 11.2 | 10.6 | 9.8 | 10.1 | 10.1 |
+| Colombia | 30–34 | – | 9.6 | 9.1 | 8.0 | 8.0 | 8.3 |
+| Colombia | 35–39 | – | 9.9 | 9.7 | 8.4 | 8.2 | 8.2 |
+| Colombia | 40–44 | – | 11.3 | 10.6 | 9.7 | 9.2 | 8.8 |
+
+**Births, thousands**
+
+| Country | Mother | 2000 | 2008 | 2010 | 2015 | 2019 | 2024 | Change 2010–2024 |
+|---|---|--:|--:|--:|--:|--:|--:|--:|
+| Mexico | No partner at home | 179 | 235 | 226 | 242 | 212 | 228 | +1% |
+| Mexico | Cohabiting | 622 | 815 | 931 | 1026 | 935 | 705 | −24% |
+| Mexico | Married | 1332 | 948 | 883 | 705 | 516 | 339 | −62% |
+| Colombia | No partner at home | – | 115 | 106 | 96 | 85 | 55 | −48% |
+| Colombia | Cohabiting | – | 455 | 422 | 442 | 450 | 323 | −23% |
+| Colombia | Married | – | 130 | 114 | 108 | 86 | 59 | −48% |
+:::
+
+:::{tab-item} Notes
+```{note}
+Births, Mexico: INEGI [registered births](https://www.inegi.org.mx/programas/natalidad/) records, 2000–2024, by the mother's status when the birth is registered, for births registered in the same year or the next. Births, Colombia: DANE [vital statistics](https://microdatos.dane.gov.co/index.php/catalog/878) birth records, 2008–2024. Women with and without a partner: INEGI [National Occupation and Employment Survey](https://www.inegi.org.mx/programas/enoe/15ymas/), third quarter, 2005–2024, and DANE [Integrated Household Survey](https://microdatos.dane.gov.co/index.php/catalog/819), July–September, 2010–2024 without 2021. Women by age: UN [World Population Prospects 2024](https://population.un.org/wpp/).
+
+No partner at home: single, separated, divorced or widowed. In a couple: married or cohabiting. Status is as reported in both the births and the surveys, and the two can differ. A woman who starts living with her partner during pregnancy or before registering the birth counts as in a couple in the births, which raises the rate for couples, most of all among teenagers. Counting only partners listed as living in the household gives a similar rise in women with no partner.
+
+The change is split as in the chart at the top of this page, by 5-year age group. 15–44 is the sum over the age groups, so it is a % of the total fertility rate at those ages.
+
+Rates include births with no age stated, spread over the ages, and births in Mexico still to be registered, estimated from the delay in earlier years. Births with no age stated rose from under 1% in Mexico in 2010 to 9% in 2024. Mexico's rates for 2024 are uncertain for both reasons: they give a total fertility rate of 1.4, against the UN's 1.9. Colombia's registered births were 15% below the UN's estimate in 2010 and 5% below in 2015, so if registration improved, its fall is understated.
+
+Births whose mother's status wasn't stated are left out of the shares and the number of births: 2–4% in Colombia and 3–8% in Mexico, except 12% in 2009. The spike in Mexico in 2009 coincides with this, so it is probably a recording problem. It is left out of the smoothed lines for birth rates among women with no partner.
+
+Lines for the birth rates and for women with no partner are smoothed (local linear fit over 4 years either side), and dots are the actual values. Colombia's lines are cut before 2022, when its survey was redesigned. The dotted line marks 2020, when both surveys moved partly or wholly to telephone interviews. The two rows of the birth rates chart have different y limits because rates in couples are many times higher. The number of births opens on separate limits because Mexico has about three times as many.
+```
+:::
+
+::::
 
 ## Fewer couples or fewer mothers per couple
 

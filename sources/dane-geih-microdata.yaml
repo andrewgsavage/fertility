@@ -8,6 +8,7 @@ local:
 scripts:
 - analysis/NSO/scripts/living_arrangements/latam_other.py
 - analysis/NSO/scripts/living_arrangements_countries.py
+- analysis/NSO/scripts/women_by_partnership_latam.py
 countries:
 - COL
 measurables:
