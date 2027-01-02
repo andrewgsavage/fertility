@@ -1,0 +1,58 @@
+id: couples-forming-and-separating
+question: >-
+  Yearly rates of moving in with a partner and of separating, cohabiting couples included, by age under 40
+  and year since 2000, to split the fall in the share in a couple between fewer starting and more ending.
+status: partial
+answer: >-
+  US: calculated from NSFG and SIPP, on the coupling-trends page. Separations have not risen; the size and timing of the
+  fall in starting are uncertain. Finland: published register studies. No public table of rates by age and year was found.
+factors: [partnership-formation, partnership-stability]
+countries: [FIN, SWE, NLD, USA]
+pages: [docs/detail/coupling-trends.md, docs/factors/partnership-formation.md, docs/research/partnership-studies.md, docs/factors/union-stability.md]
+sources: [hellstrand-2022-less-partnering, jalovaara-2023-register-based]
+attempts:
+  - date: 2027-01-02
+    tried: NSFG female files 2006-2010 to 2024-2025, already downloaded; partner histories built
+    outcome: partial
+    why: >-
+      Start and end years of marriages and of former cohabitations are recorded. The 2022-2023 and 2024-2025
+      files date only the first former cohabiting partner, and from 2015-2017 the dates are years without months.
+      Separations are under-reported the longer ago they were, so rounds can only be compared over the same window
+      before interview. The share of women 20-24 in a couple falls far more after 2017 than in the ACS.
+  - date: 2027-01-02
+    tried: SIPP yearly extracts 2013-2024, already downloaded; people linked between Decembers by SSUID, PNUM and SPANEL
+    outcome: partial
+    why: >-
+      Linking works for 2,100-8,900 people aged 20-34 per pair of years, with 64-303 starting to live with a
+      partner and 47-275 stopping (unweighted). 2016 to 2017 can't be linked because the panel changed. A third to
+      three quarters of people can't be linked, and those who separate may be lost more often. Starts in 2013.
+  - date: 2027-01-02
+    tried: Hellstrand, Nisen and Myrskyla 2022, Less Partnering, Less Children, or Both?
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9127029
+    outcome: partial
+    why: Finland 2000-2018, women and men. Rates by age and year are in charts, not tables. Read through a subagent's report.
+  - date: 2027-01-02
+    tried: Jalovaara and Andersson 2023, Demographic Research 48(14)
+    url: https://www.demographic-research.org/articles/volume/48/14
+    outcome: partial
+    why: Finland 1989-2019. Only the abstract was read; no text could be extracted from the PDF.
+    retry: Open the PDF in a viewer and look for rates by age and for replication files.
+  - date: 2027-01-02
+    tried: Swedish register study of marriage and cohabitation formation 2012-2022, European Journal of Population 2024
+    url: https://link.springer.com/article/10.1007/s10680-024-09703-9
+    outcome: blocked
+    why: Redirected to a Springer login page. Search summary only - cohabitation formation stable, first marriage falling.
+    retry: Open it in a browser.
+  - date: 2027-01-02
+    tried: "Web search for a StatLine table of separations of unmarried couples by age, Netherlands"
+    outcome: partial
+    why: >-
+      No table found. A CBS 2021 article follows couples in their twenties by the years they moved in; only the
+      search summary was read. Start and end dates of couples are in restricted microdata (GBASAMENWONERBUS).
+  - date: 2027-01-02
+    tried: "Web search: decline in cohabitation entry and marriage entry, US young adults, versus dissolution; NSFG, PSID, SIPP"
+    outcome: nothing-found
+    why: One wording only. Returned Pew articles on shares without a partner, and no split into starting and ending.
+next:
+  - CBS 2021, Huidige twintigers gaan vaker uit elkaar, chapter 3 and its data tables
+  - Other wordings for the US - union formation, first union, cohabitation dissolution, union transitions

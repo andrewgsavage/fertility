@@ -15,7 +15,7 @@ The trends behind these are on [No partner, divorce and lone parents](../detail/
 - Lone motherhood rose in most of Europe, although not in the UK.
 - Countries where separation fell most did not see bigger rises in second births, and the change in lone motherhood does not correlate with them.
 
-No public series counts cohabiting couples who split up, as a never-married couple that separates stays "never married". Cohabiting couples are a growing share of parents. More of them splitting up would explain the rise in lone mothers, although this also counts mothers who never lived with a partner. The available data therefore does not suggest that less stable unions caused fewer second births.
+Few sources count cohabiting couples who split up, as a never-married couple that separates stays "never married". US surveys that do count them show no rise in separations [among couples under 35](../detail/coupling-trends.md#starting-to-live-with-a-partner-and-separating-united-states). Cohabiting couples are a growing share of parents. More of them splitting up would explain the rise in lone mothers, although this also counts mothers who never lived with a partner. The available data therefore does not suggest that less stable unions caused fewer second births.
 
 ## Separation against second births
 
