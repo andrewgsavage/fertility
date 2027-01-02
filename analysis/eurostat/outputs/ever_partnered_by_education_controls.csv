@@ -1,0 +1,241 @@
+kind,edu,period,value,lo,hi,n,outcome,sex,band,region,mid
+share,Low,2002–04,65.407,60.262,70.551,325,ever,Women,20–24,Europe,2003
+share,Low,2006–08,63.584,57.39,69.778,294,ever,Women,20–24,Europe,2007
+share,Low,2010–12,72.505,67.456,77.554,303,ever,Women,20–24,Europe,2011
+share,Low,2014–16,63.04,54.342,71.738,157,ever,Women,20–24,Europe,2015
+share,Low,2018–24,66.755,59.729,73.781,205,ever,Women,20–24,Europe,2021
+share,Medium,2002–04,52.57,49.236,55.903,860,ever,Women,20–24,Europe,2003
+share,Medium,2006–08,50.911,47.593,54.23,843,ever,Women,20–24,Europe,2007
+share,Medium,2010–12,47.777,44.523,51.032,864,ever,Women,20–24,Europe,2011
+share,Medium,2014–16,44.726,41.096,48.356,737,ever,Women,20–24,Europe,2015
+share,Medium,2018–24,41.886,38.784,44.988,1065,ever,Women,20–24,Europe,2021
+share,High,2002–04,33.904,28.27,39.538,241,ever,Women,20–24,Europe,2003
+share,High,2006–08,41.224,35.712,46.735,328,ever,Women,20–24,Europe,2007
+share,High,2010–12,33.287,27.978,38.595,307,ever,Women,20–24,Europe,2011
+share,High,2014–16,33.968,27.63,40.306,240,ever,Women,20–24,Europe,2015
+share,High,2018–24,30.318,25.243,35.393,345,ever,Women,20–24,Europe,2021
+change,Low,2018–24,-5.75,-14.294,2.795,205,ever,Women,20–24,Europe,2021
+change,Medium,2018–24,-5.891,-10.361,-1.422,864,ever,Women,20–24,Europe,2021
+change,High,2018–24,-2.969,-10.162,4.225,307,ever,Women,20–24,Europe,2021
+gap,High − Low,2002–04,-31.503,-39.09,-23.915,0,ever,Women,20–24,Europe,2003
+gap,High − Low,2006–08,-22.36,-30.774,-13.946,0,ever,Women,20–24,Europe,2007
+gap,High − Low,2010–12,-39.218,-46.581,-31.856,0,ever,Women,20–24,Europe,2011
+gap,High − Low,2014–16,-29.072,-39.921,-18.222,0,ever,Women,20–24,Europe,2015
+gap,High − Low,2018–24,-36.437,-45.226,-27.649,0,ever,Women,20–24,Europe,2021
+gap change,High − Low,2018–24,2.781,-8.358,13.92,0,ever,Women,20–24,Europe,2021
+share,Low,2002–04,87.71,84.509,90.911,459,ever,Women,25–29,Europe,2003
+share,Low,2006–08,85.746,82.175,89.318,391,ever,Women,25–29,Europe,2007
+share,Low,2010–12,87.187,83.822,90.552,393,ever,Women,25–29,Europe,2011
+share,Low,2014–16,82.422,77.056,87.788,244,ever,Women,25–29,Europe,2015
+share,Low,2018–24,81.734,76.675,86.794,264,ever,Women,25–29,Europe,2021
+share,Medium,2002–04,81.825,79.431,84.219,1181,ever,Women,25–29,Europe,2003
+share,Medium,2006–08,79.808,77.31,82.306,1105,ever,Women,25–29,Europe,2007
+share,Medium,2010–12,81.31,78.768,83.851,1091,ever,Women,25–29,Europe,2011
+share,Medium,2014–16,79.429,76.6,82.258,938,ever,Women,25–29,Europe,2015
+share,Medium,2018–24,77.677,75.354,80.0,1330,ever,Women,25–29,Europe,2021
+share,High,2002–04,68.156,64.96,71.352,832,ever,Women,25–29,Europe,2003
+share,High,2006–08,72.029,69.233,74.824,1064,ever,Women,25–29,Europe,2007
+share,High,2010–12,69.12,66.131,72.109,1094,ever,Women,25–29,Europe,2011
+share,High,2014–16,68.332,65.115,71.55,949,ever,Women,25–29,Europe,2015
+share,High,2018–24,68.596,66.011,71.181,1494,ever,Women,25–29,Europe,2021
+change,Low,2018–24,-5.452,-11.465,0.56,264,ever,Women,25–29,Europe,2021
+change,Medium,2018–24,-3.633,-7.085,-0.181,1091,ever,Women,25–29,Europe,2021
+change,High,2018–24,-0.524,-4.401,3.353,1094,ever,Women,25–29,Europe,2021
+gap,High − Low,2002–04,-19.554,-24.081,-15.027,0,ever,Women,25–29,Europe,2003
+gap,High − Low,2006–08,-13.717,-18.251,-9.184,0,ever,Women,25–29,Europe,2007
+gap,High − Low,2010–12,-18.067,-22.612,-13.521,0,ever,Women,25–29,Europe,2011
+gap,High − Low,2014–16,-14.09,-20.37,-7.81,0,ever,Women,25–29,Europe,2015
+gap,High − Low,2018–24,-13.138,-18.874,-7.402,0,ever,Women,25–29,Europe,2021
+gap change,High − Low,2018–24,4.928,-2.189,12.046,0,ever,Women,25–29,Europe,2021
+share,Low,2002–04,91.552,89.072,94.032,642,ever,Women,30–34,Europe,2003
+share,Low,2006–08,93.862,91.95,95.774,551,ever,Women,30–34,Europe,2007
+share,Low,2010–12,92.294,89.676,94.911,459,ever,Women,30–34,Europe,2011
+share,Low,2014–16,92.769,90.057,95.482,304,ever,Women,30–34,Europe,2015
+share,Low,2018–24,90.229,87.009,93.448,328,ever,Women,30–34,Europe,2021
+share,Medium,2002–04,92.676,91.277,94.074,1523,ever,Women,30–34,Europe,2003
+share,Medium,2006–08,93.39,91.928,94.852,1352,ever,Women,30–34,Europe,2007
+share,Medium,2010–12,92.246,90.716,93.776,1384,ever,Women,30–34,Europe,2011
+share,Medium,2014–16,90.944,89.026,92.862,1045,ever,Women,30–34,Europe,2015
+share,Medium,2018–24,87.248,85.512,88.984,1602,ever,Women,30–34,Europe,2021
+share,High,2002–04,88.329,86.179,90.478,978,ever,Women,30–34,Europe,2003
+share,High,2006–08,88.344,86.455,90.233,1342,ever,Women,30–34,Europe,2007
+share,High,2010–12,86.903,84.904,88.902,1494,ever,Women,30–34,Europe,2011
+share,High,2014–16,87.358,85.263,89.453,1232,ever,Women,30–34,Europe,2015
+share,High,2018–24,86.866,85.202,88.529,2030,ever,Women,30–34,Europe,2021
+change,Low,2018–24,-2.065,-6.149,2.019,328,ever,Women,30–34,Europe,2021
+change,Medium,2018–24,-4.998,-7.299,-2.696,1384,ever,Women,30–34,Europe,2021
+change,High,2018–24,-0.037,-2.565,2.491,1494,ever,Women,30–34,Europe,2021
+gap,High − Low,2002–04,-3.223,-6.514,0.068,0,ever,Women,30–34,Europe,2003
+gap,High − Low,2006–08,-5.519,-8.242,-2.795,0,ever,Women,30–34,Europe,2007
+gap,High − Low,2010–12,-5.391,-8.712,-2.07,0,ever,Women,30–34,Europe,2011
+gap,High − Low,2014–16,-5.411,-8.861,-1.962,0,ever,Women,30–34,Europe,2015
+gap,High − Low,2018–24,-3.363,-7.025,0.299,0,ever,Women,30–34,Europe,2021
+gap change,High − Low,2018–24,2.028,-2.713,6.769,0,ever,Women,30–34,Europe,2021
+share,Low,2002–04,96.483,95.074,97.891,771,ever,Women,35–39,Europe,2003
+share,Low,2006–08,95.023,93.111,96.936,633,ever,Women,35–39,Europe,2007
+share,Low,2010–12,94.305,92.311,96.299,579,ever,Women,35–39,Europe,2011
+share,Low,2014–16,94.989,92.793,97.184,365,ever,Women,35–39,Europe,2015
+share,Low,2018–24,91.51,88.384,94.636,401,ever,Women,35–39,Europe,2021
+share,Medium,2002–04,95.561,94.456,96.666,1800,ever,Women,35–39,Europe,2003
+share,Medium,2006–08,95.937,94.892,96.982,1584,ever,Women,35–39,Europe,2007
+share,Medium,2010–12,93.452,92.088,94.816,1558,ever,Women,35–39,Europe,2011
+share,Medium,2014–16,95.363,94.144,96.583,1250,ever,Women,35–39,Europe,2015
+share,Medium,2018–24,94.918,93.935,95.902,1811,ever,Women,35–39,Europe,2021
+share,High,2002–04,93.691,92.044,95.338,1043,ever,Women,35–39,Europe,2003
+share,High,2006–08,93.935,92.568,95.301,1316,ever,Women,35–39,Europe,2007
+share,High,2010–12,93.945,92.588,95.303,1449,ever,Women,35–39,Europe,2011
+share,High,2014–16,93.69,92.301,95.079,1391,ever,Women,35–39,Europe,2015
+share,High,2018–24,92.921,91.764,94.078,2333,ever,Women,35–39,Europe,2021
+change,Low,2018–24,-2.795,-6.446,0.857,401,ever,Women,35–39,Europe,2021
+change,Medium,2018–24,1.466,-0.212,3.144,1558,ever,Women,35–39,Europe,2021
+change,High,2018–24,-1.024,-2.786,0.738,1449,ever,Women,35–39,Europe,2021
+gap,High − Low,2002–04,-2.791,-4.989,-0.594,0,ever,Women,35–39,Europe,2003
+gap,High − Low,2006–08,-1.089,-3.481,1.304,0,ever,Women,35–39,Europe,2007
+gap,High − Low,2010–12,-0.359,-2.791,2.072,0,ever,Women,35–39,Europe,2011
+gap,High − Low,2014–16,-1.299,-3.909,1.312,0,ever,Women,35–39,Europe,2015
+gap,High − Low,2018–24,1.411,-1.93,4.752,0,ever,Women,35–39,Europe,2021
+gap change,High − Low,2018–24,1.77,-2.282,5.823,0,ever,Women,35–39,Europe,2021
+share,Low,2002–04,97.164,96.409,97.919,1873,ever,Women,35–45,Europe,2003
+share,Low,2006–08,96.171,95.108,97.235,1530,ever,Women,35–45,Europe,2007
+share,Low,2010–12,96.343,95.358,97.328,1451,ever,Women,35–45,Europe,2011
+share,Low,2014–16,95.812,94.475,97.149,901,ever,Women,35–45,Europe,2015
+share,Low,2018–24,93.853,92.252,95.454,1023,ever,Women,35–45,Europe,2021
+share,Medium,2002–04,96.771,96.155,97.388,3853,ever,Women,35–45,Europe,2003
+share,Medium,2006–08,96.516,95.904,97.129,3764,ever,Women,35–45,Europe,2007
+share,Medium,2010–12,95.635,94.93,96.341,3640,ever,Women,35–45,Europe,2011
+share,Medium,2014–16,95.932,95.181,96.684,2896,ever,Women,35–45,Europe,2015
+share,Medium,2018–24,95.104,94.458,95.751,4314,ever,Women,35–45,Europe,2021
+share,High,2002–04,94.283,93.23,95.337,2172,ever,Women,35–45,Europe,2003
+share,High,2006–08,94.73,93.856,95.604,2810,ever,Women,35–45,Europe,2007
+share,High,2010–12,94.401,93.502,95.301,3184,ever,Women,35–45,Europe,2011
+share,High,2014–16,94.955,94.111,95.799,2920,ever,Women,35–45,Europe,2015
+share,High,2018–24,93.904,93.159,94.649,5120,ever,Women,35–45,Europe,2021
+change,Low,2018–24,-2.491,-4.34,-0.641,1023,ever,Women,35–45,Europe,2021
+change,Medium,2018–24,-0.531,-1.481,0.418,3640,ever,Women,35–45,Europe,2021
+change,High,2018–24,-0.497,-1.648,0.653,3184,ever,Women,35–45,Europe,2021
+gap,High − Low,2002–04,-2.881,-4.191,-1.57,0,ever,Women,35–45,Europe,2003
+gap,High − Low,2006–08,-1.441,-2.84,-0.043,0,ever,Women,35–45,Europe,2007
+gap,High − Low,2010–12,-1.942,-3.29,-0.594,0,ever,Women,35–45,Europe,2011
+gap,High − Low,2014–16,-0.857,-2.441,0.726,0,ever,Women,35–45,Europe,2015
+gap,High − Low,2018–24,0.051,-1.729,1.831,0,ever,Women,35–45,Europe,2021
+gap change,High − Low,2018–24,1.993,-0.183,4.17,0,ever,Women,35–45,Europe,2021
+share,Low,2002–04,31.591,26.313,36.869,342,ever,Men,20–24,Europe,2003
+share,Low,2006–08,32.497,27.161,37.833,344,ever,Men,20–24,Europe,2007
+share,Low,2010–12,40.458,34.904,46.011,350,ever,Men,20–24,Europe,2011
+share,Low,2014–16,28.83,23.144,34.515,251,ever,Men,20–24,Europe,2015
+share,Low,2018–24,35.999,29.477,42.52,293,ever,Men,20–24,Europe,2021
+share,Medium,2002–04,27.423,24.663,30.183,1016,ever,Men,20–24,Europe,2003
+share,Medium,2006–08,28.128,25.325,30.931,991,ever,Men,20–24,Europe,2007
+share,Medium,2010–12,28.719,25.965,31.472,984,ever,Men,20–24,Europe,2011
+share,Medium,2014–16,26.874,24.027,29.721,846,ever,Men,20–24,Europe,2015
+share,Medium,2018–24,28.252,25.647,30.858,1199,ever,Men,20–24,Europe,2021
+share,High,2002–04,22.663,15.629,29.698,130,ever,Men,20–24,Europe,2003
+share,High,2006–08,27.703,21.816,33.59,229,ever,Men,20–24,Europe,2007
+share,High,2010–12,28.88,21.734,36.025,169,ever,Men,20–24,Europe,2011
+share,High,2014–16,28.18,21.308,35.052,151,ever,Men,20–24,Europe,2015
+share,High,2018–24,27.762,22.004,33.519,265,ever,Men,20–24,Europe,2021
+change,Low,2018–24,-4.459,-12.98,4.062,293,ever,Men,20–24,Europe,2021
+change,Medium,2018–24,-0.466,-4.231,3.299,984,ever,Men,20–24,Europe,2021
+change,High,2018–24,-1.118,-10.098,7.862,169,ever,Men,20–24,Europe,2021
+gap,High − Low,2002–04,-8.927,-17.674,-0.181,0,ever,Men,20–24,Europe,2003
+gap,High − Low,2006–08,-4.794,-12.771,3.184,0,ever,Men,20–24,Europe,2007
+gap,High − Low,2010–12,-11.578,-20.646,-2.51,0,ever,Men,20–24,Europe,2011
+gap,High − Low,2014–16,-0.65,-9.589,8.29,0,ever,Men,20–24,Europe,2015
+gap,High − Low,2018–24,-8.237,-16.925,0.451,0,ever,Men,20–24,Europe,2021
+gap change,High − Low,2018–24,3.341,-9.009,15.691,0,ever,Men,20–24,Europe,2021
+share,Low,2002–04,64.705,59.661,69.748,377,ever,Men,25–29,Europe,2003
+share,Low,2006–08,62.467,57.457,67.477,398,ever,Men,25–29,Europe,2007
+share,Low,2010–12,64.689,59.395,69.983,366,ever,Men,25–29,Europe,2011
+share,Low,2014–16,61.734,55.765,67.702,296,ever,Men,25–29,Europe,2015
+share,Low,2018–24,65.114,59.238,70.991,299,ever,Men,25–29,Europe,2021
+share,Medium,2002–04,64.575,61.758,67.392,1187,ever,Men,25–29,Europe,2003
+share,Medium,2006–08,62.012,59.286,64.738,1232,ever,Men,25–29,Europe,2007
+share,Medium,2010–12,64.555,61.753,67.356,1183,ever,Men,25–29,Europe,2011
+share,Medium,2014–16,62.293,59.251,65.335,1014,ever,Men,25–29,Europe,2015
+share,Medium,2018–24,58.44,55.622,61.258,1336,ever,Men,25–29,Europe,2021
+share,High,2002–04,57.088,53.099,61.077,616,ever,Men,25–29,Europe,2003
+share,High,2006–08,60.404,56.744,64.064,763,ever,Men,25–29,Europe,2007
+share,High,2010–12,59.85,56.243,63.458,770,ever,Men,25–29,Europe,2011
+share,High,2014–16,56.399,52.434,60.365,696,ever,Men,25–29,Europe,2015
+share,High,2018–24,54.724,51.419,58.029,1041,ever,Men,25–29,Europe,2021
+change,Low,2018–24,0.426,-7.367,8.219,299,ever,Men,25–29,Europe,2021
+change,Medium,2018–24,-6.115,-10.088,-2.142,1183,ever,Men,25–29,Europe,2021
+change,High,2018–24,-5.126,-9.955,-0.297,770,ever,Men,25–29,Europe,2021
+gap,High − Low,2002–04,-7.617,-14.075,-1.158,0,ever,Men,25–29,Europe,2003
+gap,High − Low,2006–08,-2.063,-8.283,4.156,0,ever,Men,25–29,Europe,2007
+gap,High − Low,2010–12,-4.838,-11.305,1.629,0,ever,Men,25–29,Europe,2011
+gap,High − Low,2014–16,-5.334,-12.516,1.847,0,ever,Men,25–29,Europe,2015
+gap,High − Low,2018–24,-10.39,-17.178,-3.602,0,ever,Men,25–29,Europe,2021
+gap change,High − Low,2018–24,-5.552,-14.683,3.579,0,ever,Men,25–29,Europe,2021
+share,Low,2002–04,79.252,75.562,82.942,546,ever,Men,30–34,Europe,2003
+share,Low,2006–08,81.517,77.364,85.67,411,ever,Men,30–34,Europe,2007
+share,Low,2010–12,82.395,78.712,86.077,491,ever,Men,30–34,Europe,2011
+share,Low,2014–16,81.969,77.654,86.283,368,ever,Men,30–34,Europe,2015
+share,Low,2018–24,80.165,75.523,84.808,393,ever,Men,30–34,Europe,2021
+share,Medium,2002–04,82.899,80.75,85.048,1470,ever,Men,30–34,Europe,2003
+share,Medium,2006–08,84.423,82.355,86.492,1392,ever,Men,30–34,Europe,2007
+share,Medium,2010–12,81.137,78.959,83.316,1316,ever,Men,30–34,Europe,2011
+share,Medium,2014–16,81.26,78.864,83.656,1154,ever,Men,30–34,Europe,2015
+share,Medium,2018–24,78.224,76.069,80.379,1721,ever,Men,30–34,Europe,2021
+share,High,2002–04,80.325,77.37,83.28,827,ever,Men,30–34,Europe,2003
+share,High,2006–08,81.542,78.768,84.317,1006,ever,Men,30–34,Europe,2007
+share,High,2010–12,82.819,80.194,85.444,1019,ever,Men,30–34,Europe,2011
+share,High,2014–16,79.046,76.099,81.992,953,ever,Men,30–34,Europe,2015
+share,High,2018–24,79.832,77.499,82.165,1520,ever,Men,30–34,Europe,2021
+change,Low,2018–24,-2.229,-8.07,3.612,393,ever,Men,30–34,Europe,2021
+change,Medium,2018–24,-2.913,-5.969,0.143,1316,ever,Men,30–34,Europe,2021
+change,High,2018–24,-2.986,-6.464,0.491,1019,ever,Men,30–34,Europe,2021
+gap,High − Low,2002–04,1.074,-3.657,5.804,0,ever,Men,30–34,Europe,2003
+gap,High − Low,2006–08,0.025,-5.024,5.075,0,ever,Men,30–34,Europe,2007
+gap,High − Low,2010–12,0.424,-4.148,4.996,0,ever,Men,30–34,Europe,2011
+gap,High − Low,2014–16,-2.923,-8.209,2.363,0,ever,Men,30–34,Europe,2015
+gap,High − Low,2018–24,-0.333,-5.56,4.893,0,ever,Men,30–34,Europe,2021
+gap change,High − Low,2018–24,-0.757,-7.522,6.008,0,ever,Men,30–34,Europe,2021
+share,Low,2002–04,87.417,84.773,90.06,665,ever,Men,35–39,Europe,2003
+share,Low,2006–08,90.176,87.685,92.668,589,ever,Men,35–39,Europe,2007
+share,Low,2010–12,88.893,86.2,91.586,551,ever,Men,35–39,Europe,2011
+share,Low,2014–16,85.187,81.23,89.143,386,ever,Men,35–39,Europe,2015
+share,Low,2018–24,83.909,80.275,87.543,474,ever,Men,35–39,Europe,2021
+share,Medium,2002–04,89.851,88.172,91.53,1589,ever,Men,35–39,Europe,2003
+share,Medium,2006–08,92.03,90.623,93.437,1553,ever,Men,35–39,Europe,2007
+share,Medium,2010–12,90.816,89.302,92.33,1479,ever,Men,35–39,Europe,2011
+share,Medium,2014–16,88.791,86.805,90.777,1160,ever,Men,35–39,Europe,2015
+share,Medium,2018–24,87.336,85.662,89.011,1903,ever,Men,35–39,Europe,2021
+share,High,2002–04,92.224,90.281,94.167,870,ever,Men,35–39,Europe,2003
+share,High,2006–08,89.978,87.914,92.043,1051,ever,Men,35–39,Europe,2007
+share,High,2010–12,90.246,88.237,92.254,1086,ever,Men,35–39,Europe,2011
+share,High,2014–16,91.419,89.464,93.374,1032,ever,Men,35–39,Europe,2015
+share,High,2018–24,90.743,89.281,92.205,1730,ever,Men,35–39,Europe,2021
+change,Low,2018–24,-4.984,-9.457,-0.512,474,ever,Men,35–39,Europe,2021
+change,Medium,2018–24,-3.48,-5.716,-1.244,1479,ever,Men,35–39,Europe,2021
+change,High,2018–24,0.497,-1.959,2.953,1086,ever,Men,35–39,Europe,2021
+gap,High − Low,2002–04,4.807,1.507,8.108,0,ever,Men,35–39,Europe,2003
+gap,High − Low,2006–08,-0.198,-3.428,3.032,0,ever,Men,35–39,Europe,2007
+gap,High − Low,2010–12,1.353,-2.038,4.743,0,ever,Men,35–39,Europe,2011
+gap,High − Low,2014–16,6.233,1.802,10.663,0,ever,Men,35–39,Europe,2015
+gap,High − Low,2018–24,6.834,2.897,10.77,0,ever,Men,35–39,Europe,2021
+gap change,High − Low,2018–24,5.481,0.393,10.57,0,ever,Men,35–39,Europe,2021
+share,Low,2002–04,88.416,86.644,90.188,1564,ever,Men,35–45,Europe,2003
+share,Low,2006–08,90.344,88.601,92.086,1328,ever,Men,35–45,Europe,2007
+share,Low,2010–12,89.979,88.301,91.657,1326,ever,Men,35–45,Europe,2011
+share,Low,2014–16,89.371,87.265,91.477,944,ever,Men,35–45,Europe,2015
+share,Low,2018–24,86.219,84.032,88.406,1106,ever,Men,35–45,Europe,2021
+share,Medium,2002–04,92.478,91.538,93.417,3520,ever,Men,35–45,Europe,2003
+share,Medium,2006–08,93.317,92.48,94.154,3536,ever,Men,35–45,Europe,2007
+share,Medium,2010–12,92.626,91.748,93.504,3549,ever,Men,35–45,Europe,2011
+share,Medium,2014–16,91.332,90.202,92.463,2763,ever,Men,35–45,Europe,2015
+share,Medium,2018–24,90.053,89.093,91.014,4321,ever,Men,35–45,Europe,2021
+share,High,2002–04,93.499,92.357,94.641,1916,ever,Men,35–45,Europe,2003
+share,High,2006–08,92.235,91.037,93.432,2289,ever,Men,35–45,Europe,2007
+share,High,2010–12,92.355,91.188,93.521,2348,ever,Men,35–45,Europe,2011
+share,High,2014–16,93.346,92.184,94.508,2191,ever,Men,35–45,Europe,2015
+share,High,2018–24,92.102,91.182,93.022,3841,ever,Men,35–45,Europe,2021
+change,Low,2018–24,-3.76,-6.468,-1.052,1106,ever,Men,35–45,Europe,2021
+change,Medium,2018–24,-2.573,-3.868,-1.277,3549,ever,Men,35–45,Europe,2021
+change,High,2018–24,-0.253,-1.717,1.212,2348,ever,Men,35–45,Europe,2021
+gap,High − Low,2002–04,5.083,2.968,7.198,0,ever,Men,35–45,Europe,2003
+gap,High − Low,2006–08,1.891,-0.245,4.026,0,ever,Men,35–45,Europe,2007
+gap,High − Low,2010–12,2.376,0.314,4.437,0,ever,Men,35–45,Europe,2011
+gap,High − Low,2014–16,3.975,1.556,6.394,0,ever,Men,35–45,Europe,2015
+gap,High − Low,2018–24,5.884,3.494,8.273,0,ever,Men,35–45,Europe,2021
+gap change,High − Low,2018–24,3.508,0.439,6.577,0,ever,Men,35–45,Europe,2021
