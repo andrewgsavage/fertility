@@ -96,12 +96,16 @@ However, fewer people now have high school or less, so those who remain are prob
 
 | | Education | 2009–11 | 2024–26 | Change, points |
 |---|---|--:|--:|--:|
+| Women 20–24 | Degree | 28.9% | 23.6% | −5.3 ± 3.8 |
+| Women 20–24 | No degree | 38.0% | 23.9% | −14.2 ± 2.4 |
 | Women 25–29 | Degree | 60.6% | 59.1% | −1.5 ± 2.6 |
 | Women 25–29 | No degree | 60.3% | 53.1% | −7.2 ± 2.4 |
 | Women 30–34 | Degree | 76.5% | 79.7% | +3.2 ± 2.0 |
 | Women 30–34 | No degree | 69.0% | 65.7% | −3.2 ± 2.1 |
 | Women 35–39 | Degree | 79.5% | 83.9% | +4.4 ± 1.8 |
 | Women 35–39 | No degree | 70.7% | 68.6% | −2.1 ± 2.0 |
+| Men 20–24 | Degree | – | – | – |
+| Men 20–24 | No degree | 21.3% | 12.8% | −8.5 ± 1.8 |
 | Men 25–29 | Degree | 42.9% | 42.2% | −0.7 ± 2.9 |
 | Men 25–29 | No degree | 49.1% | 40.4% | −8.7 ± 2.4 |
 | Men 30–34 | Degree | 69.6% | 67.0% | −2.6 ± 2.5 |
@@ -158,7 +162,7 @@ However, fewer people now have high school or less, so those who remain are prob
 ```{note}
 Office for National Statistics, Quarterly Labour Force Survey household datasets, April–June 2000–2026, UK Data Service study numbers 6036 (2000), 5461, 5462, 5463, 5464, 5465, 5500, 5716, 6034, 6292, 6575 (2010), 7101, 7102, 7527, 7586, 7817, 8045, 8249, 8389, 8514, 8679 (2020), 8852, 9017, 9142, 9303, 9445 and 9622 (2026), such as [2010](https://datacatalogue.ukdataservice.ac.uk/studies/study/6575). Weighted; partner means a husband, wife, civil partner or cohabiting partner in the same household. Groups with too few people are left out.
 
-Degree means a degree or equivalent; others with a known qualification level, including none, are no degree. The qualification question was revised in 2004, 2005, 2008, 2011, 2015 and 2022. Lines are smoothed (local linear fit, 4 years either side) and dots are the yearly values. The dotted line marks 2020, when first contact moved from face to face to telephone and fewer people took part. ONS suspended the accredited status of its estimates from this survey in November 2023 over falling response, so recent years are less certain. Intervals are 95% and allow for unequal weights, but not for people in one household being alike, so they are slightly too narrow.
+Degree means a degree or equivalent; others with a known qualification level, including none, are no degree. Ages 20–24 leave out full-time students, who are about a quarter of the age group. Few people finish a degree before 21, so graduates at 20–24 are older on average than the others. The qualification question was revised in 2004, 2005, 2008, 2011, 2015 and 2022. Lines are smoothed (local linear fit, 4 years either side) and dots are the yearly values. The dotted line marks 2020, when first contact moved from face to face to telephone and fewer people took part. ONS suspended the accredited status of its estimates from this survey in November 2023 over falling response, so recent years are less certain. Intervals are 95% and allow for unequal weights, but not for people in one household being alike, so they are slightly too narrow.
 
 Resolution Foundation, [Bye bye baby](https://www.resolutionfoundation.org/publications/bye-bye-baby/) ([PDF](https://www.resolutionfoundation.org/app/uploads/2026/03/Bye-bye-baby.pdf)), Figure 7: share of people aged 25–29 cohabiting or married, RF analysis of DWP Households Below Average Income, financial years 1998–99 to 2023–24. Values are read from the chart's vector lines. The report gives no sample sizes or intervals, and doesn't define a graduate. Its lines are about two to three times smoother from year to year than the Labour Force Survey's, which suggests it averages several years, but it doesn't say so. In the table of both sources, its years are financial years, so 2009–11 is 2009–10 to 2011–12. Problems with the report's other charts are on [Bye Bye Baby](../dataisugly/bye-bye-baby.md). The report says coupling has slumped, “especially so for those without a university education”. The Labour Force Survey supports this, but the report's own chart does not when measured from 2010, because it has graduate men falling about twice as far as other men.
 
@@ -171,6 +175,8 @@ ONS [Census 2021 custom dataset](https://www.ons.gov.uk/datasets/create), Englan
 :::
 
 ::::
+
+Coupling has fallen most since 2010 among women aged 20–24 without a degree who aren't full-time students, from 38% to 24%. Among graduate women of this age it fell by about 5 points.
 
 Coupling at 25–29 has fallen since 2010 almost entirely among people without a degree. The share of them living with a partner fell by about 9 points for men and 7 for women, while the share of graduates changed by less than 2. In their 30s graduate women have become more likely to live with a partner and other women less likely.
 
@@ -209,12 +215,16 @@ The growing number of graduates explains almost none of the fall at 25–29, bec
 
 | | Education | With parents | Change | Alone | Change | With a dependent child | Change |
 |---|---|--:|--:|--:|--:|--:|--:|
+| Women 20–24 | No degree | 36.0% → 53.8% | +17.9 ± 2.7 | 3.8% → 3.5% | −0.3 ± 1.0 | 31.9% → 17.7% | −14.2 ± 2.2 |
+| Women 20–24 | Degree | 46.0% → 49.8% | +3.8 ± 4.3 | – | – | – | – |
 | Women 25–29 | No degree | 11.3% → 18.1% | +6.9 ± 1.8 | 4.9% → 5.4% | +0.5 ± 1.1 | 54.0% → 47.0% | −7.0 ± 2.4 |
 | Women 25–29 | Degree | 14.1% → 17.2% | +3.1 ± 1.9 | 9.9% → 8.1% | −1.8 ± 1.5 | 16.6% → 13.8% | −2.7 ± 1.9 |
 | Women 30–34 | No degree | 4.2% → 5.6% | +1.4 ± 1.0 | 5.0% → 4.9% | −0.1 ± 1.0 | 70.7% → 71.0% | +0.3 ± 2.1 |
 | Women 30–34 | Degree | 3.6% → 3.8% | +0.2 ± 0.9 | 9.6% → 7.6% | −2.0 ± 1.3 | 45.2% → 49.9% | +4.7 ± 2.3 |
 | Women 35–39 | No degree | 2.5% → 2.9% | +0.3 ± 0.7 | 5.8% → 4.5% | −1.2 ± 0.9 | 76.9% → 79.6% | +2.7 ± 1.8 |
 | Women 35–39 | Degree | 1.9% → 1.6% | −0.3 ± 0.6 | 10.0% → 6.5% | −3.6 ± 1.3 | 65.9% → 73.0% | +7.1 ± 2.2 |
+| Men 20–24 | No degree | 60.1% → 71.6% | +11.5 ± 2.3 | 6.1% → 4.5% | −1.6 ± 1.1 | 8.8% → 3.1% | −5.7 ± 1.0 |
+| Men 20–24 | Degree | 49.8% → 55.3% | +5.5 ± 4.9 | – | – | – | – |
 | Men 25–29 | No degree | 25.7% → 39.1% | +13.5 ± 2.4 | 10.3% → 8.2% | −2.1 ± 1.4 | 24.5% → 18.2% | −6.3 ± 1.9 |
 | Men 25–29 | Degree | 20.3% → 23.3% | +3.0 ± 2.5 | 12.0% → 12.1% | +0.2 ± 1.9 | 7.9% → 4.9% | −3.0 ± 1.4 |
 | Men 30–34 | No degree | 11.6% → 16.7% | +5.2 ± 1.6 | 12.4% → 10.5% | −1.9 ± 1.4 | 45.1% → 43.3% | −1.8 ± 2.2 |
@@ -226,9 +236,11 @@ The growing number of graduates explains almost none of the fall at 25–29, bec
 
 | | 2000 | 2010 | 2026 |
 |---|--:|--:|--:|
+| Women 20–24 | 15% | 21% | 37% |
 | Women 25–29 | 22% | 34% | 56% |
 | Women 30–34 | 16% | 35% | 58% |
 | Women 35–39 | 15% | 29% | 59% |
+| Men 20–24 | 15% | 17% | 25% |
 | Men 25–29 | 24% | 31% | 49% |
 | Men 30–34 | 19% | 32% | 51% |
 | Men 35–39 | 18% | 30% | 50% |
@@ -238,17 +250,17 @@ The growing number of graduates explains almost none of the fall at 25–29, bec
 ```{note}
 Office for National Statistics, Quarterly Labour Force Survey household datasets, April–June 2000–2026, UK Data Service, such as [2010](https://datacatalogue.ukdataservice.ac.uk/studies/study/6575). The study numbers, the definition of a degree and the limits of recent years are in the notes of the chart above.
 
-With parents means a never-married person with no partner or child of their own in the household. Students in halls of residence count as neither with parents nor alone. Dependent children are under 16, or 16–18 in full-time education, and include stepchildren. People living with other relatives, with housemates or as a lone parent are in neither of the first two groups. Among women aged 25–29 without a degree, living with parents rose by 7 points between 2009–11 and 2024–26, about as much as living with a partner fell. The share living with a child fell by 6 to 7 points among people without a degree and about 3 among graduates.
+With parents means a never-married person with no partner or child of their own in the household. Ages 20–24 leave out full-time students. Students in halls of residence count as neither with parents nor alone. Dependent children are under 16, or 16–18 in full-time education, and include stepchildren. People living with other relatives, with housemates or as a lone parent are in neither of the first two groups. Among women aged 25–29 without a degree, living with parents rose by 7 points between 2009–11 and 2024–26, about as much as living with a partner fell. The share living with a child fell by 6 to 7 points among people without a degree and about 3 among graduates.
 
-Lines are smoothed (local linear fit, 4 years either side) and dots are the yearly values. The dotted line marks the change to first contact by telephone in 2020. The share with a degree is unweighted. It rose by about 20 points or more between 2010 and 2026 in every group, so part of each trend can come from a change in who is in it.
+Lines are smoothed (local linear fit, 4 years either side) and dots are the yearly values. The dotted line marks the change to first contact by telephone in 2020. The share with a degree is unweighted. It rose by about 20 points or more between 2010 and 2026 in every group from 25, and by less at 20–24, so part of each trend can come from a change in who is in it.
 ```
 :::
 
 ::::
 
-Young people without a degree have become much more likely to live with their parents. Among men aged 25–29 without a degree the share rose from about a quarter in 2009–11 to 39% in 2024–26, more than the fall in living with a partner. The rise was only 3 points among graduates. Living alone has changed little or become less common, which suggests that the fall in coupling at 25–29 is linked to leaving home later or moving back.
+Young people without a degree have become much more likely to live with their parents. Among women aged 20–24 without a degree the share rose from 36% to 54%. Among men aged 25–29 without a degree the share rose from about a quarter in 2009–11 to 39% in 2024–26, more than the fall in living with a partner. The rise was only 3 points among graduates. Living alone has changed little or become less common, which suggests that the fall in coupling at 25–29 is linked to leaving home later or moving back.
 
-The share living with a child at 25–29 has also fallen, mostly among people without a degree. Among graduate women it has risen at 30–39, so graduates are having children later. Among people without a degree there is no similar rise at 30–34 to make up for the fall.
+The share living with a child has also fallen in the 20s, mostly among people without a degree. Among women aged 20–24 without one it fell from about a third to 18%. Among graduate women it has risen at 30–39, so graduates are having children later. Among people without a degree there is no similar rise at 30–34 to make up for the fall.
 
 ### By highest qualification
 
@@ -266,6 +278,18 @@ The share living with a child at 25–29 has also fallen, mostly among people wi
 ```
 :::
 
+:::{tab-item} Alone
+```{raw} html
+<iframe src="../_static/ons/alone_lfs_uk_level.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a child
+```{raw} html
+<iframe src="../_static/ons/children_lfs_uk_level.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
 :::{tab-item} Share at each level
 ```{raw} html
 <iframe src="../_static/ons/level_share_lfs_uk.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
@@ -277,6 +301,9 @@ The share living with a child at 25–29 has also fallen, mostly among people wi
 
 | | Highest qualification | With parents | Change | With a partner | Change |
 |---|---|--:|--:|--:|--:|
+| Women 20–24 | GCSE A\*–C | 35.4% → 52.6% | +17.2 ± 4.9 | – | – |
+| Women 20–24 | Higher education or A level | 44.4% → 58.5% | +14.2 ± 3.8 | 34.9% → 22.2% | −12.7 ± 3.3 |
+| Women 20–24 | Degree | 46.0% → 49.8% | +3.8 ± 4.3 | 28.9% → 23.6% | −5.3 ± 3.8 |
 | Women 25–29 | GCSE A\*–C | – | – | 58.0% → 50.2% | −7.7 ± 4.8 |
 | Women 25–29 | Higher education or A level | 13.8% → 18.4% | +4.6 ± 2.5 | 60.4% → 56.2% | −4.3 ± 3.3 |
 | Women 25–29 | Degree | 14.1% → 17.2% | +3.1 ± 1.9 | 60.6% → 59.1% | −1.5 ± 2.6 |
@@ -286,6 +313,9 @@ The share living with a child at 25–29 has also fallen, mostly among people wi
 | Women 35–39 | GCSE A\*–C | – | – | 71.2% → 62.9% | −8.3 ± 3.8 |
 | Women 35–39 | Higher education or A level | 2.1% → 1.7% | −0.4 ± 0.8 | 73.8% → 73.0% | −0.8 ± 2.7 |
 | Women 35–39 | Degree | 1.9% → 1.6% | −0.3 ± 0.6 | 79.5% → 83.9% | +4.4 ± 1.8 |
+| Men 20–24 | GCSE A\*–C | 65.2% → 73.7% | +8.5 ± 4.0 | – | – |
+| Men 20–24 | Higher education or A level | 61.0% → 72.3% | +11.3 ± 3.2 | 20.2% → 13.5% | −6.7 ± 2.5 |
+| Men 20–24 | Degree | 49.8% → 55.3% | +5.5 ± 4.9 | – | – |
 | Men 25–29 | GCSE A\*–C | 30.9% → 47.9% | +17.1 ± 4.5 | 50.0% → 37.8% | −12.2 ± 4.5 |
 | Men 25–29 | Higher education or A level | 24.7% → 34.5% | +9.8 ± 3.1 | 49.9% → 43.5% | −6.5 ± 3.4 |
 | Men 25–29 | Degree | 20.3% → 23.3% | +3.0 ± 2.5 | 42.9% → 42.2% | −0.7 ± 2.9 |
@@ -296,10 +326,42 @@ The share living with a child at 25–29 has also fallen, mostly among people wi
 | Men 35–39 | Higher education or A level | 5.0% → 7.2% | +2.3 ± 1.5 | 74.8% → 75.1% | +0.3 ± 2.7 |
 | Men 35–39 | Degree | 3.3% → 3.2% | −0.1 ± 0.9 | 79.1% → 80.4% | +1.2 ± 2.1 |
 
+**Three-year means, 2009–11 and 2024–26, and change in points: alone and with a child**
+
+| | Highest qualification | Alone | Change | With a dependent child | Change |
+|---|---|--:|--:|--:|--:|
+| Women 20–24 | GCSE A\*–C | – | – | 38.2% → 24.1% | −14.1 ± 4.4 |
+| Women 20–24 | Higher education or A level | – | – | 19.4% → 10.7% | −8.7 ± 2.6 |
+| Women 20–24 | Degree | – | – | – | – |
+| Women 25–29 | GCSE A\*–C | – | – | 62.4% → 55.7% | −6.7 ± 4.8 |
+| Women 25–29 | Higher education or A level | 5.8% → 6.5% | +0.7 ± 1.6 | 45.7% → 41.4% | −4.4 ± 3.3 |
+| Women 25–29 | Degree | 9.9% → 8.1% | −1.8 ± 1.5 | 16.6% → 13.8% | −2.7 ± 1.9 |
+| Women 30–34 | GCSE A\*–C | 5.2% → 4.6% | −0.6 ± 1.8 | 74.9% → 75.6% | +0.7 ± 3.7 |
+| Women 30–34 | Higher education or A level | 6.2% → 5.8% | −0.4 ± 1.5 | 66.3% → 67.5% | +1.2 ± 3.0 |
+| Women 30–34 | Degree | 9.6% → 7.6% | −2.0 ± 1.3 | 45.2% → 49.9% | +4.7 ± 2.3 |
+| Women 35–39 | GCSE A\*–C | – | – | 77.3% → 80.2% | +2.9 ± 3.2 |
+| Women 35–39 | Higher education or A level | 6.4% → 4.7% | −1.7 ± 1.4 | 75.8% → 80.7% | +4.9 ± 2.5 |
+| Women 35–39 | Degree | 10.0% → 6.5% | −3.6 ± 1.3 | 65.9% → 73.0% | +7.1 ± 2.2 |
+| Men 20–24 | GCSE A\*–C | – | – | – | – |
+| Men 20–24 | Higher education or A level | – | – | – | – |
+| Men 20–24 | Degree | – | – | – | – |
+| Men 25–29 | GCSE A\*–C | – | – | 28.2% → 18.7% | −9.5 ± 3.8 |
+| Men 25–29 | Higher education or A level | 10.7% → 8.7% | −2.0 ± 1.9 | 21.3% → 17.2% | −4.1 ± 2.6 |
+| Men 25–29 | Degree | 12.0% → 12.1% | +0.2 ± 1.9 | 7.9% → 4.9% | −3.0 ± 1.4 |
+| Men 30–34 | GCSE A\*–C | 12.6% → 10.1% | −2.5 ± 2.7 | 46.0% → 45.3% | −0.7 ± 4.3 |
+| Men 30–34 | Higher education or A level | 13.8% → 10.9% | −2.9 ± 2.1 | 43.5% → 43.0% | −0.5 ± 3.1 |
+| Men 30–34 | Degree | 13.3% → 13.9% | +0.5 ± 1.9 | 33.1% → 30.5% | −2.5 ± 2.5 |
+| Men 35–39 | GCSE A\*–C | 15.2% → 14.1% | −1.0 ± 2.8 | 56.0% → 55.8% | −0.3 ± 4.0 |
+| Men 35–39 | Higher education or A level | 14.4% → 12.5% | −1.9 ± 2.1 | 56.4% → 61.1% | +4.7 ± 3.0 |
+| Men 35–39 | Degree | 12.7% → 11.8% | −0.9 ± 1.7 | 56.8% → 58.7% | +1.9 ± 2.6 |
+
 **Share of people at each level**
 
 | | Year | None | Other | GCSE A\*–C | Higher education or A level | Degree |
 |---|--:|--:|--:|--:|--:|--:|
+| Women 20–24 | 2000 | 9% | 10% | 30% | 33% | 16% |
+| Women 20–24 | 2010 | 8% | 11% | 26% | 34% | 22% |
+| Women 20–24 | 2026 | 6% | 6% | 17% | 33% | 39% |
 | Women 25–29 | 2000 | 9% | 12% | 28% | 28% | 23% |
 | Women 25–29 | 2010 | 6% | 11% | 18% | 28% | 36% |
 | Women 25–29 | 2026 | 4% | 4% | 12% | 25% | 55% |
@@ -309,6 +371,9 @@ The share living with a child at 25–29 has also fallen, mostly among people wi
 | Women 35–39 | 2000 | 14% | 14% | 31% | 26% | 15% |
 | Women 35–39 | 2010 | 7% | 11% | 23% | 28% | 30% |
 | Women 35–39 | 2026 | 4% | 6% | 10% | 22% | 58% |
+| Men 20–24 | 2000 | 8% | 12% | 26% | 37% | 16% |
+| Men 20–24 | 2010 | 8% | 12% | 25% | 37% | 17% |
+| Men 20–24 | 2026 | 7% | 5% | 24% | 36% | 28% |
 | Men 25–29 | 2000 | 8% | 13% | 18% | 36% | 25% |
 | Men 25–29 | 2010 | 7% | 14% | 18% | 29% | 32% |
 | Men 25–29 | 2026 | 4% | 5% | 13% | 27% | 51% |
@@ -324,7 +389,7 @@ The share living with a child at 25–29 has also fallen, mostly among people wi
 ```{note}
 Office for National Statistics, Quarterly Labour Force Survey household datasets, April–June 2000–2026, UK Data Service, such as [2010](https://datacatalogue.ukdataservice.ac.uk/studies/study/6575).
 
-Higher education here is below a degree, such as an HND. GCSE A\*–C includes O levels and equivalents. "Other" includes foreign and vocational qualifications and GCSEs below grade C, and in 2008 [44% were foreign](https://repository.lboro.ac.uk/articles/journal_contribution/The_changing_living_arrangements_of_young_adults_in_the_UK_/9472820), so it follows migration. Too few people have other or no qualifications in recent years to chart their living arrangements. Women with GCSEs are missing from the table for living with parents where a year has too few.
+Higher education here is below a degree, such as an HND. GCSE A\*–C includes O levels and equivalents. "Other" includes foreign and vocational qualifications and GCSEs below grade C, and in 2008 [44% were foreign](https://repository.lboro.ac.uk/articles/journal_contribution/The_changing_living_arrangements_of_young_adults_in_the_UK_/9472820), so it follows migration. Too few people have other or no qualifications in recent years to chart their living arrangements. Ages 20–24 leave out full-time students. Figures are missing from the tables where a year has too few people. Years are also missing from some lines for this reason, mostly since 2021 and at 20–24, and they tend to be years with low shares. Graduate men aged 20–24 living with a child are too few to chart. Dependent children are under 16, or 16–18 in full-time education, and include stepchildren.
 
 The question on qualifications changed in 2004, 2005, 2008, 2011, 2015 and 2022. In 2011 only, the GCSE group is about 5 points larger and "other" about half its usual size. The changes in the table are similar without that year. Lines are smoothed (local linear fit, 4 years either side) and dots are the yearly values. The dotted line marks 2020, when first contact moved to telephone.
 
@@ -334,9 +399,333 @@ Few people born abroad have parents to live with in the UK. Among men aged 25–
 
 ::::
 
-The lower the qualification, the larger the changes. Almost half of men aged 25–29 with GCSEs as their highest qualification now live with their parents, up from under a third in 2009–11. Coupling has also fallen most among people with GCSEs. For men the fall is at 25–29 only, so they appear to be coupling later. For women it is about 8 points at every age from 25 to 39.
+At 25–29, the lower the qualification, the larger the changes. Almost half of men aged 25–29 with GCSEs as their highest qualification now live with their parents, up from under a third in 2009–11. Coupling has also fallen most among people with GCSEs. For men the fall is at 25–29 only, so they appear to be coupling later. For women it is about 8 points at every age from 25 to 39.
+
+Living alone has not become clearly more common at any level. This suggests the fall in coupling among people with lower qualifications has led to more living with parents.
+
+The share living with a child at 25–29 has also fallen most among people with GCSEs. Among men in this group it is down by about a third. At 30–39 it has changed little for people with GCSEs, while it has risen for women with degrees.
+
+At 20–24 the divide is between women with a degree and all others. Living with parents rose by about 14 to 17 points among women with GCSEs or A levels, and by about 4 among graduates, so more than half of women with A levels or similar now live with their parents.
 
 However, the group with GCSEs has shrunk to about one in eight people and may be more disadvantaged than it was in 2010. Part of the change may come from who is in it.
+
+## Living with parents, alone or with a child in ten countries
+
+```{warning}
+The groups have changed size since 2010, so part of each trend can come from who is in them. In Mexico, Colombia, Brazil and Chile the share of women aged 25–34 without upper secondary education fell by 16 to 22 percentage points, so those who remain are probably more disadvantaged. The share with tertiary education rose by 24 points in Chile, 15 in Colombia and 12 in Brazil.
+```
+
+::::{tab-set}
+
+:::{tab-item} With parents
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_parents.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Alone
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_alone.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a partner
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_partner.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a child
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_kid.html" style="width: 100%; height: 630px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share at each level
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_by_education_share.html" style="width: 100%; height: 860px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+Percentages, with the change in points in brackets.
+
+**Women aged 25–34**
+
+| Country | Education | With parents | Alone | With a partner | With a child | Share of group |
+|---|---|--:|--:|--:|--:|--:|
+| US | Below upper secondary | 15 → 19 (+4) | 2 → 4 (+2) | 52 → 48 (−3) | 72 → 60 (−11) | 11 → 6 (−5) |
+| US | Upper secondary | 17 → 20 (+3) | 5 → 7 (+1) | 53 → 50 (−3) | 64 → 53 (−11) | 45 → 40 (−5) |
+| US | Tertiary | 12 → 14 (+2) | 12 → 14 (+1) | 60 → 58 (−1) | 42 → 33 (−9) | 45 → 55 (+10) |
+| Spain | Below upper secondary | 21 → 27 (+6 ± 2) | 3 → 5 (+1 ± 1) | 68 → 57 (−11 ± 2) | 58 → 53 (−5 ± 2) | 29 → 20 (−9) |
+| Spain | Upper secondary | 23 → 33 (+9 ± 2) | 5 → 7 (+2 ± 1) | 63 → 50 (−13 ± 2) | 43 → 35 (−8 ± 2) | 25 → 21 (−4) |
+| Spain | Tertiary | 33 → 44 (+11 ± 1) | 8 → 11 (+2 ± 1) | 53 → 41 (−13 ± 1) | 26 → 15 (−11 ± 1) | 46 → 59 (+13) |
+| France | Below upper secondary | 7 → 10 (+3) | 6 → 8 (+2) | 63 → 59 (−4) | 72 → 69 (−3) | 13 → 9 (−4) |
+| France | Upper secondary | 7 → 9 (+2) | 10 → 12 (+2) | 68 → 63 (−5) | 64 → 60 (−4) | 37 → 34 (−3) |
+| France | Tertiary | 7 → 9 (+2) | 17 → 21 (+3) | 68 → 62 (−6) | 45 → 37 (−7) | 49 → 56 (+7) |
+| Italy | Below upper secondary | 12 → 19 (+6 ± 6) | 7 → 6 (−1 ± 5) | 73 → 63 (−9 ± 8) | – | 25 → 15 (−10) |
+| Italy | Upper secondary | 34 → 37 (+3 ± 6) | 8 → 9 (+1 ± 3) | 49 → 44 (−5 ± 6) | – | 47 → 45 (−1) |
+| Italy | Tertiary | 49 → 49 (0 ± 8) | 10 → 11 (+2 ± 5) | 38 → 34 (−4 ± 8) | – | 28 → 40 (+12) |
+| Mexico | Below upper secondary | 19 → 23 (+4 ± 2) | 0 → 1 (0 ± 0) | 70 → 62 (−7 ± 2) | 85 → 83 (−2 ± 2) | 62 → 41 (−22) |
+| Mexico | Upper secondary | 31 → 32 (+1 ± 4) | 1 → 2 (+1 ± 1) | 60 → 55 (−5 ± 4) | 73 → 70 (−3 ± 3) | 19 → 32 (+13) |
+| Mexico | Tertiary | 46 → 45 (−1 ± 4) | 3 → 4 (+1 ± 1) | 42 → 41 (−1 ± 4) | 42 → 37 (−6 ± 4) | 18 → 27 (+9) |
+| Peru | Below upper secondary | 15 → 15 (0 ± 2) | 0 → 0 (0 ± 0) | 74 → 70 (−4 ± 2) | – | 35 → 22 (−14) |
+| Peru | Upper secondary | 32 → 32 (0 ± 2) | 1 → 1 (0 ± 0) | 55 → 52 (−3 ± 2) | – | 38 → 45 (+7) |
+| Peru | Tertiary | 49 → 54 (+5 ± 3) | 2 → 3 (+1 ± 1) | 40 → 33 (−7 ± 3) | – | 27 → 33 (+7) |
+| Argentina | Below upper secondary | 18 → 23 (+5 ± 4) | 2 → 1 (0 ± 1) | 66 → 60 (−6 ± 4) | – | 30 → 23 (−7) |
+| Argentina | Upper secondary | 31 → 32 (+1 ± 3) | 5 → 5 (0 ± 1) | 54 → 49 (−5 ± 3) | – | 46 → 56 (+11) |
+| Argentina | Tertiary | 25 → 27 (+2 ± 4) | 11 → 11 (0 ± 3) | 56 → 50 (−6 ± 4) | – | 24 → 21 (−3) |
+| Colombia | Below upper secondary | 13 → 11 (−2 ± 1) | 1 → 1 (0 ± 0) | 70 → 65 (−5 ± 2) | – | 37 → 18 (−19) |
+| Colombia | Upper secondary | 25 → 18 (−6 ± 2) | 2 → 2 (+1 ± 1) | 57 → 56 (−1 ± 2) | – | 38 → 42 (+4) |
+| Colombia | Tertiary | 33 → 26 (−7 ± 2) | 4 → 7 (+4 ± 1) | 47 → 49 (+2 ± 2) | – | 25 → 40 (+15) |
+| Brazil | Below upper secondary | 13 → 13 (0 ± 1) | 1 → 2 (+1 ± 0) | 73 → 62 (−11 ± 2) | – | 38 → 20 (−18) |
+| Brazil | Upper secondary | 24 → 19 (−5 ± 1) | 2 → 3 (+1 ± 0) | 64 → 61 (−3 ± 2) | – | 44 → 50 (+6) |
+| Brazil | Tertiary | 36 → 27 (−9 ± 2) | 4 → 6 (+2 ± 1) | 52 → 59 (+7 ± 2) | – | 18 → 29 (+12) |
+| Chile | Below upper secondary | 20 → 24 (+4 ± 3) | 0 → 1 (+1 ± 1) | 64 → 58 (−6 ± 4) | 82 → 75 (−7 ± 3) | 24 → 8 (−16) |
+| Chile | Upper secondary | 34 → 32 (−1 ± 2) | 1 → 2 (+1 ± 1) | 53 → 51 (−2 ± 2) | 68 → 64 (−4 ± 2) | 52 → 43 (−9) |
+| Chile | Tertiary | 35 → 31 (−4 ± 3) | 3 → 6 (+3 ± 1) | 53 → 52 (−1 ± 3) | 45 → 44 (−1 ± 3) | 24 → 48 (+24) |
+
+**Men aged 25–34**
+
+| Country | Education | With parents | Alone | With a partner | With a child | Share of group |
+|---|---|--:|--:|--:|--:|--:|
+| US | Below upper secondary | 21 → 27 (+6) | 5 → 6 (+2) | 46 → 42 (−5) | 43 → 35 (−8) | 14 → 8 (−6) |
+| US | Upper secondary | 23 → 27 (+4) | 10 → 11 (+1) | 49 → 44 (−5) | 37 → 29 (−8) | 50 → 48 (−3) |
+| US | Tertiary | 14 → 17 (+3) | 16 → 17 (+1) | 54 → 52 (−2) | 29 → 22 (−7) | 36 → 45 (+9) |
+| Spain | Below upper secondary | 37 → 46 (+9 ± 2) | 8 → 10 (+2 ± 1) | 46 → 35 (−12 ± 2) | 29 → 21 (−9 ± 1) | 41 → 28 (−12) |
+| Spain | Upper secondary | 37 → 49 (+12 ± 2) | 10 → 10 (+1 ± 1) | 46 → 33 (−12 ± 2) | 24 → 15 (−9 ± 1) | 25 → 25 (0) |
+| Spain | Tertiary | 43 → 52 (+9 ± 1) | 11 → 14 (+2 ± 1) | 40 → 30 (−10 ± 1) | 16 → 7 (−9 ± 1) | 34 → 47 (+12) |
+| France | Below upper secondary | 21 → 26 (+5) | 15 → 19 (+4) | 54 → 48 (−6) | 40 → 35 (−5) | 16 → 12 (−3) |
+| France | Upper secondary | 16 → 19 (+3) | 18 → 20 (+3) | 60 → 55 (−4) | 40 → 36 (−4) | 45 → 42 (−4) |
+| France | Tertiary | 11 → 14 (+3) | 23 → 27 (+4) | 58 → 53 (−5) | 31 → 24 (−7) | 39 → 46 (+7) |
+| Italy | Below upper secondary | 38 → 40 (+2 ± 8) | 13 → 17 (+4 ± 6) | 42 → 33 (−8 ± 8) | – | 29 → 21 (−8) |
+| Italy | Upper secondary | 51 → 56 (+5 ± 6) | 11 → 16 (+4 ± 4) | 29 → 24 (−5 ± 5) | – | 54 → 53 (−1) |
+| Italy | Tertiary | 59 → 59 (−1 ± 10) | 12 → 16 (+4 ± 7) | 25 → 21 (−4 ± 9) | – | 18 → 27 (+9) |
+| Mexico | Below upper secondary | 23 → 29 (+6 ± 2) | 2 → 3 (+1 ± 1) | 71 → 63 (−8 ± 2) | 66 → 56 (−10 ± 2) | 62 → 41 (−21) |
+| Mexico | Upper secondary | 34 → 40 (+6 ± 4) | 3 → 5 (+2 ± 2) | 58 → 49 (−9 ± 4) | 52 → 40 (−12 ± 4) | 21 → 33 (+12) |
+| Mexico | Tertiary | 47 → 48 (+1 ± 4) | 4 → 7 (+3 ± 2) | 44 → 37 (−7 ± 4) | 33 → 23 (−10 ± 4) | 17 → 26 (+8) |
+| Peru | Below upper secondary | 24 → 35 (+11 ± 3) | 3 → 3 (0 ± 1) | 67 → 57 (−11 ± 3) | – | 27 → 17 (−11) |
+| Peru | Upper secondary | 41 → 45 (+4 ± 2) | 3 → 4 (+1 ± 1) | 49 → 44 (−4 ± 2) | – | 48 → 53 (+6) |
+| Peru | Tertiary | 50 → 59 (+9 ± 3) | 4 → 5 (+1 ± 1) | 39 → 28 (−11 ± 3) | – | 25 → 30 (+5) |
+| Argentina | Below upper secondary | 29 → 37 (+8 ± 3) | 3 → 4 (+1 ± 1) | 64 → 53 (−11 ± 4) | – | 38 → 30 (−8) |
+| Argentina | Upper secondary | 38 → 39 (+1 ± 3) | 6 → 11 (+5 ± 2) | 47 → 41 (−6 ± 3) | – | 47 → 55 (+8) |
+| Argentina | Tertiary | 31 → 30 (−1 ± 5) | 13 → 18 (+5 ± 4) | 50 → 46 (−4 ± 5) | – | 15 → 15 (0) |
+| Colombia | Below upper secondary | 24 → 26 (+2 ± 2) | 4 → 6 (+2 ± 1) | 63 → 59 (−4 ± 2) | – | 43 → 25 (−18) |
+| Colombia | Upper secondary | 33 → 31 (−2 ± 2) | 5 → 9 (+4 ± 1) | 51 → 49 (−2 ± 2) | – | 38 → 45 (+7) |
+| Colombia | Tertiary | 37 → 35 (−1 ± 2) | 7 → 12 (+6 ± 1) | 46 → 41 (−4 ± 3) | – | 19 → 30 (+11) |
+| Brazil | Below upper secondary | 25 → 26 (+1 ± 2) | 4 → 9 (+5 ± 1) | 64 → 58 (−6 ± 2) | – | 46 → 28 (−18) |
+| Brazil | Upper secondary | 31 → 30 (−1 ± 2) | 5 → 8 (+4 ± 1) | 58 → 53 (−4 ± 2) | – | 42 → 50 (+8) |
+| Brazil | Tertiary | 42 → 31 (−10 ± 3) | 7 → 13 (+6 ± 2) | 45 → 49 (+4 ± 3) | – | 13 → 22 (+10) |
+| Chile | Below upper secondary | 39 → 41 (+2 ± 4) | 3 → 4 (+1 ± 1) | 50 → 47 (−4 ± 4) | 46 → 39 (−6 ± 4) | 24 → 12 (−13) |
+| Chile | Upper secondary | 43 → 42 (−2 ± 2) | 5 → 7 (+2 ± 1) | 44 → 42 (−2 ± 2) | 38 → 32 (−6 ± 2) | 54 → 49 (−4) |
+| Chile | Tertiary | 36 → 36 (0 ± 4) | 11 → 13 (+2 ± 2) | 44 → 43 (−1 ± 4) | 27 → 23 (−4 ± 3) | 22 → 39 (+17) |
+:::
+
+:::{tab-item} Notes
+```{note}
+US Census Bureau [American Community Survey](https://www2.census.gov/programs-surveys/acs/data/pums/) microdata, 2008–2024 without 2020; INE Spain [Encuesta de Población Activa](https://www.ine.es/ftp/microdatos/epa/datos_2t10.zip) microdata, second and fourth quarters, 2005–2026; INSEE census [individual files](https://www.insee.fr/fr/statistiques/8590183), 2011, 2016 and 2022, each pooling five years; Istat [Aspetti della vita quotidiana](https://www.istat.it/microdati/aspetti-della-vita-quotidiana/) public-use files, 2013–2024. Microdata from Mexico [ENIGH](https://www.inegi.org.mx/programas/enigh/nc/2024/), 2010–2024; Peru [ENAHO](https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/966-Modulo05.zip), 2008–2025; Argentina [EPH](https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos), 2003–2025, 31 urban areas; Colombia [GEIH](https://microdatos.dane.gov.co/index.php/catalog/819), July–September 2010–2024; Brazil [PNAD and PNAD Contínua](https://ftp.ibge.gov.br/Trabalho_e_Rendimento/), 2008–2025; Chile [CASEN](https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen), 2006–2024.
+
+Education is the highest level completed. Upper secondary includes unfinished tertiary courses. Tertiary includes short courses such as US associate degrees. People living in institutions or student halls are left out. With parents means no partner in the home. People living with other relatives, with housemates or as a lone parent without their own parents are in none of the first three charts.
+
+With a child is under 18, except Spain (under 16) and France (any age). In Peru, Argentina, Colombia and Brazil the files don't show whose child is whose in every year, and the Italian figures were not worked out.
+
+Changes in the table run from the mean of 2009–11 to the mean of the latest three years, except the US (latest 2022–24), France (2011 to 2022), Italy (2013 to 2022–24), Mexico (2010 to 2024), Brazil (2012 to 2025) and Chile (2009 and 2011 to 2024). The ± figures are 95% intervals that allow for the weights but not for clustering, so they are somewhat too narrow. The US and French samples are large enough to leave them out. Points from fewer than 100 people are not shown.
+
+Lines are cut where the survey changed: Brazil (2012), Mexico and Argentina (2016), Spain (2021), Colombia and Chile (2022). Italy publishes ages 25–34 as one group from 2014, so its panel is empty or a single point at other ages. Its survey has up to 8 points fewer people in couples than the Italian Labour Force Survey in 2021 and 2022, but is within 2 points in 2013 and 2024. All education levels together, the other countries match the figures on [living arrangements](living-arrangements.md), except that the US and France leave out institutions here.
+```
+:::
+
+::::
+
+As in the UK, more young adults without tertiary education live with their parents than around 2010 in most of these countries. In the US, France, Mexico and Argentina the rise was largest among men without upper secondary education. In Spain and Peru it was also large among people with tertiary education.
+
+Brazil is the main exception. Living with parents fell by about 10 points among people with tertiary education, and more of them now live with a partner. Coupling fell at almost every level of education elsewhere. Living alone has risen slightly in most groups, so it accounts for less of the fall in coupling than living with parents does in Spain, Peru and the US.
+
+People with tertiary education are the least likely to live with their parents in the US, but the most likely in Spain, Italy, Mexico, Peru, Brazil and Colombia.
+
+The share living with a child fell at every level of education in the five countries with data.
+
+### Europe, 28 countries pooled
+
+```{warning}
+Use the chart of living with parents to compare education levels, not to read the trend. In the same 26 countries, the share of people aged 25–34 with a parent at home fell by about 2 points between 2010–12 and 2018–24 in this survey, but rose by about 2 points in Eurostat's larger income survey. The European Social Survey probably misses more of the people living with parents in its later rounds, mainly in Southern and Eastern Europe.
+```
+
+::::{tab-set}
+
+:::{tab-item} Alone
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_europe_alone.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a partner
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_europe_partner.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a child
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_europe_kid.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With parents
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_europe_parents.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share at each level
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_europe_share.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+Percentages, 2010–12 to 2018–24, with the change in points in brackets.
+
+**Women**
+
+| Age | Education | With parents | Alone | With a partner | With a child | Share of group |
+|---|---|--:|--:|--:|--:|--:|
+| 25–29 | Lower secondary or less | 14 → 16 | 5 → 12 (+7 ± 5) | 67 → 63 (−4 ± 8) | 67 → 60 (−7 ± 8) | 15 → 9 (−6) |
+| 25–29 | Upper secondary | 21 → 20 | 10 → 13 (+3 ± 2) | 61 → 59 (−2 ± 4) | 46 → 36 (−10 ± 4) | 41 → 40 (−2) |
+| 25–29 | Tertiary | 28 → 25 | 15 → 16 (+2 ± 3) | 50 → 51 (+1 ± 4) | 21 → 18 (−3 ± 3) | 44 → 51 (+7) |
+| 30–34 | Lower secondary or less | 8 → 8 | 3 → 6 (+3 ± 3) | 71 → 71 (0 ± 7) | 79 → 76 (−3 ± 6) | 14 → 9 (−5) |
+| 30–34 | Upper secondary | 8 → 10 | 7 → 10 (+3 ± 2) | 73 → 70 (−3 ± 3) | 73 → 62 (−10 ± 3) | 39 → 36 (−4) |
+| 30–34 | Tertiary | 10 → 10 | 11 → 13 (+2 ± 2) | 74 → 71 (−2 ± 3) | 54 → 48 (−6 ± 3) | 46 → 55 (+9) |
+| 35–39 | Lower secondary or less | 4 → 5 | 5 → 7 (+2 ± 3) | 74 → 70 (−4 ± 6) | 84 → 79 (−5 ± 5) | 18 → 12 (−7) |
+| 35–39 | Upper secondary | 5 → 5 | 6 → 6 (0 ± 2) | 76 → 76 (0 ± 3) | 82 → 78 (−4 ± 3) | 41 → 38 (−3) |
+| 35–39 | Tertiary | 5 → 5 | 8 → 10 (+1 ± 2) | 80 → 77 (−3 ± 3) | 77 → 72 (−5 ± 3) | 40 → 50 (+10) |
+
+**Men**
+
+| Age | Education | With parents | Alone | With a partner | With a child | Share of group |
+|---|---|--:|--:|--:|--:|--:|
+| 25–29 | Lower secondary or less | 33 → 24 | 15 → 22 (+7 ± 6) | 44 → 46 (+1 ± 8) | 30 → 32 (+2 ± 7) | 17 → 12 (−5) |
+| 25–29 | Upper secondary | 34 → 33 | 16 → 22 (+6 ± 3) | 43 → 38 (−5 ± 4) | 22 → 15 (−7 ± 3) | 51 → 49 (−1) |
+| 25–29 | Tertiary | 34 → 32 | 21 → 22 (0 ± 3) | 38 → 38 (0 ± 4) | 11 → 8 (−3 ± 3) | 33 → 39 (+6) |
+| 30–34 | Lower secondary or less | 17 → 13 | 14 → 21 (+7 ± 5) | 63 → 60 (−3 ± 7) | 50 → 46 (−3 ± 7) | 19 → 13 (−5) |
+| 30–34 | Upper secondary | 18 → 16 | 15 → 18 (+3 ± 3) | 62 → 60 (−2 ± 4) | 44 → 38 (−6 ± 4) | 47 → 47 (0) |
+| 30–34 | Tertiary | 13 → 12 | 16 → 18 (+3 ± 3) | 66 → 64 (−2 ± 4) | 41 → 32 (−9 ± 4) | 35 → 40 (+5) |
+| 35–39 | Lower secondary or less | 9 → 14 | 16 → 13 (−3 ± 4) | 70 → 67 (−3 ± 6) | 59 → 58 (−2 ± 7) | 20 → 14 (−6) |
+| 35–39 | Upper secondary | 8 → 9 | 12 → 16 (+4 ± 2) | 76 → 71 (−5 ± 3) | 65 → 57 (−7 ± 3) | 46 → 47 (+1) |
+| 35–39 | Tertiary | 8 → 6 | 13 → 13 (0 ± 2) | 76 → 77 (+1 ± 3) | 60 → 57 (−3 ± 4) | 34 → 39 (+5) |
+:::
+
+:::{tab-item} Notes
+```{note}
+[European Social Survey](https://www.europeansocialsurvey.org/), rounds 1–11 (2002–2024), the same 28 countries and adjustment for the mix of countries and ages as in [ever lived with a partner](#ever-lived-with-a-partner). Countries count in proportion to their survey samples, not their populations. The samples are too small to show single countries. People in education are included here. Leaving them out raises the share with a partner by up to 4 points at 25–29.
+
+With parents means a parent or parent-in-law in the home and no partner. Round 1 did not ask who else lives in the home, so that chart starts with 2004. With a child includes step-, adopted, foster and a partner's children of any age. Bars and ± figures are 95% intervals that allow for the weights but not for clustering within countries. Every point has at least 190 people. Share at each level is the mean of the Nordic, Western, Southern and Eastern regions. The coding of education changed in round 5 (2010), and the question on living with a partner in rounds 5 and 9.
+
+Comparisons with Eurostat: living with parents at 25–34, [ilc_lvps08](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps08/default/table) (EU-SILC). Living alone and in a couple by education, [lfst_hhinded](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhinded/default/table) (EU Labour Force Survey), published only for ages 25–49, with a methodology break in 2021. Averaged over up to 21 countries, living alone rose by 1 to 2 points among women and 3 to 4 points among men at each education level in the Labour Force Survey, against 1 to 3 and 2 to 6 points in this survey at the same ages. Both surveys have the share in a couple falling among people without tertiary education, by 0.4 to 1.5 points in the Labour Force Survey and 3 to 7 in this one.
+```
+:::
+
+::::
+
+Across Europe, more people aged 25–34 without tertiary education live alone than in 2010–12. The rise was smaller among people with tertiary education in this survey. However, the larger EU Labour Force Survey shows living alone rising by similar amounts at every education level at ages 25–49, so the difference between levels may not be real.
+
+The share living with a partner fell among men with upper secondary education at 25–29 and 35–39, and changed little among people with tertiary education. The share living with a child fell most among women with upper secondary education, by about 10 points at both 25–29 and 30–34.
+
+At 25–29, women with tertiary education are more likely to live with their parents than women with less education, as in Spain and Italy. This difference has almost gone by 30–34.
+
+### Europe by region
+
+```{warning}
+In the Nordic countries the points for people with lower secondary education or less rest on only 45 to 80 people, so they can be 10 points or more off in either direction. In Southern and Eastern Europe, don't read the trend in living with parents. Among people aged 25–34, this survey has the share with a parent at home falling by about 3 points in Southern Europe since 2010–12, where Eurostat's larger income survey has it rising by about 6, and falling by about 8 points in Eastern Europe, against about 3.
+```
+
+::::{tab-set}
+
+:::{tab-item} Alone
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_europe_regions_alone.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a partner
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_europe_regions_partner.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With a child
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_europe_regions_kid.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With parents
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_europe_regions_parents.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share at each level
+```{raw} html
+<iframe src="../_static/eurostat/living_arrangements_by_education_europe_regions_share.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+Percentages at ages 25–34, 2010–12 to 2018–24, with the change in points in brackets.
+
+**Women**
+
+| Region | Education | With parents | Alone | With a partner | With a child | Share of group |
+|---|---|--:|--:|--:|--:|--:|
+| Nordic | Lower secondary or less | – | – | – | – | 7 → 5 (−2) |
+| Nordic | Upper secondary | 5 → 6 | 14 → 21 (+7 ± 6) | 70 → 61 (−8 ± 8) | 60 → 50 (−11 ± 7) | 38 → 34 (−4) |
+| Nordic | Tertiary | 1 → 4 | 21 → 20 (−1 ± 5) | 71 → 69 (−2 ± 6) | 47 → 39 (−8 ± 5) | 55 → 61 (+6) |
+| Western | Lower secondary or less | 5 → 12 | 6 → 11 (+6 ± 5) | 65 → 58 (−7 ± 9) | 72 → 67 (−5 ± 9) | 16 → 10 (−6) |
+| Western | Upper secondary | 9 → 12 | 9 → 11 (+2 ± 3) | 69 → 66 (−3 ± 4) | 60 → 53 (−7 ± 5) | 39 → 37 (−1) |
+| Western | Tertiary | 12 → 12 | 14 → 16 (+1 ± 3) | 65 → 63 (−2 ± 4) | 34 → 31 (−3 ± 4) | 45 → 53 (+8) |
+| Southern | Lower secondary or less | 24 → 20 | 2 → 7 (+5 ± 4) | 66 → 68 (+2 ± 9) | 63 → 60 (−3 ± 10) | 23 → 13 (−9) |
+| Southern | Upper secondary | 27 → 26 | 6 → 8 (+2 ± 3) | 59 → 59 (0 ± 6) | 48 → 40 (−9 ± 5) | 35 → 37 (+2) |
+| Southern | Tertiary | 35 → 34 | 11 → 12 (+1 ± 3) | 49 → 48 (−1 ± 5) | 28 → 23 (−5 ± 4) | 42 → 49 (+7) |
+| Eastern | Lower secondary or less | 12 → 14 | 2 → 3 (+1 ± 3) | 74 → 70 (−5 ± 10) | 82 → 78 (−5 ± 9) | 13 → 9 (−4) |
+| Eastern | Upper secondary | 16 → 16 | 5 → 8 (+3 ± 2) | 71 → 69 (−1 ± 4) | 69 → 55 (−14 ± 4) | 49 → 41 (−7) |
+| Eastern | Tertiary | 22 → 17 | 8 → 11 (+4 ± 3) | 65 → 68 (+3 ± 5) | 46 → 43 (−3 ± 4) | 38 → 49 (+11) |
+
+**Men**
+
+| Region | Education | With parents | Alone | With a partner | With a child | Share of group |
+|---|---|--:|--:|--:|--:|--:|
+| Nordic | Lower secondary or less | 12 → 14 | 22 → 36 (+14 ± 16) | 61 → 44 (−17 ± 17) | 41 → 28 (−13 ± 16) | 10 → 12 (+1) |
+| Nordic | Upper secondary | 7 → 8 | 23 → 31 (+8 ± 6) | 64 → 56 (−8 ± 6) | 41 → 31 (−10 ± 6) | 51 → 48 (−3) |
+| Nordic | Tertiary | 5 → 6 | 31 → 27 (−4 ± 6) | 60 → 62 (+2 ± 6) | 33 → 24 (−9 ± 5) | 39 → 41 (+2) |
+| Western | Lower secondary or less | 15 → 13 | 19 → 25 (+6 ± 8) | 56 → 52 (−4 ± 9) | 39 → 39 (+1 ± 9) | 17 → 11 (−7) |
+| Western | Upper secondary | 18 → 20 | 17 → 18 (+1 ± 4) | 59 → 53 (−6 ± 5) | 36 → 30 (−6 ± 4) | 44 → 40 (−4) |
+| Western | Tertiary | 16 → 16 | 19 → 20 (+1 ± 4) | 56 → 53 (−3 ± 5) | 24 → 19 (−4 ± 4) | 39 → 49 (+10) |
+| Southern | Lower secondary or less | 44 → 30 | 8 → 14 (+5 ± 5) | 41 → 48 (+6 ± 9) | 30 → 36 (+6 ± 9) | 30 → 19 (−12) |
+| Southern | Upper secondary | 47 → 41 | 11 → 16 (+5 ± 4) | 38 → 38 (0 ± 5) | 22 → 18 (−4 ± 4) | 40 → 48 (+8) |
+| Southern | Tertiary | 47 → 41 | 12 → 16 (+4 ± 4) | 37 → 38 (+1 ± 6) | 17 → 11 (−6 ± 4) | 29 → 34 (+4) |
+| Eastern | Lower secondary or less | 32 → 27 | 9 → 14 (+5 ± 6) | 56 → 55 (−2 ± 11) | 50 → 42 (−7 ± 10) | 13 → 10 (−3) |
+| Eastern | Upper secondary | 33 → 29 | 12 → 17 (+5 ± 3) | 52 → 50 (−2 ± 4) | 36 → 29 (−7 ± 4) | 59 → 56 (−3) |
+| Eastern | Tertiary | 27 → 22 | 14 → 18 (+4 ± 4) | 56 → 56 (−1 ± 6) | 33 → 27 (−6 ± 5) | 27 → 33 (+6) |
+:::
+
+:::{tab-item} Notes
+```{note}
+[European Social Survey](https://www.europeansocialsurvey.org/), rounds 1–11 (2002–2024), ages 25–34. Nordic is Denmark, Finland, Iceland, Norway and Sweden. Western is Austria, Belgium, France, Germany, Ireland, the Netherlands, Switzerland and the UK. Southern is Croatia, Cyprus, Greece, Italy, Portugal, Slovenia and Spain. Eastern is Bulgaria, Czechia, Estonia, Hungary, Latvia, Lithuania, Poland and Slovakia. Definitions and the adjustment for the mix of countries and ages are as for the [pooled figures](#europe-28-countries-pooled), within each region. Ages 25–34 are one group because the regional samples are too small to split. Points with fewer than 40 people are left out, which removes Nordic women with the least education after 2012.
+
+Living with parents is compared with Eurostat [ilc_lvps08](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps08/default/table) (EU-SILC) in the same countries. The two agree in the Nordic countries (up by about 2 points in both) and are within sampling error in Western Europe (up by 2 points here and 4 in Eurostat). For ages 25–49, [lfst_hhinded](https://ec.europa.eu/eurostat/databrowser/view/lfst_hhinded/default/table) (EU Labour Force Survey) also has living alone rising in every region, but has the share in a couple rising by 1 point in Southern and 4 points in Eastern Europe, where this survey has it falling by 3 and 1. Its Nordic figures are for Finland only.
+```
+:::
+
+::::
+
+The fall in living with a partner is mainly in the Nordic countries and Western Europe, among people with upper secondary education. At 25–34 it fell by about 8 points in the Nordic countries for both sexes, and by about 6 among Western men. In Southern and Eastern Europe there has been no clear change at any level of education.
+
+In the Nordic countries, living alone rose in this group by about as much as living with a partner fell. Living alone also rose among people with upper secondary education in Eastern Europe and among men in Southern Europe.
+
+The share living with a child fell among people with upper secondary education in every region. The fall was largest among women in Eastern Europe, at about 14 points, although their share with a partner barely changed.
+
+Women with tertiary education are much more likely to live with their parents than the least educated only in Southern Europe, by about 14 points.
 
 ## Long run, United Kingdom and United States
 

@@ -49,6 +49,10 @@ NEW_UK = [921, 922, 923, 924, 926]
 BIRTHPLACE = {"CRY12": NEW_UK, "CRY01": [1, 2, 3, 4, 5, *NEW_UK], "CRY": [1]}
 UK_BORN_SHARE = (0.65, 0.97)  # believable share of people aged 16-49 born in the UK; outside it the codes were misread
 EDUCATION_FROM = 25  # younger people may still be studying
+# From 20 the breakdowns by education leave out full-time students. These codes of current education received, CURED to 2007 and CURED8
+# since, are ONS's definition of one (volume 3 of the guides for 2002, 2007, 2010, 2013, 2017, 2022 and 2026).
+EDUCATION_FROM_NOT_STUDENTS = 20
+STUDENT = {1, 2, 3}  # at school, on a sandwich course, full time at university or college
 
 ARRANGEMENTS = ["partner", "parents", "alone", "other"]
 CHILD_MEASURES = ["dependent_child", "child_under_1"]
@@ -58,9 +62,10 @@ ADDITIVE = [set(ARRANGEMENTS), {"partner", "married", "cohabiting"}, set(LEVEL_S
 PARTS = [
     [("level", g) for g in dict.fromkeys(LEVELS.values())],
     [("born", "UK"), ("born", "Elsewhere")],
+    [("student", "Full-time student"), ("student", "Not a full-time student")],
     *[[("education_uk_born", g), ("education_born_elsewhere", g)] for g in ("Degree", "No degree")],
 ]
-BREAKDOWNS = ["education", "level", "born", "education_uk_born", "education_born_elsewhere"]
+BREAKDOWNS = ["education", "level", "born", "education_uk_born", "education_born_elsewhere", "student"]
 KEYS = ["year", "sex", "age", "breakdown", "group"]
 
 
@@ -124,6 +129,9 @@ def load(path):
     birthplace = next((v for v in BIRTHPLACE if v in names), None)
     if birthplace:
         used["birthplace"] = names[birthplace]
+    student = next((v for v in ("CURED8", "CURED") if v in names), None)
+    if student:
+        used["student"] = names[student]
     if "HALLRES" in names:  # 1 is living in a hall of residence; they are listed at their parents' address
         used["halls"] = names["HALLRES"]
     df = pd.read_stata(path, columns=list(used.values()), convert_categoricals=False, convert_dates=False)
@@ -146,6 +154,7 @@ def load(path):
     d = pd.DataFrame({"age": age, "size": size}).join(df[["sex", "family", "relation", "youngest", "weight"]])
     d["qualification"] = df.qualification if "qualification" in df else np.nan
     d["uk_born"] = df.birthplace.isin(BIRTHPLACE[birthplace]).where(df.birthplace > 0) if birthplace else np.nan
+    d["student"] = df.student.isin(STUDENT) if "student" in df else np.nan  # not stated counts as not a student, as in ONS's HNOTSTUD
     d["halls"] = df.halls == 1 if "halls" in df else False
     d = d[keep]
     d.attrs["early"] = early
@@ -202,13 +211,15 @@ def measure(d):
 
 
 def add_groups(d):
-    """The breakdowns: education from 25, country of birth, and whether in a couple (for the measures of children only)."""
+    """The breakdowns: education from 25, or from 20 for people who aren't full-time students, whether a student at 16-24, country of birth, and whether in a couple (for the measures of children only)."""
     q = d.qualification
-    old_enough = d.age.str[:2].astype(int) >= EDUCATION_FROM
+    age = d.age.str[:2].astype(int)
+    old_enough = (age >= EDUCATION_FROM) | ((age >= EDUCATION_FROM_NOT_STUDENTS) & d.student.eq(False))
     d["education"] = (q == 1).map({True: "Degree", False: "No degree"}).where(q.between(1, 6) & old_enough)
     d["level"] = q.map(LEVELS).where(old_enough)
     for m, name in LEVEL_SHARES.items():
         d[m] = d.education == name if name == "Degree" else d.level == name
+    d["student"] = d.student.map({True: "Full-time student", False: "Not a full-time student"}).where(age < EDUCATION_FROM)
     d["born"] = d.uk_born.map({True: "UK", False: "Elsewhere"})
     d["education_uk_born"] = d.education.where(d.born == "UK")
     d["education_born_elsewhere"] = d.education.where(d.born == "Elsewhere")
@@ -297,6 +308,7 @@ def main():
         picked = [used[k].upper() for k in ("age", "family", "household", "weight")]
         print(f"{path.name}: {year}; used {', '.join(picked)}, {used.get('qualification', 'NO QUALIFICATION').upper()}, "
               f"{used.get('birthplace', 'NO COUNTRY OF BIRTH').upper()}, "
+              f"{used.get('student', 'NO CURRENT EDUCATION, so no education at 20-24').upper()}, "
               f"{halls_found(d, used)}{birthplace_check(d)}")
     if not tables:
         sys.exit("No file could be used.")

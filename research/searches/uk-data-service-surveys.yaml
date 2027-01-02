@@ -105,6 +105,13 @@ attempts:
     why: >-
       TFUADJ and THHADJ give family and household type for 1992-1995, without separating marriage from cohabiting. Spring 1990 has
       TYPEHH and RELTOHOH; its date variables aren't given. Degree isn't comparable before 1999.
+  - date: 2027-01-02
+    tried: Labour Force Survey user guides, volume 3 for 2002, 2007, 2010, 2013, 2017, 2022 and 2026 and volume 8 for 2001, for full-time students
+    url: https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/labourforcesurveyuserguidance
+    outcome: found
+    why: >-
+      CURED to 2007 and CURED8 since, codes 1-3, in the same words throughout. Used to add education at 20-24 to the household file script. The guides up
+      to 2013 open from the web archive only with mp_ after the date in the address.
   - date: 2026-12-31
     tried: Understanding Society's variable page for indmode (interview mode), and GitHub code search for its codes
     url: https://www.understandingsociety.ac.uk/?p=233507

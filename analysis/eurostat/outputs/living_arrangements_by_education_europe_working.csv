@@ -1,0 +1,769 @@
+kind,edu,period,value,lo,hi,n,outcome,sex,band,mid
+share,Low,2002–04,9.778,6.43,13.126,548,with_parents,Women,25–34,2003
+share,Low,2006–08,9.25,7.25,11.25,971,with_parents,Women,25–34,2007
+share,Low,2010–12,10.23,8.21,12.249,888,with_parents,Women,25–34,2011
+share,Low,2014–16,12.644,9.752,15.535,571,with_parents,Women,25–34,2015
+share,Low,2018–24,12.26,9.435,15.084,600,with_parents,Women,25–34,2021
+share,Medium,2002–04,11.513,9.609,13.417,1479,with_parents,Women,25–34,2003
+share,Medium,2006–08,12.825,11.399,14.25,2564,with_parents,Women,25–34,2007
+share,Medium,2010–12,13.066,11.656,14.477,2564,with_parents,Women,25–34,2011
+share,Medium,2014–16,12.503,10.784,14.223,2018,with_parents,Women,25–34,2015
+share,Medium,2018–24,13.999,12.644,15.354,2969,with_parents,Women,25–34,2021
+share,High,2002–04,16.436,14.132,18.74,1097,with_parents,Women,25–34,2003
+share,High,2006–08,15.495,13.868,17.122,2485,with_parents,Women,25–34,2007
+share,High,2010–12,16.951,15.387,18.515,2682,with_parents,Women,25–34,2011
+share,High,2014–16,15.707,13.926,17.488,2257,with_parents,Women,25–34,2015
+share,High,2018–24,16.047,14.707,17.386,3587,with_parents,Women,25–34,2021
+change,Low,2018–24,2.03,-1.437,5.497,600,with_parents,Women,25–34,2021
+change,Medium,2018–24,0.933,-1.022,2.888,2564,with_parents,Women,25–34,2021
+change,High,2018–24,-0.904,-2.965,1.157,2682,with_parents,Women,25–34,2021
+gap,High − Low,2002–04,6.658,2.609,10.707,0,with_parents,Women,25–34,2003
+gap,High − Low,2006–08,6.245,3.687,8.803,0,with_parents,Women,25–34,2007
+gap,High − Low,2010–12,6.721,4.169,9.273,0,with_parents,Women,25–34,2011
+gap,High − Low,2014–16,3.063,-0.322,6.449,0,with_parents,Women,25–34,2015
+gap,High − Low,2018–24,3.787,0.68,6.894,0,with_parents,Women,25–34,2021
+gap change,High − Low,2018–24,-2.934,-6.935,1.066,0,with_parents,Women,25–34,2021
+share,Low,2002–04,4.414,3.274,5.554,1136,alone,Women,25–34,2003
+share,Low,2006–08,4.633,3.234,6.031,971,alone,Women,25–34,2007
+share,Low,2010–12,4.058,2.655,5.461,888,alone,Women,25–34,2011
+share,Low,2014–16,7.882,5.586,10.178,570,alone,Women,25–34,2015
+share,Low,2018–24,8.199,5.947,10.451,603,alone,Women,25–34,2021
+share,Medium,2002–04,6.698,5.865,7.531,2843,alone,Women,25–34,2003
+share,Medium,2006–08,6.842,5.927,7.756,2564,alone,Women,25–34,2007
+share,Medium,2010–12,7.839,6.79,8.889,2566,alone,Women,25–34,2011
+share,Medium,2014–16,7.785,6.726,8.844,2018,alone,Women,25–34,2015
+share,Medium,2018–24,10.574,9.417,11.73,2972,alone,Women,25–34,2021
+share,High,2002–04,12.184,10.848,13.519,1947,alone,Women,25–34,2003
+share,High,2006–08,11.663,10.444,12.881,2484,alone,Women,25–34,2007
+share,High,2010–12,12.388,11.158,13.618,2678,alone,Women,25–34,2011
+share,High,2014–16,12.227,10.93,13.523,2257,alone,Women,25–34,2015
+share,High,2018–24,13.751,12.594,14.908,3593,alone,Women,25–34,2021
+change,Low,2018–24,4.141,1.487,6.795,603,alone,Women,25–34,2021
+change,Medium,2018–24,2.734,1.169,4.3,2566,alone,Women,25–34,2021
+change,High,2018–24,1.363,-0.309,3.034,2678,alone,Women,25–34,2021
+gap,High − Low,2002–04,7.77,6.015,9.525,0,alone,Women,25–34,2003
+gap,High − Low,2006–08,7.03,5.183,8.877,0,alone,Women,25–34,2007
+gap,High − Low,2010–12,8.33,6.467,10.193,0,alone,Women,25–34,2011
+gap,High − Low,2014–16,4.345,1.71,6.979,0,alone,Women,25–34,2015
+gap,High − Low,2018–24,5.552,3.022,8.082,0,alone,Women,25–34,2021
+gap change,High − Low,2018–24,-2.778,-5.908,0.352,0,alone,Women,25–34,2021
+share,Low,2002–04,74.306,71.348,77.265,1136,couple,Women,25–34,2003
+share,Low,2006–08,73.711,70.728,76.694,971,couple,Women,25–34,2007
+share,Low,2010–12,70.536,67.279,73.794,888,couple,Women,25–34,2011
+share,Low,2014–16,66.597,62.491,70.702,571,couple,Women,25–34,2015
+share,Low,2018–24,67.668,63.622,71.713,606,couple,Women,25–34,2021
+share,Medium,2002–04,74.213,72.494,75.932,2843,couple,Women,25–34,2003
+share,Medium,2006–08,72.968,71.177,74.759,2564,couple,Women,25–34,2007
+share,Medium,2010–12,69.096,67.191,71.001,2566,couple,Women,25–34,2011
+share,Medium,2014–16,71.414,69.35,73.478,2018,couple,Women,25–34,2015
+share,Medium,2018–24,67.0,65.168,68.832,2977,couple,Women,25–34,2021
+share,High,2002–04,66.454,64.297,68.612,1947,couple,Women,25–34,2003
+share,High,2006–08,67.458,65.521,69.395,2485,couple,Women,25–34,2007
+share,High,2010–12,64.441,62.531,66.352,2682,couple,Women,25–34,2011
+share,High,2014–16,66.001,63.943,68.059,2257,couple,Women,25–34,2015
+share,High,2018–24,64.21,62.539,65.88,3601,couple,Women,25–34,2021
+change,Low,2018–24,-2.869,-8.057,2.32,606,couple,Women,25–34,2021
+change,Medium,2018–24,-2.096,-4.737,0.545,2566,couple,Women,25–34,2021
+change,High,2018–24,-0.232,-2.761,2.297,2682,couple,Women,25–34,2021
+gap,High − Low,2002–04,-7.852,-11.509,-4.195,0,couple,Women,25–34,2003
+gap,High − Low,2006–08,-6.253,-9.796,-2.709,0,couple,Women,25–34,2007
+gap,High − Low,2010–12,-6.095,-9.867,-2.324,0,couple,Women,25–34,2011
+gap,High − Low,2014–16,-0.595,-5.18,3.99,0,couple,Women,25–34,2015
+gap,High − Low,2018–24,-3.458,-7.824,0.908,0,couple,Women,25–34,2021
+gap change,High − Low,2018–24,2.637,-3.11,8.384,0,couple,Women,25–34,2021
+share,Low,2002–04,76.015,73.214,78.816,1138,child_home,Women,25–34,2003
+share,Low,2006–08,75.68,72.778,78.583,973,child_home,Women,25–34,2007
+share,Low,2010–12,74.042,70.883,77.201,891,child_home,Women,25–34,2011
+share,Low,2014–16,72.94,69.18,76.7,572,child_home,Women,25–34,2015
+share,Low,2018–24,69.159,65.132,73.185,607,child_home,Women,25–34,2021
+share,Medium,2002–04,65.527,63.757,67.298,2860,child_home,Women,25–34,2003
+share,Medium,2006–08,64.033,62.164,65.901,2591,child_home,Women,25–34,2007
+share,Medium,2010–12,62.752,60.86,64.644,2576,child_home,Women,25–34,2011
+share,Medium,2014–16,59.419,57.257,61.58,2029,child_home,Women,25–34,2015
+share,Medium,2018–24,51.903,50.029,53.777,2985,child_home,Women,25–34,2021
+share,High,2002–04,44.709,42.52,46.897,1957,child_home,Women,25–34,2003
+share,High,2006–08,44.16,42.247,46.074,2509,child_home,Women,25–34,2007
+share,High,2010–12,40.301,38.504,42.099,2692,child_home,Women,25–34,2011
+share,High,2014–16,40.933,38.962,42.904,2266,child_home,Women,25–34,2015
+share,High,2018–24,35.796,34.247,37.346,3615,child_home,Women,25–34,2021
+change,Low,2018–24,-4.883,-10.0,0.233,607,child_home,Women,25–34,2021
+change,Medium,2018–24,-10.849,-13.509,-8.189,2576,child_home,Women,25–34,2021
+change,High,2018–24,-4.505,-6.873,-2.137,2692,child_home,Women,25–34,2021
+gap,High − Low,2002–04,-31.307,-34.859,-27.754,0,child_home,Women,25–34,2003
+gap,High − Low,2006–08,-31.52,-34.99,-28.049,0,child_home,Women,25–34,2007
+gap,High − Low,2010–12,-33.741,-37.378,-30.104,0,child_home,Women,25–34,2011
+gap,High − Low,2014–16,-32.007,-36.244,-27.769,0,child_home,Women,25–34,2015
+gap,High − Low,2018–24,-33.362,-37.676,-29.048,0,child_home,Women,25–34,2021
+gap change,High − Low,2018–24,0.378,-5.249,6.006,0,child_home,Women,25–34,2021
+share,Low,2002–04,9.685,5.539,13.831,248,with_parents,Women,25–29,2003
+share,Low,2006–08,13.352,9.562,17.142,403,with_parents,Women,25–29,2007
+share,Low,2010–12,12.331,9.095,15.566,411,with_parents,Women,25–29,2011
+share,Low,2014–16,17.028,12.138,21.918,256,with_parents,Women,25–29,2015
+share,Low,2018–24,16.421,11.534,21.308,266,with_parents,Women,25–29,2021
+share,Medium,2002–04,17.092,13.586,20.599,637,with_parents,Women,25–29,2003
+share,Medium,2006–08,20.089,17.565,22.613,1168,with_parents,Women,25–29,2007
+share,Medium,2010–12,19.817,17.285,22.349,1126,with_parents,Women,25–29,2011
+share,Medium,2014–16,18.158,15.226,21.09,951,with_parents,Women,25–29,2015
+share,Medium,2018–24,18.836,16.631,21.04,1348,with_parents,Women,25–29,2021
+share,High,2002–04,26.073,22.165,29.98,520,with_parents,Women,25–29,2003
+share,High,2006–08,22.661,19.904,25.419,1108,with_parents,Women,25–29,2007
+share,High,2010–12,25.719,23.054,28.383,1140,with_parents,Women,25–29,2011
+share,High,2014–16,23.421,20.358,26.485,989,with_parents,Women,25–29,2015
+share,High,2018–24,23.754,21.39,26.118,1520,with_parents,Women,25–29,2021
+change,Low,2018–24,4.09,-1.758,9.939,266,with_parents,Women,25–29,2021
+change,Medium,2018–24,-0.981,-4.349,2.387,1126,with_parents,Women,25–29,2021
+change,High,2018–24,-1.965,-5.518,1.588,1140,with_parents,Women,25–29,2021
+gap,High − Low,2002–04,16.388,10.703,22.073,0,with_parents,Women,25–29,2003
+gap,High − Low,2006–08,9.309,4.674,13.945,0,with_parents,Women,25–29,2007
+gap,High − Low,2010–12,13.388,9.183,17.593,0,with_parents,Women,25–29,2011
+gap,High − Low,2014–16,6.394,0.635,12.152,0,with_parents,Women,25–29,2015
+gap,High − Low,2018–24,7.333,1.932,12.733,0,with_parents,Women,25–29,2021
+gap change,High − Low,2018–24,-6.055,-12.863,0.753,0,with_parents,Women,25–29,2021
+share,Low,2002–04,5.215,3.365,7.065,473,alone,Women,25–29,2003
+share,Low,2006–08,5.899,3.478,8.32,403,alone,Women,25–29,2007
+share,Low,2010–12,5.25,2.867,7.633,411,alone,Women,25–29,2011
+share,Low,2014–16,10.846,6.935,14.757,256,alone,Women,25–29,2015
+share,Low,2018–24,10.945,6.858,15.032,268,alone,Women,25–29,2021
+share,Medium,2002–04,8.744,7.293,10.195,1242,alone,Women,25–29,2003
+share,Medium,2006–08,8.649,7.167,10.13,1168,alone,Women,25–29,2007
+share,Medium,2010–12,8.878,7.231,10.525,1127,alone,Women,25–29,2011
+share,Medium,2014–16,9.648,7.959,11.338,951,alone,Women,25–29,2015
+share,Medium,2018–24,11.544,9.832,13.256,1350,alone,Women,25–29,2021
+share,High,2002–04,14.723,12.578,16.867,898,alone,Women,25–29,2003
+share,High,2006–08,13.983,11.994,15.972,1107,alone,Women,25–29,2007
+share,High,2010–12,14.093,12.096,16.089,1138,alone,Women,25–29,2011
+share,High,2014–16,14.465,12.339,16.591,989,alone,Women,25–29,2015
+share,High,2018–24,15.635,13.784,17.485,1524,alone,Women,25–29,2021
+change,Low,2018–24,5.695,0.948,10.442,268,alone,Women,25–29,2021
+change,Medium,2018–24,2.666,0.269,5.063,1127,alone,Women,25–29,2021
+change,High,2018–24,1.542,-1.147,4.231,1138,alone,Women,25–29,2021
+gap,High − Low,2002–04,9.508,6.68,12.335,0,alone,Women,25–29,2003
+gap,High − Low,2006–08,8.084,4.969,11.2,0,alone,Women,25–29,2007
+gap,High − Low,2010–12,8.842,5.745,11.94,0,alone,Women,25–29,2011
+gap,High − Low,2014–16,3.619,-0.822,8.059,0,alone,Women,25–29,2015
+gap,High − Low,2018–24,4.69,0.2,9.179,0,alone,Women,25–29,2021
+gap change,High − Low,2018–24,-4.153,-9.599,1.294,0,alone,Women,25–29,2021
+share,Low,2002–04,73.651,69.482,77.82,473,couple,Women,25–29,2003
+share,Low,2006–08,68.698,63.777,73.618,403,couple,Women,25–29,2007
+share,Low,2010–12,68.442,63.553,73.331,411,couple,Women,25–29,2011
+share,Low,2014–16,58.148,51.501,64.795,256,couple,Women,25–29,2015
+share,Low,2018–24,63.265,56.822,69.708,269,couple,Women,25–29,2021
+share,Medium,2002–04,67.71,64.916,70.504,1242,couple,Women,25–29,2003
+share,Medium,2006–08,64.038,61.156,66.921,1168,couple,Women,25–29,2007
+share,Medium,2010–12,63.151,60.142,66.16,1127,couple,Women,25–29,2011
+share,Medium,2014–16,63.544,60.251,66.838,951,couple,Women,25–29,2015
+share,Medium,2018–24,62.555,59.813,65.297,1350,couple,Women,25–29,2021
+share,High,2002–04,54.591,51.232,57.95,898,couple,Women,25–29,2003
+share,High,2006–08,57.314,54.219,60.409,1108,couple,Women,25–29,2007
+share,High,2010–12,53.103,50.054,56.152,1140,couple,Women,25–29,2011
+share,High,2014–16,55.115,51.805,58.425,989,couple,Women,25–29,2015
+share,High,2018–24,54.587,51.927,57.246,1529,couple,Women,25–29,2021
+change,Low,2018–24,-5.177,-13.262,2.908,269,couple,Women,25–29,2021
+change,Medium,2018–24,-0.596,-4.679,3.487,1127,couple,Women,25–29,2021
+change,High,2018–24,1.484,-2.547,5.514,1140,couple,Women,25–29,2021
+gap,High − Low,2002–04,-19.06,-24.402,-13.718,0,couple,Women,25–29,2003
+gap,High − Low,2006–08,-11.384,-17.167,-5.601,0,couple,Women,25–29,2007
+gap,High − Low,2010–12,-15.339,-21.103,-9.575,0,couple,Women,25–29,2011
+gap,High − Low,2014–16,-3.033,-10.447,4.381,0,couple,Women,25–29,2015
+gap,High − Low,2018–24,-8.678,-15.637,-1.72,0,couple,Women,25–29,2021
+gap change,High − Low,2018–24,6.661,-2.344,15.666,0,couple,Women,25–29,2021
+share,Low,2002–04,70.131,65.534,74.727,475,child_home,Women,25–29,2003
+share,Low,2006–08,67.31,62.409,72.211,403,child_home,Women,25–29,2007
+share,Low,2010–12,68.61,63.731,73.488,413,child_home,Women,25–29,2011
+share,Low,2014–16,61.938,55.706,68.171,256,child_home,Women,25–29,2015
+share,Low,2018–24,60.852,54.374,67.331,269,child_home,Women,25–29,2021
+share,Medium,2002–04,51.862,48.964,54.759,1255,child_home,Women,25–29,2003
+share,Medium,2006–08,50.604,47.629,53.579,1185,child_home,Women,25–29,2007
+share,Medium,2010–12,49.593,46.605,52.58,1132,child_home,Women,25–29,2011
+share,Medium,2014–16,47.557,44.263,50.852,958,child_home,Women,25–29,2015
+share,Medium,2018–24,39.081,36.332,41.831,1352,child_home,Women,25–29,2021
+share,High,2002–04,27.127,24.174,30.081,903,child_home,Women,25–29,2003
+share,High,2006–08,27.221,24.586,29.857,1126,child_home,Women,25–29,2007
+share,High,2010–12,22.912,20.53,25.294,1143,child_home,Women,25–29,2011
+share,High,2014–16,24.225,21.529,26.92,991,child_home,Women,25–29,2015
+share,High,2018–24,19.429,17.433,21.426,1535,child_home,Women,25–29,2021
+change,Low,2018–24,-7.757,-15.874,0.359,269,child_home,Women,25–29,2021
+change,Medium,2018–24,-10.511,-14.578,-6.445,1132,child_home,Women,25–29,2021
+change,High,2018–24,-3.483,-6.582,-0.383,1143,child_home,Women,25–29,2021
+gap,High − Low,2002–04,-43.003,-48.463,-37.543,0,child_home,Women,25–29,2003
+gap,High − Low,2006–08,-40.089,-45.633,-34.544,0,child_home,Women,25–29,2007
+gap,High − Low,2010–12,-45.698,-51.128,-40.268,0,child_home,Women,25–29,2011
+gap,High − Low,2014–16,-37.714,-44.494,-30.933,0,child_home,Women,25–29,2015
+gap,High − Low,2018–24,-41.423,-48.203,-34.643,0,child_home,Women,25–29,2021
+gap change,High − Low,2018–24,4.275,-4.402,12.951,0,child_home,Women,25–29,2021
+share,Low,2002–04,9.867,5.01,14.724,300,with_parents,Women,30–34,2003
+share,Low,2006–08,5.67,3.71,7.631,568,with_parents,Women,30–34,2007
+share,Low,2010–12,8.264,5.831,10.697,477,with_parents,Women,30–34,2011
+share,Low,2014–16,8.908,5.421,12.394,315,with_parents,Women,30–34,2015
+share,Low,2018–24,8.619,5.551,11.687,334,with_parents,Women,30–34,2021
+share,Medium,2002–04,6.954,4.964,8.945,842,with_parents,Women,30–34,2003
+share,Medium,2006–08,6.719,5.19,8.249,1396,with_parents,Women,30–34,2007
+share,Medium,2010–12,7.531,6.05,9.011,1438,with_parents,Women,30–34,2011
+share,Medium,2014–16,7.807,5.762,9.852,1067,with_parents,Women,30–34,2015
+share,Medium,2018–24,9.876,8.252,11.5,1621,with_parents,Women,30–34,2021
+share,High,2002–04,7.809,5.185,10.433,577,with_parents,Women,30–34,2003
+share,High,2006–08,9.88,7.995,11.765,1377,with_parents,Women,30–34,2007
+share,High,2010–12,10.047,8.221,11.873,1542,with_parents,Women,30–34,2011
+share,High,2014–16,9.35,7.36,11.341,1268,with_parents,Women,30–34,2015
+share,High,2018–24,9.797,8.327,11.267,2067,with_parents,Women,30–34,2021
+change,Low,2018–24,0.355,-3.561,4.271,334,with_parents,Women,30–34,2021
+change,Medium,2018–24,2.345,0.16,4.531,1438,with_parents,Women,30–34,2021
+change,High,2018–24,-0.25,-2.596,2.096,1542,with_parents,Women,30–34,2021
+gap,High − Low,2002–04,-2.058,-7.557,3.441,0,with_parents,Women,30–34,2003
+gap,High − Low,2006–08,4.21,1.486,6.934,0,with_parents,Women,30–34,2007
+gap,High − Low,2010–12,1.783,-1.234,4.8,0,with_parents,Women,30–34,2011
+gap,High − Low,2014–16,0.443,-3.557,4.442,0,with_parents,Women,30–34,2015
+gap,High − Low,2018–24,1.178,-2.193,4.549,0,with_parents,Women,30–34,2021
+gap change,High − Low,2018–24,-0.605,-5.102,3.892,0,with_parents,Women,30–34,2021
+share,Low,2002–04,3.624,2.273,4.974,663,alone,Women,30–34,2003
+share,Low,2006–08,3.799,2.109,5.49,568,alone,Women,30–34,2007
+share,Low,2010–12,3.091,1.449,4.733,477,alone,Women,30–34,2011
+share,Low,2014–16,5.535,2.768,8.303,314,alone,Women,30–34,2015
+share,Low,2018–24,5.891,3.595,8.188,335,alone,Women,30–34,2021
+share,Medium,2002–04,5.118,4.166,6.071,1601,alone,Women,30–34,2003
+share,Medium,2006–08,5.45,4.307,6.594,1396,alone,Women,30–34,2007
+share,Medium,2010–12,6.984,5.635,8.332,1439,alone,Women,30–34,2011
+share,Medium,2014–16,6.22,4.894,7.547,1067,alone,Women,30–34,2015
+share,Medium,2018–24,9.837,8.271,11.402,1622,alone,Women,30–34,2021
+share,High,2002–04,10.304,8.612,11.996,1049,alone,Women,30–34,2003
+share,High,2006–08,10.139,8.595,11.682,1377,alone,Women,30–34,2007
+share,High,2010–12,10.973,9.458,12.488,1540,alone,Women,30–34,2011
+share,High,2014–16,10.606,8.994,12.217,1268,alone,Women,30–34,2015
+share,High,2018–24,12.165,10.715,13.614,2069,alone,Women,30–34,2021
+change,Low,2018–24,2.8,-0.013,5.614,335,alone,Women,30–34,2021
+change,Medium,2018–24,2.853,0.795,4.912,1439,alone,Women,30–34,2021
+change,High,2018–24,1.192,-0.889,3.272,1540,alone,Women,30–34,2021
+gap,High − Low,2002–04,6.68,4.515,8.846,0,alone,Women,30–34,2003
+gap,High − Low,2006–08,6.339,4.056,8.623,0,alone,Women,30–34,2007
+gap,High − Low,2010–12,7.882,5.647,10.117,0,alone,Women,30–34,2011
+gap,High − Low,2014–16,5.07,1.863,8.277,0,alone,Women,30–34,2015
+gap,High − Low,2018–24,6.273,3.565,8.981,0,alone,Women,30–34,2021
+gap change,High − Low,2018–24,-1.608,-5.095,1.878,0,alone,Women,30–34,2021
+share,Low,2002–04,75.35,71.433,79.267,663,couple,Women,30–34,2003
+share,Low,2006–08,78.217,74.608,81.826,568,couple,Women,30–34,2007
+share,Low,2010–12,71.748,67.345,76.15,477,couple,Women,30–34,2011
+share,Low,2014–16,73.008,67.805,78.212,315,couple,Women,30–34,2015
+share,Low,2018–24,71.703,66.613,76.793,337,couple,Women,30–34,2021
+share,Medium,2002–04,79.56,77.444,81.676,1601,couple,Women,30–34,2003
+share,Medium,2006–08,80.393,78.194,82.591,1396,couple,Women,30–34,2007
+share,Medium,2010–12,73.79,71.364,76.215,1439,couple,Women,30–34,2011
+share,Medium,2014–16,77.753,75.125,80.381,1067,couple,Women,30–34,2015
+share,Medium,2018–24,70.508,68.07,72.946,1627,couple,Women,30–34,2021
+share,High,2002–04,76.607,73.912,79.302,1049,couple,Women,30–34,2003
+share,High,2006–08,75.515,73.106,77.925,1377,couple,Women,30–34,2007
+share,High,2010–12,73.631,71.265,75.996,1542,couple,Women,30–34,2011
+share,High,2014–16,75.02,72.496,77.545,1268,couple,Women,30–34,2015
+share,High,2018–24,71.982,69.886,74.078,2072,couple,Women,30–34,2021
+change,Low,2018–24,-0.045,-6.759,6.67,337,couple,Women,30–34,2021
+change,Medium,2018–24,-3.281,-6.706,0.144,1439,couple,Women,30–34,2021
+change,High,2018–24,-1.648,-4.795,1.499,1542,couple,Women,30–34,2021
+gap,High − Low,2002–04,1.257,-3.486,6.0,0,couple,Women,30–34,2003
+gap,High − Low,2006–08,-2.702,-7.04,1.637,0,couple,Women,30–34,2007
+gap,High − Low,2010–12,1.883,-3.106,6.872,0,couple,Women,30–34,2011
+gap,High − Low,2014–16,2.012,-3.766,7.79,0,couple,Women,30–34,2015
+gap,High − Low,2018–24,0.279,-5.207,5.765,0,couple,Women,30–34,2021
+gap change,High − Low,2018–24,-1.604,-8.981,5.774,0,couple,Women,30–34,2021
+share,Low,2002–04,81.338,78.026,84.65,663,child_home,Women,30–34,2003
+share,Low,2006–08,82.846,79.489,86.203,570,child_home,Women,30–34,2007
+share,Low,2010–12,78.305,74.214,82.396,478,child_home,Women,30–34,2011
+share,Low,2014–16,81.686,77.13,86.243,316,child_home,Women,30–34,2015
+share,Low,2018–24,76.079,71.191,80.966,338,child_home,Women,30–34,2021
+share,Medium,2002–04,76.644,74.448,78.84,1605,child_home,Women,30–34,2003
+share,Medium,2006–08,74.93,72.553,77.306,1406,child_home,Women,30–34,2007
+share,Medium,2010–12,73.426,71.005,75.847,1444,child_home,Women,30–34,2011
+share,Medium,2014–16,68.9,65.992,71.808,1071,child_home,Women,30–34,2015
+share,Medium,2018–24,62.264,59.719,64.808,1633,child_home,Women,30–34,2021
+share,High,2002–04,59.305,56.168,62.443,1054,child_home,Women,30–34,2003
+share,High,2006–08,57.591,54.875,60.308,1383,child_home,Women,30–34,2007
+share,High,2010–12,54.192,51.588,56.796,1549,child_home,Women,30–34,2011
+share,High,2014–16,54.422,51.601,57.242,1275,child_home,Women,30–34,2015
+share,High,2018–24,48.97,46.696,51.244,2080,child_home,Women,30–34,2021
+change,Low,2018–24,-2.226,-8.595,4.142,338,child_home,Women,30–34,2021
+change,Medium,2018–24,-11.162,-14.662,-7.662,1444,child_home,Women,30–34,2021
+change,High,2018–24,-5.222,-8.67,-1.773,1549,child_home,Women,30–34,2021
+gap,High − Low,2002–04,-22.033,-26.587,-17.478,0,child_home,Women,30–34,2003
+gap,High − Low,2006–08,-25.254,-29.57,-20.939,0,child_home,Women,30–34,2007
+gap,High − Low,2010–12,-24.113,-28.962,-19.263,0,child_home,Women,30–34,2011
+gap,High − Low,2014–16,-27.265,-32.614,-21.916,0,child_home,Women,30–34,2015
+gap,High − Low,2018–24,-27.109,-32.495,-21.722,0,child_home,Women,30–34,2021
+gap change,High − Low,2018–24,-2.996,-10.221,4.23,0,child_home,Women,30–34,2021
+share,Low,2002–04,4.518,2.118,6.918,391,with_parents,Women,35–39,2003
+share,Low,2006–08,4.26,2.519,6.001,645,with_parents,Women,35–39,2007
+share,Low,2010–12,4.079,2.406,5.753,596,with_parents,Women,35–39,2011
+share,Low,2014–16,3.402,1.597,5.206,379,with_parents,Women,35–39,2015
+share,Low,2018–24,5.308,2.912,7.704,403,with_parents,Women,35–39,2021
+share,Medium,2002–04,5.199,3.282,7.117,987,with_parents,Women,35–39,2003
+share,Medium,2006–08,3.338,2.339,4.337,1621,with_parents,Women,35–39,2007
+share,Medium,2010–12,5.323,4.098,6.548,1584,with_parents,Women,35–39,2011
+share,Medium,2014–16,4.888,3.526,6.251,1274,with_parents,Women,35–39,2015
+share,Medium,2018–24,5.256,4.101,6.411,1837,with_parents,Women,35–39,2021
+share,High,2002–04,5.212,2.632,7.791,585,with_parents,Women,35–39,2003
+share,High,2006–08,4.276,2.911,5.64,1346,with_parents,Women,35–39,2007
+share,High,2010–12,4.792,3.43,6.155,1471,with_parents,Women,35–39,2011
+share,High,2014–16,4.345,3.088,5.602,1434,with_parents,Women,35–39,2015
+share,High,2018–24,4.835,3.819,5.851,2358,with_parents,Women,35–39,2021
+change,Low,2018–24,1.228,-1.661,4.118,403,with_parents,Women,35–39,2021
+change,Medium,2018–24,-0.067,-1.756,1.622,1584,with_parents,Women,35–39,2021
+change,High,2018–24,0.043,-1.645,1.731,1471,with_parents,Women,35–39,2021
+gap,High − Low,2002–04,0.694,-2.791,4.178,0,with_parents,Women,35–39,2003
+gap,High − Low,2006–08,0.016,-2.209,2.24,0,with_parents,Women,35–39,2007
+gap,High − Low,2010–12,0.713,-1.463,2.888,0,with_parents,Women,35–39,2011
+gap,High − Low,2014–16,0.944,-1.256,3.143,0,with_parents,Women,35–39,2015
+gap,High − Low,2018–24,-0.473,-3.072,2.127,0,with_parents,Women,35–39,2021
+gap change,High − Low,2018–24,-1.185,-4.545,2.174,0,with_parents,Women,35–39,2021
+share,Low,2002–04,3.234,2.131,4.337,803,alone,Women,35–39,2003
+share,Low,2006–08,2.883,1.599,4.168,644,alone,Women,35–39,2007
+share,Low,2010–12,4.81,3.098,6.521,596,alone,Women,35–39,2011
+share,Low,2014–16,5.786,3.259,8.314,378,alone,Women,35–39,2015
+share,Low,2018–24,6.683,4.1,9.267,404,alone,Women,35–39,2021
+share,Medium,2002–04,4.434,3.59,5.279,1867,alone,Women,35–39,2003
+share,Medium,2006–08,4.589,3.626,5.551,1621,alone,Women,35–39,2007
+share,Medium,2010–12,6.426,5.207,7.644,1585,alone,Women,35–39,2011
+share,Medium,2014–16,6.929,5.42,8.437,1273,alone,Women,35–39,2015
+share,Medium,2018–24,6.374,5.193,7.556,1839,alone,Women,35–39,2021
+share,High,2002–04,7.283,5.958,8.608,1114,alone,Women,35–39,2003
+share,High,2006–08,7.381,6.073,8.688,1346,alone,Women,35–39,2007
+share,High,2010–12,7.882,6.515,9.249,1471,alone,Women,35–39,2011
+share,High,2014–16,7.933,6.57,9.297,1434,alone,Women,35–39,2015
+share,High,2018–24,9.521,8.254,10.789,2360,alone,Women,35–39,2021
+change,Low,2018–24,1.874,-1.212,4.959,404,alone,Women,35–39,2021
+change,Medium,2018–24,-0.052,-1.74,1.637,1585,alone,Women,35–39,2021
+change,High,2018–24,1.64,-0.212,3.491,1471,alone,Women,35–39,2021
+gap,High − Low,2002–04,4.049,2.329,5.769,0,alone,Women,35–39,2003
+gap,High − Low,2006–08,4.497,2.66,6.334,0,alone,Women,35–39,2007
+gap,High − Low,2010–12,3.072,0.886,5.258,0,alone,Women,35–39,2011
+gap,High − Low,2014–16,2.147,-0.715,5.009,0,alone,Women,35–39,2015
+gap,High − Low,2018–24,2.838,-0.035,5.711,0,alone,Women,35–39,2021
+gap change,High − Low,2018–24,-0.234,-3.812,3.343,0,alone,Women,35–39,2021
+share,Low,2002–04,81.998,79.125,84.872,803,couple,Women,35–39,2003
+share,Low,2006–08,79.499,76.006,82.991,645,couple,Women,35–39,2007
+share,Low,2010–12,74.727,70.852,78.602,596,couple,Women,35–39,2011
+share,Low,2014–16,75.035,70.333,79.737,379,couple,Women,35–39,2015
+share,Low,2018–24,70.981,65.989,75.974,406,couple,Women,35–39,2021
+share,Medium,2002–04,81.339,79.442,83.236,1867,couple,Women,35–39,2003
+share,Medium,2006–08,81.248,79.258,83.238,1621,couple,Women,35–39,2007
+share,Medium,2010–12,76.293,74.078,78.508,1585,couple,Women,35–39,2011
+share,Medium,2014–16,77.75,75.371,80.13,1274,couple,Women,35–39,2015
+share,Medium,2018–24,76.454,74.278,78.629,1842,couple,Women,35–39,2021
+share,High,2002–04,78.493,75.972,81.015,1114,couple,Women,35–39,2003
+share,High,2006–08,80.256,78.054,82.457,1346,couple,Women,35–39,2007
+share,High,2010–12,80.911,78.795,83.027,1471,couple,Women,35–39,2011
+share,High,2014–16,79.297,77.105,81.488,1434,couple,Women,35–39,2015
+share,High,2018–24,77.819,75.991,79.646,2366,couple,Women,35–39,2021
+change,Low,2018–24,-3.746,-10.009,2.518,406,couple,Women,35–39,2021
+change,Medium,2018–24,0.16,-2.935,3.256,1585,couple,Women,35–39,2021
+change,High,2018–24,-3.092,-5.873,-0.311,1471,couple,Women,35–39,2021
+gap,High − Low,2002–04,-3.505,-7.333,0.323,0,couple,Women,35–39,2003
+gap,High − Low,2006–08,0.757,-3.381,4.895,0,couple,Women,35–39,2007
+gap,High − Low,2010–12,6.184,1.765,10.603,0,couple,Women,35–39,2011
+gap,High − Low,2014–16,4.262,-0.914,9.438,0,couple,Women,35–39,2015
+gap,High − Low,2018–24,6.837,1.526,12.149,0,couple,Women,35–39,2021
+gap change,High − Low,2018–24,0.654,-6.188,7.495,0,couple,Women,35–39,2021
+share,Low,2002–04,87.546,85.105,89.987,806,child_home,Women,35–39,2003
+share,Low,2006–08,84.704,81.815,87.594,646,child_home,Women,35–39,2007
+share,Low,2010–12,84.59,81.426,87.755,597,child_home,Women,35–39,2011
+share,Low,2014–16,84.901,80.816,88.987,382,child_home,Women,35–39,2015
+share,Low,2018–24,78.669,74.082,83.256,407,child_home,Women,35–39,2021
+share,Medium,2002–04,84.769,83.068,86.47,1878,child_home,Women,35–39,2003
+share,Medium,2006–08,82.815,80.873,84.757,1630,child_home,Women,35–39,2007
+share,Medium,2010–12,81.789,79.762,83.815,1588,child_home,Women,35–39,2011
+share,Medium,2014–16,79.17,76.767,81.573,1278,child_home,Women,35–39,2015
+share,Medium,2018–24,77.504,75.382,79.626,1848,child_home,Women,35–39,2021
+share,High,2002–04,76.158,73.575,78.74,1121,child_home,Women,35–39,2003
+share,High,2006–08,76.556,74.123,78.989,1350,child_home,Women,35–39,2007
+share,High,2010–12,77.221,74.928,79.513,1475,child_home,Women,35–39,2011
+share,High,2014–16,73.736,71.328,76.144,1438,child_home,Women,35–39,2015
+share,High,2018–24,72.011,70.037,73.985,2372,child_home,Women,35–39,2021
+change,Low,2018–24,-5.922,-11.455,-0.388,407,child_home,Women,35–39,2021
+change,Medium,2018–24,-4.285,-7.21,-1.36,1588,child_home,Women,35–39,2021
+change,High,2018–24,-5.21,-8.223,-2.197,1475,child_home,Women,35–39,2021
+gap,High − Low,2002–04,-11.388,-14.931,-7.846,0,child_home,Women,35–39,2003
+gap,High − Low,2006–08,-8.149,-11.93,-4.368,0,child_home,Women,35–39,2007
+gap,High − Low,2010–12,-7.37,-11.282,-3.458,0,child_home,Women,35–39,2011
+gap,High − Low,2014–16,-11.166,-15.889,-6.442,0,child_home,Women,35–39,2015
+gap,High − Low,2018–24,-6.658,-11.65,-1.666,0,child_home,Women,35–39,2021
+gap change,High − Low,2018–24,0.712,-5.57,6.994,0,child_home,Women,35–39,2021
+share,Low,2002–04,22.316,18.002,26.63,457,with_parents,Men,25–34,2003
+share,Low,2006–08,20.666,17.938,23.394,840,with_parents,Men,25–34,2007
+share,Low,2010–12,24.375,21.523,27.226,900,with_parents,Men,25–34,2011
+share,Low,2014–16,24.325,21.023,27.627,689,with_parents,Men,25–34,2015
+share,Low,2018–24,18.614,15.682,21.546,703,with_parents,Men,25–34,2021
+share,Medium,2002–04,24.592,22.202,26.982,1497,with_parents,Men,25–34,2003
+share,Medium,2006–08,24.396,22.745,26.048,2760,with_parents,Men,25–34,2007
+share,Medium,2010–12,25.069,23.4,26.738,2616,with_parents,Men,25–34,2011
+share,Medium,2014–16,23.039,21.217,24.862,2212,with_parents,Men,25–34,2015
+share,Medium,2018–24,23.337,21.791,24.884,3126,with_parents,Men,25–34,2021
+share,High,2002–04,26.425,22.798,30.051,795,with_parents,Men,25–34,2003
+share,High,2006–08,20.843,18.686,23.0,1855,with_parents,Men,25–34,2007
+share,High,2010–12,21.279,19.306,23.253,1878,with_parents,Men,25–34,2011
+share,High,2014–16,21.621,19.368,23.874,1710,with_parents,Men,25–34,2015
+share,High,2018–24,19.61,17.977,21.244,2607,with_parents,Men,25–34,2021
+change,Low,2018–24,-5.761,-9.834,-1.688,703,with_parents,Men,25–34,2021
+change,Medium,2018–24,-1.732,-3.999,0.536,2616,with_parents,Men,25–34,2021
+change,High,2018–24,-1.669,-4.238,0.9,1878,with_parents,Men,25–34,2021
+gap,High − Low,2002–04,4.109,-1.514,9.731,0,with_parents,Men,25–34,2003
+gap,High − Low,2006–08,0.177,-3.287,3.641,0,with_parents,Men,25–34,2007
+gap,High − Low,2010–12,-3.095,-6.562,0.371,0,with_parents,Men,25–34,2011
+gap,High − Low,2014–16,-2.704,-6.685,1.277,0,with_parents,Men,25–34,2015
+gap,High − Low,2018–24,0.997,-2.348,4.341,0,with_parents,Men,25–34,2021
+gap change,High − Low,2018–24,4.092,-0.697,8.881,0,with_parents,Men,25–34,2021
+share,Low,2002–04,12.875,10.757,14.993,966,alone,Men,25–34,2003
+share,Low,2006–08,16.528,13.82,19.237,840,alone,Men,25–34,2007
+share,Low,2010–12,14.502,12.028,16.976,901,alone,Men,25–34,2011
+share,Low,2014–16,18.065,15.048,21.082,689,alone,Men,25–34,2015
+share,Low,2018–24,21.135,17.759,24.512,705,alone,Men,25–34,2021
+share,Medium,2002–04,13.655,12.47,14.841,2828,alone,Men,25–34,2003
+share,Medium,2006–08,14.329,13.081,15.577,2759,alone,Men,25–34,2007
+share,Medium,2010–12,14.519,13.215,15.823,2618,alone,Men,25–34,2011
+share,Medium,2014–16,16.121,14.696,17.545,2212,alone,Men,25–34,2015
+share,Medium,2018–24,19.159,17.721,20.598,3127,alone,Men,25–34,2021
+share,High,2002–04,17.04,15.272,18.808,1552,alone,Men,25–34,2003
+share,High,2006–08,16.8,15.104,18.496,1855,alone,Men,25–34,2007
+share,High,2010–12,17.527,15.848,19.206,1878,alone,Men,25–34,2011
+share,High,2014–16,15.996,14.335,17.657,1709,alone,Men,25–34,2015
+share,High,2018–24,19.86,18.219,21.501,2610,alone,Men,25–34,2021
+change,Low,2018–24,6.633,2.477,10.79,705,alone,Men,25–34,2021
+change,Medium,2018–24,4.641,2.7,6.582,2618,alone,Men,25–34,2021
+change,High,2018–24,2.333,-0.004,4.67,1878,alone,Men,25–34,2021
+gap,High − Low,2002–04,4.165,1.413,6.917,0,alone,Men,25–34,2003
+gap,High − Low,2006–08,0.271,-2.924,3.466,0,alone,Men,25–34,2007
+gap,High − Low,2010–12,3.025,0.035,6.014,0,alone,Men,25–34,2011
+gap,High − Low,2014–16,-2.069,-5.517,1.379,0,alone,Men,25–34,2015
+gap,High − Low,2018–24,-1.276,-5.015,2.463,0,alone,Men,25–34,2021
+gap change,High − Low,2018–24,-4.3,-9.05,0.45,0,alone,Men,25–34,2021
+share,Low,2002–04,58.352,54.906,61.797,966,couple,Men,25–34,2003
+share,Low,2006–08,58.972,55.454,62.49,840,couple,Men,25–34,2007
+share,Low,2010–12,55.221,51.661,58.781,901,couple,Men,25–34,2011
+share,Low,2014–16,53.141,49.14,57.143,689,couple,Men,25–34,2015
+share,Low,2018–24,53.609,49.383,57.836,707,couple,Men,25–34,2021
+share,Medium,2002–04,58.642,56.75,60.535,2828,couple,Men,25–34,2003
+share,Medium,2006–08,57.477,55.588,59.367,2761,couple,Men,25–34,2007
+share,Medium,2010–12,55.96,54.037,57.884,2618,couple,Men,25–34,2011
+share,Medium,2014–16,56.272,54.16,58.385,2212,couple,Men,25–34,2015
+share,Medium,2018–24,51.771,49.906,53.637,3137,couple,Men,25–34,2021
+share,High,2002–04,53.867,51.328,56.406,1552,couple,Men,25–34,2003
+share,High,2006–08,58.081,55.731,60.43,1855,couple,Men,25–34,2007
+share,High,2010–12,55.847,53.568,58.127,1878,couple,Men,25–34,2011
+share,High,2014–16,54.313,51.858,56.768,1710,couple,Men,25–34,2015
+share,High,2018–24,54.004,51.953,56.056,2618,couple,Men,25–34,2021
+change,Low,2018–24,-1.612,-7.117,3.894,707,couple,Men,25–34,2021
+change,Medium,2018–24,-4.189,-6.868,-1.51,2618,couple,Men,25–34,2021
+change,High,2018–24,-1.843,-4.907,1.221,1878,couple,Men,25–34,2021
+gap,High − Low,2002–04,-4.485,-8.754,-0.215,0,couple,Men,25–34,2003
+gap,High − Low,2006–08,-0.892,-5.115,3.332,0,couple,Men,25–34,2007
+gap,High − Low,2010–12,0.626,-3.601,4.853,0,couple,Men,25–34,2011
+gap,High − Low,2014–16,1.172,-3.515,5.858,0,couple,Men,25–34,2015
+gap,High − Low,2018–24,0.395,-4.286,5.076,0,couple,Men,25–34,2021
+gap change,High − Low,2018–24,-0.231,-6.507,6.044,0,couple,Men,25–34,2021
+share,Low,2002–04,43.532,40.051,47.013,978,child_home,Men,25–34,2003
+share,Low,2006–08,44.176,40.536,47.816,845,child_home,Men,25–34,2007
+share,Low,2010–12,41.582,38.002,45.162,904,child_home,Men,25–34,2011
+share,Low,2014–16,38.865,34.968,42.763,693,child_home,Men,25–34,2015
+share,Low,2018–24,40.568,36.408,44.729,711,child_home,Men,25–34,2021
+share,Medium,2002–04,41.336,39.47,43.202,2847,child_home,Men,25–34,2003
+share,Medium,2006–08,37.37,35.528,39.212,2805,child_home,Men,25–34,2007
+share,Medium,2010–12,35.724,33.879,37.568,2627,child_home,Men,25–34,2011
+share,Medium,2014–16,34.28,32.298,36.261,2222,child_home,Men,25–34,2015
+share,Medium,2018–24,28.941,27.278,30.605,3149,child_home,Men,25–34,2021
+share,High,2002–04,30.345,28.066,32.625,1560,child_home,Men,25–34,2003
+share,High,2006–08,28.098,26.129,30.067,1865,child_home,Men,25–34,2007
+share,High,2010–12,28.605,26.654,30.556,1880,child_home,Men,25–34,2011
+share,High,2014–16,25.742,23.763,27.722,1722,child_home,Men,25–34,2015
+share,High,2018–24,21.864,20.262,23.465,2635,child_home,Men,25–34,2021
+change,Low,2018–24,-1.014,-6.491,4.464,711,child_home,Men,25–34,2021
+change,Medium,2018–24,-6.782,-9.262,-4.303,2627,child_home,Men,25–34,2021
+change,High,2018–24,-6.741,-9.27,-4.212,1880,child_home,Men,25–34,2021
+gap,High − Low,2002–04,-13.186,-17.332,-9.041,0,child_home,Men,25–34,2003
+gap,High − Low,2006–08,-16.078,-20.203,-11.953,0,child_home,Men,25–34,2007
+gap,High − Low,2010–12,-12.977,-17.051,-8.903,0,child_home,Men,25–34,2011
+gap,High − Low,2014–16,-13.123,-17.484,-8.762,0,child_home,Men,25–34,2015
+gap,High − Low,2018–24,-18.704,-23.147,-14.262,0,child_home,Men,25–34,2021
+gap change,High − Low,2018–24,-5.727,-11.739,0.284,0,child_home,Men,25–34,2021
+share,Low,2002–04,28.409,21.275,35.542,186,with_parents,Men,25–29,2003
+share,Low,2006–08,31.214,26.652,35.776,413,with_parents,Men,25–29,2007
+share,Low,2010–12,33.499,28.755,38.242,390,with_parents,Men,25–29,2011
+share,Low,2014–16,31.634,25.953,37.316,305,with_parents,Men,25–29,2015
+share,Low,2018–24,24.093,19.145,29.04,304,with_parents,Men,25–29,2021
+share,Medium,2002–04,34.094,30.353,37.834,702,with_parents,Men,25–29,2003
+share,Medium,2006–08,35.68,33.035,38.325,1312,with_parents,Men,25–29,2007
+share,Medium,2010–12,33.25,30.62,35.879,1246,with_parents,Men,25–29,2011
+share,Medium,2014–16,30.854,27.968,33.74,1038,with_parents,Men,25–29,2015
+share,Medium,2018–24,32.581,29.993,35.169,1367,with_parents,Men,25–29,2021
+share,High,2002–04,39.518,33.774,45.262,334,with_parents,Men,25–29,2003
+share,High,2006–08,29.793,26.304,33.282,810,with_parents,Men,25–29,2007
+share,High,2010–12,31.952,28.639,35.265,819,with_parents,Men,25–29,2011
+share,High,2014–16,30.475,26.828,34.122,713,with_parents,Men,25–29,2015
+share,High,2018–24,29.927,27.028,32.827,1066,with_parents,Men,25–29,2021
+change,Low,2018–24,-9.406,-16.227,-2.585,304,with_parents,Men,25–29,2021
+change,Medium,2018–24,-0.669,-4.349,3.011,1246,with_parents,Men,25–29,2021
+change,High,2018–24,-2.025,-6.436,2.387,819,with_parents,Men,25–29,2021
+gap,High − Low,2002–04,11.109,1.965,20.254,0,with_parents,Men,25–29,2003
+gap,High − Low,2006–08,-1.421,-7.127,4.284,0,with_parents,Men,25–29,2007
+gap,High − Low,2010–12,-1.547,-7.323,4.23,0,with_parents,Men,25–29,2011
+gap,High − Low,2014–16,-1.159,-7.884,5.565,0,with_parents,Men,25–29,2015
+gap,High − Low,2018–24,5.835,0.111,11.558,0,with_parents,Men,25–29,2021
+gap change,High − Low,2018–24,7.381,-0.698,15.461,0,with_parents,Men,25–29,2021
+share,Low,2002–04,12.237,9.133,15.34,396,alone,Men,25–29,2003
+share,Low,2006–08,16.742,12.747,20.738,413,alone,Men,25–29,2007
+share,Low,2010–12,15.695,11.883,19.507,390,alone,Men,25–29,2011
+share,Low,2014–16,18.789,14.343,23.235,305,alone,Men,25–29,2015
+share,Low,2018–24,21.802,16.785,26.818,304,alone,Men,25–29,2021
+share,Medium,2002–04,14.571,12.823,16.319,1286,alone,Men,25–29,2003
+share,Medium,2006–08,15.294,13.477,17.112,1311,alone,Men,25–29,2007
+share,Medium,2010–12,14.367,12.5,16.234,1247,alone,Men,25–29,2011
+share,Medium,2014–16,16.844,14.756,18.932,1038,alone,Men,25–29,2015
+share,Medium,2018–24,20.675,18.511,22.839,1367,alone,Men,25–29,2021
+share,High,2002–04,17.761,15.003,20.519,658,alone,Men,25–29,2003
+share,High,2006–08,20.041,17.246,22.835,810,alone,Men,25–29,2007
+share,High,2010–12,20.954,18.206,23.701,819,alone,Men,25–29,2011
+share,High,2014–16,17.878,15.212,20.544,713,alone,Men,25–29,2015
+share,High,2018–24,21.671,19.068,24.275,1067,alone,Men,25–29,2021
+change,Low,2018–24,6.107,-0.14,12.354,304,alone,Men,25–29,2021
+change,Medium,2018–24,6.308,3.445,9.171,1247,alone,Men,25–29,2021
+change,High,2018–24,0.718,-3.051,4.486,819,alone,Men,25–29,2021
+gap,High − Low,2002–04,5.524,1.398,9.651,0,alone,Men,25–29,2003
+gap,High − Low,2006–08,3.298,-1.568,8.165,0,alone,Men,25–29,2007
+gap,High − Low,2010–12,5.259,0.566,9.952,0,alone,Men,25–29,2011
+gap,High − Low,2014–16,-0.911,-6.085,4.263,0,alone,Men,25–29,2015
+gap,High − Low,2018–24,-0.13,-5.76,5.5,0,alone,Men,25–29,2021
+gap change,High − Low,2018–24,-5.389,-12.655,1.877,0,alone,Men,25–29,2021
+share,Low,2002–04,53.147,47.821,58.472,396,couple,Men,25–29,2003
+share,Low,2006–08,46.584,41.443,51.726,413,couple,Men,25–29,2007
+share,Low,2010–12,45.672,40.111,51.232,390,couple,Men,25–29,2011
+share,Low,2014–16,42.925,36.783,49.066,305,couple,Men,25–29,2015
+share,Low,2018–24,46.759,40.496,53.022,306,couple,Men,25–29,2021
+share,Medium,2002–04,47.508,44.691,50.324,1286,couple,Men,25–29,2003
+share,Medium,2006–08,44.561,41.843,47.279,1313,couple,Men,25–29,2007
+share,Medium,2010–12,46.77,43.974,49.566,1247,couple,Men,25–29,2011
+share,Medium,2014–16,47.451,44.375,50.527,1038,couple,Men,25–29,2015
+share,Medium,2018–24,40.605,37.818,43.392,1371,couple,Men,25–29,2021
+share,High,2002–04,39.052,35.264,42.84,658,couple,Men,25–29,2003
+share,High,2006–08,44.808,41.215,48.401,810,couple,Men,25–29,2007
+share,High,2010–12,41.774,38.313,45.236,819,couple,Men,25–29,2011
+share,High,2014–16,42.019,38.319,45.719,713,couple,Men,25–29,2015
+share,High,2018–24,40.679,37.457,43.901,1069,couple,Men,25–29,2021
+change,Low,2018–24,1.087,-7.257,9.432,306,couple,Men,25–29,2021
+change,Medium,2018–24,-6.165,-10.116,-2.214,1247,couple,Men,25–29,2021
+change,High,2018–24,-1.095,-5.815,3.626,819,couple,Men,25–29,2021
+gap,High − Low,2002–04,-14.095,-20.6,-7.589,0,couple,Men,25–29,2003
+gap,High − Low,2006–08,-1.776,-8.02,4.467,0,couple,Men,25–29,2007
+gap,High − Low,2010–12,-3.897,-10.435,2.64,0,couple,Men,25–29,2011
+gap,High − Low,2014–16,-0.906,-8.053,6.241,0,couple,Men,25–29,2015
+gap,High − Low,2018–24,-6.08,-13.111,0.952,0,couple,Men,25–29,2021
+gap change,High − Low,2018–24,-2.182,-11.732,7.367,0,couple,Men,25–29,2021
+share,Low,2002–04,33.567,28.425,38.71,402,child_home,Men,25–29,2003
+share,Low,2006–08,31.751,26.858,36.644,417,child_home,Men,25–29,2007
+share,Low,2010–12,31.474,26.132,36.815,390,child_home,Men,25–29,2011
+share,Low,2014–16,28.094,22.49,33.697,306,child_home,Men,25–29,2015
+share,Low,2018–24,33.19,27.37,39.011,308,child_home,Men,25–29,2021
+share,Medium,2002–04,27.84,25.276,30.404,1296,child_home,Men,25–29,2003
+share,Medium,2006–08,23.48,21.061,25.9,1335,child_home,Men,25–29,2007
+share,Medium,2010–12,24.354,21.945,26.762,1250,child_home,Men,25–29,2011
+share,Medium,2014–16,22.568,19.983,25.153,1045,child_home,Men,25–29,2015
+share,Medium,2018–24,17.099,14.984,19.215,1377,child_home,Men,25–29,2021
+share,High,2002–04,14.782,11.888,17.676,662,child_home,Men,25–29,2003
+share,High,2006–08,13.173,10.861,15.485,816,child_home,Men,25–29,2007
+share,High,2010–12,12.097,9.845,14.349,820,child_home,Men,25–29,2011
+share,High,2014–16,12.485,10.047,14.922,716,child_home,Men,25–29,2015
+share,High,2018–24,8.996,7.102,10.891,1079,child_home,Men,25–29,2021
+change,Low,2018–24,1.717,-6.166,9.6,308,child_home,Men,25–29,2021
+change,Medium,2018–24,-7.254,-10.456,-4.053,1250,child_home,Men,25–29,2021
+change,High,2018–24,-3.101,-6.049,-0.152,820,child_home,Men,25–29,2021
+gap,High − Low,2002–04,-18.786,-24.68,-12.891,0,child_home,Men,25–29,2003
+gap,High − Low,2006–08,-18.578,-23.959,-13.197,0,child_home,Men,25–29,2007
+gap,High − Low,2010–12,-19.377,-25.164,-13.59,0,child_home,Men,25–29,2011
+gap,High − Low,2014–16,-15.609,-21.698,-9.52,0,child_home,Men,25–29,2015
+gap,High − Low,2018–24,-24.194,-30.288,-18.1,0,child_home,Men,25–29,2021
+gap change,High − Low,2018–24,-4.817,-13.199,3.565,0,child_home,Men,25–29,2021
+share,Low,2002–04,16.642,11.608,21.675,271,with_parents,Men,30–34,2003
+share,Low,2006–08,11.801,8.589,15.013,427,with_parents,Men,30–34,2007
+share,Low,2010–12,16.532,13.139,19.926,510,with_parents,Men,30–34,2011
+share,Low,2014–16,18.152,14.198,22.106,384,with_parents,Men,30–34,2015
+share,Low,2018–24,13.429,9.995,16.863,399,with_parents,Men,30–34,2021
+share,Medium,2002–04,16.491,13.373,19.609,795,with_parents,Men,30–34,2003
+share,Medium,2006–08,14.832,12.787,16.876,1448,with_parents,Men,30–34,2007
+share,Medium,2010–12,18.281,16.142,20.421,1370,with_parents,Men,30–34,2011
+share,Medium,2014–16,16.489,14.138,18.84,1174,with_parents,Men,30–34,2015
+share,Medium,2018–24,15.478,13.674,17.281,1759,with_parents,Men,30–34,2021
+share,High,2002–04,15.095,10.585,19.605,461,with_parents,Men,30–34,2003
+share,High,2006–08,13.734,11.013,16.455,1045,with_parents,Men,30–34,2007
+share,High,2010–12,12.298,9.97,14.626,1059,with_parents,Men,30–34,2011
+share,High,2014–16,14.126,11.384,16.868,997,with_parents,Men,30–34,2015
+share,High,2018–24,11.177,9.399,12.955,1541,with_parents,Men,30–34,2021
+change,Low,2018–24,-3.104,-7.911,1.703,399,with_parents,Men,30–34,2021
+change,Medium,2018–24,-2.804,-5.584,-0.023,1370,with_parents,Men,30–34,2021
+change,High,2018–24,-1.121,-4.063,1.821,1059,with_parents,Men,30–34,2021
+gap,High − Low,2002–04,-1.547,-8.262,5.168,0,with_parents,Men,30–34,2003
+gap,High − Low,2006–08,1.933,-2.276,6.141,0,with_parents,Men,30–34,2007
+gap,High − Low,2010–12,-4.234,-8.359,-0.109,0,with_parents,Men,30–34,2011
+gap,High − Low,2014–16,-4.026,-8.816,0.764,0,with_parents,Men,30–34,2015
+gap,High − Low,2018–24,-2.251,-6.116,1.613,0,with_parents,Men,30–34,2021
+gap change,High − Low,2018–24,1.983,-3.635,7.6,0,with_parents,Men,30–34,2021
+share,Low,2002–04,13.341,10.497,16.184,570,alone,Men,30–34,2003
+share,Low,2006–08,16.741,13.04,20.441,427,alone,Men,30–34,2007
+share,Low,2010–12,13.614,10.334,16.893,511,alone,Men,30–34,2011
+share,Low,2014–16,17.242,13.169,21.315,384,alone,Men,30–34,2015
+share,Low,2018–24,20.397,15.898,24.897,401,alone,Men,30–34,2021
+share,Medium,2002–04,12.88,11.26,14.5,1542,alone,Men,30–34,2003
+share,Medium,2006–08,13.603,11.872,15.333,1448,alone,Men,30–34,2007
+share,Medium,2010–12,14.786,12.954,16.618,1371,alone,Men,30–34,2011
+share,Medium,2014–16,15.744,13.779,17.708,1174,alone,Men,30–34,2015
+share,Medium,2018–24,17.808,15.906,19.71,1760,alone,Men,30–34,2021
+share,High,2002–04,16.655,14.343,18.966,894,alone,Men,30–34,2003
+share,High,2006–08,14.529,12.429,16.629,1045,alone,Men,30–34,2007
+share,High,2010–12,15.027,12.927,17.127,1059,alone,Men,30–34,2011
+share,High,2014–16,14.811,12.7,16.922,996,alone,Men,30–34,2015
+share,High,2018–24,18.478,16.398,20.558,1543,alone,Men,30–34,2021
+change,Low,2018–24,6.783,1.253,12.314,401,alone,Men,30–34,2021
+change,Medium,2018–24,3.022,0.385,5.659,1371,alone,Men,30–34,2021
+change,High,2018–24,3.451,0.503,6.4,1059,alone,Men,30–34,2021
+gap,High − Low,2002–04,3.314,-0.346,6.975,0,alone,Men,30–34,2003
+gap,High − Low,2006–08,-2.211,-6.474,2.051,0,alone,Men,30–34,2007
+gap,High − Low,2010–12,1.413,-2.483,5.309,0,alone,Men,30–34,2011
+gap,High − Low,2014–16,-2.431,-7.035,2.173,0,alone,Men,30–34,2015
+gap,High − Low,2018–24,-1.919,-6.847,3.009,0,alone,Men,30–34,2021
+gap change,High − Low,2018–24,-3.332,-9.569,2.904,0,alone,Men,30–34,2021
+share,Low,2002–04,63.368,58.931,67.805,570,couple,Men,30–34,2003
+share,Low,2006–08,69.326,64.539,74.114,427,couple,Men,30–34,2007
+share,Low,2010–12,63.575,58.929,68.221,511,couple,Men,30–34,2011
+share,Low,2014–16,60.739,55.389,66.09,384,couple,Men,30–34,2015
+share,Low,2018–24,60.141,54.5,65.783,401,couple,Men,30–34,2021
+share,Medium,2002–04,68.166,65.62,70.713,1542,couple,Men,30–34,2003
+share,Medium,2006–08,68.417,65.828,71.006,1448,couple,Men,30–34,2007
+share,Medium,2010–12,63.09,60.424,65.756,1371,couple,Men,30–34,2011
+share,Medium,2014–16,63.128,60.232,66.025,1174,couple,Men,30–34,2015
+share,Medium,2018–24,60.952,58.447,63.457,1766,couple,Men,30–34,2021
+share,High,2002–04,66.119,62.766,69.472,894,couple,Men,30–34,2003
+share,High,2006–08,68.963,65.886,72.039,1045,couple,Men,30–34,2007
+share,High,2010–12,67.563,64.556,70.57,1059,couple,Men,30–34,2011
+share,High,2014–16,64.597,61.396,67.797,997,couple,Men,30–34,2015
+share,High,2018–24,64.812,62.179,67.444,1549,couple,Men,30–34,2021
+change,Low,2018–24,-3.434,-10.712,3.845,401,couple,Men,30–34,2021
+change,Medium,2018–24,-2.138,-5.792,1.516,1371,couple,Men,30–34,2021
+change,High,2018–24,-2.751,-6.751,1.249,1059,couple,Men,30–34,2021
+gap,High − Low,2002–04,2.751,-2.799,8.302,0,couple,Men,30–34,2003
+gap,High − Low,2006–08,-0.364,-6.058,5.331,0,couple,Men,30–34,2007
+gap,High − Low,2010–12,3.988,-1.554,9.529,0,couple,Men,30–34,2011
+gap,High − Low,2014–16,3.857,-2.373,10.087,0,couple,Men,30–34,2015
+gap,High − Low,2018–24,4.67,-1.528,10.869,0,couple,Men,30–34,2021
+gap change,High − Low,2018–24,0.683,-7.59,8.955,0,couple,Men,30–34,2021
+share,Low,2002–04,52.091,47.396,56.786,576,child_home,Men,30–34,2003
+share,Low,2006–08,53.894,48.699,59.089,428,child_home,Men,30–34,2007
+share,Low,2010–12,50.286,45.464,55.109,514,child_home,Men,30–34,2011
+share,Low,2014–16,47.769,42.373,53.166,387,child_home,Men,30–34,2015
+share,Low,2018–24,47.291,41.513,53.069,403,child_home,Men,30–34,2021
+share,Medium,2002–04,52.493,49.811,55.175,1551,child_home,Men,30–34,2003
+share,Medium,2006–08,48.75,46.041,51.459,1470,child_home,Men,30–34,2007
+share,Medium,2010–12,44.81,42.093,47.527,1377,child_home,Men,30–34,2011
+share,Medium,2014–16,43.697,40.778,46.616,1177,child_home,Men,30–34,2015
+share,Medium,2018–24,38.881,36.403,41.36,1772,child_home,Men,30–34,2021
+share,High,2002–04,42.89,39.511,46.268,898,child_home,Men,30–34,2003
+share,High,2006–08,40.218,37.183,43.252,1049,child_home,Men,30–34,2007
+share,High,2010–12,42.232,39.196,45.267,1060,child_home,Men,30–34,2011
+share,High,2014–16,36.833,33.827,39.838,1006,child_home,Men,30–34,2015
+share,High,2018–24,32.365,29.912,34.819,1556,child_home,Men,30–34,2021
+change,Low,2018–24,-2.995,-10.503,4.512,403,child_home,Men,30–34,2021
+change,Medium,2018–24,-5.929,-9.597,-2.261,1377,child_home,Men,30–34,2021
+change,High,2018–24,-9.866,-13.778,-5.954,1060,child_home,Men,30–34,2021
+gap,High − Low,2002–04,-9.201,-14.957,-3.445,0,child_home,Men,30–34,2003
+gap,High − Low,2006–08,-13.676,-19.677,-7.676,0,child_home,Men,30–34,2007
+gap,High − Low,2010–12,-8.055,-13.755,-2.355,0,child_home,Men,30–34,2011
+gap,High − Low,2014–16,-10.936,-17.099,-4.774,0,child_home,Men,30–34,2015
+gap,High − Low,2018–24,-14.926,-21.181,-8.67,0,child_home,Men,30–34,2021
+gap change,High − Low,2018–24,-6.871,-15.312,1.57,0,child_home,Men,30–34,2021
+share,Low,2002–04,11.856,8.266,15.447,339,with_parents,Men,35–39,2003
+share,Low,2006–08,9.031,6.513,11.55,607,with_parents,Men,35–39,2007
+share,Low,2010–12,8.726,6.405,11.048,571,with_parents,Men,35–39,2011
+share,Low,2014–16,10.701,7.582,13.819,402,with_parents,Men,35–39,2015
+share,Low,2018–24,13.165,9.793,16.538,477,with_parents,Men,35–39,2021
+share,Medium,2002–04,10.985,8.306,13.665,846,with_parents,Men,35–39,2003
+share,Medium,2006–08,7.509,5.971,9.047,1598,with_parents,Men,35–39,2007
+share,Medium,2010–12,8.523,7.034,10.012,1520,with_parents,Men,35–39,2011
+share,Medium,2014–16,9.014,7.051,10.978,1180,with_parents,Men,35–39,2015
+share,Medium,2018–24,9.023,7.623,10.424,1937,with_parents,Men,35–39,2021
+share,High,2002–04,7.181,3.879,10.484,456,with_parents,Men,35–39,2003
+share,High,2006–08,5.815,3.982,7.648,1082,with_parents,Men,35–39,2007
+share,High,2010–12,7.447,5.608,9.285,1115,with_parents,Men,35–39,2011
+share,High,2014–16,5.177,3.482,6.872,1076,with_parents,Men,35–39,2015
+share,High,2018–24,6.009,4.74,7.279,1755,with_parents,Men,35–39,2021
+change,Low,2018–24,4.439,0.349,8.529,477,with_parents,Men,35–39,2021
+change,Medium,2018–24,0.5,-1.54,2.54,1520,with_parents,Men,35–39,2021
+change,High,2018–24,-1.437,-3.676,0.801,1115,with_parents,Men,35–39,2021
+gap,High − Low,2002–04,-4.675,-9.545,0.195,0,with_parents,Men,35–39,2003
+gap,High − Low,2006–08,-3.216,-6.316,-0.117,0,with_parents,Men,35–39,2007
+gap,High − Low,2010–12,-1.28,-4.242,1.682,0,with_parents,Men,35–39,2011
+gap,High − Low,2014–16,-5.523,-9.082,-1.965,0,with_parents,Men,35–39,2015
+gap,High − Low,2018–24,-7.156,-10.747,-3.566,0,with_parents,Men,35–39,2021
+gap change,High − Low,2018–24,-5.876,-10.499,-1.254,0,with_parents,Men,35–39,2021
+share,Low,2002–04,9.929,7.796,12.062,703,alone,Men,35–39,2003
+share,Low,2006–08,12.318,9.518,15.118,607,alone,Men,35–39,2007
+share,Low,2010–12,15.952,12.733,19.171,571,alone,Men,35–39,2011
+share,Low,2014–16,15.637,11.578,19.696,402,alone,Men,35–39,2015
+share,Low,2018–24,13.218,10.169,16.268,479,alone,Men,35–39,2021
+share,Medium,2002–04,11.4,9.969,12.83,1669,alone,Men,35–39,2003
+share,Medium,2006–08,11.332,9.87,12.794,1598,alone,Men,35–39,2007
+share,Medium,2010–12,12.423,10.794,14.052,1522,alone,Men,35–39,2011
+share,Medium,2014–16,13.729,11.854,15.603,1178,alone,Men,35–39,2015
+share,Medium,2018–24,15.98,14.288,17.672,1940,alone,Men,35–39,2021
+share,High,2002–04,11.051,9.23,12.873,920,alone,Men,35–39,2003
+share,High,2006–08,12.769,10.82,14.719,1082,alone,Men,35–39,2007
+share,High,2010–12,13.16,11.276,15.043,1115,alone,Men,35–39,2011
+share,High,2014–16,11.942,10.072,13.812,1076,alone,Men,35–39,2015
+share,High,2018–24,13.257,11.656,14.858,1757,alone,Men,35–39,2021
+change,Low,2018–24,-2.734,-7.121,1.654,479,alone,Men,35–39,2021
+change,Medium,2018–24,3.557,1.225,5.89,1522,alone,Men,35–39,2021
+change,High,2018–24,0.098,-2.369,2.564,1115,alone,Men,35–39,2021
+gap,High − Low,2002–04,1.123,-1.677,3.922,0,alone,Men,35–39,2003
+gap,High − Low,2006–08,0.451,-2.96,3.863,0,alone,Men,35–39,2007
+gap,High − Low,2010–12,-2.792,-6.53,0.945,0,alone,Men,35–39,2011
+gap,High − Low,2014–16,-3.695,-8.156,0.766,0,alone,Men,35–39,2015
+gap,High − Low,2018–24,0.039,-3.392,3.47,0,alone,Men,35–39,2021
+gap change,High − Low,2018–24,2.831,-2.202,7.865,0,alone,Men,35–39,2021
+share,Low,2002–04,73.677,70.187,77.168,703,couple,Men,35–39,2003
+share,Low,2006–08,75.025,71.177,78.873,607,couple,Men,35–39,2007
+share,Low,2010–12,70.056,65.982,74.13,572,couple,Men,35–39,2011
+share,Low,2014–16,68.377,63.313,73.442,402,couple,Men,35–39,2015
+share,Low,2018–24,67.46,62.699,72.222,480,couple,Men,35–39,2021
+share,Medium,2002–04,75.567,73.347,77.787,1669,couple,Men,35–39,2003
+share,Medium,2006–08,78.626,76.501,80.75,1598,couple,Men,35–39,2007
+share,Medium,2010–12,75.891,73.652,78.13,1522,couple,Men,35–39,2011
+share,Medium,2014–16,73.146,70.479,75.813,1180,couple,Men,35–39,2015
+share,Medium,2018–24,70.528,68.303,72.754,1945,couple,Men,35–39,2021
+share,High,2002–04,80.506,77.896,83.116,920,couple,Men,35–39,2003
+share,High,2006–08,79.594,77.043,82.146,1082,couple,Men,35–39,2007
+share,High,2010–12,76.872,74.295,79.449,1115,couple,Men,35–39,2011
+share,High,2014–16,77.658,74.941,80.375,1076,couple,Men,35–39,2015
+share,High,2018–24,77.47,75.368,79.573,1760,couple,Men,35–39,2021
+change,Low,2018–24,-2.596,-8.837,3.646,480,couple,Men,35–39,2021
+change,Medium,2018–24,-5.362,-8.505,-2.219,1522,couple,Men,35–39,2021
+change,High,2018–24,0.599,-2.727,3.925,1115,couple,Men,35–39,2021
+gap,High − Low,2002–04,6.829,2.479,11.179,0,couple,Men,35–39,2003
+gap,High − Low,2006–08,4.569,-0.036,9.175,0,couple,Men,35–39,2007
+gap,High − Low,2010–12,6.816,1.992,11.64,0,couple,Men,35–39,2011
+gap,High − Low,2014–16,9.28,3.544,15.016,0,couple,Men,35–39,2015
+gap,High − Low,2018–24,10.01,4.822,15.198,0,couple,Men,35–39,2021
+gap change,High − Low,2018–24,3.194,-3.853,10.242,0,couple,Men,35–39,2021
+share,Low,2002–04,66.486,62.733,70.24,705,child_home,Men,35–39,2003
+share,Low,2006–08,67.627,63.479,71.774,609,child_home,Men,35–39,2007
+share,Low,2010–12,59.71,55.242,64.178,572,child_home,Men,35–39,2011
+share,Low,2014–16,62.623,57.294,67.952,402,child_home,Men,35–39,2015
+share,Low,2018–24,57.938,52.983,62.892,482,child_home,Men,35–39,2021
+share,Medium,2002–04,65.471,63.002,67.94,1681,child_home,Men,35–39,2003
+share,Medium,2006–08,66.503,64.048,68.958,1609,child_home,Men,35–39,2007
+share,Medium,2010–12,64.35,61.822,66.877,1523,child_home,Men,35–39,2011
+share,Medium,2014–16,61.307,58.373,64.241,1187,child_home,Men,35–39,2015
+share,Medium,2018–24,57.002,54.562,59.442,1952,child_home,Men,35–39,2021
+share,High,2002–04,66.774,63.612,69.936,924,child_home,Men,35–39,2003
+share,High,2006–08,63.995,60.977,67.013,1083,child_home,Men,35–39,2007
+share,High,2010–12,60.964,57.991,63.937,1121,child_home,Men,35–39,2011
+share,High,2014–16,60.865,57.774,63.956,1080,child_home,Men,35–39,2015
+share,High,2018–24,57.699,55.182,60.216,1765,child_home,Men,35–39,2021
+change,Low,2018–24,-1.772,-8.409,4.865,482,child_home,Men,35–39,2021
+change,Medium,2018–24,-7.348,-10.846,-3.85,1523,child_home,Men,35–39,2021
+change,High,2018–24,-3.265,-7.157,0.627,1121,child_home,Men,35–39,2021
+gap,High − Low,2002–04,0.288,-4.613,5.188,0,child_home,Men,35–39,2003
+gap,High − Low,2006–08,-3.632,-8.742,1.478,0,child_home,Men,35–39,2007
+gap,High − Low,2010–12,1.254,-4.108,6.616,0,child_home,Men,35–39,2011
+gap,High − Low,2014–16,-1.758,-7.899,4.384,0,child_home,Men,35–39,2015
+gap,High − Low,2018–24,-0.239,-5.77,5.293,0,child_home,Men,35–39,2021
+gap change,High − Low,2018–24,-1.493,-9.152,6.166,0,child_home,Men,35–39,2021

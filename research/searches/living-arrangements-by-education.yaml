@@ -1,0 +1,102 @@
+id: living-arrangements-by-education
+question: >-
+  Share of people aged 25-39 living with parents, alone, with a partner or with a child, by their own education, sex and year
+  from about 2010, in countries other than the UK.
+status: partial
+answer: >-
+  No statistics office was found that publishes it, so it was computed from microdata for the US, Spain, France, Italy, Mexico, Peru,
+  Argentina, Colombia, Brazil and Chile (analysis/NSO/outputs/living_arrangements_by_education.csv), and for 28
+  European countries pooled from the European Social Survey. Nothing usable was found for
+  Canada, Germany, the Netherlands, the Nordic countries, Australia, Japan, South Korea or Taiwan.
+factors: [partnership-formation, leaving-home, education]
+measurables: [share-in-couple, leaving-home-timing, educational-attainment]
+countries: [USA, ESP, FRATNP, ITA, MEX, PER, ARG, COL, BRA, CHL, CAN, NLD, DEUTNP, AUS, JPN, KOR, TWN, SWE, FIN, NOR, DNK]
+pages: [docs/detail/coupling-by-education.md]
+sources: [census-acs-pums, ine-epa-microdata, insee-indreg, istat-avq-public-use, inegi-enigh, inei-enaho-microdata, indec-eph-microdata, dane-geih-microdata, ibge-pnad-microdata, casen-microdata, ess-integrated]
+attempts:
+  - date: 2027-01-02
+    tried: Microdata already used for living-arrangements.md (ACS, EPA, INDREG, ENIGH, ENAHO, EPH, GEIH, PNAD, PNAD Continua, CASEN), adding education
+    outcome: found
+    why: >-
+      Variables: SCHL, NFORMA, DIPL or DIPL_15, NIVELAPROB with GRADOAPROB and ANTEC_ESC, P301A (ENAHO module 500, not 200), NIVEL_ED,
+      P6220 or P3043, V4745, VD3004, educc. Whose child is whose is not shown in EPH, GEIH before 2022 or PNAD Continua.
+  - date: 2027-01-02
+    tried: Istat Aspetti della vita quotidiana public-use files 2013-2024
+    url: https://www.istat.it/microdati/aspetti-della-vita-quotidiana/
+    outcome: partial
+    why: >-
+      Ages 25-34 in one band, 200-1,100 people a year per sex and level. Coupling is up to 8 points below the Labour Force Survey in 2021 and 2022,
+      but within 2 in 2013 and 2024.
+  - date: 2027-01-02
+    tried: Istat IstatData 723_1208 and 723_1040 (role in household by education) and 83_63_120 (young people living in the family)
+    outcome: lacks-it
+    why: Education is crossed with role in the household only for ages 25-64 together; 83_63_120 has no education.
+  - date: 2027-01-02
+    tried: Statistics Canada General Social Survey on Family 2006, 2011 and 2017, LIVARR12 by education
+    url: https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm
+    outcome: unreliable
+    why: >-
+      At 25-34 in 2011 it has 6% of men alone and 60% with a partner, against 14% and 51% in the census, and the levels jump between
+      rounds. Fewer than 100 people per sex below upper secondary in 2011 and 2017.
+  - date: 2027-01-02
+    tried: "Statistics Canada, The Daily 15 February 2019 (adults living with their parents, GSS 2017)"
+    url: https://www150.statcan.gc.ca/n1/daily-quotidien/190215/dq190215a-eng.htm
+    outcome: lacks-it
+    why: Gives school attendance, not education completed.
+  - date: 2027-01-02
+    tried: Statistics Canada Insights on Canadian Society 2016, article 14639 (living arrangements of young adults)
+    url: https://www150.statcan.gc.ca/n1/pub/75-006-x/2016001/article/14639-eng.htm
+    outcome: blocked
+    why: HTTP 403 to automated fetches.
+    retry: Open in the user's Chrome.
+  - date: 2027-01-02
+    tried: AIFS, Young people living with their parents, and Young Australians Housing PDF (August 2026)
+    url: https://aifs.gov.au/research/facts-and-figures/young-people-living-their-parents
+    outcome: blocked
+    why: HTTP 403 to automated fetches. Search extracts mention income, region and disability, not education.
+    retry: Open in the user's Chrome.
+  - date: 2027-01-02
+    tried: CBS, De groeiende groep jongvolwassen thuiswonenden (2023) and Twintigers, tegenwoordig en toen (2024)
+    url: https://www.cbs.nl/nl-nl/longread/statistische-trends/2023/de-groeiende-groep-jongvolwassen-thuiswonenden/4-resultaten
+    outcome: lacks-it
+    why: Living with parents by type of course for current students at 18-30, 2011-2020, not by education completed.
+  - date: 2027-01-02
+    tried: Statistics Korea, change in the young generation 2000-2020 (HWPX already downloaded)
+    outcome: lacks-it
+    why: Education of all young people and living arrangements are separate sections. Crossed only with whether studies have ended.
+  - date: 2027-01-02
+    tried: >-
+      Web searches for Korea, Japan and Taiwan: "young adults living with parents by educational attainment census", "인구주택총조사 청년세대 부모동거 1인가구 교육정도별",
+      "親と同居の未婚者 学歴別 割合 国勢調査 出生動向基本調査"
+    outcome: nothing-found
+    why: Living alone at 25-34 by education from Korean census samples 1980-2020 is described in a paper that was not opened (Park and Choi).
+  - date: 2027-01-02
+    tried: >-
+      Web searches for Germany: "living arrangements of young adults by education level Mikrozensus SOEP", "Kinder im Elternhaus junge Erwachsene nach Bildungsabschluss"
+    outcome: nothing-found
+    why: Destatis releases on living with parents give age and sex only.
+  - date: 2027-01-02
+    tried: >-
+      Web searches for the Nordic countries and Europe: "educational gradient leaving parental home register data living alone by education",
+      "parental co-residence educational differences EU-SILC EU-LFS trends"
+    outcome: nothing-found
+    why: Papers on the timing of leaving home (Schwanitz 2017, 17 countries), no shares by year.
+  - date: 2027-01-02
+    tried: European Social Survey rounds 1-11, household grid by education, 28 countries pooled
+    outcome: partial
+    why: >-
+      Too few people for single countries. Alone, partner and child are usable. The trend in living with parents is not: -2 points at 25-34
+      from 2010-12 to 2018-24, against +2 in EU-SILC (ilc_lvps08) in the same 26 countries.
+      By region it agrees in the Nordic countries and roughly in Western Europe, but not in Southern or Eastern Europe.
+  - date: 2027-01-02
+    tried: Eurostat lfst_hhinded (EU-LFS household type by education)
+    url: https://ec.europa.eu/eurostat/databrowser/view/lfst_hhinded/default/table
+    outcome: partial
+    why: Has living alone and in a couple by education and sex, but only for ages 25-49, and not living with parents. Break in 2021.
+next:
+  - Korean census 2% samples (MDIS, registration) and the paper on living alone by education.
+  - IPUMS International census samples (registration) for other countries.
+  - Canadian census public-use files 2011, 2016 and 2021.
+notes: >-
+  The UK is in living-with-parents-by-education-uk, all education levels together in the living-arrangements-* entries, and coupling alone by education
+  in sex-and-coupling-by-education.
