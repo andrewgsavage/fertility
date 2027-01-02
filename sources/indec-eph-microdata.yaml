@@ -6,6 +6,8 @@ url: https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos
 local:
 - data/NSO/living_arrangements/
 scripts:
+- analysis/NSO/scripts/living_arrangements/by_education.py
+- analysis/NSO/scripts/living_arrangements_by_education.py
 - analysis/NSO/scripts/coupling_by_earnings_latam.py
 - analysis/NSO/scripts/coupling_latam_extract.py
 - analysis/NSO/scripts/living_arrangements/latam_other.py
@@ -13,4 +15,5 @@ scripts:
 countries:
 - ARG
 measurables:
+- educational-attainment
 - share-in-couple

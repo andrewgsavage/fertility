@@ -1,0 +1,21 @@
+id: statcan-census-pumf-individuals
+type: dataset
+title: Census public-use microdata files, individuals, 2011 (National Household Survey), 2016 and 2021
+publisher: Statistics Canada
+url: https://www150.statcan.gc.ca/n1/pub/98m0001x/2023001/cen21_ind_98m0001x_part_rec21.zip
+local:
+- data/NSO/living_arrangements/can/
+period:
+- 2011
+- 2021
+scripts:
+- analysis/NSO/scripts/living_arrangements/americas_more.py
+- analysis/NSO/scripts/living_arrangements/by_education.py
+notes: 2.7% of the population. CFSTAT and HDGREE. Shares living with a partner, parents or alone match the published census tables within about 1 point.
+accessed: 2027-01-02
+countries:
+- CAN
+measurables:
+- share-in-couple
+- leaving-home-timing
+- educational-attainment

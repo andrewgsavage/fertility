@@ -1,0 +1,68 @@
+id: germany-zensus-database
+question: >-
+  What Germany's census database (Zensusdatenbank, 2011 and 2022) holds on births, children, partnership,
+  marriage, living arrangements, education and housing by age, and whether the two censuses can be compared.
+status: partial
+answer: >-
+  1,897 tables, 12 topics, two dates only (9 May 2011 and 15 May 2022). No births, children ever born or
+  parity. Useful by sex and 5-year age in both years: marital status, household type and family type. Marital
+  status by education and 5-year age in both years. Education by household type and 5-year age in 2011 only.
+  Never married and living alone by age are on the marriage and living arrangements pages.
+countries: [DEU]
+pages: [docs/detail/marriage.md, docs/detail/living-arrangements.md]
+sources: [destatis-zensusdatenbank]
+attempts:
+  - date: 2027-01-02
+    tried: Zensusdatenbank, full catalogue of statistics, tables and variables
+    url: https://ergebnisse.zensus2022.de/datenbank/online/
+    outcome: lacks-it
+    why: No variable for births, children ever born, birth order, age at first birth or wanting children. Family tables count children now in the household, through family size.
+  - date: 2027-01-02
+    tried: Marital status by sex and 5-year age, tables 1000A-3022 (2022) and 1000X-3011 (2011)
+    outcome: found
+    why: All residents, Germany and Länder. Women never married 25-29 68.0% to 72.5%, 30-34 41.7% to 47.3%, 35-39 25.7% to 32.5%.
+  - date: 2027-01-02
+    tried: Household type by sex, marital status and 5-year age, tables 1000A-4032 (2022) and 1000X-4005 (2011)
+    outcome: partial
+    why: >-
+      Gives the type of household a person lives in, not their place in it, so an adult living with married parents
+      counts under "married couples". Living alone is clean. Living with a partner or with parents can't be read off
+      directly, worst under 30.
+  - date: 2027-01-02
+    tried: Household type with age of children, by sex and age group, table 1000A-3111 (2011 and 2022 in one table)
+    outcome: partial
+    why: >-
+      Ages 20-29 and 30-39 only. Women in a household type with a child under 18, 62.5% to 60.7% at 30-39 and 26.1%
+      to 22.7% at 20-29. A daughter living with a sibling under 18 is counted too, so the figures at 20-29 are too high.
+  - date: 2027-01-02
+    tried: Marital status by education, sex and 5-year age, tables 2000S-4010 and 2000S-4034 (2022) and 2000X-4039 (2011)
+    outcome: partial
+    why: >-
+      From the household sample, ages 15 and over. Education categories differ. 2000S-4010 (BILBA5, vocational
+      qualification in detail) is closer to the 2011 categories than the ISCED version in 2000S-4034, but splits
+      bachelor, master and diploma where 2011 splits university and applied-sciences degrees.
+      Don't compare the two years: the 2022 table information says changes in method make the education variables
+      (vocational, school and ISCED) not comparable with 2011.
+  - date: 2027-01-02
+    tried: Education by household type, sex and 5-year age, 2000X-5012 (2011), and 2022 tables 2000S-2028, -2029, -2037, -2048, -2058, -2059
+    outcome: partial
+    why: The 2022 tables cross education with household or family type but not age, so there is no trend by education and age.
+  - date: 2027-01-02
+    tried: Documented web service, https://ergebnisse.zensus2022.de/api/rest/2020/
+    outcome: blocked
+    why: Catalogue calls need an account; guest name refused (Code 15).
+    retry: Not needed for default table layouts, see notes. Otherwise a free account (needs the user).
+next:
+  - "District and municipality tables: 1000A-3016 has marital status by sex and 11 age groups for 10,786 municipalities in its default layout. Could be joined to district birth rates."
+  - "Age by rent, tenure and marital status (1000A-3061, 1000A-3070 to -3077) for the housing factor, 2022 only; not downloaded."
+  - "Census 2011 Public Use File, for a person's place in the family; see germany-mikrozensus-microdata."
+notes: >-
+  The website's own JSON service needs no login: https://ergebnisse.zensus2022.de/proxy/api/rest/ with
+  statistics, variables, variables/{code}/values, statistics/{code}/tables, tables/{code}/structure and
+  tables/{code}/data (JSON-stat, one dataset per layout). tables/{code}/data returns the table's default layout,
+  so a table listing several alternative variables gives only some of them; choose one whose variables are all in
+  the default. Topic codes ending X are 2011 on 2011 boundaries; the others are 2022, and some of those also
+  hold 2011 (1000A-3111, 1000A-2018, 6000F-1001 to -1004, -2001, -2003 and -2004, among those checked).
+  Immigration changed who is counted between the two dates: in 2022, 67% of immigrant women aged 30-34 had ever
+  married, against 48% of women with no immigration history (1000A-4009). Licence: Datenlizenz Deutschland
+  Namensnennung 2.0.

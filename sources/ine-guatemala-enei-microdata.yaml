@@ -1,0 +1,21 @@
+id: ine-guatemala-enei-microdata
+type: dataset
+title: Encuesta Nacional de Empleo e Ingresos (ENEI), microdata
+publisher: INE, Guatemala
+url: https://datos.ine.gob.gt/dataset
+local:
+- data/NSO/living_arrangements/gtm/
+period:
+- 2010
+- 2021
+scripts:
+- analysis/NSO/scripts/living_arrangements/americas_more.py
+- analysis/NSO/scripts/living_arrangements/by_education.py
+notes: No education level in the 2012 file. The 2011 file numbers upper secondary grades from 1, the others from 4. Few people with tertiary education.
+accessed: 2027-01-02
+countries:
+- GTM
+measurables:
+- share-in-couple
+- leaving-home-timing
+- educational-attainment

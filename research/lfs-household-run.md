@@ -5,7 +5,7 @@ script on them or read their folder.** Work only from the finished table once a 
 
 It gives the share of men and women aged 16–49 who live with a partner (married or cohabiting), with parents or alone,
 and who live with a dependent child or a child under 1. Figures are by single year of age and five-year band, by degree
-and by level of qualification below a degree from age 25, by country of birth, and for the child measures by whether the person is in a couple.
+and by level of qualification below a degree from age 25 (from 20 for people who aren't full-time students), by country of birth, and for the child measures by whether the person is in a couple.
 ONS's published living arrangements don't give these by narrow age and education together.
 
 ## 1. Register and download
@@ -78,6 +78,11 @@ Then copy `lfs_living_arrangements.csv` to `analysis/ONS/intermediate/` and tell
 
 ## 4. Before using the numbers
 
+- **Fourth run, 2027-01-02:** added education at 20–24 without full-time students, and everyone at 16–24 split by whether they are one
+  (`student`). Every earlier figure came out the same. Each file's line should name CURED (to 2007)
+  or CURED8 (since). "NO CURRENT EDUCATION" means the file lacks both, so that year has no education at 20–24: tell the agent.
+- **Full-time students** are codes 1–3 of CURED or CURED8, ONS's own definition. The codes are the same in the guides for 2002, 2007, 2010, 2013,
+  2017, 2022 and 2026. People whose answer isn't known count as not students, as in ONS's own count per household.
 - **Third run, 2026-12-31:** added qualifications below a degree, country of birth and 1992, 1994 and 1995. Every earlier figure came out the same.
   CRY01 uses CRY12's country codes from 2007. "NO COUNTRY OF BIRTH" on a file's line means the
   file lacks CRY12, CRY01 and CRY: tell the agent.

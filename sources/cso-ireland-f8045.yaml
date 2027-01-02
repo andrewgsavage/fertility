@@ -1,0 +1,19 @@
+id: cso-ireland-f8045
+type: dataset
+title: Population aged 18 years and over still living with their parents, by education (F8045), with population by education (F8037)
+publisher: Central Statistics Office, Ireland
+url: https://data.cso.ie/table/F8045
+local:
+- data/NSO/living_arrangements/irl/
+period:
+- 2011
+- 2022
+scripts:
+- analysis/NSO/scripts/living_with_parents_by_education_ireland.py
+notes: Censuses 2011, 2016 and 2022, ages 25-34 and 35-44 by sex. Education unknown for 13% (2011) to 18% (2022) of people aged 25-34, who are less likely to live with parents.
+accessed: 2027-01-02
+countries:
+- IRL
+measurables:
+- leaving-home-timing
+- educational-attainment

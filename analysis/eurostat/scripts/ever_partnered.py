@@ -10,6 +10,8 @@ rounds 1-8, the household grid rshipa2... from 2) or have done (chldhhe, asked o
 fathered a child (bthcld, rounds 3 and 9), for checking it.
 Controls used by Sturm and Van Bavel 2024: `religious` (belongs to a religion, rlgblg), `outside` (born outside Europe,
 brncntr and cntbrth) and `parents` (which parents have upper secondary education or more, edulvlfa/ma or edulvlfb/mb).
+Where people live now: `with_parents` (no partner, and a parent or parent-in-law in the household grid, which round 1 lacks), `parent_home` (the same, partner or not),
+`alone` (one-person household, hhmmb) and `child_home` (a child as in `child` in the household now).
 Input (not tracked in git): data/eurostat/ess/*.zip (see sources/ess-integrated.yaml)
 """
 
@@ -31,7 +33,7 @@ EDU = ["Low", "Medium", "High"]
 COLS = {"essround", "cntry", "gndr", "agea", "yrbrn", "inwyr", "inwyys", "pspwght", "edulvla", "edulvlb", "partner", "icpart1",
         "rshpsts", "marital", "maritala", "maritalb", "dvrcdev", "dvrcdeva", "lvgptne", "lvgptnea", "evlvptn",
         "lvptnyr", "edctn", "brncntr", "rlgblg", "cntbrth", "cntbrtha", "cntbrthb", "cntbrthc", "cntbrthd", "edulvlfa", "edulvlma",
-        "edulvlfb", "edulvlmb", "chldhm", "chldhhe", "bthcld"}
+        "edulvlfb", "edulvlmb", "chldhm", "chldhhe", "bthcld", "hhmmb"}
 # Countries of birth counted as in Europe, with the codes for East Germany, the USSR, Czechoslovakia and Yugoslavia.
 # Turkey and the Caucasus count as outside.
 EUROPE = set("""AD AL AT AX BA BE BG BY CH CS CY CZ DE DK EE ES FI FO FR GB GG GI GR HR HU IE IM IS IT JE LI LT LU LV MC MD ME MK MT
@@ -61,6 +63,13 @@ def one_round(path):
     d.loc[d.couple.isna(), "ever"] = np.nan
     here = d[[c for c in d if c.startswith("rshipa")]].eq(2).any(axis=1) | (d.chldhm.eq(1) if "chldhm" in d else False)
     d["child"] = np.select([here | d.chldhhe.isin([1, 6]), d.chldhhe.eq(2)], [1.0, 0.0], np.nan)
+    d["child_home"] = here.astype(float)
+    d["alone"] = d.hhmmb.eq(1).astype(float).where(d.hhmmb.between(1, 60) & d.couple.notna())
+    grid = d[[c for c in d if c.startswith("rshipa")]]
+    if len(grid.columns):
+        known = d.couple.eq(1) | d.hhmmb.eq(1) | grid.isin(range(1, 7)).any(axis=1)
+        d["parent_home"] = grid.eq(3).any(axis=1).astype(float).where(known & d.couple.notna())
+        d["with_parents"] = d.parent_home * d.couple.eq(0)
     if "bthcld" in d:
         d["birth"] = d.bthcld.map({1: 1.0, 2: 0.0})
     d["enrolled"] = d.edctn.eq(1)
@@ -80,7 +89,7 @@ def one_round(path):
 
 def load(lo=20, hi=45):
     paths = sorted((DATA / "ess").glob("*.zip"), key=lambda p: int(re.match(r"ESS(\d+)", p.name)[1]))
-    keep = ["essround", "cntry", "gndr", "agea", "yrbrn", "pspwght", "edu", "couple", "ever", "enrolled", "religious", "outside", "parents", "first_age", "ever_3m", "child", "birth"]
+    keep = ["essround", "cntry", "gndr", "agea", "yrbrn", "pspwght", "edu", "couple", "ever", "enrolled", "religious", "outside", "parents", "first_age", "ever_3m", "child", "birth", "parent_home", "with_parents", "alone", "child_home"]
     d = pd.concat([one_round(p).query("@lo <= agea <= @hi").reindex(columns=keep) for p in paths], ignore_index=True)
     d["region"] = d.cntry.map({c: r for r, cs in REGIONS.items() for c in cs})
     d["sex"] = d.gndr.map({1: "Men", 2: "Women"})

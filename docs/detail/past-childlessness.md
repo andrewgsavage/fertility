@@ -155,6 +155,38 @@ Statistics Estonia, register-based: [RV096](https://andmed.stat.ee/en/stat/RV096
 
 Childlessness at 25–34 rose at every level, most for women with upper secondary education. At 35–44 the rises were small.
 
+### Germany, by age
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/nso/germany_childlessness_by_age.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Women without a child (%)**
+
+| Age | 2008 | 2012 | 2016 | 2018 | 2022 |
+|---|--:|--:|--:|--:|--:|
+| 20–24 | 89 | 90 | 91 | 91 | 93 |
+| 25–29 | 67 | 68 | 70 | 72 | 74 |
+| 30–34 | 40 | 42 | 42 | 45 | 45 |
+| 35–39 | 26 | 26 | 25 | 27 | 26 |
+| 40–44 | 20 | 22 | 21 | 22 | 21 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Destatis, [Frauen nach Zahl der geborenen Kinder](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Geburten/Publikationen/Downloads-Geburten/statistischer-bericht-frauen-zahl-geborene-Kinder-endergebnisse-5126106229005.html), Mikrozensus 2022, table 12612-02, with the 2008, 2012, 2016 and 2018 rounds. A 1% household survey. The question on children born is asked only in these years and answering it is voluntary. Published in whole percent, so changes of 1 point may be rounding. For women aged 20–24 in 2022 the publication gives 93% in its data sheet, used here, and 92% in its printed table. The survey was redesigned in 2020 and the 2022 figures cover private households only, so 2018 to 2022 is less comparable.
+```
+:::
+
+::::
+
+Childlessness has risen among women in Germany in their 20s and early 30s. Between 2012 and 2022 the share of women aged 25–29 without a child rose from 68% to 74%. At 35–44 it has barely changed since 2012, at about a quarter of women aged 35–39 and a fifth of those aged 40–44.
+
 ### South Korea, census data
 
 ::::{tab-set}

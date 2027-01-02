@@ -1,0 +1,86 @@
+id: coresidence-glad
+type: dataset
+title: "CORESIDENCE_GLAD: The Global Living Arrangements Database, 1960-2021"
+publisher: Centre d'Estudis Demogràfics (Zenodo)
+url: https://zenodo.org/records/15655910
+local:
+- data/NSO/living_arrangements/glad/
+period:
+- 2005
+- 2019
+scripts:
+- analysis/NSO/scripts/living_arrangements/glad_extract.py
+- analysis/NSO/scripts/living_arrangements_by_education_glad.py
+notes: >-
+  CC BY 4.0. Described in Galeano et al. 2025, Scientific Data, doi 10.1038/s41597-025-05787-y. Counts of people by living arrangement, sex, five-year age, marital status and
+  education from IPUMS International censuses and the EU Labour Force Survey, private households only. CORESIDENCE_GLAD_2025.Rda is 84 MB and unpacks to 3.3 GB. Fewer people live
+  with their parents than in national surveys in Mexico, Peru and Puerto Rico.
+accessed: 2027-01-02
+countries:
+- ARM
+- AUT
+- BEN
+- BFA
+- BGD
+- BGR
+- BLR
+- BOL
+- BWA
+- CMR
+- CRI
+- CUB
+- CYP
+- DEUTNP
+- DOM
+- EGY
+- ETH
+- GHA
+- GIN
+- GRC
+- HUN
+- IDN
+- IND
+- IRN
+- KEN
+- KGZ
+- KHM
+- LAO
+- LBR
+- LSO
+- MAR
+- MLI
+- MMR
+- MOZ
+- MUS
+- MWI
+- NIC
+- NLD
+- NPL
+- PAN
+- PHL
+- POL
+- PRT
+- PSE
+- ROU
+- RUS
+- RWA
+- SDN
+- SEN
+- SLE
+- SLV
+- SSD
+- SUR
+- SVK
+- TGO
+- TTO
+- TZA
+- UGA
+- URY
+- VNM
+- ZAF
+- ZMB
+- ZWE
+measurables:
+- share-in-couple
+- leaving-home-timing
+- educational-attainment

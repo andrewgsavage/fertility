@@ -173,6 +173,38 @@ Netherlands: living with parents peaks at +13.5 points for women aged 23 and +8.
 
 In the Netherlands the rise in living with parents is largest in the early to mid 20s and small from 30, where it is about the same as the rise in living alone. In Finland living alone rose at every age, most in the early 20s.
 
+## Living alone, Germany
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/nso/germany_living_alone_by_age.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Living alone (%)**
+
+| Age | Women, 2011 | Women, 2022 | Men, 2011 | Men, 2022 |
+|---|--:|--:|--:|--:|
+| 20–24 | 20.6 | 23.9 | 19.6 | 23.7 |
+| 25–29 | 22.8 | 26.3 | 28.9 | 32.8 |
+| 30–34 | 15.9 | 18.9 | 26.3 | 29.0 |
+| 35–39 | 11.0 | 13.6 | 21.6 | 24.7 |
+| 40–44 | 10.4 | 12.3 | 20.1 | 23.1 |
+:::
+
+:::{tab-item} Notes
+```{note}
+German census database: tables [1000X-4005](https://ergebnisse.zensus2022.de/datenbank/online/table/1000X-4005) (9 May 2011) and [1000A-4032](https://ergebnisse.zensus2022.de/datenbank/online/table/1000A-4032) (15 May 2022), people in private households. Two dates only, so the timing of the change between them isn't known. People living in the same dwelling count as one household, so flatmates aren't counted as alone. The census gives the type of household, without a person's place in it: an adult living with married parents counts under married couples. Living with a partner or with parents therefore can't be read from it.
+```
+:::
+
+::::
+
+Living alone became more common in Germany between 2011 and 2022 at every age from 20 to 44, for both women and men. The rise is 2 to 4 points, and largest in the 20s. Men live alone more often than women from age 25, and about twice as often at 35–44.
+
 ## Living with parents across Europe
 
 ::::{tab-set}
