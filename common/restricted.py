@@ -13,7 +13,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from common.paths import DATA_ROOT, REPO
+from common.paths import ARCHIVE_ROOT, DATA_ROOT, REPO
 
 MIN_CELL = 10  # people behind a published figure, and behind its complement (UK Data Service advises 10, minimum 3)
 MIN_N = 100  # people in the group a percentage is taken of
@@ -29,8 +29,8 @@ def check_folder(folder):
     folder = Path(folder).resolve()
     if not folder.is_dir():
         sys.exit(f"{folder} is not a folder.")
-    if any(folder.is_relative_to(root.resolve()) for root in (REPO, DATA_ROOT)):
-        sys.exit("Keep the files outside the repo: they can't be redistributed, and agents read the repo.")
+    if any(folder.is_relative_to(root.resolve()) for root in (REPO, DATA_ROOT, ARCHIVE_ROOT)):
+        sys.exit("Keep the files outside the repo and its data archive: they can't be redistributed, and agents read the repo.")
     if any(s in part.lower() for part in folder.parts for s in SYNCED):
         sys.exit("Keep the files out of folders that sync to a cloud service.")
     return folder
