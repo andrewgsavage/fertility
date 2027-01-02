@@ -410,7 +410,7 @@ EU27: Eurostat [persons by household composition and educational attainment](htt
 
 19 countries: [European Social Survey](https://www.europeansocialsurvey.org/), rounds 1–11 (2002–2024), post-stratification weights, unweighted mean of the 19 countries in every period with at least 20 respondents per sex and education group at 25–34: Belgium, Czechia, Denmark, Estonia, Finland, France, Germany, Hungary, Ireland, Israel, the Netherlands, Norway, Poland, Portugal, Slovenia, Spain, Sweden, Switzerland and the UK. Change in the gap between graduates and others at 25–39, in points: men +3.2 (−0.4 to +6.8) since 2010–12 and +5.0 (+1.2 to +8.8) since 2002–04; women +1.2 (−2.1 to +4.5) and +5.0 (+1.7 to +8.3). Bars are 95% intervals that allow for weighting but not for clustering within countries. Degree is tertiary education (ISCED 5 and over). The coding of education changed in round 5 (2010), and of living with a partner in rounds 5 and 9. The 2020–22 round used self-completion in some countries, which are left out. Since 2010–12 this survey shows a similar trend to the EU27 for men, but the difference is within the sampling error. Since 2002–04 the trend is clear: people without a degree went from coupling more than graduates, or as much, to less, among both sexes at 25–39. Samples are small in each country, and only half to two-thirds show a fall in any group.
 
-Other studies: in West Germany men with the least education are now the [least likely to live with a partner](https://doi.org/10.4054/DemRes.2023.48.20), where in the 1970s better-educated men were only moderately more likely to. Across 28 European countries, less educated women [born 1960–85](https://doi.org/10.4054/DemRes.2024.51.43) in Western and Southern Europe became increasingly likely never to have lived with a partner. Swedish graduates [marry at about twice the rate](https://doi.org/10.1007/s10680-024-09703-9) of the least educated, but the authors describe recent trends as similar across groups. Older UK and US series are on [Coupling rates over time](coupling-trends.md).
+Other studies: in West Germany men with the least education are now the [least likely to live with a partner](https://doi.org/10.4054/DemRes.2023.48.20), where in the 1970s better-educated men were only moderately more likely to. A study of 28 European countries at ages 35–45 is [repeated at younger ages](#ever-lived-with-a-partner) below. Swedish graduates [marry at about twice the rate](https://doi.org/10.1007/s10680-024-09703-9) of the least educated, but the authors describe recent trends as similar across groups. Older UK and US series are on [Coupling rates over time](coupling-trends.md).
 
 National studies find the same shift with better data. In Finland, registers show union prevalence falling by [more than 20 points](https://doi.org/10.4054/DemRes.2023.48.14) at some ages among people with only basic education between 1989 and 2019, and not substantially at high education. In France it shows in the [censuses](#france) of 1990 to 2019.
 ```
@@ -419,6 +419,528 @@ National studies find the same shift with better data. In Finland, registers sho
 ::::
 
 In the EU the gap has widened since 2010, because the least educated fell furthest and people with tertiary education were roughly stable or rose. This is seen in most countries and for both sexes. Some of it is probably because the least educated are a smaller and more selected group, and tertiary-educated people in this wide age band are older than in 2010.
+
+### Ever lived with a partner
+
+```{warning}
+Few young adults now have only lower secondary education. In the charts by region and by birth year, and at the edges of the Lexis chart, many of their points rest on 40 to 130 people, so single points can be several percentage points off in either direction. At 30–34 this group shrank from about 15% to 10% of women since 2010, and from 19% to 14% of men, so part of its trend can come from who is still in it.
+```
+
+::::{tab-set}
+
+:::{tab-item} Ever lived with a partner
+```{raw} html
+<iframe src="../_static/eurostat/ever_partnered_by_education.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Separated
+```{raw} html
+<iframe src="../_static/eurostat/ever_partnered_by_education_separated.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} With the paper's controls
+```{raw} html
+<iframe src="../_static/eurostat/ever_partnered_by_education_controls.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Women by region
+```{raw} html
+<iframe src="../_static/eurostat/ever_partnered_by_education_regions_women.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Men by region
+```{raw} html
+<iframe src="../_static/eurostat/ever_partnered_by_education_regions_men.html" style="width: 100%; height: 900px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lexis by birth year
+```{raw} html
+<iframe src="../_static/eurostat/ever_partnered_lexis.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lexis: upper secondary and tertiary
+```{raw} html
+<iframe src="../_static/eurostat/ever_partnered_lexis_overlay.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} By birth year
+```{raw} html
+<iframe src="../_static/eurostat/ever_partnered_by_education_birth_year.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share in each education group
+```{raw} html
+<iframe src="../_static/eurostat/ever_partnered_by_education_mix.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Ever lived with a partner, 28 countries**
+
+| | Education | 2002–04 | 2006–08 | 2010–12 | 2014–16 | 2018–24 | Change 2010–12 to 2018–24 (95% interval) |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Women 20–24 | Lower secondary or less | 66.5% | 64.8% | 73.7% | 64.9% | 69.2% | −4.5 (−12.7 to +3.7) |
+| Women 20–24 | Upper secondary | 52.4% | 50.6% | 48.0% | 45.0% | 42.0% | −6.0 (−10.4 to −1.6) |
+| Women 20–24 | Tertiary | 32.3% | 39.3% | 31.7% | 32.9% | 28.8% | −3.0 (−10.0 to +4.0) |
+| Women 25–29 | Lower secondary or less | 87.7% | 86.4% | 87.5% | 82.0% | 82.5% | −5.0 (−10.8 to +0.8) |
+| Women 25–29 | Upper secondary | 81.9% | 80.0% | 81.4% | 79.2% | 77.6% | −3.7 (−7.1 to −0.3) |
+| Women 25–29 | Tertiary | 67.6% | 71.2% | 68.8% | 68.6% | 68.2% | −0.5 (−4.4 to +3.4) |
+| Women 30–34 | Lower secondary or less | 91.3% | 93.8% | 92.1% | 92.9% | 90.2% | −1.9 (−6.0 to +2.2) |
+| Women 30–34 | Upper secondary | 92.3% | 93.4% | 92.3% | 90.8% | 87.2% | −5.0 (−7.3 to −2.8) |
+| Women 30–34 | Tertiary | 88.2% | 88.6% | 87.2% | 87.6% | 87.0% | −0.2 (−2.6 to +2.3) |
+| Women 35–39 | Lower secondary or less | 96.6% | 95.1% | 94.6% | 94.8% | 91.8% | −2.7 (−6.3 to +0.8) |
+| Women 35–39 | Upper secondary | 95.6% | 96.0% | 93.4% | 95.3% | 95.0% | +1.6 (−0.1 to +3.2) |
+| Women 35–39 | Tertiary | 93.5% | 93.9% | 93.8% | 93.7% | 92.7% | −1.1 (−2.9 to +0.7) |
+| Women 35–45 | Lower secondary or less | 97.1% | 96.2% | 96.4% | 95.7% | 93.9% | −2.5 (−4.4 to −0.7) |
+| Women 35–45 | Upper secondary | 96.8% | 96.6% | 95.6% | 95.9% | 95.2% | −0.5 (−1.4 to +0.5) |
+| Women 35–45 | Tertiary | 94.1% | 94.8% | 94.4% | 95.1% | 93.9% | −0.5 (−1.6 to +0.6) |
+| Men 20–24 | Lower secondary or less | 33.2% | 34.1% | 42.4% | 30.7% | 37.6% | −4.9 (−13.3 to +3.6) |
+| Men 20–24 | Upper secondary | 27.4% | 28.4% | 28.8% | 26.7% | 27.9% | −0.9 (−4.7 to +2.8) |
+| Men 20–24 | Tertiary | 22.0% | 26.3% | 28.1% | 28.5% | 26.1% | −1.9 (−10.6 to +6.7) |
+| Men 25–29 | Lower secondary or less | 63.9% | 62.5% | 64.0% | 61.9% | 65.0% | +1.0 (−6.8 to +8.8) |
+| Men 25–29 | Upper secondary | 64.2% | 62.2% | 64.9% | 62.2% | 58.5% | −6.5 (−10.4 to −2.5) |
+| Men 25–29 | Tertiary | 57.5% | 60.9% | 60.0% | 56.3% | 55.3% | −4.6 (−9.4 to +0.2) |
+| Men 30–34 | Lower secondary or less | 79.0% | 81.5% | 82.4% | 81.2% | 80.2% | −2.2 (−7.9 to +3.6) |
+| Men 30–34 | Upper secondary | 82.7% | 84.3% | 81.1% | 81.2% | 78.2% | −2.9 (−6.0 to +0.1) |
+| Men 30–34 | Tertiary | 80.4% | 81.5% | 82.8% | 79.2% | 79.9% | −2.9 (−6.4 to +0.6) |
+| Men 35–39 | Lower secondary or less | 86.4% | 89.7% | 88.5% | 84.7% | 83.6% | −4.9 (−9.4 to −0.3) |
+| Men 35–39 | Upper secondary | 89.8% | 92.1% | 90.7% | 88.7% | 87.5% | −3.3 (−5.5 to −1.1) |
+| Men 35–39 | Tertiary | 92.1% | 90.1% | 90.6% | 91.5% | 90.9% | +0.3 (−2.1 to +2.6) |
+| Men 35–45 | Lower secondary or less | 87.7% | 90.0% | 89.6% | 89.0% | 86.3% | −3.4 (−6.1 to −0.7) |
+| Men 35–45 | Upper secondary | 92.4% | 93.3% | 92.6% | 91.3% | 90.2% | −2.4 (−3.7 to −1.1) |
+| Men 35–45 | Tertiary | 93.4% | 92.3% | 92.6% | 93.6% | 92.3% | −0.3 (−1.7 to +1.2) |
+
+**Lived with a partner before but not now, 28 countries**
+
+| | Education | 2002–04 | 2006–08 | 2010–12 | 2014–16 | 2018–24 | Change 2010–12 to 2018–24 (95% interval) |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Women 20–24 | Lower secondary or less | 18.9% | 12.0% | 21.4% | 17.1% | 17.3% | −4.0 (−11.6 to +3.6) |
+| Women 20–24 | Upper secondary | 9.8% | 10.9% | 14.2% | 12.6% | 12.0% | −2.2 (−5.4 to +0.9) |
+| Women 20–24 | Tertiary | 5.7% | 9.8% | 6.5% | 7.7% | 8.7% | +2.2 (−1.9 to +6.3) |
+| Women 25–29 | Lower secondary or less | 14.0% | 17.0% | 18.9% | 21.6% | 19.9% | +1.0 (−6.0 to +8.0) |
+| Women 25–29 | Upper secondary | 12.9% | 13.1% | 17.0% | 15.2% | 14.7% | −2.2 (−5.5 to +1.0) |
+| Women 25–29 | Tertiary | 12.0% | 11.8% | 13.5% | 13.3% | 13.1% | −0.4 (−3.2 to +2.4) |
+| Women 30–34 | Lower secondary or less | 14.4% | 15.0% | 19.3% | 19.4% | 18.2% | −1.1 (−6.9 to +4.7) |
+| Women 30–34 | Upper secondary | 11.6% | 11.4% | 16.4% | 12.9% | 16.7% | +0.3 (−2.6 to +3.2) |
+| Women 30–34 | Tertiary | 10.6% | 11.4% | 11.8% | 12.2% | 14.6% | +2.8 (+0.5 to +5.1) |
+| Women 35–39 | Lower secondary or less | 13.5% | 15.4% | 18.5% | 19.1% | 20.4% | +1.9 (−3.6 to +7.4) |
+| Women 35–39 | Upper secondary | 13.4% | 13.8% | 16.6% | 17.2% | 18.2% | +1.6 (−1.2 to +4.4) |
+| Women 35–39 | Tertiary | 14.4% | 12.3% | 12.4% | 14.3% | 14.6% | +2.2 (−0.2 to +4.5) |
+| Men 20–24 | Lower secondary or less | 11.6% | 10.3% | 17.6% | 11.3% | 17.9% | +0.3 (−6.4 to +7.1) |
+| Men 20–24 | Upper secondary | 10.2% | 9.8% | 12.7% | 12.6% | 10.8% | −1.9 (−4.7 to +0.9) |
+| Men 20–24 | Tertiary | 10.2% | 11.8% | 13.3% | 14.6% | 11.6% | −1.7 (−8.5 to +5.1) |
+| Men 25–29 | Lower secondary or less | 8.9% | 14.0% | 15.9% | 18.7% | 17.5% | +1.6 (−5.0 to +8.1) |
+| Men 25–29 | Upper secondary | 15.2% | 15.1% | 16.0% | 14.5% | 17.2% | +1.3 (−1.8 to +4.3) |
+| Men 25–29 | Tertiary | 16.9% | 13.3% | 15.6% | 14.2% | 13.9% | −1.6 (−5.1 to +1.8) |
+| Men 30–34 | Lower secondary or less | 13.2% | 10.4% | 17.5% | 19.3% | 19.7% | +2.2 (−3.6 to +8.1) |
+| Men 30–34 | Upper secondary | 13.6% | 13.4% | 16.3% | 18.1% | 16.5% | +0.1 (−2.7 to +3.0) |
+| Men 30–34 | Tertiary | 12.2% | 11.1% | 13.4% | 14.6% | 14.8% | +1.4 (−1.6 to +4.3) |
+| Men 35–39 | Lower secondary or less | 11.2% | 13.1% | 16.9% | 15.7% | 15.2% | −1.6 (−6.7 to +3.4) |
+| Men 35–39 | Upper secondary | 13.1% | 11.9% | 13.4% | 15.3% | 16.6% | +3.2 (+0.7 to +5.7) |
+| Men 35–39 | Tertiary | 10.2% | 9.0% | 12.5% | 13.5% | 13.1% | +0.6 (−2.0 to +3.2) |
+
+**Ever lived with a partner, by region**
+
+| | Region | Education | 2002–04 | 2006–08 | 2010–12 | 2014–16 | 2018–24 | Change 2010–12 to 2018–24 (95% interval) |
+|---|---|---|--:|--:|--:|--:|--:|--:|
+| Women 25–29 | Nordic | Lower secondary or less | – | – | – | – | – | – |
+| Women 25–29 | Nordic | Upper secondary | 92.4% | 92.6% | 89.8% | 88.1% | 83.5% | −6.4 (−15.2 to +2.5) |
+| Women 25–29 | Nordic | Tertiary | 87.1% | 85.7% | 82.2% | 84.1% | 80.4% | −1.8 (−10.5 to +6.9) |
+| Women 25–29 | Western | Lower secondary or less | 87.4% | 86.3% | 85.9% | 82.6% | 82.2% | −3.7 (−13.4 to +6.1) |
+| Women 25–29 | Western | Upper secondary | 82.7% | 82.3% | 86.9% | 83.4% | 81.2% | −5.7 (−11.1 to −0.3) |
+| Women 25–29 | Western | Tertiary | 72.2% | 76.1% | 73.7% | 69.7% | 67.4% | −6.3 (−13.3 to +0.8) |
+| Women 25–29 | Southern | Lower secondary or less | 77.5% | 75.3% | 80.8% | 79.5% | 74.3% | −6.5 (−19.5 to +6.5) |
+| Women 25–29 | Southern | Upper secondary | 64.4% | 65.6% | 67.5% | 69.1% | 68.1% | +0.6 (−8.8 to +10.1) |
+| Women 25–29 | Southern | Tertiary | 36.1% | 48.3% | 47.6% | 55.1% | 51.7% | +4.1 (−4.2 to +12.5) |
+| Women 25–29 | Eastern | Lower secondary or less | 95.3% | 90.6% | 93.0% | 79.5% | 84.6% | −8.3 (−19.3 to +2.7) |
+| Women 25–29 | Eastern | Upper secondary | 87.7% | 82.0% | 82.1% | 79.0% | 77.7% | −4.4 (−10.1 to +1.3) |
+| Women 25–29 | Eastern | Tertiary | 73.3% | 75.5% | 72.8% | 72.0% | 76.5% | +3.7 (−3.1 to +10.5) |
+| Women 30–34 | Nordic | Lower secondary or less | – | – | – | – | – | – |
+| Women 30–34 | Nordic | Upper secondary | 94.2% | 97.1% | 94.6% | 95.8% | 87.1% | −7.5 (−15.1 to +0.0) |
+| Women 30–34 | Nordic | Tertiary | 92.9% | 96.1% | 90.5% | 92.2% | 92.4% | +1.9 (−2.8 to +6.7) |
+| Women 30–34 | Western | Lower secondary or less | 91.1% | 90.9% | 95.9% | 93.6% | 87.0% | −9.0 (−15.7 to −2.3) |
+| Women 30–34 | Western | Upper secondary | 93.0% | 93.1% | 92.4% | 92.3% | 91.1% | −1.3 (−5.1 to +2.5) |
+| Women 30–34 | Western | Tertiary | 90.5% | 91.4% | 90.4% | 89.2% | 90.7% | +0.4 (−3.2 to +3.9) |
+| Women 30–34 | Southern | Lower secondary or less | 87.6% | 91.7% | 85.5% | 90.9% | 88.9% | +3.4 (−5.2 to +12.0) |
+| Women 30–34 | Southern | Upper secondary | 85.4% | 87.5% | 87.4% | 90.5% | 77.5% | −9.9 (−16.0 to −3.7) |
+| Women 30–34 | Southern | Tertiary | 77.4% | 76.2% | 77.9% | 79.3% | 74.9% | −3.0 (−10.0 to +4.1) |
+| Women 30–34 | Eastern | Lower secondary or less | 89.6% | 96.2% | 90.5% | 90.5% | 88.3% | −2.2 (−11.5 to +7.1) |
+| Women 30–34 | Eastern | Upper secondary | 95.4% | 95.4% | 94.0% | 89.0% | 88.8% | −5.1 (−8.7 to −1.5) |
+| Women 30–34 | Eastern | Tertiary | 92.2% | 88.0% | 88.4% | 89.9% | 88.8% | +0.4 (−4.5 to +5.3) |
+| Women 35–39 | Nordic | Lower secondary or less | 100.0% | – | – | – | – | – |
+| Women 35–39 | Nordic | Upper secondary | 96.2% | 97.4% | 95.5% | 94.2% | 98.8% | +3.4 (−0.5 to +7.2) |
+| Women 35–39 | Nordic | Tertiary | 96.1% | 97.0% | 96.6% | 96.4% | 96.3% | −0.4 (−3.3 to +2.5) |
+| Women 35–39 | Western | Lower secondary or less | 95.6% | 94.0% | 94.7% | 96.0% | 88.1% | −6.5 (−13.8 to +0.7) |
+| Women 35–39 | Western | Upper secondary | 96.7% | 96.3% | 95.2% | 96.9% | 95.8% | +0.6 (−2.0 to +3.3) |
+| Women 35–39 | Western | Tertiary | 94.1% | 95.6% | 94.4% | 94.3% | 94.8% | +0.5 (−2.0 to +3.0) |
+| Women 35–39 | Southern | Lower secondary or less | 95.4% | 93.1% | 91.1% | 95.7% | 91.3% | +0.2 (−6.2 to +6.5) |
+| Women 35–39 | Southern | Upper secondary | 91.9% | 92.5% | 87.8% | 89.0% | 91.3% | +3.5 (−1.3 to +8.2) |
+| Women 35–39 | Southern | Tertiary | 88.8% | 88.5% | 91.4% | 91.4% | 85.6% | −5.9 (−10.9 to −0.8) |
+| Women 35–39 | Eastern | Lower secondary or less | 100.0% | 98.3% | 95.1% | 89.3% | 94.7% | −0.4 (−6.7 to +5.9) |
+| Women 35–39 | Eastern | Upper secondary | 96.8% | 97.2% | 94.2% | 96.9% | 95.1% | +0.9 (−1.8 to +3.5) |
+| Women 35–39 | Eastern | Tertiary | 96.4% | 92.8% | 93.4% | 93.8% | 93.8% | +0.3 (−3.3 to +3.9) |
+| Men 25–29 | Nordic | Lower secondary or less | – | – | – | – | – | – |
+| Men 25–29 | Nordic | Upper secondary | 83.6% | 81.5% | 86.3% | 77.3% | 67.3% | −19.0 (−27.7 to −10.4) |
+| Men 25–29 | Nordic | Tertiary | 83.0% | 82.6% | 73.2% | 75.8% | 73.3% | +0.1 (−10.6 to +10.9) |
+| Men 25–29 | Western | Lower secondary or less | 61.9% | 71.6% | 69.0% | 64.0% | 63.5% | −5.5 (−19.5 to +8.5) |
+| Men 25–29 | Western | Upper secondary | 65.2% | 69.5% | 70.9% | 68.6% | 58.9% | −12.0 (−19.3 to −4.6) |
+| Men 25–29 | Western | Tertiary | 60.5% | 64.9% | 70.3% | 54.1% | 52.9% | −17.4 (−25.2 to −9.5) |
+| Men 25–29 | Southern | Lower secondary or less | 49.1% | 40.8% | 44.7% | 49.0% | 53.4% | +8.6 (−5.5 to +22.8) |
+| Men 25–29 | Southern | Upper secondary | 40.6% | 36.8% | 48.4% | 49.9% | 42.1% | −6.3 (−16.0 to +3.5) |
+| Men 25–29 | Southern | Tertiary | 29.7% | 38.4% | 31.9% | 42.7% | 40.6% | +8.7 (−1.2 to +18.6) |
+| Men 25–29 | Eastern | Lower secondary or less | – | 58.3% | 62.1% | 61.8% | 64.0% | +1.9 (−14.8 to +18.5) |
+| Men 25–29 | Eastern | Upper secondary | 67.6% | 61.3% | 60.3% | 57.1% | 63.8% | +3.5 (−3.1 to +10.1) |
+| Men 25–29 | Eastern | Tertiary | 55.8% | 57.9% | 60.7% | 63.9% | 62.0% | +1.3 (−8.7 to +11.2) |
+| Men 30–34 | Nordic | Lower secondary or less | 88.1% | – | – | – | – | – |
+| Men 30–34 | Nordic | Upper secondary | 88.7% | 91.5% | 88.3% | 87.5% | 87.3% | −1.0 (−8.3 to +6.3) |
+| Men 30–34 | Nordic | Tertiary | 87.6% | 90.7% | 88.0% | 91.5% | 86.4% | −1.7 (−8.3 to +5.0) |
+| Men 30–34 | Western | Lower secondary or less | 81.2% | 87.1% | 88.4% | 81.6% | 87.5% | −0.9 (−9.3 to +7.5) |
+| Men 30–34 | Western | Upper secondary | 83.6% | 87.9% | 87.2% | 84.1% | 83.0% | −4.1 (−9.4 to +1.1) |
+| Men 30–34 | Western | Tertiary | 84.5% | 85.6% | 84.7% | 79.9% | 81.5% | −3.2 (−8.7 to +2.2) |
+| Men 30–34 | Southern | Lower secondary or less | 69.9% | 71.5% | 68.7% | 81.5% | 79.2% | +10.5 (−0.2 to +21.3) |
+| Men 30–34 | Southern | Upper secondary | 72.2% | 73.1% | 64.9% | 73.1% | 70.0% | +5.1 (−2.6 to +12.8) |
+| Men 30–34 | Southern | Tertiary | 61.3% | 60.4% | 73.2% | 63.1% | 68.6% | −4.6 (−13.9 to +4.7) |
+| Men 30–34 | Eastern | Lower secondary or less | 69.2% | 78.3% | 84.0% | 78.1% | 67.9% | −16.1 (−28.3 to −3.8) |
+| Men 30–34 | Eastern | Upper secondary | 85.3% | 83.0% | 81.1% | 81.4% | 74.0% | −7.1 (−12.4 to −1.8) |
+| Men 30–34 | Eastern | Tertiary | 86.1% | 84.4% | 84.5% | 82.9% | 83.3% | −1.2 (−8.1 to +5.6) |
+| Men 35–39 | Nordic | Lower secondary or less | 93.5% | 98.4% | 95.1% | – | – | – |
+| Men 35–39 | Nordic | Upper secondary | 96.1% | 96.4% | 93.1% | 94.2% | 90.0% | −3.0 (−9.6 to +3.6) |
+| Men 35–39 | Nordic | Tertiary | 95.4% | 94.2% | 94.6% | 95.0% | 95.0% | +0.4 (−3.4 to +4.2) |
+| Men 35–39 | Western | Lower secondary or less | 86.0% | 91.7% | 86.3% | 78.0% | 81.8% | −4.4 (−13.5 to +4.6) |
+| Men 35–39 | Western | Upper secondary | 89.6% | 93.0% | 94.9% | 90.3% | 89.7% | −5.2 (−8.7 to −1.7) |
+| Men 35–39 | Western | Tertiary | 93.6% | 91.4% | 92.3% | 93.3% | 91.3% | −1.0 (−4.5 to +2.5) |
+| Men 35–39 | Southern | Lower secondary or less | 82.4% | 83.4% | 84.2% | 91.7% | 77.9% | −6.3 (−15.2 to +2.7) |
+| Men 35–39 | Southern | Upper secondary | 81.4% | 87.7% | 80.8% | 81.4% | 83.5% | +2.7 (−3.4 to +8.9) |
+| Men 35–39 | Southern | Tertiary | 84.8% | 84.7% | 83.8% | 82.5% | 87.1% | +3.3 (−3.7 to +10.4) |
+| Men 35–39 | Eastern | Lower secondary or less | 82.5% | 85.9% | 90.0% | 82.7% | 84.2% | −5.8 (−14.8 to +3.1) |
+| Men 35–39 | Eastern | Upper secondary | 91.1% | 91.1% | 90.8% | 88.3% | 85.6% | −5.2 (−8.9 to −1.4) |
+| Men 35–39 | Eastern | Tertiary | 93.7% | 89.4% | 90.9% | 91.4% | 90.5% | −0.4 (−5.5 to +4.7) |
+
+**First lived with a partner by each age, by birth year, 21 countries**
+
+| | By age | Education | 1955–59 | 1960–64 | 1965–69 | 1970–74 | 1975–79 | 1980–84 | 1985–89 | 1990–94 |
+|---|--:|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| Women | 25 | Lower secondary or less | 78% | 79% | 77% | 73% | 75% | 66% | 70% | 73% |
+| Women | 25 | Upper secondary | 81% | 78% | 77% | 77% | 75% | 75% | 66% | 67% |
+| Women | 25 | Tertiary | 68% | 66% | 64% | 60% | 60% | 59% | 61% | 59% |
+| Women | 30 | Lower secondary or less | 87% | 88% | 87% | 85% | 85% | 72% | 85% | – |
+| Women | 30 | Upper secondary | 91% | 88% | 89% | 90% | 89% | 89% | 83% | – |
+| Women | 30 | Tertiary | 86% | 85% | 82% | 85% | 83% | 86% | 86% | – |
+| Women | 35 | Lower secondary or less | 90% | 91% | 90% | 88% | 87% | 81% | – | – |
+| Women | 35 | Upper secondary | 93% | 91% | 93% | 92% | 91% | 93% | – | – |
+| Women | 35 | Tertiary | 93% | 92% | 90% | 92% | 90% | 94% | – | – |
+| Men | 25 | Lower secondary or less | 66% | 61% | 59% | 54% | 51% | 52% | 59% | 64% |
+| Men | 25 | Upper secondary | 66% | 64% | 62% | 57% | 57% | 57% | 51% | 48% |
+| Men | 25 | Tertiary | 56% | 52% | 48% | 47% | 47% | 47% | 41% | 43% |
+| Men | 30 | Lower secondary or less | 80% | 78% | 73% | 70% | 75% | 72% | 74% | – |
+| Men | 30 | Upper secondary | 85% | 82% | 81% | 79% | 75% | 79% | 74% | – |
+| Men | 30 | Tertiary | 82% | 81% | 76% | 80% | 76% | 80% | 76% | – |
+| Men | 35 | Lower secondary or less | 86% | 85% | 83% | 78% | 83% | 73% | – | – |
+| Men | 35 | Upper secondary | 90% | 88% | 88% | 86% | 81% | 85% | – | – |
+| Men | 35 | Tertiary | 90% | 89% | 87% | 90% | 87% | 92% | – | – |
+
+**Share of people in each education group, mean of the four regions**
+
+| | Education | 2002–04 | 2006–08 | 2010–12 | 2014–16 | 2018–24 |
+|---|---|--:|--:|--:|--:|--:|
+| Women 20–24 | Lower secondary or less | 23% | 19% | 20% | 17% | 15% |
+| Women 20–24 | Upper secondary | 63% | 61% | 60% | 63% | 64% |
+| Women 20–24 | Tertiary | 14% | 19% | 20% | 20% | 21% |
+| Women 25–29 | Lower secondary or less | 18% | 15% | 16% | 13% | 10% |
+| Women 25–29 | Upper secondary | 49% | 45% | 40% | 39% | 39% |
+| Women 25–29 | Tertiary | 33% | 40% | 44% | 48% | 51% |
+| Women 30–34 | Lower secondary or less | 20% | 18% | 15% | 13% | 10% |
+| Women 30–34 | Upper secondary | 50% | 42% | 39% | 36% | 36% |
+| Women 30–34 | Tertiary | 30% | 39% | 46% | 51% | 55% |
+| Women 35–39 | Lower secondary or less | 22% | 20% | 18% | 16% | 11% |
+| Women 35–39 | Upper secondary | 52% | 45% | 42% | 39% | 38% |
+| Women 35–39 | Tertiary | 26% | 35% | 40% | 45% | 51% |
+| Men 20–24 | Lower secondary or less | 25% | 25% | 26% | 23% | 18% |
+| Men 20–24 | Upper secondary | 67% | 63% | 64% | 65% | 69% |
+| Men 20–24 | Tertiary | 8% | 11% | 10% | 11% | 13% |
+| Men 25–29 | Lower secondary or less | 20% | 20% | 18% | 16% | 13% |
+| Men 25–29 | Upper secondary | 55% | 51% | 51% | 51% | 51% |
+| Men 25–29 | Tertiary | 25% | 29% | 31% | 33% | 36% |
+| Men 30–34 | Lower secondary or less | 22% | 18% | 19% | 18% | 14% |
+| Men 30–34 | Upper secondary | 53% | 49% | 47% | 44% | 47% |
+| Men 30–34 | Tertiary | 26% | 33% | 34% | 38% | 40% |
+| Men 35–39 | Lower secondary or less | 22% | 22% | 21% | 19% | 14% |
+| Men 35–39 | Upper secondary | 55% | 50% | 46% | 45% | 47% |
+| Men 35–39 | Tertiary | 23% | 28% | 33% | 36% | 38% |
+
+**Ever lived with a partner, change 2010–12 to 2018–24 in points, without and with the paper's controls**
+
+| | Education | 28 countries, without | 28 countries, with | Western Europe, without | Western Europe, with |
+|---|---|--:|--:|--:|--:|
+| Women 20–24 | Lower secondary or less | −4.5 (−12.7 to +3.7) | −5.8 (−14.3 to +2.8) | −21.2 (−36.0 to −6.3) | −22.5 (−37.1 to −7.9) |
+| Women 20–24 | Upper secondary | −6.0 (−10.4 to −1.6) | −5.9 (−10.4 to −1.4) | −9.5 (−17.5 to −1.5) | −9.8 (−17.8 to −1.9) |
+| Women 20–24 | Tertiary | −3.0 (−10.0 to +4.0) | −3.0 (−10.2 to +4.2) | −7.0 (−17.9 to +3.9) | −7.4 (−18.6 to +3.7) |
+| Women 25–29 | Lower secondary or less | −5.0 (−10.8 to +0.8) | −5.5 (−11.5 to +0.6) | −3.7 (−13.4 to +6.1) | −4.0 (−13.9 to +6.0) |
+| Women 25–29 | Upper secondary | −3.7 (−7.1 to −0.3) | −3.6 (−7.1 to −0.2) | −5.7 (−11.1 to −0.3) | −6.2 (−11.6 to −0.9) |
+| Women 25–29 | Tertiary | −0.5 (−4.4 to +3.4) | −0.5 (−4.4 to +3.4) | −6.3 (−13.3 to +0.8) | −6.4 (−13.4 to +0.7) |
+| Women 30–34 | Lower secondary or less | −1.9 (−6.0 to +2.2) | −2.1 (−6.1 to +2.0) | −9.0 (−15.7 to −2.3) | −9.0 (−15.7 to −2.2) |
+| Women 30–34 | Upper secondary | −5.0 (−7.3 to −2.8) | −5.0 (−7.3 to −2.7) | −1.3 (−5.1 to +2.5) | −1.2 (−5.0 to +2.6) |
+| Women 30–34 | Tertiary | −0.2 (−2.6 to +2.3) | −0.0 (−2.6 to +2.5) | +0.4 (−3.2 to +3.9) | +0.5 (−3.1 to +4.1) |
+| Women 35–39 | Lower secondary or less | −2.7 (−6.3 to +0.8) | −2.8 (−6.4 to +0.9) | −6.5 (−13.8 to +0.7) | −6.7 (−14.3 to +0.9) |
+| Women 35–39 | Upper secondary | +1.6 (−0.1 to +3.2) | +1.5 (−0.2 to +3.1) | +0.6 (−2.0 to +3.3) | +0.9 (−1.8 to +3.6) |
+| Women 35–39 | Tertiary | −1.1 (−2.9 to +0.7) | −1.0 (−2.8 to +0.7) | +0.5 (−2.0 to +3.0) | +0.6 (−1.8 to +3.0) |
+| Women 35–45 | Lower secondary or less | −2.5 (−4.4 to −0.7) | −2.5 (−4.3 to −0.6) | −5.1 (−9.0 to −1.3) | −5.2 (−9.1 to −1.3) |
+| Women 35–45 | Upper secondary | −0.5 (−1.4 to +0.5) | −0.5 (−1.5 to +0.4) | −1.4 (−3.0 to +0.2) | −1.3 (−2.9 to +0.3) |
+| Women 35–45 | Tertiary | −0.5 (−1.6 to +0.6) | −0.5 (−1.6 to +0.7) | −0.7 (−2.2 to +0.8) | −0.7 (−2.1 to +0.8) |
+| Men 20–24 | Lower secondary or less | −4.9 (−13.3 to +3.6) | −4.5 (−13.0 to +4.1) | −13.5 (−28.7 to +1.6) | −15.2 (−30.5 to +0.2) |
+| Men 20–24 | Upper secondary | −0.9 (−4.7 to +2.8) | −0.5 (−4.2 to +3.3) | −6.3 (−13.0 to +0.5) | −6.1 (−12.8 to +0.7) |
+| Men 20–24 | Tertiary | −1.9 (−10.6 to +6.7) | −1.1 (−10.1 to +7.9) | −3.2 (−14.9 to +8.6) | −2.1 (−14.3 to +10.1) |
+| Men 25–29 | Lower secondary or less | +1.0 (−6.8 to +8.8) | +0.4 (−7.4 to +8.2) | −5.5 (−19.5 to +8.5) | −7.2 (−20.9 to +6.4) |
+| Men 25–29 | Upper secondary | −6.5 (−10.4 to −2.5) | −6.1 (−10.1 to −2.1) | −12.0 (−19.3 to −4.6) | −12.0 (−19.4 to −4.7) |
+| Men 25–29 | Tertiary | −4.6 (−9.4 to +0.2) | −5.1 (−10.0 to −0.3) | −17.4 (−25.2 to −9.5) | −18.0 (−25.9 to −10.1) |
+| Men 30–34 | Lower secondary or less | −2.2 (−7.9 to +3.6) | −2.2 (−8.1 to +3.6) | −0.9 (−9.3 to +7.5) | −1.1 (−9.6 to +7.4) |
+| Men 30–34 | Upper secondary | −2.9 (−6.0 to +0.1) | −2.9 (−6.0 to +0.1) | −4.1 (−9.4 to +1.1) | −4.3 (−9.5 to +1.0) |
+| Men 30–34 | Tertiary | −2.9 (−6.4 to +0.6) | −3.0 (−6.5 to +0.5) | −3.2 (−8.7 to +2.2) | −2.9 (−8.3 to +2.5) |
+| Men 35–39 | Lower secondary or less | −4.9 (−9.4 to −0.3) | −5.0 (−9.5 to −0.5) | −4.4 (−13.5 to +4.6) | −4.7 (−13.9 to +4.6) |
+| Men 35–39 | Upper secondary | −3.3 (−5.5 to −1.1) | −3.5 (−5.7 to −1.2) | −5.2 (−8.7 to −1.7) | −5.5 (−8.9 to −2.0) |
+| Men 35–39 | Tertiary | +0.3 (−2.1 to +2.6) | +0.5 (−2.0 to +3.0) | −1.0 (−4.5 to +2.5) | −1.2 (−4.8 to +2.4) |
+| Men 35–45 | Lower secondary or less | −3.4 (−6.1 to −0.7) | −3.8 (−6.5 to −1.1) | −6.6 (−11.9 to −1.3) | −7.6 (−13.1 to −2.1) |
+| Men 35–45 | Upper secondary | −2.4 (−3.7 to −1.1) | −2.6 (−3.9 to −1.3) | −2.9 (−5.0 to −0.7) | −3.0 (−5.2 to −0.9) |
+| Men 35–45 | Tertiary | −0.3 (−1.7 to +1.2) | −0.3 (−1.7 to +1.2) | −0.7 (−2.7 to +1.3) | −0.8 (−2.9 to +1.4) |
+
+**Ever lived with a partner, by birth year and age, smoothed**
+
+| | Education | Age | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 | 1995 | 2000 |
+|---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Women | Lower secondary or less | 22 | – | – | – | – | 63% | 63% | 62% | 62% | 61% |
+| Women | Lower secondary or less | 25 | – | – | – | – | 78% | 77% | 76% | 75% | – |
+| Women | Lower secondary or less | 30 | – | – | – | 89% | 89% | 88% | 86% | – | – |
+| Women | Lower secondary or less | 35 | – | – | 94% | 93% | 92% | 91% | – | – | – |
+| Women | Lower secondary or less | 40 | – | 97% | 96% | 95% | 94% | – | – | – | – |
+| Women | Upper secondary | 22 | – | – | – | – | 52% | 49% | 45% | 42% | 38% |
+| Women | Upper secondary | 25 | – | – | – | – | 73% | 71% | 69% | 66% | – |
+| Women | Upper secondary | 30 | – | – | – | 91% | 89% | 88% | 87% | – | – |
+| Women | Upper secondary | 35 | – | – | 95% | 95% | 94% | 93% | – | – | – |
+| Women | Upper secondary | 40 | – | 97% | 97% | 96% | 96% | – | – | – | – |
+| Women | Tertiary | 22 | – | – | – | – | 34% | 33% | 32% | 30% | 29% |
+| Women | Tertiary | 25 | – | – | – | – | 57% | 57% | 55% | 54% | – |
+| Women | Tertiary | 30 | – | – | – | 84% | 84% | 84% | 83% | – | – |
+| Women | Tertiary | 35 | – | – | 93% | 93% | 92% | 92% | – | – | – |
+| Women | Tertiary | 40 | – | 95% | 95% | 95% | 95% | – | – | – | – |
+| Men | Lower secondary or less | 22 | – | – | – | – | 28% | 30% | 31% | 32% | 33% |
+| Men | Lower secondary or less | 25 | – | – | – | – | 47% | 48% | 50% | 51% | – |
+| Men | Lower secondary or less | 30 | – | – | – | 73% | 74% | 74% | 73% | – | – |
+| Men | Lower secondary or less | 35 | – | – | 84% | 84% | 83% | 83% | – | – | – |
+| Men | Lower secondary or less | 40 | – | 89% | 89% | 88% | 87% | – | – | – | – |
+| Men | Upper secondary | 22 | – | – | – | – | 27% | 26% | 25% | 25% | 24% |
+| Men | Upper secondary | 25 | – | – | – | – | 51% | 50% | 48% | 47% | – |
+| Men | Upper secondary | 30 | – | – | – | 79% | 77% | 76% | 74% | – | – |
+| Men | Upper secondary | 35 | – | – | 89% | 88% | 87% | 86% | – | – | – |
+| Men | Upper secondary | 40 | – | 93% | 93% | 92% | 92% | – | – | – | – |
+| Men | Tertiary | 22 | – | – | – | – | 27% | 27% | 27% | 26% | 26% |
+| Men | Tertiary | 25 | – | – | – | – | 46% | 46% | 45% | 44% | – |
+| Men | Tertiary | 30 | – | – | – | 76% | 75% | 74% | 73% | – | – |
+| Men | Tertiary | 35 | – | – | 89% | 89% | 89% | 89% | – | – | – |
+| Men | Tertiary | 40 | – | 93% | 93% | 93% | 94% | – | – | – | – |
+:::
+
+:::{tab-item} Notes
+```{note}
+[European Social Survey](https://www.europeansocialsurvey.org/), rounds 1–11 (2002–2024), 28 countries: Nordic (Denmark, Finland, Iceland, Norway, Sweden), Western (Austria, Belgium, France, Germany, Ireland, the Netherlands, Switzerland, the UK), Southern (Croatia, Cyprus, Greece, Italy, Portugal, Slovenia, Spain) and Eastern (Bulgaria, Czechia, Estonia, Hungary, Latvia, Lithuania, Poland, Slovakia). Ever lived with a partner is living with one now, having been married or in a civil union, or having lived with a partner without being married. Separated is ever, but not now, and includes widowed people. People in education in the last 7 days are left out: about 44% at 20–24, 14% at 25–29, 5% at 30–34 and 3% at 35–39. Including them lowers the levels at 20–24 but changes no conclusion at 25–39.
+
+Different countries take part in each round, so the shares are adjusted to the same mix of countries and ages, using a weighted logistic regression. Countries count in proportion to their survey samples, not their populations. Bars are 95% intervals that allow for weighting but not for clustering within countries. Points with fewer than 40 people are left out. The coding of education changed in round 5 (2010), and the questions on living with a partner in rounds 5 and 9. Countries that used self-completed questionnaires in round 10 are not in that round's file.
+
+By birth year: year of first living with a partner for three months or more, asked only in rounds 3 (2006–07) and 9 (2018–20), in the 21 countries in both. Birth years are in groups of five, shown at the first year. Education is at the time of the interview. People are included once they are older than the age shown.
+
+The method repeats [Sturm and Van Bavel 2024](https://doi.org/10.4054/DemRes.2024.51.43), who cover ages 35–45 and people born 1960–85. They find that women with low education in Western and Southern Europe became less likely to have ever lived with a partner relative to highly educated women, with no significant change in Nordic and Eastern Europe. The same model on the files used here, with their controls for religion, parents' education and being born outside Europe, gives an odds ratio per birth year of 1.05 (1.01 to 1.08) in Western Europe, against 1.06 (1.03 to 1.10) in the paper, and 1.03 (0.99 to 1.07) in Southern Europe, against 1.06 (1.02 to 1.10). Leaving the controls out gives the same figures.
+
+With the paper's controls: the same adjusted shares, also holding fixed belonging to a religion, being born outside Europe and which parents have at least upper secondary education. Turkey and the Caucasus count as outside Europe.
+
+Lexis charts: a smooth surface over birth year and single year of age, fitted separately for each sex and education group to all rounds (2002–2023) and adjusted to the same mix of countries. The smoothing was chosen by how well it predicted survey rounds left out of the fit. Each birth year is seen only at the ages it had in the survey years, so the lines do not follow the same people. Dotted lines mark 2010 and 2020. The 95% intervals are at most 9 points either side, and widest at ages 20–22 with the least education.
+```
+:::
+
+::::
+
+At 30–34, women with upper secondary education have become less likely to have ever lived with a partner since 2010, while the share among women with tertiary education has not changed. Their shares are now about the same. In Western Europe the share also fell among women with the least education. At 25–29, women with tertiary education are still the least likely to have lived with a partner. By birth year, women with upper secondary education are reaching the same share at older ages, while for women with tertiary education the ages have changed little.
+
+At 35–39 there has been no clear change among women in any education group, and over 90% have lived with a partner.
+
+Among men, the share fell at 25–29 for those with upper secondary education, and at 35–39 for those without tertiary education.
+
+Among women aged 30–34 and men aged 25–29 with upper secondary education, separation has not clearly risen, so the fall comes from fewer people having started living with a partner by these ages. Among women with at least upper secondary education born up to the early 1980s, fewer had done so by 25 than in older groups, but around 90% still had by 35.
+
+### Ever lived with children
+
+```{warning}
+Among people aged 20–24 who have lived with a partner, several points for the least and most educated rest on about 60 to 150 people, with 95% intervals of 6 to 11 percentage points either side. At 30–34 the least educated group shrank from about 15% to 10% of women since 2010, and from 19% to 14% of men, so part of its trend can come from who is still in it.
+```
+
+::::{tab-set}
+
+:::{tab-item} Ever lived with children
+```{raw} html
+<iframe src="../_static/eurostat/ever_children_by_education.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Among people who have lived with a partner
+```{raw} html
+<iframe src="../_static/eurostat/ever_children_by_education_partnered.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lexis by birth year
+```{raw} html
+<iframe src="../_static/eurostat/ever_children_lexis.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lexis: partner and children
+```{raw} html
+<iframe src="../_static/eurostat/ever_children_lexis_partner.html" style="width: 100%; height: 560px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Lexis: upper secondary and tertiary
+```{raw} html
+<iframe src="../_static/eurostat/ever_children_lexis_overlay.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Share in each education group
+```{raw} html
+<iframe src="../_static/eurostat/ever_partnered_by_education_mix.html" style="width: 100%; height: 680px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Ever lived with children, 28 countries**
+
+| | Education | 2002–04 | 2006–08 | 2010–12 | 2014–16 | 2018–24 | Change 2010–12 to 2018–24 (95% interval) |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Women 20–24 | Lower secondary or less | 43.3% | 47.9% | 53.0% | 54.3% | 51.5% | −1.4 (−10.7 to +7.9) |
+| Women 20–24 | Upper secondary | 26.1% | 19.7% | 21.0% | 17.4% | 15.0% | −6.0 (−9.4 to −2.5) |
+| Women 20–24 | Tertiary | 6.7% | 8.1% | 10.0% | 9.3% | 5.9% | −4.0 (−8.0 to −0.1) |
+| Women 25–29 | Lower secondary or less | 72.9% | 70.2% | 71.8% | 64.4% | 63.9% | −7.8 (−15.8 to +0.2) |
+| Women 25–29 | Upper secondary | 55.3% | 53.2% | 51.0% | 49.5% | 41.7% | −9.2 (−13.3 to −5.1) |
+| Women 25–29 | Tertiary | 29.5% | 29.6% | 24.4% | 25.3% | 20.5% | −3.8 (−7.0 to −0.7) |
+| Women 30–34 | Lower secondary or less | 84.3% | 86.1% | 82.1% | 85.9% | 80.7% | −1.4 (−7.3 to +4.5) |
+| Women 30–34 | Upper secondary | 79.1% | 79.3% | 75.8% | 71.7% | 65.4% | −10.5 (−13.9 to −7.1) |
+| Women 30–34 | Tertiary | 61.7% | 60.2% | 56.0% | 55.7% | 51.5% | −4.5 (−8.0 to −1.1) |
+| Women 35–39 | Lower secondary or less | 91.3% | 88.4% | 88.8% | 89.8% | 84.7% | −4.1 (−8.7 to +0.4) |
+| Women 35–39 | Upper secondary | 87.6% | 86.5% | 84.4% | 83.3% | 80.9% | −3.5 (−6.3 to −0.7) |
+| Women 35–39 | Tertiary | 78.9% | 79.2% | 78.9% | 76.4% | 74.5% | −4.4 (−7.3 to −1.5) |
+| Women 35–45 | Lower secondary or less | 92.3% | 89.9% | 89.9% | 89.3% | 85.7% | −4.2 (−7.1 to −1.4) |
+| Women 35–45 | Upper secondary | 88.7% | 88.6% | 87.7% | 86.3% | 83.3% | −4.3 (−6.0 to −2.7) |
+| Women 35–45 | Tertiary | 82.0% | 83.1% | 82.5% | 81.4% | 79.1% | −3.4 (−5.2 to −1.5) |
+| Men 20–24 | Lower secondary or less | 12.2% | 13.5% | 18.7% | 18.3% | 12.6% | −6.2 (−12.1 to −0.2) |
+| Men 20–24 | Upper secondary | 11.5% | 7.0% | 8.7% | 6.0% | 6.5% | −2.2 (−4.5 to +0.1) |
+| Men 20–24 | Tertiary | 7.0% | 3.8% | 2.5% | 2.8% | 3.6% | +1.1 (−2.0 to +4.3) |
+| Men 25–29 | Lower secondary or less | 38.6% | 38.7% | 37.9% | 33.2% | 41.9% | +3.9 (−4.5 to +12.4) |
+| Men 25–29 | Upper secondary | 32.5% | 27.9% | 29.1% | 24.4% | 20.0% | −9.2 (−12.6 to −5.7) |
+| Men 25–29 | Tertiary | 17.9% | 16.2% | 14.5% | 13.8% | 11.0% | −3.5 (−6.7 to −0.2) |
+| Men 30–34 | Lower secondary or less | 60.5% | 60.6% | 59.9% | 59.1% | 54.7% | −5.2 (−12.6 to +2.2) |
+| Men 30–34 | Upper secondary | 59.7% | 55.1% | 50.9% | 49.9% | 44.3% | −6.6 (−10.3 to −2.8) |
+| Men 30–34 | Tertiary | 46.6% | 43.7% | 44.8% | 40.6% | 35.0% | −9.8 (−13.7 to −5.8) |
+| Men 35–39 | Lower secondary or less | 73.6% | 78.8% | 69.9% | 71.8% | 67.7% | −2.3 (−8.5 to +4.0) |
+| Men 35–39 | Upper secondary | 73.2% | 74.7% | 71.9% | 69.3% | 63.3% | −8.6 (−12.0 to −5.3) |
+| Men 35–39 | Tertiary | 71.6% | 70.1% | 64.8% | 63.9% | 61.6% | −3.3 (−7.1 to +0.6) |
+| Men 35–45 | Lower secondary or less | 77.3% | 79.3% | 73.8% | 75.3% | 71.9% | −1.9 (−5.8 to +1.9) |
+| Men 35–45 | Upper secondary | 79.5% | 79.5% | 76.7% | 75.4% | 70.5% | −6.1 (−8.2 to −4.1) |
+| Men 35–45 | Tertiary | 78.1% | 75.9% | 73.9% | 73.5% | 69.7% | −4.2 (−6.6 to −1.8) |
+
+**Ever lived with children, among people who have ever lived with a partner, 28 countries**
+
+| | Education | 2002–04 | 2006–08 | 2010–12 | 2014–16 | 2018–24 | Change 2010–12 to 2018–24 (95% interval) |
+|---|---|--:|--:|--:|--:|--:|--:|
+| Women 20–24 | Lower secondary or less | 60.3% | 74.3% | 69.8% | 69.9% | 69.0% | −0.8 (−11.4 to +9.8) |
+| Women 20–24 | Upper secondary | 40.8% | 39.0% | 37.9% | 32.3% | 30.3% | −7.6 (−14.0 to −1.2) |
+| Women 20–24 | Tertiary | 13.1% | 15.8% | 19.1% | 26.0% | 16.1% | −3.0 (−12.3 to +6.2) |
+| Women 25–29 | Lower secondary or less | 80.1% | 77.1% | 79.2% | 73.7% | 75.8% | −3.4 (−11.5 to +4.8) |
+| Women 25–29 | Upper secondary | 66.0% | 66.4% | 61.3% | 60.4% | 51.4% | −9.8 (−14.5 to −5.2) |
+| Women 25–29 | Tertiary | 41.1% | 41.6% | 35.2% | 35.8% | 27.8% | −7.3 (−11.6 to −3.0) |
+| Women 30–34 | Lower secondary or less | 91.7% | 90.2% | 87.6% | 90.7% | 86.2% | −1.4 (−7.0 to +4.2) |
+| Women 30–34 | Upper secondary | 84.7% | 84.4% | 82.5% | 77.3% | 72.8% | −9.7 (−13.1 to −6.4) |
+| Women 30–34 | Tertiary | 69.7% | 68.6% | 65.2% | 63.6% | 58.3% | −6.9 (−10.4 to −3.3) |
+| Women 35–39 | Lower secondary or less | 93.2% | 91.8% | 92.7% | 92.5% | 89.6% | −3.1 (−6.9 to +0.6) |
+| Women 35–39 | Upper secondary | 91.2% | 89.7% | 89.2% | 86.4% | 84.0% | −5.1 (−7.7 to −2.5) |
+| Women 35–39 | Tertiary | 84.4% | 84.9% | 84.2% | 81.3% | 79.6% | −4.7 (−7.5 to −1.9) |
+| Women 35–45 | Lower secondary or less | 94.4% | 93.0% | 92.3% | 91.9% | 89.9% | −2.4 (−4.9 to +0.2) |
+| Women 35–45 | Upper secondary | 91.5% | 91.6% | 90.9% | 89.2% | 86.5% | −4.4 (−5.9 to −2.8) |
+| Women 35–45 | Tertiary | 87.1% | 88.0% | 87.4% | 85.6% | 83.5% | −3.9 (−5.6 to −2.2) |
+| Men 20–24 | Lower secondary or less | 32.0% | 39.5% | 42.8% | 51.1% | 31.0% | −11.8 (−24.7 to +1.1) |
+| Men 20–24 | Upper secondary | 30.7% | 21.4% | 22.2% | 15.8% | 18.4% | −3.8 (−10.4 to +2.7) |
+| Men 20–24 | Tertiary | – | 13.2% | 8.0% | 9.2% | 9.7% | +1.8 (−8.2 to +11.7) |
+| Men 25–29 | Lower secondary or less | 57.1% | 61.2% | 56.4% | 51.5% | 63.1% | +6.7 (−3.8 to +17.3) |
+| Men 25–29 | Upper secondary | 48.7% | 44.9% | 44.3% | 39.0% | 31.9% | −12.4 (−17.5 to −7.4) |
+| Men 25–29 | Tertiary | 30.3% | 27.4% | 23.8% | 22.8% | 19.0% | −4.8 (−10.1 to +0.5) |
+| Men 30–34 | Lower secondary or less | 78.5% | 75.6% | 74.0% | 75.0% | 69.2% | −4.8 (−12.2 to +2.5) |
+| Men 30–34 | Upper secondary | 72.0% | 67.6% | 63.6% | 60.9% | 56.7% | −6.9 (−11.1 to −2.7) |
+| Men 30–34 | Tertiary | 58.5% | 53.5% | 54.9% | 50.3% | 43.2% | −11.7 (−16.2 to −7.2) |
+| Men 35–39 | Lower secondary or less | 84.8% | 88.8% | 79.3% | 86.0% | 80.6% | +1.3 (−4.6 to +7.3) |
+| Men 35–39 | Upper secondary | 81.8% | 82.2% | 80.0% | 78.0% | 72.8% | −7.2 (−10.4 to −4.0) |
+| Men 35–39 | Tertiary | 78.9% | 78.6% | 72.8% | 70.3% | 67.6% | −5.1 (−8.9 to −1.3) |
+| Men 35–45 | Lower secondary or less | 87.6% | 88.9% | 83.5% | 85.5% | 83.4% | −0.0 (−3.6 to +3.5) |
+| Men 35–45 | Upper secondary | 86.2% | 86.1% | 83.5% | 82.5% | 78.3% | −5.3 (−7.2 to −3.4) |
+| Men 35–45 | Tertiary | 84.6% | 82.7% | 80.8% | 78.7% | 75.3% | −5.5 (−7.7 to −3.2) |
+
+**Ever lived with children, by birth year and age, smoothed**
+
+| | Education | Age | 1960 | 1965 | 1970 | 1975 | 1980 | 1985 | 1990 | 1995 | 2000 |
+|---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Women | Lower secondary or less | 22 | – | – | – | – | 42% | 43% | 44% | 45% | 45% |
+| Women | Lower secondary or less | 25 | – | – | – | – | 59% | 58% | 58% | 57% | – |
+| Women | Lower secondary or less | 30 | – | – | – | 79% | 77% | 75% | 73% | – | – |
+| Women | Lower secondary or less | 35 | – | – | 88% | 87% | 85% | 83% | – | – | – |
+| Women | Lower secondary or less | 40 | – | 91% | 89% | 88% | 86% | – | – | – | – |
+| Women | Upper secondary | 22 | – | – | – | – | 22% | 19% | 17% | 14% | 12% |
+| Women | Upper secondary | 25 | – | – | – | – | 41% | 38% | 34% | 30% | – |
+| Women | Upper secondary | 30 | – | – | – | 72% | 68% | 63% | 58% | – | – |
+| Women | Upper secondary | 35 | – | – | 86% | 84% | 81% | 77% | – | – | – |
+| Women | Upper secondary | 40 | – | 90% | 89% | 87% | 85% | – | – | – | – |
+| Women | Tertiary | 22 | – | – | – | – | 10% | 9% | 8% | 8% | 7% |
+| Women | Tertiary | 25 | – | – | – | – | 18% | 16% | 14% | 13% | – |
+| Women | Tertiary | 30 | – | – | – | 50% | 47% | 43% | 39% | – | – |
+| Women | Tertiary | 35 | – | – | 76% | 75% | 73% | 70% | – | – | – |
+| Women | Tertiary | 40 | – | 85% | 84% | 83% | 82% | – | – | – | – |
+| Men | Lower secondary or less | 22 | – | – | – | – | 12% | 12% | 13% | 14% | 15% |
+| Men | Lower secondary or less | 25 | – | – | – | – | 24% | 25% | 26% | 26% | – |
+| Men | Lower secondary or less | 30 | – | – | – | 50% | 50% | 49% | 48% | – | – |
+| Men | Lower secondary or less | 35 | – | – | 68% | 67% | 65% | 62% | – | – | – |
+| Men | Lower secondary or less | 40 | – | 78% | 76% | 74% | 72% | – | – | – | – |
+| Men | Upper secondary | 22 | – | – | – | – | 10% | 9% | 7% | 6% | 6% |
+| Men | Upper secondary | 25 | – | – | – | – | 20% | 17% | 15% | 12% | – |
+| Men | Upper secondary | 30 | – | – | – | 48% | 44% | 40% | 35% | – | – |
+| Men | Upper secondary | 35 | – | – | 70% | 67% | 63% | 59% | – | – | – |
+| Men | Upper secondary | 40 | – | 81% | 79% | 77% | 74% | – | – | – | – |
+| Men | Tertiary | 22 | – | – | – | – | 5% | 4% | 4% | 4% | 3% |
+| Men | Tertiary | 25 | – | – | – | – | 9% | 8% | 7% | 6% | – |
+| Men | Tertiary | 30 | – | – | – | 34% | 30% | 26% | 23% | – | – |
+| Men | Tertiary | 35 | – | – | 63% | 60% | 57% | 53% | – | – | – |
+| Men | Tertiary | 40 | – | 79% | 77% | 75% | 73% | – | – | – | – |
+:::
+
+:::{tab-item} Notes
+```{note}
+[European Social Survey](https://www.europeansocialsurvey.org/), rounds 1–11 (2002–2024). Ever lived with children is having own, step-, adopted or foster children, or a partner's children, in the household now or in the past. In rounds 3 and 9, which also ask about births, it gives the same answer as having had a birth for 98% of women and 97% of men aged 20–45, and runs up to 2 points higher.
+
+The countries, education groups, adjustment, intervals, Lexis smoothing and people left out are the same as for [ever lived with a partner](#ever-lived-with-a-partner). In the chart among people who have lived with a partner, people are included however recently they first did so. The 95% intervals in the Lexis charts are at most 8 points either side.
+```
+:::
+
+::::
+
+The share of people who have ever lived with children has fallen since 2010 in almost all age and education groups. At 30–34 it fell most among women with upper secondary education, from 76% to 65%, and by about half as much among women with tertiary education. Women with tertiary education are still the least likely to have lived with children at every age.
+
+The share also fell among women who have lived with a partner, by a similar number of points. For women with tertiary education aged 30–34, the share who have ever lived with a partner did not change, so their whole fall is among those who have. Among women with upper secondary education, both fell.
+
+Men show a similar fall. At 35–39 it is largest among those with upper secondary education.
+
+By birth year, each share is reached at older ages among people born later, except among the least educated under about 25.
 
 ## France
 

@@ -1,0 +1,17 @@
+controls,sex,region,n,odds_ratio,lo,hi
+False,Men,Eastern,7956,0.99,0.948,1.034
+False,Men,Nordic,5605,1.052,0.988,1.121
+False,Men,Southern,6364,0.993,0.963,1.024
+False,Men,Western,12649,1.013,0.986,1.041
+False,Women,Eastern,9368,1.043,0.98,1.111
+False,Women,Nordic,5287,1.044,0.921,1.184
+False,Women,Southern,7593,1.033,0.995,1.072
+False,Women,Western,14742,1.048,1.014,1.083
+True,Men,Eastern,7871,0.988,0.946,1.033
+True,Men,Nordic,5371,1.085,1.011,1.163
+True,Men,Southern,6277,0.992,0.962,1.023
+True,Men,Western,12536,1.014,0.987,1.042
+True,Women,Eastern,9280,1.043,0.979,1.111
+True,Women,Nordic,5047,1.048,0.918,1.196
+True,Women,Southern,7489,1.032,0.994,1.072
+True,Women,Western,14606,1.047,1.013,1.082
