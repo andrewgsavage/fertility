@@ -1,0 +1,14 @@
+id: destatis-zensusdatenbank
+type: dataset
+title: 'Zensusdatenbank: results of the 2011 and 2022 censuses'
+publisher: Statistische Ämter des Bundes und der Länder
+url: https://ergebnisse.zensus2022.de/datenbank/online/
+local:
+- data/NSO/germany_zensus/
+scripts:
+- analysis/NSO/scripts/germany_census_childlessness.py
+countries:
+- DEUTNP
+measurables:
+- marriage
+- leaving-home-timing

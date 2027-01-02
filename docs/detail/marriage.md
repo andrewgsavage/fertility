@@ -106,6 +106,38 @@ National registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/
 
 In Denmark, Finland and the Netherlands fewer women are married than in 2010 at every age. From age 25 more of them cohabit, or as many, but this only partly makes up for the fall in marriage. Under 25 fewer women cohabit as well.
 
+## Never married, Germany
+
+::::{tab-set}
+
+:::{tab-item} Chart
+```{raw} html
+<iframe src="../_static/nso/germany_never_married_by_age.html" style="width: 100%; height: 500px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+**Never married (%)**
+
+| Age | Women, 2011 | Women, 2022 | Men, 2011 | Men, 2022 |
+|---|--:|--:|--:|--:|
+| 20–24 | 92.7 | 92.5 | 97.5 | 96.0 |
+| 25–29 | 68.0 | 72.5 | 82.3 | 84.2 |
+| 30–34 | 41.7 | 47.2 | 58.6 | 61.4 |
+| 35–39 | 25.7 | 32.5 | 39.0 | 44.2 |
+| 40–44 | 18.6 | 24.4 | 28.9 | 34.2 |
+:::
+
+:::{tab-item} Notes
+```{note}
+German census database: tables [1000X-3011](https://ergebnisse.zensus2022.de/datenbank/online/table/1000X-3011) (9 May 2011) and [1000A-3022](https://ergebnisse.zensus2022.de/datenbank/online/table/1000A-3022) (15 May 2022), all residents. Two dates only, so the timing of the change between them isn't known. Cohabiting couples who never married are included. People in a registered partnership, or who were in one, are not. Immigration changed who is counted: in 2022, 27% of women aged 30–34 were immigrants, and 67% of them had ever married, against 48% of women with no immigration history ([1000A-4009](https://ergebnisse.zensus2022.de/datenbank/online/table/1000A-4009)).
+```
+:::
+
+::::
+
+More women and men aged 25–44 in Germany had never married in 2022 than in 2011. The rise is larger for women, at about 5 to 7 points, and for both sexes it is larger in the late 30s than in the late 20s. At 20–24 over 90% had never married in both years.
+
 ## Age at first marriage and first birth
 
 ::::{tab-set}
