@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-US states where more women live with a partner have higher birth rates, and at 25–29 the states where coupling fell most since 2010 also had the largest falls in births. However, more than half of that correlation comes from which ethnic and immigrant groups live in each state.
-
 ## Coupling, education and birth rates
 
 ::::{tab-set}
@@ -36,9 +34,7 @@ With the degree share held constant, each extra point of coupling goes with 0.3 
 
 ::::
 
-- The link between coupling and births is strongest at 25–29.
-- States with more graduates have fewer births in the twenties, but not in the early thirties. This suggests graduates are having children later.
-- Education explains much of the coupling link at 20–24, because women with degrees are also less likely to have a partner at that age. From 25 the link holds between states with similar shares of graduates.
+Education explains much of the coupling link at 20–24, because women with degrees are also less likely to have a partner at that age. From 25 the link holds between states with similar shares of graduates.
 
 ## Change in coupling and births since 2010
 
@@ -140,9 +136,9 @@ The survey changed its relationship question in 2019, which affects the national
 
 ::::
 
-At 25–29 births fell further where coupling fell further. This is seen without the largest states and after allowing for changes in education. At 20–24 and 30–34 the correlation is weak and comes largely from California, where both fell a lot.
+The correlation at 25–29 is also seen without the largest states and after allowing for changes in education. At 20–24 and 30–34 it is weak and comes largely from California, where both fell a lot.
 
-Births at 25–29 fell 11% from 2010–2012 to 2017–2019, and about 6% in a state with no change in coupling. By 2022–2024 coupling had mostly recovered while births had fallen further. At 20–24 births fell by a third with almost no change in the share living with a partner.
+Births at 25–29 fell 11% from 2010–2012 to 2017–2019, and about 6% in a state with no change in coupling.
 
 ## Adjusted for ethnicity and country of birth
 

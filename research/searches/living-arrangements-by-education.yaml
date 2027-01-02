@@ -12,7 +12,7 @@ factors: [partnership-formation, leaving-home, education]
 measurables: [share-in-couple, leaving-home-timing, educational-attainment]
 countries: [USA, ESP, FRATNP, ITA, MEX, PER, ARG, COL, BRA, CHL, CAN, NLD, DEUTNP, AUS, JPN, KOR, TWN, IRL, ECU, GTM, HND, PRI, SWE, FIN, NOR, DNK, ARM, AUT, BEN, BFA, BGD, BGR, BLR, BOL, BWA, CMR, CRI, CUB, CYP, DOM, EGY, ETH, GHA, GIN, GRC, HUN, IDN, IND, IRN, KEN, KGZ, KHM, LAO, LBR, LSO, MAR, MLI, MMR, MOZ, MUS, MWI, NIC, NPL, PAN, PHL, POL, PRT, PSE, ROU, RUS, RWA, SDN, SEN, SLE, SLV, SSD, SUR, SVK, TGO, TTO, TZA, UGA, URY, VNM, ZAF, ZMB, ZWE]
 pages: [docs/detail/coupling-by-education.md]
-sources: [coresidence-glad, statcan-census-pumf-individuals, inec-enemdu-microdata, ine-guatemala-enei-microdata, ine-honduras-ephpm-microdata, eurostat-cens-21fe-r2, eurostat-cens-21he-r2, cso-ireland-f8045, census-acs-pums, ine-epa-microdata, insee-indreg, istat-avq-public-use, inegi-enigh, inei-enaho-microdata, indec-eph-microdata, dane-geih-microdata, ibge-pnad-microdata, casen-microdata, ess-integrated]
+sources: [coresidence-glad, geostat-ihs-microdata, statcan-census-pumf-individuals, inec-enemdu-microdata, ine-guatemala-enei-microdata, ine-honduras-ephpm-microdata, eurostat-cens-21fe-r2, eurostat-cens-21he-r2, cso-ireland-f8045, census-acs-pums, ine-epa-microdata, insee-indreg, istat-avq-public-use, inegi-enigh, inei-enaho-microdata, indec-eph-microdata, dane-geih-microdata, ibge-pnad-microdata, casen-microdata, ess-integrated]
 attempts:
   - date: 2027-01-02
     tried: Microdata already used for living-arrangements.md (ACS, EPA, INDREG, ENIGH, ENAHO, EPH, GEIH, PNAD, PNAD Continua, CASEN), adding education
@@ -219,8 +219,8 @@ attempts:
     outcome: found
     why: >-
       Added to the page for 63 countries. CORESIDENCE_GLAD_2025.Rda (84 MB, 3.3 GB unpacked) is read as a stream by living_arrangements/glad_extract.py. Its "with children"
-      type includes lone parents living with their own parents. Against national sources it is within 3 points for the US to 2015, Spain to 2010 and the French census, but has up to
-      8-14 points fewer people with their parents in Mexico, Peru and Puerto Rico. Not used by year: South Africa 2007 and 2016, Uruguay 2006, Indonesia 2005 (surveys with different levels),
+      type includes lone parents living with their own parents. Against national sources it is within 3 points for the US to 2015, Spain to 2010 and the French census, but has
+      7-12 points fewer people with their parents in Peru, which definitions don't explain. US 2020 and Puerto Rico 2015 and 2020 don't flag the parents of people with a child. Not used by year: South Africa 2007 and 2016, Uruguay 2006, Indonesia 2005 (surveys with different levels),
       Belgium, Fiji, Nigeria, and small European samples.
   - date: 2027-01-02
     tried: Georgia, Geostat Labour Force Survey microdata, yearly 2017-2025
@@ -228,10 +228,17 @@ attempts:
     outcome: found
     why: Used. About 4,400 to 7,200 people aged 25-34 a year from 2020. Spouse numbers and the relationship rules agree for over 99%.
   - date: 2027-01-02
-    tried: Georgia, Integrated Household Survey 2009-2016 and Households Income and Expenditure Survey 2017-2025 microdata
+    tried: Georgia, Integrated Household Survey microdata 2009-2016
+    url: https://geostat.ge/en/modules/categories/128
+    outcome: found
+    why: >-
+      Used, with the line cut at 2017. About 4,700 to 10,100 rows aged 25-34 a year, each household up to four times. Couples, parents and children are worked out by rule, within 2 points of
+      the Labour Force Survey's own person numbers. Share in a union 2-6 points below the 2014 census.
+  - date: 2027-01-02
+    tried: Georgia, Households Income and Expenditure Survey microdata 2017-2025
     url: https://geostat.ge/en/modules/categories/128
     outcome: partial
-    why: Listed, not downloaded or opened. 2009 20 MB, 2010 21 MB, 2011-2016 11 to 13 MB each (101 MB for 2009-2016); 2017-2025 12 to 16 MB each. Would take Georgia back to 2009.
+    why: Listed, not downloaded, because the Labour Force Survey covers these years. 12 to 16 MB a year. One year would show how far the two surveys differ.
   - date: 2027-01-02
     tried: Armenia, Armstat Labour Force Survey microdata, 2014-2024
     url: https://www.armstat.am/en/?nid=212
@@ -247,6 +254,11 @@ attempts:
     url: https://geostat.ge/media/20624/3.-Population-Dynamics_ENGL-_print_F.pdf
     outcome: nothing-found
     why: One search. Census monographs on gender, youth and population dynamics came up but weren't opened, so absence isn't shown.
+  - date: 2027-01-02
+    tried: Georgia 2014 census, marital status by sex and five-year age, in UN World Marriage Data 2019
+    url: https://www.un.org/development/desa/pd/data/world-marriage-data
+    outcome: found
+    why: Married at 25-29 and 30-34, men 53.6 and 69.9%, women 72.4 and 79.1%. Also the 2009 Generations and Gender Survey and the 2010 Reproductive Health Survey.
   - date: 2027-01-02
     tried: Israel, CBS Social Survey 2018 (living with parents by education, 25-34) and its table generator
     url: https://www.cbs.gov.il/en/Pages/Social-Survey-Generator.aspx
@@ -281,10 +293,27 @@ attempts:
     tried: Eurostat lfst_hhinded, Germany, ages 25-49, 2006-2025
     url: https://ec.europa.eu/eurostat/databrowser/view/lfst_hhinded/default/table
     outcome: found
+  - date: 2027-01-02
+    tried: Korea MDIS census samples, who can register (FAQ, terms, sign-up page)
+    url: https://mdis.mods.go.kr/bbs/boardList.do?boardId=BBSMSTR_000000000001&curMenuNo=UI_POR_P9019
+    outcome: blocked
+    why: Open to Korean nationals, and to foreigners living in Korea who are researchers or students at an institution, or co-researchers on an application. Sign-up needs a Korean phone or I-PIN. Files can't be passed to others.
+    retry: A Korean co-researcher, or ask mdis@korea.kr.
+  - date: 2027-01-02
+    tried: IPUMS International sample list, all countries, against the page
+    url: https://international.ipums.org/international-action/samples
+    outcome: partial
+    why: >-
+      Newer than the page for Mongolia (2000, 2010, 2020), Kenya (2019), Malawi (2018), Mozambique (2017) and the Philippines (surveys to 2019, content not checked).
+      No South Korea. Registration needed. The terms bar passing data to third parties and don't mention AI tools, so a person would run the script.
+  - date: 2027-01-02
+    tried: US metropolitan areas and rents for splitting the ACS microdata (TIGERweb PUMA points and metro boundaries; table B25064 by metro, 2012-2024)
+    url: https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb
+    outcome: found
+    why: TIGERweb and data.census.gov's table lookup answer without a key. api.census.gov needs one. Map service has 2010 and 2020 PUMAs, not the 2000 ones used in the survey to 2011.
 next:
-  - Korean census 2% samples (MDIS, registration) and the paper on living alone by education.
-  - IPUMS International census samples (registration) for censuses after those in GLAD, which stop at 2005-2019 depending on the country.
-  - Georgia's Household Survey 2009-2016 (101 MB), to start Georgia before 2017.
+  - The Park and Choi paper on living alone by education in Korea.
+  - IPUMS International (registration) for Mongolia, Kenya, Malawi, Mozambique and the Philippines.
   - Census Hub, 2011 tables by education, after 4 January 2027, to show change from 2011 to 2021.
 notes: >-
   The UK is in living-with-parents-by-education-uk, all education levels together in the living-arrangements-* entries, and coupling alone by education

@@ -4,9 +4,11 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Some adults pay to have their leg bones cut and slowly pulled apart to become taller. Google searches for it have about doubled since the 2010s, and almost all of the rise came after 2019. The operation is still rare.
+Some adults pay to have their leg bones cut and slowly pulled apart to become taller. The operation is still rare.
 
 ## Search interest
+
+Searches grew faster than those for rhinoplasty, so a general rise in cosmetic surgery explains only part of the rise.
 
 ::::{tab-set}
 
@@ -54,8 +56,6 @@ The Hinge height filter was read second-hand, in The Week, which cites the BBC. 
 
 ::::
 
-Interest was stable worldwide from 2010 to 2018, then rose in every place shown. It grew faster than interest in rhinoplasty, so a general rise in cosmetic surgery explains only part of it.
-
 ## Number of operations
 
 ::::{tab-set}
@@ -93,9 +93,9 @@ Other countries: in the BBC's 2020 report leading centres in the US, Germany and
 
 ::::
 
-Japan's figures show the trend in ordinary medical lengthening, which fell by over a third in ten years and was mostly done on children and teenagers. Growth in cosmetic lengthening among adults would not appear in insurance records like these, so clinics' own figures are the main evidence for it.
+Japan's figures show the trend in ordinary medical lengthening, which was mostly done on children and teenagers. Growth in cosmetic lengthening among adults would not appear in insurance records like these, so clinics' own figures are the main evidence for it.
 
-The surgeons who do it say demand is growing. Michael Assayag of Sinai Hospital in Baltimore [said in 2023](https://www.thenationalnews.com/world/us-news/2023/06/07/leg-lengthening-grows-in-international-popularity-as-a-cosmetic-surgery/) that inquiries had gone from two a week in 2017 to as many as five a day. The figures reported over the years for the Florida clinic of another surgeon, Dror Paley, support the claim of growth:
+The surgeons who do it say demand is growing. Michael Assayag of Sinai Hospital in Baltimore [said in 2023](https://www.thenationalnews.com/world/us-news/2023/06/07/leg-lengthening-grows-in-international-popularity-as-a-cosmetic-surgery/) that inquiries had gone from two a week in 2017 to as many as five a day.
 
 The rise is not confined to the US. In 2020 the BBC [asked clinics around the world](https://www.bbc.co.uk/news/world-55146906), and almost all reported a yearly increase. However, it put the world total only at "hundreds" a year.
 

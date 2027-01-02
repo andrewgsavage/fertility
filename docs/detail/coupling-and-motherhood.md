@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-In most countries with data, the share of women with a child has fallen further than the share living with a partner. In Denmark, Finland and the Netherlands both declined most in percentage terms at the youngest ages. At 20 the share in a couple is down by a third to a half since 2010, and at 35 by less than a tenth.
-
 ## Ages 25, 30 and 35, national registers
 
 ::::{tab-set}
@@ -49,8 +47,6 @@ These plots are unaggregated so the +2 year shift doesn't carry over.
 :::
 
 ::::
-
-Up to the early 30s the share with a child fell by a larger proportion than the share in a couple. At 25 it roughly halved, while the share in a couple fell by about a fifth. By 40 there is little change in either, although the women now in their 20s have yet to reach that age.
 
 ### All years, and the US
 
@@ -249,12 +245,8 @@ The ratio is not the share of couples with a child, because some mothers don't l
 
 ::::
 
-The share of women with a child has fallen much more than the share in a couple. At 25–29 the share with a child fell by about a third between 2009–11 and 2023–25, while the share in a couple fell by less than a tenth. At 20–24 both fell substantially, but motherhood fell further.
-
 (couples-living-with-children-by-age)=
 ## Couples living with children, by age
-
-Among women in a couple, the share living with a child fell under 30 in all three countries with data. In Japan it was stable at 30–34 and rose at 35–39, so couples had children later. In South Korea it fell at those ages too, so fewer couples had a child at all. In New Zealand it fell slowly in the 30s.
 
 ::::{tab-set}
 
@@ -420,7 +412,7 @@ Coupling from UN World Marriage Data 2019 ([Coupling rates over time](coupling-t
 (with-child-un-dhs)=
 ### Mothers outside couples
 
-At the same coupling rate, DHS countries have far more mothers than HFD countries. In South Africa and Namibia almost half of women aged 25–29 are mothers outside a couple, so coupling there says little about first births.
+In South Africa and Namibia almost half of women aged 25–29 are mothers outside a couple, so coupling there says little about first births.
 
 ::::{tab-set}
 

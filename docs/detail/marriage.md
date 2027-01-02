@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Fewer young adults marry than in 2010. In Japan and the US most unmarried people still intended or expected to marry until the late 2010s, and since then fewer want to. This is clearest among young Japanese, American teenage girls, young Hungarians and, up to about 2018, young Koreans.
-
 ## Marriage rates by age
 
 ::::{tab-set}
@@ -54,10 +52,6 @@ Rates per 1,000 women, 2000–2025 (England and Wales to 2023). Latest is the me
 
 ::::
 
-Marriage rates have fallen by a third or more among women in their 20s in Finland, Norway, England and Wales, Japan and South Korea. The decline is strongest at 20–24, where rates have fallen by at least half.
-
-In Finland, Norway and Japan the rates also fell in the 30s, so the marriages missed in the 20s have not been made up at later ages. In contrast, marriage rates in South Korea have risen at 30–39, which suggests that part of its decline is later marriage.
-
 ## Married or cohabiting
 
 ::::{tab-set}
@@ -104,8 +98,6 @@ National registers: [CBS StatLine 37620](https://opendata.cbs.nl/statline/#/CBS/
 
 ::::
 
-In Denmark, Finland and the Netherlands fewer women are married than in 2010 at every age. From age 25 more of them cohabit, or as many, but this only partly makes up for the fall in marriage. Under 25 fewer women cohabit as well.
-
 ## Never married, Germany
 
 ::::{tab-set}
@@ -135,8 +127,6 @@ German census database: tables [1000X-3011](https://ergebnisse.zensus2022.de/dat
 :::
 
 ::::
-
-More women and men aged 25–44 in Germany had never married in 2022 than in 2011. The rise is larger for women, at about 5 to 7 points, and for both sexes it is larger in the late 30s than in the late 20s. At 20–24 over 90% had never married in both years.
 
 ## Age at first marriage and first birth
 
@@ -171,8 +161,6 @@ Mean age of women at first marriage and of mothers at first birth. These are per
 :::
 
 ::::
-
-Between 2000 and 2020 women's age at first marriage rose by more than the age at first birth in every country with both series, and marriage now comes after the first birth in most of these countries. In France, Spain and Sweden half or more of births are outside marriage. Poland is the exception, as marriage and first birth still happen at similar ages.
 
 ## Intentions to marry, Japan
 
@@ -268,9 +256,7 @@ Don't want a partner: never-married people with no fiancé, boyfriend, girlfrien
 
 ::::
 
-The share of never-married Japanese who intend to marry some day hardly changed between 2002 and 2015, at almost nine in ten of those aged 18–34. However, the share fell in every age group in 2021 and again at every age under 35 in 2025, to about three in four overall.
-
-The desire for a partner declined earlier. Between 2010 and 2025 the share of never-married women aged 25–29 who had no partner and didn't want one nearly doubled, to about a third. Among women, they account for most of the growth in the share without a partner. Some may have stopped wanting a partner after failing to find one, which the survey can't separate.
+Among women, those with no partner who don't want one account for most of the growth in the share without a partner. Some may have stopped wanting a partner after failing to find one, which the survey can't separate.
 
 ## Expecting to marry, United States
 
@@ -356,9 +342,7 @@ Adults: CDC NCHS [National Survey of Family Growth](https://www.cdc.gov/nchs/nsf
 
 ::::
 
-Fewer American teenagers expect to marry, and the decline is strongest among girls. In 2010–12 girls in their last year of school were more likely than boys to expect to marry. By 2022–24 they were less likely, after a fall from 84% to 67%. Most of the change was towards having no idea, although more girls also expect not to marry. [Pepin & Cohen 2024](https://doi.org/10.1177/23780231241241035) find the same in this survey to 2022.
-
-Among adults the change before 2019 was mainly in how certain women were. About nine in ten never-married people in their twenties still thought they would marry in 2017–19, but fewer women in their early twenties and early thirties said "definitely". No comparable question has been asked since.
+[Pepin & Cohen 2024](https://doi.org/10.1177/23780231241241035) find the same trends among 12th graders in this survey to 2022. Most of the change among girls was towards having no idea, although more girls also expect not to marry.
 
 ## US teenagers: marriage and children
 
@@ -392,10 +376,6 @@ About 2,000 students a year answered each question until 2019, and 500 to 800 fr
 :::
 
 ::::
-
-Most American teenagers in their last year at school still expect to marry, and about half say they are very likely to want children. Both shares have fallen since 2010, mainly among girls for marriage.
-
-Fewer of either sex now say they are very likely to want children. About one girl in seven would choose to have none, up from about one in thirty, and the rise among boys was roughly half as large.
 
 ## Intentions to marry, South Korea
 
@@ -444,11 +424,9 @@ Ages 50 and over are in the table only.
 
 ::::
 
-Korea saw the sharpest decline. Over 70% of never-married people aged 20–29 intended to marry in every survey from 1991 to 2015, but only 49% of women and 62% of men did in 2018 ([Lee, Brzozowska & Sobotka 2024](https://doi.org/10.1080/17441730.2024.2428026)). The decline was mostly among people without a partner.
+Over 70% of never-married people aged 20–29 intended to marry in every survey from 1991 to 2015, but only 49% of women and 62% of men did in 2018 ([Lee, Brzozowska & Sobotka 2024](https://doi.org/10.1080/17441730.2024.2428026)). The decline was mostly among people without a partner.
 
-Intentions may have recovered since. Between 2021 and 2024 the share of people without a spouse who intend to marry rose from 51% to 62%, at every age and for both sexes. However, another survey reportedly fell between 2022 and 2024, so the recovery isn't certain.
-
-What adults of all ages think people *should* do also changed fast. In 2010 most people in their twenties said that one must, or had better, marry; by 2018 a third did.
+Intentions may have recovered between 2021 and 2024. However, another survey reportedly fell between 2022 and 2024, so the recovery isn't certain.
 
 ## Intentions to marry, other countries
 
@@ -474,8 +452,6 @@ Hong Kong: Family Planning Association, [Youth Sexuality Study 2021](https://www
 :::
 
 ::::
-
-Similar trends are seen in other East Asian surveys, and in Hong Kong girls' plans changed more than boys'. In Hungary the decline came later. About three-quarters of unmarried people aged 15–29 who gave an answer wanted to marry in 2012, 2016 and 2020, but only 65% did in 2024.
 
 ## Intentions to marry by age
 
@@ -507,4 +483,4 @@ US and Japan as above; under 25 is 20–24 in the table. Korea: KIHASA, [2018 fe
 
 ::::
 
-Unmarried women are less likely to intend to marry the older they are, and the drop is steepest from the mid-30s. Part of this is because those who want to marry most tend to marry and leave the group, so it doesn't show that people change their minds. Someone still single in their late thirties is much less likely to want to marry than someone in their twenties, which suggests that delayed marriages are only partly made up later.
+Part of the fall with age is because those who want to marry most tend to marry and leave the group, so it doesn't show that people change their minds.

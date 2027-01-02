@@ -4,7 +4,7 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most rich countries spend more on each child than they did in 2010, yet fertility has fallen in most of them. Amounts here are in purchasing power parity (PPP) dollars, so a dollar buys about the same in each country. They count what the state pays, which is less than a child costs to raise.
+Amounts here are in purchasing power parity (PPP) dollars, so a dollar buys about the same in each country. They count what the state pays, which is less than a child costs to raise.
 
 ## Spending per child
 
@@ -27,7 +27,7 @@ Most rich countries spend more on each child than they did in 2010, yet fertilit
 <iframe src="../_static/oecd/spending_first_later.html" style="width: 100%; height: 850px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
 
-Child benefits often favour later children. In 11 of the 27 countries with benefit rates a later child brings in at least a quarter more than a first. The estimate can't show whether the same is true of leave, childcare or most tax breaks.
+The estimate can't show whether leave, childcare or most tax breaks also favour later children, as child benefits often do.
 :::
 
 :::{tab-item} By type and child
@@ -221,11 +221,7 @@ Child benefits are also weighted by what each extra child adds to family benefit
 
 ::::
 
-At 2019 rates the typical OECD country spends about $130,000 on each child from birth to 18, up from $106,000 at 2010 rates. This covers birth grants, child benefits, leave pay, tax breaks and services such as childcare.
-
-Most of the growth was in childcare. Spending on childcare and early education rose in almost every country, while child benefits barely changed in the typical country and fell in about half.
-
-Countries that raised spending faster between 2010 and 2019 tended to have slightly smaller declines in fertility. However, so did countries whose economies grew faster, and these are often the same countries. There are also large exceptions, as South Korea tripled its spending per child from a very low level and had the steepest decline of all.
+Countries that raised spending faster between 2010 and 2019 tended to have slightly smaller declines in fertility. However, so did countries whose economies grew faster, and these are often the same countries.
 
 ## Cash policies since 2010
 
@@ -330,10 +326,6 @@ Older benefits whose value inflation has eroded are not subtracted, so totals ov
 
 ::::
 
-Most of the new money goes to larger families. In nine of the 16 countries a third child gained more than a first, often several times as much.
-
-Poland's changes are worth almost $100,000 per child, by far the most for a first child. Finland's are worth about $1,000.
-
 ## Cost of an extra birth
 
 ::::{tab-set}
@@ -356,4 +348,4 @@ Converted from national currency at the PPP rate for household consumption in th
 
 The cost to the state of each extra birth is much higher than the payment itself, because the payment also goes to every family that would have had the child anyway. If a benefit raises births by 5%, about 20 families are paid for each extra birth.
 
-A one-off payment looks far cheaper per extra birth than a monthly benefit. However, this is based on three studies with different methods, and some of the extra births may only have come earlier.
+The comparison between one-off payments and monthly benefits is based on three studies with different methods, and some of the extra births may only have come earlier.

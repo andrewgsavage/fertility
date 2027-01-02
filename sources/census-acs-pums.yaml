@@ -8,6 +8,7 @@ local:
 - data/ACS/
 - data/NSO/acs_pums/
 - data/NSO/living_arrangements/pri/
+- data/NSO/living_arrangements/usa/
 countries:
 - USA
 - PRI
@@ -17,6 +18,12 @@ period:
 scripts:
 - analysis/NSO/scripts/living_arrangements/by_education.py
 - analysis/NSO/scripts/living_arrangements_by_education.py
+- analysis/NSO/scripts/living_arrangements/us_people.py
+- analysis/NSO/scripts/living_arrangements/us_areas.py
+- analysis/NSO/scripts/living_arrangements/us_splits.py
+- analysis/NSO/scripts/living_arrangements_us_splits.py
+- analysis/NSO/scripts/living_arrangements/us_births.py
+- analysis/NCHS/scripts/births_by_race_area_rent_us.py
 - analysis/NSO/scripts/coupling_by_education_us.py
 - analysis/ACS/scripts/acs_births_by_union.py
 - analysis/ACS/scripts/coupling_by_state_us.py

@@ -29,14 +29,15 @@ COLORS = edu_colors(LEVELS.values())
 TITLES = {"parents": "Living with parents", "alone": "Living alone", "partner": "Living with a partner", "kid": "Living with a child",
           "share": "Share at each level of education"}
 GROUPS = [(s, a) for a in ("25-34", "25-29", "30-34", "35-39") for s in ("Women", "Men")]
-BREAKS = {"Spain": [2021], "Argentina": [2016], "Colombia": [2022], "Brazil": [2012], "Chile": [2022], "Mexico": [2016], "Ecuador": [2018, 2021]}
-BASE = {"Georgia": [2017, 2018, 2019], "Armenia": [2014, 2015, 2016], "Canada": [2011], "Puerto Rico": [2009], "Guatemala": [2010], "Honduras": [2010], "Ecuador": [2018, 2019], "Brazil": [2012], "Italy": [2013], "Chile": [2009, 2011], "France": [2011], "Mexico": [2010]}
+BREAKS = {"Puerto Rico": [2010], "Spain": [2021], "Argentina": [2016], "Colombia": [2022], "Brazil": [2012], "Chile": [2022], "Mexico": [2016], "Ecuador": [2018, 2021], "Georgia": [2017]}
+BASE = {"Georgia": [2017, 2018, 2019], "Armenia": [2014, 2015, 2016], "Canada": [2011], "Puerto Rico": [2011], "Guatemala": [2010], "Honduras": [2010], "Ecuador": [2018, 2019], "Brazil": [2012], "Italy": [2013], "Chile": [2009, 2011], "France": [2011], "Mexico": [2010]}
 LAST = {"Brazil": 1, "France": 1, "Chile": 1, "Mexico": 1, "Canada": 1, "Puerto Rico": 1, "Honduras": 1, "Guatemala": 2}  # survey years averaged at the end, otherwise 3
 MIN_N = 100
 
 
 def load():
     more = pd.read_csv(OUT / "living_arrangements_by_education_caucasus.csv")
+    more["country"] = more.country.replace("Georgia IHS", "Georgia")  # another survey, 2009-2016: never compare across 2016/2017
     d = pd.concat([pd.read_csv(OUT / "living_arrangements_by_education.csv"), more[more.country.isin(["Georgia", "Armenia"])]], ignore_index=True)
     measures = ["partner", "parents", "alone", "kid"]
     d.loc[d.n < MIN_N, measures] = np.nan

@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-More young adults have no partner at all than in 2010, in the four countries that ask. In rich countries fewer women in their thirties and early forties are divorced or separated, although lone motherhood rose in most of Europe. In Latin America, Asia and Africa separation mostly rose.
-
 ## No partner, or a partner elsewhere
 
 ::::{tab-set}
@@ -20,8 +18,6 @@ More young adults have no partner at all than in 2010, in the four countries tha
 ```{raw} html
 <iframe src="../_static/surveys/no_partner_20_24.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-
-In Switzerland and among men in Chile and Canada, fewer people in their early twenties have a partner elsewhere, so the decline starts before the age at which most couples move in together. Spain shows no clear change at this age.
 :::
 
 :::{tab-item} Data
@@ -114,8 +110,6 @@ In the US, [two surveys](teenagers-going-out-and-dating.md#united-states-partner
 :::
 
 ::::
-
-The share with a partner living elsewhere has changed little in the late twenties and early thirties, while fewer live with a partner. Couples living apart therefore don't make up for the decline in living together. Men are more likely than women to have no partner.
 
 ## Divorced or separated, by country
 

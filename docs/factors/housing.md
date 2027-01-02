@@ -106,6 +106,156 @@ Falling real prices since 2022 don't mean housing got cheaper to buy or rent. In
 
 In the UK, births to young couples have fallen among those who own as well as those who rent privately ([Couples with children by housing](../detail/couples-vs-births-per-couple.md#couples-with-children-by-housing-united-kingdom)). This suggests that being unable to buy doesn't explain the whole decline. However, fewer young couples own than in the 2000s, and couples may buy because they plan a child, so the gap between owners and renters is not the effect of owning.
 
+## Rents and living with parents, United States
+
+Young adults are more likely to live with their parents in US metropolitan areas where rent is high compared with their income. In the cheapest areas around one in seven people aged 25–34 live with their parents, compared with around three in ten in Los Angeles, Riverside and Miami. This is still seen after allowing for differences in education, ethnicity and birthplace.
+
+However, living with parents rose only slightly more where rents rose faster, and rent growth explains less than a tenth of the differences between areas. Young adults' incomes also rose faster than rents in most areas. This suggests that rent helps explain where young adults live with their parents, but little of the change since 2012. Any effect on births through living with parents is therefore likely to be small.
+
+::::{tab-set}
+
+:::{tab-item} Level
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_us_rent_level.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Change
+```{raw} html
+<iframe src="../_static/nso/living_arrangements_us_rent_change.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+| Metropolitan area | Rent, 2012–13 | Rent, 2022–24 | Rent as % of income | With parents, 2012–13 | With parents, 2022–24 |
+|---|--:|--:|--:|--:|--:|
+| New York-Newark-Jersey City, NY-NJ | $1,223 | $1,767 | 52 → 43 | 26% | 28% |
+| Los Angeles-Long Beach-Anaheim, CA | $1,249 | $1,998 | 67 → 59 | 26% | 31% |
+| Chicago-Naperville-Elgin, IL-IN | $950 | $1,384 | 43 → 36 | 22% | 23% |
+| Dallas-Fort Worth-Arlington, TX | $892 | $1,608 | 42 → 46 | 15% | 19% |
+| Houston-Pasadena-The Woodlands, TX | $880 | $1,406 | 42 → 46 | 18% | 21% |
+| Philadelphia-Camden-Wilmington, PA-NJ-DE-MD | $982 | $1,460 | 42 → 38 | 25% | 23% |
+| Miami-Fort Lauderdale-West Palm Beach, FL | $1,106 | $1,903 | 63 → 64 | 30% | 29% |
+| Washington-Arlington-Alexandria, DC-VA-MD-WV | $1,452 | $1,949 | 48 → 42 | 17% | 21% |
+| Atlanta-Sandy Springs-Roswell, GA | $938 | $1,673 | 47 → 49 | 17% | 22% |
+| Boston-Cambridge-Newton, MA-NH | $1,184 | $1,984 | 40 → 40 | 19% | 20% |
+| San Francisco-Oakland-Fremont, CA | $1,417 | $2,377 | 55 → 47 | 19% | 21% |
+| Detroit-Warren-Dearborn, MI | $821 | $1,184 | 45 → 36 | 23% | 23% |
+| Riverside-San Bernardino-Ontario, CA | $1,110 | $1,854 | 69 → 64 | 27% | 34% |
+| Phoenix-Mesa-Chandler, AZ | $936 | $1,732 | 45 → 50 | 16% | 19% |
+| Seattle-Tacoma-Bellevue, WA | $1,107 | $1,954 | 44 → 41 | 13% | 13% |
+:::
+
+:::{tab-item} Notes
+```{note}
+US Census Bureau [American Community Survey](https://www2.census.gov/programs-surveys/acs/data/pums/) microdata, people aged 25–34 in 2012–13 and 2022–24, and the survey's [median gross rent](https://data.census.gov/table/ACSDT1Y2024.B25064) by metropolitan area. 265 areas with at least 300 people aged 25–34 in the sample in both periods. Circle sizes show population, and the lines are weighted by it. Rent is for all tenants, including long-standing ones, so it is below the cost of a new let. Income is the median personal income of everyone aged 25–34, including those with none. Neither is adjusted for inflation.
+
+Correlation of living with parents with rent as a share of income, 2022–24: 0.60 (95% interval 0.51 to 0.67), or 0.67 weighted; 0.51 and 0.56 after allowing for sex, age, education, ethnicity and birthplace. Correlation of the change in living with parents with the rise in rent: 0.23 (0.11 to 0.34), or 0.19 weighted; with the change in rent as a share of income, 0.13 (−0.01 to 0.29), or 0.02 weighted. Sampling error in the change for each area, about 2 points, makes these correlations too weak. However, they are no stronger in the 106 areas with at least 1,000 people in the sample. People who move to cheaper areas or to their parents' area affect both figures, so this doesn't show cause.
+
+Changes start in 2012 because the survey's areas were redrawn that year, so the rise between 2010 and 2012 is not included.
+```
+:::
+
+::::
+
+## Rents and birth rates, United States
+
+Birth rates have fallen most in the US states with the highest rents. At 25–29 they fell by around a fifth between 2010–12 and 2022–24 in the third of states with the highest rents, compared with 7% in the third with the lowest. At 30–34 they fell by 7% in the first group and rose by 6% in the second. This is still seen after allowing for differences in education, ethnicity and birthplace.
+
+However, the link with how much rents rose is weaker. If higher rents were causing the decline, birth rates would be expected to fall most where rents rose most. Rent growth explains less than a sixth of the differences between states at any age, and the link is uncertain after the same allowances. This suggests that rents may contribute to the decline, but that expensive states also differ in other ways that matter for births.
+
+::::{tab-set}
+
+:::{tab-item} Change and rent growth
+```{raw} html
+<iframe src="../_static/nchs/births_vs_rent_by_state_us_change.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Level
+```{raw} html
+<iframe src="../_static/nchs/births_vs_rent_by_state_us_level.html" style="width: 100%; height: 640px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
+```
+:::
+
+:::{tab-item} Data
+Births per 1,000 women by age, 2010–12 → 2022–24.
+
+| State | Rent, 2010–12 | Rent, 2022–24 | 20–24 | 25–29 | 30–34 | 35–39 |
+|---|--:|--:|--:|--:|--:|--:|
+| Alabama | $681 | $991 | 101 → 80 | 111 → 112 | 77 → 86 | 30 → 40 |
+| Alaska | $1,050 | $1,382 | 124 → 83 | 127 → 107 | 104 → 94 | 50 → 54 |
+| Arizona | $861 | $1,577 | 100 → 60 | 115 → 95 | 94 → 90 | 45 → 48 |
+| Arkansas | $639 | $920 | 120 → 90 | 116 → 114 | 76 → 81 | 29 → 37 |
+| California | $1,179 | $1,989 | 76 → 43 | 101 → 73 | 102 → 91 | 58 → 64 |
+| Colorado | $899 | $1,746 | 80 → 50 | 101 → 76 | 99 → 90 | 51 → 56 |
+| Connecticut | $1,011 | $1,458 | 57 → 31 | 89 → 71 | 108 → 111 | 56 → 67 |
+| Delaware | $957 | $1,387 | 82 → 58 | 112 → 94 | 100 → 96 | 47 → 55 |
+| District of Columbia | $1,216 | $1,893 | 55 → 33 | 50 → 34 | 84 → 64 | 70 → 67 |
+| Florida | $950 | $1,685 | 83 → 55 | 102 → 90 | 89 → 93 | 44 → 55 |
+| Georgia | $830 | $1,392 | 100 → 66 | 107 → 96 | 88 → 90 | 41 → 49 |
+| Hawaii | $1,326 | $1,898 | 97 → 63 | 111 → 92 | 107 → 92 | 61 → 61 |
+| Idaho | $691 | $1,259 | 115 → 75 | 142 → 121 | 101 → 97 | 41 → 47 |
+| Illinois | $858 | $1,243 | 76 → 46 | 99 → 79 | 102 → 96 | 50 → 56 |
+| Indiana | $702 | $1,040 | 98 → 71 | 123 → 115 | 90 → 97 | 36 → 46 |
+| Iowa | $644 | $940 | 86 → 57 | 135 → 124 | 103 → 112 | 40 → 48 |
+| Kansas | $701 | $1,030 | 104 → 66 | 131 → 115 | 101 → 105 | 43 → 48 |
+| Kentucky | $625 | $939 | 111 → 86 | 117 → 114 | 81 → 88 | 32 → 42 |
+| Louisiana | $743 | $1,023 | 109 → 86 | 111 → 114 | 80 → 87 | 33 → 43 |
+| Maine | $733 | $1,144 | 79 → 46 | 106 → 84 | 87 → 87 | 35 → 48 |
+| Maryland | $1,151 | $1,641 | 72 → 47 | 100 → 84 | 105 → 104 | 56 → 63 |
+| Massachusetts | $1,026 | $1,746 | 47 → 26 | 79 → 58 | 113 → 104 | 63 → 69 |
+| Michigan | $739 | $1,107 | 81 → 49 | 115 → 95 | 96 → 97 | 40 → 49 |
+| Minnesota | $788 | $1,252 | 71 → 43 | 120 → 98 | 116 → 118 | 51 → 60 |
+| Mississippi | $676 | $920 | 119 → 90 | 113 → 116 | 70 → 81 | 27 → 36 |
+| Missouri | $699 | $1,013 | 97 → 68 | 116 → 106 | 91 → 94 | 37 → 44 |
+| Montana | $658 | $1,088 | 95 → 55 | 120 → 99 | 97 → 92 | 42 → 47 |
+| Nebraska | $678 | $1,042 | 93 → 59 | 137 → 124 | 111 → 121 | 46 → 55 |
+| Nevada | $944 | $1,597 | 95 → 62 | 108 → 87 | 88 → 80 | 45 → 47 |
+| New Hampshire | $952 | $1,490 | 60 → 29 | 101 → 76 | 102 → 102 | 44 → 53 |
+| New Jersey | $1,132 | $1,674 | 66 → 41 | 98 → 78 | 116 → 118 | 62 → 76 |
+| New Mexico | $727 | $1,052 | 113 → 71 | 111 → 95 | 81 → 78 | 39 → 41 |
+| New York | $1,052 | $1,565 | 66 → 45 | 91 → 71 | 103 → 95 | 61 → 67 |
+| North Carolina | $744 | $1,238 | 95 → 64 | 106 → 97 | 88 → 96 | 40 → 52 |
+| North Dakota | $618 | $920 | 81 → 54 | 143 → 123 | 113 → 116 | 44 → 51 |
+| Ohio | $692 | $1,018 | 92 → 66 | 114 → 102 | 93 → 95 | 38 → 48 |
+| Oklahoma | $673 | $1,000 | 118 → 85 | 122 → 114 | 82 → 86 | 33 → 40 |
+| Oregon | $839 | $1,483 | 78 → 46 | 101 → 78 | 90 → 79 | 47 → 49 |
+| Pennsylvania | $782 | $1,188 | 72 → 48 | 104 → 88 | 102 → 99 | 46 → 54 |
+| Rhode Island | $874 | $1,346 | 55 → 33 | 90 → 70 | 97 → 91 | 48 → 55 |
+| South Carolina | $741 | $1,175 | 97 → 67 | 106 → 103 | 83 → 91 | 36 → 47 |
+| South Dakota | $618 | $929 | 105 → 69 | 151 → 135 | 110 → 120 | 44 → 52 |
+| Tennessee | $714 | $1,198 | 104 → 77 | 109 → 103 | 80 → 89 | 33 → 46 |
+| Texas | $815 | $1,393 | 108 → 74 | 115 → 105 | 94 → 98 | 45 → 52 |
+| Utah | $823 | $1,505 | 104 → 59 | 165 → 127 | 122 → 106 | 53 → 51 |
+| Vermont | $844 | $1,221 | 63 → 30 | 97 → 70 | 96 → 89 | 45 → 54 |
+| Virginia | $1,050 | $1,551 | 79 → 51 | 102 → 88 | 102 → 100 | 52 → 59 |
+| Washington | $931 | $1,728 | 80 → 51 | 109 → 80 | 101 → 89 | 51 → 56 |
+| West Virginia | $592 | $843 | 107 → 81 | 113 → 108 | 71 → 75 | 27 → 34 |
+| Wisconsin | $732 | $1,068 | 76 → 45 | 118 → 99 | 105 → 110 | 43 → 51 |
+| Wyoming | $731 | $964 | 109 → 74 | 125 → 112 | 87 → 89 | 36 → 41 |
+:::
+
+:::{tab-item} Notes
+```{note}
+Births: National Center for Health Statistics, *Births: Final Data*, yearly reports ([2010](https://www.cdc.gov/nchs/data/nvsr/nvsr61/nvsr61_01.pdf), [2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf)), from birth certificates, averaged over 2010–12 and 2022–24. Rent: American Community Survey [median gross rent](https://data.census.gov/table/ACSDT1Y2024.B25064), averaged over the same years, for all tenants and not adjusted for inflation. 50 states and the District of Columbia. Circle sizes show the number of women, and the lines are weighted by it. Thirds of states by rent in 2022–24 are 17 each, unweighted.
+
+Correlations with the change in birth rates, unweighted, with 95% intervals. The controls are the share of women with degrees and its change, the shares Hispanic, Black, Asian and born abroad, and the change in the share born abroad.
+
+| Age | Rent level | With controls | Rise in rent | With controls |
+|---|--:|--:|--:|--:|
+| 20–24 | −0.49 (−0.64 to −0.31) | −0.38 (−0.70 to −0.08) | −0.31 (−0.52 to −0.10) | −0.12 (−0.47 to 0.20) |
+| 25–29 | −0.71 (−0.81 to −0.57) | −0.64 (−0.79 to −0.46) | −0.39 (−0.58 to −0.17) | −0.23 (−0.54 to 0.02) |
+| 30–34 | −0.73 (−0.82 to −0.60) | −0.63 (−0.81 to −0.37) | −0.35 (−0.60 to −0.09) | −0.30 (−0.57 to 0.00) |
+| 35–39 | −0.59 (−0.73 to −0.40) | −0.42 (−0.68 to −0.03) | −0.30 (−0.53 to 0.00) | −0.34 (−0.58 to 0.02) |
+
+People who move to cheaper states to have children affect both figures, so this doesn't show cause.
+```
+:::
+
+::::
+
+
 ## House size
 
 Bedroom count is the housing variable most strongly associated with fertility. Most of the evidence is cross-sectional, so it can't rule out that couples who plan children move to bigger homes first.

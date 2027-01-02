@@ -8,8 +8,6 @@ This page was written by AI and has not been fully reviewed. Check figures and c
 The amount of socialising varies strongly with age. Most survey reporting aggregates into large age bands, making it difficult to compare results with other surveys that use different age bands.
 ```
 
-Adults see friends less than they did in 2010 in most countries with data, and spend more time alone. People in their twenties have seen some of the largest falls.
-
 ## United States: time with friends, a partner or alone
 
 ::::{tab-set}
@@ -48,8 +46,6 @@ Adults see friends less than they did in 2010 in most countries with data, and s
 ```{raw} html
 <iframe src="../_static/time_use/atus_friends_by_sex.html" style="width: 100%; height: 700px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-
-Both men and women spend less time with friends at every age.
 :::
 
 :::{tab-item} Data
@@ -174,10 +170,6 @@ Birth year is survey year minus age, so it can be a year out. Each point pools u
 
 ::::
 
-People in their twenties began to see friends less from around 2013, at the same time as teenagers, and had lost about as much by 2019. For people in their thirties the fall is clear only from about 2017. It was at least as large for single people.
-
-People born around 1990 had as much time with friends at 20–24 as those born in the mid-1980s, but over a third less by 30–34.
-
 ## United States: evenings out since the 1970s
 
 ::::{tab-set}
@@ -222,7 +214,7 @@ Interviews were in person or by phone until 2018. From 2021 about two-thirds of 
 
 ::::
 
-From the 1970s to the early 2010s about two in five people in their twenties spent an evening with friends every week. By 2016–18 only a third did, while people in their thirties hardly changed. Any further fall since is unclear, because it appears only among those who answered online.
+Any further fall since 2016–18 is unclear, because it appears only among those who answered online.
 
 ## United States: time alone
 
@@ -251,8 +243,6 @@ Bureau of Labor Statistics [American Time Use Survey](https://www.bls.gov/tus/).
 :::
 
 ::::
-
-Time alone has risen by far more than socialising has fallen. Most of the rise at 25–34 came after 2019.
 
 ## Canada: time alone
 
@@ -329,9 +319,7 @@ In 2022 most people could answer online, and the survey ran from July 2022 to Ju
 
 ::::
 
-Canadians aged 25–34 spent about an hour more a day alone in 2022 than in 2010, a smaller rise than in the US. Almost all of it was time spent working alone.
-
-However, time with friends halved at 25–34. It fell most among those with no partner at home, from over two hours a day to about one.
+Almost all of the rise in time alone among Canadians aged 25–34 between 2010 and 2022 was time spent working alone.
 
 ## Other countries
 
@@ -347,8 +335,6 @@ However, time with friends halved at 25–34. It fell most among those with no p
 ```{raw} html
 <iframe src="../_static/time_use/canada_friends_by_partner.html" style="width: 100%; height: 480px; display: block; border: 1px solid var(--color-background-border);" loading="lazy"></iframe>
 ```
-
-Adults without a partner at home used to see friends much more often than those with one. By 2022 the gap had mostly closed, because the share seeing a friend on a given day halved among those without a partner and fell less among the rest.
 :::
 
 :::{tab-item} Data
@@ -420,10 +406,6 @@ The measures differ, so levels can't be compared between countries. The Dutch se
 :::
 
 ::::
-
-Socialising has declined among adults as well as teenagers in most of these countries. Since about 2010 it has fallen by two-fifths or more among people in their late twenties and thirties in Canada, Japan and South Korea. In South Korea most of this came before Covid. In Canada and Japan much of it came between 2015–16 and 2021–22, so part may be an effect of the pandemic.
-
-Some of this contact has moved online. South Koreans in their twenties spend 15 minutes a day less socialising face to face than in 2009, but only 5 minutes less once calls, messages and social networks are included. In the Netherlands, where the question includes messages, there has been little change among adults.
 
 ## Europe
 
@@ -646,11 +628,7 @@ OECD average: OECD, [Social Connections and Loneliness in OECD Countries](https:
 
 ::::
 
-Daily meeting has fallen in almost every European country. The OECD calls the fall at 16–24 ["the steepest drop observed across all age groups"](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=140), but that is true only in percentage points. Relative to where each group started, older ages fell at least as much.
-
-Italy's yearly figures show that almost two-thirds of the fall at 25–34 since 2010 came before Covid. The share has roughly halved both among those living with a partner and among those without one since 2013.
-
-People are meeting less often more than they are losing touch. Meeting several times a week fell by much less than daily meeting. This fall is general among teenagers and people in their early twenties, but at 25–44 about a third of countries had no fall.
+The OECD calls the fall in daily meeting at 16–24 ["the steepest drop observed across all age groups"](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/social-connections-and-loneliness-in-oecd-countries_d6404192/6df2d6a0-en.pdf#page=140), but that is true only in percentage points. Relative to where each group started, older ages fell at least as much.
 
 ## United Kingdom
 
@@ -730,7 +708,7 @@ UK Time Use Surveys, [2000–01](https://datacatalogue.ukdataservice.ac.uk/studi
 
 ::::
 
-Young adults in the UK spent less time with friends, relatives and others from outside their household in 2014–15 than in 2000–01, and more time alone. The fall was about a third at 25–34, or an hour a day. The same trend is seen among single people in their 20s and couples in their 30s, so it doesn't come from fewer people living with a partner. With only two surveys, this can't show how much of the change came after 2010.
+The fall in time with people from outside the household is also seen among single people in their 20s and couples in their 30s, so it doesn't come from fewer people living with a partner. With only two surveys, this can't show how much of the change came after 2010.
 
 ### How often people meet
 
@@ -791,8 +769,6 @@ Both surveys count relatives as well as friends. The share who meet people at le
 :::
 
 ::::
-
-People in the UK meet others less often than they did in the late 2000s. The share of 15–24-year-olds who meet friends, relatives or colleagues several times a week fell from about three-quarters in 2006–2010 to under two-thirds in 2012–2018, and was lower again after the pandemic. At 25–44 it fell from 42% to 35%, but has changed little since 2012, and most people still see others every week.
 
 ### Socialising since 2020
 
@@ -866,5 +842,3 @@ Bars and brackets are 95% intervals. Each survey since 2022 has 3,090 to 5,793 d
 :::
 
 ::::
-
-Outside the lockdowns, adults of all ages have spent about half an hour a day on socialising as their main activity, and this has not changed since 2022.

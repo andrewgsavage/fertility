@@ -56,19 +56,11 @@ These figures count co-residential couples only, and couple status at the survey
 
 ::::
 
-- In the US most of the fall since 2008 is fewer births to women not in a couple. Counting every birth as a couple's birth more than doubles the part from fewer couples, to about half of the fall.
-- In England and Wales most of the fall is fewer births per coupled woman, however births are counted.
-- In South Korea, Chile and Japan fewer couples is the larger part, while in Finland, Canada and Denmark it is fewer births per coupled woman. The parts from fewer couples are upper bounds.
-
-In the US the decline is all under 35, while rates rose at older ages. Births per coupled woman and births to uncoupled women both fell at young ages. In England and Wales more women aged 30–44 are in a couple than before, so fewer couples contribute only under 30, while births per coupled woman fell at all ages below 40.
-
 ## Births in and outside couples: Mexico and Colombia
 
-In Mexico and Colombia most of the decline in fertility since 2010 is from women in couples having fewer children. Their birth rate fell at every age, and by over a third in their twenties in Mexico. This accounts for over half of the fall in both countries, as in England and Wales.
+In Mexico and Colombia most of the decline in fertility since 2010 is from women in couples having fewer children. This accounts for over half of the fall in both countries, as in England and Wales.
 
-Fewer women also live with a partner, mostly since 2019. This explains over a quarter of the fall in Mexico and about a fifth in Colombia.
-
-Birth rates among women with no partner have followed different trends. In Colombia they roughly halved, as they have among women in their 20s in the US. In Mexico they fell among women under 25 but hardly changed at 25–34. Births to mothers with no partner have therefore risen as a share of all births in Mexico, to about a fifth at 20–24, because couples are fewer and have fewer children.
+Fewer women also live with a partner. This explains over a quarter of the fall in Mexico and about a fifth in Colombia. Births to mothers with no partner have risen as a share of all births in Mexico because couples are fewer and have fewer children.
 
 ::::{tab-set}
 
@@ -238,8 +230,6 @@ By 30 the ratio fell in 9 of 12 countries; by 35 it rose in 6 and fell in 4. Sou
 
 ::::
 
-In the three countries with registers, the share of women aged 25–29 with a child fell to about two-thirds of its 2009–11 level, while the share in a couple fell to nine-tenths. In countries with census data fewer couples make up a larger part of the fall at 20–24 than at older ages.
-
 ## Couples with children by housing, United Kingdom
 
 ::::{tab-set}
@@ -304,4 +294,4 @@ The line is smoothed (local linear fit over 4 years either side) and runs across
 
 ::::
 
-Young couples have become less likely to have a child whether they own or rent. At 25–29 the share of women in a couple with a child under 2 has fallen since 2010 among both owners and private renters, and the difference between the two falls is within the margin of error. For any dependent child, the fall among women at 25–34 is larger for owners.
+The share of women aged 25–29 in a couple with a child under 2 has fallen since 2010 among both owners and private renters, and the difference between the two falls is within the margin of error.

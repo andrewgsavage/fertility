@@ -1,0 +1,22 @@
+id: geostat-ihs-microdata
+type: dataset
+title: Integrated Household Survey, microdata
+publisher: National Statistics Office of Georgia (Geostat)
+url: https://geostat.ge/en/modules/categories/128
+local:
+- data/NSO/living_arrangements/geo_ihs/
+period:
+- 2009
+- 2016
+scripts:
+- analysis/NSO/scripts/living_arrangements/caucasus.py
+notes: >-
+  SPSS files, four quarters a year, half the sample from 2011. Sex is 1 = female. No person numbers of partner or parents. Relationship codes change in 2012,
+  and education codes in 2011. Members away or gone stay listed, mostly without a weight. The share in a union at 25-34 is 2-6 points below the 2014 census.
+accessed: 2027-01-02
+countries:
+- GEO
+measurables:
+- share-in-couple
+- leaving-home-timing
+- educational-attainment

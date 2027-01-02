@@ -4,8 +4,6 @@
 This page was written by AI and has not been fully reviewed. Check figures and claims against the linked sources.
 ```
 
-Most 16–24-year-olds in Europe already used social networks by 2011, and mobile internet became nearly universal among them within the decade that followed. Teenagers have also spent more time online since 2012.
-
 ## Mobile internet
 
 ::::{tab-set}
@@ -156,15 +154,11 @@ Time online: [PISA 2015 Volume III](https://www.oecd.org/content/dam/oecd/en/pub
 
 Leisure on devices: [PISA 2025 Volume I](https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en.html), [table I.B1.4.29](https://stat.link/xmra2f), leisure before and after school or on weekend days, adding the bands above 3 hours. The question gives computers, tablets and educational software as examples and doesn't mention phones, so some phone use may be left out. Activities: same workbook, table I.B1.4.39, with 95% intervals; phones are named for video games only. Chile has no 2025 figure for activities. Both have only two rounds, the first soon after pandemic closures, so the timing of changes between them isn't known.
 
-Averages in the text are unweighted, over the countries with every round: 26 for time online, 32 for leisure on devices and 21 for activities.
+Countries with every round: 26 for time online, 32 for leisure on devices and 21 for activities.
 ```
 :::
 
 ::::
-
-Time online outside school rose in every country with data between 2012 and 2018, on average from about 1¾ to 2¾ hours on a school day. This rise came after most teenagers in Europe already used social networks, which suggests that much of it was longer use by teenagers already online.
-
-Long hours of leisure on devices became less common between 2022 and 2025 in almost all countries. However, the share spending over an hour a day on social networks rose in every country with data, to about 80%.
 
 ## Time online and seeing friends at 15
 
@@ -250,8 +244,6 @@ The friends question is "How many days a week do you usually spend time with you
 
 ::::
 
-In all eight countries with data, 15-year-olds online for over 6 hours on a school day spend more days a week with friends after school than those online for 1–2 hours, by about half a day. This holds when students are compared with others in the same school, of the same sex and with similar family backgrounds.
-
 ## Life satisfaction at 15
 
 ::::{tab-set}
@@ -283,10 +275,8 @@ In all eight countries with data, 15-year-olds online for over 6 hours on a scho
 ```{note}
 OECD, PISA school survey, average answer to "Overall, how satisfied are you with your life as a whole these days?", from 0 (not at all) to 10 (completely). [PISA 2015 Volume III](https://www.oecd.org/content/dam/oecd/en/publications/reports/2017/04/pisa-2015-results-volume-iii_g1g787cb/9789264273856-en.pdf), table III.3.2, for 2015; own calculation from the [PISA 2018 and 2022 student files](https://webfs.oecd.org/pisa2022/index.html), with student weights; [PISA 2025 Volume I](https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en.html), [tables I.B1.3.79 and I.B1.3.80](https://stat.link/5eaxdr), for 2025. Bars are 95% intervals. The question was first asked in 2015. The 2022 round followed pandemic closures.
 
-Averages in the text are unweighted, over the 26 countries with all four rounds.
+26 countries have all four rounds.
 ```
 :::
 
 ::::
-
-Teenagers became less satisfied with their lives between 2015 and 2022 in almost all countries, and girls' satisfaction fell about twice as much as boys'. It then rose in every country between 2022 and 2025, and is now close to its 2015 level on average.
