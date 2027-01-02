@@ -18,6 +18,7 @@ import hashlib
 import os
 import pathlib
 import shutil
+import stat as modes
 import sys
 import time
 
@@ -53,6 +54,26 @@ def remove_link(link):
         os.rmdir(link)
     else:
         os.unlink(link)
+
+
+def delete(folder):
+    """Delete a folder, including read-only files, which Windows refuses to delete as they are."""
+
+    def writable(function, path, error):
+        if not isinstance(error, PermissionError):
+            raise error
+        os.chmod(path, modes.S_IWRITE | modes.S_IREAD)
+        function(path)
+
+    shutil.rmtree(folder, onexc=writable)
+
+
+def delete_moved(old, new):
+    """Delete the original once its checked copy is in use. A failure here doesn't undo the move."""
+    try:
+        delete(old)
+    except OSError as error:
+        print(f"moved, but couldn't delete all of {old} ({error}). {new} has every file: delete the rest by hand")
 
 
 def snapshot(folder):
@@ -104,7 +125,7 @@ def copy_checked(source, target):
                     raise Refused(f"the copy of {source / rel} differs from the original")
         partial.rename(target)
     except BaseException:
-        shutil.rmtree(partial, ignore_errors=True)
+        delete(partial)
         raise
     return before
 
@@ -152,7 +173,7 @@ def archive(name, force=False):
     try:
         source.rename(aside)  # Windows refuses this while any file inside is open
     except OSError as error:
-        shutil.rmtree(target)
+        delete(target)
         raise Refused(f"a file in it is in use ({error.strerror})") from error
     try:
         if snapshot(aside) != before:
@@ -160,9 +181,9 @@ def archive(name, force=False):
         make_link(source, target)
     except BaseException:
         aside.rename(source)
-        shutil.rmtree(target)
+        delete(target)
         raise
-    shutil.rmtree(aside)
+    delete_moved(aside, target)
     return sum(s[0] for s in before.values() if s)
 
 
@@ -175,7 +196,7 @@ def restore(name):
     fresh = link.with_name(link.name + ".restored")
     before = copy_checked(stored, fresh)
     if snapshot(stored) != before:
-        shutil.rmtree(fresh)
+        delete(fresh)
         raise Refused("its files changed during the copy")
     remove_link(link)
     try:
@@ -183,7 +204,7 @@ def restore(name):
     except BaseException:
         make_link(link, stored)
         raise
-    shutil.rmtree(stored)
+    delete_moved(stored, link)
     return sum(s[0] for s in before.values() if s)
 
 
